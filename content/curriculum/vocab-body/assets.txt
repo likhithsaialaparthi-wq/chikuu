@@ -1,0 +1,127 @@
+# Assets for vocab-body. Format: ../README.txt
+
+IMAGE head
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child, head and shoulders, a small star marking the head, plain light background
+
+IMAGE hair
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child with black hair, the hair marked with a small star, plain light background
+
+IMAGE eye
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child's face with both eyes marked with small stars, plain light background
+
+IMAGE ear
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child seen from the side, the ear marked with a small star, plain light background
+
+IMAGE nose
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's smiling face with the nose marked, plain light background
+
+IMAGE mouth
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child's face with the mouth marked with a small star, plain light background
+
+IMAGE tooth
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's big smile showing teeth, the teeth marked with small stars, plain light background
+
+IMAGE tongue
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's open mouth with the tongue sticking out, marked with a small star, plain light background
+
+IMAGE face
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child's face, the whole face outlined softly, plain light background
+
+IMAGE neck
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child, head and shoulders, the neck marked with a small star, plain light background
+
+IMAGE shoulder
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child from the front, both shoulders marked with small stars, plain light background
+
+IMAGE hand
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's open hand showing five fingers, plain light background
+
+IMAGE finger
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's hand with the five fingers spread wide, each marked with a small dot, plain light background
+
+IMAGE nail
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's hand close-up with the fingernails marked with small stars, plain light background
+
+IMAGE stomach
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child in a T-shirt with the tummy marked with a small star, plain light background
+
+IMAGE back
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child seen from behind, the back marked with a small star, plain light background
+
+IMAGE leg
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child standing in shorts, both legs marked with small stars, plain light background
+
+IMAGE knee
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child in shorts, both knees marked with small stars, plain light background
+
+IMAGE foot
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's two bare feet side by side, marked with small stars, plain light background
+
+IMAGE toe
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's bare foot from above with the five toes marked with small dots, plain light background
+
+IMAGE body-odd-review
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: hands, knees, ears and a ball; clear, equal size, plain light background

@@ -1,0 +1,399 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: vocab-body
+TITLE-EN: Our body
+TITLE-TE: మన శరీరం
+TITLE-HI: हमारा शरीर
+AGES: 3-5
+AREA: body
+MONTHS: feb
+DAY: mon
+TRADITION: all
+REGION: all
+GOAL: The child names 20 parts of the body in English, Telugu or Hindi, and touches and moves them when asked.
+ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out finish-it chikuu-says talk-time
+TEACHER NOTES:
+  - Four lessons of five body parts each, one a week on Mondays in February, then a review.
+  - Chikuu-says is a movement game. The child does the action; a parent can tap done. Never correct the child's movement.
+  - Say the home-language word first, then the English word; accept all three.
+  - Pictures are drawn children with the part marked. Real photos should be of the photographer's own family, with permission.
+
+== LESSON 00: Hello friends ==
+SAY intro
+  en: Today we play with our body! Let us find our head, nose and toes!
+  te: ఈ రోజు మన శరీరంతో ఆడుకుందాం! తల, ముక్కు, కాలి వేళ్ళు వెతుకుదాం!
+  hi: आज हम अपने शरीर के साथ खेलेंगे! चलो सिर, नाक और पैर की उँगलियाँ ढूँढें!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Yay! You know so many words!
+  te: హుర్రే! నీకు ఎన్ని పదాలు తెలుసో!
+  hi: वाह! तुम्हें कितने सारे शब्द आते हैं!
+KIND cheer3
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us look at the picture together.
+  te: పర్వాలేదు! కలిసి బొమ్మ చూద్దాం.
+  hi: कोई बात नहीं! चलो साथ में तस्वीर देखते हैं।
+
+== LESSON 01: Head, hair, eyes, ears, nose ==
+SAY l1-intro
+  en: Today's words: head, hair, eyes, ears, nose.
+  te: ఈ రోజు పదాలు: తల, జుట్టు, కళ్ళు, చెవులు, ముక్కు.
+  hi: आज के शब्द: सिर, बाल, आँखें, कान, नाक।
+ITEM head
+  image: head
+  en: This is a head. Say it with me: head!
+  te: ఇది తల. నాతో కలిసి చెప్పు: తల!
+  hi: यह सिर है। मेरे साथ बोलो: सिर!
+  accept-en: head, heads
+  accept-te: తల, తలకాయ, హెడ్, tala, head
+  accept-hi: सिर, हेड, sir, head
+ITEM hair
+  image: hair
+  en: This is hair. Say it with me: hair!
+  te: ఇది జుట్టు. నాతో కలిసి చెప్పు: జుట్టు!
+  hi: ये बाल हैं। मेरे साथ बोलो: बाल!
+  accept-en: hair
+  accept-te: జుట్టు, వెంట్రుకలు, హెయిర్, juttu, hair
+  accept-hi: बाल, हेयर, baal, bal, hair
+ITEM eye
+  image: eye
+  en: These are eyes. Say it with me: eyes!
+  te: ఇవి కళ్ళు. నాతో కలిసి చెప్పు: కళ్ళు!
+  hi: ये आँखें हैं। मेरे साथ बोलो: आँखें!
+  accept-en: eyes, eye
+  accept-te: కళ్ళు, కళ్లు, కన్ను, కళ్ళ, kallu, kanulu, eyes
+  accept-hi: आँखें, आंखें, आँख, aankhen, aankh, eyes
+ITEM ear
+  image: ear
+  en: These are ears. Say it with me: ears!
+  te: ఇవి చెవులు. నాతో కలిసి చెప్పు: చెవులు!
+  hi: ये कान हैं। मेरे साथ बोलो: कान!
+  accept-en: ears, ear
+  accept-te: చెవులు, చెవి, ఇయర్స్, chevulu, chevi, ears
+  accept-hi: कान, कानों, kaan, ears
+ITEM nose
+  image: nose
+  en: This is a nose. Say it with me: nose!
+  te: ఇది ముక్కు. నాతో కలిసి చెప్పు: ముక్కు!
+  hi: यह नाक है। मेरे साथ बोलो: नाक!
+  accept-en: nose
+  accept-te: ముక్కు, నోస్, mukku, nose
+  accept-hi: नाक, नोज़, naak, nose
+SAY l1-fact1
+  en: Eyes help us see. Ears help us hear.
+  te: కళ్ళతో చూస్తాం. చెవులతో వింటాం.
+  hi: आँखों से हम देखते हैं। कानों से हम सुनते हैं।
+SAY l1-fact2
+  en: Your nose can smell yummy food!
+  te: నీ ముక్కు రుచికరమైన వంట వాసన పసిగడుతుంది!
+  hi: तुम्हारी नाक स्वादिष्ट खाने की खुशबू सूँघ लेती है!
+ASK l1-lr [listen-repeat]
+  en: Say it slowly: head!
+  te: మెల్లగా చెప్పు: తల!
+  hi: धीरे-धीरे बोलो: सिर!
+  answer: head
+ASK l1-which [which-one]
+  en: Where are the eyes? Show me!
+  te: కళ్ళు ఏవి? చూపించు!
+  hi: आँखें कहाँ हैं? दिखाओ!
+  answer: eye
+  options: eye, head, nose
+ASK l1-cs [chikuu-says]
+  en: Chikuu says: touch your nose! Now touch your ears!
+  te: చిక్కు చెబుతోంది: నీ ముక్కును తాకు! ఇప్పుడు నీ చెవులను తాకు!
+  hi: चिक्कू कहता है: अपनी नाक छुओ! अब अपने कान छुओ!
+ASK l1-eyes [finish-it]
+  image: eye
+  en: What do we do with our eyes?
+  te: కళ్ళతో మనం ఏం చేస్తాం?
+  hi: आँखों से हम क्या करते हैं?
+  answer: see
+
+== LESSON 02: Mouth, teeth, tongue, face, neck ==
+SAY l2-intro
+  en: Today's words: mouth, teeth, tongue, face, neck.
+  te: ఈ రోజు పదాలు: నోరు, పళ్ళు, నాలుక, మొహం, మెడ.
+  hi: आज के शब्द: मुँह, दाँत, जीभ, चेहरा, गर्दन।
+ITEM mouth
+  image: mouth
+  en: This is a mouth. Say it with me: mouth!
+  te: ఇది నోరు. నాతో కలిసి చెప్పు: నోరు!
+  hi: यह मुँह है। मेरे साथ बोलो: मुँह!
+  accept-en: mouth
+  accept-te: నోరు, నోట్లో, మౌత్, noru, mouth
+  accept-hi: मुँह, मुंह, माउथ, munh, mouth
+ITEM tooth
+  image: tooth
+  en: These are teeth. Say it with me: teeth!
+  te: ఇవి పళ్ళు. నాతో కలిసి చెప్పు: పళ్ళు!
+  hi: ये दाँत हैं। मेरे साथ बोलो: दाँत!
+  accept-en: teeth, tooth
+  accept-te: పళ్ళు, పండ్లు, పన్ను, దంతాలు, టీత్, pallu, pannu, teeth
+  accept-hi: दाँत, दांत, daant, teeth
+ITEM tongue
+  image: tongue
+  en: This is a tongue. Say it with me: tongue!
+  te: ఇది నాలుక. నాతో కలిసి చెప్పు: నాలుక!
+  hi: यह जीभ है। मेरे साथ बोलो: जीभ!
+  accept-en: tongue
+  accept-te: నాలుక, టంగ్, naaluka, nalika, tongue
+  accept-hi: जीभ, ज़ुबान, टंग, jeebh, jibh, tongue
+ITEM face
+  image: face
+  en: This is a face. Say it with me: face!
+  te: ఇది మొహం. నాతో కలిసి చెప్పు: మొహం!
+  hi: यह चेहरा है। मेरे साथ बोलो: चेहरा!
+  accept-en: face
+  accept-te: మొహం, ముఖం, ఫేస్, moham, mukham, face
+  accept-hi: चेहरा, फेस, chehra, face
+ITEM neck
+  image: neck
+  en: This is a neck. Say it with me: neck!
+  te: ఇది మెడ. నాతో కలిసి చెప్పు: మెడ!
+  hi: यह गर्दन है। मेरे साथ बोलो: गर्दन!
+  accept-en: neck
+  accept-te: మెడ, నెక్, meda, neck
+  accept-hi: गर्दन, नेक, gardan, neck
+SAY l2-fact1
+  en: Your tongue helps you taste sweet and sour.
+  te: నీ నాలుక తీపి, పులుపు రుచి తెలుసుకుంటుంది.
+  hi: तुम्हारी जीभ मीठा और खट्टा स्वाद पहचानती है।
+SAY l2-fact2
+  en: Brush your teeth every day. Then they shine!
+  te: రోజూ పళ్ళు తోముకో. అప్పుడు అవి మెరుస్తాయి!
+  hi: रोज़ दाँत ब्रश करो। तब वे चमकते हैं!
+ASK l2-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: tooth
+ASK l2-which [which-one]
+  en: Where is the tongue? Show me!
+  te: నాలుక ఏది? చూపించు!
+  hi: जीभ कहाँ है? दिखाओ!
+  answer: tongue
+  options: tongue, mouth, neck
+ASK l2-tongue [finish-it]
+  image: tongue
+  en: What do we do with our tongue?
+  te: నాలుకతో మనం ఏం చేస్తాం?
+  hi: जीभ से हम क्या करते हैं?
+  answer: taste
+ASK l2-sort [sort-it]
+  en: Is a face a part of the body or a toy?
+  te: మొహం శరీర భాగమా, బొమ్మా?
+  hi: चेहरा शरीर का हिस्सा है या खिलौना?
+  answer: body
+  options: body, toy
+
+== LESSON 03: Shoulders, hands, fingers, nails, stomach ==
+SAY l3-intro
+  en: Today's words: shoulders, hands, fingers, nails, stomach.
+  te: ఈ రోజు పదాలు: భుజాలు, చేతులు, వేళ్ళు, గోళ్ళు, కడుపు.
+  hi: आज के शब्द: कंधे, हाथ, उँगलियाँ, नाखून, पेट।
+ITEM shoulder
+  image: shoulder
+  en: These are shoulders. Say it with me: shoulders!
+  te: ఇవి భుజాలు. నాతో కలిసి చెప్పు: భుజాలు!
+  hi: ये कंधे हैं। मेरे साथ बोलो: कंधे!
+  accept-en: shoulders, shoulder
+  accept-te: భుజాలు, భుజం, షోల్డర్స్, bhujalu, bhujam, shoulders
+  accept-hi: कंधे, कंधा, शोल्डर, kandhe, kandha, shoulders
+ITEM hand
+  image: hand
+  en: These are hands. Say it with me: hands!
+  te: ఇవి చేతులు. నాతో కలిసి చెప్పు: చేతులు!
+  hi: ये हाथ हैं। मेरे साथ बोलो: हाथ!
+  accept-en: hands, hand
+  accept-te: చేతులు, చెయ్యి, చేతి, చేయి, హ్యాండ్స్, chetulu, cheyyi, hands
+  accept-hi: हाथ, हैंड, haath, hath, hands
+ITEM finger
+  image: finger
+  en: These are fingers. Say it with me: fingers!
+  te: ఇవి వేళ్ళు. నాతో కలిసి చెప్పు: వేళ్ళు!
+  hi: ये उँगलियाँ हैं। मेरे साथ बोलो: उँगलियाँ!
+  accept-en: fingers, finger
+  accept-te: వేళ్ళు, వేలు, వ్రేళ్ళు, ఫింగర్స్, vellu, velu, fingers
+  accept-hi: उँगलियाँ, उंगलियां, उँगली, ungliyan, ungli, fingers
+ITEM nail
+  image: nail
+  en: These are nails. Say it with me: nails!
+  te: ఇవి గోళ్ళు. నాతో కలిసి చెప్పు: గోళ్ళు!
+  hi: ये नाखून हैं। मेरे साथ बोलो: नाखून!
+  accept-en: nails, nail
+  accept-te: గోళ్ళు, గోర్లు, గోరు, నెయిల్స్, gollu, gorlu, nails
+  accept-hi: नाखून, नाख़ून, नेल, nakhun, nails
+ITEM stomach
+  image: stomach
+  en: This is a stomach. Say it with me: stomach!
+  te: ఇది కడుపు. నాతో కలిసి చెప్పు: కడుపు!
+  hi: यह पेट है। मेरे साथ बोलो: पेट!
+  accept-en: stomach, tummy, belly
+  accept-te: కడుపు, పొట్ట, స్టమక్, kadupu, potta, stomach
+  accept-hi: पेट, टमी, pet, tummy, stomach
+SAY l3-fact1
+  en: You have ten fingers on your two hands.
+  te: నీ రెండు చేతులకు పది వేళ్ళు ఉన్నాయి.
+  hi: तुम्हारे दो हाथों में दस उँगलियाँ हैं।
+SAY l3-fact2
+  en: Your tummy feels happy after a good meal.
+  te: మంచి భోజనం తర్వాత నీ కడుపు సంతోషంగా ఉంటుంది.
+  hi: अच्छा खाना खाकर तुम्हारा पेट खुश हो जाता है।
+ASK l3-which [which-one]
+  en: Where are the fingers? Show me!
+  te: వేళ్ళు ఏవి? చూపించు!
+  hi: उँगलियाँ कहाँ हैं? दिखाओ!
+  answer: finger
+  options: finger, shoulder, stomach
+ASK l3-cs [chikuu-says]
+  en: Chikuu says: touch your hands! Now touch your shoulders!
+  te: చిక్కు చెబుతోంది: నీ చేతులను తాకు! ఇప్పుడు నీ భుజాలను తాకు!
+  hi: चिक्कू कहता है: अपने हाथ छुओ! अब अपने कंधे छुओ!
+ASK l3-tos [true-or-silly]
+  en: Your stomach is on your head! True, or silly?
+  te: నీ కడుపు నీ తల మీద ఉంది! నిజమా, లేక సిల్లీనా?
+  hi: तुम्हारा पेट तुम्हारे सिर पर है! सच है या सिल्ली बात?
+  answer: silly
+ASK l3-fn [talk-time]
+  en: What do you do with your hands? Tell me!
+  te: నీ చేతులతో నువ్వు ఏం చేస్తావు? చెప్పు!
+  hi: तुम अपने हाथों से क्या करते हो? बताओ!
+  ideas: clap, wave, eat, write, draw, wash, play, hold; any real use of hands
+
+== LESSON 04: Back, legs, knees, feet, toes ==
+SAY l4-intro
+  en: Today's words: back, legs, knees, feet, toes.
+  te: ఈ రోజు పదాలు: వీపు, కాళ్ళు, మోకాళ్ళు, పాదాలు, కాలి వేళ్ళు.
+  hi: आज के शब्द: पीठ, टाँगें, घुटने, पैर, पैर की उँगलियाँ।
+ITEM back
+  image: back
+  en: This is a back. Say it with me: back!
+  te: ఇది వీపు. నాతో కలిసి చెప్పు: వీపు!
+  hi: यह पीठ है। मेरे साथ बोलो: पीठ!
+  accept-en: back
+  accept-te: వీపు, వెన్ను, బ్యాక్, veepu, back
+  accept-hi: पीठ, बैक, peeth, pith, back
+ITEM leg
+  image: leg
+  en: These are legs. Say it with me: legs!
+  te: ఇవి కాళ్ళు. నాతో కలిసి చెప్పు: కాళ్ళు!
+  hi: ये टाँगें हैं। मेरे साथ बोलो: टाँगें!
+  accept-en: legs, leg
+  accept-te: కాళ్ళు, కాలు, కాళ్లు, లెగ్స్, kallu, kaalu, legs
+  accept-hi: टाँगें, टांगें, पैर, टाँग, taangen, tang, legs
+ITEM knee
+  image: knee
+  en: These are knees. Say it with me: knees!
+  te: ఇవి మోకాళ్ళు. నాతో కలిసి చెప్పు: మోకాళ్ళు!
+  hi: ये घुटने हैं। मेरे साथ बोलो: घुटने!
+  accept-en: knees, knee
+  accept-te: మోకాళ్ళు, మోకాలు, మోకాలి, నీస్, mokallu, mokaalu, knees
+  accept-hi: घुटने, घुटना, नी, ghutne, ghutna, knees
+ITEM foot
+  image: foot
+  en: These are feet. Say it with me: feet!
+  te: ఇవి పాదాలు. నాతో కలిసి చెప్పు: పాదాలు!
+  hi: ये पैर हैं। मेरे साथ बोलो: पैर!
+  accept-en: feet, foot
+  accept-te: పాదాలు, పాదం, ఫీట్, padalu, paadam, feet
+  accept-hi: पैर, पाँव, पांव, फीट, pair, paon, feet
+ITEM toe
+  image: toe
+  en: These are toes. Say it with me: toes!
+  te: ఇవి కాలి వేళ్ళు. నాతో కలిసి చెప్పు: కాలి వేళ్ళు!
+  hi: ये पैर की उँगलियाँ हैं। मेरे साथ बोलो: पैर की उँगलियाँ!
+  accept-en: toes, toe
+  accept-te: కాలి వేళ్ళు, కాలి వేలు, కాలివేళ్లు, టోస్, kaali vellu, toes
+  accept-hi: पैर की उँगलियाँ, पैर की उंगलियां, पैर की उँगली, toes, pair ki ungliyan
+SAY l4-fact1
+  en: Your knees bend when you sit and jump!
+  te: కూర్చున్నప్పుడు, దూకినప్పుడు నీ మోకాళ్ళు వంగుతాయి!
+  hi: बैठते और कूदते समय तुम्हारे घुटने मुड़ते हैं!
+SAY l4-fact2
+  en: You have ten toes, five on each foot.
+  te: నీకు పది కాలి వేళ్ళు ఉన్నాయి, ప్రతి పాదానికి ఐదు.
+  hi: तुम्हारे पैरों में दस उँगलियाँ हैं, हर पैर में पाँच।
+ASK l4-lr [listen-repeat]
+  en: Say it slowly: back!
+  te: మెల్లగా చెప్పు: వీపు!
+  hi: धीरे-धीरे बोलो: पीठ!
+  answer: back
+ASK l4-which [which-one]
+  en: Where are the knees? Show me!
+  te: మోకాళ్ళు ఏవి? చూపించు!
+  hi: घुटने कहाँ हैं? दिखाओ!
+  answer: knee
+  options: knee, back, toe
+ASK l4-feet [finish-it]
+  image: foot
+  en: We wear our slippers on our...?
+  te: మనం చెప్పులు వేసుకునేది మన...?
+  hi: हम चप्पल पहनते हैं अपने...?
+  answer: foot
+ASK l4-cs [chikuu-says]
+  en: Chikuu says: touch your knees! Now touch your toes!
+  te: చిక్కు చెబుతోంది: నీ మోకాళ్ళను తాకు! ఇప్పుడు నీ కాలి వేళ్ళను తాకు!
+  hi: चिक्कू कहता है: अपने घुटने छुओ! अब अपनी पैर की उँगलियाँ छुओ!
+
+== REVIEW: Let's play with all our words ==
+SAY review-intro
+  en: Let us play with all the body parts we know!
+  te: మనకు తెలిసిన శరీర భాగాలతో ఆడుకుందాం!
+  hi: चलो अपने जाने हुए सभी शरीर के हिस्सों के साथ खेलते हैं!
+ASK r-which [which-one]
+  en: Where is the mouth? Show me!
+  te: నోరు ఏది? చూపించు!
+  hi: मुँह कहाँ है? दिखाओ!
+  answer: mouth
+  options: mouth, head, back
+ASK r-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: toe
+ASK r-sort [sort-it]
+  en: Is a nose a part of the body or a toy?
+  te: ముక్కు శరీర భాగమా, బొమ్మా?
+  hi: नाक शरीर का हिस्सा है या खिलौना?
+  answer: body
+  options: body, toy
+ASK r-odd [odd-one-out]
+  image: body-odd-review
+  en: Which one is different from the others?
+  te: ఇందులో ఏది వేరుగా ఉంది?
+  hi: इनमें कौन अलग है?
+  answer: ball
+  options: hand, knee, ear, ball
+ASK r-tos [true-or-silly]
+  en: We hear with our ears. True, or silly?
+  te: మనం చెవులతో వింటాం. నిజమా, లేక సిల్లీనా?
+  hi: हम कानों से सुनते हैं। सच है या सिल्ली बात?
+  answer: yes
+ASK r-ears [finish-it]
+  image: ear
+  en: What do we do with our ears?
+  te: చెవులతో మనం ఏం చేస్తాం?
+  hi: कानों से हम क्या करते हैं?
+  answer: hear
+ASK r-cs [chikuu-says]
+  en: Chikuu says: wave your hands! Now stamp your feet!
+  te: చిక్కు చెబుతోంది: నీ చేతులు ఊపు! ఇప్పుడు నీ పాదాలను నేలకు తట్టు!
+  hi: चिक्कू कहता है: अपने हाथ हिलाओ! अब अपने पैर ज़मीन पर थपथपाओ!
+ASK r-talk [talk-time]
+  en: What can you do with your hands and feet? Tell me!
+  te: నీ చేతులతో, కాళ్ళతో నువ్వు ఏం చేయగలవు? చెప్పు!
+  hi: तुम अपने हाथों और पैरों से क्या कर सकते हो? बताओ!
+  ideas: clap, wave, write, eat, draw, walk, run, jump, dance, kick a ball; friend says it likes that too
+SAY review-outro
+  en: You know your whole body! Touch your nose and smile at me.
+  te: నీకు నీ శరీరమంతా తెలుసు! నీ ముక్కును తాకి, నాకు నవ్వు చూపించు.
+  hi: तुम्हें अपना पूरा शरीर पता है! अपनी नाक छुओ और मुझे मुस्कान दिखाओ।

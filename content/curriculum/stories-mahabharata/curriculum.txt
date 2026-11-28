@@ -1,0 +1,457 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: stories-mahabharata
+TITLE-EN: Stories from the Mahabharata
+TITLE-TE: మహాభారతం కథలు
+TITLE-HI: महाभारत की कहानियाँ
+AGES: 6-8
+AREA: stories
+MONTHS: jul
+DAY: fri
+TRADITION: hindu
+REGION: all
+GOAL: The child knows four gentle Mahabharata stories and can say in their own words what each one teaches: focus, humility, clear thinking and fairness, and gratitude and sharing.
+ACTIVITIES: story-listen story-ask story-why story-choice story-talk
+TEACHER NOTES:
+  - One story per Friday in July, in this order. On a fifth Friday, repeat the child's favourite.
+  - The war and every fight are left out on purpose. We never describe fighting, injury or death.
+  - In the Yaksha story the brothers fall into "a deep sleep" and wake up; never say they died.
+  - Ages 6: tell the pages and ask the story-ask questions. Ages 7-8: add the story-why and story-choice questions and let the child ask freely (story-talk).
+  - Telugu names: ధర్మరాజు (Yudhishthira), భీముడు, అర్జునుడు, నకులుడు, సహదేవుడు, ద్రౌపది, ద్రోణాచార్యులు, హనుమంతుడు, కృష్ణుడు. Hindi uses respectful plural verbs for the Pandavas, Draupadi, gurus, sages and gods.
+  - "Surya" in the Akshaya Patra story is the Sun God (సూర్య భగవానుడు / सूर्य देव), not our friend Surya; say "the Sun God" so children do not mix them up.
+
+== LESSON 00: Story time ==
+SAY intro
+  en: Come, sit close! Today Akka will tell you a story from the Mahabharata, the story of the five Pandava brothers and their friends.
+  te: రా, దగ్గరగా కూర్చో! ఈ రోజు అక్క నీకు మహాభారతం నుండి ఒక కథ చెప్తుంది. పాండవులు ఐదుగురు అన్నదమ్ములు, వాళ్ళ వాళ్ళ కథ.
+  hi: आओ, पास बैठो! आज दीदी तुम्हें महाभारत से एक कहानी सुनाएगी, पाँच पांडव भाइयों और उनके अपनों की कहानी।
+KIND cheer
+  en: Wonderful! You thought about it so well!
+  te: అద్భుతం! చాలా బాగా ఆలోచించి చెప్పావు!
+  hi: वाह! तुमने बहुत अच्छा सोचकर बताया!
+KIND retry
+  en: Good try! Let's look at the picture again and think together.
+  te: మంచి ప్రయత్నం! మళ్ళీ బొమ్మ చూసి, కలిసి ఆలోచిద్దాం.
+  hi: अच्छी कोशिश! चलो, तस्वीर फिर से देखें और साथ में सोचें।
+
+== STORY: arjuna-birds-eye ==
+TITLE-EN: Arjuna and the bird's eye
+TITLE-TE: అర్జునుడు, పక్షి కన్ను
+TITLE-HI: अर्जुन और चिड़िया की आँख
+AGES: 6-8
+VALUE: focus; giving one thing your whole attention
+SOURCE: Mahabharata, Adi Parva (Drona's test of his students); popular retelling
+PAGE 01
+  image: arjuna-birds-eye-p01
+  en: Long ago, in the city of Hastinapura, many young princes learned archery from a great teacher, Guru Drona. Among them were the five Pandava brothers.
+  te: చాలా కాలం క్రితం, హస్తినాపురంలో చాలా మంది చిన్న రాకుమారులు ద్రోణాచార్యుల దగ్గర విలువిద్య నేర్చుకునేవాళ్ళు. వాళ్ళలో పాండవులు ఐదుగురు అన్నదమ్ములు కూడా ఉన్నారు.
+  hi: बहुत समय पहले, हस्तिनापुर में बहुत-से छोटे राजकुमार गुरु द्रोणाचार्य से तीर-कमान चलाना सीखते थे। उनमें पाँच पांडव भाई भी थे।
+PAGE 02
+  image: arjuna-birds-eye-p02
+  en: One day, Guru Drona put a small wooden bird high up in a tree. "Today is a test," he said. "Aim at the eye of that bird."
+  te: ఒక రోజు, ద్రోణాచార్యులు ఒక చిన్న చెక్క పక్షిని ఎత్తైన చెట్టు కొమ్మ మీద పెట్టారు. "ఈ రోజు మీకు పరీక్ష. ఆ పక్షి కంటికి గురి పెట్టండి," అన్నారు.
+  hi: एक दिन गुरु द्रोण ने लकड़ी की एक छोटी-सी चिड़िया पेड़ की ऊँची डाल पर रख दी। वे बोले, "आज तुम्हारी परीक्षा है। उस चिड़िया की आँख पर निशाना लगाओ।"
+PAGE 03
+  image: arjuna-birds-eye-p03
+  en: First came Yudhishthira, the eldest. "What do you see?" asked the guru. "I see the tree, the leaves, the bird, my brothers and you, Guruji." "Put your bow down and stand aside for now," said Drona.
+  te: ముందుగా అందరికంటే పెద్దవాడైన ధర్మరాజు వచ్చాడు. "నీకు ఏం కనిపిస్తోంది?" అని గురువుగారు అడిగారు. "చెట్టు, ఆకులు, పక్షి, నా తమ్ముళ్ళు, మీరు, అన్నీ కనిపిస్తున్నాయి గురువుగారూ." "సరే, ఇప్పటికి విల్లు కింద పెట్టి పక్కన నిలబడు," అన్నారు ద్రోణాచార్యులు.
+  hi: सबसे पहले सबसे बड़े भाई युधिष्ठिर आए। गुरु जी ने पूछा, "तुम्हें क्या दिख रहा है?" "गुरु जी, मुझे पेड़, पत्ते, चिड़िया, मेरे भाई और आप, सब दिख रहे हैं।" द्रोण बोले, "अच्छा, अभी धनुष नीचे रखो और एक तरफ़ खड़े हो जाओ।"
+PAGE 04
+  image: arjuna-birds-eye-p04
+  en: One by one, the other princes came. One saw the sky, one saw the branches, one saw the bird and the clouds. Each time Drona said, "Wait for now."
+  te: ఒకరి తర్వాత ఒకరు మిగతా రాకుమారులు వచ్చారు. ఒకరికి ఆకాశం, ఒకరికి కొమ్మలు, ఇంకొకరికి పక్షీ మేఘాలూ కనిపించాయి. ప్రతిసారీ ద్రోణాచార్యులు "ఇప్పటికి ఆగు," అన్నారు.
+  hi: फिर एक-एक करके बाकी राजकुमार आए। किसी को आसमान दिखा, किसी को डालियाँ, किसी को चिड़िया और बादल। हर बार द्रोण ने कहा, "अभी रुको।"
+PAGE 05
+  image: arjuna-birds-eye-p05
+  en: Then came Arjuna. He lifted his bow and looked up, very, very still. "Arjuna, what do you see?" "Only the bird's eye, Guruji."
+  te: అప్పుడు అర్జునుడు వచ్చాడు. విల్లు ఎత్తి, కొంచెం కూడా కదలకుండా పైకి చూశాడు. "అర్జునా, నీకు ఏం కనిపిస్తోంది?" "పక్షి కన్ను మాత్రమే గురువుగారూ."
+  hi: फिर अर्जुन आए। उन्होंने धनुष उठाया और बिल्कुल स्थिर होकर ऊपर देखा। "अर्जुन, तुम्हें क्या दिख रहा है?" "गुरु जी, सिर्फ़ चिड़िया की आँख।"
+PAGE 06
+  image: arjuna-birds-eye-p06
+  en: "Can you see the tree? The leaves? Me?" asked Drona. "I see nothing else, Guruji. Only the eye."
+  te: "చెట్టు కనిపిస్తోందా? ఆకులు? నేను?" అని ద్రోణాచార్యులు అడిగారు. "ఇంకేమీ కనిపించట్లేదు గురువుగారూ. ఆ కన్ను ఒక్కటే."
+  hi: द्रोण ने पूछा, "क्या तुम्हें पेड़ दिख रहा है? पत्ते? मैं?" "और कुछ नहीं दिख रहा, गुरु जी। बस वह आँख।"
+PAGE 07
+  image: arjuna-birds-eye-p07
+  en: Drona smiled. "Now let the arrow go!" Arjuna's arrow flew straight and touched the wooden bird's eye. Drona hugged him and said, "When you give one thing your whole mind, you can do it well."
+  te: ద్రోణాచార్యులు చిరునవ్వు నవ్వి, "ఇప్పుడు బాణం వదులు!" అన్నారు. అర్జునుడి బాణం సూటిగా వెళ్ళి చెక్క పక్షి కంటికి తగిలింది. గురువుగారు అతన్ని హత్తుకుని, "ఒక్క పని మీద పూర్తి మనసు పెడితే, అది చక్కగా చేయగలం," అన్నారు.
+  hi: द्रोण मुस्कुराए, "अब तीर छोड़ो!" अर्जुन का तीर सीधा जाकर लकड़ी की चिड़िया की आँख पर लगा। गुरु जी ने उन्हें गले लगाया और कहा, "जब हम पूरा मन एक ही काम में लगाते हैं, तो वह काम अच्छे से होता है।"
+ASK ab-see [story-ask]
+  en: When Arjuna looked up at the tree, what was the only thing he saw?
+  te: అర్జునుడు చెట్టు వైపు చూసినప్పుడు, అతనికి కనిపించింది ఒక్కటే. అది ఏంటి?
+  hi: जब अर्जुन ने पेड़ की तरफ़ देखा, तो उन्हें सिर्फ़ एक ही चीज़ दिखी। वह क्या थी?
+  answer: the bird's eye, eye, bird eye, పక్షి కన్ను, కన్ను, kannu, pakshi kannu, चिड़िया की आँख, आँख, aankh, chidiya ki aankh
+ASK ab-teacher [story-ask]
+  en: Who was the teacher who gave the princes this test?
+  te: రాకుమారులకి ఈ పరీక్ష పెట్టిన గురువుగారు ఎవరు?
+  hi: राजकुमारों की यह परीक्षा लेने वाले गुरु कौन थे?
+  answer: Drona, Dronacharya, Guru Drona, ద్రోణాచార్యులు, ద్రోణుడు, dronacharyulu, द्रोण, द्रोणाचार्य, dronacharya
+ASK ab-why [story-why]
+  en: The other princes saw many things, but Arjuna saw only the eye. Why do you think that helped him do so well?
+  te: మిగతా రాకుమారులకి చాలా కనిపించాయి, అర్జునుడికి మాత్రం కన్ను ఒక్కటే కనిపించింది. అది అతనికి ఎందుకు సాయం చేసిందని నువ్వు అనుకుంటున్నావు?
+  hi: बाकी राजकुमारों को बहुत कुछ दिखा, पर अर्जुन को सिर्फ़ आँख दिखी। तुम्हें क्या लगता है, इससे उन्हें इतना अच्छा करने में मदद क्यों मिली?
+  ideas: he was not distracted; his whole mind was on one thing; he did not look around; he was paying full attention; when you focus your hand stays steady; doing one thing at a time works better; he practised a lot
+ASK ab-choice [story-choice]
+  en: Now you are the archer! You are drawing a picture and the TV is on. What helps you do it best: keep looking at the TV, or switch it off and look only at your drawing?
+  te: ఇప్పుడు నువ్వే అర్జునుడివి! నువ్వు బొమ్మ వేస్తున్నావు, టీవీ ఆన్‌లో ఉంది. బొమ్మ బాగా రావాలంటే ఏం చేయాలి: టీవీ చూస్తూ ఉండాలా, లేక టీవీ ఆపేసి బొమ్మ మీదే చూడాలా?
+  hi: अब तुम ही अर्जुन हो! तस्वीर बनाने का समय है और टीवी चल रहा है। तस्वीर सबसे अच्छी बने, इसके लिए क्या करना ठीक है: टीवी देखते रहना, या टीवी बंद करके सिर्फ़ अपनी तस्वीर पर ध्यान देना?
+  options: keep watching TV, switch it off and look at the drawing
+  answer: switch it off and look at the drawing
+CHILD-ASKS ab-q-real
+  q-en: Was it a real bird?
+  q-te: అది నిజమైన పక్షా?
+  q-hi: क्या वह असली चिड़िया थी?
+  a-en: It was a wooden bird, made only for practice. So nobody got hurt, and the princes could try again and again.
+  a-te: కాదు, అది చెక్కతో చేసిన పక్షి, సాధన కోసమే పెట్టారు. అందుకే ఎవరికీ ఏమీ కాలేదు, రాకుమారులు మళ్ళీ మళ్ళీ ప్రయత్నించొచ్చు.
+  a-hi: वह लकड़ी की चिड़िया थी, सिर्फ़ अभ्यास के लिए बनाई गई। इसलिए किसी को चोट नहीं लगी, और राजकुमार बार-बार कोशिश कर पाए।
+CHILD-ASKS ab-q-drona
+  q-en: Who was Drona?
+  q-te: ద్రోణాచార్యులు ఎవరు?
+  q-hi: द्रोण कौन थे?
+  a-en: Drona was the teacher of the young princes. He was the best teacher of archery, and he loved students who worked hard and listened well.
+  a-te: ద్రోణాచార్యులు చిన్న రాకుమారులకి గురువు. విలువిద్యలో ఆయనంత గొప్ప గురువు ఇంకెవరూ లేరు. కష్టపడి, శ్రద్ధగా వినే పిల్లలంటే ఆయనకి చాలా ఇష్టం.
+  a-hi: द्रोण छोटे राजकुमारों के गुरु थे। तीर-कमान सिखाने में उनसे अच्छा कोई नहीं था, और मेहनत करने वाले, ध्यान से सुनने वाले बच्चे उन्हें बहुत प्यारे थे।
+CHILD-ASKS ab-q-sad
+  q-en: Did the other brothers feel sad?
+  q-te: మిగతా అన్నదమ్ములు బాధపడ్డారా?
+  q-hi: क्या बाकी भाई दुखी हुए?
+  a-en: Maybe a little, but they learned something new that day. And each brother was good at something: Yudhishthira was always truthful, and Bhima was very strong. Everyone has their own special gift.
+  a-te: కొంచెం బాధపడి ఉండొచ్చు, కానీ ఆ రోజు వాళ్ళు కూడా ఒక కొత్త విషయం నేర్చుకున్నారు. ఒక్కొక్కరికి ఒక్కో గొప్పతనం ఉంది: ధర్మరాజు ఎప్పుడూ నిజమే చెప్పేవాడు, భీముడు చాలా బలవంతుడు. ప్రతి ఒక్కరికీ ఏదో ఒక ప్రత్యేకత ఉంటుంది.
+  a-hi: शायद थोड़े-से, पर उस दिन उन्होंने भी कुछ नया सीखा। और हर भाई किसी न किसी चीज़ में बहुत अच्छे थे: युधिष्ठिर हमेशा सच बोलते थे, और भीम बहुत ताकतवर थे। हर किसी में कोई ख़ास बात होती है।
+CHILD-ASKS ab-q-focus
+  q-en: How do I focus like Arjuna?
+  q-te: నేను అర్జునుడిలా దృష్టి ఎలా పెట్టాలి?
+  q-hi: मैं अर्जुन की तरह ध्यान कैसे लगाऊँ?
+  a-en: Try this: choose one small thing, like a spot on the wall. Take a slow breath and look only at it while Akka counts to five. The more you practise, the stronger your focus grows!
+  a-te: ఇలా చేసి చూడు: గోడ మీద ఒక చిన్న చుక్కని ఎంచుకో. మెల్లగా గాలి పీల్చి, అక్క ఐదు దాకా లెక్కపెట్టే వరకు దాన్నే చూడు. ఎంత సాధన చేస్తే, నీ దృష్టి అంత బలంగా అవుతుంది!
+  a-hi: ऐसे करके देखो: दीवार पर एक छोटा-सा निशान चुनो। धीरे से साँस लो, और जब तक दीदी पाँच तक गिने, बस उसी को देखते रहो। जितना ज़्यादा अभ्यास होगा, ध्यान उतना ही मज़बूत होगा!
+CHILD-ASKS ab-q-bow
+  q-en: What is a bow and arrow?
+  q-te: విల్లు, బాణం అంటే ఏంటి?
+  q-hi: धनुष-बाण क्या होता है?
+  a-en: A bow is a bent stick with a tight string. You pull the string back with the arrow, let go, and the arrow flies far. Long ago, princes learned it the way children today learn cricket or football.
+  a-te: విల్లు అంటే వంచిన కర్రకి గట్టిగా కట్టిన తాడు. బాణాన్ని తాడుతో వెనక్కి లాగి వదిలితే, బాణం దూరంగా ఎగురుతుంది. ఇప్పుడు పిల్లలు క్రికెట్, ఫుట్‌బాల్ నేర్చుకున్నట్టే, అప్పట్లో రాకుమారులు విలువిద్య నేర్చుకునేవాళ్ళు.
+  a-hi: धनुष एक मुड़ी हुई लकड़ी होती है, जिस पर कसकर डोरी बँधी होती है। तीर के साथ डोरी पीछे खींचकर छोड़ो, तो तीर दूर तक उड़ता है। जैसे आज बच्चे क्रिकेट या फ़ुटबॉल सीखते हैं, वैसे ही पहले राजकुमार तीर-कमान सीखते थे।
+CONTEXT:
+Guru Drona teaches archery to the young Pandava and Kaurava princes in Hastinapura. To test them he places a wooden bird high in a tree and asks each student what he sees before shooting. Yudhishthira and the others describe the tree, leaves, sky, brothers and the teacher, and are asked to wait. Arjuna says he sees only the bird's eye; Drona tells him to shoot, and the arrow hits the wooden bird's eye. The value is focus: giving one thing your whole attention. Words to use: focus, attention, practise, steady, guru, archery / విలువిద్య / तीर-कमान. Topics to avoid: weapons as something to hurt with, the later war, the Kaurava-Pandava rivalry, Ekalavya's story. Do not say the other princes "failed"; they were asked to wait. Practical tip for children: one thing at a time, screens off while doing homework or drawing.
+changed: the test is told without any comparison or rivalry; the Kauravas are only "other princes"; Drona hugging Arjuna and his closing words are our own gentle addition.
+
+== STORY: bhima-and-old-monkey ==
+TITLE-EN: Bhima and the old monkey
+TITLE-TE: భీముడు, ముసలి కోతి
+TITLE-HI: भीम और बूढ़ा बंदर
+AGES: 6-8
+VALUE: humility; respect for elders
+SOURCE: Mahabharata, Vana Parva (Bhima's search for the Saugandhika flower and his meeting with Hanuman)
+PAGE 01
+  image: bhima-and-old-monkey-p01
+  en: The Pandavas and Draupadi were living in a forest near the high mountains. One day, the wind brought a beautiful golden flower and dropped it at Draupadi's feet. It smelled so sweet!
+  te: పాండవులు, ద్రౌపది ఎత్తైన కొండల దగ్గర ఒక అడవిలో ఉంటున్నారు. ఒక రోజు గాలికి ఒక అందమైన బంగారు రంగు పువ్వు ఎగిరి వచ్చి ద్రౌపది కాళ్ళ దగ్గర పడింది. దాని వాసన ఎంత కమ్మగా ఉందో!
+  hi: पांडव और द्रौपदी ऊँचे पहाड़ों के पास एक जंगल में रह रहे थे। एक दिन हवा उड़ाकर एक सुंदर सुनहरा फूल लाई और द्रौपदी के पैरों के पास गिरा दिया। उसकी ख़ुशबू कितनी मीठी थी!
+PAGE 02
+  image: bhima-and-old-monkey-p02
+  en: "It is a Saugandhika flower," said Draupadi. "Bhima, can you bring me more?" Bhima, the strongest brother, set off up the mountain at once.
+  te: "ఇది సౌగంధిక పుష్పం," అంది ద్రౌపది. "భీమా, ఇలాంటి పువ్వులు ఇంకొన్ని తెస్తావా?" అన్నదమ్ముల్లో అందరికంటే బలవంతుడైన భీముడు వెంటనే కొండ ఎక్కడం మొదలుపెట్టాడు.
+  hi: द्रौपदी बोलीं, "यह सौगंधिक फूल है। भीम, क्या ऐसे और फूल ला दोगे?" भाइयों में सबसे ताकतवर भीम तुरंत पहाड़ की ओर चल पड़े।
+PAGE 03
+  image: bhima-and-old-monkey-p03
+  en: Bhima walked fast and proud. "Nobody is as strong as me!" he thought. In a grove of banana trees, he found an old monkey lying across the path, with its long tail stretched over the way.
+  te: భీముడు గర్వంగా, వేగంగా నడుస్తున్నాడు. "నాకంటే బలవంతుడు ఎవరూ లేరు!" అనుకున్నాడు. ఒక అరటి తోటలో, దారికి అడ్డంగా పడుకున్న ఒక ముసలి కోతి కనిపించింది. దాని పొడవాటి తోక దారి మీద పరుచుకుని ఉంది.
+  hi: भीम बड़े घमंड से तेज़-तेज़ चल रहे थे। सोच रहे थे, "मुझसे ताकतवर कोई नहीं!" केले के पेड़ों के एक बाग़ में उन्हें रास्ते के बीच लेटा एक बूढ़ा बंदर दिखा, जिसकी लंबी पूँछ पूरे रास्ते पर फैली थी।
+PAGE 04
+  image: bhima-and-old-monkey-p04
+  en: "Move your tail, monkey! I am in a hurry," said Bhima loudly. The old monkey slowly opened his eyes. "I am too old to move, child. Please lift my tail aside and go."
+  te: "ఏయ్ కోతీ, తోక తియ్యి! నాకు తొందరగా వెళ్ళాలి," అని భీముడు గట్టిగా అరిచాడు. ముసలి కోతి మెల్లగా కళ్ళు తెరిచింది. "నాయనా, నాకు వయసైపోయింది, కదలలేను. నువ్వే నా తోకని పక్కకి జరిపి వెళ్ళు," అంది.
+  hi: भीम ज़ोर से बोले, "ऐ बंदर, अपनी पूँछ हटाओ! मुझे जल्दी है।" बूढ़े बंदर ने धीरे से आँखें खोलीं। "बेटा, मैं बहुत बूढ़ा हूँ, हिल नहीं पाता। तुम ही मेरी पूँछ उठाकर एक तरफ़ कर दो और चले जाओ।"
+PAGE 05
+  image: bhima-and-old-monkey-p05
+  en: Bhima laughed and pulled the tail with one hand. It did not move. He used both hands. He pushed and pulled until he was hot and tired. The tail did not move even a little bit!
+  te: భీముడు నవ్వి, ఒక్క చేత్తో తోకని లాగాడు. అది కదల్లేదు. రెండు చేతులతో లాగాడు. చెమటలు పట్టేదాకా తోశాడు, లాగాడు. ఆ తోక కొంచెం కూడా కదల్లేదు!
+  hi: भीम हँसे और एक हाथ से पूँछ खींची। पूँछ नहीं हिली। फिर दोनों हाथ लगाए। धक्का दिया, खींचा, यहाँ तक कि पसीने से भीग गए। पूँछ ज़रा-सी भी नहीं हिली!
+PAGE 06
+  image: bhima-and-old-monkey-p06
+  en: Bhima folded his hands. "Respected one, who are you? You must be someone very great." The monkey smiled. "I am Hanuman, son of Vayu, the wind god. You are Vayu's son too, so you are my little brother!"
+  te: భీముడు చేతులు జోడించాడు. "అయ్యా, మీరెవరు? మీరు చాలా గొప్పవారై ఉంటారు." కోతి చిరునవ్వు నవ్వింది. "నేను హనుమంతుణ్ణి, వాయుదేవుడి కొడుకుని. నువ్వు కూడా వాయుదేవుడి కొడుకువే. అంటే నువ్వు నా తమ్ముడివి!"
+  hi: भीम ने हाथ जोड़े। "आदरणीय, आप कौन हैं? आप ज़रूर कोई बहुत महान हैं।" बंदर मुस्कुराए। "मैं हनुमान हूँ, पवन देव का बेटा। तुम भी पवन देव के बेटे हो, यानी तुम मेरे छोटे भाई हो!"
+PAGE 07
+  image: bhima-and-old-monkey-p07
+  en: Hanuman hugged Bhima and blessed him. "Be strong, but always be gentle, and respect those who are older." Then he showed Bhima the way to the lake of sweet flowers.
+  te: హనుమంతుడు భీముణ్ణి హత్తుకుని ఆశీర్వదించాడు. "బలంగా ఉండు, కానీ ఎప్పుడూ మెత్తగా మాట్లాడు, పెద్దవాళ్ళని గౌరవించు." తర్వాత సౌగంధిక పువ్వులు ఉన్న సరస్సుకి దారి చూపించాడు.
+  hi: हनुमान जी ने भीम को गले लगाया और आशीर्वाद दिया: "ताकतवर बनो, पर हमेशा नरमी रखो और बड़ों का आदर करो।" फिर उन्होंने भीम को मीठी ख़ुशबू वाले फूलों की झील का रास्ता दिखाया।
+PAGE 08
+  image: bhima-and-old-monkey-p08
+  en: Bhima picked the sweet-smelling flowers and brought them back to Draupadi. She was so happy! And Bhima never forgot the lesson of the old monkey.
+  te: భీముడు ఆ సువాసన పువ్వులు కోసుకుని ద్రౌపదికి తెచ్చిచ్చాడు. ద్రౌపది ఎంతో సంతోషపడింది! ఆ ముసలి కోతి నేర్పిన పాఠం భీముడు ఎప్పటికీ మర్చిపోలేదు.
+  hi: भीम ख़ुशबूदार फूल तोड़कर द्रौपदी के पास ले आए। द्रौपदी बहुत खुश हुईं! और भीम बूढ़े बंदर की सीख कभी नहीं भूले।
+ASK bm-flower [story-ask]
+  en: What did Draupadi ask Bhima to bring?
+  te: ద్రౌపది భీముణ్ణి ఏం తెమ్మని అడిగింది?
+  hi: द्रौपदी ने भीम से क्या लाने को कहा?
+  answer: flowers, flower, Saugandhika, సౌగంధిక పుష్పం, పువ్వులు, పువ్వు, puvvulu, फूल, सौगंधिक, phool
+ASK bm-monkey [story-ask]
+  en: The old monkey was really someone very special. Who was he?
+  te: ఆ ముసలి కోతి నిజానికి చాలా గొప్పవాడు. ఆయన ఎవరు?
+  hi: वह बूढ़ा बंदर असल में कोई बहुत ख़ास थे। वे कौन थे?
+  answer: Hanuman, హనుమంతుడు, హనుమాన్, hanumantudu, आंजनेय, हनुमान, हनुमान जी, anjaneya, ఆంజనేయుడు
+ASK bm-why [story-why]
+  en: At first Bhima said, "Move, monkey!" At the end he folded his hands and spoke with respect. Why is it good to speak gently to elders, even when we are strong?
+  te: మొదట భీముడు "ఏయ్ కోతీ, జరుగు!" అన్నాడు. చివరికి చేతులు జోడించి గౌరవంగా మాట్లాడాడు. మనం ఎంత బలంగా ఉన్నా, పెద్దవాళ్ళతో మెత్తగా మాట్లాడటం ఎందుకు మంచిదో నువ్వు చెప్పు.
+  hi: पहले भीम ने कहा, "ऐ बंदर, हटो!" आख़िर में उन्होंने हाथ जोड़कर आदर से बात की। हम कितने भी ताकतवर हों, बड़ों से प्यार से बात करना क्यों अच्छा है? तुम बताओ।
+  ideas: elders know many things; they may be wiser or stronger than they look; being rude hurts feelings; respect makes people happy to help us; strength is not everything; being proud can make us look silly; kind words open doors; elders bless us
+ASK bm-choice [story-choice]
+  en: An old monkey is lying on Bhima's path. What should Bhima say: "Move, monkey, I am in a hurry!" or "Please, grandfather, may I pass?"
+  te: భీముడి దారిలో ఒక ముసలి కోతి పడుకుని ఉంది. భీముడు ఏం అనాలి: "ఏయ్ కోతీ, జరుగు, నాకు తొందర!" అనాలా, లేక "తాతగారూ, దయచేసి నేను వెళ్ళొచ్చా?" అనాలా?
+  hi: भीम के रास्ते में एक बूढ़ा बंदर लेटा है। भीम को क्या कहना चाहिए: "ऐ बंदर, हटो, मुझे जल्दी है!" या "दादा जी, कृपया मुझे जाने देंगे?"
+  options: Move monkey I am in a hurry, Please grandfather may I pass
+  answer: Please grandfather may I pass
+CHILD-ASKS bm-q-ramayana
+  q-en: Is this the same Hanuman from the Ramayana?
+  q-te: రామాయణంలో ఉన్న హనుమంతుడేనా ఈయన?
+  q-hi: क्या ये वही हनुमान जी हैं जो रामायण में थे?
+  a-en: Yes, the very same Hanuman! The stories say Hanuman lives for a very, very long time, so he was still there, many years later, to meet Bhima.
+  a-te: అవును, అదే హనుమంతుడు! హనుమంతుడు చాలా చాలా ఏళ్ళు జీవిస్తాడని కథలు చెప్తాయి. అందుకే ఎన్నో ఏళ్ళ తర్వాత కూడా భీముణ్ణి కలిశాడు.
+  a-hi: हाँ, वही हनुमान जी! कहानियाँ कहती हैं कि हनुमान जी बहुत-बहुत लंबे समय तक रहते हैं, इसलिए कई सालों बाद भी वे भीम से मिल पाए।
+CHILD-ASKS bm-q-brothers
+  q-en: How can a monkey and Bhima be brothers?
+  q-te: కోతి, భీముడు అన్నదమ్ములు ఎలా అవుతారు?
+  q-hi: बंदर और भीम भाई कैसे हो सकते हैं?
+  a-en: Both of them were blessed sons of Vayu, the wind god. That is why both were so strong and fast, like the wind. So Hanuman called Bhima his little brother.
+  a-te: ఇద్దరూ వాయుదేవుడి వరంతో పుట్టిన కొడుకులు. అందుకే ఇద్దరూ గాలిలా బలంగా, వేగంగా ఉండేవాళ్ళు. అందుకే హనుమంతుడు భీముణ్ణి తమ్ముడూ అని పిలిచాడు.
+  a-hi: दोनों पवन देव के आशीर्वाद से जन्मे बेटे थे। इसीलिए दोनों हवा की तरह ताकतवर और तेज़ थे। इसलिए हनुमान जी ने भीम को अपना छोटा भाई कहा।
+CHILD-ASKS bm-q-tail
+  q-en: Why could Bhima not lift the tail?
+  q-te: భీముడు తోకని ఎందుకు ఎత్తలేకపోయాడు?
+  q-hi: भीम पूँछ क्यों नहीं उठा पाए?
+  a-en: Because Hanuman was even stronger than Bhima! He wanted to show Bhima gently that there is always someone stronger, so we should never be too proud.
+  a-te: ఎందుకంటే హనుమంతుడు భీముడికంటే ఇంకా బలవంతుడు! మనకంటే బలవంతులు ఎప్పుడూ ఉంటారు, కాబట్టి గర్వపడకూడదు అని భీముడికి మెల్లగా నేర్పించాలనుకున్నాడు.
+  a-hi: क्योंकि हनुमान जी भीम से भी ज़्यादा ताकतवर थे! वे प्यार से भीम को सिखाना चाहते थे कि हमसे ताकतवर कोई न कोई हमेशा होता है, इसलिए घमंड नहीं करना चाहिए।
+CHILD-ASKS bm-q-flower
+  q-en: What is a Saugandhika flower?
+  q-te: సౌగంధిక పుష్పం అంటే ఏంటి?
+  q-hi: सौगंधिक फूल क्या होता है?
+  a-en: Saugandhika means "sweet-smelling". In the story it is a lovely lotus-like flower with a beautiful smell that grew in a mountain lake.
+  a-te: సౌగంధికం అంటే "మంచి సువాసన ఉన్నది" అని అర్థం. కథలో అది కొండ మీద సరస్సులో పూసే, తామర పువ్వులాంటి చాలా అందమైన, సువాసన పువ్వు.
+  a-hi: सौगंधिक का मतलब है "मीठी ख़ुशबू वाला"। कहानी में यह कमल जैसा एक प्यारा फूल है, जो पहाड़ की एक झील में खिलता था और बहुत अच्छी ख़ुशबू देता था।
+CHILD-ASKS bm-q-angry
+  q-en: Did Hanuman get angry with Bhima?
+  q-te: హనుమంతుడికి భీముడి మీద కోపం వచ్చిందా?
+  q-hi: क्या हनुमान जी को भीम पर गुस्सा आया?
+  a-en: Not at all! He only smiled. Like a kind big brother, he taught Bhima a lesson and then gave him a big hug and his blessings.
+  a-te: అస్సలు రాలేదు! చిరునవ్వు మాత్రమే నవ్వాడు. ప్రేమగల అన్నయ్యలా, భీముడికి ఒక పాఠం నేర్పి, గట్టిగా హత్తుకుని ఆశీర్వదించాడు.
+  a-hi: बिल्कुल नहीं! वे बस मुस्कुराए। एक प्यारे बड़े भाई की तरह उन्होंने भीम को सीख दी, फिर कसकर गले लगाया और आशीर्वाद दिया।
+CONTEXT:
+During the Pandavas' forest years, the wind carries a sweet-smelling Saugandhika flower to Draupadi, and she asks Bhima to bring more. Bhima, proud of his strength, climbs the mountain and finds an old monkey lying across the path in a banana grove. He rudely tells it to move; the monkey asks him to lift the tail aside himself. Bhima cannot move the tail at all. Humbled, he asks respectfully who the monkey is: it is Hanuman, who, like Bhima, is a son of Vayu the wind god, so the two are brothers. Hanuman hugs and blesses Bhima and shows him the way to the flower lake. The value is humility and respect for elders: strength should come with gentleness. Words to use: proud, gentle, respect, elders, blessing, brother. Topics to avoid: Bhima fighting the guardians (yakshas and rakshasas of Kubera) at the flower lake; Hanuman's giant form is fine to mention only as "he grew very big" if a child asks. Do not mock Bhima; he learns and becomes kind.
+changed: the fights with the guardians of the flower lake are left out; Bhima simply picks the flowers. Hanuman's blessing words are our own short version.
+
+== STORY: yaksha-questions ==
+TITLE-EN: The Yaksha's questions
+TITLE-TE: యక్ష ప్రశ్నలు
+TITLE-HI: यक्ष के प्रश्न
+AGES: 6-8
+VALUE: thinking before acting; wisdom; fairness
+SOURCE: Mahabharata, Vana Parva (Yaksha Prashna)
+PAGE 01
+  image: yaksha-questions-p01
+  en: One hot day in the forest, the five Pandava brothers were very, very thirsty. Nakula climbed a tall tree and saw a clear lake not far away.
+  te: ఒక రోజు అడవిలో బాగా ఎండగా ఉంది. పాండవులు ఐదుగురికీ చాలా దాహం వేసింది. నకులుడు ఒక ఎత్తైన చెట్టు ఎక్కి చూస్తే, దగ్గర్లోనే ఒక స్వచ్ఛమైన సరస్సు కనిపించింది.
+  hi: एक दिन जंगल में बहुत गर्मी थी। पाँचों पांडव भाइयों को बहुत ज़ोर की प्यास लगी। नकुल ने एक ऊँचे पेड़ पर चढ़कर देखा, तो पास ही एक साफ़ झील दिखी।
+PAGE 02
+  image: yaksha-questions-p02
+  en: Nakula ran to the lake. A voice spoke: "This lake is mine. Answer my questions first, then drink." But Nakula was too thirsty to listen. He drank, and fell into a deep sleep.
+  te: నకులుడు సరస్సు దగ్గరికి పరిగెత్తాడు. ఒక గొంతు వినిపించింది: "ఈ సరస్సు నాది. ముందు నా ప్రశ్నలకి జవాబు చెప్పి, తర్వాత నీళ్ళు తాగు." కానీ నకులుడికి దాహం ఎక్కువై వినలేదు. నీళ్ళు తాగాడు, వెంటనే గాఢ నిద్రలోకి జారిపోయాడు.
+  hi: नकुल दौड़कर झील के पास गए। एक आवाज़ आई: "यह झील मेरी है। पहले मेरे सवालों के जवाब दो, फिर पानी पियो।" पर नकुल को इतनी प्यास लगी थी कि उन्होंने सुना ही नहीं। पानी पिया, और गहरी नींद में सो गए।
+PAGE 03
+  image: yaksha-questions-p03
+  en: Sahadeva came looking for him, then Arjuna, then Bhima. Each one heard the voice, did not listen, drank the water, and fell into a deep sleep too.
+  te: నకులుడి కోసం సహదేవుడు వచ్చాడు, తర్వాత అర్జునుడు, తర్వాత భీముడు. ప్రతి ఒక్కరికీ ఆ గొంతు వినిపించింది. ఎవరూ పట్టించుకోలేదు. నీళ్ళు తాగి, వాళ్ళు కూడా గాఢ నిద్రలోకి జారిపోయారు.
+  hi: नकुल को ढूँढते हुए सहदेव आए, फिर अर्जुन, फिर भीम। हर एक ने वह आवाज़ सुनी, पर ध्यान नहीं दिया। पानी पिया, और वे भी गहरी नींद में सो गए।
+PAGE 04
+  image: yaksha-questions-p04
+  en: At last came Yudhishthira, the eldest. He saw his four brothers sleeping by the water. He heard the voice too, but he stopped and folded his hands. "Please ask your questions. I will try to answer."
+  te: చివరికి అందరికంటే పెద్దవాడైన ధర్మరాజు వచ్చాడు. నీళ్ళ దగ్గర నలుగురు తమ్ముళ్ళు నిద్రపోతూ కనిపించారు. ఆ గొంతు ఆయనకీ వినిపించింది. కానీ ఆయన ఆగి, చేతులు జోడించాడు. "దయచేసి మీ ప్రశ్నలు అడగండి. జవాబు చెప్పడానికి ప్రయత్నిస్తాను."
+  hi: आख़िर में सबसे बड़े भाई युधिष्ठिर आए। उन्होंने पानी के पास अपने चारों भाइयों को सोते देखा। उन्होंने भी आवाज़ सुनी, पर वे रुके और हाथ जोड़कर बोले, "कृपया अपने सवाल पूछिए। मैं जवाब देने की कोशिश करूँगा।"
+PAGE 05
+  image: yaksha-questions-p05
+  en: A big, shining Yaksha appeared. "What is heavier than the whole earth?" "A mother," said Yudhishthira. "What is higher than the sky?" "A father."
+  te: పెద్దగా, మెరిసిపోతూ ఒక యక్షుడు కనిపించాడు. "భూమి కంటే బరువైనది ఏది?" "తల్లి," అన్నాడు ధర్మరాజు. "ఆకాశం కంటే ఎత్తైనది ఏది?" "తండ్రి."
+  hi: एक बड़ा, चमकता हुआ यक्ष प्रकट हुआ। "पूरी धरती से भी भारी क्या है?" युधिष्ठिर बोले, "माँ।" "आसमान से भी ऊँचा क्या है?" "पिता।"
+PAGE 06
+  image: yaksha-questions-p06
+  en: "What is faster than the wind?" "The mind." "What is more than all the blades of grass?" "Our thoughts." "What is the best of all gains?" "Good health." "What is the best happiness?" "Being content with what we have."
+  te: "గాలి కంటే వేగమైనది ఏది?" "మనసు." "గడ్డి పరకల కంటే ఎక్కువ ఉండేవి ఏవి?" "మన ఆలోచనలు." "అన్ని లాభాల్లో గొప్ప లాభం ఏది?" "ఆరోగ్యం." "అన్నిటికంటే గొప్ప సంతోషం ఏది?" "ఉన్నదాంతో తృప్తిగా ఉండటం."
+  hi: "हवा से भी तेज़ क्या है?" "मन।" "घास के तिनकों से भी ज़्यादा क्या है?" "हमारे विचार।" "सबसे बड़ा लाभ क्या है?" "अच्छी सेहत।" "सबसे बड़ी ख़ुशी क्या है?" "जो हमारे पास है, उसी में संतोष रखना।"
+PAGE 07
+  image: yaksha-questions-p07
+  en: The Yaksha was pleased. "I will wake up one brother. Choose." Yudhishthira said, "Wake Nakula. I am Mother Kunti's son, and Nakula is Mother Madri's son. Then both mothers will have a son with them."
+  te: యక్షుడికి చాలా సంతోషం వేసింది. "నీ తమ్ముళ్ళలో ఒక్కరిని నిద్ర లేపుతాను. ఎవరో చెప్పు." ధర్మరాజు అన్నాడు, "నకులుణ్ణి లేపండి. నేను కుంతి అమ్మ కొడుకుని, నకులుడు మాద్రి అమ్మ కొడుకు. అప్పుడు ఇద్దరు అమ్మలకీ ఒక్కో కొడుకు ఉంటాడు."
+  hi: यक्ष बहुत खुश हुए। "मैं तुम्हारे एक भाई को जगा दूँगा। चुनो, किसे?" युधिष्ठिर बोले, "नकुल को जगाइए। मैं माँ कुंती का बेटा हूँ, और नकुल माँ माद्री के बेटे हैं। ऐसे दोनों माँओं के पास एक-एक बेटा रहेगा।"
+PAGE 08
+  image: yaksha-questions-p08
+  en: The Yaksha smiled and showed his true form. He was Dharma, the god of goodness, Yudhishthira's own father! "You are wise and fair, my son." And he woke up all four brothers.
+  te: యక్షుడు చిరునవ్వు నవ్వి తన అసలు రూపం చూపించాడు. ఆయన ధర్మదేవత, ధర్మరాజు సొంత తండ్రి! "నాయనా, నువ్వు తెలివైనవాడివి, న్యాయంగా ఆలోచించేవాడివి," అని, నలుగురు తమ్ముళ్ళనీ నిద్ర లేపాడు.
+  hi: यक्ष मुस्कुराए और अपना असली रूप दिखाया। वे धर्मदेव थे, अच्छाई के देवता, युधिष्ठिर के अपने पिता! "बेटा, तुम समझदार भी हो और न्याय करने वाले भी।" और उन्होंने चारों भाइयों को जगा दिया।
+ASK yq-wind [story-ask]
+  en: Here is the Yaksha's riddle for you! What is faster than the wind?
+  te: ఇదిగో, యక్షుడి పొడుపు కథ నీకోసం! గాలి కంటే వేగమైనది ఏది?
+  hi: यह लो, यक्ष की पहेली तुम्हारे लिए! हवा से भी तेज़ क्या है?
+  answer: the mind, mind, మనసు, manasu, మనస్సు, मन, man
+ASK yq-earth [story-ask]
+  en: Another riddle! What is heavier than the whole earth?
+  te: ఇంకో పొడుపు కథ! భూమి కంటే బరువైనది ఏది?
+  hi: एक और पहेली! पूरी धरती से भी भारी क्या है?
+  answer: mother, a mother, amma, తల్లి, అమ్మ, thalli, माँ, माता, maa, mata
+ASK yq-why [story-why]
+  en: The other brothers drank the water without listening. Yudhishthira stopped and answered first. Why was it good to stop and think before acting?
+  te: మిగతా తమ్ముళ్ళు వినకుండా నీళ్ళు తాగేశారు. ధర్మరాజు మాత్రం ఆగి, ముందు జవాబులు చెప్పాడు. ఏదైనా చేసే ముందు ఆగి ఆలోచించడం ఎందుకు మంచిదో నువ్వు చెప్పు.
+  hi: बाकी भाइयों ने बिना सुने पानी पी लिया। पर युधिष्ठिर रुके और पहले जवाब दिए। तुम्हें क्या लगता है, कुछ करने से पहले रुककर सोचना क्यों अच्छा है?
+  ideas: he listened to the rule; the lake belonged to the Yaksha; asking first is polite; thinking helps us choose well; hurrying can get us into trouble; he stayed calm even when worried; listening keeps us safe
+ASK yq-choice [story-choice]
+  en: The Yaksha says, "I will wake one brother." Strong Bhima and clever Arjuna are there. Which brother did Yudhishthira choose, so that both mothers have a son: Bhima or Nakula?
+  te: "ఒక్క తమ్ముణ్ణి లేపుతాను," అంటాడు యక్షుడు. బలవంతుడు భీముడు, నేర్పరి అర్జునుడు కూడా అక్కడే ఉన్నారు. ఇద్దరు అమ్మలకీ ఒక్కో కొడుకు ఉండాలని ధర్మరాజు ఎవరిని ఎంచుకున్నాడు: భీముడినా, నకులుడినా?
+  hi: यक्ष कहते हैं, "मैं एक भाई को जगाऊँगा।" ताकतवर भीम और होशियार अर्जुन भी वहीं हैं। दोनों माँओं के पास एक-एक बेटा रहे, इसके लिए युधिष्ठिर ने किसे चुना: भीम को या नकुल को?
+  options: Bhima, Nakula
+  answer: Nakula
+CHILD-ASKS yq-q-yaksha
+  q-en: What is a Yaksha?
+  q-te: యక్షుడు అంటే ఎవరు?
+  q-hi: यक्ष कौन होता है?
+  a-en: In old stories, a Yaksha is a magical being who looks after forests, lakes and treasures, a bit like a guardian. This Yaksha was really Dharma in disguise.
+  a-te: పాత కథల్లో యక్షుడు అంటే అడవులు, సరస్సులు, సంపదలని కాపాడే ఒక మాయా రూపం, ఒక కాపలాదారు లాంటివాడు. ఈ కథలో యక్షుడు నిజానికి వేషం మార్చుకున్న ధర్మదేవత.
+  a-hi: पुरानी कहानियों में यक्ष एक जादुई प्राणी होता है जो जंगलों, झीलों और ख़ज़ानों की रखवाली करता है, एक पहरेदार की तरह। इस कहानी में यक्ष असल में भेस बदले हुए धर्मदेव थे।
+CHILD-ASKS yq-q-sleep
+  q-en: Were the brothers hurt?
+  q-te: తమ్ముళ్ళకి ఏమైనా అయిందా?
+  q-hi: क्या भाइयों को कुछ हुआ था?
+  a-en: They were not hurt at all. They were only in a very deep sleep. When they woke up, they felt fresh, and they were not even thirsty any more!
+  a-te: వాళ్ళకి ఏమీ కాలేదు. బాగా గాఢంగా నిద్రపోయారు, అంతే. లేచాక హాయిగా, ఉత్సాహంగా ఉన్నారు. దాహం కూడా తీరిపోయింది!
+  a-hi: उन्हें कुछ नहीं हुआ था। वे बस बहुत गहरी नींद में थे। जब जागे, तो एकदम ताज़ा महसूस कर रहे थे, और प्यास भी बुझ चुकी थी!
+CHILD-ASKS yq-q-nakula
+  q-en: Why did he choose Nakula and not strong Bhima?
+  q-te: బలవంతుడైన భీముణ్ణి కాకుండా నకులుణ్ణి ఎందుకు ఎంచుకున్నాడు?
+  q-hi: उन्होंने ताकतवर भीम को छोड़कर नकुल को क्यों चुना?
+  a-en: The Pandavas had two mothers, Kunti and Madri. Yudhishthira was Kunti's son, so he chose Madri's son Nakula. He thought about what was fair for both mothers, not about who was strongest. That is why the Yaksha was so happy.
+  a-te: పాండవులకి ఇద్దరు అమ్మలు, కుంతి, మాద్రి. ధర్మరాజు కుంతి కొడుకు, అందుకే మాద్రి కొడుకైన నకులుణ్ణి ఎంచుకున్నాడు. ఎవరు బలవంతులు అని కాదు, ఇద్దరు అమ్మలకీ న్యాయం ఏది అని ఆలోచించాడు. అందుకే యక్షుడికి అంత సంతోషం వేసింది.
+  a-hi: पांडवों की दो माँएँ थीं, कुंती और माद्री। युधिष्ठिर कुंती के बेटे थे, इसलिए उन्होंने माद्री के बेटे नकुल को चुना। उन्होंने यह नहीं सोचा कि सबसे ताकतवर कौन है, बल्कि यह सोचा कि दोनों माँओं के लिए न्याय क्या है। इसीलिए यक्ष इतने खुश हुए।
+CHILD-ASKS yq-q-content
+  q-en: What does "being content" mean?
+  q-te: "తృప్తిగా ఉండటం" అంటే ఏంటి?
+  q-hi: "संतोष रखना" का क्या मतलब है?
+  a-en: It means feeling happy with what you have, instead of always wanting more. Like enjoying your one ice cream instead of feeling sad that it is not two!
+  a-te: మన దగ్గర ఉన్నదాంతో సంతోషంగా ఉండటం, ఇంకా ఇంకా కావాలని బాధపడకపోవడం. ఒక ఐస్‌క్రీమ్ దొరికితే, రెండు లేవని బాధపడకుండా, ఆ ఒక్కదాన్నే హాయిగా తినడం లాంటిది!
+  a-hi: इसका मतलब है, जो हमारे पास है उसमें खुश रहना, हर वक़्त और-और न माँगना। जैसे एक आइसक्रीम मिले तो दो न होने पर दुखी होने की जगह, उसी एक का मज़ा लेना!
+CHILD-ASKS yq-q-father
+  q-en: How was the Yaksha Yudhishthira's father?
+  q-te: యక్షుడు ధర్మరాజుకి తండ్రి ఎలా అవుతాడు?
+  q-hi: यक्ष युधिष्ठिर के पिता कैसे थे?
+  a-en: Yudhishthira was born with the blessing of Dharma, the god of goodness and fairness. Dharma came in disguise as the Yaksha to see how wise his son had become.
+  a-te: ధర్మరాజు ధర్మదేవత వరంతో పుట్టాడు. ధర్మదేవత అంటే మంచికీ న్యాయానికీ దేవుడు. తన కొడుకు ఎంత తెలివైనవాడయ్యాడో చూడాలని ఆయన యక్షుడి వేషంలో వచ్చాడు.
+  a-hi: युधिष्ठिर धर्मदेव के आशीर्वाद से जन्मे थे। धर्मदेव अच्छाई और न्याय के देवता हैं। वे यह देखने के लिए यक्ष का भेस बनाकर आए कि उनका बेटा कितना समझदार हो गया है।
+CONTEXT:
+During their forest years the five Pandavas grow very thirsty. Nakula finds a lake; a voice says the lake is his and asks him to answer questions before drinking. Nakula drinks anyway and falls into a deep sleep; Sahadeva, Arjuna and Bhima do the same. Yudhishthira stops, listens and answers the Yaksha's questions. Use exactly these six: heavier than the earth = mother; higher than the sky = father; faster than the wind = the mind; more than the blades of grass = our thoughts; best of all gains = good health; best happiness = being content. The pleased Yaksha offers to wake one brother; Yudhishthira chooses Nakula, son of Madri, so that both mothers (Kunti and Madri) keep a son. The Yaksha reveals he is Dharma, Yudhishthira's father, and wakes all four brothers. Values: stopping to think and listen before acting; wisdom; fairness. Words to use: riddle / పొడుపు కథ / पहेली, think, listen, fair, deep sleep, wake up, content. Topics to avoid: never say the brothers died, were dead or were killed; say "deep sleep" and "woke up". Do not name the Yaksha as Yama (associated with death); call him Dharma, the god of goodness. Avoid the other, harder questions of the original. Good game: ask the child the six riddles and let the child guess before telling the answer.
+changed: in the original the brothers fall dead and are brought back to life; here they fall into a deep sleep and wake up. The deer hunt that led them to the lake is left out; only six child-friendly questions from the long dialogue are used.
+
+== STORY: draupadi-akshaya-patra ==
+TITLE-EN: Draupadi's magic pot
+TITLE-TE: ద్రౌపది అక్షయ పాత్ర
+TITLE-HI: द्रौपदी का अक्षय पात्र
+AGES: 6-8
+VALUE: gratitude; sharing with guests; trust
+SOURCE: Mahabharata, Vana Parva (the Akshaya Patra from Surya; Durvasa's visit and Krishna's help)
+PAGE 01
+  image: draupadi-akshaya-patra-p01
+  en: When the Pandavas lived in the forest, many sages and guests came to visit them. Yudhishthira worried, "How will we feed everyone who comes to us?"
+  te: పాండవులు అడవిలో ఉన్నప్పుడు, ఎంతో మంది ఋషులు, అతిథులు వాళ్ళని చూడటానికి వచ్చేవాళ్ళు. "మన దగ్గరికి వచ్చిన వాళ్ళందరికీ అన్నం ఎలా పెట్టాలి?" అని ధర్మరాజు దిగులుపడ్డాడు.
+  hi: जब पांडव जंगल में रहते थे, तो बहुत-से ऋषि और मेहमान उनसे मिलने आते थे। युधिष्ठिर को चिंता हुई, "जो भी हमारे पास आए, उन सबको खाना कैसे खिलाएँ?"
+PAGE 02
+  image: draupadi-akshaya-patra-p02
+  en: He prayed to the Sun God. The Sun God was pleased and gave him a shining pot. "This pot will give food to everyone, every day, until Draupadi has eaten."
+  te: ఆయన సూర్య భగవానుడిని ప్రార్థించాడు. సూర్య భగవానుడు సంతోషించి ఒక మెరిసే పాత్ర ఇచ్చాడు. "ద్రౌపది తినే దాకా, ఈ పాత్ర రోజూ అందరికీ అన్నం ఇస్తుంది," అన్నాడు.
+  hi: उन्होंने सूर्य देव से प्रार्थना की। सूर्य देव प्रसन्न हुए और उन्हें एक चमकता हुआ बर्तन दिया। "जब तक द्रौपदी खाना न खा लें, यह बर्तन हर दिन सबको भोजन देगा।"
+PAGE 03
+  image: draupadi-akshaya-patra-p03
+  en: It was called the Akshaya Patra, the pot that never runs out. Every day Draupadi served rice, dal and vegetables to all the guests. Only when everyone had eaten did she eat last.
+  te: దాని పేరు అక్షయ పాత్ర, అంటే ఎప్పటికీ తరగని పాత్ర. రోజూ ద్రౌపది అతిథులందరికీ అన్నం, పప్పు, కూరలు వడ్డించేది. అందరూ తిన్నాకే, చివర్లో తను తినేది.
+  hi: उसका नाम था अक्षय पात्र, यानी कभी ख़ाली न होने वाला बर्तन। हर दिन द्रौपदी सब मेहमानों को चावल, दाल और सब्ज़ी परोसतीं। सबके खा लेने के बाद ही, सबसे आख़िर में वे ख़ुद खातीं।
+PAGE 04
+  image: draupadi-akshaya-patra-p04
+  en: One afternoon, after Draupadi had eaten and washed the pot, the great sage Durvasa arrived with many, many students. "We are hungry," he said. "We will bathe in the river and come back to eat."
+  te: ఒక మధ్యాహ్నం, ద్రౌపది తిని, పాత్ర కడిగేసిన తర్వాత, దుర్వాస మహర్షి చాలా చాలా మంది శిష్యులతో వచ్చాడు. "మాకు ఆకలిగా ఉంది. నదిలో స్నానం చేసి వచ్చి భోజనం చేస్తాం," అన్నాడు.
+  hi: एक दोपहर, जब द्रौपदी खाना खाकर बर्तन धो चुकी थीं, तभी महान ऋषि दुर्वासा अपने बहुत सारे शिष्यों के साथ आ गए। वे बोले, "हमें भूख लगी है। हम नदी में नहाकर आते हैं, फिर भोजन करेंगे।"
+PAGE 05
+  image: draupadi-akshaya-patra-p05
+  en: Draupadi was worried. The pot was empty! How could she feed so many hungry guests? She closed her eyes and prayed, "Krishna, please help me."
+  te: ద్రౌపదికి దిగులు పట్టుకుంది. పాత్ర ఖాళీగా ఉంది! ఇంతమంది ఆకలితో ఉన్న అతిథులకి ఎలా పెట్టాలి? కళ్ళు మూసుకుని, "కృష్ణా, నాకు సాయం చెయ్యి," అని ప్రార్థించింది.
+  hi: द्रौपदी को चिंता हो गई। बर्तन तो ख़ाली था! इतने सारे भूखे मेहमानों को वे कैसे खिलाएँगी? उन्होंने आँखें बंद कीं और प्रार्थना की, "कृष्ण, मेरी मदद करो।"
+PAGE 06
+  image: draupadi-akshaya-patra-p06
+  en: Krishna came at once, smiling. "Draupadi, I am hungry! Give me something to eat." "But the pot is empty," she said. "Bring it to me," said Krishna. "Let me see."
+  te: కృష్ణుడు వెంటనే చిరునవ్వుతో వచ్చాడు. "ద్రౌపదీ, నాకు ఆకలిగా ఉంది! ఏదైనా తినడానికి పెట్టు." "కానీ పాత్ర ఖాళీగా ఉంది కదా," అంది ద్రౌపది. "ఇటు తీసుకురా, చూద్దాం," అన్నాడు కృష్ణుడు.
+  hi: कृष्ण तुरंत मुस्कुराते हुए आ गए। "द्रौपदी, मुझे भूख लगी है! कुछ खाने को दो।" द्रौपदी बोलीं, "पर बर्तन तो ख़ाली है।" कृष्ण ने कहा, "लाओ तो, मैं देखूँ।"
+PAGE 07
+  image: draupadi-akshaya-patra-p07
+  en: Stuck inside the pot were one grain of rice and a tiny bit of leaf. Krishna ate them happily and said, "May everyone be full and happy."
+  te: పాత్రలో ఒక్క మెతుకు, ఒక చిన్న ఆకు ముక్క అంటుకుని ఉన్నాయి. కృష్ణుడు వాటిని సంతోషంగా తిని, "అందరి కడుపులూ నిండాలి, అందరూ సంతోషంగా ఉండాలి," అన్నాడు.
+  hi: बर्तन में चावल का एक दाना और पत्ते का एक छोटा-सा टुकड़ा चिपका था। कृष्ण ने उसे बड़े प्यार से खाया और कहा, "सबका पेट भर जाए, सब खुश रहें।"
+PAGE 08
+  image: draupadi-akshaya-patra-p08
+  en: At the river, Durvasa and all his students suddenly felt so full they could not eat another bite! They blessed the Pandavas and went happily on their way. Draupadi folded her hands and thanked Krishna.
+  te: నది దగ్గర, దుర్వాస మహర్షికీ, శిష్యులందరికీ ఒక్కసారిగా కడుపు నిండిపోయింది, ఇంక ఒక్క ముద్ద కూడా తినలేనంత! వాళ్ళు పాండవులని ఆశీర్వదించి సంతోషంగా వెళ్ళిపోయారు. ద్రౌపది చేతులు జోడించి కృష్ణుడికి కృతజ్ఞతలు చెప్పింది.
+  hi: नदी पर दुर्वासा ऋषि और उनके सारे शिष्यों का पेट अचानक इतना भर गया कि एक कौर भी और नहीं खा पाए! उन्होंने पांडवों को आशीर्वाद दिया और खुशी-खुशी अपने रास्ते चले गए। द्रौपदी ने हाथ जोड़कर कृष्ण को धन्यवाद दिया।
+ASK ap-gift [story-ask]
+  en: Who gave the magic pot to the Pandavas?
+  te: పాండవులకి ఆ మాయా పాత్ర ఎవరు ఇచ్చారు?
+  hi: पांडवों को वह जादुई बर्तन किसने दिया?
+  answer: the Sun God, sun god, Surya, sun, సూర్య భగవానుడు, సూర్యుడు, suryudu, సూర్యదేవుడు, सूर्य देव, सूर्य, surya dev, सूरज
+ASK ap-grain [story-ask]
+  en: What did Krishna find stuck inside the empty pot?
+  te: ఖాళీ పాత్రలో కృష్ణుడికి ఏం అంటుకుని కనిపించింది?
+  hi: ख़ाली बर्तन में कृष्ण को क्या चिपका हुआ मिला?
+  answer: one grain of rice, a grain of rice, rice, a bit of leaf, leaf, మెతుకు, ఒక్క మెతుకు, అన్నం, ఆకు, methuku, चावल का दाना, चावल, दाना, पत्ता, chawal
+ASK ap-why [story-why]
+  en: Every day Draupadi served all the guests first and ate last. Why do you think she did that?
+  te: రోజూ ద్రౌపది ముందు అతిథులందరికీ వడ్డించి, తను చివర్లో తినేది. ఎందుకు అలా చేసేదని నువ్వు అనుకుంటున్నావు?
+  hi: हर दिन द्रौपदी पहले सब मेहमानों को खिलातीं और ख़ुद सबसे आख़िर में खातीं। तुम्हें क्या लगता है, वे ऐसा क्यों करती थीं?
+  ideas: guests are special (atithi devo bhava); she cared about others; so nobody stayed hungry; the pot gave food only until she ate; sharing makes everyone happy; she was kind and grateful for the pot
+ASK ap-choice [story-choice]
+  en: Friends come to play when there are only a few biscuits left. What is the kind thing to do: hide the biscuits, or share them with everyone?
+  te: బిస్కెట్లు కొన్నే మిగిలి ఉన్నప్పుడు ఫ్రెండ్స్ ఆడుకోవడానికి వచ్చారు. మంచి పని ఏది: బిస్కెట్లు దాచిపెట్టడమా, లేక అందరితో పంచుకోవడమా?
+  hi: घर में थोड़े-से ही बिस्कुट बचे हैं और दोस्त खेलने आ गए। अच्छी बात क्या होगी: बिस्कुट छुपा देना, या सबके साथ बाँटना?
+  options: hide them, share them
+  answer: share them
+CHILD-ASKS ap-q-akshaya
+  q-en: What does "Akshaya" mean?
+  q-te: "అక్షయ" అంటే ఏంటి?
+  q-hi: "अक्षय" का क्या मतलब है?
+  a-en: Akshaya means "never running out". So the Akshaya Patra was a pot that never became empty, as long as Draupadi had not eaten yet.
+  a-te: అక్షయ అంటే "ఎప్పటికీ తరగనిది" అని అర్థం. ద్రౌపది తినే వరకు అక్షయ పాత్ర ఎప్పుడూ ఖాళీ అయ్యేది కాదు.
+  a-hi: अक्षय का मतलब है "जो कभी ख़त्म न हो"। तो अक्षय पात्र ऐसा बर्तन था जो तब तक कभी ख़ाली नहीं होता था, जब तक द्रौपदी ने खाना न खाया हो।
+CHILD-ASKS ap-q-grain
+  q-en: How can one grain of rice fill so many tummies?
+  q-te: ఒక్క మెతుకుతో ఇంతమంది కడుపులు ఎలా నిండాయి?
+  q-hi: चावल के एक दाने से इतने सारे पेट कैसे भर गए?
+  a-en: That was Krishna's special blessing. In the story, Krishna is in everyone's heart, so when he felt full, everyone felt full too. It is a story about how love and trust can work wonders.
+  a-te: అది కృష్ణుడి ప్రత్యేక ఆశీర్వాదం. కథలో కృష్ణుడు అందరి మనసుల్లో ఉంటాడు. అందుకే ఆయన కడుపు నిండగానే అందరి కడుపులూ నిండాయి. ప్రేమ, నమ్మకం అద్భుతాలు చేస్తాయి అని చెప్పే కథ ఇది.
+  a-hi: वह कृष्ण का ख़ास आशीर्वाद था। कहानी में कृष्ण सबके दिल में रहते हैं, इसलिए जब उनका पेट भरा, तो सबका पेट भर गया। यह कहानी बताती है कि प्यार और भरोसा कमाल कर सकते हैं।
+CHILD-ASKS ap-q-durvasa
+  q-en: Who was Durvasa?
+  q-te: దుర్వాస మహర్షి ఎవరు?
+  q-hi: दुर्वासा ऋषि कौन थे?
+  a-en: Durvasa was a very great sage with many students. Everyone wanted to welcome him well and keep him happy, so Draupadi really wanted to give him a good meal.
+  a-te: దుర్వాసుడు చాలా గొప్ప మహర్షి, ఆయనకి ఎంతో మంది శిష్యులు ఉండేవాళ్ళు. ఆయనకి బాగా మర్యాద చేయాలని అందరూ అనుకునేవాళ్ళు. అందుకే ద్రౌపది ఆయనకి మంచి భోజనం పెట్టాలని అంతగా అనుకుంది.
+  a-hi: दुर्वासा एक बहुत बड़े ऋषि थे, जिनके बहुत सारे शिष्य थे। सब चाहते थे कि उनका अच्छे से स्वागत हो और वे खुश रहें, इसलिए द्रौपदी उन्हें अच्छा भोजन कराना चाहती थीं।
+CHILD-ASKS ap-q-mypot
+  q-en: Can our pot at home be an Akshaya Patra?
+  q-te: మా ఇంట్లో గిన్నె కూడా అక్షయ పాత్ర అవుతుందా?
+  q-hi: क्या हमारे घर का बर्तन भी अक्षय पात्र बन सकता है?
+  a-en: The magic pot is only in the story. But here is a secret: when a family shares and says thank you for every meal, there always seems to be enough for one more friend!
+  a-te: మాయా పాత్ర కథలోనే ఉంటుంది. కానీ ఒక రహస్యం చెప్తా విను: కుటుంబం అంతా పంచుకుని తింటూ, ప్రతి భోజనానికీ దేవుడికి థాంక్స్ చెప్తే, ఇంకో ఫ్రెండ్‌కి కూడా ఎప్పుడూ సరిపోతుంది!
+  a-hi: जादुई बर्तन तो सिर्फ़ कहानी में है। पर एक राज़ की बात सुनो: जब परिवार मिल-बाँटकर खाता है और हर खाने के लिए धन्यवाद कहता है, तो एक और दोस्त के लिए भी हमेशा खाना निकल ही आता है!
+CHILD-ASKS ap-q-last
+  q-en: Why did the pot stop after Draupadi ate?
+  q-te: ద్రౌపది తిన్న తర్వాత పాత్ర ఎందుకు ఆగిపోయింది?
+  q-hi: द्रौपदी के खाने के बाद बर्तन क्यों रुक जाता था?
+  a-en: That was the Sun God's rule for the gift. So Draupadi always fed every guest first and ate last. The pot rested and was full again the next day.
+  a-te: అది సూర్య భగవానుడు పెట్టిన నియమం. అందుకే ద్రౌపది ఎప్పుడూ ముందు అతిథులందరికీ పెట్టి, చివర్లో తినేది. పాత్ర విశ్రాంతి తీసుకుని, మరుసటి రోజు మళ్ళీ నిండేది.
+  a-hi: यह सूर्य देव के दिए उपहार का नियम था। इसलिए द्रौपदी हमेशा पहले सब मेहमानों को खिलातीं और ख़ुद आख़िर में खातीं। फिर बर्तन आराम करता और अगले दिन फिर भर जाता।
+CONTEXT:
+In the forest years, Yudhishthira worries about feeding the many sages and guests who visit. He prays to the Sun God (Surya), who gives him the Akshaya Patra, a pot that gives food every day until Draupadi has eaten. Draupadi always serves the guests first and eats last. One afternoon, after she has eaten and washed the pot, the great sage Durvasa arrives with many students, says they will bathe in the river and then eat. Draupadi prays to Krishna; Krishna comes, asks for food himself, finds one grain of rice and a bit of leaf stuck in the pot and eats it, and at the river Durvasa and his students suddenly feel full, bless the Pandavas and leave happily. Values: gratitude, sharing with guests (atithi devo bhava), trust in God and in friends. Words to use: share, guest, thank you, grateful, Akshaya Patra / అక్షయ పాత్ర / अक्षय पात्र, grain of rice / మెతుకు / चावल का दाना. Topics to avoid: Duryodhana sending Durvasa on purpose to trouble the Pandavas; Durvasa's famous anger and curses; do not make Durvasa scary. Call the giver "the Sun God" so children do not confuse him with the Chikuu friend Surya.
+changed: Duryodhana's trick is left out; Durvasa is a guest who simply arrives hungry, and the fear of his curse is softened to Draupadi not wanting her guests to stay hungry.

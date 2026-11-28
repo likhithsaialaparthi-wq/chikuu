@@ -1,0 +1,265 @@
+# Assets for position-and-opposites. Format: ../README.txt
+
+IMAGE position-in-box
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a red ball inside an open cardboard box, clearly visible inside
+
+IMAGE position-on-box
+  kind: scene
+  graphic: yes
+  real: no
+  shows: the same red ball sitting on top of a closed cardboard box
+
+IMAGE position-in-basket
+  kind: scene
+  graphic: yes
+  real: no
+  shows: three mangoes inside a woven basket
+
+IMAGE position-on-table
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a cup on top of a wooden table in a simple room
+
+IMAGE position-under-table
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a red ball under a wooden table
+
+IMAGE position-under-bed
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a cat curled up under a bed
+
+IMAGE position-behind-tree
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a puppy peeping out from behind a tree trunk
+
+IMAGE position-behind-box
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a red ball half hidden behind a cardboard box
+
+IMAGE position-in-front-box
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a red ball in front of a cardboard box
+
+IMAGE position-in-front-house
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a cow standing in front of a village house
+
+IMAGE position-next-to-box
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a red ball next to a cardboard box, side by side
+
+IMAGE position-next-to-dog
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a cat sitting next to a dog, side by side
+
+IMAGE position-up-kite
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a kite high up in the blue sky, a child holding the string far below
+
+IMAGE position-up-tree
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a monkey sitting up high in a tree
+
+IMAGE position-down-ground
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a monkey sitting down on the ground at the foot of a tree
+
+IMAGE position-down-leaf
+  kind: scene
+  graphic: yes
+  real: no
+  shows: leaves falling down from a tree to the ground
+
+IMAGE opposite-big
+  kind: card
+  graphic: yes
+  real: no
+  shows: two watermelons side by side, one big and one small; the big one has a soft yellow glow, plain light background
+
+IMAGE opposite-small
+  kind: card
+  graphic: yes
+  real: no
+  shows: the same two watermelons; the small one has a soft yellow glow, plain light background
+
+IMAGE opposite-hot
+  kind: card
+  graphic: yes
+  real: no
+  shows: a cup of hot tea with wavy steam lines, warm red and orange colours, plain light background
+
+IMAGE opposite-cold
+  kind: card
+  graphic: yes
+  real: no
+  shows: a glass of water with ice cubes and frost drops, cool blue colours, plain light background
+
+IMAGE opposite-open
+  kind: card
+  graphic: yes
+  real: no
+  shows: a wooden door wide open, warm light inside, plain light background
+
+IMAGE opposite-closed
+  kind: card
+  graphic: yes
+  real: no
+  shows: the same wooden door, shut, plain light background
+
+IMAGE opposite-full
+  kind: card
+  graphic: yes
+  real: no
+  shows: a glass filled to the top with milk, plain light background
+
+IMAGE opposite-empty
+  kind: card
+  graphic: yes
+  real: no
+  shows: the same glass, empty, plain light background
+
+IMAGE opposite-day
+  kind: card
+  graphic: yes
+  real: no
+  shows: a village street in the day: bright sun, blue sky, children playing, plain light background
+
+IMAGE opposite-night
+  kind: card
+  graphic: yes
+  real: no
+  shows: the same street at night: moon, stars, lights in the windows, plain light background
+
+IMAGE opposite-tall
+  kind: card
+  graphic: yes
+  real: no
+  shows: two coconut trees side by side, one tall and one short; the tall one has a soft yellow glow, plain light background
+
+IMAGE opposite-short-height
+  kind: card
+  graphic: yes
+  real: no
+  shows: the same two coconut trees; the short one has a soft yellow glow, plain light background
+
+IMAGE opposite-fast
+  kind: card
+  graphic: yes
+  real: no
+  shows: a rabbit running fast with speed lines behind it, plain light background
+
+IMAGE opposite-slow
+  kind: card
+  graphic: yes
+  real: no
+  shows: a tortoise walking slowly, a snail beside it, plain light background
+
+IMAGE opposite-wet
+  kind: card
+  graphic: yes
+  real: no
+  shows: a happy puppy, wet after a bath, with water drops, plain light background
+
+IMAGE opposite-dry
+  kind: card
+  graphic: yes
+  real: no
+  shows: the same puppy, dry and fluffy, plain light background
+
+IMAGE opposite-happy
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round child's face with a big smile, plain light background
+
+IMAGE opposite-sad
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round child's face looking a little sad, one small tear, plain light background
+
+IMAGE opposite-clean
+  kind: card
+  graphic: yes
+  real: no
+  shows: two small hands, washed and shiny clean, plain light background
+
+IMAGE opposite-dirty
+  kind: card
+  graphic: yes
+  real: no
+  shows: two small hands with mud on them after happy play in the garden, plain light background
+
+IMAGE opposite-loud
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big dhol drum being played, big sound lines around it, plain light background
+
+IMAGE opposite-quiet
+  kind: card
+  graphic: yes
+  real: no
+  shows: a baby sleeping peacefully in a cradle, a small 'shh' sign, plain light background
+
+IMAGE opposite-heavy
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big full sack of rice sitting heavy on the floor, plain light background
+
+IMAGE opposite-light
+  kind: card
+  graphic: yes
+  real: no
+  shows: a feather floating in the air, plain light background
+
+IMAGE opposite-long
+  kind: card
+  graphic: yes
+  real: no
+  shows: two sticks side by side, one long and one short; the long one has a soft yellow glow, plain light background
+
+IMAGE opposite-short-length
+  kind: card
+  graphic: yes
+  real: no
+  shows: the same two sticks; the short one has a soft yellow glow, plain light background
+
+IMAGE opposite-old
+  kind: card
+  graphic: yes
+  real: no
+  shows: an old worn shoe with a patch, plain light background
+
+IMAGE opposite-new
+  kind: card
+  graphic: yes
+  real: no
+  shows: a shiny new shoe with a little sparkle, plain light background

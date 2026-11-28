@@ -1,0 +1,301 @@
+# Assets for stories-aesop. Format: ../README.txt
+
+IMAGE thirsty-crow-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a sunny Indian village in summer, a black crow with a grey neck sitting on a green neem tree, looking hot and thirsty; Indian setting, gentle storybook style
+
+IMAGE thirsty-crow-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the crow flying over a dry cracked village pond and a dry metal tap, looking for water; Indian setting, gentle storybook style
+
+IMAGE thirsty-crow-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a round red clay matka pot near a village house wall, the crow peeping in, a little water deep at the bottom; Indian setting, gentle storybook style
+
+IMAGE thirsty-crow-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the crow sitting on the rim of the matka, thinking, small smooth pebbles on the ground nearby; Indian setting, gentle storybook style
+
+IMAGE thirsty-crow-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the crow dropping a pebble into the matka with its beak, a small 'plop' splash, more pebbles beside the pot; Indian setting, gentle storybook style
+
+IMAGE thirsty-crow-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: cutaway view of the matka full of pebbles with the water now near the top, the crow looking pleased; Indian setting, gentle storybook style
+
+IMAGE thirsty-crow-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the happy crow drinking cool water from the top of the matka, the neem tree behind; Indian setting, gentle storybook style
+
+IMAGE lion-and-mouse-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big friendly-looking lion sleeping under a huge banyan tree in a forest near a village, eyes closed; Indian setting, gentle storybook style
+
+IMAGE lion-and-mouse-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a tiny grey mouse running over the sleeping lion's nose; next to it the lion awake, gently holding the mouse under one paw, looking grumpy not fierce; Indian setting, gentle storybook style
+
+IMAGE lion-and-mouse-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the lion lifting its paw and letting the little mouse go, the lion laughing, the mouse smiling and waving; Indian setting, gentle storybook style
+
+IMAGE lion-and-mouse-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the lion tangled in an old brown rope net between trees, looking worried, nobody else around; Indian setting, gentle storybook style
+
+IMAGE lion-and-mouse-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the lion in the net roaring for help; far away in the grass the little mouse with ears up, listening; Indian setting, gentle storybook style
+
+IMAGE lion-and-mouse-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the mouse beside the lion nibbling through the ropes with its teeth, bits of rope falling; Indian setting, gentle storybook style
+
+IMAGE lion-and-mouse-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the lion free, the net lying open on the ground, the lion and the mouse smiling together as friends; Indian setting, gentle storybook style
+
+IMAGE hare-and-tortoise-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a white hare standing proudly with chest out beside a calm green tortoise near a village pond; Indian setting, gentle storybook style
+
+IMAGE hare-and-tortoise-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the hare laughing, the tortoise smiling; animals (goat, peacock, squirrel, dog) gathering to watch a race; Indian setting, gentle storybook style
+
+IMAGE hare-and-tortoise-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the race start: the hare zooming far ahead on a field path, looking back at the tortoise who is a tiny figure far behind; Indian setting, gentle storybook style
+
+IMAGE hare-and-tortoise-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the hare lying down asleep in the cool shade of a mango tree, a little 'zzz' above; Indian setting, gentle storybook style
+
+IMAGE hare-and-tortoise-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the tortoise walking steadily past the sleeping hare under the mango tree; Indian setting, gentle storybook style
+
+IMAGE hare-and-tortoise-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the tortoise crossing a finish line made of a rope with flags, the animals clapping, the hare running far behind; Indian setting, gentle storybook style
+
+IMAGE hare-and-tortoise-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the hare and the tortoise shaking hands and smiling, friends; Indian setting, gentle storybook style
+
+IMAGE ant-and-grasshopper-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: sunny Indian village fields in summer, a line of small ants carrying white rice grains and seeds into a tiny hole in the ground; Indian setting, gentle storybook style
+
+IMAGE ant-and-grasshopper-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a bright green grasshopper sitting on a leaf singing and dancing, calling to the busy ants; Indian setting, gentle storybook style
+
+IMAGE ant-and-grasshopper-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the ants talking to the grasshopper, a small thought bubble of rain clouds; the grasshopper laughing with a tiny guitar or leaf; Indian setting, gentle storybook style
+
+IMAGE ant-and-grasshopper-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: cold rainy winter, bare empty fields, the grasshopper alone, shivering and hungry; Indian setting, gentle storybook style
+
+IMAGE ant-and-grasshopper-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the grasshopper knocking on a tiny round door at the ant-hill, looking sad; Indian setting, gentle storybook style
+
+IMAGE ant-and-grasshopper-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: inside the cosy ant home, the ants sharing grains with the grasshopper, everyone warm and smiling; Indian setting, gentle storybook style
+
+IMAGE ant-and-grasshopper-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: next summer: the grasshopper carrying grains together with the ants and singing, all happy; Indian setting, gentle storybook style
+
+IMAGE boy-who-cried-wolf-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: an Indian village near green hills, a young shepherd boy in a cap with a stick walking a flock of white sheep up the hill; Indian setting, gentle storybook style
+
+IMAGE boy-who-cried-wolf-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the boy on the hill with the sheep, hands cupped around his mouth, shouting, looking playful; Indian setting, gentle storybook style
+
+IMAGE boy-who-cried-wolf-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: villagers (men and women with farm tools) running up the hill, puzzled; the boy laughing; no wolf anywhere; Indian setting, gentle storybook style
+
+IMAGE boy-who-cried-wolf-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the villagers walking back down the hill looking sad and tired, the boy looking a little unsure; Indian setting, gentle storybook style
+
+IMAGE boy-who-cried-wolf-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: evening on the hill, a grey wolf coming out from the edge of the forest (not fierce, no teeth shown), the boy shouting, the village far below with nobody coming; Indian setting, gentle storybook style
+
+IMAGE boy-who-cried-wolf-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the sheep running off in different directions, the wolf turning back into the forest, the boy sitting and crying; Indian setting, gentle storybook style
+
+IMAGE boy-who-cried-wolf-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: night, villagers with lanterns finding all the sheep safe beside a little stream, the boy hugging a sheep; Indian setting, gentle storybook style
+
+IMAGE boy-who-cried-wolf-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: the boy saying sorry to the villagers, who smile and hug him; morning light; Indian setting, gentle storybook style
+
+IMAGE fox-and-grapes-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a hungry reddish-orange fox walking past a farmer's garden at the edge of an Indian village, hot afternoon; Indian setting, gentle storybook style
+
+IMAGE fox-and-grapes-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: bunches of round purple grapes hanging high on a wooden pandal frame, the fox looking up and licking its lips; Indian setting, gentle storybook style
+
+IMAGE fox-and-grapes-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the fox jumping high toward the grapes and not reaching them; Indian setting, gentle storybook style
+
+IMAGE fox-and-grapes-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the tired fox sitting on the ground panting under the grape pandal; Indian setting, gentle storybook style
+
+IMAGE fox-and-grapes-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the fox walking away with its nose in the air, a speech bubble with a sour face, the grapes still hanging; Indian setting, gentle storybook style
+
+IMAGE fox-and-grapes-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: a small brown myna bird with a yellow beak sitting on the grape vine calling out to the fox; Indian setting, gentle storybook style
+
+IMAGE fox-and-grapes-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the fox turning back with a gentle sad face, talking honestly with the smiling myna; Indian setting, gentle storybook style
+
+IMAGE north-wind-and-sun-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: the sky with a puffy blue cloud-face Wind (cheeks blown out) and a smiling round Sun with a face, talking to each other; Indian setting, gentle storybook style
+
+IMAGE north-wind-and-sun-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: below, an Indian village road with a farmer in a dhoti wrapped in a warm shawl walking; the Wind and the Sun looking down; Indian setting, gentle storybook style
+
+IMAGE north-wind-and-sun-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the Wind blowing hard, leaves and dust swirling along the village road; Indian setting, gentle storybook style
+
+IMAGE north-wind-and-sun-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the farmer holding his shawl tightly around himself, shivering; the Wind looking tired; Indian setting, gentle storybook style
+
+IMAGE north-wind-and-sun-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the Sun shining warm and gentle, golden light over the village road, the Wind resting on a cloud; Indian setting, gentle storybook style
+
+IMAGE north-wind-and-sun-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the farmer smiling, his shawl folded over his arm, sitting in the shade of a tree; Indian setting, gentle storybook style
+
+IMAGE north-wind-and-sun-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the Wind and the Sun smiling at each other in the sky, the happy farmer below; Indian setting, gentle storybook style

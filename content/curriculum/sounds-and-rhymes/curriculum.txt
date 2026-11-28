@@ -1,0 +1,411 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: sounds-and-rhymes
+TITLE-EN: Sounds, rhymes and claps
+TITLE-TE: శబ్దాలు, ప్రాసలు, చప్పట్లు
+TITLE-HI: आवाज़ें, तुक और तालियाँ
+AGES: 4-6
+AREA: literacy
+MONTHS: all
+DAY: thu
+TRADITION: all
+REGION: all
+GOAL: The child hears the first sound of a word, knows when two words rhyme, and claps the parts of a word.
+ACTIVITIES: first-sound sound-hunt rhyme-pair clap-syllables listen-repeat
+TEACHER NOTES:
+  - First-sound words are chosen so the word starts with the same sound in English, Telugu and Hindi (bus / బస్సు / बस, sun / సూర్యుడు / सूरज, soap / సబ్బు / साबुन). So one picture and one answer work in every language.
+  - First-sound answers point to a sound ITEM (sound-b, sound-k...); its accept lists hold the sound in each script.
+  - English car and cup start with the letter c but the sound k; accept 'c' from the child too.
+  - Rhymes only work inside one language, so each rhyme line has its own pair: English cat-hat, Telugu అక్క-నక్క, Hindi भालू-आलू. These entries have no picture; the TV shows the friend and the two words as text.
+  - rhyme-pair answers are yes or no. The yes/no answer is the same in all three languages on purpose.
+  - Clapping words have the same number of beats in all three languages (to-ma-to / ట-మా-టా / ट-मा-टर = 3).
+  - Ages 4-5: first sounds and claps. Ages 5-6: add rhymes and ask the child for a new rhyming word in talk.
+
+== LESSON 00: Hello sounds ==
+SAY intro
+  en: Let's play with sounds! We will listen, rhyme and clap.
+  te: శబ్దాలతో ఆడుకుందాం! విందాం, ప్రాసలు చెప్దాం, చప్పట్లు కొడదాం.
+  hi: चलो आवाज़ों से खेलें! सुनेंगे, तुक मिलाएँगे, ताली बजाएँगे।
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us try it together, slowly.
+  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
+  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+
+== LESSON 01: First sounds b and p ==
+SAY l1-intro
+  en: Every word starts with a sound. Listen to the very first sound!
+  te: ప్రతి పదం ఒక శబ్దంతో మొదలవుతుంది. మొదటి శబ్దం జాగ్రత్తగా విను!
+  hi: हर शब्द एक आवाज़ से शुरू होता है। पहली आवाज़ ध्यान से सुनो!
+ITEM sound-b
+  en: This is the sound b. Say it with me: b, b, b!
+  te: ఇది 'బ' శబ్దం. నాతో చెప్పు: బ, బ, బ!
+  hi: यह 'ब' की आवाज़ है। मेरे साथ बोलो: ब, ब, ब!
+  accept-en: b, bee, buh, ba
+  accept-te: బ, బ్, బా, బీ, ba, b, bee
+  accept-hi: ब, बा, बी, ba, b, bee
+ITEM ball
+  image: ball
+  en: Ball starts with the sound b. b, b, ball!
+  te: 'బంతి' 'బ' తో మొదలవుతుంది. బ, బ, బంతి!
+  hi: 'बॉल' 'ब' से शुरू होता है। ब, ब, बॉल!
+  accept-en: ball
+  accept-te: బంతి, బాల్, banti, ball
+  accept-hi: बॉल, गेंद, ball, gend
+ITEM bus
+  image: bus
+  en: Bus starts with the sound b. b, b, bus!
+  te: 'బస్సు' 'బ' తో మొదలవుతుంది. బ, బ, బస్సు!
+  hi: 'बस' 'ब' से शुरू होता है। ब, ब, बस!
+  accept-en: bus
+  accept-te: బస్సు, బస్, bassu, bus
+  accept-hi: बस, bus
+ITEM sound-p
+  en: This is the sound p. Say it with me: p, p, p!
+  te: ఇది 'ప' శబ్దం. నాతో చెప్పు: ప, ప, ప!
+  hi: यह 'प' की आवाज़ है। मेरे साथ बोलो: प, प, प!
+  accept-en: p, pee, puh, pa
+  accept-te: ప, ప్, పా, పీ, pa, p, pee
+  accept-hi: प, पा, पी, pa, p, pee
+ITEM pen
+  image: pen
+  en: Pen starts with the sound p. p, p, pen!
+  te: 'పెన్ను' 'ప' తో మొదలవుతుంది. ప, ప, పెన్ను!
+  hi: 'पेन' 'प' से शुरू होता है। प, प, पेन!
+  accept-en: pen
+  accept-te: పెన్ను, పెన్, pennu, pen
+  accept-hi: पेन, pen
+ASK l1-first [first-sound]
+  image: bus
+  en: What sound does bus start with?
+  te: 'బస్సు' ఏ శబ్దంతో మొదలవుతుంది?
+  hi: 'बस' किस आवाज़ से शुरू होता है?
+  answer: sound-b
+ASK l1-hunt [sound-hunt]
+  en: Which one starts with p? Show me!
+  te: 'ప' తో మొదలయ్యేది ఏది? చూపించు!
+  hi: 'प' से कौन शुरू होता है? दिखाओ!
+  answer: pen
+  options: ball, pen, bus
+ASK l1-say [listen-repeat]
+  image: ball
+  en: Say it slowly with me: b, b, ball!
+  te: నాతో మెల్లగా చెప్పు: బ, బ, బంతి!
+  hi: मेरे साथ धीरे-धीरे बोलो: ब, ब, बॉल!
+  answer: ball
+
+== LESSON 02: First sounds k and t ==
+SAY l2-intro
+  en: Today two new sounds: k and t. Ready? Open your ears!
+  te: ఈ రోజు రెండు కొత్త శబ్దాలు: క, ట. రెడీనా? చెవులు తెరిచి విను!
+  hi: आज दो नई आवाज़ें: क और ट। तैयार? कान खोलकर सुनो!
+ITEM sound-k
+  en: This is the sound k. Say it with me: k, k, k!
+  te: ఇది 'క' శబ్దం. నాతో చెప్పు: క, క, క!
+  hi: यह 'क' की आवाज़ है। मेरे साथ बोलो: क, क, क!
+  accept-en: k, kay, c, see, kuh, ka
+  accept-te: క, క్, కా, ka, k, kay, c
+  accept-hi: क, का, ka, k, kay, c
+ITEM car
+  image: car
+  en: Car starts with the sound k. k, k, car!
+  te: 'కారు' 'క' తో మొదలవుతుంది. క, క, కారు!
+  hi: 'कार' 'क' से शुरू होता है। क, क, कार!
+  accept-en: car
+  accept-te: కారు, కార్, kaaru, car
+  accept-hi: कार, car
+ITEM cup
+  image: cup
+  en: Cup starts with the sound k. k, k, cup!
+  te: 'కప్పు' 'క' తో మొదలవుతుంది. క, క, కప్పు!
+  hi: 'कप' 'क' से शुरू होता है। क, क, कप!
+  accept-en: cup
+  accept-te: కప్పు, కప్, kappu, cup
+  accept-hi: कप, cup
+ITEM sound-t
+  en: This is the sound t. Say it with me: t, t, t!
+  te: ఇది 'ట' శబ్దం. నాతో చెప్పు: ట, ట, ట!
+  hi: यह 'ट' की आवाज़ है। मेरे साथ बोलो: ट, ट, ट!
+  accept-en: t, tee, tuh, ta
+  accept-te: ట, ట్, టా, టీ, ta, t, tee
+  accept-hi: ट, टा, टी, ta, t, tee
+ITEM tomato
+  image: tomato
+  en: Tomato starts with the sound t. t, t, tomato!
+  te: 'టమాటా' 'ట' తో మొదలవుతుంది. ట, ట, టమాటా!
+  hi: 'टमाटर' 'ट' से शुरू होता है। ट, ट, टमाटर!
+  accept-en: tomato
+  accept-te: టమాటా, టమాట, tamata, tomato
+  accept-hi: टमाटर, tamatar, tomato
+ASK l2-first [first-sound]
+  image: cup
+  en: What sound does cup start with?
+  te: 'కప్పు' ఏ శబ్దంతో మొదలవుతుంది?
+  hi: 'कप' किस आवाज़ से शुरू होता है?
+  answer: sound-k
+ASK l2-hunt [sound-hunt]
+  en: Which one starts with t? Show me!
+  te: 'ట' తో మొదలయ్యేది ఏది? చూపించు!
+  hi: 'ट' से कौन शुरू होता है? दिखाओ!
+  answer: tomato
+  options: car, pen, tomato
+ASK l2-first2 [first-sound]
+  image: tomato
+  en: What sound does tomato start with?
+  te: 'టమాటా' ఏ శబ్దంతో మొదలవుతుంది?
+  hi: 'टमाटर' किस आवाज़ से शुरू होता है?
+  answer: sound-t
+
+== LESSON 03: First sounds l and s ==
+SAY l3-intro
+  en: Today we hear l and s. Lll... laddu! Sss... sun!
+  te: ఈ రోజు ల, స వింటాం. ల... లడ్డు! స... సూర్యుడు!
+  hi: आज हम ल और स सुनेंगे। ल... लड्डू! स... सूरज!
+ITEM sound-l
+  en: This is the sound l. Say it with me: l, l, l!
+  te: ఇది 'ల' శబ్దం. నాతో చెప్పు: ల, ల, ల!
+  hi: यह 'ल' की आवाज़ है। मेरे साथ बोलो: ल, ल, ल!
+  accept-en: l, el, luh, la
+  accept-te: ల, ల్, లా, la, l, el
+  accept-hi: ल, ला, la, l, el
+ITEM laddu
+  image: laddu
+  en: Laddu starts with the sound l. l, l, laddu!
+  te: 'లడ్డు' 'ల' తో మొదలవుతుంది. ల, ల, లడ్డు!
+  hi: 'लड्डू' 'ल' से शुरू होता है। ल, ल, लड्डू!
+  accept-en: laddu, ladoo
+  accept-te: లడ్డు, లడ్డూ, laddu
+  accept-hi: लड्डू, laddu, ladoo
+ITEM sound-s
+  en: This is the sound s. Say it with me: s, s, s!
+  te: ఇది 'స' శబ్దం. నాతో చెప్పు: స, స, స!
+  hi: यह 'स' की आवाज़ है। मेरे साथ बोलो: स, स, स!
+  accept-en: s, es, sss, sa
+  accept-te: స, స్, సా, sa, s, es
+  accept-hi: स, सा, sa, s, es
+ITEM sun
+  image: sun
+  en: Sun starts with the sound s. s, s, sun!
+  te: 'సూర్యుడు' 'స' తో మొదలవుతుంది. స, స, సూర్యుడు!
+  hi: 'सूरज' 'स' से शुरू होता है। स, स, सूरज!
+  accept-en: sun
+  accept-te: సూర్యుడు, suryudu, sun
+  accept-hi: सूरज, suraj, sun
+ITEM soap
+  image: soap
+  en: Soap starts with the sound s. s, s, soap!
+  te: 'సబ్బు' 'స' తో మొదలవుతుంది. స, స, సబ్బు!
+  hi: 'साबुन' 'स' से शुरू होता है। स, स, साबुन!
+  accept-en: soap
+  accept-te: సబ్బు, sabbu, soap
+  accept-hi: साबुन, sabun, soap
+ASK l3-first [first-sound]
+  image: soap
+  en: What sound does soap start with?
+  te: 'సబ్బు' ఏ శబ్దంతో మొదలవుతుంది?
+  hi: 'साबुन' किस आवाज़ से शुरू होता है?
+  answer: sound-s
+ASK l3-hunt [sound-hunt]
+  en: Which one starts with l? Show me!
+  te: 'ల' తో మొదలయ్యేది ఏది? చూపించు!
+  hi: 'ल' से कौन शुरू होता है? दिखाओ!
+  answer: laddu
+  options: sun, laddu, cup
+ASK l3-first2 [first-sound]
+  image: laddu
+  en: What sound does laddu start with?
+  te: 'లడ్డు' ఏ శబ్దంతో మొదలవుతుంది?
+  hi: 'लड्डू' किस आवाज़ से शुरू होता है?
+  answer: sound-l
+
+== LESSON 04: Words that rhyme ==
+SAY l4-intro
+  en: Some words sound the same at the end. They rhyme! Listen.
+  te: కొన్ని పదాలు చివర ఒకేలా వినిపిస్తాయి. వాటిని ప్రాస అంటారు! విను.
+  hi: कुछ शब्द आख़िर में एक जैसे लगते हैं। इसे तुक कहते हैं! सुनो।
+ITEM rhyme-1
+  en: Cat, hat! Cat and hat sound the same at the end.
+  te: అక్క, నక్క! 'అక్క', 'నక్క' చివర ఒకేలా వినిపిస్తాయి.
+  hi: भालू, आलू! 'भालू' और 'आलू' आख़िर में एक जैसे लगते हैं।
+  accept-en: cat hat, cat, hat
+  accept-te: అక్క నక్క, అక్క, నక్క, akka nakka
+  accept-hi: भालू आलू, भालू, आलू, bhalu aalu
+ITEM rhyme-2
+  en: Fan, pan! Fan and pan sound the same at the end.
+  te: తోట, కోట! 'తోట', 'కోట' చివర ఒకేలా వినిపిస్తాయి.
+  hi: गाय, चाय! 'गाय' और 'चाय' आख़िर में एक जैसे लगते हैं।
+  accept-en: fan pan, fan, pan
+  accept-te: తోట కోట, తోట, కోట, thota kota
+  accept-hi: गाय चाय, गाय, चाय, gaay chaay
+ITEM rhyme-3
+  en: Bee, tree! Bee and tree sound the same at the end.
+  te: గంట, పంట! 'గంట', 'పంట' చివర ఒకేలా వినిపిస్తాయి.
+  hi: रानी, पानी! 'रानी' और 'पानी' आख़िर में एक जैसे लगते हैं।
+  accept-en: bee tree, bee, tree
+  accept-te: గంట పంట, గంట, పంట, ganta panta
+  accept-hi: रानी पानी, रानी, पानी, rani pani
+ASK l4-say [listen-repeat]
+  en: Say it with me: cat, hat!
+  te: నాతో చెప్పు: అక్క, నక్క!
+  hi: मेरे साथ बोलो: भालू, आलू!
+  answer: rhyme-1
+ASK l4-yes [rhyme-pair]
+  en: Do pen and hen sound the same at the end?
+  te: 'పాలు', 'కాలు' చివర ఒకేలా వినిపిస్తాయా?
+  hi: क्या 'पेड़' और 'भेड़' आख़िर में एक जैसे लगते हैं?
+  answer: yes
+ASK l4-no [rhyme-pair]
+  en: Do cat and cup sound the same at the end?
+  te: 'బొమ్మ', 'చేప' చివర ఒకేలా వినిపిస్తాయా?
+  hi: क्या 'गाय' और 'केला' आख़िर में एक जैसे लगते हैं?
+  answer: no
+
+== LESSON 05: More rhymes ==
+SAY l5-intro
+  en: More rhyming words today! Listen to the ends of the words.
+  te: ఈ రోజు ఇంకా ప్రాస పదాలు! పదాల చివర జాగ్రత్తగా విను.
+  hi: आज और तुक वाले शब्द! शब्दों का आख़िरी हिस्सा ध्यान से सुनो।
+ITEM rhyme-4
+  en: Sun, bun! Sun and bun sound the same at the end.
+  te: బొమ్మ, కొమ్మ! 'బొమ్మ', 'కొమ్మ' చివర ఒకేలా వినిపిస్తాయి.
+  hi: गुड़िया, चिड़िया! 'गुड़िया' और 'चिड़िया' आख़िर में एक जैसे लगते हैं।
+  accept-en: sun bun, sun, bun
+  accept-te: బొమ్మ కొమ్మ, బొమ్మ, కొమ్మ, bomma komma
+  accept-hi: गुड़िया चिड़िया, गुड़िया, चिड़िया, gudiya chidiya
+ITEM rhyme-5
+  en: Car, star! Car and star sound the same at the end.
+  te: బంతి, చేమంతి! 'బంతి', 'చేమంతి' చివర ఒకేలా వినిపిస్తాయి.
+  hi: केला, मेला! 'केला' और 'मेला' आख़िर में एक जैसे लगते हैं।
+  accept-en: car star, car, star
+  accept-te: బంతి చేమంతి, బంతి, చేమంతి, banti chemanti
+  accept-hi: केला मेला, केला, मेला, kela mela
+ITEM rhyme-6
+  en: Dog, frog! Dog and frog sound the same at the end.
+  te: తల, అల! 'తల', 'అల' చివర ఒకేలా వినిపిస్తాయి.
+  hi: दाल, बाल! 'दाल' और 'बाल' आख़िर में एक जैसे लगते हैं।
+  accept-en: dog frog, dog, frog
+  accept-te: తల అల, తల, అల, tala ala
+  accept-hi: दाल बाल, दाल, बाल, daal baal
+ASK l5-say [listen-repeat]
+  en: Say it with me: car, star!
+  te: నాతో చెప్పు: బంతి, చేమంతి!
+  hi: मेरे साथ बोलो: केला, मेला!
+  answer: rhyme-5
+ASK l5-yes [rhyme-pair]
+  en: Do mouse and house sound the same at the end?
+  te: 'మేక', 'కేక' చివర ఒకేలా వినిపిస్తాయా?
+  hi: क्या 'हाथी' और 'साथी' आख़िर में एक जैसे लगते हैं?
+  answer: yes
+ASK l5-no [rhyme-pair]
+  en: Do ball and fish sound the same at the end?
+  te: 'అక్క', 'ఆవు' చివర ఒకేలా వినిపిస్తాయా?
+  hi: क्या 'भालू' और 'गाय' आख़िर में एक जैसे लगते हैं?
+  answer: no
+
+== LESSON 06: Clap the parts of a word ==
+SAY l6-intro
+  en: Words have parts. Let's clap one clap for each part!
+  te: పదాలకు ముక్కలు ఉంటాయి. ఒక్కో ముక్కకు ఒక చప్పట్టు కొడదాం!
+  hi: शब्दों के टुकड़े होते हैं। हर टुकड़े पर एक ताली बजाएँ!
+ITEM clap-tea
+  image: tea
+  en: Clap with me: tea! That is one clap.
+  te: నాతో చప్పట్లు కొట్టు: టీ! ఒక చప్పట్టు.
+  hi: मेरे साथ ताली बजाओ: चाय! एक ताली।
+  accept-en: 1, one
+  accept-te: 1, ఒకటి, ఒక్కటి, okati, one
+  accept-hi: 1, एक, ek, one
+ITEM clap-idli
+  image: idli
+  en: Clap with me: id-li! That is two claps.
+  te: నాతో చప్పట్లు కొట్టు: ఇడ్-లీ! రెండు చప్పట్లు.
+  hi: मेरे साथ ताली बजाओ: इड-ली! दो तालियाँ।
+  accept-en: 2, two
+  accept-te: 2, రెండు, rendu, two
+  accept-hi: 2, दो, do, two
+ITEM clap-monkey
+  image: monkey
+  en: Clap with me: mon-key! That is two claps.
+  te: నాతో చప్పట్లు కొట్టు: కో-తి! రెండు చప్పట్లు.
+  hi: मेरे साथ ताली बजाओ: बं-दर! दो तालियाँ।
+  accept-en: 2, two
+  accept-te: 2, రెండు, rendu, two
+  accept-hi: 2, दो, do, two
+ITEM clap-tomato
+  image: tomato
+  en: Clap with me: to-ma-to! That is three claps.
+  te: నాతో చప్పట్లు కొట్టు: ట-మా-టా! మూడు చప్పట్లు.
+  hi: मेरे साथ ताली बजाओ: ट-मा-टर! तीन तालियाँ।
+  accept-en: 3, three
+  accept-te: 3, మూడు, moodu, three
+  accept-hi: 3, तीन, teen, three
+ITEM clap-pineapple
+  image: pineapple
+  en: Clap with me: pine-ap-ple! That is three claps.
+  te: నాతో చప్పట్లు కొట్టు: అ-నా-స! మూడు చప్పట్లు.
+  hi: मेरे साथ ताली बजाओ: अ-ना-नास! तीन तालियाँ।
+  accept-en: 3, three
+  accept-te: 3, మూడు, moodu, three
+  accept-hi: 3, तीन, teen, three
+ASK l6-papaya [clap-syllables]
+  image: papaya
+  en: Clap for pa-pa-ya! How many claps?
+  te: 'బొ-ప్పా-యి' కి చప్పట్లు కొట్టు! ఎన్ని చప్పట్లు?
+  hi: 'प-पी-ता' पर ताली बजाओ! कितनी तालियाँ?
+  answer: 3
+ASK l6-laddu [clap-syllables]
+  image: laddu
+  en: Clap for lad-du! How many claps?
+  te: 'ల-డ్డు' కి చప్పట్లు కొట్టు! ఎన్ని చప్పట్లు?
+  hi: 'लड्-डू' पर ताली बजाओ! कितनी तालियाँ?
+  answer: 2
+
+== REVIEW: Sounds, rhymes and claps ==
+SAY review-intro
+  en: Let's play all our sound games together! Ready?
+  te: మన శబ్దాల ఆటలన్నీ కలిసి ఆడదాం! రెడీనా?
+  hi: चलो आवाज़ों के सारे खेल साथ में खेलें! तैयार?
+ASK r-first [first-sound]
+  image: tv
+  en: What sound does TV start with?
+  te: 'టీవీ' ఏ శబ్దంతో మొదలవుతుంది?
+  hi: 'टीवी' किस आवाज़ से शुरू होता है?
+  answer: sound-t
+ASK r-first2 [first-sound]
+  image: pencil
+  en: What sound does pencil start with?
+  te: 'పెన్సిల్' ఏ శబ్దంతో మొదలవుతుంది?
+  hi: 'पेंसिल' किस आवाज़ से शुरू होता है?
+  answer: sound-p
+ASK r-hunt [sound-hunt]
+  en: Which one starts with s? Show me!
+  te: 'స' తో మొదలయ్యేది ఏది? చూపించు!
+  hi: 'स' से कौन शुरू होता है? दिखाओ!
+  answer: sun
+  options: cup, laddu, sun
+ASK r-yes [rhyme-pair]
+  en: Do bat and hat sound the same at the end?
+  te: 'గంట', 'మంట' చివర ఒకేలా వినిపిస్తాయా?
+  hi: क्या 'रानी' और 'नानी' आख़िर में एक जैसे लगते हैं?
+  answer: yes
+ASK r-no [rhyme-pair]
+  en: Do sun and car sound the same at the end?
+  te: 'తోట', 'బంతి' చివర ఒకేలా వినిపిస్తాయా?
+  hi: क्या 'गाय' और 'दाल' आख़िर में एक जैसे लगते हैं?
+  answer: no
+ASK r-clap [clap-syllables]
+  image: tea
+  en: Clap for tea! How many claps?
+  te: 'టీ' కి చప్పట్లు కొట్టు! ఎన్ని చప్పట్లు?
+  hi: 'चाय' पर ताली बजाओ! कितनी तालियाँ?
+  answer: 1

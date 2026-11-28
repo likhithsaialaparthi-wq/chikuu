@@ -1,0 +1,79 @@
+# Assets for vocab-family. Format: ../README.txt
+
+IMAGE family-amma
+  kind: card
+  graphic: yes
+  real: no
+  shows: a smiling Indian mother in a saree, drawn in Chikuu's warm style, full figure, Indian home setting, plain light background, no real photo
+
+IMAGE family-nanna
+  kind: card
+  graphic: yes
+  real: no
+  shows: a smiling Indian father in a shirt and trousers, full figure, Indian home setting, plain light background, no real photo
+
+IMAGE family-akka
+  kind: card
+  graphic: yes
+  real: no
+  shows: a smiling Indian teenage girl, a big sister, in a salwar kameez, full figure, Indian home setting, plain light background, no real photo
+
+IMAGE family-anna
+  kind: card
+  graphic: yes
+  real: no
+  shows: a smiling Indian teenage boy, a big brother, in a T-shirt and trousers, full figure, Indian home setting, plain light background, no real photo
+
+IMAGE family-tammudu
+  kind: card
+  graphic: yes
+  real: no
+  shows: a cheerful little Indian boy in shorts, a younger brother, full figure, Indian home setting, plain light background, no real photo
+
+IMAGE family-chelli
+  kind: card
+  graphic: yes
+  real: no
+  shows: a cheerful little Indian girl in a frock with two pigtails, a younger sister, full figure, Indian home setting, plain light background, no real photo
+
+IMAGE family-ammamma
+  kind: card
+  graphic: yes
+  real: no
+  shows: a smiling Indian grandmother in a cotton saree with grey hair in a bun, mother's mother, full figure, Indian home setting, plain light background, no real photo
+
+IMAGE family-nanamma
+  kind: card
+  graphic: yes
+  real: no
+  shows: a smiling Indian grandmother in a saree with spectacles and a gentle face, father's mother, full figure, Indian home setting, plain light background, no real photo
+
+IMAGE family-tatayya
+  kind: card
+  graphic: yes
+  real: no
+  shows: a smiling Indian grandfather with a white moustache, spectacles and a walking stick, full figure, Indian home setting, plain light background, no real photo
+
+IMAGE family-mama
+  kind: card
+  graphic: yes
+  real: no
+  shows: a smiling Indian uncle in a shirt and dhoti, mother's brother, holding a small bag of sweets, full figure, Indian home setting, plain light background, no real photo
+
+IMAGE family-atta
+  kind: card
+  graphic: yes
+  real: no
+  shows: a smiling Indian aunt in a bright saree with bangles, father's sister, full figure, Indian home setting, plain light background, no real photo
+
+IMAGE family-pinni
+  kind: card
+  graphic: yes
+  real: no
+  shows: a smiling Indian aunt in a cotton saree with jasmine flowers in her hair, mother's little sister, full figure, Indian home setting, plain light background, no real photo
+
+IMAGE family-babai
+  kind: card
+  graphic: yes
+  real: no
+  shows: a smiling Indian uncle in a shirt and trousers, father's little brother, full figure, Indian home setting, plain light background, no real photo

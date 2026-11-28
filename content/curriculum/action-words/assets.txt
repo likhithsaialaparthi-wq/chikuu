@@ -1,0 +1,151 @@
+# Assets for action-words. Format: ../README.txt
+
+IMAGE action-eat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, eating rice with her hand from a steel plate, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-drink
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, drinking water from a steel glass, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-sleep
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, sleeping peacefully on a mat with a pillow, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-sit
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, sitting cross-legged on the floor, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-stand
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, standing straight with her arms by her sides, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-run
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, running fast in a park, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-jump
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, jumping high with both feet off the ground, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-walk
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, walking on a footpath with a school bag, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-climb
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, climbing the steps of a playground slide, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-clap
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, clapping his hands and smiling, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-sing
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, singing happily, little music notes in the air, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-dance
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, dancing with both arms up, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-laugh
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, laughing out loud, eyes crinkled, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-cry
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, crying softly with one small tear while his mother gently holds his shoulder, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-read
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, reading a picture book, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-write
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, writing in a notebook with a pencil, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-open
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, opening a wooden door, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-close
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, closing a window, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-swim
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, swimming in a shallow pool with arm floats, a grown-up close by, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-throw
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, throwing a ball with one arm, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-catch
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, catching a ball with both hands, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-wash
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, washing her hands with soap at a tap, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-cook
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, stirring a pot with a big spoon, helping a grown-up in the kitchen, no flame near him, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-sweep
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, sweeping the floor with a small broom, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-brush
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, brushing her teeth with a toothbrush, a little foam on her lips, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.

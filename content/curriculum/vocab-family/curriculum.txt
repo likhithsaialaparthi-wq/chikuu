@@ -1,0 +1,297 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: vocab-family
+TITLE-EN: My family
+TITLE-TE: నా కుటుంబం
+TITLE-HI: मेरा परिवार
+AGES: 3-6
+AREA: language
+MONTHS: aug
+DAY: sat
+TRADITION: all
+REGION: all
+GOAL: The child names 13 family members in Telugu, Hindi or English and says who is who in simple words.
+ACTIVITIES: listen-repeat name-it which-one finish-it true-or-silly match-it talk-time
+TEACHER NOTES:
+  - Three lessons: close family, grandparents, aunts and uncles. Then a review. Saturday is family time, so parents can join in.
+  - Telugu and Hindi name relations differently. Ammamma (Amma's amma) is Naani in Hindi; Nanamma (Nanna's amma) is Daadi.
+  - Tatayya is one Telugu word for both grandfathers. Hindi has two: Naana (Amma's papa) and Daada (Nanna's papa).
+  - Mama = Amma's brother, Atta = Nanna's sister (Bua), Pinni = Amma's sister (Mausi), Babai = Nanna's younger brother (Chacha).
+  - Pictures are drawn people only, in an Indian home setting. Never use real photos of family members.
+  - Some children have a different family shape. Always say 'your family', and never ask why someone is missing.
+
+== LESSON 00: Hello friends ==
+SAY intro
+  en: Today we meet the family! Amma, Nanna, Akka, Anna and more!
+  te: ఈ రోజు కుటుంబాన్ని కలుద్దాం! అమ్మ, నాన్న, అక్క, అన్న ఇంకా ఎంతో మంది!
+  hi: आज हम परिवार से मिलेंगे! माँ, पापा, दीदी, भैया और भी बहुत सारे!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Yay! You know so many words!
+  te: హుర్రే! నీకు ఎన్ని పదాలు తెలుసో!
+  hi: वाह! तुम्हें कितने सारे शब्द आते हैं!
+KIND cheer3
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us look at the picture together.
+  te: పర్వాలేదు! కలిసి బొమ్మ చూద్దాం.
+  hi: कोई बात नहीं! चलो साथ में तस्वीर देखते हैं।
+
+== LESSON 01: Amma, Nanna, Akka, Anna, Tammudu ==
+SAY l1-intro
+  en: Today's words: Amma, Nanna, Akka, Anna, Tammudu.
+  te: ఈ రోజు పదాలు: అమ్మ, నాన్న, అక్క, అన్న, తమ్ముడు.
+  hi: आज के शब्द: माँ, पापा, दीदी, भैया, छोटा भाई।
+ITEM family-amma
+  image: family-amma
+  en: This is Amma. Amma means mother. Say: Amma!
+  te: ఇది అమ్మ. అమ్మ నిన్ను ప్రేమగా చూసుకుంటుంది. చెప్పు: అమ్మ!
+  hi: यह माँ है। माँ तुम्हारा बहुत ख्याल रखती है। बोलो: माँ!
+  accept-en: amma, mother, mom, mummy, mommy
+  accept-te: అమ్మ, అమ్మా, మమ్మీ, amma, mummy
+  accept-hi: माँ, मां, मम्मी, maa, mummy, mother
+ITEM family-nanna
+  image: family-nanna
+  en: This is Nanna. Nanna means father. In Hindi, Papa. Say: Nanna!
+  te: ఇది నాన్న. నాన్న నిన్ను చాలా ప్రేమిస్తారు. చెప్పు: నాన్న!
+  hi: यह पापा हैं। पापा तुमसे बहुत प्यार करते हैं। बोलो: पापा!
+  accept-en: nanna, father, dad, daddy, papa
+  accept-te: నాన్న, నాన్నా, డాడీ, నాన్నగారు, nanna, daddy
+  accept-hi: पापा, पिताजी, डैडी, papa, daddy, father
+ITEM family-akka
+  image: family-akka
+  en: This is Akka, a big sister. In Hindi, Didi. Say: Akka!
+  te: ఇది అక్క. అక్క నీకంటే పెద్ద. చెప్పు: అక్క!
+  hi: यह दीदी हैं। दीदी तुमसे बड़ी बहन हैं। बोलो: दीदी!
+  accept-en: akka, big sister, older sister, sister
+  accept-te: అక్క, అక్కా, akka
+  accept-hi: दीदी, दीदि, बहन, didi, big sister
+ITEM family-anna
+  image: family-anna
+  en: This is Anna, a big brother. In Hindi, Bhaiya. Say: Anna!
+  te: ఇది అన్న. అన్న నీకంటే పెద్ద. చెప్పు: అన్న!
+  hi: यह भैया हैं। भैया तुमसे बड़े भाई हैं। बोलो: भैया!
+  accept-en: anna, big brother, older brother, brother
+  accept-te: అన్న, అన్నయ్య, అన్నా, anna, annayya
+  accept-hi: भैया, भइया, भाई, bhaiya, bhaiyya, bhai, brother
+ITEM family-tammudu
+  image: family-tammudu
+  en: This is Tammudu, a little brother. In Hindi, Chhota Bhai. Say: Tammudu!
+  te: ఇది తమ్ముడు. తమ్ముడు నీకంటే చిన్న. చెప్పు: తమ్ముడు!
+  hi: यह छोटा भाई है। वह तुमसे छोटा है। बोलो: छोटा भाई!
+  accept-en: tammudu, little brother, younger brother, brother
+  accept-te: తమ్ముడు, తమ్ముడూ, tammudu
+  accept-hi: छोटा भाई, छोटू, chhota bhai, little brother, bhai
+SAY l1-fact1
+  en: In Telugu we say Amma and Nanna. In Hindi, Maa and Papa.
+  te: తెలుగులో అమ్మ, నాన్న అంటాం. హిందీలో మా, పాపా అంటారు.
+  hi: तेलुगु में अम्मा, नन्ना कहते हैं। हिंदी में माँ, पापा।
+SAY l1-fact2
+  en: Akka is Didi in Hindi. Anna is Bhaiya!
+  te: అక్కను హిందీలో దీదీ అంటారు. అన్నను భయ్యా అంటారు!
+  hi: तेलुगु में दीदी को अक्का और भैया को अन्ना कहते हैं!
+ASK l1-lr [listen-repeat]
+  en: Say it slowly: Amma!
+  te: మెల్లగా చెప్పు: అమ్మ!
+  hi: धीरे-धीरे बोलो: माँ!
+  answer: family-amma
+ASK l1-which [which-one]
+  en: Which one is Akka? Show me!
+  te: అక్క ఎవరు? చూపించు!
+  hi: दीदी कौन हैं? दिखाओ!
+  answer: family-akka
+  options: family-akka, family-amma, family-tammudu
+ASK l1-name [name-it]
+  en: Who is this?
+  te: ఇది ఎవరు?
+  hi: यह कौन है?
+  answer: family-nanna
+ASK l1-fn [talk-time]
+  en: Who lives in your house? Tell me!
+  te: మీ ఇంట్లో ఎవరెవరు ఉంటారు? చెప్పు!
+  hi: तुम्हारे घर में कौन-कौन रहता है? बताओ!
+  ideas: any family members by name or relation; friend says what a lovely family
+
+== LESSON 02: Chelli, Ammamma, Nanamma, Tatayya ==
+SAY l2-intro
+  en: Today's words: Chelli, Ammamma, Nanamma, Tatayya.
+  te: ఈ రోజు పదాలు: చెల్లి, అమ్మమ్మ, నాన్నమ్మ, తాతయ్య.
+  hi: आज के शब्द: छोटी बहन, नानी, दादी, नाना और दादा।
+ITEM family-chelli
+  image: family-chelli
+  en: This is Chelli, a little sister. In Hindi, Chhoti Behen. Say: Chelli!
+  te: ఇది చెల్లి. చెల్లి నీకంటే చిన్న. చెప్పు: చెల్లి!
+  hi: यह छोटी बहन है। वह तुमसे छोटी है। बोलो: छोटी बहन!
+  accept-en: chelli, little sister, younger sister, sister
+  accept-te: చెల్లి, చెల్లెలు, చెల్లెమ్మ, chelli, chellemma
+  accept-hi: छोटी बहन, बहन, chhoti behen, behen, little sister
+ITEM family-ammamma
+  image: family-ammamma
+  en: This is Ammamma. Amma's amma is Ammamma. Say: Ammamma!
+  te: ఇది అమ్మమ్మ. అమ్మ వాళ్ళ అమ్మ అమ్మమ్మ. చెప్పు: అమ్మమ్మ!
+  hi: यह नानी हैं। माँ की माँ नानी होती हैं। बोलो: नानी!
+  accept-en: ammamma, grandmother, grandma, granny, maternal grandmother
+  accept-te: అమ్మమ్మ, ammamma
+  accept-hi: नानी, नानीजी, naani, nani
+ITEM family-nanamma
+  image: family-nanamma
+  en: This is Nanamma. Nanna's amma is Nanamma. Say: Nanamma!
+  te: ఇది నాన్నమ్మ. నాన్న వాళ్ళ అమ్మ నాన్నమ్మ. చెప్పు: నాన్నమ్మ!
+  hi: यह दादी हैं। पापा की माँ दादी होती हैं। बोलो: दादी!
+  accept-en: nanamma, nannamma, grandmother, grandma, granny
+  accept-te: నాన్నమ్మ, నానమ్మ, nanamma, nannamma
+  accept-hi: दादी, दादीजी, dadi, daadi
+ITEM family-tatayya
+  image: family-tatayya
+  en: This is Tatayya. Amma's nanna and Nanna's nanna are both Tatayya. Say: Tatayya!
+  te: ఇది తాతయ్య. అమ్మ నాన్న, నాన్న నాన్న, ఇద్దరూ తాతయ్యలే. చెప్పు: తాతయ్య!
+  hi: यह नाना या दादा हैं। माँ के पापा नाना हैं, पापा के पापा दादा। बोलो: नाना, दादा!
+  accept-en: tatayya, thatha, grandfather, grandpa
+  accept-te: తాతయ్య, తాత, తాతగారు, tatayya, thatha, tata
+  accept-hi: नाना, दादा, नानाजी, दादाजी, nana, dada, tatayya
+SAY l2-fact1
+  en: Amma's amma is Ammamma. In Hindi, Naani. Nanna's amma is Nanamma. In Hindi, Daadi.
+  te: అమ్మ వాళ్ళ అమ్మ అమ్మమ్మ. హిందీలో నానీ. నాన్న వాళ్ళ అమ్మ నాన్నమ్మ. హిందీలో దాదీ.
+  hi: माँ की माँ नानी हैं, तेलुगु में अम्मम्मा। पापा की माँ दादी हैं, तेलुगु में नानम्मा।
+SAY l2-fact2
+  en: Tatayya is a grandfather. In Hindi, Amma's papa is Naana. Nanna's papa is Daada.
+  te: అమ్మ నాన్న, నాన్న నాన్న ఇద్దరూ తాతయ్య. హిందీలో నానా, దాదా.
+  hi: तेलुगु में दोनों को तातय्या कहते हैं। माँ के पापा नाना, पापा के पापा दादा।
+ASK l2-lr [listen-repeat]
+  en: Say it slowly: Chelli!
+  te: మెల్లగా చెప్పు: చెల్లి!
+  hi: धीरे-धीरे बोलो: छोटी बहन!
+  answer: family-chelli
+ASK l2-which [which-one]
+  en: Which one is Nanamma? Show me!
+  te: నాన్నమ్మ ఎవరు? చూపించు!
+  hi: दादी कौन हैं? दिखाओ!
+  answer: family-nanamma
+  options: family-nanamma, family-chelli, family-tatayya
+ASK l2-amma-amma [finish-it]
+  en: Amma's amma is...?
+  te: అమ్మ వాళ్ళ అమ్మ...?
+  hi: माँ की माँ...?
+  answer: family-ammamma
+ASK l2-tos [true-or-silly]
+  en: Ammamma is Amma's amma. True, or silly?
+  te: అమ్మమ్మ అమ్మ వాళ్ళ అమ్మ. నిజమా, లేక సిల్లీనా?
+  hi: नानी माँ की माँ हैं। सच है या सिल्ली बात?
+  answer: yes
+
+== LESSON 03: Mama, Atta, Pinni, Babai ==
+SAY l3-intro
+  en: Today's words: Mama, Atta, Pinni, Babai.
+  te: ఈ రోజు పదాలు: మామయ్య, అత్త, పిన్ని, బాబాయి.
+  hi: आज के शब्द: मामा, बुआ, मौसी, चाचा।
+ITEM family-mama
+  image: family-mama
+  en: This is Mama. Amma's brother is Mama. Say: Mama!
+  te: ఇది మామయ్య. అమ్మ తోడబుట్టిన అన్న లేదా తమ్ముడు మామయ్య. చెప్పు: మామయ్య!
+  hi: यह मामा हैं। माँ के भाई मामा होते हैं। बोलो: मामा!
+  accept-en: mama, uncle, maternal uncle
+  accept-te: మామయ్య, మామ, మామా, mamayya, mama
+  accept-hi: मामा, मामाजी, mama, mamaji
+ITEM family-atta
+  image: family-atta
+  en: This is Atta. Nanna's sister is Atta. Say: Atta!
+  te: ఇది అత్త. నాన్న వాళ్ళ అక్క లేదా చెల్లి అత్త. చెప్పు: అత్త!
+  hi: यह बुआ हैं। पापा की बहन बुआ होती हैं। बोलो: बुआ!
+  accept-en: atta, aunt, aunty, auntie
+  accept-te: అత్త, అత్తమ్మ, atta
+  accept-hi: बुआ, बूआ, bua, buaji, aunty
+ITEM family-pinni
+  image: family-pinni
+  en: This is Pinni. Amma's little sister is Pinni. Say: Pinni!
+  te: ఇది పిన్ని. అమ్మ వాళ్ళ చెల్లి పిన్ని. చెప్పు: పిన్ని!
+  hi: यह मौसी हैं। माँ की बहन मौसी होती हैं। बोलो: मौसी!
+  accept-en: pinni, aunt, aunty, auntie
+  accept-te: పిన్ని, చిన్నమ్మ, pinni
+  accept-hi: मौसी, मासी, mausi, mausiji, aunty
+ITEM family-babai
+  image: family-babai
+  en: This is Babai. Nanna's little brother is Babai. Say: Babai!
+  te: ఇది బాబాయి. నాన్న వాళ్ళ తమ్ముడు బాబాయి. చెప్పు: బాబాయి!
+  hi: ये चाचा हैं। पापा के छोटे भाई चाचा होते हैं। बोलो: चाचा!
+  accept-en: babai, uncle
+  accept-te: బాబాయి, బాబాయ్, babai, babayi
+  accept-hi: चाचा, चाचाजी, chacha, uncle
+SAY l3-fact1
+  en: Amma's brother is Mama. Hindi says Mama too!
+  te: అమ్మ వాళ్ళ అన్న, తమ్ముడు మామయ్య. హిందీలో కూడా మామా అంటారు!
+  hi: माँ के भाई मामा हैं। तेलुगु में भी मामा कहते हैं!
+SAY l3-fact2
+  en: Nanna's sister is Atta, or Bua. Amma's sister is Pinni, or Mausi. Nanna's little brother is Babai, or Chacha.
+  te: నాన్న వాళ్ళ అక్క, చెల్లి అత్త, హిందీలో బువా. అమ్మ వాళ్ళ చెల్లి పిన్ని, హిందీలో మౌసీ. నాన్న తమ్ముడు బాబాయి, హిందీలో చాచా.
+  hi: पापा की बहन बुआ हैं। माँ की बहन मौसी हैं। पापा के छोटे भाई चाचा हैं।
+ASK l3-name [name-it]
+  en: Who is this?
+  te: ఇది ఎవరు?
+  hi: यह कौन है?
+  answer: family-atta
+ASK l3-which [which-one]
+  en: Which one is Pinni? Show me!
+  te: పిన్ని ఎవరు? చూపించు!
+  hi: मौसी कौन हैं? दिखाओ!
+  answer: family-pinni
+  options: family-pinni, family-mama, family-babai
+ASK l3-babai [finish-it]
+  en: Nanna's little brother is...?
+  te: నాన్న వాళ్ళ తమ్ముడు...?
+  hi: पापा के छोटे भाई...?
+  answer: family-babai
+ASK l3-tos [true-or-silly]
+  en: Mama is Amma's brother. True, or silly?
+  te: మామయ్య అమ్మ వాళ్ళ అన్న లేదా తమ్ముడు. నిజమా, లేక సిల్లీనా?
+  hi: मामा माँ के भाई हैं। सच है या सिल्ली बात?
+  answer: yes
+
+== REVIEW: Let's play with all our words ==
+SAY review-intro
+  en: Let us play with all our family!
+  te: మన కుటుంబమంతటితో ఆడుకుందాం!
+  hi: चलो अपने पूरे परिवार के साथ खेलते हैं!
+ASK r-which [which-one]
+  en: Which one is Chelli? Show me!
+  te: చెల్లి ఎవరు? చూపించు!
+  hi: छोटी बहन कौन है? दिखाओ!
+  answer: family-chelli
+  options: family-chelli, family-amma, family-mama
+ASK r-name [name-it]
+  en: Who is this?
+  te: ఇది ఎవరు?
+  hi: यह कौन है?
+  answer: family-babai
+ASK r-match [match-it]
+  en: Nanna's amma is who? Show me!
+  te: నాన్న వాళ్ళ అమ్మ ఎవరు? చూపించు!
+  hi: पापा की माँ कौन हैं? दिखाओ!
+  answer: family-nanamma
+  options: family-nanamma, family-ammamma, family-atta
+ASK r-pinni [finish-it]
+  en: Amma's little sister is...?
+  te: అమ్మ వాళ్ళ చెల్లి...?
+  hi: माँ की बहन...?
+  answer: family-pinni
+ASK r-tos [true-or-silly]
+  en: Atta is Amma's amma! True, or silly?
+  te: అత్త అమ్మ వాళ్ళ అమ్మ! నిజమా, లేక సిల్లీనా?
+  hi: बुआ माँ की माँ हैं! सच है या सिल्ली बात?
+  answer: silly
+ASK r-talk [talk-time]
+  en: Tell me about your family. Who do you love? Tell me!
+  te: నీ కుటుంబం గురించి చెప్పు. నీకు ఎవరంటే ఇష్టం? చెప్పు!
+  hi: अपने परिवार के बारे में बताओ। तुम्हें किससे प्यार है? बताओ!
+  ideas: any family member by name or relation; friend says that person must love the child too and asks what they do together
+SAY review-outro
+  en: Your family loves you. Give someone at home a big hug!
+  te: నీ కుటుంబం నిన్ను ప్రేమిస్తుంది. ఇంట్లో ఒకరిని గట్టిగా హగ్ చేసుకో!
+  hi: तुम्हारा परिवार तुमसे प्यार करता है। घर में किसी को बड़ी सी झप्पी दो!
