@@ -1,0 +1,94 @@
+# Assets for festival-maha-shivaratri. Format: ../README.txt
+
+IMAGE shiva
+  kind: card
+  graphic: yes
+  real: yes
+  shows: Shiva seated calmly in meditation on a snowy mountain, eyes gently closed, a small crescent moon in his hair and a thin stream of the river Ganga flowing from it, kind peaceful face, soft blue and white colours, no snake and nothing fierce (real photo: a calm Shiva statue or temple painting, free-licence site, note the source)
+
+IMAGE shiva-linga
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small black stone Shiva linga in a temple, decorated with bilva leaves and white flowers, a little milk shining on it, a brass lamp glowing beside it (real photo: free-licence site, note the source)
+
+IMAGE bilva-leaves
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a few fresh green bilva (bael) leaves, each one three leaflets joined together, on a small brass plate, plain light background (real photo: own photo or a free-licence site, note the source)
+
+IMAGE temple
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small South Indian temple with a gopuram
+
+IMAGE milk
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a glass of white milk
+
+IMAGE moon-new
+  kind: card
+  graphic: yes
+  real: no
+  shows: a dark blue night sky with many stars and no moon at all, a calm village below, drawn in the Chikuu style, plain light background
+
+IMAGE diya
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small clay oil lamp with a flame
+
+IMAGE fruit-basket
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a basket of mixed fruits
+
+IMAGE fest-maha-shivaratri-hunter-bilva-tree-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a simple hut at the edge of a big green forest, a thin, kind-faced hunter with a cloth bag on his shoulder waving goodbye to his wife and two small children at the door, no weapons shown, gentle bright storybook style
+
+IMAGE fest-maha-shivaratri-hunter-bilva-tree-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: evening turning to night in the forest, a quiet pond, the hunter climbing a big bilva tree with three-part leaves, the first stars coming out, calm and not scary, gentle bright storybook style
+
+IMAGE fest-maha-shivaratri-hunter-bilva-tree-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: night under a starry sky with no moon, the hunter sitting on a branch dropping bilva leaves one by one; below the tree, half hidden in the grass, a small Shiva linga with leaves landing softly on it, a faint gentle glow around it, gentle bright storybook style
+
+IMAGE fest-maha-shivaratri-hunter-bilva-tree-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: a gentle spotted mother deer at the edge of the starlit pond looking up and talking to the hunter in the tree, her face calm and hopeful, no weapons shown, gentle bright storybook style
+
+IMAGE fest-maha-shivaratri-hunter-bilva-tree-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the hunter in the tree with a soft, kind face and a small thought bubble showing his own children at home, the deer walking away happily into the forest, bilva leaves still falling, gentle bright storybook style
+
+IMAGE fest-maha-shivaratri-hunter-bilva-tree-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: sunrise over the pond, the mother deer standing with two little spotted fawns, the hunter down from the tree smiling with happy tears and waving them home, gentle bright storybook style
+
+IMAGE fest-maha-shivaratri-hunter-bilva-tree-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Shiva appearing in a soft golden glow beside the bilva tree, calm and smiling with a crescent moon in his hair, his hand raised in blessing over the hunter, who stands with folded hands; the hunter's wife and children beside him, the deer family watching from the trees, gentle bright storybook style
+
+RECORD shivaratri-om-namah-shivaya
+  what: the chant "Om Namah Shivaya" as families sing it on Shivaratri night; one person sings it slowly and calmly, a few times over
