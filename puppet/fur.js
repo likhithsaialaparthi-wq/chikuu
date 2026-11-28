@@ -1,13 +1,16 @@
 // Shell-textured fur for the Surya plush (three.js 0.160). No imports: THREE is passed in, so
 // tools3d/make_viewer.py can inline this file into the self-contained page (it strips the `export`s).
 //
-// addFur(root, THREE, { quality, strandsPerUnit, furScale, alphaToCoverage }) -> { setQuality('high'|'low'|'off'), update(timeSeconds) }
+// addFur(root, THREE, { quality, strandsPerUnit, furScale, halo, root, tip, shade, droop, baked }) -> { setQuality('high'|'low'|'off'), update(timeSeconds) }
 //
 // Each furry mesh gets one InstancedMesh beside it (same parent, so it follows the rig): instance i is
 // shell i, pushed out along the normal by fur * h (h = shell height 0..1). Strands come from a tiling
 // height texture made once, grouped into tufts by a second texture; a fragment is kept where its strand is
 // taller than the shell (alpha test, or alpha-to-coverage when asked; no blending). The shell material is a clone of the part's own material, so map, colour, vertex
-// colours, sheen and scene lighting all carry over.
+// colours, sheen and scene lighting all carry over (lit or unlit: an unlit part gets unlit fur).
+// halo 0..1: 0 = fur everywhere; 1 = shells fade out where the surface faces the camera, leaving only a soft
+// fuzzy outline. baked: { ...the same options } used instead for parts whose material is unlit, i.e. whose
+// texture already is a picture of fur (tools3d/blender/bake_views.py). Halo: use up to 1 when the part's texture already is a picture of fur (tools3d/blender/bake_views.py).
 
 const FUR_HIGH = 24, FUR_LOW = 8;           // shells per furry mesh; FUR_HIGH must be a multiple of FUR_LOW
 const FUR_TILE = 64;                        // strands across one tile of the strand texture
@@ -180,6 +183,7 @@ uniform float furLen;
 uniform float furTime;
 uniform vec2 furDensity;
 uniform float furDroop;
+varying float vFurEdge;
 varying float vFurH;
 varying float vFurK;
 varying vec2 vFurUv;
@@ -188,7 +192,8 @@ const FUR_VERT_BODY = /* glsl */`
 #include <begin_vertex>
 vFurH = furShell; vFurK = furMask; vFurUv = furUv * furDensity;
 {
-  vec3 fn = normalize(objectNormal);
+  vec3 fn = normalize(normal);   // not objectNormal: unlit materials do not declare it
+  vFurEdge = 1.0 - abs(dot(normalize(normalMatrix * fn), normalize((modelViewMatrix * vec4(position, 1.0)).xyz)));
   float fl = furLen * furMask;
   // world down and a world sideways breeze, taken into this mesh's local space
   vec3 down = normalize((vec4(0.0, -1.0, 0.0, 0.0) * modelMatrix).xyz);
@@ -203,7 +208,10 @@ uniform sampler2D furTex;
 uniform sampler2D furClump;
 varying float vFurH;
 varying float vFurK;
+varying float vFurEdge;
 varying vec2 vFurUv;
+uniform float furHalo;
+uniform float furVar;
 uniform float furRoot;
 uniform float furTip;
 float furA, furShade;
@@ -222,14 +230,16 @@ const FUR_FRAG_MAIN = /* glsl */`void main() {
     float taper = 1.0 - 0.7 * (vFurH / max(strandH, 0.001));        // a strand thins towards its tip
     furA = smoothstep(vFurH - 0.12, vFurH + 0.04, strandH) * (1.0 - smoothstep(taper - 0.4, taper + 0.2, fs.g))
          * smoothstep(0.2, 0.4, vFurK) * mix(1.0, 0.6, vFurH * vFurH);
+    furA *= mix(1.0, smoothstep(0.35, 0.8, vFurEdge), furHalo);
     furShade = cl.b;
     if (furA < 0.03) discard;
   }
 `;
 const FUR_FRAG_COLOUR = /* glsl */`
 #include <color_fragment>
-// roots a little darker (depth between strands), tips a little lighter, tufts +-4%: the hue stays
-diffuseColor.rgb *= mix(furRoot, 1.0, smoothstep(0.0, 0.7, vFurH)) * (1.0 + furTip * smoothstep(0.5, 1.0, vFurH)) * (0.96 + 0.08 * furShade);
+// roots a little darker (depth between strands), tips a little lighter, tufts +-furVar/2: the hue stays.
+// root 1, tip 0, shade 0 = every shell exactly the part's colour: clean fur, no dark speckle
+diffuseColor.rgb *= mix(furRoot, 1.0, smoothstep(0.0, 0.7, vFurH)) * (1.0 + furTip * smoothstep(0.5, 1.0, vFurH)) * (1.0 + furVar * (furShade - 0.5));
 `;
 // Shells are alpha-blended, inner to outer: strand tips fade out, so the outline is a soft fuzzy halo.
 const FUR_FRAG_OUT = /* glsl */`
@@ -243,7 +253,7 @@ function furCompile(shader) {
     .replace('#include <color_fragment>', FUR_FRAG_COLOUR)
     .replace('#include <opaque_fragment>', FUR_FRAG_OUT);
 }
-const furCacheKey = () => 'chikuu-fur-3';
+const furCacheKey = () => 'chikuu-fur-5';
 
 // Matrix from a node to `anchor`, with collapsed scales (the closed mouth is scaled to 0.001) read as 1,
 // so parts hidden at rest are measured fully open.
@@ -280,6 +290,8 @@ export function addFur(root, THREE, opts = {}) {
   const shellAttr = new THREE.InstancedBufferAttribute(new Float32Array(FUR_HIGH), 1);
   const shells = [], identity = new THREE.Matrix4();
   for (const { o, fur } of furry) {
+    const po = (o.material.isMeshBasicMaterial && opts.baked) ? { ...opts, ...opts.baked } : opts;
+    const furLen = fur * (po.furScale || 1) / furScale;
     const scale = uvScale(THREE, o.geometry);
     if (!scale) continue;
     const anchor = o.parent;
@@ -294,7 +306,7 @@ export function addFur(root, THREE, opts = {}) {
     const mat = o.material.clone();
     mat.color = o.material.color;                              // share the colour object: tints follow the part
     Object.assign(mat, { side: THREE.FrontSide, transparent: true, depthWrite: false, alphaTest: 0, alphaToCoverage: false });
-    mat.userData = { furUniforms: { furLen: { value: fur }, furTime: time, furTex: tex, furClump: clump, furRoot: { value: opts.root ?? 0.82 }, furTip: { value: opts.tip ?? 0.06 }, furDroop: { value: opts.droop ?? 0.35 },
+    mat.userData = { furUniforms: { furLen: { value: furLen }, furTime: time, furTex: tex, furClump: clump, furRoot: { value: po.root ?? 0.82 }, furTip: { value: po.tip ?? 0.06 }, furDroop: { value: po.droop ?? 0.35 }, furHalo: { value: po.halo ?? 0 }, furVar: { value: po.shade ?? 0.08 },
       furDensity: { value: new THREE.Vector2(scale[0], scale[1]).multiplyScalar(strandsPerUnit / FUR_TILE) } } };
     mat.onBeforeCompile = furCompile; mat.customProgramCacheKey = furCacheKey;
     const shell = new THREE.InstancedMesh(geo, mat, FUR_HIGH);
