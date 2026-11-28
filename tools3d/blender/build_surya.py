@@ -13,7 +13,7 @@ body > armL/armR/legL/legR/tail. --poses also renders pose checks (blink, open m
 Fur contract (the three.js viewer grows shell fur on top of these meshes):
   - Every exported mesh node carries extras.fur (three.js: mesh.userData.fur; the mesh's own extras say the same):
     the fur length in model units, 0 = no fur. FUR_LEN below is the single source:
-      head_skin, neck, lidL/lidR_shell 0.010 | body_skin 0.012 | earL/earR_skin 0.006 | armL/armR_skin, pawL/pawR 0.009
+      head_skin, neck, lidL/lidR_shell 0.010 | body_skin 0.012 | earL/earR_skin 0.006 | armL/armR_skin, forearmL/R, pawL/pawR 0.013
       legL/legR_skin, footL/footR 0.008 | tail_skin 0.020 | tuft 0.014 | muzzle 0.004
       0 for eyeL/eyeR (+ _shine), nose, smile, mouth_inner, tongue_mesh, arm bands, scarf, scarf_tail, ear inners.
   - Each furry primitive is the fitted one shrunk inward by its fur length (radii and capsule radius minus fur,
@@ -59,9 +59,14 @@ TEX_PLAID = 256
 MAX_TRIS = 45000
 
 # Plush corrections on top of the silhouette fit (the fitter matches outlines, not fabric volume).
-ARM_R_SCALE = 1.05     # the fitted capsule hugs the outline's thin elbow; the reference arm reads ~20% fatter
-ARM_EXTEND = -0.02     # extra arm length past the fitted hand end (the reference mitten reaches further)
-PAW_SCALE = 1.0
+# Arms, measured on the front picture's image-left arm (tools3d/fit/out/measurements.json "arms", crop_arm.png) and
+# mirrored; front x is given for the +x arm. Shoulder -> elbow band -> wrist band -> mitten tip.
+ARM_ELBOW = (0.1956, 0.3719)      # elbow band centre (x, y). Both band centres and the tip sit 0.004 below the
+ARM_WRIST = (0.2737, 0.3211)      # wrist band centre      measured ones: that lines the fur outline up with the picture
+ARM_TIP = (0.347, 0.2545)         # end of the mitten's axis (the measured outline tip is 0.3553, 0.2655)
+ARM_SEG_R = (0.034, 0.0365)       # outline radius of the upper arm / the (fatter) forearm
+ARM_BAND = (0.0225, 0.013)        # silver band: radius, width along the arm
+PAW_R = 0.026                     # mitten half-width (its half-length comes from wrist -> tip)
 MUZZLE_SCALE = (1.2, 1.07, 1.0)   # reference muzzle is wider and a touch taller than the fitted blob ...
 MUZZLE_PROTRUDE = 0.016           # ... and sits flatter on the face (front this far in front of the head)
 BELLY_RISE = 0.014     # belly panel height above the body surface
@@ -87,7 +92,6 @@ BODY_BELLY = 0.06      # front belly bulge
 EAR_WIDEN = 0.16       # ear half-width x (0.94 + EAR_WIDEN * sin(pi s)) along the ear
 EAR_FLAT = 0.9         # extra front/back flattening of the ear
 EAR_CURL = (0.018, 0.006)   # tip bends back / outward by these (model units) at the very tip
-ARM_TAPER = (1.07, 0.92)    # radius factor at shoulder / at the hand
 LEG_TAPER = (1.05, 0.95)
 PAW_FLAT = 0.85
 LIMB_SQUARE = 2.4      # paws and feet
@@ -282,6 +286,19 @@ def capsule(a, b, r, flatten=1.0, N=8, taper=None):
         g.v[:, 0] *= f
         g.v[:, 2] *= f
     return g.transform(frame_from_axis(b - a), (a + b) / 2)
+
+
+def stub(a, b, r, caps=(1.0, 1.0), N=8):
+    """Fat round bar whose flat-ish outer ends lie exactly at a and b: the end caps are hemispheres of radius r
+    squashed along the axis by caps=(at a, at b) (1 = a capsule's round end, small = nearly flat)."""
+    a, b = np.asarray(a, float), np.asarray(b, float)
+    L = np.linalg.norm(b - a)
+    h = max(0.5 * (L - r * (caps[0] + caps[1])), 1e-4)
+    g = rounded_box(r, cores=(0.0, h, 0.0), N=N)
+    y = g.v[:, 1]
+    g.v[:, 1] = np.where(y > h, h + (y - h) * caps[1], np.where(y < -h, -h + (y + h) * caps[0], y))
+    mid = a + (b - a) * ((r * caps[0] + h) / L)
+    return g.transform(frame_from_axis(b - a), mid)
 
 
 def squarer(u, p):
@@ -1015,27 +1032,36 @@ def build():
         arm = PARTS.get("arm" + side)
         if not arm:
             continue
-        a, b, r = np.asarray(arm["a"], float), np.asarray(arm["b"], float), float(arm["r"]) * ARM_R_SCALE
-        joint = np.asarray(arm.get("joint", a), float)
+        sx = 1.0 if side == "L" else -1.0
+        joint = np.asarray(arm.get("joint", arm["a"]), float)
         make_node("arm" + side, joint, "body")
-        Y = normalize(b - a)
-        b = b + Y * ARM_EXTEND
-        root = joint - Y * 0.006
-        rn = r - FUR_FILL * af
-        ag = lumps(capsule(root, b, rn, 1.0, N=6, taper=ARM_TAPER), LUMP_AMP["limb"], 31 if side == "L" else 32)
-        make_mesh("arm" + side + "_skin", paint(ag, FUR), M["plush"], "arm" + side, af)
-        R = frame_from_axis(Y)
-        for k, t in enumerate(arm.get("bands", [])):
-            p = a + (b - a) * t
-            s = np.linalg.norm(p - root) / np.linalg.norm(b - root)
-            rt = rn * (ARM_TAPER[0] + (ARM_TAPER[1] - ARM_TAPER[0]) * s)
-            ring = torus(rt + 0.5 * af + 0.0005, 0.0062, nu=20, nv=5)    # sits in the fur, half buried
-            make_mesh(f"arm{side}_band{k + 1}", ring.transform(R, p), M["band"], "arm" + side)
-        pr = float(arm.get("paw", r * 1.25 / ARM_R_SCALE)) * PAW_SCALE
-        paw = ellipsoid(b + Y * pr * 0.25, np.array([pr * 0.95, pr * 1.08, pr * 0.8 * PAW_FLAT]) - FUR_FILL * af, N=8, R=R,
-                        shape=lambda u: squarer(u, LIMB_SQUARE))
-        make_mesh("paw" + side, paint(lumps(paw, LUMP_AMP["limb"], 33 if side == "L" else 34), FUR), M["plush"],
-                  "arm" + side, af)
+        z0, z1 = float(arm["a"][2]), float(arm["b"][2])
+        E = np.array([sx * ARM_ELBOW[0], ARM_ELBOW[1], z0 + 0.3 * (z1 - z0)])
+        W = np.array([sx * ARM_WRIST[0], ARM_WRIST[1], z0 + 0.65 * (z1 - z0)])
+        T = np.array([sx * ARM_TIP[0], ARM_TIP[1], z1])
+        Yu, Yf, Yp = normalize(E - joint), normalize(W - E), normalize(T - W)
+        bw = 0.5 * ARM_BAND[1]
+        ru, rf = (r - FUR_FILL * af for r in ARM_SEG_R)
+        seed = 31 if side == "L" else 41
+        # two fat fur segments with flat-ish (marshmallow) ends that butt against the bands
+        upper = stub(joint - Yu * 0.03, E - Yu * bw * 0.5, ru, caps=(1.0, 0.55), N=6)
+        make_mesh("arm" + side + "_skin", paint(lumps(upper, LUMP_AMP["limb"], seed), FUR), M["plush"], "arm" + side, af)
+        fore = stub(E + Yf * bw * 0.5, W - Yf * bw * 0.5, rf, caps=(0.55, 0.55), N=6)
+        make_mesh("forearm" + side, paint(lumps(fore, LUMP_AMP["limb"], seed + 1), FUR), M["plush"], "arm" + side, af)
+        for k, (c, ax) in enumerate(((E, normalize(Yu + Yf)), (W, normalize(Yf + Yp)))):
+            band = stub(c - ax * bw, c + ax * bw, ARM_BAND[0], caps=(0.1, 0.1), N=6)
+            make_mesh(f"arm{side}_band{k + 1}", band, M["band"], "arm" + side)
+        # mitten: an egg from the wrist band to the tip, plus a thumb lump low on the front near the wrist
+        Rp = frame_from_axis(Yp)
+        hl = 0.5 * (np.linalg.norm(T - W) - bw * 0.5)
+        pc = T - Yp * hl
+        radii = np.array([PAW_R, hl, PAW_R * PAW_FLAT]) - FUR_FILL * af
+        paw = ellipsoid(pc, radii, N=8, R=Rp, egg=0.16, shape=lambda u: squarer(u, LIMB_SQUARE))
+        down = Rp[:, 0] * (1.0 if Rp[1, 0] < 0 else -1.0)
+        thumb = ellipsoid(pc - Yp * hl * 0.38 + down * PAW_R * 0.70 + Rp[:, 2] * PAW_R * 0.30,
+                          np.array([0.62, 0.95, 0.70]) * PAW_R, N=4, R=Rp)
+        paw = lumps(merge([paw, thumb]), LUMP_AMP["limb"], seed + 2)
+        make_mesh("paw" + side, paint(paw, FUR), M["plush"], "arm" + side, af)
 
     lf = FUR_LEN["leg"]
     for side in ("L", "R"):
