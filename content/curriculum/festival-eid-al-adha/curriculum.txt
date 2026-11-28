@@ -1,0 +1,272 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-eid-al-adha
+TITLE-EN: Eid al-Adha, the Eid of sharing (Bakrid)
+TITLE-TE: బక్రీద్, ఈద్ ఉల్ అదా పండుగ
+TITLE-HI: बक़रीद, ईद-उल-अज़हा, बाँटने वाली ईद
+AGES: 3-8
+AREA: festivals
+MONTHS: may jun
+DAY: fri
+TRADITION: muslim
+REGION: all
+GOAL: The child can name Bakrid things (the mosque, the prayer mat, new clothes, the three plates of sharing, Hajj pilgrims), say what families do on Eid al-Adha, and tell the Chikuu story about sharing food with neighbours.
+ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Eid al-Adha comes in the Islamic month of Dhul Hijjah. The Islamic calendar follows the moon, so Bakrid comes about 11 days earlier every year. Check the calendar and never say a date.
+  - Names: Eid al-Adha, Bakrid, Eid-ul-Zuha, Eid-ul-Azha. In Telugu many say బక్రీద్; in Hindi बक़रीद or ईद-उल-अज़हा. Use whichever name the family uses.
+  - Never show, draw, describe or quote the Prophet Muhammad, the Prophet Ibrahim or any prophet or holy figure. No pictures of them, ever.
+  - The festival remembers the Prophet Ibrahim's trust in God. Say only this, simply. Do not tell the sacrifice story to young children. If a child asks, say gently that it is a story of trust in God and that a grown-up at home can tell it.
+  - Many families share the Eid food (often meat from the qurbani) in three parts: one for the family, one for friends and neighbours, one for people in need. We say only "food" and never show animals being sacrificed, meat cutting or blood.
+  - Prayers: we only say people pray together at the mosque or the Eidgah. We do not act out or copy the prayer.
+  - Hajj: at this time, pilgrims from all over the world gather in Makkah. We do not show the Kaaba in close-up or any holy writing.
+  - Giving to people in need is kindness and sharing, never pity. Talk about "families who celebrate Bakrid", never as better than another festival.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Bakrid is coming ==
+SAY intro
+  en: Eid Mubarak! Today we learn about Bakrid, also called Eid al-Adha. It is a festival of prayer and sharing!
+  te: ఈద్ ముబారక్! ఈరోజు బక్రీద్ గురించి తెలుసుకుందాం. దీన్ని ఈద్ ఉల్ అదా అని కూడా అంటారు. ఇది ప్రార్థన, పంచుకోవడం పండుగ!
+  hi: ईद मुबारक! आज हम बक़रीद के बारे में जानेंगे। इसे ईद-उल-अज़हा भी कहते हैं। यह नमाज़ और बाँटने का त्योहार है!
+KIND cheer
+  en: Wonderful! You said it so well!
+  te: అద్భుతం! చాలా బాగా చెప్పావు!
+  hi: वाह! बहुत अच्छा बताया!
+KIND retry
+  en: Good try! Let's look at the picture again together.
+  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+
+== LESSON 01: What is Bakrid? ==
+SAY l1-what
+  en: Eid al-Adha is a happy festival. Families pray together, wear new clothes, share food and say "Eid Mubarak!"
+  te: ఈద్ ఉల్ అదా ఒక సంతోషాల పండుగ. కుటుంబాలు కలిసి నమాజ్ చేస్తారు, కొత్త బట్టలు వేసుకుంటారు, ఆహారం పంచుకుంటారు, "ఈద్ ముబారక్!" అంటారు.
+  hi: ईद-उल-अज़हा खुशियों का त्योहार है। परिवार साथ में नमाज़ पढ़ते हैं, नए कपड़े पहनते हैं, खाना बाँटते हैं और कहते हैं, "ईद मुबारक!"
+SAY l1-trust
+  en: On Bakrid, families remember the Prophet Ibrahim, who trusted God with all his heart.
+  te: బక్రీద్ రోజు కుటుంబాలు ప్రవక్త ఇబ్రాహీంని గుర్తు చేసుకుంటారు. ఆయన మనస్ఫూర్తిగా దేవుడిని నమ్మారు.
+  hi: बक़रीद पर परिवार हज़रत इब्राहीम को याद करते हैं, जिन्होंने पूरे दिल से अल्लाह पर भरोसा किया।
+SAY l1-share
+  en: On this Eid, food is shared in three parts: one for the family, one for friends and neighbours, and one for people who need it.
+  te: ఈ ఈద్ రోజు ఆహారాన్ని మూడు భాగాలు చేస్తారు: ఒకటి కుటుంబానికి, ఒకటి స్నేహితులకి, పొరుగువాళ్ళకి, ఒకటి అవసరం ఉన్నవాళ్ళకి.
+  hi: इस ईद पर खाना तीन हिस्सों में बँटता है: एक परिवार के लिए, एक दोस्तों और पड़ोसियों के लिए, और एक ज़रूरतमंद लोगों के लिए।
+SAY l1-hajj
+  en: At the same time, many people travel far to the city of Makkah. This special journey is called Hajj.
+  te: అదే సమయంలో చాలామంది దూరం ప్రయాణం చేసి మక్కా నగరానికి వెళ్తారు. ఈ ప్రత్యేక యాత్రని హజ్ అంటారు.
+  hi: उसी समय बहुत से लोग दूर-दूर से मक्का शहर जाते हैं। इस ख़ास यात्रा को हज कहते हैं।
+ITEM mosque
+  image: mosque
+  en: This is a mosque, with round domes and tall towers. On Bakrid morning, people pray together at the mosque or the Eidgah.
+  te: ఇది మసీదు, గుండ్రటి గుమ్మటాలు, ఎత్తైన మినార్లు. బక్రీద్ పొద్దున్న అందరూ మసీదులో గానీ, ఈద్గాలో గానీ కలిసి నమాజ్ చేస్తారు.
+  hi: यह मस्जिद है, गोल गुंबद और ऊँची मीनारें। बक़रीद की सुबह लोग मस्जिद या ईदगाह में साथ मिलकर नमाज़ पढ़ते हैं।
+  accept-en: mosque, masjid, eidgah, idgah, dome
+  accept-te: మసీదు, మస్జిద్, ఈద్గా, masjid, maseedu, mosque
+  accept-hi: मस्जिद, ईदगाह, masjid, eidgah, mosque
+ITEM prayer-mat
+  image: prayer-mat
+  en: This is a prayer mat. People spread it on the floor to say namaz. It is kept clean and folded with care.
+  te: ఇది జానమాజ్, నమాజ్ చేసే చాప. దాన్ని నేల మీద పరిచి నమాజ్ చేస్తారు. దాన్ని శుభ్రంగా, జాగ్రత్తగా మడిచి ఉంచుతారు.
+  hi: यह जानमाज़ है, नमाज़ पढ़ने की चटाई। इसे ज़मीन पर बिछाकर नमाज़ पढ़ते हैं। इसे साफ़ रखते हैं और प्यार से तह करते हैं।
+  accept-en: prayer mat, mat, janamaz, jaanamaz, musalla, prayer rug, rug
+  accept-te: జానమాజ్, చాప, నమాజ్ చాప, ముసల్లా, janamaz, chaapa, mat
+  accept-hi: जानमाज़, जानमाज, मुसल्ला, चटाई, janamaz, musalla, mat
+ITEM eid-new-clothes
+  image: eid-new-clothes
+  en: These are new Eid clothes: a white kurta, a pretty dress and a cap. Everyone dresses up on Bakrid morning.
+  te: ఇవి కొత్త ఈద్ బట్టలు: తెల్లటి కుర్తా, అందమైన గౌను, ఒక టోపీ. బక్రీద్ పొద్దున్న అందరూ ముస్తాబవుతారు.
+  hi: ये ईद के नए कपड़े हैं: सफ़ेद कुर्ता, सुंदर सूट और टोपी। बक़रीद की सुबह सब सज-धजकर तैयार होते हैं।
+  accept-en: new clothes, clothes, kurta, dress, cap, topi, eid clothes
+  accept-te: కొత్త బట్టలు, బట్టలు, కుర్తా, గౌను, టోపీ, kotha battalu, kurta
+  accept-hi: नए कपड़े, कपड़े, कुर्ता, सूट, टोपी, naye kapde, kurta
+ITEM three-plates
+  image: three-plates
+  en: Look, three plates of food! One for the family, one for friends and neighbours, one for people who need it.
+  te: చూడు, మూడు పళ్ళేల ఆహారం! ఒకటి కుటుంబానికి, ఒకటి స్నేహితులకి, పొరుగువాళ్ళకి, ఒకటి అవసరం ఉన్నవాళ్ళకి.
+  hi: देखो, खाने की तीन थालियाँ! एक परिवार के लिए, एक दोस्तों और पड़ोसियों के लिए, एक ज़रूरतमंद लोगों के लिए।
+  accept-en: three plates, plates, food, sharing, three parts, sharing plates
+  accept-te: మూడు పళ్ళేలు, పళ్ళేలు, ఆహారం, పంచుకోవడం, మూడు భాగాలు, plates, food
+  accept-hi: तीन थालियाँ, थालियाँ, थाली, खाना, बाँटना, तीन हिस्से, plates, khana
+ITEM biryani
+  image: biryani
+  en: This is biryani, rice cooked with spices. Many families make a big pot of it on Eid and share it.
+  te: ఇది బిర్యానీ, మసాలాలతో వండిన అన్నం. చాలా కుటుంబాలు ఈద్ రోజు పెద్ద గిన్నెడు చేసి అందరితో పంచుకుంటారు.
+  hi: यह बिरयानी है, मसालों के साथ पके चावल। बहुत से परिवार ईद पर बड़ी देग भरकर बनाते हैं और सबके साथ बाँटते हैं।
+  accept-en: biryani, biriyani, rice, pulao, food
+  accept-te: బిర్యానీ, అన్నం, పులావ్, biryani, annam
+  accept-hi: बिरयानी, बिरियानी, चावल, पुलाव, biryani, chawal
+ITEM eid-hug
+  image: eid-hug
+  en: After the prayer, people hug three times and say "Eid Mubarak!" Friends of every family join in.
+  te: నమాజ్ అయ్యాక అందరూ ఆలింగనం చేసుకుని "ఈద్ ముబారక్!" అంటారు. అన్ని కుటుంబాల స్నేహితులూ కలుస్తారు.
+  hi: नमाज़ के बाद लोग गले मिलते हैं और कहते हैं, "ईद मुबारक!" हर परिवार के दोस्त भी साथ आते हैं।
+  accept-en: hug, hugging, eid mubarak, eid hug, friends, greeting
+  accept-te: కౌగిలి, ఆలింగనం, ఈద్ ముబారక్, స్నేహితులు, hug, eid mubarak
+  accept-hi: गले मिलना, गले लगना, ईद मुबारक, दोस्त, gale milna, eid mubarak
+ITEM hajj-pilgrims
+  image: hajj-pilgrims
+  en: These are Hajj pilgrims in simple white clothes. People from many countries walk together in Makkah, all dressed the same.
+  te: వీళ్ళు హజ్ యాత్రికులు, సాదా తెల్లటి బట్టల్లో ఉన్నారు. ఎన్నో దేశాల ప్రజలు మక్కాలో ఒకేలాంటి బట్టల్లో కలిసి నడుస్తారు.
+  hi: ये हज यात्री हैं, सादे सफ़ेद कपड़ों में। कई देशों के लोग मक्का में एक जैसे कपड़े पहनकर साथ चलते हैं।
+  accept-en: hajj, haj, pilgrims, hajji, makkah, mecca, white clothes
+  accept-te: హజ్, యాత్రికులు, హాజీ, మక్కా, తెల్ల బట్టలు, hajj, makkah
+  accept-hi: हज, हज यात्री, हाजी, मक्का, सफ़ेद कपड़े, hajj, makkah
+ASK l1-name [name-it]
+  image: prayer-mat
+  en: What is this? People spread it on the floor to say namaz.
+  te: ఇది ఏమిటి? దీన్ని నేల మీద పరిచి నమాజ్ చేస్తారు.
+  hi: यह क्या है? इसे ज़मीन पर बिछाकर नमाज़ पढ़ते हैं।
+  answer: prayer-mat
+ASK l1-which [which-one]
+  en: Which one shows food shared in three parts? Show me!
+  te: మూడు భాగాలుగా పంచిన ఆహారం ఏది? చూపించు!
+  hi: तीन हिस्सों में बँटा खाना कौन-सा है? दिखाओ!
+  answer: three-plates
+  options: mosque, three-plates, eid-new-clothes
+ASK l1-tos [true-or-silly]
+  en: On Bakrid, families share food with neighbours and people in need. True, or silly?
+  te: బక్రీద్ రోజు కుటుంబాలు పొరుగువాళ్ళతో, అవసరం ఉన్నవాళ్ళతో ఆహారం పంచుకుంటారు. నిజమా, లేక సిల్లీనా?
+  hi: बक़रीद पर परिवार पड़ोसियों और ज़रूरतमंदों के साथ खाना बाँटते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What we do on Bakrid ==
+SAY l2-morning
+  en: On Bakrid morning, everyone bathes and wears new clothes. Families go to the mosque or the Eidgah to pray together.
+  te: బక్రీద్ పొద్దున్న అందరూ స్నానం చేసి కొత్త బట్టలు వేసుకుంటారు. కుటుంబాలు మసీదుకో, ఈద్గాకో వెళ్ళి కలిసి నమాజ్ చేస్తారు.
+  hi: बक़रीद की सुबह सब नहाकर नए कपड़े पहनते हैं। परिवार मस्जिद या ईदगाह जाकर साथ में नमाज़ पढ़ते हैं।
+SAY l2-hug
+  en: After the prayer, people hug and say "Eid Mubarak!" Children smile, and grown-ups give little gifts.
+  te: నమాజ్ అయ్యాక అందరూ ఆలింగనం చేసుకుని "ఈద్ ముబారక్!" అంటారు. పిల్లలు నవ్వుతారు, పెద్దవాళ్ళు చిన్న కానుకలు ఇస్తారు.
+  hi: नमाज़ के बाद लोग गले मिलकर कहते हैं, "ईद मुबारक!" बच्चे मुस्कुराते हैं, और बड़े छोटे-छोटे तोहफ़े देते हैं।
+SAY l2-cook
+  en: At home, there is a big Eid meal. Biryani, curries and sweet treats fill the kitchen with yummy smells.
+  te: ఇంట్లో పెద్ద ఈద్ విందు. బిర్యానీ, కూరలు, తీపి వంటకాలతో వంటిల్లంతా ఘుమఘుమలు.
+  hi: घर में ईद की बड़ी दावत होती है। बिरयानी, सालन और मीठे पकवानों से रसोई महक उठती है।
+SAY l2-three
+  en: Then the food is packed in three parts. Some stays with the family, some goes to friends and neighbours, and some goes to people in need.
+  te: తర్వాత ఆహారాన్ని మూడు భాగాలుగా సర్దుతారు. కొంత కుటుంబానికి, కొంత స్నేహితులకి, పొరుగువాళ్ళకి, కొంత అవసరం ఉన్నవాళ్ళకి.
+  hi: फिर खाना तीन हिस्सों में बाँधा जाता है। कुछ परिवार के लिए, कुछ दोस्तों और पड़ोसियों के लिए, और कुछ ज़रूरतमंद लोगों के लिए।
+SAY l2-hajj
+  en: Far away in Makkah, Hajj pilgrims are praying too. Families at home remember them and wish them a safe journey.
+  te: దూరంగా మక్కాలో హజ్ యాత్రికులు కూడా ప్రార్థన చేస్తుంటారు. ఇంట్లో కుటుంబాలు వాళ్ళని గుర్తు చేసుకుని, క్షేమంగా రావాలని కోరుకుంటారు.
+  hi: दूर मक्का में हज यात्री भी इबादत कर रहे होते हैं। घर पर परिवार उन्हें याद करते हैं और उनके सलामत सफ़र की दुआ करते हैं।
+ASK l2-talk [talk-time]
+  en: On Bakrid, food is shared with neighbours. Who would you like to take a plate of food to? Tell me!
+  te: బక్రీద్ రోజు పొరుగువాళ్ళతో ఆహారం పంచుకుంటారు. నువ్వు ఎవరికి ఒక పళ్ళెం ఆహారం ఇవ్వాలనుకుంటున్నావు? చెప్పు!
+  hi: बक़रीद पर पड़ोसियों के साथ खाना बाँटते हैं। तुम्हें किसे खाने की थाली देना अच्छा लगेगा? बताओ!
+  ideas: a neighbour, a friend, grandparents, the watchman, the helper at home, a new family on the street, someone who is alone; any kind answer is a good answer; ask what they would put on the plate
+ASK l2-tos [true-or-silly]
+  en: On Bakrid, we keep all the food for ourselves and share none. True, or silly?
+  te: బక్రీద్ రోజు ఆహారం అంతా మనమే ఉంచుకుని, ఎవరికీ పంచం. నిజమా, లేక సిల్లీనా?
+  hi: बक़रीद पर सारा खाना अपने पास रखते हैं, किसी को नहीं देते। सच है या सिल्ली बात?
+  answer: silly
+
+== STORY: fest-bakrid-plates ==
+TITLE-EN: Ayaan's three plates
+TITLE-TE: అయాన్ మూడు పళ్ళేలు
+TITLE-HI: अयान की तीन थालियाँ
+AGES: 3-8
+VALUE: sharing; kindness to neighbours and people in need; giving with respect
+SOURCE: Chikuu story about Eid al-Adha customs
+PAGE 01
+  image: fest-bakrid-plates-p01
+  en: It was Bakrid morning. Ayaan wore his new white kurta and cap. "Eid Mubarak!" said Abbu, and they walked to the Eidgah together.
+  te: అది బక్రీద్ పొద్దున్న. అయాన్ కొత్త తెల్లటి కుర్తా, టోపీ వేసుకున్నాడు. "ఈద్ ముబారక్!" అన్నారు అబ్బూ. ఇద్దరూ కలిసి ఈద్గాకి నడిచారు.
+  hi: बक़रीद की सुबह थी। अयान ने अपना नया सफ़ेद कुर्ता और टोपी पहनी। "ईद मुबारक!" अब्बू ने कहा, और दोनों साथ में ईदगाह गए।
+PAGE 02
+  image: fest-bakrid-plates-p02
+  en: After the prayer, everyone hugged. Back home, Ammi and Nani were cooking. The kitchen smelled of biryani and sweet sheer.
+  te: నమాజ్ అయ్యాక అందరూ ఆలింగనం చేసుకున్నారు. ఇంటికి వచ్చేసరికి అమ్మీ, నానీ వంట చేస్తున్నారు. వంటిల్లంతా బిర్యానీ, తీపి షీర్ వాసన.
+  hi: नमाज़ के बाद सब गले मिले। घर लौटे तो अम्मी और नानी खाना बना रही थीं। रसोई बिरयानी और मीठी शीर की खुशबू से महक रही थी।
+PAGE 03
+  image: fest-bakrid-plates-p03
+  en: Ammi put three empty plates on the table. "Ayaan, today we share in three parts. Will you help me?" Ayaan nodded happily.
+  te: అమ్మీ బల్ల మీద మూడు ఖాళీ పళ్ళేలు పెట్టింది. "అయాన్, ఈరోజు మూడు భాగాలుగా పంచుకుంటాం. నాకు సాయం చేస్తావా?" అయాన్ సంతోషంగా తల ఊపాడు.
+  hi: अम्मी ने मेज़ पर तीन खाली थालियाँ रखीं। "अयान, आज हम तीन हिस्सों में बाँटेंगे। मेरी मदद करोगे?" अयान ने खुशी से सिर हिलाया।
+PAGE 04
+  image: fest-bakrid-plates-p04
+  en: "This plate is for our family. This one is for Lakshmi Aunty next door. And this one is for Bhaskar Uncle, the watchman, and his children."
+  te: "ఈ పళ్ళెం మన కుటుంబానికి. ఇది పక్కింటి లక్ష్మి ఆంటీకి. ఇది మన వాచ్‌మన్ భాస్కర్ అంకుల్‌కి, వాళ్ళ పిల్లలకి."
+  hi: "यह थाली हमारे परिवार के लिए। यह बगल वाली लक्ष्मी आंटी के लिए। और यह चौकीदार भास्कर अंकल और उनके बच्चों के लिए।"
+PAGE 05
+  image: fest-bakrid-plates-p05
+  en: Ayaan filled each plate carefully, with the same good food in every one. "Everyone should get the best part," he said.
+  te: అయాన్ ప్రతి పళ్ళెం జాగ్రత్తగా నింపాడు, అన్నిట్లో ఒకేలాంటి మంచి ఆహారం. "అందరికీ మంచి భాగమే రావాలి," అన్నాడు.
+  hi: अयान ने हर थाली ध्यान से भरी, हर एक में वही अच्छा खाना। "सबको सबसे अच्छा हिस्सा मिलना चाहिए," उसने कहा।
+PAGE 06
+  image: fest-bakrid-plates-p06
+  en: Ayaan and Abbu carried the plates. Lakshmi Aunty gave Ayaan a laddoo back. Bhaskar Uncle's children waved and shouted, "Eid Mubarak, Ayaan!"
+  te: అయాన్, అబ్బూ పళ్ళేలు తీసుకెళ్ళారు. లక్ష్మి ఆంటీ అయాన్‌కి తిరిగి ఒక లడ్డూ ఇచ్చింది. భాస్కర్ అంకుల్ పిల్లలు చేతులూపుతూ, "ఈద్ ముబారక్, అయాన్!" అని అరిచారు.
+  hi: अयान और अब्बू थालियाँ लेकर गए। लक्ष्मी आंटी ने बदले में अयान को एक लड्डू दिया। भास्कर अंकल के बच्चों ने हाथ हिलाकर कहा, "ईद मुबारक, अयान!"
+PAGE 07
+  image: fest-bakrid-plates-p07
+  en: At night, the family sat down to eat together. Ayaan smiled. "Our plate tastes even better today, because everyone is eating with us."
+  te: రాత్రి కుటుంబమంతా కలిసి భోజనానికి కూర్చున్నారు. అయాన్ నవ్వాడు. "ఈరోజు మన పళ్ళెం ఇంకా రుచిగా ఉంది, ఎందుకంటే అందరూ మనతో పాటు తింటున్నారు."
+  hi: रात को पूरा परिवार साथ खाने बैठा। अयान मुस्कुराया। "आज हमारी थाली और भी मज़ेदार है, क्योंकि सब हमारे साथ खा रहे हैं।"
+ASK eb-plates [story-ask]
+  en: How many plates did Ammi put on the table?
+  te: అమ్మీ బల్ల మీద ఎన్ని పళ్ళేలు పెట్టింది?
+  hi: अम्मी ने मेज़ पर कितनी थालियाँ रखीं?
+  answer: three
+  accept-en: three, 3, three plates
+  accept-te: మూడు, 3, మూడు పళ్ళేలు, moodu
+  accept-hi: तीन, 3, तीन थालियाँ, teen
+ASK eb-who [story-ask]
+  en: Who got the plates of food?
+  te: ఆహారం పళ్ళేలు ఎవరెవరికి వెళ్ళాయి?
+  hi: खाने की थालियाँ किस-किसको मिलीं?
+  answer: the family, Lakshmi Aunty and Bhaskar Uncle
+  accept-en: family, lakshmi aunty, neighbour, bhaskar uncle, watchman, children, everyone
+  accept-te: కుటుంబం, లక్ష్మి ఆంటీ, పొరుగువాళ్ళు, భాస్కర్ అంకుల్, వాచ్‌మన్, పిల్లలు, అందరూ
+  accept-hi: परिवार, लक्ष्मी आंटी, पड़ोसी, भास्कर अंकल, चौकीदार, बच्चे, सब
+ASK eb-why [story-why]
+  en: Ayaan put the same good food in every plate. Why do you think he did that?
+  te: అయాన్ ప్రతి పళ్ళెంలో ఒకేలాంటి మంచి ఆహారం పెట్టాడు. ఎందుకు అని నువ్వు అనుకుంటున్నావు?
+  hi: अयान ने हर थाली में वही अच्छा खाना रखा। तुम्हें क्या लगता है, उसने ऐसा क्यों किया?
+  ideas: everyone matters the same; sharing means giving the best, not the leftovers; it makes everyone happy; Bakrid is about sharing; neighbours are like family
+CHILD-ASKS eb-q-three
+  q-en: Why is the food put in three parts?
+  q-te: ఆహారాన్ని మూడు భాగాలు ఎందుకు చేస్తారు?
+  q-hi: खाना तीन हिस्सों में क्यों बाँटते हैं?
+  a-en: So that nobody is left out. The family eats, friends and neighbours eat, and people who need food eat too. Everyone shares the joy of Eid.
+  a-te: ఎవరూ మిగిలిపోకుండా. కుటుంబం తింటుంది, స్నేహితులు, పొరుగువాళ్ళు తింటారు, ఆహారం అవసరం ఉన్నవాళ్ళూ తింటారు. అందరూ ఈద్ సంతోషం పంచుకుంటారు.
+  a-hi: ताकि कोई छूट न जाए। परिवार खाता है, दोस्त और पड़ोसी खाते हैं, और जिन्हें खाने की ज़रूरत है, वे भी खाते हैं। सब ईद की खुशी बाँटते हैं।
+CHILD-ASKS eb-q-ibrahim
+  q-en: What story do families remember on Bakrid?
+  q-te: బక్రీద్ రోజు కుటుంబాలు ఏ కథ గుర్తు చేసుకుంటారు?
+  q-hi: बक़रीद पर परिवार कौन-सी कहानी याद करते हैं?
+  a-en: They remember the Prophet Ibrahim, who trusted God with all his heart. It is a story of trust in God. Ask Ammi, Abbu or a grown-up at home to tell it.
+  a-te: మనస్ఫూర్తిగా దేవుడిని నమ్మిన ప్రవక్త ఇబ్రాహీంని గుర్తు చేసుకుంటారు. ఇది దేవుడి మీద నమ్మకం గురించిన కథ. ఇంట్లో అమ్మీ, అబ్బూ లేదా పెద్దవాళ్ళని అడుగు, వాళ్ళు చెబుతారు.
+  a-hi: वे हज़रत इब्राहीम को याद करते हैं, जिन्होंने पूरे दिल से अल्लाह पर भरोसा किया। यह अल्लाह पर भरोसे की कहानी है। घर पर अम्मी, अब्बू या किसी बड़े से पूछो, वे सुनाएँगे।
+CHILD-ASKS eb-q-hajj
+  q-en: What is Hajj?
+  q-te: హజ్ అంటే ఏమిటి?
+  q-hi: हज क्या होता है?
+  a-en: Hajj is a special journey to the city of Makkah. Many Muslims hope to go once in their life. They wear simple white clothes and pray together.
+  a-te: హజ్ అంటే మక్కా నగరానికి చేసే ప్రత్యేక యాత్ర. చాలామంది ముస్లింలు జీవితంలో ఒక్కసారైనా వెళ్ళాలనుకుంటారు. సాదా తెల్లటి బట్టలు వేసుకుని కలిసి ప్రార్థన చేస్తారు.
+  a-hi: हज मक्का शहर की एक ख़ास यात्रा है। बहुत से मुसलमान ज़िंदगी में एक बार वहाँ जाना चाहते हैं। वे सादे सफ़ेद कपड़े पहनकर साथ में इबादत करते हैं।
+CONTEXT:
+A new gentle Chikuu family story. On Bakrid morning, Ayaan wears a new white kurta and cap and walks to the Eidgah with Abbu; after the prayer everyone hugs. At home Ammi and Nani cook biryani and sheer. Ammi sets out three empty plates and asks Ayaan to help share the food in three parts: one for the family, one for the neighbour Lakshmi Aunty, and one for Bhaskar Uncle, the watchman, and his children. Ayaan fills every plate with the same good food so everyone gets the best part. He and Abbu carry the plates; Lakshmi Aunty gives him a laddoo back and Bhaskar Uncle's children wave "Eid Mubarak!" At night the family eats together and Ayaan says the food tastes better because everyone is eating with them. The value is sharing in three parts with respect. Words to use: Bakrid, Eid al-Adha, Eid Mubarak, Eidgah, namaz, three plates, share, neighbour. Topics to avoid: any picture, words or quote of the Prophet Muhammad, the Prophet Ibrahim or any prophet or holy figure; the sacrifice story; animals being sacrificed, meat cutting or blood; acting out the prayer; making Bhaskar Uncle's family look poor or pitiful. If a child asks about the Prophet Ibrahim or why the festival happens, answer gently that it is a story of trust in God and suggest asking the family to tell it; do not tell the sacrifice story yourself. Lakshmi Aunty's family may be of any faith; neighbours of every home share Eid food. community check needed: a member of the Muslim community should read the Bakrid words, the Ibrahim and Hajj answers, the Hindi हज़रत इब्राहीम and the pictures before use.
+changed: none; this is an original Chikuu story built from common Eid al-Adha customs (Eid prayer, new clothes, sharing food in three parts).
+
+== REVIEW: Bakrid ==
+ASK r-name [name-it]
+  image: mosque
+  en: What is this? People pray here together on Bakrid morning.
+  te: ఇది ఏమిటి? బక్రీద్ పొద్దున్న అందరూ ఇక్కడ కలిసి నమాజ్ చేస్తారు.
+  hi: यह क्या है? बक़रीद की सुबह लोग यहाँ साथ मिलकर नमाज़ पढ़ते हैं।
+  answer: mosque
+ASK r-which [which-one]
+  en: Which one shows the Hajj pilgrims in white? Show me!
+  te: తెల్లటి బట్టల్లో హజ్ యాత్రికులు ఏది? చూపించు!
+  hi: सफ़ेद कपड़ों में हज यात्री कौन-सी तस्वीर में हैं? दिखाओ!
+  answer: hajj-pilgrims
+  options: biryani, hajj-pilgrims, prayer-mat
+ASK r-tos [true-or-silly]
+  en: On Bakrid, one plate of food goes to people who need it. True, or silly?
+  te: బక్రీద్ రోజు ఒక పళ్ళెం ఆహారం అవసరం ఉన్నవాళ్ళకి వెళ్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: बक़रीद पर खाने की एक थाली ज़रूरतमंद लोगों के पास जाती है। सच है या सिल्ली बात?
+  answer: true
+ASK r-talk [talk-time]
+  en: Who would you like to say "Eid Mubarak" to on Bakrid? Tell me!
+  te: బక్రీద్ రోజు నువ్వు ఎవరికి "ఈద్ ముబారక్" చెప్పాలనుకుంటున్నావు? చెప్పు!
+  hi: बक़रीद पर तुम्हें किसे "ईद मुबारक" कहना अच्छा लगेगा? बताओ!
+  ideas: Ammi, Abbu, Amma, Nanna, Nani, Dadi, friends, neighbours, teachers, the watchman; it is lovely to wish friends of every family

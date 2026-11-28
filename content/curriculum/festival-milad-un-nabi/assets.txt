@@ -1,0 +1,85 @@
+# Assets for festival-milad-un-nabi. Format: ../README.txt
+
+IMAGE mosque
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the outside of an Indian mosque with white domes and two tall minarets in morning light, a few people in clean clothes walking towards it; no people shown praying, no writing or holy text in close-up (real photo: free-licence site, note the source)
+
+IMAGE milad-green-flags
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a row of plain green triangle flags and a few bigger green flags with a small white crescent and star strung across a narrow Indian street between houses, blue sky above; no writing or holy text on any flag, no people in close-up (real photo: free-licence site, note the source)
+
+IMAGE milad-lights
+  kind: card
+  graphic: yes
+  real: yes
+  shows: strings of small green and white lights glowing on the front of Indian houses and on a mosque's domes at night; no writing or holy text, no people in close-up (real photo: free-licence site, note the source)
+
+IMAGE milad-gathering
+  kind: card
+  graphic: yes
+  real: yes
+  shows: families sitting together on mats in a decorated hall or courtyard, listening quietly, children beside their parents, soft lights and green cloth decorations; seen from the back or side, no one acting out a prayer, no holy figure, no holy writing in close-up (real photo: own community with permission, or free-licence site; note the source)
+
+IMAGE milad-sweets
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel plate piled with laddoos and other Indian sweets, partly covered with a cloth, ready to be shared, plain light background
+
+IMAGE cat-water-bowl
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small tabby cat drinking from a clean steel bowl of water on a doorstep, plain light background
+
+IMAGE helping-elder
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child, about 6, helping an elderly grandfather carry a cloth bag of vegetables up a few steps, the grandfather smiling, plain light background
+
+IMAGE fest-milad-kindness-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: an Indian street at dusk with plain green flags strung between houses and little lights twinkling on balconies, a little girl Inaya in a kurta and small scarf holding the hand of her smiling grandmother in a white dupatta, gentle bright storybook style, Indian setting; no writing on the flags
+
+IMAGE fest-milad-kindness-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a warm evening gathering in a decorated courtyard, families sitting on soft mats listening quietly, Inaya sitting close to her grandmother, gentle bright storybook style, Indian setting; seen from the side, no holy figure, no holy writing
+
+IMAGE fest-milad-kindness-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: an old kind teacher with a white beard and cap sitting on a low seat and speaking gently to the gathering, Inaya in the crowd listening with wide eyes, little thought bubbles showing a cat, a smiling neighbour and a heart, gentle bright storybook style, Indian setting; the teacher is an ordinary elder, no holy figure, no holy writing
+
+IMAGE fest-milad-kindness-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: night outside a house gate lit by little lights, a thin little cat licking an empty tin, Inaya pointing at it with a worried face and tugging her grandmother's dupatta, gentle bright storybook style, Indian setting
+
+IMAGE fest-milad-kindness-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Inaya crouching and gently setting down a steel bowl of clean water, the little cat drinking happily, her grandmother smiling behind her, gentle bright storybook style, Indian setting
+
+IMAGE fest-milad-kindness-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: an elderly neighbour grandfather with grey hair and glasses slowly climbing the front steps with a heavy cloth bag of vegetables, Inaya running up to help him hold it, gentle bright storybook style, Indian setting
+
+IMAGE fest-milad-kindness-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the elderly neighbour smiling and patting Inaya's head, her grandmother hugging her, the little cat curled up near the water bowl, warm lights twinkling behind, gentle bright storybook style, Indian setting

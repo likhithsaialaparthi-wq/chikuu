@@ -1,0 +1,85 @@
+# Assets for festival-eid-al-adha. Format: ../README.txt
+
+IMAGE mosque
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the outside of an Indian mosque with white domes and two tall minarets in morning light, a few people in clean clothes walking towards it; no people shown praying, no writing or holy text in close-up (real photo: free-licence site, note the source)
+
+IMAGE prayer-mat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one folded-open prayer mat (janamaz) with a simple arch and flower pattern in green and maroon, lying on a clean floor, seen from above; no writing or holy text on it, no person on it, plain light background
+
+IMAGE eid-new-clothes
+  kind: card
+  graphic: yes
+  real: yes
+  shows: new festival clothes laid out neatly: a white kurta-pyjama with a white knitted cap, and a girl's bright salwar suit with a dupatta, plain light background; no people
+
+IMAGE three-plates
+  kind: card
+  graphic: yes
+  real: yes
+  shows: three round steel plates in a row on a table, each with the same portion of biryani, a little curry and a sweet, one covered with a cloth ready to carry; no meat on the bone, no animals, plain light background
+
+IMAGE biryani
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a big open pot of fragrant rice biryani with saffron-coloured grains, fried onions and a few mint leaves, a serving spoon resting in it, plain light background
+
+IMAGE eid-hug
+  kind: card
+  graphic: yes
+  real: yes
+  shows: two smiling men in white kurtas and caps hugging warmly outside a mosque gate, a small boy and girl in new clothes smiling beside them, morning light; no one praying, no writing (real photo: own community with permission, or free-licence site; note the source)
+
+IMAGE hajj-pilgrims
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a large crowd of Hajj pilgrims in simple white clothes walking together, seen from far away and from behind, a wide open sky above; no close-up of the Kaaba, no holy writing, no faces in close-up (real photo: free-licence site, note the source)
+
+IMAGE fest-bakrid-plates-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: early morning on an Indian street, a little boy Ayaan in a new white kurta and white cap holding his father's hand, the father in a white kurta-pyjama and cap, both smiling and walking towards an open Eidgah ground with other families in new clothes, gentle bright storybook style, Indian setting
+
+IMAGE fest-bakrid-plates-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a warm home kitchen, Ayaan's mother in a dupatta and his grandmother in a white dupatta stirring a big pot of biryani and a pot of sweet sheer, steam curling up, Ayaan peeping in happily, gentle bright storybook style, Indian setting
+
+IMAGE fest-bakrid-plates-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a dining table with three empty round steel plates in a row, Ayaan's mother smiling and pointing to them, Ayaan nodding eagerly beside her, gentle bright storybook style, Indian setting
+
+IMAGE fest-bakrid-plates-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Ayaan's mother pointing to each of the three plates in turn, little thought bubbles above them showing the family at home, a smiling neighbour aunty in a sari, and a friendly watchman with two children at a building gate, gentle bright storybook style, Indian setting
+
+IMAGE fest-bakrid-plates-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Ayaan carefully spooning the same biryani and a sweet onto each of three plates, his tongue poking out as he concentrates, the plates looking equally full, gentle bright storybook style, Indian setting
+
+IMAGE fest-bakrid-plates-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Ayaan and his father at the doors of the neighbours, a smiling aunty in a sari giving Ayaan a laddoo, and at the building gate a cheerful watchman with his two children waving happily and holding the covered plate, gentle bright storybook style, Indian setting
+
+IMAGE fest-bakrid-plates-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: night, the whole family sitting together on a floor mat eating from plates of biryani, Ayaan smiling widely, warm lamp light, gentle bright storybook style, Indian setting
