@@ -1,0 +1,112 @@
+{
+  "iou_before": {
+    "front": 0.8730565801908362,
+    "three_quarter": 0.8108432907567642,
+    "side": 0.7865548676909139,
+    "back": 0.8697136782857405
+  },
+  "iou_after": {
+    "front": 0.9586635508989861,
+    "three_quarter": 0.8579489285334063,
+    "side": 0.9211705205849665,
+    "back": 0.9566220973320159
+  },
+  "weights": {
+    "front": 1.0,
+    "back": 1.0,
+    "side": 1.0,
+    "three_quarter": 0.5
+  },
+  "excluded": {
+    "side": [
+      "armL",
+      "armR"
+    ]
+  },
+  "loss_before": 0.5644129280912691,
+  "loss_after": 0.24149077854433187,
+  "regularisers_after": {
+    "sym": 0.0016566127487846075,
+    "attach": 0.0,
+    "face": 0.005660153266548005
+  },
+  "largest_moves": [
+    {
+      "param": "earR.a[2]",
+      "from": -0.01,
+      "to": -0.0473
+    },
+    {
+      "param": "earL.a[2]",
+      "from": -0.01,
+      "to": -0.0463
+    },
+    {
+      "param": "head.centre[1]",
+      "from": 0.635,
+      "to": 0.6012
+    },
+    {
+      "param": "earR.b[2]",
+      "from": -0.01,
+      "to": -0.0424
+    },
+    {
+      "param": "head.radii[1]",
+      "from": 0.145,
+      "to": 0.1762
+    },
+    {
+      "param": "earL.b[2]",
+      "from": -0.01,
+      "to": -0.0369
+    },
+    {
+      "param": "earR.a[0]",
+      "from": -0.098,
+      "to": -0.0725
+    },
+    {
+      "param": "earL.a[0]",
+      "from": 0.098,
+      "to": 0.0741
+    },
+    {
+      "param": "armR.a[0]",
+      "from": -0.159,
+      "to": -0.1374
+    },
+    {
+      "param": "armL.a[0]",
+      "from": 0.159,
+      "to": 0.1377
+    },
+    {
+      "param": "scarf.major",
+      "from": 0.128,
+      "to": 0.1122
+    },
+    {
+      "param": "legL.a[2]",
+      "from": 0.0,
+      "to": -0.0153
+    },
+    {
+      "param": "legR.a[2]",
+      "from": 0.0,
+      "to": -0.0148
+    },
+    {
+      "param": "armR.b[0]",
+      "from": -0.3,
+      "to": -0.3139
+    },
+    {
+      "param": "armL.b[0]",
+      "from": 0.3,
+      "to": 0.3131
+    }
+  ],
+  "evals": 9562,
+  "seconds": 145.3
+}
