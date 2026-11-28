@@ -1,0 +1,269 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-ambedkar-jayanti
+TITLE-EN: Ambedkar Jayanti, Babasaheb's birthday
+TITLE-TE: అంబేద్కర్ జయంతి, బాబాసాహెబ్ పుట్టినరోజు
+TITLE-HI: अंबेडकर जयंती, बाबासाहेब का जन्मदिन
+AGES: 5-8
+AREA: festivals
+MONTHS: apr
+DAY: fri
+TRADITION: all
+REGION: all
+GOAL: The child can say who Babasaheb Ambedkar was (he loved books, studied hard, became a great lawyer and led the writing of our Constitution), tell the gentle story of little Bhim who kept learning, and say what equality means at play and at school.
+ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Ambedkar Jayanti is 14 April every year. Dr B. R. Ambedkar was born on 14 April 1891 in Mhow (now Dr Ambedkar Nagar, Madhya Pradesh). It is a public holiday in many states.
+  - Babasaheb belongs to all of India. Talk about "people all over India who remember him", children of every background together.
+  - Unfairness is told simply: "some people were treated unfairly in those days". Do not name groups of people or describe insults. If a child asks why, say it was not fair, and Babasaheb worked all his life so that everyone is treated equally.
+  - "Jai Bhim" is a respectful greeting many people use, and the blue flag is often carried in rallies. We only name them.
+  - The story of writing the Constitution is in festival-republic-day. Here the story is about little Bhim's love of learning.
+  - Ages 5-8: everything. Let the child ask freely after the story, and link equality to daily life: sharing, taking turns, letting everyone play.
+
+== LESSON 00: Ambedkar Jayanti is coming ==
+SAY intro
+  en: Today we remember a great man who loved books. It is Ambedkar Jayanti! Let's learn about it.
+  te: ఈ రోజు పుస్తకాలను ఎంతో ప్రేమించిన ఒక గొప్ప మనిషిని గుర్తు చేసుకుందాం. ఇది అంబేద్కర్ జయంతి! దాని గురించి తెలుసుకుందాం.
+  hi: आज हम किताबों से बहुत प्यार करने वाले एक महान व्यक्ति को याद करते हैं। यह अंबेडकर जयंती है! चलो, इसके बारे में जानें।
+KIND cheer
+  en: Wonderful! You said it so well!
+  te: అద్భుతం! చాలా బాగా చెప్పావు!
+  hi: वाह! तुमने बहुत अच्छा बताया!
+KIND retry
+  en: Good try! Let's look at the picture again together.
+  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+
+== LESSON 01: What is Ambedkar Jayanti? ==
+SAY l1-what
+  en: Ambedkar Jayanti is the birthday of Dr B. R. Ambedkar. People lovingly call him Babasaheb.
+  te: అంబేద్కర్ జయంతి డాక్టర్ బి. ఆర్. అంబేద్కర్ గారి పుట్టినరోజు. అందరూ ఆయనను ప్రేమగా బాబాసాహెబ్ అని పిలుస్తారు.
+  hi: अंबेडकर जयंती डॉ. बी. आर. अंबेडकर का जन्मदिन है। लोग उन्हें प्यार से बाबासाहेब कहते हैं।
+SAY l1-when
+  en: It comes every year on 14 April. Babasaheb was born on 14 April, long, long ago, in 1891.
+  te: ఇది ప్రతి ఏడాది ఏప్రిల్ 14న వస్తుంది. బాబాసాహెబ్ చాలా చాలా కాలం క్రితం, 1891లో ఏప్రిల్ 14న పుట్టారు.
+  hi: यह हर साल 14 अप्रैल को आती है। बाबासाहेब बहुत-बहुत पहले, 1891 में 14 अप्रैल को पैदा हुए थे।
+SAY l1-why
+  en: Babasaheb studied very hard and became a great lawyer. He led the writing of our Constitution, the big book of rules for India.
+  te: బాబాసాహెబ్ ఎంతో కష్టపడి చదివి గొప్ప లాయర్ అయ్యారు. మన దేశ నియమాల పెద్ద పుస్తకం, మన రాజ్యాంగం రాయడంలో ఆయనే ముందుండి నడిపించారు.
+  hi: बाबासाहेब ने बहुत मेहनत से पढ़ाई की और एक बड़े वकील बने। उन्होंने हमारा संविधान लिखने में अगुवाई की, जो भारत के नियमों की बड़ी किताब है।
+SAY l1-equal
+  en: He worked so that every person is treated equally, and every child can go to school. This is called equality.
+  te: ప్రతి మనిషినీ సమానంగా చూడాలని, ప్రతి పిల్లా బడికి వెళ్ళాలని ఆయన పని చేశారు. దీన్నే సమానత్వం అంటారు.
+  hi: उन्होंने काम किया ताकि हर इंसान के साथ बराबरी का बर्ताव हो, और हर बच्चा स्कूल जा सके। इसे समानता कहते हैं।
+ITEM ambedkar-portrait
+  image: ambedkar-portrait
+  en: This is Dr B. R. Ambedkar, with his round glasses. People lovingly call him Babasaheb.
+  te: ఈయన డాక్టర్ బి. ఆర్. అంబేద్కర్, గుండ్రటి కళ్ళద్దాలతో. అందరూ ప్రేమగా బాబాసాహెబ్ అంటారు.
+  hi: ये डॉ. बी. आर. अंबेडकर हैं, गोल चश्मे वाले। लोग उन्हें प्यार से बाबासाहेब कहते हैं।
+  accept-en: babasaheb, baba saheb, ambedkar, dr ambedkar, bhimrao, bhim
+  accept-te: బాబాసాహెబ్, అంబేద్కర్, అంబేడ్కర్, భీమ్‌రావ్, babasaheb, ambedkar
+  accept-hi: बाबासाहेब, बाबा साहेब, अंबेडकर, आंबेडकर, भीमराव, babasaheb, ambedkar
+ITEM book
+  image: book
+  en: This is a book. Babasaheb loved books. He read every day!
+  te: ఇది పుస్తకం. బాబాసాహెబ్‌కి పుస్తకాలంటే చాలా ఇష్టం. రోజూ చదివేవారు!
+  hi: यह किताब है। बाबासाहेब को किताबें बहुत पसंद थीं। वे हर दिन पढ़ते थे!
+  accept-en: book, books, story book
+  accept-te: పుస్తకం, పుస్తకాలు, బుక్, pustakam, book
+  accept-hi: किताब, किताबें, पुस्तक, kitab, book
+ITEM ambedkar-books
+  image: ambedkar-books
+  en: Babasaheb had a big room full of books, shelf after shelf. Books were his best friends.
+  te: బాబాసాహెబ్ దగ్గర గది నిండా పుస్తకాలు ఉండేవి, అర మీద అర. పుస్తకాలే ఆయనకి మంచి స్నేహితులు.
+  hi: बाबासाहेब के पास किताबों से भरा एक बड़ा कमरा था, अलमारी पर अलमारी। किताबें उनकी सबसे अच्छी दोस्त थीं।
+  accept-en: books, library, bookshelf, shelf, book
+  accept-te: పుస్తకాలు, గ్రంథాలయం, లైబ్రరీ, అలమర, pustakalu, library
+  accept-hi: किताबें, पुस्तकालय, लाइब्रेरी, अलमारी, kitaben, library
+ITEM school-class
+  image: school-class
+  en: This is a classroom. Babasaheb wanted every child to learn at school.
+  te: ఇది తరగతి గది. ప్రతి పిల్లా బడిలో నేర్చుకోవాలని బాబాసాహెబ్ కోరుకున్నారు.
+  hi: यह कक्षा है। बाबासाहेब चाहते थे कि हर बच्चा स्कूल में पढ़े।
+  accept-en: school, class, classroom, children, teacher
+  accept-te: బడి, స్కూల్, తరగతి, పిల్లలు, badi, school
+  accept-hi: स्कूल, कक्षा, क्लास, बच्चे, school, kaksha
+ITEM constitution-book
+  image: constitution-book
+  en: This is our Constitution, the big book of rules for India. Babasaheb led the people who wrote it.
+  te: ఇది మన రాజ్యాంగం, మన దేశ నియమాల పెద్ద పుస్తకం. దాన్ని రాసిన వాళ్ళని బాబాసాహెబ్ ముందుండి నడిపించారు.
+  hi: यह हमारा संविधान है, भारत के नियमों की बड़ी किताब। इसे लिखने वालों की अगुवाई बाबासाहेब ने की।
+  accept-en: constitution, the constitution, samvidhan, book, big book
+  accept-te: రాజ్యాంగం, పుస్తకం, rajyangam, constitution
+  accept-hi: संविधान, किताब, samvidhan, constitution
+ITEM ambedkar-statue-garland
+  image: ambedkar-statue-garland
+  en: This is a statue of Babasaheb holding a book. On 14 April, people put a flower garland on it.
+  te: ఇది పుస్తకం పట్టుకున్న బాబాసాహెబ్ విగ్రహం. ఏప్రిల్ 14న దీనికి పూలమాల వేస్తారు.
+  hi: यह किताब पकड़े बाबासाहेब की मूर्ति है। 14 अप्रैल को लोग इस पर फूलों की माला चढ़ाते हैं।
+  accept-en: statue, garland, babasaheb, ambedkar, flowers, flower garland
+  accept-te: విగ్రహం, పూలమాల, మాల, బాబాసాహెబ్, vigraham, mala
+  accept-hi: मूर्ति, प्रतिमा, माला, बाबासाहेब, murti, mala
+ITEM ambedkar-jayanti-rally
+  image: ambedkar-jayanti-rally
+  en: People walk together with blue flags and his picture. They say, "Jai Bhim!"
+  te: నీలి జెండాలు, ఆయన బొమ్మ పట్టుకుని అందరూ కలిసి నడుస్తారు. "జై భీమ్!" అంటారు.
+  hi: लोग नीले झंडे और उनकी तस्वीर लेकर साथ-साथ चलते हैं। वे कहते हैं, "जय भीम!"
+  accept-en: rally, flags, blue flags, people, jai bhim, walking
+  accept-te: ర్యాలీ, జెండాలు, నీలి జెండా, జై భీమ్, rally, jai bhim
+  accept-hi: रैली, झंडे, नीला झंडा, जय भीम, rally, jai bhim
+ASK l1-name [name-it]
+  image: book
+  en: What is this? Babasaheb loved to read it every day.
+  te: ఇది ఏమిటి? బాబాసాహెబ్ రోజూ దీన్ని చదవడానికి ఇష్టపడేవారు.
+  hi: यह क्या है? बाबासाहेब इसे हर दिन पढ़ना पसंद करते थे।
+  answer: book
+ASK l1-which [which-one]
+  en: Which one is the big book of rules for India? Show me!
+  te: మన దేశ నియమాల పెద్ద పుస్తకం ఏది? చూపించు!
+  hi: भारत के नियमों की बड़ी किताब कौन-सी है? दिखाओ!
+  answer: constitution-book
+  options: school-class, constitution-book, ambedkar-jayanti-rally
+ASK l1-tos [true-or-silly]
+  en: Babasaheb wanted only some children to go to school. True, or silly?
+  te: కొంత మంది పిల్లలే బడికి వెళ్ళాలని బాబాసాహెబ్ కోరుకున్నారు. నిజమా, లేక సిల్లీనా?
+  hi: बाबासाहेब चाहते थे कि सिर्फ़ कुछ बच्चे ही स्कूल जाएँ। सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 02: What we do on Ambedkar Jayanti ==
+SAY l2-garland
+  en: On Ambedkar Jayanti, people put flower garlands on Babasaheb's statue and say thank you.
+  te: అంబేద్కర్ జయంతి రోజు బాబాసాహెబ్ విగ్రహానికి పూలమాలలు వేసి, కృతజ్ఞతలు చెబుతారు.
+  hi: अंबेडकर जयंती पर लोग बाबासाहेब की मूर्ति पर फूलों की माला चढ़ाते हैं और धन्यवाद कहते हैं।
+SAY l2-read
+  en: Many people read a book that day, or read a page from our Constitution. Babasaheb would love that!
+  te: ఆ రోజు చాలా మంది ఒక పుస్తకం చదువుతారు, లేదా మన రాజ్యాంగంలో ఒక పేజీ చదువుతారు. బాబాసాహెబ్‌కి అది చాలా ఇష్టం!
+  hi: उस दिन बहुत लोग कोई किताब पढ़ते हैं, या हमारे संविधान का एक पन्ना पढ़ते हैं। बाबासाहेब को यह बहुत अच्छा लगता!
+SAY l2-rally
+  en: In towns and villages, people walk in rallies with blue flags, music and big smiles.
+  te: ఊళ్ళలో, పట్టణాల్లో నీలి జెండాలు, పాటలు, పెద్ద నవ్వులతో ర్యాలీగా నడుస్తారు.
+  hi: शहरों और गाँवों में लोग नीले झंडों, गानों और बड़ी मुस्कान के साथ रैली में चलते हैं।
+SAY l2-equal
+  en: It is a day for equality. We play fair, we share, and we let everyone join in.
+  te: ఇది సమానత్వం రోజు. న్యాయంగా ఆడుకుంటాం, పంచుకుంటాం, అందరినీ ఆటలో కలుపుకుంటాం.
+  hi: यह समानता का दिन है। हम ईमानदारी से खेलते हैं, बाँटते हैं, और सबको साथ में खेलने देते हैं।
+SAY l2-learn
+  en: Children remember Babasaheb by learning something new: a word, a story, a sum.
+  te: పిల్లలు ఏదైనా కొత్తది నేర్చుకుని బాబాసాహెబ్‌ని గుర్తు చేసుకుంటారు: ఒక మాట, ఒక కథ, ఒక లెక్క.
+  hi: बच्चे कुछ नया सीखकर बाबासाहेब को याद करते हैं: एक शब्द, एक कहानी, एक सवाल।
+ASK l2-talk [talk-time]
+  en: What do you love to learn about most? Tell me!
+  te: నీకు దేని గురించి నేర్చుకోవడం ఎక్కువ ఇష్టం? చెప్పు!
+  hi: तुम्हें किस चीज़ के बारे में सीखना सबसे अच्छा लगता है? बताओ!
+  ideas: animals, stars, numbers, stories, letters, drawing, plants; any answer is a good answer; ask what new thing they learned this week
+ASK l2-tos [true-or-silly]
+  en: When friends play, we let everyone join in. True, or silly?
+  te: స్నేహితులు ఆడుకునేటప్పుడు అందరినీ ఆటలో కలుపుకుంటాం. నిజమా, లేక సిల్లీనా?
+  hi: जब दोस्त खेलते हैं, तो हम सबको साथ खेलने देते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== STORY: fest-ambedkar-bhim ==
+TITLE-EN: Little Bhim loves to learn
+TITLE-TE: చదువంటే ఇష్టమున్న చిన్నారి భీమ్
+TITLE-HI: पढ़ाई से प्यार करने वाला नन्हा भीम
+AGES: 5-8
+VALUE: love of learning; never giving up; fairness for everyone
+SOURCE: the childhood of Dr B. R. Ambedkar as told in his biographies (e.g. Dhananjay Keer) and his own notes "Waiting for a Visa", retold simply and gently
+PAGE 01
+  image: fest-ambedkar-bhim-p01
+  en: Long ago, on 14 April 1891, a baby boy was born. His name was Bhimrao, and his family called him Bhim.
+  te: చాలా కాలం క్రితం, 1891 ఏప్రిల్ 14న ఒక బాబు పుట్టాడు. అతని పేరు భీమ్‌రావ్. ఇంట్లో అందరూ భీమ్ అని పిలిచేవారు.
+  hi: बहुत पहले, 14 अप्रैल 1891 को एक बच्चे का जन्म हुआ। उसका नाम भीमराव था, और घर में सब उसे भीम बुलाते थे।
+PAGE 02
+  image: fest-ambedkar-bhim-p02
+  en: Little Bhim loved to ask questions. "Why is the sky blue? How do numbers work?" He wanted to learn everything.
+  te: చిన్నారి భీమ్‌కి ప్రశ్నలు అడగడం చాలా ఇష్టం. "ఆకాశం నీలంగా ఎందుకుంది? అంకెలు ఎలా పని చేస్తాయి?" అన్నీ నేర్చుకోవాలనుకున్నాడు.
+  hi: नन्हे भीम को सवाल पूछना बहुत पसंद था। "आसमान नीला क्यों है? गिनती कैसे होती है?" वह सब कुछ सीखना चाहता था।
+PAGE 03
+  image: fest-ambedkar-bhim-p03
+  en: In those days, some people were treated unfairly. At school, some children did not let Bhim sit with them. He sat by himself on a little mat he brought from home.
+  te: ఆ రోజుల్లో కొంత మందిని అన్యాయంగా చూసేవారు. బడిలో కొందరు పిల్లలు భీమ్‌ని తమ పక్కన కూర్చోనివ్వలేదు. ఇంటి నుండి తెచ్చుకున్న చిన్న చాప మీద అతను ఒక్కడే కూర్చునేవాడు.
+  hi: उन दिनों कुछ लोगों के साथ नाइंसाफ़ी होती थी। स्कूल में कुछ बच्चे भीम को अपने साथ बैठने नहीं देते थे। वह घर से लाई एक छोटी चटाई पर अकेला बैठता था।
+PAGE 04
+  image: fest-ambedkar-bhim-p04
+  en: Bhim felt sad. But he said to himself, "I will keep learning." He listened carefully and wrote neatly on his slate.
+  te: భీమ్‌కి బాధ కలిగింది. కానీ "నేను నేర్చుకుంటూనే ఉంటాను" అని తనకు తానే చెప్పుకున్నాడు. శ్రద్ధగా విన్నాడు, పలక మీద చక్కగా రాశాడు.
+  hi: भीम उदास हुआ। पर उसने खुद से कहा, "मैं सीखता रहूँगा।" उसने ध्यान से सुना और अपनी स्लेट पर साफ़-साफ़ लिखा।
+PAGE 05
+  image: fest-ambedkar-bhim-p05
+  en: A kind teacher saw how hard Bhim worked, and cheered him on. Bhim read books every day, even late at night. Books became his best friends.
+  te: భీమ్ ఎంత కష్టపడుతున్నాడో ఒక మంచి మాస్టారు చూసి, ప్రోత్సహించారు. భీమ్ రోజూ, రాత్రి పొద్దుపోయే దాకా కూడా పుస్తకాలు చదివేవాడు. పుస్తకాలే అతనికి మంచి స్నేహితులు అయ్యాయి.
+  hi: एक दयालु गुरुजी ने देखा कि भीम कितनी मेहनत करता है, और उसका हौसला बढ़ाया। भीम हर दिन, देर रात तक भी, किताबें पढ़ता। किताबें उसकी सबसे अच्छी दोस्त बन गईं।
+PAGE 06
+  image: fest-ambedkar-bhim-p06
+  en: Bhim grew up and studied at big colleges far away, in America and England. He became a great lawyer. People called him Babasaheb.
+  te: పెద్దయ్యాక భీమ్‌రావ్ దూర దేశాలైన అమెరికా, ఇంగ్లండ్‌లోని పెద్ద కాలేజీల్లో చదివారు. గొప్ప లాయర్ అయ్యారు. అందరూ ఆయనను బాబాసాహెబ్ అని పిలిచారు.
+  hi: बड़े होकर भीमराव दूर अमेरिका और इंग्लैंड के बड़े कॉलेजों में पढ़े। वे एक महान वकील बने। लोग उन्हें बाबासाहेब कहने लगे।
+PAGE 07
+  image: fest-ambedkar-bhim-p07
+  en: Babasaheb helped make rules for India that treat everyone equally, so that every child can go to school. On 14 April, we say, "Thank you, Babasaheb!"
+  te: ప్రతి పిల్లా బడికి వెళ్ళేలా, అందరినీ సమానంగా చూసే నియమాలు తయారు చేయడంలో బాబాసాహెబ్ సాయం చేశారు. ఏప్రిల్ 14న మనం "ధన్యవాదాలు, బాబాసాహెబ్!" అంటాం.
+  hi: बाबासाहेब ने भारत के लिए ऐसे नियम बनाने में मदद की जो सबको बराबर मानें, ताकि हर बच्चा स्कूल जा सके। 14 अप्रैल को हम कहते हैं, "धन्यवाद, बाबासाहेब!"
+ASK bh-friends [story-ask]
+  en: What were Bhim's best friends?
+  te: భీమ్‌కి మంచి స్నేహితులు ఏమిటి?
+  hi: भीम की सबसे अच्छी दोस्त क्या थीं?
+  answer: books
+  accept-en: books, book, reading
+  accept-te: పుస్తకాలు, పుస్తకం, pustakalu, books
+  accept-hi: किताबें, किताब, पुस्तक, kitaben, books
+ASK bh-grew [story-ask]
+  en: What did Bhim become when he grew up?
+  te: పెద్దయ్యాక భీమ్ ఏమయ్యారు?
+  hi: बड़े होकर भीम क्या बने?
+  answer: lawyer
+  accept-en: lawyer, a lawyer, great lawyer, barrister, babasaheb
+  accept-te: లాయర్, వకీలు, న్యాయవాది, బాబాసాహెబ్, lawyer
+  accept-hi: वकील, बाबासाहेब, vakil, lawyer
+ASK bh-why [story-why]
+  en: Some children did not let Bhim sit with them, but he kept learning. Why do you think he did not give up?
+  te: కొందరు పిల్లలు భీమ్‌ని పక్కన కూర్చోనివ్వలేదు, అయినా అతను నేర్చుకుంటూనే ఉన్నాడు. అతను ఎందుకు ఆపలేదని నువ్వు అనుకుంటున్నావు?
+  hi: कुछ बच्चे भीम को साथ बैठने नहीं देते थे, फिर भी वह सीखता रहा। तुम्हें क्या लगता है, उसने हार क्यों नहीं मानी?
+  ideas: he loved learning; he knew learning makes us strong; he wanted to help others; his family and teacher cheered him on; books made him happy; he was brave
+CHILD-ASKS bh-q-sit
+  q-en: Why did they not let Bhim sit with them?
+  q-te: భీమ్‌ని వాళ్ళ పక్కన ఎందుకు కూర్చోనివ్వలేదు?
+  q-hi: भीम को साथ क्यों नहीं बैठने दिया?
+  a-en: In those days, some people were treated unfairly because of the family they were born into. That was not fair at all. Babasaheb worked his whole life so that everyone is treated equally.
+  a-te: ఆ రోజుల్లో, పుట్టిన కుటుంబాన్ని బట్టి కొందరిని అన్యాయంగా చూసేవారు. అది అస్సలు న్యాయం కాదు. అందరినీ సమానంగా చూడాలని బాబాసాహెబ్ జీవితమంతా పని చేశారు.
+  a-hi: उन दिनों कुछ लोगों के साथ, उनके परिवार की वजह से, नाइंसाफ़ी होती थी। यह बिल्कुल ठीक नहीं था। बाबासाहेब ने पूरी ज़िंदगी काम किया ताकि सबके साथ बराबरी हो।
+CHILD-ASKS bh-q-garland
+  q-en: Why do people put flowers on his statue?
+  q-te: ఆయన విగ్రహానికి పూలమాల ఎందుకు వేస్తారు?
+  q-hi: उनकी मूर्ति पर फूल क्यों चढ़ाते हैं?
+  a-en: To say thank you. Babasaheb helped make India fairer for everyone. Flowers are a loving way to remember him.
+  a-te: ధన్యవాదాలు చెప్పడానికి. మన దేశం అందరికీ న్యాయంగా ఉండేలా బాబాసాహెబ్ సాయం చేశారు. పూలతో ఆయనను ప్రేమగా గుర్తు చేసుకుంటాం.
+  a-hi: धन्यवाद कहने के लिए। बाबासाहेब ने भारत को सबके लिए ज़्यादा न्यायपूर्ण बनाने में मदद की। फूलों से हम उन्हें प्यार से याद करते हैं।
+CHILD-ASKS bh-q-left-out
+  q-en: What do I do if someone is left out of a game?
+  q-te: ఎవరినైనా ఆటలో కలుపుకోకపోతే నేనేం చేయాలి?
+  q-hi: अगर किसी को खेल में न लें, तो मैं क्या करूँ?
+  a-en: Say, "Come, play with us!" and make space for them. Tell a grown-up too. Being fair and kind to everyone is what Babasaheb wanted.
+  a-te: "రా, మాతో ఆడుకో!" అని చెప్పు, వాళ్ళకి చోటు ఇవ్వు. పెద్దవాళ్ళకి కూడా చెప్పు. అందరితో న్యాయంగా, దయగా ఉండటమే బాబాసాహెబ్ కోరుకున్నది.
+  a-hi: कहो, "आओ, हमारे साथ खेलो!" और उनके लिए जगह बनाओ। किसी बड़े को भी बताओ। सबके साथ न्याय और दया, यही बाबासाहेब चाहते थे।
+CONTEXT:
+Bhimrao Ambedkar was born on 14 April 1891; his family called him Bhim. As a little boy he loved asking questions and wanted to learn everything. In those days some people were treated unfairly because of the family they were born into: at school some children would not let Bhim sit with them, and he sat apart on a small mat he brought from home. He felt sad but kept learning, listening carefully and writing neatly on his slate. A kind teacher encouraged him, and he read books every day, even late at night; books became his best friends. He grew up, studied at colleges in America and England, became a great lawyer and was called Babasaheb. He helped make rules for India that treat everyone equally, so every child can go to school, and on 14 April we say thank you to him. The value is love of learning, not giving up, and fairness for everyone. Words to use: learn, books, questions, unfair, fair, equal, kind teacher, lawyer, Babasaheb. Topics to avoid: names of castes or groups; insults, water and touching incidents in detail; anger at any group of people today; politics; the writing of the Constitution (that story is in festival-republic-day). If a child asks why, say only that it was not fair and Babasaheb worked to change it.
+changed: the real childhood hardships were more painful (separate seating on a gunny sack, not being allowed to drink water from the common tap, being refused rides and lodging); here only sitting apart on a mat is told, and the cause is given only as "some people were treated unfairly". The kind teacher is a simple composite of the teachers who encouraged him.
+
+== REVIEW: Ambedkar Jayanti ==
+ASK r-name [name-it]
+  image: ambedkar-portrait
+  en: Who is this? People lovingly call him by a special name.
+  te: ఈయన ఎవరు? అందరూ ఆయనను ప్రేమగా ఒక ప్రత్యేక పేరుతో పిలుస్తారు.
+  hi: ये कौन हैं? लोग इन्हें प्यार से एक खास नाम से बुलाते हैं।
+  answer: babasaheb
+ASK r-which [which-one]
+  en: Which one is the statue with a flower garland? Show me!
+  te: పూలమాల వేసిన విగ్రహం ఏది? చూపించు!
+  hi: फूलों की माला वाली मूर्ति कौन-सी है? दिखाओ!
+  answer: ambedkar-statue-garland
+  options: book, ambedkar-statue-garland, school-class
+ASK r-tos [true-or-silly]
+  en: Babasaheb loved books and studied very hard. True, or silly?
+  te: బాబాసాహెబ్‌కి పుస్తకాలంటే ఇష్టం, ఎంతో కష్టపడి చదివారు. నిజమా, లేక సిల్లీనా?
+  hi: बाबासाहेब को किताबें पसंद थीं और उन्होंने बहुत मेहनत से पढ़ाई की। सच है या सिल्ली बात?
+  answer: true
+ASK r-talk [talk-time]
+  en: What book would you like to read on Ambedkar Jayanti? Tell me!
+  te: అంబేద్కర్ జయంతి రోజు నువ్వు ఏ పుస్తకం చదవాలనుకుంటున్నావు? చెప్పు!
+  hi: अंबेडकर जयंती पर तुम्हें कौन-सी किताब पढ़ना अच्छा लगेगा? बताओ!
+  ideas: a story book, a picture book, a book about animals, stars or great people, a page of the Constitution with a grown-up; any book is a good answer; ask why they chose it
