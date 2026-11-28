@@ -1,0 +1,31 @@
+# Assets for festival-muharram. Format: ../README.txt
+
+IMAGE crescent-moon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a thin curved crescent new moon low in a deep blue evening sky just after sunset, a few rooftops below, calm and pretty (real photo: free-licence site, note the source)
+
+IMAGE sabeel-stall
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a simple roadside stall in an Indian town with a cloth canopy, big steel water containers and rows of glasses of water and pink sherbet, a smiling volunteer handing a glass to a thirsty passer-by, calm daytime street; no processions, no holy figures, no holy writing in close-up (real photo: free-licence site with clear consent, note the source)
+
+IMAGE sherbet-glass
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one glass of cool pink rose sherbet with a few drops on the glass, plain light background
+
+IMAGE water
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a glass of clear water
+
+IMAGE mosque
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the outside of an Indian mosque with white domes and two tall minarets in morning light, a few people in clean clothes walking towards it; no people shown praying, no writing or holy text in close-up (real photo: free-licence site, note the source)

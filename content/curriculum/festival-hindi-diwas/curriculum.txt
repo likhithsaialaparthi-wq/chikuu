@@ -1,0 +1,143 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-hindi-diwas
+TITLE-EN: Hindi Diwas, a day to enjoy Hindi
+TITLE-TE: హిందీ దివస్, హిందీ భాషని ఆనందించే రోజు
+TITLE-HI: हिंदी दिवस, हिंदी भाषा का आनंद लेने का दिन
+AGES: 3-8
+AREA: festivals
+MONTHS: sep
+DAY: fri
+TRADITION: all
+REGION: all
+GOAL: The child can say that Hindi Diwas is on 14 September, recognise a few Hindi letters, enjoy a Hindi word or poem, and say that every Indian language, Telugu, Kannada, Hindi and all the others, is equally ours.
+ACTIVITIES: name-it which-one true-or-silly talk-time
+TEACHER NOTES:
+  - When: Hindi Diwas is on 14 September every year. The date does not move. (World Hindi Day, Vishwa Hindi Diwas, on 10 January is a different day.)
+  - On 14 September 1949 the Constituent Assembly agreed that Hindi, written in the Devanagari script, would be an official language of the Union of India (Article 343). English also continues as an official language. Hindi Diwas was first kept in 1953.
+  - Hindi is an official language, not "the national language"; India has no single national language. The Constitution lists 22 languages in its Eighth Schedule.
+  - The heart of this folder is respect: Hindi is a lovely language, and so are Telugu, Kannada, Tamil, Urdu, Bengali and every other language a child speaks at home. Never rank languages or tease a child about accent or mother tongue.
+  - Schools often hold Hindi poem recitals, story readings and handwriting games in the week around 14 September.
+  - Ages 3-4: Lesson 01 items and the talk-time. Ages 5-8: everything.
+
+== LESSON 00: Hindi Diwas is coming ==
+SAY intro
+  en: A special day for a language is coming! Hindi Diwas is the day we enjoy Hindi words, poems and stories. Let's learn about it!
+  te: ఒక భాష కోసం ప్రత్యేకమైన రోజు వస్తోంది! హిందీ దివస్ రోజు హిందీ మాటలు, పద్యాలు, కథలు ఆనందిస్తాం. దాని గురించి తెలుసుకుందాం!
+  hi: एक भाषा का खास दिन आने वाला है! हिंदी दिवस पर हम हिंदी के शब्दों, कविताओं और कहानियों का आनंद लेते हैं। चलो, इसके बारे में जानें!
+KIND cheer
+  en: Wonderful! You said it so well!
+  te: అద్భుతం! చాలా బాగా చెప్పావు!
+  hi: वाह! तुमने बहुत अच्छा बताया!
+KIND retry
+  en: Good try! Let's look at the picture again together.
+  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+
+== LESSON 01: What is Hindi Diwas? ==
+SAY l1-what
+  en: Hindi Diwas is on 14 September every year. Diwas means day, so it is Hindi Day!
+  te: హిందీ దివస్ ప్రతి ఏడాది సెప్టెంబర్ 14న వస్తుంది. దివస్ అంటే రోజు, అంటే ఇది హిందీ రోజు!
+  hi: हिंदी दिवस हर साल 14 सितंबर को मनाया जाता है। दिवस का मतलब है दिन, यानी यह हिंदी का दिन है!
+SAY l1-why
+  en: On 14 September 1949, the leaders of India agreed that Hindi, written in Devanagari letters, would be an official language of our country.
+  te: 1949 సెప్టెంబర్ 14న, మన దేశ నాయకులు దేవనాగరి అక్షరాల్లో రాసే హిందీని మన దేశానికి ఒక అధికార భాషగా ఒప్పుకున్నారు.
+  hi: 14 सितंबर 1949 को भारत के नेताओं ने तय किया कि देवनागरी लिपि में लिखी हिंदी हमारे देश की एक राजभाषा होगी।
+SAY l1-all
+  en: India has many, many languages: Telugu, Kannada, Hindi, Tamil, Urdu, Bengali and more. Every one of them is ours, and every one is beautiful.
+  te: మన దేశంలో ఎన్నో భాషలు ఉన్నాయి: తెలుగు, కన్నడ, హిందీ, తమిళం, ఉర్దూ, బెంగాలీ, ఇంకా ఎన్నో. అవన్నీ మనవే, అన్నీ అందమైనవే.
+  hi: भारत में बहुत-सी भाषाएँ हैं: तेलुगु, कन्नड़, हिंदी, तमिल, उर्दू, बांग्ला और भी बहुत। ये सब हमारी हैं, और सब सुंदर हैं।
+ITEM hindi-letters
+  image: hindi-letters
+  en: These are Hindi letters, written in Devanagari. See the line on top of each letter?
+  te: ఇవి దేవనాగరిలో రాసిన హిందీ అక్షరాలు. ప్రతి అక్షరం పైన ఒక గీత ఉంది, చూశావా?
+  hi: ये देवनागरी में लिखे हिंदी के अक्षर हैं: अ, आ, इ, ई। हर अक्षर के ऊपर एक लकीर है, देखी?
+  accept-en: hindi letters, hindi, devanagari, letters, alphabet
+  accept-te: హిందీ అక్షరాలు, హిందీ, దేవనాగరి, అక్షరాలు, hindi
+  accept-hi: हिंदी अक्षर, हिंदी, देवनागरी, अक्षर, वर्णमाला, hindi
+ITEM telugu-letters
+  image: telugu-letters
+  en: These are Telugu letters, round and curly. Telugu is a sweet language of India too!
+  te: ఇవి తెలుగు అక్షరాలు: అ, ఆ, ఇ, ఈ. తెలుగు కూడా మన దేశపు తియ్యని భాష!
+  hi: ये तेलुगु के अक्षर हैं, गोल-गोल और सुंदर। तेलुगु भी भारत की एक मीठी भाषा है!
+  accept-en: telugu letters, telugu, letters, alphabet
+  accept-te: తెలుగు అక్షరాలు, తెలుగు, అక్షరాలు, telugu
+  accept-hi: तेलुगु अक्षर, तेलुगु, अक्षर, telugu
+ITEM book
+  image: book
+  en: This is a book. On Hindi Diwas, children read Hindi stories and poems from books like this.
+  te: ఇది పుస్తకం. హిందీ దివస్ రోజు పిల్లలు ఇలాంటి పుస్తకాల్లో హిందీ కథలు, పద్యాలు చదువుతారు.
+  hi: यह किताब है। हिंदी दिवस पर बच्चे ऐसी किताबों से हिंदी की कहानियाँ और कविताएँ पढ़ते हैं।
+  accept-en: book, storybook, picture book, books
+  accept-te: పుస్తకం, పుస్తకాలు, కథల పుస్తకం, book
+  accept-hi: किताब, पुस्तक, कहानी की किताब, book
+ITEM child-reciting-poem
+  image: child-reciting-poem
+  en: Look! A girl is saying a Hindi poem in front of her class, and everyone is clapping.
+  te: చూడు! ఒక అమ్మాయి తన క్లాసు ముందు హిందీ పద్యం చెబుతోంది, అందరూ చప్పట్లు కొడుతున్నారు.
+  hi: देखो! एक लड़की अपनी कक्षा के सामने हिंदी कविता सुना रही है, और सब ताली बजा रहे हैं।
+  accept-en: poem, saying a poem, reciting, girl, singing, class
+  accept-te: పద్యం, కవిత, పాట, అమ్మాయి, క్లాసు, poem
+  accept-hi: कविता, कविता पाठ, गाना, लड़की, कक्षा, poem
+ITEM india-map
+  image: india-map
+  en: This is the map of India. In every part of our country, people speak different languages, and all of them are ours.
+  te: ఇది మన దేశం పటం. మన దేశంలో ఒక్కో చోట ఒక్కో భాష మాట్లాడతారు, అవన్నీ మనవే.
+  hi: यह भारत का नक्शा है। हमारे देश के हर हिस्से में लोग अलग-अलग भाषाएँ बोलते हैं, और ये सब हमारी हैं।
+  accept-en: map, india, map of india, india map
+  accept-te: పటం, భారతదేశం, మ్యాప్, మన దేశం, india
+  accept-hi: नक्शा, भारत, भारत का नक्शा, मानचित्र, india
+ASK l1-name [name-it]
+  image: hindi-letters
+  en: What are these? Each one has a line on top.
+  te: ఇవి ఏమిటి? ప్రతి దాని పైన ఒక గీత ఉంది.
+  hi: ये क्या हैं? हर एक के ऊपर एक लकीर है।
+  answer: hindi-letters
+ASK l1-which [which-one]
+  en: Which one shows Telugu letters? Show me!
+  te: తెలుగు అక్షరాలు ఉన్న బొమ్మ ఏది? చూపించు!
+  hi: किस तस्वीर में तेलुगु अक्षर हैं? दिखाओ!
+  answer: telugu-letters
+  options: hindi-letters, telugu-letters, book
+
+== LESSON 02: What we do ==
+SAY l2-poems
+  en: On Hindi Diwas, schools have Hindi poems, songs and stories. Children stand up and say a short poem, and everyone claps.
+  te: హిందీ దివస్ రోజు బడుల్లో హిందీ పద్యాలు, పాటలు, కథలు ఉంటాయి. పిల్లలు లేచి నిలబడి చిన్న పద్యం చెబుతారు, అందరూ చప్పట్లు కొడతారు.
+  hi: हिंदी दिवस पर स्कूलों में हिंदी कविताएँ, गीत और कहानियाँ होती हैं। बच्चे खड़े होकर छोटी-सी कविता सुनाते हैं, और सब ताली बजाते हैं।
+SAY l2-words
+  en: Let's say some Hindi words: paani means water, phool means flower, and dost means friend!
+  te: కొన్ని హిందీ మాటలు చెబుదాం: పానీ అంటే నీళ్ళు, ఫూల్ అంటే పువ్వు, దోస్త్ అంటే స్నేహితుడు!
+  hi: चलो, कुछ हिंदी शब्द बोलें: पानी, फूल, और दोस्त! हम पानी पीते हैं, फूल सूँघते हैं, और दोस्त के साथ खेलते हैं।
+SAY l2-every
+  en: Many children speak two or three languages. Each language is a gift. Today we enjoy Hindi, and we love Telugu, Kannada and every language just as much.
+  te: చాలా మంది పిల్లలు రెండు మూడు భాషలు మాట్లాడతారు. ప్రతి భాష ఒక బహుమతి. ఈ రోజు హిందీని ఆనందిస్తాం, తెలుగు, కన్నడ, ఇంకా అన్ని భాషలనీ అంతే ప్రేమిస్తాం.
+  hi: बहुत-से बच्चे दो-तीन भाषाएँ बोलते हैं। हर भाषा एक तोहफ़ा है। आज हम हिंदी का आनंद लेते हैं, और तेलुगु, कन्नड़ और हर भाषा से उतना ही प्यार करते हैं।
+ASK l2-talk [talk-time]
+  en: Which languages do you know? Say one word in each! Tell me!
+  te: నీకు ఏ ఏ భాషలు వచ్చు? ఒక్కో భాషలో ఒక మాట చెప్పు!
+  hi: तुम्हें कौन-कौन-सी भाषाएँ आती हैं? हर भाषा में एक शब्द बोलो! बताओ!
+  ideas: Telugu, Hindi, English, Kannada, Tamil, Urdu or any home language; words like amma, water, hello, thank you; a child who knows one language is just as welcome; every answer is a good answer
+ASK l2-tos [true-or-silly]
+  en: Hindi Diwas is on 14 September. True, or silly?
+  te: హిందీ దివస్ సెప్టెంబర్ 14న వస్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: हिंदी दिवस 14 सितंबर को होता है। सच है या सिल्ली बात?
+  answer: true
+
+== REVIEW: Hindi Diwas ==
+ASK r-name [name-it]
+  image: book
+  en: What is this? We read stories and poems in it.
+  te: ఇది ఏమిటి? దీనిలో కథలు, పద్యాలు చదువుతాం.
+  hi: यह क्या है? इसमें हम कहानियाँ और कविताएँ पढ़ते हैं।
+  answer: book
+ASK r-which [which-one]
+  en: Which one shows a child saying a poem? Show me!
+  te: పద్యం చెబుతున్న పిల్ల బొమ్మ ఏది? చూపించు!
+  hi: किस तस्वीर में बच्ची कविता सुना रही है? दिखाओ!
+  answer: child-reciting-poem
+  options: india-map, child-reciting-poem, hindi-letters
+ASK r-tos [true-or-silly]
+  en: Only one language in India is ours. True, or silly?
+  te: మన దేశంలో ఒక్క భాష మాత్రమే మనది. నిజమా, లేక సిల్లీనా?
+  hi: भारत में सिर्फ़ एक ही भाषा हमारी है। सच है या सिल्ली बात?
+  answer: silly

@@ -1,0 +1,245 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-guru-purnima
+TITLE-EN: Guru Purnima, the full moon day to thank our teachers
+TITLE-TE: గురు పౌర్ణమి, గురువులకి కృతజ్ఞతలు చెప్పే పున్నమి రోజు
+TITLE-HI: गुरु पूर्णिमा, अपने गुरुओं को धन्यवाद कहने वाली पूनम
+AGES: 3-8
+AREA: festivals
+MONTHS: jun jul
+DAY: fri
+TRADITION: hindu buddhist jain
+REGION: all
+GOAL: The child can say that Guru Purnima is a full moon day to thank teachers and gurus, name Vyasa as the great guru whose day it is, tell that the Buddha gave his first teaching on this full moon, and think of ways to thank teachers, parents and elders.
+ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Guru Purnima is on the full moon (Purnima) of the month of Ashadha, usually in late June or July. The date moves every year; check the calendar.
+  - It is also called Vyasa Purnima: many people keep it as the birthday of Sage Vyasa (Veda Vyasa), who is said to have arranged the Vedas and told the Mahabharata.
+  - For Buddhists this full moon (Asalha Puja) is the day the Buddha gave his first teaching to five friends at the Deer Park in Sarnath, near Varanasi.
+  - Many Jains also honour their gurus on this day. Keep it simple: every tradition here says thank you to its teachers.
+  - A guru is anyone who teaches us something good: school teachers, music or dance teachers, amma, nanna, grandparents, elders. Make room for children who are not in school yet.
+  - Thank-you ideas: a namaskaram, a flower, a drawing or a kind word is enough. Never suggest that a child must buy a gift. Touching elders' feet is a custom in many homes, not in all; never press a child to do it.
+  - The story of Aruni is from the Mahabharata (Adi Parva), retold gently. We never ask children to put themselves in danger; the lesson is about caring and trying hard.
+  - Ages 3-4: Lesson 01 items, the talk-time and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Guru Purnima is coming ==
+SAY intro
+  en: A special full moon day is coming! On Guru Purnima, we say thank you to our teachers. Let's learn about it!
+  te: ఒక ప్రత్యేకమైన పున్నమి రోజు వస్తోంది! గురు పౌర్ణమి రోజు మన గురువులకి కృతజ్ఞతలు చెబుతాం. దాని గురించి తెలుసుకుందాం!
+  hi: एक खास पूनम का दिन आने वाला है! गुरु पूर्णिमा पर हम अपने गुरुओं को धन्यवाद कहते हैं। चलो, इसके बारे में जानें!
+KIND cheer
+  en: Wonderful! You said it so well!
+  te: అద్భుతం! చాలా బాగా చెప్పావు!
+  hi: वाह! तुमने बहुत अच्छा बताया!
+KIND retry
+  en: Good try! Let's look at the picture again together.
+  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+
+== LESSON 01: What is Guru Purnima? ==
+SAY l1-what
+  en: Guru means teacher. Purnima means full moon. Guru Purnima is the full moon day when we thank our teachers.
+  te: గురువు అంటే నేర్పించేవారు. పౌర్ణమి అంటే నిండు చంద్రుడు ఉండే రోజు. గురు పౌర్ణమి మన గురువులకి థాంక్యూ చెప్పే పున్నమి రోజు.
+  hi: गुरु का मतलब है सिखाने वाले। पूर्णिमा का मतलब है पूरा चाँद। गुरु पूर्णिमा वह पूनम है जब हम अपने गुरुओं को धन्यवाद कहते हैं।
+SAY l1-vyasa
+  en: It is also called Vyasa Purnima. Many people say it is the birthday of Sage Vyasa, a great guru who told the long story of the Mahabharata.
+  te: దీన్ని వ్యాస పౌర్ణమి అని కూడా అంటారు. మహాభారతం అనే పెద్ద కథ చెప్పిన గొప్ప గురువు వ్యాసుడి పుట్టినరోజు ఇదే అని చాలా మంది అంటారు.
+  hi: इसे व्यास पूर्णिमा भी कहते हैं। बहुत लोग कहते हैं कि यह महर्षि व्यास का जन्मदिन है, जिन्होंने महाभारत की लंबी कहानी सुनाई।
+SAY l1-buddha
+  en: On this same full moon, long ago, the Buddha gave his very first teaching to five friends at Sarnath.
+  te: చాలా కాలం క్రితం ఇదే పున్నమి రోజు, బుద్ధుడు సారనాథ్‌లో ఐదుగురు స్నేహితులకి తన మొదటి బోధ చెప్పారు.
+  hi: बहुत पहले, इसी पूनम के दिन, बुद्ध ने सारनाथ में पाँच दोस्तों को अपनी सबसे पहली सीख दी थी।
+SAY l1-all
+  en: Hindu, Buddhist and Jain families all thank their gurus on this day. And our very first gurus are amma, nanna and our elders!
+  te: హిందూ, బౌద్ధ, జైన కుటుంబాలు అందరూ ఈ రోజు తమ గురువులకి కృతజ్ఞతలు చెబుతారు. మన మొట్టమొదటి గురువులు అమ్మ, నాన్న, పెద్దవాళ్ళే!
+  hi: हिंदू, बौद्ध और जैन परिवार सब इस दिन अपने गुरुओं को धन्यवाद कहते हैं। और हमारे सबसे पहले गुरु हैं माँ, पापा और घर के बड़े!
+ITEM moon
+  image: moon
+  en: This is the full moon, round and bright. Guru Purnima comes on a full moon night.
+  te: ఇది నిండు చంద్రుడు, గుండ్రంగా, వెలుగుతూ ఉన్నాడు. గురు పౌర్ణమి పున్నమి రోజు వస్తుంది.
+  hi: यह पूरा चाँद है, गोल और चमकीला। गुरु पूर्णिमा पूनम की रात आती है।
+  accept-en: moon, full moon, the moon, chanda mama
+  accept-te: చంద్రుడు, నిండు చంద్రుడు, చందమామ, జాబిల్లి, moon
+  accept-hi: चाँद, चंदा, पूरा चाँद, चंदा मामा, moon
+ITEM teacher
+  image: teacher
+  en: This is a teacher. A teacher is a guru who helps us learn new things.
+  te: ఈవిడ టీచర్. కొత్త విషయాలు నేర్చుకోవడానికి సాయం చేసే గురువు.
+  hi: ये शिक्षिका हैं। शिक्षक वे गुरु हैं जो हमें नई बातें सीखने में मदद करते हैं।
+  accept-en: teacher, guru, ma'am, miss, madam, sir
+  accept-te: టీచర్, గురువు, ఉపాధ్యాయురాలు, మేడమ్, teacher
+  accept-hi: शिक्षिका, शिक्षक, गुरु, टीचर, मैडम, teacher
+ITEM vyasa
+  image: vyasa
+  en: This is Sage Vyasa, an old and wise guru with a long white beard. Guru Purnima is also his day.
+  te: ఈయన వ్యాస మహర్షి, పొడవాటి తెల్లని గడ్డంతో ఉన్న జ్ఞాని అయిన గురువు. గురు పౌర్ణమి ఆయన రోజు కూడా.
+  hi: ये महर्षि व्यास हैं, लंबी सफ़ेद दाढ़ी वाले बूढ़े और ज्ञानी गुरु। गुरु पूर्णिमा इनका भी दिन है।
+  accept-en: vyasa, sage vyasa, ved vyas, vyas, sage, rishi, guru
+  accept-te: వ్యాసుడు, వ్యాస మహర్షి, వేదవ్యాసుడు, మహర్షి, ఋషి, vyasa
+  accept-hi: व्यास, महर्षि व्यास, वेद व्यास, ऋषि, गुरु, vyas
+ITEM sarnath-stupa
+  image: sarnath-stupa
+  en: This is the big round stupa at Sarnath, where the Buddha gave his first teaching.
+  te: ఇది సారనాథ్‌లోని పెద్ద గుండ్రని స్తూపం. బుద్ధుడు ఇక్కడే మొదటి బోధ చెప్పారు.
+  hi: यह सारनाथ का बड़ा गोल स्तूप है, जहाँ बुद्ध ने अपनी पहली सीख दी थी।
+  accept-en: stupa, sarnath, sarnath stupa, dhamek stupa
+  accept-te: స్తూపం, సారనాథ్, సారనాథ్ స్తూపం, stupa
+  accept-hi: स्तूप, सारनाथ, सारनाथ का स्तूप, धमेख स्तूप, stupa
+ITEM namaste-elder
+  image: namaste-elder
+  en: Look! A child is folding hands and saying namaste to grandpa. This is one way to thank our elders.
+  te: చూడు! ఒక పిల్లవాడు చేతులు జోడించి తాతయ్యకి నమస్కారం చెబుతున్నాడు. పెద్దవాళ్ళకి కృతజ్ఞత చెప్పే ఒక పద్ధతి ఇది.
+  hi: देखो! एक बच्चा हाथ जोड़कर दादाजी को नमस्ते कर रहा है। बड़ों को धन्यवाद कहने का यह एक तरीका है।
+  accept-en: namaste, namaskar, folded hands, greeting grandpa, child and grandpa
+  accept-te: నమస్కారం, నమస్తే, చేతులు జోడించడం, తాతయ్య, namaste
+  accept-hi: नमस्ते, नमस्कार, हाथ जोड़ना, दादाजी, namaste
+ITEM flower
+  image: flower
+  en: This is a flower. Many children give a flower to their teacher on Guru Purnima.
+  te: ఇది పువ్వు. గురు పౌర్ణమి రోజు చాలా మంది పిల్లలు టీచర్‌కి ఒక పువ్వు ఇస్తారు.
+  hi: यह फूल है। गुरु पूर्णिमा पर बहुत-से बच्चे अपने गुरु को एक फूल देते हैं।
+  accept-en: flower, flowers, rose, marigold, hibiscus
+  accept-te: పువ్వు, పూలు, పువ్వులు, బంతిపువ్వు, puvvu
+  accept-hi: फूल, गेंदा, गुलाब, phool
+ASK l1-name [name-it]
+  image: moon
+  en: What is this? Guru Purnima comes on a night when it is round and bright.
+  te: ఇది ఏమిటి? ఇది గుండ్రంగా, వెలుగుతూ ఉండే రాత్రి గురు పౌర్ణమి వస్తుంది.
+  hi: यह क्या है? जिस रात यह गोल और चमकीला होता है, उसी दिन गुरु पूर्णिमा आती है।
+  answer: moon
+ASK l1-which [which-one]
+  en: Which one is Sage Vyasa, the great guru? Show me!
+  te: గొప్ప గురువు వ్యాస మహర్షి ఏది? చూపించు!
+  hi: महान गुरु महर्षि व्यास कौन-से हैं? दिखाओ!
+  answer: vyasa
+  options: flower, vyasa, sarnath-stupa
+
+== LESSON 02: What we do ==
+SAY l2-thank
+  en: On Guru Purnima, children say thank you to their teachers. Some bring a flower, some make a card, some just say it with a big smile.
+  te: గురు పౌర్ణమి రోజు పిల్లలు తమ టీచర్లకి థాంక్యూ చెబుతారు. కొందరు పువ్వు తెస్తారు, కొందరు కార్డు చేస్తారు, కొందరు పెద్ద నవ్వుతో చెబుతారు.
+  hi: गुरु पूर्णिमा पर बच्चे अपने शिक्षकों को धन्यवाद कहते हैं। कुछ फूल लाते हैं, कुछ कार्ड बनाते हैं, कुछ बस बड़ी मुस्कान के साथ कहते हैं।
+SAY l2-elders
+  en: At home, many children fold their hands and say namaste to amma, nanna and grandparents, and the elders bless them.
+  te: ఇంట్లో చాలా మంది పిల్లలు అమ్మ, నాన్న, తాతయ్య, అమ్మమ్మలకి చేతులు జోడించి నమస్కారం చెబుతారు. పెద్దవాళ్ళు వాళ్ళని దీవిస్తారు.
+  hi: घर पर बहुत-से बच्चे माँ, पापा और दादा-दादी को हाथ जोड़कर नमस्ते करते हैं, और बड़े उन्हें आशीर्वाद देते हैं।
+SAY l2-music
+  en: Music and dance students visit their gurus, sing for them and say thank you. Some people go to a temple or a monastery to pray.
+  te: సంగీతం, నాట్యం నేర్చుకునే పిల్లలు తమ గురువుల దగ్గరికి వెళ్ళి, పాడి, కృతజ్ఞతలు చెబుతారు. కొందరు గుడికో, విహారానికో వెళ్ళి ప్రార్థన చేస్తారు.
+  hi: संगीत और नृत्य सीखने वाले बच्चे अपने गुरुओं के पास जाते हैं, उनके लिए गाते हैं और धन्यवाद कहते हैं। कुछ लोग मंदिर या विहार जाकर प्रार्थना करते हैं।
+ASK l2-talk [talk-time]
+  en: Who is a guru for you? What did they teach you? Tell me!
+  te: నీకు గురువు ఎవరు? వాళ్ళు నీకు ఏం నేర్పించారు? చెప్పు!
+  hi: तुम्हारे गुरु कौन हैं? उन्होंने तुम्हें क्या सिखाया? बताओ!
+  ideas: a teacher, amma, nanna, grandparents, an older brother or sister, a music or dance teacher, a friend; ask how they could say thank you; every answer is a good answer
+ASK l2-tos [true-or-silly]
+  en: On Guru Purnima, we thank our teachers and elders. True, or silly?
+  te: గురు పౌర్ణమి రోజు మన గురువులకి, పెద్దవాళ్ళకి కృతజ్ఞతలు చెబుతాం. నిజమా, లేక సిల్లీనా?
+  hi: गुरु पूर्णिमा पर हम अपने गुरुओं और बड़ों को धन्यवाद कहते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== STORY: fest-guru-aruni ==
+TITLE-EN: Aruni, the faithful student
+TITLE-TE: గురువు మాట నిలబెట్టిన ఆరుణి
+TITLE-HI: गुरु की बात मानने वाला आरुणि
+AGES: 3-8
+VALUE: caring about the work our teacher gives us; trying our very best
+SOURCE: Mahabharata, Adi Parva, retold
+PAGE 01
+  image: fest-guru-aruni-p01
+  en: Long ago, in a forest school, there lived a kind teacher named Dhaumya. Many students lived with him and learned from him.
+  te: చాలా కాలం క్రితం, ఒక అడవిలోని ఆశ్రమంలో ధౌమ్యుడు అనే మంచి గురువు ఉండేవారు. చాలా మంది శిష్యులు ఆయన దగ్గర ఉంటూ నేర్చుకునేవారు.
+  hi: बहुत पहले, जंगल के एक आश्रम में धौम्य नाम के एक दयालु गुरु रहते थे। बहुत-से शिष्य उनके साथ रहकर सीखते थे।
+PAGE 02
+  image: fest-guru-aruni-p02
+  en: One of his students was a boy named Aruni. Aruni loved his teacher and always tried his best.
+  te: ఆ శిష్యుల్లో ఆరుణి అనే అబ్బాయి ఉండేవాడు. ఆరుణికి గురువు అంటే చాలా ఇష్టం. ఎప్పుడూ బాగా ప్రయత్నించేవాడు.
+  hi: उनके शिष्यों में आरुणि नाम का एक लड़का था। आरुणि को अपने गुरु से बहुत प्यार था, और वह हमेशा पूरी कोशिश करता था।
+PAGE 03
+  image: fest-guru-aruni-p03
+  en: One day a big storm came. Rain poured down, and water began to break through the little mud wall around the field.
+  te: ఒక రోజు పెద్ద వాన వచ్చింది. వర్షం జోరుగా కురిసింది. పొలం చుట్టూ ఉన్న చిన్న మట్టి గట్టు నుండి నీళ్ళు లోపలికి రావడం మొదలైంది.
+  hi: एक दिन बड़ा तूफ़ान आया। ज़ोर की बारिश हुई, और खेत के चारों ओर की छोटी मिट्टी की मेड़ से पानी अंदर आने लगा।
+PAGE 04
+  image: fest-guru-aruni-p04
+  en: The teacher said, "Aruni, please go and stop the water, so our field is safe." Aruni ran to the field at once.
+  te: గురువు, "ఆరుణీ, వెళ్ళి ఆ నీళ్ళని ఆపు, మన పొలం బాగుండాలి," అన్నారు. ఆరుణి వెంటనే పొలానికి పరిగెత్తాడు.
+  hi: गुरु ने कहा, "आरुणि, जाकर पानी रोको, ताकि हमारा खेत बचा रहे।" आरुणि तुरंत खेत की ओर दौड़ा।
+PAGE 05
+  image: fest-guru-aruni-p05
+  en: He piled up mud again and again, but the water kept coming. So Aruni lay down in the gap himself, and the water stopped. He stayed there through the night.
+  te: మళ్ళీ మళ్ళీ మట్టి పోశాడు, కానీ నీళ్ళు వస్తూనే ఉన్నాయి. అప్పుడు ఆరుణి తానే ఆ సందులో పడుకున్నాడు, నీళ్ళు ఆగిపోయాయి. రాత్రంతా అక్కడే ఉన్నాడు.
+  hi: उसने बार-बार मिट्टी डाली, पर पानी आता ही रहा। तब आरुणि खुद उस दरार में लेट गया, और पानी रुक गया। वह पूरी रात वहीं रहा।
+PAGE 06
+  image: fest-guru-aruni-p06
+  en: In the morning the teacher looked for him and called, "Aruni, where are you?" Aruni got up and came running. "I was holding back the water, Guruji!"
+  te: పొద్దున గురువు అతని కోసం వెతుకుతూ, "ఆరుణీ, ఎక్కడ ఉన్నావు?" అని పిలిచారు. ఆరుణి లేచి పరిగెత్తుకుంటూ వచ్చాడు. "నీళ్ళని ఆపుతున్నాను, గురువుగారూ!"
+  hi: सुबह गुरु उसे ढूँढते हुए पुकारने लगे, "आरुणि, कहाँ हो?" आरुणि उठा और दौड़ता हुआ पहुँचा। "मैं पानी रोक रहा था, गुरुजी!"
+PAGE 07
+  image: fest-guru-aruni-p07
+  en: The teacher hugged him with love and blessed him: "You cared so much. All that you learn will shine in you!" And Aruni became a great teacher himself.
+  te: గురువు ప్రేమగా అతన్ని హత్తుకుని దీవించారు: "నువ్వు ఎంతో శ్రద్ధ చూపించావు. నువ్వు నేర్చుకున్నదంతా నీలో వెలుగుతుంది!" తర్వాత ఆరుణి కూడా గొప్ప గురువు అయ్యాడు.
+  hi: गुरु ने प्यार से उसे गले लगाया और आशीर्वाद दिया: "तुमने इतनी परवाह की। जो कुछ तुम सीखोगे, वह तुम्हारे अंदर चमकेगा!" और आगे चलकर आरुणि खुद एक महान गुरु बना।
+ASK ga-name [story-ask]
+  en: What was the name of the teacher in the story?
+  te: కథలో గురువు పేరు ఏమిటి?
+  hi: कहानी में गुरु का नाम क्या था?
+  answer: Dhaumya
+  accept-en: dhaumya, dhoumya, dhaumya rishi
+  accept-te: ధౌమ్యుడు, ధౌమ్య, ధౌమ్య మహర్షి, dhaumya
+  accept-hi: धौम्य, धौम्य ऋषि, dhaumya
+ASK ga-what [story-ask]
+  en: What did Aruni do to stop the water?
+  te: నీళ్ళని ఆపడానికి ఆరుణి ఏం చేశాడు?
+  hi: पानी रोकने के लिए आरुणि ने क्या किया?
+  answer: he lay down in the gap
+  accept-en: lay down, he lay down, lay in the gap, he lay in the water, used his body, put mud
+  accept-te: పడుకున్నాడు, సందులో పడుకున్నాడు, అడ్డంగా పడుకున్నాడు, మట్టి పోశాడు
+  accept-hi: लेट गया, दरार में लेट गया, खुद लेट गया, मिट्टी डाली
+ASK ga-why [story-why]
+  en: Aruni tried so hard to keep the field safe. Why do you think he did that?
+  te: పొలాన్ని కాపాడటానికి ఆరుణి అంత కష్టపడ్డాడు. ఎందుకు అలా చేశాడని నువ్వు అనుకుంటున్నావు?
+  hi: खेत को बचाने के लिए आरुणि ने इतनी मेहनत की। तुम्हें क्या लगता है, उसने ऐसा क्यों किया?
+  ideas: he loved his teacher; he cared about the field and the food; he wanted to finish the job he was given; he did not give up; he was faithful; any kind answer is a good answer
+CHILD-ASKS ga-q-cold
+  q-en: Was Aruni cold and wet all night?
+  q-te: ఆరుణికి రాత్రంతా చలిగా, తడిగా ఉందా?
+  q-hi: क्या आरुणि रात भर ठंड में भीगा रहा?
+  a-en: Yes, he was wet and cold, but he kept going because he cared. In the morning his teacher came and took him home, warm and safe. If you ever have a hard job, ask a grown-up to help; never stay in water alone.
+  a-te: అవును, తడిగా, చలిగా ఉంది, కానీ పట్టించుకున్నాడు కాబట్టి ఆగలేదు. పొద్దున గురువు వచ్చి అతన్ని వెచ్చగా, క్షేమంగా ఇంటికి తీసుకెళ్ళారు. నీకు ఎప్పుడైనా కష్టమైన పని వస్తే, పెద్దవాళ్ళ సాయం అడుగు; నీళ్ళలో ఒంటరిగా ఎప్పుడూ ఉండకు.
+  a-hi: हाँ, वह भीगा था और उसे ठंड लगी, पर उसे परवाह थी, इसलिए वह डटा रहा। सुबह गुरु आए और उसे गरम और सुरक्षित घर ले गए। अगर कभी कोई मुश्किल काम हो, तो किसी बड़े से मदद माँगो; पानी में कभी अकेले मत रहना।
+CHILD-ASKS ga-q-guru
+  q-en: Who is a guru?
+  q-te: గురువు అంటే ఎవరు?
+  q-hi: गुरु कौन होते हैं?
+  a-en: A guru is anyone who teaches us something good: our teacher, amma, nanna, grandparents, even a friend who shows us a new game.
+  a-te: మనకి ఏదైనా మంచి విషయం నేర్పించే వాళ్ళందరూ గురువులే: టీచర్, అమ్మ, నాన్న, తాతయ్య, అమ్మమ్మ, కొత్త ఆట నేర్పించే స్నేహితుడు కూడా.
+  a-hi: जो भी हमें कोई अच्छी बात सिखाए, वह गुरु है: हमारे शिक्षक, माँ, पापा, दादा-दादी, और नया खेल सिखाने वाला दोस्त भी।
+CHILD-ASKS ga-q-thank
+  q-en: How do I say thank you to my guru?
+  q-te: నా గురువుకి థాంక్యూ ఎలా చెప్పాలి?
+  q-hi: अपने गुरु को धन्यवाद कैसे कहें?
+  a-en: Fold your hands and say namaste, give a flower or a drawing, or just say "Thank you!" with a big smile. Trying your best, like Aruni, is a thank-you too!
+  a-te: చేతులు జోడించి నమస్కారం చెప్పు, ఒక పువ్వో బొమ్మో ఇవ్వు, లేదా పెద్ద నవ్వుతో "థాంక్యూ!" అని చెప్పు. ఆరుణి లాగా బాగా ప్రయత్నించడం కూడా ఒక థాంక్యూనే!
+  a-hi: हाथ जोड़कर नमस्ते करो, एक फूल या चित्र दो, या बस बड़ी मुस्कान के साथ कहो, "धन्यवाद!" आरुणि की तरह पूरी कोशिश करना भी एक धन्यवाद है!
+CONTEXT:
+A kind teacher named Dhaumya runs a forest school, and many students live and learn with him. One of them, a boy named Aruni, loves his teacher and always tries his best. During a big storm, water starts to break through the mud wall around the field. The teacher asks Aruni to stop the water. Aruni piles up mud again and again, but the water keeps coming, so he lies down in the gap himself and the water stops; he stays there through the night. In the morning the teacher looks for him and calls his name; Aruni gets up and comes running. The teacher hugs and blesses him, and Aruni grows up to be a great teacher. The value is caring about the work our teacher gives us and trying our best. We never ask children to put themselves in danger: if a job is hard, they ask a grown-up for help, and they never stay in water alone. Words to use: teacher, guru, student, field, water, mud, storm, blessing, thank you. Topics to avoid: drowning, illness or getting hurt; punishment; any suggestion that a child should obey an adult into danger.
+changed: in the Mahabharata Dhaumya sends Aruni to stop a breach in the field's dike, and later goes looking for him with other students, calling his name; the storm and the night are added to make the scene clear for small children; the teacher's blessing is told in simple words; the new name the teacher gives Aruni (Uddalaka) is left out to keep it short.
+
+== REVIEW: Guru Purnima ==
+ASK r-name [name-it]
+  image: namaste-elder
+  en: What is the child doing? It is a way to greet and thank our elders.
+  te: ఈ పిల్లవాడు ఏం చేస్తున్నాడు? పెద్దవాళ్ళని పలకరించి, కృతజ్ఞత చెప్పే పద్ధతి ఇది.
+  hi: यह बच्चा क्या कर रहा है? यह बड़ों का अभिवादन करने और धन्यवाद कहने का तरीका है।
+  answer: namaste-elder
+ASK r-which [which-one]
+  en: Which one shows Sarnath, where the Buddha gave his first teaching? Show me!
+  te: బుద్ధుడు మొదటి బోధ చెప్పిన సారనాథ్ బొమ్మ ఏది? చూపించు!
+  hi: किस तस्वीर में सारनाथ है, जहाँ बुद्ध ने पहली सीख दी? दिखाओ!
+  answer: sarnath-stupa
+  options: moon, sarnath-stupa, teacher
+ASK r-tos [true-or-silly]
+  en: Guru Purnima comes on a full moon day. True, or silly?
+  te: గురు పౌర్ణమి పున్నమి రోజు వస్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: गुरु पूर्णिमा पूनम के दिन आती है। सच है या सिल्ली बात?
+  answer: true

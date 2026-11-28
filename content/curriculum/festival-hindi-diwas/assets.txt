@@ -1,0 +1,31 @@
+# Assets for festival-hindi-diwas. Format: ../README.txt
+
+IMAGE hindi-letters
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bright children's chart with four big clear Hindi letters अ आ इ ई in Devanagari, each with its top line, in different colours, plain light background
+
+IMAGE telugu-letters
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bright children's chart with four big clear Telugu letters అ ఆ ఇ ఈ in different colours, plain light background
+
+IMAGE book
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open picture book
+
+IMAGE child-reciting-poem
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: an Indian schoolgirl of about 7 in uniform standing in front of her class, hands together, happily saying a poem, classmates at desks clapping and smiling, a teacher watching kindly (real photo: free-licence site with clear consent, note the source)
+
+IMAGE india-map
+  kind: card
+  graphic: yes
+  real: no
+  shows: a simple map of India in soft colours with its states shown as different light colours, no labels, drawn in the Chikuu style, plain light background
