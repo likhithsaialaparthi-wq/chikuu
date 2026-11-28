@@ -5,6 +5,8 @@ import '../app/controller.dart';
 import '../app/theme.dart';
 import '../config.dart';
 import '../link/tv_link.dart';
+import 'progress_screen.dart';
+import 'vocabulary_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   final AppController app;
@@ -267,6 +269,18 @@ class _HomeScreenState extends State<HomeScreen> {
           Text('Surya will appear on screen and play in ${langNames[p.lang] ?? p.lang}.',
               textAlign: TextAlign.center, style: bodyStyle(size: 14, color: C.pMute)),
           const SizedBox(height: 20),
+          Row(children: [
+            Expanded(
+              child: _navCard(Icons.menu_book_outlined, 'Words', 'Word Vault',
+                  () => Navigator.push(context, MaterialPageRoute(builder: (_) => VocabularyScreen(app: app)))),
+            ),
+            const SizedBox(width: 12),
+            Expanded(
+              child: _navCard(Icons.insights_outlined, 'Progress', 'How it is going',
+                  () => Navigator.push(context, MaterialPageRoute(builder: (_) => ProgressScreen(app: app)))),
+            ),
+          ]),
+          const SizedBox(height: 20),
           // controls
           Container(
             padding: const EdgeInsets.all(16),
@@ -289,6 +303,25 @@ class _HomeScreenState extends State<HomeScreen> {
       ),
     );
   }
+
+  Widget _navCard(IconData icon, String title, String sub, VoidCallback onTap) => GestureDetector(
+        onTap: onTap,
+        child: Container(
+          padding: const EdgeInsets.all(16),
+          decoration: cardBox(radius: 22),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Container(
+              width: 40,
+              height: 40,
+              decoration: BoxDecoration(color: C.biscuit, borderRadius: BorderRadius.circular(12)),
+              child: Icon(icon, color: C.orange),
+            ),
+            const SizedBox(height: 10),
+            Text(title, style: headStyle(size: 18)),
+            Text(sub, style: bodyStyle(size: 13, color: C.pMute)),
+          ]),
+        ),
+      );
 
   Widget _controlRow(IconData icon, String text, Color fg, Color border, Color bg, IconData tail, VoidCallback onTap) =>
       GestureDetector(
