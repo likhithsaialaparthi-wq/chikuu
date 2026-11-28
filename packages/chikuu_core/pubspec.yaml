@@ -1,0 +1,18 @@
+name: chikuu_core
+description: "Chikuu shared core: phone-TV protocol, word matching, session state machine and turn logic."
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.12.1
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  fake_async: any
+  flutter_lints: ^6.0.0
