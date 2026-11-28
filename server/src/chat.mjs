@@ -17,10 +17,10 @@ export const CHAT_SYSTEM = [
   'You cannot see or touch anything.',
 ].join(' ');
 
-const LANG_NAMES = { 'te-IN': 'Telugu', 'hi-IN': 'Hindi', 'en-IN': 'English' };
+const LANG_NAMES = { 'te-IN': 'Telugu', 'hi-IN': 'Hindi', 'kn-IN': 'Kannada', 'en-IN': 'English' };
 export const MAX_HISTORY = 10;
 export const REPLY_MODES = ['en', 'native'];
-const SPEAKER_LABEL = /^(surya|సూర్య|सूर्य)\s*[:：]\s*/i;
+const SPEAKER_LABEL = /^(surya|సూర్య|सूर्य|ಸೂರ್ಯ)\s*[:：]\s*/i;
 // Telugu and Hindi script take several times more tokens than English for the same words.
 export const MAX_TOKENS = { en: 200, native: 600 };
 export const MAX_CONTENT = 500;

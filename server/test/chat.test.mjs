@@ -190,3 +190,15 @@ test('/dev/chat reply "native": Claude answers in Telugu/Hindi script, more toke
   const l = await (await post(app.base, '/dev/chat', { text: 'What do you eat?', lang: 'te-IN', reply: 'native' })).json();
   assert.equal(l.reply, 'నేను క్యారెట్లు తింటాను!');
 });
+
+test('/dev/chat in Kannada: Claude reads the Kannada original and can answer in Kannada script', async () => {
+  nextReply = claudeSays('ಸೂರ್ಯ: ನನಗೆ ಮಾವಿನ ಹಣ್ಣು ಇಷ್ಟ!');
+  const r = await post(app.base, '/dev/chat', { text: 'Which fruit do you like?', original: 'ನಿನಗೆ ಯಾವ ಹಣ್ಣು ಇಷ್ಟ?', lang: 'kn-IN', reply: 'native' });
+  assert.equal(r.status, 200);
+  const j = await r.json();
+  assert.equal(j.replyLang, 'kn-IN');
+  assert.equal(j.reply, 'ನನಗೆ ಮಾವಿನ ಹಣ್ಣು ಇಷ್ಟ!');   // the "Surya:" label is stripped in Kannada script too
+  assert.match(lastParams.system, /The child speaks Kannada/);
+  assert.match(lastParams.system, /Reply in everyday spoken Kannada/);
+  assert.match(lastParams.messages.at(-1).content, /ನಿನಗೆ ಯಾವ ಹಣ್ಣು ಇಷ್ಟ\?/);
+});

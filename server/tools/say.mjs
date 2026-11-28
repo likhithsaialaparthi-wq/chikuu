@@ -6,7 +6,7 @@ import { api, describeWav, fail, parseArgs, parseWav, SAMPLES } from './_common.
 
 const { flags, pos } = parseArgs();
 const lang = flags.lang || 'te-IN';
-if (!SAMPLES[lang]) fail('--lang must be te-IN, hi-IN or en-IN');
+if (!SAMPLES[lang]) fail('--lang must be te-IN, hi-IN, kn-IN or en-IN');
 const text = pos.join(' ') || SAMPLES[lang];
 const out = typeof flags.out === 'string' ? flags.out : `say-${lang}.wav`;
 

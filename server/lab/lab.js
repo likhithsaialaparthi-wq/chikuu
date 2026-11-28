@@ -191,10 +191,26 @@ async function surya(text, { emotion, react, turn } = {}) {
 }
 
 // ---------------------------------------------------------------- content
+// Built-in lines for a language whose content pack isn't written yet (chat mode only). Not native-reviewed.
+const FALLBACK_LINES = {
+  kn: { 'kn.nohear': 'ನನಗೆ ಕೇಳಿಸಲಿಲ್ಲ. ಇನ್ನೊಮ್ಮೆ ಹೇಳು?' },
+};
+const hasContent = () => Boolean(state.lines[short()]?.length) && state.words.every((w) => w[short()]);
+
 function line(id, word) {
   const l = state.lines[short()]?.find((x) => x.id === id);
-  if (!l) return null;
+  if (!l) return FALLBACK_LINES[short()]?.[id] ?? null;
   return word ? l.text.replaceAll('{word}', word[short()].script) : l.text;
+}
+
+/** Modes A–C need the language's words and lines; without them only chat (D) is offered. */
+function gateModes() {
+  const ok = hasContent();
+  document.querySelectorAll('.tabs button').forEach((b) => { b.disabled = !ok && b.dataset.mode !== 'D'; });
+  if (!ok && state.mode !== 'D') {
+    setMode('D');
+    log('info', `${state.lang}: no words or lines in the content yet, so only D · Chat with Surya works for now.`);
+  }
 }
 
 function renderWords() {
@@ -205,9 +221,10 @@ function renderWords() {
     b.dataset.id = w.id;
     b.innerHTML = '';
     const s = document.createElement('span');
-    s.textContent = w[short()].script;
+    const lw = w[short()] || w.en;
+    s.textContent = lw.script;
     const r = document.createElement('small');
-    r.textContent = `${w[short()].roman} · ${w.id}`;
+    r.textContent = `${lw.roman} · ${w.id}`;
     b.append(s, r);
     b.classList.toggle('on', state.word?.id === w.id);
     b.onclick = () => pickWord(w);
@@ -336,7 +353,7 @@ async function runChat(text, turn) {
 
     let reply = res.reply;
     if (direct) {
-      log('info', 'Claude answered in the child's language: translate back skipped.');
+      log('info', "Claude answered in the child's language: translate back skipped.");
     } else {
       step = `translate en-IN → ${lang}`;
       reply = await translateHop(res.reply, 'en-IN', lang, turn, 'out');
@@ -708,8 +725,9 @@ function wire() {
   $('lang').onchange = () => {
     state.lang = $('lang').value;
     renderWords();
-    if (state.word) pickWord(state.word);
     log('info', `language → ${state.lang}`);
+    gateModes();
+    if (state.word && hasContent()) pickWord(state.word);
   };
   $('ask').onclick = async () => {
     const w = state.word;
@@ -762,10 +780,12 @@ async function main() {
   }
   const [words, cats, te, hi] = await Promise.all(['/content/words.json', '/content/categories.json',
     '/content/te/lines.json', '/content/hi/lines.json'].map((u) => fetch(u).then((r) => r.json())));
+  // Kannada lines are optional until the content pack has them.
+  const kn = await fetch('/content/kn/lines.json').then((r) => (r.ok ? r.json() : { lines: [] })).catch(() => ({ lines: [] }));
   state.words = words;
   state.categories = cats.categories;
-  state.lines = { te: te.lines, hi: hi.lines };
-  log('info', `content: ${words.length} words, ${state.categories.length} categories, ${te.lines.length}+${hi.lines.length} lines`);
+  state.lines = { te: te.lines, hi: hi.lines, kn: kn.lines };
+  log('info', `content: ${words.length} words, ${state.categories.length} categories, ${te.lines.length}+${hi.lines.length}+${kn.lines.length} lines (te+hi+kn)`);
   renderWords();
   try {
     await puppet.load();

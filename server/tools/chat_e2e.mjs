@@ -4,7 +4,7 @@
 // Usage: node tools/chat_e2e.mjs [--lang te-IN|hi-IN] [--text "..."]
 import { api, parseArgs } from './_common.mjs';
 
-const CHILD = { 'te-IN': 'నీకు ఏ పండు ఇష్టం?', 'hi-IN': 'तुम्हें कौन सा फल पसंद है?' };
+const CHILD = { 'kn-IN': 'ನಿನಗೆ ಯಾವ ಹಣ್ಣು ಇಷ್ಟ?', 'te-IN': 'నీకు ఏ పండు ఇష్టం?','hi-IN': 'तुम्हें कौन सा फल पसंद है?' };
 const { flags } = parseArgs();
 const lang = typeof flags.lang === 'string' ? flags.lang : 'te-IN';
 const child = typeof flags.text === 'string' ? flags.text : CHILD[lang];

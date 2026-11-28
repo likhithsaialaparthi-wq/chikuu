@@ -139,6 +139,14 @@ test('/dev/tts returns WAV bytes (base64 pieces joined) and asks Sarvam for bulb
   assert.equal(sent.speech_sample_rate, 16000);
 });
 
+test('/dev/tts speaks Kannada with the Kannada bulbul:v4-flash voice', async () => {
+  const r = await post('/dev/tts', { text: 'ಆನೆ', lang: 'kn-IN' });
+  assert.equal(r.status, 200);
+  const sent = JSON.parse(fake.state.http.at(-1).body.toString('utf8'));
+  assert.equal(sent.language_code, 'kn-IN');
+  assert.equal(sent.speaker, 'chaitra_kn_conversation');
+});
+
 test('/dev/tts: Sarvam out of credit → 402 quota', async () => {
   const r = await post('/dev/tts', { text: 'QUOTA', lang: 'te-IN' });
   assert.equal(r.status, 402);

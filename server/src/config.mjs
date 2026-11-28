@@ -1,12 +1,13 @@
 // Settings come from environment variables, usually loaded from .env (see .env.example).
 import { readFileSync, existsSync } from 'node:fs';
 
-export const LANGS = ['te-IN', 'hi-IN', 'en-IN'];
+export const LANGS = ['te-IN', 'hi-IN', 'kn-IN', 'en-IN'];
 export const STT_MODES = ['transcribe', 'codemix', 'translit', 'translate', 'verbatim'];
 export const TTS_SAMPLE_RATES = [8000, 16000, 22050, 24000, 32000, 44100, 48000];
 export const DEFAULT_SPEAKERS = {
   'te-IN': 'kavitha_te_conversation',
   'hi-IN': 'simran_hi_assistant',
+  'kn-IN': 'chaitra_kn_conversation',   // bulbul:v4-flash Kannada voices: chaitra/chetan _kn_conversation, chaitra/suchitra _kn_narration
   'en-IN': 'simran_en_customer',
 };
 

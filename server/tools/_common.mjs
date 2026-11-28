@@ -14,9 +14,10 @@ export const authHeader = { authorization: `Bearer ${config.devToken}` };
 export const SAMPLES = {
   'te-IN': 'ఏనుగు. ఏనుగు. ఇప్పుడు నువ్వు చెప్పు!',
   'hi-IN': 'हाथी. हाथी. अब तुम बोलो!',
+  'kn-IN': 'ಆನೆ. ಆನೆ. ಈಗ ನೀನು ಹೇಳು!',
   'en-IN': 'Elephant. Elephant. Now you say it!',
 };
-export const SAMPLE_WORD = { 'te-IN': 'ఏనుగు', 'hi-IN': 'हाथी', 'en-IN': 'elephant' };
+export const SAMPLE_WORD = { 'te-IN': 'ఏనుగు', 'hi-IN': 'हाथी', 'kn-IN': 'ಆನೆ', 'en-IN': 'elephant' };
 
 export const CATEGORIES = [
   { id: 'fruits', names: ['fruits', 'fruit', 'pandlu', 'పండ్లు', 'phal', 'फल'] },
