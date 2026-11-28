@@ -1,0 +1,94 @@
+# Assets for festival-sankranti. Format: ../README.txt
+
+IMAGE bonfire
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a Bhogi bonfire of dry wood and old things in a village lane at dawn, grown-ups standing beside it, children watching from a safe distance (real photo: free-licence site, note the source)
+
+IMAGE bhogi-pallu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small brass bowl of bhogi pallu: little orange regi berries (Indian jujube) mixed with marigold petals and a few coins, plain light background
+
+IMAGE rangoli
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a colourful rangoli with flowers and dots that repeat around the circle, plain background (real photo: free-licence site, note the source)
+
+IMAGE kite
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a colourful kite
+
+IMAGE gangireddu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a gangireddu: a gentle bull decorated with a colourful patterned cloth, bells and painted horns, its owner beside it holding a sannai pipe, in a village lane
+
+IMAGE haridasu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a Haridasu singer in saffron clothes with a copper pot (akshaya patra) on his head, a tambura on his shoulder and small wooden clappers in his hand, walking a village lane in the morning, friendly face
+
+IMAGE pongali
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bowl of sweet pongali (chakkara pongali): golden-brown rice cooked with jaggery and ghee, cashews on top, plain light background
+
+IMAGE sugarcane
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a few sticks of sugarcane
+
+IMAGE fest-sankranti-three-thank-yous-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a little girl, Chinni, in a pattu langa running out of a village house at sunrise; big colourful muggulu with small gobbemmalu in front of every house, gentle bright storybook style
+
+IMAGE fest-sankranti-three-thank-yous-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a kind grandmother in a saree stirring a clay pot of sweet pongali on a small stove in the sunny courtyard, Chinni beside her asking a question, sugarcane leaning on the wall, gentle bright storybook style
+
+IMAGE fest-sankranti-three-thank-yous-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a smiling round sun shining warmly over a green rice field, the rice plants standing tall and happy, gentle bright storybook style
+
+IMAGE fest-sankranti-three-thank-yous-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: farmers, a man and a woman, planting young rice seedlings in a wet green field, one scene half in sunshine and half in soft rain, gentle bright storybook style
+
+IMAGE fest-sankranti-three-thank-yous-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: two friendly bulls pulling a wooden plough with a farmer walking behind, and a white cow with her calf near a shed with a milk pot, gentle bright storybook style
+
+IMAGE fest-sankranti-three-thank-yous-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: a warm circle picture: the sun, a farmer and a cow around a plate of white rice in the middle, Ammamma and Chinni smiling, gentle bright storybook style
+
+IMAGE fest-sankranti-three-thank-yous-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Chinni with folded hands towards the morning sun, then handing a bowl of pongali to an old farmer; beside them two cows with painted horns and flower garlands eating green grass, gentle bright storybook style
+
+RECORD sankranti-haridasu-song
+  what: the Haridasu's morning song refrain sung at Sankranti, first line only: "హరిలో రంగ హరి"; one person sings it slowly and happily, with soft chiplas (wooden clappers) if possible
