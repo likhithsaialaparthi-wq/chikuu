@@ -1,0 +1,570 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: multiplication-intro
+TITLE-EN: Multiplication: first steps
+TITLE-TE: గుణకారం: మొదటి అడుగులు
+TITLE-HI: गुणा: पहले कदम
+AGES: 7-8
+AREA: numbers
+MONTHS: all
+DAY: tue
+TRADITION: all
+REGION: all
+GOAL: The child sees equal groups, adds the same number again and again, skip counts by 2, 5 and 10, chants the tables of 2, 3, 4, 5 and 10, and shares things equally.
+ACTIVITIES: story-sum count-it which-one what-next
+TEACHER NOTES:
+  - Lessons: equal groups, repeated adding, skip counting by 2 then 5 and 10, tables of 2, 3 and 4, 5 and 10, and sharing equally (the idea of division).
+  - Table chant lines are SAY entries: the friend chants and the child joins in. Telugu uses ఎక్కాలు forms (రెండు రెండ్లు నాలుగు), Hindi uses पहाड़े forms (दो दूनी चार).
+  - Telugu and Hindi sentences spell numbers as words because TTS never reads digits. 'times' is taught as టైమ్స్ and गुणा.
+  - Scenes are graphic only: equal groups clearly separate, nothing overlapping, no digits drawn, Indian everyday objects.
+  - No answer is ever 'wrong'. The kind retry builds the groups again slowly and counts them together.
+  - A native speaker should check the Telugu ఎక్కాలు words (ఒకట్లు, రెండ్లు, మూళ్లు ...) and the Hindi पहाड़े words once.
+
+== LESSON 00: Hello groups ==
+SAY intro
+  en: Today we make equal groups. Groups with the same number in each!
+  te: ఈరోజు సమానమైన గుంపులు చేద్దాం. ప్రతి గుంపులో ఒకే సంఖ్య!
+  hi: आज बराबर समूह बनाएँगे। हर समूह में एक जैसी संख्या!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us try it together, slowly.
+  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
+  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+
+== LESSON 01: Equal groups ==
+SAY l1-intro
+  en: Look! Three plates, and two idlis on each plate. These are equal groups.
+  te: చూడు! మూడు ప్లేట్లు, ప్రతి ప్లేటులో రెండు ఇడ్లీలు. ఇవి సమానమైన గుంపులు.
+  hi: देखो! तीन थालियाँ, हर थाली में दो इडली। ये बराबर समूह हैं।
+ITEM n2
+  image: number-2
+  en: Two! Say it with me: two!
+  te: రెండు! నాతో చెప్పు: రెండు!
+  hi: दो! मेरे साथ बोलो: दो!
+  accept-en: 2, two
+  accept-te: 2, రెండు, rendu, two
+  accept-hi: 2, दो, do, two
+ITEM n3
+  image: number-3
+  en: Three! Say it with me: three!
+  te: మూడు! నాతో చెప్పు: మూడు!
+  hi: तीन! मेरे साथ बोलो: तीन!
+  accept-en: 3, three
+  accept-te: 3, మూడు, moodu, three
+  accept-hi: 3, तीन, teen, three
+ITEM n6
+  image: number-6
+  en: Six! Say it with me: six!
+  te: ఆరు! నాతో చెప్పు: ఆరు!
+  hi: छह! मेरे साथ बोलो: छह!
+  accept-en: 6, six
+  accept-te: 6, ఆరు, aaru, six
+  accept-hi: 6, छह, chhah, six
+ASK l1-plates [count-it]
+  image: multiplication-intro-plates-3-groups-of-2
+  en: How many plates are there?
+  te: ఎన్ని ప్లేట్లు ఉన్నాయి?
+  hi: कितनी थालियाँ हैं?
+  answer: n3
+ASK l1-each [count-it]
+  image: multiplication-intro-plates-3-groups-of-2
+  en: How many idlis are on one plate?
+  te: ఒక ప్లేటులో ఎన్ని ఇడ్లీలు ఉన్నాయి?
+  hi: एक थाली में कितनी इडली हैं?
+  answer: n2
+ASK l1-all [story-sum]
+  image: multiplication-intro-plates-3-groups-of-2
+  en: There are three plates. Each one has two idlis. How many idlis in all?
+  te: మూడు ప్లేట్లు ఉన్నాయి. ప్రతి ప్లేటులో రెండు ఇడ్లీలు ఉన్నాయి. మొత్తం ఎన్ని ఇడ్లీలు ఉన్నాయి?
+  hi: तीन थालियाँ हैं। हर थाली में दो इडली हैं। कुल कितनी इडली हैं?
+  answer: n6
+
+== LESSON 02: Adding again and again ==
+SAY l2-intro
+  en: We can add the same number again and again. Two plus two plus two.
+  te: ఒకే సంఖ్యను మళ్ళీ మళ్ళీ కలపవచ్చు. రెండు ప్లస్ రెండు ప్లస్ రెండు.
+  hi: एक ही संख्या को बार-बार जोड़ सकते हैं। दो प्लस दो प्लस दो।
+SAY l2-times
+  en: Three groups of two is three times two. That is multiplication!
+  te: మూడు గుంపులు, ఒక్కో గుంపులో రెండు అంటే మూడు టైమ్స్ రెండు. ఇదే గుణకారం!
+  hi: तीन समूह, हर समूह में दो, यानी तीन गुणा दो। यही गुणा है!
+ITEM n8
+  image: number-8
+  en: Eight! Say it with me: eight!
+  te: ఎనిమిది! నాతో చెప్పు: ఎనిమిది!
+  hi: आठ! मेरे साथ बोलो: आठ!
+  accept-en: 8, eight
+  accept-te: 8, ఎనిమిది, enimidi, eight
+  accept-hi: 8, आठ, aath, eight
+ITEM n9
+  image: number-9
+  en: Nine! Say it with me: nine!
+  te: తొమ్మిది! నాతో చెప్పు: తొమ్మిది!
+  hi: नौ! मेरे साथ बोलो: नौ!
+  accept-en: 9, nine
+  accept-te: 9, తొమ్మిది, tommidi, nine
+  accept-hi: 9, नौ, nau, nine
+ITEM n12
+  image: number-12
+  en: Twelve! Say it with me: twelve!
+  te: పన్నెండు! నాతో చెప్పు: పన్నెండు!
+  hi: बारह! मेरे साथ बोलो: बारह!
+  accept-en: 12, twelve
+  accept-te: 12, పన్నెండు, pannendu, twelve
+  accept-hi: 12, बारह, baarah, twelve
+ITEM n15
+  image: number-15
+  en: Fifteen! Say it with me: fifteen!
+  te: పదిహేను! నాతో చెప్పు: పదిహేను!
+  hi: पंद्रह! मेरे साथ बोलो: पंद्रह!
+  accept-en: 15, fifteen
+  accept-te: 15, పదిహేను, padihenu, fifteen
+  accept-hi: 15, पंद्रह, pndrah, fifteen
+ASK l2-baskets [story-sum]
+  image: multiplication-intro-baskets-4-groups-of-2
+  en: There are four baskets. Each one has two mangoes. How many mangoes in all?
+  te: నాలుగు బుట్టలు ఉన్నాయి. ప్రతి బుట్టలో రెండు మామిడి పండ్లు ఉన్నాయి. మొత్తం ఎన్ని మామిడి పండ్లు ఉన్నాయి?
+  hi: चार टोकरियाँ हैं। हर टोकरी में दो आम हैं। कुल कितने आम हैं?
+  answer: n8
+ASK l2-boxes [story-sum]
+  image: multiplication-intro-boxes-3-groups-of-3
+  en: There are three boxes. Each one has three laddus. How many laddus in all?
+  te: మూడు డబ్బాలు ఉన్నాయి. ప్రతి డబ్బాలో మూడు లడ్డూలు ఉన్నాయి. మొత్తం ఎన్ని లడ్డూలు ఉన్నాయి?
+  hi: तीन डिब्बे हैं। हर डिब्बे में तीन लड्डू हैं। कुल कितने लड्डू हैं?
+  answer: n9
+ASK l2-which [which-one]
+  en: Which number is three plus three plus three? Six, nine or twelve?
+  te: మూడు ప్లస్ మూడు ప్లస్ మూడు ఎంత? ఆరా, తొమ్మిదా, పన్నెండా?
+  hi: तीन प्लस तीन प्लस तीन कितना होता है? छह, नौ या बारह?
+  answer: n9
+  options: n6, n9, n12
+
+== LESSON 03: Skip counting by 2 ==
+SAY l3-intro
+  en: Let's jump by two! Two, four, six, eight, ten.
+  te: రెండేసి చొప్పున దూకుదాం! రెండు, నాలుగు, ఆరు, ఎనిమిది, పది.
+  hi: चलो दो-दो की छलाँग लगाएँ! दो, चार, छह, आठ, दस।
+SAY l3-more
+  en: Keep going! Twelve, fourteen, sixteen, eighteen, twenty.
+  te: ఇంకా ముందుకు! పన్నెండు, పద్నాలుగు, పదహారు, పద్దెనిమిది, ఇరవై.
+  hi: आगे चलो! बारह, चौदह, सोलह, अठारह, बीस।
+ITEM n16
+  image: number-16
+  en: Sixteen! Say it with me: sixteen!
+  te: పదహారు! నాతో చెప్పు: పదహారు!
+  hi: सोलह! मेरे साथ बोलो: सोलह!
+  accept-en: 16, sixteen
+  accept-te: 16, పదహారు, padahaaru, sixteen
+  accept-hi: 16, सोलह, solah, sixteen
+ITEM n20
+  image: number-20
+  en: Twenty! Say it with me: twenty!
+  te: ఇరవై! నాతో చెప్పు: ఇరవై!
+  hi: बीस! मेरे साथ बोलो: बीस!
+  accept-en: 20, twenty
+  accept-te: 20, ఇరవై, iravai, twenty
+  accept-hi: 20, बीस, bees, twenty
+ITEM n10
+  image: number-10
+  en: Ten! Say it with me: ten!
+  te: పది! నాతో చెప్పు: పది!
+  hi: दस! मेरे साथ बोलो: दस!
+  accept-en: 10, ten
+  accept-te: 10, పది, padi, ten
+  accept-hi: 10, दस, das, ten
+ITEM n14
+  image: number-14
+  en: Fourteen! Say it with me: fourteen!
+  te: పద్నాలుగు! నాతో చెప్పు: పద్నాలుగు!
+  hi: चौदह! मेरे साथ बोलो: चौदह!
+  accept-en: 14, fourteen
+  accept-te: 14, పద్నాలుగు, padinaalugu, fourteen
+  accept-hi: 14, चौदह, chaudah, fourteen
+ASK l3-next1 [what-next]
+  en: two, four, six. What comes next?
+  te: రెండు, నాలుగు, ఆరు. తర్వాత ఏది వస్తుంది?
+  hi: दो, चार, छह। इसके बाद कौन सी संख्या आती है?
+  answer: n8
+ASK l3-next2 [what-next]
+  en: ten, twelve, fourteen. What comes next?
+  te: పది, పన్నెండు, పద్నాలుగు. తర్వాత ఏది వస్తుంది?
+  hi: दस, बारह, चौदह। इसके बाद कौन सी संख्या आती है?
+  answer: n16
+ASK l3-next3 [what-next]
+  en: fourteen, sixteen, eighteen. What comes next?
+  te: పద్నాలుగు, పదహారు, పద్దెనిమిది. తర్వాత ఏది వస్తుంది?
+  hi: चौदह, सोलह, अठारह। इसके बाद कौन सी संख्या आती है?
+  answer: n20
+ASK l3-pairs [count-it]
+  image: multiplication-intro-chappals-5-pairs
+  en: Count the chappals in twos. How many chappals are there?
+  te: చెప్పులను రెండేసి చొప్పున లెక్కపెట్టు. మొత్తం ఎన్ని చెప్పులు ఉన్నాయి?
+  hi: चप्पलों को दो-दो करके गिनो। कुल कितनी चप्पलें हैं?
+  answer: n10
+
+== LESSON 04: Skip counting by 5 and 10 ==
+SAY l4-five
+  en: Five, ten, fifteen, twenty, twenty-five. One hand, two hands, three hands!
+  te: ఐదు, పది, పదిహేను, ఇరవై, ఇరవై ఐదు. ఒక చేయి, రెండు చేతులు, మూడు చేతులు!
+  hi: पाँच, दस, पंद्रह, बीस, पच्चीस। एक हाथ, दो हाथ, तीन हाथ!
+SAY l4-ten
+  en: Ten, twenty, thirty, forty, fifty. Jump by tens!
+  te: పది, ఇరవై, ముప్పై, నలభై, యాభై. పదేసి చొప్పున దూకు!
+  hi: दस, बीस, तीस, चालीस, पचास। दस-दस की छलाँग!
+ITEM n25
+  image: number-25
+  en: Twenty-five! Say it with me: twenty-five!
+  te: ఇరవై ఐదు! నాతో చెప్పు: ఇరవై ఐదు!
+  hi: पच्चीस! मेरे साथ बोलो: पच्चीस!
+  accept-en: 25, twenty-five
+  accept-te: 25, ఇరవై ఐదు, iravai aidu, twenty-five
+  accept-hi: 25, पच्चीस, pachchees, twenty-five
+ITEM n40
+  image: number-40
+  en: Forty! Say it with me: forty!
+  te: నలభై! నాతో చెప్పు: నలభై!
+  hi: चालीस! मेरे साथ बोलो: चालीस!
+  accept-en: 40, forty
+  accept-te: 40, నలభై, nalabhai, forty
+  accept-hi: 40, चालीस, chaalees, forty
+ITEM n90
+  image: number-90
+  en: Ninety! Say it with me: ninety!
+  te: తొంభై! నాతో చెప్పు: తొంభై!
+  hi: नब्बे! मेरे साथ बोलो: नब्बे!
+  accept-en: 90, ninety
+  accept-te: 90, తొంభై, tombhai, ninety
+  accept-hi: 90, नब्बे, nabbe, ninety
+ASK l4-next1 [what-next]
+  en: five, ten, fifteen. What comes next?
+  te: ఐదు, పది, పదిహేను. తర్వాత ఏది వస్తుంది?
+  hi: पाँच, दस, पंद्रह। इसके बाद कौन सी संख्या आती है?
+  answer: n20
+ASK l4-next2 [what-next]
+  en: ten, twenty, thirty. What comes next?
+  te: పది, ఇరవై, ముప్పై. తర్వాత ఏది వస్తుంది?
+  hi: दस, बीस, तीस। इसके बाद कौन सी संख्या आती है?
+  answer: n40
+ASK l4-next3 [what-next]
+  en: sixty, seventy, eighty. What comes next?
+  te: అరవై, డెబ్భై, ఎనభై. తర్వాత ఏది వస్తుంది?
+  hi: साठ, सत्तर, अस्सी। इसके बाद कौन सी संख्या आती है?
+  answer: n90
+ASK l4-hands [count-it]
+  image: multiplication-intro-hands-5
+  en: Count the fingers on all the hands. Jump by five!
+  te: అన్ని చేతుల వేళ్ళు లెక్కపెట్టు. ఐదేసి చొప్పున దూకు!
+  hi: सब हाथों की उँगलियाँ गिनो। पाँच-पाँच की छलाँग लगाओ!
+  answer: n25
+
+== LESSON 05: The table of 2 ==
+SAY l5-intro
+  en: Let's chant the table of two. Say it with me!
+  te: రెండు ఎక్కం చెబుదాం. నాతో కలిసి చెప్పు!
+  hi: चलो दो का पहाड़ा बोलें। मेरे साथ बोलो!
+SAY l5-chant1
+  en: Two ones are two. Two twos are four. Two threes are six. Two fours are eight. Two fives are ten.
+  te: రెండు ఒకట్లు రెండు. రెండు రెండ్లు నాలుగు. రెండు మూళ్లు ఆరు. రెండు నాలుగులు ఎనిమిది. రెండు ఐదులు పది.
+  hi: दो एकम दो। दो दूनी चार। दो तिया छह। दो चौके आठ। दो पंजे दस।
+SAY l5-chant2
+  en: Two sixes are twelve. Two sevens are fourteen. Two eights are sixteen. Two nines are eighteen. Two tens are twenty.
+  te: రెండు ఆరులు పన్నెండు. రెండు ఏడులు పద్నాలుగు. రెండు ఎనిమిదులు పదహారు. రెండు తొమ్మిదులు పద్దెనిమిది. రెండు పదులు ఇరవై.
+  hi: दो छक्के बारह। दो सत्ते चौदह। दो अट्ठे सोलह। दो नवा अठारह। दो दहाई बीस।
+ITEM n18
+  image: number-18
+  en: Eighteen! Say it with me: eighteen!
+  te: పద్దెనిమిది! నాతో చెప్పు: పద్దెనిమిది!
+  hi: अठारह! मेरे साथ बोलो: अठारह!
+  accept-en: 18, eighteen
+  accept-te: 18, పద్దెనిమిది, paddenimidi, eighteen
+  accept-hi: 18, अठारह, athaarah, eighteen
+ASK l5-plates [story-sum]
+  image: multiplication-intro-plates-4-groups-of-2
+  en: There are four plates. Each one has two idlis. How many idlis in all?
+  te: నాలుగు ప్లేట్లు ఉన్నాయి. ప్రతి ప్లేటులో రెండు ఇడ్లీలు ఉన్నాయి. మొత్తం ఎన్ని ఇడ్లీలు ఉన్నాయి?
+  hi: चार थालियाँ हैं। हर थाली में दो इडली हैं। कुल कितनी इडली हैं?
+  answer: n8
+ASK l5-which [which-one]
+  en: Which number is two times seven? twelve, fourteen or sixteen?
+  te: రెండు టైమ్స్ ఏడు ఎంత? పన్నెండునా, పద్నాలుగునా, లేక పదహారునా?
+  hi: दो गुणा सात कितना होता है? बारह, चौदह या सोलह?
+  answer: n14
+  options: n12, n14, n16
+ASK l5-next [what-next]
+  en: Two times one is two. Two times two is four. Two times three is six. Two times four is what?
+  te: రెండు టైమ్స్ ఒకటి రెండు అవుతుంది. రెండు టైమ్స్ రెండు నాలుగు అవుతుంది. రెండు టైమ్స్ మూడు ఆరు అవుతుంది. రెండు టైమ్స్ నాలుగు ఎంత అవుతుంది?
+  hi: दो गुणा एक बराबर दो। दो गुणा दो बराबर चार। दो गुणा तीन बराबर छह। दो गुणा चार कितना होता है?
+  answer: n8
+
+== LESSON 06: The tables of 3 and 4 ==
+SAY l6-intro
+  en: Now the tables of three and four. Chant with me!
+  te: ఇప్పుడు మూడు, నాలుగు ఎక్కాలు. నాతో కలిసి చెప్పు!
+  hi: अब तीन और चार के पहाड़े। मेरे साथ बोलो!
+SAY l6-three1
+  en: Three ones are three. Three twos are six. Three threes are nine. Three fours are twelve. Three fives are fifteen.
+  te: మూడు ఒకట్లు మూడు. మూడు రెండ్లు ఆరు. మూడు మూళ్లు తొమ్మిది. మూడు నాలుగులు పన్నెండు. మూడు ఐదులు పదిహేను.
+  hi: तीन एकम तीन। तीन दूनी छह। तीन तिया नौ। तीन चौके बारह। तीन पंजे पंद्रह।
+SAY l6-three2
+  en: Three sixes are eighteen. Three sevens are twenty-one. Three eights are twenty-four. Three nines are twenty-seven. Three tens are thirty.
+  te: మూడు ఆరులు పద్దెనిమిది. మూడు ఏడులు ఇరవై ఒకటి. మూడు ఎనిమిదులు ఇరవై నాలుగు. మూడు తొమ్మిదులు ఇరవై ఏడు. మూడు పదులు ముప్పై.
+  hi: तीन छक्के अठारह। तीन सत्ते इक्कीस। तीन अट्ठे चौबीस। तीन नवा सत्ताईस। तीन दहाई तीस।
+SAY l6-four1
+  en: Four ones are four. Four twos are eight. Four threes are twelve. Four fours are sixteen. Four fives are twenty.
+  te: నాలుగు ఒకట్లు నాలుగు. నాలుగు రెండ్లు ఎనిమిది. నాలుగు మూళ్లు పన్నెండు. నాలుగు నాలుగులు పదహారు. నాలుగు ఐదులు ఇరవై.
+  hi: चार एकम चार। चार दूनी आठ। चार तिया बारह। चार चौके सोलह। चार पंजे बीस।
+SAY l6-four2
+  en: Four sixes are twenty-four. Four sevens are twenty-eight. Four eights are thirty-two. Four nines are thirty-six. Four tens are forty.
+  te: నాలుగు ఆరులు ఇరవై నాలుగు. నాలుగు ఏడులు ఇరవై ఎనిమిది. నాలుగు ఎనిమిదులు ముప్పై రెండు. నాలుగు తొమ్మిదులు ముప్పై ఆరు. నాలుగు పదులు నలభై.
+  hi: चार छक्के चौबीस। चार सत्ते अट्ठाईस। चार अट्ठे बत्तीस। चार नवा छत्तीस। चार दहाई चालीस।
+ASK l6-baskets [story-sum]
+  image: multiplication-intro-baskets-3-groups-of-4
+  en: There are three baskets. Each one has four mangoes. How many mangoes in all?
+  te: మూడు బుట్టలు ఉన్నాయి. ప్రతి బుట్టలో నాలుగు మామిడి పండ్లు ఉన్నాయి. మొత్తం ఎన్ని మామిడి పండ్లు ఉన్నాయి?
+  hi: तीन टोकरियाँ हैं। हर टोकरी में चार आम हैं। कुल कितने आम हैं?
+  answer: n12
+ASK l6-boxes [story-sum]
+  image: multiplication-intro-boxes-4-groups-of-3
+  en: There are four boxes. Each one has three laddus. How many laddus in all?
+  te: నాలుగు డబ్బాలు ఉన్నాయి. ప్రతి డబ్బాలో మూడు లడ్డూలు ఉన్నాయి. మొత్తం ఎన్ని లడ్డూలు ఉన్నాయి?
+  hi: चार डिब्बे हैं। हर डिब्बे में तीन लड्डू हैं। कुल कितने लड्डू हैं?
+  answer: n12
+ASK l6-next [what-next]
+  en: three, six, nine. What comes next?
+  te: మూడు, ఆరు, తొమ్మిది. తర్వాత ఏది వస్తుంది?
+  hi: तीन, छह, नौ। इसके बाद कौन सी संख्या आती है?
+  answer: n12
+ITEM n24
+  image: number-24
+  en: Twenty-four! Say it with me: twenty-four!
+  te: ఇరవై నాలుగు! నాతో చెప్పు: ఇరవై నాలుగు!
+  hi: चौबीस! मेरे साथ बोलो: चौबीस!
+  accept-en: 24, twenty-four
+  accept-te: 24, ఇరవై నాలుగు, iravai naalugu, twenty-four
+  accept-hi: 24, चौबीस, chaubees, twenty-four
+ASK l6-which [which-one]
+  en: Which number is four times five? sixteen, twenty or twenty-four?
+  te: నాలుగు టైమ్స్ ఐదు ఎంత? పదహారునా, ఇరవైనా, లేక ఇరవై నాలుగునా?
+  hi: चार गुणा पाँच कितना होता है? सोलह, बीस या चौबीस?
+  answer: n20
+  options: n16, n20, n24
+
+== LESSON 07: The tables of 5 and 10 ==
+SAY l7-intro
+  en: Five and ten are the easiest tables. Chant with me!
+  te: ఐదు, పది ఎక్కాలు చాలా తేలిక. నాతో కలిసి చెప్పు!
+  hi: पाँच और दस के पहाड़े सबसे आसान हैं। मेरे साथ बोलो!
+SAY l7-five1
+  en: Five ones are five. Five twos are ten. Five threes are fifteen. Five fours are twenty. Five fives are twenty-five.
+  te: ఐదు ఒకట్లు ఐదు. ఐదు రెండ్లు పది. ఐదు మూళ్లు పదిహేను. ఐదు నాలుగులు ఇరవై. ఐదు ఐదులు ఇరవై ఐదు.
+  hi: पाँच एकम पाँच। पाँच दूनी दस। पाँच तिया पंद्रह। पाँच चौके बीस। पाँच पंजे पच्चीस।
+SAY l7-five2
+  en: Five sixes are thirty. Five sevens are thirty-five. Five eights are forty. Five nines are forty-five. Five tens are fifty.
+  te: ఐదు ఆరులు ముప్పై. ఐదు ఏడులు ముప్పై ఐదు. ఐదు ఎనిమిదులు నలభై. ఐదు తొమ్మిదులు నలభై ఐదు. ఐదు పదులు యాభై.
+  hi: पाँच छक्के तीस। पाँच सत्ते पैंतीस। पाँच अट्ठे चालीस। पाँच नवा पैंतालीस। पाँच दहाई पचास।
+SAY l7-ten1
+  en: Ten ones are ten. Ten twos are twenty. Ten threes are thirty. Ten fours are forty. Ten fives are fifty.
+  te: పది ఒకట్లు పది. పది రెండ్లు ఇరవై. పది మూళ్లు ముప్పై. పది నాలుగులు నలభై. పది ఐదులు యాభై.
+  hi: दस एकम दस। दस दूनी बीस। दस तिया तीस। दस चौके चालीस। दस पंजे पचास।
+SAY l7-ten2
+  en: Ten sixes are sixty. Ten sevens are seventy. Ten eights are eighty. Ten nines are ninety. Ten tens are one hundred.
+  te: పది ఆరులు అరవై. పది ఏడులు డెబ్భై. పది ఎనిమిదులు ఎనభై. పది తొమ్మిదులు తొంభై. పది పదులు వంద.
+  hi: दस छक्के साठ। दस सत्ते सत्तर। दस अट्ठे अस्सी। दस नवा नब्बे। दस दहाई सौ।
+ITEM n30
+  image: number-30
+  en: Thirty! Say it with me: thirty!
+  te: ముప్పై! నాతో చెప్పు: ముప్పై!
+  hi: तीस! मेरे साथ बोलो: तीस!
+  accept-en: 30, thirty
+  accept-te: 30, ముప్పై, muppai, thirty
+  accept-hi: 30, तीस, tees, thirty
+ITEM n50
+  image: number-50
+  en: Fifty! Say it with me: fifty!
+  te: యాభై! నాతో చెప్పు: యాభై!
+  hi: पचास! मेरे साथ बोलो: पचास!
+  accept-en: 50, fifty
+  accept-te: 50, యాభై, yaabhai, fifty
+  accept-hi: 50, पचास, pachaas, fifty
+ITEM n60
+  image: number-60
+  en: Sixty! Say it with me: sixty!
+  te: అరవై! నాతో చెప్పు: అరవై!
+  hi: साठ! मेरे साथ बोलो: साठ!
+  accept-en: 60, sixty
+  accept-te: 60, అరవై, aravai, sixty
+  accept-hi: 60, साठ, saath, sixty
+ITEM n70
+  image: number-70
+  en: Seventy! Say it with me: seventy!
+  te: డెబ్భై! నాతో చెప్పు: డెబ్భై!
+  hi: सत्तर! मेरे साथ बोलो: सत्तर!
+  accept-en: 70, seventy
+  accept-te: 70, డెబ్భై, debbhai, seventy
+  accept-hi: 70, सत्तर, sattar, seventy
+ITEM n80
+  image: number-80
+  en: Eighty! Say it with me: eighty!
+  te: ఎనభై! నాతో చెప్పు: ఎనభై!
+  hi: अस्सी! मेरे साथ बोलो: अस्सी!
+  accept-en: 80, eighty
+  accept-te: 80, ఎనభై, enabhai, eighty
+  accept-hi: 80, अस्सी, assee, eighty
+ITEM n100
+  image: number-100
+  en: One hundred! Say it with me: one hundred!
+  te: వంద! నాతో చెప్పు: వంద!
+  hi: सौ! मेरे साथ बोलो: सौ!
+  accept-en: 100, one hundred, hundred
+  accept-te: 100, వంద, vanda, one hundred, hundred
+  accept-hi: 100, सौ, sau, one hundred, hundred
+ASK l7-vases [story-sum]
+  image: multiplication-intro-vases-4-groups-of-5
+  en: There are four vases. Each one has five flowers. How many flowers in all?
+  te: నాలుగు పూల కుండీలు ఉన్నాయి. ప్రతి పూల కుండీలో ఐదు పువ్వులు ఉన్నాయి. మొత్తం ఎన్ని పువ్వులు ఉన్నాయి?
+  hi: चार गुलदस्ते हैं। हर गुलदस्ते में पाँच फूल हैं। कुल कितने फूल हैं?
+  answer: n20
+ASK l7-boxes [story-sum]
+  image: multiplication-intro-boxes-5-groups-of-10
+  en: There are five boxes. Each one has ten laddus. How many laddus in all?
+  te: ఐదు డబ్బాలు ఉన్నాయి. ప్రతి డబ్బాలో పది లడ్డూలు ఉన్నాయి. మొత్తం ఎన్ని లడ్డూలు ఉన్నాయి?
+  hi: पाँच डिब्बे हैं। हर डिब्बे में दस लड्डू हैं। कुल कितने लड्डू हैं?
+  answer: n50
+ASK l7-which [which-one]
+  en: Which number is ten times seven? sixty, seventy or eighty?
+  te: పది టైమ్స్ ఏడు ఎంత? అరవైనా, డెబ్భైనా, లేక ఎనభైనా?
+  hi: दस गुणा सात कितना होता है? साठ, सत्तर या अस्सी?
+  answer: n70
+  options: n60, n70, n80
+ASK l7-next [what-next]
+  en: five, ten, fifteen, twenty. What comes next?
+  te: ఐదు, పది, పదిహేను, ఇరవై. తర్వాత ఏది వస్తుంది?
+  hi: पाँच, दस, पंद्रह, बीस। इसके बाद कौन सी संख्या आती है?
+  answer: n25
+
+== LESSON 08: Sharing equally ==
+SAY l8-intro
+  en: Sharing equally means everyone gets the same. No one gets less.
+  te: సమానంగా పంచడం అంటే అందరికీ ఒకేలా వస్తాయి. ఎవరికీ తక్కువ రావు.
+  hi: बराबर बाँटने का मतलब सबको एक जैसा मिलता है। किसी को कम नहीं मिलता।
+SAY l8-example
+  en: Six sweets for two friends. Three for you, three for me!
+  te: ఇద్దరు స్నేహితులకు ఆరు స్వీట్లు. నీకు మూడు, నాకు మూడు!
+  hi: दो दोस्तों के लिए छह मिठाइयाँ। तुम्हारे लिए तीन, मेरे लिए तीन!
+ITEM n4
+  image: number-4
+  en: Four! Say it with me: four!
+  te: నాలుగు! నాతో చెప్పు: నాలుగు!
+  hi: चार! मेरे साथ बोलो: चार!
+  accept-en: 4, four
+  accept-te: 4, నాలుగు, naalugu, four
+  accept-hi: 4, चार, chaar, four
+ASK l8-laddus1 [story-sum]
+  image: multiplication-intro-share-laddus-6-among-2
+  en: Six laddus. Two friends share them equally. How many does each friend get?
+  te: ఆరు లడ్డూలు ఉన్నాయి. ఇద్దరు స్నేహితులు సమానంగా పంచుకున్నారు. ఒక్కొక్కరికి ఎన్ని వస్తాయి?
+  hi: छह लड्डू हैं। दो दोस्त उन्हें बराबर बाँटते हैं। हर दोस्त को कितने मिले?
+  answer: n3
+ASK l8-mangoes [story-sum]
+  image: multiplication-intro-share-mangoes-8-among-4
+  en: Eight mangoes. Four friends share them equally. How many does each friend get?
+  te: ఎనిమిది మామిడి పండ్లు ఉన్నాయి. నలుగురు స్నేహితులు సమానంగా పంచుకున్నారు. ఒక్కొక్కరికి ఎన్ని వస్తాయి?
+  hi: आठ आम हैं। चार दोस्त उन्हें बराबर बाँटते हैं। हर दोस्त को कितने मिले?
+  answer: n2
+ASK l8-flowers [story-sum]
+  image: multiplication-intro-share-flowers-10-among-5
+  en: Ten flowers. Five friends share them equally. How many does each friend get?
+  te: పది పువ్వులు ఉన్నాయి. ఐదుగురు స్నేహితులు సమానంగా పంచుకున్నారు. ఒక్కొక్కరికి ఎన్ని వస్తాయి?
+  hi: दस फूल हैं। पाँच दोस्त उन्हें बराबर बाँटते हैं। हर दोस्त को कितने मिले?
+  answer: n2
+ASK l8-laddus2 [story-sum]
+  image: multiplication-intro-share-laddus-12-among-3
+  en: Twelve laddus. Three friends share them equally. How many does each friend get?
+  te: పన్నెండు లడ్డూలు ఉన్నాయి. ముగ్గురు స్నేహితులు సమానంగా పంచుకున్నారు. ఒక్కొక్కరికి ఎన్ని వస్తాయి?
+  hi: बारह लड्डू हैं। तीन दोस्त उन्हें बराबर बाँटते हैं। हर दोस्त को कितने मिले?
+  answer: n4
+
+== REVIEW: Groups, tables and sharing ==
+SAY r-intro
+  en: Let's play with groups, tables and sharing!
+  te: గుంపులు, ఎక్కాలు, పంచడంతో ఆడుకుందాం!
+  hi: चलो समूह, पहाड़े और बाँटने से खेलें!
+ITEM n21
+  image: number-21
+  en: Twenty-one! Say it with me: twenty-one!
+  te: ఇరవై ఒకటి! నాతో చెప్పు: ఇరవై ఒకటి!
+  hi: इक्कीस! मेरे साथ बोलो: इक्कीस!
+  accept-en: 21, twenty-one
+  accept-te: 21, ఇరవై ఒకటి, iravai okati, twenty-one
+  accept-hi: 21, इक्कीस, ikkees, twenty-one
+ITEM n27
+  image: number-27
+  en: Twenty-seven! Say it with me: twenty-seven!
+  te: ఇరవై ఏడు! నాతో చెప్పు: ఇరవై ఏడు!
+  hi: सत्ताईस! मेरे साथ बोलो: सत्ताईस!
+  accept-en: 27, twenty-seven
+  accept-te: 27, ఇరవై ఏడు, iravai edu, twenty-seven
+  accept-hi: 27, सत्ताईस, sattaaees, twenty-seven
+ASK r-baskets [story-sum]
+  image: multiplication-intro-baskets-3-groups-of-5
+  en: There are three baskets. Each one has five mangoes. How many mangoes in all?
+  te: మూడు బుట్టలు ఉన్నాయి. ప్రతి బుట్టలో ఐదు మామిడి పండ్లు ఉన్నాయి. మొత్తం ఎన్ని మామిడి పండ్లు ఉన్నాయి?
+  hi: तीन टोकरियाँ हैं। हर टोकरी में पाँच आम हैं। कुल कितने आम हैं?
+  answer: n15
+ASK r-skip [what-next]
+  en: two, four, six, eight. What comes next?
+  te: రెండు, నాలుగు, ఆరు, ఎనిమిది. తర్వాత ఏది వస్తుంది?
+  hi: दो, चार, छह, आठ। इसके बाद कौन सी संख्या आती है?
+  answer: n10
+ASK r-three [which-one]
+  en: Which number is three times six? fifteen, eighteen or twenty-one?
+  te: మూడు టైమ్స్ ఆరు ఎంత? పదిహేనునా, పద్దెనిమిదినా, లేక ఇరవై ఒకటినా?
+  hi: तीन गुणा छह कितना होता है? पंद्रह, अठारह या इक्कीस?
+  answer: n18
+  options: n15, n18, n21
+ASK r-share [story-sum]
+  image: multiplication-intro-share-mangoes-8-among-2
+  en: Eight mangoes. Two friends share them equally. How many does each friend get?
+  te: ఎనిమిది మామిడి పండ్లు ఉన్నాయి. ఇద్దరు స్నేహితులు సమానంగా పంచుకున్నారు. ఒక్కొక్కరికి ఎన్ని వస్తాయి?
+  hi: आठ आम हैं। दो दोस्त उन्हें बराबर बाँटते हैं। हर दोस्त को कितने मिले?
+  answer: n4
+ITEM n28
+  image: number-28
+  en: Twenty-eight! Say it with me: twenty-eight!
+  te: ఇరవై ఎనిమిది! నాతో చెప్పు: ఇరవై ఎనిమిది!
+  hi: अट्ठाईस! मेरे साथ बोलो: अट्ठाईस!
+  accept-en: 28, twenty-eight
+  accept-te: 28, ఇరవై ఎనిమిది, iravai enimidi, twenty-eight
+  accept-hi: 28, अट्ठाईस, atthaaees, twenty-eight
+ITEM n32
+  image: number-32
+  en: Thirty-two! Say it with me: thirty-two!
+  te: ముప్పై రెండు! నాతో చెప్పు: ముప్పై రెండు!
+  hi: बत्तीस! मेरे साथ बोलो: बत्तीस!
+  accept-en: 32, thirty-two
+  accept-te: 32, ముప్పై రెండు, muppai rendu, thirty-two
+  accept-hi: 32, बत्तीस, battees, thirty-two
+ITEM n36
+  image: number-36
+  en: Thirty-six! Say it with me: thirty-six!
+  te: ముప్పై ఆరు! నాతో చెప్పు: ముప్పై ఆరు!
+  hi: छत्तीस! मेरे साथ बोलो: छत्तीस!
+  accept-en: 36, thirty-six
+  accept-te: 36, ముప్పై ఆరు, muppai aaru, thirty-six
+  accept-hi: 36, छत्तीस, chhattees, thirty-six
+ASK r-four [which-one]
+  en: Which number is four times eight? twenty-eight, thirty-two or thirty-six?
+  te: నాలుగు టైమ్స్ ఎనిమిది ఎంత? ఇరవై ఎనిమిదినా, ముప్పై రెండునా, లేక ముప్పై ఆరునా?
+  hi: चार गुणा आठ कितना होता है? अट्ठाईस, बत्तीस या छत्तीस?
+  answer: n32
+  options: n28, n32, n36

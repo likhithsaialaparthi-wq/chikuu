@@ -1,0 +1,289 @@
+# Assets for subtraction. Format: ../README.txt
+
+IMAGE number-1
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 1 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-2
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 2 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-3
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 3 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-4
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 4 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-5
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 5 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-6
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 6 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-7
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 7 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-8
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 8 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-9
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 9 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-10
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 10 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE subtraction-laddus-5-take-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a plate with 5 yellow laddus, and 2 of them shown being eaten by a happy child (faded); objects spread out and easy to count, no digits drawn
+
+IMAGE subtraction-birds-4-take-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a wire with 4 small birds, and 2 of them flying away to the right; objects spread out and easy to count, no digits drawn
+
+IMAGE subtraction-mangoes-3-take-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a basket with 3 mangoes, and 2 mangoes in the hands of two smiling friends; objects spread out and easy to count, no digits drawn
+
+IMAGE subtraction-plate-left-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a steel plate with 3 yellow laddus left and two empty round spots where laddus were eaten, plain Indian everyday setting, no digits drawn
+
+IMAGE subtraction-idlis-7-take-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a plate with 7 idlis, and 3 of them shown being eaten by a child (faded); objects spread out and easy to count, no digits drawn
+
+IMAGE subtraction-mangoes-9-take-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a basket with 9 mangoes, and 4 mangoes in the hands of two smiling friends; objects spread out and easy to count, no digits drawn
+
+IMAGE subtraction-laddus-10-take-6
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a plate with 10 yellow laddus, and 6 of them shown being eaten by a happy child (faded); objects spread out and easy to count, no digits drawn
+
+IMAGE subtraction-bangles-8-take-5
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an open box with 8 bangles, and 5 bangles lying outside on a cloth; objects spread out and easy to count, no digits drawn
+
+IMAGE number-13
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 13 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE subtraction-laddus-12-take-5
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a plate with 12 yellow laddus, and 5 of them shown being eaten by a happy child (faded); objects spread out and easy to count, no digits drawn
+
+IMAGE subtraction-idlis-15-take-8
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a plate with 15 idlis, and 8 of them shown being eaten by a child (faded); objects spread out and easy to count, no digits drawn
+
+IMAGE subtraction-mangoes-17-take-9
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a basket with 17 mangoes, and 9 mangoes in the hands of two smiling friends; objects spread out and easy to count, no digits drawn
+
+IMAGE subtraction-birds-20-take-7
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a wire with 20 small birds, and 7 of them flying away to the right; objects spread out and easy to count, no digits drawn
+
+IMAGE subtraction-frog-9-back-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a row of ten flat river stones numbered 1 to 10 and a friendly frog on stone 9, with 3 curved arrows hopping back
+
+IMAGE subtraction-frog-7-back-5
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a row of ten flat river stones numbered 1 to 10 and a friendly frog on stone 7, with 5 curved arrows hopping back
+
+IMAGE subtraction-frog-jumped-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a river with 4 flat stones in a line and a frog with 4 curved arrows hopping over them, one arrow per stone, no digits drawn
+
+IMAGE subtraction-laddus-7-of-10
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a sweet box with ten round slots; 7 slots hold laddus and 3 are empty, no digits drawn
+
+IMAGE subtraction-bangles-4-of-10
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a bangle stand with ten pegs; 4 pegs hold bangles and 6 pegs are empty, no digits drawn
+
+IMAGE subtraction-flowers-8-of-10
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a vase with 8 marigold flowers and a pile of loose flowers beside it; ten places are marked in the vase, no digits drawn
+
+IMAGE subtraction-plates-7-vs-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a left plate with 7 yellow laddus and a right plate with 4 yellow laddus, side by side, laddus spread out and easy to count, no digits drawn
+
+IMAGE subtraction-plates-3-vs-8
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a left plate with 3 yellow laddus and a right plate with 8 yellow laddus, side by side, laddus spread out and easy to count, no digits drawn
+
+IMAGE subtraction-plates-9-vs-6
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a left plate with 9 yellow laddus and a right plate with 6 yellow laddus, side by side, laddus spread out and easy to count, no digits drawn
+
+IMAGE subtraction-mangoes-ramu-9-lakshmi-5
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a boy named Ramu holding a basket with 9 mangoes and a girl named Lakshmi holding a basket with 5 mangoes, side by side, no digits drawn
+
+IMAGE number-23
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 23 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-24
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 24 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-35
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 35 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-30
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 30 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE subtraction-laddus-38-take-15
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a big box of 38 laddus (tidy groups of ten and ones), and 15 laddus in a paper bag held by a smiling shopkeeper, no digits drawn
+
+IMAGE subtraction-mangoes-47-take-23
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a fruit cart with 47 mangoes (tidy groups of ten and ones), and 23 mangoes in a basket held by a customer, no digits drawn
+
+IMAGE subtraction-laddus-59-take-24
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a big box of 59 laddus (tidy groups of ten and ones), and 24 laddus in a paper bag held by a smiling shopkeeper, no digits drawn
+
+IMAGE subtraction-laddus-60-take-30
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a big box of 60 laddus (tidy groups of ten and ones), and 30 laddus in a paper bag held by a smiling shopkeeper, no digits drawn
+
+IMAGE number-14
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 14 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE subtraction-birds-8-take-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a wire with 8 small birds, and 3 of them flying away to the right; objects spread out and easy to count, no digits drawn
+
+IMAGE subtraction-idlis-14-take-6
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a plate with 14 idlis, and 6 of them shown being eaten by a child (faded); objects spread out and easy to count, no digits drawn
+
+IMAGE subtraction-plates-5-vs-9
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a left plate with 5 yellow laddus and a right plate with 9 yellow laddus, side by side, laddus spread out and easy to count, no digits drawn
+
+IMAGE number-34
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 34 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE subtraction-mangoes-46-take-12
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a fruit cart with 46 mangoes (tidy groups of ten and ones), and 12 mangoes in a basket held by a customer, no digits drawn
+
+IMAGE subtraction-bangles-6-take-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an open box with 6 bangles, and 4 bangles lying outside on a cloth; objects spread out and easy to count, no digits drawn

@@ -1,0 +1,563 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: addition
+TITLE-EN: Adding numbers
+TITLE-TE: కూడిక: సంఖ్యలు కలపడం
+TITLE-HI: जोड़: संख्याएँ मिलाना
+AGES: 5-7
+AREA: numbers
+MONTHS: all
+DAY: tue
+TRADITION: all
+REGION: all
+GOAL: The child adds two small groups with objects, says the total in a story sum, knows adding zero, doubles and the pairs that make ten; ages 6-7 also add tens and two-digit numbers without carrying.
+ACTIVITIES: story-sum count-it which-one what-next
+TEACHER NOTES:
+  - Lessons grow from objects within 5, to 10, to 20, then 'and' sums, zero, doubles, number bonds to ten, and (ages 6-7) tens and two-digit sums.
+  - Say the sum aloud in all three languages; Telugu and Hindi sentences spell numbers as words because TTS never reads digits.
+  - Lesson 08 is for ages 6-7; younger children can stop after lesson 07 and use the review.
+  - Story-sum scenes are graphic only: groups spread out and separate, nothing overlapping, no digits drawn, Indian everyday objects.
+  - No answer is ever 'wrong'. The kind retry counts the objects together, slowly, touching each one.
+  - Hindi number words 21 to 99 are irregular; a native speaker should check them once.
+
+== LESSON 00: Hello adding ==
+SAY intro
+  en: Today we add! Adding means putting groups together to see how many.
+  te: ఈరోజు కూడిక నేర్చుకుందాం! రెండు గుంపులు కలిపితే మొత్తం ఎన్ని అవుతాయో చూద్దాం.
+  hi: आज जोड़ना सीखेंगे! दो समूह मिलाकर देखेंगे कि कुल कितने हुए।
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us try it together, slowly.
+  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
+  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+
+== LESSON 01: Adding with objects up to 5 ==
+SAY l1-intro
+  en: When more come, we add. We say plus.
+  te: ఇంకా వస్తే మనం కలుపుతాం. దాన్ని 'ప్లస్' అంటారు.
+  hi: और आ जाएँ तो हम जोड़ते हैं। इसे 'प्लस' कहते हैं।
+SAY l1-fingers
+  en: Show two fingers on one hand, two on the other. Count all!
+  te: ఒక చేతికి రెండు వేళ్ళు, ఇంకో చేతికి రెండు వేళ్ళు చూపించు. అన్నీ లెక్కపెట్టు!
+  hi: एक हाथ में दो उँगलियाँ, दूसरे में दो उँगलियाँ दिखाओ। सब गिनो!
+ITEM n3
+  image: number-3
+  en: Three! Say it with me: three!
+  te: మూడు! నాతో చెప్పు: మూడు!
+  hi: तीन! मेरे साथ बोलो: तीन!
+  accept-en: 3, three
+  accept-te: 3, మూడు, moodu, three
+  accept-hi: 3, तीन, teen, three
+ITEM n4
+  image: number-4
+  en: Four! Say it with me: four!
+  te: నాలుగు! నాతో చెప్పు: నాలుగు!
+  hi: चार! मेरे साथ बोलो: चार!
+  accept-en: 4, four
+  accept-te: 4, నాలుగు, naalugu, four
+  accept-hi: 4, चार, chaar, four
+ITEM n5
+  image: number-5
+  en: Five! Say it with me: five!
+  te: ఐదు! నాతో చెప్పు: ఐదు!
+  hi: पाँच! मेरे साथ बोलो: पाँच!
+  accept-en: 5, five
+  accept-te: 5, ఐదు, aidu, five
+  accept-hi: 5, पाँच, paanch, five
+ASK l1-birds [story-sum]
+  image: addition-birds-2-plus-2
+  en: Two birds sit on a wire. Two more birds come. How many birds now?
+  te: తీగ మీద రెండు పిట్టలు కూర్చున్నాయి. ఇంకా రెండు పిట్టలు వచ్చాయి. ఇప్పుడు ఎన్ని పిట్టలు ఉన్నాయి?
+  hi: तार पर दो चिड़ियाँ बैठी हैं। दो चिड़ियाँ और आ गईं। अब कितनी चिड़ियाँ हैं?
+  answer: n4
+ASK l1-laddus [story-sum]
+  image: addition-laddus-3-plus-2
+  en: Three laddus are on a plate. Two more laddus are put on it. How many laddus now?
+  te: ప్లేటులో మూడు లడ్డూలు ఉన్నాయి. ఇంకా రెండు లడ్డూలు పెట్టారు. ఇప్పుడు ఎన్ని లడ్డూలు ఉన్నాయి?
+  hi: थाली में तीन लड्डू हैं। दो लड्डू और रखे गए। अब कितने लड्डू हैं?
+  answer: n5
+ASK l1-count [count-it]
+  image: addition-mangoes-4
+  en: Count the mangoes. How many are there?
+  te: మామిడి పండ్లు లెక్కపెట్టు. ఎన్ని ఉన్నాయి?
+  hi: आम गिनो। कितने हैं?
+  answer: n4
+ASK l1-which [which-one]
+  en: Which number is two plus three? four, five or three?
+  te: రెండు ప్లస్ మూడు ఎంత? నాలుగునా, ఐదునా, లేక మూడునా?
+  hi: दो प्लस तीन कितना होता है? चार, पाँच या तीन?
+  answer: n5
+  options: n4, n5, n3
+
+== LESSON 02: Adding up to 10 ==
+SAY l2-intro
+  en: Count on from the bigger group. Five... six, seven, eight!
+  te: పెద్ద గుంపు నుండి ముందుకు లెక్కపెట్టు. ఐదు... ఆరు, ఏడు, ఎనిమిది!
+  hi: बड़े समूह से आगे गिनो। पाँच... छह, सात, आठ!
+ITEM n6
+  image: number-6
+  en: Six! Say it with me: six!
+  te: ఆరు! నాతో చెప్పు: ఆరు!
+  hi: छह! मेरे साथ बोलो: छह!
+  accept-en: 6, six
+  accept-te: 6, ఆరు, aaru, six
+  accept-hi: 6, छह, chhah, six
+ITEM n7
+  image: number-7
+  en: Seven! Say it with me: seven!
+  te: ఏడు! నాతో చెప్పు: ఏడు!
+  hi: सात! मेरे साथ बोलो: सात!
+  accept-en: 7, seven
+  accept-te: 7, ఏడు, edu, seven
+  accept-hi: 7, सात, saat, seven
+ITEM n8
+  image: number-8
+  en: Eight! Say it with me: eight!
+  te: ఎనిమిది! నాతో చెప్పు: ఎనిమిది!
+  hi: आठ! मेरे साथ बोलो: आठ!
+  accept-en: 8, eight
+  accept-te: 8, ఎనిమిది, enimidi, eight
+  accept-hi: 8, आठ, aath, eight
+ITEM n9
+  image: number-9
+  en: Nine! Say it with me: nine!
+  te: తొమ్మిది! నాతో చెప్పు: తొమ్మిది!
+  hi: नौ! मेरे साथ बोलो: नौ!
+  accept-en: 9, nine
+  accept-te: 9, తొమ్మిది, tommidi, nine
+  accept-hi: 9, नौ, nau, nine
+ITEM n10
+  image: number-10
+  en: Ten! Say it with me: ten!
+  te: పది! నాతో చెప్పు: పది!
+  hi: दस! मेरे साथ बोलो: दस!
+  accept-en: 10, ten
+  accept-te: 10, పది, padi, ten
+  accept-hi: 10, दस, das, ten
+ASK l2-birds [story-sum]
+  image: addition-birds-4-plus-3
+  en: Four birds sit on a wire. Three more birds come. How many birds now?
+  te: తీగ మీద నాలుగు పిట్టలు కూర్చున్నాయి. ఇంకా మూడు పిట్టలు వచ్చాయి. ఇప్పుడు ఎన్ని పిట్టలు ఉన్నాయి?
+  hi: तार पर चार चिड़ियाँ बैठी हैं। तीन चिड़ियाँ और आ गईं। अब कितनी चिड़ियाँ हैं?
+  answer: n7
+ASK l2-mangoes [story-sum]
+  image: addition-mangoes-5-plus-3
+  en: Five mangoes are in a basket. Three more mangoes are put in. How many mangoes now?
+  te: బుట్టలో ఐదు మామిడి పండ్లు ఉన్నాయి. ఇంకా మూడు మామిడి పండ్లు వేశారు. ఇప్పుడు ఎన్ని మామిడి పండ్లు ఉన్నాయి?
+  hi: टोकरी में पाँच आम हैं। तीन आम और डाले गए। अब कितने आम हैं?
+  answer: n8
+ASK l2-which [which-one]
+  en: Which number is five plus four? eight, nine or ten?
+  te: ఐదు ప్లస్ నాలుగు ఎంత? ఎనిమిదినా, తొమ్మిదినా, లేక పదినా?
+  hi: पाँच प्लस चार कितना होता है? आठ, नौ या दस?
+  answer: n9
+  options: n8, n9, n10
+ASK l2-next [what-next]
+  en: Five plus one is six. Five plus two is seven. Five plus three is what?
+  te: ఐదు ప్లస్ ఒకటి ఆరు అవుతుంది. ఐదు ప్లస్ రెండు ఏడు అవుతుంది. ఐదు ప్లస్ మూడు ఎంత అవుతుంది?
+  hi: पाँच प्लस एक बराबर छह। पाँच प्लस दो बराबर सात। पाँच प्लस तीन कितना होता है?
+  answer: n8
+
+== LESSON 03: Adding up to 20 ==
+SAY l3-intro
+  en: Big sums are just the same. Start with the bigger number and count on.
+  te: పెద్ద కూడికలు కూడా అంతే. పెద్ద సంఖ్య నుండి ముందుకు లెక్కపెట్టు.
+  hi: बड़े जोड़ भी वैसे ही हैं। बड़ी संख्या से आगे गिनो।
+ITEM n13
+  image: number-13
+  en: Thirteen! Say it with me: thirteen!
+  te: పదమూడు! నాతో చెప్పు: పదమూడు!
+  hi: तेरह! मेरे साथ बोलो: तेरह!
+  accept-en: 13, thirteen
+  accept-te: 13, పదమూడు, padamoodu, thirteen
+  accept-hi: 13, तेरह, terah, thirteen
+ITEM n15
+  image: number-15
+  en: Fifteen! Say it with me: fifteen!
+  te: పదిహేను! నాతో చెప్పు: పదిహేను!
+  hi: पंद्रह! मेरे साथ बोलो: पंद्रह!
+  accept-en: 15, fifteen
+  accept-te: 15, పదిహేను, padihenu, fifteen
+  accept-hi: 15, पंद्रह, pndrah, fifteen
+ITEM n17
+  image: number-17
+  en: Seventeen! Say it with me: seventeen!
+  te: పదిహేడు! నాతో చెప్పు: పదిహేడు!
+  hi: सत्रह! मेरे साथ बोलो: सत्रह!
+  accept-en: 17, seventeen
+  accept-te: 17, పదిహేడు, padihedu, seventeen
+  accept-hi: 17, सत्रह, satrah, seventeen
+ITEM n18
+  image: number-18
+  en: Eighteen! Say it with me: eighteen!
+  te: పద్దెనిమిది! నాతో చెప్పు: పద్దెనిమిది!
+  hi: अठारह! मेरे साथ बोलो: अठारह!
+  accept-en: 18, eighteen
+  accept-te: 18, పద్దెనిమిది, paddenimidi, eighteen
+  accept-hi: 18, अठारह, athaarah, eighteen
+ITEM n19
+  image: number-19
+  en: Nineteen! Say it with me: nineteen!
+  te: పంతొమ్మిది! నాతో చెప్పు: పంతొమ్మిది!
+  hi: उन्नीस! मेरे साथ बोलो: उन्नीस!
+  accept-en: 19, nineteen
+  accept-te: 19, పంతొమ్మిది, pantommidi, nineteen
+  accept-hi: 19, उन्नीस, unnees, nineteen
+ASK l3-idlis [story-sum]
+  image: addition-idlis-8-plus-5
+  en: Eight idlis are on a plate. Five more idlis are added. How many idlis now?
+  te: ప్లేటులో ఎనిమిది ఇడ్లీలు ఉన్నాయి. ఇంకా ఐదు ఇడ్లీలు వేశారు. ఇప్పుడు ఎన్ని ఇడ్లీలు ఉన్నాయి?
+  hi: थाली में आठ इडली हैं। पाँच इडली और परोसी गईं। अब कितनी इडली हैं?
+  answer: n13
+ASK l3-bangles [story-sum]
+  image: addition-bangles-9-plus-6
+  en: Nine bangles are on Amma's hand. Six more bangles go on. How many bangles now?
+  te: అమ్మ చేతికి తొమ్మిది గాజులు ఉన్నాయి. ఇంకా ఆరు గాజులు వేశారు. ఇప్పుడు ఎన్ని గాజులు ఉన్నాయి?
+  hi: अम्मा के हाथ में नौ चूड़ियाँ हैं। छह चूड़ियाँ और पहनाई गईं। अब कितनी चूड़ियाँ हैं?
+  answer: n15
+ASK l3-laddus [story-sum]
+  image: addition-laddus-10-plus-7
+  en: Ten laddus are on a plate. Seven more laddus are put on it. How many laddus now?
+  te: ప్లేటులో పది లడ్డూలు ఉన్నాయి. ఇంకా ఏడు లడ్డూలు పెట్టారు. ఇప్పుడు ఎన్ని లడ్డూలు ఉన్నాయి?
+  hi: थाली में दस लड्डू हैं। सात लड्डू और रखे गए। अब कितने लड्डू हैं?
+  answer: n17
+ASK l3-which [which-one]
+  en: Which number is twelve plus six? seventeen, eighteen or nineteen?
+  te: పన్నెండు ప్లస్ ఆరు ఎంత? పదిహేడునా, పద్దెనిమిదినా, లేక పంతొమ్మిదినా?
+  hi: बारह प्लस छह कितना होता है? सत्रह, अठारह या उन्नीस?
+  answer: n18
+  options: n17, n18, n19
+
+== LESSON 04: Two groups and more ==
+SAY l4-intro
+  en: Sometimes two groups sit together. We join them with and.
+  te: కొన్నిసార్లు రెండు గుంపులు కలిసి ఉంటాయి. వాటిని కలిపి లెక్కపెడతాం.
+  hi: कभी दो समूह साथ होते हैं। हम उन्हें मिलाकर गिनते हैं।
+ASK l4-bangles [story-sum]
+  image: addition-and-bangles-3-4
+  en: Three red bangles and four green bangles are in a box.  How many bangles in all?
+  te: డబ్బాలో మూడు ఎర్ర గాజులు, నాలుగు ఆకుపచ్చ గాజులు ఉన్నాయి.  మొత్తం ఎన్ని గాజులు ఉన్నాయి?
+  hi: डिब्बे में तीन लाल चूड़ियाँ और चार हरी चूड़ियाँ हैं।  कुल कितनी चूड़ियाँ हैं?
+  answer: n7
+ASK l4-flowers [story-sum]
+  image: addition-and-flowers-5-4
+  en: Five red flowers and four yellow flowers are in a basket.  How many flowers in all?
+  te: బుట్టలో ఐదు ఎర్ర పువ్వులు, నాలుగు పసుపు పువ్వులు ఉన్నాయి.  మొత్తం ఎన్ని పువ్వులు ఉన్నాయి?
+  hi: टोकरी में पाँच लाल फूल और चार पीले फूल हैं।  कुल कितने फूल हैं?
+  answer: n9
+ASK l4-crows [story-sum]
+  image: addition-and-crows-6-4
+  en: Six crows and four parrots are on a tree.  How many birds in all?
+  te: చెట్టు మీద ఆరు కాకులు, నాలుగు చిలుకలు ఉన్నాయి.  మొత్తం ఎన్ని పక్షులు ఉన్నాయి?
+  hi: पेड़ पर छह कौए और चार तोते हैं।  कुल कितने पक्षी हैं?
+  answer: n10
+
+== LESSON 05: Adding zero ==
+SAY l5-intro
+  en: Zero means none. If we add none, nothing changes!
+  te: సున్నా అంటే ఏమీ లేదు. ఏమీ కలపకపోతే ఏమీ మారదు!
+  hi: शून्य का मतलब कुछ नहीं। कुछ न जोड़ो तो कुछ नहीं बदलता!
+ITEM n0
+  image: number-0
+  en: Zero! Say it with me: zero!
+  te: సున్నా! నాతో చెప్పు: సున్నా!
+  hi: शून्य! मेरे साथ बोलो: शून्य!
+  accept-en: 0, zero
+  accept-te: 0, సున్నా, sunna, జీరో, zero
+  accept-hi: 0, शून्य, shoonya, जीरो, zero
+ASK l5-nothing [story-sum]
+  image: addition-laddus-5-plus-0
+  en: Five laddus are on a plate. Nothing is added. How many laddus now?
+  te: ప్లేటులో ఐదు లడ్డూలు ఉన్నాయి. ఏమీ కలపలేదు. ఇప్పుడు ఎన్ని లడ్డూలు ఉన్నాయి?
+  hi: थाली में पाँच लड्डू हैं। कुछ नहीं जोड़ा गया। अब कितने लड्डू हैं?
+  answer: n5
+ASK l5-empty [story-sum]
+  image: addition-plate-0-plus-6
+  en: The plate is empty. Then six laddus are put on it. How many laddus now?
+  te: ప్లేటు ఖాళీగా ఉంది. తర్వాత ఆరు లడ్డూలు పెట్టారు. ఇప్పుడు ఎన్ని లడ్డూలు ఉన్నాయి?
+  hi: थाली खाली है। फिर छह लड्डू रखे गए। अब कितने लड्डू हैं?
+  answer: n6
+ASK l5-which [which-one]
+  en: Which number is eight plus zero? zero, eight or nine?
+  te: ఎనిమిది ప్లస్ సున్నా ఎంత? సున్నానా, ఎనిమిదినా, లేక తొమ్మిదినా?
+  hi: आठ प्लस शून्य कितना होता है? शून्य, आठ या नौ?
+  answer: n8
+  options: n0, n8, n9
+
+== LESSON 06: Doubles ==
+SAY l6-intro
+  en: A double is the same number twice. Two plus two is a double!
+  te: డబుల్ అంటే ఒకే సంఖ్య రెండుసార్లు. రెండు ప్లస్ రెండు ఒక డబుల్!
+  hi: डबल का मतलब एक ही संख्या दो बार। दो प्लस दो एक डबल है!
+ITEM n12
+  image: number-12
+  en: Twelve! Say it with me: twelve!
+  te: పన్నెండు! నాతో చెప్పు: పన్నెండు!
+  hi: बारह! मेरे साथ बोलो: बारह!
+  accept-en: 12, twelve
+  accept-te: 12, పన్నెండు, pannendu, twelve
+  accept-hi: 12, बारह, baarah, twelve
+ITEM n14
+  image: number-14
+  en: Fourteen! Say it with me: fourteen!
+  te: పద్నాలుగు! నాతో చెప్పు: పద్నాలుగు!
+  hi: चौदह! मेरे साथ बोलो: चौदह!
+  accept-en: 14, fourteen
+  accept-te: 14, పద్నాలుగు, padinaalugu, fourteen
+  accept-hi: 14, चौदह, chaudah, fourteen
+SAY l6-double1
+  en: Two plus two is four.
+  te: రెండు ప్లస్ రెండు నాలుగు అవుతుంది.
+  hi: दो प्लस दो बराबर चार।
+SAY l6-double2
+  en: Three plus three is six.
+  te: మూడు ప్లస్ మూడు ఆరు అవుతుంది.
+  hi: तीन प्लस तीन बराबर छह।
+SAY l6-double3
+  en: Four plus four is eight.
+  te: నాలుగు ప్లస్ నాలుగు ఎనిమిది అవుతుంది.
+  hi: चार प्लस चार बराबर आठ।
+SAY l6-double4
+  en: Five plus five is ten.
+  te: ఐదు ప్లస్ ఐదు పది అవుతుంది.
+  hi: पाँच प्लस पाँच बराबर दस।
+ASK l6-bangles [story-sum]
+  image: addition-bangles-3-and-3
+  en: Three bangles on the left hand. Three bangles on the right hand. How many bangles in all?
+  te: ఎడమ చేతికి మూడు గాజులు. కుడి చేతికి మూడు గాజులు. మొత్తం ఎన్ని గాజులు?
+  hi: बाएँ हाथ में तीन चूड़ियाँ। दाएँ हाथ में तीन चूड़ियाँ। कुल कितनी चूड़ियाँ?
+  answer: n6
+ASK l6-laddus [story-sum]
+  image: addition-laddus-4-and-4
+  en: Four laddus in the red plate. Four laddus in the blue plate. How many laddus in all?
+  te: ఎర్ర ప్లేటులో నాలుగు లడ్డూలు. నీలం ప్లేటులో నాలుగు లడ్డూలు. మొత్తం ఎన్ని లడ్డూలు?
+  hi: लाल थाली में चार लड्डू। नीली थाली में चार लड्डू। कुल कितने लड्डू?
+  answer: n8
+ASK l6-next [what-next]
+  en: Two plus two is four. Three plus three is six. Four plus four is eight. Five plus five is what?
+  te: రెండు ప్లస్ రెండు నాలుగు అవుతుంది. మూడు ప్లస్ మూడు ఆరు అవుతుంది. నాలుగు ప్లస్ నాలుగు ఎనిమిది అవుతుంది. ఐదు ప్లస్ ఐదు ఎంత అవుతుంది?
+  hi: दो प्लस दो बराबर चार। तीन प्लस तीन बराबर छह। चार प्लस चार बराबर आठ। पाँच प्लस पाँच कितना होता है?
+  answer: n10
+ASK l6-which [which-one]
+  en: Which number is six plus six? ten, twelve or fourteen?
+  te: ఆరు ప్లస్ ఆరు ఎంత? పదినా, పన్నెండునా, లేక పద్నాలుగునా?
+  hi: छह प्लस छह कितना होता है? दस, बारह या चौदह?
+  answer: n12
+  options: n10, n12, n14
+
+== LESSON 07: Number friends that make 10 ==
+SAY l7-intro
+  en: Some numbers are ten-friends. Seven and three make ten!
+  te: కొన్ని సంఖ్యలు పది స్నేహితులు. ఏడు, మూడు కలిపితే పది!
+  hi: कुछ संख्याएँ दस की दोस्त होती हैं। सात और तीन मिलकर दस बनाते हैं!
+SAY l7-bond1
+  en: Nine plus one is ten.
+  te: తొమ్మిది ప్లస్ ఒకటి పది అవుతుంది.
+  hi: नौ प्लस एक बराबर दस।
+SAY l7-bond2
+  en: Eight plus two is ten.
+  te: ఎనిమిది ప్లస్ రెండు పది అవుతుంది.
+  hi: आठ प्लस दो बराबर दस।
+SAY l7-bond3
+  en: Seven plus three is ten.
+  te: ఏడు ప్లస్ మూడు పది అవుతుంది.
+  hi: सात प्लस तीन बराबर दस।
+SAY l7-bond4
+  en: Six plus four is ten.
+  te: ఆరు ప్లస్ నాలుగు పది అవుతుంది.
+  hi: छह प्लस चार बराबर दस।
+SAY l7-bond5
+  en: Five plus five is ten.
+  te: ఐదు ప్లస్ ఐదు పది అవుతుంది.
+  hi: पाँच प्लस पाँच बराबर दस।
+ITEM n1
+  image: number-1
+  en: One! Say it with me: one!
+  te: ఒకటి! నాతో చెప్పు: ఒకటి!
+  hi: एक! मेरे साथ बोलो: एक!
+  accept-en: 1, one
+  accept-te: 1, ఒకటి, okati, one
+  accept-hi: 1, एक, ek, one
+ITEM n2
+  image: number-2
+  en: Two! Say it with me: two!
+  te: రెండు! నాతో చెప్పు: రెండు!
+  hi: दो! मेरे साथ बोलो: दो!
+  accept-en: 2, two
+  accept-te: 2, రెండు, rendu, two
+  accept-hi: 2, दो, do, two
+ASK l7-mangoes [story-sum]
+  image: addition-mangoes-6-of-10
+  en: Six mangoes are in a basket. It holds ten. How many more fit?
+  te: బుట్టలో ఆరు మామిడి పండ్లు ఉన్నాయి. అందులో పది పడతాయి. ఇంకా ఎన్ని పడతాయి?
+  hi: टोकरी में छह आम हैं। उसमें दस आ सकते हैं। और कितने आएँगे?
+  answer: n4
+ASK l7-laddus [story-sum]
+  image: addition-laddus-7-of-10
+  en: Seven laddus are in a box. It holds ten. How many more fit?
+  te: డబ్బాలో ఏడు లడ్డూలు ఉన్నాయి. అందులో పది పడతాయి. ఇంకా ఎన్ని పడతాయి?
+  hi: डिब्बे में सात लड्डू हैं। उसमें दस आते हैं। और कितने आएँगे?
+  answer: n3
+ASK l7-which [which-one]
+  en: Which number goes with eight to make ten? One, two or three?
+  te: ఎనిమిదితో కలిపితే పది అయ్యే సంఖ్య ఏది? ఒకటా, రెండా, మూడా?
+  hi: आठ के साथ मिलकर दस बनाने वाली संख्या कौन सी है? एक, दो या तीन?
+  answer: n2
+  options: n1, n2, n3
+ASK l7-next [what-next]
+  en: Nine and one, eight and two, seven and three. Six and what?
+  te: తొమ్మిది, ఒకటి. ఎనిమిది, రెండు. ఏడు, మూడు. ఆరుతో ఏది?
+  hi: नौ और एक, आठ और दो, सात और तीन। छह के साथ कौन सी?
+  answer: n4
+
+== LESSON 08: Adding tens and bigger numbers (ages 6-7) ==
+SAY l8-intro
+  en: Add the tens with the tens. Add the ones with the ones.
+  te: పదులను పదులతో కలుపు. ఒకట్లను ఒకట్లతో కలుపు.
+  hi: दहाई को दहाई से जोड़ो। इकाई को इकाई से जोड़ो।
+SAY l8-tens
+  en: Two tens and three tens make five tens. Twenty plus thirty is fifty.
+  te: రెండు పదులు, మూడు పదులు కలిపితే ఐదు పదులు. ఇరవై ప్లస్ ముప్పై యాభై.
+  hi: दो दहाई और तीन दहाई मिलकर पाँच दहाई। बीस प्लस तीस बराबर पचास।
+ITEM n50
+  image: number-50
+  en: Fifty! Say it with me: fifty!
+  te: యాభై! నాతో చెప్పు: యాభై!
+  hi: पचास! मेरे साथ बोलो: पचास!
+  accept-en: 50, fifty
+  accept-te: 50, యాభై, yaabhai, fifty
+  accept-hi: 50, पचास, pachaas, fifty
+ITEM n60
+  image: number-60
+  en: Sixty! Say it with me: sixty!
+  te: అరవై! నాతో చెప్పు: అరవై!
+  hi: साठ! मेरे साथ बोलो: साठ!
+  accept-en: 60, sixty
+  accept-te: 60, అరవై, aravai, sixty
+  accept-hi: 60, साठ, saath, sixty
+ITEM n70
+  image: number-70
+  en: Seventy! Say it with me: seventy!
+  te: డెబ్భై! నాతో చెప్పు: డెబ్భై!
+  hi: सत्तर! मेरे साथ बोलो: सत्तर!
+  accept-en: 70, seventy
+  accept-te: 70, డెబ్భై, debbhai, seventy
+  accept-hi: 70, सत्तर, sattar, seventy
+ITEM n80
+  image: number-80
+  en: Eighty! Say it with me: eighty!
+  te: ఎనభై! నాతో చెప్పు: ఎనభై!
+  hi: अस्सी! मेरे साथ बोलो: अस्सी!
+  accept-en: 80, eighty
+  accept-te: 80, ఎనభై, enabhai, eighty
+  accept-hi: 80, अस्सी, assee, eighty
+ITEM n37
+  image: number-37
+  en: Thirty-seven! Say it with me: thirty-seven!
+  te: ముప్పై ఏడు! నాతో చెప్పు: ముప్పై ఏడు!
+  hi: सैंतीस! मेरे साथ बोलो: सैंतीस!
+  accept-en: 37, thirty-seven
+  accept-te: 37, ముప్పై ఏడు, muppai edu, thirty-seven
+  accept-hi: 37, सैंतीस, saintees, thirty-seven
+ITEM n55
+  image: number-55
+  en: Fifty-five! Say it with me: fifty-five!
+  te: యాభై ఐదు! నాతో చెప్పు: యాభై ఐదు!
+  hi: पचपन! मेरे साथ बोलो: पचपन!
+  accept-en: 55, fifty-five
+  accept-te: 55, యాభై ఐదు, yaabhai aidu, fifty-five
+  accept-hi: 55, पचपन, pachapan, fifty-five
+ASK l8-tens-story [story-sum]
+  image: addition-laddus-20-plus-30
+  en: Twenty laddus are in one box. thirty laddus are in another box.  How many laddus in all?
+  te: ఒక డబ్బాలో ఇరవై లడ్డూలు ఉన్నాయి. ఇంకో డబ్బాలో ముప్పై లడ్డూలు ఉన్నాయి.  మొత్తం ఎన్ని లడ్డూలు ఉన్నాయి?
+  hi: एक डिब्बे में बीस लड्डू हैं। दूसरे डिब्बे में तीस लड्डू हैं।  कुल कितने लड्डू हैं?
+  answer: n50
+ASK l8-which [which-one]
+  en: Which number is forty plus thirty? sixty, seventy or eighty?
+  te: నలభై ప్లస్ ముప్పై ఎంత? అరవైనా, డెబ్భైనా, లేక ఎనభైనా?
+  hi: चालीस प्लस तीस कितना होता है? साठ, सत्तर या अस्सी?
+  answer: n70
+  options: n60, n70, n80
+ASK l8-bangles [story-sum]
+  image: addition-bangles-23-plus-14
+  en: Twenty-three bangles are in one bag. fourteen bangles are in another bag.  How many bangles in all?
+  te: ఒక సంచిలో ఇరవై మూడు గాజులు ఉన్నాయి. ఇంకో సంచిలో పద్నాలుగు గాజులు ఉన్నాయి.  మొత్తం ఎన్ని గాజులు ఉన్నాయి?
+  hi: एक थैले में तेईस चूड़ियाँ हैं। दूसरे थैले में चौदह चूड़ियाँ हैं।  कुल कितनी चूड़ियाँ हैं?
+  answer: n37
+ASK l8-laddus [story-sum]
+  image: addition-laddus-31-plus-24
+  en: Thirty-one laddus are in one box. twenty-four laddus are in another box.  How many laddus in all?
+  te: ఒక డబ్బాలో ముప్పై ఒకటి లడ్డూలు ఉన్నాయి. ఇంకో డబ్బాలో ఇరవై నాలుగు లడ్డూలు ఉన్నాయి.  మొత్తం ఎన్ని లడ్డూలు ఉన్నాయి?
+  hi: एक डिब्बे में इकतीस लड्डू हैं। दूसरे डिब्बे में चौबीस लड्डू हैं।  कुल कितने लड्डू हैं?
+  answer: n55
+
+== REVIEW: Adding ==
+SAY r-intro
+  en: Let's play with all our adding!
+  te: మన కూడికలన్నిటితో ఆడుకుందాం!
+  hi: चलो अपने सारे जोड़ से खेलें!
+ITEM n11
+  image: number-11
+  en: Eleven! Say it with me: eleven!
+  te: పదకొండు! నాతో చెప్పు: పదకొండు!
+  hi: ग्यारह! मेरे साथ बोलो: ग्यारह!
+  accept-en: 11, eleven
+  accept-te: 11, పదకొండు, padakondu, eleven
+  accept-hi: 11, ग्यारह, gyaarah, eleven
+ITEM n16
+  image: number-16
+  en: Sixteen! Say it with me: sixteen!
+  te: పదహారు! నాతో చెప్పు: పదహారు!
+  hi: सोलह! मेरे साथ बोलो: सोलह!
+  accept-en: 16, sixteen
+  accept-te: 16, పదహారు, padahaaru, sixteen
+  accept-hi: 16, सोलह, solah, sixteen
+ITEM n20
+  image: number-20
+  en: Twenty! Say it with me: twenty!
+  te: ఇరవై! నాతో చెప్పు: ఇరవై!
+  hi: बीस! मेरे साथ बोलो: बीस!
+  accept-en: 20, twenty
+  accept-te: 20, ఇరవై, iravai, twenty
+  accept-hi: 20, बीस, bees, twenty
+ASK r-mangoes [story-sum]
+  image: addition-mangoes-6-plus-3
+  en: Six mangoes are in a basket. Three more mangoes are put in. How many mangoes now?
+  te: బుట్టలో ఆరు మామిడి పండ్లు ఉన్నాయి. ఇంకా మూడు మామిడి పండ్లు వేశారు. ఇప్పుడు ఎన్ని మామిడి పండ్లు ఉన్నాయి?
+  hi: टोकरी में छह आम हैं। तीन आम और डाले गए। अब कितने आम हैं?
+  answer: n9
+ASK r-bangles [story-sum]
+  image: addition-bangles-8-plus-7
+  en: Eight bangles are on Amma's hand. Seven more bangles go on. How many bangles now?
+  te: అమ్మ చేతికి ఎనిమిది గాజులు ఉన్నాయి. ఇంకా ఏడు గాజులు వేశారు. ఇప్పుడు ఎన్ని గాజులు ఉన్నాయి?
+  hi: अम्मा के हाथ में आठ चूड़ियाँ हैं। सात चूड़ियाँ और पहनाई गईं। अब कितनी चूड़ियाँ हैं?
+  answer: n15
+ASK r-doubles [which-one]
+  en: Which number is eight plus eight? fourteen, sixteen or eighteen?
+  te: ఎనిమిది ప్లస్ ఎనిమిది ఎంత? పద్నాలుగునా, పదహారునా, లేక పద్దెనిమిదినా?
+  hi: आठ प्लस आठ कितना होता है? चौदह, सोलह या अठारह?
+  answer: n16
+  options: n14, n16, n18
+ASK r-bond [which-one]
+  en: Which number is seven plus three? nine, ten or eleven?
+  te: ఏడు ప్లస్ మూడు ఎంత? తొమ్మిదినా, పదినా, లేక పదకొండునా?
+  hi: सात प्लस तीन कितना होता है? नौ, दस या ग्यारह?
+  answer: n10
+  options: n9, n10, n11
+ASK r-zero [which-one]
+  en: Which number is zero plus nine? zero, nine or ten?
+  te: సున్నా ప్లస్ తొమ్మిది ఎంత? సున్నానా, తొమ్మిదినా, లేక పదినా?
+  hi: शून्य प्लस नौ कितना होता है? शून्य, नौ या दस?
+  answer: n9
+  options: n0, n9, n10
