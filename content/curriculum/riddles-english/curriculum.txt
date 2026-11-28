@@ -1,0 +1,275 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: riddles-english
+TITLE-EN: English riddles
+TITLE-TE: ఇంగ్లీష్ పొడుపు కథలు
+TITLE-HI: अंग्रेज़ी पहेलियाँ
+AGES: 4-8
+AREA: thinking
+MONTHS: all
+DAY: wed
+TRADITION: all
+REGION: all
+GOAL: The child listens to fifteen simple English riddles about everyday Indian things and guesses the answer from the clues.
+ACTIVITIES: riddle
+TEACHER NOTES:
+  - The en line holds the riddle in English. The te and hi lines hold a simple translated clue, so a child who is still learning English can still guess.
+  - Old English folk riddles (no author): hands but cannot clap (clock), teeth but cannot bite (comb), one eye but cannot see (needle), gets wetter as it dries (towel), runs but never walks (river), goes up when the rain comes down (umbrella), a house you must break to use (egg), comes out at night without being called (star). The banana, moon, onion, fan, eyes, shadow and diya riddles were written for Chikuu.
+  - Ages 4-5: give the extra clue (KIND retry) early and show the picture. Ages 6-8: ask how the clue fits the answer, for example why a clock has "hands".
+  - After each guess the TV shows the picture of the answer (the ITEM after the ASK).
+
+== LESSON 00: Hello riddles ==
+SAY intro
+  en: Let us play English riddles! Listen to the clue and tell me what it is.
+  te: ఇంగ్లీష్ పొడుపు కథలు ఆడుకుందాం! ఆధారం విను, అది ఏంటో చెప్పు.
+  hi: चलो अंग्रेज़ी पहेलियाँ खेलें! सुराग सुनो और बताओ वह क्या है।
+KIND cheer
+  en: You guessed it! Well done!
+  te: కనిపెట్టేశావు! భలే!
+  hi: तुमने पहचान लिया! शाबाश!
+KIND retry
+  en: Here is another clue. Think once more!
+  te: ఇదిగో ఇంకో ఆధారం. ఇంకోసారి ఆలోచించు!
+  hi: यह लो एक और सुराग। एक बार और सोचो!
+KIND tell
+  en: Shall I tell you? It is...
+  te: నేను చెప్పనా? అది...
+  hi: क्या मैं बताऊँ? वह है...
+
+== LESSON 01: Easy riddles ==
+SAY l1-intro
+  en: Five easy riddles to start. Ready?
+  te: మొదట ఐదు సులువైన పొడుపు కథలు. సిద్ధమా?
+  hi: शुरू में पाँच आसान पहेलियाँ। तैयार?
+ASK en-banana [riddle]
+  en: I wear a yellow coat. Monkeys love me. Peel off my coat and eat me! What am I?
+  te: నేను పసుపు చొక్కా వేసుకుంటాను. కోతులకు నేనంటే చాలా ఇష్టం. చొక్కా తీసి నన్ను తింటారు! నేనేంటో చెప్పు.
+  hi: मैं पीला कोट पहनता हूँ। बंदरों को मैं बहुत पसंद हूँ। कोट उतारो और मुझे खाओ! बताओ मैं क्या हूँ?
+  answer: banana
+ITEM banana
+  image: banana
+  en: A banana! Its yellow peel is the coat.
+  te: అరటి పండు! దాని పసుపు తొక్కే ఆ చొక్కా.
+  hi: केला! इसका पीला छिलका ही कोट है।
+  accept-en: banana
+  accept-te: అరటి పండు, అరటిపండు, అరటి, arati pandu, aratipandu, banana
+  accept-hi: केला, kela, banana
+ASK en-egg [riddle]
+  en: I am a little white house with no door. You must break me before you can use me. What am I?
+  te: నేను తలుపు లేని చిన్న తెల్లని ఇల్లు. వాడాలంటే ముందు నన్ను పగలగొట్టాలి. నేనేంటో చెప్పు.
+  hi: मैं बिना दरवाज़े का छोटा सफ़ेद घर हूँ। इस्तेमाल से पहले मुझे तोड़ना पड़ता है। बताओ मैं क्या हूँ?
+  answer: egg
+ITEM egg
+  image: egg
+  en: An egg! We crack it open to cook it.
+  te: గుడ్డు! వండటానికి దాన్ని పగలగొడతాం.
+  hi: अंडा! पकाने के लिए इसे फोड़ते हैं।
+  accept-en: egg
+  accept-te: గుడ్డు, కోడి గుడ్డు, guddu, kodi guddu, egg
+  accept-hi: अंडा, anda, egg
+ASK en-umbrella [riddle]
+  en: What goes up when the rain comes down?
+  te: వాన కిందికి పడుతున్నప్పుడు పైకి లేచేది ఏంటి? చెప్పు.
+  hi: बारिश नीचे गिरे तो क्या ऊपर उठता है? बताओ।
+  answer: umbrella
+ITEM umbrella
+  image: umbrella
+  en: An umbrella! We hold it up when it rains.
+  te: గొడుగు! వాన పడినప్పుడు పైకి పట్టుకుంటాం.
+  hi: छाता! बारिश में हम इसे ऊपर उठाते हैं।
+  accept-en: umbrella
+  accept-te: గొడుగు, godugu, umbrella
+  accept-hi: छाता, छतरी, chhata, chata, chhatri, umbrella
+ASK en-moon [riddle]
+  en: Some nights I am round like a roti, some nights thin like a smile. I shine in the night sky. What am I?
+  te: కొన్ని రాత్రులు రొట్టెలా గుండ్రంగా, కొన్ని రాత్రులు నవ్వులా సన్నగా ఉంటాను. రాత్రి ఆకాశంలో మెరుస్తాను. నేనేంటో చెప్పు.
+  hi: कुछ रातों को मैं रोटी जैसा गोल, कुछ रातों को मुस्कान जैसा पतला। रात के आसमान में चमकता हूँ। बताओ मैं क्या हूँ?
+  answer: moon
+ITEM moon
+  image: moon
+  en: The moon! Chandamama shines at night.
+  te: చందమామ! రాత్రి వెన్నెల ఇస్తాడు.
+  hi: चाँद! चंदा मामा रात को चमकता है।
+  accept-en: moon, chandamama, chanda mama
+  accept-te: చందమామ, చంద్రుడు, జాబిల్లి, chandamama, chandrudu, moon
+  accept-hi: चाँद, चंदा मामा, चंद्रमा, chand, chanda mama, chandrama, moon
+ASK en-star [riddle]
+  en: What comes out at night without being called, and is lost in the day without being stolen?
+  te: పిలవకుండానే రాత్రి వస్తాయి, ఎవరూ దొంగిలించకుండానే పగలు కనిపించవు. ఏంటవి? చెప్పు.
+  hi: बिना बुलाए रात को निकल आते हैं, बिना चोरी हुए दिन में खो जाते हैं। ये क्या हैं? बताओ।
+  answer: star
+ITEM star
+  image: star
+  en: The stars! They are still there in the day, but the sun is too bright to see them.
+  te: నక్షత్రాలు! పగలు కూడా ఉంటాయి, కానీ సూర్యుడి వెలుగులో కనిపించవు.
+  hi: तारे! दिन में भी होते हैं, पर सूरज की रोशनी में दिखते नहीं।
+  accept-en: stars, star
+  accept-te: నక్షత్రాలు, నక్షత్రం, చుక్కలు, చుక్క, nakshatralu, chukkalu, stars, star
+  accept-hi: तारे, तारा, सितारे, tare, taare, tara, sitare, stars, star
+
+== LESSON 02: Riddles about us and our home ==
+SAY l2-intro
+  en: Now riddles about our body and things in our home. Listen well!
+  te: ఇప్పుడు మన శరీరం, మన ఇంట్లో వస్తువుల గురించి పొడుపు కథలు. బాగా విను!
+  hi: अब हमारे शरीर और घर की चीज़ों की पहेलियाँ। ध्यान से सुनो!
+ASK en-clock [riddle]
+  en: What has hands but cannot clap?
+  te: చేతులు ఉన్నాయి కానీ చప్పట్లు కొట్టలేదు. ఏంటది? చెప్పు.
+  hi: हाथ हैं पर ताली नहीं बजा पाती। यह क्या है? बताओ।
+  answer: clock
+ITEM clock
+  image: clock
+  en: A clock! Its two hands show us the time.
+  te: గడియారం! దాని రెండు ముళ్ళు సమయం చూపిస్తాయి.
+  hi: घड़ी! इसकी दो सुइयाँ हमें समय बताती हैं।
+  accept-en: clock, watch
+  accept-te: గడియారం, gadiyaram, clock, watch
+  accept-hi: घड़ी, ghadi, ghari, clock, watch
+ASK en-comb [riddle]
+  en: What has many teeth but cannot bite?
+  te: చాలా పళ్ళు ఉన్నాయి కానీ కొరకలేదు. ఏంటది? చెప్పు.
+  hi: बहुत सारे दाँत हैं पर काट नहीं पाती। यह क्या है? बताओ।
+  answer: comb
+ITEM comb
+  image: comb
+  en: A comb! Its teeth help us comb our hair.
+  te: దువ్వెన! దాని పళ్ళతో జుట్టు దువ్వుకుంటాం.
+  hi: कंघी! इसके दाँतों से हम बाल सँवारते हैं।
+  accept-en: comb
+  accept-te: దువ్వెన, duvvena, comb
+  accept-hi: कंघी, kanghi, comb
+ASK en-onion [riddle]
+  en: I make you cry, but I never make you sad. Cut me and see! What am I?
+  te: నేను ఏడిపిస్తాను, కానీ బాధ పెట్టను. నన్ను కోసి చూడు! నేనేంటో చెప్పు.
+  hi: मैं रुलाता हूँ, पर दुखी नहीं करता। मुझे काटकर देखो! बताओ मैं क्या हूँ?
+  answer: onion
+ITEM onion
+  image: onion
+  en: An onion! Cutting it makes our eyes water.
+  te: ఉల్లిపాయ! కోసేటప్పుడు కళ్ళలో నీళ్ళు వస్తాయి.
+  hi: प्याज़! इसे काटते समय आँखों में पानी आता है।
+  accept-en: onion
+  accept-te: ఉల్లిపాయ, ఉల్లి, ullipaya, ulli, onion
+  accept-hi: प्याज़, प्याज, pyaz, pyaaz, onion
+ASK en-fan [riddle]
+  en: I have wings but I cannot fly. I go round and round and keep you cool. What am I?
+  te: నాకు రెక్కలు ఉన్నాయి కానీ ఎగరలేను. గిరగిరా తిరిగి చల్లగా ఉంచుతాను. నేనేంటో చెప్పు.
+  hi: मेरे पंख हैं पर मैं उड़ नहीं पाता। गोल-गोल घूमकर ठंडक देता हूँ। बताओ मैं क्या हूँ?
+  answer: fan
+ITEM fan
+  image: fan
+  en: A fan! Its wings are called blades.
+  te: ఫ్యాన్! దాని రెక్కలు తిరిగి గాలి ఇస్తాయి.
+  hi: पंखा! इसके पंख घूमकर हवा देते हैं।
+  accept-en: fan, ceiling fan
+  accept-te: ఫ్యాన్, పంకా, fan, panka
+  accept-hi: पंखा, pankha, fan
+ASK en-eye [riddle]
+  en: We are two. We close at night and open in the morning. We help you see. What are we?
+  te: మేము ఇద్దరం. రాత్రి మూసుకుంటాం, పొద్దున తెరుచుకుంటాం. చూడటానికి సాయం చేస్తాం. మేమేంటో చెప్పు.
+  hi: हम दो हैं। रात को बंद, सुबह खुल जाते हैं। देखने में मदद करते हैं। बताओ हम क्या हैं?
+  answer: eye
+ITEM eye
+  image: eye
+  en: Your eyes! We open them to see the world.
+  te: కళ్ళు! కళ్ళు తెరిచి లోకాన్ని చూస్తాం.
+  hi: आँखें! इन्हें खोलकर हम दुनिया देखते हैं।
+  accept-en: eyes, eye
+  accept-te: కళ్ళు, కన్ను, kallu, kannu, eyes, eye
+  accept-hi: आँखें, आँख, aankhen, aankh, ankh, eyes, eye
+
+== LESSON 03: Thinking riddles ==
+SAY l3-intro
+  en: These riddles need a little more thinking. Take your time!
+  te: ఈ పొడుపు కథలకు కొంచెం ఎక్కువ ఆలోచించాలి. నెమ్మదిగా ఆలోచించు!
+  hi: इन पहेलियों के लिए थोड़ा और सोचना है। आराम से सोचो!
+ASK en-needle [riddle]
+  en: What has one eye but cannot see?
+  te: ఒక్క కన్ను ఉంది కానీ చూడలేదు. ఏంటది? చెప్పు.
+  hi: एक आँख है पर देख नहीं पाती। यह क्या है? बताओ।
+  answer: needle
+ITEM needle
+  image: needle
+  en: A needle! The thread goes through its eye.
+  te: సూది! దాని కంటిలోంచి దారం వెళ్తుంది.
+  hi: सुई! धागा इसकी आँख में से निकलता है।
+  accept-en: needle
+  accept-te: సూది, soodi, sudi, needle
+  accept-hi: सुई, sui, suee, needle
+ASK en-towel [riddle]
+  en: What gets wetter and wetter the more it dries?
+  te: ఆరబెట్టే కొద్దీ అదే ఇంకా ఇంకా తడిగా అవుతుంది. ఏంటది? చెప్పు.
+  hi: जितना सुखाता है, उतना ख़ुद गीला होता जाता है। यह क्या है? बताओ।
+  answer: towel
+ITEM towel
+  image: towel
+  en: A towel! It dries us after a bath and gets wet itself.
+  te: తువ్వాలు! స్నానం తర్వాత మనల్ని తుడుస్తుంది, అది తడుస్తుంది.
+  hi: तौलिया! नहाने के बाद हमें सुखाता है और ख़ुद गीला हो जाता है।
+  accept-en: towel
+  accept-te: తువ్వాలు, టవల్, tuvvalu, towel
+  accept-hi: तौलिया, tauliya, towel
+ASK en-shadow [riddle]
+  en: I follow you all day, but you can never catch me. When it gets dark, I go away. What am I?
+  te: రోజంతా నీ వెంటే వస్తాను, కానీ నన్ను ఎవరూ పట్టుకోలేరు. చీకటి పడితే వెళ్ళిపోతాను. నేనేంటో చెప్పు.
+  hi: मैं दिन भर तुम्हारे पीछे चलती हूँ, पर कोई मुझे पकड़ नहीं पाता। अँधेरा होते ही चली जाती हूँ। बताओ मैं क्या हूँ?
+  answer: shadow
+ITEM shadow
+  image: shadow
+  en: Your shadow! The sun makes it on the ground.
+  te: నీడ! ఎండలో నేల మీద కనిపిస్తుంది.
+  hi: परछाईं! धूप में यह ज़मीन पर दिखती है।
+  accept-en: shadow, my shadow
+  accept-te: నీడ, needa, nida, shadow
+  accept-hi: परछाईं, परछाई, छाया, parchhai, parchhain, chhaya, shadow
+ASK en-river [riddle]
+  en: What can run but never walks, and has a mouth but never talks?
+  te: పరుగెడుతుంది కానీ నడవదు, నోరు ఉంది కానీ మాట్లాడదు. ఏంటది? చెప్పు.
+  hi: दौड़ती है पर चलती नहीं, मुँह है पर बोलती नहीं। यह क्या है? बताओ।
+  answer: river
+ITEM river
+  image: river
+  en: A river! Its mouth is where it meets the sea.
+  te: నది! సముద్రంలో కలిసే చోటే దాని నోరు.
+  hi: नदी! जहाँ यह समुद्र से मिलती है, वही इसका मुँह है।
+  accept-en: river
+  accept-te: నది, ఏరు, nadi, eru, river
+  accept-hi: नदी, nadi, river
+ASK en-diya [riddle]
+  en: Feed me oil and I give you light. At Diwali you see many of me. What am I?
+  te: నాకు నూనె పోస్తే వెలుగు ఇస్తాను. దీపావళికి నేను చాలా కనిపిస్తాను. నేనేంటో చెప్పు.
+  hi: मुझे तेल दो, मैं रोशनी दूँगा। दिवाली पर मैं बहुत सारे दिखता हूँ। बताओ मैं क्या हूँ?
+  answer: diya
+ITEM diya
+  image: diya
+  en: A diya! A little clay lamp with a bright flame.
+  te: దీపం! మట్టి ప్రమిదలో చిన్న వెలుగు.
+  hi: दीया! मिट्टी का छोटा दीपक, जिसकी लौ चमकती है।
+  accept-en: diya, lamp, oil lamp
+  accept-te: దీపం, ప్రమిద, deepam, pramida, diya, lamp
+  accept-hi: दीया, दिया, दीपक, diya, deepak, lamp
+
+== REVIEW: Riddles again ==
+SAY rev-intro
+  en: Do you remember these riddles? Let us try them again!
+  te: ఈ పొడుపు కథలు గుర్తున్నాయా? మళ్ళీ ఆడుకుందాం!
+  hi: ये पहेलियाँ याद हैं? चलो फिर से खेलें!
+ASK rev-umbrella [riddle]
+  en: What goes up when the rain comes down?
+  te: వాన కిందికి పడితే పైకి లేచేది ఏంటి? చెప్పు.
+  hi: बारिश नीचे आए तो क्या ऊपर उठता है? बताओ।
+  answer: umbrella
+ASK rev-clock [riddle]
+  en: What has hands but cannot clap?
+  te: చేతులు ఉన్నా చప్పట్లు కొట్టలేనిది ఏంటి? చెప్పు.
+  hi: हाथ हैं पर ताली नहीं बजा पाती, क्या है? बताओ।
+  answer: clock
+ASK rev-comb [riddle]
+  en: What has teeth but cannot bite?
+  te: పళ్ళు ఉన్నా కొరకలేనిది ఏంటి? చెప్పు.
+  hi: दाँत हैं पर काट नहीं पाती, क्या है? बताओ।
+  answer: comb
+ASK rev-needle [riddle]
+  en: What has one eye but cannot see?
+  te: కన్ను ఉన్నా చూడలేనిది ఏంటి? చెప్పు.
+  hi: आँख है पर देख नहीं पाती, क्या है? बताओ।
+  answer: needle
