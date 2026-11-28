@@ -1,7 +1,7 @@
 """Bakes the Gemini reference views onto the Surya GLB, so the model's base colour IS the picture's fur.
 
   blender -b --factory-startup --python tools3d/blender/bake_views.py -- <in.glb> <out.glb> [--size 2048] [--lit] [--only armR]
-                                                                        [--quality 82] [--debug DIR]
+                                                                        [--quality 82] [--debug DIR] [--keep-spots]
 
 Works on whatever GLB build_surya.py produced: every mesh whose material is `plush` gets a fresh atlas UV
 (Smart UV Project, one shared atlas), then each reference picture in art/surya/3d/ is projected onto it
@@ -11,7 +11,7 @@ that show something the model has as its own mesh (eyes, nose, scarf, arm bands:
 used. The muzzle mesh gets a clean cream picture of its own: the front picture with nose, mouth line and
 everything that is not cream painted over from the surrounding cream fur (the model has its own nose and smile). Texels no view sees well get the smoothed colour of the nearest seen fur in 3D times a tiling fur-detail
 patch cut from the back picture. Vertex colours are removed (the picture carries belly, blush, ear tips), and
-the plush material becomes unlit (--lit keeps it lit): the picture's own soft shading carries the look.
+small dark blotches are repainted from the fur around them (remove_dark_spots; --keep-spots skips it); the plush material becomes unlit (--lit keeps it lit): the picture's own soft shading carries the look.
 
 --only NODE bakes just the plush meshes under that node (a trial on one part): they get their own material
 `plush_baked`, everything else keeps the build's material, UVs and vertex colours.
@@ -51,11 +51,11 @@ VIEWS = [
 ]
 BANDS = [(0.1956, 0.3759), (0.2737, 0.3251)]   # elbow and wrist band centres (x, y) measured on the front picture
 FACING_POWER = 3.0
-# One even fur tone for every mustard part (sRGB 0..1): the picture's bright head fur (about 199, 163, 82) made ~7%
-# deeper with the chroma kept up, so it stays a fresh warm mustard and does not go brown. TONE_SHADE: how much of
-# the picture's own light/dark survives (exponent on the lightness ratio; 0 = perfectly flat).
-FUR_TONE = (0.752, 0.566, 0.262)
-TONE_SHADE = 0.38
+# Dark-spot cleanup (remove_dark_spots): fur whose smoothed lightness falls below SPOT_RATIO[1]..[0] of the fur
+# around it (median over about +-2.5 SPOT_VOX in 3D) is a blotch from a projection seam, a metal band or the scarf's
+# smear, not shading: it is repainted from the surrounding fur. Large soft shading is wider than that and stays.
+SPOT_VOX = 0.012
+SPOT_RATIO = (0.86, 0.74)
 DEPTH_TOL = 0.008          # model units a texel may sit behind the z-buffer and still count as seen
 DETAIL_BOX = (410, 300, 610, 460)   # clean fur on the back of the head in surya_3_back.png (x0, y0, x1, y1)
 
@@ -285,30 +285,52 @@ def prepare_view(v):
     v["low"] = masked_blur(rgb, valid, 5)
 
 
-def even_tone(final, low, need, base, t, kind):
-    """One even fur tone: every mustard texel becomes FUR_TONE x its own fine fur detail x a very soft share of the
-    picture's shading (so it still reads as 3D); the cream of belly and muzzle is evened the same way towards its own
-    mean. Ear tips, blush (redder than fur, on head/ears) and the ear lining keep the picture's colour."""
-    low = low.copy(); low[need] = base * (1 - t) + low[need] * t
-    lum = lambda c: c @ np.array([0.30, 0.59, 0.11])
-    sm = lambda a, b, x: (lambda u: u * u * (3 - 2 * u))(np.clip((x - a) / (b - a), 0, 1))
-    r, g, b = low[:, 0], low[:, 1], low[:, 2]
-    sat = (low.max(1) - low.min(1)) / np.maximum(low.max(1), 1e-6)
-    red = (r - g) / np.maximum(g - b, 0.02)                  # fur < 0.8, orange ear tip ~1.3, blush well above
-    w_fur = sm(0.36, 0.48, sat) * (kind != 2)
-    w_fur = np.where(kind == 1, w_fur * (1 - sm(0.9, 1.2, red)), w_fur)
-    w_fur = np.where(kind == 0, 1.0, w_fur)                  # limbs, tail, tuft, neck: all fur
-    w_cream = (1 - sm(0.36, 0.48, sat)) * (kind == 3)
-    detail = np.clip(lum(final) / np.maximum(lum(low), 1e-3), 0.6, 1.5)[:, None]
+def remove_dark_spots(final, P, N, skip):
+    """Repaints small dark blotches of the baked fur from the fur around them; the picture's tone, soft shading and
+    fine strands stay. skip: texels never touched nor used (muzzle, ear lining); ear tips and blush (redder) too."""
+    lumw = np.array([0.30, 0.59, 0.11])
+    lumv = final @ lumw
+    red = (final[:, 0] - final[:, 1]) / np.maximum(final[:, 1] - final[:, 2], 0.02)
+    ok = np.nonzero(~skip & (red < 0.9) & (lumv > 0.02))[0]
+    Pk, Lk, Ck = P[ok], lumv[ok], final[ok]
+    ax = np.abs(N[ok]).argmax(1)
+    cls = ax * 2 + (N[ok][np.arange(len(ok)), ax] > 0)          # the two faces of a thin part (ears) stay apart
+    B = 4096
+    offs = np.array([(i, j, k) for i in range(-2, 3) for j in range(-2, 3) for k in range(-2, 3)])
+    w_acc = np.zeros(len(ok)); col_acc = np.zeros((len(ok), 3)); med_acc = np.zeros(len(ok))
+    shifts = ((0, 0, 0), (0.5, 0.5, 0), (0.5, 0, 0.5), (0, 0.5, 0.5))
+    for sh in shifts:
+        q = np.floor(Pk / SPOT_VOX + np.asarray(sh)).astype(np.int64) + B // 2
+        key = ((q[:, 0] * B + q[:, 1]) * B + q[:, 2]) * 6 + cls
+        uniq, inv, cnt = np.unique(key, return_inverse=True, return_counts=True)
+        order = np.lexsort((Lk, inv))
+        start = np.cumsum(cnt) - cnt
+        med = Lk[order][start + cnt // 2]
+        vcol = np.stack([np.bincount(inv, Ck[:, k], len(uniq)) for k in range(3)], 1) / cnt[:, None]
+        uq = np.stack([uniq // 6 // B // B, uniq // 6 // B % B, uniq // 6 % B], 1); uc = uniq % 6
+        nb = np.full((len(uniq), len(offs)), np.nan); nbi = np.zeros((len(uniq), len(offs)), np.int64)
+        for j, o in enumerate(offs):
+            nq = uq + o
+            nk = ((nq[:, 0] * B + nq[:, 1]) * B + nq[:, 2]) * 6 + uc
+            idx = np.clip(np.searchsorted(uniq, nk), 0, len(uniq) - 1)
+            hit = (uniq[idx] == nk) & (cnt[idx] >= 4)
+            nb[hit, j] = med[idx[hit]]; nbi[:, j] = idx
+        with np.errstate(all="ignore"):
+            ref = np.nanmedian(nb, 1)
+        enough = np.isfinite(nb).sum(1) >= 12
+        clean = np.isfinite(nb) & (nb >= 0.92 * ref[:, None])            # the neighbours that are not blotched themselves
+        rcol = (vcol[nbi] * clean[..., None]).sum(1) / np.maximum(clean.sum(1), 1)[:, None]
+        ratio = np.where(enough, med / np.maximum(ref, 1e-4), 1.0)
+        u = np.clip((ratio - SPOT_RATIO[1]) / (SPOT_RATIO[0] - SPOT_RATIO[1]), 0, 1)
+        wv = 1 - u * u * (3 - 2 * u)
+        w_acc += wv[inv]; col_acc += rcol[inv]; med_acc += med[inv]
+    w = w_acc / len(shifts); rcol = col_acc / len(shifts); med = med_acc / len(shifts)
+    # single dark specks inside clean fur: far below their surroundings
+    w = np.maximum(w, np.clip((0.62 - Lk / np.maximum(rcol @ lumw, 1e-4)) / 0.12, 0, 1))
+    target = rcol * np.clip(Lk / np.maximum(med, 1e-4), 0.75, 1.3)[:, None]      # surrounding fur x the texel's own strands
     out = final.copy()
-    for w, tone, keep in ((w_fur, np.asarray(FUR_TONE), TONE_SHADE), (w_cream, None, TONE_SHADE)):
-        if w.sum() < 1:
-            continue
-        if tone is None:
-            tone = (low * w[:, None]).sum(0) / w.sum()
-        shade = np.clip((lum(low) / lum(tone)) ** keep, 0.72, 1.08)[:, None]
-        out = out * (1 - w[:, None]) + (tone * shade * detail) * w[:, None]
-    print(f"even tone: fur {np.round(np.asarray(FUR_TONE) * 255)} on {(w_fur > 0.5).mean() * 100:.0f}% of texels, cream on {(w_cream > 0.5).mean() * 100:.0f}%")
+    out[ok] = Ck * (1 - w[:, None]) + target * w[:, None]
+    print(f"dark spots: {(w > 0.5).sum() / len(final) * 100:.2f}% of texels repainted, {(w > 0.05).sum() / len(final) * 100:.2f}% touched")
     return out
 
 
@@ -324,12 +346,14 @@ def detail_tile():
 # ---------------------------------------------------------------- main
 def main():
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
-    opts = dict(size=2048, quality=82, debug=None, lit=False, only=None)
+    opts = dict(size=2048, quality=82, debug=None, lit=False, only=None, spots=True)
     pos = []
     i = 0
     while i < len(argv):
         if argv[i] == "--lit":
             opts["lit"] = True
+        elif argv[i] == "--keep-spots":
+            opts["spots"] = False
         elif argv[i] in ("--size", "--quality", "--debug", "--only"):
             opts[argv[i][2:]] = argv[i + 1] if argv[i] in ("--debug", "--only") else int(argv[i + 1]); i += 1
         else:
@@ -374,8 +398,7 @@ def main():
     # ---- texel -> surface point
     all_tris = np.concatenate([mesh_arrays(o)[0] for o in meshes if min(abs(x) for x in o.matrix_world.to_scale()) > 0.05])
     pos_map = np.zeros((S, S, 3), np.float32); nrm_map = np.zeros((S, S, 3), np.float32); cover = np.zeros((S, S), bool)
-    is_muzzle = np.zeros((S, S), bool)
-    kind_map = np.zeros((S, S), np.uint8)   # 1 head/ears (blush, ear tips keep their colour), 2 ear lining and muzzle (untouched), 3 body (fur + cream belly)
+    is_muzzle = np.zeros((S, S), bool); no_spot = np.zeros((S, S), bool)
     area3 = area2 = 0.0
     for o in plush:
         P, N, UV = mesh_arrays(o)
@@ -390,10 +413,10 @@ def main():
             ok = (r >= 0) & (r < S) & (c >= 0) & (c < S)
             r, c, b = r[ok], c[ok], b[ok]
             pos_map[r, c] = b @ P[t]; nrm_map[r, c] = b @ N[t]; cover[r, c] = True
-            nm = o.name.split(".")[0]
-            if nm == "muzzle":
+            if "inner" in o.name or o.name.split(".")[0] == "muzzle":
+                no_spot[r, c] = True
+            if o.name.split(".")[0] == "muzzle":
                 is_muzzle[r, c] = True
-            kind_map[r, c] = 2 if "inner" in nm or nm == "muzzle" else 1 if nm.startswith(("head", "ear")) else 3 if nm == "body_skin" else 0
     texels_per_unit = S * math.sqrt(area2 / area3)
     print(f"atlas {S} px: {cover.mean() * 100:.0f}% used, {texels_per_unit:.0f} texels per model unit (front picture: 919)")
     rr, cc = np.nonzero(cover)
@@ -454,7 +477,8 @@ def main():
         col, row, _ = view_project(P[mz], VIEWS[0])
         final[mz] = bilinear(VIEWS[0]["clean"], col, row)
         print(f"muzzle: {len(mz)} texels from the clean cream picture")
-    final = even_tone(final, low, need, base, t, kind_map[rr, cc])
+    if opts["spots"]:
+        final = remove_dark_spots(final, P, N, no_spot[rr, cc])
     print(f"filled {len(need) / len(P) * 100:.0f}% of texels from neighbours (never seen: {(wmax <= 0).mean() * 100:.0f}%)")
 
     # ---- atlas image: pad the islands outward, the rest gets the mean colour
