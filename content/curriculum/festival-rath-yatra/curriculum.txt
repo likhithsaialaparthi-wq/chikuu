@@ -1,0 +1,259 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-rath-yatra
+TITLE-EN: Rath Yatra, the festival of chariots
+TITLE-TE: రథయాత్ర, జగన్నాథుడి రథాల పండుగ
+TITLE-HI: रथ यात्रा, भगवान जगन्नाथ के रथों का त्योहार
+AGES: 3-8
+AREA: festivals
+MONTHS: jun jul
+DAY: fri
+TRADITION: hindu
+REGION: all
+GOAL: The child can name Rath Yatra things (the three chariots, Lord Jagannath with Balabhadra and Subhadra, the ropes, the big wheels, the king sweeping the path), tell a gentle family story about chhera pahanra, and say that everyone can pull the chariot because all are equal before God.
+ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Rath Yatra is on the second day of the bright half of the month Ashadha, so the date moves every year, in June or July. Check the calendar and never say a date.
+  - At Puri (Odisha), Lord Jagannath, his elder brother Balabhadra and his sister Subhadra ride three huge wooden chariots, built new every year, from the Jagannath temple to the Gundicha temple, about three kilometres away. They stay there for about a week and come back in the return journey (Bahuda Yatra).
+  - Chhera pahanra: before the chariots move, the Gajapati king of Puri sweeps the chariot floors with a golden-handled broom and sprinkles sandal water and flowers. It shows that before God everyone is equal and every service is honourable.
+  - Anyone may help pull the ropes, whatever their family, money or work. Many cities in India and around the world hold their own Rath Yatras.
+  - Crowd safety: the Puri crowds are huge. Little children watch with a grown-up holding their hand, from a safe place, or on TV. Never suggest a child go into a crowd alone.
+  - The story is a Chikuu family story (Lipsa and her grandparents, Aja and Aai, the Odia words for grandfather and grandmother); its customs follow the Puri festival.
+  - Talk about "families who celebrate Rath Yatra", never as better than another festival.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Rath Yatra is coming ==
+SAY intro
+  en: Giant chariots are coming! The festival is called Rath Yatra. Let's learn about it!
+  te: పెద్ద పెద్ద రథాలు వస్తున్నాయి! ఈ పండుగ పేరు రథయాత్ర. దాని గురించి తెలుసుకుందాం!
+  hi: बड़े-बड़े रथ आ रहे हैं! इस त्योहार का नाम है रथ यात्रा। चलो, इसके बारे में जानें!
+KIND cheer
+  en: Wonderful! You said it so well!
+  te: అద్భుతం! చాలా బాగా చెప్పావు!
+  hi: वाह! तुमने बहुत अच्छा बताया!
+KIND retry
+  en: Good try! Let's look at the picture again together.
+  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+
+== LESSON 01: What is Rath Yatra? ==
+SAY l1-what
+  en: Rath Yatra means the chariot journey. Lord Jagannath, his brother Balabhadra and his sister Subhadra ride out in huge wooden chariots.
+  te: రథయాత్ర అంటే రథం మీద ప్రయాణం. జగన్నాథుడు, ఆయన అన్న బలభద్రుడు, చెల్లెలు సుభద్ర పెద్ద చెక్క రథాల మీద ఊరేగుతారు.
+  hi: रथ यात्रा का मतलब है रथ की यात्रा। भगवान जगन्नाथ, उनके भाई बलभद्र और उनकी बहन सुभद्रा बड़े-बड़े लकड़ी के रथों पर निकलते हैं।
+SAY l1-where
+  en: The biggest Rath Yatra is in Puri, a town by the sea in Odisha. It comes in the rainy season, in June or July.
+  te: అన్నిటికంటే పెద్ద రథయాత్ర ఒడిశాలో సముద్రం పక్కన ఉన్న పూరీ పట్టణంలో జరుగుతుంది. ఇది వర్షాకాలంలో, జూన్ లేదా జూలైలో వస్తుంది.
+  hi: सबसे बड़ी रथ यात्रा ओडिशा में समुद्र किनारे बसे पुरी शहर में होती है। यह बरसात के मौसम में, जून या जुलाई में आती है।
+SAY l1-everyone
+  en: Thousands of people pull the chariots with long ropes. Everyone can pull, big or small, rich or poor.
+  te: వేలమంది పొడవాటి తాళ్ళతో రథాలు లాగుతారు. పెద్దవాళ్ళు, చిన్నవాళ్ళు, ధనవంతులు, పేదవాళ్ళు, ఎవరైనా లాగొచ్చు.
+  hi: हज़ारों लोग लंबी रस्सियों से रथ खींचते हैं। बड़े हों या छोटे, अमीर हों या गरीब, सब खींच सकते हैं।
+ITEM rath-yatra-chariots
+  image: rath-yatra-chariots
+  en: These are the three chariots of Rath Yatra, tall and bright with red, yellow, green and black cloth.
+  te: ఇవి రథయాత్రలోని మూడు రథాలు. ఎర్ర, పసుపు, ఆకుపచ్చ, నల్ల బట్టలతో పొడవుగా, రంగురంగులుగా ఉంటాయి.
+  hi: ये रथ यात्रा के तीन रथ हैं, लाल, पीले, हरे और काले कपड़ों से सजे, ऊँचे और रंग-बिरंगे।
+  accept-en: chariots, chariot, rath, ratham, raths, three chariots
+  accept-te: రథం, రథాలు, మూడు రథాలు, ratham
+  accept-hi: रथ, तीन रथ, रथ यात्रा, rath
+ITEM jagannath-trio
+  image: jagannath-trio
+  en: These are Lord Jagannath, Balabhadra and Subhadra. Look at their big, round, smiling eyes!
+  te: వీళ్ళు జగన్నాథుడు, బలభద్రుడు, సుభద్ర. వాళ్ళ పెద్ద పెద్ద గుండ్రటి కళ్ళు చూడు!
+  hi: ये भगवान जगन्नाथ, बलभद्र और सुभद्रा हैं। देखो, उनकी बड़ी-बड़ी गोल आँखें!
+  accept-en: jagannath, jagannatha, lord jagannath, balabhadra, subhadra, god, gods
+  accept-te: జగన్నాథుడు, జగన్నాథ స్వామి, బలభద్రుడు, సుభద్ర, దేవుడు, jagannath
+  accept-hi: जगन्नाथ, भगवान जगन्नाथ, बलभद्र, सुभद्रा, भगवान, jagannath
+ITEM rath-yatra-ropes
+  image: rath-yatra-ropes
+  en: These are the thick ropes. Many hands hold them and pull together, singing "Jai Jagannath!"
+  te: ఇవి లావాటి తాళ్ళు. ఎన్నో చేతులు పట్టుకుని "జై జగన్నాథ్!" అంటూ కలిసి లాగుతాయి.
+  hi: ये मोटी रस्सियाँ हैं। बहुत सारे हाथ इन्हें पकड़कर "जय जगन्नाथ!" गाते हुए साथ में खींचते हैं।
+  accept-en: rope, ropes, thick rope, pulling, pulling the rope, tug
+  accept-te: తాడు, తాళ్ళు, మోకు, లాగడం, thaadu
+  accept-hi: रस्सी, रस्सियाँ, मोटी रस्सी, खींचना, rassi
+ITEM chariot-wheel
+  image: chariot-wheel
+  en: This is a chariot wheel, made of wood and taller than a grown-up! Jagannath's chariot has sixteen wheels.
+  te: ఇది రథం చక్రం. చెక్కతో చేసింది, పెద్దవాళ్ళ కంటే ఎత్తుగా ఉంటుంది! జగన్నాథుడి రథానికి పదహారు చక్రాలు.
+  hi: यह रथ का पहिया है, लकड़ी का बना और बड़े आदमी से भी ऊँचा! भगवान जगन्नाथ के रथ में सोलह पहिए हैं।
+  accept-en: wheel, chariot wheel, big wheel, wooden wheel, chakra
+  accept-te: చక్రం, రథం చక్రం, పెద్ద చక్రం, chakram
+  accept-hi: पहिया, रथ का पहिया, बड़ा पहिया, चक्का, pahiya
+ITEM chhera-pahanra
+  image: chhera-pahanra
+  en: This is chhera pahanra. The king of Puri sweeps the chariot with a golden broom, to show that everyone is equal before God.
+  te: ఇది ఛేరా పహంరా. పూరీ రాజు బంగారు చీపురుతో రథాన్ని ఊడుస్తాడు. దేవుడి ముందు అందరూ సమానమే అని చూపిస్తాడు.
+  hi: यह छेरा पहरा है। पुरी के राजा सोने की झाड़ू से रथ बुहारते हैं, यह दिखाने के लिए कि भगवान के सामने सब बराबर हैं।
+  accept-en: chhera pahanra, chera pahara, king sweeping, sweeping, broom, king, golden broom
+  accept-te: ఛేరా పహంరా, రాజు ఊడ్చడం, ఊడ్చడం, చీపురు, రాజు, chhera pahanra
+  accept-hi: छेरा पहरा, राजा झाड़ू लगाते, झाड़ू, राजा, सोने की झाड़ू, chhera pahara
+ITEM puri-jagannath-temple
+  image: puri-jagannath-temple
+  en: This is the Jagannath temple in Puri. The chariot journey starts here.
+  te: ఇది పూరీలోని జగన్నాథుడి గుడి. రథయాత్ర ఇక్కడి నుంచే మొదలవుతుంది.
+  hi: यह पुरी का जगन्नाथ मंदिर है। रथ यात्रा यहीं से शुरू होती है।
+  accept-en: temple, jagannath temple, puri temple, puri, mandir, gudi
+  accept-te: గుడి, జగన్నాథుడి గుడి, పూరీ గుడి, ఆలయం, పూరీ, gudi
+  accept-hi: मंदिर, जगन्नाथ मंदिर, पुरी मंदिर, पुरी, mandir
+ASK l1-name [name-it]
+  image: rath-yatra-ropes
+  en: What are these? People hold them to pull the chariot.
+  te: ఇవి ఏమిటి? రథం లాగడానికి వీటిని పట్టుకుంటారు.
+  hi: ये क्या हैं? रथ खींचने के लिए लोग इन्हें पकड़ते हैं।
+  answer: rath-yatra-ropes
+ASK l1-which [which-one]
+  en: Which one is Lord Jagannath with his brother and sister? Show me!
+  te: అన్న, చెల్లెలితో ఉన్న జగన్నాథుడు ఏది? చూపించు!
+  hi: अपने भाई और बहन के साथ भगवान जगन्नाथ कौन-से हैं? दिखाओ!
+  answer: jagannath-trio
+  options: chariot-wheel, jagannath-trio, puri-jagannath-temple
+ASK l1-tos [true-or-silly]
+  en: Only kings can pull the chariot ropes. True, or silly?
+  te: రథం తాళ్ళు రాజులు మాత్రమే లాగుతారు. నిజమా, లేక సిల్లీనా?
+  hi: रथ की रस्सी सिर्फ़ राजा खींचते हैं। सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 02: What happens at Rath Yatra ==
+SAY l2-build
+  en: Every year, carpenters build the three chariots new, from wood, and painters decorate them in bright colours.
+  te: ప్రతి సంవత్సరం వడ్రంగులు చెక్కతో మూడు రథాలు కొత్తగా తయారుచేస్తారు. చిత్రకారులు వాటికి రంగురంగుల అలంకరణ చేస్తారు.
+  hi: हर साल बढ़ई लकड़ी से तीनों रथ नए बनाते हैं, और चित्रकार उन्हें चटकीले रंगों से सजाते हैं।
+SAY l2-sweep
+  en: Before the chariots move, the king of Puri sweeps the chariots with a golden broom and sprinkles sandal water. This is called chhera pahanra.
+  te: రథాలు కదిలే ముందు, పూరీ రాజు బంగారు చీపురుతో రథాలు ఊడ్చి గంధం నీళ్ళు చల్లుతాడు. దీన్ని ఛేరా పహంరా అంటారు.
+  hi: रथ चलने से पहले पुरी के राजा सोने की झाड़ू से रथ बुहारते हैं और चंदन का पानी छिड़कते हैं। इसे छेरा पहरा कहते हैं।
+SAY l2-pull
+  en: Then drums and conches sound, and thousands of people pull the ropes together. Slowly, slowly, the giant wheels roll.
+  te: తర్వాత డప్పులు, శంఖాలు మోగుతాయి. వేలమంది కలిసి తాళ్ళు లాగుతారు. మెల్లగా, మెల్లగా పెద్ద చక్రాలు తిరుగుతాయి.
+  hi: फिर ढोल और शंख बजते हैं, और हज़ारों लोग मिलकर रस्सियाँ खींचते हैं। धीरे-धीरे बड़े-बड़े पहिए घूमने लगते हैं।
+SAY l2-visit
+  en: The chariots go to the Gundicha temple, like a visit to an aunt's house. After about a week, Jagannath rides back home.
+  te: రథాలు గుండిచా గుడికి వెళ్తాయి, పిన్ని ఇంటికి వెళ్ళినట్టు. దాదాపు వారం తర్వాత జగన్నాథుడు మళ్ళీ రథం మీద ఇంటికి తిరిగి వస్తాడు.
+  hi: रथ गुंडिचा मंदिर जाते हैं, जैसे मौसी के घर जाना। लगभग एक हफ़्ते बाद भगवान जगन्नाथ रथ पर वापस घर लौटते हैं।
+SAY l2-safe
+  en: The crowd is very big. Little children watch holding a grown-up's hand, or watch on TV with the family.
+  te: జనం చాలా ఎక్కువగా ఉంటారు. చిన్న పిల్లలు పెద్దవాళ్ళ చెయ్యి పట్టుకుని చూస్తారు, లేదా ఇంట్లో అందరితో కలిసి టీవీలో చూస్తారు.
+  hi: भीड़ बहुत बड़ी होती है। छोटे बच्चे किसी बड़े का हाथ पकड़कर देखते हैं, या परिवार के साथ टीवी पर देखते हैं।
+ASK l2-talk [talk-time]
+  en: Pulling a giant chariot needs many hands. What do you like doing together with others? Tell me!
+  te: పెద్ద రథం లాగడానికి ఎన్నో చేతులు కావాలి. అందరితో కలిసి చేయడానికి నీకు ఏది ఇష్టం? చెప్పు!
+  hi: बड़ा रथ खींचने के लिए बहुत सारे हाथ चाहिए। दूसरों के साथ मिलकर कौन-सा काम करना तुम्हें अच्छा लगता है? बताओ!
+  ideas: cleaning up toys, cooking with family, playing a team game, carrying shopping bags, decorating for a festival, singing together, watering plants; any answer is a good answer; ask how it feels to work together
+ASK l2-tos [true-or-silly]
+  en: The king of Puri sweeps the chariots before they move. True, or silly?
+  te: రథాలు కదిలే ముందు పూరీ రాజు వాటిని ఊడుస్తాడు. నిజమా, లేక సిల్లీనా?
+  hi: रथ चलने से पहले पुरी के राजा उन्हें बुहारते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== STORY: fest-rathyatra-golden-broom ==
+TITLE-EN: The king with the golden broom
+TITLE-TE: బంగారు చీపురు పట్టిన రాజు
+TITLE-HI: सोने की झाड़ू वाले राजा
+AGES: 3-8
+VALUE: everyone is equal; every kind of work is honourable
+SOURCE: Chikuu story about Rath Yatra customs
+PAGE 01
+  image: fest-rathyatra-golden-broom-p01
+  en: Lipsa sat between Aja and Aai, her grandpa and grandma, in front of the TV. "Today is Rath Yatra!" said Aai. On the screen, three giant chariots stood in Puri.
+  te: లిప్సా తాతయ్య ఆజా, నానమ్మ ఆయీ మధ్యలో టీవీ ముందు కూర్చుంది. "ఈ రోజు రథయాత్ర!" అంది ఆయీ. టీవీలో పూరీలో మూడు పెద్ద రథాలు నిలబడి ఉన్నాయి.
+  hi: लिप्सा अपने दादा आजा और दादी आई के बीच टीवी के सामने बैठी थी। "आज रथ यात्रा है!" आई ने कहा। टीवी पर पुरी में तीन बड़े-बड़े रथ खड़े थे।
+PAGE 02
+  image: fest-rathyatra-golden-broom-p02
+  en: "Whose chariots are these?" asked Lipsa. Aja smiled. "Lord Jagannath's, his brother Balabhadra's and his sister Subhadra's. They are going on a trip!"
+  te: "ఈ రథాలు ఎవరివి?" అడిగింది లిప్సా. ఆజా నవ్వాడు. "జగన్నాథుడివి, ఆయన అన్న బలభద్రుడివి, చెల్లెలు సుభద్రవి. వాళ్ళు ఊరేగింపుకి వెళ్తున్నారు!"
+  hi: "ये रथ किसके हैं?" लिप्सा ने पूछा। आजा मुस्कुराए। "भगवान जगन्नाथ के, उनके भाई बलभद्र के और उनकी बहन सुभद्रा के। वे सैर पर जा रहे हैं!"
+PAGE 03
+  image: fest-rathyatra-golden-broom-p03
+  en: Then a man in white climbed onto a chariot. He held a broom with a golden handle and swept the floor, and sprinkled sweet-smelling sandal water.
+  te: అప్పుడు తెల్లటి బట్టల్లో ఒకాయన రథం ఎక్కాడు. బంగారు పిడి ఉన్న చీపురుతో రథం నేల ఊడ్చి, సువాసన గల గంధం నీళ్ళు చల్లాడు.
+  hi: तभी सफ़ेद कपड़ों में एक आदमी रथ पर चढ़े। उन्होंने सोने के हत्थे वाली झाड़ू से रथ का फ़र्श बुहारा और खुशबूदार चंदन का पानी छिड़का।
+PAGE 04
+  image: fest-rathyatra-golden-broom-p04
+  en: "Who is that?" asked Lipsa. "That is the king of Puri," said Aai. Lipsa's eyes went wide. "A king, sweeping?"
+  te: "ఆయన ఎవరు?" అడిగింది లిప్సా. "ఆయన పూరీ రాజు" అంది ఆయీ. లిప్సా కళ్ళు పెద్దవయ్యాయి. "రాజు ఊడుస్తున్నాడా?"
+  hi: "वे कौन हैं?" लिप्सा ने पूछा। "वे पुरी के राजा हैं," आई ने कहा। लिप्सा की आँखें बड़ी-बड़ी हो गईं। "राजा, और झाड़ू लगा रहे हैं?"
+PAGE 05
+  image: fest-rathyatra-golden-broom-p05
+  en: "Yes," said Aja gently. "Before God, a king and a sweeper are the same. Nobody is too big for any work. Everyone is equal."
+  te: "అవును" అన్నాడు ఆజా మెల్లగా. "దేవుడి ముందు రాజైనా, ఊడ్చేవాళ్ళైనా ఒక్కటే. ఏ పనీ ఎవరికీ చిన్నది కాదు. అందరూ సమానమే."
+  hi: "हाँ," आजा ने प्यार से कहा। "भगवान के सामने राजा और झाड़ू लगाने वाला, दोनों एक जैसे हैं। कोई भी काम किसी के लिए छोटा नहीं। सब बराबर हैं।"
+PAGE 06
+  image: fest-rathyatra-golden-broom-p06
+  en: Drums and conches sounded. Thousands of people held the long ropes and pulled together. The giant wheels began to roll. "Jai Jagannath!" sang Lipsa, clapping.
+  te: డప్పులు, శంఖాలు మోగాయి. వేలమంది పొడవాటి తాళ్ళు పట్టుకుని కలిసి లాగారు. పెద్ద చక్రాలు తిరగడం మొదలుపెట్టాయి. "జై జగన్నాథ్!" అని చప్పట్లు కొడుతూ పాడింది లిప్సా.
+  hi: ढोल और शंख बजे। हज़ारों लोगों ने लंबी रस्सियाँ पकड़कर साथ में खींचा। बड़े-बड़े पहिए घूमने लगे। "जय जगन्नाथ!" लिप्सा ताली बजाकर गाने लगी।
+PAGE 07
+  image: fest-rathyatra-golden-broom-p07
+  en: After the show, Lipsa took her little broom and swept the floor near the puja shelf. "Look, I am helping, just like the king!" Aja and Aai laughed and hugged her.
+  te: టీవీ అయిపోయాక లిప్సా తన చిన్న చీపురు తీసుకుని దేవుడి గూడు దగ్గర ఊడ్చింది. "చూడండి, నేను కూడా రాజులాగే సాయం చేస్తున్నా!" ఆజా, ఆయీ నవ్వి ఆమెని హత్తుకున్నారు.
+  hi: टीवी खत्म होने के बाद लिप्सा ने अपनी छोटी झाड़ू ली और पूजा की जगह के पास फ़र्श बुहारा। "देखो, मैं भी राजा की तरह मदद कर रही हूँ!" आजा और आई हँसे और उसे गले लगा लिया।
+ASK gb-sweep [story-ask]
+  en: Who swept the chariot with the golden broom?
+  te: బంగారు చీపురుతో రథాన్ని ఎవరు ఊడ్చారు?
+  hi: सोने की झाड़ू से रथ किसने बुहारा?
+  answer: the king of Puri
+  accept-en: king, the king, king of puri, puri king, raja
+  accept-te: రాజు, పూరీ రాజు, మహారాజు, raju
+  accept-hi: राजा, पुरी के राजा, महाराज, raja
+ASK gb-three [story-ask]
+  en: How many chariots did Lipsa see on TV?
+  te: లిప్సా టీవీలో ఎన్ని రథాలు చూసింది?
+  hi: लिप्सा ने टीवी पर कितने रथ देखे?
+  answer: three
+  accept-en: three, 3, three chariots
+  accept-te: మూడు, 3, మూడు రథాలు, moodu
+  accept-hi: तीन, 3, तीन रथ, teen
+ASK gb-why [story-why]
+  en: The king could ask someone else to sweep, but he sweeps himself. Why do you think he does that?
+  te: రాజు ఊడ్చమని ఇంకెవరికైనా చెప్పొచ్చు, కానీ ఆయనే ఊడుస్తాడు. ఎందుకు అలా చేస్తాడని నువ్వు అనుకుంటున్నావు?
+  hi: राजा किसी और से भी झाड़ू लगवा सकते थे, पर वे खुद बुहारते हैं। तुम्हें क्या लगता है, वे ऐसा क्यों करते हैं?
+  ideas: to show everyone is equal before God; no work is too small; to serve Jagannath with love; to set a good example; helping is something everyone does; being humble even when you are important
+CHILD-ASKS gb-q-eyes
+  q-en: Why does Jagannath have such big round eyes?
+  q-te: జగన్నాథుడికి అంత పెద్ద గుండ్రటి కళ్ళు ఎందుకు?
+  q-hi: भगवान जगन्नाथ की आँखें इतनी बड़ी और गोल क्यों हैं?
+  a-en: Families say his big round eyes are open wide to look after everyone, all the time, with love. The figures are carved from wood and painted in a special old style.
+  a-te: అందరినీ ఎప్పుడూ ప్రేమగా చూసుకోవడానికి ఆయన కళ్ళు అంత పెద్దగా తెరిచి ఉంటాయని చెబుతారు. ఆ విగ్రహాలు చెక్కతో చేసి, పాత పద్ధతిలో రంగులు వేస్తారు.
+  a-hi: लोग कहते हैं कि उनकी बड़ी गोल आँखें सबको हमेशा प्यार से देखने के लिए खुली रहती हैं। ये मूर्तियाँ लकड़ी से बनती हैं और पुराने खास तरीके से रंगी जाती हैं।
+CHILD-ASKS gb-q-where
+  q-en: Where are the chariots going?
+  q-te: రథాలు ఎక్కడికి వెళ్తున్నాయి?
+  q-hi: रथ कहाँ जा रहे हैं?
+  a-en: To the Gundicha temple, a little way down the big road. Jagannath, his brother and sister stay there for about a week, like a holiday at an aunt's house, and then ride back home.
+  a-te: పెద్ద వీధిలో కొంత దూరంలో ఉన్న గుండిచా గుడికి. పిన్ని ఇంటికి సెలవులకి వెళ్ళినట్టు, జగన్నాథుడు, అన్న, చెల్లెలు అక్కడ దాదాపు వారం ఉండి, మళ్ళీ రథం మీద ఇంటికి తిరిగి వస్తారు.
+  a-hi: बड़ी सड़क पर थोड़ी दूर गुंडिचा मंदिर तक। भगवान जगन्नाथ, उनके भाई और बहन वहाँ लगभग एक हफ़्ता रहते हैं, जैसे मौसी के घर छुट्टियों में, और फिर रथ पर घर लौटते हैं।
+CHILD-ASKS gb-q-new
+  q-en: Are the chariots the same every year?
+  q-te: ప్రతి సంవత్సరం అవే రథాలా?
+  q-hi: क्या हर साल वही रथ होते हैं?
+  a-en: No! Carpenters build brand-new chariots from wood every year, and painters make them bright and colourful. It takes many weeks and many hands.
+  a-te: కాదు! ప్రతి సంవత్సరం వడ్రంగులు చెక్కతో కొత్త రథాలు తయారుచేస్తారు, చిత్రకారులు రంగులు వేస్తారు. దానికి ఎన్నో వారాలు, ఎన్నో చేతులు కావాలి.
+  a-hi: नहीं! हर साल बढ़ई लकड़ी से बिल्कुल नए रथ बनाते हैं, और चित्रकार उन्हें रंग-बिरंगा सजाते हैं। इसमें कई हफ़्ते और बहुत सारे हाथ लगते हैं।
+CONTEXT:
+Lipsa watches Rath Yatra on TV with her grandparents, Aja and Aai. Three giant wooden chariots stand in Puri for Lord Jagannath, his elder brother Balabhadra and his sister Subhadra. Before the chariots move, a man in white sweeps the chariot floor with a golden-handled broom and sprinkles sandal water; Aai says he is the king of Puri, and Aja explains that before God a king and a sweeper are the same and no work is too small. Drums and conches sound, thousands pull the ropes and the wheels roll while Lipsa sings "Jai Jagannath!". Afterwards Lipsa sweeps near the puja shelf with her little broom, proud to help like the king. The value is that everyone is equal and every kind of work is honourable. Words to use: chariot, rope, wheel, king, broom, sweep, equal, Puri, Jagannath. Topics to avoid: crowd accidents or anyone getting hurt; children going into crowds alone; anyone being told they cannot pull; teasing people who sweep.
+changed: this is a Chikuu family story; the customs (three chariots, chhera pahanra by the Gajapati king with a golden-handled broom and sandal water, the pulling of ropes, the Gundicha temple) follow the Puri festival, simplified for young children.
+
+== REVIEW: Rath Yatra ==
+ASK r-name [name-it]
+  image: chhera-pahanra
+  en: What is it called when the king sweeps the chariot?
+  te: రాజు రథాన్ని ఊడ్చడాన్ని ఏమంటారు?
+  hi: राजा के रथ बुहारने को क्या कहते हैं?
+  answer: chhera-pahanra
+ASK r-which [which-one]
+  en: Which one is the big wooden chariot wheel? Show me!
+  te: చెక్కతో చేసిన పెద్ద రథం చక్రం ఏది? చూపించు!
+  hi: लकड़ी का बड़ा रथ का पहिया कौन-सा है? दिखाओ!
+  answer: chariot-wheel
+  options: rath-yatra-ropes, chariot-wheel, jagannath-trio
+ASK r-tos [true-or-silly]
+  en: At Rath Yatra, everyone can help pull the chariot. True, or silly?
+  te: రథయాత్రలో అందరూ రథం లాగడానికి సాయం చేయొచ్చు. నిజమా, లేక సిల్లీనా?
+  hi: रथ यात्रा में सब रथ खींचने में मदद कर सकते हैं। सच है या सिल्ली बात?
+  answer: true
+ASK r-talk [talk-time]
+  en: What do you like most about Rath Yatra? Tell me!
+  te: రథయాత్రలో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు!
+  hi: रथ यात्रा की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ!
+  ideas: the giant chariots, the big wheels, pulling the ropes, the king sweeping, Jagannath's big eyes, the drums and singing, watching with grandparents; any answer is a good answer

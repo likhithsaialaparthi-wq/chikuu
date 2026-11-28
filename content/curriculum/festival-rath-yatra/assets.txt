@@ -1,0 +1,82 @@
+# Assets for festival-rath-yatra. Format: ../README.txt
+
+IMAGE rath-yatra-chariots
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: the three tall wooden Rath Yatra chariots of Puri standing in a row on the wide Bada Danda road, covered in red-yellow, red-green and red-black cloth canopies, big wooden wheels, painted horses in front; seen from a distance, no crowd close up (real photo: free-licence site, note the source)
+
+IMAGE jagannath-trio
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the three wooden deities Balabhadra (white face), Subhadra (yellow face, smaller, in the middle) and Jagannath (dark face) with big round eyes and gentle smiles, decorated with flowers, plain soft background (real photo: free-licence site, note the source)
+
+IMAGE rath-yatra-ropes
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: close view of many hands of different people, young and old, holding a thick brown rope and pulling together, a chariot wheel in the background, happy and calm (real photo: free-licence site with clear consent, note the source)
+
+IMAGE chariot-wheel
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one huge painted wooden Rath Yatra chariot wheel, taller than the grown-up standing beside it, plain light background
+
+IMAGE chhera-pahanra
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: the king of Puri in simple white clothes sweeping the wooden floor of a decorated chariot with a golden-handled broom, a priest holding a bowl of sandal water and flowers, respectful and calm (real photo: free-licence site, note the source)
+
+IMAGE puri-jagannath-temple
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the tall curved white spire of the Jagannath temple in Puri with its flag on top, blue sky, plain and calm (real photo: free-licence site, note the source)
+
+IMAGE fest-rathyatra-golden-broom-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a girl of about six, Lipsa, sitting on a sofa between her smiling grandfather (Aja, white kurta, glasses) and grandmother (Aai, cotton sari) in an Odia home, the TV showing three colourful chariots, gentle bright storybook style
+
+IMAGE fest-rathyatra-golden-broom-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the TV screen close up with the three chariots and the deities Balabhadra, Subhadra and Jagannath with big round eyes; Lipsa pointing, Aja smiling and explaining, gentle bright storybook style
+
+IMAGE fest-rathyatra-golden-broom-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: on the TV, a man in simple white clothes on a chariot sweeping its floor with a golden-handled broom and sprinkling sandal water, gentle bright storybook style
+
+IMAGE fest-rathyatra-golden-broom-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Lipsa with wide surprised eyes and a hand over her mouth, Aai smiling beside her, the TV showing the king sweeping, gentle bright storybook style
+
+IMAGE fest-rathyatra-golden-broom-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Aja gently explaining with an open hand, a little thought bubble above showing a king and a street sweeper standing side by side smiling, Lipsa listening, gentle bright storybook style
+
+IMAGE fest-rathyatra-golden-broom-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: on the TV, many people of all ages pulling long ropes and the giant chariot wheels rolling, drums and conches; in the room Lipsa clapping and singing, gentle bright storybook style
+
+IMAGE fest-rathyatra-golden-broom-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Lipsa sweeping the floor near a small home puja shelf with a little broom and a proud smile, Aja and Aai laughing and opening their arms for a hug, gentle bright storybook style
+
+RECORD jagannathashtakam
+  what: the hymn "Jagannathashtakam" (name only); one person sings it gently, as sung at Rath Yatra
