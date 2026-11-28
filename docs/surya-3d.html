@@ -205,7 +205,7 @@ const FUR_FRAG_MAIN = /* glsl */`void main() {
 `;
 const FUR_FRAG_COLOUR = /* glsl */`
 #include <color_fragment>
-diffuseColor.rgb *= mix(0.6, 1.0, vFurH) * (1.0 + 0.12 * smoothstep(0.75, 1.0, vFurH));   // dark roots, light tips; hue unchanged
+diffuseColor.rgb *= mix(0.85, 1.05, vFurH) * (1.0 + 0.15 * smoothstep(0.7, 1.0, vFurH));   // slightly darker roots, light tips; hue unchanged (0.6 roots read as dull brown, 28 Nov)
 `;
 function furCompile(shader) {
   Object.assign(shader.uniforms, this.userData.furUniforms);
