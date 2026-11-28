@@ -53,7 +53,7 @@ RIG = P.get("face_rig", {})
 CLOSED_DEG = float(RIG.get("closed_deg", 75))
 
 TILE = 0.12            # world units per repeat of the fur detail texture
-EYE_CAP_DEG = 26.0     # half-angle of the visible eye bead on its (large, sunk) eyeball sphere; see eye_and_lid()
+EYE_CAP_DEG = 18.0     # half-angle of the visible eye bead on its (large, sunk) eyeball sphere; see eye_and_lid()
 TEX_FUR = 512
 TEX_PLAID = 256
 MAX_TRIS = 45000
@@ -694,14 +694,15 @@ def fib_dirs(n):
     return np.stack([np.cos(th) * np.sin(phi), np.cos(phi), np.sin(th) * np.sin(phi)], 1)
 
 
-def eye_and_lid(side, eye, hull, fur):
+def eye_and_lid(side, eye, hull, fur, skin):
     """Glossy bead eye + highlight + upper-lid shell.
 
     A rigid lid that swings closed by only `closed_deg` about the eye centre can cover the whole visible bead only
     if the bead spans less than that angle as seen from the pivot. So the bead is the visible cap (half-angle
     EYE_CAP_DEG) of a larger eyeball sunk into the head: same visible size as the params' sphere (radius = visible
     radius), centred on the head's OUTER (skin + fur) surface at the params' (x, y), so the fur never buries it;
-    the lidL/lidR pivot is that eyeball's centre."""
+    the lidL/lidR pivot is that eyeball's centre. At rest the whole lid sits inside the head skin (`skin`, a Hull
+    of the head mesh), so no brow shows above the open eye; the build stops if any resting lid vertex is outside."""
     a = float(eye["radius"])
     al = math.radians(EYE_CAP_DEG)
     x, y = eye["centre"][0], eye["centre"][1]
@@ -742,7 +743,7 @@ def eye_and_lid(side, eye, hull, fur):
     top_needed = math.asin(min(1.0, vy.max() / r_out)) + margin         # rest lower edge must clear this
     lo_min, lo_max = top_needed - C, bot_needed
     if lo_min <= lo_max:
-        lo_c = (lo_min + lo_max) / 2
+        lo_c = lo_max        # closed edge just past the bead's bottom -> the resting lid is as far up/in as it can be
     else:
         lo_c = lo_max
         print(f"WARNING {side}: closed_deg {CLOSED_DEG} < bead span; lid overlaps the open eye by "
@@ -760,6 +761,11 @@ def eye_and_lid(side, eye, hull, fur):
         return fn
 
     lid_geo = paint(shell_patch(12, 10, lid(r_out), lid(r_in), (0.08, 0.06)), fur)
+    hidden = skin.inside(lid_geo.v)
+    if not hidden.all():
+        raise SystemExit(f"lid{side}: {int((~hidden).sum())} of {len(hidden)} resting lid vertices are outside the head "
+                         f"skin (would show as a brow); lower EYE_CAP_DEG or the lid's span")
+    print(f"lid{side}: all {len(hidden)} resting lid vertices are inside the head skin")
     print(f"{side}: eyeball r {re:.4f} centre {np.round(e, 4)}; lid closed lower edge {math.degrees(lo_c):.1f} deg, "
           f"rest {math.degrees(lo_c + C):.1f} deg (bead top needs >= {math.degrees(top_needed):.1f}, "
           f"bottom needs <= {math.degrees(bot_needed):.1f})")
@@ -929,7 +935,7 @@ def build():
         eye = PARTS.get("eye" + side)
         if not eye:
             continue
-        e, bead, shine, lid = eye_and_lid(side, eye, head_hull, FUR)
+        e, bead, shine, lid = eye_and_lid(side, eye, head_hull, FUR, Hull(hg))
         make_mesh("eye" + side, bead, M["eye"], "head")
         make_mesh("eye" + side + "_shine", shine, M["shine"], "head")
         make_node("lid" + side, e, "head")
