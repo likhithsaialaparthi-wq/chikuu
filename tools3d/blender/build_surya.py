@@ -13,7 +13,7 @@ body > armL/armR/legL/legR/tail. --poses also renders pose checks (blink, open m
 Fur contract (the three.js viewer grows shell fur on top of these meshes):
   - Every exported mesh node carries extras.fur (three.js: mesh.userData.fur; the mesh's own extras say the same):
     the fur length in model units, 0 = no fur. FUR_LEN below is the single source:
-      head_skin, neck, lidL/lidR_shell 0.010 | body_skin 0.012 | earL/earR_skin 0.006 | armL/armR_skin, forearmL/R, pawL/pawR 0.013
+      head_skin, neck, lidL/lidR_shell 0.010 | body_skin 0.012 | earL/earR_skin 0.006 | armL/armR_skin, forearmL/R 0.013 | pawL/pawR 0.008
       legL/legR_skin, footL/footR 0.008 | tail_skin 0.020 | tuft 0.014 | muzzle 0.004
       0 for eyeL/eyeR (+ _shine), nose, smile, mouth_inner, tongue_mesh, arm bands, scarf, scarf_tail, ear inners.
   - Each furry primitive is the fitted one shrunk inward by its fur length (radii and capsule radius minus fur,
@@ -76,7 +76,7 @@ SCARF_MINOR = 0.025    # soft knitted band, 52 px tall on the picture (radial ha
 SCARF_MINOR_Y = 0.026  # vertical half-height
 
 # Fur lengths (model units) per part: see the fur contract in the module docstring.
-FUR_LEN = {"head": 0.014, "lid": 0.0, "body": 0.016, "ear": 0.008, "arm": 0.013, "leg": 0.013, "foot": 0.012,
+FUR_LEN = {"head": 0.014, "lid": 0.0, "body": 0.016, "ear": 0.008, "arm": 0.013, "paw": 0.008, "leg": 0.013, "foot": 0.012,
            "tail": 0.024, "tuft": 0.018, "muzzle": 0.008}
 # The viewer's shell fur reads as an outline about FUR_FILL x fur beyond the mesh: each furry part's OUTER shape is
 # built to the picture's outline and the mesh is that shape inset by FUR_FILL x fur.
@@ -1092,13 +1092,13 @@ def build():
         Rp = frame_from_axis(Yp)
         hl = 0.5 * (np.linalg.norm(T - W) - bw * 0.5)
         pc = T - Yp * hl
-        radii = np.array([PAW_R, hl, PAW_R * PAW_FLAT]) - FUR_FILL * af
+        radii = np.array([PAW_R, hl, PAW_R * PAW_FLAT]) - FUR_FILL * FUR_LEN["paw"]
         paw = ellipsoid(pc, radii, N=8, R=Rp, egg=0.16, shape=lambda u: squarer(u, LIMB_SQUARE))
         down = Rp[:, 0] * (1.0 if Rp[1, 0] < 0 else -1.0)
         thumb = ellipsoid(pc - Yp * hl * 0.38 + down * PAW_R * 0.70 + Rp[:, 2] * PAW_R * 0.30,
                           np.array([0.62, 0.95, 0.70]) * PAW_R, N=4, R=Rp)
         paw = lumps(merge([paw, thumb]), LUMP_AMP["limb"], seed + 2)
-        make_mesh("paw" + side, paint(paw, FUR), M["plush"], "arm" + side, af)
+        make_mesh("paw" + side, paint(paw, FUR), M["plush"], "arm" + side, FUR_LEN["paw"])   # short pile: a soft round mitten
 
     lf = FUR_LEN["leg"]
     for side in ("L", "R"):

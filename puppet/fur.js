@@ -295,7 +295,9 @@ export function addFur(root, THREE, opts = {}) {
   const shellAttr = new THREE.InstancedBufferAttribute(new Float32Array(FUR_HIGH), 1);
   const shells = [], identity = new THREE.Matrix4();
   for (const { o, fur } of furry) {
-    const po = (o.material.isMeshBasicMaterial && opts.baked) ? { ...opts, ...opts.baked } : opts;
+    let po = (o.material.isMeshBasicMaterial && opts.baked) ? { ...opts, ...opts.baked } : opts;
+    // paws and feet: soft rounded tips, not straight hairs hanging off the outline (more curl, more fade, hardly any droop)
+    if (/^(paw|foot)/i.test(o.name)) po = { ...po, curl: (po.curl ?? 0) * 1.6 + 1.5, soft: Math.max(po.soft ?? 0.4, 0.92), droop: (po.droop ?? 0.35) * 0.25 };
     const furLen = fur * (po.furScale || 1) / furScale;
     const scale = uvScale(THREE, o.geometry);
     if (!scale) continue;
