@@ -12,7 +12,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const state = {
   lang: 'te-IN', mode: 'A', words: [], categories: [], lines: {}, word: null,
   speaking: false, turn: null, turnNo: 0, history: [],
-  chat: [], // mode D conversation, in English: [{role: 'user'|'assistant', content}]
+  chat: [], // mode D conversation: child turns in English, Surya's turns as Claude wrote them: [{role, content}]
 };
 const short = () => state.lang.slice(0, 2);
 
@@ -324,16 +324,23 @@ async function runChat(text, turn) {
     const english = await translateHop(text, lang, 'en-IN', turn, 'in');
 
     step = 'Claude /dev/chat';
-    const req = { text: english.slice(0, 500), original: text.slice(0, 500), history: state.chat, lang };
-    log('claude', `🤖 → Claude /dev/chat: "${req.original}" + English "${req.text}" (${state.chat.length} earlier messages)`, req);
+    const direct = $('replyDirect').checked && lang !== 'en-IN';
+    const req = { text: english.slice(0, 500), original: text.slice(0, 500), history: state.chat, lang, reply: direct ? 'native' : 'en' };
+    log('claude', `🤖 → Claude /dev/chat: "${req.original}" + English "${req.text}" (${state.chat.length} earlier messages,`
+      + ` reply in ${direct ? lang : 'English'})`, req);
     emote('thinking');
     const t0 = now();
     const res = await api('/dev/chat', { json: req });
     turn.steps.claude = Math.round(now() - t0);
     log('claude', `Claude (${res.model}) → "${res.reply}" (${turn.steps.claude} ms round trip, Claude ${res.ms ?? '?'} ms)`, res);
 
-    step = `translate en-IN → ${lang}`;
-    const reply = await translateHop(res.reply, 'en-IN', lang, turn, 'out');
+    let reply = res.reply;
+    if (direct) {
+      log('info', 'Claude answered in the child's language: translate back skipped.');
+    } else {
+      step = `translate en-IN → ${lang}`;
+      reply = await translateHop(res.reply, 'en-IN', lang, turn, 'out');
+    }
 
     state.chat.push({ role: 'user', content: req.text }, { role: 'assistant', content: res.reply });
     step = 'speak';

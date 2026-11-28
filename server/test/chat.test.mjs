@@ -166,3 +166,27 @@ test('/dev/translate and /dev/chat are absent when CHIKUU_DEV_ROUTES=0', async (
     await prod.close();
   }
 });
+
+test('/dev/chat reply "native": Claude answers in Telugu/Hindi script, more tokens, default stays English', async () => {
+  nextReply = claudeSays('నాకు మామిడి పండు ఇష్టం! నీకు ఏది ఇష్టం?');
+  const r = await post(app.base, '/dev/chat', { text: 'I like mango', original: 'నాకు మామిడి ఇష్టం', lang: 'te-IN', reply: 'native' });
+  assert.equal(r.status, 200);
+  const j = await r.json();
+  assert.equal(j.replyLang, 'te-IN');
+  assert.match(lastParams.system, /Reply in everyday spoken Telugu/);
+  assert.doesNotMatch(lastParams.system, /reply in simple English only/);
+  assert.equal(lastParams.max_tokens, 600);
+
+  nextReply = claudeSays('Mangoes!');
+  const d = await (await post(app.base, '/dev/chat', { text: 'I like mango', lang: 'hi-IN' })).json();
+  assert.equal(d.replyLang, 'en-IN');
+  assert.match(lastParams.system, /reply in simple English only/);
+  assert.equal(lastParams.max_tokens, 200);
+
+  assert.equal((await post(app.base, '/dev/chat', { text: 'x', lang: 'te-IN', reply: 'telugu' })).status, 400);
+
+  // Seen live on 28 Nov: Claude once started its Telugu reply with "సూర్య:", which TTS would read aloud.
+  nextReply = claudeSays('సూర్య: నేను క్యారెట్లు తింటాను!');
+  const l = await (await post(app.base, '/dev/chat', { text: 'What do you eat?', lang: 'te-IN', reply: 'native' })).json();
+  assert.equal(l.reply, 'నేను క్యారెట్లు తింటాను!');
+});

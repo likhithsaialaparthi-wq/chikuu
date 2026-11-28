@@ -1,6 +1,8 @@
 // POST /dev/chat (dev only, Chikuu Lab mode D): a free conversation with Surya.
-// The child's words arrive already translated to English; Claude answers in English as Surya and the lab translates
-// the reply back to Telugu/Hindi. Claude Haiku 5.5, thinking off, effort low, short timeout, no retries (like /plan).
+// The child's words arrive already translated to English (plus the original). By default Claude answers in English
+// and the lab translates the reply back to Telugu/Hindi. With reply: "native" Claude answers in the child's language
+// directly, so the translate-back step is skipped (an A/B switch, 10-CLAUDE-SARVAM-SPLIT.md question 2).
+// Claude Haiku 5.5, thinking off, effort low, short timeout, no retries (like /plan).
 import Anthropic from '@anthropic-ai/sdk';
 import { HttpError, readJson, requireString, sendJson } from './http.mjs';
 import { LANGS } from './config.mjs';
@@ -17,6 +19,10 @@ export const CHAT_SYSTEM = [
 
 const LANG_NAMES = { 'te-IN': 'Telugu', 'hi-IN': 'Hindi', 'en-IN': 'English' };
 export const MAX_HISTORY = 10;
+export const REPLY_MODES = ['en', 'native'];
+const SPEAKER_LABEL = /^(surya|సూర్య|सूर्य)\s*[:：]\s*/i;
+// Telugu and Hindi script take several times more tokens than English for the same words.
+export const MAX_TOKENS = { en: 200, native: 600 };
 export const MAX_CONTENT = 500;
 
 function validate(body) {
@@ -30,7 +36,8 @@ function validate(body) {
   const recent = history.slice(-MAX_HISTORY).map((m) => ({ role: m.role, content: m.content.slice(0, MAX_CONTENT) }));
   while (recent.length && recent[0].role !== 'user') recent.shift();
   const original = body.original == null ? null : requireString(body, 'original', { max: MAX_CONTENT });
-  return { text, lang, history: recent, original };
+  const reply = body.reply == null ? 'en' : requireString(body, 'reply', { oneOf: REPLY_MODES });
+  return { text, lang, history: recent, original, reply };
 }
 
 /** The child's turn as Claude sees it: the transcript in their own language (when sent) plus Sarvam's English. */
@@ -40,19 +47,31 @@ export function childTurn({ text, lang, original }) {
     + `Machine translation to English (may contain mistakes): "${text}"`;
 }
 
+/** The system prompt: the shared Surya rules plus which language to read and to answer in. */
+export function chatSystem({ lang, reply }) {
+  const name = LANG_NAMES[lang];
+  const heard = ` The child speaks ${name}. You get their words as transcribed by speech-to-text plus a machine`
+    + ` translation into English; trust the original ${name} where the translation looks wrong.`;
+  if (reply === 'native' && lang !== 'en-IN') {
+    return `${CHAT_SYSTEM}${heard} Reply in everyday spoken ${name}, the way a friendly older child talks to a small`
+      + ` child, written in ${name} script. Common English words that Indian children use (like ball, school, colour)`
+      + ' may stay in English. It is read aloud by a text-to-speech voice, so write only words to be spoken,'
+      + ' never your name or a label before them.';
+  }
+  return `${CHAT_SYSTEM}${heard} Always reply in simple English only (it is translated back for the child).`;
+}
+
 export async function devChat(req, res, { config, anthropic }) {
   const input = validate(await readJson(req));
   if (!anthropic) throw new HttpError(501, 'not_configured', 'ANTHROPIC_API_KEY is not set in .env');
 
-  const system = `${CHAT_SYSTEM} The child speaks ${LANG_NAMES[input.lang]}. You get their words as transcribed by`
-    + ` speech-to-text plus a machine translation into English; trust the original ${LANG_NAMES[input.lang]} where the`
-    + ' translation looks wrong. Always reply in simple English only (it is translated back for the child).';
+  const system = chatSystem(input);
   const t0 = Date.now();
   let resp;
   try {
     resp = await anthropic.messages.create({
       model: config.chatModel,
-      max_tokens: 200,
+      max_tokens: MAX_TOKENS[input.reply],
       thinking: { type: 'disabled' },
       output_config: { effort: 'low' },
       system,
@@ -71,12 +90,14 @@ export async function devChat(req, res, { config, anthropic }) {
     log.warn('chat_refusal', { ms });
     throw new HttpError(502, 'refusal', 'Claude declined to answer');
   }
-  const reply = (resp.content ?? []).filter((b) => b.type === 'text').map((b) => b.text).join(' ').trim();
+  // A leading "Surya:" label would be read aloud, so it is removed.
+  const reply = (resp.content ?? []).filter((b) => b.type === 'text').map((b) => b.text).join(' ').trim()
+    .replace(SPEAKER_LABEL, '').trim();
   if (!reply) throw new HttpError(502, 'upstream', 'Claude returned no text');
 
   log.info('dev_chat', {
-    model: config.chatModel, ms, history: input.history.length, stop: resp.stop_reason,
+    model: config.chatModel, ms, reply: input.reply, history: input.history.length, stop: resp.stop_reason,
     inTokens: resp.usage?.input_tokens, outTokens: resp.usage?.output_tokens,
   });
-  sendJson(res, 200, { reply, ms, model: config.chatModel });
+  sendJson(res, 200, { reply, replyLang: input.reply === 'native' ? input.lang : 'en-IN', ms, model: config.chatModel });
 }
