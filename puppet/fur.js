@@ -179,6 +179,7 @@ attribute vec2 furUv;
 uniform float furLen;
 uniform float furTime;
 uniform vec2 furDensity;
+uniform float furDroop;
 varying float vFurH;
 varying float vFurK;
 varying vec2 vFurUv;
@@ -194,16 +195,17 @@ vFurH = furShell; vFurK = furMask; vFurUv = furUv * furDensity;
   vec3 side = normalize((vec4(1.0, 0.0, 0.35, 0.0) * modelMatrix).xyz);
   down -= fn * min(dot(down, fn), 0.0);                       // droop along the surface, never into it
   float sway = 0.5 * sin(furTime * 1.7 + dot(position, vec3(23.0, 17.0, 29.0))) + 0.5 * sin(furTime * 0.9 + position.y * 11.0);
-  transformed += fn * fl * furShell + (down * 0.25 + side * (0.06 * sway)) * fl * furShell * furShell;
+  transformed += fn * fl * furShell + (down * furDroop + side * (0.06 * sway)) * fl * furShell * furShell;
 }
 `;
 const FUR_FRAG_HEAD = /* glsl */`
 uniform sampler2D furTex;
 uniform sampler2D furClump;
-uniform float furA2C;
 varying float vFurH;
 varying float vFurK;
 varying vec2 vFurUv;
+uniform float furRoot;
+uniform float furTip;
 float furA, furShade;
 `;
 // Coverage of this shell fragment, 0..1: strands lean into their tuft's centre as they rise (sampled where the
@@ -213,29 +215,25 @@ const FUR_FRAG_MAIN = /* glsl */`void main() {
   {
     vec4 cl = texture2D(furClump, vFurUv);
     vec2 toC = (cl.rg - 0.502) * (2.0 / ${FUR_CLUMPS}.0);           // to the tuft centre, in tiles
-    float lean = 0.55 * vFurH;
+    float lean = 0.5 * vFurH;
     vec4 fs = texture2D(furTex, vFurUv - toC * lean / (1.0 - lean));
-    float tuft = 1.0 - 0.9 * dot(toC, toC) * ${FUR_CLUMPS * FUR_CLUMPS}.0;   // tufts: taller in the middle
+    float tuft = 1.0 - 0.8 * dot(toC, toC) * ${FUR_CLUMPS * FUR_CLUMPS}.0;   // tufts: taller in the middle
     float strandH = fs.r * tuft;
-    float edge = 1.0 - 0.8 * (vFurH / max(strandH, 0.001));
-    furA = smoothstep(vFurH - 0.06, vFurH + 0.02, strandH) * (1.0 - smoothstep(edge - 0.3, edge + 0.05, fs.g))
-         * smoothstep(0.2, 0.4, vFurK);
+    float taper = 1.0 - 0.7 * (vFurH / max(strandH, 0.001));        // a strand thins towards its tip
+    furA = smoothstep(vFurH - 0.12, vFurH + 0.04, strandH) * (1.0 - smoothstep(taper - 0.4, taper + 0.2, fs.g))
+         * smoothstep(0.2, 0.4, vFurK) * mix(1.0, 0.6, vFurH * vFurH);
     furShade = cl.b;
-    if (furA < (furA2C > 0.5 ? 0.04 : 0.5)) discard;
+    if (furA < 0.03) discard;
   }
 `;
 const FUR_FRAG_COLOUR = /* glsl */`
 #include <color_fragment>
-// roots only a little darker, tips a little lighter, tufts +-4%: the hue stays (darker roots read brown, 28 Nov)
-diffuseColor.rgb *= mix(0.9, 1.0, vFurH) * (1.0 + 0.08 * smoothstep(0.6, 1.0, vFurH)) * (0.96 + 0.08 * furShade);
+// roots a little darker (depth between strands), tips a little lighter, tufts +-4%: the hue stays
+diffuseColor.rgb *= mix(furRoot, 1.0, smoothstep(0.0, 0.7, vFurH)) * (1.0 + furTip * smoothstep(0.5, 1.0, vFurH)) * (0.96 + 0.08 * furShade);
 `;
-// Grazing view (the silhouette): outer shells thin out, so the outline is a soft fuzz rather than a hard edge.
+// Shells are alpha-blended, inner to outer: strand tips fade out, so the outline is a soft fuzzy halo.
 const FUR_FRAG_OUT = /* glsl */`
-{
-  float rim = 1.0 - abs(dot(normal, normalize(vViewPosition)));
-  float a = furA * mix(1.0, 1.0 - 0.7 * vFurH, smoothstep(0.55, 0.95, rim));
-  gl_FragColor = vec4(outgoingLight, furA2C > 0.5 ? a : 1.0);
-}
+gl_FragColor = vec4(outgoingLight, furA);
 `;
 function furCompile(shader) {
   Object.assign(shader.uniforms, this.userData.furUniforms);
@@ -245,7 +243,7 @@ function furCompile(shader) {
     .replace('#include <color_fragment>', FUR_FRAG_COLOUR)
     .replace('#include <opaque_fragment>', FUR_FRAG_OUT);
 }
-const furCacheKey = () => 'chikuu-fur-2';
+const furCacheKey = () => 'chikuu-fur-3';
 
 // Matrix from a node to `anchor`, with collapsed scales (the closed mouth is scaled to 0.001) read as 1,
 // so parts hidden at rest are measured fully open.
@@ -269,11 +267,8 @@ function anchorSpace(THREE, mesh, anchor) {
 }
 
 export function addFur(root, THREE, opts = {}) {
-  const strandsPerUnit = opts.strandsPerUnit || 250;          // strands per model unit along the surface
+  const strandsPerUnit = opts.strandsPerUnit || 380;          // strands per model unit along the surface
   const time = { value: 0 }, tex = { value: makeStrandTexture(THREE) }, clump = { value: makeClumpTexture(THREE) };
-  // alpha-to-coverage soft tips: opt-in. Under SwiftShader (headless Edge) it dithers per pixel into grain
-  // (compare_front.py grain 7-8 vs 1.6 without), and it needs an antialias: true renderer.
-  const a2c = opts.alphaToCoverage === true;
   dropBlankNormalMaps(root);
   const meshes = [];
   const furScale = opts.furScale || 1;                         // preview longer or shorter fur on any model
@@ -281,28 +276,25 @@ export function addFur(root, THREE, opts = {}) {
   const furry = meshes.filter((m) => m.fur > 0 && m.o.geometry.attributes.uv && m.o.geometry.attributes.normal && !Array.isArray(m.o.material));
   const furryParents = new Set(furry.map((m) => m.o.parent));
   const anchorOf = (o) => { let a = o.parent; while (a && !furryParents.has(a)) a = a.parent; return a; };
-  // shell heights: the first FUR_LOW instances are the Low set (every other shell), all FUR_HIGH make High
-  const step = FUR_HIGH / FUR_LOW, order = [];
-  for (let i = 1; i <= FUR_HIGH; i++) if (i % step === 0) order.push(i / FUR_HIGH);
-  for (let i = 1; i <= FUR_HIGH; i++) if (i % step !== 0) order.push(i / FUR_HIGH);
+  // shell heights, inner to outer (blending order); rewritten when the quality changes
+  const shellAttr = new THREE.InstancedBufferAttribute(new Float32Array(FUR_HIGH), 1);
   const shells = [], identity = new THREE.Matrix4();
   for (const { o, fur } of furry) {
     const scale = uvScale(THREE, o.geometry);
     if (!scale) continue;
     const anchor = o.parent;
-    const nbrs = meshes.filter((m) => m.o !== o && anchorOf(m.o) === anchor).map((m) => ({ ...anchorSpace(THREE, m.o, anchor), furry: m.fur > 0 }));
+    const nbrs = meshes.filter((m) => m.o !== o && anchorOf(m.o) === anchor && !/lid/i.test(m.o.name + ' ' + (m.o.parent?.name || ''))).map((m) => ({ ...anchorSpace(THREE, m.o, anchor), furry: m.fur > 0 }));
     const src = o.geometry, geo = new THREE.BufferGeometry();
     geo.setIndex(src.index);
     for (const k in src.attributes) geo.setAttribute(k, src.attributes[k]);   // same buffers as the part
     geo.setAttribute('furUv', src.attributes.uv);
     geo.setAttribute('furMask', new THREE.BufferAttribute(furMask(anchorSpace(THREE, o, anchor).p, nbrs, fur), 1));
-    geo.setAttribute('furShell', new THREE.InstancedBufferAttribute(new Float32Array(order), 1));
+    geo.setAttribute('furShell', shellAttr);
     geo.boundingSphere = src.boundingSphere; geo.boundingBox = src.boundingBox;
     const mat = o.material.clone();
     mat.color = o.material.color;                              // share the colour object: tints follow the part
-    Object.assign(mat, { side: THREE.FrontSide, transparent: false, depthWrite: true, alphaTest: 0 });
-    mat.alphaToCoverage = a2c;
-    mat.userData = { furUniforms: { furLen: { value: fur }, furTime: time, furTex: tex, furClump: clump, furA2C: { value: a2c ? 1 : 0 },
+    Object.assign(mat, { side: THREE.FrontSide, transparent: true, depthWrite: false, alphaTest: 0, alphaToCoverage: false });
+    mat.userData = { furUniforms: { furLen: { value: fur }, furTime: time, furTex: tex, furClump: clump, furRoot: { value: opts.root ?? 0.82 }, furTip: { value: opts.tip ?? 0.06 }, furDroop: { value: opts.droop ?? 0.35 },
       furDensity: { value: new THREE.Vector2(scale[0], scale[1]).multiplyScalar(strandsPerUnit / FUR_TILE) } } };
     mat.onBeforeCompile = furCompile; mat.customProgramCacheKey = furCacheKey;
     const shell = new THREE.InstancedMesh(geo, mat, FUR_HIGH);
@@ -315,7 +307,10 @@ export function addFur(root, THREE, opts = {}) {
   }
   function setQuality(q) {
     if (!['high', 'low', 'off'].includes(q)) throw new Error(`Unknown fur quality ${q}`);
-    for (const s of shells) { s.visible = q !== 'off'; s.count = q === 'low' ? FUR_LOW : FUR_HIGH; }
+    const n = q === 'low' ? FUR_LOW : FUR_HIGH;
+    for (let i = 0; i < FUR_HIGH; i++) shellAttr.array[i] = Math.min(1, (i + 1) / n);
+    shellAttr.needsUpdate = true;
+    for (const s of shells) { s.visible = q !== 'off'; s.count = n; }
   }
   setQuality(opts.quality || 'high');
   return { setQuality, update(t) { time.value = t; } };
