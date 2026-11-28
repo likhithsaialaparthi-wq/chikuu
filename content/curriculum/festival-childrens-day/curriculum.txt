@@ -1,0 +1,274 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-childrens-day
+TITLE-EN: Children's Day: 14 November
+TITLE-TE: బాలల దినోత్సవం: నవంబర్ 14
+TITLE-HI: बाल दिवस: 14 नवंबर
+AGES: 3-8
+AREA: festivals
+MONTHS: nov
+DAY: fri
+TRADITION: all
+REGION: all
+GOAL: The child can say that Children's Day is on 14 November, the birthday of Jawaharlal Nehru (Chacha Nehru), India's first Prime Minister, who loved children and roses, and that every child has the right to learn, play and be safe.
+ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Children's Day (Bal Diwas) is fixed: 14 November every year, the birthday of Jawaharlal Nehru, born on 14 November 1889 in Allahabad (now Prayagraj). Teach this on the Friday before.
+  - Nehru became India's first Prime Minister in 1947. Children lovingly called him Chacha Nehru ("Uncle Nehru"). He usually wore a fresh rose on his coat. Earlier India marked Children's Day on 20 November (the UN date); after Nehru's death in 1964 it has been kept on his birthday. Keep this simple: "his birthday became Children's Day".
+  - In schools there are fun programmes: games, songs, dances and plays, and in many schools the teachers perform for the children. Some schools let children come in colourful clothes instead of uniform. Sweets or small treats are often shared.
+  - Speak of children's rights simply: every child has the right to learn, to play, to be cared for and to be safe. If something feels unsafe, tell a grown-up you trust. No party politics, and no present-day leaders by name.
+  - Story facts we use: born 14 November 1889 in Allahabad; worked with Gandhiji for India's freedom; first Prime Minister from 1947; wore a rose on his coat; called Chacha Nehru by children; wrote letters to his daughter Indira about the earth, animals and early people, later printed as the book Letters from a Father to His Daughter (1929). The line about children being like buds in a garden is widely quoted as his, but we could not find the exact source, so we say "he is remembered for saying". Why he wore the rose is told in different ways; we say only that he liked roses and wore one.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Children's Day is coming ==
+SAY intro
+  en: Guess what? There is a special day just for children, for you! It is called Children's Day. Let's learn about it together!
+  te: తెలుసా? పిల్లల కోసమే ఒక ప్రత్యేకమైన రోజు ఉంది, నీ కోసం! దాన్ని బాలల దినోత్సవం అంటారు. కలిసి తెలుసుకుందాం!
+  hi: पता है? एक खास दिन सिर्फ़ बच्चों के लिए है, तुम्हारे लिए! उसे बाल दिवस कहते हैं। चलो, साथ में इसके बारे में जानें!
+KIND cheer
+  en: Yay! You know it so well!
+  te: హుర్రే! నీకు చాలా బాగా తెలుసు!
+  hi: वाह! तुम्हें तो सब पता है!
+KIND retry
+  en: Nice try! Let's look at the picture once more, together.
+  te: మంచి ప్రయత్నం! కలిసి ఇంకోసారి బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर एक बार और देखें।
+
+== LESSON 01: What is Children's Day? ==
+SAY l1-what
+  en: Children's Day comes every year on 14 November. It is a happy day to celebrate all children.
+  te: బాలల దినోత్సవం ప్రతి సంవత్సరం నవంబర్ 14న వస్తుంది. పిల్లలందరినీ సంబరంగా జరుపుకునే సంతోషమైన రోజు ఇది.
+  hi: बाल दिवस हर साल 14 नवंबर को आता है। यह सभी बच्चों का जश्न मनाने का खुशी भरा दिन है।
+SAY l1-nehru
+  en: 14 November is the birthday of Jawaharlal Nehru, India's first Prime Minister. He loved children very much, and children called him Chacha Nehru.
+  te: నవంబర్ 14 మన దేశ మొదటి ప్రధానమంత్రి జవహర్‌లాల్ నెహ్రూ గారి పుట్టినరోజు. ఆయనకు పిల్లలంటే ఎంతో ఇష్టం. పిల్లలు ఆయనను చాచా నెహ్రూ అని పిలిచేవారు.
+  hi: 14 नवंबर भारत के पहले प्रधानमंत्री जवाहरलाल नेहरू का जन्मदिन है। उन्हें बच्चों से बहुत प्यार था, और बच्चे उन्हें चाचा नेहरू कहते थे।
+SAY l1-rose
+  en: Chacha Nehru liked roses. He wore a fresh rose on his coat almost every day.
+  te: చాచా నెహ్రూకి గులాబీలంటే ఇష్టం. దాదాపు ప్రతి రోజు తన కోటుకు ఒక తాజా గులాబీ పెట్టుకునేవారు.
+  hi: चाचा नेहरू को गुलाब पसंद थे। वे लगभग हर दिन अपने कोट पर एक ताज़ा गुलाब लगाते थे।
+SAY l1-rights
+  en: On Children's Day, we remember that every child has the right to learn, to play, and to be safe and loved.
+  te: బాలల దినోత్సవం రోజు ప్రతి బిడ్డకూ చదువుకునే హక్కు, ఆడుకునే హక్కు, భద్రంగా, ప్రేమగా ఉండే హక్కు ఉందని గుర్తు చేసుకుంటాం.
+  hi: बाल दिवस पर हम याद करते हैं कि हर बच्चे को पढ़ने का, खेलने का, और सुरक्षित रहने और प्यार पाने का हक़ है।
+ITEM nehru
+  image: nehru-portrait
+  en: This is Jawaharlal Nehru, Chacha Nehru. See the rose on his coat?
+  te: ఈయన జవహర్‌లాల్ నెహ్రూ, చాచా నెహ్రూ. ఆయన కోటు మీద గులాబీ చూశావా?
+  hi: ये जवाहरलाल नेहरू हैं, चाचा नेहरू। उनके कोट पर गुलाब देखा?
+  accept-en: nehru, chacha nehru, jawaharlal nehru, nehruji, chacha
+  accept-te: నెహ్రూ, చాచా నెహ్రూ, జవహర్‌లాల్ నెహ్రూ, నెహ్రూజీ, nehru, chacha nehru
+  accept-hi: नेहरू, चाचा नेहरू, जवाहरलाल नेहरू, नेहरूजी, nehru, chacha nehru
+ITEM rose
+  image: rose
+  en: This is a rose, Chacha Nehru's favourite flower. It is soft, red and smells sweet.
+  te: ఇది గులాబీ, చాచా నెహ్రూకి ఇష్టమైన పువ్వు. ఇది మెత్తగా, ఎర్రగా, తియ్యటి వాసనతో ఉంటుంది.
+  hi: यह गुलाब है, चाचा नेहरू का प्यारा फूल। यह मुलायम, लाल और खुशबूदार होता है।
+  accept-en: rose, red rose, flower, roses
+  accept-te: గులాబీ, గులాబి, ఎర్ర గులాబీ, పువ్వు, gulabi, rose
+  accept-hi: गुलाब, लाल गुलाब, फूल, gulab, rose
+ITEM teachers-perform
+  image: childrens-day-teachers-perform
+  en: On Children's Day, in many schools, the teachers sing and dance on the stage, and the children clap and cheer!
+  te: బాలల దినోత్సవం రోజు చాలా బడుల్లో టీచర్లే స్టేజి మీద పాడతారు, ఆడతారు, పిల్లలు చప్పట్లు కొట్టి సంబరపడతారు!
+  hi: बाल दिवस पर बहुत से स्कूलों में टीचर मंच पर गाते और नाचते हैं, और बच्चे तालियाँ बजाकर खुश होते हैं!
+  accept-en: teachers dancing, teachers singing, teachers, stage, programme, show, dance
+  accept-te: టీచర్లు, టీచర్ల డాన్స్, స్టేజి, కార్యక్రమం, డాన్స్, పాట, teacher, dance
+  accept-hi: टीचर, शिक्षक, मंच, कार्यक्रम, नाच, डांस, गाना, teacher, dance
+ITEM games
+  image: childrens-day-games
+  en: There are fun games too, like a sack race and a lemon-and-spoon race. Hop, hop, hop!
+  te: సరదా ఆటలు కూడా ఉంటాయి, సంచి పరుగు పందెం, నిమ్మకాయ-చెంచా పందెం లాంటివి. గెంతు, గెంతు, గెంతు!
+  hi: मज़ेदार खेल भी होते हैं, जैसे बोरा दौड़ और नींबू-चम्मच दौड़। कूदो, कूदो, कूदो!
+  accept-en: games, race, sack race, lemon and spoon race, lemon spoon race, running
+  accept-te: ఆటలు, ఆట, పరుగు పందెం, సంచి పందెం, నిమ్మకాయ చెంచా, aatalu, game, race
+  accept-hi: खेल, दौड़, बोरा दौड़, नींबू चम्मच दौड़, khel, race, game
+ITEM playground
+  image: playground
+  en: This is a playground. Every child needs time to run, swing and play!
+  te: ఇది ఆటస్థలం. ప్రతి బిడ్డకూ పరుగెత్తడానికి, ఊయల ఊగడానికి, ఆడుకోవడానికి సమయం కావాలి!
+  hi: यह खेल का मैदान है। हर बच्चे को दौड़ने, झूला झूलने और खेलने का समय चाहिए!
+  accept-en: playground, park, swing, slide, play ground
+  accept-te: ఆటస్థలం, ఆట స్థలం, పార్క్, ఊయల, జారుడుబండ, playground, park
+  accept-hi: खेल का मैदान, मैदान, पार्क, झूला, फिसलपट्टी, playground, park
+ITEM school
+  image: school
+  en: This is a school. Every child has the right to go to school and learn.
+  te: ఇది బడి. ప్రతి బిడ్డకూ బడికి వెళ్ళి చదువుకునే హక్కు ఉంది.
+  hi: यह स्कूल है। हर बच्चे को स्कूल जाकर पढ़ने का हक़ है।
+  accept-en: school, school building, class
+  accept-te: బడి, పాఠశాల, స్కూల్, badi, school
+  accept-hi: स्कूल, विद्यालय, पाठशाला, school, vidyalaya
+ITEM book
+  image: book
+  en: This is a picture book. Chacha Nehru loved books, and he wrote long letters full of stories for his daughter.
+  te: ఇది బొమ్మల పుస్తకం. చాచా నెహ్రూకి పుస్తకాలంటే ఇష్టం. తన కూతురి కోసం కథలతో నిండిన పెద్ద పెద్ద ఉత్తరాలు రాశారు.
+  hi: यह चित्रों वाली किताब है। चाचा नेहरू को किताबें बहुत पसंद थीं, और उन्होंने अपनी बेटी के लिए कहानियों से भरी लंबी चिट्ठियाँ लिखीं।
+  accept-en: book, picture book, story book, books
+  accept-te: పుస్తకం, బొమ్మల పుస్తకం, కథల పుస్తకం, pustakam, book
+  accept-hi: किताब, पुस्तक, कहानी की किताब, kitab, book
+ITEM balloon
+  image: balloon
+  en: This is a balloon. Many schools are full of balloons and colours on Children's Day!
+  te: ఇది బెలూన్. బాలల దినోత్సవం రోజు చాలా బడులు బెలూన్లతో, రంగులతో నిండిపోతాయి!
+  hi: यह गुब्बारा है। बाल दिवस पर बहुत से स्कूल गुब्बारों और रंगों से भर जाते हैं!
+  accept-en: balloon, balloons, red balloon
+  accept-te: బెలూన్, బెలూన్లు, బుడగ, balloon
+  accept-hi: गुब्बारा, गुब्बारे, ballon, gubbara, balloon
+ASK l1-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: rose
+ASK l1-which [which-one]
+  en: Where is the balloon? Show me!
+  te: బెలూన్ ఏది? చూపించు!
+  hi: गुब्बारा कहाँ है? दिखाओ!
+  answer: balloon
+  options: balloon, book, playground
+ASK l1-tos [true-or-silly]
+  en: Children's Day comes on 14 November. True, or silly?
+  te: బాలల దినోత్సవం నవంబర్ 14న వస్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: बाल दिवस 14 नवंबर को आता है। सच है या सिल्ली बात?
+  answer: yes
+
+== LESSON 02: What we do on Children's Day ==
+SAY l2-school
+  en: On Children's Day, school feels like a party! In some schools, children come in colourful clothes instead of uniform.
+  te: బాలల దినోత్సవం రోజు బడి ఒక పార్టీలా ఉంటుంది! కొన్ని బడుల్లో పిల్లలు యూనిఫాం బదులు రంగురంగుల బట్టలు వేసుకుని వస్తారు.
+  hi: बाल दिवस पर स्कूल किसी पार्टी जैसा लगता है! कुछ स्कूलों में बच्चे यूनिफ़ॉर्म की जगह रंग-बिरंगे कपड़े पहनकर आते हैं।
+SAY l2-teachers
+  en: The teachers make a special show for the children. They sing, dance, and even act in funny plays!
+  te: టీచర్లు పిల్లల కోసం ప్రత్యేక కార్యక్రమం చేస్తారు. పాడతారు, డాన్స్ చేస్తారు, సరదా నాటకాలు కూడా వేస్తారు!
+  hi: टीचर बच्चों के लिए खास कार्यक्रम करते हैं। वे गाते हैं, नाचते हैं, और मज़ेदार नाटक भी करते हैं!
+SAY l2-games
+  en: There are games and races, drawing and storytelling. Everyone plays together and cheers for each other.
+  te: ఆటలు, పరుగు పందేలు, బొమ్మలు గీయడం, కథలు చెప్పడం ఉంటాయి. అందరూ కలిసి ఆడతారు, ఒకరినొకరు ఉత్సాహపరుస్తారు.
+  hi: खेल और दौड़ होती हैं, चित्र बनाना और कहानियाँ सुनाना होता है। सब मिलकर खेलते हैं और एक-दूसरे का हौसला बढ़ाते हैं।
+SAY l2-share
+  en: Sometimes there are sweets or small treats to share. Some children bring a rose to remember Chacha Nehru.
+  te: కొన్నిసార్లు పంచుకోవడానికి మిఠాయిలు, చిన్న కానుకలు ఉంటాయి. కొంతమంది పిల్లలు చాచా నెహ్రూని గుర్తు చేసుకుంటూ గులాబీ తెస్తారు.
+  hi: कभी-कभी बाँटने के लिए मिठाई या छोटे तोहफ़े होते हैं। कुछ बच्चे चाचा नेहरू की याद में गुलाब लाते हैं।
+SAY l2-safe
+  en: Children's Day reminds grown-ups to keep every child safe and happy. If something ever feels unsafe, tell a grown-up you trust.
+  te: ప్రతి బిడ్డనూ భద్రంగా, సంతోషంగా చూసుకోవాలని బాలల దినోత్సవం పెద్దలకు గుర్తు చేస్తుంది. ఎప్పుడైనా భయంగా అనిపిస్తే, నువ్వు నమ్మే పెద్దవాళ్ళకు చెప్పు.
+  hi: बाल दिवस बड़ों को याद दिलाता है कि हर बच्चे को सुरक्षित और खुश रखना है। अगर कभी डर लगे, तो किसी भरोसेमंद बड़े को बताओ।
+ASK l2-talk [talk-time]
+  en: What is the most fun thing on Children's Day: the games, the teachers' show, the balloons or the sweets? Tell me!
+  te: బాలల దినోత్సవం రోజు అన్నిటికంటే సరదా ఏది: ఆటలా, టీచర్ల కార్యక్రమమా, బెలూన్లా, లేక మిఠాయిలా? నాకు చెప్పు!
+  hi: बाल दिवस पर सबसे मज़ेदार क्या है: खेल, टीचरों का कार्यक्रम, गुब्बारे या मिठाई? मुझे बताओ!
+  ideas: the sack race, the lemon-and-spoon race, teachers dancing on stage, a funny play, colourful clothes, balloons, sweets and treats, drawing, a story, a rose for Chacha Nehru, playing with friends; any answer is welcome, and "I have not seen it yet" is fine too
+ASK l2-find [show-and-find]
+  en: Every child has the right to play. Find your favourite toy or book at home, and show me!
+  te: ప్రతి బిడ్డకూ ఆడుకునే హక్కు ఉంది. ఇంట్లో నీకు బాగా ఇష్టమైన బొమ్మ గానీ, పుస్తకం గానీ వెతికి చూపించు!
+  hi: हर बच्चे को खेलने का हक़ है। घर में अपना सबसे प्यारा खिलौना या किताब ढूँढो और मुझे दिखाओ!
+  ideas: a teddy, a ball, a doll, a toy car, building blocks, a picture book, a colouring book, a kite, a puzzle; any favourite thing is a good answer
+
+== STORY: fest-childrens-day-rose ==
+TITLE-EN: Chacha Nehru and the rose
+TITLE-TE: చాచా నెహ్రూ, గులాబీ
+TITLE-HI: चाचा नेहरू और गुलाब
+AGES: 5-8
+VALUE: every child deserves love and care to grow; kindness from grown-ups to children
+SOURCE: true facts about Jawaharlal Nehru (born 14 November 1889 in Allahabad, first Prime Minister of India, wore a rose on his coat, loved by children as Chacha Nehru, wrote Letters from a Father to His Daughter); the "buds in a garden" line is widely remembered as his; our own simple telling
+PAGE 01
+  image: fest-childrens-day-rose-p01
+  en: Long ago, on 14 November 1889, a baby boy was born in Allahabad. His name was Jawaharlal. Jawahar means a precious jewel.
+  te: చాలా కాలం క్రితం, 1889 నవంబర్ 14న, అలహాబాద్‌లో ఒక బాబు పుట్టాడు. అతని పేరు జవహర్‌లాల్. జవహర్ అంటే విలువైన రత్నం.
+  hi: बहुत पहले, 14 नवंबर 1889 को, इलाहाबाद में एक बच्चे का जन्म हुआ। उसका नाम जवाहरलाल रखा गया। जवाहर का मतलब है कीमती रत्न।
+PAGE 02
+  image: fest-childrens-day-rose-p02
+  en: Jawaharlal grew up and worked with Gandhiji and many others, so that India could be free.
+  te: జవహర్‌లాల్ పెద్దయ్యాక గాంధీజీతో, ఇంకా ఎంతో మందితో కలిసి మన దేశానికి స్వాతంత్ర్యం కోసం పనిచేశారు.
+  hi: जवाहरलाल बड़े हुए और उन्होंने गांधीजी और बहुत से लोगों के साथ मिलकर भारत की आज़ादी के लिए काम किया।
+PAGE 03
+  image: fest-childrens-day-rose-p03
+  en: In 1947, India became free, and Jawaharlal Nehru became India's first Prime Minister. Every day, he had so much work to do!
+  te: 1947లో మన దేశానికి స్వాతంత్ర్యం వచ్చింది. జవహర్‌లాల్ నెహ్రూ మన దేశ మొదటి ప్రధానమంత్రి అయ్యారు. ప్రతి రోజు ఆయనకు ఎంతో పని ఉండేది!
+  hi: 1947 में भारत आज़ाद हुआ, और जवाहरलाल नेहरू भारत के पहले प्रधानमंत्री बने। हर दिन उनके पास ढेर सारा काम होता था!
+PAGE 04
+  image: fest-childrens-day-rose-p04
+  en: Busy as he was, he always wore a fresh rose on his coat. A rose is bright and gentle, and he liked it very much.
+  te: ఎంత పని ఉన్నా, ఆయన ఎప్పుడూ కోటుకు ఒక తాజా గులాబీ పెట్టుకునేవారు. గులాబీ అందంగా, మృదువుగా ఉంటుంది, అది ఆయనకు చాలా ఇష్టం.
+  hi: इतने व्यस्त होकर भी, वे हमेशा अपने कोट पर एक ताज़ा गुलाब लगाते थे। गुलाब सुंदर और कोमल होता है, और उन्हें वह बहुत पसंद था।
+PAGE 05
+  image: fest-childrens-day-rose-p05
+  en: What made him happiest was meeting children. He laughed with them and talked with them, and the children lovingly called him Chacha Nehru, Uncle Nehru.
+  te: పిల్లలను కలవడం ఆయనకు అన్నిటికంటే సంతోషం. వాళ్ళతో నవ్వేవారు, మాట్లాడేవారు. పిల్లలు ఆయనను ప్రేమగా చాచా నెహ్రూ, అంటే నెహ్రూ మామయ్య, అని పిలిచేవారు.
+  hi: उन्हें सबसे ज़्यादा खुशी बच्चों से मिलकर होती थी। वे उनके साथ हँसते और बातें करते, और बच्चे उन्हें प्यार से चाचा नेहरू कहते थे।
+PAGE 06
+  image: fest-childrens-day-rose-p06
+  en: He is remembered for saying that children are like buds in a garden. Just as a bud needs water, sun and gentle care to bloom, every child needs love and care to grow.
+  te: పిల్లలు తోటలోని మొగ్గల లాంటివారు అని ఆయన చెప్పినట్టు అందరూ గుర్తు చేసుకుంటారు. మొగ్గ పువ్వుగా విరియడానికి నీళ్ళు, ఎండ, జాగ్రత్త ఎలా కావాలో, ప్రతి బిడ్డ ఎదగడానికి ప్రేమ, జాగ్రత్త అలా కావాలి.
+  hi: लोग याद करते हैं कि उन्होंने कहा था, बच्चे बगीचे की कलियों जैसे हैं। जैसे कली को खिलने के लिए पानी, धूप और प्यार भरी देखभाल चाहिए, वैसे ही हर बच्चे को बढ़ने के लिए प्यार और देखभाल चाहिए।
+PAGE 07
+  image: fest-childrens-day-rose-p07
+  en: So now, his birthday, 14 November, is Children's Day. On this day, we remember Chacha Nehru and his rose, and that every child should learn, play and be safe, like a little bud becoming a rose.
+  te: అందుకే ఇప్పుడు ఆయన పుట్టినరోజు, నవంబర్ 14, బాలల దినోత్సవం. ఈ రోజు చాచా నెహ్రూని, ఆయన గులాబీని గుర్తు చేసుకుంటాం. చిన్న మొగ్గ గులాబీగా విరిసినట్టు, ప్రతి బిడ్డా చదువుకోవాలి, ఆడుకోవాలి, భద్రంగా ఉండాలి.
+  hi: इसलिए अब उनका जन्मदिन, 14 नवंबर, बाल दिवस है। इस दिन हम चाचा नेहरू और उनके गुलाब को याद करते हैं, और यह भी कि हर बच्चा पढ़े, खेले और सुरक्षित रहे, जैसे एक छोटी कली खिलकर गुलाब बनती है।
+ASK s-flower [story-ask]
+  en: Which flower did Chacha Nehru wear on his coat?
+  te: చాచా నెహ్రూ తన కోటుకు ఏ పువ్వు పెట్టుకునేవారు?
+  hi: चाचा नेहरू अपने कोट पर कौन-सा फूल लगाते थे?
+  answer: rose
+  accept-en: rose, a rose, red rose, roses
+  accept-te: గులాబీ, గులాబి, ఎర్ర గులాబీ, gulabi, rose
+  accept-hi: गुलाब, लाल गुलाब, gulab, rose
+ASK s-chacha [story-ask]
+  en: What did the children lovingly call Jawaharlal Nehru?
+  te: పిల్లలు జవహర్‌లాల్ నెహ్రూని ప్రేమగా ఏమని పిలిచేవారు?
+  hi: बच्चे जवाहरलाल नेहरू को प्यार से क्या कहते थे?
+  answer: Chacha Nehru
+  accept-en: chacha nehru, chacha, uncle nehru, uncle, chachaji
+  accept-te: చాచా నెహ్రూ, చాచా, నెహ్రూ మామయ్య, మామయ్య, chacha nehru, chacha
+  accept-hi: चाचा नेहरू, चाचा, चाचाजी, chacha nehru, chacha
+ASK s-why [story-why]
+  en: Chacha Nehru said children are like buds in a garden. Why do you think buds need gentle care?
+  te: పిల్లలు తోటలోని మొగ్గల లాంటివారు అని చాచా నెహ్రూ అన్నారు. మొగ్గలకు జాగ్రత్త ఎందుకు కావాలి అనుకుంటున్నావు? చెప్పు!
+  hi: चाचा नेहरू ने कहा था कि बच्चे बगीचे की कलियों जैसे हैं। तुम्हें क्या लगता है, कलियों को प्यार भरी देखभाल क्यों चाहिए? बताओ!
+  ideas: so they can grow; so they can bloom into flowers; they are small and soft; they need water and sun; children also need love, food, school and play; if we care for them they become beautiful
+CHILD-ASKS s-q-chacha
+  q-en: What does Chacha mean?
+  q-te: చాచా అంటే ఏమిటి?
+  q-hi: चाचा का मतलब क्या है?
+  a-en: Chacha is a Hindi word for uncle, your father's brother. The children felt he was like a kind uncle to all of them.
+  a-te: చాచా అనేది హిందీ మాట, అంటే బాబాయి, నాన్నగారి తమ్ముడు. ఆయన తమ అందరికీ ఒక మంచి బాబాయిలా అనిపించేవారు అని పిల్లలు అనుకునేవారు.
+  a-hi: चाचा मतलब पिताजी के भाई। बच्चों को लगता था कि नेहरू जी उन सबके प्यारे चाचा जैसे हैं।
+CHILD-ASKS s-q-rose
+  q-en: Why did he wear a rose every day?
+  q-te: ఆయన ప్రతి రోజు గులాబీ ఎందుకు పెట్టుకునేవారు?
+  q-hi: वे हर दिन गुलाब क्यों लगाते थे?
+  a-en: He liked roses very much. People tell different stories about why he started, but everyone remembers the fresh rose on his coat.
+  a-te: ఆయనకు గులాబీలంటే చాలా ఇష్టం. ఎందుకు మొదలుపెట్టారో అందరూ వేరు వేరు కథలు చెప్తారు, కానీ ఆయన కోటు మీద తాజా గులాబీ మాత్రం అందరికీ గుర్తుంది.
+  a-hi: उन्हें गुलाब बहुत पसंद थे। उन्होंने ऐसा क्यों शुरू किया, इसकी लोग अलग-अलग कहानियाँ सुनाते हैं, पर उनके कोट का ताज़ा गुलाब सबको याद है।
+CHILD-ASKS s-q-daughter
+  q-en: Did Chacha Nehru have children?
+  q-te: చాచా నెహ్రూకి పిల్లలు ఉన్నారా?
+  q-hi: क्या चाचा नेहरू के बच्चे थे?
+  a-en: Yes, he had a daughter named Indira. When she was a little girl, he wrote her long letters about the earth, animals and how people lived long ago. Those letters became a book that children still read.
+  a-te: ఉన్నారు, ఆయనకు ఇందిర అనే కూతురు ఉంది. ఆమె చిన్నప్పుడు భూమి గురించి, జంతువుల గురించి, చాలా కాలం క్రితం మనుషులు ఎలా బతికారో దాని గురించి ఆయన పెద్ద పెద్ద ఉత్తరాలు రాశారు. ఆ ఉత్తరాలు ఒక పుస్తకంగా వచ్చాయి, పిల్లలు ఇప్పటికీ చదువుతారు.
+  a-hi: हाँ, उनकी एक बेटी थी, इंदिरा। जब वह छोटी थी, तब उन्होंने उसे धरती, जानवरों और बहुत पहले लोग कैसे रहते थे, इसके बारे में लंबी चिट्ठियाँ लिखीं। वे चिट्ठियाँ एक किताब बनीं, जिसे बच्चे आज भी पढ़ते हैं।
+CONTEXT:
+Jawaharlal Nehru was born on 14 November 1889 in Allahabad (now Prayagraj). He studied in England, came back to India, and worked for many years with Gandhiji and others in the freedom movement. When India became free on 15 August 1947 he became the first Prime Minister, and served until his death in 1964. He was fond of children, often met and spoke with them, and they called him Chacha Nehru ("Uncle Nehru"). He was known for wearing a fresh rose in the buttonhole of his long coat (achkan); the reason is told in different ways (that he loved roses, that a child once gave him one, or that it recalled his wife Kamala), so the story says only that he liked roses. The line "children are like buds in a garden and should be carefully and lovingly nurtured" is very widely quoted as his, but we did not find its exact original source, so the story says he "is remembered for saying" it. In 1928 he wrote letters to his ten-year-old daughter Indira about the earth, animals and early human life; they were printed in 1929 as Letters from a Father to His Daughter. India earlier observed Children's Day on 20 November with the United Nations; after 1964 it has been kept on 14 November, his birthday (there are records of 14 November being celebrated with children even in his lifetime). The value is that every child deserves love, learning, play and safety. Words to use: Children's Day (బాలల దినోత్సవం / बाल दिवस), Chacha Nehru (చాచా నెహ్రూ / चाचा नेहरू), rose (గులాబీ / गुलाब), bud (మొగ్గ / कली), right (హక్కు / हक़). Topics to avoid: party politics, wars, his imprisonments in detail, his death, and present-day leaders by name.
+
+== REVIEW: Children's Day fun ==
+ASK r-name [name-it]
+  en: Who is this?
+  te: ఈయన ఎవరు?
+  hi: ये कौन हैं?
+  answer: nehru-portrait
+ASK r-which [which-one]
+  en: Where is the playground? Show me!
+  te: ఆటస్థలం ఎక్కడ? చూపించు!
+  hi: खेल का मैदान कहाँ है? दिखाओ!
+  answer: playground
+  options: playground, rose, school
+ASK r-tos [true-or-silly]
+  en: Only grown-ups have the right to play. True, or silly?
+  te: ఆడుకునే హక్కు పెద్దవాళ్ళకు మాత్రమే ఉంది. నిజమా, లేక సిల్లీనా?
+  hi: खेलने का हक़ सिर्फ़ बड़ों को है। सच है या सिल्ली बात?
+  answer: silly
+ASK r-tos2 [true-or-silly]
+  en: Chacha Nehru loved children and roses. True, or silly?
+  te: చాచా నెహ్రూకి పిల్లలన్నా, గులాబీలన్నా చాలా ఇష్టం. నిజమా, లేక సిల్లీనా?
+  hi: चाचा नेहरू को बच्चे और गुलाब बहुत पसंद थे। सच है या सिल्ली बात?
+  answer: yes

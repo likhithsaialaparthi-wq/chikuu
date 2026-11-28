@@ -1,0 +1,274 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-gandhi-jayanti
+TITLE-EN: Gandhi Jayanti: 2 October
+TITLE-TE: గాంధీ జయంతి: అక్టోబర్ 2
+TITLE-HI: गांधी जयंती: 2 अक्टूबर
+AGES: 3-8
+AREA: festivals
+MONTHS: oct
+DAY: fri
+TRADITION: all
+REGION: all
+GOAL: The child can say that Gandhi Jayanti is on 2 October, the birthday of Mahatma Gandhi (Bapu), who helped India become free with peace and truth, and name the charkha, khadi, his round glasses, the dove of peace and the cleaning we do on the day.
+ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Gandhi Jayanti is fixed: 2 October every year. Mahatma Gandhi was born on 2 October 1869 in Porbandar, Gujarat. It is a national holiday, so teach this on the Friday before.
+  - The United Nations marks 2 October as the International Day of Non-Violence (since 2007). In India, people pray at Raj Ghat in Delhi, schools hold assemblies and cleanliness drives (Swachh Bharat, started on 2 October 2014), and many people wear khadi.
+  - Gandhiji's prayer meetings had readings and songs from many faiths. His favourite bhajan "Raghupati Raghava Raja Ram" is often sung on the day; play it as a song he loved, without asking anyone to pray in a particular way.
+  - Speak of non-violence simply: solving problems with words, patience and truth, never by hitting. No talk of his death, Partition, fasting in detail, or party politics, and no present-day leaders by name.
+  - Story facts we use (from his autobiography, The Story of My Experiments with Truth, Part I): in his first year at high school in Rajkot, the Educational Inspector, Mr Giles, gave the class five English words to spell, one of them "kettle"; the teacher nudged him with the tip of his boot to copy from the boy next to him, and he would not copy; every other boy spelled all the words and only his "kettle" was not finished. At about fifteen he did something that was not right, wrote it all down in a note to his sick father, asked to be forgiven and promised never to do it again; his father read it with tears and forgave him. Say "the spelling was not finished", never call it wrong.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Gandhi Jayanti is coming ==
+SAY intro
+  en: Look, here is a kind man with round glasses and a big smile. It is his birthday soon. Let's learn about Gandhi Jayanti together!
+  te: చూడు, గుండ్రటి కళ్ళజోడు, పెద్ద నవ్వు ఉన్న ఒక మంచి తాతగారు. త్వరలో ఆయన పుట్టినరోజు. గాంధీ జయంతి గురించి కలిసి తెలుసుకుందాం!
+  hi: देखो, गोल चश्मे और प्यारी मुस्कान वाले एक भले इंसान। जल्दी ही उनका जन्मदिन है। चलो, साथ में गांधी जयंती के बारे में जानें!
+KIND cheer
+  en: Wonderful! You remembered it so well!
+  te: అద్భుతం! నువ్వు చాలా బాగా గుర్తుపెట్టుకున్నావు!
+  hi: वाह! तुम्हें तो सब बहुत अच्छे से याद है!
+KIND retry
+  en: Good try! Let's look at the picture once more, together.
+  te: మంచి ప్రయత్నం! కలిసి ఇంకోసారి బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर एक बार और देखें।
+
+== LESSON 01: What is Gandhi Jayanti? ==
+SAY l1-what
+  en: Gandhi Jayanti is the birthday of Mahatma Gandhi. It comes every year on 2 October.
+  te: గాంధీ జయంతి మహాత్మా గాంధీ గారి పుట్టినరోజు. ఇది ప్రతి సంవత్సరం అక్టోబర్ 2న వస్తుంది.
+  hi: गांधी जयंती महात्मा गांधी का जन्मदिन है। यह हर साल 2 अक्टूबर को आती है।
+SAY l1-bapu
+  en: People lovingly call him Bapu. Bapu helped India become free, not by fighting, but with peace and truth. This is called non-violence.
+  te: అందరూ ఆయనను ప్రేమగా బాపూజీ అని పిలుస్తారు. బాపూజీ కొట్లాటతో కాదు, శాంతితో, సత్యంతో మన దేశానికి స్వాతంత్ర్యం తేవడానికి సాయం చేశారు. దీన్నే అహింస అంటారు.
+  hi: लोग उन्हें प्यार से बापू कहते हैं। बापू ने लड़ाई से नहीं, बल्कि शांति और सत्य से भारत को आज़ाद कराने में मदद की। इसे अहिंसा कहते हैं।
+SAY l1-world
+  en: Bapu's idea of peace is loved all over the world. So 2 October is also the International Day of Non-Violence.
+  te: బాపూజీ శాంతి ఆలోచన ప్రపంచమంతా ఇష్టపడతారు. అందుకే అక్టోబర్ 2 అంతర్జాతీయ అహింసా దినోత్సవం కూడా.
+  hi: बापू की शांति की बात पूरी दुनिया को पसंद है। इसलिए 2 अक्टूबर अंतरराष्ट्रीय अहिंसा दिवस भी है।
+SAY l1-clean
+  en: Bapu also loved clean homes and clean streets. So on his birthday, many people clean up together.
+  te: బాపూజీకి శుభ్రమైన ఇళ్ళు, శుభ్రమైన వీధులు అంటే చాలా ఇష్టం. అందుకే ఆయన పుట్టినరోజున చాలా మంది కలిసి శుభ్రం చేస్తారు.
+  hi: बापू को साफ़ घर और साफ़ गलियाँ बहुत पसंद थीं। इसलिए उनके जन्मदिन पर बहुत से लोग मिलकर सफ़ाई करते हैं।
+ITEM gandhi
+  image: gandhi-portrait
+  en: This is Mahatma Gandhi, our Bapu. He wore simple clothes and had a kind smile.
+  te: ఈయన మహాత్మా గాంధీ, మన బాపూజీ. ఆయన చాలా సాదా బట్టలు వేసుకునేవారు, ఆయన నవ్వు చాలా మంచిగా ఉంటుంది.
+  hi: ये महात्मा गांधी हैं, हमारे बापू। वे सादे कपड़े पहनते थे और उनकी मुस्कान बहुत प्यारी थी।
+  accept-en: gandhi, gandhiji, bapu, mahatma gandhi, mahatma
+  accept-te: గాంధీ, గాంధీజీ, బాపూజీ, బాపు, మహాత్మా గాంధీ, gandhi, bapu
+  accept-hi: गांधी, गांधीजी, गांधी जी, बापू, महात्मा गांधी, gandhi, bapu
+ITEM charkha
+  image: charkha
+  en: This is a charkha, a spinning wheel. Bapu turned it every day to spin cotton into thread.
+  te: ఇది చరఖా, రాట్నం. బాపూజీ ప్రతి రోజు దీన్ని తిప్పి పత్తి నుండి దారం వడికేవారు.
+  hi: यह चरखा है। बापू हर दिन इसे घुमाकर रुई से धागा कातते थे।
+  accept-en: charkha, spinning wheel, wheel, chakra
+  accept-te: చరఖా, రాట్నం, రాట్నము, charkha, ratnam, spinning wheel
+  accept-hi: चरखा, charkha, spinning wheel
+ITEM khadi
+  image: khadi
+  en: This is khadi, cloth made from thread spun by hand. Bapu wore khadi and asked everyone to make things in India.
+  te: ఇది ఖద్దరు, చేతితో వడికిన దారంతో నేసిన బట్ట. బాపూజీ ఖద్దరు వేసుకునేవారు, మన దేశంలోనే వస్తువులు తయారు చేసుకోమని చెప్పేవారు.
+  hi: यह खादी है, हाथ से काते गए धागे से बुना कपड़ा। बापू खादी पहनते थे और सबसे कहते थे कि अपने देश में ही चीज़ें बनाओ।
+  accept-en: khadi, khaddar, cloth, cotton cloth
+  accept-te: ఖద్దరు, ఖాదీ, బట్ట, khaddaru, khadi, cloth
+  accept-hi: खादी, खद्दर, कपड़ा, khadi, kapda, cloth
+ITEM glasses
+  image: gandhi-glasses
+  en: These are round glasses, like the ones Bapu wore. When we see them, we think of him!
+  te: ఇవి గుండ్రటి కళ్ళజోడు, బాపూజీ పెట్టుకునే లాంటివి. ఇవి చూస్తే మనకు ఆయనే గుర్తొస్తారు!
+  hi: यह गोल चश्मा है, बिल्कुल वैसा जैसा बापू पहनते थे। इसे देखते ही हमें बापू याद आते हैं!
+  accept-en: glasses, spectacles, round glasses, specs, gandhi glasses
+  accept-te: కళ్ళజోడు, కళ్ళద్దాలు, అద్దాలు, kallajodu, glasses
+  accept-hi: चश्मा, गोल चश्मा, ऐनक, chashma, glasses
+ITEM dove
+  image: dove-peace
+  en: This is a white dove. A dove is a sign of peace, just like Bapu's message.
+  te: ఇది తెల్లటి పావురం. పావురం శాంతికి గుర్తు, బాపూజీ చెప్పిన మాటలాగే.
+  hi: यह सफ़ेद कबूतर है। कबूतर शांति का निशान है, बिल्कुल बापू की बात की तरह।
+  accept-en: dove, white dove, bird, pigeon, peace
+  accept-te: పావురం, తెల్ల పావురం, పక్షి, శాంతి, pavuram, dove
+  accept-hi: कबूतर, सफ़ेद कबूतर, सफेद कबूतर, पक्षी, शांति, kabutar, dove
+ITEM broom
+  image: broom
+  en: This is a broom. On Gandhi Jayanti, children and grown-ups sweep and clean their school and street.
+  te: ఇది చీపురు. గాంధీ జయంతి రోజు పిల్లలు, పెద్దలు కలిసి బడిని, వీధిని ఊడ్చి శుభ్రం చేస్తారు.
+  hi: यह झाड़ू है। गांधी जयंती पर बच्चे और बड़े मिलकर अपना स्कूल और गली साफ़ करते हैं।
+  accept-en: broom, jhadu, jharu, sweeping brush
+  accept-te: చీపురు, చీపురుకట్ట, cheepuru, broom
+  accept-hi: झाड़ू, झाडू, jhadu, broom
+ITEM dustbin
+  image: dustbin
+  en: This is a dustbin. Bapu would be happy to see us put every wrapper in the dustbin.
+  te: ఇది చెత్తబుట్ట. ప్రతి కాగితం ముక్కనీ చెత్తబుట్టలో వేస్తే బాపూజీ సంతోషపడతారు.
+  hi: यह कूड़ेदान है। हर रैपर कूड़ेदान में डालें, तो बापू कितने खुश होते!
+  accept-en: dustbin, bin, trash can, garbage bin, dust bin
+  accept-te: చెత్తబుట్ట, చెత్త డబ్బా, డస్ట్‌బిన్, chetta butta, dustbin
+  accept-hi: कूड़ेदान, कचरे का डिब्बा, डस्टबिन, kudedan, dustbin
+ITEM prayer-meeting
+  image: gandhi-jayanti-prayer-meeting
+  en: This is a prayer meeting. People sit together quietly and sing Bapu's favourite songs, like Raghupati Raghava Raja Ram.
+  te: ఇది ప్రార్థనా సభ. అందరూ కలిసి నెమ్మదిగా కూర్చుని బాపూజీకి ఇష్టమైన పాటలు పాడతారు, రఘుపతి రాఘవ రాజారామ్ లాంటివి.
+  hi: यह प्रार्थना सभा है। लोग साथ में शांति से बैठते हैं और बापू के प्यारे भजन गाते हैं, जैसे रघुपति राघव राजा राम।
+  accept-en: prayer meeting, prayer, singing, bhajan, people singing
+  accept-te: ప్రార్థన, ప్రార్థనా సభ, భజన, పాట, prarthana, bhajana, prayer
+  accept-hi: प्रार्थना, प्रार्थना सभा, भजन, गाना, prarthana, bhajan, prayer
+ASK l1-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: charkha
+ASK l1-which [which-one]
+  en: Where is the broom? Show me!
+  te: చీపురు ఏది? చూపించు!
+  hi: झाड़ू कहाँ है? दिखाओ!
+  answer: broom
+  options: broom, khadi, dove-peace
+ASK l1-tos [true-or-silly]
+  en: Gandhi Jayanti comes on 2 October. True, or silly?
+  te: గాంధీ జయంతి అక్టోబర్ 2న వస్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: गांधी जयंती 2 अक्टूबर को आती है। सच है या सिल्ली बात?
+  answer: yes
+
+== LESSON 02: What we do on Gandhi Jayanti ==
+SAY l2-school
+  en: At school, there is a special assembly. Children tell short stories about Bapu, and some dress up like him with a shawl and round glasses.
+  te: బడిలో ప్రత్యేక సభ జరుగుతుంది. పిల్లలు బాపూజీ గురించి చిన్న కథలు చెప్తారు, కొంతమంది శాలువా, గుండ్రటి కళ్ళజోడుతో బాపూజీలా వేషం వేసుకుంటారు.
+  hi: स्कूल में खास सभा होती है। बच्चे बापू की छोटी-छोटी कहानियाँ सुनाते हैं, और कुछ बच्चे शॉल और गोल चश्मा पहनकर बापू की तरह तैयार होते हैं।
+SAY l2-clean
+  en: Then we clean together: we sweep the yard, pick up papers and put them in the dustbin. A clean place makes everyone happy.
+  te: తర్వాత అందరం కలిసి శుభ్రం చేస్తాం: ఆవరణ ఊడుస్తాం, కాగితాలు ఏరి చెత్తబుట్టలో వేస్తాం. శుభ్రమైన చోటు అందరికీ సంతోషం.
+  hi: फिर हम मिलकर सफ़ाई करते हैं: आँगन में झाड़ू लगाते हैं, कागज़ उठाकर कूड़ेदान में डालते हैं। साफ़ जगह सबको खुश करती है।
+SAY l2-prayer
+  en: Many people sit for a prayer meeting. They sing songs from many faiths together, and Bapu's favourite song, Raghupati Raghava Raja Ram.
+  te: చాలా మంది ప్రార్థనా సభలో కూర్చుంటారు. ఎన్నో మతాల పాటలు కలిసి పాడతారు, బాపూజీకి ఇష్టమైన రఘుపతి రాఘవ రాజారామ్ పాట కూడా పాడతారు.
+  hi: बहुत से लोग प्रार्थना सभा में बैठते हैं। वे कई धर्मों के गीत साथ मिलकर गाते हैं, और बापू का प्यारा भजन, रघुपति राघव राजा राम, भी गाते हैं।
+SAY l2-khadi
+  en: Some people wear khadi on this day, and some children see how a charkha spins cotton into thread. Round and round it goes!
+  te: ఈ రోజు కొంతమంది ఖద్దరు బట్టలు వేసుకుంటారు. కొంతమంది పిల్లలు చరఖా పత్తిని దారంగా ఎలా వడుకుతుందో చూస్తారు. గిర్రు గిర్రున తిరుగుతుంది!
+  hi: इस दिन कुछ लोग खादी पहनते हैं, और कुछ बच्चे देखते हैं कि चरखा रुई से धागा कैसे कातता है। गोल-गोल घूमता जाता है!
+SAY l2-peace
+  en: Most of all, we remember Bapu's lesson: tell the truth, and solve a problem with kind words, never by hitting.
+  te: అన్నిటికంటే ముఖ్యంగా బాపూజీ పాఠం గుర్తు చేసుకుంటాం: నిజం చెప్పాలి, గొడవ వస్తే కొట్టకుండా మంచి మాటలతో పరిష్కరించుకోవాలి.
+  hi: सबसे ज़रूरी, हम बापू की सीख याद करते हैं: सच बोलो, और झगड़ा हो तो मारना नहीं, प्यार भरे शब्दों से सुलझाओ।
+ASK l2-talk [talk-time]
+  en: What would you like to do on Gandhi Jayanti: clean up, sing, spin the charkha or dress up like Bapu? Tell me!
+  te: గాంధీ జయంతి రోజు నీకు ఏం చేయాలని ఉంది: శుభ్రం చేయడం, పాడటం, చరఖా తిప్పడం, లేక బాపూజీలా వేషం వేయడం? నాకు చెప్పు!
+  hi: गांधी जयंती पर तुम्हारा क्या करने का मन है: सफ़ाई, गाना, चरखा चलाना, या बापू की तरह तैयार होना? मुझे बताओ!
+  ideas: sweeping the school yard, picking up papers, putting wrappers in the dustbin, singing Raghupati Raghava Raja Ram, sitting quietly at a prayer meeting, seeing a charkha spin, wearing khadi, dressing up as Bapu with round glasses, telling the truth, making up after a fight with kind words; any answer is welcome, and "I have not seen it yet" is fine too
+ASK l2-find [show-and-find]
+  en: Bapu loved keeping things clean. Find something at home that helps us clean, and show me!
+  te: బాపూజీకి శుభ్రత అంటే ఇష్టం. ఇంట్లో శుభ్రం చేయడానికి పనికొచ్చే ఏదైనా వస్తువు వెతికి చూపించు!
+  hi: बापू को सफ़ाई बहुत पसंद थी। घर में सफ़ाई करने वाली कोई चीज़ ढूँढो और मुझे दिखाओ!
+  ideas: a broom, a duster, a cloth, a mop, a dustbin, soap, a bucket, a small brush; anything that helps to clean is a good answer
+
+== STORY: fest-gandhi-jayanti-kettle ==
+TITLE-EN: Mohandas and the word "kettle"
+TITLE-TE: మోహన్‌దాస్, "కెటిల్" అనే మాట
+TITLE-HI: मोहनदास और "केतली" का शब्द
+AGES: 5-8
+VALUE: honesty, even when no one would know; saying sorry with the truth
+SOURCE: true events from Gandhi's autobiography, The Story of My Experiments with Truth, Part I (the inspector's spelling test, and his note to his father); our own simple telling
+PAGE 01
+  image: fest-gandhi-jayanti-kettle-p01
+  en: Long ago, on 2 October 1869, a baby boy was born in Porbandar, by the sea in Gujarat. His name was Mohandas. He grew up to be a shy, quiet boy.
+  te: చాలా కాలం క్రితం, 1869 అక్టోబర్ 2న, గుజరాత్‌లో సముద్రం పక్కన ఉన్న పోర్‌బందర్‌లో ఒక బాబు పుట్టాడు. అతని పేరు మోహన్‌దాస్. అతను సిగ్గరి, నెమ్మదైన పిల్లవాడిగా పెరిగాడు.
+  hi: बहुत पहले, 2 अक्टूबर 1869 को, गुजरात में समुद्र किनारे पोरबंदर में एक बच्चे का जन्म हुआ। उसका नाम मोहनदास था। वह बड़ा होकर एक शर्मीला, शांत लड़का बना।
+PAGE 02
+  image: fest-gandhi-jayanti-kettle-p02
+  en: When Mohandas was about twelve, he went to a big school in Rajkot. One day, an important visitor came to his class: the school inspector, Mr Giles.
+  te: మోహన్‌దాస్‌కు దాదాపు పన్నెండేళ్ళప్పుడు రాజ్‌కోట్‌లో ఒక పెద్ద బడికి వెళ్ళేవాడు. ఒక రోజు అతని తరగతికి ఒక ముఖ్యమైన అతిథి వచ్చారు: బడి ఇన్‌స్పెక్టర్, మిస్టర్ గైల్స్.
+  hi: जब मोहनदास लगभग बारह साल का था, वह राजकोट के एक बड़े स्कूल में पढ़ता था। एक दिन उसकी कक्षा में एक खास मेहमान पधारे: स्कूल के इंस्पेक्टर, मिस्टर गाइल्स।
+PAGE 03
+  image: fest-gandhi-jayanti-kettle-p03
+  en: The inspector said, "Write these five English words." One of the words was "kettle", a pot for boiling water. Mohandas was not sure how to spell it.
+  te: ఇన్‌స్పెక్టర్ గారు, "ఈ ఐదు ఇంగ్లీషు మాటలు రాయండి" అన్నారు. అందులో ఒక మాట "కెటిల్", అంటే నీళ్ళు మరిగించే పాత్ర. ఆ మాట స్పెల్లింగ్ మోహన్‌దాస్‌కు సరిగ్గా తెలియదు.
+  hi: इंस्पेक्टर ने कहा, "ये पाँच अंग्रेज़ी शब्द लिखो।" उनमें से एक शब्द था "केतली", यानी पानी उबालने का बर्तन। मोहनदास को उसकी स्पेलिंग ठीक से पता नहीं थी।
+PAGE 04
+  image: fest-gandhi-jayanti-kettle-p04
+  en: The teacher saw this. He gently tapped Mohandas with the tip of his shoe, as if to say, "Look at your neighbour's slate and copy the spelling."
+  te: మాస్టారు అది చూశారు. తన బూటు కొనతో మోహన్‌దాస్‌ని మెల్లగా తట్టారు, "పక్కవాడి పలక చూసి స్పెల్లింగ్ రాసేయ్" అని సైగ చేసినట్టు.
+  hi: मास्टर जी ने यह देखा। उन्होंने अपने जूते की नोक से मोहनदास को धीरे से छुआ, मानो कह रहे हों, "बगल वाले की स्लेट देखकर स्पेलिंग लिख लो।"
+PAGE 05
+  image: fest-gandhi-jayanti-kettle-p05
+  en: But Mohandas would not copy. He thought, "Copying is not honest." All the other boys got five words, and his "kettle" spelling was not finished. Still, his heart felt clean and calm.
+  te: కానీ మోహన్‌దాస్ చూసి రాయలేదు. "చూసి రాయడం నిజాయితీ కాదు" అనుకున్నాడు. మిగతా పిల్లలందరికీ ఐదు మాటలూ వచ్చాయి, అతని "కెటిల్" స్పెల్లింగ్ పూర్తి కాలేదు. అయినా అతని మనసు ప్రశాంతంగా, స్వచ్ఛంగా ఉంది.
+  hi: लेकिन मोहनदास ने नकल नहीं की। उसने सोचा, "नकल करना ईमानदारी नहीं है।" बाकी सब लड़कों के पाँचों शब्द पूरे हुए, और उसकी "केतली" की स्पेलिंग पूरी नहीं हुई। फिर भी उसका मन साफ़ और शांत था।
+PAGE 06
+  image: fest-gandhi-jayanti-kettle-p06
+  en: When he was a bigger boy, Mohandas once did something that was not right. He felt very sad. So he wrote it all in a letter to his father, said sorry, and promised never to do it again. His father read it with tears in his eyes, and forgave him with love.
+  te: కొంచెం పెద్దయ్యాక, మోహన్‌దాస్ ఒకసారి సరికాని పని చేశాడు. అతనికి చాలా బాధగా అనిపించింది. అందుకే జరిగినదంతా ఒక ఉత్తరంలో రాసి నాన్నగారికి ఇచ్చాడు, క్షమించమని అడిగాడు, మళ్ళీ అలా చేయనని మాట ఇచ్చాడు. నాన్నగారు కన్నీళ్ళతో అది చదివి, ప్రేమగా క్షమించారు.
+  hi: थोड़ा बड़ा होने पर मोहनदास ने एक बार ऐसा काम किया जो ठीक नहीं था। उसे बहुत दुख हुआ। तो उसने सब कुछ एक चिट्ठी में लिखकर पिताजी को दिया, माफ़ी माँगी, और वादा किया कि फिर कभी ऐसा नहीं करेगा। पिताजी ने आँखों में आँसू लिए चिट्ठी पढ़ी, और प्यार से उसे माफ़ कर दिया।
+PAGE 07
+  image: fest-gandhi-jayanti-kettle-p07
+  en: Mohandas grew up to be Mahatma Gandhi, our Bapu. All his life, he held on to truth and peace. On Gandhi Jayanti, we remember: tell the truth, even when it is hard.
+  te: మోహన్‌దాస్ పెద్దయ్యాక మహాత్మా గాంధీ అయ్యారు, మన బాపూజీ. జీవితమంతా ఆయన సత్యాన్ని, శాంతిని వదలలేదు. గాంధీ జయంతి రోజు మనం గుర్తు చేసుకుందాం: కష్టమైనా సరే, నిజమే చెప్పాలి.
+  hi: मोहनदास बड़े होकर महात्मा गांधी बने, हमारे बापू। पूरी ज़िंदगी उन्होंने सत्य और शांति का साथ नहीं छोड़ा। गांधी जयंती पर हम याद करते हैं: मुश्किल हो, तब भी सच बोलो।
+ASK s-word [story-ask]
+  en: Which word did the inspector ask the boys to spell?
+  te: ఇన్‌స్పెక్టర్ గారు ఏ మాటకు స్పెల్లింగ్ రాయమన్నారు?
+  hi: इंस्पेक्टर ने लड़कों से किस शब्द की स्पेलिंग लिखने को कहा?
+  answer: kettle
+  accept-en: kettle, kettel, a kettle, pot
+  accept-te: కెటిల్, కెటిల్ పాత్ర, kettle
+  accept-hi: केतली, केटल, kettle, ketli
+ASK s-bapu [story-ask]
+  en: What did Mohandas grow up to be called, lovingly, by all of India?
+  te: మోహన్‌దాస్‌ని పెద్దయ్యాక భారతదేశమంతా ప్రేమగా ఏమని పిలిచింది?
+  hi: बड़े होकर मोहनदास को पूरा भारत प्यार से क्या कहने लगा?
+  answer: Bapu
+  accept-en: bapu, bapuji, mahatma, mahatma gandhi, gandhi, gandhiji
+  accept-te: బాపూజీ, బాపు, మహాత్మా, మహాత్మా గాంధీ, గాంధీజీ, bapu, gandhi
+  accept-hi: बापू, बापूजी, महात्मा, महात्मा गांधी, गांधीजी, bapu, gandhi
+ASK s-why [story-why]
+  en: The teacher showed Mohandas a way to copy, but he did not. Why do you think he did not copy?
+  te: మాస్టారు చూసి రాయమని సైగ చేశారు, కానీ మోహన్‌దాస్ రాయలేదు. ఎందుకు రాయలేదు అనుకుంటున్నావు? చెప్పు!
+  hi: मास्टर जी ने नकल करने का इशारा किया, पर मोहनदास ने नकल नहीं की। तुम्हें क्या लगता है, उसने नकल क्यों नहीं की? बताओ!
+  ideas: copying is not honest; he wanted to tell the truth; he wanted to learn the word himself; it felt better to be honest; a small honest act is still big; he was brave in a quiet way
+CHILD-ASKS s-q-kettle
+  q-en: What is a kettle?
+  q-te: కెటిల్ అంటే ఏమిటి?
+  q-hi: केतली क्या होती है?
+  a-en: A kettle is a pot with a handle and a spout. We boil water in it, or make tea. It is spelled k, e, t, t, l, e.
+  a-te: కెటిల్ అంటే పిడి, ముక్కు ఉన్న ఒక పాత్ర. అందులో నీళ్ళు మరిగిస్తాం, టీ కాస్తాం. దాని స్పెల్లింగ్ k, e, t, t, l, e.
+  a-hi: केतली एक बर्तन है जिसमें हैंडल और टोंटी होती है। इसमें हम पानी उबालते हैं या चाय बनाते हैं। अंग्रेज़ी में इसकी स्पेलिंग है k, e, t, t, l, e।
+CHILD-ASKS s-q-teacher
+  q-en: Why did the teacher want him to copy?
+  q-te: మాస్టారు ఎందుకు చూసి రాయమన్నారు?
+  q-hi: मास्टर जी ने नकल करने को क्यों कहा?
+  a-en: Maybe the teacher wanted his class to look good in front of the visitor. Mohandas still respected his teacher always. He just chose to be honest.
+  a-te: అతిథి ముందు తన తరగతి బాగా కనిపించాలని మాస్టారు అనుకుని ఉండొచ్చు. మోహన్‌దాస్ ఎప్పుడూ తన మాస్టారిని గౌరవించాడు. కానీ అతను నిజాయితీగా ఉండాలని ఎంచుకున్నాడు.
+  a-hi: शायद मास्टर जी चाहते थे कि मेहमान के सामने उनकी कक्षा अच्छी दिखे। मोहनदास ने हमेशा अपने मास्टर जी का आदर किया। बस उसने ईमानदार रहना चुना।
+CHILD-ASKS s-q-ahimsa
+  q-en: What does non-violence mean?
+  q-te: అహింస అంటే ఏమిటి?
+  q-hi: अहिंसा का मतलब क्या है?
+  a-en: Non-violence means not hurting anyone, with hands or with words. When there is a problem, we talk, we listen, and we stay calm. Bapu showed that even a whole country can win this way.
+  a-te: అహింస అంటే చేతులతో గానీ, మాటలతో గానీ ఎవరినీ బాధపెట్టకపోవడం. సమస్య వస్తే మాట్లాడతాం, వింటాం, ప్రశాంతంగా ఉంటాం. ఇలా ఒక దేశం మొత్తం గెలవొచ్చని బాపూజీ చూపించారు.
+  a-hi: अहिंसा का मतलब है किसी को भी चोट न पहुँचाना, न हाथों से, न शब्दों से। जब कोई मुश्किल हो, तो हम बात करते हैं, सुनते हैं और शांत रहते हैं। बापू ने दिखाया कि इस तरह पूरा देश भी जीत सकता है।
+CONTEXT:
+Mohandas Karamchand Gandhi was born on 2 October 1869 in Porbandar, Gujarat; he went to school in Rajkot. In his autobiography, The Story of My Experiments with Truth (Part I), he tells that in his first year at high school the Educational Inspector, Mr Giles, came on a visit and set the class five English words as a spelling exercise, one of which was "kettle". Gandhi had not spelled it fully. The teacher nudged him with the tip of his boot to copy from his neighbour's slate, but Gandhi would not; he later wrote that he thought the teacher was there to stop copying. All the other boys spelled every word, and only he did not; the teacher later tried to tell him this was foolish, but Gandhi says it did not change his mind, and he never lost his respect for that teacher. The second part is also from Part I: at about fifteen, he had taken a bit of gold from his brother's armlet to clear a small debt; he wrote a full confession, asked for punishment and promised never to do it again, and handed the note to his father, who was ill in bed. His father read it, tears rolled down his cheeks, and he tore up the note and forgave him; Gandhi called this his first lesson in the power of truth and non-violence. For children we say only that he "did something that was not right". He later became known as Mahatma ("great soul") and lovingly as Bapu ("father"). The value is honesty even when no one would know, and owning up with the truth. Words to use: truth (సత్యం / सत्य), non-violence (అహింస / अहिंसा), spinning wheel (చరఖా / चरखा), khadi (ఖద్దరు / खादी), Bapu (బాపూజీ / बापू). Topics to avoid: the details of the theft, his early marriage, meat-eating and smoking episodes in the same chapters, his death, Partition, and party politics.
+
+== REVIEW: Gandhi Jayanti fun ==
+ASK r-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: dove-peace
+ASK r-which [which-one]
+  en: Where is the khadi cloth? Show me!
+  te: ఖద్దరు బట్ట ఎక్కడ? చూపించు!
+  hi: खादी का कपड़ा कहाँ है? दिखाओ!
+  answer: khadi
+  options: khadi, dustbin, charkha
+ASK r-tos [true-or-silly]
+  en: Bapu said the best way to solve a fight is to hit. True, or silly?
+  te: గొడవ వస్తే కొట్టడమే మంచి దారి అని బాపూజీ చెప్పారు. నిజమా, లేక సిల్లీనా?
+  hi: बापू ने कहा कि झगड़ा सुलझाने का सबसे अच्छा तरीका है मारना। सच है या सिल्ली बात?
+  answer: silly
+ASK r-tos2 [true-or-silly]
+  en: On Gandhi Jayanti, many people clean their school and street together. True, or silly?
+  te: గాంధీ జయంతి రోజు చాలా మంది కలిసి తమ బడిని, వీధిని శుభ్రం చేస్తారు. నిజమా, లేక సిల్లీనా?
+  hi: गांधी जयंती पर बहुत से लोग मिलकर अपना स्कूल और गली साफ़ करते हैं। सच है या सिल्ली बात?
+  answer: yes
