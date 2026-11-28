@@ -51,6 +51,8 @@ VIEWS = [
 ]
 BANDS = [(0.1956, 0.3759), (0.2737, 0.3251)]   # elbow and wrist band centres (x, y) measured on the front picture
 FACING_POWER = 3.0
+FRONT_OWN = 0.40           # texels facing the front camera more than about this (dot of normal and view) take no other view
+ARM_X, ARM_Y = 0.15, 0.45  # |x| beyond the body's side and y below the scarf: the arms and paws
 # Dark-spot cleanup (remove_dark_spots): fur whose smoothed lightness falls below SPOT_RATIO[1]..[0] of the fur
 # around it (median over about +-2.5 SPOT_VOX in 3D) is a blotch from a projection seam, a metal band or the scarf's
 # smear, not shading: it is repainted from the surrounding fur. Large soft shading is wider than that and stays.
@@ -253,14 +255,21 @@ def prepare_view(v):
         box = (xx > 405) & (xx < 619) & (yy > 395) & (yy < 512)
         nose = (np.abs(xx - 512) < 36) & (yy > 404) & (yy < 454) & (((g - b) < 16) | ((r - g) > 45))
         line = (xx > 436) & (xx < 588) & (yy > 436) & (yy < 488) & (lum < 0.9 * soft)
-        cream = box & ((r - b) < 105) & ~morph(nose | line, 4, True)
+        # cream = pale fur (little yellow) inside a round patch on the muzzle, never a rectangle: the box's corners held
+        # eye rims, shaded mustard and blush, which showed on the muzzle as straight-edged patches
+        ell = ((xx - 512) / 84.0) ** 2 + ((yy - 456) / 56.0) ** 2 < 1
+        cream = box & ell & ((r - b) < 0.42 * r) & ~morph(nose | line, 4, True)
         cream = morph(cream, 2, False)
-        fillc = masked_blur(rgb, cream, 9, passes=3)
+        near, far = masked_blur(rgb, cream, 9, passes=3), masked_blur(rgb, cream, 45, passes=2)
+        k = np.clip(box_blur(box_blur(box_blur(cream.astype(np.float64), 9), 9), 9) / 0.05, 0, 1)[..., None].astype(np.float32)
+        fillc = near * k + far * (1 - k)          # defined everywhere in the box (under the nose too), soft
         tile = detail_tile()
         det = tile[yy % tile.shape[0], xx % tile.shape[1]][..., None]
-        t = box_blur(box_blur(cream.astype(np.float64), 2), 2)[..., None].astype(np.float32)
+        t = box_blur(box_blur(cream.astype(np.float64), 4), 4)[..., None].astype(np.float32)   # feathered
         clean = rgb * t + np.clip(fillc * (1 + 0.6 * (det - 1)), 0, 1) * (1 - t)
-        v["clean"] = np.where(box[..., None], clean, fillc).astype(np.float32)
+        # outside the round patch the muzzle's rim keeps the picture's own face fur, feathered: no hard cream edge
+        e = box_blur(box_blur((ell & box).astype(np.float64), 6), 6)[..., None].astype(np.float32)
+        v["clean"] = (clean * e + rgb * (1 - e)).astype(np.float32)
     # not fur: scarf reds and pinkish whites, nose, metal bands, eye highlights (green ~ blue); eyes (dark, no colour);
     # bands again (bright, nearly grey)
     notfur = ((g - b) < 14) | ((lum < 70) & ((r - b) < 40)) | ((lum > 150) & ((r - b) < 42))
@@ -279,8 +288,14 @@ def prepare_view(v):
     valid = morph(fg, 3, False) & ~morph(notfur & fg, 3, True)
     if v.get("flip"):
         rgb, fg, valid = rgb[:, ::-1].copy(), fg[:, ::-1].copy(), valid[:, ::-1].copy()
+    # reject boxes: on the front picture only the cloth and its pale threads inside the box go (by colour, grown),
+    # the fur around them stays, so no box-shaped patch is left on the chest; the side pictures lose the whole box
+    thread = morph(scarf | ((lum > 150) & ((r - b) < 30)), 12, True)
+    if v.get("flip"):
+        thread = thread[:, ::-1]
     for x0, y0, x1, y1 in v["reject"]:
-        valid[int(y0):int(y1), int(x0):int(x1)] = False
+        sl = (slice(int(y0), int(y1)), slice(int(x0), int(x1)))
+        valid[sl] = valid[sl] & ~thread[sl] if v["name"] == "front" else False
     v["rgb"], v["fg"], v["valid"] = rgb, fg, valid
     v["low"] = masked_blur(rgb, valid, 5)
 
@@ -441,10 +456,18 @@ def main():
         seen = inside & (dep >= zf[ri, ci] - DEPTH_TOL) & v["valid"][ri, ci]
         facing = np.clip(N @ view_axes(v["az"])[1], 0, 1)
         w = seen * facing ** v.get("power", FACING_POWER)
+        if v["name"] == "front":
+            g_front = (inside & (dep >= zf[ri, ci] - DEPTH_TOL)) * facing
+        else:
+            # what faces the front camera is the front picture's or, where that is masked (scarf tail and fringe,
+            # arm bands, eyes) or shows background, fur inpainted from its neighbours below: the other pictures
+            # have those things elsewhere and painted pale / grey blotches there
+            w = w * np.clip((FRONT_OWN - g_front) / 0.15, 0, 1)
+        if v["name"] == "three_quarter":      # its arms do not line up with the model's
+            w = w * ~((np.abs(P[:, 0]) > ARM_X) & (P[:, 1] < ARM_Y))
         ws = (w * v["prio"]) ** 2                 # squared: narrow blend zones keep the strands crisp
         acc += ws[:, None] * bilinear(v["rgb"], col, row); acc_low += ws[:, None] * bilinear(v["low"], col, row)
         wsum += ws; wmax = np.maximum(wmax, w)
-        print(f"view {v['name']}: {seen.mean() * 100:.0f}% of texels seen, {(w > 0.2).mean() * 100:.0f}% well")
     proj = acc / np.maximum(wsum, 1e-9)[:, None]
     low = acc_low / np.maximum(wsum, 1e-9)[:, None]
 
@@ -468,6 +491,8 @@ def main():
     tile = detail_tile()
     k = 919.0 / texels_per_unit
     det = tile[(rr[need] * k).astype(int) % tile.shape[0], (cc[need] * k).astype(int) % tile.shape[1]]
+    # inpainted holes in what the front picture owns (cloth, bands): half the tile's contrast, they sit in smooth fur
+    det = np.where(g_front[need] > FRONT_OWN, 1 + 0.5 * (det - 1), det)
     fill = base * det[:, None]
     t = np.clip((wmax[need] - 0.02) / 0.18, 0, 1); t = (t * t * (3 - 2 * t))[:, None]
     final = proj.copy()
