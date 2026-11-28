@@ -7,23 +7,29 @@
 <style>
   :root { --bg:#fff8ec; --ink:#3b2a1a; --muted:#8a7560; --line:#f0e2cc; --accent:#e8742c; }
   * { box-sizing:border-box; }
-  body { margin:0; font-family:system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+  body { margin:0; font-family:system-ui, "Noto Sans Telugu", "Noto Sans Devanagari", sans-serif; background:var(--bg); color:var(--ink); }
   header { padding:14px 20px; display:flex; gap:12px; align-items:baseline; flex-wrap:wrap; }
   header h1 { font-size:20px; margin:0; }
   header span { color:var(--muted); font-size:14px; }
   main { display:grid; grid-template-columns:minmax(300px, 1fr) 340px; gap:16px; padding:0 20px 20px; }
   @media (max-width: 880px) { main { grid-template-columns:1fr; } }
+  .stagewrap { position:relative; }
   #stage { height:80vh; border-radius:20px; overflow:hidden;
            background: radial-gradient(circle at 50% 30%, #fff3d6 0%, #ffe2b0 55%, #f3c98d 100%); }
+  #caption { position:absolute; left:6%; right:6%; bottom:4%; text-align:center; font-size:min(3vw, 28px); font-weight:600;
+             color:#fff; text-shadow:0 2px 6px rgba(0,0,0,.6); opacity:0; transition:opacity .2s; pointer-events:none; }
+  #caption.show { opacity:1; }
   aside { display:flex; flex-direction:column; gap:12px; }
   .card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:12px 14px; }
   .card h2 { font-size:14px; margin:0 0 8px; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; }
   .grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:6px; }
   button { font:inherit; font-size:14px; border:1px solid var(--line); background:#fffaf2; padding:8px 6px; border-radius:10px; cursor:pointer; }
   button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
-  .hint { font-size:12px; color:var(--muted); margin:0; }
+  textarea { width:100%; font:inherit; font-size:16px; border:1px solid var(--line); border-radius:10px; padding:8px; min-height:50px; }
+  .hint { font-size:12px; color:var(--muted); margin:6px 0 0; }
   code { font:12px ui-monospace, Consolas, monospace; background:#fbf1e1; padding:1px 4px; border-radius:4px; }
 </style>
+<script src="puppet.js"></script>
 <script type="importmap">
   { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
                  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
@@ -32,19 +38,25 @@
 <body>
 <header>
   <h1>Surya 3D puppet</h1>
-  <span>The real 3D model, cut into head, ears, arms and body. Code moves each part around its joint. Drag to look around.</span>
+  <span>Real 3D model built from the four Gemini views. Head, ears, arms, eyelids and mouth move in code. Drag to look around.</span>
 </header>
 <main>
-  <div id="stage"></div>
+  <div class="stagewrap"><div id="stage"></div><div id="caption"></div></div>
   <aside>
     <div class="card"><h2>Emotion</h2><div class="grid" id="emotions"></div></div>
     <div class="card"><h2>Reaction</h2><div class="grid" id="reactions"></div></div>
+    <div class="card"><h2>Talk (lip-sync)</h2>
+      <textarea id="line">నమస్తే! నేను సూర్య. ఏనుగు... ఏనుగు...</textarea>
+      <div class="grid" style="margin-top:6px"><button id="speak">Speak</button><button id="pickAudio">Voice file…</button><button id="demo">Auto demo</button></div>
+      <input id="audioFile" type="file" accept="audio/*" hidden>
+      <p class="hint">Mouth shapes follow the Telugu/Hindi vowels (same rule as the 2D Surya). Voice files come from <code>say.cmd</code>.</p>
+    </div>
     <div class="card"><h2>View</h2>
       <div class="grid"><button id="spin">Turn around</button><button id="front">Front</button><button id="parts">Show parts</button></div>
     </div>
     <div class="card"><h2>Trigger from outside</h2>
       <p class="hint">Same commands as the 2D Surya: <code>chikuu3d.setEmotion('happy')</code>, <code>chikuu3d.react('hop')</code>,
-      <code>postMessage({emotion:'hello'})</code>, or packets like <code>{"t":"cue","body":{"face":"happy"}}</code>.</p>
+      <code>chikuu3d.say('ఏనుగు!')</code>, <code>postMessage({emotion:'hello'})</code>, or packets like <code>{"t":"cue","body":{"face":"happy"}}</code>.</p>
       <p class="hint" id="status">Loading…</p>
     </div>
   </aside>
@@ -55,21 +67,23 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 
 const D = Math.PI / 180;
-// Emotions: joint angles in degrees. aL/aR raise the arms (0 hanging, 90 sideways, 140 up),
-// head tilt (sideways), nod (down +), turn (look left/right); ears: spread (outward), droop (backward +, forward −).
+const { schedule, SHAPES } = window.ChikuuPuppet;
+// Joint angles in degrees. aL/aR raise the arms from their resting A-pose (0 resting, ~90 up beside the head).
+// tilt = head sideways, nod = head down (+), turn = look aside; ears: spread outward, droop backward (+) / forward (−).
+// lids: 0 open … 1 closed; mouth: a resting mouth shape (null = the painted smile).
 const BASE = { bobAmp: 0.006, bobHz: 0.5, breath: 0.01, aL: 0, aR: 0, armSwing: 3, armHz: 0.5, waveL: 0, waveR: 0,
-  tilt: 0, nod: 0, turn: 0, earSpread: 0, earDroop: 0, earSway: 4, hopLoop: 0, scale: 1 };
+  tilt: 0, nod: 0, turn: 0, earSpread: 0, earDroop: 0, earSway: 4, hopLoop: 0, scale: 1, lids: 0 };
 const EMOTIONS = {
   neutral: {},
-  happy: { bobAmp: 0.014, bobHz: 0.9, aL: 22, aR: 22, armSwing: 8, armHz: 0.9, tilt: 6, earSpread: 6, earSway: 8 },
-  excited: { aL: 90, aR: 90, armSwing: 14, armHz: 1.67, hopLoop: 0.6, earSpread: 10, earSway: 10 },
+  happy: { bobAmp: 0.014, bobHz: 0.9, aL: 22, aR: 22, armSwing: 8, armHz: 0.9, tilt: 6, earSpread: 6, earSway: 8, lids: 0.15 },
+  excited: { aL: 90, aR: 90, armSwing: 14, armHz: 1.67, hopLoop: 0.6, earSpread: 10, earSway: 10, mouth: 'A' },
   hello: { aL: 88, waveL: 18, tilt: 5, earSway: 8, bobHz: 0.8 },
   listening: { tilt: 11, nod: 5, earDroop: -14, earSpread: -4, armSwing: 2, bobAmp: 0.003 },
-  thinking: { tilt: -9, turn: -14, nod: -4, earSpread: 4, armSwing: 1, bobHz: 0.3 },
-  surprised: { aL: 40, aR: 40, earSpread: -6, earDroop: -8, scale: 1.03, nod: -6, bobAmp: 0.002 },
-  proud: { aL: 28, aR: 28, nod: -9, scale: 1.04, earSpread: 4 },
-  sleepy: { nod: 20, tilt: 9, earDroop: 38, earSpread: 16, earSway: 2, aL: -4, aR: -4, armSwing: 1, bobHz: 0.25, breath: 0.02 },
-  oh: { tilt: 9, nod: 6, earDroop: 14, aL: 8, aR: 32, armSwing: 2 },
+  thinking: { tilt: -9, turn: -14, nod: -4, earSpread: 4, armSwing: 1, bobHz: 0.3, lids: 0.2 },
+  surprised: { aL: 40, aR: 40, earSpread: -6, earDroop: -8, scale: 1.03, nod: -6, bobAmp: 0.002, mouth: 'O' },
+  proud: { aL: 28, aR: 28, nod: -9, scale: 1.04, earSpread: 4, lids: 0.25 },
+  sleepy: { nod: 20, tilt: 9, earDroop: 38, earSpread: 16, earSway: 2, aL: -4, aR: -4, armSwing: 1, bobHz: 0.25, breath: 0.02, lids: 0.88 },
+  oh: { tilt: 9, nod: 6, earDroop: 14, aL: 8, aR: 32, armSwing: 2, mouth: 'U' },
 };
 
 // ---------- scene ----------
@@ -90,51 +104,82 @@ const sun = new THREE.DirectionalLight(0xffffff, 0.6); sun.position.set(1, 2, 2)
 const shadow = new THREE.Mesh(new THREE.CircleGeometry(0.28, 48), new THREE.MeshBasicMaterial({ color: 0x5a3a1a, transparent: true, opacity: 0.18 }));
 shadow.rotation.x = -Math.PI / 2; shadow.scale.set(1, 0.45, 1); scene.add(shadow);
 
+const PARTS = ['body', 'head', 'earL', 'earR', 'armL', 'armR', 'lidL', 'lidR', 'mouth', 'tongue'];
 const rig = {};
+const baseColour = new Map();
 const p = { ...BASE };
-let target = { ...BASE };
-let emotion = 'neutral';
+let target = { ...BASE, mouth: null };
 const anims = [];
+const mouth = { o: 0, w: 0.5, r: 0.2 };
+let speech = null;
+let blinkAt = 2, blinkT = -1;
 const status = document.getElementById('status');
 
-new GLTFLoader().load('../art/surya/3d/model/surya_rig.glb', (gltf) => {
+const file = new URLSearchParams(location.search).get('file') || '../art/surya/3d/model/surya3d.glb';
+new GLTFLoader().load(file, (gltf) => {
   scene.add(gltf.scene);
-  for (const name of ['body', 'head', 'earL', 'earR', 'armL', 'armR']) {
+  for (const name of PARTS) {
     rig[name] = gltf.scene.getObjectByName(name);
-    if (!rig[name]) { status.textContent = `Part "${name}" missing in the model`; return; }
+    if (!rig[name]) { status.textContent = `Part "${name}" missing in ${file}`; return; }
   }
+  let tris = 0;
   gltf.scene.traverse((o) => {
-    if (o.isMesh) {
-      if (!o.geometry.attributes.normal) o.geometry.computeVertexNormals();
-      o.material = new THREE.MeshStandardMaterial({ map: o.material.map, roughness: 1, metalness: 0, side: THREE.DoubleSide });
-    }
+    if (!o.isMesh) return;
+    if (!o.geometry.attributes.normal) o.geometry.computeVertexNormals();
+    const old = o.material;
+    o.material = new THREE.MeshStandardMaterial({ map: old.map || null, color: old.map ? 0xffffff : old.color, roughness: 1, metalness: 0, side: THREE.DoubleSide });
+    baseColour.set(o, o.material.color.getHex());
+    tris += o.geometry.index ? o.geometry.index.count / 3 : o.geometry.attributes.position.count / 3;
   });
   rig.root = gltf.scene;
-  status.textContent = 'Ready: neutral';
+  status.textContent = `Ready: ${Math.round(tris).toLocaleString()} triangles, ${PARTS.length} moving parts`;
 }, undefined, (e) => { status.textContent = 'Could not load the model'; console.error(e); });
 
 // ---------- controls ----------
 function setEmotion(name) {
   if (!EMOTIONS[name]) throw new Error(`Unknown emotion ${name}`);
-  emotion = name;
-  target = { ...BASE, ...EMOTIONS[name] };
+  target = { ...BASE, mouth: null, ...EMOTIONS[name] };
   document.querySelectorAll('#emotions button').forEach((b) => b.classList.toggle('on', b.dataset.e === name));
   status.textContent = `Emotion: ${name}`;
 }
 function react(kind) {
-  const dur = { hop: 0.6, nod: 0.7, giggle: 0.6, wave: 1.8, cheer: 1.4 }[kind];
+  const dur = { hop: 0.6, nod: 0.7, giggle: 0.6, wave: 1.8, cheer: 1.4, blink: 0.16 }[kind];
   if (!dur) throw new Error(`Unknown reaction ${kind}`);
+  if (kind === 'blink') { blinkT = 0; return; }
   anims.push({ kind, t0: performance.now() / 1000, dur });
+}
+const capEl = document.getElementById('caption');
+function say(text, { audio = null, durMs = null } = {}) {
+  const segs = schedule(text);
+  const natural = segs.reduce((s, x) => s + x.dur, 0) || 1;
+  return new Promise((resolve) => {
+    const begin = (total) => {
+      let t = 0; const k = total / natural;
+      const timeline = segs.map((s) => { const o = { ...s, at: t, dur: s.dur * k }; t += o.dur; return o; });
+      speech = { timeline, start: performance.now(), total, resolve, audio };
+      capEl.textContent = text; capEl.classList.add('show');
+    };
+    if (audio) {
+      const go = () => { begin(durMs || audio.duration * 1000 || natural); audio.currentTime = 0; audio.play(); };
+      if (audio.readyState >= 1) go(); else audio.addEventListener('loadedmetadata', go, { once: true });
+      audio.addEventListener('ended', endSpeech, { once: true });
+    } else begin(durMs || natural);
+  });
+}
+function endSpeech() {
+  if (!speech) return;
+  const r = speech.resolve; speech = null; capEl.classList.remove('show'); r();
 }
 function handle(msg) {
   if (!msg || typeof msg !== 'object') return;
   const b = msg.body || msg;
   if (msg.emotion) setEmotion(msg.emotion);
   if (msg.react) react(msg.react);
-  if (msg.t === 'cue' && b.face) setEmotion(b.face);
+  if (msg.say) say(typeof msg.say === 'string' ? msg.say : msg.say.text);
+  if (msg.t === 'cue') { if (b.face) setEmotion(b.face); if (b.caption && b.caption.text) say(b.caption.text, { durMs: b.durMs }); }
   if (msg.t === 'react' && b.kind) react(b.kind);
 }
-window.chikuu3d = { setEmotion, react, handle, rig, get params() { return { ...p }; } };
+window.chikuu3d = { setEmotion, react, say, handle, rig, get params() { return { ...p, mouth: { ...mouth } }; } };
 addEventListener('message', (e) => { try { handle(typeof e.data === 'string' ? JSON.parse(e.data) : e.data); } catch (err) { console.warn(err); } });
 
 const emoBox = document.getElementById('emotions');
@@ -142,20 +187,36 @@ for (const e of Object.keys(EMOTIONS)) {
   const b = document.createElement('button'); b.textContent = e; b.dataset.e = e; b.onclick = () => setEmotion(e); emoBox.appendChild(b);
 }
 const reBox = document.getElementById('reactions');
-for (const r of ['hop', 'nod', 'giggle', 'wave', 'cheer']) {
+for (const r of ['hop', 'nod', 'giggle', 'wave', 'cheer', 'blink']) {
   const b = document.createElement('button'); b.textContent = r; b.onclick = () => react(r); reBox.appendChild(b);
 }
 setEmotion('neutral');
+const lineEl = document.getElementById('line');
+document.getElementById('speak').onclick = () => say(lineEl.value.trim() || 'ఏనుగు');
+const fileEl = document.getElementById('audioFile');
+document.getElementById('pickAudio').onclick = () => fileEl.click();
+fileEl.onchange = () => { const f = fileEl.files[0]; if (f) say(lineEl.value.trim() || 'ఏనుగు', { audio: new Audio(URL.createObjectURL(f)) }); };
+let demoTimer = null;
+document.getElementById('demo').onclick = (ev) => {
+  if (demoTimer) { clearInterval(demoTimer); demoTimer = null; ev.target.classList.remove('on'); return; }
+  const seq = [{ emotion: 'hello' }, { say: 'నమస్తే! నేను సూర్య.' }, { emotion: 'listening' }, { emotion: 'thinking' },
+    { emotion: 'surprised' }, { emotion: 'excited' }, { emotion: 'happy' }, { say: 'ఏనుగు! చాలా బాగుంది!' },
+    { emotion: 'oh' }, { emotion: 'proud' }, { emotion: 'sleepy' }, { emotion: 'neutral' }];
+  let i = 0; const step = () => handle(seq[i++ % seq.length]);
+  step(); demoTimer = setInterval(step, 2600); ev.target.classList.add('on');
+};
 let turning = false;
 document.getElementById('spin').onclick = (e) => { turning = !turning; controls.autoRotate = turning; e.target.classList.toggle('on', turning); };
 document.getElementById('front').onclick = () => { camera.position.set(0, 0.55, 2.5); controls.target.set(0, 0.5, 0); };
 document.getElementById('parts').onclick = (e) => {
   e.target.classList.toggle('on');
   const on = e.target.classList.contains('on');
-  const tint = { head: 0x8fd3ff, earL: 0xff9fd0, earR: 0xff9fd0, armL: 0x9fffa8, armR: 0x9fffa8, body: 0xffffff };
+  const tint = { head: 0x8fd3ff, earL: 0xff9fd0, earR: 0xff9fd0, armL: 0x9fffa8, armR: 0x9fffa8, lidL: 0xfff36b, lidR: 0xfff36b, mouth: 0xff6b6b };
   for (const [name, node] of Object.entries(rig)) {
-    if (name === 'root' || !node) continue;
-    node.children.concat([node]).forEach((o) => { if (o.isMesh) o.material.color.setHex(on ? tint[name] : 0xffffff); });
+    if (!node || name === 'root') continue;
+    node.children.concat([node]).forEach((o) => {
+      if (o.isMesh) o.material.color.setHex(on && tint[name] ? tint[name] : baseColour.get(o));
+    });
   }
 };
 addEventListener('resize', () => {
@@ -182,7 +243,33 @@ renderer.setAnimationLoop(() => {
     else if (a.kind === 'wave') { tgt.aL = 88; tgt.waveL = 18; }
   }
   for (const k of Object.keys(BASE)) p[k] += (tgt[k] - p[k]) * (1 - Math.exp(-7 * dt));
-  if (!rig.body) { controls.update(); renderer.render(scene, camera); return; }
+
+  // blink every 2–6 s
+  if (blinkT < 0 && now > blinkAt) blinkT = 0;
+  let blink = 0;
+  if (blinkT >= 0) {
+    blinkT += dt; const u = blinkT / 0.16;
+    blink = u < 0.5 ? u * 2 : Math.max(0, 2 - u * 2);
+    if (u >= 1) { blinkT = -1; blinkAt = now + 2 + Math.random() * 4; }
+  }
+
+  // mouth: speech timeline, else the emotion's resting shape, else closed (the painted smile shows)
+  let shape = tgt.mouth ? SHAPES[tgt.mouth] : null, amp = 1;
+  if (speech) {
+    const t = performance.now() - speech.start;
+    if (!speech.audio && t > speech.total + 120) endSpeech();
+    else if (speech) {
+      const seg = speech.timeline.find((s) => t >= s.at && t < s.at + s.dur);
+      shape = SHAPES[seg ? seg.v : 'rest']; amp = seg && seg.amp ? seg.amp : 1;
+    }
+  }
+  const mt = shape || { o: 0, w: mouth.w, r: mouth.r };
+  const mk = speech ? 26 : 12;
+  mouth.o += (mt.o * amp - mouth.o) * (1 - Math.exp(-mk * dt));
+  mouth.w += (mt.w - mouth.w) * (1 - Math.exp(-mk * dt));
+  mouth.r += (mt.r - mouth.r) * (1 - Math.exp(-mk * dt));
+
+  if (!rig.root) { controls.update(); renderer.render(scene, camera); return; }
 
   const bob = Math.sin(now * 2 * Math.PI * p.bobHz) * p.bobAmp;
   if (p.hopLoop > 0.05) { const u = (now % 0.6) / 0.6; lift += Math.abs(Math.sin(u * Math.PI)) * 0.04 * p.hopLoop / 0.6; }
@@ -199,6 +286,10 @@ renderer.setAnimationLoop(() => {
   const sway = p.earSway * Math.sin(now * 2 * Math.PI * 0.55);
   rig.earL.rotation.set(-p.earDroop * D, 0, -(p.earSpread + sway) * D);
   rig.earR.rotation.set(-p.earDroop * D, 0, (p.earSpread + sway) * D);
+  const lid = Math.max(0.001, Math.min(1, Math.max(p.lids, blink)));
+  rig.lidL.scale.y = lid; rig.lidR.scale.y = lid;
+  const open = mouth.o > 0.03 ? mouth.o : 0.001;
+  rig.mouth.scale.set((0.55 + 0.6 * mouth.w) * (1 - 0.35 * mouth.r), open, 1);
 
   controls.update();
   renderer.render(scene, camera);

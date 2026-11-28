@@ -90,10 +90,13 @@ class Painter:
             np.maximum.at(best, key, depth)
             self.buffers[az] = best
 
-    def paint(self, P, N, sharpness=4):
+    def paint(self, P, N, sharpness=4, only=None):
+        """only: optional set of view names allowed to paint these points (e.g. arms: front/back only)."""
         acc = np.zeros((len(P), 3))
         wsum = np.zeros(len(P))
         for k, az, mirrored in self.cams:
+            if only is not None and k not in only:
+                continue
             v = self.views[k]
             d = cam_dir(az)
             Xs = -P[:, 0] if mirrored else P[:, 0]
@@ -119,6 +122,23 @@ class Painter:
 
 
 def carve(views, front_h, step, tolerance, carve_list):
+    inside, xs, ys, zs = carve_volume(views, front_h, step, tolerance, carve_list)
+    return volume_to_mesh(inside, xs, ys, zs, step)
+
+
+def volume_to_mesh(inside, xs, ys, zs, step, sigma=1.0):
+    vol = ndimage.gaussian_filter(inside.astype(np.float32), sigma=sigma)
+    verts, faces, _, _ = measure.marching_cubes(vol, level=0.5, spacing=(step, step, step))
+    verts += np.array([xs[0], ys[0], zs[0]])
+    mesh = trimesh.Trimesh(verts, faces[:, ::-1], process=True)
+    mesh = max(mesh.split(only_watertight=False), key=lambda p: len(p.faces))
+    mesh.fix_normals()
+    if (((mesh.vertices - mesh.vertices.mean(0)) * mesh.vertex_normals).sum(1)).mean() < 0:
+        mesh.invert()
+    return mesh
+
+
+def carve_volume(views, front_h, step, tolerance, carve_list):
     front = views["front"]
     cols = np.nonzero(front["mask"].any(0))[0]
     half_w = max(front["centre"] - cols.min(), cols.max() - front["centre"]) + 10
@@ -138,18 +158,10 @@ def carve(views, front_h, step, tolerance, carve_list):
         hit[ok] = m[vi[ok], ui[ok]]
         inside &= hit
         print(f"  carved with {k:14s}: {inside.mean() * 100:.1f}% of block left")
-    vol = ndimage.gaussian_filter(inside.astype(np.float32), sigma=1.0)
-    verts, faces, _, _ = measure.marching_cubes(vol, level=0.5, spacing=(step, step, step))
-    verts += np.array([xs[0], ys[0], zs[0]])
-    mesh = trimesh.Trimesh(verts, faces[:, ::-1], process=True)
-    mesh = max(mesh.split(only_watertight=False), key=lambda p: len(p.faces))
-    mesh.fix_normals()
-    if (((mesh.vertices - mesh.vertices.mean(0)) * mesh.vertex_normals).sum(1)).mean() < 0:
-        mesh.invert()
-    return mesh
+    return inside, xs, ys, zs
 
 
-def bake_texture(mesh, painter, size):
+def bake_texture(mesh, painter, size, **paint_kw):
     """Unwrap the light mesh and paint each texel from the views."""
     import xatlas
     vmap, idx, uvs = xatlas.parametrize(mesh.vertices, mesh.faces)
@@ -182,7 +194,7 @@ def bake_texture(mesh, painter, size):
     N = np.concatenate(tex_nrm)
     N /= np.linalg.norm(N, axis=1, keepdims=True) + 1e-9
     px = np.concatenate(tex_px)
-    colours, seen = painter.paint(P, N)
+    colours, seen = painter.paint(P, N, **paint_kw)
     img = np.zeros((size, size, 3), np.float32)
     filled = np.zeros((size, size), bool)
     img[px[:, 1], px[:, 0]] = colours
@@ -196,7 +208,7 @@ def bake_texture(mesh, painter, size):
     tex = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8))
     out = trimesh.Trimesh(V, idx, process=False)
     out.visual = trimesh.visual.TextureVisuals(
-        uv=np.column_stack([uv_out[:, 0], 1 - uv_out[:, 1]]) if False else uv_out,
+        uv=uv_out,
         material=trimesh.visual.material.PBRMaterial(baseColorTexture=tex, metallicFactor=0.0, roughnessFactor=1.0))
     return out, tex
 

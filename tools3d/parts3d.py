@@ -40,7 +40,7 @@ def classify(c):
     ear = (Y > 770) | ((Y > 705) & (np.abs(X) > 58))
     part[ear & (X >= 0)] = "earL"
     part[ear & (X < 0)] = "earR"
-    arm = (np.abs(X) > 150) & (Y > 200) & (Y < 440)
+    arm = (np.abs(X) > 168) & (Y > 200) & (Y < 440)   # cut a little outside the shoulder joint (150) so the joint stays round
     part[arm & (X > 0)] = "armL"
     part[arm & (X < 0)] = "armR"
     return part
