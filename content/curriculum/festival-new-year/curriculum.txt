@@ -1,0 +1,151 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-new-year
+TITLE-EN: New Year, a fresh start
+TITLE-TE: కొత్త సంవత్సరం, కొత్త మొదలు
+TITLE-HI: नया साल, एक नई शुरुआत
+AGES: 3-8
+AREA: festivals
+MONTHS: dec jan
+DAY: fri
+TRADITION: all
+REGION: all
+GOAL: The child can say that the new year starts on 1 January, that we wish Happy New Year, that we put up a new calendar, and can make one small promise for the year, like "I will drink water".
+ACTIVITIES: name-it which-one true-or-silly talk-time
+TEACHER NOTES:
+  - When: the calendar new year begins on 1 January. The night of 31 December is the last night of the old year, and many families stay up until 12 o'clock to wish each other.
+  - People put up a new calendar, wish "Happy New Year", share sweets and send cards. Some families visit a temple, church or mosque, or go to the beach or park.
+  - A resolution is a small promise to ourselves for the year. For this age keep it tiny and kind: drink water, help at home, read a book, share a toy.
+  - India has many new years with their own folders: Ugadi, Gudi Padwa, Baisakhi, Puthandu, Vishu and Bihu. Say that the 1 January new year is one of many, never "the real one".
+  - Never ask a child what they could not keep up. Any small promise is a good promise.
+  - Ages 3-4: Lesson 01 items and the talk-time. Ages 5-8: everything.
+
+== LESSON 00: The new year is coming ==
+SAY intro
+  en: A new year is coming! One year ends and a new one begins. Let's learn about it!
+  te: కొత్త సంవత్సరం వస్తోంది! ఒక ఏడాది ముగిసి కొత్తది మొదలవుతుంది. దాని గురించి తెలుసుకుందాం!
+  hi: नया साल आने वाला है! एक साल पूरा होता है और नया शुरू होता है। चलो, इसके बारे में जानें!
+KIND cheer
+  en: Wonderful! You said it so well!
+  te: అద్భుతం! చాలా బాగా చెప్పావు!
+  hi: वाह! तुमने बहुत अच्छा बताया!
+KIND retry
+  en: Good try! Let's look at the picture again together.
+  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+
+== LESSON 01: What is the new year? ==
+SAY l1-when
+  en: The new year starts on 1 January. The night before, 31 December, is the last night of the old year.
+  te: కొత్త సంవత్సరం జనవరి 1న మొదలవుతుంది. ముందు రాత్రి, డిసెంబర్ 31, పాత ఏడాది చివరి రాత్రి.
+  hi: नया साल 1 जनवरी को शुरू होता है। उससे पहले की रात, 31 दिसंबर, पुराने साल की आखिरी रात है।
+SAY l1-clock
+  en: At 12 o'clock at night, the old year ends. Then everyone says Happy New Year!
+  te: రాత్రి 12 గంటలకు పాత ఏడాది ముగుస్తుంది. అప్పుడు అందరూ హ్యాపీ న్యూ ఇయర్ అంటారు!
+  hi: रात 12 बजे पुराना साल खत्म होता है। फिर सब कहते हैं, नए साल की शुभकामनाएँ!
+SAY l1-calendar
+  en: We put up a new calendar. It has twelve months, from January to December.
+  te: కొత్త క్యాలెండర్ పెడతాం. దానిలో జనవరి నుంచి డిసెంబర్ వరకు పన్నెండు నెలలు ఉంటాయి.
+  hi: हम नया कैलेंडर लगाते हैं। उसमें जनवरी से दिसंबर तक बारह महीने होते हैं।
+SAY l1-many
+  en: India has many new years too: Ugadi, Gudi Padwa, Baisakhi, Puthandu, Vishu and Bihu. Each has its own day.
+  te: మన దేశంలో ఇంకా ఎన్నో కొత్త సంవత్సరాలు ఉన్నాయి: ఉగాది, గుడి పడ్వా, బైసాఖి, పుత్తాండు, విషు, బిహు. వాటికి వేరే రోజులు.
+  hi: भारत में और भी कई नए साल हैं: उगादी, गुड़ी पड़वा, बैसाखी, पुथांडु, विशु और बिहू। सबके अपने दिन हैं।
+ITEM calendar-year
+  image: calendar-year
+  en: This is a calendar. It shows all twelve months of the year.
+  te: ఇది క్యాలెండర్. దీనిలో ఏడాది పన్నెండు నెలలు ఉన్నాయి.
+  hi: यह कैलेंडर है। इसमें साल के बारह महीने हैं।
+  accept-en: calendar, new calendar, year, months, year calendar
+  accept-te: క్యాలెండర్, కొత్త క్యాలెండర్, సంవత్సరం, నెలలు, calendar
+  accept-hi: कैलेंडर, नया कैलेंडर, साल, महीने, calendar
+ITEM clock-12-00
+  image: clock-12-00
+  en: This clock shows 12 o'clock. At 12 at night, the new year begins!
+  te: ఈ గడియారం 12 గంటలు చూపిస్తోంది. రాత్రి 12కి కొత్త ఏడాది మొదలవుతుంది!
+  hi: यह घड़ी 12 बजे दिखा रही है। रात 12 बजे नया साल शुरू होता है!
+  accept-en: clock, twelve, 12 o'clock, midnight, 12
+  accept-te: గడియారం, పన్నెండు, 12 గంటలు, అర్ధరాత్రి, clock
+  accept-hi: घड़ी, बारह, 12 बजे, आधी रात, clock
+ITEM new-year-card
+  image: new-year-card
+  en: This is a New Year card. We give cards to say Happy New Year.
+  te: ఇది న్యూ ఇయర్ కార్డు. హ్యాపీ న్యూ ఇయర్ చెప్పడానికి కార్డులు ఇస్తాం.
+  hi: यह नए साल का कार्ड है। नए साल की शुभकामनाएँ देने के लिए हम कार्ड देते हैं।
+  accept-en: card, new year card, greeting card, happy new year
+  accept-te: కార్డు, న్యూ ఇయర్ కార్డు, గ్రీటింగ్ కార్డు, card
+  accept-hi: कार्ड, नए साल का कार्ड, ग्रीटिंग कार्ड, card
+ITEM water
+  image: water
+  en: A glass of water. "I will drink water" is a good small promise.
+  te: ఒక గ్లాసు నీళ్ళు. "నేను నీళ్ళు తాగుతాను" ఒక మంచి చిన్న ప్రమాణం.
+  hi: एक गिलास पानी। "रोज़ पानी पीना" एक अच्छा छोटा वादा है।
+  accept-en: water, glass of water, drink, glass
+  accept-te: నీళ్ళు, నీరు, గ్లాసు, water
+  accept-hi: पानी, गिलास, पीना, water
+ITEM helping-elder
+  image: helping-elder
+  en: A child helps grandfather carry a bag. "I will help at home" is a kind promise.
+  te: తాతయ్యకి సంచి మోయడంలో సాయం. "ఇంట్లో సాయం చేస్తాను" ఒక మంచి ప్రమాణం.
+  hi: दादाजी का थैला उठाने में मदद। "घर में मदद करना" एक प्यारा वादा है।
+  accept-en: helping, help, grandfather, carrying a bag, bag
+  accept-te: సాయం, తాతయ్య, సంచి, మోయడం, help
+  accept-hi: मदद, दादाजी, थैला, उठाना, help
+ASK l1-name [name-it]
+  image: calendar-year
+  en: What is this? It has twelve months.
+  te: ఇది ఏమిటి? దీనిలో పన్నెండు నెలలు ఉన్నాయి.
+  hi: यह क्या है? इसमें बारह महीने हैं।
+  answer: calendar-year
+ASK l1-which [which-one]
+  en: Which one shows 12 o'clock, when the new year begins? Show me!
+  te: కొత్త ఏడాది మొదలయ్యే 12 గంటలు చూపించే బొమ్మ ఏది? చూపించు!
+  hi: नया साल शुरू होने वाले 12 बजे किस तस्वीर में हैं? दिखाओ!
+  answer: clock-12-00
+  options: calendar-year, clock-12-00, new-year-card
+
+== LESSON 02: What we do ==
+SAY l2-wish
+  en: We hug and say Happy New Year! We share sweets and wish everyone.
+  te: హత్తుకుని హ్యాపీ న్యూ ఇయర్ అంటాం! తీపి పంచుకుని అందరికీ శుభాకాంక్షలు చెబుతాం.
+  hi: हम गले मिलते हैं और कहते हैं, नए साल की शुभकामनाएँ! मिठाई बाँटते हैं और सबको शुभकामनाएँ देते हैं।
+SAY l2-calendar
+  en: We take down the old calendar and put up a new one.
+  te: పాత క్యాలెండర్ తీసి కొత్త క్యాలెండర్ పెడతాం.
+  hi: हम पुराना कैलेंडर उतारते हैं और नया कैलेंडर लगाते हैं।
+SAY l2-promise
+  en: Many people make a small promise for the year. It is small and kind.
+  te: చాలా మంది ఏడాదికి ఒక చిన్న ప్రమాణం చేస్తారు. అది చిన్నదీ, మంచిదీ అయి ఉంటుంది.
+  hi: बहुत-से लोग साल के लिए एक छोटा वादा करते हैं। वह छोटा और प्यारा होता है।
+SAY l2-ideas
+  en: A promise can be: I will drink water. I will help at home. I will read a book.
+  te: ప్రమాణం ఇలా ఉండవచ్చు: నేను నీళ్ళు తాగుతాను. ఇంట్లో సాయం చేస్తాను. ఒక పుస్తకం చదువుతాను.
+  hi: वादा ऐसा हो सकता है: रोज़ पानी पीना, घर में मदद करना, एक किताब पढ़ना।
+ASK l2-talk [talk-time]
+  en: What small promise will you make this year? Tell me!
+  te: ఈ ఏడాది నువ్వు ఏ చిన్న ప్రమాణం చేస్తావు? చెప్పు!
+  hi: इस साल का तुम्हारा छोटा वादा क्या है? बताओ!
+  ideas: I will drink water; I will help at home; I will read a book; I will share my toys; I will brush my teeth; any small kind promise is a good answer
+ASK l2-tos [true-or-silly]
+  en: We put up a new calendar for the new year. True, or silly?
+  te: కొత్త ఏడాదికి కొత్త క్యాలెండర్ పెడతాం. నిజమా, లేక సిల్లీనా?
+  hi: नए साल पर हम नया कैलेंडर लगाते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== REVIEW: New Year ==
+ASK r-name [name-it]
+  image: new-year-card
+  en: What is this? We give it to say Happy New Year.
+  te: ఇది ఏమిటి? హ్యాపీ న్యూ ఇయర్ చెప్పడానికి దీన్ని ఇస్తాం.
+  hi: यह क्या है? नए साल की शुभकामनाएँ देने के लिए हम इसे देते हैं।
+  answer: new-year-card
+ASK r-which [which-one]
+  en: Which one shows a small promise, helping at home? Show me!
+  te: ఇంట్లో సాయం చేసే చిన్న ప్రమాణం చూపించే బొమ్మ ఏది? చూపించు!
+  hi: घर में मदद करने वाला छोटा वादा किस तस्वीर में है? दिखाओ!
+  answer: helping-elder
+  options: water, helping-elder, clock-12-00
+ASK r-tos [true-or-silly]
+  en: The new year begins at 12 o'clock in the afternoon. True, or silly?
+  te: కొత్త ఏడాది మధ్యాహ్నం 12 గంటలకు మొదలవుతుంది. నిజమా, లేక సిల్లీనా?
+  hi: नया साल दोपहर 12 बजे शुरू होता है। सच है या सिल्ली बात?
+  answer: silly

@@ -1,0 +1,31 @@
+# Assets for festival-new-year. Format: ../README.txt
+
+IMAGE calendar-year
+  kind: card
+  graphic: yes
+  real: no
+  shows: a year calendar with twelve month tiles in three rows of four, drawn in the Chikuu style, plain light background
+
+IMAGE clock-12-00
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the short hour hand points to 12, the long minute hand points to 12; it shows 12 o'clock; drawn in the Chikuu style, plain light background
+
+IMAGE new-year-card
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bright New Year greeting card standing open, with a big number and a few simple stars and ribbons, no words, plain light background
+
+IMAGE water
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a glass of clear water
+
+IMAGE helping-elder
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child, about 6, helping an elderly grandfather carry a cloth bag of vegetables up a few steps, the grandfather smiling, plain light background
