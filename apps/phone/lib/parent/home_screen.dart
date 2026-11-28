@@ -82,9 +82,9 @@ class _HomeScreenState extends State<HomeScreen> {
             decoration: cardBox(radius: 24),
             child: Row(children: [
               Container(
-                width: 96,
-                height: 96,
-                padding: const EdgeInsets.all(8),
+                width: 76,
+                height: 76,
+                padding: const EdgeInsets.all(6),
                 decoration: BoxDecoration(
                   color: C.biscuit,
                   borderRadius: BorderRadius.circular(20),
@@ -98,10 +98,14 @@ class _HomeScreenState extends State<HomeScreen> {
                   Row(children: [
                     const Icon(Icons.circle, size: 9, color: C.green),
                     const SizedBox(width: 6),
-                    Flexible(child: Text('Surya is ready to play', style: labelStyle(color: C.green))),
+                    // one line each, shrunk to fit on narrow (zoomed) screens like the design
+                    Flexible(
+                        child: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            child: Text('SURYA IS READY TO PLAY', style: labelStyle(color: C.green)))),
                   ]),
                   const SizedBox(height: 4),
-                  Text('Good evening!', style: headStyle(size: 28)),
+                  FittedBox(fit: BoxFit.scaleDown, child: Text('Good evening!', style: headStyle(size: 26))),
                   const SizedBox(height: 2),
                   Text(nick.isEmpty ? 'Pick a language and start the story.' : '$nick\'s story is waiting.',
                       style: bodyStyle(size: 15, color: C.pMute)),
