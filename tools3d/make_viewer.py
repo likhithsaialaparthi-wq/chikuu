@@ -7,7 +7,11 @@ import re
 import struct
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-glb = (ROOT / "art/surya/3d/model/surya_prim.glb").read_bytes()
+# the picture-textured model (tools3d/blender/bake_views.py) when it is there and newer than the plain build
+PRIM, BAKED = ROOT / "art/surya/3d/model/surya_prim.glb", ROOT / "art/surya/3d/model/surya_baked.glb"
+SRC = BAKED if BAKED.exists() and (not PRIM.exists() or BAKED.stat().st_mtime >= PRIM.stat().st_mtime) else PRIM
+print("model:", SRC.name)
+glb = SRC.read_bytes()
 b64 = base64.b64encode(glb).decode()
 # triangle count for the note, from the GLB's JSON chunk
 gltf = json.loads(glb[20:20 + struct.unpack("<I", glb[12:16])[0]])
@@ -75,6 +79,7 @@ const D = Math.PI / 180;
 // furScale=1.35 (multiply every fur length)
 const OPT = new URLSearchParams(location.hash.slice(1) + '&' + location.search.slice(1));
 const CMP = OPT.has('compare'), FUR_SCALE = Number(OPT.get('furScale')) || 1;
+const VIEW = OPT.get('view');   // view=90: still picture from that angle (degrees), for seam checks
 const LIGHT = { env: 0.55, hemi: 0.7, key: 0.7 };   // light levels; tuned with tools3d/compare_front.py (light=env,hemi,key overrides)
 if (OPT.get('light')) OPT.get('light').split(',').map(Number).forEach((v, i) => { LIGHT[['env', 'hemi', 'key'][i]] = v; });
 if (CMP) {
@@ -130,10 +135,15 @@ const bytes = Uint8Array.from(atob(B64), (c) => c.charCodeAt(0));
 new GLTFLoader().parse(bytes.buffer, '', (gltf) => {
   scene.add(gltf.scene); rig.root = gltf.scene;
   for (const n of ['body','head','earL','earR','armL','armR','legL','legR','tail','lidL','lidR','mouth']) rig[n] = gltf.scene.getObjectByName(n);
-  gltf.scene.traverse((o) => { if (o.isMesh) o.material.envMapIntensity = LIGHT.env; });
-  fur = addFur(gltf.scene, THREE, { furScale: FUR_SCALE, strandsPerUnit: Number(OPT.get('spu')) || undefined, alphaToCoverage: OPT.get('a2c') === '1' }); showFur();
+  let baked = false;   // unlit parts carry the picture's fur in their texture (bake_views.py); the rest is untouched
+  gltf.scene.traverse((o) => { if (o.isMesh) { o.material.envMapIntensity = LIGHT.env; if (o.material.isMeshBasicMaterial) { baked = true; if (o.material.map) o.material.map.anisotropy = 8; } } });
+  // baked: fur all over, 1.4x longer, every shell the picture's colour (no dark roots, no tuft mottling), thinned
+  // a little where it faces the camera so the picture's own strands show through
+  const halo = OPT.has('halo') ? Number(OPT.get('halo')) : 0.5;
+  fur = addFur(gltf.scene, THREE, { furScale: FUR_SCALE, strandsPerUnit: Number(OPT.get('spu')) || undefined, baked: { furScale: FUR_SCALE * 1.4, halo, root: 1, tip: 0, shade: 0 } }); showFur();
   status.textContent = 'Drag to turn';
   if (CMP) frameCompare();
+  if (CMP && VIEW) { const a = Number(VIEW) * D, d = camera.position.z, cy = camera.position.y; camera.position.set(-Math.sin(a) * d, cy, Math.cos(a) * d); camera.lookAt(0, cy, 0); }
 }, (e) => { status.textContent = 'Could not load the model'; console.error(e); });
 
 // moods: degrees for joints; lids 0 open .. 1 closed; mouth 0..1
