@@ -1,0 +1,130 @@
+# Assets for festival-ganesh-chaturthi. Format: ../README.txt
+
+IMAGE clay-ganesha
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small Ganesha idol of plain unpainted brown clay (matti Vinayakudu), sitting on a low wooden seat with a few flowers and green leaves around it, plain light background; no plaster or bright chemical paint (real photo: free-licence site, note the source)
+
+IMAGE modak
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a plate of white steamed modaks with pleated, pointed tops, one broken open to show the coconut and jaggery filling, plain light background
+
+IMAGE undrallu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel plate or banana leaf with small round white steamed rice-rava balls (undrallu), plain light background
+
+IMAGE kudumulu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a plate of Telugu kudumulu, soft white steamed rice-flour dumplings, a few round and a few half-moon shaped, plain light background
+
+IMAGE patri
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a neat heap of many kinds of fresh green leaves (patri) with a small bunch of green durva grass and a few flowers on a plate, plain light background (real photo: free-licence site, note the source)
+
+IMAGE ganesh-pandal
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a decorated street pandal with a colourful fabric roof, lights and flowers, a friendly Ganesha idol inside, families and children standing with folded hands; calm, not crowded (real photo: free-licence site, note the source)
+
+IMAGE ganesh-visarjan
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: two grown-ups gently placing a small clay Ganesha into a large tub or calm water at a ghat step, a child holding another grown-up's hand and waving from a safe place well back from the water, flowers floating; no crowds, no deep water near the child (real photo: free-licence site, note the source)
+
+IMAGE fest-ganesh-head-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: snowy Mount Kailasa with a simple stone home and a wooden door, kind Goddess Parvati in a green saree standing at the doorway, looking thoughtful, gentle bright storybook style
+
+IMAGE fest-ganesh-head-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Parvati kneeling and shaping a little boy from soft brown clay with her hands, the boy glowing softly as he comes to life and smiling up at her, gentle bright storybook style
+
+IMAGE fest-ganesh-head-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the little boy (human face, plump and cheerful) standing proudly at the wooden door with his chin up, Parvati waving from inside, gentle bright storybook style
+
+IMAGE fest-ganesh-head-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Lord Shiva with blue skin, matted hair and a crescent moon, arriving at the door looking puzzled, the little boy holding up one hand to say stop; no weapons drawn, gentle bright storybook style
+
+IMAGE fest-ganesh-head-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Parvati at the doorway with her hands to her face, sad, a soft swirl of clouds and light hiding the boy completely; nothing hurt or broken shown, gentle bright storybook style
+
+IMAGE fest-ganesh-head-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the boy now with a sweet small elephant head, opening his eyes and smiling, Shiva kneeling beside him looking sorry and kind, a gentle elephant in the background, gentle bright storybook style
+
+IMAGE fest-ganesh-head-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Shiva hugging little Ganesha while Parvati smiles, many friendly helpers (ganas) bowing happily around them; a small inset of a present-day family praying to a clay Ganesha, gentle bright storybook style
+
+IMAGE fest-ganesh-race-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: young Ganesha with his elephant head and a little mouse, and his brother Kartikeya beside a beautiful peacock, both smiling, on Mount Kailasa, gentle bright storybook style
+
+IMAGE fest-ganesh-race-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Shiva and Parvati sitting together and holding up one shining golden fruit, the two brothers looking at it eagerly, gentle bright storybook style
+
+IMAGE fest-ganesh-race-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Shiva pointing to a big round globe of the world, Parvati smiling, the two brothers listening, gentle bright storybook style
+
+IMAGE fest-ganesh-race-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Kartikeya riding his peacock high in the sky over mountains, rivers and a blue sea, speed lines behind them, gentle bright storybook style
+
+IMAGE fest-ganesh-race-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Ganesha with folded hands walking in a circle around Shiva and Parvati, his little mouse following, dotted path showing the circle, gentle bright storybook style
+
+IMAGE fest-ganesh-race-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Parvati placing the golden fruit in Ganesha's hands, Shiva smiling, small hearts and a tiny picture of the world above the parents, gentle bright storybook style
+
+IMAGE fest-ganesh-race-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Kartikeya landing on his peacock, smiling, and the whole family hugging together, the mouse and peacock side by side, gentle bright storybook style
+
+RECORD vatapi-ganapatim
+  what: Muthuswami Dikshitar's kriti "Vatapi Ganapatim Bhaje" (name only); one person sings it gently, as sung on Ganesh Chaturthi

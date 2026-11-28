@@ -1,0 +1,270 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-teachers-day
+TITLE-EN: Teachers' Day, a thank-you day for teachers
+TITLE-TE: ఉపాధ్యాయ దినోత్సవం, గురువులకి కృతజ్ఞతలు చెప్పే రోజు
+TITLE-HI: शिक्षक दिवस, शिक्षकों को धन्यवाद कहने का दिन
+AGES: 3-8
+AREA: festivals
+MONTHS: sep
+DAY: fri
+TRADITION: all
+REGION: all
+GOAL: The child can say that Teachers' Day is on 5 September, name Dr Sarvepalli Radhakrishnan as the great teacher whose birthday it is, tell how he asked for his birthday to be a day for all teachers, and think of ways to thank the people who teach them.
+ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Teachers' Day in India is on 5 September every year. The date does not move. (World Teachers' Day on 5 October is a different day.)
+  - Dr Sarvepalli Radhakrishnan was born on 5 September 1888 in Tiruttani (now in Tamil Nadu) in a Telugu-speaking family. He was a teacher of philosophy (at Madras, Mysore and Calcutta, and later at Oxford), then Vice-President (1952-1962) and the second President of India (1962-1967). Teachers' Day was first kept on 5 September 1962.
+  - A teacher is anyone who teaches us something good: school teachers, amma, nanna, grandparents, older brothers and sisters, friends. Make room for children who are not in school yet.
+  - Thank-you gifts: a handmade card, a flower, a drawing or a kind word is enough. Never suggest that a child must buy a gift.
+  - "Teacher for a day": in many schools older students teach a class for the day. Little children can play teacher at home with a toy or a sibling.
+  - The story is true history, kept simple. The carriage pulled by his students in Mysore (1921) is a well-known account; tell it as a story of how much his students loved him.
+  - Ages 3-4: Lesson 01 items, the talk-time and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Teachers' Day is coming ==
+SAY intro
+  en: A special thank-you day is coming! Teachers' Day is the day we say thank you to our teachers. Let's learn about it!
+  te: ఒక ప్రత్యేకమైన థాంక్యూ రోజు వస్తోంది! ఉపాధ్యాయ దినోత్సవం రోజు మన గురువులకి కృతజ్ఞతలు చెబుతాం. దాని గురించి తెలుసుకుందాం!
+  hi: धन्यवाद कहने का एक खास दिन आने वाला है! शिक्षक दिवस पर हम अपने शिक्षकों को धन्यवाद कहते हैं। चलो, इसके बारे में जानें!
+KIND cheer
+  en: Wonderful! You said it so well!
+  te: అద్భుతం! చాలా బాగా చెప్పావు!
+  hi: वाह! तुमने बहुत अच्छा बताया!
+KIND retry
+  en: Good try! Let's look at the picture again together.
+  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+
+== LESSON 01: What is Teachers' Day? ==
+SAY l1-what
+  en: Teachers' Day is a day to thank our teachers for all the nice things they teach us.
+  te: ఉపాధ్యాయ దినోత్సవం మనకి మంచి విషయాలు నేర్పించే గురువులకి కృతజ్ఞతలు చెప్పే రోజు.
+  hi: शिक्षक दिवस अपने शिक्षकों को उन सब अच्छी बातों के लिए धन्यवाद कहने का दिन है जो वे हमें सिखाते हैं।
+SAY l1-when
+  en: In India, Teachers' Day is on 5 September, every single year.
+  te: మన దేశంలో ఉపాధ్యాయ దినోత్సవం ప్రతి ఏడాది సెప్టెంబర్ 5న జరుపుకుంటాం.
+  hi: भारत में शिक्षक दिवस हर साल 5 सितंबर को मनाया जाता है।
+SAY l1-who
+  en: 5 September is the birthday of Dr Sarvepalli Radhakrishnan. He was a great teacher, and later he became the President of India.
+  te: సెప్టెంబర్ 5 డాక్టర్ సర్వేపల్లి రాధాకృష్ణన్ గారి పుట్టినరోజు. ఆయన గొప్ప ఉపాధ్యాయుడు, తర్వాత మన దేశానికి రాష్ట్రపతి అయ్యారు.
+  hi: 5 सितंबर डॉ. सर्वपल्ली राधाकृष्णन का जन्मदिन है। वे एक महान शिक्षक थे, और बाद में भारत के राष्ट्रपति बने।
+SAY l1-all
+  en: Everyone can celebrate Teachers' Day, in every school and every home, because everyone has someone who teaches them.
+  te: ప్రతి బడిలో, ప్రతి ఇంట్లో అందరూ ఉపాధ్యాయ దినోత్సవం చేసుకోవచ్చు, ఎందుకంటే అందరికీ నేర్పించే వాళ్ళు ఎవరో ఒకరు ఉంటారు.
+  hi: शिक्षक दिवस हर स्कूल और हर घर में सब मना सकते हैं, क्योंकि हर किसी को कोई न कोई सिखाने वाला होता है।
+ITEM teacher
+  image: teacher
+  en: This is a teacher. She teaches us letters, numbers, songs and how to be kind.
+  te: ఈవిడ టీచర్. అక్షరాలు, అంకెలు, పాటలు, మంచిగా ఉండటం నేర్పిస్తారు.
+  hi: ये शिक्षिका हैं। ये हमें अक्षर, गिनती, गीत और अच्छा बनना सिखाती हैं।
+  accept-en: teacher, ma'am, miss, madam, sir, guru, teacher ma'am
+  accept-te: టీచర్, ఉపాధ్యాయురాలు, ఉపాధ్యాయుడు, గురువు, మేడమ్, teacher
+  accept-hi: शिक्षिका, शिक्षक, टीचर, मैडम, अध्यापिका, गुरु, teacher
+ITEM thank-you-card
+  image: thank-you-card
+  en: This is a thank-you card, made by a child with crayons and love. We give it to our teacher.
+  te: ఇది థాంక్యూ కార్డు, పిల్లలు క్రేయాన్స్‌తో ప్రేమగా తయారు చేసింది. దీన్ని టీచర్‌కి ఇస్తాం.
+  hi: यह धन्यवाद कार्ड है, जिसे एक बच्चे ने क्रेयॉन और प्यार से बनाया है। इसे हम अपने शिक्षक को देते हैं।
+  accept-en: card, thank you card, greeting card, thank-you card, drawing
+  accept-te: కార్డు, థాంక్యూ కార్డు, గ్రీటింగ్ కార్డు, card
+  accept-hi: कार्ड, धन्यवाद कार्ड, ग्रीटिंग कार्ड, card
+ITEM flower
+  image: flower
+  en: This is a flower. Many children bring a flower for their teacher on Teachers' Day.
+  te: ఇది పువ్వు. ఉపాధ్యాయ దినోత్సవం రోజు చాలా మంది పిల్లలు టీచర్‌కి ఒక పువ్వు తెస్తారు.
+  hi: यह फूल है। शिक्षक दिवस पर बहुत-से बच्चे अपने शिक्षक के लिए एक फूल लेकर जाते हैं।
+  accept-en: flower, flowers, rose, marigold, hibiscus
+  accept-te: పువ్వు, పూలు, పువ్వులు, బంతిపువ్వు, puvvu
+  accept-hi: फूल, गेंदा, गुलाब, phool
+ITEM radhakrishnan
+  image: radhakrishnan
+  en: This is Dr Sarvepalli Radhakrishnan, a great teacher and President of India. Teachers' Day is on his birthday.
+  te: ఈయన డాక్టర్ సర్వేపల్లి రాధాకృష్ణన్, గొప్ప ఉపాధ్యాయుడు, మన రాష్ట్రపతి. ఆయన పుట్టినరోజునే ఉపాధ్యాయ దినోత్సవం.
+  hi: ये डॉ. सर्वपल्ली राधाकृष्णन हैं, एक महान शिक्षक और भारत के राष्ट्रपति। शिक्षक दिवस इन्हीं के जन्मदिन पर होता है।
+  accept-en: radhakrishnan, dr radhakrishnan, sarvepalli radhakrishnan, president, teacher
+  accept-te: రాధాకృష్ణన్, సర్వేపల్లి రాధాకృష్ణన్, రాధాకృష్ణన్ గారు, రాష్ట్రపతి, radhakrishnan
+  accept-hi: राधाकृष्णन, डॉ. राधाकृष्णन, सर्वपल्ली राधाकृष्णन, राष्ट्रपति, radhakrishnan
+ITEM student-teacher
+  image: student-teacher
+  en: Look! A big school girl is being the teacher for a day. The little children are listening to her.
+  te: చూడు! పెద్ద తరగతి అమ్మాయి ఒక్క రోజుకి టీచర్ అయ్యింది. చిన్న పిల్లలు ఆమె చెప్పేది వింటున్నారు.
+  hi: देखो! बड़ी कक्षा की एक लड़की आज एक दिन के लिए टीचर बनी है। छोटे बच्चे उसकी बात सुन रहे हैं।
+  accept-en: teacher for a day, student teacher, big girl teaching, student, teaching, teacher
+  accept-te: ఒక్క రోజు టీచర్, విద్యార్థి, టీచర్, పాఠం చెబుతోంది, teacher
+  accept-hi: एक दिन की टीचर, छात्रा, टीचर, पढ़ा रही है, teacher
+ITEM classroom
+  image: classroom
+  en: This is a classroom, where children sit and learn together with their teacher.
+  te: ఇది తరగతి గది. ఇక్కడ పిల్లలు టీచర్‌తో కలిసి కూర్చుని నేర్చుకుంటారు.
+  hi: यह कक्षा है, जहाँ बच्चे अपने शिक्षक के साथ बैठकर सीखते हैं।
+  accept-en: classroom, class, school, room, class room
+  accept-te: తరగతి గది, క్లాసు, బడి, స్కూలు, class
+  accept-hi: कक्षा, क्लास, स्कूल, विद्यालय, class
+ITEM blackboard
+  image: blackboard
+  en: This is a blackboard. On Teachers' Day, children write "Thank you, Teacher!" on it with chalk.
+  te: ఇది నల్లబల్ల. ఉపాధ్యాయ దినోత్సవం రోజు పిల్లలు సుద్దముక్కతో దాని మీద "థాంక్యూ టీచర్!" అని రాస్తారు.
+  hi: यह ब्लैकबोर्ड है। शिक्षक दिवस पर बच्चे चॉक से इस पर लिखते हैं, "धन्यवाद, टीचर!"
+  accept-en: blackboard, board, chalkboard, green board
+  accept-te: నల్లబల్ల, బోర్డు, బ్లాక్‌బోర్డు, board
+  accept-hi: ब्लैकबोर्ड, बोर्ड, श्यामपट, board
+ASK l1-name [name-it]
+  image: thank-you-card
+  en: What is this? We make it to say thank you to our teacher.
+  te: ఇది ఏమిటి? టీచర్‌కి థాంక్యూ చెప్పడానికి దీన్ని తయారు చేస్తాం.
+  hi: यह क्या है? इसे हम अपने शिक्षक को धन्यवाद कहने के लिए बनाते हैं।
+  answer: thank-you-card
+ASK l1-which [which-one]
+  en: Which one is Dr Radhakrishnan, whose birthday is Teachers' Day? Show me!
+  te: పుట్టినరోజు ఉపాధ్యాయ దినోత్సవంగా జరుపుకునే రాధాకృష్ణన్ గారు ఏది? చూపించు!
+  hi: जिनका जन्मदिन शिक्षक दिवस है, वे डॉ. राधाकृष्णन कौन-से हैं? दिखाओ!
+  answer: radhakrishnan
+  options: blackboard, radhakrishnan, flower
+ASK l1-tos [true-or-silly]
+  en: Teachers' Day is on 5 September. True, or silly?
+  te: ఉపాధ్యాయ దినోత్సవం సెప్టెంబర్ 5న వస్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: शिक्षक दिवस 5 सितंबर को होता है। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What we do ==
+SAY l2-cards
+  en: Children make thank-you cards and drawings for their teachers. A card made by your own hands is the best gift!
+  te: పిల్లలు టీచర్ల కోసం థాంక్యూ కార్డులు, బొమ్మలు తయారు చేస్తారు. నీ చేతులతో చేసిన కార్డే అన్నిటికంటే మంచి బహుమతి!
+  hi: बच्चे अपने शिक्षकों के लिए धन्यवाद कार्ड और चित्र बनाते हैं। अपने हाथों से बना कार्ड सबसे अच्छा तोहफ़ा है!
+SAY l2-flowers
+  en: Some children bring a flower and say, "Thank you, Teacher!" with a big smile.
+  te: కొందరు పిల్లలు ఒక పువ్వు తెచ్చి, పెద్ద నవ్వుతో "థాంక్యూ టీచర్!" అంటారు.
+  hi: कुछ बच्चे एक फूल लेकर जाते हैं और बड़ी मुस्कान के साथ कहते हैं, "धन्यवाद, टीचर!"
+SAY l2-teach
+  en: In many schools, older students become teachers for one day. They find out how much work teachers do!
+  te: చాలా బడుల్లో పెద్ద తరగతి పిల్లలు ఒక్క రోజు టీచర్లు అవుతారు. టీచర్లు ఎంత కష్టపడతారో వాళ్ళకి అప్పుడు తెలుస్తుంది!
+  hi: बहुत-से स्कूलों में बड़ी कक्षा के बच्चे एक दिन के लिए शिक्षक बनते हैं। तब उन्हें पता चलता है कि शिक्षक कितनी मेहनत करते हैं!
+SAY l2-program
+  en: Schools have songs, dances and short speeches to thank the teachers. Teachers smile and feel very happy.
+  te: బడుల్లో టీచర్లకి కృతజ్ఞతగా పాటలు, నాట్యాలు, చిన్న ప్రసంగాలు ఉంటాయి. టీచర్లు నవ్వుతూ చాలా సంతోషపడతారు.
+  hi: स्कूलों में शिक्षकों को धन्यवाद देने के लिए गीत, नृत्य और छोटे भाषण होते हैं। शिक्षक मुस्कुराते हैं और बहुत खुश होते हैं।
+SAY l2-home
+  en: At home, we can thank our first teachers too: amma, nanna and grandparents, who taught us to walk and talk.
+  te: ఇంట్లో మన మొదటి గురువులకి కూడా థాంక్యూ చెబుదాం: నడవడం, మాట్లాడటం నేర్పించిన అమ్మ, నాన్న, తాతయ్య, అమ్మమ్మ, నానమ్మ.
+  hi: घर पर हम अपने पहले शिक्षकों को भी धन्यवाद कहें: माँ, पापा, दादा-दादी, नाना-नानी, जिन्होंने हमें चलना और बोलना सिखाया।
+ASK l2-talk [talk-time]
+  en: Who teaches you nice things? Tell me!
+  te: నీకు మంచి విషయాలు ఎవరు నేర్పిస్తారు? చెప్పు!
+  hi: तुम्हें अच्छी-अच्छी बातें कौन सिखाता है? बताओ!
+  ideas: teachers, amma, nanna, grandparents, an older brother or sister, friends, a neighbour, even Chikuu; ask what they learned from that person and how they could say thank you; every answer is a good answer
+ASK l2-tos [true-or-silly]
+  en: On Teachers' Day, we say thank you to our teachers. True, or silly?
+  te: ఉపాధ్యాయ దినోత్సవం రోజు మన టీచర్లకి థాంక్యూ చెబుతాం. నిజమా, లేక సిల్లీనా?
+  hi: शिक्षक दिवस पर हम अपने शिक्षकों को धन्यवाद कहते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== STORY: fest-teachers-radhakrishnan ==
+TITLE-EN: The teacher who gave away his birthday
+TITLE-TE: తన పుట్టినరోజుని గురువులకి ఇచ్చిన గురువు
+TITLE-HI: जिस शिक्षक ने अपना जन्मदिन सब शिक्षकों को दे दिया
+AGES: 3-8
+VALUE: thanking those who teach us; sharing an honour with others
+SOURCE: the life of Dr Sarvepalli Radhakrishnan (1888-1975) and the first Teachers' Day, 5 September 1962; true history, told simply
+PAGE 01
+  image: fest-teachers-radhakrishnan-p01
+  en: Long ago, in the little town of Tiruttani, a baby boy was born on 5 September, in a Telugu-speaking family. His name was Radhakrishnan.
+  te: చాలా కాలం క్రితం, తిరుత్తణి అనే చిన్న ఊళ్ళో, సెప్టెంబర్ 5న, ఒక తెలుగు కుటుంబంలో ఒక బాబు పుట్టాడు. అతని పేరు రాధాకృష్ణన్.
+  hi: बहुत पहले, तिरुत्तणि नाम के छोटे-से कस्बे में, 5 सितंबर को, एक तेलुगु भाषी परिवार में एक बच्चे का जन्म हुआ। उसका नाम था राधाकृष्णन।
+PAGE 02
+  image: fest-teachers-radhakrishnan-p02
+  en: Little Radhakrishnan loved books. He read and read, and he learned something new every day.
+  te: చిన్న రాధాకృష్ణన్‌కి పుస్తకాలంటే చాలా ఇష్టం. చదువుతూనే ఉండేవాడు, రోజూ ఏదో ఒక కొత్త విషయం నేర్చుకునేవాడు.
+  hi: नन्हे राधाकृष्णन को किताबें बहुत पसंद थीं। वे पढ़ते ही रहते, और हर दिन कुछ नया सीखते।
+PAGE 03
+  image: fest-teachers-radhakrishnan-p03
+  en: He grew up and became a teacher. He explained big ideas in simple, kind words, and his students loved his classes.
+  te: పెద్దయ్యాక ఆయన ఉపాధ్యాయుడు అయ్యారు. పెద్ద పెద్ద విషయాలని సులభంగా, ప్రేమగా చెప్పేవారు. విద్యార్థులకి ఆయన క్లాసులంటే చాలా ఇష్టం.
+  hi: बड़े होकर वे शिक्षक बने। वे बड़ी-बड़ी बातें आसान और प्यारे शब्दों में समझाते थे, और उनके छात्रों को उनकी कक्षा बहुत पसंद थी।
+PAGE 04
+  image: fest-teachers-radhakrishnan-p04
+  en: When he left the city of Mysore to teach in a new college, his students decorated a carriage with flowers and pulled it all the way to the railway station themselves!
+  te: ఆయన మైసూరు వదిలి కొత్త కాలేజీకి వెళ్తున్నప్పుడు, విద్యార్థులు ఒక బండిని పూలతో అలంకరించి, తామే దాన్ని రైల్వే స్టేషన్ దాకా లాగారు!
+  hi: जब वे मैसूर शहर छोड़कर एक नए कॉलेज में पढ़ाने जा रहे थे, तो उनके छात्रों ने एक बग्घी को फूलों से सजाया और खुद उसे खींचकर रेलवे स्टेशन तक ले गए!
+PAGE 05
+  image: fest-teachers-radhakrishnan-p05
+  en: Many years later, this kind teacher became the President of India.
+  te: చాలా ఏళ్ళ తర్వాత, ఈ మంచి ఉపాధ్యాయుడు మన దేశానికి రాష్ట్రపతి అయ్యారు.
+  hi: कई साल बाद, ये दयालु शिक्षक भारत के राष्ट्रपति बने।
+PAGE 06
+  image: fest-teachers-radhakrishnan-p06
+  en: His students and friends came to him and said, "We want to celebrate your birthday!" He smiled and said, "Instead of my birthday, let 5 September be Teachers' Day, for all teachers."
+  te: ఆయన విద్యార్థులు, స్నేహితులు వచ్చి, "మీ పుట్టినరోజు ఘనంగా జరుపుకుంటాం!" అన్నారు. ఆయన నవ్వి, "నా పుట్టినరోజు బదులు, సెప్టెంబర్ 5ని గురువులందరి కోసం ఉపాధ్యాయ దినోత్సవంగా జరుపుకోండి," అన్నారు.
+  hi: उनके छात्र और दोस्त उनके पास पहुँचे और बोले, "हम आपका जन्मदिन मनाना चाहते हैं!" वे मुस्कुराए और बोले, "मेरे जन्मदिन की जगह, 5 सितंबर को सब शिक्षकों के लिए शिक्षक दिवस मनाओ।"
+PAGE 07
+  image: fest-teachers-radhakrishnan-p07
+  en: And so, from 1962, every year on 5 September, children all over India say, "Thank you, Teacher!"
+  te: అలా 1962 నుండి, ప్రతి ఏడాది సెప్టెంబర్ 5న, దేశమంతా పిల్లలు "థాంక్యూ టీచర్!" అంటారు.
+  hi: और इस तरह, 1962 से हर साल 5 सितंबर को पूरे भारत के बच्चे कहते हैं, "धन्यवाद, टीचर!"
+ASK tr-town [story-ask]
+  en: In which town was Radhakrishnan born?
+  te: రాధాకృష్ణన్ గారు ఏ ఊళ్ళో పుట్టారు?
+  hi: राधाकृष्णन किस कस्बे में पैदा हुए थे?
+  answer: Tiruttani
+  accept-en: tiruttani, tiruthani, tirutani
+  accept-te: తిరుత్తణి, తిరుత్తని, tiruttani
+  accept-hi: तिरुत्तणि, तिरुतनी, तिरुत्तनी, tiruttani
+ASK tr-job [story-ask]
+  en: What work did Radhakrishnan do before he became President?
+  te: రాష్ట్రపతి కాకముందు రాధాకృష్ణన్ గారు ఏ పని చేసేవారు?
+  hi: राष्ट्रपति बनने से पहले राधाकृष्णन क्या काम करते थे?
+  answer: he was a teacher
+  accept-en: teacher, a teacher, teaching, he taught, professor
+  accept-te: ఉపాధ్యాయుడు, టీచర్, పాఠాలు చెప్పేవారు, గురువు, teacher
+  accept-hi: शिक्षक, टीचर, पढ़ाते थे, अध्यापक, प्रोफ़ेसर, teacher
+ASK tr-why [story-why]
+  en: Radhakrishnan asked for his birthday to be a day for all teachers. Why do you think he did that?
+  te: రాధాకృష్ణన్ గారు తన పుట్టినరోజుని గురువులందరి రోజుగా చేయమన్నారు. ఎందుకు అలా అడిగారని నువ్వు అనుకుంటున్నావు?
+  hi: राधाकृष्णन ने कहा कि उनका जन्मदिन सब शिक्षकों का दिन बने। तुम्हें क्या लगता है, उन्होंने ऐसा क्यों कहा?
+  ideas: he was a teacher himself; he loved all teachers; teachers work hard and deserve thanks; he did not want a party only for himself; sharing makes everyone happy; he was humble; any kind answer is a good answer
+CHILD-ASKS tr-q-president
+  q-en: What does a President do?
+  q-te: రాష్ట్రపతి ఏం చేస్తారు?
+  q-hi: राष्ट्रपति क्या करते हैं?
+  a-en: The President is the head of our whole country, India. Radhakrishnan was President, but he always remembered that he was a teacher first.
+  a-te: రాష్ట్రపతి మన దేశమంతటికీ పెద్ద. రాధాకృష్ణన్ గారు రాష్ట్రపతి అయినా, తాను ముందు ఒక ఉపాధ్యాయుడినే అని ఎప్పుడూ గుర్తుంచుకున్నారు.
+  a-hi: राष्ट्रपति हमारे पूरे देश भारत के सबसे बड़े पद पर होते हैं। राधाकृष्णन राष्ट्रपति बने, पर उन्हें हमेशा याद रहा कि वे सबसे पहले एक शिक्षक हैं।
+CHILD-ASKS tr-q-be-teacher
+  q-en: Do children also get to be the teacher for a day?
+  q-te: పిల్లలు కూడా ఒక్క రోజు టీచర్ అవుతారా?
+  q-hi: क्या बच्चे भी एक दिन के लिए टीचर बनते हैं?
+  a-en: Yes! In many schools, big students teach the class on Teachers' Day. At home, you can play teacher too: teach your toy, or a little brother or sister, a song or a word.
+  a-te: అవును! చాలా బడుల్లో ఉపాధ్యాయ దినోత్సవం రోజు పెద్ద పిల్లలు క్లాసు చెబుతారు. ఇంట్లో నువ్వు కూడా టీచర్ ఆట ఆడొచ్చు: నీ బొమ్మకో, తమ్ముడికో, చెల్లికో ఒక పాట, ఒక మాట నేర్పించు.
+  a-hi: हाँ! बहुत-से स्कूलों में शिक्षक दिवस पर बड़े बच्चे कक्षा को पढ़ाते हैं। घर पर टीचर-टीचर खेलना भी मज़ेदार है: अपने खिलौने को, या छोटे भाई-बहन को, एक गीत या एक शब्द सिखाओ।
+CHILD-ASKS tr-q-thank
+  q-en: How do I say thank you to my teacher?
+  q-te: మా టీచర్‌కి థాంక్యూ ఎలా చెప్పాలి?
+  q-hi: अपने टीचर को धन्यवाद कैसे कहें?
+  a-en: Make a card or a drawing, bring a flower, or just say "Thank you, Teacher!" with a big smile. Listening well in class is a thank-you too!
+  a-te: ఒక కార్డు గానీ బొమ్మ గానీ గియ్యి, ఒక పువ్వు ఇవ్వు, లేదా పెద్ద నవ్వుతో "థాంక్యూ టీచర్!" అని చెప్పు. క్లాసులో శ్రద్ధగా వినడం కూడా ఒక థాంక్యూనే!
+  a-hi: एक कार्ड या चित्र बनाओ, एक फूल दो, या बस बड़ी मुस्कान के साथ कहो, "धन्यवाद, टीचर!" कक्षा में ध्यान से सुनना भी एक तरह का धन्यवाद है!
+CONTEXT:
+Sarvepalli Radhakrishnan is born on 5 September 1888 in the small town of Tiruttani, in a Telugu-speaking family. As a boy he loves books and learns something new every day. He grows up to be a teacher who explains big ideas in simple, kind words, and his students love his classes. When he leaves Mysore for a new college, his students decorate a carriage with flowers and pull it to the railway station themselves. Many years later he becomes President of India. His students and friends ask to celebrate his birthday; he asks them instead to keep 5 September as Teachers' Day, for all teachers. From 1962, children all over India thank their teachers on that day. The value is thanking those who teach us and sharing an honour with others. Words to use: teacher, student, books, birthday, President, thank you, Teachers' Day. Topics to avoid: politics and elections; his later illness and death; comparing teachers or schools; anything that suggests a child must buy a gift.
+changed: nothing invented; details such as his studies on scholarships, his work at Madras, Calcutta and Oxford, and his time as Vice-President are left out to keep it short; the exact words of his reply are told in simple form, as different sources word them differently.
+
+== REVIEW: Teachers' Day ==
+ASK r-name [name-it]
+  image: blackboard
+  en: What is this? Teachers write on it with chalk.
+  te: ఇది ఏమిటి? టీచర్లు దీని మీద సుద్దముక్కతో రాస్తారు.
+  hi: यह क्या है? शिक्षक इस पर चॉक से लिखते हैं।
+  answer: blackboard
+ASK r-which [which-one]
+  en: Which one shows a big student being the teacher for a day? Show me!
+  te: పెద్ద విద్యార్థి ఒక్క రోజు టీచర్ అయిన బొమ్మ ఏది? చూపించు!
+  hi: किस तस्वीर में बड़ी छात्रा एक दिन के लिए टीचर बनी है? दिखाओ!
+  answer: student-teacher
+  options: classroom, student-teacher, thank-you-card
+ASK r-tos [true-or-silly]
+  en: Teachers' Day is Dr Radhakrishnan's birthday. True, or silly?
+  te: ఉపాధ్యాయ దినోత్సవం రాధాకృష్ణన్ గారి పుట్టినరోజు. నిజమా, లేక సిల్లీనా?
+  hi: शिक्षक दिवस डॉ. राधाकृष्णन का जन्मदिन है। सच है या सिल्ली बात?
+  answer: true
+ASK r-talk [talk-time]
+  en: What nice thing would you like to make for your teacher? Tell me!
+  te: నీ టీచర్ కోసం ఏ మంచి బహుమతి తయారు చేయాలని ఉంది? చెప్పు!
+  hi: अपने टीचर के लिए तुम्हें क्या अच्छी चीज़ बनाना पसंद होगा? बताओ!
+  ideas: a card, a drawing, a paper flower, a song, a thank-you note, a hug; something for amma, nanna or grandparents too; any answer is a good answer
