@@ -1,0 +1,121 @@
+# Assets for rhymes-hindi. Format: ../README.txt
+
+IMAGE rhyme-hi-aalu
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a funny little potato with a smiling face curled up asleep in a basket of purple brinjals, a kind mother hugging him, silly and warm
+
+IMAGE rhyme-hi-akkad
+  kind: scene
+  graphic: yes
+  real: no
+  shows: Indian children sitting in a circle on a courtyard floor, one child pointing at each friend in turn while counting, everyone smiling
+
+IMAGE rhyme-hi-ramji
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a smiling Indian farmer in a golden wheat field watching little sparrows happily eat grain, plenty for all
+
+IMAGE rhyme-hi-machhli
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a little orange fish splashing and swimming up and down in a village pond with lotus leaves, wagging its tail
+
+IMAGE rhyme-hi-haathi
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a big round friendly old elephant walking heavily and spraying water from his trunk, children laughing as they watch
+
+IMAGE rhyme-hi-gauraiya
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a tiny sparrow hopping in an Indian courtyard pecking grains, then carrying straw to a nest under the roof at sunrise
+
+IMAGE rhyme-hi-chaand
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a round smiling moon among twinkling stars peeping in through a bedroom window at a sleeping child
+
+IMAGE rhyme-hi-train
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a colourful train with many coaches running on a track through green fields towards a village house where a grandmother waves
+
+IMAGE potato
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one potato, fresh and easy to recognise, plain light background
+
+IMAGE number-100
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 100 (three digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE sparrow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a sparrow, whole, shown big and clear, plain light background
+
+IMAGE fish
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one fish
+
+IMAGE elephant
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian elephant
+
+IMAGE nest
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bird's nest with eggs
+
+IMAGE moon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the round moon shining in a dark blue night sky, a few small stars, plain and calm
+
+IMAGE train
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a train with many coaches
+
+RECORD sing-aalu
+  what: sung recording of Aalu Kachaalu, traditional tune
+
+RECORD sing-akkad
+  what: sung recording of Akkad Bakkad Bambe Bo, traditional counting-game chant
+
+RECORD sing-ramji
+  what: sung recording of Ram Ji Ki Chidiya, simple traditional chant
+
+RECORD sing-machhli
+  what: sung recording of Talaab Ki Machhli (Chikuu original), new simple tune
+
+RECORD sing-haathi
+  what: sung recording of Haathi Dada (Chikuu original), new simple tune
+
+RECORD sing-gauraiya
+  what: sung recording of Nanhi Gauraiya (Chikuu original), new simple tune
+
+RECORD sing-chaand
+  what: sung recording of Gol Gol Chaand (Chikuu original), new simple tune
+
+RECORD sing-train
+  what: sung recording of Train Chali (Chikuu original), new simple tune
