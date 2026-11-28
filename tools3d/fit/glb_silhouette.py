@@ -1,6 +1,6 @@
 """Fast front-silhouette check of a puppet GLB against the picture's cutout (no browser, ~2 s).
 
-    python tools3d/fit/glb_silhouette.py [model.glb] [--fill 0.85] [--out diff.png]
+    python tools3d/fit/glb_silhouette.py [model.glb] [--fill 0.12] [--out diff.png]
 
 Mirrors compare_front.py / puppet3d.html #compare: rest pose (closed mouth skipped), perspective camera fov 20 deg
 framed so the BARE meshes' projected bbox spans rows 39..959 with its x-centre at col 512. Each furry mesh is drawn
@@ -149,7 +149,7 @@ def row_extents(m, rows):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("glb", nargs="?", default=str(GLB))
-    ap.add_argument("--fill", type=float, default=0.85)
+    ap.add_argument("--fill", type=float, default=0.12)
     ap.add_argument("--out", default=str(OUT))
     ap.add_argument("--rows", default="", help="comma list of rows to print extents for")
     a = ap.parse_args()

@@ -73,7 +73,7 @@ FUR_LEN = {"head": 0.014, "lid": 0.0, "body": 0.016, "ear": 0.008, "arm": 0.013,
            "tail": 0.024, "tuft": 0.018, "muzzle": 0.008}
 # The viewer's shell fur reads as an outline about FUR_FILL x fur beyond the mesh: each furry part's OUTER shape is
 # built to the picture's outline and the mesh is that shape inset by FUR_FILL x fur.
-FUR_FILL = 0.85
+FUR_FILL = 0.12   # calibrated 2026-11-28: glb_silhouette.py --fill 0.11 best matches the real fur-page mask (IoU 0.99)
 
 # Plush shaping (stuffed fabric, not perfect spheres). Unit-sphere space unless noted.
 HEAD_SQUARE = 2.12     # superellipsoid exponent: a stuffed head is a little boxier than a sphere
