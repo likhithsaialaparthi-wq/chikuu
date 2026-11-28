@@ -1,0 +1,275 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-diwali
+TITLE-EN: Diwali, the festival of lights
+TITLE-TE: దీపావళి, దీపాల పండుగ
+TITLE-HI: दीवाली, रोशनी का त्योहार
+AGES: 3-8
+AREA: festivals
+MONTHS: oct nov
+DAY: fri
+TRADITION: hindu
+REGION: all
+GOAL: The child can name Diwali things (diyas, rangoli, sweets, Lakshmi puja, the early oil bath, new clothes), tell the gentle story of Satyabhama and Narakasura, say how families celebrate, and say how to stay safe and be kind to animals.
+ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Diwali falls on the new-moon night (Amavasya) of the month Ashvayuja / Kartika, and Naraka Chaturdashi is the day before, so the dates move every year, in October or November. Check the calendar and never say a date.
+  - In the Telugu states and much of the South, Naraka Chaturdashi is the main day: an oil bath before sunrise, new clothes and sweets; in the evening of Amavasya, lamps, Lakshmi puja and crackers. In the North, the Amavasya evening with Lakshmi puja is the main day.
+  - Safety: crackers are lit only by grown-ups, or with a grown-up right beside the child; a bucket of water is always ready; children never hold lit crackers near their face, clothes or other people. Diyas are lit by grown-ups.
+  - Kindness: loud crackers frighten dogs, cats, cows and birds, and the smoke is hard on old people and babies. Some families choose no crackers and only lamps; never say one family's choice is better than another's.
+  - Rama's return to Ayodhya, lit with lamps, is told in stories-ramayana; here it is mentioned only. Bhai Dooj comes two days after Diwali (in Telugu homes, Bhagini Hasta Bhojanam on the same day).
+  - The story is told gently: no fighting or killing is described. Narakasura is proud and silly, not scary, and "his troubles ended". In many tellings Satyabhama is the earth goddess Bhudevi born again, Narakasura's mother; leave this out unless an older child asks.
+  - Talk about "families who celebrate Diwali", never as better than another festival. Jain, Sikh and Buddhist families also light lamps in these days for their own reasons.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Diwali is coming ==
+SAY intro
+  en: The festival of lights is coming! It is Diwali, when little lamps shine everywhere. Let's learn about it!
+  te: దీపాల పండుగ వస్తోంది! అదే దీపావళి, అంతటా చిన్న దీపాలు మెరిసే పండుగ. దాని గురించి తెలుసుకుందాం!
+  hi: रोशनी का त्योहार आ रहा है! यह है दीवाली, जब हर तरफ़ छोटे-छोटे दीये चमकते हैं। चलो, इसके बारे में जानें!
+KIND cheer
+  en: Wonderful! You said it so well!
+  te: అద్భుతం! చాలా బాగా చెప్పావు!
+  hi: वाह! तुमने बहुत अच्छा बताया!
+KIND retry
+  en: Good try! Let's look at the picture again together.
+  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+
+== LESSON 01: What is Diwali? ==
+SAY l1-what
+  en: Diwali is the festival of lights. Families light rows of little lamps, and the dark night becomes bright.
+  te: దీపావళి దీపాల పండుగ. వరుసగా చిన్న దీపాలు వెలిగిస్తారు, చీకటి రాత్రి వెలుగుతో నిండిపోతుంది.
+  hi: दीवाली रोशनी का त्योहार है। परिवार छोटे-छोटे दीयों की कतारें जलाते हैं, और अँधेरी रात जगमगा उठती है।
+SAY l1-when
+  en: It comes in October or November, on the dark new-moon night. That is why the lamps look so bright.
+  te: ఇది అక్టోబర్ లేదా నవంబర్‌లో, అమావాస్య చీకటి రాత్రి వస్తుంది. అందుకే దీపాలు అంత బాగా మెరుస్తాయి.
+  hi: यह अक्टूबर या नवंबर में, अमावस्या की अँधेरी रात को आती है। इसीलिए दीये इतने चमकते हैं।
+SAY l1-stories
+  en: Many families remember Rama coming home to Ayodhya. In the South, many remember Satyabhama and Krishna on Naraka Chaturdashi, the day before.
+  te: చాలా కుటుంబాలు రాముడు అయోధ్యకు తిరిగి వచ్చిన రోజుగా గుర్తు చేసుకుంటాయి. దక్షిణాదిలో చాలామంది ముందు రోజు, నరక చతుర్దశి నాడు సత్యభామ, కృష్ణుడిని గుర్తు చేసుకుంటారు.
+  hi: बहुत से परिवार राम जी के अयोध्या लौटने को याद करते हैं। दक्षिण में बहुत से लोग एक दिन पहले, नरक चतुर्दशी पर, सत्यभामा और कृष्ण जी को याद करते हैं।
+SAY l1-why
+  en: Diwali reminds us that light is stronger than darkness, and goodness is stronger than unkindness.
+  te: చీకటి కంటే వెలుగు, చెడు కంటే మంచి గొప్పదని దీపావళి మనకు గుర్తు చేస్తుంది.
+  hi: दीवाली हमें याद दिलाती है कि रोशनी अँधेरे से ज़्यादा ताकतवर है, और अच्छाई बुराई से।
+ITEM diya
+  image: diya
+  en: This is a diya, a little clay lamp. We fill it with oil, and a grown-up lights it.
+  te: ఇది ప్రమిద, చిన్న మట్టి దీపం. నూనె పోసి, పెద్దవాళ్ళు వెలిగిస్తారు.
+  hi: यह दीया है, मिट्टी का छोटा दीपक। इसमें तेल डालते हैं, और बड़े लोग इसे जलाते हैं।
+  accept-en: diya, diyas, deepam, lamp, oil lamp, clay lamp, pramida
+  accept-te: దీపం, ప్రమిద, మట్టి దీపం, దీపాలు, deepam, pramida
+  accept-hi: दीया, दीपक, दिया, दीये, diya, deepak
+ITEM rangoli
+  image: rangoli
+  en: This is a rangoli, a colourful pattern at the door to welcome everyone.
+  te: ఇది రంగుల ముగ్గు. అందరికీ స్వాగతం చెప్పడానికి ఇంటి ముందు వేస్తారు.
+  hi: यह रंगोली है, दरवाज़े पर रंगों से बना सुंदर डिज़ाइन, सबके स्वागत के लिए।
+  accept-en: rangoli, muggu, kolam, pattern, design, colours
+  accept-te: ముగ్గు, రంగుల ముగ్గు, రంగోలి, muggu, rangoli
+  accept-hi: रंगोली, rangoli, muggu
+ITEM diwali-lamps-home
+  image: diwali-lamps-home
+  en: This is a home lit with rows of lamps on Diwali night. It sparkles like the stars!
+  te: ఇది దీపావళి రాత్రి వరుస దీపాలతో వెలిగిపోతున్న ఇల్లు. నక్షత్రాల్లా మెరుస్తోంది!
+  hi: यह दीवाली की रात दीयों की कतारों से जगमगाता घर है। तारों जैसा चमक रहा है!
+  accept-en: lights, lamps, diyas, house, home, diwali lights, deepalu
+  accept-te: దీపాలు, ఇల్లు, దీపాల వరుస, deepalu
+  accept-hi: दीये, रोशनी, घर, दीयों की कतार, diye, roshni
+ITEM diwali-sweets
+  image: diwali-sweets
+  en: These are Diwali sweets. Families make them at home and share them with friends and neighbours.
+  te: ఇవి దీపావళి మిఠాయిలు. ఇంట్లో చేసి, స్నేహితులకు, పక్కింటి వాళ్ళకు పంచుతారు.
+  hi: ये दीवाली की मिठाइयाँ हैं। परिवार इन्हें घर पर बनाते हैं और दोस्तों और पड़ोसियों के साथ बाँटते हैं।
+  accept-en: sweets, sweet, mithai, laddu, barfi, kaju katli, snacks
+  accept-te: మిఠాయిలు, స్వీట్లు, లడ్డు, తీపి, mithai, sweets
+  accept-hi: मिठाई, मिठाइयाँ, लड्डू, बर्फ़ी, mithai, laddu
+ITEM lakshmi-puja
+  image: lakshmi-puja
+  en: This is Lakshmi puja. On Diwali evening, families pray to Lakshmi Devi with lamps, flowers and sweets.
+  te: ఇది లక్ష్మీ పూజ. దీపావళి సాయంత్రం దీపాలు, పూలు, మిఠాయిలతో లక్ష్మీదేవిని పూజిస్తారు.
+  hi: यह लक्ष्मी पूजा है। दीवाली की शाम परिवार दीयों, फूलों और मिठाइयों से लक्ष्मी माँ की पूजा करते हैं।
+  accept-en: lakshmi puja, lakshmi, lakshmi devi, puja, pooja, goddess
+  accept-te: లక్ష్మీ పూజ, లక్ష్మీదేవి, లక్ష్మి, పూజ, lakshmi
+  accept-hi: लक्ष्मी पूजा, लक्ष्मी, लक्ष्मी माँ, पूजा, lakshmi
+ITEM diwali-oil-bath
+  image: diwali-oil-bath
+  en: This is the early oil bath on Naraka Chaturdashi. In the South, families wake up before sunrise, put oil on their heads and take a warm bath.
+  te: ఇది నరక చతుర్దశి నాటి తలంటు స్నానం. దక్షిణాదిలో తెల్లవారకముందే లేచి, తలకు నూనె పెట్టుకుని, వేడి నీళ్ళతో స్నానం చేస్తారు.
+  hi: यह नरक चतुर्दशी का सुबह का तेल-स्नान है। दक्षिण में परिवार सूरज निकलने से पहले उठकर, सिर पर तेल लगाकर, गुनगुने पानी से नहाते हैं।
+  accept-en: oil bath, bath, early bath, head bath, talantu, abhyanga snanam, oil
+  accept-te: తలంటు, తలంటు స్నానం, స్నానం, నూనె, talantu
+  accept-hi: तेल स्नान, स्नान, नहाना, तेल, abhyang snan
+ITEM diwali-new-clothes
+  image: diwali-new-clothes
+  en: These are new clothes for Diwali. Children wear them and visit family and friends.
+  te: ఇవి దీపావళికి కొత్త బట్టలు. పిల్లలు కొత్త బట్టలు వేసుకుని బంధువుల, స్నేహితుల ఇళ్ళకు వెళ్తారు.
+  hi: ये दीवाली के नए कपड़े हैं। बच्चे इन्हें पहनकर परिवार और दोस्तों से मिलने जाते हैं।
+  accept-en: new clothes, clothes, dress, new dress, kurta, frock, pattu
+  accept-te: కొత్త బట్టలు, బట్టలు, పట్టు బట్టలు, kotha battalu
+  accept-hi: नए कपड़े, कपड़े, कुर्ता, ड्रेस, naye kapde
+ASK l1-name [name-it]
+  image: diya
+  en: What is this little clay lamp called?
+  te: ఈ చిన్న మట్టి దీపాన్ని ఏమంటారు?
+  hi: इस छोटे-से मिट्टी के दीपक को क्या कहते हैं?
+  answer: diya
+ASK l1-which [which-one]
+  en: Which one is the rangoli at the door? Show me!
+  te: ఇంటి ముందు వేసిన ముగ్గు ఏది? చూపించు!
+  hi: दरवाज़े पर बनी रंगोली कौन-सी है? दिखाओ!
+  answer: rangoli
+  options: diwali-sweets, rangoli, diwali-oil-bath
+ASK l1-tos [true-or-silly]
+  en: On Diwali, we light lamps to make the dark night bright. True, or silly?
+  te: దీపావళికి చీకటి రాత్రిని వెలుగుతో నింపడానికి దీపాలు వెలిగిస్తాం. నిజమా, లేక సిల్లీనా?
+  hi: दीवाली पर अँधेरी रात को रोशन करने के लिए हम दीये जलाते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What we do at home ==
+SAY l2-clean
+  en: Before Diwali, families clean their homes, draw rangoli and hang garlands of marigold and mango leaves on the doors.
+  te: దీపావళికి ముందు ఇల్లంతా శుభ్రం చేసి, ముగ్గులు వేసి, గుమ్మాలకు బంతిపూల, మామిడాకుల తోరణాలు కడతారు.
+  hi: दीवाली से पहले परिवार घर की सफ़ाई करते हैं, रंगोली बनाते हैं, और दरवाज़ों पर गेंदे के फूलों और आम के पत्तों के तोरण लगाते हैं।
+SAY l2-morning
+  en: On Naraka Chaturdashi, many families in the South wake up before sunrise, take an oil bath, wear new clothes and eat sweets.
+  te: నరక చతుర్దశి రోజు దక్షిణాదిలో చాలా కుటుంబాలు తెల్లవారకముందే లేచి, తలంటు స్నానం చేసి, కొత్త బట్టలు వేసుకుని, మిఠాయిలు తింటారు.
+  hi: नरक चतुर्दशी पर दक्षिण में बहुत से परिवार सूरज निकलने से पहले उठते हैं, तेल लगाकर नहाते हैं, नए कपड़े पहनते हैं और मिठाई खाते हैं।
+SAY l2-evening
+  en: In the evening, families do Lakshmi puja, light diyas all around the home and share sweets with everyone.
+  te: సాయంత్రం లక్ష్మీ పూజ చేసి, ఇంటి చుట్టూ దీపాలు పెట్టి, అందరికీ మిఠాయిలు పంచుతారు.
+  hi: शाम को परिवार लक्ष्मी पूजा करते हैं, घर के चारों ओर दीये जलाते हैं और सबके साथ मिठाई बाँटते हैं।
+SAY l2-safe
+  en: Some families light crackers. Crackers are only with grown-ups: a grown-up lights them, and a bucket of water is always ready. We watch from far away and never point them at anyone.
+  te: కొన్ని కుటుంబాలు టపాసులు కాలుస్తాయి. టపాసులు పెద్దవాళ్ళతోనే: పెద్దవాళ్ళే వెలిగిస్తారు, పక్కన ఎప్పుడూ బకెట్ నిండా నీళ్ళు ఉంటాయి. మనం దూరంగా నిలబడి చూస్తాం, ఎవరి వైపూ చూపించం.
+  hi: कुछ परिवार पटाखे जलाते हैं। पटाखे सिर्फ़ बड़ों के साथ: बड़े ही उन्हें जलाते हैं, और पानी की भरी बाल्टी हमेशा पास रहती है। हम दूर खड़े होकर देखते हैं और कभी किसी की तरफ़ नहीं करते।
+SAY l2-animals
+  en: Loud crackers frighten dogs, cats, cows and birds, so we are kind to them. Some families choose no crackers and enjoy lamps instead.
+  te: పెద్ద శబ్దం చేసే టపాసులకు కుక్కలు, పిల్లులు, ఆవులు, పక్షులు భయపడతాయి, అందుకే వాటి మీద దయగా ఉంటాం. కొన్ని కుటుంబాలు టపాసులు లేకుండా దీపాలతోనే పండుగ చేసుకుంటాయి.
+  hi: तेज़ आवाज़ वाले पटाखों से कुत्ते, बिल्लियाँ, गाय और चिड़ियाँ डर जाते हैं, इसलिए हम उनका ध्यान रखते हैं। कुछ परिवार पटाखे नहीं जलाते और सिर्फ़ दीयों से त्योहार मनाते हैं।
+SAY l2-bhaidooj
+  en: Two days after Diwali comes Bhai Dooj. Sisters and brothers pray for each other, and sisters often cook a special meal.
+  te: దీపావళి తర్వాత రెండో రోజు భాయ్ దూజ్. అక్కాచెల్లెళ్ళు, అన్నదమ్ములు ఒకరి కోసం ఒకరు ప్రార్థిస్తారు. తెలుగు ఇళ్ళలో దీన్ని భగినీ హస్త భోజనం అంటారు, అక్కాచెల్లెళ్ళు ప్రేమగా భోజనం పెడతారు.
+  hi: दीवाली के दो दिन बाद आती है भाई दूज। बहनें और भाई एक-दूसरे के लिए प्रार्थना करते हैं, और बहनें अक्सर ख़ास खाना बनाती हैं।
+ASK l2-talk [talk-time]
+  en: How can we make Diwali happy for dogs, cats and birds too? Tell me!
+  te: దీపావళి కుక్కలకు, పిల్లులకు, పక్షులకు కూడా సంతోషంగా ఉండాలంటే మనం ఏం చేయాలి? చెప్పు!
+  hi: दीवाली पर कुत्तों, बिल्लियों और चिड़ियों को भी खुश कैसे रखें? बताओ!
+  ideas: no loud crackers, only lamps, keep pets inside with someone calm, give water and food to street dogs, speak softly to scared animals, light crackers far from nests and animals; any kind idea is a good answer
+ASK l2-tos [true-or-silly]
+  en: Children light big crackers all alone. True, or silly?
+  te: పిల్లలు ఒంటరిగా పెద్ద టపాసులు కాలుస్తారు. నిజమా, లేక సిల్లీనా?
+  hi: बच्चे अकेले बड़े पटाखे जलाते हैं। सच है या सिल्ली बात?
+  answer: silly
+
+== STORY: fest-diwali-satyabhama ==
+TITLE-EN: Brave Satyabhama brings everyone home
+TITLE-TE: ధైర్యవంతురాలు సత్యభామ
+TITLE-HI: बहादुर सत्यभामा
+AGES: 3-8
+VALUE: courage to help others; joy is meant to be shared
+SOURCE: Bhagavata Purana (Narakasura and the freeing of the captives) and the South Indian telling in which Satyabhama defeats Narakasura, retold gently
+PAGE 01
+  image: fest-diwali-satyabhama-p01
+  en: Long ago, there was a proud king called Narakasura. He was very strong, but he used his strength to trouble people.
+  te: చాలా కాలం క్రితం నరకాసురుడు అనే గర్వం గల రాజు ఉండేవాడు. అతను చాలా బలవంతుడు, కానీ ఆ బలంతో అందరినీ బాధపెట్టేవాడు.
+  hi: बहुत पहले नरकासुर नाम का एक घमंडी राजा था। वह बहुत ताकतवर था, पर अपनी ताकत से सबको परेशान करता था।
+PAGE 02
+  image: fest-diwali-satyabhama-p02
+  en: He took many people away from their homes and kept them in his far-away city. Their families missed them, and everyone was sad.
+  te: అతను చాలామందిని వాళ్ళ ఇళ్ళ నుండి తీసుకెళ్ళి, దూరంగా ఉన్న తన నగరంలో ఉంచేశాడు. వాళ్ళ కుటుంబాలు దిగులుపడ్డాయి, అందరూ బాధగా ఉన్నారు.
+  hi: वह बहुत से लोगों को उनके घरों से ले गया और अपनी दूर की नगरी में रख लिया। उनके परिवार उन्हें याद करते थे, और सब उदास थे।
+PAGE 03
+  image: fest-diwali-satyabhama-p03
+  en: The people asked Krishna for help. His queen, Satyabhama, said, "I will come too. Together we will bring everyone home!"
+  te: ప్రజలు కృష్ణుడిని సహాయం అడిగారు. కృష్ణుడి రాణి సత్యభామ, "నేను కూడా వస్తాను. కలిసి అందరినీ ఇంటికి తీసుకొద్దాం!" అంది.
+  hi: लोगों ने कृष्ण जी से मदद माँगी। उनकी रानी सत्यभामा ने कहा, "मैं भी चलूँगी। हम मिलकर सबको घर वापस लाएँगे!"
+PAGE 04
+  image: fest-diwali-satyabhama-p04
+  en: Krishna and Satyabhama flew to Narakasura's city on Garuda, the big kind eagle. Narakasura stomped and shouted, "Nobody can stop me!" All puffed up, he looked very silly.
+  te: కృష్ణుడు, సత్యభామ పెద్ద గరుడ పక్షి మీద నరకాసురుడి నగరానికి ఎగిరి వెళ్ళారు. నరకాసురుడు కాళ్ళు నేలకు కొడుతూ, "నన్ను ఎవరూ ఆపలేరు!" అని అరిచాడు. ఉబ్బిపోయి చాలా సిల్లీగా కనిపించాడు.
+  hi: कृष्ण जी और सत्यभामा बड़े, दयालु गरुड़ पक्षी पर उड़कर नरकासुर की नगरी पहुँचे। नरकासुर पैर पटककर चिल्लाया, "मुझे कोई नहीं रोक सकता!" फूला हुआ वह बड़ा मज़ेदार लग रहा था।
+PAGE 05
+  image: fest-diwali-satyabhama-p05
+  en: Satyabhama was not afraid. She stood tall beside Krishna and said, "No more troubling people!" She was so brave and strong that Narakasura's troubles ended.
+  te: సత్యభామ భయపడలేదు. కృష్ణుడి పక్కన ధైర్యంగా నిలబడి, "ఇక ఎవరినీ బాధపెట్టకూడదు!" అంది. ఆమె ధైర్యం, బలం ముందు నరకాసురుడి ఆగడాలు ముగిసిపోయాయి.
+  hi: सत्यभामा बिल्कुल नहीं डरीं। वे कृष्ण जी के साथ डटकर खड़ी हुईं और बोलीं, "अब किसी को परेशान नहीं करना!" उनकी हिम्मत और ताकत से नरकासुर की परेशानियाँ खत्म हो गईं।
+PAGE 06
+  image: fest-diwali-satyabhama-p06
+  en: Satyabhama and Krishna opened all the gates. Everyone who had been taken away ran home to their families, laughing and hugging.
+  te: సత్యభామ, కృష్ణుడు అన్ని తలుపులూ తెరిచారు. తీసుకెళ్ళిన వాళ్ళందరూ నవ్వుతూ, కౌగిలించుకుంటూ తమ కుటుంబాల దగ్గరికి పరుగెత్తారు.
+  hi: सत्यभामा और कृष्ण जी ने सारे दरवाज़े खोल दिए। जिन्हें ले जाया गया था, वे सब हँसते और गले मिलते हुए अपने परिवारों के पास दौड़ पड़े।
+PAGE 07
+  image: fest-diwali-satyabhama-p07
+  en: It was early morning, before sunrise. The people took a bath and lit rows of lamps for joy. So on Naraka Chaturdashi, we wake up early, take an oil bath and light diyas.
+  te: అప్పుడు తెల్లవారుజాము, సూర్యుడు ఇంకా రాలేదు. ప్రజలు స్నానం చేసి, సంతోషంగా వరుసగా దీపాలు వెలిగించారు. అందుకే నరక చతుర్దశి రోజు తెల్లవారకముందే లేచి, తలంటు స్నానం చేసి, దీపాలు వెలిగిస్తాం.
+  hi: तब सुबह-सुबह का समय था, सूरज अभी नहीं निकला था। लोगों ने नहाकर खुशी से दीयों की कतारें जलाईं। इसीलिए नरक चतुर्दशी पर हम जल्दी उठते हैं, तेल लगाकर नहाते हैं और दीये जलाते हैं।
+ASK ds-queen [story-ask]
+  en: Who stood up to Narakasura with Krishna?
+  te: కృష్ణుడితో కలిసి నరకాసురుడిని ఎదిరించింది ఎవరు?
+  hi: कृष्ण जी के साथ मिलकर नरकासुर के सामने कौन डटकर खड़ा हुआ?
+  answer: Satyabhama
+  accept-en: satyabhama, sathyabhama, queen satyabhama, satya
+  accept-te: సత్యభామ, సత్య, satyabhama
+  accept-hi: सत्यभामा, रानी सत्यभामा, satyabhama
+ASK ds-bird [story-ask]
+  en: On which big bird did Krishna and Satyabhama fly?
+  te: కృష్ణుడు, సత్యభామ ఏ పెద్ద పక్షి మీద ఎగిరి వెళ్ళారు?
+  hi: कृष्ण जी और सत्यभामा किस बड़े पक्षी पर उड़कर गए?
+  answer: Garuda
+  accept-en: garuda, eagle, big bird, bird, garudan
+  accept-te: గరుడ, గరుడుడు, గరుత్మంతుడు, గరుడ పక్షి, గద్ద, garuda
+  accept-hi: गरुड़, गरुड़ पक्षी, चील, बाज़, garuda
+ASK ds-why [story-why]
+  en: When everyone came home, people lit rows of lamps. Why do you think they lit so many lamps?
+  te: అందరూ ఇంటికి తిరిగి రాగానే ప్రజలు వరుసగా దీపాలు వెలిగించారు. అన్ని దీపాలు ఎందుకు వెలిగించారని నువ్వు అనుకుంటున్నావు?
+  hi: जब सब घर लौटे, तो लोगों ने दीयों की कतारें जलाईं। तुम्हें क्या लगता है, उन्होंने इतने सारे दीये क्यों जलाए?
+  ideas: they were happy their families were home; lamps show joy; to say thank you to Satyabhama and Krishna; light chases away the dark; to celebrate together; so everyone could see the way home
+CHILD-ASKS ds-q-scary
+  q-en: Was Narakasura scary?
+  q-te: నరకాసురుడు భయంకరంగా ఉండేవాడా?
+  q-hi: क्या नरकासुर डरावना था?
+  a-en: He was proud and loud, and he stomped and shouted, but he looked quite silly all puffed up. Satyabhama was not afraid of him. In the end his troubles ended and everyone went home safe.
+  a-te: అతను గర్వంగా, గట్టిగా అరుస్తూ, కాళ్ళు నేలకు కొడుతూ ఉండేవాడు, కానీ ఉబ్బిపోయి సిల్లీగా కనిపించేవాడు. సత్యభామ అతనికి భయపడలేదు. చివరికి అతని ఆగడాలు ముగిశాయి, అందరూ క్షేమంగా ఇంటికి వెళ్ళారు.
+  a-hi: वह घमंडी था, ज़ोर से चिल्लाता और पैर पटकता था, पर फूला हुआ वह बड़ा मज़ेदार लगता था। सत्यभामा उससे बिल्कुल नहीं डरीं। आख़िर में उसकी परेशानियाँ खत्म हुईं और सब सुरक्षित घर पहुँचे।
+CHILD-ASKS ds-q-who
+  q-en: Who is Satyabhama?
+  q-te: సత్యభామ ఎవరు?
+  q-hi: सत्यभामा कौन थीं?
+  a-en: Satyabhama was Krishna's queen. She was brave and strong, and she wanted to help people. In many Telugu homes, Naraka Chaturdashi is remembered as her brave day.
+  a-te: సత్యభామ కృష్ణుడి రాణి. ఆమె ధైర్యవంతురాలు, బలమైనది, అందరికీ సాయం చేయాలనుకునేది. చాలా తెలుగు ఇళ్ళలో నరక చతుర్దశిని సత్యభామ ధైర్యం చూపిన రోజుగా గుర్తు చేసుకుంటారు.
+  a-hi: सत्यभामा कृष्ण जी की रानी थीं। वे बहादुर और ताकतवर थीं, और सबकी मदद करना चाहती थीं। बहुत से तेलुगु घरों में नरक चतुर्दशी को उनकी बहादुरी के दिन के रूप में याद किया जाता है।
+CHILD-ASKS ds-q-crackers
+  q-en: Why do people light crackers on Diwali?
+  q-te: దీపావళికి టపాసులు ఎందుకు కాలుస్తారు?
+  q-hi: दीवाली पर लोग पटाखे क्यों जलाते हैं?
+  a-en: Many families light crackers to show their joy, like a big cheer. Crackers are only with grown-ups, with a bucket of water ready. Many families choose only lamps, to keep animals calm and the air clean.
+  a-te: చాలా కుటుంబాలు సంతోషం చూపించడానికి, పెద్దగా జేజేలు కొట్టినట్టు టపాసులు కాలుస్తాయి. టపాసులు పెద్దవాళ్ళతోనే, పక్కన బకెట్ నీళ్ళతోనే. చాలా కుటుంబాలు జంతువులు భయపడకూడదని, గాలి శుభ్రంగా ఉండాలని దీపాలు మాత్రమే పెడతాయి.
+  a-hi: बहुत से परिवार अपनी खुशी दिखाने के लिए पटाखे जलाते हैं, जैसे ज़ोर से जय-जयकार करना। पटाखे सिर्फ़ बड़ों के साथ, और पानी की बाल्टी पास में। बहुत से परिवार सिर्फ़ दीये जलाते हैं, ताकि जानवर न डरें और हवा साफ़ रहे।
+CONTEXT:
+Narakasura is a proud, strong king who uses his strength to trouble people; he takes many people away from their homes and keeps them in his far-away city (Pragjyotisha), and their families are sad. The people ask Krishna for help, and his queen Satyabhama insists on coming too. They fly on Garuda to Narakasura's city; he stomps, shouts and puffs himself up, looking silly. Satyabhama is not afraid; she stands beside Krishna and tells him to stop troubling people, and through her courage and strength Narakasura's troubles end. Satyabhama and Krishna open the gates and everyone runs home to their families. It is early morning before sunrise; the people bathe and light rows of lamps for joy, which is why families in the South wake early on Naraka Chaturdashi, take an oil bath and light diyas. Values: courage to help others; joy is meant to be shared. Words to use: proud, brave, help, gates, home, lamps, early bath, Naraka Chaturdashi. Topics to avoid: any fighting, weapons, arrows or the discus; any killing; Krishna fainting; Narakasura as Bhudevi's son and Satyabhama as his mother (leave out unless asked); the number of captives. Do not make Narakasura frightening.
+changed: in the Bhagavata Purana Krishna, with Satyabhama beside him on Garuda, fights and kills Narakasura and frees sixteen thousand captive princesses; in the popular South Indian telling Satyabhama herself defeats him after Krishna faints. Here there is no fight: Satyabhama with Krishna stands up to him, "Narakasura's troubles ended", the captives become "many people taken from their homes", and the lamps and early bath come from the people's joy.
+
+== REVIEW: Diwali ==
+ASK r-name [name-it]
+  image: lakshmi-puja
+  en: What is this puja done on Diwali evening?
+  te: దీపావళి సాయంత్రం చేసే ఈ పూజ పేరు ఏమిటి?
+  hi: दीवाली की शाम होने वाली इस पूजा का नाम क्या है?
+  answer: lakshmi-puja
+ASK r-which [which-one]
+  en: Which one is the early oil bath of Naraka Chaturdashi? Show me!
+  te: నరక చతుర్దశి నాటి తలంటు స్నానం ఏది? చూపించు!
+  hi: नरक चतुर्दशी का सुबह का तेल-स्नान कौन-सा है? दिखाओ!
+  answer: diwali-oil-bath
+  options: diya, diwali-oil-bath, diwali-new-clothes
+ASK r-tos [true-or-silly]
+  en: When crackers are lit, a bucket of water is kept ready. True, or silly?
+  te: టపాసులు కాల్చేటప్పుడు పక్కన బకెట్ నిండా నీళ్ళు పెట్టుకుంటాం. నిజమా, లేక సిల్లీనా?
+  hi: पटाखे जलाते समय पानी की भरी बाल्टी पास में रखते हैं। सच है या सिल्ली बात?
+  answer: true
+ASK r-talk [talk-time]
+  en: What do you like most about Diwali? Tell me!
+  te: దీపావళిలో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు!
+  hi: दीवाली की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ!
+  ideas: the diyas, drawing rangoli, new clothes, sweets, Lakshmi puja, the early oil bath, visiting family, Bhai Dooj, the bright night; any answer is a good answer

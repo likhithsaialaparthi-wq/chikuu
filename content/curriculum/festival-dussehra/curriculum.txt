@@ -1,0 +1,285 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-dussehra
+TITLE-EN: Navaratri and Dussehra, nine nights and the day good wins
+TITLE-TE: దసరా నవరాత్రులు, మంచి గెలిచిన పండుగ
+TITLE-HI: नवरात्रि और दशहरा, नौ रातें और अच्छाई की जीत
+AGES: 3-8
+AREA: festivals
+MONTHS: sep oct
+DAY: fri
+TRADITION: hindu
+REGION: all
+GOAL: The child can name Navaratri and Dussehra things (Durga Maa on her lion, garba and dandiya, Bommala Koluvu, Ayudha puja, jammi leaves, the Palapitta bird), tell the gentle story of Durga Maa and Mahishasura, and say how families celebrate.
+ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Navaratri starts on the first day of the bright half of the month Ashvayuja (Ashvin), and Dussehra / Vijayadashami is the tenth day, so the dates move every year, in September or October. Check the calendar and never say a date.
+  - Names: Dasara in Telugu homes, Dussehra in the North, Vijayadashami in many places; in Bengal the same days are Durga Puja. In Telangana, Bathukamma is also celebrated in these days (see festival-bathukamma).
+  - Durga in nine forms: one form for each night (Shailaputri, Brahmacharini, Chandraghanta, Kushmanda, Skandamata, Katyayani, Kalaratri, Mahagauri, Siddhidatri). At the Kanaka Durga temple in Vijayawada the goddess is dressed in a different form each day. Name the forms only if the child is curious.
+  - The story is told gently: no weapons striking and no killing. Mahishasura is silly, not scary, and "his troubles ended". If a child asks about the things in Durga Maa's hands, say "They are gifts from the gods to show she is strong; she uses her strength to keep everyone safe."
+  - Ravana in the North: describe only as "a big Ravana made of paper" watched from far away. Fireworks and fire are only for grown-ups; never invite a child to light or burn anything.
+  - Ayudha puja: tools are cleaned and thanked, not used that day. Children do not handle sharp tools; grown-ups wash the vehicles.
+  - Jammi (shami) leaves are exchanged as "bangaram" (gold) with elders on Dasara evening in Telangana, after a puja at the jammi tree. The Palapitta (Indian roller) is the state bird of Telangana, and seeing it on Dasara is thought lucky; in the North the same bird (Neelkanth) is looked for on Dussehra.
+  - Fasting is for grown-ups only. Children eat their meals as usual.
+  - Talk about "families who celebrate Navaratri and Dussehra", never as better than another festival.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Dasara is coming ==
+SAY intro
+  en: Nine happy nights are coming, and then a big day! It is Navaratri and Dussehra. Let's learn about it!
+  te: తొమ్మిది సంతోషమైన రాత్రులు, తర్వాత ఒక పెద్ద పండుగ రోజు వస్తున్నాయి! అవే దసరా నవరాత్రులు. వాటి గురించి తెలుసుకుందాం!
+  hi: नौ खुशियों भरी रातें आ रही हैं, और फिर एक बड़ा दिन! यह है नवरात्रि और दशहरा। चलो, इसके बारे में जानें!
+KIND cheer
+  en: Wonderful! You said it so well!
+  te: అద్భుతం! చాలా బాగా చెప్పావు!
+  hi: वाह! तुमने बहुत अच्छा बताया!
+KIND retry
+  en: Good try! Let's look at the picture again together.
+  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+
+== LESSON 01: What is Navaratri and Dussehra? ==
+SAY l1-what
+  en: Navaratri means nine nights. For nine nights, families pray to Durga Maa. On the tenth day comes Dussehra, the day good wins.
+  te: నవరాత్రులు అంటే తొమ్మిది రాత్రులు. తొమ్మిది రాత్రులు కుటుంబాలు దుర్గమ్మను పూజిస్తాయి. పదో రోజు దసరా, మంచి గెలిచిన రోజు.
+  hi: नवरात्रि का मतलब है नौ रातें। नौ रातों तक परिवार दुर्गा माँ की पूजा करते हैं। दसवें दिन आता है दशहरा, अच्छाई की जीत का दिन।
+SAY l1-when
+  en: It comes after the rains, in September or October. The tenth day is also called Vijayadashami, the day of winning.
+  te: ఇది వానాకాలం తర్వాత, సెప్టెంబర్ లేదా అక్టోబర్‌లో వస్తుంది. పదో రోజును విజయదశమి అని కూడా అంటారు, అంటే విజయం దక్కిన రోజు.
+  hi: यह बारिश के बाद, सितंबर या अक्टूबर में आता है। दसवें दिन को विजयादशमी भी कहते हैं, यानी जीत का दिन।
+SAY l1-forms
+  en: Durga Maa is prayed to in nine forms, one for each night. In Telugu homes this festival is called Dasara.
+  te: తొమ్మిది రాత్రులు, రోజుకో రూపంలో దుర్గమ్మను పూజిస్తారు. తెలుగు ఇళ్ళలో ఈ పండుగను దసరా అంటారు.
+  hi: नौ रातों में हर रात दुर्गा माँ के एक अलग रूप की पूजा होती है। तेलुगु घरों में इस त्योहार को दसरा कहते हैं।
+SAY l1-who
+  en: Families all over India celebrate it in different ways: dancing, setting up dolls on steps, sharing leaves as gold, and much more.
+  te: దేశమంతా కుటుంబాలు రకరకాలుగా ఈ పండుగ చేసుకుంటాయి: ఆటలు, పాటలు, మెట్ల మీద బొమ్మల కొలువు, జమ్మి ఆకులను బంగారంలా పంచుకోవడం, ఇంకా ఎన్నో.
+  hi: पूरे भारत में परिवार इसे अलग-अलग तरह से मनाते हैं: नाच-गाना, सीढ़ियों पर गुड़ियाँ सजाना, पत्तों को सोने की तरह बाँटना, और भी बहुत कुछ।
+ITEM durga-maa
+  image: durga-maa
+  en: This is Durga Maa on her lion. She is strong and kind, and she keeps everyone safe.
+  te: ఇది దుర్గమ్మ, సింహం మీద కూర్చుంది. అమ్మవారు బలమైనది, దయగలది, అందరినీ కాపాడుతుంది.
+  hi: ये दुर्गा माँ हैं, अपने शेर पर बैठी हुई। वे शक्तिशाली और दयालु हैं, और सबकी रक्षा करती हैं।
+  accept-en: durga, durga maa, durgamma, goddess durga, devi, goddess, amma
+  accept-te: దుర్గమ్మ, దుర్గ, దుర్గా దేవి, అమ్మవారు, durgamma, durga
+  accept-hi: दुर्गा, दुर्गा माँ, माँ दुर्गा, देवी, माता, durga, durga maa
+ITEM garba-dandiya
+  image: garba-dandiya
+  en: This is garba and dandiya. People dance in a big circle, clapping and tapping little sticks.
+  te: ఇది గర్బా, దాండియా ఆట. అందరూ పెద్ద గుండ్రంగా తిరుగుతూ, చప్పట్లు కొడుతూ, చిన్న కర్రలతో తాళం వేస్తూ ఆడతారు.
+  hi: यह गरबा और डांडिया है। लोग बड़े गोले में ताली बजाते और छोटी डंडियाँ टकराते हुए नाचते हैं।
+  accept-en: garba, dandiya, dance, dancing, dandiya raas, kolatam, sticks
+  accept-te: గర్బా, దాండియా, కోలాటం, ఆట, డాన్స్, garba, dandiya
+  accept-hi: गरबा, डांडिया, नाच, नृत्य, डांडिया रास, garba, dandiya
+ITEM bommala-koluvu
+  image: bommala-koluvu
+  en: This is Bommala Koluvu, dolls sitting on steps. Many homes in Andhra and Telangana set it up for Navaratri.
+  te: ఇది బొమ్మల కొలువు, మెట్ల మీద కూర్చున్న బొమ్మలు. ఆంధ్ర, తెలంగాణలో చాలా ఇళ్ళలో నవరాత్రులకు పెడతారు.
+  hi: यह बोम्मला कोलुवु है, सीढ़ियों पर सजी गुड़ियाँ। आंध्र और तेलंगाना के बहुत से घरों में नवरात्रि में इसे सजाते हैं।
+  accept-en: bommala koluvu, golu, kolu, dolls, doll steps, bommalu, toys
+  accept-te: బొమ్మల కొలువు, కొలువు, బొమ్మలు, bommala koluvu, bommalu
+  accept-hi: बोम्मला कोलुवु, गोलू, गुड़िया, गुड़ियाँ, खिलौने, golu, gudiya
+ITEM ayudha-puja
+  image: ayudha-puja
+  en: This is Ayudha puja. Families clean their tools, books and bikes, put flowers on them and say thank you.
+  te: ఇది ఆయుధ పూజ. ఇంట్లో పనిముట్లు, పుస్తకాలు, బండ్లు శుభ్రం చేసి, పూలు పెట్టి, ధన్యవాదాలు చెబుతారు.
+  hi: यह आयुध पूजा है। परिवार अपने औज़ार, किताबें और गाड़ियाँ साफ़ करके, फूल चढ़ाकर उन्हें धन्यवाद कहते हैं।
+  accept-en: ayudha puja, ayudha pooja, puja, pooja, tools, vehicle puja, bike
+  accept-te: ఆయుధ పూజ, పూజ, పనిముట్లు, బండి, ayudha puja, pooja
+  accept-hi: आयुध पूजा, पूजा, औज़ार, गाड़ी, ayudha puja, puja
+ITEM saraswati
+  image: saraswati
+  en: This is Saraswati Devi, the goddess of learning. In Navaratri, children keep their books before her for Saraswati puja.
+  te: ఇది సరస్వతీ దేవి, చదువుల తల్లి. నవరాత్రుల్లో పిల్లలు తమ పుస్తకాలు అమ్మవారి ముందు పెట్టి సరస్వతీ పూజ చేస్తారు.
+  hi: ये सरस्वती माँ हैं, विद्या की देवी। नवरात्रि में बच्चे अपनी किताबें उनके सामने रखकर सरस्वती पूजा करते हैं।
+  accept-en: saraswati, saraswathi, saraswati devi, saraswati puja, goddess, veena, books
+  accept-te: సరస్వతి, సరస్వతీ దేవి, చదువుల తల్లి, సరస్వతీ పూజ, saraswati
+  accept-hi: सरस्वती, सरस्वती माँ, सरस्वती देवी, सरस्वती पूजा, saraswati
+ITEM ravana-paper
+  image: ravana-paper
+  en: This is a big Ravana made of paper. In the North, people watch it from far away on Dussehra, to show that good wins.
+  te: ఇది కాగితంతో చేసిన పెద్ద రావణుడి బొమ్మ. ఉత్తర భారతంలో దసరా రోజు దీన్ని దూరం నుండి చూస్తారు, మంచి గెలుస్తుందని చెప్పడానికి.
+  hi: यह कागज़ से बना बड़ा रावण है। उत्तर भारत में दशहरे पर लोग इसे दूर से देखते हैं, यह दिखाने के लिए कि अच्छाई जीतती है।
+  accept-en: ravana, ravan, paper ravana, big ravana, effigy, doll
+  accept-te: రావణుడు, రావణ, రావణుడి బొమ్మ, ravana
+  accept-hi: रावण, रावण का पुतला, पुतला, ravan, ravana
+ITEM jammi-leaves
+  image: jammi-leaves
+  en: These are jammi leaves, also called shami. In Telangana, on Dasara, people give them to each other like gold and share good wishes.
+  te: ఇవి జమ్మి ఆకులు. తెలంగాణలో దసరా రోజు ఈ ఆకులను బంగారం అని ఒకరికొకరు ఇచ్చుకుని, శుభాకాంక్షలు చెప్పుకుంటారు.
+  hi: ये शमी के पत्ते हैं, तेलुगु में इन्हें जम्मी कहते हैं। तेलंगाना में दशहरे पर लोग इन्हें सोने की तरह एक-दूसरे को देते हैं और शुभकामनाएँ देते हैं।
+  accept-en: jammi, jammi leaves, shami, shami leaves, leaves, gold, bangaram
+  accept-te: జమ్మి ఆకు, జమ్మి ఆకులు, జమ్మి, శమీ, బంగారం, jammi
+  accept-hi: शमी, शमी के पत्ते, पत्ते, जम्मी, सोना, shami
+ITEM palapitta
+  image: palapitta
+  en: This is the Palapitta, a bird with bright blue wings. On Dasara, people are happy when they see one.
+  te: ఇది పాలపిట్ట, మెరిసే నీలం రెక్కల పక్షి. దసరా రోజు పాలపిట్టను చూస్తే శుభం అని సంతోషపడతారు.
+  hi: यह नीलकंठ पक्षी है, तेलुगु में इसे पालपिट्टा कहते हैं। इसके पंख चमकीले नीले हैं। दशहरे पर इसे देखकर लोग खुश होते हैं।
+  accept-en: palapitta, bird, blue bird, indian roller, roller, neelkanth
+  accept-te: పాలపిట్ట, పిట్ట, పక్షి, palapitta
+  accept-hi: नीलकंठ, पक्षी, चिड़िया, नीली चिड़िया, पालपिट्टा, neelkanth
+ASK l1-name [name-it]
+  image: jammi-leaves
+  en: What are these? People share them like gold on Dasara.
+  te: ఇవి ఏమిటి? దసరా రోజు వీటిని బంగారంలా పంచుకుంటారు.
+  hi: ये क्या हैं? दशहरे पर लोग इन्हें सोने की तरह बाँटते हैं।
+  answer: jammi-leaves
+ASK l1-which [which-one]
+  en: Which one is the Bommala Koluvu, with dolls on steps? Show me!
+  te: మెట్ల మీద బొమ్మలు ఉన్న బొమ్మల కొలువు ఏది? చూపించు!
+  hi: सीढ़ियों पर गुड़ियों वाला बोम्मला कोलुवु कौन-सा है? दिखाओ!
+  answer: bommala-koluvu
+  options: palapitta, bommala-koluvu, garba-dandiya
+ASK l1-tos [true-or-silly]
+  en: Durga Maa rides a lion. True, or silly?
+  te: దుర్గమ్మ సింహం మీద వెళ్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: दुर्गा माँ शेर की सवारी करती हैं। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What we do at home ==
+SAY l2-nights
+  en: Each evening of Navaratri, families light lamps, pray to Durga Maa and share sweets and boiled chana.
+  te: నవరాత్రుల్లో ప్రతి సాయంత్రం దీపాలు వెలిగించి, దుర్గమ్మను పూజించి, ప్రసాదం, గుగ్గిళ్ళు పంచుకుంటారు.
+  hi: नवरात्रि की हर शाम परिवार दीये जलाते हैं, दुर्गा माँ की पूजा करते हैं और मिठाई और उबले चने का प्रसाद बाँटते हैं।
+SAY l2-dance
+  en: In Gujarat and in many cities, people wear bright clothes and dance garba and dandiya at night.
+  te: గుజరాత్‌లో, చాలా నగరాల్లో రంగురంగుల బట్టలు వేసుకుని రాత్రి గర్బా, దాండియా ఆడతారు.
+  hi: गुजरात में और बहुत से शहरों में लोग रंग-बिरंगे कपड़े पहनकर रात को गरबा और डांडिया करते हैं।
+SAY l2-koluvu
+  en: In many Andhra and Telangana homes, dolls sit on steps for Bommala Koluvu. Friends come to see them and go home with turmeric, kumkum and a small gift.
+  te: ఆంధ్ర, తెలంగాణలో చాలా ఇళ్ళలో మెట్ల మీద బొమ్మల కొలువు పెడతారు. చూడటానికి వచ్చిన వాళ్ళకు పసుపు, కుంకుమ, చిన్న కానుక ఇస్తారు.
+  hi: आंध्र और तेलंगाना के बहुत से घरों में सीढ़ियों पर बोम्मला कोलुवु की गुड़ियाँ सजती हैं। देखने आने वालों को हल्दी, कुमकुम और एक छोटा तोहफ़ा मिलता है।
+SAY l2-puja
+  en: On Ayudha puja, families clean their tools, books, bikes and cars and say thank you to them for helping us. Children keep their books for Saraswati puja.
+  te: ఆయుధ పూజ రోజు పనిముట్లు, పుస్తకాలు, బండ్లు, కార్లు శుభ్రం చేసి, మనకు సాయం చేస్తున్నందుకు ధన్యవాదాలు చెబుతారు. పిల్లలు సరస్వతీ పూజకి తమ పుస్తకాలు పెడతారు.
+  hi: आयुध पूजा पर परिवार अपने औज़ार, किताबें, स्कूटर और गाड़ियाँ साफ़ करते हैं और मदद के लिए उन्हें धन्यवाद कहते हैं। बच्चे सरस्वती पूजा के लिए अपनी किताबें रखते हैं।
+SAY l2-dasara
+  en: On Dasara in Telangana, people share jammi leaves as gold, wish their elders, and look up to spot the blue Palapitta bird.
+  te: తెలంగాణలో దసరా రోజు జమ్మి ఆకులను బంగారం అని పంచుకుని, పెద్దవాళ్ళ ఆశీర్వాదం తీసుకుంటారు. నీలం రంగు పాలపిట్ట కనిపిస్తుందేమో అని పైకి చూస్తారు.
+  hi: तेलंगाना में दशहरे पर लोग जम्मी के पत्ते सोने की तरह बाँटते हैं, बड़ों का आशीर्वाद लेते हैं, और नीले पालपिट्टा पक्षी को देखने के लिए ऊपर देखते हैं।
+SAY l2-north
+  en: In the North, people watch the Ram Lila play, and they see a big Ravana made of paper from far away. It shows that good wins.
+  te: ఉత్తర భారతంలో రామలీల నాటకం చూస్తారు, కాగితంతో చేసిన పెద్ద రావణుడి బొమ్మను దూరం నుండి చూస్తారు. మంచి గెలుస్తుందని అది చెబుతుంది.
+  hi: उत्तर भारत में लोग रामलीला देखते हैं, और कागज़ से बना बड़ा रावण दूर से देखते हैं। यह दिखाता है कि अच्छाई जीतती है।
+ASK l2-talk [talk-time]
+  en: If you set up a Bommala Koluvu, which dolls would you put on the steps? Tell me!
+  te: నువ్వు బొమ్మల కొలువు పెడితే, మెట్ల మీద ఏ బొమ్మలు పెడతావు? చెప్పు!
+  hi: बोम्मला कोलुवु की सीढ़ियों पर तुम्हें कौन-सी गुड़ियाँ रखना अच्छा लगेगा? बताओ!
+  ideas: animals, a little family, a wedding set, gods, a train, a park, a village, wooden or clay toys; any doll is a good answer; ask which step it goes on and why
+ASK l2-tos [true-or-silly]
+  en: On Ayudha puja, we say thank you to our books and tools. True, or silly?
+  te: ఆయుధ పూజ రోజు మన పుస్తకాలకు, పనిముట్లకు ధన్యవాదాలు చెబుతాం. నిజమా, లేక సిల్లీనా?
+  hi: आयुध पूजा पर हम अपनी किताबों और औज़ारों को धन्यवाद कहते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== STORY: fest-dussehra-durga ==
+TITLE-EN: Durga Maa keeps everyone safe
+TITLE-TE: అందరినీ కాపాడిన దుర్గమ్మ
+TITLE-HI: दुर्गा माँ ने सबको बचाया
+AGES: 3-8
+VALUE: together we are stronger; goodness and kindness win
+SOURCE: Devi Mahatmya (Markandeya Purana), the story of Durga and Mahishasura, retold gently
+PAGE 01
+  image: fest-dussehra-durga-p01
+  en: Long ago, a proud demon called Mahishasura was troubling everyone. He could turn into a big buffalo, and he stomped about, pushing everyone out of their homes, even the gods.
+  te: చాలా కాలం క్రితం మహిషాసురుడు అనే గర్వం గల రాక్షసుడు అందరినీ బాధపెట్టేవాడు. అతను పెద్ద దున్నపోతులా మారి, అటూ ఇటూ తొక్కుతూ, దేవతలను కూడా వాళ్ళ ఇళ్ళ నుండి తరిమేశాడు.
+  hi: बहुत पहले महिषासुर नाम का एक घमंडी असुर सबको परेशान करता था। वह बड़ा भैंसा बन जाता और धम-धम करता घूमता, और सबको उनके घरों से निकाल देता, देवताओं को भी।
+PAGE 02
+  image: fest-dussehra-durga-p02
+  en: The gods were worried. "Alone, none of us can stop him," they said. "Let us help together!"
+  te: దేవతలు దిగులుపడ్డారు. "మనలో ఒక్కరమే అతన్ని ఆపలేం. అందరం కలిసి సహాయం చేద్దాం!" అనుకున్నారు.
+  hi: देवता चिंता में पड़ गए। उन्होंने कहा, "हममें से कोई अकेले उसे नहीं रोक पाएगा। चलो, मिलकर मदद करें!"
+PAGE 03
+  image: fest-dussehra-durga-p03
+  en: Each god gave a little of their light and strength. All the lights joined into one big, bright glow, and from it came Goddess Durga, strong, kind and smiling.
+  te: ప్రతి దేవుడూ తన వెలుగు, బలం కొంచెం ఇచ్చాడు. ఆ వెలుగులన్నీ కలిసి ఒక పెద్ద కాంతి అయ్యాయి. ఆ కాంతి నుండి దుర్గమ్మ వచ్చింది, బలంగా, దయగా, చిరునవ్వుతో.
+  hi: हर देवता ने अपनी थोड़ी-सी रोशनी और ताकत दी। सारी रोशनियाँ मिलकर एक बड़ी, चमकदार ज्योति बन गईं, और उसमें से प्रकट हुईं दुर्गा माँ, शक्तिशाली, दयालु और मुस्कुराती हुई।
+PAGE 04
+  image: fest-dussehra-durga-p04
+  en: The mountain king gave her a big golden lion to ride. Durga Maa rode her lion to Mahishasura and said, "Stop troubling everyone!"
+  te: పర్వతరాజు ఆమెకు ఒక పెద్ద బంగారు రంగు సింహాన్ని ఇచ్చాడు. దుర్గమ్మ సింహం మీద మహిషాసురుడి దగ్గరికి వెళ్ళి, "అందరినీ బాధపెట్టడం ఆపు!" అంది.
+  hi: पर्वतराज ने उन्हें सवारी के लिए एक बड़ा सुनहरा शेर दिया। दुर्गा माँ अपने शेर पर बैठकर महिषासुर के पास गईं और बोलीं, "सबको परेशान करना बंद करो!"
+PAGE 05
+  image: fest-dussehra-durga-p05
+  en: Mahishasura laughed, "Nobody can stop me!" He puffed up and turned into a buffalo, then an elephant, then a lion. But Durga Maa was not afraid. For nine days and nine nights she stood strong and kept him away from everyone.
+  te: మహిషాసురుడు నవ్వి, "నన్ను ఎవరూ ఆపలేరు!" అన్నాడు. ఉబ్బిపోయి దున్నపోతుగా, తర్వాత ఏనుగుగా, తర్వాత సింహంగా మారాడు. కానీ దుర్గమ్మ భయపడలేదు. తొమ్మిది రోజులు, తొమ్మిది రాత్రులు గట్టిగా నిలబడి, అతన్ని అందరికీ దూరంగా ఉంచింది.
+  hi: महिषासुर हँसा, "मुझे कोई नहीं रोक सकता!" वह फूलकर भैंसा बना, फिर हाथी, फिर शेर। पर दुर्गा माँ बिल्कुल नहीं डरीं। नौ दिन और नौ रातें वे डटकर खड़ी रहीं और उसे सबसे दूर रखा।
+PAGE 06
+  image: fest-dussehra-durga-p06
+  en: On the tenth day, goodness won. Mahishasura's troubles ended, and everyone was safe again.
+  te: పదో రోజు మంచి గెలిచింది. మహిషాసురుడి ఆగడాలు ముగిసిపోయాయి, అందరూ మళ్ళీ క్షేమంగా ఉన్నారు.
+  hi: दसवें दिन अच्छाई की जीत हुई। महिषासुर की परेशानियाँ खत्म हो गईं, और सब फिर से सुरक्षित हो गए।
+PAGE 07
+  image: fest-dussehra-durga-p07
+  en: The gods and the people cheered and sang for Durga Maa. So for nine nights we pray to Durga Maa, and on the tenth day, Vijayadashami, we celebrate that good wins.
+  te: దేవతలు, ప్రజలు దుర్గమ్మకు జేజేలు పలికి పాటలు పాడారు. అందుకే తొమ్మిది రాత్రులు దుర్గమ్మను పూజిస్తాం, పదో రోజు విజయదశమి నాడు మంచి గెలిచిన పండుగ చేసుకుంటాం.
+  hi: देवताओं और लोगों ने दुर्गा माँ की जय-जयकार की और गीत गाए। इसीलिए नौ रातों तक हम दुर्गा माँ की पूजा करते हैं, और दसवें दिन, विजयादशमी पर, अच्छाई की जीत का उत्सव मनाते हैं।
+ASK dd-lion [story-ask]
+  en: Which animal did Durga Maa ride?
+  te: దుర్గమ్మ ఏ జంతువు మీద వెళ్ళింది?
+  hi: दुर्गा माँ किस जानवर पर बैठकर गईं?
+  answer: lion
+  accept-en: lion, a lion, golden lion, simham, sher
+  accept-te: సింహం, సింహము, simham
+  accept-hi: शेर, सिंह, sher
+ASK dd-days [story-ask]
+  en: For how many days and nights did Durga Maa keep Mahishasura away?
+  te: దుర్గమ్మ మహిషాసురుడిని ఎన్ని రోజులు, ఎన్ని రాత్రులు దూరంగా ఉంచింది?
+  hi: दुर्गा माँ ने महिषासुर को कितने दिन और कितनी रातें दूर रखा?
+  answer: nine
+  accept-en: nine, 9, nine days, nine nights
+  accept-te: తొమ్మిది, 9, తొమ్మిది రోజులు, తొమ్మిది రాత్రులు
+  accept-hi: नौ, 9, नौ दिन, नौ रातें
+ASK dd-why [story-why]
+  en: All the gods gave their light together to make Durga Maa. Why do you think they did it together?
+  te: దేవతలందరూ కలిసి తమ వెలుగు ఇస్తేనే దుర్గమ్మ వచ్చింది. వాళ్ళు కలిసి ఎందుకు చేశారని నువ్వు అనుకుంటున్నావు?
+  hi: सब देवताओं ने मिलकर अपनी रोशनी दी, तब दुर्गा माँ आईं। तुम्हें क्या लगता है, उन्होंने मिलकर ऐसा क्यों किया?
+  ideas: together we are stronger; one alone could not do it; friends help each other; sharing makes a big light; everyone wanted everyone to be safe; teamwork
+CHILD-ASKS dd-q-scary
+  q-en: Was Mahishasura scary?
+  q-te: మహిషాసురుడు భయంకరంగా ఉండేవాడా?
+  q-hi: क्या महिषासुर डरावना था?
+  a-en: He was big, loud and very proud, but he was more silly than scary, puffing and stomping about. Durga Maa was not afraid of him. In the end his troubles ended and everyone was safe.
+  a-te: అతను పెద్దగా, గట్టిగా అరుస్తూ, చాలా గర్వంగా ఉండేవాడు. కానీ ఉబ్బిపోతూ, తొక్కుతూ భయం కంటే నవ్వే ఎక్కువ తెప్పించేవాడు. దుర్గమ్మ అతనికి భయపడలేదు. చివరికి అతని ఆగడాలు ముగిశాయి, అందరూ క్షేమంగా ఉన్నారు.
+  a-hi: वह बड़ा, शोर मचाने वाला और बहुत घमंडी था, पर फूलता और पैर पटकता हुआ वह डरावना कम और मज़ेदार ज़्यादा लगता था। दुर्गा माँ उससे बिल्कुल नहीं डरीं। आख़िर में उसकी परेशानियाँ खत्म हुईं और सब सुरक्षित हो गए।
+CHILD-ASKS dd-q-arms
+  q-en: Why does Durga Maa have so many arms?
+  q-te: దుర్గమ్మకు అన్ని చేతులు ఎందుకు ఉన్నాయి?
+  q-hi: दुर्गा माँ के इतने सारे हाथ क्यों हैं?
+  a-en: Every god gave her a gift, and her many arms hold them all. Many arms also show that she can help many people at once, like a mother who takes care of everyone.
+  a-te: ప్రతి దేవుడూ ఆమెకు ఒక కానుక ఇచ్చాడు, ఆ కానుకలన్నీ ఆమె చేతుల్లో పట్టుకుంది. ఎన్నో చేతులు అంటే ఒకేసారి ఎంతోమందికి సాయం చేయగలదు, అందరినీ చూసుకునే అమ్మలాగా.
+  a-hi: हर देवता ने उन्हें एक तोहफ़ा दिया, और उनके बहुत से हाथ वे सब पकड़े रहते हैं। बहुत से हाथ यह भी दिखाते हैं कि वे एक साथ बहुत लोगों की मदद करती हैं, सबका ध्यान रखने वाली माँ की तरह।
+CHILD-ASKS dd-q-where
+  q-en: Where is Durga Maa now?
+  q-te: దుర్గమ్మ ఇప్పుడు ఎక్కడ ఉంది?
+  q-hi: दुर्गा माँ अब कहाँ हैं?
+  a-en: Families who pray to her feel that Durga Maa is always with them, like a loving mother. In Navaratri, they welcome her into their homes with lamps, flowers and songs.
+  a-te: దుర్గమ్మను పూజించే కుటుంబాలు అమ్మవారు ఎప్పుడూ తమతోనే ఉంటుందని, ప్రేమగల అమ్మలా కాపాడుతుందని నమ్ముతారు. నవరాత్రుల్లో దీపాలు, పూలు, పాటలతో అమ్మవారిని ఇంటికి ఆహ్వానిస్తారు.
+  a-hi: दुर्गा माँ को पूजने वाले परिवार मानते हैं कि वे हमेशा उनके साथ हैं, प्यार करने वाली माँ की तरह। नवरात्रि में वे दीयों, फूलों और भजनों से उन्हें अपने घर बुलाते हैं।
+CONTEXT:
+A proud demon, Mahishasura, who can take the shape of a buffalo, troubles everyone and pushes even the gods out of their home in the sky. The gods know that none of them alone can stop him, so each gives a share of their light and strength; the lights join into one bright glow and Goddess Durga appears, strong, kind and smiling. The mountain king (Himavan) gives her a lion to ride. She rides to Mahishasura and tells him to stop troubling everyone; he laughs, puffs up and changes shape (buffalo, elephant, lion), but she is not afraid. For nine days and nights she stands strong and keeps him away from everyone; on the tenth day goodness wins, his troubles end and everyone is safe. The gods and people cheer, which is why families pray to Durga for nine nights (Navaratri) and celebrate Vijayadashami on the tenth day. Values: together we are stronger; goodness and kindness win. Words to use: proud, troubling, together, light, strong, kind, lion, nine nights, Vijayadashami. Topics to avoid: weapons striking, any killing or blood, the beheading of the buffalo, the demon's army and the battle scenes; do not make Mahishasura frightening (he is loud, puffed up and silly). Stop at the celebration.
+changed: in the Devi Mahatmya the gods' weapons are given to Durga and she fights and kills Mahishasura and his generals after a long battle; here the gods give their light and strength, Durga "keeps him away" for nine days and nights, and on the tenth day "his troubles ended"; the shape-changes are kept as a silly, puffed-up show.
+
+== REVIEW: Navaratri and Dussehra ==
+ASK r-name [name-it]
+  image: palapitta
+  en: What is this blue bird that people love to see on Dasara?
+  te: దసరా రోజు అందరూ చూడాలనుకునే ఈ నీలం పక్షి పేరు ఏమిటి?
+  hi: दशहरे पर लोग जिसे देखकर खुश होते हैं, इस नीली चिड़िया का नाम क्या है?
+  answer: palapitta
+ASK r-which [which-one]
+  en: Which one is Ayudha puja, where we thank our tools and bikes? Show me!
+  te: పనిముట్లకు, బండ్లకు ధన్యవాదాలు చెప్పే ఆయుధ పూజ ఏది? చూపించు!
+  hi: जिसमें हम औज़ारों और गाड़ियों को धन्यवाद कहते हैं, वह आयुध पूजा कौन-सी है? दिखाओ!
+  answer: ayudha-puja
+  options: durga-maa, ayudha-puja, jammi-leaves
+ASK r-tos [true-or-silly]
+  en: Durga Maa rides a tiny mouse. True, or silly?
+  te: దుర్గమ్మ చిన్న ఎలుక మీద వెళ్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: दुर्गा माँ छोटे-से चूहे की सवारी करती हैं। सच है या सिल्ली बात?
+  answer: silly
+ASK r-talk [talk-time]
+  en: What do you like most about Navaratri and Dasara? Tell me!
+  te: దసరా నవరాత్రుల్లో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు!
+  hi: नवरात्रि और दशहरे की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ!
+  ideas: the dolls on steps, garba and dandiya, the lamps, Durga Maa's lion, Ayudha puja, sharing jammi leaves, spotting the Palapitta, new clothes, the sweets; any answer is a good answer

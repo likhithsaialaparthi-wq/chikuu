@@ -1,0 +1,88 @@
+# Assets for festival-diwali. Format: ../README.txt
+
+IMAGE diya
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small clay oil lamp with a flame
+
+IMAGE rangoli
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a colourful rangoli with flowers and dots that repeat around the circle, plain background (real photo: free-licence site, note the source)
+
+IMAGE diwali-lamps-home
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: an Indian home at night on Diwali, rows of lit clay diyas along the steps, wall and windows, a rangoli at the door, a marigold garland, warm golden glow, no crackers (real photo: own photo or free-licence site, note the source)
+
+IMAGE diwali-sweets
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a plate or open box of Diwali sweets: laddus, kaju katli, barfi and a few murukku (chakli) pieces, plain light background
+
+IMAGE lakshmi-puja
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a home Lakshmi puja: a calm, smiling picture or idol of Lakshmi Devi seated on a pink lotus, lit diyas, flowers, a plate of sweets and coins, a family with folded hands; no open flame near a child (real photo: own photo or free-licence site, note the source)
+
+IMAGE diwali-oil-bath
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: early morning before sunrise in a South Indian home: a grandmother gently putting a little oil on a smiling child's hair, a brass pot of warm water and a small lamp nearby, soft dawn light; the child fully clothed, nothing private shown (real photo: own family photo with permission, or free-licence site; note the source)
+
+IMAGE diwali-new-clothes
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a neatly folded set of new festive children's clothes (a silk pavadai / frock and a small kurta) with a small box of sweets beside them, plain light background
+
+IMAGE fest-diwali-satyabhama-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a proud cartoon king Narakasura with a big curly moustache and a grumpy pout, standing with his nose in the air in front of a dark fort, small villagers looking unhappy; comic, not scary, gentle bright storybook style
+
+IMAGE fest-diwali-satyabhama-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a far-away grey fort city on a hill, and in a village below, families looking sadly at empty doorways, gentle bright storybook style
+
+IMAGE fest-diwali-satyabhama-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: villagers with folded hands speaking to Krishna (blue skin, peacock feather) and Queen Satyabhama in a bright palace; Satyabhama stepping forward with a brave, kind smile, gentle bright storybook style
+
+IMAGE fest-diwali-satyabhama-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Krishna and Satyabhama flying on Garuda, a big kind golden eagle with a gentle face, towards the grey fort; below, the cartoon Narakasura puffed up like a balloon, stomping and shouting, looking silly, gentle bright storybook style
+
+IMAGE fest-diwali-satyabhama-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Satyabhama standing tall and calm beside Krishna, one hand raised as if saying "stop", and the cartoon Narakasura shrinking back, deflated and sheepish; no weapons, gentle bright storybook style
+
+IMAGE fest-diwali-satyabhama-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Satyabhama and Krishna opening big fort gates, and many people running out happily into the arms of their families, laughing and hugging, gentle bright storybook style
+
+IMAGE fest-diwali-satyabhama-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: on the left the people at dawn lighting rows of clay lamps for joy; on the right a present-day family before sunrise, a child after an oil bath in new clothes, a grown-up lighting diyas at the door, gentle bright storybook style
+
+RECORD om-jai-lakshmi-mata
+  what: the traditional Lakshmi aarti "ॐ जय लक्ष्मी माता" (name only); one person sings it gently, as sung at Lakshmi puja on Diwali evening
