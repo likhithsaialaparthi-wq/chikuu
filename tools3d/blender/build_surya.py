@@ -1,7 +1,9 @@
 """Build Surya (plush bunny) from smooth primitives in Blender and export a phone-ready GLB.
 
 Run headless:
-  blender.exe -b --factory-startup --python tools3d/blender/build_surya.py -- <params.json> <out.glb> <renders dir> [--poses]
+  blender.exe -b --factory-startup --python tools3d/blender/build_surya.py -- [<params.json> <out.glb> <renders dir>] [--poses]
+Defaults (paths relative to the repo): tools3d/model/surya_params_fitted.json, art/surya/3d/model/surya_prim.glb,
+art/surya/3d/renders. Check the result with tools3d/blender/check_glb.py.
 
 Geometry is built in the params' space (model height 1, feet at y=0, faces +z, x>0 = character's left) and
 converted to Blender's z-up space only when meshes and nodes are created; the glTF exporter (+Y up) converts it back.
@@ -19,10 +21,16 @@ from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 
 ARGV = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
-if len(ARGV) < 3:
-    raise SystemExit("usage: blender -b --factory-startup --python build_surya.py -- <params.json> <out.glb> <renders dir> [--poses]")
-PARAMS_PATH, OUT_GLB, RENDERS_DIR = ARGV[:3]
-POSES = "--poses" in ARGV[3:]
+POSES = "--poses" in ARGV
+POSITIONAL = [a for a in ARGV if not a.startswith("--")]
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
+DEFAULTS = [os.path.join(ROOT, "tools3d", "model", "surya_params_fitted.json"),
+            os.path.join(ROOT, "art", "surya", "3d", "model", "surya_prim.glb"),
+            os.path.join(ROOT, "art", "surya", "3d", "renders")]
+if len(POSITIONAL) not in (0, 3):
+    raise SystemExit("usage: blender -b --factory-startup --python build_surya.py -- "
+                     "[<params.json> <out.glb> <renders dir>] [--poses]")
+PARAMS_PATH, OUT_GLB, RENDERS_DIR = POSITIONAL or DEFAULTS
 
 P = json.load(open(PARAMS_PATH, encoding="utf-8"))
 COLOURS = P["colours"]
@@ -36,6 +44,15 @@ TEX_FUR = 512
 TEX_PLAID = 256
 MAX_TRIS = 30000
 
+# Plush corrections on top of the silhouette fit (the fitter matches outlines, not fabric volume).
+ARM_R_SCALE = 1.2      # the fitted capsule hugs the outline's thin elbow; the reference arm reads ~20% fatter
+ARM_EXTEND = 0.014     # extra arm length past the fitted hand end (the reference mitten reaches further)
+PAW_SCALE = 1.15
+MUZZLE_SCALE = (1.2, 1.07, 1.0)   # reference muzzle is wider and a touch taller than the fitted blob ...
+MUZZLE_PROTRUDE = 0.016           # ... and sits flatter on the face (front this far in front of the head)
+BELLY_RISE = 0.014     # belly panel height above the body surface
+SCARF_MINOR = 0.031    # chunky knitted band (radial half-thickness; the fitter only places the ring)
+SCARF_MINOR_Y = 0.034  # vertical half-height
 
 # ---------------------------------------------------------------- colour helpers
 def lin(name_or_rgb):
@@ -220,17 +237,21 @@ def capsule(a, b, r, flatten=1.0, N=8):
     return g.transform(frame_from_axis(b - a), (a + b) / 2)
 
 
-def torus(major, minor, nu=48, nv=12, minor_y=None, wobble=0.0):
-    """Torus around the y axis, all quads; minor_y gives an elliptical cross-section height."""
+def torus(major, minor, nu=48, nv=12, minor_y=None, wobble=0.0, square=1.0, knit=0.0, ribs=0):
+    """Torus around the y axis, all quads; minor_y gives an elliptical cross-section height. square < 1 makes the
+    cross-section a rounded rectangle (superellipse, like a folded band); knit adds `ribs` soft puffs around the ring."""
     minor_y = minor if minor_y is None else minor_y
     verts = []
     for i in range(nu):
         u = 2 * np.pi * i / nu
-        rr = minor * (1 + wobble * np.sin(7 * u))
+        puff = (1 + wobble * np.sin(7 * u)) * (1 + knit * np.cos(ribs * u))
+        rr = minor * puff
         for j in range(nv):
             w = 2 * np.pi * j / nv
-            rad = major + rr * np.cos(w)
-            verts.append((rad * np.cos(u), minor_y * (1 + wobble * np.sin(7 * u)) * np.sin(w), rad * np.sin(u)))
+            cw, sw = np.cos(w), np.sin(w)
+            cw, sw = np.sign(cw) * abs(cw) ** square, np.sign(sw) * abs(sw) ** square
+            rad = major + rr * cw
+            verts.append((rad * np.cos(u), minor_y * puff * sw, rad * np.sin(u)))
     faces, uvs = [], []
     su, sv = 2 * np.pi * major / nu / TILE, 2 * np.pi * minor / nv / TILE
     for i in range(nu):
@@ -376,17 +397,19 @@ def make_image(name, rgb, non_color=False):
 
 
 def fur_textures():
-    """Tileable plush detail: albedo variation (multiplies the vertex colour) and a matching normal map."""
+    """Tileable plush detail: albedo variation (multiplies the vertex colour) and a matching normal map.
+    Frequencies are in repeats per tile (TILE world units): clumps and tufts land at 2-10 px in the 768 px renders
+    and on a phone, so the pile reads as fur instead of averaging away."""
     n = TEX_FUR
-    clump = periodic_noise(n, 3, 22, 1.0, 1)
-    fibre = periodic_noise(n, 18, 110, 3.0, 2)
-    fine = periodic_noise(n, 60, 220, 1.5, 3)
-    alb = np.clip(0.93 + 0.035 * clump + 0.03 * fibre + 0.015 * fine, 0.78, 1.0)
+    clump = periodic_noise(n, 2, 9, 1.0, 1)
+    tuft = periodic_noise(n, 10, 34, 2.5, 2)
+    fine = periodic_noise(n, 34, 110, 2.0, 3)
+    alb = np.clip(0.90 + 0.045 * clump + 0.05 * tuft + 0.03 * fine, 0.70, 1.0)
     albedo = make_image("fur_albedo", np.repeat(alb[:, :, None], 3, axis=2))
-    h = 0.55 * clump + 0.5 * fibre + 0.25 * fine
+    h = 0.45 * clump + 0.75 * tuft + 0.45 * fine
     gx = (np.roll(h, -1, 1) - np.roll(h, 1, 1)) / 2
     gy = (np.roll(h, -1, 0) - np.roll(h, 1, 0)) / 2
-    s = 0.35 / (np.sqrt((gx ** 2 + gy ** 2).mean()) + 1e-9)
+    s = 0.55 / (np.sqrt((gx ** 2 + gy ** 2).mean()) + 1e-9)
     nrm = normalize(np.stack([-gx * s, -gy * s, np.ones_like(h)], 2))
     normal = make_image("fur_normal", nrm * 0.5 + 0.5, non_color=True)
     return albedo, normal, float(alb.mean())
@@ -456,16 +479,24 @@ def normal_map(nt, bsdf, image, strength):
     nt.links.new(nm.outputs["Normal"], bsdf.inputs["Normal"])
 
 
+def sheen(b, weight, tint, roughness):
+    """Sheen with the weight folded into the tint: the glTF exporter writes Sheen Tint as sheenColorFactor and
+    ignores Sheen Weight, so weight 1 with a scaled tint renders the same in Blender and in three.js."""
+    b.inputs["Sheen Weight"].default_value = 1.0
+    b.inputs["Sheen Tint"].default_value = (*(weight * np.asarray(tint, float)), 1.0)
+    b.inputs["Sheen Roughness"].default_value = roughness
+
+
 def make_materials(fur_albedo, fur_normal, plaid):
+    """Plush = matte velvet: full roughness, almost no specular, a warm sheen at grazing angles. Only the eye beads
+    are glossy and the arm bands mildly metallic."""
     M = {}
     m, nt, b = new_material("plush")
     vertex_colour_base(nt, b, fur_albedo)
-    normal_map(nt, b, fur_normal, 0.55)
-    b.inputs["Roughness"].default_value = 0.9
-    b.inputs["Specular IOR Level"].default_value = 0.25
-    b.inputs["Sheen Weight"].default_value = 1.0
-    b.inputs["Sheen Roughness"].default_value = 0.35
-    b.inputs["Sheen Tint"].default_value = (0.62, 0.55, 0.45, 1.0)
+    normal_map(nt, b, fur_normal, 0.2)     # stronger maps showed cube-face patches in Eevee; the albedo carries the pile
+    b.inputs["Roughness"].default_value = 1.0
+    b.inputs["Specular IOR Level"].default_value = 0.05
+    sheen(b, 0.4, (1.0, 0.86, 0.62), 0.45)
     M["plush"] = m
 
     m, nt, b = new_material("eye")
@@ -483,21 +514,21 @@ def make_materials(fur_albedo, fur_normal, plaid):
 
     m, nt, b = new_material("nose")
     b.inputs["Base Color"].default_value = (*lin("nose"), 1.0)
-    b.inputs["Roughness"].default_value = 0.45
-    b.inputs["Sheen Weight"].default_value = 1.0
-    b.inputs["Sheen Roughness"].default_value = 0.4
-    b.inputs["Sheen Tint"].default_value = (0.25, 0.2, 0.2, 1.0)
+    b.inputs["Roughness"].default_value = 0.8
+    b.inputs["Specular IOR Level"].default_value = 0.1
+    sheen(b, 0.3, (1.0, 0.85, 0.85), 0.4)
     M["nose"] = m
 
     m, nt, b = new_material("mouth")
     vertex_colour_base(nt, b)
-    b.inputs["Roughness"].default_value = 0.6
+    b.inputs["Roughness"].default_value = 0.9
+    b.inputs["Specular IOR Level"].default_value = 0.1
     M["mouth"] = m
 
     m, nt, b = new_material("band")
     b.inputs["Base Color"].default_value = (*lin("band"), 1.0)
-    b.inputs["Metallic"].default_value = 0.55
-    b.inputs["Roughness"].default_value = 0.3
+    b.inputs["Metallic"].default_value = 0.4
+    b.inputs["Roughness"].default_value = 0.45
     M["band"] = m
 
     m, nt, b = new_material("scarf")
@@ -505,11 +536,9 @@ def make_materials(fur_albedo, fur_normal, plaid):
     tex.image = plaid
     nt.links.new(tex.outputs["Color"], b.inputs["Base Color"])
     normal_map(nt, b, fur_normal, 0.25)
-    b.inputs["Roughness"].default_value = 0.85
-    b.inputs["Specular IOR Level"].default_value = 0.25
-    b.inputs["Sheen Weight"].default_value = 1.0
-    b.inputs["Sheen Roughness"].default_value = 0.5
-    b.inputs["Sheen Tint"].default_value = (0.4, 0.33, 0.33, 1.0)
+    b.inputs["Roughness"].default_value = 1.0
+    b.inputs["Specular IOR Level"].default_value = 0.05
+    sheen(b, 0.35, (1.0, 0.8, 0.78), 0.5)
     M["scarf"] = m
     return M
 
@@ -644,6 +673,43 @@ def eye_and_lid(side, eye, head, fur):
     return e, bead, shine, lid_geo
 
 
+def scarf_tail(tl, host, thick=0.0075, nu=8, nv=12):
+    """Hanging scarf end: a cloth strip that starts tucked inside the ring's front, lies on the ring and then drapes
+    down in front of the chest/belly (never closer than a small gap to the host), with a fringed bottom edge."""
+    bvh = host.bvh()
+    top, bot = np.asarray(tl["from"], float), np.asarray(tl["to"], float)
+    width = float(tl["width"])
+
+    def host_z(x, y):
+        hit = bvh.ray_cast(Vector((x, y, 1.0)), Vector((0.0, 0.0, -1.0)), 2.0)[0]
+        return hit[2] if hit is not None else -1.0
+
+    us, vs = np.linspace(0, 1, nu + 1), np.linspace(0, 1, nv + 1)
+    Z = np.zeros((nu + 1, nv + 1))
+    XY = np.zeros((nu + 1, nv + 1, 2))
+    for i, u in enumerate(us):
+        prev = None
+        for j, v in enumerate(vs):
+            c = top + (bot - top) * v
+            x = c[0] + (u - 0.5) * width * (1 + 0.15 * v)
+            y = c[1] - (0.006 * (i % 2) if j == nv else 0.0)          # fringe
+            z = host_z(x, y) + 0.003
+            if prev is not None:
+                z = max(z, prev - 0.35 * abs(bot[1] - top[1]) / nv)     # drape, don't hug
+            prev = z
+            XY[i, j], Z[i, j] = (x, y), z
+    Z[:, 0] -= 0.012                                                    # top edge tucked into the ring
+
+    def layer(off):
+        def fn(u, v):
+            i = np.clip(np.rint(u * nu).astype(int), 0, nu)
+            j = np.clip(np.rint(v * nv).astype(int), 0, nv)
+            return np.stack([XY[i, j, 0], XY[i, j, 1], Z[i, j] + off], 1)
+        return fn
+
+    return shell_patch(nu, nv, layer(thick), layer(0.0), (width, np.linalg.norm(bot - top)))
+
+
 # ---------------------------------------------------------------- build
 def build():
     for ob in list(bpy.data.objects):
@@ -660,36 +726,37 @@ def build():
     head, body = PARTS["head"], PARTS["body"]
     make_node("body", body.get("joint", [0, 0, 0]), None)
 
-    # body: egg, a little darker underneath
-    bg = ellipsoid(body["centre"], body["radii"], N=12, egg=0.06)
+    # body: egg, a little darker underneath, with the belly as a soft raised cream panel of the same skin
+    # (displaced and painted, so it blends into the body instead of reading as a stuck-on disc)
+    bg = ellipsoid(body["centre"], body["radii"], N=20, egg=0.06)
     yb = bg.v[:, 1]
     w = 0.35 * smoothstep(body["centre"][1] - 0.2 * body["radii"][1], body["centre"][1] - body["radii"][1], yb)
-    bg.col = FUR * (1 - w[:, None]) + DARK * w[:, None]
-    make_mesh("body_skin", bg, M["plush"], "body")
-
+    col = FUR * (1 - w[:, None]) + DARK * w[:, None]
     bl = PARTS.get("belly")
     if bl:
         rx, ry = bl.get("radii", [bl.get("radius", 0.1)] * 2)
-        belly = conform_patch(bg, [bl["centre"][0], bl["centre"][1], 0.0], [1, 0, 0], [0, 1, 0], rx, ry,
-                              height=0.010, nu=12, nv=12, depth=0.012)
-        make_mesh("belly", paint(belly, CREAM), M["plush"], "body")
+        nrm = ell_normal(body, bg.v)
+        front = smoothstep(0.05, 0.35, nrm[:, 2])
+        rho = np.sqrt(((bg.v[:, 0] - bl["centre"][0]) / rx) ** 2 + ((bg.v[:, 1] - bl["centre"][1]) / ry) ** 2)
+        rise = BELLY_RISE * smoothstep(1.12, 0.72, rho) * (0.8 + 0.2 * np.clip(1 - rho * rho, 0, 1)) * front
+        bg.v = bg.v + nrm * rise[:, None]
+        wc = smoothstep(1.03, 0.93, rho) * front
+        col = col * (1 - wc[:, None]) + CREAM * wc[:, None]
+    bg.col = col
+    make_mesh("body_skin", bg, M["plush"], "body")
 
     sc = PARTS.get("scarf")
     if sc:
         tilt = math.radians(8)
         Rx = np.array([[1, 0, 0], [0, math.cos(tilt), -math.sin(tilt)], [0, math.sin(tilt), math.cos(tilt)]])
-        ring = torus(sc["major"], sc["minor"], nu=40, nv=10, minor_y=sc["minor"] * 1.1, wobble=0.05)
-        make_mesh("scarf", ring.transform(Rx, sc["centre"]), M["scarf"], "body")
+        minor = max(float(sc["minor"]), SCARF_MINOR)
+        ring = torus(sc["major"], minor, nu=72, nv=12, minor_y=max(float(sc["minor"]) * 1.1, SCARF_MINOR_Y),
+                     wobble=0.03, square=0.7, knit=0.07, ribs=18)
+        ring.transform(Rx, sc["centre"])
+        make_mesh("scarf", ring, M["scarf"], "body")
         tl = sc.get("tail")
         if tl:
-            top, bot = np.asarray(tl["from"], float), np.asarray(tl["to"], float)
-            Y = normalize(top - bot)
-            top = top + Y * 0.02                                  # tuck the top end under the ring
-            thick = 0.006
-            length = np.linalg.norm(top - bot)
-            slab = rounded_box(thick, cores=(tl["width"] / 2 - thick, length / 2 - thick, 0.0), N=4)
-            R = frame_from_axis(Y, (0.0, 0.25, 1.0))
-            make_mesh("scarf_tail", slab.transform(R, (top + bot) / 2), M["scarf"], "body")
+            make_mesh("scarf_tail", scarf_tail(tl, merge([bg, ring])), M["scarf"], "body")
 
     # head and face
     make_node("head", head["joint"], "body")
@@ -709,11 +776,15 @@ def build():
     make_mesh("head_skin", hg, M["plush"], "head")
 
     # neck filler: a sphere centred on the neck pivot, so turning the head never opens a gap above the scarf
-    neck_r = (sc["major"] - 0.5 * sc["minor"]) if sc else 0.1
+    neck_r = (sc["major"] - 0.5 * max(float(sc["minor"]), SCARF_MINOR)) if sc else 0.1
     make_mesh("neck", paint(ellipsoid(head["joint"], [neck_r] * 3, N=6), FUR), M["plush"], "head")
 
     mz = PARTS.get("muzzle")
     if mz:
+        r = np.asarray(mz["radii"], float) * MUZZLE_SCALE
+        c = np.asarray(mz["centre"], float)
+        c[2] = float(ell_front_z(head, c[0], c[1])) + MUZZLE_PROTRUDE - r[2]
+        mz = dict(mz, centre=list(c), radii=list(r))
         make_mesh("muzzle", paint(ellipsoid(mz["centre"], mz["radii"], N=10), fabric(mz.get("colour", "cream"))),
                   M["plush"], "head")
 
@@ -787,16 +858,17 @@ def build():
         arm = PARTS.get("arm" + side)
         if not arm:
             continue
-        a, b, r = np.asarray(arm["a"], float), np.asarray(arm["b"], float), float(arm["r"])
+        a, b, r = np.asarray(arm["a"], float), np.asarray(arm["b"], float), float(arm["r"]) * ARM_R_SCALE
         joint = np.asarray(arm.get("joint", a), float)
         make_node("arm" + side, joint, "body")
         Y = normalize(b - a)
+        b = b + Y * ARM_EXTEND
         make_mesh("arm" + side + "_skin", paint(capsule(joint - Y * 0.006, b, r, 1.0, N=6), FUR), M["plush"], "arm" + side)
         R = frame_from_axis(Y)
         for k, t in enumerate(arm.get("bands", [])):
             ring = torus(r + 0.0005, 0.0062, nu=20, nv=5)
             make_mesh(f"arm{side}_band{k + 1}", ring.transform(R, a + (b - a) * t), M["band"], "arm" + side)
-        pr = float(arm.get("paw", r * 1.25))
+        pr = float(arm.get("paw", r * 1.25 / ARM_R_SCALE)) * PAW_SCALE
         paw = ellipsoid(b + Y * pr * 0.25, (pr * 0.95, pr * 1.08, pr * 0.8), N=8, R=R)
         make_mesh("paw" + side, paint(paw, FUR), M["plush"], "arm" + side)
 
@@ -862,7 +934,7 @@ def setup_render_scene():
     nt.nodes.clear()
     out = nt.nodes.new("ShaderNodeOutputWorld")
     amb = nt.nodes.new("ShaderNodeBackground")
-    amb.inputs["Color"].default_value = (0.42, 0.42, 0.42, 1)
+    amb.inputs["Color"].default_value = (0.5, 0.48, 0.45, 1)     # soft warm studio ambient
     bgn = nt.nodes.new("ShaderNodeBackground")
     bgn.inputs["Color"].default_value = (*[c ** 2.2 for c in BG], 1)
     lp = nt.nodes.new("ShaderNodeLightPath")
@@ -876,8 +948,8 @@ def setup_render_scene():
     scene.collection.objects.link(cam)
     scene.camera = cam
     lights = []
-    for name, pos, power, size in (("key", (-1.3, 1.9, 2.2), 260.0, 1.6), ("fill", (1.9, 0.9, 1.6), 110.0, 2.2),
-                                   ("rim", (0.8, 1.6, -2.2), 180.0, 1.5)):
+    for name, pos, power, size in (("key", (-1.3, 1.9, 2.2), 130.0, 3.0), ("fill", (1.9, 0.9, 1.6), 55.0, 3.0),
+                                   ("rim", (0.8, 1.6, -2.2), 90.0, 2.0)):
         ld = bpy.data.lights.new(name, "AREA")
         ld.energy, ld.size = power, size
         lo = bpy.data.objects.new(name, ld)
@@ -962,19 +1034,20 @@ def render_all(out_dir):
         o["mouth"].scale = (0.9, 1.0, 1.0)
         face = [("pose_face_blink_mouth", 0, 0.0, True), ("pose_face_blink_mouth_34", -35, 0.1, False)]
         files += render_views(scene, cam, lights, face, out_dir, ortho_scale=0.5, target=np.array([0, 0.6, 0]))
-        o["lidL"].rotation_euler.x = o["lidR"].rotation_euler.x = rad(CLOSED_DEG * 0.5)
-        o["mouth"].scale = (0.8, 1.0, 0.5)
-        # three.js: armL.rotation.z = +up (glTF z = Blender -Y), head turn = glTF y (Blender Z)
-        o["armL"].rotation_euler.y = -rad(60)
-        o["armR"].rotation_euler.y = -rad(-35)
-        o["head"].rotation_euler = (rad(12), rad(-10), rad(25))
-        o["earL"].rotation_euler = (rad(-20), rad(15), 0)
-        o["earR"].rotation_euler = (rad(-20), rad(-15), 0)
+        # the puppet's poses, in three.js terms: armL.rotation.z = +90 (up), armR.rotation.z = -90, head nod
+        # rotation.x = +20 (down), ears droop rotation.x = -35 (back) and spread outward; glTF z = Blender -Y.
+        o["lidL"].rotation_euler.x = o["lidR"].rotation_euler.x = rad(CLOSED_DEG * 0.88)
+        o["mouth"].scale = (0.8, 1.0, 0.6)
+        o["armL"].rotation_euler.y = -rad(90)
+        o["armR"].rotation_euler.y = rad(90)
+        o["head"].rotation_euler = (rad(20), 0, rad(9))
+        o["earL"].rotation_euler = (rad(-35), -rad(-16), 0)
+        o["earR"].rotation_euler = (rad(-35), -rad(16), 0)
         o["legL"].rotation_euler.x = rad(-25)
         o["legR"].rotation_euler.x = rad(20)
         o["tail"].rotation_euler.z = rad(20)
         act = [("pose_action_front", 0, 0.03, False), ("pose_action_34", -40, 0.32, False),
-               ("pose_action_side", -90, 0.03, False)]
+               ("pose_action_side", -90, 0.03, False), ("pose_action_back", 180, 0.03, False)]
         files += render_views(scene, cam, lights, act, out_dir)
     for f in files:
         print("render", f)

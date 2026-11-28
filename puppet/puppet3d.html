@@ -38,7 +38,7 @@
 <body>
 <header>
   <h1>Surya 3D puppet</h1>
-  <span>Real 3D model built from the four Gemini views. Head, ears, arms, eyelids and mouth move in code. Drag to look around.</span>
+  <span>Plush 3D model built from primitives fitted to the four reference views. Head, ears, arms, eyelids and mouth move in code. Drag to look around.</span>
 </header>
 <main>
   <div class="stagewrap"><div id="stage"></div><div id="caption"></div></div>
@@ -65,6 +65,7 @@
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
 const D = Math.PI / 180;
 const { schedule, SHAPES } = window.ChikuuPuppet;
@@ -99,12 +100,18 @@ camera.position.set(0, 0.55, 2.5);
 const controls = new OrbitControls(camera, renderer.domElement);
 controls.target.set(0, 0.5, 0);
 controls.enableDamping = true;
-scene.add(new THREE.HemisphereLight(0xffffff, 0xe8d2b0, 2.2));
-const sun = new THREE.DirectionalLight(0xffffff, 0.6); sun.position.set(1, 2, 2); scene.add(sun);
+// PBR plush (rough, sheen): a soft room environment so the sheen reads, a hemisphere fill and one soft key light
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+scene.add(new THREE.HemisphereLight(0xfff4e6, 0xe8d2b0, 0.9));
+const sun = new THREE.DirectionalLight(0xfff1e0, 1.3); sun.position.set(-1.2, 2, 2.2); scene.add(sun);
 const shadow = new THREE.Mesh(new THREE.CircleGeometry(0.28, 48), new THREE.MeshBasicMaterial({ color: 0x5a3a1a, transparent: true, opacity: 0.18 }));
 shadow.rotation.x = -Math.PI / 2; shadow.scale.set(1, 0.45, 1); scene.add(shadow);
 
 const PARTS = ['body', 'head', 'earL', 'earR', 'armL', 'armR', 'lidL', 'lidR', 'mouth', 'tongue'];
+const OPTIONAL_PARTS = ['legL', 'legR', 'tail'];   // looked up when the model has them
+// Eyelids close by rotating about their local +x (rest = open); face_rig.closed_deg in tools3d/model/surya_params*.json
+const LID_CLOSED_DEG = 75;
 const rig = {};
 const baseColour = new Map();
 const p = { ...BASE };
@@ -115,25 +122,26 @@ let speech = null;
 let blinkAt = 2, blinkT = -1;
 const status = document.getElementById('status');
 
-const file = new URLSearchParams(location.search).get('file') || '../art/surya/3d/model/surya3d.glb';
+const file = new URLSearchParams(location.search).get('file') || '../art/surya/3d/model/surya_prim.glb';
 new GLTFLoader().load(file, (gltf) => {
   scene.add(gltf.scene);
   for (const name of PARTS) {
     rig[name] = gltf.scene.getObjectByName(name);
     if (!rig[name]) { status.textContent = `Part "${name}" missing in ${file}`; return; }
   }
+  for (const name of OPTIONAL_PARTS) { const o = gltf.scene.getObjectByName(name); if (o) rig[name] = o; }
   let tris = 0;
   gltf.scene.traverse((o) => {
     if (!o.isMesh) return;
     if (!o.geometry.attributes.normal) o.geometry.computeVertexNormals();
-    // keep the loader's material (KHR_materials_unlit -> MeshBasicMaterial, the art carries its own shading);
+    // keep the loader's material (PBR with sheen for the plush model, MeshBasicMaterial for unlit models);
     // clone it so "Show parts" can tint each mesh even where meshes share one material
     o.material = o.material.clone();
-    baseColour.set(o, o.material.color.getHex());
+    baseColour.set(o, o.material.color.clone());
     tris += o.geometry.index ? o.geometry.index.count / 3 : o.geometry.attributes.position.count / 3;
   });
   rig.root = gltf.scene;
-  status.textContent = `Ready: ${Math.round(tris).toLocaleString()} triangles, ${PARTS.length} moving parts`;
+  status.textContent = `Ready: ${Math.round(tris).toLocaleString()} triangles, ${Object.keys(rig).length - 1} moving parts`;
 }, undefined, (e) => { status.textContent = 'Could not load the model'; console.error(e); });
 
 // ---------- controls ----------
@@ -212,13 +220,14 @@ document.getElementById('front').onclick = () => { camera.position.set(0, 0.55, 
 document.getElementById('parts').onclick = (e) => {
   e.target.classList.toggle('on');
   const on = e.target.classList.contains('on');
-  const tint = { face: 0x6fb8ff, head: 0x8fd3ff, earL: 0xff9fd0, earR: 0xff9fd0, armL: 0x9fffa8, armR: 0x9fffa8, lidL: 0xfff36b, lidR: 0xfff36b, mouth: 0xff6b6b };
+  const tint = { face: 0x6fb8ff, head: 0x8fd3ff, earL: 0xff9fd0, earR: 0xff9fd0, armL: 0x9fffa8, armR: 0x9fffa8, lidL: 0xfff36b, lidR: 0xfff36b, mouth: 0xff6b6b,
+    legL: 0xc8a0ff, legR: 0xc8a0ff, tail: 0xffc070 };
   // each mesh takes the tint of the nearest moving part above it (joint balls belong to their parent part)
   for (const o of baseColour.keys()) {
     let n = o;
     while (n && !(n.name in tint) && !PARTS.includes(n.name)) n = n.parent;
     const t = n && tint[n.name];
-    o.material.color.setHex(on && t ? t : baseColour.get(o));
+    if (on && t) o.material.color.setHex(t); else o.material.color.copy(baseColour.get(o));
   }
 };
 addEventListener('resize', () => {
@@ -289,7 +298,7 @@ renderer.setAnimationLoop(() => {
   rig.earL.rotation.set(-p.earDroop * D, 0, -(p.earSpread + sway) * D);
   rig.earR.rotation.set(-p.earDroop * D, 0, (p.earSpread + sway) * D);
   const lid = Math.max(0.001, Math.min(1, Math.max(p.lids, blink)));
-  rig.lidL.scale.y = lid; rig.lidR.scale.y = lid;
+  rig.lidL.rotation.x = rig.lidR.rotation.x = LID_CLOSED_DEG * D * lid;   // +x rotation swings the lid down
   const open = mouth.o > 0.03 ? mouth.o : 0.001;
   rig.mouth.scale.set((0.55 + 0.6 * mouth.w) * (1 - 0.35 * mouth.r), open, 1);
 
