@@ -1,0 +1,543 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: vocab-home-things
+TITLE-EN: Things at home
+TITLE-TE: ఇంట్లో వస్తువులు
+TITLE-HI: घर की चीज़ें
+AGES: 3-5
+AREA: language
+MONTHS: jun
+DAY: mon
+TRADITION: all
+REGION: all
+GOAL: The child names 20 everyday things at home and the three rooms kitchen, bedroom and bathroom in English, Telugu or Hindi, and says which room a thing belongs in.
+ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out finish-it show-and-find talk-time
+TEACHER NOTES:
+  - Five lessons on Mondays in June: four of five home things each, then the three rooms, then a review.
+  - Home things are the ordinary things in any Indian home. Say the home-language word first, then the English word; accept all three.
+  - Many homes have no separate bedroom or no bed; a mat on the floor is just as good. Never ask a child to describe their own house.
+  - Show-and-find is a hunt at home with a parent nearby. The child may fetch the thing and show it.
+  - Rooms: sort-it shows the thing and the three rooms; the child says the room. Only things that clearly belong to one room are asked (bed, soap, plate...).
+  - Check with a Telugu speaker: బల్ల vs టేబుల్, బెడ్రూమ్ vs పడకగది, బాత్రూమ్ vs స్నానాల గది. Hindi: आईना and शीशा are both fine.
+
+== LESSON 00: Hello friends ==
+SAY intro
+  en: Today we look at things in our home! Door, bed, fan and many more!
+  te: ఈ రోజు మన ఇంట్లో వస్తువులను చూద్దాం! తలుపు, మంచం, ఫ్యాన్ ఇంకా ఎన్నో!
+  hi: आज हम अपने घर की चीज़ें देखेंगे! दरवाज़ा, पलंग, पंखा और बहुत कुछ!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Yay! You know so many words!
+  te: హుర్రే! నీకు ఎన్ని పదాలు తెలుసో!
+  hi: वाह! तुम्हें कितने सारे शब्द आते हैं!
+KIND cheer3
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us look at the picture together.
+  te: పర్వాలేదు! కలిసి బొమ్మ చూద్దాం.
+  hi: कोई बात नहीं! चलो साथ में तस्वीर देखते हैं।
+
+== LESSON 01: Door, window, fan, light, clock ==
+SAY l1-intro
+  en: Today's words: door, window, fan, light, clock.
+  te: ఈ రోజు పదాలు: తలుపు, కిటికీ, ఫ్యాన్, లైటు, గడియారం.
+  hi: आज के शब्द: दरवाज़ा, खिड़की, पंखा, बत्ती, घड़ी।
+ITEM door
+  image: door
+  en: This is a door. Say it with me: door!
+  te: ఇది తలుపు. నాతో కలిసి చెప్పు: తలుపు!
+  hi: यह दरवाज़ा है। मेरे साथ बोलो: दरवाज़ा!
+  accept-en: door, doors
+  accept-te: తలుపు, తలుపులు, డోర్, talupu, door
+  accept-hi: दरवाज़ा, दरवाजा, दरवाज़े, डोर, darwaza, darwaja, door
+ITEM window
+  image: window
+  en: This is a window. Say it with me: window!
+  te: ఇది కిటికీ. నాతో కలిసి చెప్పు: కిటికీ!
+  hi: यह खिड़की है। मेरे साथ बोलो: खिड़की!
+  accept-en: window, windows
+  accept-te: కిటికీ, కిటికీలు, విండో, kitikee, kitiki, window
+  accept-hi: खिड़की, खिड़कियाँ, विंडो, khidki, window
+ITEM fan
+  image: fan
+  en: This is a fan. Say it with me: fan!
+  te: ఇది ఫ్యాన్. నాతో కలిసి చెప్పు: ఫ్యాన్!
+  hi: यह पंखा है। मेरे साथ बोलो: पंखा!
+  accept-en: fan, ceiling fan
+  accept-te: ఫ్యాన్, ఫ్యాను, fan
+  accept-hi: पंखा, फैन, pankha, fan
+ITEM light
+  image: light
+  en: This is a light. We switch it on when it is dark. Say: light!
+  te: ఇది లైటు. చీకటిగా ఉంటే దీన్ని వెలిగిస్తాం. చెప్పు: లైటు!
+  hi: यह बत्ती है। अँधेरा हो तो इसे जलाते हैं। बोलो: बत्ती!
+  accept-en: light, lights, bulb
+  accept-te: లైటు, లైట్, దీపం, బల్బు, laitu, light
+  accept-hi: बत्ती, लाइट, बल्ब, batti, light
+ITEM clock
+  image: clock
+  en: This is a clock. Say it with me: clock!
+  te: ఇది గడియారం. నాతో కలిసి చెప్పు: గడియారం!
+  hi: यह घड़ी है। मेरे साथ बोलो: घड़ी!
+  accept-en: clock, wall clock
+  accept-te: గడియారం, క్లాక్, gadiyaram, clock
+  accept-hi: घड़ी, दीवार घड़ी, क्लॉक, ghadi, clock
+SAY l1-fact1
+  en: We knock on a door before we go in.
+  te: లోపలికి వెళ్ళే ముందు తలుపు తడతాం.
+  hi: अंदर जाने से पहले हम दरवाज़ा खटखटाते हैं।
+SAY l1-fact2
+  en: A fan goes round and round to keep us cool!
+  te: ఫ్యాన్ గుండ్రంగా తిరుగుతూ మనకు చల్లగా ఉంచుతుంది!
+  hi: पंखा गोल-गोल घूमकर हमें ठंडक देता है!
+ASK l1-lr [listen-repeat]
+  en: Say it slowly: door!
+  te: మెల్లగా చెప్పు: తలుపు!
+  hi: धीरे-धीरे बोलो: दरवाज़ा!
+  answer: door
+  accept-en: door, doors
+  accept-te: తలుపు, తలుపులు, డోర్, talupu, door
+  accept-hi: दरवाज़ा, दरवाजा, दरवाज़े, डोर, darwaza, darwaja, door
+ASK l1-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: window
+  accept-en: window, windows
+  accept-te: కిటికీ, కిటికీలు, విండో, kitikee, kitiki, window
+  accept-hi: खिड़की, खिड़कियाँ, विंडो, khidki, window
+ASK l1-which [which-one]
+  en: Which one is the fan? Show me!
+  te: ఫ్యాన్ ఏది? చూపించు!
+  hi: पंखा कौन सा है? दिखाओ!
+  answer: fan
+  options: fan, door, clock
+  accept-en: fan, ceiling fan
+  accept-te: ఫ్యాన్, ఫ్యాను, fan
+  accept-hi: पंखा, फैन, pankha, fan
+ASK l1-tos [true-or-silly]
+  en: We switch on the light and the room gets dark! True, or silly?
+  te: లైటు వేస్తే గది చీకటిగా అయిపోతుంది! నిజమా, లేక సిల్లీనా?
+  hi: बत्ती जलाओ तो कमरा अँधेरा हो जाता है! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 02: Bed, pillow, chair, table, cupboard ==
+SAY l2-intro
+  en: Today's words: bed, pillow, chair, table, cupboard.
+  te: ఈ రోజు పదాలు: మంచం, దిండు, కుర్చీ, బల్ల, బీరువా.
+  hi: आज के शब्द: पलंग, तकिया, कुर्सी, मेज़, अलमारी।
+ITEM bed
+  image: bed
+  en: This is a bed. Say it with me: bed!
+  te: ఇది మంచం. నాతో కలిసి చెప్పు: మంచం!
+  hi: यह पलंग है। मेरे साथ बोलो: पलंग!
+  accept-en: bed, cot
+  accept-te: మంచం, బెడ్, mancham, bed
+  accept-hi: पलंग, बिस्तर, बेड, palang, bed
+ITEM pillow
+  image: pillow
+  en: This is a pillow. Say it with me: pillow!
+  te: ఇది దిండు. నాతో కలిసి చెప్పు: దిండు!
+  hi: यह तकिया है। मेरे साथ बोलो: तकिया!
+  accept-en: pillow, pillows
+  accept-te: దిండు, దిండ్లు, తలగడ, పిల్లో, dindu, pillow
+  accept-hi: तकिया, तकिये, पिलो, takiya, pillow
+ITEM chair
+  image: chair
+  en: This is a chair. Say it with me: chair!
+  te: ఇది కుర్చీ. నాతో కలిసి చెప్పు: కుర్చీ!
+  hi: यह कुर्सी है। मेरे साथ बोलो: कुर्सी!
+  accept-en: chair, chairs
+  accept-te: కుర్చీ, కుర్చీలు, చైర్, kurchi, chair
+  accept-hi: कुर्सी, कुर्सियाँ, चेयर, kursi, chair
+ITEM table
+  image: table
+  en: This is a table. Say it with me: table!
+  te: ఇది బల్ల. నాతో కలిసి చెప్పు: బల్ల!
+  hi: यह मेज़ है। मेरे साथ बोलो: मेज़!
+  accept-en: table
+  accept-te: బల్ల, టేబుల్, balla, table
+  accept-hi: मेज़, मेज, टेबल, mez, table
+ITEM cupboard
+  image: cupboard
+  en: This is a cupboard. Say it with me: cupboard!
+  te: ఇది బీరువా. నాతో కలిసి చెప్పు: బీరువా!
+  hi: यह अलमारी है। मेरे साथ बोलो: अलमारी!
+  accept-en: cupboard, almirah, wardrobe
+  accept-te: బీరువా, అల్మారా, కప్బోర్డ్, beeruva, almaara, cupboard
+  accept-hi: अलमारी, कप्बोर्ड, almari, almirah, cupboard
+SAY l2-fact1
+  en: Some children sleep on a bed, some on a mat. Both are cosy!
+  te: కొందరు పిల్లలు మంచం మీద, కొందరు చాప మీద పడుకుంటారు. రెండూ హాయిగా ఉంటాయి!
+  hi: कुछ बच्चे पलंग पर सोते हैं, कुछ चटाई पर। दोनों आरामदायक हैं!
+SAY l2-fact2
+  en: A pillow is soft for our head.
+  te: దిండు మన తలకు మెత్తగా ఉంటుంది.
+  hi: तकिया हमारे सिर के लिए नरम होता है।
+ASK l2-lr [listen-repeat]
+  en: Say it slowly: bed!
+  te: మెల్లగా చెప్పు: మంచం!
+  hi: धीरे-धीरे बोलो: पलंग!
+  answer: bed
+  accept-en: bed, cot
+  accept-te: మంచం, బెడ్, mancham, bed
+  accept-hi: पलंग, बिस्तर, बेड, palang, bed
+ASK l2-which [which-one]
+  en: Which one is the chair? Show me!
+  te: కుర్చీ ఏది? చూపించు!
+  hi: कुर्सी कौन सी है? दिखाओ!
+  answer: chair
+  options: chair, bed, cupboard
+  accept-en: chair, chairs
+  accept-te: కుర్చీ, కుర్చీలు, చైర్, kurchi, chair
+  accept-hi: कुर्सी, कुर्सियाँ, चेयर, kursi, chair
+ASK l2-odd [odd-one-out]
+  image: home-things-odd-2
+  en: Which one is different from the others?
+  te: ఇందులో ఏది వేరుగా ఉంది?
+  hi: इनमें कौन अलग है?
+  answer: apple
+  options: bed, pillow, chair, apple
+ASK l2-sleep [finish-it]
+  image: bed
+  en: We sleep on a...?
+  te: మనం దేని మీద పడుకుంటాం?
+  hi: हम किस पर सोते हैं?
+  answer: bed
+  accept-en: bed, cot
+  accept-te: మంచం, బెడ్, mancham, bed
+  accept-hi: पलंग, बिस्तर, बेड, palang, bed
+
+== LESSON 03: Mirror, comb, toothbrush, soap, towel ==
+SAY l3-intro
+  en: Today's words: mirror, comb, toothbrush, soap, towel.
+  te: ఈ రోజు పదాలు: అద్దం, దువ్వెన, టూత్ బ్రష్, సబ్బు, తువ్వాలు.
+  hi: आज के शब्द: आईना, कंघी, टूथब्रश, साबुन, तौलिया।
+ITEM mirror
+  image: mirror
+  en: This is a mirror. Say it with me: mirror!
+  te: ఇది అద్దం. నాతో కలిసి చెప్పు: అద్దం!
+  hi: यह आईना है। मेरे साथ बोलो: आईना!
+  accept-en: mirror
+  accept-te: అద్దం, మిర్రర్, addam, mirror
+  accept-hi: आईना, शीशा, मिरर, aaina, aina, mirror
+ITEM comb
+  image: comb
+  en: This is a comb. Say it with me: comb!
+  te: ఇది దువ్వెన. నాతో కలిసి చెప్పు: దువ్వెన!
+  hi: यह कंघी है। मेरे साथ बोलो: कंघी!
+  accept-en: comb
+  accept-te: దువ్వెన, దువ్వెనలు, కోంబ్, duvvena, comb
+  accept-hi: कंघी, कंघा, कोम्ब, kanghi, comb
+ITEM toothbrush
+  image: toothbrush
+  en: This is a toothbrush. Say it with me: toothbrush!
+  te: ఇది టూత్ బ్రష్. నాతో కలిసి చెప్పు: టూత్ బ్రష్!
+  hi: यह टूथब्रश है। मेरे साथ बोलो: टूथब्रश!
+  accept-en: toothbrush, tooth brush, brush
+  accept-te: టూత్ బ్రష్, బ్రష్, టూత్‌బ్రష్, toothbrush, brush
+  accept-hi: टूथब्रश, ब्रश, टूथ ब्रश, toothbrush, brush
+ITEM soap
+  image: soap
+  en: This is soap. Say it with me: soap!
+  te: ఇది సబ్బు. నాతో కలిసి చెప్పు: సబ్బు!
+  hi: यह साबुन है। मेरे साथ बोलो: साबुन!
+  accept-en: soap
+  accept-te: సబ్బు, సోప్, sabbu, soap
+  accept-hi: साबुन, सोप, saabun, sabun, soap
+ITEM towel
+  image: towel
+  en: This is a towel. Say it with me: towel!
+  te: ఇది తువ్వాలు. నాతో కలిసి చెప్పు: తువ్వాలు!
+  hi: यह तौलिया है। मेरे साथ बोलो: तौलिया!
+  accept-en: towel
+  accept-te: తువ్వాలు, టవల్, tuvvalu, towel
+  accept-hi: तौलिया, टॉवल, tauliya, towel
+SAY l3-fact1
+  en: We brush our teeth in the morning and at night.
+  te: ఉదయం, రాత్రి పళ్ళు తోముకుంటాం.
+  hi: हम सुबह और रात को दाँत साफ़ करते हैं।
+SAY l3-fact2
+  en: Soap washes the germs away!
+  te: సబ్బు క్రిములను కడిగేస్తుంది!
+  hi: साबुन कीटाणुओं को धो देता है!
+ASK l3-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: comb
+  accept-en: comb
+  accept-te: దువ్వెన, దువ్వెనలు, కోంబ్, duvvena, comb
+  accept-hi: कंघी, कंघा, कोम्ब, kanghi, comb
+ASK l3-which [which-one]
+  en: Which one is the toothbrush? Show me!
+  te: టూత్ బ్రష్ ఏది? చూపించు!
+  hi: टूथब्रश कौन सा है? दिखाओ!
+  answer: toothbrush
+  options: toothbrush, mirror, towel
+  accept-en: toothbrush, tooth brush, brush
+  accept-te: టూత్ బ్రష్, బ్రష్, టూత్‌బ్రష్, toothbrush, brush
+  accept-hi: टूथब्रश, ब्रश, टूथ ब्रश, toothbrush, brush
+ASK l3-brush [finish-it]
+  en: We brush our teeth with a...?
+  te: పళ్ళు తోముకోవడానికి మనం ఏది వాడతాం?
+  hi: दाँत साफ़ करने के लिए हम क्या इस्तेमाल करते हैं?
+  answer: toothbrush
+  accept-en: toothbrush, tooth brush, brush
+  accept-te: టూత్ బ్రష్, బ్రష్, టూత్‌బ్రష్, toothbrush, brush
+  accept-hi: टूथब्रश, ब्रश, टूथ ब्रश, toothbrush, brush
+ASK l3-find [show-and-find]
+  en: Find a comb or a towel at home and tell me which you found!
+  te: ఇంట్లో దువ్వెన లేదా తువ్వాలు వెతికి, ఏది దొరికిందో చెప్పు!
+  hi: घर में कंघी या तौलिया ढूँढो और बताओ कि कौन सा मिला!
+  ideas: comb, towel; either one; friend says well done and says what we do with it
+
+== LESSON 04: TV, phone, broom, bucket, mat ==
+SAY l4-intro
+  en: Today's words: TV, phone, broom, bucket, mat.
+  te: ఈ రోజు పదాలు: టీవీ, ఫోన్, చీపురు, బకెట్, చాప.
+  hi: आज के शब्द: टीवी, फ़ोन, झाड़ू, बाल्टी, चटाई।
+ITEM tv
+  image: tv
+  en: This is a TV. Say it with me: TV!
+  te: ఇది టీవీ. నాతో కలిసి చెప్పు: టీవీ!
+  hi: यह टीवी है। मेरे साथ बोलो: टीवी!
+  accept-en: tv, TV, television
+  accept-te: టీవీ, టివి, టెలివిజన్, tv
+  accept-hi: टीवी, टेलीविज़न, टेलीविजन, tv, television
+ITEM phone
+  image: phone
+  en: This is a phone. Say it with me: phone!
+  te: ఇది ఫోన్. నాతో కలిసి చెప్పు: ఫోన్!
+  hi: यह फ़ोन है। मेरे साथ बोलो: फ़ोन!
+  accept-en: phone, mobile
+  accept-te: ఫోన్, మొబైల్, phone, mobile
+  accept-hi: फ़ोन, फोन, मोबाइल, phone, mobile
+ITEM broom
+  image: broom
+  en: This is a broom. Say it with me: broom!
+  te: ఇది చీపురు. నాతో కలిసి చెప్పు: చీపురు!
+  hi: यह झाड़ू है। मेरे साथ बोलो: झाड़ू!
+  accept-en: broom
+  accept-te: చీపురు, చీపురుకట్ట, బ్రూమ్, cheeparu, broom
+  accept-hi: झाड़ू, झाडू, ब्रूम, jhadu, broom
+ITEM bucket
+  image: bucket
+  en: This is a bucket. Say it with me: bucket!
+  te: ఇది బకెట్. నాతో కలిసి చెప్పు: బకెట్!
+  hi: यह बाल्टी है। मेरे साथ बोलो: बाल्टी!
+  accept-en: bucket
+  accept-te: బకెట్, బక్కెట్, bucket
+  accept-hi: बाल्टी, बकेट, balti, bucket
+ITEM mat
+  image: mat
+  en: This is a mat. We sit or sleep on a mat on the floor. Say: mat!
+  te: ఇది చాప. నేల మీద చాప మీద కూర్చుంటాం, పడుకుంటాం. చెప్పు: చాప!
+  hi: यह चटाई है। हम ज़मीन पर चटाई पर बैठते और सोते हैं। बोलो: चटाई!
+  accept-en: mat, floor mat
+  accept-te: చాప, మ్యాట్, chaapa, chapa, mat
+  accept-hi: चटाई, मैट, chatai, mat
+SAY l4-fact1
+  en: A phone can talk to someone who is far away!
+  te: ఫోన్‌తో దూరంగా ఉన్నవారితో మాట్లాడొచ్చు!
+  hi: फ़ोन से दूर रहने वालों से बात हो सकती है!
+SAY l4-fact2
+  en: A broom is made of many thin, strong sticks.
+  te: చీపురు చాలా సన్నని, గట్టి పుల్లలతో చేస్తారు.
+  hi: झाड़ू बहुत सारी पतली, मज़बूत तीलियों से बनती है।
+ASK l4-lr [listen-repeat]
+  en: Say it slowly: TV!
+  te: మెల్లగా చెప్పు: టీవీ!
+  hi: धीरे-धीरे बोलो: टीवी!
+  answer: tv
+  accept-en: tv, TV, television
+  accept-te: టీవీ, టివి, టెలివిజన్, tv
+  accept-hi: टीवी, टेलीविज़न, टेलीविजन, tv, television
+ASK l4-which [which-one]
+  en: Which one is the broom? Show me!
+  te: చీపురు ఏది? చూపించు!
+  hi: झाड़ू कौन सी है? दिखाओ!
+  answer: broom
+  options: broom, tv, mat
+  accept-en: broom
+  accept-te: చీపురు, చీపురుకట్ట, బ్రూమ్, cheeparu, broom
+  accept-hi: झाड़ू, झाडू, ब्रूम, jhadu, broom
+ASK l4-sweep [finish-it]
+  image: broom
+  en: We sweep the floor with a...?
+  te: నేలను ఊడ్చడానికి మనం ఏది వాడతాం?
+  hi: फ़र्श साफ़ करने के लिए हम क्या इस्तेमाल करते हैं?
+  answer: broom
+  accept-en: broom
+  accept-te: చీపురు, చీపురుకట్ట, బ్రూమ్, cheeparu, broom
+  accept-hi: झाड़ू, झाडू, ब्रूम, jhadu, broom
+ASK l4-tos [true-or-silly]
+  en: We sweep the floor with a phone! True, or silly?
+  te: మనం ఫోన్‌తో నేల ఊడుస్తాం! నిజమా, లేక సిల్లీనా?
+  hi: हम फ़ोन से फ़र्श साफ़ करते हैं! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 05: Kitchen, bedroom, bathroom ==
+SAY l5-intro
+  en: Today's rooms: kitchen, bedroom and bathroom.
+  te: ఈ రోజు గదులు: వంటగది, బెడ్రూమ్, బాత్రూమ్.
+  hi: आज के कमरे: रसोई, बेडरूम, बाथरूम।
+ITEM kitchen
+  image: kitchen
+  en: This is the kitchen. We cook food here. Say: kitchen!
+  te: ఇది వంటగది. ఇక్కడ వంట చేస్తాం. చెప్పు: వంటగది!
+  hi: यह रसोई है। यहाँ खाना बनता है। बोलो: रसोई!
+  accept-en: kitchen
+  accept-te: వంటగది, వంట గది, కిచెన్, vantagadi, kitchen
+  accept-hi: रसोई, रसोईघर, किचन, rasoi, kitchen
+ITEM bedroom
+  image: bedroom
+  en: This is the bedroom. We sleep here. Say: bedroom!
+  te: ఇది బెడ్రూమ్. ఇక్కడ నిద్రపోతాం. చెప్పు: బెడ్రూమ్!
+  hi: यह बेडरूम है। यहाँ हम सोते हैं। बोलो: बेडरूम!
+  accept-en: bedroom
+  accept-te: బెడ్రూమ్, పడకగది, బెడ్ రూమ్, bedroom
+  accept-hi: बेडरूम, सोने का कमरा, बेड रूम, bedroom
+ITEM bathroom
+  image: bathroom
+  en: This is the bathroom. We wash and brush our teeth here. Say: bathroom!
+  te: ఇది బాత్రూమ్. ఇక్కడ స్నానం చేస్తాం, పళ్ళు తోముకుంటాం. చెప్పు: బాత్రూమ్!
+  hi: यह बाथरूम है। यहाँ हम नहाते हैं और दाँत साफ़ करते हैं। बोलो: बाथरूम!
+  accept-en: bathroom
+  accept-te: బాత్రూమ్, స్నానాల గది, బాత్ రూమ్, bathroom
+  accept-hi: बाथरूम, गुसलखाना, बाथ रूम, bathroom
+SAY l5-fact1
+  en: We cook in the kitchen, sleep in the bedroom and wash in the bathroom.
+  te: వంటగదిలో వంట చేస్తాం, బెడ్రూమ్‌లో పడుకుంటాం, బాత్రూమ్‌లో స్నానం చేస్తాం.
+  hi: रसोई में खाना बनता है, बेडरूम में हम सोते हैं और बाथरूम में नहाते हैं।
+ASK l5-lr [listen-repeat]
+  en: Say it slowly: kitchen!
+  te: మెల్లగా చెప్పు: వంటగది!
+  hi: धीरे-धीरे बोलो: रसोई!
+  answer: kitchen
+  accept-en: kitchen
+  accept-te: వంటగది, వంట గది, కిచెన్, vantagadi, kitchen
+  accept-hi: रसोई, रसोईघर, किचन, rasoi, kitchen
+ASK l5-which [which-one]
+  en: Which one is the bathroom? Show me!
+  te: బాత్రూమ్ ఏది? చూపించు!
+  hi: बाथरूम कौन सा है? दिखाओ!
+  answer: bathroom
+  options: bathroom, kitchen, bedroom
+  accept-en: bathroom
+  accept-te: బాత్రూమ్, స్నానాల గది, బాత్ రూమ్, bathroom
+  accept-hi: बाथरूम, गुसलखाना, बाथ रूम, bathroom
+ASK l5-sort1 [sort-it]
+  image: bed
+  en: Which room is the bed in? Kitchen, bedroom or bathroom?
+  te: మంచం ఏ గదిలో ఉంటుంది? వంటగదా, బెడ్రూమా, బాత్రూమా?
+  hi: पलंग किस कमरे में होता है? रसोई, बेडरूम या बाथरूम?
+  answer: bedroom
+  options: kitchen, bedroom, bathroom
+  accept-en: bedroom
+  accept-te: బెడ్రూమ్, పడకగది, బెడ్ రూమ్, bedroom
+  accept-hi: बेडरूम, सोने का कमरा, बेड रूम, bedroom
+ASK l5-sort2 [sort-it]
+  image: plate
+  en: Which room is the plate in? Kitchen, bedroom or bathroom?
+  te: ప్లేటు ఏ గదిలో ఉంటుంది? వంటగదా, బెడ్రూమా, బాత్రూమా?
+  hi: प्लेट किस कमरे में होती है? रसोई, बेडरूम या बाथरूम?
+  answer: kitchen
+  options: kitchen, bedroom, bathroom
+  accept-en: kitchen
+  accept-te: వంటగది, వంట గది, కిచెన్, vantagadi, kitchen
+  accept-hi: रसोई, रसोईघर, किचन, rasoi, kitchen
+ASK l5-sort3 [sort-it]
+  image: towel
+  en: Which room is the towel in? Kitchen, bedroom or bathroom?
+  te: తువ్వాలు ఏ గదిలో ఉంటుంది? వంటగదా, బెడ్రూమా, బాత్రూమా?
+  hi: तौलिया किस कमरे में होता है? रसोई, बेडरूम या बाथरूम?
+  answer: bathroom
+  options: kitchen, bedroom, bathroom
+  accept-en: bathroom
+  accept-te: బాత్రూమ్, స్నానాల గది, బాత్ రూమ్, bathroom
+  accept-hi: बाथरूम, गुसलखाना, बाथ रूम, bathroom
+
+== REVIEW: Let's play with all our words ==
+SAY review-intro
+  en: Let us play with all our home words!
+  te: మనకు తెలిసిన ఇంటి వస్తువులతో ఆడుకుందాం!
+  hi: चलो अपने जाने हुए घर के शब्दों के साथ खेलते हैं!
+ASK r-which [which-one]
+  en: Which one is the bed? Show me!
+  te: మంచం ఏది? చూపించు!
+  hi: पलंग कौन सा है? दिखाओ!
+  answer: bed
+  options: bed, door, kitchen
+  accept-en: bed, cot
+  accept-te: మంచం, బెడ్, mancham, bed
+  accept-hi: पलंग, बिस्तर, बेड, palang, bed
+ASK r-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: mirror
+  accept-en: mirror
+  accept-te: అద్దం, మిర్రర్, addam, mirror
+  accept-hi: आईना, शीशा, मिरर, aaina, aina, mirror
+ASK r-odd [odd-one-out]
+  image: home-things-odd-review
+  en: Which one is different from the others?
+  te: ఇందులో ఏది వేరుగా ఉంది?
+  hi: इनमें कौन अलग है?
+  answer: car
+  options: soap, towel, comb, car
+ASK r-sort [sort-it]
+  image: soap
+  en: Which room is the soap in? Kitchen, bedroom or bathroom?
+  te: సబ్బు ఏ గదిలో ఉంటుంది? వంటగదా, బెడ్రూమా, బాత్రూమా?
+  hi: साबुन किस कमरे में होता है? रसोई, बेडरूम या बाथरूम?
+  answer: bathroom
+  options: kitchen, bedroom, bathroom
+  accept-en: bathroom
+  accept-te: బాత్రూమ్, స్నానాల గది, బాత్ రూమ్, bathroom
+  accept-hi: बाथरूम, गुसलखाना, बाथ रूम, bathroom
+ASK r-tos [true-or-silly]
+  en: We cook rice in the bathroom! True, or silly?
+  te: మనం బాత్రూమ్‌లో అన్నం వండుతాం! నిజమా, లేక సిల్లీనా?
+  hi: हम बाथरूम में चावल पकाते हैं! सच है या सिल्ली बात?
+  answer: silly
+ASK r-cook [finish-it]
+  en: We cook food in the...?
+  te: మనం వంట ఎక్కడ చేస్తాం?
+  hi: हम खाना कहाँ बनाते हैं?
+  answer: kitchen
+  accept-en: kitchen
+  accept-te: వంటగది, వంట గది, కిచెన్, vantagadi, kitchen
+  accept-hi: रसोई, रसोईघर, किचन, rasoi, kitchen
+ASK r-sleep [finish-it]
+  image: bed
+  en: We sleep on a...?
+  te: మనం దేని మీద పడుకుంటాం?
+  hi: हम किस पर सोते हैं?
+  answer: bed
+  accept-en: bed, cot
+  accept-te: మంచం, బెడ్, mancham, bed
+  accept-hi: पलंग, बिस्तर, बेड, palang, bed
+ASK r-find [show-and-find]
+  en: Find a pillow, a chair or a mirror at home and tell me what you found!
+  te: ఇంట్లో దిండు, కుర్చీ లేదా అద్దం వెతికి, ఏమి దొరికిందో చెప్పు!
+  hi: घर में तकिया, कुर्सी या आईना ढूँढो और बताओ कि क्या मिला!
+  ideas: pillow, chair, mirror; any one of them or another home thing; friend says what a good find
+ASK r-talk [talk-time]
+  en: What is your favourite thing at home? Tell me!
+  te: ఇంట్లో నీకు ఇష్టమైన వస్తువు ఏది? చెప్పు!
+  hi: घर में तुम्हारी सबसे पसंदीदा चीज़ कौन सी है? बताओ!
+  ideas: any home thing: bed, TV, fan, phone, a toy, anything; friend says it sounds lovely and asks what the child does with it
+SAY review-outro
+  en: You know so many things at home! Now go and say hello to them.
+  te: నీకు ఇంట్లో ఎన్ని వస్తువులు తెలుసో! ఇప్పుడు వెళ్ళి వాటికి హలో చెప్పు.
+  hi: तुम्हें घर की कितनी सारी चीज़ें आती हैं! अब जाकर उन्हें हेलो बोलो।

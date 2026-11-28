@@ -1,0 +1,127 @@
+# Assets for vocab-clothes. Format: ../README.txt
+
+IMAGE shirt
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one child's shirt with buttons and a collar, plain colour, laid flat, plain light background
+
+IMAGE t-shirt
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one child's round-neck t-shirt, laid flat, plain light background
+
+IMAGE shorts
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one pair of children's shorts, laid flat, plain light background
+
+IMAGE pant
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one pair of long pants, laid flat, plain light background
+
+IMAGE frock
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one child's frock with short sleeves and a flared skirt, laid flat, plain light background
+
+IMAGE skirt
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one skirt (langa) with a gentle flare, laid flat, plain light background
+
+IMAGE saree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a beautiful saree in bright colours with a border, draped neatly, plain light background
+
+IMAGE kurta
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one kurta with a round neck and a few buttons, laid flat, plain light background
+
+IMAGE sweater
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one warm knitted sweater, laid flat, plain light background
+
+IMAGE cap
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one cap with a small peak, plain light background
+
+IMAGE socks
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one pair of children's socks, side by side, plain light background
+
+IMAGE shoes
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one pair of children's school shoes, side by side, plain light background
+
+IMAGE lungi
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one checked lungi, folded neatly, plain light background
+
+IMAGE chappal
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one pair of simple chappals (slippers), side by side, plain light background
+
+IMAGE raincoat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one bright yellow children's raincoat with a hood, plain light background
+
+IMAGE school-uniform
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a school uniform: a white shirt, a navy bottom wear, a tie and black shoes, laid out neatly, plain light background
+
+IMAGE rain
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian street on a rainy day, grey clouds, falling rain and puddles, a child in a raincoat splashing, cheerful
+
+IMAGE winter
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian morning in winter, light mist, a child in a sweater and cap with a warm cup, cheerful
+
+IMAGE festival
+  kind: card
+  graphic: yes
+  real: no
+  shows: a festival day in an Indian home or street: colourful decorations, lamps and flowers, smiling children and family in new clothes
+
+IMAGE school
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian school gate and building, smiling children in school uniforms walking in with bags, cheerful
+
+IMAGE clothes-odd-review
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: sweater, cap, socks and an apple; clear, equal size, plain light background

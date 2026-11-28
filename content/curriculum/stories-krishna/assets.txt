@@ -1,0 +1,217 @@
+# Assets for stories-krishna. Format: ../README.txt
+
+IMAGE krishna-butter-pot-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: little Krishna (small boy with soft blue-tinted skin, peacock feather in his hair, yellow dhoti) in a sunny Gokul courtyard with a bamboo flute in one hand, a small pot of white butter beside him, cows in the background, Indian village setting, gentle bright storybook style
+
+IMAGE krishna-butter-pot-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Yashoda (kind mother in a village saree with bangles) smiling as she hangs a clay butter pot in a rope sling (uri) high near the roof of a mud house, Indian village setting, gentle bright storybook style
+
+IMAGE krishna-butter-pot-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: three small boys making a playful tower, one bending, one on his back, and Krishna on top reaching up towards the hanging pot; laughing faces, Indian village setting, gentle bright storybook style
+
+IMAGE krishna-butter-pot-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Krishna at the top holding the pot, scooping butter and passing it down to happy friends; two cheeky monkeys at the window getting a little butter, Indian village setting, gentle bright storybook style
+
+IMAGE krishna-butter-pot-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Yashoda's hand with bangles at the doorway, friends running out laughing, Krishna standing alone with butter smeared on his cheeks, looking surprised; funny, not fearful, Indian village setting, gentle bright storybook style
+
+IMAGE krishna-butter-pot-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Yashoda gently asking, Krishna looking down shyly with folded hands saying sorry; soft warm light, Indian village setting, gentle bright storybook style
+
+IMAGE krishna-butter-pot-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Yashoda kneeling and hugging Krishna tight, wiping his cheek, a small bowl of butter in her other hand; both smiling, Indian village setting, gentle bright storybook style
+
+IMAGE yashoda-sees-the-world-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: little Krishna (small boy with soft blue-tinted skin, peacock feather in his hair, yellow dhoti), his older brother Balarama (fair skin, light blue dhoti) and friends running and rolling happily in soft mud in a village yard, Indian village setting, gentle bright storybook style
+
+IMAGE yashoda-sees-the-world-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the friends running to Yashoda at the door of her house, pointing back at Krishna; playful, not tattling-angry, Indian village setting, gentle bright storybook style
+
+IMAGE yashoda-sees-the-world-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Yashoda holding Krishna's hand, a gentle worried look; Krishna smiling confidently, Indian village setting, gentle bright storybook style
+
+IMAGE yashoda-sees-the-world-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: close view of Krishna opening his little mouth wide, Yashoda bending down to look, Indian village setting, gentle bright storybook style
+
+IMAGE yashoda-sees-the-world-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: magical view: inside Krishna's open mouth a glowing deep-blue sky with sun, moon and twinkling stars; Yashoda's amazed face at the side, Indian village setting, gentle bright storybook style
+
+IMAGE yashoda-sees-the-world-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: wonder scene: inside the open mouth, mountains, oceans, rivers, forests, birds and animals, and tiny Gokul village with Yashoda herself in it; dreamy and beautiful, Indian village setting, gentle bright storybook style
+
+IMAGE yashoda-sees-the-world-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Yashoda hugging smiling Krishna close in the yard, the vision gone, a few soft sparkles fading in the air, Indian village setting, gentle bright storybook style
+
+IMAGE govardhan-hill-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big green Govardhan hill with grass, fruit trees and a little stream; cows grazing and village huts nearby, Indian village setting, gentle bright storybook style
+
+IMAGE govardhan-hill-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: villagers bringing sweets, flowers and garlands to the foot of the hill for a happy festival, Krishna in the middle cheering, Indian village setting, gentle bright storybook style
+
+IMAGE govardhan-hill-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: dark rain clouds, heavy rain and wind over the village; cows looking up, children holding their mothers' hands; dramatic but not frightening, Indian village setting, gentle bright storybook style
+
+IMAGE govardhan-hill-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: little Krishna (small boy with soft blue-tinted skin, peacock feather in his hair, yellow dhoti) lifting the whole Govardhan hill on his little finger like a giant umbrella, smiling calmly in the rain, Indian village setting, gentle bright storybook style
+
+IMAGE govardhan-hill-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: cosy dry space under the lifted hill: grandparents, babies, cows, calves, a dog and birds sheltering together, rain falling outside, Indian village setting, gentle bright storybook style
+
+IMAGE govardhan-hill-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Krishna's friends pushing long wooden sticks up against the underside of the hill, helping hold it; everyone smiling together, Indian village setting, gentle bright storybook style
+
+IMAGE govardhan-hill-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: sunshine after rain, a rainbow, the hill back in place, villagers and cows dancing and singing, Indian village setting, gentle bright storybook style
+
+IMAGE kaliya-the-snake-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: children and cows playing and drinking by the sparkling blue river Yamuna, green banks, a big kadamba tree, Indian village setting, gentle bright storybook style
+
+IMAGE kaliya-the-snake-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: one part of the river looking dark and murky, fish swimming away, plants on the bank drooping; children looking puzzled, not scared, Indian village setting, gentle bright storybook style
+
+IMAGE kaliya-the-snake-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big friendly-looking many-headed snake (Kaliya, cartoonish, round eyes, no fangs) resting in the dark part of the river; soft colours, not scary, Indian village setting, gentle bright storybook style
+
+IMAGE kaliya-the-snake-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: little Krishna (small boy with soft blue-tinted skin, peacock feather in his hair, yellow dhoti) climbing a tall kadamba tree and jumping into the river with a big splash; friends watching from the bank, Indian village setting, gentle bright storybook style
+
+IMAGE kaliya-the-snake-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Kaliya rising from the water, puffing with cartoon breath clouds; Krishna hopping lightly onto his heads; brave and playful mood, never scary, Indian village setting, gentle bright storybook style
+
+IMAGE kaliya-the-snake-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Krishna dancing on Kaliya's many heads, playing his flute, music notes in the air; Kaliya looking tired and calm, eyes half closed, Indian village setting, gentle bright storybook style
+
+IMAGE kaliya-the-snake-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Kaliya bowing all his heads politely to Krishna, who stands on the water's edge smiling kindly and pointing towards the faraway sea, Indian village setting, gentle bright storybook style
+
+IMAGE kaliya-the-snake-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: Kaliya and his small snake family swimming away happily towards the sea; the river sparkling clean, fish back, children cheering and cows drinking, Indian village setting, gentle bright storybook style
+
+IMAGE krishna-and-sudama-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: two young boys, Krishna and Sudama (thin boy with a tuft of hair), studying together under a tree at Guru Sandipani's forest ashram, sharing fruit, Indian village setting, gentle bright storybook style
+
+IMAGE krishna-and-sudama-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: grown-up Krishna as king in a shining Dwaraka palace on one side; on the other, grown-up Sudama in a small simple hut with his wife and children; gentle, not sad, Indian village setting, gentle bright storybook style
+
+IMAGE krishna-and-sudama-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Sudama's wife tying a small handful of flattened rice in an old cloth bundle and handing it to Sudama at the door of their hut, Indian village setting, gentle bright storybook style
+
+IMAGE krishna-and-sudama-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Sudama with his small bundle standing shyly at the tall shining palace gate of Dwaraka, Indian village setting, gentle bright storybook style
+
+IMAGE krishna-and-sudama-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: King Krishna running barefoot out of the palace with arms wide open, hugging Sudama with happy tears, Indian village setting, gentle bright storybook style
+
+IMAGE krishna-and-sudama-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: inside the palace, Krishna opening Sudama's little cloth bundle and happily eating a handful of flattened rice; Sudama smiling shyly, Indian village setting, gentle bright storybook style
+
+IMAGE krishna-and-sudama-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Sudama arriving home amazed: his hut turned into a neat, comfortable house; his wife and children smiling at the door with plenty of food, Indian village setting, gentle bright storybook style
