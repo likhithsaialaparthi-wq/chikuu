@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_blank" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,300..800;1,6..12,300..800&amp;family=Quicksand:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>@layer base{html,body{width:100vw;min-height:100vh;margin:0;padding:0;background-color:#fff8f5;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "tertiary-container": "#00ade2",
+          "outline-variant": "#dac2b1",
+          "surface-bright": "#fff8f5",
+          "secondary-fixed-dim": "#8ad988",
+          "on-primary-fixed-variant": "#6d3900",
+          "on-error": "#ffffff",
+          "on-primary-container": "#562c00",
+          "on-surface": "#27190c",
+          "on-primary-fixed": "#2e1500",
+          "inverse-surface": "#3d2d1f",
+          "on-secondary-container": "#26732f",
+          "surface-variant": "#f9ddc8",
+          "surface-container-highest": "#f9ddc8",
+          "inverse-primary": "#ffb77c",
+          "surface-container-high": "#ffe3ce",
+          "inverse-on-surface": "#ffeee2",
+          "on-tertiary": "#ffffff",
+          "primary": "#904d00",
+          "on-secondary-fixed-variant": "#005316",
+          "surface-dim": "#f0d5c0",
+          "primary-fixed-dim": "#ffb77c",
+          "on-secondary": "#ffffff",
+          "primary-container": "#e8892b",
+          "tertiary-fixed": "#c1e8ff",
+          "on-primary": "#ffffff",
+          "surface-container-lowest": "#ffffff",
+          "outline": "#877364",
+          "tertiary": "#006687",
+          "on-surface-variant": "#544336",
+          "surface-container-low": "#fff1e8",
+          "secondary-container": "#a5f6a2",
+          "primary-fixed": "#ffdcc2",
+          "surface-tint": "#904d00",
+          "on-tertiary-fixed-variant": "#004d66",
+          "surface": "#fff8f5",
+          "on-error-container": "#93000a",
+          "on-tertiary-fixed": "#001e2b",
+          "on-secondary-fixed": "#002105",
+          "tertiary-fixed-dim": "#72d2ff",
+          "on-background": "#27190c",
+          "surface-container": "#ffeadb",
+          "secondary-fixed": "#a5f6a2",
+          "background": "#fff8f5",
+          "secondary": "#1e6c2a",
+          "error-container": "#ffdad6",
+          "error": "#ba1a1a",
+          "on-tertiary-container": "#003c51"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-xl": "2rem",
+          "gutter-mobile": "1rem",
+          "space-xs": "0.5rem",
+          "space-sm": "0.75rem",
+          "space-lg": "1.5rem",
+          "space-md": "1rem",
+          "gutter": "1.5rem",
+          "margin-mobile": "1rem",
+          "margin": "2rem"
+        },
+        "fontFamily": {
+          "title-md": ["Nunito Sans"],
+          "label-md": ["Nunito Sans"],
+          "display": ["Quicksand"],
+          "body-md": ["Nunito Sans"],
+          "headline-lg": ["Quicksand"],
+          "indic-child-reader": ["Nunito Sans"],
+          "body-lg": ["Nunito Sans"],
+          "headline-md": ["Quicksand"],
+          "label-lg": ["Nunito Sans"]
+        },
+        "fontSize": {
+          "title-md": ["18px", {"lineHeight": "26px", "fontWeight": "700"}],
+          "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+          "display": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+          "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "500"}],
+          "headline-lg": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.005em", "fontWeight": "700"}],
+          "indic-child-reader": ["22px", {"lineHeight": "36px", "fontWeight": "600"}],
+          "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "500"}],
+          "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+          "label-lg": ["16px", {"lineHeight": "22px", "fontWeight": "700"}]
+        }
+      }
+    }
+  }
+</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head><body class="min-h-screen bg-surface text-on-surface antialiased relative overflow-x-hidden selection:bg-primary-fixed selection:text-on-primary-fixed"><main class="relative z-10 w-full min-h-screen flex flex-col pt-safe pb-safe"><div class="flex flex-col w-full relative select-none flex-1">
+<!-- Top Progress Bar & Exit Child Mode -->
+<header class="w-full px-margin-mobile pt-space-sm pb-space-sm flex flex-col gap-space-sm">
+<div class="w-full flex items-center justify-between gap-2">
+<!-- Star Progress Capsule -->
+<div class="flex items-center gap-2 bg-surface-container border border-outline-variant/60 rounded-full px-3.5 py-2 shadow-sm">
+<div class="flex items-center gap-1" id="star-tracker">
+<!-- Star 1: Complete -->
+<svg class="w-5 h-5 text-primary-container fill-primary-container" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+<!-- Star 2: Complete -->
+<svg class="w-5 h-5 text-primary-container fill-primary-container" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+<!-- Star 3: Complete -->
+<svg class="w-5 h-5 text-primary-container fill-primary-container" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+<!-- Star 4: Complete -->
+<svg class="w-5 h-5 text-primary-container fill-primary-container" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+<!-- Star 5: Upcoming -->
+<svg class="w-5 h-5 text-outline-variant" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+</div>
+<span class="font-label-md text-label-md text-primary font-bold tracking-wide">4/5</span>
+</div>
+<!-- Exit Child Mode -->
+<a class="min-w-[48px] min-h-[44px] px-3.5 py-2 rounded-full bg-surface-container-low border border-outline-variant/60 text-on-surface-variant flex items-center gap-1.5 shadow-sm active:scale-95 transition-transform" data-path="parent-gate-dialog" href="#">
+<svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><rect height="11" rx="2" ry="2" width="18" x="3" y="11"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+<span class="font-label-md text-label-md font-bold">Exit Child Mode</span>
+</a>
+</div>
+<!-- Surya Bunny & Bilingual Speech Cloud -->
+<div class="w-full flex items-end gap-space-xs mt-space-xs">
+<!-- Surya Avatar Capsule -->
+<div class="relative shrink-0 -mb-1">
+<div class="w-16 h-16 rounded-full overflow-hidden bg-primary-fixed border-2 border-primary-container p-0.5 shadow-sm flex items-center justify-center">
+<img class="w-full h-full object-cover rounded-full" data-alt="Charming plush needle-felted bunny mascot named Surya with soft golden-orange fur, wearing a tiny plaid scarf, friendly sparkling cartoon eyes, warm cozy children book lighting, whimsical 3D wool texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDw7mT4R2tIq11MseZ5eYbl8S1xW2dlQQlbiQJjLq7RQnHKcKFm_iLyde4GIaCrpfxCFxO5mqy8sFJ3XWvh6HB4iL1vqVFNIAa9AHxK-0O-5QhxJFdU4GDib8PmkafgdsZ-5fcgQU-n6F1zXXQO8KuNeQezT29Ddj609DGZ2FJwhQF0PV3TcTAFdUM1-YXMOJL8kIxIEZnQlNRwppwGDV4LzlzL0s-YeJAVrMkUibBy"/>
+</div>
+<div class="absolute -bottom-1 -right-1 w-6 h-6 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-sm border border-surface-container-lowest">
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+</div>
+</div>
+<!-- Bilingual Speech Prompt Bubble -->
+<div class="flex-1 bg-surface-container-lowest border border-outline-variant/60 rounded-[24px] rounded-bl-[6px] p-4 shadow-[0_4px_12px_rgba(39,25,12,0.06)] text-on-surface">
+<div class="flex items-start justify-between gap-2">
+<div class="min-w-0">
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold leading-tight">ఏది మామిడి?</h2>
+<p class="font-body-md text-body-md text-on-surface-variant font-semibold">Which one is the mango?</p>
+</div>
+<!-- Slow Speech Toggle Trigger -->
+<button aria-label="Replay Question" class="min-w-[44px] min-h-[44px] rounded-full bg-secondary-container/70 hover:bg-secondary-container active:scale-90 transition-transform flex items-center justify-center text-on-secondary-container" id="btn-replay-prompt">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path></svg>
+</button>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Interaction Space (Two Giant Tap Cards) -->
+<main class="w-full px-margin-mobile py-space-sm flex flex-col gap-space-md">
+<!-- Option 1: Mango (Correct Target) -->
+<div aria-label="మామిడి - Mango" class="group relative w-full rounded-[28px] bg-surface-container-lowest border border-outline-variant/60 p-4 transition-all duration-200 active:scale-[0.97] cursor-pointer shadow-[0_4px_14px_rgba(39,25,12,0.07)] hover:border-primary-container flex items-center gap-4 overflow-hidden" id="card-mango" role="button" tabindex="0">
+<!-- Oversized Juicy Illustration Container -->
+<div class="relative w-32 h-32 shrink-0 rounded-2xl bg-surface-container-low border border-outline-variant/40 overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover p-1 group-hover:scale-105 transition-transform" data-alt="Vibrant single ripe golden Alphonso mango with warm sunlit blush, dewy surface droplets, two fresh emerald green leaves, studio lighting on soft cream background, cute storybook 3D illustration style, high clarity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCK5TkoBZpokjoq0H8-v4afG9uZIUky7fm5ZNYfS9gjwq1nfW0wxh1n6dMaK8FYZGX2AogqjpLIkRWuKc2uYeMOIv9jjFZuefNGCw2zG3zFjki4d-nbSQ10nV6Hoy_ZQjgLy4B7Ys-EulA9rTG050lZxuB--jDs4eB4lGVozTRsyGr_39rW7Mklz7mbFg01AniYXd5S6TSSUf9Xx-zvxUCBy7cvkjBX2PcXY-3_QuQA"/>
+<div class="absolute bottom-1.5 left-1.5 bg-surface-container-lowest/95 border border-outline-variant/50 px-2 py-0.5 rounded-full flex items-center gap-1 shadow-sm">
+<span class="font-label-md text-label-md text-primary font-bold">1</span>
+</div>
+</div>
+<!-- Bilingual Descriptor -->
+<div class="flex-1 min-w-0 pr-2">
+<span class="inline-block px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-label-md font-bold mb-1">పండు • Fruit</span>
+<h3 class="font-headline-lg text-headline-lg text-on-surface font-bold leading-snug truncate">మామిడి</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant font-medium">Māmiḍi (Mango)</p>
+</div>
+<!-- Audio Cue Pill -->
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-sm shrink-0 group-active:scale-90 transition-transform">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
+</div>
+</div>
+<!-- Option 2: Grapes (Distractor) -->
+<div aria-label="ద్రాక్ష - Grapes" class="group relative w-full rounded-[28px] bg-surface-container-lowest border border-outline-variant/60 p-4 transition-all duration-200 active:scale-[0.97] cursor-pointer shadow-[0_4px_14px_rgba(39,25,12,0.07)] hover:border-tertiary flex items-center gap-4 overflow-hidden" id="card-grapes" role="button" tabindex="0">
+<!-- Oversized Illustration Container -->
+<div class="relative w-32 h-32 shrink-0 rounded-2xl bg-surface-container-low border border-outline-variant/40 overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover p-1 group-hover:scale-105 transition-transform" data-alt="Plump cluster of sweet purple concord grapes on a delicate vine with dew drops, friendly children book illustration, soft rim light, clean cream backdrop, vibrant tactile 3D renders" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6bWpj8P8NGaaLJ4Vbo30sPC36qNOhG4EqrnAx8lp4iAQfiPFdqbtkl8RGidJA0sLgNCENleIjiyKF8Z7lHXQSst-fxt5p6DH3f9vpJycTr-dPSWbePAoWsg65UrZZjd7lOFS3M66a-mVtCWMYhvC87y-T-0N_o35ytiQC0PHcoFFpzhGoR0PmTmTzTjfegiqtcC-_q_PVoke8kmDVsXYR5kXHccJT6Irg1D1bYzp2"/>
+<div class="absolute bottom-1.5 left-1.5 bg-surface-container-lowest/95 border border-outline-variant/50 px-2 py-0.5 rounded-full flex items-center gap-1 shadow-sm">
+<span class="font-label-md text-label-md text-tertiary font-bold">2</span>
+</div>
+</div>
+<!-- Bilingual Descriptor -->
+<div class="flex-1 min-w-0 pr-2">
+<span class="inline-block px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md font-bold mb-1">గుత్తి • Bunch</span>
+<h3 class="font-headline-lg text-headline-lg text-on-surface font-bold leading-snug truncate">ద్రాక్ష</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant font-medium">Drākṣa (Grapes)</p>
+</div>
+<!-- Audio Cue Pill -->
+<div class="w-12 h-12 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center shadow-sm shrink-0 group-active:scale-90 transition-transform">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
+</div>
+</div>
+</main>
+<!-- Interactive Feedback Pill / Audio Helper Deck -->
+<footer class="w-full px-margin-mobile pt-space-xs pb-space-lg flex items-center justify-between gap-space-sm mt-auto">
+<!-- Big Tap Sound Replay Action -->
+<button class="h-16 px-5 rounded-full bg-secondary-container border border-secondary/20 text-on-secondary-container shadow-sm active:translate-y-0.5 transition-all flex items-center gap-3" id="btn-audio-listen">
+<svg class="w-7 h-7 text-on-secondary-container shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
+<div class="flex flex-col text-left">
+<span class="font-label-md text-label-md font-bold text-on-secondary-container/80 leading-tight">మళ్ళీ వినండి</span>
+<span class="font-label-lg text-label-lg font-bold leading-tight">Listen Again</span>
+</div>
+</button>
+<!-- Cheering Mascot Mini-Widget -->
+<div class="flex items-center gap-2 bg-surface-container border border-outline-variant/60 px-3.5 py-2 rounded-full shadow-sm">
+<div class="w-10 h-10 rounded-full overflow-hidden shrink-0 bg-secondary-fixed p-0.5">
+<img class="w-full h-full object-cover rounded-full" data-alt="Lilac plush felt bunny mascot raising both hands cheering in celebration, soft cozy felt texture, sweet wide smile, magical ambient night lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9Xk5d4vrCBf2_OL51LGh0NkFjAcGYRu_lDu_xjpbm4BNiqzx5qSAS4WlT7nzstX5RkWm1XkHsnRa2H1IBZobK4HfvYX40HrDPYPEZM7PkJMj79Ze5AEau6NyUA2vMch49TTO1budppY9naMoxdIjenvsBdUrTF2tahRrPc315-RCMLLXvRp-suHSFHDKJtC6iLGfQnY2M8nN_C_1bY6cRcAhwQbsUKbjfbOxRmsp5"/>
+</div>
+<div class="flex flex-col pr-1">
+<span class="font-label-md text-label-md text-secondary font-bold leading-tight">బాగుంది!</span>
+<span class="font-label-md text-label-md text-on-surface-variant leading-tight">You got this!</span>
+</div>
+</div>
+</footer>
+<!-- Instant Visual Reward Modal (Triggered on Correct Selection) -->
+<div class="hidden absolute inset-0 z-50 bg-inverse-surface/60 backdrop-blur-sm flex flex-col items-center justify-center p-margin-mobile text-center transition-opacity duration-300" id="reward-banner">
+<div class="w-full max-w-xs bg-surface-container-lowest border border-outline-variant rounded-[32px] p-6 shadow-xl flex flex-col items-center text-on-surface relative overflow-hidden">
+<div class="w-20 h-20 rounded-full bg-primary-fixed flex items-center justify-center mb-3">
+<svg class="w-10 h-10 text-primary" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+</div>
+<h4 class="font-display text-display text-primary font-bold">అద్భుతం!</h4>
+<p class="font-headline-md text-headline-md text-secondary font-bold">Wonderful Job!</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1 mb-4">మామిడి అంటే Mango!</p>
+<button class="w-full py-4 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg font-bold shadow-sm active:scale-95 transition-transform flex items-center justify-center gap-2" id="btn-next-step">
+<span>తదుపరి • Next Story</span>
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><line x1="5" x2="19" y1="12" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+</button>
+</div>
+</div>
+</div>
+<script>
+  // Simple playful audio cue & interactive rewards
+  const cardMango = document.getElementById('card-mango');
+  const cardGrapes = document.getElementById('card-grapes');
+  const rewardBanner = document.getElementById('reward-banner');
+  const nextBtn = document.getElementById('btn-next-step');
+  const replayBtn = document.getElementById('btn-replay-prompt');
+  const listenBtn = document.getElementById('btn-audio-listen');
+
+  function triggerCheer() {
+    if (rewardBanner) {
+      rewardBanner.classList.remove('hidden');
+    }
+  }
+
+  function gentleNudge(el) {
+    el.classList.add('translate-x-2');
+    setTimeout(() => {
+      el.classList.remove('translate-x-2');
+      el.classList.add('-translate-x-2');
+      setTimeout(() => el.classList.remove('-translate-x-2'), 120);
+    }, 120);
+  }
+
+  if (cardMango) {
+    cardMango.addEventListener('click', triggerCheer);
+  }
+
+  if (cardGrapes) {
+    cardGrapes.addEventListener('click', () => {
+      gentleNudge(cardGrapes);
+    });
+  }
+
+  if (nextBtn) {
+    nextBtn.addEventListener('click', () => {
+      rewardBanner.classList.add('hidden');
+    });
+  }
+
+  [replayBtn, listenBtn].forEach(btn => {
+    if (btn) {
+      btn.addEventListener('click', () => {
+        btn.classList.add('scale-105');
+        setTimeout(() => btn.classList.remove('scale-105'), 200);
+      });
+    }
+  });
+</script></main></body></html>

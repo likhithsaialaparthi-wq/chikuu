@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<meta content="mobile_tab" name="shell-type"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&amp;family=Nunito+Sans:ital,opsz,wght@0,6..12,400..700;1,6..12,400..700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surya-cream": "#FFF8EE",
+            "surya-surface": "#FFFFFF",
+            "surya-border": "#EFE4D3",
+            "surya-ink": "#3A2A1C",
+            "surya-muted": "#7A6959",
+            "surya-orange": "#E8892B",
+            "surya-orange-hover": "#D97B1E",
+            "surya-orange-soft": "#FDF2E4",
+            "leaf-green": "#4E9A51",
+            "leaf-green-soft": "#EBF6EC",
+            "soft-error": "#C84338",
+            "soft-error-bg": "#FDF0EE"
+          },
+          fontFamily: {
+            baloo: ['"Baloo 2"', 'sans-serif'],
+            sans: ['"Nunito Sans"', 'sans-serif']
+          },
+          boxShadow: {
+            card: '0 2px 8px rgba(58, 42, 28, 0.04)',
+            cta: '0 4px 0 #C96F19'
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    body {
+      background-color: #FFF8EE;
+      color: #3A2A1C;
+      -webkit-tap-highlight-color: transparent;
+      overscroll-behavior: none;
+      min-height: max(884px, 100dvh);
+    }
+    .pb-safe {
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+    .pt-safe {
+      padding-top: env(safe-area-inset-top, 0px);
+    }
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-surya-cream font-sans antialiased min-h-screen flex flex-col selection:bg-surya-orange-soft">
+<!-- Header -->
+<header class="fixed top-0 w-full z-40 pt-safe bg-[#FFF8EE] border-b border-surya-border/80">
+<div class="h-16 px-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-white border border-surya-border flex items-center justify-center p-1 shadow-sm shrink-0">
+<img alt="Chikuu Logo" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxtqS4OMaPgpwg_dzh0ekFz54jlPUniy5e6mN_22xciFTVpRZiMJmtf0-v6NNc_pj4qvEjeCcg8qouzIPyaxSgVoLpiZNFv8N663Nr7S3hJQEcGrxMaVWH2ZdNBtLZsptQkjh7ta2mUL8jQXuMaEi2_MdS2b4Y3m786EFj-Z-ARy37J75M7VXVT3wh20LcgZfAxv-QA-Mdn3UfrTYVkpSarSzWMQJRhilmM1ec8_58"/>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-baloo font-bold text-lg text-surya-ink leading-tight">Chikuu</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-bold bg-leaf-green-soft text-leaf-green">
+              Safe &amp; Private
+            </span>
+</div>
+<span class="text-xs text-surya-muted font-medium">Parent Space • Home</span>
+</div>
+</div>
+<div class="flex items-center">
+<div aria-label="Parent Profile" class="w-9 h-9 rounded-full bg-white border border-surya-border flex items-center justify-center text-surya-ink shadow-sm">
+<svg class="w-5 h-5 text-surya-muted" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<circle cx="12" cy="8" r="4"></circle>
+<path d="M4 20c0-4 4-6 8-6s8 2 8 6"></path>
+</svg>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Scrollable Area -->
+<main class="flex-1 w-full pt-[76px] pb-24 px-4 bg-surya-cream">
+<div class="max-w-md mx-auto flex flex-col gap-4">
+<!-- 1. Surya Mascot & Greeting Card -->
+<section class="bg-surya-surface rounded-2xl border border-surya-border p-4 shadow-card">
+<div class="flex items-center gap-4">
+<!-- Mascot Avatar with subtle leaf badge -->
+<div class="relative shrink-0 w-20 h-20 rounded-2xl bg-surya-orange-soft border border-surya-border/60 p-1 flex items-center justify-center overflow-hidden">
+<img alt="Surya plush orange bunny with scarf" class="w-full h-full object-cover object-top rounded-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUWkgQBwDs_fib8wx40n7OdeWev2uvPjSklymUD3ohzH0-n7Ucw9IqdEYH3ikQflNrQbDFtfHmUDWMey96XmDcccce0gwlfQza-47bTt6a257Ii5t5-VuxZb7FSNhr6TZo2rQ8zTMIbudAqYMvKy14FUj3MTNapT67U1HOYF_qMsuDs9paT3Tyo2HsjwbJwIjJs6NkXyFCKxvZAIzwDkfKvMvmkf619mRQTF3enoNk"/>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center gap-1.5 mb-0.5">
+<span class="w-2 h-2 rounded-full bg-leaf-green"></span>
+<span class="text-xs font-bold uppercase tracking-wider text-leaf-green">Surya is Awake</span>
+</div>
+<h1 class="font-baloo font-bold text-[24px] text-surya-ink leading-tight">Good evening!</h1>
+<p class="text-xs text-surya-muted truncate mt-0.5">Aarav's evening Telugu story is queued up</p>
+</div>
+</div>
+<!-- Session Status & Simple Clean Progress Bar -->
+<div class="mt-4 pt-3 border-t border-surya-border/70 flex flex-col gap-2">
+<div class="flex items-center justify-between text-xs">
+<span class="font-medium text-surya-muted">10 of 15 mins completed today</span>
+<span class="font-bold text-surya-orange">66%</span>
+</div>
+<!-- Clean bar in Surya orange and leaf green -->
+<div class="w-full h-2 rounded-full bg-[#F3EAD9] overflow-hidden flex">
+<div class="h-full bg-leaf-green rounded-l-full" style="width: 40%;"></div>
+<div class="h-full bg-surya-orange" style="width: 26%;"></div>
+</div>
+</div>
+</section>
+<!-- 2. Child Profile Card -->
+<section class="bg-surya-surface rounded-2xl border border-surya-border p-4 shadow-card flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-surya-orange-soft flex items-center justify-center text-surya-orange">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="10"></circle>
+<path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+<line x1="9" x2="9.01" y1="9" y2="9"></line>
+<line x1="15" x2="15.01" y1="9" y2="9"></line>
+</svg>
+</div>
+<h2 class="font-baloo font-bold text-base text-surya-ink">Child Profile</h2>
+</div>
+<span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-surya-orange-soft text-surya-orange">
+            Aarav
+          </span>
+</div>
+<!-- Nickname Field -->
+<div class="flex flex-col gap-1.5">
+<label class="text-xs font-semibold text-surya-muted uppercase tracking-wider">Nickname</label>
+<div class="flex items-center justify-between bg-[#FFFBF5] border border-surya-border rounded-xl px-3.5 py-2.5">
+<div class="flex items-center gap-2.5">
+<span class="text-sm font-bold text-surya-ink">Aarav</span>
+<span class="text-xs text-surya-muted">• Registered child profile</span>
+</div>
+<button aria-label="Edit nickname" class="text-surya-muted hover:text-surya-ink p-1" type="button">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<path d="M12 20h9"></path>
+<path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+</svg>
+</button>
+</div>
+</div>
+<!-- Development Stage / Age Selector -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="text-xs font-semibold text-surya-muted uppercase tracking-wider">Age Group</label>
+<span class="text-[11px] text-surya-muted">Speech pace adjusted</span>
+</div>
+<div class="grid grid-cols-2 gap-2" id="age-selector">
+<!-- Selected in Surya orange with white text -->
+<button class="age-pill h-11 rounded-xl bg-surya-orange text-white font-baloo font-bold text-sm flex items-center justify-center gap-1.5 transition-all" type="button">
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24">
+<polyline points="20 6 9 17 4 12"></polyline>
+</svg>
+              3–5 years
+            </button>
+<!-- In soft cream outline -->
+<button class="age-pill h-11 rounded-xl bg-[#FFFBF5] border border-surya-border text-surya-ink font-baloo font-bold text-sm flex items-center justify-center gap-1.5 transition-all hover:bg-surya-orange-soft/40" type="button">
+              6–8 years
+            </button>
+</div>
+</div>
+<!-- Native Script Language Selection -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<label class="text-xs font-semibold text-surya-muted uppercase tracking-wider">Companion Languages</label>
+<span class="text-xs font-bold text-leaf-green">Multilingual ready</span>
+</div>
+<div class="flex flex-col gap-2" id="language-list">
+<!-- Telugu (Selected Primary) -->
+<div class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl border border-leaf-green bg-leaf-green-soft">
+<div class="flex items-center gap-3">
+<div class="w-5 h-5 rounded-full bg-leaf-green text-white flex items-center justify-center shrink-0">
+<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24">
+<polyline points="20 6 9 17 4 12"></polyline>
+</svg>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="text-lg font-bold text-surya-ink font-sans">తెలుగు</span>
+<span class="text-xs font-medium text-surya-muted">Telugu</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-white text-leaf-green text-xs font-bold border border-leaf-green/30">
+                Primary
+              </span>
+</div>
+<!-- Kannada -->
+<button class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl border border-surya-border bg-[#FFFBF5] hover:bg-surya-orange-soft/30 transition-colors text-left" type="button">
+<div class="flex items-center gap-3">
+<div class="w-5 h-5 rounded-full border-2 border-surya-border shrink-0"></div>
+<div class="flex items-baseline gap-2">
+<span class="text-lg font-bold text-surya-ink font-sans">ಕನ್ನಡ</span>
+<span class="text-xs font-medium text-surya-muted">Kannada</span>
+</div>
+</div>
+<span class="text-xs text-surya-muted font-medium">Tap to add</span>
+</button>
+<!-- Hindi -->
+<button class="w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl border border-surya-border bg-[#FFFBF5] hover:bg-surya-orange-soft/30 transition-colors text-left" type="button">
+<div class="flex items-center gap-3">
+<div class="w-5 h-5 rounded-full border-2 border-surya-border shrink-0"></div>
+<div class="flex items-baseline gap-2">
+<span class="text-lg font-bold text-surya-ink font-sans">हिन्दी</span>
+<span class="text-xs font-medium text-surya-muted">Hindi</span>
+</div>
+</div>
+<span class="text-xs text-surya-muted font-medium">Tap to add</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 3. Living Room TV Companion Card -->
+<section class="bg-surya-surface rounded-2xl border border-surya-border p-4 shadow-card flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<!-- 2px SVG television icon -->
+<div class="w-11 h-11 rounded-xl bg-surya-cream border border-surya-border flex items-center justify-center text-surya-ink shrink-0">
+<svg class="w-5 h-5 text-surya-ink" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<rect height="15" rx="2" ry="2" width="20" x="2" y="7"></rect>
+<polyline points="17 2 12 7 7 2"></polyline>
+</svg>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-leaf-green"></span>
+<span class="font-baloo font-bold text-sm text-surya-ink truncate">Connected • Living Room TV</span>
+</div>
+<span class="text-xs text-surya-muted truncate">Chikuu-Home (5 GHz)</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full text-xs font-bold bg-leaf-green-soft text-leaf-green shrink-0">
+            Ready
+          </span>
+</div>
+<!-- Audio sync indicator -->
+<div class="bg-[#FFFBF5] rounded-xl border border-surya-border/70 p-2.5 px-3 flex items-center justify-between text-xs text-surya-muted">
+<div class="flex items-center gap-2">
+<svg class="w-4 h-4 text-leaf-green shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+<path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+<line x1="12" x2="12" y1="19" y2="23"></line>
+<line x1="8" x2="16" y1="23" y2="23"></line>
+</svg>
+<span>Ultra-low latency audio sync active</span>
+</div>
+<span class="font-semibold text-leaf-green">18ms</span>
+</div>
+</section>
+<!-- 4. Primary Action: Big Friendly Start TV Session CTA -->
+<div class="flex flex-col gap-2 pt-1">
+<button class="w-full h-14 rounded-2xl bg-surya-orange hover:bg-surya-orange-hover text-white font-baloo font-bold text-lg shadow-cta active:translate-y-1 active:shadow-none transition-all flex items-center justify-center gap-2.5 tracking-wide" id="start-session-trigger" type="button">
+<span>Start TV Session</span>
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+<polygon points="5 3 19 12 5 21 5 3"></polygon>
+</svg>
+</button>
+<p class="text-center text-xs text-surya-muted font-medium">
+          Surya will appear instantly on screen with Telugu adventure prompts
+        </p>
+</div>
+<!-- 5. Parent Sanctuary / Device Controls -->
+<section class="bg-surya-surface rounded-2xl border border-surya-border p-4 shadow-card flex flex-col gap-3">
+<div class="flex items-center gap-2">
+<svg class="w-4 h-4 text-surya-muted" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+</svg>
+<span class="text-xs font-bold uppercase tracking-wider text-surya-muted">Parent Sanctuary &amp; Controls</span>
+</div>
+<div class="flex flex-col gap-2">
+<!-- Forget TV -->
+<button class="w-full flex items-center justify-between p-3 rounded-xl bg-[#FFFBF5] border border-surya-border hover:bg-surya-orange-soft/40 transition-colors text-surya-ink text-sm font-semibold" type="button">
+<div class="flex items-center gap-2.5">
+<svg class="w-4 h-4 text-surya-muted" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<rect height="15" rx="2" ry="2" width="20" x="2" y="7"></rect>
+<line x1="2" x2="22" y1="2" y2="22"></line>
+</svg>
+<span>Forget this TV</span>
+</div>
+<svg class="w-4 h-4 text-surya-muted" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<polyline points="9 18 15 12 9 6"></polyline>
+</svg>
+</button>
+<!-- Erase Child Voice Data -->
+<button class="w-full flex items-center justify-between p-3 rounded-xl bg-soft-error-bg/60 border border-soft-error/20 hover:bg-soft-error-bg transition-colors text-soft-error text-sm font-semibold" type="button">
+<div class="flex items-center gap-2.5">
+<svg class="w-4 h-4 text-soft-error" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+<line x1="9" x2="15" y1="12" y2="12"></line>
+</svg>
+<span>Erase child voice data &amp; reset</span>
+</div>
+<svg class="w-4 h-4 text-soft-error" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<line x1="5" x2="19" y1="12" y2="12"></line>
+<polyline points="12 5 19 12 12 19"></polyline>
+</svg>
+</button>
+</div>
+</section>
+</div>
+</main>
+<!-- Persistent Bottom Nav (2px Stroke SVGs) -->
+<nav class="fixed bottom-0 w-full z-40 pb-safe bg-[#FFF8EE] border-t border-surya-border/90">
+<div class="max-w-md mx-auto flex items-center justify-around h-16 px-2">
+<!-- Overview (Active) -->
+<a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-surya-orange font-bold" href="#">
+<svg class="w-5 h-5 mb-1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<rect height="7" width="7" x="3" y="3"></rect>
+<rect height="7" width="7" x="14" y="3"></rect>
+<rect height="7" width="7" x="14" y="14"></rect>
+<rect height="7" width="7" x="3" y="14"></rect>
+</svg>
+<span class="text-[11px] leading-tight">Overview</span>
+</a>
+<!-- Progress -->
+<a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-surya-muted hover:text-surya-ink transition-colors font-medium" href="#">
+<svg class="w-5 h-5 mb-1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<line x1="18" x2="18" y1="20" y2="10"></line>
+<line x1="12" x2="12" y1="20" y2="4"></line>
+<line x1="6" x2="6" y1="20" y2="14"></line>
+</svg>
+<span class="text-[11px] leading-tight">Progress</span>
+</a>
+<!-- Curriculum -->
+<a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-surya-muted hover:text-surya-ink transition-colors font-medium" href="#">
+<svg class="w-5 h-5 mb-1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+<path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+</svg>
+<span class="text-[11px] leading-tight">Curriculum</span>
+</a>
+<!-- Settings -->
+<a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-surya-muted hover:text-surya-ink transition-colors font-medium" href="#">
+<svg class="w-5 h-5 mb-1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<circle cx="12" cy="12" r="3"></circle>
+<path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+</svg>
+<span class="text-[11px] leading-tight">Settings</span>
+</a>
+</div>
+</nav>
+<!-- Interactive script for feedback -->
+<script>
+    (function() {
+      // Age selector toggle
+      const agePills = document.querySelectorAll('.age-pill');
+      agePills.forEach((pill) => {
+        pill.addEventListener('click', function() {
+          agePills.forEach(p => {
+            p.className = 'age-pill h-11 rounded-xl bg-[#FFFBF5] border border-surya-border text-surya-ink font-baloo font-bold text-sm flex items-center justify-center gap-1.5 transition-all hover:bg-surya-orange-soft/40';
+            p.innerHTML = p.textContent.trim();
+          });
+          this.className = 'age-pill h-11 rounded-xl bg-surya-orange text-white font-baloo font-bold text-sm flex items-center justify-center gap-1.5 transition-all';
+          this.innerHTML = '<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>' + this.textContent.trim();
+        });
+      });
+
+      // Start session button feedback
+      const startBtn = document.getElementById('start-session-trigger');
+      if (startBtn) {
+        startBtn.addEventListener('click', function() {
+          const original = startBtn.innerHTML;
+          startBtn.innerHTML = '<span>Connecting to TV...</span>';
+          startBtn.classList.remove('bg-surya-orange');
+          startBtn.classList.add('bg-leaf-green');
+          setTimeout(() => {
+            startBtn.innerHTML = '<span>Session Active on TV</span>';
+            setTimeout(() => {
+              startBtn.innerHTML = original;
+              startBtn.classList.add('bg-surya-orange');
+              startBtn.classList.remove('bg-leaf-green');
+            }, 2500);
+          }, 1000);
+        });
+      }
+    })();
+  </script>
+</body></html>
