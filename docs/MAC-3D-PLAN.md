@@ -8,6 +8,27 @@
 2. **The Mac tools take one image only** (our front A-pose). The back and sides are guessed by the AI. Our other three views can't be fed in on the Mac. (Only the cloud TRELLIS demo takes all four.)
 3. **Moving arms and a talking face are extra work in Blender**, and **3D inside a Flutter Android app uses young (pre-1.0) packages**. For the Sunday submission, 3D Surya is a **stretch goal**. The 2.5D puppet that already works stays the safe demo.
 
+## Your Mac: M4, 16 GB (decided 28 Nov)
+| Job | On this Mac? | Why |
+|---|---|---|
+| trellis-mac / Hunyuan3D-2.1-mac (best Mac quality) | **No** | They want 24 GB+; trellis-mac peaks ~18 GB, so 16 GB means heavy swapping or a crash |
+| **Stable Fast 3D** (single image, textured GLB) | **Yes, as the Mac option** | Official experimental Mac support; its README recommends CPU mode below 32 GB (`SF3D_USE_CPU=1`). Lower quality than TRELLIS; back of Surya is guessed |
+| **Generation with all 4 views** | **Use the cloud TRELLIS script instead** (`tools3d/make_3d.py` + a free Hugging Face token) | Best quality we can get today; runs on Hugging Face GPUs, not on the Mac |
+| **Blender cleanup, parts, pivots, face, export** | **Yes, the Mac's main job** | Blender runs natively on Apple Silicon; 16 GB is enough for a ≤20K-triangle character |
+
+**Plan for today:** generate with cloud TRELLIS (4 views) and, in parallel, try Stable Fast 3D on the Mac as a backup. Keep the better model. Do Step 2 (Blender) on the Mac.
+
+Stable Fast 3D on the Mac (check the exact steps in its README before running):
+```
+git clone https://github.com/Stability-AI/stable-fast-3d.git
+cd stable-fast-3d
+# create a Python environment and install as the README's macOS section says
+export PYTORCH_ENABLE_MPS_FALLBACK=1
+export SF3D_USE_CPU=1
+python run.py surya_1_front_cutout.png --texture-resolution 1024
+```
+(The model is gated on Hugging Face: accept its licence on its page, then log in with a token.)
+
 ## The pipeline
 ```
 Gemini front A-pose ──▶ Mac: image→3D (textured GLB, ~5–15 min) ──▶ Mac: Blender
