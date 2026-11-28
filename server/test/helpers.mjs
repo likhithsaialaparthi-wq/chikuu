@@ -38,6 +38,11 @@ export async function startFakeSarvam() {
     }
     if (req.url === '/speech-to-text') return reply(200, { request_id: 'r', transcript: 'ఏనుగు', language_code: 'te-IN' });
     if (req.url === '/transliterate') return reply(200, { request_id: 'r', transliterated_text: 'enugu' });
+    if (req.url === '/translate') {
+      const j = JSON.parse(body.toString('utf8'));
+      if (j.input === 'QUOTA') return reply(402, { error: 'no credit' });
+      return reply(200, { request_id: 'r', translated_text: `[${j.target_language_code}] ${j.input}`, source_language_code: j.source_language_code });
+    }
     return reply(404, {});
   });
   const wss = new WebSocketServer({

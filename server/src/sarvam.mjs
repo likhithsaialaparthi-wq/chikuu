@@ -90,6 +90,29 @@ export async function transliterate(cfg, { input, from, to }) {
   return j.transliterated_text ?? '';
 }
 
+/**
+ * Text → text in another language. mayura:v1 with mode "modern-colloquial" (everyday spoken style; mayura is the
+ * only Sarvam translate model with colloquial/code-mixed modes; sarvam-translate:v1 is formal-only).
+ * speaker_gender "Female" matches the default TTS voices (kavitha / simran), so Hindi verb forms agree with the voice.
+ */
+export async function translate(cfg, { input, from, to }) {
+  const model = cfg.translateModel;
+  const j = await call(cfg, '/translate', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({
+      input,
+      source_language_code: from,
+      target_language_code: to,
+      model,
+      ...(model === 'mayura:v1' ? { mode: 'modern-colloquial' } : {}),
+      speaker_gender: 'Female',
+      numerals_format: 'international',
+    }),
+  }, 10_000);
+  return j.translated_text ?? '';
+}
+
 /** URL for Sarvam realtime speech-to-text (auth goes in a header, never the URL). */
 export function realtimeUrl(cfg, { lang, mode, endpointing, keyterms, silenceMs, streamType }) {
   const u = new URL(cfg.sarvamWsUrl);

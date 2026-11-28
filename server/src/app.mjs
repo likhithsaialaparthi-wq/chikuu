@@ -5,7 +5,8 @@ import { fileURLToPath } from 'node:url';
 import { checkAuth, RateLimiter } from './auth.mjs';
 import { HttpError, sendError, sendJson } from './http.mjs';
 import { handlePlan } from './plan.mjs';
-import { devStt, devTranslit, devTts } from './dev_routes.mjs';
+import { devStt, devTranslate, devTranslit, devTts } from './dev_routes.mjs';
+import { devChat } from './chat.mjs';
 import { attachSttProxy } from './stt_proxy.mjs';
 import { isStaticPath, serveStatic, staticRoots } from './static.mjs';
 import { log } from './log.mjs';
@@ -36,6 +37,8 @@ export function createApp({ config, anthropic = null }) {
     routes.set('POST /dev/tts', (req, res) => devTts(req, res, ctx));
     routes.set('POST /dev/stt', (req, res, url) => devStt(req, res, ctx, url));
     routes.set('POST /dev/translit', (req, res) => devTranslit(req, res, ctx));
+    routes.set('POST /dev/translate', (req, res) => devTranslate(req, res, ctx));
+    routes.set('POST /dev/chat', (req, res) => devChat(req, res, ctx));
   }
   const PUBLIC = new Set(['GET /health']);
   const roots = staticRoots(SERVER_DIR);

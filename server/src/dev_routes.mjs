@@ -3,7 +3,7 @@
 // may only speak signed, approved lines).
 import { HttpError, readBody, readJson, requireString, sendJson } from './http.mjs';
 import { DEFAULT_SPEAKERS, LANGS, STT_MODES, TTS_SAMPLE_RATES } from './config.mjs';
-import { speechToText, textToSpeech, transliterate } from './sarvam.mjs';
+import { speechToText, textToSpeech, translate, transliterate } from './sarvam.mjs';
 import { log } from './log.mjs';
 
 const AUDIO_TYPES = {
@@ -64,4 +64,18 @@ export async function devTranslit(req, res, { config }) {
   const to = requireString(body, 'to', { oneOf: LANGS });
   const text = await transliterate(config, { input, from, to });
   sendJson(res, 200, { text });
+}
+
+// POST /dev/translate  {input, from, to}  →  {text, ms}   (Chikuu Lab mode D: chat with Surya)
+export async function devTranslate(req, res, { config }) {
+  const body = await readJson(req);
+  const input = requireString(body, 'input', { max: 1000 }); // mayura:v1 limit
+  const from = requireString(body, 'from', { oneOf: LANGS });
+  const to = requireString(body, 'to', { oneOf: LANGS });
+  if (from === to) throw new HttpError(400, 'bad_request', '"from" and "to" must be different languages');
+  const t0 = Date.now();
+  const text = await translate(config, { input, from, to });
+  const ms = Date.now() - t0;
+  log.info('dev_translate', { from, to, chars: input.length, ms });
+  sendJson(res, 200, { text, ms });
 }
