@@ -45,7 +45,7 @@ export function loadConfig(env = process.env) {
     ttsModel: env.CHIKUU_TTS_MODEL || 'bulbul:v4-flash',
     anthropicKey: env.ANTHROPIC_API_KEY || '',
     planModel: env.CHIKUU_PLAN_MODEL || 'claude-haiku-5-5',
-    planTimeoutMs: int(env.CHIKUU_PLAN_TIMEOUT_MS, 1800),
+    planTimeoutMs: int(env.CHIKUU_PLAN_TIMEOUT_MS, 4000),   // measured 1.1–3 s from India (first call slowest), 28 Nov
     devRoutes: env.CHIKUU_DEV_ROUTES !== '0',
     rateLimitPerMin: int(env.CHIKUU_RATE_LIMIT, 60),
     maxTurnSec: int(env.CHIKUU_MAX_TURN_SEC, 60),
