@@ -1,0 +1,16 @@
+# Words a friend must never say as feedback (LLD §9). One per line; '#' starts a comment.
+# A line fails the build if any of its words has a key that STARTS WITH one of these keys,
+# so inflections (ತಪ್ಪುಗಳು, ತಪ್ಪಾಗಿ) are caught too.
+ತಪ್ಪು
+tappu
+ತಪ್ಪಾಗಿ
+ತಪ್ಪಾಗಿದೆ
+tappaagi
+ತಪ್ಪಾಯ್ತು
+wrong
+incorrect
+fail
+failed
+ದಡ್ಡ
+dadda
+ಮೂರ್ಖ

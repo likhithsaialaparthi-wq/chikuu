@@ -5,7 +5,7 @@ One pack per language, `<lang>-core`, manifest at content/<lang>/manifest.json:
 Paths are relative to content/. The TV copies everything except paths under audio/ (LLD 15.1).
 `version` goes up by one whenever the file list or any file's hash changes.
 
-Run (after keys_and_collisions.py and tts_build.py):  python studio/build_pack.py [--lang te hi]
+Run (after keys_and_collisions.py and tts_build.py):  python studio/build_pack.py [--lang te hi kn]
 """
 from __future__ import annotations
 
@@ -56,7 +56,7 @@ def build(lang: str) -> dict:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="Write content pack manifests")
-    ap.add_argument("--lang", nargs="+", default=["te", "hi"])
+    ap.add_argument("--lang", nargs="+", default=["te", "hi", "kn"])
     args = ap.parse_args(argv)
     for lang in args.lang:
         m = build(lang)

@@ -48,6 +48,47 @@ class Transliteration(unittest.TestCase):
         self.assertEqual(sorted(k.alias_keys("मछली")), ["macali", "macli"])
 
 
+class Kannada(unittest.TestCase):
+    def test_kannada_transliteration(self):
+        self.assertEqual(k.transliterate("ಆನೆ"), "aane")
+        self.assertEqual(k.alias_keys("ಆನೆ"), ["ane"])
+        self.assertEqual(k.transliterate("ಮಾವಿನ ಹಣ್ಣು"), "maavina hannu")
+        self.assertEqual(k.transliterate("ಬೆಕ್ಕು"), "bekku")
+        self.assertEqual(k.alias_keys("ಬೆಕ್ಕು"), ["beku"])
+
+    def test_kannada_maps_to_telugu(self):
+        self.assertEqual(k.kannada_to_telugu("ಕೋತಿ"), "కోతి")
+        self.assertEqual(k.transliterate("ಕೋತಿ"), k.transliterate("కోతి"))
+        self.assertEqual(k.transliterate("ಮಂಗ"), "manga")             # anusvara
+
+    def test_kannada_special_letters(self):
+        self.assertEqual(k.transliterate("ೞ"), "la")                  # LLLA → l
+        self.assertEqual(k.transliterate("ಅವನ್ೝ"), "avann")            # nakaara pollu → n
+        self.assertEqual(k.transliterate("ಕ಼"), "ka")                  # nukta dropped
+
+    def test_aane_matches_elephant_kn(self):
+        for h in ("aane", "ಆನೆ", "elephant andare aane"):
+            self.assertEqual(band(h, "elephant", "kn"), "high", h)
+        self.assertEqual(band("bekku", "cat", "kn", also=["dog"]), "high")
+        self.assertEqual(band("naayi", "cat", "kn", also=["dog"]), "none")
+
+    def test_banned_prefix_kn(self):
+        self.assertTrue(k.banned_hits("kn", {"x": "ಅದು ತಪ್ಪು"}))
+        self.assertTrue(k.banned_hits("kn", {"x": "ಅದು ತಪ್ಪಾಗಿ ಹೇಳಿದೆ"}))
+
+    def test_kn_word_counts(self):
+        cats = {}
+        for w in WORDS.values():
+            self.assertTrue(w["kn"]["script"], w["id"])
+            self.assertEqual(w["kn"]["audio"], f"kn.word.{w['id']}")
+            self.assertTrue(k.word_lang_keys(w, "kn"), w["id"])
+            for c in w["categories"]:
+                cats[c] = cats.get(c, 0) + 1
+        self.assertEqual(len(WORDS), 12)
+        self.assertGreaterEqual(cats["fruits"], 5)
+        self.assertGreaterEqual(cats["animals"], 5)
+
+
 class PhoneticKey(unittest.TestCase):
     def test_steps(self):
         self.assertEqual(k.phonetic_key("cat"), "kat")          # c → k

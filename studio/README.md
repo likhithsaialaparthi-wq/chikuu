@@ -11,10 +11,10 @@ Python 3.13 with numpy (and scipy as a WAV fallback). Everything runs from `buil
 | `visemes.py` | `schedule()` ported from `puppet/puppet.js` (syllable → mouth shape). |
 | `tts_build.py` | Renders every line (`{word}` lines once per word) to `content/audio/<lang>/<lineId>.wav` through `POST /dev/tts`, skipping unchanged text (hash cache `tts_cache.json`). Writes `<lineId>.vis` (LLD 15.4) and `index.json`. Without the backend or key it writes `.vis` from text with estimated timing (`"src":"text"`) and says audio is missing. |
 | `build_pack.py` | `content/<lang>/manifest.json` with sha256 and size of every file (LLD 15.1); version goes up when anything changes. |
-| `review_checklist.py` | `content/REVIEW-CHECKLIST.md`, every Telugu and Hindi string for a native speaker. |
+| `review_checklist.py` | `content/REVIEW-CHECKLIST.md`, every Telugu, Hindi and Kannada string for a native speaker. |
 
 ## Decisions to know
-- **Collision rule (7.6).** Keys are compared per session language (te, hi, en separately). The build **fails** when one word's key is within `allowed` of another's (a wrong word could be accepted). Pairs exactly at `allowed + 1` (the literal 7.6 limit) only give a kind retry, never an accept, so they are listed as warnings; with English aliases about 70 such pairs are unavoidable (e.g. mango / monkey). `--strict` turns them into failures.
+- **Collision rule (7.6).** Keys are compared per session language (te, hi, kn, en separately). The build **fails** when one word's key is within `allowed` of another's (a wrong word could be accepted). Pairs exactly at `allowed + 1` (the literal 7.6 limit) only give a kind retry, never an accept, so they are listed as warnings; with English aliases about 70 such pairs are unavoidable (e.g. mango / monkey). `--strict` turns them into failures.
 - Aliases such as "mamidi pandu" are not stored: "… pandu" compounds collide with each other, and the single word ("mamidi") already matches a heard "mamidi pandu" (7.5 vector).
 - `.wav` files are git-ignored by the repo's `.gitignore`; the `.vis`, `index.json` and manifests are committed. Re-run `build.cmd` after audio is generated so the manifests list the audio.
 - Every role uses the backend's default voice per language until `content/<lang>/voices.json` (`{"akka": "<speaker id>", …}`) is added.

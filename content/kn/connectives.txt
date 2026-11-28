@@ -1,0 +1,16 @@
+# Joining words a child may wrap around the word ("elephant andare aane"). Ignored when finding the word.
+andare
+ಅಂದರೆ
+andre
+ಅಂದ್ರೆ
+anta
+ಅಂತ
+idu
+ಇದು
+adu
+ಅದು
+helu
+ಹೇಳು
+means
+is
+it's
