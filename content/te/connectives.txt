@@ -1,0 +1,14 @@
+# Joining words a child may wrap around the word ("elephant ante enugu"). Ignored when finding the word.
+ante
+అంటే
+ani
+అని
+idi
+ఇది
+adi
+అది
+idhi
+adhi
+means
+is
+it's

@@ -1,0 +1,926 @@
+[
+{
+"id": "te.greet.akka",
+"role": "akka",
+"text": "హాయ్ నేస్తమా! నేను అక్కని. మనం కలిసి ఆడుకుందామా?",
+"durMs": 4935,
+"audio": false,
+"vis": "te.greet.akka.vis"
+},
+{
+"id": "te.greet.tammudu",
+"role": "tammudu",
+"text": "హలో నేస్తమా! నేను తమ్ముడిని. రా, ఆడుకుందాం!",
+"durMs": 4500,
+"audio": false,
+"vis": "te.greet.tammudu.vis"
+},
+{
+"id": "te.greet.surya",
+"role": "surya",
+"text": "హాయ్! నేను సూర్య! హహహ!",
+"durMs": 2600,
+"audio": false,
+"vis": "te.greet.surya.vis"
+},
+{
+"id": "te.greet.vennela",
+"role": "vennela",
+"text": "నేను వెన్నెల! నిన్ను చూసి చాలా సంతోషంగా ఉంది!",
+"durMs": 4290,
+"audio": false,
+"vis": "te.greet.vennela.vis"
+},
+{
+"id": "te.rar.intro",
+"role": "tammudu",
+"text": "ఇప్పుడు ఒక ఆట! నేను చెప్తాను, నువ్వు నా తర్వాత చెప్పు.",
+"durMs": 5375,
+"audio": false,
+"vis": "te.rar.intro.vis"
+},
+{
+"id": "te.rar.prompt.mango",
+"role": "tammudu",
+"text": "మామిడి పండు… మామిడి పండు… ఇప్పుడు నువ్వు చెప్పు!",
+"durMs": 4595,
+"audio": false,
+"vis": "te.rar.prompt.mango.vis",
+"word": "mango"
+},
+{
+"id": "te.rar.prompt.banana",
+"role": "tammudu",
+"text": "అరటి పండు… అరటి పండు… ఇప్పుడు నువ్వు చెప్పు!",
+"durMs": 4595,
+"audio": false,
+"vis": "te.rar.prompt.banana.vis",
+"word": "banana"
+},
+{
+"id": "te.rar.prompt.apple",
+"role": "tammudu",
+"text": "ఆపిల్… ఆపిల్… ఇప్పుడు నువ్వు చెప్పు!",
+"durMs": 3485,
+"audio": false,
+"vis": "te.rar.prompt.apple.vis",
+"word": "apple"
+},
+{
+"id": "te.rar.prompt.grapes",
+"role": "tammudu",
+"text": "ద్రాక్ష… ద్రాక్ష… ఇప్పుడు నువ్వు చెప్పు!",
+"durMs": 3675,
+"audio": false,
+"vis": "te.rar.prompt.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "te.rar.prompt.guava",
+"role": "tammudu",
+"text": "జామ పండు… జామ పండు… ఇప్పుడు నువ్వు చెప్పు!",
+"durMs": 4255,
+"audio": false,
+"vis": "te.rar.prompt.guava.vis",
+"word": "guava"
+},
+{
+"id": "te.rar.prompt.elephant",
+"role": "tammudu",
+"text": "ఏనుగు… ఏనుగు… ఇప్పుడు నువ్వు చెప్పు!",
+"durMs": 3635,
+"audio": false,
+"vis": "te.rar.prompt.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "te.rar.prompt.cat",
+"role": "tammudu",
+"text": "పిల్లి… పిల్లి… ఇప్పుడు నువ్వు చెప్పు!",
+"durMs": 3485,
+"audio": false,
+"vis": "te.rar.prompt.cat.vis",
+"word": "cat"
+},
+{
+"id": "te.rar.prompt.dog",
+"role": "tammudu",
+"text": "కుక్క… కుక్క… ఇప్పుడు నువ్వు చెప్పు!",
+"durMs": 3485,
+"audio": false,
+"vis": "te.rar.prompt.dog.vis",
+"word": "dog"
+},
+{
+"id": "te.rar.prompt.cow",
+"role": "tammudu",
+"text": "ఆవు… ఆవు… ఇప్పుడు నువ్వు చెప్పు!",
+"durMs": 3295,
+"audio": false,
+"vis": "te.rar.prompt.cow.vis",
+"word": "cow"
+},
+{
+"id": "te.rar.prompt.bird",
+"role": "tammudu",
+"text": "పక్షి… పక్షి… ఇప్పుడు నువ్వు చెప్పు!",
+"durMs": 3485,
+"audio": false,
+"vis": "te.rar.prompt.bird.vis",
+"word": "bird"
+},
+{
+"id": "te.rar.prompt.fish",
+"role": "tammudu",
+"text": "చేప… చేప… ఇప్పుడు నువ్వు చెప్పు!",
+"durMs": 3295,
+"audio": false,
+"vis": "te.rar.prompt.fish.vis",
+"word": "fish"
+},
+{
+"id": "te.rar.prompt.monkey",
+"role": "tammudu",
+"text": "కోతి… కోతి… ఇప్పుడు నువ్వు చెప్పు!",
+"durMs": 3295,
+"audio": false,
+"vis": "te.rar.prompt.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "te.rar.short.mango",
+"role": "tammudu",
+"text": "మామిడి పండు… నువ్వు చెప్పు!",
+"durMs": 2560,
+"audio": false,
+"vis": "te.rar.short.mango.vis",
+"word": "mango"
+},
+{
+"id": "te.rar.short.banana",
+"role": "tammudu",
+"text": "అరటి పండు… నువ్వు చెప్పు!",
+"durMs": 2560,
+"audio": false,
+"vis": "te.rar.short.banana.vis",
+"word": "banana"
+},
+{
+"id": "te.rar.short.apple",
+"role": "tammudu",
+"text": "ఆపిల్… నువ్వు చెప్పు!",
+"durMs": 2005,
+"audio": false,
+"vis": "te.rar.short.apple.vis",
+"word": "apple"
+},
+{
+"id": "te.rar.short.grapes",
+"role": "tammudu",
+"text": "ద్రాక్ష… నువ్వు చెప్పు!",
+"durMs": 2100,
+"audio": false,
+"vis": "te.rar.short.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "te.rar.short.guava",
+"role": "tammudu",
+"text": "జామ పండు… నువ్వు చెప్పు!",
+"durMs": 2390,
+"audio": false,
+"vis": "te.rar.short.guava.vis",
+"word": "guava"
+},
+{
+"id": "te.rar.short.elephant",
+"role": "tammudu",
+"text": "ఏనుగు… నువ్వు చెప్పు!",
+"durMs": 2080,
+"audio": false,
+"vis": "te.rar.short.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "te.rar.short.cat",
+"role": "tammudu",
+"text": "పిల్లి… నువ్వు చెప్పు!",
+"durMs": 2005,
+"audio": false,
+"vis": "te.rar.short.cat.vis",
+"word": "cat"
+},
+{
+"id": "te.rar.short.dog",
+"role": "tammudu",
+"text": "కుక్క… నువ్వు చెప్పు!",
+"durMs": 2005,
+"audio": false,
+"vis": "te.rar.short.dog.vis",
+"word": "dog"
+},
+{
+"id": "te.rar.short.cow",
+"role": "tammudu",
+"text": "ఆవు… నువ్వు చెప్పు!",
+"durMs": 1910,
+"audio": false,
+"vis": "te.rar.short.cow.vis",
+"word": "cow"
+},
+{
+"id": "te.rar.short.bird",
+"role": "tammudu",
+"text": "పక్షి… నువ్వు చెప్పు!",
+"durMs": 2005,
+"audio": false,
+"vis": "te.rar.short.bird.vis",
+"word": "bird"
+},
+{
+"id": "te.rar.short.fish",
+"role": "tammudu",
+"text": "చేప… నువ్వు చెప్పు!",
+"durMs": 1910,
+"audio": false,
+"vis": "te.rar.short.fish.vis",
+"word": "fish"
+},
+{
+"id": "te.rar.short.monkey",
+"role": "tammudu",
+"text": "కోతి… నువ్వు చెప్పు!",
+"durMs": 1910,
+"audio": false,
+"vis": "te.rar.short.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "te.rar.echo.mango",
+"role": "surya",
+"text": "మామిడి పండు! అవును!",
+"durMs": 2110,
+"audio": false,
+"vis": "te.rar.echo.mango.vis",
+"word": "mango"
+},
+{
+"id": "te.rar.echo.banana",
+"role": "surya",
+"text": "అరటి పండు! అవును!",
+"durMs": 2110,
+"audio": false,
+"vis": "te.rar.echo.banana.vis",
+"word": "banana"
+},
+{
+"id": "te.rar.echo.apple",
+"role": "surya",
+"text": "ఆపిల్! అవును!",
+"durMs": 1555,
+"audio": false,
+"vis": "te.rar.echo.apple.vis",
+"word": "apple"
+},
+{
+"id": "te.rar.echo.grapes",
+"role": "surya",
+"text": "ద్రాక్ష! అవును!",
+"durMs": 1650,
+"audio": false,
+"vis": "te.rar.echo.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "te.rar.echo.guava",
+"role": "surya",
+"text": "జామ పండు! అవును!",
+"durMs": 1940,
+"audio": false,
+"vis": "te.rar.echo.guava.vis",
+"word": "guava"
+},
+{
+"id": "te.rar.echo.elephant",
+"role": "surya",
+"text": "ఏనుగు! అవును!",
+"durMs": 1630,
+"audio": false,
+"vis": "te.rar.echo.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "te.rar.echo.cat",
+"role": "surya",
+"text": "పిల్లి! అవును!",
+"durMs": 1555,
+"audio": false,
+"vis": "te.rar.echo.cat.vis",
+"word": "cat"
+},
+{
+"id": "te.rar.echo.dog",
+"role": "surya",
+"text": "కుక్క! అవును!",
+"durMs": 1555,
+"audio": false,
+"vis": "te.rar.echo.dog.vis",
+"word": "dog"
+},
+{
+"id": "te.rar.echo.cow",
+"role": "surya",
+"text": "ఆవు! అవును!",
+"durMs": 1460,
+"audio": false,
+"vis": "te.rar.echo.cow.vis",
+"word": "cow"
+},
+{
+"id": "te.rar.echo.bird",
+"role": "surya",
+"text": "పక్షి! అవును!",
+"durMs": 1555,
+"audio": false,
+"vis": "te.rar.echo.bird.vis",
+"word": "bird"
+},
+{
+"id": "te.rar.echo.fish",
+"role": "surya",
+"text": "చేప! అవును!",
+"durMs": 1460,
+"audio": false,
+"vis": "te.rar.echo.fish.vis",
+"word": "fish"
+},
+{
+"id": "te.rar.echo.monkey",
+"role": "surya",
+"text": "కోతి! అవును!",
+"durMs": 1460,
+"audio": false,
+"vis": "te.rar.echo.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "te.rar.retry.mango",
+"role": "surya",
+"text": "మామిడి పండు… ఇంకోసారి చెప్పు! నేను ఇక్కడే ఉన్నా.",
+"durMs": 4765,
+"audio": false,
+"vis": "te.rar.retry.mango.vis",
+"word": "mango"
+},
+{
+"id": "te.rar.retry.banana",
+"role": "surya",
+"text": "అరటి పండు… ఇంకోసారి చెప్పు! నేను ఇక్కడే ఉన్నా.",
+"durMs": 4765,
+"audio": false,
+"vis": "te.rar.retry.banana.vis",
+"word": "banana"
+},
+{
+"id": "te.rar.retry.apple",
+"role": "surya",
+"text": "ఆపిల్… ఇంకోసారి చెప్పు! నేను ఇక్కడే ఉన్నా.",
+"durMs": 4210,
+"audio": false,
+"vis": "te.rar.retry.apple.vis",
+"word": "apple"
+},
+{
+"id": "te.rar.retry.grapes",
+"role": "surya",
+"text": "ద్రాక్ష… ఇంకోసారి చెప్పు! నేను ఇక్కడే ఉన్నా.",
+"durMs": 4305,
+"audio": false,
+"vis": "te.rar.retry.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "te.rar.retry.guava",
+"role": "surya",
+"text": "జామ పండు… ఇంకోసారి చెప్పు! నేను ఇక్కడే ఉన్నా.",
+"durMs": 4595,
+"audio": false,
+"vis": "te.rar.retry.guava.vis",
+"word": "guava"
+},
+{
+"id": "te.rar.retry.elephant",
+"role": "surya",
+"text": "ఏనుగు… ఇంకోసారి చెప్పు! నేను ఇక్కడే ఉన్నా.",
+"durMs": 4285,
+"audio": false,
+"vis": "te.rar.retry.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "te.rar.retry.cat",
+"role": "surya",
+"text": "పిల్లి… ఇంకోసారి చెప్పు! నేను ఇక్కడే ఉన్నా.",
+"durMs": 4210,
+"audio": false,
+"vis": "te.rar.retry.cat.vis",
+"word": "cat"
+},
+{
+"id": "te.rar.retry.dog",
+"role": "surya",
+"text": "కుక్క… ఇంకోసారి చెప్పు! నేను ఇక్కడే ఉన్నా.",
+"durMs": 4210,
+"audio": false,
+"vis": "te.rar.retry.dog.vis",
+"word": "dog"
+},
+{
+"id": "te.rar.retry.cow",
+"role": "surya",
+"text": "ఆవు… ఇంకోసారి చెప్పు! నేను ఇక్కడే ఉన్నా.",
+"durMs": 4115,
+"audio": false,
+"vis": "te.rar.retry.cow.vis",
+"word": "cow"
+},
+{
+"id": "te.rar.retry.bird",
+"role": "surya",
+"text": "పక్షి… ఇంకోసారి చెప్పు! నేను ఇక్కడే ఉన్నా.",
+"durMs": 4210,
+"audio": false,
+"vis": "te.rar.retry.bird.vis",
+"word": "bird"
+},
+{
+"id": "te.rar.retry.fish",
+"role": "surya",
+"text": "చేప… ఇంకోసారి చెప్పు! నేను ఇక్కడే ఉన్నా.",
+"durMs": 4115,
+"audio": false,
+"vis": "te.rar.retry.fish.vis",
+"word": "fish"
+},
+{
+"id": "te.rar.retry.monkey",
+"role": "surya",
+"text": "కోతి… ఇంకోసారి చెప్పు! నేను ఇక్కడే ఉన్నా.",
+"durMs": 4115,
+"audio": false,
+"vis": "te.rar.retry.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "te.rar.confirm.mango",
+"role": "tammudu",
+"text": "నువ్వు మామిడి పండు అన్నావా?",
+"durMs": 2470,
+"audio": false,
+"vis": "te.rar.confirm.mango.vis",
+"word": "mango"
+},
+{
+"id": "te.rar.confirm.banana",
+"role": "tammudu",
+"text": "నువ్వు అరటి పండు అన్నావా?",
+"durMs": 2470,
+"audio": false,
+"vis": "te.rar.confirm.banana.vis",
+"word": "banana"
+},
+{
+"id": "te.rar.confirm.apple",
+"role": "tammudu",
+"text": "నువ్వు ఆపిల్ అన్నావా?",
+"durMs": 1915,
+"audio": false,
+"vis": "te.rar.confirm.apple.vis",
+"word": "apple"
+},
+{
+"id": "te.rar.confirm.grapes",
+"role": "tammudu",
+"text": "నువ్వు ద్రాక్ష అన్నావా?",
+"durMs": 2010,
+"audio": false,
+"vis": "te.rar.confirm.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "te.rar.confirm.guava",
+"role": "tammudu",
+"text": "నువ్వు జామ పండు అన్నావా?",
+"durMs": 2300,
+"audio": false,
+"vis": "te.rar.confirm.guava.vis",
+"word": "guava"
+},
+{
+"id": "te.rar.confirm.elephant",
+"role": "tammudu",
+"text": "నువ్వు ఏనుగు అన్నావా?",
+"durMs": 1990,
+"audio": false,
+"vis": "te.rar.confirm.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "te.rar.confirm.cat",
+"role": "tammudu",
+"text": "నువ్వు పిల్లి అన్నావా?",
+"durMs": 1915,
+"audio": false,
+"vis": "te.rar.confirm.cat.vis",
+"word": "cat"
+},
+{
+"id": "te.rar.confirm.dog",
+"role": "tammudu",
+"text": "నువ్వు కుక్క అన్నావా?",
+"durMs": 1915,
+"audio": false,
+"vis": "te.rar.confirm.dog.vis",
+"word": "dog"
+},
+{
+"id": "te.rar.confirm.cow",
+"role": "tammudu",
+"text": "నువ్వు ఆవు అన్నావా?",
+"durMs": 1820,
+"audio": false,
+"vis": "te.rar.confirm.cow.vis",
+"word": "cow"
+},
+{
+"id": "te.rar.confirm.bird",
+"role": "tammudu",
+"text": "నువ్వు పక్షి అన్నావా?",
+"durMs": 1915,
+"audio": false,
+"vis": "te.rar.confirm.bird.vis",
+"word": "bird"
+},
+{
+"id": "te.rar.confirm.fish",
+"role": "tammudu",
+"text": "నువ్వు చేప అన్నావా?",
+"durMs": 1820,
+"audio": false,
+"vis": "te.rar.confirm.fish.vis",
+"word": "fish"
+},
+{
+"id": "te.rar.confirm.monkey",
+"role": "tammudu",
+"text": "నువ్వు కోతి అన్నావా?",
+"durMs": 1820,
+"audio": false,
+"vis": "te.rar.confirm.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "te.rar.choice.mango",
+"role": "tammudu",
+"text": "మామిడి పండు ఏది? దాన్ని తాకు!",
+"durMs": 2895,
+"audio": false,
+"vis": "te.rar.choice.mango.vis",
+"word": "mango"
+},
+{
+"id": "te.rar.choice.banana",
+"role": "tammudu",
+"text": "అరటి పండు ఏది? దాన్ని తాకు!",
+"durMs": 2895,
+"audio": false,
+"vis": "te.rar.choice.banana.vis",
+"word": "banana"
+},
+{
+"id": "te.rar.choice.apple",
+"role": "tammudu",
+"text": "ఆపిల్ ఏది? దాన్ని తాకు!",
+"durMs": 2340,
+"audio": false,
+"vis": "te.rar.choice.apple.vis",
+"word": "apple"
+},
+{
+"id": "te.rar.choice.grapes",
+"role": "tammudu",
+"text": "ద్రాక్ష ఏది? దాన్ని తాకు!",
+"durMs": 2435,
+"audio": false,
+"vis": "te.rar.choice.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "te.rar.choice.guava",
+"role": "tammudu",
+"text": "జామ పండు ఏది? దాన్ని తాకు!",
+"durMs": 2725,
+"audio": false,
+"vis": "te.rar.choice.guava.vis",
+"word": "guava"
+},
+{
+"id": "te.rar.choice.elephant",
+"role": "tammudu",
+"text": "ఏనుగు ఏది? దాన్ని తాకు!",
+"durMs": 2415,
+"audio": false,
+"vis": "te.rar.choice.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "te.rar.choice.cat",
+"role": "tammudu",
+"text": "పిల్లి ఏది? దాన్ని తాకు!",
+"durMs": 2340,
+"audio": false,
+"vis": "te.rar.choice.cat.vis",
+"word": "cat"
+},
+{
+"id": "te.rar.choice.dog",
+"role": "tammudu",
+"text": "కుక్క ఏది? దాన్ని తాకు!",
+"durMs": 2340,
+"audio": false,
+"vis": "te.rar.choice.dog.vis",
+"word": "dog"
+},
+{
+"id": "te.rar.choice.cow",
+"role": "tammudu",
+"text": "ఆవు ఏది? దాన్ని తాకు!",
+"durMs": 2245,
+"audio": false,
+"vis": "te.rar.choice.cow.vis",
+"word": "cow"
+},
+{
+"id": "te.rar.choice.bird",
+"role": "tammudu",
+"text": "పక్షి ఏది? దాన్ని తాకు!",
+"durMs": 2340,
+"audio": false,
+"vis": "te.rar.choice.bird.vis",
+"word": "bird"
+},
+{
+"id": "te.rar.choice.fish",
+"role": "tammudu",
+"text": "చేప ఏది? దాన్ని తాకు!",
+"durMs": 2245,
+"audio": false,
+"vis": "te.rar.choice.fish.vis",
+"word": "fish"
+},
+{
+"id": "te.rar.choice.monkey",
+"role": "tammudu",
+"text": "కోతి ఏది? దాన్ని తాకు!",
+"durMs": 2245,
+"audio": false,
+"vis": "te.rar.choice.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "te.word.mango",
+"role": "akka",
+"text": "మామిడి పండు",
+"durMs": 990,
+"audio": false,
+"vis": "te.word.mango.vis",
+"word": "mango"
+},
+{
+"id": "te.word.banana",
+"role": "akka",
+"text": "అరటి పండు",
+"durMs": 990,
+"audio": false,
+"vis": "te.word.banana.vis",
+"word": "banana"
+},
+{
+"id": "te.word.apple",
+"role": "akka",
+"text": "ఆపిల్",
+"durMs": 435,
+"audio": false,
+"vis": "te.word.apple.vis",
+"word": "apple"
+},
+{
+"id": "te.word.grapes",
+"role": "akka",
+"text": "ద్రాక్ష",
+"durMs": 530,
+"audio": false,
+"vis": "te.word.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "te.word.guava",
+"role": "akka",
+"text": "జామ పండు",
+"durMs": 820,
+"audio": false,
+"vis": "te.word.guava.vis",
+"word": "guava"
+},
+{
+"id": "te.word.elephant",
+"role": "akka",
+"text": "ఏనుగు",
+"durMs": 510,
+"audio": false,
+"vis": "te.word.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "te.word.cat",
+"role": "akka",
+"text": "పిల్లి",
+"durMs": 435,
+"audio": false,
+"vis": "te.word.cat.vis",
+"word": "cat"
+},
+{
+"id": "te.word.dog",
+"role": "akka",
+"text": "కుక్క",
+"durMs": 435,
+"audio": false,
+"vis": "te.word.dog.vis",
+"word": "dog"
+},
+{
+"id": "te.word.cow",
+"role": "akka",
+"text": "ఆవు",
+"durMs": 340,
+"audio": false,
+"vis": "te.word.cow.vis",
+"word": "cow"
+},
+{
+"id": "te.word.bird",
+"role": "akka",
+"text": "పక్షి",
+"durMs": 435,
+"audio": false,
+"vis": "te.word.bird.vis",
+"word": "bird"
+},
+{
+"id": "te.word.fish",
+"role": "akka",
+"text": "చేప",
+"durMs": 340,
+"audio": false,
+"vis": "te.word.fish.vis",
+"word": "fish"
+},
+{
+"id": "te.word.monkey",
+"role": "akka",
+"text": "కోతి",
+"durMs": 340,
+"audio": false,
+"vis": "te.word.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "te.cheer.1",
+"role": "surya",
+"text": "భలే! భలే!",
+"durMs": 1290,
+"audio": false,
+"vis": "te.cheer.1.vis"
+},
+{
+"id": "te.cheer.2",
+"role": "vennela",
+"text": "సూపర్! చాలా బాగా చెప్పావు!",
+"durMs": 2510,
+"audio": false,
+"vis": "te.cheer.2.vis"
+},
+{
+"id": "te.cheer.3",
+"role": "surya",
+"text": "వావ్! ఎంత బాగా చెప్పావు!",
+"durMs": 2390,
+"audio": false,
+"vis": "te.cheer.3.vis"
+},
+{
+"id": "te.cheer.4",
+"role": "tammudu",
+"text": "అదిరింది నేస్తమా!",
+"durMs": 1685,
+"audio": false,
+"vis": "te.cheer.4.vis"
+},
+{
+"id": "te.nohear",
+"role": "tammudu",
+"text": "నాకు వినిపించలేదు. ఇంకోసారి చెప్తావా?",
+"durMs": 3535,
+"audio": false,
+"vis": "te.nohear.vis"
+},
+{
+"id": "te.wait",
+"role": "vennela",
+"text": "పర్వాలేదు, నెమ్మదిగా చెప్పు. నేను ఎదురు చూస్తున్నా.",
+"durMs": 4765,
+"audio": false,
+"vis": "te.wait.vis"
+},
+{
+"id": "te.skip.offer",
+"role": "tammudu",
+"text": "కావాలంటే తర్వాతి దానికి వెళ్దామా?",
+"durMs": 2980,
+"audio": false,
+"vis": "te.skip.offer.vis"
+},
+{
+"id": "te.goodtry",
+"role": "surya",
+"text": "మంచి ప్రయత్నం! ఇంకొకటి ఆడదాం!",
+"durMs": 3220,
+"audio": false,
+"vis": "te.goodtry.vis"
+},
+{
+"id": "te.sum.learned",
+"role": "akka",
+"text": "ఈరోజు నువ్వు నేర్చుకున్న మాటలు…",
+"durMs": 2855,
+"audio": false,
+"vis": "te.sum.learned.vis"
+},
+{
+"id": "te.sum.learned_none",
+"role": "akka",
+"text": "ఈరోజు మనం చాలా బాగా ఆడుకున్నాం!",
+"durMs": 3025,
+"audio": false,
+"vis": "te.sum.learned_none.vis"
+},
+{
+"id": "te.sum.practise",
+"role": "akka",
+"text": "ఇవి కలిసి మళ్ళీ చెప్దాం…",
+"durMs": 2300,
+"audio": false,
+"vis": "te.sum.practise.vis"
+},
+{
+"id": "te.sum.practise_none",
+"role": "akka",
+"text": "అన్ని మాటలు చాలా బాగా చెప్పావు!",
+"durMs": 2850,
+"audio": false,
+"vis": "te.sum.practise_none.vis"
+},
+{
+"id": "te.sum.together",
+"role": "akka",
+"text": "ఇంట్లో అందరితో కలిసి!",
+"durMs": 2165,
+"audio": false,
+"vis": "te.sum.together.vis"
+},
+{
+"id": "te.sum.end",
+"role": "akka",
+"text": "రేపు మళ్ళీ ఆడుకుందాం!",
+"durMs": 1995,
+"audio": false,
+"vis": "te.sum.end.vis"
+},
+{
+"id": "te.night.surya",
+"role": "surya",
+"text": "హా… నాకు నిద్ర వస్తోంది…",
+"durMs": 2390,
+"audio": false,
+"vis": "te.night.surya.vis"
+},
+{
+"id": "te.night.vennela",
+"role": "vennela",
+"text": "శుభరాత్రి నేస్తమా! చందమామ నిన్ను చూస్తూ ఉంటాడు. రేపు కలుద్దాం!",
+"durMs": 5945,
+"audio": false,
+"vis": "te.night.vennela.vis"
+}
+]

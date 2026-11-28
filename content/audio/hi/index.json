@@ -1,0 +1,926 @@
+[
+{
+"id": "hi.greet.akka",
+"role": "akka",
+"text": "हाय दोस्त! मैं दीदी हूँ। चलो साथ में खेलें?",
+"durMs": 4295,
+"audio": false,
+"vis": "hi.greet.akka.vis"
+},
+{
+"id": "hi.greet.tammudu",
+"role": "tammudu",
+"text": "हैलो दोस्त! चलो, खेलते हैं!",
+"durMs": 2985,
+"audio": false,
+"vis": "hi.greet.tammudu.vis"
+},
+{
+"id": "hi.greet.surya",
+"role": "surya",
+"text": "हाय! मैं सूर्या! हाहाहा!",
+"durMs": 2555,
+"audio": false,
+"vis": "hi.greet.surya.vis"
+},
+{
+"id": "hi.greet.vennela",
+"role": "vennela",
+"text": "मैं वेन्नेला! तुम्हें देखकर बहुत खुशी हुई!",
+"durMs": 4240,
+"audio": false,
+"vis": "hi.greet.vennela.vis"
+},
+{
+"id": "hi.rar.intro",
+"role": "tammudu",
+"text": "अब एक खेल! मैं बोलूँगा, तुम मेरे बाद बोलो।",
+"durMs": 4610,
+"audio": false,
+"vis": "hi.rar.intro.vis"
+},
+{
+"id": "hi.rar.prompt.mango",
+"role": "tammudu",
+"text": "आम… आम… अब तुम बोलो!",
+"durMs": 2840,
+"audio": false,
+"vis": "hi.rar.prompt.mango.vis",
+"word": "mango"
+},
+{
+"id": "hi.rar.prompt.banana",
+"role": "tammudu",
+"text": "केला… केला… अब तुम बोलो!",
+"durMs": 2840,
+"audio": false,
+"vis": "hi.rar.prompt.banana.vis",
+"word": "banana"
+},
+{
+"id": "hi.rar.prompt.apple",
+"role": "tammudu",
+"text": "सेब… सेब… अब तुम बोलो!",
+"durMs": 2840,
+"audio": false,
+"vis": "hi.rar.prompt.apple.vis",
+"word": "apple"
+},
+{
+"id": "hi.rar.prompt.grapes",
+"role": "tammudu",
+"text": "अंगूर… अंगूर… अब तुम बोलो!",
+"durMs": 3280,
+"audio": false,
+"vis": "hi.rar.prompt.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "hi.rar.prompt.guava",
+"role": "tammudu",
+"text": "अमरूद… अमरूद… अब तुम बोलो!",
+"durMs": 3520,
+"audio": false,
+"vis": "hi.rar.prompt.guava.vis",
+"word": "guava"
+},
+{
+"id": "hi.rar.prompt.elephant",
+"role": "tammudu",
+"text": "हाथी… हाथी… अब तुम बोलो!",
+"durMs": 2840,
+"audio": false,
+"vis": "hi.rar.prompt.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "hi.rar.prompt.cat",
+"role": "tammudu",
+"text": "बिल्ली… बिल्ली… अब तुम बोलो!",
+"durMs": 3030,
+"audio": false,
+"vis": "hi.rar.prompt.cat.vis",
+"word": "cat"
+},
+{
+"id": "hi.rar.prompt.dog",
+"role": "tammudu",
+"text": "कुत्ता… कुत्ता… अब तुम बोलो!",
+"durMs": 3030,
+"audio": false,
+"vis": "hi.rar.prompt.dog.vis",
+"word": "dog"
+},
+{
+"id": "hi.rar.prompt.cow",
+"role": "tammudu",
+"text": "गाय… गाय… अब तुम बोलो!",
+"durMs": 2840,
+"audio": false,
+"vis": "hi.rar.prompt.cow.vis",
+"word": "cow"
+},
+{
+"id": "hi.rar.prompt.bird",
+"role": "tammudu",
+"text": "चिड़िया… चिड़िया… अब तुम बोलो!",
+"durMs": 3180,
+"audio": false,
+"vis": "hi.rar.prompt.bird.vis",
+"word": "bird"
+},
+{
+"id": "hi.rar.prompt.fish",
+"role": "tammudu",
+"text": "मछली… मछली… अब तुम बोलो!",
+"durMs": 3180,
+"audio": false,
+"vis": "hi.rar.prompt.fish.vis",
+"word": "fish"
+},
+{
+"id": "hi.rar.prompt.monkey",
+"role": "tammudu",
+"text": "बंदर… बंदर… अब तुम बोलो!",
+"durMs": 3280,
+"audio": false,
+"vis": "hi.rar.prompt.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "hi.rar.short.mango",
+"role": "tammudu",
+"text": "आम… तुम बोलो!",
+"durMs": 1720,
+"audio": false,
+"vis": "hi.rar.short.mango.vis",
+"word": "mango"
+},
+{
+"id": "hi.rar.short.banana",
+"role": "tammudu",
+"text": "केला… तुम बोलो!",
+"durMs": 1720,
+"audio": false,
+"vis": "hi.rar.short.banana.vis",
+"word": "banana"
+},
+{
+"id": "hi.rar.short.apple",
+"role": "tammudu",
+"text": "सेब… तुम बोलो!",
+"durMs": 1720,
+"audio": false,
+"vis": "hi.rar.short.apple.vis",
+"word": "apple"
+},
+{
+"id": "hi.rar.short.grapes",
+"role": "tammudu",
+"text": "अंगूर… तुम बोलो!",
+"durMs": 1940,
+"audio": false,
+"vis": "hi.rar.short.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "hi.rar.short.guava",
+"role": "tammudu",
+"text": "अमरूद… तुम बोलो!",
+"durMs": 2060,
+"audio": false,
+"vis": "hi.rar.short.guava.vis",
+"word": "guava"
+},
+{
+"id": "hi.rar.short.elephant",
+"role": "tammudu",
+"text": "हाथी… तुम बोलो!",
+"durMs": 1720,
+"audio": false,
+"vis": "hi.rar.short.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "hi.rar.short.cat",
+"role": "tammudu",
+"text": "बिल्ली… तुम बोलो!",
+"durMs": 1815,
+"audio": false,
+"vis": "hi.rar.short.cat.vis",
+"word": "cat"
+},
+{
+"id": "hi.rar.short.dog",
+"role": "tammudu",
+"text": "कुत्ता… तुम बोलो!",
+"durMs": 1815,
+"audio": false,
+"vis": "hi.rar.short.dog.vis",
+"word": "dog"
+},
+{
+"id": "hi.rar.short.cow",
+"role": "tammudu",
+"text": "गाय… तुम बोलो!",
+"durMs": 1720,
+"audio": false,
+"vis": "hi.rar.short.cow.vis",
+"word": "cow"
+},
+{
+"id": "hi.rar.short.bird",
+"role": "tammudu",
+"text": "चिड़िया… तुम बोलो!",
+"durMs": 1890,
+"audio": false,
+"vis": "hi.rar.short.bird.vis",
+"word": "bird"
+},
+{
+"id": "hi.rar.short.fish",
+"role": "tammudu",
+"text": "मछली… तुम बोलो!",
+"durMs": 1890,
+"audio": false,
+"vis": "hi.rar.short.fish.vis",
+"word": "fish"
+},
+{
+"id": "hi.rar.short.monkey",
+"role": "tammudu",
+"text": "बंदर… तुम बोलो!",
+"durMs": 1940,
+"audio": false,
+"vis": "hi.rar.short.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "hi.rar.echo.mango",
+"role": "surya",
+"text": "आम! हाँ!",
+"durMs": 1120,
+"audio": false,
+"vis": "hi.rar.echo.mango.vis",
+"word": "mango"
+},
+{
+"id": "hi.rar.echo.banana",
+"role": "surya",
+"text": "केला! हाँ!",
+"durMs": 1120,
+"audio": false,
+"vis": "hi.rar.echo.banana.vis",
+"word": "banana"
+},
+{
+"id": "hi.rar.echo.apple",
+"role": "surya",
+"text": "सेब! हाँ!",
+"durMs": 1120,
+"audio": false,
+"vis": "hi.rar.echo.apple.vis",
+"word": "apple"
+},
+{
+"id": "hi.rar.echo.grapes",
+"role": "surya",
+"text": "अंगूर! हाँ!",
+"durMs": 1340,
+"audio": false,
+"vis": "hi.rar.echo.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "hi.rar.echo.guava",
+"role": "surya",
+"text": "अमरूद! हाँ!",
+"durMs": 1460,
+"audio": false,
+"vis": "hi.rar.echo.guava.vis",
+"word": "guava"
+},
+{
+"id": "hi.rar.echo.elephant",
+"role": "surya",
+"text": "हाथी! हाँ!",
+"durMs": 1120,
+"audio": false,
+"vis": "hi.rar.echo.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "hi.rar.echo.cat",
+"role": "surya",
+"text": "बिल्ली! हाँ!",
+"durMs": 1215,
+"audio": false,
+"vis": "hi.rar.echo.cat.vis",
+"word": "cat"
+},
+{
+"id": "hi.rar.echo.dog",
+"role": "surya",
+"text": "कुत्ता! हाँ!",
+"durMs": 1215,
+"audio": false,
+"vis": "hi.rar.echo.dog.vis",
+"word": "dog"
+},
+{
+"id": "hi.rar.echo.cow",
+"role": "surya",
+"text": "गाय! हाँ!",
+"durMs": 1120,
+"audio": false,
+"vis": "hi.rar.echo.cow.vis",
+"word": "cow"
+},
+{
+"id": "hi.rar.echo.bird",
+"role": "surya",
+"text": "चिड़िया! हाँ!",
+"durMs": 1290,
+"audio": false,
+"vis": "hi.rar.echo.bird.vis",
+"word": "bird"
+},
+{
+"id": "hi.rar.echo.fish",
+"role": "surya",
+"text": "मछली! हाँ!",
+"durMs": 1290,
+"audio": false,
+"vis": "hi.rar.echo.fish.vis",
+"word": "fish"
+},
+{
+"id": "hi.rar.echo.monkey",
+"role": "surya",
+"text": "बंदर! हाँ!",
+"durMs": 1340,
+"audio": false,
+"vis": "hi.rar.echo.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "hi.rar.retry.mango",
+"role": "surya",
+"text": "आम… एक बार फिर बोलो! मैं यहीं हूँ।",
+"durMs": 3890,
+"audio": false,
+"vis": "hi.rar.retry.mango.vis",
+"word": "mango"
+},
+{
+"id": "hi.rar.retry.banana",
+"role": "surya",
+"text": "केला… एक बार फिर बोलो! मैं यहीं हूँ।",
+"durMs": 3890,
+"audio": false,
+"vis": "hi.rar.retry.banana.vis",
+"word": "banana"
+},
+{
+"id": "hi.rar.retry.apple",
+"role": "surya",
+"text": "सेब… एक बार फिर बोलो! मैं यहीं हूँ।",
+"durMs": 3890,
+"audio": false,
+"vis": "hi.rar.retry.apple.vis",
+"word": "apple"
+},
+{
+"id": "hi.rar.retry.grapes",
+"role": "surya",
+"text": "अंगूर… एक बार फिर बोलो! मैं यहीं हूँ।",
+"durMs": 4110,
+"audio": false,
+"vis": "hi.rar.retry.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "hi.rar.retry.guava",
+"role": "surya",
+"text": "अमरूद… एक बार फिर बोलो! मैं यहीं हूँ।",
+"durMs": 4230,
+"audio": false,
+"vis": "hi.rar.retry.guava.vis",
+"word": "guava"
+},
+{
+"id": "hi.rar.retry.elephant",
+"role": "surya",
+"text": "हाथी… एक बार फिर बोलो! मैं यहीं हूँ।",
+"durMs": 3890,
+"audio": false,
+"vis": "hi.rar.retry.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "hi.rar.retry.cat",
+"role": "surya",
+"text": "बिल्ली… एक बार फिर बोलो! मैं यहीं हूँ।",
+"durMs": 3985,
+"audio": false,
+"vis": "hi.rar.retry.cat.vis",
+"word": "cat"
+},
+{
+"id": "hi.rar.retry.dog",
+"role": "surya",
+"text": "कुत्ता… एक बार फिर बोलो! मैं यहीं हूँ।",
+"durMs": 3985,
+"audio": false,
+"vis": "hi.rar.retry.dog.vis",
+"word": "dog"
+},
+{
+"id": "hi.rar.retry.cow",
+"role": "surya",
+"text": "गाय… एक बार फिर बोलो! मैं यहीं हूँ।",
+"durMs": 3890,
+"audio": false,
+"vis": "hi.rar.retry.cow.vis",
+"word": "cow"
+},
+{
+"id": "hi.rar.retry.bird",
+"role": "surya",
+"text": "चिड़िया… एक बार फिर बोलो! मैं यहीं हूँ।",
+"durMs": 4060,
+"audio": false,
+"vis": "hi.rar.retry.bird.vis",
+"word": "bird"
+},
+{
+"id": "hi.rar.retry.fish",
+"role": "surya",
+"text": "मछली… एक बार फिर बोलो! मैं यहीं हूँ।",
+"durMs": 4060,
+"audio": false,
+"vis": "hi.rar.retry.fish.vis",
+"word": "fish"
+},
+{
+"id": "hi.rar.retry.monkey",
+"role": "surya",
+"text": "बंदर… एक बार फिर बोलो! मैं यहीं हूँ।",
+"durMs": 4110,
+"audio": false,
+"vis": "hi.rar.retry.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "hi.rar.confirm.mango",
+"role": "tammudu",
+"text": "क्या तुमने आम कहा?",
+"durMs": 1985,
+"audio": false,
+"vis": "hi.rar.confirm.mango.vis",
+"word": "mango"
+},
+{
+"id": "hi.rar.confirm.banana",
+"role": "tammudu",
+"text": "क्या तुमने केला कहा?",
+"durMs": 1985,
+"audio": false,
+"vis": "hi.rar.confirm.banana.vis",
+"word": "banana"
+},
+{
+"id": "hi.rar.confirm.apple",
+"role": "tammudu",
+"text": "क्या तुमने सेब कहा?",
+"durMs": 1985,
+"audio": false,
+"vis": "hi.rar.confirm.apple.vis",
+"word": "apple"
+},
+{
+"id": "hi.rar.confirm.grapes",
+"role": "tammudu",
+"text": "क्या तुमने अंगूर कहा?",
+"durMs": 2205,
+"audio": false,
+"vis": "hi.rar.confirm.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "hi.rar.confirm.guava",
+"role": "tammudu",
+"text": "क्या तुमने अमरूद कहा?",
+"durMs": 2325,
+"audio": false,
+"vis": "hi.rar.confirm.guava.vis",
+"word": "guava"
+},
+{
+"id": "hi.rar.confirm.elephant",
+"role": "tammudu",
+"text": "क्या तुमने हाथी कहा?",
+"durMs": 1985,
+"audio": false,
+"vis": "hi.rar.confirm.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "hi.rar.confirm.cat",
+"role": "tammudu",
+"text": "क्या तुमने बिल्ली कहा?",
+"durMs": 2080,
+"audio": false,
+"vis": "hi.rar.confirm.cat.vis",
+"word": "cat"
+},
+{
+"id": "hi.rar.confirm.dog",
+"role": "tammudu",
+"text": "क्या तुमने कुत्ता कहा?",
+"durMs": 2080,
+"audio": false,
+"vis": "hi.rar.confirm.dog.vis",
+"word": "dog"
+},
+{
+"id": "hi.rar.confirm.cow",
+"role": "tammudu",
+"text": "क्या तुमने गाय कहा?",
+"durMs": 1985,
+"audio": false,
+"vis": "hi.rar.confirm.cow.vis",
+"word": "cow"
+},
+{
+"id": "hi.rar.confirm.bird",
+"role": "tammudu",
+"text": "क्या तुमने चिड़िया कहा?",
+"durMs": 2155,
+"audio": false,
+"vis": "hi.rar.confirm.bird.vis",
+"word": "bird"
+},
+{
+"id": "hi.rar.confirm.fish",
+"role": "tammudu",
+"text": "क्या तुमने मछली कहा?",
+"durMs": 2155,
+"audio": false,
+"vis": "hi.rar.confirm.fish.vis",
+"word": "fish"
+},
+{
+"id": "hi.rar.confirm.monkey",
+"role": "tammudu",
+"text": "क्या तुमने बंदर कहा?",
+"durMs": 2205,
+"audio": false,
+"vis": "hi.rar.confirm.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "hi.rar.choice.mango",
+"role": "tammudu",
+"text": "आम कौन सा है? उसे छुओ!",
+"durMs": 2670,
+"audio": false,
+"vis": "hi.rar.choice.mango.vis",
+"word": "mango"
+},
+{
+"id": "hi.rar.choice.banana",
+"role": "tammudu",
+"text": "केला कौन सा है? उसे छुओ!",
+"durMs": 2670,
+"audio": false,
+"vis": "hi.rar.choice.banana.vis",
+"word": "banana"
+},
+{
+"id": "hi.rar.choice.apple",
+"role": "tammudu",
+"text": "सेब कौन सा है? उसे छुओ!",
+"durMs": 2670,
+"audio": false,
+"vis": "hi.rar.choice.apple.vis",
+"word": "apple"
+},
+{
+"id": "hi.rar.choice.grapes",
+"role": "tammudu",
+"text": "अंगूर कौन सा है? उसे छुओ!",
+"durMs": 2890,
+"audio": false,
+"vis": "hi.rar.choice.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "hi.rar.choice.guava",
+"role": "tammudu",
+"text": "अमरूद कौन सा है? उसे छुओ!",
+"durMs": 3010,
+"audio": false,
+"vis": "hi.rar.choice.guava.vis",
+"word": "guava"
+},
+{
+"id": "hi.rar.choice.elephant",
+"role": "tammudu",
+"text": "हाथी कौन सा है? उसे छुओ!",
+"durMs": 2670,
+"audio": false,
+"vis": "hi.rar.choice.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "hi.rar.choice.cat",
+"role": "tammudu",
+"text": "बिल्ली कौन सा है? उसे छुओ!",
+"durMs": 2765,
+"audio": false,
+"vis": "hi.rar.choice.cat.vis",
+"word": "cat"
+},
+{
+"id": "hi.rar.choice.dog",
+"role": "tammudu",
+"text": "कुत्ता कौन सा है? उसे छुओ!",
+"durMs": 2765,
+"audio": false,
+"vis": "hi.rar.choice.dog.vis",
+"word": "dog"
+},
+{
+"id": "hi.rar.choice.cow",
+"role": "tammudu",
+"text": "गाय कौन सा है? उसे छुओ!",
+"durMs": 2670,
+"audio": false,
+"vis": "hi.rar.choice.cow.vis",
+"word": "cow"
+},
+{
+"id": "hi.rar.choice.bird",
+"role": "tammudu",
+"text": "चिड़िया कौन सा है? उसे छुओ!",
+"durMs": 2840,
+"audio": false,
+"vis": "hi.rar.choice.bird.vis",
+"word": "bird"
+},
+{
+"id": "hi.rar.choice.fish",
+"role": "tammudu",
+"text": "मछली कौन सा है? उसे छुओ!",
+"durMs": 2840,
+"audio": false,
+"vis": "hi.rar.choice.fish.vis",
+"word": "fish"
+},
+{
+"id": "hi.rar.choice.monkey",
+"role": "tammudu",
+"text": "बंदर कौन सा है? उसे छुओ!",
+"durMs": 2890,
+"audio": false,
+"vis": "hi.rar.choice.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "hi.word.mango",
+"role": "akka",
+"text": "आम",
+"durMs": 340,
+"audio": false,
+"vis": "hi.word.mango.vis",
+"word": "mango"
+},
+{
+"id": "hi.word.banana",
+"role": "akka",
+"text": "केला",
+"durMs": 340,
+"audio": false,
+"vis": "hi.word.banana.vis",
+"word": "banana"
+},
+{
+"id": "hi.word.apple",
+"role": "akka",
+"text": "सेब",
+"durMs": 340,
+"audio": false,
+"vis": "hi.word.apple.vis",
+"word": "apple"
+},
+{
+"id": "hi.word.grapes",
+"role": "akka",
+"text": "अंगूर",
+"durMs": 560,
+"audio": false,
+"vis": "hi.word.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "hi.word.guava",
+"role": "akka",
+"text": "अमरूद",
+"durMs": 680,
+"audio": false,
+"vis": "hi.word.guava.vis",
+"word": "guava"
+},
+{
+"id": "hi.word.elephant",
+"role": "akka",
+"text": "हाथी",
+"durMs": 340,
+"audio": false,
+"vis": "hi.word.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "hi.word.cat",
+"role": "akka",
+"text": "बिल्ली",
+"durMs": 435,
+"audio": false,
+"vis": "hi.word.cat.vis",
+"word": "cat"
+},
+{
+"id": "hi.word.dog",
+"role": "akka",
+"text": "कुत्ता",
+"durMs": 435,
+"audio": false,
+"vis": "hi.word.dog.vis",
+"word": "dog"
+},
+{
+"id": "hi.word.cow",
+"role": "akka",
+"text": "गाय",
+"durMs": 340,
+"audio": false,
+"vis": "hi.word.cow.vis",
+"word": "cow"
+},
+{
+"id": "hi.word.bird",
+"role": "akka",
+"text": "चिड़िया",
+"durMs": 510,
+"audio": false,
+"vis": "hi.word.bird.vis",
+"word": "bird"
+},
+{
+"id": "hi.word.fish",
+"role": "akka",
+"text": "मछली",
+"durMs": 510,
+"audio": false,
+"vis": "hi.word.fish.vis",
+"word": "fish"
+},
+{
+"id": "hi.word.monkey",
+"role": "akka",
+"text": "बंदर",
+"durMs": 560,
+"audio": false,
+"vis": "hi.word.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "hi.cheer.1",
+"role": "surya",
+"text": "वाह! वाह!",
+"durMs": 1290,
+"audio": false,
+"vis": "hi.cheer.1.vis"
+},
+{
+"id": "hi.cheer.2",
+"role": "vennela",
+"text": "सुपर! तुमने बहुत अच्छा कहा!",
+"durMs": 3185,
+"audio": false,
+"vis": "hi.cheer.2.vis"
+},
+{
+"id": "hi.cheer.3",
+"role": "surya",
+"text": "शाबाश! बहुत बढ़िया!",
+"durMs": 2230,
+"audio": false,
+"vis": "hi.cheer.3.vis"
+},
+{
+"id": "hi.cheer.4",
+"role": "tammudu",
+"text": "कमाल कर दिया दोस्त!",
+"durMs": 2155,
+"audio": false,
+"vis": "hi.cheer.4.vis"
+},
+{
+"id": "hi.nohear",
+"role": "tammudu",
+"text": "मुझे सुनाई नहीं दिया। फिर से बोलो ना?",
+"durMs": 3750,
+"audio": false,
+"vis": "hi.nohear.vis"
+},
+{
+"id": "hi.wait",
+"role": "vennela",
+"text": "कोई बात नहीं, आराम से बोलो। मैं इंतज़ार कर रही हूँ।",
+"durMs": 5570,
+"audio": false,
+"vis": "hi.wait.vis"
+},
+{
+"id": "hi.skip.offer",
+"role": "tammudu",
+"text": "चाहो तो अगला वाला खेलें?",
+"durMs": 2370,
+"audio": false,
+"vis": "hi.skip.offer.vis"
+},
+{
+"id": "hi.goodtry",
+"role": "surya",
+"text": "अच्छी कोशिश! चलो, अगला करते हैं!",
+"durMs": 3755,
+"audio": false,
+"vis": "hi.goodtry.vis"
+},
+{
+"id": "hi.sum.learned",
+"role": "akka",
+"text": "आज तुमने ये शब्द सीखे…",
+"durMs": 2415,
+"audio": false,
+"vis": "hi.sum.learned.vis"
+},
+{
+"id": "hi.sum.learned_none",
+"role": "akka",
+"text": "आज हमने बहुत मज़े से खेला!",
+"durMs": 2920,
+"audio": false,
+"vis": "hi.sum.learned_none.vis"
+},
+{
+"id": "hi.sum.practise",
+"role": "akka",
+"text": "चलो, इन्हें फिर से बोलें…",
+"durMs": 2605,
+"audio": false,
+"vis": "hi.sum.practise.vis"
+},
+{
+"id": "hi.sum.practise_none",
+"role": "akka",
+"text": "तुमने सारे शब्द बहुत अच्छे से बोले!",
+"durMs": 3540,
+"audio": false,
+"vis": "hi.sum.practise_none.vis"
+},
+{
+"id": "hi.sum.together",
+"role": "akka",
+"text": "घर पर सबके साथ!",
+"durMs": 2060,
+"audio": false,
+"vis": "hi.sum.together.vis"
+},
+{
+"id": "hi.sum.end",
+"role": "akka",
+"text": "कल फिर खेलेंगे!",
+"durMs": 1680,
+"audio": false,
+"vis": "hi.sum.end.vis"
+},
+{
+"id": "hi.night.surya",
+"role": "surya",
+"text": "आ… मुझे नींद आ रही है…",
+"durMs": 2550,
+"audio": false,
+"vis": "hi.night.surya.vis"
+},
+{
+"id": "hi.night.vennela",
+"role": "vennela",
+"text": "शुभ रात्रि दोस्त! चंदा मामा तुम्हें देख रहे हैं। कल मिलेंगे!",
+"durMs": 5905,
+"audio": false,
+"vis": "hi.night.vennela.vis"
+}
+]

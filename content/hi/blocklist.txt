@@ -1,0 +1,24 @@
+# STARTER list, needs a native-speaker review. Words never echoed back, shown, or stored in a summary.
+# Checked by key (LLD §7.4), exact single-word match. Must not collide with any word in words.json.
+# English
+fuck
+shit
+bitch
+bastard
+idiot
+stupid
+# Hindi (roman and script)
+chutiya
+चूतिया
+bhenchod
+भेनचोद
+madarchod
+मादरचोद
+gandu
+गांडू
+harami
+हरामी
+kamina
+कमीना
+saala
+साला

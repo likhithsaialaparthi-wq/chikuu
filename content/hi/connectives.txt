@@ -1,0 +1,18 @@
+# Joining words a child may wrap around the word ("elephant matlab haathi"). Ignored when finding the word.
+matlab
+मतलब
+yaani
+यानी
+hai
+है
+yah
+यह
+ye
+ये
+ko
+को
+kehte
+कहते
+means
+is
+it's

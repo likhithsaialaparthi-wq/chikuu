@@ -1,0 +1,13 @@
+# Words a friend must never say as feedback (LLD §9). One per line; '#' starts a comment.
+# A line fails the build if any of its words has a key that STARTS WITH one of these keys,
+# so inflections (गलती, गलत) are caught too.
+गलत
+ग़लत
+galat
+गलती
+galti
+wrong
+incorrect
+fail
+failed
+बेवकूफ
