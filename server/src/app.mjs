@@ -1,13 +1,17 @@
 // Builds the HTTP + WebSocket server. Kept free of process-level side effects so tests can start it on any port.
 import http from 'node:http';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { checkAuth, RateLimiter } from './auth.mjs';
 import { HttpError, sendError, sendJson } from './http.mjs';
 import { handlePlan } from './plan.mjs';
 import { devStt, devTranslit, devTts } from './dev_routes.mjs';
 import { attachSttProxy } from './stt_proxy.mjs';
+import { isStaticPath, serveStatic, staticRoots } from './static.mjs';
 import { log } from './log.mjs';
 
 export const VERSION = '0.1.0';
+const SERVER_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 export function createApp({ config, anthropic = null }) {
   const limiter = new RateLimiter(config.rateLimitPerMin);
@@ -34,6 +38,7 @@ export function createApp({ config, anthropic = null }) {
     routes.set('POST /dev/translit', (req, res) => devTranslit(req, res, ctx));
   }
   const PUBLIC = new Set(['GET /health']);
+  const roots = staticRoots(SERVER_DIR);
 
   const server = http.createServer(async (req, res) => {
     const t0 = Date.now();
@@ -41,6 +46,11 @@ export function createApp({ config, anthropic = null }) {
     const key = `${req.method} ${url.pathname}`;
     let status = 200;
     try {
+      // Chikuu Lab (dev only): static files for loopback clients, no token (see static.mjs).
+      if (config.devRoutes && req.method === 'GET' && isStaticPath(url.pathname)) {
+        await serveStatic(req, res, url, { config, roots });
+        return;
+      }
       const handler = routes.get(key);
       if (!handler) throw new HttpError(404, 'not_found', `No route for ${key}`);
       if (!PUBLIC.has(key)) limiter.hit(checkAuth(req, config));

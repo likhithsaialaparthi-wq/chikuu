@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chikuu Lab</title>
+<link rel="stylesheet" href="/lab/lab.css">
+</head>
+<body>
+<header>
+  <h1>Chikuu Lab</h1>
+  <span>Talk to Surya and watch every step: mic → Sarvam → match / Claude → Surya's reply → Sarvam voice → Surya speaks.</span>
+  <span id="health" class="pill">checking backend…</span>
+</header>
+<main>
+  <section class="left">
+    <div class="stage">
+      <canvas id="view" width="1000" height="1000"></canvas>
+      <div id="status">Loading Surya…</div>
+      <div id="card"><div class="word"></div><div class="roman"></div></div>
+      <div id="kid"></div>
+      <div id="caption"></div>
+    </div>
+
+    <div class="card controls">
+      <div class="row">
+        <label for="lang">Language</label>
+        <select id="lang">
+          <option value="te-IN">Telugu (te-IN)</option>
+          <option value="hi-IN">Hindi (hi-IN)</option>
+        </select>
+        <div class="tabs" role="tablist">
+          <button data-mode="A" class="on">A · Repeat after me</button>
+          <button data-mode="B">B · Parent plan</button>
+          <button data-mode="C">C · Type instead</button>
+        </div>
+      </div>
+
+      <div class="panel" data-panel="A">
+        <p class="hint">Pick a word. Surya asks for it, then hold the button (or Space) and say it.</p>
+        <div class="words" id="words"></div>
+        <div class="row"><button id="ask" class="secondary">▶ Surya asks for the word</button></div>
+      </div>
+      <div class="panel" data-panel="B" hidden>
+        <p class="hint">Hold the button and say a plan, for example <b>"aaj fruits, 10 minute"</b> or <b>"ఈ రోజు జంతువులు"</b>. Claude picks the categories; Surya confirms.</p>
+      </div>
+      <div class="panel" data-panel="C" hidden>
+        <p class="hint">No mic? Type what was "heard" and send it down the same pipeline.</p>
+        <textarea id="typed" rows="2" placeholder="enugu   /   ఏనుగు   /   aaj fruits, 10 minute"></textarea>
+        <div class="row">
+          <button id="typedAnswer" class="secondary">Check as the child's answer (A)</button>
+          <button id="typedPlan" class="secondary">Send as a parent plan (B)</button>
+        </div>
+      </div>
+
+      <button id="talk" class="talk" disabled>🎤 Hold to talk <small>(or Space)</small></button>
+      <div id="latency" class="latency"></div>
+    </div>
+  </section>
+
+  <section class="right card">
+    <div class="loghead">
+      <h2>Pipeline log</h2>
+      <button id="clear" class="secondary small">Clear</button>
+    </div>
+    <ol id="log"></ol>
+    <p class="hint">Matching here is the <b>simplified lab version</b> of LLD §7 (Sarvam transliteration, phonetic key §7.4, Levenshtein bands; no age or collision guard).</p>
+  </section>
+</main>
+<script src="/lab/config.js"></script>
+<script src="/puppet/puppet.js"></script>
+<script type="module" src="/lab/lab.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+:root { --bg:#fff8ec; --card:#ffffff; --ink:#3b2a1a; --muted:#8a7560; --accent:#e8742c; --line:#f0e2cc; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, "Noto Sans Telugu", "Noto Sans Devanagari", sans-serif; background:var(--bg); color:var(--ink); }
+header { padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+header h1 { font-size:20px; margin:0; }
+header span { color:var(--muted); font-size:14px; }
+.pill { margin-left:auto; background:#fff; border:1px solid var(--line); border-radius:999px; padding:3px 10px; font-size:12px !important; }
+.pill.bad { color:#a3341b !important; border-color:#f3b9a8; }
+main { display:grid; grid-template-columns: minmax(320px, 1fr) minmax(380px, 1fr); gap:16px; padding:0 20px 20px; align-items:start; }
+@media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+.left { display:flex; flex-direction:column; gap:12px; }
+.stage { position:relative; border-radius:20px; overflow:hidden; aspect-ratio:1/1; max-height:58vh; margin:0 auto; width:min(100%, 58vh);
+         background: radial-gradient(circle at 50% 30%, #fff3d6 0%, #ffe2b0 55%, #f3c98d 100%); }
+.stage::after { content:""; position:absolute; left:0; right:0; bottom:0; height:16%; background:linear-gradient(#e9b878,#d9a362); z-index:0; }
+#view { position:relative; z-index:1; width:100%; height:100%; display:block; }
+#status { position:absolute; left:14px; top:12px; z-index:2; background:rgba(255,255,255,.85); padding:6px 10px; border-radius:10px; font-size:13px; }
+#card { position:absolute; z-index:2; right:5%; top:18%; width:30%; background:#fff; border-radius:22px; padding:4% 2% 3%;
+        box-shadow:0 10px 30px rgba(120,70,20,.25); text-align:center; transform:scale(0) rotate(-8deg); transition:transform .45s cubic-bezier(.3,1.6,.5,1); }
+#card.show { transform:scale(1) rotate(-3deg); }
+#card .word { font-size:min(3.4vw, 30px); font-weight:700; }
+#card .roman { font-size:min(1.8vw, 16px); color:var(--muted); }
+#caption { position:absolute; z-index:3; left:6%; right:6%; bottom:4%; text-align:center; font-size:min(2.6vw, 24px); font-weight:600;
+           color:#fff; text-shadow:0 2px 6px rgba(0,0,0,.6); opacity:0; transition:opacity .2s; }
+#caption.show { opacity:1; }
+#kid { position:absolute; z-index:3; left:4%; bottom:20%; max-width:60%; background:#e9f6ff; color:#18435e; border-radius:18px 18px 18px 4px; padding:8px 14px;
+       font-size:min(2.4vw, 22px); font-weight:700; box-shadow:0 6px 16px rgba(0,0,0,.15); transform:scale(0); transition:transform .3s; }
+#kid.show { transform:scale(1); }
+.card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:12px 14px; }
+.card h2 { font-size:14px; margin:0; color:var(--muted); font-weight:600; text-transform:uppercase; letter-spacing:.04em; }
+.row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-top:8px; }
+.row label { font-size:13px; color:var(--muted); }
+button, select, textarea { font:inherit; }
+button { font-size:14px; border:1px solid var(--line); background:#fffaf2; color:var(--ink); padding:8px 10px; border-radius:10px; cursor:pointer; }
+button:hover:not(:disabled) { border-color:var(--accent); }
+button:disabled { opacity:.5; cursor:not-allowed; }
+button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+button.small { padding:4px 8px; font-size:12px; }
+select { border:1px solid var(--line); border-radius:10px; padding:7px 8px; background:#fffaf2; color:var(--ink); }
+.tabs { display:flex; gap:6px; flex-wrap:wrap; margin-left:auto; }
+.panel { margin-top:6px; }
+.hint { font-size:12px; color:var(--muted); margin:8px 0 0; }
+.words { display:grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap:6px; margin-top:8px; }
+.words button { display:flex; flex-direction:column; align-items:center; gap:2px; }
+.words button small { color:var(--muted); font-size:11px; }
+.words button.on small { color:#fff; }
+textarea { width:100%; font-size:16px; border:1px solid var(--line); border-radius:10px; padding:8px; resize:vertical; margin-top:8px; }
+.talk { width:100%; margin-top:12px; padding:18px; font-size:20px; font-weight:700; border-radius:16px; background:#fff1df; border:2px solid var(--accent);
+        user-select:none; touch-action:none; }
+.talk small { font-weight:400; font-size:13px; color:var(--muted); }
+.talk.live { background:var(--accent); color:#fff; transform:scale(.98); }
+.talk.live small { color:#fff; }
+.latency { font-size:12px; color:var(--muted); margin-top:8px; font-variant-numeric: tabular-nums; }
+.latency b { color:var(--ink); }
+.right { display:flex; flex-direction:column; min-height:70vh; max-height:calc(100vh - 80px); position:sticky; top:12px; }
+.loghead { display:flex; align-items:center; justify-content:space-between; margin-bottom:8px; }
+#log { list-style:none; margin:0; padding:0; overflow:auto; flex:1; font: 12.5px/1.45 ui-monospace, Consolas, "Noto Sans Telugu", "Noto Sans Devanagari", monospace; }
+#log li { padding:4px 8px; border-left:4px solid #ddd; margin:2px 0; border-radius:0 8px 8px 0; background:#fffdf8; white-space:pre-wrap; word-break:break-word; }
+#log li .t { color:var(--muted); margin-right:6px; }
+#log li .d { color:#b49a7d; margin-right:6px; }
+#log li.turn { border-left-color:var(--accent); background:#fff1df; font-weight:700; margin-top:10px; }
+#log li.mic { border-left-color:#3a8fd6; }
+#log li.stt { border-left-color:#7a5bd1; }
+#log li.translit { border-left-color:#2aa39a; }
+#log li.match { border-left-color:#d1a012; }
+#log li.claude { border-left-color:#c76a3a; }
+#log li.tts { border-left-color:#3aa54a; }
+#log li.speak { border-left-color:#e8742c; }
+#log li.info { border-left-color:#c9b9a4; color:var(--muted); }
+#log li.error { border-left-color:#d23b2a; background:#fff0ec; color:#8c2316; }
+#log details { margin-top:2px; }
+#log summary { cursor:pointer; color:var(--muted); font-size:11.5px; }
+#log pre { margin:4px 0 0; background:#fbf1e1; padding:6px 8px; border-radius:6px; overflow:auto; max-height:260px; }
+.band-high, .band-medium { color:#1f7a2e; font-weight:700; }
+.band-close { color:#a86a00; font-weight:700; }
+.band-none, .band-empty { color:#a3341b; font-weight:700; }

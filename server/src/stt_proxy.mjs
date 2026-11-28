@@ -17,11 +17,12 @@
 //
 // Query: lang (te-IN|hi-IN|en-IN, required), mode (default codemix), endpointing (manual|vad, default manual),
 //        keyterms (JSON array of hint words, max 50), silence_ms (vad only, default 1200).
-// Auth: "Authorization: Bearer <token>" header (never in the URL).
+// Auth: "Authorization: Bearer <token>" header, or (browsers) subprotocols ["chikuu", "bearer.<token>"]; the server
+// selects "chikuu". Never in the URL.
 import http from 'node:http';
 import { randomUUID } from 'node:crypto';
 import { WebSocketServer, WebSocket } from 'ws';
-import { checkAuth } from './auth.mjs';
+import { checkWsAuth, WS_PROTOCOL } from './auth.mjs';
 import { HttpError } from './http.mjs';
 import { LANGS, STT_MODES } from './config.mjs';
 import { realtimeUrl, speechKindForStatus } from './sarvam.mjs';
@@ -65,7 +66,12 @@ function rejectUpgrade(socket, err) {
 }
 
 export function attachSttProxy(server, { config, limiter }) {
-  const wss = new WebSocketServer({ noServer: true, maxPayload: 64 * 1024 });
+  const wss = new WebSocketServer({
+    noServer: true,
+    maxPayload: 64 * 1024,
+    // Only ever echo "chikuu": the default would echo the first offered protocol, which may be the bearer token.
+    handleProtocols: (protocols) => (protocols.has(WS_PROTOCOL) ? WS_PROTOCOL : false),
+  });
   server.on('upgrade', (req, socket, head) => {
     const url = new URL(req.url, 'http://local');
     if (url.pathname !== '/stt-proxy') {
@@ -74,7 +80,7 @@ export function attachSttProxy(server, { config, limiter }) {
     }
     let params;
     try {
-      const caller = checkAuth(req, config);
+      const caller = checkWsAuth(req, config);
       limiter.hit(caller);
       params = parseProxyParams(url);
       if (!config.sarvamKey) throw new HttpError(501, 'not_configured', 'SARVAM_API_KEY is not set in .env');

@@ -16,6 +16,27 @@ export function checkAuth(req, config) {
   return 'dev';
 }
 
+export const WS_PROTOCOL = 'chikuu';
+const BEARER_PROTOCOL = /^bearer\.(\S+)$/i;
+
+/**
+ * Auth for WebSocket upgrades. Browsers can't set headers on a WebSocket, so besides the Authorization header
+ * the token may come as a subprotocol "bearer.<token>" offered together with "chikuu" (the server then selects
+ * "chikuu", never the bearer entry). Never from the URL.
+ */
+export function checkWsAuth(req, config) {
+  if (req.headers['authorization']) return checkAuth(req, config);
+  const offered = String(req.headers['sec-websocket-protocol'] || '').split(',').map((s) => s.trim()).filter(Boolean);
+  const bearer = offered.map((s) => BEARER_PROTOCOL.exec(s)).find(Boolean);
+  if (!bearer || !offered.includes(WS_PROTOCOL)) {
+    throw new HttpError(401, 'auth', 'Missing token: send "Authorization: Bearer <token>" or subprotocols "chikuu, bearer.<token>"');
+  }
+  if (!config.devToken || !timingSafeEqual(digest(bearer[1]), digest(config.devToken))) {
+    throw new HttpError(401, 'auth', 'Token is not valid');
+  }
+  return 'dev';
+}
+
 /** Best-effort, in-memory, per caller (LLD §12). */
 export class RateLimiter {
   constructor(perMinute) {
