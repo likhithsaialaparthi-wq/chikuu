@@ -1,0 +1,88 @@
+# Assets for festival-onam. Format: ../README.txt
+
+IMAGE pookalam
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round Onam pookalam (flower carpet) on the floor in rings of yellow, orange, red, white and purple petals with green leaves, seen from above, plain floor around it (real photo: free-licence site, note the source)
+
+IMAGE onam-sadya
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Onam sadya on one green banana leaf: white rice, sambar, small heaps of vegetable dishes, banana chips, pickle, a small banana and a cup of payasam, seen from above, plain background (real photo: free-licence site, note the source)
+
+IMAGE payasam
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small steel or brass bowl of golden-brown payasam (jaggery and coconut milk pudding) with a few cashews on top, plain light background
+
+IMAGE vallam-kali
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: long black snake boats with high curved backs racing on a wide green river in Kerala, many rowers in a row with oars, coconut trees on the banks, happy crowds watching from the shore; nothing frightening (real photo: free-licence site, note the source)
+
+IMAGE thiruvathira
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: women in cream-white sarees with golden borders and jasmine in their hair dancing Thiruvathira in a circle around a brass lamp, clapping, smiling (real photo: free-licence site with clear consent, note the source)
+
+IMAGE swing
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a wooden swing hanging from a tree branch
+
+IMAGE kasavu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: neatly folded cream-white kasavu clothes, a saree and a mundu, each with a wide shining golden border, plain light background
+
+IMAGE fest-onam-mahabali-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: green Kerala countryside with paddy fields, coconut trees and backwaters; kind King Mahabali with a gentle smile and a big moustache, wearing a crown and a golden cloth, walking among happy people and children, gentle bright storybook style
+
+IMAGE fest-onam-mahabali-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: King Mahabali in his palace hall giving baskets of rice, fruit and cloth to smiling people, who walk home happy, gentle bright storybook style
+
+IMAGE fest-onam-mahabali-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a small smiling boy Vamana with a little palm-leaf umbrella and a water pot standing before King Mahabali, who bends down kindly to listen, gentle bright storybook style
+
+IMAGE fest-onam-mahabali-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Vamana growing tall as the sky, glowing and calm, one foot over the earth and one reaching up into the clouds and stars, while King Mahabali looks up in wonder, nobody afraid, gentle bright storybook style
+
+IMAGE fest-onam-mahabali-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: King Mahabali calmly bowing his head with folded hands, smiling, before the glowing tall Vamana; peaceful, nothing pressing on the king, gentle bright storybook style
+
+IMAGE fest-onam-mahabali-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Vamana gently raising his hand in blessing over a smiling King Mahabali, and below them a glimpse of a beautiful glowing world with gardens and a palace, gentle bright storybook style
+
+IMAGE fest-onam-mahabali-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: a present-day Kerala home at Onam: a family in kasavu clothes beside a big pookalam at the door, a banana-leaf feast inside, children on a tree swing, and smiling King Mahabali with his umbrella arriving to visit, gentle bright storybook style
+
+RECORD maveli-nadu-vaneedum-kalam
+  what: the traditional Onam song "മാവേലി നാടു വാണീടും കാലം" (Maveli naadu vaaneedum kaalam) (name only); one person sings it gently, as sung at Onam
