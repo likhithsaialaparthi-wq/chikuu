@@ -98,7 +98,8 @@ def project_shapes(shapes, az, exclude=()):
             a2 = P @ a
             out.append((name, a2 - [major, 0], a2 + [major, 0], np.eye(2) / minor ** 2))
             continue
-        M = (P * D) @ P.T
+        # D: squared radii of an axis-aligned ellipsoid, or a full 3x3 matrix R diag(r^2) R^T (tilted ellipsoid)
+        M = P @ D @ P.T if np.ndim(D) == 2 else (P * D) @ P.T
         out.append((name, P @ a, P @ b, np.linalg.inv(M)))
     return out
 
