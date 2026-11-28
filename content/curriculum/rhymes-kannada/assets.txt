@@ -1,0 +1,121 @@
+# Assets for rhymes-kannada. Format: ../README.txt
+
+IMAGE rhyme-kn-moon
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a child at a window at night smiling up at a big round silver moon with many little stars around it
+
+IMAGE moon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the round moon shining in a dark blue night sky, a few small stars, plain and calm
+
+IMAGE rhyme-kn-rain
+  kind: scene
+  graphic: yes
+  real: no
+  shows: rain falling on a courtyard, a paper boat floating in a puddle and a green frog singing on a stone, cheerful
+
+IMAGE rain
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian street on a rainy day, grey clouds, falling rain and puddles, a child in a raincoat splashing, cheerful
+
+IMAGE rhyme-kn-parrot
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a green parrot with a red beak sitting on a mango tree branch, talking happily
+
+IMAGE parrot
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a green parrot
+
+IMAGE rhyme-kn-cow
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a white cow eating green grass beside a village house, a child with a small steel milk can nearby, cheerful
+
+IMAGE cow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white Indian cow standing in a village
+
+IMAGE rhyme-kn-squirrel
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a little striped squirrel running up a tree trunk holding a peanut, cheerful
+
+IMAGE squirrel
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian palm squirrel with three stripes on its back
+
+IMAGE rhyme-kn-auto
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a yellow and green Bengaluru auto rickshaw on a street taking smiling children with school bags to school
+
+IMAGE auto
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one Indian auto rickshaw in yellow and black, side view, plain light background
+
+IMAGE rhyme-kn-mango
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a grandmother giving a big yellow mango to children who are sharing slices with each other, warm and happy
+
+IMAGE mango
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one ripe mango
+
+IMAGE rhyme-kn-lullaby
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a mother rocking a sleepy baby in a cloth cradle at night, a moon and stars at the window, birds asleep in a nest on a tree outside
+
+IMAGE star
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one bright yellow star with five points, twinkling on a dark blue night sky
+
+RECORD sing-chandra
+  what: sung recording of Belli Chandra (Chikuu original), new simple tune
+
+RECORD sing-male
+  what: sung recording of Tapa Tapa Male (Chikuu original), new simple tune
+
+RECORD sing-gili
+  what: sung recording of Hasiru Gili (Chikuu original), new simple tune
+
+RECORD sing-hasu
+  what: sung recording of Namma Hasu (Chikuu original), new simple tune
+
+RECORD sing-alilu
+  what: sung recording of Putta Alilu (Chikuu original), new simple tune
+
+RECORD sing-auto
+  what: sung recording of Dugu Dugu Auto (Chikuu original), new simple tune
+
+RECORD sing-maavu
+  what: sung recording of Maavina Hannu (Chikuu original), new simple tune
+
+RECORD sing-jojo
+  what: sung recording of Jo Jo Putta Kanda (Chikuu original), new simple tune
