@@ -61,6 +61,8 @@ test('lab: serves the page, the puppet engine and Surya art with the right conte
   }
   const page = await rawGet(app.port, '/lab/');
   assert.match(page.body, /Chikuu Lab/);
+  assert.match(page.body, /<button data-mode="D">D · Chat with Surya<\/button>/);
+  assert.match(page.body, /data-panel="D"[\s\S]*id="chatTyped"[\s\S]*id="chatSend"[\s\S]*id="newChat"/);
 });
 
 test('lab: path traversal (plain, encoded, backslash, drive letter) and dot-files are refused', async () => {

@@ -33,6 +33,7 @@
           <button data-mode="A" class="on">A · Repeat after me</button>
           <button data-mode="B">B · Parent plan</button>
           <button data-mode="C">C · Type instead</button>
+          <button data-mode="D">D · Chat with Surya</button>
         </div>
       </div>
 
@@ -50,6 +51,14 @@
         <div class="row">
           <button id="typedAnswer" class="secondary">Check as the child's answer (A)</button>
           <button id="typedPlan" class="secondary">Send as a parent plan (B)</button>
+        </div>
+      </div>
+      <div class="panel" data-panel="D" hidden>
+        <p class="hint">Hold the button and talk to Surya in Telugu (or Hindi, per Language); Claude thinks in English in the background.</p>
+        <textarea id="chatTyped" rows="2" placeholder="నీకు ఏ పండు ఇష్టం?   /   तुम्हें कौन सा फल पसंद है?"></textarea>
+        <div class="row">
+          <button id="chatSend" class="secondary">Send to Surya (no mic)</button>
+          <button id="newChat" class="secondary">New chat</button>
         </div>
       </div>
 

@@ -1,5 +1,6 @@
 // Chikuu Lab: talk to Surya and watch every hop of the voice pipeline.
 // mic → /stt-proxy (Sarvam realtime) → match (simplified, lab only) or /plan (Claude) → Surya's line → /dev/tts → puppet.
+// Mode D: mic → /stt-proxy → /dev/translate (→ English) → /dev/chat (Claude as Surya) → /dev/translate (→ te/hi) → /dev/tts.
 // The dev token comes from /lab/config.js (loopback only) and is never shown in the log.
 import { isAscii, matchHeard, normalise } from '/lab/match.js';
 
@@ -11,6 +12,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const state = {
   lang: 'te-IN', mode: 'A', words: [], categories: [], lines: {}, word: null,
   speaking: false, turn: null, turnNo: 0, history: [],
+  chat: [], // mode D conversation, in English: [{role: 'user'|'assistant', content}]
 };
 const short = () => state.lang.slice(0, 2);
 
@@ -164,6 +166,7 @@ async function surya(text, { emotion, react, turn } = {}) {
       return;
     }
     const secs = wavSeconds(buf);
+    if (turn?.steps) turn.steps.tts = Math.round(now() - t0);
     log('tts', `Sarvam TTS → audio ${secs ? secs.toFixed(1) : '?'} s (${Math.round(now() - t0)} ms, ${buf.byteLength} bytes)`);
     const url = URL.createObjectURL(new Blob([buf], { type: 'audio/wav' }));
     const audio = new Audio(url);
@@ -298,10 +301,55 @@ async function runPlan(text, turn) {
   }
 }
 
+// Mode D: one translate hop (child's language ↔ English), logged like the transliteration hop.
+async function translateHop(input, from, to, turn, step) {
+  const req = { input, from, to };
+  const t0 = now();
+  const res = await api('/dev/translate', { json: req });
+  turn.steps[step] = Math.round(now() - t0);
+  log('translit', `🌐 translate ${from} → ${to}: "${input}" → "${res.text}" (${turn.steps[step]} ms, Sarvam ${res.ms ?? '?'} ms)`, { ...req, ...res });
+  return res.text;
+}
+
+async function runChat(text, turn) {
+  turn.steps = {};
+  if (normalise(text) === '') {
+    log('info', 'Nothing heard: nothing sent to Claude.');
+    await surya(line(`${short()}.nohear`), { emotion: 'listening', turn });
+    return;
+  }
+  const lang = state.lang;
+  let step = `translate ${lang} → en-IN`;
+  try {
+    const english = await translateHop(text, lang, 'en-IN', turn, 'in');
+
+    step = 'Claude /dev/chat';
+    const req = { text: english.slice(0, 500), history: state.chat, lang };
+    log('claude', `🤖 → Claude /dev/chat: "${req.text}" (${state.chat.length} earlier messages)`, req);
+    emote('thinking');
+    const t0 = now();
+    const res = await api('/dev/chat', { json: req });
+    turn.steps.claude = Math.round(now() - t0);
+    log('claude', `Claude (${res.model}) → "${res.reply}" (${turn.steps.claude} ms round trip, Claude ${res.ms ?? '?'} ms)`, res);
+
+    step = `translate en-IN → ${lang}`;
+    const reply = await translateHop(res.reply, 'en-IN', lang, turn, 'out');
+
+    state.chat.push({ role: 'user', content: req.text }, { role: 'assistant', content: res.reply });
+    step = 'speak';
+    await surya(reply, { emotion: 'happy', turn });
+  } catch (e) {
+    log('error', `chat failed at "${step}": ${e.message}`);
+    if (step === 'speak') return; // Surya already started; nothing to retry
+    await surya(line(`${short()}.nohear`), { emotion: 'oh', turn });
+  }
+}
+
 async function afterFinal(text, turn, kind) {
   showKid(text);
   try {
     if (kind === 'B') await runPlan(text, turn);
+    else if (kind === 'D') await runChat(text, turn);
     else await evaluateAnswer(text, turn);
   } catch (e) {
     log('error', `pipeline error: ${e.message}`);
@@ -320,8 +368,16 @@ function showLatency(turn) {
     if (t.releaseAt !== undefined && t.finalAt !== undefined) {
       parts.push(`release → final <b>${Math.round(t.finalAt - t.releaseAt)} ms</b>${t.serverMs != null ? ` (server ${t.serverMs} ms)` : ''}`);
     }
+    if (t.steps) {
+      const names = { in: 'translate in', claude: 'Claude', out: 'translate out', tts: 'TTS' };
+      const s = Object.entries(names).filter(([k]) => t.steps[k] !== undefined).map(([k, n]) => `${n} ${t.steps[k]} ms`);
+      if (s.length) parts.push(s.join(' · '));
+    }
     if (t.finalAt !== undefined && t.replyAt !== undefined) {
       parts.push(`${t.typed ? 'typed' : 'final'} → reply audio <b>${((t.replyAt - t.finalAt) / 1000).toFixed(2)} s</b>`);
+    }
+    if (t.steps && t.releaseAt !== undefined && t.replyAt !== undefined) {
+      parts.push(`release → Surya speaks <b>${((t.replyAt - t.releaseAt) / 1000).toFixed(2)} s</b>`);
     }
     return parts.join(' · ');
   });
@@ -380,6 +436,7 @@ async function micContext() {
 }
 
 function keytermsFor(kind) {
+  if (kind === 'D') return []; // free conversation: no word hints
   const all = kind === 'B'
     ? state.categories.flatMap((c) => c.names[short()] || [])
     : [...(state.word?.[short()].aliases || []), ...(state.word?.en.aliases || [])];
@@ -388,8 +445,8 @@ function keytermsFor(kind) {
 
 async function pressTalk() {
   if (state.turn || state.speaking || talkBtn.disabled) return;
-  const kind = state.mode === 'B' ? 'B' : 'A';
-  const turn = startTurn(kind === 'B' ? 'parent plan (mic)' : `repeat '${state.word[short()].roman}' (mic)`);
+  const kind = state.mode === 'B' || state.mode === 'D' ? state.mode : 'A';
+  const turn = startTurn(turnTitle(kind, 'mic'));
   turn.kind = kind;
   turn.frames = 0;
   turn.samples = 0;
@@ -544,15 +601,21 @@ function onProxyMessage(turn, m) {
   }
 }
 
-// ---------------------------------------------------------------- Mode C (typed)
+function turnTitle(kind, how) {
+  if (kind === 'B') return `parent plan (${how})`;
+  if (kind === 'D') return `chat (${how})`;
+  return `repeat '${state.word[short()].roman}' (${how})`;
+}
+
+// ---------------------------------------------------------------- Mode C / D (typed)
 async function typed(kind) {
-  const text = $('typed').value.trim();
+  const text = $(kind === 'D' ? 'chatTyped' : 'typed').value.trim();
   if (state.turn || state.speaking) return;
   if (kind === 'A' && !state.word) {
     log('error', 'Pick a word first (switch to mode A to choose one).');
     return;
   }
-  const turn = startTurn(kind === 'B' ? 'parent plan (typed)' : `repeat '${state.word[short()].roman}' (typed)`);
+  const turn = startTurn(turnTitle(kind, 'typed'));
   turn.typed = true;
   turn.finalAt = now();
   state.turn = turn;
@@ -582,13 +645,15 @@ function refreshTalk() {
   $('ask').disabled = !state.word || state.speaking || Boolean(state.turn);
   $('typedAnswer').disabled = state.speaking || Boolean(state.turn);
   $('typedPlan').disabled = state.speaking || Boolean(state.turn);
+  $('chatSend').disabled = state.speaking || Boolean(state.turn);
+  $('newChat').disabled = state.speaking || Boolean(state.turn);
 }
 
 function setMode(mode) {
   state.mode = mode;
   document.querySelectorAll('.tabs button').forEach((b) => b.classList.toggle('on', b.dataset.mode === mode));
   document.querySelectorAll('.panel').forEach((p) => { p.hidden = p.dataset.panel !== mode; });
-  $('card').classList.toggle('show', mode !== 'B' && Boolean(state.word));
+  $('card').classList.toggle('show', (mode === 'A' || mode === 'C') && Boolean(state.word));
   refreshTalk();
 }
 
@@ -610,6 +675,11 @@ function wire() {
   };
   $('typedAnswer').onclick = () => typed('A');
   $('typedPlan').onclick = () => typed('B');
+  $('chatSend').onclick = () => typed('D');
+  $('newChat').onclick = () => {
+    state.chat = [];
+    log('info', '💬 new chat: Surya forgot the conversation');
+  };
   $('clear').onclick = () => { logEl.textContent = ''; };
 
   talkBtn.addEventListener('pointerdown', (e) => {
