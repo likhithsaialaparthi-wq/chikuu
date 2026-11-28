@@ -1,5 +1,6 @@
 // A picture card. Word images (content/images/*.webp) are not in the APK yet,
-// so the card shows a coloured tile with an emoji and the word in script.
+// so the card shows a soft tile with an emoji and the word in script
+// (Stitch "child_play_screen_studio_refined").
 import 'package:chikuu_core/chikuu_core.dart';
 import 'package:flutter/material.dart';
 
@@ -9,6 +10,10 @@ const Map<String, String> wordEmoji = {
   'mango': '🥭', 'banana': '🍌', 'apple': '🍎', 'grapes': '🍇', 'guava': '🍐',
   'elephant': '🐘', 'cat': '🐱', 'dog': '🐶', 'cow': '🐄', 'bird': '🐦', 'fish': '🐟', 'monkey': '🐒',
 };
+
+/// Very light peach used for the card body and the picture tile (child screens).
+const kCardCream = Color(0xFFFFF8F5);
+const kTilePeach = Color(0xFFFFF1E6);
 
 class WordCard extends StatelessWidget {
   final Word word;
@@ -20,33 +25,49 @@ class WordCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final colors = [C.sun, C.sky, C.pink, C.leaf, C.grape, C.mango];
-    final color = colors[word.id.hashCode.abs() % colors.length];
+    final shown = word.displayFor(lang);
+    final roman = word.langs[lang]?.roman;
+    final en = lang == 'en' ? null : word.langs['en']?.display;
+    final sub = [
+      if (roman != null && roman != shown) roman,
+      ?en,
+    ].join('  •  ');
     return AnimatedScale(
-      scale: hidden ? 0.9 : 1,
+      scale: hidden ? 0.92 : 1,
       duration: const Duration(milliseconds: 250),
       child: Container(
-        width: size,
-        padding: const EdgeInsets.all(12),
+        width: size * 1.6,
+        padding: EdgeInsets.all(size * 0.1),
         decoration: BoxDecoration(
-          color: Colors.white,
-          borderRadius: BorderRadius.circular(28),
-          border: Border.all(color: color, width: 6),
-          boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.12), blurRadius: 12, offset: const Offset(0, 4))],
+          color: kCardCream,
+          borderRadius: BorderRadius.circular(size * 0.22),
+          boxShadow: const [BoxShadow(color: Color(0x33000000), blurRadius: 18, offset: Offset(0, 8))],
         ),
         child: Column(mainAxisSize: MainAxisSize.min, children: [
-          SizedBox(
-            height: size * 0.55,
-            child: Center(
-              child: Text(hidden ? '?' : (wordEmoji[word.id] ?? '⭐'),
-                  style: TextStyle(fontSize: size * 0.4, color: C.kidInk, fontWeight: FontWeight.w800)),
+          Container(
+            width: size * 0.95,
+            height: size * 0.95,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              color: kTilePeach,
+              borderRadius: BorderRadius.circular(size * 0.16),
+              border: Border.all(color: C.pLine),
             ),
+            child: Text(hidden ? '?' : (wordEmoji[word.id] ?? '⭐'),
+                style: TextStyle(fontSize: size * 0.4, color: C.orange, fontWeight: FontWeight.w800)),
           ),
-          if (showText && !hidden)
+          if (showText && !hidden) ...[
+            SizedBox(height: size * 0.08),
             FittedBox(
-              child: Text(word.displayFor(lang),
-                  style: TextStyle(fontSize: size * 0.16, fontWeight: FontWeight.w800, color: C.kidInk)),
+              fit: BoxFit.scaleDown,
+              child: Text(shown, style: headStyle(size: size * 0.2, weight: FontWeight.w800)),
             ),
+            if (sub.isNotEmpty)
+              FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(sub, style: bodyStyle(size: size * 0.09, color: C.pAmber, weight: FontWeight.w600)),
+              ),
+          ],
         ]),
       ),
     );

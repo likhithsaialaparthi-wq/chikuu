@@ -26,13 +26,13 @@ abstract final class C {
   static const dangerSoft = Color(0xFFFDEEEC);
   static const tvDark = Color(0xFF3D2D1F);
   // child screens
-  static const kidInk = Color(0xFF2B1B4A);
-  static const mango = Color(0xFFFF8A1F);
-  static const sun = Color(0xFFFFC83D);
-  static const leaf = Color(0xFF3BB273);
-  static const sky = Color(0xFF8ED8FF);
-  static const grape = Color(0xFF7B5CFF);
-  static const pink = Color(0xFFFF6FA3);
+  static const kidInk = Color(0xFF3A2A1C);
+  static const mango = Color(0xFFE8892B);
+  static const sun = Color(0xFFF2B84B);
+  static const leaf = Color(0xFF4E9A51);
+  static const sky = Color(0xFF9CCFE0);
+  static const grape = Color(0xFF8E6BB5);
+  static const pink = Color(0xFFD9765B);
 }
 
 /// Warm ink ambient shadow from DESIGN.md (0 4px 16px rgba(58,42,28,.05)).

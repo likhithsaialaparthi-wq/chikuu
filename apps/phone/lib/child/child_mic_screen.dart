@@ -9,6 +9,7 @@ import 'package:flutter/material.dart';
 
 import '../app/controller.dart';
 import '../app/theme.dart';
+import 'two_choice.dart';
 import 'word_card.dart';
 
 class ChildMicScreen extends StatefulWidget {
@@ -65,91 +66,122 @@ class _ChildMicScreenState extends State<ChildMicScreen> with SingleTickerProvid
     final v = widget.view;
     final lang = widget.app.sessionLang;
     final w = v.word;
+    final light = v.state == SState.choice; // the two-choice view is the cream one
+    final fg = light ? C.pInk : Colors.white;
     return Scaffold(
-      backgroundColor: const Color(0xFFFFF4DC),
-      body: SafeArea(
-        child: Column(children: [
-          // top bar: friend, dots, pause (parent)
-          Padding(
-            padding: const EdgeInsets.fromLTRB(12, 8, 4, 0),
-            child: Row(children: [
-              Image.asset('assets/surya.png', height: 56),
-              const SizedBox(width: 8),
-              Expanded(child: _dots(v)),
-              IconButton(
-                tooltip: v.state == SState.paused ? 'Resume' : 'Pause',
-                icon: Icon(v.state == SState.paused ? Icons.play_circle : Icons.pause_circle, color: C.kidInk, size: 36),
-                onPressed: v.state == SState.paused ? m.resumeTapped : m.pauseTapped,
-              ),
-            ]),
-          ),
-          if (v.waitingForTv)
-            Container(
-              width: double.infinity,
-              color: C.sky,
-              padding: const EdgeInsets.all(8),
-              child: const Text('Waiting for the TV…', textAlign: TextAlign.center, style: TextStyle(fontWeight: FontWeight.w700)),
-            ),
-          Expanded(child: Center(child: _middle(v, w, lang))),
-          if (v.state == SState.listening || v.state == SState.confirm) _micArea(v),
-          if (widget.app.practice != null && (v.state == SState.listening || v.state == SState.confirm))
-            Padding(
-              padding: const EdgeInsets.fromLTRB(24, 0, 24, 8),
-              child: TextField(
-                controller: _practice,
-                decoration: const InputDecoration(
-                  isDense: true,
-                  labelText: 'Practice mode: what the child says (then hold the button)',
+      backgroundColor: light ? kCardCream : null,
+      body: Container(
+        decoration: light
+            ? null
+            : const BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.topCenter,
+                  end: Alignment.bottomCenter,
+                  colors: [Color(0xFF2B2018), C.tvDark, Color(0xFF4A3728)],
                 ),
               ),
-            ),
-          if (v.partialText != null && v.partialText!.isNotEmpty)
+        child: SafeArea(
+          child: Column(children: [
+            // top bar: word stars, pause (parent)
             Padding(
-              padding: const EdgeInsets.only(bottom: 4),
-              child: Text('“${v.partialText}”', style: const TextStyle(color: C.pMute, fontStyle: FontStyle.italic)),
+              padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
+              child: Row(children: [
+                Expanded(child: _dots(v, light)),
+                const SizedBox(width: 12),
+                Material(
+                  color: light ? C.pAmberSoft : Colors.white.withValues(alpha: 0.12),
+                  shape: CircleBorder(side: BorderSide(color: light ? C.pLine : Colors.white24)),
+                  child: IconButton(
+                    tooltip: v.state == SState.paused ? 'Resume' : 'Pause',
+                    icon: Icon(v.state == SState.paused ? Icons.play_arrow_rounded : Icons.pause_rounded, color: fg, size: 30),
+                    onPressed: v.state == SState.paused ? m.resumeTapped : m.pauseTapped,
+                  ),
+                ),
+              ]),
             ),
-          const SizedBox(height: 12),
-        ]),
+            if (v.waitingForTv)
+              Container(
+                width: double.infinity,
+                margin: const EdgeInsets.only(top: 8),
+                color: C.biscuit,
+                padding: const EdgeInsets.all(8),
+                child: Text('Waiting for the TV…', textAlign: TextAlign.center, style: bodyStyle(size: 15, weight: FontWeight.w700)),
+              ),
+            if (!light)
+              Padding(
+                padding: const EdgeInsets.only(top: 8),
+                child: Container(
+                  width: 84,
+                  height: 84,
+                  padding: const EdgeInsets.all(8),
+                  decoration: BoxDecoration(shape: BoxShape.circle, color: C.biscuit, border: Border.all(color: C.orange, width: 3)),
+                  child: Image.asset('assets/surya.png', fit: BoxFit.contain),
+                ),
+              ),
+            Expanded(child: Center(child: _middle(v, w, lang))),
+            if (v.state == SState.listening || v.state == SState.confirm) _micArea(v),
+            if (widget.app.practice != null && (v.state == SState.listening || v.state == SState.confirm))
+              Padding(
+                padding: const EdgeInsets.fromLTRB(24, 8, 24, 8),
+                child: TextField(
+                  controller: _practice,
+                  decoration: const InputDecoration(
+                    isDense: true,
+                    labelText: 'Practice mode: what the child says (then hold the button)',
+                  ),
+                ),
+              ),
+            if (v.partialText != null && v.partialText!.isNotEmpty)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 4),
+                child: Text('“${v.partialText}”', style: bodyStyle(color: light ? C.pMute : Colors.white70).copyWith(fontStyle: FontStyle.italic)),
+              ),
+            const SizedBox(height: 12),
+          ]),
+        ),
       ),
     );
   }
 
-  Widget _dots(SessionView v) => Row(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          for (var i = 0; i < v.wordCount; i++)
-            Container(
-              width: 14,
-              height: 14,
-              margin: const EdgeInsets.symmetric(horizontal: 4),
-              decoration: BoxDecoration(
-                shape: BoxShape.circle,
-                color: i < v.wordIndex ? C.leaf : (i == v.wordIndex ? C.mango : Colors.white),
-                border: Border.all(color: C.kidInk.withValues(alpha: 0.3)),
-              ),
-            ),
-        ],
+  /// Progress as stars in a pill (one per word).
+  Widget _dots(SessionView v, bool light) => Center(
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+          decoration: BoxDecoration(
+            color: light ? C.pAmberSoft : Colors.white.withValues(alpha: 0.1),
+            borderRadius: BorderRadius.circular(24),
+            border: Border.all(color: light ? C.pLine : Colors.white24),
+          ),
+          child: Wrap(
+            alignment: WrapAlignment.center,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
+              for (var i = 0; i < v.wordCount; i++)
+                Icon(i < v.wordIndex ? Icons.star_rounded : Icons.star_outline_rounded,
+                    size: 26, color: i <= v.wordIndex ? C.orange : (light ? C.pMute : Colors.white54)),
+              if (v.wordCount > 0)
+                Padding(
+                  padding: const EdgeInsets.only(left: 6),
+                  child: Text('${(v.wordIndex + 1).clamp(1, v.wordCount)}/${v.wordCount}',
+                      style: headStyle(size: 16, color: light ? C.pAmber : Colors.white)),
+                ),
+            ],
+          ),
+        ),
       );
 
   Widget _middle(SessionView v, Word? w, String lang) {
     switch (v.state) {
       case SState.paused:
-        return const Text('Paused', style: TextStyle(fontSize: 32, fontWeight: FontWeight.w800, color: C.kidInk));
+        return Text('Paused', style: headStyle(size: 32, weight: FontWeight.w800, color: Colors.white));
       case SState.choice:
-        final ch = v.choices ?? const [];
-        return Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [
-          for (final c in ch)
-            GestureDetector(
-              onTap: () => m.tapChoice(c.id),
-              child: WordCard(word: c, lang: lang, size: 150, showText: false),
-            ),
-        ]);
+        return TwoChoice(choices: v.choices ?? const [], target: w, lang: lang, onTap: m.tapChoice);
       case SState.confirm:
         return Column(mainAxisSize: MainAxisSize.min, children: [
-          if (w != null) WordCard(word: w, lang: lang, size: 170),
+          if (w != null) WordCard(word: w, lang: lang, size: 150),
           const SizedBox(height: 16),
           Row(mainAxisSize: MainAxisSize.min, children: [
-            _bigRound(Icons.check, C.leaf, () => m.confirmAnswer(true)),
+            _bigRound(Icons.check, C.green, () => m.confirmAnswer(true)),
             const SizedBox(width: 32),
             _bigRound(Icons.replay, C.pink, () => m.confirmAnswer(false)),
           ]),
@@ -160,11 +192,11 @@ class _ChildMicScreenState extends State<ChildMicScreen> with SingleTickerProvid
         if (w == null) return const SizedBox.shrink();
         final reveal = v.state == SState.feedback;
         return Column(mainAxisSize: MainAxisSize.min, children: [
-          WordCard(word: w, lang: lang, size: 200, hidden: !reveal), // hidden until said (03-screens)
+          WordCard(word: w, lang: lang, size: 190, hidden: !reveal), // hidden until said (03-screens)
           const SizedBox(height: 12),
           if (v.state == SState.listening)
             Text(v.gateOpen ? 'Now you say it!' : 'Listen to Surya…',
-                style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w700, color: C.kidInk)),
+                style: headStyle(size: 22, color: Colors.white)),
         ]);
     }
   }
@@ -182,7 +214,25 @@ class _ChildMicScreenState extends State<ChildMicScreen> with SingleTickerProvid
   Widget _micArea(SessionView v) {
     final pressing = v.pressing;
     final open = v.gateOpen || v.state == SState.confirm;
+    final face = open ? (pressing ? C.green : C.orange) : const Color(0xFF7A6956);
+    final edge = open ? (pressing ? const Color(0xFF3A7A3D) : C.orangeDeep) : const Color(0xFF5C4C3C);
     return Column(children: [
+      Container(
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 9),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(22),
+          border: Border.all(color: Colors.white24),
+        ),
+        child: Row(mainAxisSize: MainAxisSize.min, children: [
+          const Icon(Icons.mic_none, color: Colors.white70, size: 20),
+          const SizedBox(width: 8),
+          Text(
+            pressing ? 'I am listening…' : (open ? 'Hold and say it' : 'Wait for Surya to finish'),
+            style: bodyStyle(size: 16, weight: FontWeight.w600, color: Colors.white),
+          ),
+        ]),
+      ),
+      const SizedBox(height: 12),
       AnimatedBuilder(
         animation: _wobble,
         builder: (context, child) {
@@ -200,20 +250,23 @@ class _ChildMicScreenState extends State<ChildMicScreen> with SingleTickerProvid
             height: pressing ? 168 : 150,
             decoration: BoxDecoration(
               shape: BoxShape.circle,
-              color: open ? (pressing ? C.leaf : C.mango) : Colors.grey.shade400,
-              boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.18), blurRadius: 16, offset: const Offset(0, 6))],
+              color: face,
+              boxShadow: [BoxShadow(color: edge, offset: Offset(0, pressing ? 4 : 8))],
             ),
-            child: Icon(Icons.mic, color: Colors.white, size: pressing ? 84 : 72),
+            child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+              Icon(Icons.mic, color: Colors.white, size: pressing ? 72 : 64),
+              Text('TALK', style: headStyle(size: 18, weight: FontWeight.w800, color: Colors.white).copyWith(letterSpacing: 1)),
+            ]),
           ),
         ),
       ),
-      const SizedBox(height: 8),
-      Text(
-        pressing ? 'I am listening…' : (open ? 'Hold and say it' : 'Wait for Surya to finish'),
-        style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: C.kidInk),
-      ),
       if (v.showSkip && v.state == SState.listening)
-        TextButton.icon(onPressed: m.skipTapped, icon: const Icon(Icons.skip_next), label: const Text('Another one')),
+        TextButton.icon(
+          onPressed: m.skipTapped,
+          style: TextButton.styleFrom(foregroundColor: Colors.white),
+          icon: const Icon(Icons.skip_next),
+          label: const Text('Another one'),
+        ),
     ]);
   }
 }
