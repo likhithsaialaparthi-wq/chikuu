@@ -1,0 +1,290 @@
+# Assets for stories-great-indians. Format: ../README.txt
+# Look for all pages: real people drawn respectfully and recognisably (based on well-known photographs where they exist), as children unless the page says grown-up; gentle storybook style, warm colours, period-correct Indian settings; nobody frightening, nobody hurt.
+
+IMAGE kalam-newspaper-boy-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: Young Abdul Kalam (about 8, thin, big curious eyes, wavy black hair, simple white shirt and shorts) outside a small house near the sea at Rameswaram, the temple tower in the distance, family smiling at the door
+
+IMAGE kalam-newspaper-boy-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Young Kalam at dawn beside a railway track, catching a bundle of newspapers thrown from a passing steam train, pink and orange sky
+
+IMAGE kalam-newspaper-boy-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Young Kalam with a cloth bag of newspapers handing one at a house door, then running toward a small village school
+
+IMAGE kalam-newspaper-boy-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: A simple village classroom: the teacher Sivasubramania Iyer (kind man, white veshti) drawing a bird with wings and tail on the blackboard, children puzzled, young Kalam leaning forward
+
+IMAGE kalam-newspaper-boy-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: The teacher and schoolchildren on the Rameswaram seashore at sunset, pointing up at seabirds gliding with spread wings, young Kalam watching in wonder
+
+IMAGE kalam-newspaper-boy-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Split picture: left, young Kalam on the beach looking up at a flying bird; right, grown-up Dr Kalam (long white hair, gentle smile) beside an Indian rocket lifting off
+
+IMAGE vivekananda-fearless-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: Young Narendra (about 8, round cheerful face, large bright eyes, short dhoti and kurta) in an old Kolkata lane with friends, laughing, 1870s houses
+
+IMAGE vivekananda-fearless-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Naren and friends climbing and swinging on the low branches of a big champak tree with pale yellow flowers in a courtyard, all smiling
+
+IMAGE vivekananda-fearless-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: A kind white-haired grandfather with a walking stick gently wagging a finger under the champak tree while the other children run off looking worried; nothing frightening in the tree
+
+IMAGE vivekananda-fearless-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Naren alone sitting calmly on a low branch of the champak tree, thinking, chin on hand, sunny and peaceful
+
+IMAGE vivekananda-fearless-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Naren laughing on the low branch while a worried friend looks up from the ground; only flowers and leaves in the tree, no ghost
+
+IMAGE vivekananda-fearless-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Grown-up Swami Vivekananda in an orange robe and turban, arms folded, calm and strong, with young Naren shown small and faded beside him
+
+IMAGE sarojini-naidu-poems-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: Young Sarojini (about 10, long plaited hair, long frock) in a book-filled home in Hyderabad; her father with books and science jars, her mother writing in a notebook
+
+IMAGE sarojini-naidu-poems-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Sarojini (11) at a wooden desk frowning at a maths sum on her slate and paper, pencil in hand, evening lamp light
+
+IMAGE sarojini-naidu-poems-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Sarojini smiling, writing quickly in a notebook, little lines of poetry with tiny birds and flowers floating up from the page
+
+IMAGE sarojini-naidu-poems-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Sarojini (13) beside a tall stack of handwritten pages, happily writing, six small suns in a row showing six days
+
+IMAGE sarojini-naidu-poems-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: A colourful Hyderabad bazaar near the Charminar with bangles, flowers and birds, the grown-up poet Sarojini walking with a notebook
+
+IMAGE sarojini-naidu-poems-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Grown-up Sarojini Naidu (round face, hair in a bun, saree) smiling, a koel bird singing on a branch beside her, soft saffron, white and green in the background
+
+IMAGE cv-raman-blue-sea-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: Young Raman (about 8, neat hair, kurta) reading a big book in a home full of books in Visakhapatnam, the sea visible from the window, his father teaching nearby
+
+IMAGE cv-raman-blue-sea-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: A large old steamship on a calm sea, the grown-up Raman (white turban, coat, moustache) standing at the rail
+
+IMAGE cv-raman-blue-sea-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Raman on the ship deck looking down at deep, bright blue sea water, a thought bubble with a question mark
+
+IMAGE cv-raman-blue-sea-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Raman on the deck holding a small prism tool to his eye, looking at the sea, other passengers chatting and pointing at the sky
+
+IMAGE cv-raman-blue-sea-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Simple friendly picture: sunlight going into the sea water and blue light spreading out of the water, Raman smiling
+
+IMAGE cv-raman-blue-sea-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Raman in a laboratory with a lamp beam passing through a glass flask of liquid, then holding a Nobel Prize medal, happy
+
+IMAGE kalpana-chawla-dreams-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: Young Kalpana (about 7, short hair, school uniform) on a rooftop in Karnal, Haryana, looking up at a wide blue sky
+
+IMAGE kalpana-chawla-dreams-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Young Kalpana running in a field, pointing up happily at a small propeller aeroplane flying overhead from a flying club
+
+IMAGE kalpana-chawla-dreams-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Kalpana reading a book about aeroplanes with model planes and pictures around her; small inset of her as a college student in Chandigarh with an aeroplane model
+
+IMAGE kalpana-chawla-dreams-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Grown-up Kalpana (short hair, pilot jacket) beside a small plane in America, holding a headset, smiling
+
+IMAGE kalpana-chawla-dreams-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Kalpana in an orange astronaut suit waving, the space shuttle lifting off in the background
+
+IMAGE kalpana-chawla-dreams-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Kalpana floating happily inside the space shuttle near a window, looking at the round blue Earth and stars
+
+IMAGE savitribai-phule-school-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: Young Savitribai (about 8, long skirt and blouse, plaits) in a Maharashtra village, watching boys go to school from a doorway
+
+IMAGE savitribai-phule-school-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Young Jyotirao Phule (turban, kind face) teaching Savitribai letters on a slate inside a simple home, both smiling
+
+IMAGE savitribai-phule-school-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Savitribai (young woman, saree, bindi) and Jyotirao opening the door of a small school in Pune; eight or nine girls with slates walking in happily
+
+IMAGE savitribai-phule-school-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Savitribai walking calmly on a lane holding her bag, a few distant men shouting, splashes of mud on the ground and on her saree hem; she looks brave, not hurt
+
+IMAGE savitribai-phule-school-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Savitribai in a clean saree teaching girls who sit on mats with slates, smiling, a folded spare saree in a bag by the door
+
+IMAGE savitribai-phule-school-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Many happy girls of today in school uniforms walking to school, with a gentle portrait of Savitribai Phule in the sky above them
+
+IMAGE vidyasagar-milestones-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: Little Ishwar Chandra (about 8, short hair with small tuft, simple dhoti) in Birsingha village in Bengal, a mud house and palm trees, looking bright and curious
+
+IMAGE vidyasagar-milestones-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Ishwar and his father (thin man, dhoti, cloth bag on shoulder) walking on a long dusty road through green fields toward the far city
+
+IMAGE vidyasagar-milestones-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: A roadside milestone, a small white stone with an English number painted on it, Ishwar bending to look at it
+
+IMAGE vidyasagar-milestones-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Ishwar pointing at a milestone and talking with his father, more milestones with numbers along the road behind them
+
+IMAGE vidyasagar-milestones-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Ishwar and his father arriving in old Kolkata with busy streets, the father amazed while Ishwar reads the numbers on a sign
+
+IMAGE vidyasagar-milestones-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Grown-up Vidyasagar (shaven head, white shawl) giving a small Bengali alphabet book to happy children, a gentle sea of books behind him
+
+IMAGE ramanujan-numbers-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: Young Ramanujan (about 10, round face, namam on forehead, white shirt) in Kumbakonam with a temple gopuram behind him, numbers floating around him
+
+IMAGE ramanujan-numbers-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Ramanujan sitting on a veranda doing sums on a slate, wiping it clean and writing again
+
+IMAGE ramanujan-numbers-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Ramanujan (about 15) reading a thick maths book by lamp light, his slate full of numbers beside him
+
+IMAGE ramanujan-numbers-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Ramanujan surrounded by notebooks full of numbers and patterns, smiling with excitement
+
+IMAGE ramanujan-numbers-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Ramanujan posting a letter; inset of Professor G. H. Hardy in England reading the letter in amazement
+
+IMAGE ramanujan-numbers-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Grown-up Ramanujan smiling, children around him holding a banner for National Mathematics Day, 22 December, numbers and shapes in the background
