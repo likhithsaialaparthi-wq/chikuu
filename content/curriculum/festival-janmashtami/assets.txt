@@ -1,0 +1,94 @@
+# Assets for festival-janmashtami. Format: ../README.txt
+
+IMAGE krishna-footprints
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a trail of small white baby footprints drawn with rice-flour paste on a clean floor, leading from a house doorway towards a puja room, a few flowers beside them (real photo: free-licence site, note the source)
+
+IMAGE krishna-cradle
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small wooden cradle (uyyala) decorated with flowers and a peacock feather, a small idol or picture of baby Krishna with soft blue-tinted skin inside, in a home puja corner, plain soft background (real photo: free-licence site, note the source)
+
+IMAGE krishna-radha-costume
+  kind: card
+  graphic: yes
+  real: yes
+  shows: two smiling small children dressed up as little Krishna (yellow dhoti, peacock feather crown, bamboo flute) and little Radha (bright lehenga, flowers in hair), standing together, plain light background (real photo: free-licence site with clear consent, note the source)
+
+IMAGE atukulu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small bowl of white flattened rice (atukulu / poha) with a piece of jaggery beside it, plain light background
+
+IMAGE white-butter
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small clay pot with a lump of fresh white butter (venna / makhan) on top and a small spoon, plain light background
+
+IMAGE curd
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white bowl of fresh curd (dahi), plain light background
+
+IMAGE laddu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: three round yellow laddus on a plate
+
+IMAGE uttiyadi
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a street festival where grown-ups in matching shirts form a steady human pyramid to reach a decorated clay pot hanging high on a rope; children stand well back behind grown-ups, cheering; bright, happy and safe, nobody falling (real photo: free-licence site, note the source)
+
+IMAGE fest-janmashtami-birth-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: kind Vasudeva and Devaki sitting together inside a plain stone room with a barred window, looking calm and hopeful, a lamp glowing softly; no guards or king shown, gentle bright storybook style
+
+IMAGE fest-janmashtami-birth-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: night with rain outside the window, Devaki smiling and holding a newborn baby Krishna with soft blue-tinted skin, the room filled with a soft golden light, Vasudeva smiling beside her, gentle bright storybook style
+
+IMAGE fest-janmashtami-birth-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: big wooden doors swinging open by themselves, loose chains lying on the floor, two guards sitting slumped fast asleep and snoring gently, Vasudeva holding the baby and looking surprised, gentle bright storybook style
+
+IMAGE fest-janmashtami-birth-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Vasudeva walking out in gentle rain carrying a woven basket on his head, baby Krishna peeking out wrapped in a soft cloth, the river Yamuna ahead under a dark blue night sky, gentle bright storybook style
+
+IMAGE fest-janmashtami-birth-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Vasudeva stepping into the river Yamuna with the basket on his head, the water parting calmly into a clear path in front of him, soft waves on the sides, calm not scary, gentle bright storybook style
+
+IMAGE fest-janmashtami-birth-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big kind multi-hooded snake (Sheshanag) with a friendly face rising behind Vasudeva, his hoods spread like an umbrella over the basket so the rain falls around it, baby Krishna dry and smiling, gentle bright storybook style
+
+IMAGE fest-janmashtami-birth-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: on the left Yashoda in a village saree hugging baby Krishna close in a cosy Gokul hut with cows outside and Nanda smiling; on the right a present-day family at midnight singing beside a flower-decorated cradle with baby Krishna, little footprints on the floor, gentle bright storybook style
+
+RECORD nand-ke-anand-bhayo
+  what: the traditional Braj bhajan "नंद के आनंद भयो, जय कन्हैया लाल की" (name only); one person sings it gently, as sung at Janmashtami

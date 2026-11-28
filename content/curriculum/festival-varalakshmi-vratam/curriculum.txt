@@ -1,0 +1,279 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-varalakshmi-vratam
+TITLE-EN: Varalakshmi Vratam, a prayer to Goddess Lakshmi
+TITLE-TE: వరలక్ష్మీ వ్రతం, లక్ష్మీదేవి పూజ
+TITLE-HI: वरलक्ष्मी व्रत, लक्ष्मी माता की पूजा
+AGES: 3-8
+AREA: festivals
+MONTHS: aug
+DAY: fri
+TRADITION: hindu
+REGION: telangana andhra
+GOAL: The child can name Varalakshmi Vratam things (the kalasham dressed as the goddess, the yellow thoram, rangoli, flowers, payasam, pulihora, tamboolam, turmeric and kumkum), tell the gentle story of Charumathi's dream, and say how families celebrate and share with neighbours.
+ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Varalakshmi Vratam is done on the Friday just before the full moon (Purnima) of the month Shravana, so the date moves every year, usually in August. Some families do it on another Shravana Friday. Check the calendar and never say a date.
+  - It is celebrated mostly in Telangana, Andhra Pradesh, Karnataka and Tamil Nadu.
+  - The puja is usually done by the women of the house, for the wellbeing of the whole family; everyone helps. Do not say who "must" do it. Children can help with rangoli, flowers, fruit and handing out tamboolam.
+  - Fasting is for grown-ups only. Children eat their meals as usual. Never suggest a child should fast.
+  - Lamps and the kalasham are set up by grown-ups. If lamps come up, remind: only grown-ups go near fire.
+  - Story: the traditional Charumathi vrata katha. In the katha, Shiva tells it to Parvati, and the blessing shows as gold jewels and riches; here we leave out the frame and the gold and keep to kindness, prayer and sharing with neighbours. If a child asks for "gold", say "The best blessing is a happy, healthy family and kind neighbours."
+  - Talk about "families who celebrate Varalakshmi Vratam", never as better than another festival.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Varalakshmi Vratam is coming ==
+SAY intro
+  en: A special Friday is coming! On Varalakshmi Vratam, families pray to Goddess Lakshmi. Let's learn about it!
+  te: ఒక ప్రత్యేకమైన శుక్రవారం వస్తోంది! వరలక్ష్మీ వ్రతం రోజు కుటుంబాలు లక్ష్మీదేవిని పూజిస్తాయి. దాని గురించి తెలుసుకుందాం!
+  hi: एक खास शुक्रवार आ रहा है! वरलक्ष्मी व्रत के दिन परिवार लक्ष्मी माता की पूजा करते हैं। चलो, इसके बारे में जानें!
+KIND cheer
+  en: Lovely! You got it!
+  te: భలే! బాగా చెప్పావు!
+  hi: बहुत बढ़िया! तुमने सही बताया!
+KIND retry
+  en: Good try! Let's look at it again, slowly.
+  te: మంచి ప్రయత్నం! మళ్ళీ నెమ్మదిగా చూద్దాం.
+  hi: अच्छी कोशिश! चलो, फिर से धीरे-धीरे देखें।
+
+== LESSON 01: What is Varalakshmi Vratam? ==
+SAY l1-what
+  en: On Varalakshmi Vratam, families pray to Goddess Lakshmi and ask her to bless everyone at home with health and happiness.
+  te: వరలక్ష్మీ వ్రతం రోజు కుటుంబాలు లక్ష్మీదేవిని పూజిస్తాయి. ఇంట్లో అందరూ ఆరోగ్యంగా, సంతోషంగా ఉండాలని కోరుకుంటారు.
+  hi: वरलक्ष्मी व्रत के दिन परिवार लक्ष्मी माता की पूजा करते हैं और घर में सबके अच्छे स्वास्थ्य और खुशी का आशीर्वाद माँगते हैं।
+SAY l1-when
+  en: It comes in the month of Shravana, in August, on the Friday just before the full moon.
+  te: ఇది శ్రావణ మాసంలో, ఆగస్టులో, పౌర్ణమికి ముందు వచ్చే శుక్రవారం జరుగుతుంది.
+  hi: यह श्रावण (सावन) के महीने में, अगस्त में, पूर्णिमा से ठीक पहले वाले शुक्रवार को आता है।
+SAY l1-who
+  en: Families in Telangana, Andhra, Karnataka and Tamil Nadu celebrate it. The women of the house do the puja, and everyone helps.
+  te: తెలంగాణ, ఆంధ్ర, కర్ణాటక, తమిళనాడులో కుటుంబాలు ఈ వ్రతం చేసుకుంటాయి. ఇంట్లో ఆడవాళ్ళు పూజ చేస్తారు, అందరూ సాయం చేస్తారు.
+  hi: तेलंगाना, आंध्र, कर्नाटक और तमिलनाडु में परिवार यह व्रत मनाते हैं। घर की महिलाएँ पूजा करती हैं, और सब मदद करते हैं।
+SAY l1-why
+  en: Vara means a blessing, a gift. We pray for blessings for the whole family, and we share our joy with neighbours too.
+  te: వరం అంటే దీవెన, కానుక. కుటుంబమంతా బాగుండాలని ప్రార్థిస్తాం, మన సంతోషాన్ని పక్కింటి వాళ్ళతో కూడా పంచుకుంటాం.
+  hi: वर का मतलब है आशीर्वाद, एक उपहार। हम पूरे परिवार के लिए आशीर्वाद माँगते हैं, और अपनी खुशी पड़ोसियों के साथ भी बाँटते हैं।
+ITEM varalakshmi-kalasham
+  image: varalakshmi-kalasham
+  en: This is the kalasham, a pot dressed up as Goddess Lakshmi, with a coconut, mango leaves, a saree and flowers.
+  te: ఇది కలశం. కొబ్బరికాయ, మామిడి ఆకులు, చీర, పూలతో లక్ష్మీదేవిలా అలంకరిస్తారు.
+  hi: यह कलश है। नारियल, आम के पत्तों, साड़ी और फूलों से इसे लक्ष्मी माता की तरह सजाते हैं।
+  accept-en: kalasham, kalash, kalasam, pot, lakshmi, goddess lakshmi, varalakshmi, ammavaru
+  accept-te: కలశం, లక్ష్మీదేవి, అమ్మవారు, వరలక్ష్మి, kalasham, ammavaru
+  accept-hi: कलश, लक्ष्मी, लक्ष्मी माता, लक्ष्मी जी, kalash, lakshmi
+ITEM thoram
+  image: thoram
+  en: This is the thoram, a yellow thread with little knots and a flower. It is tied on the wrist after the puja.
+  te: ఇది తోరం, ముడులు, పువ్వుతో ఉన్న పసుపు దారం. పూజ తర్వాత చేతికి కట్టుకుంటారు.
+  hi: यह तोरम है, छोटी-छोटी गाँठों और एक फूल वाला पीला धागा। पूजा के बाद इसे कलाई पर बाँधते हैं।
+  accept-en: thoram, toram, thread, yellow thread, dhaga, wrist thread, string
+  accept-te: తోరం, దారం, పసుపు దారం, thoram
+  accept-hi: धागा, पीला धागा, तोरम, रक्षा सूत्र, dhaga, thoram
+ITEM rangoli
+  image: rangoli
+  en: Before the puja, a pretty rangoli, or muggu, is drawn at the door and near the kalasham.
+  te: పూజకి ముందు గుమ్మం దగ్గర, కలశం దగ్గర అందమైన ముగ్గు వేస్తారు.
+  hi: पूजा से पहले दरवाज़े पर और कलश के पास सुंदर रंगोली बनाई जाती है।
+  accept-en: rangoli, muggu, kolam, design, pattern
+  accept-te: ముగ్గు, ముగ్గులు, రంగోలి, muggu, rangoli
+  accept-hi: रंगोली, अल्पना, rangoli, muggu
+ITEM marigold
+  image: marigold
+  en: These are marigold flowers. Flowers like marigold and jasmine are used to decorate the goddess.
+  te: ఇవి బంతి పూలు. బంతి పూలు, మల్లె పూలతో అమ్మవారిని అలంకరిస్తారు.
+  hi: ये गेंदे के फूल हैं। गेंदे और चमेली के फूलों से लक्ष्मी माता को सजाते हैं।
+  accept-en: marigold, flowers, flower, banti, genda, marigold flowers
+  accept-te: బంతి పూలు, బంతి, పూలు, పువ్వు, banti, poolu
+  accept-hi: गेंदा, गेंदे के फूल, फूल, genda, phool
+ITEM kheer
+  image: kheer
+  en: This is payasam, a sweet milk pudding made for the goddess.
+  te: ఇది పాయసం, పాలతో చేసే తీపి వంటకం. అమ్మవారికి నైవేద్యం పెడతారు.
+  hi: यह खीर है, जिसे दक्षिण में पायसम कहते हैं। दूध से बनी यह मीठी खीर लक्ष्मी माता को भोग लगाई जाती है।
+  accept-en: payasam, kheer, pudding, sweet, paramannam, milk sweet
+  accept-te: పాయసం, పరమాన్నం, తీపి, payasam
+  accept-hi: खीर, पायसम, मीठा, kheer, payasam
+ITEM pulihora
+  image: pulihora
+  en: This is pulihora, tangy yellow rice made with tamarind. Yum!
+  te: ఇది పులిహోర, చింతపండుతో చేసే పుల్లటి పసుపు అన్నం. భలే రుచి!
+  hi: यह पुलिहोरा है, इमली से बने खट्टे पीले चावल। स्वादिष्ट!
+  accept-en: pulihora, tamarind rice, puliyogare, puliyodarai, yellow rice, rice
+  accept-te: పులిహోర, చింతపండు పులిహోర, pulihora
+  accept-hi: पुलिहोरा, इमली चावल, इमली वाले चावल, pulihora
+ITEM tamboolam
+  image: tamboolam
+  en: This is tamboolam: betel leaves, fruit, turmeric and kumkum. We give it to neighbours who come to visit.
+  te: ఇది తాంబూలం: తమలపాకులు, పండ్లు, పసుపు, కుంకుమ. ఇంటికి వచ్చిన పక్కింటి వాళ్ళకి ఇస్తాం.
+  hi: यह ताम्बूलम है: पान के पत्ते, फल, हल्दी और कुमकुम। मिलने आए पड़ोसियों को देते हैं।
+  accept-en: tamboolam, thamboolam, betel leaves, paan, fruits, gift
+  accept-te: తాంబూలం, తమలపాకులు, tamboolam
+  accept-hi: ताम्बूलम, तांबूलम, पान, पान के पत्ते, tamboolam, paan
+ITEM turmeric-kumkum
+  image: turmeric-kumkum
+  en: These are turmeric and kumkum. Women put them on each other as a blessing.
+  te: ఇవి పసుపు, కుంకుమ. ఆడవాళ్ళు ఒకరికొకరు దీవెనగా పెట్టుకుంటారు.
+  hi: ये हल्दी और कुमकुम हैं। महिलाएँ आशीर्वाद के रूप में एक-दूसरे को लगाती हैं।
+  accept-en: turmeric, kumkum, haldi, pasupu, kumkuma, turmeric and kumkum
+  accept-te: పసుపు, కుంకుమ, పసుపు కుంకుమ, pasupu, kumkuma
+  accept-hi: हल्दी, कुमकुम, रोली, हल्दी कुमकुम, haldi, kumkum
+ASK l1-name [name-it]
+  image: pulihora
+  en: What is this? It is tangy rice made with tamarind.
+  te: ఇది ఏమిటి? చింతపండుతో చేసే పుల్లటి అన్నం.
+  hi: यह क्या है? यह इमली से बने खट्टे चावल हैं।
+  answer: pulihora
+ASK l1-which [which-one]
+  en: Which one is the kalasham dressed as Goddess Lakshmi? Show me!
+  te: లక్ష్మీదేవిలా అలంకరించిన కలశం ఏది? చూపించు!
+  hi: लक्ष्मी माता की तरह सजा कलश कौन-सा है? दिखाओ!
+  answer: varalakshmi-kalasham
+  options: rangoli, varalakshmi-kalasham, kheer
+ASK l1-tos [true-or-silly]
+  en: Varalakshmi Vratam is done on a Friday. True, or silly?
+  te: వరలక్ష్మీ వ్రతం శుక్రవారం చేస్తారు. నిజమా, లేక సిల్లీనా?
+  hi: वरलक्ष्मी व्रत शुक्रवार को किया जाता है। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What we do at home ==
+SAY l2-clean
+  en: The day before, the house is cleaned, and fresh mango leaves are tied at the door.
+  te: ముందు రోజు ఇల్లు శుభ్రం చేసి, గుమ్మానికి మామిడి తోరణాలు కడతారు.
+  hi: एक दिन पहले घर साफ़ किया जाता है, और दरवाज़े पर आम के ताज़े पत्तों का तोरण बाँधा जाता है।
+SAY l2-kalasham
+  en: In the morning, a rangoli is drawn, and the kalasham is dressed as Goddess Lakshmi with a saree, jewels and flowers.
+  te: పొద్దున్నే ముగ్గు వేసి, కలశాన్ని చీర, నగలు, పూలతో లక్ష్మీదేవిలా అలంకరిస్తారు.
+  hi: सुबह रंगोली बनाई जाती है, और कलश को साड़ी, गहनों और फूलों से लक्ष्मी माता की तरह सजाया जाता है।
+SAY l2-puja
+  en: The women do the puja, read the story of the vratam and tie the yellow thoram on their wrists. Some grown-ups fast till the puja; children eat their meals as usual.
+  te: ఆడవాళ్ళు పూజ చేసి, వ్రత కథ చదివి, చేతికి పసుపు తోరం కట్టుకుంటారు. కొందరు పెద్దవాళ్ళు పూజ అయ్యేవరకు ఉపవాసం ఉంటారు; పిల్లలు మామూలుగానే భోజనం చేస్తారు.
+  hi: महिलाएँ पूजा करती हैं, व्रत की कथा पढ़ती हैं और कलाई पर पीला धागा बाँधती हैं। कुछ बड़े लोग पूजा तक व्रत रखते हैं; बच्चे हमेशा की तरह खाना खाते हैं।
+SAY l2-food
+  en: Sweet payasam and tangy pulihora are made and offered to the goddess, and then shared by everyone.
+  te: తియ్యటి పాయసం, పుల్లటి పులిహోర చేసి అమ్మవారికి నైవేద్యం పెడతారు, తర్వాత అందరూ కలిసి తింటారు.
+  hi: मीठी खीर और खट्टा पुलिहोरा बनाकर लक्ष्मी माता को भोग लगाते हैं, फिर सब मिलकर खाते हैं।
+SAY l2-tamboolam
+  en: In the evening, neighbours are invited home. Each one gets tamboolam, betel leaves, fruit, turmeric and kumkum, with a big smile.
+  te: సాయంత్రం పక్కింటి వాళ్ళని ఇంటికి పిలుస్తారు. ప్రతి ఒక్కరికీ నవ్వుతూ తాంబూలం ఇస్తారు: తమలపాకులు, పండ్లు, పసుపు, కుంకుమ.
+  hi: शाम को पड़ोसियों को घर बुलाया जाता है। हर किसी को मुस्कुराकर ताम्बूलम दिया जाता है: पान के पत्ते, फल, हल्दी और कुमकुम।
+ASK l2-talk [talk-time]
+  en: How would you like to help at home on Varalakshmi Vratam? Tell me!
+  te: వరలక్ష్మీ వ్రతం రోజు ఇంట్లో నువ్వు ఏ పనిలో సాయం చేయాలనుకుంటున్నావు? చెప్పు!
+  hi: वरलक्ष्मी व्रत के दिन घर में किस काम में मदद करना तुम्हें अच्छा लगेगा? बताओ!
+  ideas: drawing rangoli, picking or stringing flowers, putting fruit on the plate, giving tamboolam, welcoming neighbours, tidying up after the puja; any helping idea is a good answer; ask why they chose it
+ASK l2-tos [true-or-silly]
+  en: On Varalakshmi Vratam, we invite neighbours and give them tamboolam. True, or silly?
+  te: వరలక్ష్మీ వ్రతం రోజు పక్కింటి వాళ్ళని పిలిచి తాంబూలం ఇస్తాం. నిజమా, లేక సిల్లీనా?
+  hi: वरलक्ष्मी व्रत के दिन हम पड़ोसियों को बुलाकर ताम्बूलम देते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== STORY: fest-varalakshmi-charumathi ==
+TITLE-EN: Charumathi's dream
+TITLE-TE: చారుమతి కల
+TITLE-HI: चारुमती का सपना
+AGES: 3-8
+VALUE: kindness and hard work; sharing blessings with neighbours
+SOURCE: traditional vrata katha, retold
+PAGE 01
+  image: fest-varalakshmi-charumathi-p01
+  en: Long ago, in a little town called Kundinapuram, lived a kind woman called Charumathi. She worked hard all day and took loving care of her family.
+  te: చాలా కాలం క్రితం, కుండినపురం అనే చిన్న ఊరిలో చారుమతి అనే మంచి స్త్రీ ఉండేది. రోజంతా కష్టపడి పని చేసేది, కుటుంబాన్ని ప్రేమగా చూసుకునేది.
+  hi: बहुत पहले, कुंडिनपुर नाम के एक छोटे से नगर में चारुमती नाम की एक दयालु स्त्री रहती थी। वह दिन भर मेहनत करती और अपने परिवार का प्यार से ध्यान रखती थी।
+PAGE 02
+  image: fest-varalakshmi-charumathi-p02
+  en: Charumathi was kind to everyone. She shared food with hungry people and always helped her neighbours.
+  te: చారుమతి అందరితో దయగా ఉండేది. ఆకలితో ఉన్నవాళ్ళకి అన్నం పెట్టేది, పక్కింటి వాళ్ళకి ఎప్పుడూ సాయం చేసేది.
+  hi: चारुमती सबके साथ दया से पेश आती थी। वह भूखे लोगों को खाना खिलाती और हमेशा पड़ोसियों की मदद करती थी।
+PAGE 03
+  image: fest-varalakshmi-charumathi-p03
+  en: One night, Charumathi had a dream. Goddess Lakshmi came, glowing softly, and smiled at her.
+  te: ఒక రాత్రి చారుమతికి ఒక కల వచ్చింది. కలలో లక్ష్మీదేవి మెల్లని వెలుగుతో వచ్చి, చిరునవ్వు నవ్వింది.
+  hi: एक रात चारुमती ने एक सपना देखा। सपने में लक्ष्मी माता कोमल रोशनी में आईं और उसे देखकर मुस्कुराईं।
+PAGE 04
+  image: fest-varalakshmi-charumathi-p04
+  en: "Charumathi, you are so kind," said the goddess. "On the Friday before the Shravana full moon, pray to me with love, and your family will be blessed."
+  te: "చారుమతీ, నువ్వు చాలా మంచిదానివి. శ్రావణ పౌర్ణమికి ముందు వచ్చే శుక్రవారం నన్ను ప్రేమతో పూజించు, మీ కుటుంబానికి మంచి జరుగుతుంది," అని అమ్మవారు చెప్పారు.
+  hi: "चारुमती, तुम बहुत दयालु हो," लक्ष्मी माता ने कहा। "सावन की पूर्णिमा से पहले वाले शुक्रवार को प्यार से मेरी पूजा करना, तुम्हारे परिवार पर मेरा आशीर्वाद रहेगा।"
+PAGE 05
+  image: fest-varalakshmi-charumathi-p05
+  en: In the morning, Charumathi told her family and her neighbours about the dream. "Let's all do the puja together!" they said happily.
+  te: పొద్దున్నే చారుమతి తన కల గురించి కుటుంబానికి, పక్కింటి వాళ్ళకి చెప్పింది. "అందరం కలిసి పూజ చేద్దాం!" అని అందరూ సంతోషంగా అన్నారు.
+  hi: सुबह चारुमती ने अपने परिवार और पड़ोसियों को सपने के बारे में बताया। "चलो, हम सब मिलकर पूजा करें!" सबने खुशी से कहा।
+PAGE 06
+  image: fest-varalakshmi-charumathi-p06
+  en: On that Friday, they decorated a kalasham, drew rangoli, tied the yellow thread on their wrists and prayed together with flowers and sweets.
+  te: ఆ శుక్రవారం అందరూ కలశం అలంకరించారు, ముగ్గులు వేశారు, చేతికి పసుపు తోరం కట్టుకుని, పూలు, మిఠాయిలతో కలిసి పూజ చేశారు.
+  hi: उस शुक्रवार को सबने कलश सजाया, रंगोली बनाई, कलाई पर पीला धागा बाँधा और फूलों और मिठाइयों के साथ मिलकर पूजा की।
+PAGE 07
+  image: fest-varalakshmi-charumathi-p07
+  en: Every home was blessed with food, health and happiness. Since then, families do Varalakshmi Vratam every year and share tamboolam with their neighbours.
+  te: ప్రతి ఇల్లూ ఆహారం, ఆరోగ్యం, సంతోషంతో నిండిపోయింది. అప్పటి నుండి ప్రతి ఏడాది కుటుంబాలు వరలక్ష్మీ వ్రతం చేసుకుని, పక్కింటి వాళ్ళకి తాంబూలం ఇస్తాయి.
+  hi: हर घर खाने, सेहत और खुशियों से भर गया। तब से हर साल परिवार वरलक्ष्मी व्रत करते हैं और पड़ोसियों को ताम्बूलम देते हैं।
+ASK ch-name [story-ask]
+  en: What was the name of the kind woman who had the dream?
+  te: కల వచ్చిన ఆ మంచి స్త్రీ పేరు ఏమిటి?
+  hi: जिस दयालु स्त्री ने सपना देखा, उसका नाम क्या था?
+  answer: Charumathi
+  accept-en: charumathi, charumati, charu
+  accept-te: చారుమతి, చారు, charumathi
+  accept-hi: चारुमती, चारुमति, चारु, charumati
+ASK ch-day [story-ask]
+  en: On which day of the week did they do the puja?
+  te: వాళ్ళు వారంలో ఏ రోజు పూజ చేశారు?
+  hi: उन्होंने हफ़्ते के किस दिन पूजा की?
+  answer: Friday
+  accept-en: friday, on friday, shukravaram
+  accept-te: శుక్రవారం, శుక్రవారము, shukravaram
+  accept-hi: शुक्रवार, शुक्रवार को, shukravar, friday
+ASK ch-why [story-why]
+  en: Charumathi did not keep the puja just for herself. She asked her neighbours to join. Why do you think she did that?
+  te: చారుమతి పూజను తను ఒక్కతే చేసుకోలేదు. పక్కింటి వాళ్ళని కూడా పిలిచింది. ఆమె అలా ఎందుకు చేసిందని నువ్వు అనుకుంటున్నావు?
+  hi: चारुमती ने पूजा सिर्फ़ अपने लिए नहीं रखी। उसने पड़ोसियों को भी बुलाया। तुम्हें क्या लगता है, उसने ऐसा क्यों किया?
+  ideas: she was kind; she wanted everyone to be happy; good things grow when we share them; praying together is more fun; neighbours are like family; she wanted every home blessed, not just hers
+CHILD-ASKS ch-q-thread
+  q-en: Why do we tie the yellow thread?
+  q-te: పసుపు తోరం ఎందుకు కట్టుకుంటారు?
+  q-hi: पीला धागा क्यों बाँधते हैं?
+  a-en: The thoram is a sign of the prayer. When people see it on their wrist, they remember the puja and the goddess's blessing for the family.
+  a-te: తోరం పూజకి గుర్తు. చేతికి ఉన్న తోరం చూసినప్పుడల్లా పూజ, కుటుంబానికి అమ్మవారి దీవెన గుర్తొస్తాయి.
+  a-hi: पीला धागा पूजा की निशानी है। कलाई पर इसे देखकर पूजा और परिवार के लिए लक्ष्मी माता का आशीर्वाद याद आता है।
+CHILD-ASKS ch-q-tamboolam
+  q-en: Why do we give tamboolam to neighbours?
+  q-te: పక్కింటి వాళ్ళకి తాంబూలం ఎందుకు ఇస్తారు?
+  q-hi: पड़ोसियों को ताम्बूलम क्यों देते हैं?
+  a-en: Just like Charumathi, we share our happiness. Giving tamboolam says, "May your home be blessed too!"
+  a-te: చారుమతి లాగానే మనం కూడా మన సంతోషాన్ని పంచుకుంటాం. తాంబూలం ఇవ్వడం అంటే "మీ ఇల్లు కూడా బాగుండాలి!" అని చెప్పడం.
+  a-hi: चारुमती की तरह, हम भी अपनी खुशी बाँटते हैं। ताम्बूलम देने का मतलब है, "आपका घर भी खुशियों से भरा रहे!"
+CHILD-ASKS ch-q-lakshmi
+  q-en: Who is Goddess Lakshmi?
+  q-te: లక్ష్మీదేవి ఎవరు?
+  q-hi: लक्ष्मी माता कौन हैं?
+  a-en: Goddess Lakshmi is the goddess of good fortune and plenty. Families who pray to her ask that their homes be full of food, health and happiness.
+  a-te: లక్ష్మీదేవి సిరిసంపదలు, శుభాలు ఇచ్చే దేవత. ఆమెను పూజించే కుటుంబాలు తమ ఇల్లు ఆహారం, ఆరోగ్యం, సంతోషంతో నిండి ఉండాలని కోరుకుంటాయి.
+  a-hi: लक्ष्मी माता सुख और समृद्धि की देवी हैं। उनकी पूजा करने वाले परिवार माँगते हैं कि उनका घर खाने, सेहत और खुशियों से भरा रहे।
+CONTEXT:
+Charumathi lives in the town of Kundinapuram. She is kind and hard-working, takes loving care of her family, feeds hungry people and helps her neighbours. One night Goddess Lakshmi appears in her dream, glowing gently, praises her kindness and tells her to pray to her with love on the Friday before the Shravana full moon, so that her family will be blessed. In the morning Charumathi tells her family and neighbours, and they all decide to do the puja together. On that Friday they decorate a kalasham, draw rangoli, tie the yellow thread on their wrists and pray with flowers and sweets. Every home is blessed with food, health and happiness, and since then families do Varalakshmi Vratam every year and share tamboolam with neighbours. The value is kindness, hard work and sharing blessings. Words to use: kind, dream, goddess, Friday, kalasham, thread, neighbours, blessed. Topics to avoid: gold, riches or jewels as the reward; anyone who did not pray being punished; making the goddess seem scary. Keep the goddess gentle and smiling.
+changed: in the traditional katha Shiva tells the story to Parvati, Charumathi is praised as a devoted wife and daughter-in-law, and after the puja the women are covered in gold ornaments and their homes fill with riches; here the frame is left out, Charumathi is simply kind and hard-working, and the blessing is food, health and happiness.
+
+== REVIEW: Varalakshmi Vratam ==
+ASK r-name [name-it]
+  image: thoram
+  en: What is this yellow thread called?
+  te: ఈ పసుపు దారాన్ని ఏమంటారు?
+  hi: इस पीले धागे को क्या कहते हैं?
+  answer: thoram
+ASK r-which [which-one]
+  en: Which one is the tamboolam we give to neighbours? Show me!
+  te: పక్కింటి వాళ్ళకి ఇచ్చే తాంబూలం ఏది? చూపించు!
+  hi: पड़ोसियों को दिया जाने वाला ताम्बूलम कौन-सा है? दिखाओ!
+  answer: tamboolam
+  options: marigold, pulihora, tamboolam
+ASK r-tos [true-or-silly]
+  en: On Varalakshmi Vratam, the kalasham is dressed up as a tiger. True, or silly?
+  te: వరలక్ష్మీ వ్రతం రోజు కలశాన్ని పులిలా అలంకరిస్తారు. నిజమా, లేక సిల్లీనా?
+  hi: वरलक्ष्मी व्रत के दिन कलश को बाघ की तरह सजाते हैं। सच है या सिल्ली बात?
+  answer: silly
+ASK r-talk [talk-time]
+  en: What do you like most about Varalakshmi Vratam? Tell me!
+  te: వరలక్ష్మీ వ్రతంలో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు!
+  hi: वरलक्ष्मी व्रत की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ!
+  ideas: the decorated kalasham, rangoli, flowers, the yellow thread, payasam, pulihora, giving tamboolam, visiting neighbours; any answer is a good answer

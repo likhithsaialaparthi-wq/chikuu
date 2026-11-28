@@ -1,0 +1,280 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-janmashtami
+TITLE-EN: Krishna Janmashtami, little Krishna's birthday
+TITLE-TE: కృష్ణాష్టమి, చిన్ని కృష్ణుడి పుట్టినరోజు
+TITLE-HI: जन्माष्टमी, नन्हे कान्हा का जन्मदिन
+AGES: 3-8
+AREA: festivals
+MONTHS: aug sep
+DAY: fri
+TRADITION: hindu
+REGION: all
+GOAL: The child can name Janmashtami things (little footprints, the cradle with baby Krishna, butter, curd, atukulu, laddus, uttiyadi), tell the gentle story of the night Krishna was carried across the Yamuna to Gokul, and say how families celebrate.
+ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Janmashtami (Krishnashtami, Gokulashtami) is the eighth day (Ashtami) after the full moon, in the month Shravana by the Telugu calendar (Bhadrapada by the North Indian calendar), so the date moves every year, in August or September. Some families celebrate on two days. Check the calendar and never say a date.
+  - Krishna is said to be born at midnight. Little children need not stay awake; families often do a short puja earlier for them.
+  - Uttiyadi / dahi handi: only grown-ups and big teens make the human tower, with care and safety. Little children watch from a safe place and cheer. Never suggest a child climb on others or on furniture to reach a pot.
+  - The little footprints are drawn by a grown-up with rice-flour paste (sometimes with a little red). A child may help add a toe with one finger.
+  - Dressing up as Krishna or Radha is for fun and is open to every child; never push a child to dress up.
+  - Fasting is for grown-ups only. Children eat their meals as usual. Never suggest a child should fast.
+  - The story stops when baby Krishna is safe in Gokul. The king (Kamsa) is only "a king who wanted to harm the baby"; nothing harmful is shown. The butter-pot and other childhood stories are in stories-krishna. If a child asks about the king, say "The king wanted to harm the baby, but Krishna was kept safe and loved, and grew up kind and wise."
+  - Talk about "families who celebrate Janmashtami", never as better than another festival.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Janmashtami is coming ==
+SAY intro
+  en: A very special birthday is coming! Janmashtami is little Krishna's birthday. Let's learn about it!
+  te: ఒక చాలా ప్రత్యేకమైన పుట్టినరోజు వస్తోంది! కృష్ణాష్టమి చిన్ని కృష్ణుడి పుట్టినరోజు. దాని గురించి తెలుసుకుందాం!
+  hi: एक बहुत खास जन्मदिन आ रहा है! जन्माष्टमी नन्हे कान्हा का जन्मदिन है। चलो, इसके बारे में जानें!
+KIND cheer
+  en: Super! You said it beautifully!
+  te: సూపర్! చాలా అందంగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत सुंदर बताया!
+KIND retry
+  en: Nice try! Let's look at the picture once more together.
+  te: మంచి ప్రయత్నం! కలిసి ఇంకోసారి బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर एक बार और देखें।
+
+== LESSON 01: What is Janmashtami? ==
+SAY l1-what
+  en: Janmashtami is Krishna's birthday. In Telugu homes it is called Krishnashtami or Gokulashtami.
+  te: జన్మాష్టమి అంటే కృష్ణుడి పుట్టినరోజు. తెలుగు ఇళ్ళలో దీన్ని కృష్ణాష్టమి, గోకులాష్టమి అంటారు.
+  hi: जन्माष्टमी कान्हा का जन्मदिन है। तेलुगु घरों में इसे कृष्णाष्टमी या गोकुलाष्टमी कहते हैं।
+SAY l1-when
+  en: It comes in the rainy season, in August or September, on the eighth day after the full moon. Ashtami means the eighth day.
+  te: ఇది వానాకాలంలో, ఆగస్టు లేదా సెప్టెంబరులో, పౌర్ణమి తర్వాత ఎనిమిదో రోజు వస్తుంది. అష్టమి అంటే ఎనిమిదో రోజు.
+  hi: यह बारिश के मौसम में, अगस्त या सितंबर में, पूर्णिमा के बाद आठवें दिन आती है। अष्टमी का मतलब है आठवाँ दिन।
+SAY l1-midnight
+  en: Krishna was born in the middle of the night. So families sing and wait, and at midnight they happily welcome baby Krishna.
+  te: కృష్ణుడు అర్ధరాత్రి పుట్టాడు. అందుకే కుటుంబాలు పాటలు పాడుతూ ఎదురుచూసి, అర్ధరాత్రి చిన్ని కృష్ణుడికి సంతోషంగా స్వాగతం చెబుతాయి.
+  hi: कान्हा का जन्म आधी रात को हुआ था। इसलिए परिवार भजन गाते हुए इंतज़ार करते हैं और आधी रात को खुशी से नन्हे कान्हा का स्वागत करते हैं।
+SAY l1-who
+  en: Families who pray to Krishna celebrate it all over India, at home and in temples.
+  te: కృష్ణుడిని పూజించే కుటుంబాలు దేశమంతా ఇళ్ళలో, గుళ్ళలో ఈ పండుగ చేసుకుంటాయి.
+  hi: कान्हा को पूजने वाले परिवार पूरे भारत में, घरों और मंदिरों में यह त्योहार मनाते हैं।
+ITEM krishna-footprints
+  image: krishna-footprints
+  en: These are little footprints, drawn from the door to the puja room. It is as if baby Krishna walked into our home!
+  te: ఇవి చిన్ని పాదాలు. గుమ్మం నుండి పూజ గది వరకు వేస్తారు. చిన్ని కృష్ణుడు మన ఇంట్లోకి నడిచి వచ్చినట్టు!
+  hi: ये नन्हे पैरों के निशान हैं, जो दरवाज़े से पूजा घर तक बनाए जाते हैं। जैसे नन्हे कान्हा चलकर हमारे घर आए हों!
+  accept-en: footprints, feet, foot, little feet, krishna feet, padalu
+  accept-te: పాదాలు, అడుగులు, చిన్ని పాదాలు, కృష్ణుడి పాదాలు, padalu
+  accept-hi: पैर, पैरों के निशान, नन्हे पैर, कान्हा के पैर, पदचिह्न, pair
+ITEM krishna-cradle
+  image: krishna-cradle
+  en: This is a cradle with baby Krishna in it, decorated with flowers. We rock it gently and sing.
+  te: ఇది పూలతో అలంకరించిన ఉయ్యాలలో చిన్ని కృష్ణుడు. మెల్లగా ఊపుతూ పాటలు పాడతాం.
+  hi: यह फूलों से सजे पालने में नन्हे कान्हा हैं। हम धीरे-धीरे पालना झुलाते हैं और गाते हैं।
+  accept-en: cradle, baby krishna, krishna, swing, palna, uyyala, kanha
+  accept-te: ఉయ్యాల, ఊయల, చిన్ని కృష్ణుడు, కృష్ణుడు, బాల కృష్ణుడు, uyyala, krishnudu
+  accept-hi: पालना, झूला, कान्हा, नन्हे कान्हा, कृष्ण, palna, kanha
+ITEM krishna-radha-costume
+  image: krishna-radha-costume
+  en: Children dress up as little Krishna and Radha, with a peacock feather, a flute and bright clothes.
+  te: పిల్లలు చిన్ని కృష్ణుడు, రాధలా వేషం వేసుకుంటారు, నెమలి పింఛం, పిల్లనగ్రోవి, రంగుల బట్టలతో.
+  hi: बच्चे नन्हे कान्हा और राधा बनते हैं, मोरपंख, बाँसुरी और रंग-बिरंगे कपड़ों के साथ।
+  accept-en: krishna, radha, krishna and radha, radha krishna, costume, dress up, fancy dress, kanha
+  accept-te: కృష్ణుడు, రాధ, రాధాకృష్ణులు, వేషం, చిన్ని కృష్ణుడు, krishna, radha
+  accept-hi: कान्हा, कृष्ण, राधा, राधा कृष्ण, राधा-कृष्ण, krishna, radha, kanha
+ITEM atukulu
+  image: atukulu
+  en: These are atukulu, flattened rice, also called poha. Families offer them to Krishna with jaggery and milk.
+  te: ఇవి అటుకులు. బెల్లం, పాలతో కలిపి కృష్ణుడికి నైవేద్యం పెడతారు.
+  hi: यह पोहा है, चपटे चावल। परिवार इसे गुड़ और दूध के साथ कान्हा को भोग लगाते हैं।
+  accept-en: atukulu, poha, flattened rice, aval, rice flakes, beaten rice
+  accept-te: అటుకులు, atukulu, poha
+  accept-hi: पोहा, चिवड़ा, चपटे चावल, poha, atukulu
+ITEM white-butter
+  image: white-butter
+  en: This is fresh white butter. Little Krishna loved butter very much!
+  te: ఇది తాజా వెన్న. చిన్ని కృష్ణుడికి వెన్న అంటే చాలా ఇష్టం!
+  hi: यह ताज़ा माखन है। नन्हे कान्हा को माखन बहुत पसंद था!
+  accept-en: butter, makhan, venna, white butter, makkhan, fresh butter
+  accept-te: వెన్న, venna, butter
+  accept-hi: माखन, मक्खन, makhan, butter
+ITEM curd
+  image: curd
+  en: This is curd. Krishna's village, Gokul, was full of cows, milk and curd.
+  te: ఇది పెరుగు. కృష్ణుడి ఊరు గోకులంలో ఆవులు, పాలు, పెరుగు ఎక్కువగా ఉండేవి.
+  hi: यह दही है। कान्हा के गाँव गोकुल में गायें, दूध और दही खूब होते थे।
+  accept-en: curd, dahi, perugu, yogurt, yoghurt
+  accept-te: పెరుగు, perugu, curd
+  accept-hi: दही, dahi, curd
+ITEM laddu
+  image: laddu
+  en: These are laddus, round sweets. We share them on Krishna's birthday.
+  te: ఇవి లడ్డూలు, గుండ్రటి మిఠాయిలు. కృష్ణుడి పుట్టినరోజున అందరికీ పంచుతాం.
+  hi: ये लड्डू हैं, गोल-गोल मिठाई। कान्हा के जन्मदिन पर सबके साथ बाँटते हैं।
+  accept-en: laddu, laddus, ladoo, laddoo, sweet, sweets
+  accept-te: లడ్డు, లడ్డూ, లడ్డూలు, మిఠాయి, laddu
+  accept-hi: लड्डू, मिठाई, laddu, ladoo
+ITEM uttiyadi
+  image: uttiyadi
+  en: This is uttiyadi, also called dahi handi. Grown-ups carefully make a tall human tower to break a high pot. Children watch and cheer from a safe place!
+  te: ఇది ఉట్టి కొట్టడం. పెద్దవాళ్ళు జాగ్రత్తగా ఒకరి భుజాల మీద ఒకరు ఎక్కి, ఎత్తులో ఉన్న ఉట్టిని కొడతారు. పిల్లలు దూరం నుండి చూసి చప్పట్లు కొడతారు!
+  hi: यह दही हांडी है। बड़े लोग सावधानी से एक-दूसरे के कंधों पर चढ़कर ऊँची मटकी फोड़ते हैं। बच्चे सुरक्षित जगह से देखते हैं और ताली बजाते हैं!
+  accept-en: uttiyadi, dahi handi, utti, pot, handi, human tower, matki
+  accept-te: ఉట్టి కొట్టడం, ఉట్టి, ఉట్టికొట్టడం, utti, uttiyadi
+  accept-hi: दही हांडी, हांडी, मटकी, मटकी फोड़, dahi handi, handi
+ASK l1-name [name-it]
+  image: white-butter
+  en: What is this? Little Krishna loved it very much!
+  te: ఇది ఏమిటి? చిన్ని కృష్ణుడికి ఇది చాలా ఇష్టం!
+  hi: यह क्या है? नन्हे कान्हा को यह बहुत पसंद था!
+  answer: white-butter
+ASK l1-which [which-one]
+  en: Which one shows the little footprints? Show me!
+  te: చిన్ని పాదాలు ఏ బొమ్మలో ఉన్నాయి? చూపించు!
+  hi: नन्हे पैरों के निशान कौन-सी तस्वीर में हैं? दिखाओ!
+  answer: krishna-footprints
+  options: laddu, krishna-footprints, curd
+ASK l1-tos [true-or-silly]
+  en: Krishna was born in the middle of the night. True, or silly?
+  te: కృష్ణుడు అర్ధరాత్రి పుట్టాడు. నిజమా, లేక సిల్లీనా?
+  hi: कान्हा का जन्म आधी रात को हुआ था। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What we do at home ==
+SAY l2-footprints
+  en: In the morning, the house is cleaned. A grown-up draws little footprints with rice flour from the door to the puja room.
+  te: పొద్దున్నే ఇల్లు శుభ్రం చేస్తారు. పెద్దవాళ్ళు బియ్యప్పిండితో గుమ్మం నుండి పూజ గది వరకు చిన్ని పాదాలు వేస్తారు.
+  hi: सुबह घर साफ़ किया जाता है। बड़े लोग चावल के आटे से दरवाज़े से पूजा घर तक नन्हे पैरों के निशान बनाते हैं।
+SAY l2-dress
+  en: Children dress up as Krishna and Radha. Krishna has a peacock feather and a flute; Radha has a pretty skirt and flowers in her hair.
+  te: పిల్లలకి కృష్ణుడు, రాధ వేషాలు వేస్తారు. కృష్ణుడికి నెమలి పింఛం, పిల్లనగ్రోవి; రాధకి అందమైన లంగా, జడలో పూలు.
+  hi: बच्चे कान्हा और राधा बनते हैं। कान्हा के पास मोरपंख और बाँसुरी; राधा का सुंदर लहंगा और बालों में फूल।
+SAY l2-food
+  en: Families offer butter, curd, milk, atukulu and laddus to Krishna, and then share them with everyone.
+  te: కృష్ణుడికి వెన్న, పెరుగు, పాలు, అటుకులు, లడ్డూలు నైవేద్యం పెట్టి, తర్వాత అందరికీ పంచుతారు.
+  hi: परिवार कान्हा को माखन, दही, दूध, पोहा और लड्डू का भोग लगाते हैं, फिर सबके साथ बाँटते हैं।
+SAY l2-night
+  en: In the evening, people sing bhajans about Krishna. At midnight, baby Krishna is placed in the cradle and everyone sings. Some grown-ups fast; children eat their meals as usual.
+  te: సాయంత్రం కృష్ణుడి భజనలు పాడతారు. అర్ధరాత్రి చిన్ని కృష్ణుడిని ఉయ్యాలలో పెట్టి అందరూ పాడతారు. కొందరు పెద్దవాళ్ళు ఉపవాసం ఉంటారు; పిల్లలు మామూలుగానే భోజనం చేస్తారు.
+  hi: शाम को लोग कान्हा के भजन गाते हैं। आधी रात को नन्हे कान्हा को पालने में रखकर सब गाते हैं। कुछ बड़े लोग व्रत रखते हैं; बच्चे हमेशा की तरह खाना खाते हैं।
+SAY l2-utti
+  en: On Janmashtami or the next day, grown-ups and big teens carefully make a human tower to break a high pot. This is uttiyadi, or dahi handi. Little children watch from a safe place and cheer.
+  te: కృష్ణాష్టమి రోజు లేదా మర్నాడు పెద్దవాళ్ళు జాగ్రత్తగా ఒకరి మీద ఒకరు నిలబడి ఎత్తులో ఉన్న ఉట్టిని కొడతారు. దీన్నే ఉట్టి కొట్టడం అంటారు. చిన్న పిల్లలు దూరం నుండి చూసి చప్పట్లు కొడతారు.
+  hi: जन्माष्टमी के दिन या अगले दिन बड़े लोग सावधानी से एक-दूसरे पर चढ़कर ऊँची मटकी फोड़ते हैं। इसे दही हांडी कहते हैं। छोटे बच्चे सुरक्षित जगह से देखते हैं और ताली बजाते हैं।
+ASK l2-talk [talk-time]
+  en: On Krishna's birthday, who would you like to dress up as? Tell me!
+  te: కృష్ణుడి పుట్టినరోజున నువ్వు ఎవరిలా వేషం వేసుకోవాలనుకుంటున్నావు? చెప్పు!
+  hi: कान्हा के जन्मदिन पर तुम्हें क्या बनना अच्छा लगेगा? बताओ!
+  ideas: Krishna, Radha, Yashoda, a cowherd friend, a cow, a peacock; any answer is a good answer; ask what they would wear or carry
+ASK l2-tos [true-or-silly]
+  en: Little children climb up high to break the pot. True, or silly?
+  te: చిన్న పిల్లలు ఉట్టి కొట్టడానికి ఎత్తుకు ఎక్కుతారు. నిజమా, లేక సిల్లీనా?
+  hi: छोटे बच्चे मटकी फोड़ने के लिए ऊपर चढ़ते हैं। सच है या सिल्ली बात?
+  answer: silly
+
+== STORY: fest-janmashtami-birth ==
+TITLE-EN: Baby Krishna crosses the river
+TITLE-TE: చిన్ని కృష్ణుడు యమునను దాటిన రాత్రి
+TITLE-HI: नन्हे कान्हा और यमुना की रात
+AGES: 3-8
+VALUE: a parent's love and courage; kindness keeps the little ones safe
+SOURCE: Bhagavata Purana, Book 10 (the birth of Krishna), retold gently
+PAGE 01
+  image: fest-janmashtami-birth-p01
+  en: Long ago, in the city of Mathura, lived a kind man called Vasudeva and his wife Devaki. The king there wanted to harm their baby, so he kept them shut in a prison.
+  te: చాలా కాలం క్రితం, మథుర నగరంలో వసుదేవుడు, దేవకి అనే మంచి దంపతులు ఉండేవాళ్ళు. అక్కడి రాజు వాళ్ళ బాబుకి హాని చేయాలనుకున్నాడు, అందుకే వాళ్ళని చెరసాలలో ఉంచాడు.
+  hi: बहुत पहले, मथुरा नगरी में वसुदेव और उनकी पत्नी देवकी रहते थे। वहाँ का राजा उनके बच्चे को नुकसान पहुँचाना चाहता था, इसलिए उसने उन्हें कारागार में बंद रखा।
+PAGE 02
+  image: fest-janmashtami-birth-p02
+  en: One dark, rainy night, exactly at midnight, a baby boy was born, with shining eyes and a sweet smile. He was Krishna. The prison filled with a soft, gentle light.
+  te: ఒక చీకటి, వాన పడే రాత్రి, సరిగ్గా అర్ధరాత్రి, మెరిసే కళ్ళు, తియ్యటి నవ్వుతో ఒక బాబు పుట్టాడు. ఆ బాబే కృష్ణుడు. చెరసాలంతా మెత్తని వెలుగుతో నిండిపోయింది.
+  hi: एक अँधेरी, बरसाती रात, ठीक आधी रात को, चमकती आँखों और प्यारी मुस्कान वाला एक बेटा पैदा हुआ। वही थे कृष्ण, हमारे कान्हा। कारागार में एक कोमल रोशनी फैल गई।
+PAGE 03
+  image: fest-janmashtami-birth-p03
+  en: Vasudeva wanted to keep the baby safe. Suddenly the chains opened, the big doors swung open by themselves, and the guards fell fast asleep.
+  te: వసుదేవుడు బాబుని క్షేమంగా ఉంచాలనుకున్నాడు. ఒక్కసారిగా సంకెళ్ళు విడిపోయాయి, పెద్ద తలుపులు వాటంతట అవే తెరుచుకున్నాయి, కాపలావాళ్ళు గాఢంగా నిద్రపోయారు.
+  hi: वसुदेव बच्चे को सुरक्षित रखना चाहते थे। अचानक ज़ंजीरें खुल गईं, बड़े दरवाज़े अपने-आप खुल गए, और पहरेदार गहरी नींद सो गए।
+PAGE 04
+  image: fest-janmashtami-birth-p04
+  en: Vasudeva laid baby Krishna in a basket, lifted it onto his head and walked out into the rain, towards the river Yamuna.
+  te: వసుదేవుడు చిన్ని కృష్ణుడిని ఒక బుట్టలో పడుకోబెట్టి, బుట్టను తల మీద పెట్టుకుని, వానలో యమునా నది వైపు నడిచాడు.
+  hi: वसुदेव ने नन्हे कान्हा को एक टोकरी में लिटाया, टोकरी सिर पर रखी और बारिश में यमुना नदी की ओर चल पड़े।
+PAGE 05
+  image: fest-janmashtami-birth-p05
+  en: The river was big and full of waves. But when Vasudeva stepped in, the water grew calm and made a path for him.
+  te: యమునా నది పెద్దగా, అలలతో నిండి ఉంది. కానీ వసుదేవుడు నదిలో అడుగు పెట్టగానే నీళ్ళు శాంతించి, ఆయనకి దారి ఇచ్చాయి.
+  hi: यमुना बड़ी थी और लहरों से भरी थी। पर जैसे ही वसुदेव ने पानी में कदम रखा, नदी शांत हो गई और उन्हें रास्ता दे दिया।
+PAGE 06
+  image: fest-janmashtami-birth-p06
+  en: Behind them, the kind, big snake Sheshanag rose up and spread his hoods like an umbrella, so not one drop of rain fell on the baby.
+  te: వెనకాల ఆదిశేషుడు అనే మంచి పెద్ద పాము లేచి, తన పడగలను గొడుగులా విప్పాడు. బాబు మీద ఒక్క వాన చుక్క కూడా పడలేదు.
+  hi: पीछे से दयालु बड़े नाग शेषनाग उठे और अपने फन छाते की तरह फैला दिए, ताकि नन्हे कान्हा पर बारिश की एक बूँद भी न गिरे।
+PAGE 07
+  image: fest-janmashtami-birth-p07
+  en: Vasudeva reached Gokul, the home of kind Nanda and Yashoda. Yashoda held baby Krishna close and loved him dearly. Krishna was safe! So on Janmashtami, we wait for midnight and welcome baby Krishna with songs.
+  te: వసుదేవుడు గోకులంలో మంచి మనసున్న నందుడు, యశోదల ఇంటికి చేరాడు. యశోదమ్మ చిన్ని కృష్ణుడిని గుండెలకు హత్తుకుని ఎంతో ప్రేమగా చూసుకుంది. కృష్ణుడు క్షేమంగా ఉన్నాడు! అందుకే కృష్ణాష్టమికి అర్ధరాత్రి వరకు ఎదురుచూసి, పాటలతో చిన్ని కృష్ణుడికి స్వాగతం చెబుతాం.
+  hi: वसुदेव गोकुल पहुँचे, दयालु नंद बाबा और यशोदा माँ के घर। यशोदा माँ ने नन्हे कान्हा को गले से लगाया और खूब प्यार किया। कान्हा सुरक्षित थे! इसीलिए जन्माष्टमी पर हम आधी रात तक इंतज़ार करते हैं और भजनों से नन्हे कान्हा का स्वागत करते हैं।
+ASK kb-river [story-ask]
+  en: Which river did Vasudeva cross with baby Krishna?
+  te: వసుదేవుడు చిన్ని కృష్ణుడితో ఏ నదిని దాటాడు?
+  hi: वसुदेव नन्हे कान्हा को लेकर कौन-सी नदी पार करके गए?
+  answer: Yamuna
+  accept-en: yamuna, yamuna river, river yamuna, jamuna
+  accept-te: యమున, యమునా నది, యమునా, yamuna
+  accept-hi: यमुना, यमुना नदी, जमुना, yamuna
+ASK kb-village [story-ask]
+  en: Where did Vasudeva take baby Krishna?
+  te: వసుదేవుడు చిన్ని కృష్ణుడిని ఎక్కడికి తీసుకెళ్ళాడు?
+  hi: वसुदेव नन्हे कान्हा को कहाँ ले गए?
+  answer: Gokul
+  accept-en: gokul, gokulam, to gokul, yashoda, nanda, to yashoda, yashoda's house
+  accept-te: గోకులం, గోకులానికి, యశోద ఇంటికి, యశోద, నందుడు, gokulam
+  accept-hi: गोकुल, गोकुल में, यशोदा, यशोदा माँ, नंद बाबा, gokul
+ASK kb-why [story-why]
+  en: The river made a path, and Sheshanag kept the rain off the baby. Why do you think they helped baby Krishna?
+  te: నది దారి ఇచ్చింది, ఆదిశేషుడు బాబు మీద వాన పడకుండా కాపాడాడు. వాళ్ళు చిన్ని కృష్ణుడికి ఎందుకు సాయం చేశారని నువ్వు అనుకుంటున్నావు?
+  hi: नदी ने रास्ता दिया और शेषनाग ने बच्चे को बारिश से बचाया। तुम्हें क्या लगता है, उन्होंने नन्हे कान्हा की मदद क्यों की?
+  ideas: everyone wanted to keep the little baby safe; they loved Krishna; Vasudeva was brave and kind; good helps good; babies need care; it was a special baby; we can help little ones too
+CHILD-ASKS kb-q-mothers
+  q-en: Did Krishna have two mothers?
+  q-te: కృష్ణుడికి ఇద్దరు అమ్మలా?
+  q-hi: क्या कान्हा की दो माँ थीं?
+  a-en: Yes! Devaki gave birth to him, and Yashoda looked after him in Gokul. Both mothers loved him very, very much.
+  a-te: అవును! దేవకి కృష్ణుడికి జన్మనిచ్చింది, యశోద గోకులంలో పెంచింది. ఇద్దరు అమ్మలూ ఆయన్ని ఎంతో ఎంతో ప్రేమించారు.
+  a-hi: हाँ! देवकी माँ ने उन्हें जन्म दिया, और यशोदा माँ ने गोकुल में उन्हें पाला। दोनों माँ उनसे बहुत-बहुत प्यार करती थीं।
+CHILD-ASKS kb-q-king
+  q-en: What happened to the king?
+  q-te: ఆ రాజు ఏమయ్యాడు?
+  q-hi: उस राजा का क्या हुआ?
+  a-en: The king could not find the baby, because Krishna was safe in Gokul with Yashoda. Krishna grew up kind, brave and wise. We will hear more of his stories another day.
+  a-te: రాజుకి బాబు దొరకలేదు, ఎందుకంటే కృష్ణుడు గోకులంలో యశోద దగ్గర క్షేమంగా ఉన్నాడు. కృష్ణుడు పెరిగి మంచివాడిగా, ధైర్యవంతుడిగా, తెలివైనవాడిగా అయ్యాడు. ఆయన కథలు ఇంకోరోజు వింటాం.
+  a-hi: राजा को बच्चा नहीं मिला, क्योंकि कान्हा गोकुल में यशोदा माँ के पास सुरक्षित थे। कान्हा बड़े होकर दयालु, बहादुर और समझदार बने। उनकी और कहानियाँ हम किसी और दिन सुनेंगे।
+CHILD-ASKS kb-q-midnight
+  q-en: Why do people wait till midnight on Janmashtami?
+  q-te: కృష్ణాష్టమికి అర్ధరాత్రి వరకు ఎందుకు ఎదురుచూస్తారు?
+  q-hi: जन्माष्टमी पर लोग आधी रात तक इंतज़ार क्यों करते हैं?
+  a-en: Because Krishna was born at midnight! Grown-ups sing and wait to welcome him at that very time. Little ones may sleep, and hear all about it in the morning.
+  a-te: ఎందుకంటే కృష్ణుడు అర్ధరాత్రి పుట్టాడు! ఆ సమయానికే స్వాగతం చెప్పాలని పెద్దవాళ్ళు పాటలు పాడుతూ ఎదురుచూస్తారు. చిన్న పిల్లలు పడుకోవచ్చు, పొద్దున్నే అన్నీ వినొచ్చు.
+  a-hi: क्योंकि कान्हा आधी रात को पैदा हुए थे! बड़े लोग ठीक उसी समय उनका स्वागत करने के लिए भजन गाते हुए इंतज़ार करते हैं। छोटे बच्चे सो जाते हैं और सुबह सब कुछ सुनते हैं।
+CONTEXT:
+In Mathura, Vasudeva and Devaki are kept in a prison by a king who wants to harm their baby. On a dark, rainy night, at midnight, Krishna is born and the prison fills with a gentle light. To keep the baby safe, Vasudeva finds the chains opened, the doors open by themselves and the guards asleep. He carries baby Krishna in a basket on his head through the rain to the river Yamuna. The river grows calm and makes a path, and the great snake Sheshanag spreads his hoods like an umbrella over the baby. Vasudeva reaches Gokul, where kind Nanda and Yashoda take Krishna in and love him. That is why families wait till midnight on Janmashtami and welcome baby Krishna with songs. The value is a parent's love and courage, and keeping little ones safe. Words to use: prison, midnight, basket, river, umbrella, safe, Gokul, Yashoda. Topics to avoid: Kamsa's name and anything he did to Devaki's other children; the baby girl taken back to Mathura and what happened to her; any fighting or harm; making the river seem dangerous. Stop when Krishna is safe in Gokul; the butter-pot and other childhood stories are in stories-krishna.
+changed: in the Bhagavata Purana Vasudeva leaves Krishna beside the sleeping Yashoda and carries her newborn daughter back to the prison, and Kamsa is named and later tries to harm her; here Yashoda simply takes Krishna in, the king is not named, and the story ends with Krishna safe in Gokul.
+
+== REVIEW: Janmashtami ==
+ASK r-name [name-it]
+  image: atukulu
+  en: What are these flattened rice flakes called?
+  te: ఈ అటుకుల్ని ఏమంటారు? బియ్యంతో చేసిన పలచటి రేకులు.
+  hi: इन चपटे चावलों को क्या कहते हैं?
+  answer: atukulu
+ASK r-which [which-one]
+  en: Which one is the cradle with baby Krishna? Show me!
+  te: చిన్ని కృష్ణుడు ఉన్న ఉయ్యాల ఏది? చూపించు!
+  hi: नन्हे कान्हा वाला पालना कौन-सा है? दिखाओ!
+  answer: krishna-cradle
+  options: uttiyadi, krishna-cradle, white-butter
+ASK r-tos [true-or-silly]
+  en: On Janmashtami, we draw little footprints from the door to the puja room. True, or silly?
+  te: కృష్ణాష్టమికి గుమ్మం నుండి పూజ గది వరకు చిన్ని పాదాలు వేస్తాం. నిజమా, లేక సిల్లీనా?
+  hi: जन्माष्टमी पर हम दरवाज़े से पूजा घर तक नन्हे पैरों के निशान बनाते हैं। सच है या सिल्ली बात?
+  answer: true
+ASK r-talk [talk-time]
+  en: What do you like most about Janmashtami? Tell me!
+  te: కృష్ణాష్టమిలో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు!
+  hi: जन्माष्टमी की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ!
+  ideas: the little footprints, dressing up as Krishna or Radha, the cradle, butter and laddus, watching uttiyadi, the bhajans, the story of the river; any answer is a good answer
