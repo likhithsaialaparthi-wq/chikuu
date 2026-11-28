@@ -1,0 +1,2 @@
+# Pack files are hashed in manifest.json: keep their bytes identical on every checkout.
+* -text
