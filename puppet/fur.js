@@ -1,7 +1,8 @@
 // Shell-textured fur for the Surya plush (three.js 0.160). No imports: THREE is passed in, so
 // tools3d/make_viewer.py can inline this file into the self-contained page (it strips the `export`s).
 //
-// addFur(root, THREE, { quality, strandsPerUnit, furScale, halo, root, tip, shade, droop, baked }) -> { setQuality('high'|'low'|'off'), update(timeSeconds) }
+// addFur(root, THREE, { quality, strandsPerUnit, furScale, halo, root, tip, shade, droop, curl, soft, baked })
+// curl: strands bend sideways towards the tip (in strand widths, 0 = straight); soft 0..1: how far the tips fade out. -> { setQuality('high'|'low'|'off'), update(timeSeconds) }
 //
 // Each furry mesh gets one InstancedMesh beside it (same parent, so it follows the rig): instance i is
 // shell i, pushed out along the normal by fur * h (h = shell height 0..1). Strands come from a tiling
@@ -214,6 +215,8 @@ uniform float furHalo;
 uniform float furVar;
 uniform float furRoot;
 uniform float furTip;
+uniform float furCurl;
+uniform float furSoft;
 float furA, furShade;
 `;
 // Coverage of this shell fragment, 0..1: strands lean into their tuft's centre as they rise (sampled where the
@@ -224,12 +227,14 @@ const FUR_FRAG_MAIN = /* glsl */`void main() {
     vec4 cl = texture2D(furClump, vFurUv);
     vec2 toC = (cl.rg - 0.502) * (2.0 / ${FUR_CLUMPS}.0);           // to the tuft centre, in tiles
     float lean = 0.5 * vFurH;
-    vec4 fs = texture2D(furTex, vFurUv - toC * lean / (1.0 - lean));
+    float ca = cl.b * 6.2832 + 3.0 * sin(dot(floor(vFurUv * 16.0), vec2(12.9898, 78.233)));   // each little lock bends its own way
+    vec2 curl = vec2(cos(ca), sin(ca)) * furCurl * vFurH * vFurH / ${FUR_TILE}.0;
+    vec4 fs = texture2D(furTex, vFurUv - toC * lean / (1.0 - lean) - curl);
     float tuft = 1.0 - 0.8 * dot(toC, toC) * ${FUR_CLUMPS * FUR_CLUMPS}.0;   // tufts: taller in the middle
     float strandH = fs.r * tuft;
     float taper = 1.0 - 0.7 * (vFurH / max(strandH, 0.001));        // a strand thins towards its tip
     furA = smoothstep(vFurH - 0.12, vFurH + 0.04, strandH) * (1.0 - smoothstep(taper - 0.4, taper + 0.2, fs.g))
-         * smoothstep(0.2, 0.4, vFurK) * mix(1.0, 0.6, vFurH * vFurH);
+         * smoothstep(0.2, 0.4, vFurK) * mix(1.0, 1.0 - furSoft, vFurH * vFurH);
     furA *= mix(1.0, smoothstep(0.35, 0.8, vFurEdge), furHalo);
     furShade = cl.b;
     if (furA < 0.03) discard;
@@ -253,7 +258,7 @@ function furCompile(shader) {
     .replace('#include <color_fragment>', FUR_FRAG_COLOUR)
     .replace('#include <opaque_fragment>', FUR_FRAG_OUT);
 }
-const furCacheKey = () => 'chikuu-fur-5';
+const furCacheKey = () => 'chikuu-fur-6';
 
 // Matrix from a node to `anchor`, with collapsed scales (the closed mouth is scaled to 0.001) read as 1,
 // so parts hidden at rest are measured fully open.
@@ -306,8 +311,8 @@ export function addFur(root, THREE, opts = {}) {
     const mat = o.material.clone();
     mat.color = o.material.color;                              // share the colour object: tints follow the part
     Object.assign(mat, { side: THREE.FrontSide, transparent: true, depthWrite: false, alphaTest: 0, alphaToCoverage: false });
-    mat.userData = { furUniforms: { furLen: { value: furLen }, furTime: time, furTex: tex, furClump: clump, furRoot: { value: po.root ?? 0.82 }, furTip: { value: po.tip ?? 0.06 }, furDroop: { value: po.droop ?? 0.35 }, furHalo: { value: po.halo ?? 0 }, furVar: { value: po.shade ?? 0.08 },
-      furDensity: { value: new THREE.Vector2(scale[0], scale[1]).multiplyScalar(strandsPerUnit / FUR_TILE) } } };
+    mat.userData = { furUniforms: { furLen: { value: furLen }, furTime: time, furTex: tex, furClump: clump, furRoot: { value: po.root ?? 0.82 }, furTip: { value: po.tip ?? 0.06 }, furDroop: { value: po.droop ?? 0.35 }, furHalo: { value: po.halo ?? 0 }, furVar: { value: po.shade ?? 0.08 }, furCurl: { value: po.curl ?? 0 }, furSoft: { value: po.soft ?? 0.4 },
+      furDensity: { value: new THREE.Vector2(scale[0], scale[1]).multiplyScalar((po.strandsPerUnit || strandsPerUnit) / FUR_TILE) } } };
     mat.onBeforeCompile = furCompile; mat.customProgramCacheKey = furCacheKey;
     const shell = new THREE.InstancedMesh(geo, mat, FUR_HIGH);
     for (let i = 0; i < FUR_HIGH; i++) shell.setMatrixAt(i, identity);

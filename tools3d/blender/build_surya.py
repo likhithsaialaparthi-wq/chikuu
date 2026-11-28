@@ -53,6 +53,8 @@ RIG = P.get("face_rig", {})
 CLOSED_DEG = float(RIG.get("closed_deg", 75))
 
 TILE = 0.12            # world units per repeat of the fur detail texture
+EYE_R = 0.0255          # visible eye radius measured on surya_1_front.png (dark core 22 px + brown rim, 919 px per unit)
+EYE_SINK = 0.002        # the bead sits this far below the fur's outer surface
 EYE_CAP_DEG = 18.0     # half-angle of the visible eye bead on its (large, sunk) eyeball sphere; see eye_and_lid()
 TEX_FUR = 512
 TEX_PLAID = 256
@@ -605,16 +607,16 @@ def make_materials(fur_albedo, fur_normal, plaid):
     M["plush"] = m
 
     m, nt, b = new_material("eye")
-    b.inputs["Base Color"].default_value = (*lin("eye"), 1.0)
-    b.inputs["Roughness"].default_value = 0.1
-    b.inputs["Specular IOR Level"].default_value = 0.6
+    vertex_colour_base(nt, b)             # painted in eye_and_lid(): dark core, brown rim, soft reflection
+    b.inputs["Roughness"].default_value = 0.32
+    b.inputs["Specular IOR Level"].default_value = 0.3
     M["eye"] = m
 
     m, nt, b = new_material("eye_shine")
     b.inputs["Base Color"].default_value = (1, 1, 1, 1)
     b.inputs["Roughness"].default_value = 0.3
     b.inputs["Emission Color"].default_value = (1, 1, 1, 1)
-    b.inputs["Emission Strength"].default_value = 1.0
+    b.inputs["Emission Strength"].default_value = 0.8
     M["shine"] = m
 
     m, nt, b = new_material("nose")
@@ -720,10 +722,11 @@ def eye_and_lid(side, eye, hull, fur, skin):
     radius), centred on the head's OUTER (skin + fur) surface at the params' (x, y), so the fur never buries it;
     the lidL/lidR pivot is that eyeball's centre. At rest the whole lid sits inside the head skin (`skin`, a Hull
     of the head mesh), so no brow shows above the open eye; the build stops if any resting lid vertex is outside."""
-    a = float(eye["radius"])
+    a = min(float(eye["radius"]), EYE_R)
     al = math.radians(EYE_CAP_DEG)
     x, y = eye["centre"][0], eye["centre"][1]
     s, n = hull.front_point(x, y)
+    s = s - n * EYE_SINK
     re = a / math.sin(al)
     e = s - n * re * math.cos(al)
     F = frame_from_axis(np.cross(n, [1.0, 0, 0]), n)   # columns: t1, t2, n
@@ -742,10 +745,19 @@ def eye_and_lid(side, eye, hull, fur, skin):
 
     ext = al + math.radians(9)
     # the bead's rim wall reaches below the skin (outer surface - fur), so no gap opens under the fur
-    bead = shell_patch(10, 10, cap(re, ext), cap(re - 0.008 - FUR_LEN["head"], ext), (2 * a, 2 * a))
+    bead = shell_patch(18, 18, cap(re, ext), cap(re - 0.008 - FUR_LEN["head"], ext), (2 * a, 2 * a))
 
     hdir = normalize(n + np.array([-0.13, 0.17, 0.0]))
-    shine = ellipsoid(e + hdir * (re + 0.0003), (0.0065, 0.0065, 0.0018), N=4, R=frame_from_axis(np.cross(hdir, [1.0, 0, 0]), hdir))
+    # painted like the picture: brown-black bead, a lighter brown rim, a soft grey reflection around the small highlight
+    bd = bead.v - e
+    bd /= np.linalg.norm(bd, axis=1, keepdims=True)
+    rho = np.arccos(np.clip(bd @ n, -1, 1)) / al
+    core, rim, glow = np.array(lin("eye")), np.array(lin((58, 36, 22))), np.array(lin((150, 152, 158)))
+    col = core + (rim - core) * smoothstep(0.8, 1.0, rho)[:, None]
+    hl = np.exp(-(np.arccos(np.clip(bd @ hdir, -1, 1)) / (0.42 * al)) ** 2) * 0.55
+    low = np.exp(-(np.arccos(np.clip(bd @ normalize(n + np.array([0.10, -0.16, 0.0])), -1, 1)) / (0.5 * al)) ** 2) * 0.10
+    bead.col = col + (glow - col) * (hl + low)[:, None]
+    shine = ellipsoid(e + hdir * (re + 0.0002), (0.0032, 0.0032, 0.001), N=4, R=frame_from_axis(np.cross(hdir, [1.0, 0, 0]), hdir))
 
     # lid shell: lune between two meridian planes through the x axis at the eye centre; thinner than before
     # (fur grows on top of it), still clear of the bead
@@ -789,12 +801,18 @@ def eye_and_lid(side, eye, hull, fur, skin):
     return e, bead, shine, lid_geo
 
 
-def scarf_tail(tl, host, thick=0.0075, nu=8, nv=12):
-    """Hanging scarf end: a cloth strip that starts tucked inside the ring's front, lies on the ring and then drapes
-    down in front of the chest/belly (never closer than a small gap to the host), with a fringed bottom edge."""
+# Scarf tail corners measured on surya_1_front.png (x, y): the cloth hangs from under the ring on the character's
+# right, leans a little towards the middle and ends in a slanted, frayed edge.
+TAIL_QUAD = dict(tl=(-0.105, 0.452), tr=(-0.0495, 0.452), bl=(-0.091, 0.362), br=(-0.043, 0.392))
+TAIL_FRINGE = 0.021
+
+
+def scarf_tail(tl, host, thick=0.006, nu=10, nv=14):
+    """Hanging scarf end: a cloth strip (TAIL_QUAD) that starts tucked inside the ring's front, lies on the ring and
+    drapes down in front of the chest (never closer than a small gap to the host), with a fringe of loose threads."""
     bvh = host.bvh()
-    top, bot = np.asarray(tl["from"], float), np.asarray(tl["to"], float)
-    width = float(tl["width"])
+    q = {k: np.asarray(p, float) for k, p in TAIL_QUAD.items()}
+    rng = np.random.default_rng(11)
 
     def host_z(x, y):
         hit = bvh.ray_cast(Vector((x, y, 1.0)), Vector((0.0, 0.0, -1.0)), 2.0)[0]
@@ -803,15 +821,15 @@ def scarf_tail(tl, host, thick=0.0075, nu=8, nv=12):
     us, vs = np.linspace(0, 1, nu + 1), np.linspace(0, 1, nv + 1)
     Z = np.zeros((nu + 1, nv + 1))
     XY = np.zeros((nu + 1, nv + 1, 2))
+    length = 0.5 * (np.linalg.norm(q["bl"] - q["tl"]) + np.linalg.norm(q["br"] - q["tr"]))
     for i, u in enumerate(us):
         prev = None
         for j, v in enumerate(vs):
-            c = top + (bot - top) * v
-            x = c[0] + (u - 0.5) * width * (1 + 0.15 * v)
-            y = c[1] - (0.006 * (i % 2) if j == nv else 0.0)          # fringe
-            z = host_z(x, y) + 0.003
+            x, y = (q["tl"] + (q["tr"] - q["tl"]) * u) * (1 - v) + (q["bl"] + (q["br"] - q["bl"]) * u) * v
+            x += 0.0015 * math.sin(7.0 * v + 2.0 * u)                    # cloth is never ruler-straight
+            z = host_z(x, y) + 0.003 + 0.0025 * math.sin(math.pi * u) * v   # a soft fold across the width
             if prev is not None:
-                z = max(z, prev - 0.35 * abs(bot[1] - top[1]) / nv)     # drape, don't hug
+                z = max(z, prev - 0.35 * length / nv)                  # drape, don't hug
             prev = z
             XY[i, j], Z[i, j] = (x, y), z
     Z[:, 0] -= 0.012                                                    # top edge tucked into the ring
@@ -823,7 +841,23 @@ def scarf_tail(tl, host, thick=0.0075, nu=8, nv=12):
             return np.stack([XY[i, j, 0], XY[i, j, 1], Z[i, j] + off], 1)
         return fn
 
-    return shell_patch(nu, nv, layer(thick), layer(0.0), (width, np.linalg.norm(bot - top)))
+    width = np.linalg.norm(q["tr"] - q["tl"])
+    parts = [shell_patch(nu, nv, layer(thick), layer(0.0), (width, length))]
+    down = normalize(0.5 * (q["bl"] - q["tl"] + q["br"] - q["tr"]))
+    n_thr = 15
+    for k in range(n_thr):                                               # frayed end: loose threads of uneven length
+        u = (k + 0.5) / n_thr
+        i = min(nu, int(round(u * nu)))
+        p0 = np.array([*(q["bl"] + (q["br"] - q["bl"]) * u), Z[i, nv] + 0.5 * thick])
+        p0[:2] -= down[:2] * 0.003
+        ln = TAIL_FRINGE * (0.55 + 0.6 * rng.random())
+        splay = np.array([rng.normal(0, 0.18), 0.0, rng.normal(0.05, 0.12)])
+        d = normalize(np.array([down[0], down[1], 0.0]) + splay)
+        mid = p0 + d * ln * 0.5 + np.array([rng.normal(0, 0.0012), 0, rng.normal(0, 0.0012)])
+        thread = tube(np.array([p0, mid, p0 + d * ln + (mid - p0 - d * ln * 0.5) * 2.0]), 0.0013, nring=5)
+        thread.uv = [(0.02 + 0.5 * (k % 2), 0.02 + 0.5 * ((k // 2) % 2)) for _ in thread.uv]   # a red or a light thread
+        parts.append(thread)
+    return merge(parts)
 
 
 # ---------------------------------------------------------------- build
@@ -962,9 +996,10 @@ def build():
     mouth_col, tongue_col = lin("mouth"), lin("tongue")
     if sm:
         pts = np.asarray(sm["points"], float)
+        pts[2, 1] = pts[1, 1] - 0.0015      # one gentle curve like the picture, not a W
         path = catmull_rom(pts, 28)
         path[:, 2] = [face_z(x, y) for x, y in path[:, :2]]
-        make_mesh("smile", paint(tube(path, 0.75 * sm.get("thickness", 0.0035), nring=8), mouth_col), M["mouth"], "head")
+        make_mesh("smile", paint(tube(path, 0.4 * sm.get("thickness", 0.0035), nring=8), mouth_col), M["mouth"], "head")
         mc = pts.mean(0)
         mouth_joint = np.array([mc[0], mc[1], face_z(mc[0], mc[1]) - 0.010])
     else:

@@ -5,5 +5,5 @@ trap pause_end EXIT
 cd "$(dirname "$0")/.." || exit 1
 BLENDER="${BLENDER:-C:/dev/blender/blender-4.5.17-windows-x64/blender.exe}"
 "$BLENDER" -b --factory-startup --python tools3d/blender/build_surya.py -- --poses &&
-"$BLENDER" -b --factory-startup --python tools3d/blender/bake_views.py -- art/surya/3d/model/surya_prim.glb art/surya/3d/model/surya_baked.glb --only armR --size 1024 &&   # trial: one arm; drop --only/--size for the whole toy
+"$BLENDER" -b --factory-startup --python tools3d/blender/bake_views.py -- art/surya/3d/model/surya_prim.glb art/surya/3d/model/surya_baked.glb &&
 python tools3d/make_viewer.py

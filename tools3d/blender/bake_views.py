@@ -48,6 +48,7 @@ VIEWS = [
     dict(name="three_quarter", file="surya_4_three_quarter.png", az=-40.0, scale=933.0, cx=515.0, row0=962.0,
          prio=0.3, fit=("az", "scale", "cx", "row0"), reject=[]),
 ]
+BANDS = [(0.1956, 0.3759), (0.2737, 0.3251)]   # elbow and wrist band centres (x, y) measured on the front picture
 FACING_POWER = 3.0
 DEPTH_TOL = 0.008          # model units a texel may sit behind the z-buffer and still count as seen
 DETAIL_BOX = (410, 300, 610, 460)   # clean fur on the back of the head in surya_3_back.png (x0, y0, x1, y1)
@@ -242,6 +243,18 @@ def prepare_view(v):
     # not fur: scarf reds and pinkish whites, nose, metal bands, eye highlights (green ~ blue); eyes (dark, no colour);
     # bands again (bright, nearly grey)
     notfur = ((g - b) < 14) | ((lum < 70) & ((r - b) < 40)) | ((lum > 150) & ((r - b) < 42))
+    # the scarf and its hanging tail (reds), with a wide margin: never painted onto the chest or belly
+    scarf = (r - g > 60) & (g - b < 22) & (r > 110)
+    notfur = notfur | morph(scarf & fg, 9, True)          # no speck removal: the fringe threads are thin
+    if v["name"] == "front":           # the silver arm bands, by position and colour: fur there comes from the neighbours
+        H, W = lum.shape
+        yy, xx = np.mgrid[0:H, 0:W]
+        band = np.zeros((H, W), bool)
+        for bx, by in BANDS:
+            for sx in (-1, 1):
+                d2 = (xx - (v["cx"] + sx * bx * v["scale"])) ** 2 + (yy - (v["row0"] - by * v["scale"])) ** 2
+                band |= (d2 < 40 ** 2) & ((r - b) < 0.5 * r)   # grey, bright or dark: fur keeps r - b above half of r
+        notfur = notfur | morph(morph(band, 1, False), 6, True)
     valid = morph(fg, 3, False) & ~morph(notfur & fg, 3, True)
     if v.get("flip"):
         rgb, fg, valid = rgb[:, ::-1].copy(), fg[:, ::-1].copy(), valid[:, ::-1].copy()
@@ -366,12 +379,14 @@ def main():
     for j, idx in enumerate(sample):
         kd.insert(P[idx], j)
     kd.balance()
-    low_s = low[sample]
+    low_s = low[sample]; N_s = N[sample]
     need = np.nonzero(wmax < 0.2)[0]
     base = np.zeros((len(need), 3))
     for j, idx in enumerate(need):
-        hits = kd.find_n(P[idx], 6)
+        hits = kd.find_n(P[idx], 12)
         ww = np.array([1.0 / (h[2] * h[2] + 1e-5) for h in hits])
+        # fur facing the same way only: the muzzle is not filled from the head skin underneath it
+        ww = ww * (np.clip(N_s[[h[1] for h in hits]] @ N[idx], 0, 1) ** 2 + 1e-3)
         base[j] = (low_s[[h[1] for h in hits]] * ww[:, None]).sum(0) / ww.sum()
     tile = detail_tile()
     k = 919.0 / texels_per_unit

@@ -137,10 +137,11 @@ new GLTFLoader().parse(bytes.buffer, '', (gltf) => {
   for (const n of ['body','head','earL','earR','armL','armR','legL','legR','tail','lidL','lidR','mouth']) rig[n] = gltf.scene.getObjectByName(n);
   let baked = false;   // unlit parts carry the picture's fur in their texture (bake_views.py); the rest is untouched
   gltf.scene.traverse((o) => { if (o.isMesh) { o.material.envMapIntensity = LIGHT.env; if (o.material.isMeshBasicMaterial) { baked = true; if (o.material.map) o.material.map.anisotropy = 8; } } });
-  // baked: fur all over, 1.4x longer, every shell the picture's colour (no dark roots, no tuft mottling), thinned
+  // baked: fur all over, 1.7x longer, finer and denser, tips curling and fading out (soft plush, not spikes), every shell the picture's colour (no dark roots, no tuft mottling), thinned
   // a little where it faces the camera so the picture's own strands show through
-  const halo = OPT.has('halo') ? Number(OPT.get('halo')) : 0.5;
-  fur = addFur(gltf.scene, THREE, { furScale: FUR_SCALE, strandsPerUnit: Number(OPT.get('spu')) || undefined, baked: { furScale: FUR_SCALE * 1.4, halo, root: 1, tip: 0, shade: 0 } }); showFur();
+  const halo = OPT.has('halo') ? Number(OPT.get('halo')) : 0.35;
+  fur = addFur(gltf.scene, THREE, { furScale: FUR_SCALE, strandsPerUnit: Number(OPT.get('spu')) || undefined, baked: { furScale: FUR_SCALE * (Number(OPT.get('bfs')) || 1.7), halo, root: 1, tip: 0, shade: 0, strandsPerUnit: Number(OPT.get('bspu')) || 560,
+    curl: OPT.has('curl') ? Number(OPT.get('curl')) : 3.0, soft: OPT.has('soft') ? Number(OPT.get('soft')) : 0.7, droop: 0.7 } }); showFur();
   status.textContent = 'Drag to turn';
   if (CMP) frameCompare();
   if (CMP && VIEW) { const a = Number(VIEW) * D, d = camera.position.z, cy = camera.position.y; camera.position.set(-Math.sin(a) * d, cy, Math.cos(a) * d); camera.lookAt(0, cy, 0); }
