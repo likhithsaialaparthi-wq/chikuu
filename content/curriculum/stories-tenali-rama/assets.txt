@@ -1,0 +1,236 @@
+# Assets for stories-tenali-rama. Format: ../README.txt
+# Look for all pages: Tenali Rama is a slim, smiling South Indian man in a white dhoti and angavastram, a red turban and a tilak; King Krishnadevaraya has a tall golden crown-turban and moustache; Vijayanagara stone temples and palaces; gentle storybook style, warm colours, nobody frightening.
+
+IMAGE tenali-thieves-and-the-well-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: Tenali Rama standing in his dry, brown garden beside a stone well under a hot sun, wiping his forehead and looking at wilted plants
+
+IMAGE tenali-thieves-and-the-well-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: night, Tenali's small house with a lamp in the window; Tenali peeping out and noticing two comic thieves crouching behind bushes, not scary
+
+IMAGE tenali-thieves-and-the-well-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Tenali and his wife at the well at night, dropping a wooden box into it with a splash, Tenali winking; the bushes with two thieves listening in the background
+
+IMAGE tenali-thieves-and-the-well-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: two tired thieves at the well at night pulling up buckets of water on a rope and pouring them onto garden channels, water spreading among plants
+
+IMAGE tenali-thieves-and-the-well-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: early morning, two exhausted thieves sitting by the well with an open wet box full of plain stones, surprised faces
+
+IMAGE tenali-thieves-and-the-well-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Tenali smiling at his doorway waving politely, two embarrassed thieves running away out of the gate, the garden wet and fresh
+
+IMAGE tenali-thieves-and-the-well-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Tenali laughing in a green garden full of flowers beside the well, his wife watering a pot, bright happy morning
+
+IMAGE tenali-three-dolls-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: King Krishnadevaraya's court hall; a travelling merchant with a turban placing three identical painted wooden dolls on a small table before the king on his throne
+
+IMAGE tenali-three-dolls-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: puzzled ministers holding and turning the three identical dolls, one scratching his head, the dolls exactly the same
+
+IMAGE tenali-three-dolls-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Tenali Rama bending close to a doll's head, a big round inset circle showing a tiny hole in the doll's ear
+
+IMAGE tenali-three-dolls-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Tenali sliding a thin straw into the first doll's ear, the straw coming straight out of the other ear, a dotted arrow showing the path
+
+IMAGE tenali-three-dolls-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the second doll with the straw going in at the ear and coming out of its mouth, a dotted arrow showing the path, Tenali pointing
+
+IMAGE tenali-three-dolls-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the third doll with the straw going in at the ear and stopping inside near a small glowing heart drawn on its chest, Tenali smiling and holding it up
+
+IMAGE tenali-three-dolls-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the merchant bowing with folded hands, the smiling king placing a fine shawl on Tenali's shoulders, courtiers clapping
+
+IMAGE tenali-list-of-fools-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a foreign horse merchant in a long coat bowing before the king in court, a thought cloud above the king full of beautiful horses
+
+IMAGE tenali-list-of-fools-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: left side: the happy king handing a big bag of gold coins to the merchant; right side: the king looking out of a palace window at an empty road, a calendar with many pages
+
+IMAGE tenali-list-of-fools-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Tenali sitting on a mat in the court with a little palm-leaf notebook, writing with a quiet smile
+
+IMAGE tenali-list-of-fools-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the king peeking at Tenali's notebook with raised eyebrows, the notebook showing a list with a small crown drawing at the top line
+
+IMAGE tenali-list-of-fools-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Tenali smiling and pretending to rub out the top line of the list, a small thought cloud of the merchant with horses, the king listening curiously
+
+IMAGE tenali-list-of-fools-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the king laughing heartily on his throne with Tenali and courtiers laughing too, warm happy court scene
+
+IMAGE tenali-unlucky-face-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a Vijayanagara street; a thin, kind-faced poor man (Ramayya) in a simple dhoti looking sad while people whisper and look away
+
+IMAGE tenali-unlucky-face-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: morning in the palace, the king stepping out of his room and seeing Ramayya, who folds his hands shyly
+
+IMAGE tenali-unlucky-face-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the busy king surrounded by scrolls and ministers, an untouched plate of food in the corner, the king's tummy rumbling and his face cross, pointing towards the gate
+
+IMAGE tenali-unlucky-face-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Ramayya with teary eyes talking to Tenali under a tree, Tenali leaning close and whispering in his ear with a kind smile
+
+IMAGE tenali-unlucky-face-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Ramayya bowing and speaking bravely before the king in court, the king listening, Tenali watching from the side
+
+IMAGE tenali-unlucky-face-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the king smiling gently and handing a bag of gold coins to a grateful Ramayya
+
+IMAGE tenali-unlucky-face-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the king laughing and pointing at Tenali; a happy Ramayya in the street greeted warmly by neighbours
+
+IMAGE tenali-dream-palace-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: the king waking in bed smiling, a big dream cloud above him with a shining many-coloured palace floating among clouds
+
+IMAGE tenali-dream-palace-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the king announcing in court with arms wide, ministers looking at each other with worried, puzzled faces, a faint drawing of the sky palace above
+
+IMAGE tenali-dream-palace-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: an old man with a long white beard and a walking stick entering the court, wiping his eyes, the king looking concerned
+
+IMAGE tenali-dream-palace-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the old man pointing at the king, a dream cloud above him showing the king carrying a pot of gold out of a small house, the courtiers gasping
+
+IMAGE tenali-dream-palace-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the king throwing up his hands, the old man smiling and pointing up to a faint floating sky palace above the court
+
+IMAGE tenali-dream-palace-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the old man pulling off a false white beard to show Tenali Rama's smiling face, the king laughing
+
+IMAGE tenali-rasgulla-root-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a grand palace feast on banana leaves, a foreign guest in a long robe and tall cap seated beside the king, a bowl of white rasgullas in syrup
+
+IMAGE tenali-rasgulla-root-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the guest holding a rasgulla and asking a question, a question mark above, the king and courtiers looking puzzled
+
+IMAGE tenali-rasgulla-root-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: cooks searching pots and shelves in the palace kitchen, ministers scratching their heads, the king turning to Tenali
+
+IMAGE tenali-rasgulla-root-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Tenali smiling confidently in court, holding an empty silver bowl and a folded cloth
+
+IMAGE tenali-rasgulla-root-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: evening light, Tenali lifting a cloth off the silver bowl to show juicy peeled sugarcane pieces, the guest leaning in surprised
+
+IMAGE tenali-rasgulla-root-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the guest laughing and tasting a piece of sugarcane, the king clapping; a small picture strip: sugarcane, then sugar, then a rasgulla, joined by arrows
