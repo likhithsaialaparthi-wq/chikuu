@@ -13,9 +13,9 @@ body > armL/armR/legL/legR/tail. --poses also renders pose checks (blink, open m
 Fur contract (the three.js viewer grows shell fur on top of these meshes):
   - Every exported mesh node carries extras.fur (three.js: mesh.userData.fur; the mesh's own extras say the same):
     the fur length in model units, 0 = no fur. FUR_LEN below is the single source:
-      head_skin, neck, lidL/lidR_shell 0.010 | body_skin 0.012 | earL/earR_skin 0.006 | armL/armR_skin, forearmL/R 0.013 | pawL/pawR 0.008
-      legL/legR_skin, footL/footR 0.008 | tail_skin 0.020 | tuft 0.014 | muzzle 0.004
-      0 for eyeL/eyeR (+ _shine), nose, smile, mouth_inner, tongue_mesh, arm bands, scarf, scarf_tail, ear inners.
+      head_skin, neck 0.014 | body_skin 0.016 | earL/earR_skin 0.008 | armL/armR_skin, forearmL/R 0.013 | pawL/pawR 0.008
+      legL/legR_skin 0.013 | footL/footR 0.012 | tail_skin 0.024 | tuft 0.018 | muzzle 0.008
+      0 for lidL/lidR_shell, eyeL/eyeR (+ _shine), nose, smile, mouth_inner, tongue_mesh, arm bands, scarf, scarf_tail, ear inners.
   - Each furry primitive is the fitted one shrunk inward by its fur length (radii and capsule radius minus fur,
     same centre), so mesh + fur matches the fitted silhouette. Eyes, nose, smile, mouth pivot, cheek blush, scarf
     tail and arm bands are placed on the OUTER surface (mesh offset by its fur), so the fur never buries them.
@@ -94,7 +94,13 @@ BODY_BELLY = 0.06      # front belly bulge
 EAR_WIDEN = 0.16       # ear half-width x (0.94 + EAR_WIDEN * sin(pi s)) along the ear
 EAR_FLAT = 0.9         # extra front/back flattening of the ear
 EAR_CURL = (0.018, 0.006)   # tip bends back / outward by these (model units) at the very tip
-LEG_TAPER = (1.05, 0.95)
+# Legs and feet, measured on the front picture (cols 410-492 / 398-500, rows 830-958) and the side picture
+# (leg z -0.059..+0.032, foot z -0.061..+0.088); outline sizes, mirrored for the -x side.
+LEG_X, LEG_Z, LEG_R = 0.0656, -0.0135, 0.0449   # leg axis (x, z) and outline radius: a straight vertical cylinder
+LEG_Y = (0.195, 0.056)                          # top (inside the body) and bottom (inside the foot) of the leg
+FOOT_C = (0.0675, 0.0335, 0.0135)               # foot centre
+FOOT_R = (0.0555, 0.0345, 0.0745)               # foot outline radii (superellipsoid, LIMB_SQUARE)
+TOE_CREASE = ((-0.31, 0.31), 0.0055, 0.008)     # crease x offsets (fraction of the foot's x radius), half-width, depth
 PAW_FLAT = 0.85
 LIMB_SQUARE = 2.4      # paws and feet
 LUMP_WAVE = 0.11       # wavelength of the stuffed-fabric lumpiness
@@ -1100,20 +1106,29 @@ def build():
         paw = lumps(merge([paw, thumb]), LUMP_AMP["limb"], seed + 2)
         make_mesh("paw" + side, paint(paw, FUR), M["plush"], "arm" + side, FUR_LEN["paw"])   # short pile: a soft round mitten
 
-    lf = FUR_LEN["leg"]
+    # legs and feet, measured on the front and side pictures (LEG_* / FOOT_* above): short thick cylinders that stand
+    # straight under the body, each on a big rounded foot with two toe creases (three toes)
+    lf, ff = FUR_LEN["leg"], FUR_LEN["foot"]
     for side in ("L", "R"):
         leg = PARTS.get("leg" + side)
         if not leg:
             continue
-        a, b, r = np.asarray(leg["a"], float), np.asarray(leg["b"], float), float(leg["r"])
-        make_node("leg" + side, leg.get("joint", a), "body")
-        lg = lumps(capsule(a, b, r - FUR_FILL * lf, 1.0, N=6, taper=LEG_TAPER), LUMP_AMP["limb"], 61 if side == "L" else 62)
-        make_mesh("leg" + side + "_skin", paint(lg, FUR), M["plush"], "leg" + side, FUR_LEN["foot"])
-        ft = PARTS.get("foot" + side)
-        if ft:
-            fg = ellipsoid(ft["centre"], shrunk(ft["radii"], FUR_LEN["foot"]), N=8, shape=lambda u: squarer(u, LIMB_SQUARE))
-            make_mesh("foot" + side, paint(lumps(fg, LUMP_AMP["limb"], 63 if side == "L" else 64), FUR), M["plush"],
-                      "leg" + side, lf)
+        sx = 1.0 if side == "L" else -1.0
+        make_node("leg" + side, leg.get("joint", leg["a"]), "body")
+        top, bot = (np.array([sx * LEG_X, y, LEG_Z]) for y in LEG_Y)
+        lg = lumps(stub(top, bot, LEG_R - FUR_FILL * lf, caps=(0.6, 0.6), N=8), LUMP_AMP["limb"], 61 if side == "L" else 62)
+        make_mesh("leg" + side + "_skin", paint(lg, FUR), M["plush"], "leg" + side, lf)
+        if PARTS.get("foot" + side):
+            fc = np.array([sx * FOOT_C[0], FOOT_C[1], FOOT_C[2]])
+            fr = shrunk(FOOT_R, ff)
+            fg = lumps(ellipsoid(fc, fr, N=16, shape=lambda u: squarer(u, LIMB_SQUARE)), LUMP_AMP["limb"],
+                       63 if side == "L" else 64)
+            # toe creases: shallow grooves down the front of the foot, fading out over the top and under the sole
+            u = (fg.v - fc) / fr
+            where = smoothstep(0.15, 0.6, u[:, 2]) * (1 - smoothstep(0.35, 0.95, u[:, 1])) * smoothstep(-1.0, -0.6, u[:, 1])
+            groove = sum(np.exp(-((fg.v[:, 0] - fc[0] - dx * fr[0]) / TOE_CREASE[1]) ** 2) for dx in TOE_CREASE[0]) * where
+            fg.v = fg.v - vertex_normals(fg) * (TOE_CREASE[2] * groove)[:, None]
+            make_mesh("foot" + side, paint(fg, FUR), M["plush"], "leg" + side, ff)
 
     tl = PARTS.get("tail")
     if tl:
