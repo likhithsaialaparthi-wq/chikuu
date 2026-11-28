@@ -1,0 +1,72 @@
+import 'package:chikuu_core/chikuu_core.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+
+import 'app/content.dart';
+import 'app/controller.dart';
+import 'app/theme.dart';
+import 'child/child_mic_screen.dart';
+import 'parent/consent_screen.dart';
+import 'parent/home_screen.dart';
+import 'parent/pairing_screen.dart';
+import 'parent/plan_screen.dart';
+import 'parent/summary_screen.dart';
+import 'store/prefs.dart';
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
+  final prefs = await Prefs.open();
+  final content = await Content.load();
+  runApp(ChikuuPhone(controller: AppController(prefs, content)));
+}
+
+class ChikuuPhone extends StatelessWidget {
+  final AppController controller;
+  const ChikuuPhone({super.key, required this.controller});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Chikuu',
+      debugShowCheckedModeBanner: false,
+      theme: parentTheme(),
+      home: SessionShell(app: controller),
+    );
+  }
+}
+
+/// One screen per session state: the machine decides, the shell shows.
+class SessionShell extends StatelessWidget {
+  final AppController app;
+  const SessionShell({super.key, required this.app});
+
+  @override
+  Widget build(BuildContext context) {
+    return ListenableBuilder(
+      listenable: app,
+      builder: (context, _) => StreamBuilder<SessionView>(
+        stream: app.machine.views,
+        initialData: app.machine.view,
+        builder: (context, snap) {
+          final v = snap.data ?? app.machine.view;
+          final Widget page = switch (v.state) {
+            SState.idle => v.report != null && _showSummary
+                ? SummaryScreen(app: app, report: v.report!, onDone: () => _showSummary = false)
+                : HomeScreen(app: app),
+            SState.consent => ConsentScreen(app: app),
+            SState.plan => PlanScreen(app: app),
+            SState.connecting => PairingScreen(app: app, view: v),
+            SState.summary || SState.goodnight => SummaryScreen(app: app, report: v.report, live: true),
+            _ => ChildMicScreen(app: app, view: v),
+          };
+          if (v.state == SState.summary) _showSummary = true;
+          return AnimatedSwitcher(duration: const Duration(milliseconds: 250), child: page);
+        },
+      ),
+    );
+  }
+}
+
+/// Keeps the written summary on screen after goodnight until the parent leaves it.
+bool _showSummary = false;

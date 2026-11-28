@@ -1,0 +1,125 @@
+// Chikuu TV: the silent stage. Starts the link server, shows the pairing
+// view until a phone is paired, then the stage. Remote: arrows/OK in
+// two-choice (sends `tap`), Back on the pairing view -> "Reset pairing?".
+import 'dart:convert';
+
+import 'package:chikuu_core/chikuu_core.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import 'link_server.dart';
+import 'pairing_view.dart';
+import 'stage/stage.dart';
+import 'stage/stage_model.dart';
+import 'stage/surya_2d.dart';
+import 'watchdog.dart';
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
+  final prefs = await SharedPreferences.getInstance();
+  final words = <String, Word>{};
+  try {
+    final j = jsonDecode(await rootBundle.loadString('assets/content/words.json')) as List;
+    for (final w in Word.listFromJson(j)) {
+      words[w.id] = w;
+    }
+  } catch (_) {}
+  final stage = StageModel();
+  final link = LinkServer(stage, prefs);
+  await link.start();
+  if (link.pairing.hasTokens) stage.setScene(SceneName.waiting);
+  Watchdog(link, stage).start();
+  runApp(ChikuuTv(link: link, stage: stage, words: words));
+}
+
+class ChikuuTv extends StatelessWidget {
+  final LinkServer link;
+  final StageModel stage;
+  final Map<String, Word> words;
+  const ChikuuTv({super.key, required this.link, required this.stage, required this.words});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Chikuu TV',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(useMaterial3: true, colorSchemeSeed: const Color(0xFFFF8A1F)),
+      home: _TvHome(link: link, stage: stage, words: words),
+    );
+  }
+}
+
+class _TvHome extends StatefulWidget {
+  final LinkServer link;
+  final StageModel stage;
+  final Map<String, Word> words;
+  const _TvHome({required this.link, required this.stage, required this.words});
+  @override
+  State<_TvHome> createState() => _TvHomeState();
+}
+
+class _TvHomeState extends State<_TvHome> {
+  final _focus = FocusNode();
+
+  /// Swap this for a 3D renderer later (see stage/stage.dart).
+  static const FriendRenderer friend = Surya2D();
+
+  bool _onKey(KeyEvent e) {
+    if (e is! KeyDownEvent) return false;
+    final s = widget.stage;
+    final k = e.logicalKey;
+    if (s.scene == SceneName.twoChoice) {
+      if (k == LogicalKeyboardKey.arrowLeft) s.moveFocus(-1);
+      if (k == LogicalKeyboardKey.arrowRight) s.moveFocus(1);
+      if (k == LogicalKeyboardKey.select || k == LogicalKeyboardKey.enter || k == LogicalKeyboardKey.gameButtonA) {
+        final ch = s.choices;
+        if (ch != null && ch.isNotEmpty) widget.link.sendTap(ch[s.choiceFocus]);
+      }
+      return true;
+    }
+    if (k == LogicalKeyboardKey.goBack || k == LogicalKeyboardKey.escape || k == LogicalKeyboardKey.backspace) {
+      if (s.scene == SceneName.pairing || s.scene == SceneName.waiting) {
+        _askReset();
+        return true;
+      }
+    }
+    return false;
+  }
+
+  Future<void> _askReset() async {
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (c) => AlertDialog(
+        title: const Text('Reset pairing?'),
+        content: const Text('Every phone will need the code again.'),
+        actions: [
+          TextButton(autofocus: true, onPressed: () => Navigator.pop(c, false), child: const Text('No')),
+          TextButton(onPressed: () => Navigator.pop(c, true), child: const Text('Reset')),
+        ],
+      ),
+    );
+    if (ok == true) await widget.link.resetPairing();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: Colors.black,
+      body: Focus(
+        focusNode: _focus,
+        autofocus: true,
+        onKeyEvent: (_, e) => _onKey(e) ? KeyEventResult.handled : KeyEventResult.ignored,
+        child: ListenableBuilder(
+          listenable: Listenable.merge([widget.link, widget.stage]),
+          builder: (context, _) {
+            final showPairing = widget.stage.scene == SceneName.pairing || (widget.link.showCode && !widget.link.hasPhone);
+            if (showPairing) return PairingView(link: widget.link);
+            return Stage(model: widget.stage, friend: friend, words: widget.words, onTap: widget.link.sendTap);
+          },
+        ),
+      ),
+    );
+  }
+}

@@ -1,0 +1,65 @@
+// On-phone storage (LLD 14, simplified for the demo): shared_preferences
+// instead of Drift + secure storage. Holds no audio and no transcripts.
+import 'dart:convert';
+import 'dart:math';
+
+import 'package:shared_preferences/shared_preferences.dart';
+
+class Prefs {
+  final SharedPreferences _p;
+  Prefs._(this._p);
+
+  static Future<Prefs> open() async => Prefs._(await SharedPreferences.getInstance());
+
+  String get phoneId {
+    var id = _p.getString('phone_id');
+    if (id == null) {
+      final r = Random.secure();
+      id = List.generate(8, (_) => r.nextInt(16).toRadixString(16)).join();
+      _p.setString('phone_id', id);
+    }
+    return id;
+  }
+
+  // consent (version + time + named services)
+  bool get hasConsent => _p.getString('consent') != null;
+  Future<void> saveConsent() => _p.setString(
+      'consent',
+      jsonEncode({
+        'version': '1',
+        'accepted_at': DateTime.now().millisecondsSinceEpoch,
+        'scopes': ['Sarvam', 'Wispr', 'Google'],
+      }));
+
+  // child profile
+  String get nickname => _p.getString('nickname') ?? '';
+  set nickname(String v) => _p.setString('nickname', v);
+  String get ageBand => _p.getString('age_band') ?? '3-5';
+  set ageBand(String v) => _p.setString('age_band', v);
+  String get lang => _p.getString('lang') ?? 'te';
+  set lang(String v) => _p.setString('lang', v);
+
+  // TV
+  String? get tvHost => _p.getString('tv_host');
+  int? get tvPort => _p.getInt('tv_port');
+  String? get tvToken => _p.getString('tv_token');
+  String? get tvName => _p.getString('tv_name');
+  Future<void> saveTv({required String host, required int port}) async {
+    await _p.setString('tv_host', host);
+    await _p.setInt('tv_port', port);
+  }
+
+  Future<void> setTvToken(String? t) => t == null ? _p.remove('tv_token') : _p.setString('tv_token', t);
+  Future<void> setTvName(String n) => _p.setString('tv_name', n);
+  Future<void> forgetTv() async {
+    for (final k in ['tv_host', 'tv_port', 'tv_token', 'tv_name']) {
+      await _p.remove(k);
+    }
+  }
+
+  // word progress: needs-practice ids per language
+  List<String> needsPractice(String lang) => _p.getStringList('np_$lang') ?? const [];
+  Future<void> setNeedsPractice(String lang, List<String> ids) => _p.setStringList('np_$lang', ids);
+
+  Future<void> deleteEverything() => _p.clear();
+}

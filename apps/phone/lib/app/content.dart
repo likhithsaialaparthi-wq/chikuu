@@ -1,0 +1,122 @@
+// Words, categories and the friend's lines.
+import 'dart:convert';
+
+import 'package:chikuu_core/chikuu_core.dart';
+import 'package:flutter/services.dart';
+
+class Category {
+  final String id;
+  final Map<String, List<String>> names; // per language
+  final Map<String, String> label;
+  const Category(this.id, this.names, this.label);
+
+  factory Category.fromJson(Map<String, Object?> j) => Category(
+        j['id'] as String,
+        {
+          for (final e in ((j['names'] as Map?) ?? const {}).entries)
+            e.key as String: (e.value as List).cast<String>()
+        },
+        {
+          for (final e in ((j['label'] as Map?) ?? const {}).entries) e.key as String: e.value as String
+        },
+      );
+
+  String labelFor(String lang) => label[lang] ?? label['en'] ?? id;
+  List<String> namesFor(String lang) => {...?names[lang], ...?names['en']}.toList();
+}
+
+class Content {
+  final List<Word> words;
+  final List<Category> categories;
+  const Content(this.words, this.categories);
+
+  static Future<Content> load() async {
+    final w = jsonDecode(await rootBundle.loadString('assets/content/words.json')) as List;
+    final c = jsonDecode(await rootBundle.loadString('assets/content/categories.json')) as Map;
+    return Content(
+      Word.listFromJson(w),
+      ((c['categories'] as List?) ?? const [])
+          .map((e) => Category.fromJson((e as Map).cast<String, Object?>()))
+          .toList(),
+    );
+  }
+
+  Word? word(String id) {
+    for (final w in words) {
+      if (w.id == id) return w;
+    }
+    return null;
+  }
+
+  List<Word> wordsIn(String categoryId) => words.where((w) => w.categories.contains(categoryId)).toList();
+}
+
+/// The friend's lines until recorded packs (LLD 15.3) exist. Played with the
+/// phone's TTS. Telugu and Hindi texts need a native speaker's check.
+/// Never says "wrong".
+const Map<String, Map<LineKind, String>> lineTexts = {
+  'te': {
+    LineKind.greeting: 'నమస్తే నేస్తమా! నేను సూర్య. ఆడుకుందామా?',
+    LineKind.prompt: '{w}… {w}… ఇప్పుడు నువ్వు చెప్పు!',
+    LineKind.promptShort: '{w}',
+    LineKind.emptyRetry: 'నాకు వినిపించలేదు, మళ్ళీ చెప్పు!',
+    LineKind.takeYourTime: 'నెమ్మదిగా చెప్పు, నేను ఇక్కడే ఉన్నాను.',
+    LineKind.tryAnother: 'ఇంకోటి చూద్దామా?',
+    LineKind.cheer: '{w}! భలే! చాలా బాగా చెప్పావు!',
+    LineKind.sayBack: '{w}! అవును!',
+    LineKind.confirmAsk: 'నువ్వు {w} అన్నావా?',
+    LineKind.miss: '{w}. మళ్ళీ ప్రయత్నించు, నేను ఇక్కడే ఉన్నాను.',
+    LineKind.goodTry: 'మంచి ప్రయత్నం! ఇంకోటి చేద్దాం.',
+    LineKind.skip: 'పర్వాలేదు! ఇంకోటి చూద్దాం.',
+    LineKind.choiceAsk: '{w} ఏది? బొమ్మను తాకు!',
+    LineKind.choiceShow: 'ఇదిగో, ఇది {w}!',
+    LineKind.sayOnceMore: 'ఇంకోసారి చెప్పు!',
+    LineKind.timeToRest: 'ఇక విశ్రాంతి సమయం!',
+    LineKind.summary: 'ఈ రోజు నువ్వు నేర్చుకున్నావు… {learned}… కలిసి సాధన చేద్దాం… {practice}!',
+    LineKind.goodnight: 'శుభరాత్రి నేస్తమా!',
+  },
+  'hi': {
+    LineKind.greeting: 'नमस्ते दोस्त! मैं सूर्या हूँ। खेलें?',
+    LineKind.prompt: '{w}… {w}… अब तुम बोलो!',
+    LineKind.promptShort: '{w}',
+    LineKind.emptyRetry: 'मुझे सुनाई नहीं दिया, फिर से बोलो!',
+    LineKind.takeYourTime: 'आराम से बोलो, मैं यहीं हूँ।',
+    LineKind.tryAnother: 'दूसरा वाला करें?',
+    LineKind.cheer: '{w}! वाह! बहुत बढ़िया!',
+    LineKind.sayBack: '{w}! हाँ!',
+    LineKind.confirmAsk: 'क्या तुमने {w} कहा?',
+    LineKind.miss: '{w}. फिर से कोशिश करो, मैं यहीं हूँ।',
+    LineKind.goodTry: 'अच्छी कोशिश! चलो दूसरा करें।',
+    LineKind.skip: 'कोई बात नहीं! चलो दूसरा देखें।',
+    LineKind.choiceAsk: '{w} कौन सा है? तस्वीर छुओ!',
+    LineKind.choiceShow: 'ये रहा {w}!',
+    LineKind.sayOnceMore: 'एक बार और बोलो!',
+    LineKind.timeToRest: 'अब आराम का समय!',
+    LineKind.summary: 'आज तुमने सीखा… {learned}… साथ में अभ्यास करेंगे… {practice}!',
+    LineKind.goodnight: 'शुभ रात्रि दोस्त!',
+  },
+  'en': {
+    LineKind.greeting: 'Hello my friend! I am Surya. Shall we play?',
+    LineKind.prompt: '{w}… {w}… now you say it!',
+    LineKind.promptShort: '{w}',
+    LineKind.emptyRetry: "I couldn't hear you, say it again!",
+    LineKind.takeYourTime: "Take your time, I'm here.",
+    LineKind.tryAnother: 'Shall we try another one?',
+    LineKind.cheer: '{w}! Yay! You said it!',
+    LineKind.sayBack: '{w}! Yes!',
+    LineKind.confirmAsk: 'Did you say {w}?',
+    LineKind.miss: "{w}. Try again, I'm here.",
+    LineKind.goodTry: "That was a good try, let's do another.",
+    LineKind.skip: "That's okay! Let's see another one.",
+    LineKind.choiceAsk: 'Which one is {w}? Touch the picture!',
+    LineKind.choiceShow: 'Here it is, {w}!',
+    LineKind.sayOnceMore: 'Say it once more!',
+    LineKind.timeToRest: 'Time to rest!',
+    LineKind.summary: "Today you learned… {learned}… Let's practise… {practice} together!",
+    LineKind.goodnight: 'Good night, my friend!',
+  },
+};
+
+/// Display names of the session languages.
+const Map<String, String> langNames = {'te': 'తెలుగు', 'hi': 'हिन्दी', 'en': 'English'};
+const Map<String, String> langTags = {'te': 'te-IN', 'hi': 'hi-IN', 'en': 'en-IN'};

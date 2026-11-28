@@ -1,0 +1,285 @@
+{
+ "categories": [
+  {
+   "id": "fruits",
+   "image": "images/cat_fruits.webp",
+   "names": {
+    "te": [
+     "పండ్లు",
+     "పండు",
+     "pandlu",
+     "pandu",
+     "pallu",
+     "fruits",
+     "fruit",
+     "ఫ్రూట్స్"
+    ],
+    "hi": [
+     "फल",
+     "फलों",
+     "phal",
+     "phalon",
+     "fal",
+     "fruits",
+     "fruit",
+     "फ्रूट्स"
+    ],
+    "en": [
+     "fruits",
+     "fruit"
+    ]
+   },
+   "label": {
+    "te": "పండ్లు",
+    "hi": "फल",
+    "en": "Fruits"
+   },
+   "keys": {
+    "te": [
+     "fruit",
+     "fruits",
+     "fruts",
+     "palu",
+     "pandlu",
+     "pandu"
+    ],
+    "hi": [
+     "fal",
+     "falon",
+     "fruit",
+     "fruits",
+     "fruts"
+    ],
+    "en": [
+     "fruit",
+     "fruits"
+    ]
+   }
+  },
+  {
+   "id": "animals",
+   "image": "images/cat_animals.webp",
+   "names": {
+    "te": [
+     "జంతువులు",
+     "జంతువు",
+     "jantuvulu",
+     "jantuvu",
+     "janthuvulu",
+     "animals",
+     "animal",
+     "యానిమల్స్"
+    ],
+    "hi": [
+     "जानवर",
+     "जानवरों",
+     "janwar",
+     "jaanvar",
+     "janvar",
+     "pashu",
+     "पशु",
+     "animals",
+     "animal",
+     "एनिमल्स"
+    ],
+    "en": [
+     "animals",
+     "animal"
+    ]
+   },
+   "label": {
+    "te": "జంతువులు",
+    "hi": "जानवर",
+    "en": "Animals"
+   },
+   "keys": {
+    "te": [
+     "animal",
+     "animals",
+     "jantuvu",
+     "jantuvulu",
+     "yanimals"
+    ],
+    "hi": [
+     "animal",
+     "animals",
+     "enimals",
+     "janavar",
+     "janavaron",
+     "janvar",
+     "janvaron",
+     "pasu"
+    ],
+    "en": [
+     "animal",
+     "animals"
+    ]
+   }
+  }
+ ],
+ "minutes": {
+  "te": [
+   "నిమిషాలు",
+   "నిమిషం",
+   "nimishalu",
+   "nimishaalu",
+   "nimisham",
+   "nimushalu",
+   "min",
+   "mins",
+   "minutes",
+   "minute",
+   "నిమిషాల"
+  ],
+  "hi": [
+   "मिनट",
+   "minute",
+   "minat",
+   "minut",
+   "min",
+   "mins",
+   "minutes"
+  ],
+  "en": [
+   "min",
+   "mins",
+   "minute",
+   "minutes"
+  ]
+ },
+ "yes": {
+  "te": [
+   "avunu",
+   "అవును",
+   "sare",
+   "సరే",
+   "ha",
+   "haa",
+   "yes",
+   "ok",
+   "okay",
+   "హా",
+   "ఓకే"
+  ],
+  "hi": [
+   "haan",
+   "haa",
+   "ha",
+   "हाँ",
+   "हां",
+   "theek hai",
+   "ठीक है",
+   "yes",
+   "ok",
+   "okay",
+   "ओके",
+   "sahi"
+  ],
+  "en": [
+   "yes",
+   "yeah",
+   "ok",
+   "okay",
+   "yep"
+  ]
+ },
+ "no": {
+  "te": [
+   "kaadu",
+   "కాదు",
+   "ledu",
+   "లేదు",
+   "no",
+   "vaddu",
+   "వద్దు"
+  ],
+  "hi": [
+   "nahin",
+   "nahi",
+   "नहीं",
+   "na",
+   "ना",
+   "no"
+  ],
+  "en": [
+   "no",
+   "nope"
+  ]
+ },
+ "keys": {
+  "minutes": {
+   "te": [
+    "min",
+    "mins",
+    "minute",
+    "minutes",
+    "nimisal",
+    "nimisalu",
+    "nimisam",
+    "nimisan",
+    "nimusalu"
+   ],
+   "hi": [
+    "min",
+    "minat",
+    "mins",
+    "minut",
+    "minute",
+    "minutes"
+   ],
+   "en": [
+    "min",
+    "mins",
+    "minute",
+    "minutes"
+   ]
+  },
+  "yes": {
+   "te": [
+    "avunu",
+    "es",
+    "ha",
+    "ok",
+    "oka",
+    "oke",
+    "sare"
+   ],
+   "hi": [
+    "es",
+    "ha",
+    "han",
+    "ok",
+    "oka",
+    "oke",
+    "sahi",
+    "tekhai",
+    "tikhe"
+   ],
+   "en": [
+    "eah",
+    "ep",
+    "es",
+    "ok",
+    "oka"
+   ]
+  },
+  "no": {
+   "te": [
+    "kadu",
+    "ledu",
+    "no",
+    "vadu"
+   ],
+   "hi": [
+    "na",
+    "nahi",
+    "nahin",
+    "no"
+   ],
+   "en": [
+    "no",
+    "nope"
+   ]
+  }
+ }
+}

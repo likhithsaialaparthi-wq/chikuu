@@ -1,0 +1,149 @@
+// What the stage shows. The link server writes it from packets; any stage
+// renderer (the 2D one now, a 3D one later) only reads it.
+import 'package:chikuu_core/chikuu_core.dart';
+import 'package:flutter/foundation.dart';
+
+class ActiveCue {
+  final String cueId;
+  final String actor;
+  int at; // TV clock ms; moved by cue.started
+  final int durMs;
+  final String? pose;
+  final Caption? caption;
+  bool done = false;
+  int? doneAtMs;
+  ActiveCue(this.cueId, this.actor, this.at, this.durMs, this.pose, this.caption);
+}
+
+class ReactEvent {
+  final String kind;
+  final int atMs;
+  const ReactEvent(this.kind, this.atMs);
+}
+
+class StageModel extends ChangeNotifier {
+  /// TV monotonic clock (ms since launch). Cue times use this clock.
+  final Stopwatch clock = Stopwatch()..start();
+  int get nowMs => clock.elapsedMilliseconds;
+
+  String scene = SceneName.pairing;
+  List<String> cast = const ['surya'];
+  String? look;
+  String? cardShow;
+  String cardMode = 'one';
+  List<String>? choices;
+  int choiceFocus = 0;
+  ActiveCue? cue;
+  Caption? caption;
+  bool listening = false;
+  double level = 0;
+  ReactEvent? react;
+  bool paused = false;
+  final List<String> shownCards = []; // for the summary board
+  bool linked = false;
+
+  void apply(Packet p) {
+    switch (p) {
+      case Scene():
+        scene = p.scene;
+        cast = p.cast;
+        look = p.look;
+        if (p.scene == SceneName.tvRoom || p.scene == SceneName.card) choices = null;
+      case Cue():
+        cue = ActiveCue(p.cueId, p.actor, p.at, p.durMs, p.pose, p.caption);
+        caption = p.caption;
+        if (p.card != null) _showCard(p.card!);
+      case CueStarted():
+        if (cue?.cueId == p.cueId) cue!.at = p.at;
+      case LineDone():
+        if (cue?.cueId == p.cueId) {
+          cue!.done = true;
+          cue!.doneAtMs = nowMs;
+        }
+      case Card():
+        cardMode = p.mode;
+        choices = p.choices;
+        choiceFocus = 0;
+        if (p.show != null) {
+          _showCard(p.show!);
+        } else {
+          cardShow = null;
+        }
+        if (p.mode == 'two') scene = SceneName.twoChoice;
+      case Listen():
+        listening = p.on;
+        if (!p.on) level = 0;
+      case Level():
+        level = p.v;
+      case React():
+        react = ReactEvent(p.kind, nowMs);
+      case Snapshot():
+        scene = p.scene;
+        cast = p.cast;
+        look = p.look;
+        paused = p.paused;
+        caption = p.caption;
+        final c = p.card;
+        if (c != null) {
+          cardMode = c.mode;
+          choices = c.choices;
+          cardShow = c.show;
+        }
+        final q = p.cue;
+        if (q != null) cue = ActiveCue(q.cueId, q.actor, q.at, q.durMs, q.pose, q.caption);
+      case Pause():
+        paused = true;
+        cue = null;
+      case Resume():
+        paused = false;
+      case End():
+        listening = false;
+        cue = null;
+      default:
+        return;
+    }
+    notifyListeners();
+  }
+
+  void _showCard(String id) {
+    cardShow = id;
+    if (!shownCards.contains(id)) shownCards.add(id);
+  }
+
+  void setScene(String s) {
+    if (scene == s) return;
+    scene = s;
+    if (s == SceneName.pairing || s == SceneName.waiting || s == SceneName.goodnight) {
+      cue = null;
+      listening = false;
+    }
+    notifyListeners();
+  }
+
+  void newSession() {
+    shownCards.clear();
+    cardShow = null;
+    choices = null;
+    caption = null;
+  }
+
+  void moveFocus(int d) {
+    final c = choices;
+    if (c == null || c.isEmpty) return;
+    choiceFocus = (choiceFocus + d) % c.length;
+    if (choiceFocus < 0) choiceFocus += c.length;
+    notifyListeners();
+  }
+
+  /// Mouth time per LLD 4.3: the mouth leads the voice by 40 ms. Returns
+  /// null when no line is being spoken.
+  double? mouthTimeMs() {
+    final c = cue;
+    if (c == null || paused) return null;
+    final m = nowMs - (c.at - 40);
+    if (m < 0) return null;
+    if (c.done && nowMs - (c.doneAtMs ?? 0) > 80) return null;
+    if (m >= c.durMs && !c.done) return null;
+    return m.toDouble();
+  }
+}
