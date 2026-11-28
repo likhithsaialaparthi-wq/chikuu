@@ -1,0 +1,88 @@
+# Assets for festival-baisakhi. Format: ../README.txt
+
+IMAGE wheat-harvest
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a wide field of golden ripe wheat in Punjab under a blue sky, a farmer family smiling at the edge of the field with a few cut bundles (real photo: free-licence site, note the source)
+
+IMAGE gurdwara
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white gurdwara building with domes and the saffron Nishan Sahib flag on a tall pole, a few families with covered heads walking in; no picture of any Guru (real photo: free-licence site, note the source)
+
+IMAGE langar
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a langar hall with people of all ages sitting together in long rows on floor mats, heads covered, steel plates of dal, roti and kheer, volunteers serving from buckets; no picture of any Guru (real photo: free-licence site with clear consent, note the source)
+
+IMAGE bhangra
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a group of Punjabi men and women in bright kurtas, turbans and dupattas dancing bhangra with arms raised, a dhol player beside them, happy faces (real photo: free-licence site, note the source)
+
+IMAGE gidda
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a circle of Punjabi women and girls in bright salwar kameez and phulkari dupattas clapping and dancing gidda, happy faces (real photo: free-licence site, note the source)
+
+IMAGE dhol
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a big Indian dhol drum with a strap
+
+IMAGE baisakhi-mela
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a cheerful village Baisakhi fair with a small giant wheel, stalls of bangles, toys and snacks, families walking together, golden wheat fields in the distance (real photo: free-licence site, note the source)
+
+IMAGE fest-baisakhi-langar-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a little Punjabi girl, Meher, at a window in the morning, golden wheat fields shining outside, her smiling grandmother (Dadi) hugging her, gentle bright storybook style
+
+IMAGE fest-baisakhi-langar-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: at the gurdwara entrance, Meher's shoes placed neatly on a rack, Meher washing her hands, Dadi gently placing a soft yellow scarf on Meher's head; no picture of any Guru, gentle bright storybook style
+
+IMAGE fest-baisakhi-langar-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: inside a bright gurdwara hall, people sitting quietly on carpets with covered heads, musicians with a harmonium and tabla at the side, Meher with folded hands listening; the holy book shown only as a draped canopy from a distance, no picture of any Guru, gentle bright storybook style
+
+IMAGE fest-baisakhi-langar-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big langar hall with long rows of people sitting on floor mats: a farmer, a doctor with a stethoscope, a grandmother, a mother with a baby, travellers with bags; Meher and Dadi sitting down, gentle bright storybook style
+
+IMAGE fest-baisakhi-langar-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: smiling volunteers with covered heads serving dal from buckets, rotis from baskets, rice and kheer onto steel plates, everyone's plate the same, gentle bright storybook style
+
+IMAGE fest-baisakhi-langar-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Meher sitting beside a girl she has just met, both smiling and eating from steel plates on the floor, Dadi leaning in to whisper, gentle bright storybook style
+
+IMAGE fest-baisakhi-langar-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Meher carefully pouring water from a steel jug into people's glasses in the langar hall, and a small picture of Meher and Dadi walking home past golden wheat fields at sunset, gentle bright storybook style
+
+RECORD baisakhi-boliyan
+  what: traditional Punjabi boliyan (short folk couplets) sung for bhangra and gidda at Baisakhi (name only); one person sings a boli happily with clapping or a dhol

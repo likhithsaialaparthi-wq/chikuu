@@ -1,0 +1,88 @@
+# Assets for festival-ram-navami. Format: ../README.txt
+
+IMAGE cradle-baby-rama
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small wooden cradle (uyyala) decorated with jasmine and marigold garlands, a small idol or picture of baby Rama inside, set in a home puja corner or temple, plain soft background (real photo: free-licence site, note the source)
+
+IMAGE panakam
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel or brass tumbler and a small pot of golden-brown panakam (jaggery-pepper drink), a piece of jaggery and a few black peppercorns beside it, plain light background
+
+IMAGE vadapappu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small bowl or leaf cup of vadapappu, soaked yellow moong dal, plain light background
+
+IMAGE jaggery
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a block and a few pieces of golden brown jaggery on a small plate, plain light background
+
+IMAGE temple
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small South Indian temple with a gopuram
+
+IMAGE sita-rama-kalyanam
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: the Sita-Rama Kalyanam in a temple: decorated idols of Sita and Rama under a flower canopy, priests and families with folded hands, flowers and lamps; nothing crowded or frightening (real photo: free-licence site, note the source; Bhadrachalam if available)
+
+IMAGE bhajan
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a family and neighbours sitting together singing bhajans, one playing small cymbals (talam), others clapping, a picture of Rama with flowers in front, happy faces (real photo: free-licence site with clear consent, note the source)
+
+IMAGE fest-ramnavami-birth-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: the beautiful city of Ayodhya with a golden palace, and kind King Dasharatha standing with his three queens Kausalya, Kaikeyi and Sumitra, all smiling gently, gentle bright storybook style
+
+IMAGE fest-ramnavami-birth-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the king and three queens in a quiet palace garden, looking a little wistful at an empty swing, gentle bright storybook style
+
+IMAGE fest-ramnavami-birth-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: wise sages with long white beards beside a small holy fire, the king holding a golden bowl of payasam and offering it to the three queens; the fire small and tended only by grown-ups, gentle bright storybook style
+
+IMAGE fest-ramnavami-birth-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Queen Kausalya smiling and holding a newborn baby Rama with soft blue-tinted skin, sunlight at noon through a palace window, spring flowers, gentle bright storybook style
+
+IMAGE fest-ramnavami-birth-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Queen Kaikeyi holding baby Bharata and Queen Sumitra holding twin babies Lakshmana and Shatrughna, Queen Kausalya with baby Rama beside them, all smiling, gentle bright storybook style
+
+IMAGE fest-ramnavami-birth-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the streets of Ayodhya celebrating: drummers, people dancing and singing, flower garlands on houses, lamps, children sharing sweets, gentle bright storybook style
+
+IMAGE fest-ramnavami-birth-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: on the left King Dasharatha gently rocking four babies in four decorated cradles; on the right a present-day family rocking a flower-decorated cradle with baby Rama and singing, a tumbler of panakam nearby, gentle bright storybook style
+
+RECORD palukey-bangaramayena
+  what: Bhadrachala Ramadasu's kirtana "పలుకే బంగారమాయెనా" (name only); one person sings it gently, as sung on Sri Rama Navami

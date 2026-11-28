@@ -1,0 +1,271 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-ram-navami
+TITLE-EN: Sri Rama Navami, Rama's birthday
+TITLE-TE: శ్రీరామనవమి, రాముడి పుట్టినరోజు
+TITLE-HI: राम नवमी, राम जी का जन्मदिन
+AGES: 3-8
+AREA: festivals
+MONTHS: mar apr
+DAY: fri
+TRADITION: hindu
+REGION: all
+GOAL: The child can name Sri Rama Navami things (the cradle with baby Rama, panakam, vadapappu, the Sita-Rama Kalyanam), tell the gentle story of Rama's birth in Ayodhya, and say how families celebrate.
+ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Sri Rama Navami is the ninth day (Navami) of the bright half of the month Chaitra, so the date moves every year, in March or April. Check the calendar and never say a date.
+  - Fasting is for grown-ups only. Children eat their meals as usual. Never suggest a child should fast.
+  - Panakam has a little black pepper and dry ginger in it. Children may have a small cup if the family gives it; we never push a child to taste it.
+  - The Sita-Rama Kalyanam at Bhadrachalam (Telangana) is held on Sri Rama Navami and shown on TV. Bhadrachala Ramadasu (Kancherla Gopanna) built the temple there and wrote many songs to Rama.
+  - The story stops at the birth and the city's celebration. Rama's school days and later stories are in other folders (stories-ramayana). If a child asks what happens next, say "Rama grew up to be a kind, brave prince; we will hear more stories another day."
+  - The holy fire in the story is lit by grown-up sages. If fire comes up, remind: only grown-ups go near fire.
+  - Talk about "families who celebrate Rama Navami", never as better than another festival.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Sri Rama Navami is coming ==
+SAY intro
+  en: A baby's birthday is coming! Sri Rama Navami is Rama's birthday. Let's learn about it!
+  te: ఒక బాబు పుట్టినరోజు వస్తోంది! శ్రీరామనవమి రాముడి పుట్టినరోజు. దాని గురించి తెలుసుకుందాం!
+  hi: एक नन्हे बच्चे का जन्मदिन आ रहा है! राम नवमी राम जी का जन्मदिन है। चलो, इसके बारे में जानें!
+KIND cheer
+  en: Wonderful! You said it so well!
+  te: అద్భుతం! చాలా బాగా చెప్పావు!
+  hi: वाह! तुमने बहुत अच्छा बताया!
+KIND retry
+  en: Good try! Let's look at the picture again together.
+  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+
+== LESSON 01: What is Sri Rama Navami? ==
+SAY l1-what
+  en: Sri Rama Navami is Rama's birthday. Families welcome baby Rama with flowers, songs and sweet panakam.
+  te: శ్రీరామనవమి రాముడి పుట్టినరోజు. కుటుంబాలు పూలు, పాటలు, తియ్యటి పానకంతో బాల రాముడికి స్వాగతం చెబుతాయి.
+  hi: राम नवमी राम जी का जन्मदिन है। परिवार फूलों, भजनों और मीठे पानकम से नन्हे राम जी का स्वागत करते हैं।
+SAY l1-when
+  en: It comes in spring, in the month of Chaitra, on the ninth day. That is why it is called Navami, the ninth day.
+  te: ఇది వసంత కాలంలో, చైత్ర మాసంలో, తొమ్మిదో రోజు వస్తుంది. అందుకే నవమి అంటారు, నవమి అంటే తొమ్మిదో రోజు.
+  hi: यह बसंत में, चैत्र महीने के नौवें दिन आती है। इसीलिए इसे नवमी कहते हैं, यानी नौवाँ दिन।
+SAY l1-who
+  en: Families who pray to Rama celebrate it all over India. In Telangana and Andhra, the wedding of Sita and Rama is also celebrated on this day.
+  te: రాముడిని పూజించే కుటుంబాలు దేశమంతా ఈ పండుగ చేసుకుంటాయి. తెలంగాణ, ఆంధ్రలో ఈ రోజే సీతారామ కల్యాణం కూడా జరుపుతారు.
+  hi: राम जी को पूजने वाले परिवार पूरे भारत में यह त्योहार मनाते हैं। तेलंगाना और आंध्र में इसी दिन सीता-राम का विवाह उत्सव भी मनाया जाता है।
+SAY l1-why
+  en: Rama was kind, truthful and brave. On his birthday, we remember to be kind and truthful too.
+  te: రాముడు దయగలవాడు, నిజం చెప్పేవాడు, ధైర్యవంతుడు. ఆయన పుట్టినరోజున మనం కూడా మంచిగా, నిజాయితీగా ఉండాలని గుర్తు చేసుకుంటాం.
+  hi: राम जी दयालु, सच्चे और बहादुर थे। उनके जन्मदिन पर हम भी दयालु और सच्चे रहना याद करते हैं।
+ITEM cradle-baby-rama
+  image: cradle-baby-rama
+  en: This is a cradle with baby Rama in it. We rock it gently and sing.
+  te: ఇది ఉయ్యాలలో బాల రాముడు. మెల్లగా ఊపుతూ పాటలు పాడతాం.
+  hi: यह पालने में नन्हे राम जी हैं। हम धीरे-धीरे पालना झुलाते हैं और गाते हैं।
+  accept-en: cradle, baby rama, rama, swing, palna, uyyala, thottil
+  accept-te: ఉయ్యాల, ఊయల, తొట్టెల, బాల రాముడు, రాముడు, uyyala, ramudu
+  accept-hi: पालना, झूला, राम, राम जी, नन्हे राम, palna, ram
+ITEM panakam
+  image: panakam
+  en: This is panakam, a sweet drink made with jaggery, water and a little pepper. Cool and spicy-sweet!
+  te: ఇది పానకం, బెల్లం, నీళ్ళు, కొంచెం మిరియాలతో చేసే తీపి పానీయం. చల్లగా, కారంగా, తియ్యగా!
+  hi: यह पानकम है, गुड़, पानी और थोड़ी काली मिर्च से बना मीठा शरबत। ठंडा और चटपटा-मीठा!
+  accept-en: panakam, panaka, drink, jaggery drink, sharbat, juice
+  accept-te: పానకం, పానీయం, బెల్లం నీళ్ళు, panakam
+  accept-hi: पानकम, पानक, शरबत, गुड़ का शरबत, panakam, sharbat
+ITEM vadapappu
+  image: vadapappu
+  en: This is vadapappu, soaked moong dal with a little salt. Soft and cool to eat.
+  te: ఇది వడపప్పు, నానబెట్టిన పెసరపప్పు. మెత్తగా, చల్లగా ఉంటుంది.
+  hi: यह वडपप्पु है, भीगी हुई मूँग दाल। नरम और ठंडी।
+  accept-en: vadapappu, vada pappu, moong dal, dal, pappu, lentils
+  accept-te: వడపప్పు, పెసరపప్పు, పప్పు, vadapappu, pappu
+  accept-hi: वडपप्पु, मूँग दाल, दाल, भीगी दाल, vadapappu, dal
+ITEM jaggery
+  image: jaggery
+  en: This is jaggery, golden and sweet. We use it to make panakam.
+  te: ఇది బెల్లం, బంగారు రంగులో, తియ్యగా ఉంటుంది. దీంతో పానకం చేస్తాం.
+  hi: यह गुड़ है, सुनहरा और मीठा। इससे पानकम बनाते हैं।
+  accept-en: jaggery, gud, bellam, sweet
+  accept-te: బెల్లం, bellam, jaggery
+  accept-hi: गुड़, gud, jaggery
+ITEM temple
+  image: temple
+  en: This is a temple. On Rama Navami, families go to the temple to pray to Rama.
+  te: ఇది గుడి. శ్రీరామనవమికి కుటుంబాలు రాముడి గుడికి వెళ్ళి పూజ చేస్తాయి.
+  hi: यह मंदिर है। राम नवमी पर परिवार राम जी की पूजा करने मंदिर जाते हैं।
+  accept-en: temple, mandir, gudi, kovil
+  accept-te: గుడి, దేవాలయం, ఆలయం, gudi
+  accept-hi: मंदिर, देवालय, mandir
+ITEM sita-rama-kalyanam
+  image: sita-rama-kalyanam
+  en: This is the Sita-Rama Kalyanam, the wedding of Sita and Rama, done in temples. At Bhadrachalam it is very grand!
+  te: ఇది సీతారామ కల్యాణం. గుడిలో సీతా రాముల పెళ్ళి చేస్తారు. భద్రాచలంలో చాలా ఘనంగా జరుగుతుంది!
+  hi: यह सीता-राम कल्याणम् है, मंदिर में सीता और राम जी का विवाह उत्सव। भद्राचलम में यह बहुत धूम-धाम से होता है!
+  accept-en: kalyanam, wedding, sita rama kalyanam, marriage, sita rama, rama and sita
+  accept-te: సీతారామ కల్యాణం, కల్యాణం, పెళ్ళి, సీతారాములు, kalyanam, pelli
+  accept-hi: कल्याणम, विवाह, शादी, सीता राम, सीता-राम, vivah, shaadi
+ITEM bhajan
+  image: bhajan
+  en: People are singing bhajans, happy songs about Rama, with small cymbals and clapping.
+  te: అందరూ రాముడి భజన పాటలు పాడుతున్నారు, తాళాలు వాయిస్తూ, చప్పట్లు కొడుతూ.
+  hi: लोग राम जी के भजन गा रहे हैं, मंजीरे बजाते और ताली बजाते हुए।
+  accept-en: bhajan, bhajans, singing, songs, song, music
+  accept-te: భజన, భజనలు, పాట, పాటలు, bhajana, paata
+  accept-hi: भजन, गाना, गीत, कीर्तन, bhajan, gaana
+ASK l1-name [name-it]
+  image: panakam
+  en: What is this? It is a sweet drink made with jaggery.
+  te: ఇది ఏమిటి? బెల్లంతో చేసే తీపి పానీయం.
+  hi: यह क्या है? यह गुड़ से बना मीठा शरबत है।
+  answer: panakam
+ASK l1-which [which-one]
+  en: Which one is the cradle where baby Rama sleeps? Show me!
+  te: బాల రాముడు పడుకునే ఉయ్యాల ఏది? చూపించు!
+  hi: नन्हे राम जी जिस पालने में सोते हैं, वह कौन-सा है? दिखाओ!
+  answer: cradle-baby-rama
+  options: panakam, cradle-baby-rama, temple
+ASK l1-tos [true-or-silly]
+  en: Sri Rama Navami is Rama's birthday. True, or silly?
+  te: శ్రీరామనవమి రాముడి పుట్టినరోజు. నిజమా, లేక సిల్లీనా?
+  hi: राम नवमी राम जी का जन्मदिन है। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What we do at home ==
+SAY l2-temple
+  en: In the morning, families take a bath, wear clean clothes and go to the temple to pray to Rama.
+  te: పొద్దున్నే స్నానం చేసి, శుభ్రమైన బట్టలు వేసుకుని, కుటుంబమంతా రాముడి గుడికి వెళ్తారు.
+  hi: सुबह परिवार नहाकर, साफ़ कपड़े पहनकर राम जी के मंदिर जाते हैं।
+SAY l2-cradle
+  en: Baby Rama is placed in a cradle decorated with flowers. We rock it gently and sing lullabies.
+  te: పూలతో అలంకరించిన ఉయ్యాలలో బాల రాముడిని పెడతారు. మెల్లగా ఊపుతూ జోల పాటలు పాడతాం.
+  hi: फूलों से सजे पालने में नन्हे राम जी को रखा जाता है। हम धीरे से पालना झुलाते हैं और लोरी गाते हैं।
+SAY l2-food
+  en: In Telugu homes, there is cool panakam and vadapappu. We share them with everyone who comes by.
+  te: తెలుగు ఇళ్ళలో చల్లటి పానకం, వడపప్పు చేస్తారు. వచ్చిన వాళ్ళందరికీ పంచుతాం.
+  hi: तेलुगु घरों में ठंडा पानकम और वडपप्पु बनता है। जो भी घर पर मिलने आए, सबके साथ बाँटते हैं।
+SAY l2-kalyanam
+  en: At Bhadrachalam in Telangana, the wedding of Sita and Rama is held with music and flowers. Many families watch it on TV.
+  te: తెలంగాణలోని భద్రాచలంలో సీతారామ కల్యాణం పాటలు, పూలతో ఘనంగా జరుగుతుంది. చాలా కుటుంబాలు టీవీలో చూస్తాయి.
+  hi: तेलंगाना के भद्राचलम में सीता-राम का विवाह गीतों और फूलों के साथ धूम-धाम से होता है। बहुत से परिवार इसे टीवी पर देखते हैं।
+SAY l2-bhajan
+  en: People sing bhajans about Rama. Some grown-ups fast for the day; children eat their meals as usual.
+  te: రాముడి భజనలు పాడతారు. కొందరు పెద్దవాళ్ళు ఉపవాసం ఉంటారు; పిల్లలు మామూలుగానే భోజనం చేస్తారు.
+  hi: लोग राम जी के भजन गाते हैं। कुछ बड़े लोग व्रत रखते हैं; बच्चे हमेशा की तरह खाना खाते हैं।
+ASK l2-talk [talk-time]
+  en: What would you like to give baby Rama on his birthday? Tell me!
+  te: బాల రాముడి పుట్టినరోజుకి నువ్వు ఏమి ఇవ్వాలనుకుంటున్నావు? చెప్పు!
+  hi: नन्हे राम जी के जन्मदिन पर तुम्हें उन्हें क्या देना अच्छा लगेगा? बताओ!
+  ideas: flowers, a song, a cup of panakam, a drawing, a toy, a hug, a garland; any gift from the heart is a good answer; ask why they chose it
+ASK l2-tos [true-or-silly]
+  en: On Rama Navami, we share panakam with friends and neighbours. True, or silly?
+  te: శ్రీరామనవమికి స్నేహితులతో, పక్కింటి వాళ్ళతో పానకం పంచుకుంటాం. నిజమా, లేక సిల్లీనా?
+  hi: राम नवमी पर हम दोस्तों और पड़ोसियों के साथ पानकम बाँटते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== STORY: fest-ramnavami-birth ==
+TITLE-EN: Baby Rama is born
+TITLE-TE: బాల రాముడి జననం
+TITLE-HI: नन्हे राम का जन्म
+AGES: 3-8
+VALUE: the joy of a family; sharing happiness with everyone
+SOURCE: Valmiki Ramayana, Bala Kanda (the birth of Rama and his brothers), retold gently
+PAGE 01
+  image: fest-ramnavami-birth-p01
+  en: Long ago, in the beautiful city of Ayodhya, lived a kind king called Dasharatha. He had three queens: Kausalya, Kaikeyi and Sumitra.
+  te: చాలా కాలం క్రితం, అందమైన అయోధ్య నగరంలో దశరథుడు అనే మంచి రాజు ఉండేవాడు. ఆయనకి ముగ్గురు రాణులు: కౌసల్య, కైకేయి, సుమిత్ర.
+  hi: बहुत पहले, सुंदर नगरी अयोध्या में दशरथ नाम के एक दयालु राजा रहते थे। उनकी तीन रानियाँ थीं: कौशल्या, कैकेयी और सुमित्रा।
+PAGE 02
+  image: fest-ramnavami-birth-p02
+  en: The king and the queens were a little sad. They wished for children to laugh and play in the palace.
+  te: రాజు, రాణులు కొంచెం బాధగా ఉండేవాళ్ళు. రాజభవనంలో నవ్వుతూ ఆడుకునే పిల్లలు కావాలని కోరుకున్నారు.
+  hi: राजा और रानियाँ थोड़े उदास थे। वे चाहते थे कि महल में बच्चे हँसें और खेलें।
+PAGE 03
+  image: fest-ramnavami-birth-p03
+  en: The king did a big prayer with wise sages. From the prayer came a bowl of sweet payasam. The king shared it with his three queens.
+  te: రాజు గొప్ప ఋషులతో కలిసి పెద్ద యజ్ఞం చేశాడు. యజ్ఞం నుండి తియ్యటి పాయసం గిన్నె వచ్చింది. రాజు దాన్ని ముగ్గురు రాణులకి పంచాడు.
+  hi: राजा ने ज्ञानी ऋषियों के साथ एक बड़ा यज्ञ किया। यज्ञ से मीठी खीर का एक कटोरा निकला। राजा ने उसे अपनी तीनों रानियों में बाँट दिया।
+PAGE 04
+  image: fest-ramnavami-birth-p04
+  en: In spring, on the ninth day of the month Chaitra, at noon, Queen Kausalya had a baby boy. They named him Rama.
+  te: వసంత కాలంలో, చైత్ర మాసం తొమ్మిదో రోజు, మధ్యాహ్నం, కౌసల్యా దేవికి ఒక బాబు పుట్టాడు. ఆ బాబుకి రాముడు అని పేరు పెట్టారు.
+  hi: बसंत में, चैत्र महीने के नौवें दिन, दोपहर को रानी कौशल्या को एक बेटा हुआ। उसका नाम रखा गया राम।
+PAGE 05
+  image: fest-ramnavami-birth-p05
+  en: Queen Kaikeyi had a baby boy called Bharata. Queen Sumitra had twin boys, Lakshmana and Shatrughna. Four little princes!
+  te: కైకేయికి భరతుడు పుట్టాడు. సుమిత్రకి కవల పిల్లలు, లక్ష్మణుడు, శత్రుఘ్నుడు. నలుగురు చిన్న రాకుమారులు!
+  hi: रानी कैकेयी को भरत नाम का बेटा हुआ। रानी सुमित्रा को जुड़वाँ बेटे हुए, लक्ष्मण और शत्रुघ्न। चार नन्हे राजकुमार!
+PAGE 06
+  image: fest-ramnavami-birth-p06
+  en: The whole city celebrated! Drums played, people sang and danced, houses were full of flowers and lamps, and everyone shared sweets.
+  te: నగరమంతా పండుగ చేసుకుంది! డప్పులు మోగాయి, అందరూ పాడారు, ఆడారు, ఇళ్ళన్నీ పూలు, దీపాలతో నిండిపోయాయి, అందరూ మిఠాయిలు పంచుకున్నారు.
+  hi: पूरी नगरी में उत्सव हुआ! ढोल बजे, लोग गाने और नाचने लगे, घर फूलों और दीयों से सज गए, और सबने मिठाई बाँटी।
+PAGE 07
+  image: fest-ramnavami-birth-p07
+  en: The king rocked the four babies in their cradles and smiled. So every year on Sri Rama Navami, we put baby Rama in a cradle and sing for his birthday.
+  te: రాజు నలుగురు బాబులని ఉయ్యాలలో ఊపుతూ నవ్వాడు. అందుకే ప్రతి ఏడాది శ్రీరామనవమికి బాల రాముడిని ఉయ్యాలలో పెట్టి, పుట్టినరోజు పాటలు పాడతాం.
+  hi: राजा ने चारों नन्हे बच्चों को पालने में झुलाया और मुस्कुराए। इसीलिए हर साल राम नवमी पर हम नन्हे राम जी को पालने में रखकर उनके जन्मदिन के गीत गाते हैं।
+ASK rb-city [story-ask]
+  en: In which city was Rama born?
+  te: రాముడు ఏ నగరంలో పుట్టాడు?
+  hi: राम जी किस नगरी में पैदा हुए थे?
+  answer: Ayodhya
+  accept-en: ayodhya, ayodhya city
+  accept-te: అయోధ్య, అయోధ్య నగరం, ayodhya
+  accept-hi: अयोध्या, अयोध्या नगरी, ayodhya
+ASK rb-mother [story-ask]
+  en: What was the name of Rama's mother?
+  te: రాముడి అమ్మ పేరు ఏమిటి?
+  hi: राम जी की माँ का नाम क्या था?
+  answer: Kausalya
+  accept-en: kausalya, kaushalya, queen kausalya
+  accept-te: కౌసల్య, కౌసల్యా దేవి, kausalya
+  accept-hi: कौशल्या, कौसल्या, रानी कौशल्या, kaushalya, kausalya
+ASK rb-why [story-why]
+  en: When the four princes were born, the whole city celebrated. Why do you think everyone was so happy?
+  te: నలుగురు రాకుమారులు పుట్టగానే నగరమంతా పండుగ చేసుకుంది. అందరూ అంత సంతోషంగా ఎందుకు ఉన్నారని నువ్వు అనుకుంటున్నావు?
+  hi: चारों राजकुमारों के जन्म पर पूरी नगरी में उत्सव हुआ। तुम्हें क्या लगता है, सब इतने खुश क्यों थे?
+  ideas: the king and queens had wished for children for a long time; new babies bring joy; the people loved their kind king; four babies at once; happiness grows when we share it; a new baby is like a gift for everyone
+CHILD-ASKS rb-q-baby
+  q-en: Is Rama still a baby?
+  q-te: రాముడు ఇంకా చిన్న బాబేనా?
+  q-hi: क्या राम जी अब भी छोटे बच्चे हैं?
+  a-en: No. Rama grew up to be a kind, brave prince, and we will hear more of his stories another day. On Rama Navami we remember the day he was born, just as we remember our own birthdays.
+  a-te: కాదు. రాముడు పెరిగి పెద్దయి మంచి, ధైర్యవంతుడైన రాకుమారుడు అయ్యాడు. ఆయన కథలు ఇంకోరోజు వింటాం. మన పుట్టినరోజు గుర్తు చేసుకున్నట్టే, శ్రీరామనవమికి ఆయన పుట్టిన రోజు గుర్తు చేసుకుంటాం.
+  a-hi: नहीं। राम जी बड़े होकर दयालु और बहादुर राजकुमार बने। उनकी और कहानियाँ हम किसी और दिन सुनेंगे। जैसे हम अपना जन्मदिन याद करते हैं, वैसे ही राम नवमी पर उनके जन्म का दिन याद करते हैं।
+CHILD-ASKS rb-q-brothers
+  q-en: Who were Rama's brothers?
+  q-te: రాముడి తమ్ముళ్ళు ఎవరు?
+  q-hi: राम जी के भाई कौन थे?
+  a-en: Rama had three little brothers: Bharata, Lakshmana and Shatrughna. The four brothers loved each other very much.
+  a-te: రాముడికి ముగ్గురు తమ్ముళ్ళు: భరతుడు, లక్ష్మణుడు, శత్రుఘ్నుడు. నలుగురు అన్నదమ్ములు ఒకరినొకరు చాలా ప్రేమించుకునేవాళ్ళు.
+  a-hi: राम जी के तीन छोटे भाई थे: भरत, लक्ष्मण और शत्रुघ्न। चारों भाई एक-दूसरे से बहुत प्यार करते थे।
+CHILD-ASKS rb-q-cradle
+  q-en: Why do we put baby Rama in a cradle?
+  q-te: బాల రాముడిని ఉయ్యాలలో ఎందుకు పెడతాం?
+  q-hi: नन्हे राम जी को पालने में क्यों रखते हैं?
+  a-en: Because it is his birthday! When a baby is born, families rock the baby in a cradle and sing. We welcome baby Rama the same way, with love.
+  a-te: ఎందుకంటే అది ఆయన పుట్టినరోజు! ఇంట్లో బాబు పుడితే ఉయ్యాలలో ఊపుతూ పాటలు పాడతాం కదా. బాల రాముడికి కూడా అలాగే ప్రేమతో స్వాగతం చెబుతాం.
+  a-hi: क्योंकि यह उनका जन्मदिन है! जब घर में बच्चा पैदा होता है, तो उसे पालने में झुलाते हैं और गाते हैं। नन्हे राम जी का भी हम वैसे ही प्यार से स्वागत करते हैं।
+CONTEXT:
+King Dasharatha of Ayodhya is kind, and he has three queens, Kausalya, Kaikeyi and Sumitra. The king and queens wish for children. The king does a great prayer (yajna) with wise sages, and a bowl of sweet payasam comes from it; he shares it among the three queens. In spring, on the ninth day of Chaitra at noon, Kausalya gives birth to Rama; Kaikeyi to Bharata; Sumitra to the twins Lakshmana and Shatrughna. The whole city of Ayodhya celebrates with drums, songs, dancing, flowers, lamps and sweets, and the king happily rocks the four babies. That is why families put baby Rama in a cradle and sing on Sri Rama Navami. The value is the joy of a family and sharing happiness. Words to use: kind, king, queen, prince, cradle, payasam, Ayodhya, celebrate. Topics to avoid: Rama's later exile, Ravana or any battle; Kaikeyi as a villain (she is simply a loving mother here); the being who rises from the fire with the payasam; anything that makes the holy fire seem like a toy. Stop at the birth and the celebration; school days are in another folder.
+changed: in the Bala Kanda a divine being rises from the sacrificial fire with the payasam and the shares are divided unequally; here the payasam simply "comes from the prayer" and is shared among the queens; the story stops at the celebration of the birth.
+
+== REVIEW: Sri Rama Navami ==
+ASK r-name [name-it]
+  image: vadapappu
+  en: What is this soaked moong dal called?
+  te: ఈ నానబెట్టిన పెసరపప్పుని ఏమంటారు?
+  hi: इस भीगी हुई मूँग दाल को क्या कहते हैं?
+  answer: vadapappu
+ASK r-which [which-one]
+  en: Which one is the Sita-Rama Kalyanam? Show me!
+  te: సీతారామ కల్యాణం ఏది? చూపించు!
+  hi: सीता-राम कल्याणम् कौन-सा है? दिखाओ!
+  answer: sita-rama-kalyanam
+  options: bhajan, sita-rama-kalyanam, jaggery
+ASK r-tos [true-or-silly]
+  en: Panakam is made with salt and chilli. True, or silly?
+  te: పానకం ఉప్పు, మిరపకాయలతో చేస్తారు. నిజమా, లేక సిల్లీనా?
+  hi: पानकम नमक और मिर्ची से बनता है। सच है या सिल्ली बात?
+  answer: silly
+ASK r-talk [talk-time]
+  en: What do you like most about Sri Rama Navami? Tell me!
+  te: శ్రీరామనవమిలో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు!
+  hi: राम नवमी की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ!
+  ideas: rocking the cradle, panakam, vadapappu, going to the temple, the bhajans, watching the Kalyanam, the flowers; any answer is a good answer
