@@ -1,0 +1,37 @@
+# Assets for festival-yoga-day. Format: ../README.txt
+
+IMAGE pose-mountain
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian child standing tall on a yoga mat, feet together, arms by the sides, calm face (mountain pose, tadasana), plain light background
+
+IMAGE pose-tree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian child on a yoga mat balancing on one foot, the other foot resting on the inner leg, palms together at the chest (tree pose, vrikshasana), plain light background
+
+IMAGE pose-butterfly
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian child sitting on a yoga mat with the soles of the feet together and knees out like butterfly wings, holding the feet, smiling (butterfly pose), plain light background
+
+IMAGE pose-cobra
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian child lying on the tummy on a yoga mat, hands under the shoulders, chest gently lifted, smiling (cobra pose, bhujangasana), plain light background
+
+IMAGE pose-rest
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian child lying on the back on a yoga mat, arms and legs spread out like a starfish, eyes gently closed, peaceful (resting pose), plain light background
+
+IMAGE yoga-park
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: children and grown-ups in a green Indian park in the morning, all on bright yoga mats in rows doing the tree pose together, smiling (real photo: free-licence site with clear consent, note the source)

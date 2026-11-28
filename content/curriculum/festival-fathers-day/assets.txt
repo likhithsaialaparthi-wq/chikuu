@@ -1,0 +1,31 @@
+# Assets for festival-fathers-day. Format: ../README.txt
+
+IMAGE father
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian father in a shirt, smiling
+
+IMAGE grandfather
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian grandfather with grey hair
+
+IMAGE love-card
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a folded handmade card drawn with crayons: a big red heart, a flower and "Thank you for looking after me!" in a child's big letters, a few crayons beside it, plain light background
+
+IMAGE hug
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small Indian child hugging a smiling grown-up who kneels down to the child's height, both happy, plain light background (real photo: free-licence site with clear consent, note the source)
+
+IMAGE flying-kite-together
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: an Indian father and a small child flying a bright kite together in an open field, both looking up and laughing, blue sky (real photo: free-licence site with clear consent, note the source)

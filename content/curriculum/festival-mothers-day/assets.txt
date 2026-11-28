@@ -1,0 +1,31 @@
+# Assets for festival-mothers-day. Format: ../README.txt
+
+IMAGE mother
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian mother in a saree, smiling
+
+IMAGE grandmother
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian grandmother with grey hair in a simple saree, kind face, plain light background (real photo: free-licence site with clear consent, note the source)
+
+IMAGE love-card
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a folded handmade card drawn with crayons: a big red heart, a flower and "Thank you for looking after me!" in a child's big letters, a few crayons beside it, plain light background
+
+IMAGE hug
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small Indian child hugging a smiling grown-up who kneels down to the child's height, both happy, plain light background (real photo: free-licence site with clear consent, note the source)
+
+IMAGE helping-home
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a small Indian child carefully putting steel plates on a low table at home, a grown-up smiling nearby (real photo: free-licence site with clear consent, note the source)

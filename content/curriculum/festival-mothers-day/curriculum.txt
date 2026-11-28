@@ -1,0 +1,142 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-mothers-day
+TITLE-EN: Mother's Day, a thank-you day for amma and everyone who cares for us
+TITLE-TE: అమ్మల దినోత్సవం, అమ్మకి, మనల్ని చూసుకునే అందరికీ థాంక్యూ చెప్పే రోజు
+TITLE-HI: मदर्स डे / माँ का दिन, माँ और देखभाल करने वाले सबको धन्यवाद कहने का दिन
+AGES: 3-8
+AREA: festivals
+MONTHS: may
+DAY: any
+TRADITION: all
+REGION: all
+GOAL: The child can say that Mother's Day comes on the second Sunday of May, that it is a day to thank amma and anyone who looks after them like a mother, and can name simple ways to say thank you: a card, help at home, a hug.
+ACTIVITIES: name-it which-one true-or-silly talk-time
+TEACHER NOTES:
+  - When: Mother's Day is kept on the second Sunday of May in India and many other countries. The date moves every year.
+  - Some children have no mother at home: a mother may live far away, may have died, or the child may live with a father, grandparents, relatives or in a care home. Always say "amma, or anyone who looks after you". Never ask a child where their mother is.
+  - People who care like a mother: grandmothers, aunts, big sisters, fathers who mother, foster parents, caregivers and teachers in a home. Every one of them counts.
+  - Thank-you gifts: a handmade card, a drawing, help at home, a song or a hug is enough. Never suggest that a child must buy a gift.
+  - Ages 3-4: Lesson 01 items and the talk-time. Ages 5-8: everything, and let the child make a card after Lesson 02.
+
+== LESSON 00: Mother's Day is coming ==
+SAY intro
+  en: A special thank-you day is coming! On Mother's Day we say thank you to amma, and to anyone who looks after you with love. Let's learn about it!
+  te: ఒక ప్రత్యేకమైన థాంక్యూ రోజు వస్తోంది! అమ్మల దినోత్సవం రోజు అమ్మకి, నిన్ను ప్రేమగా చూసుకునే ఎవరికైనా థాంక్యూ చెబుతాం. దాని గురించి తెలుసుకుందాం!
+  hi: धन्यवाद कहने का एक खास दिन आने वाला है! मदर्स डे / माँ के दिन हम माँ को, और जो भी तुम्हारी प्यार से देखभाल करता है, उसे धन्यवाद कहते हैं। चलो, इसके बारे में जानें!
+KIND cheer
+  en: Wonderful! You said it so well!
+  te: అద్భుతం! చాలా బాగా చెప్పావు!
+  hi: वाह! तुमने बहुत अच्छा बताया!
+KIND retry
+  en: Good try! Let's look at the picture again together.
+  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+
+== LESSON 01: What is Mother's Day? ==
+SAY l1-what
+  en: Mother's Day is a day to thank amma, and anyone who looks after you like a mother, for all their love and care.
+  te: అమ్మల దినోత్సవం అమ్మకి, అమ్మలా నిన్ను చూసుకునే ఎవరికైనా, వాళ్ళ ప్రేమకి, శ్రద్ధకి థాంక్యూ చెప్పే రోజు.
+  hi: मदर्स डे / माँ का दिन माँ को, और जो भी माँ की तरह तुम्हारी देखभाल करता है, उसे प्यार और देखभाल के लिए धन्यवाद कहने का दिन है।
+SAY l1-when
+  en: Mother's Day comes on the second Sunday of May, every year.
+  te: అమ్మల దినోత్సవం ప్రతి ఏడాది మే నెలలో రెండో ఆదివారం వస్తుంది.
+  hi: मदर्स डे हर साल मई महीने के दूसरे रविवार को आता है।
+SAY l1-who
+  en: Many people care for us like a mother: grandmothers, aunts, big sisters, fathers and other kind grown-ups. We thank them all!
+  te: చాలా మంది మనల్ని అమ్మలా చూసుకుంటారు: అమ్మమ్మ, నానమ్మ, అత్త, పిన్ని, అక్క, నాన్న, ఇంకా మంచి పెద్దవాళ్ళు. అందరికీ థాంక్యూ చెబుదాం!
+  hi: बहुत-से लोग माँ की तरह हमारी देखभाल करते हैं: दादी, नानी, मौसी, बुआ, बड़ी दीदी, पापा और दूसरे प्यारे बड़े लोग। हम सबको धन्यवाद कहते हैं!
+ITEM mother
+  image: mother
+  en: This is amma. She looks after us, feeds us and loves us very much.
+  te: ఈవిడ అమ్మ. మనల్ని చూసుకుంటుంది, అన్నం పెడుతుంది, చాలా ప్రేమిస్తుంది.
+  hi: ये माँ हैं। ये हमारी देखभाल करती हैं, खाना खिलाती हैं और हमें बहुत प्यार करती हैं।
+  accept-en: mother, amma, mom, mummy, mum, maa, ma
+  accept-te: అమ్మ, తల్లి, మమ్మీ, amma
+  accept-hi: माँ, मम्मी, माता, अम्मा, maa
+ITEM grandmother
+  image: grandmother
+  en: This is a grandmother, ammamma or nanamma. Grandmothers care for us like a mother too.
+  te: ఈవిడ అమ్మమ్మ, నానమ్మ. అమ్మమ్మలు, నానమ్మలు కూడా అమ్మలాగే మనల్ని చూసుకుంటారు.
+  hi: ये दादी या नानी हैं। दादी-नानी भी माँ की तरह हमारी देखभाल करती हैं।
+  accept-en: grandmother, granny, grandma, ammamma, nanamma, dadi, nani, avva
+  accept-te: అమ్మమ్మ, నానమ్మ, బామ్మ, అవ్వ, ammamma
+  accept-hi: दादी, नानी, दादी माँ, नानी माँ, dadi
+ITEM love-card
+  image: love-card
+  en: This is a card made by a child, with a big heart on it. It says, "Thank you for looking after me!"
+  te: ఇది పిల్లలు తయారు చేసిన కార్డు, దాని మీద పెద్ద గుండె బొమ్మ ఉంది. "నన్ను చూసుకున్నందుకు థాంక్యూ!" అని రాసి ఉంది.
+  hi: यह एक बच्चे का बनाया कार्ड है, इस पर एक बड़ा दिल बना है। इस पर लिखा है, "मेरी देखभाल करने के लिए धन्यवाद!"
+  accept-en: card, greeting card, thank you card, heart card, drawing
+  accept-te: కార్డు, గ్రీటింగ్ కార్డు, థాంక్యూ కార్డు, card
+  accept-hi: कार्ड, ग्रीटिंग कार्ड, धन्यवाद कार्ड, card
+ITEM hug
+  image: hug
+  en: This is a hug. A warm hug says "I love you" without any words.
+  te: ఇది హత్తుకోవడం. ప్రేమగా హత్తుకుంటే మాటలు లేకుండానే "నువ్వంటే నాకు ఇష్టం" అని చెప్పినట్టే.
+  hi: यह झप्पी है। प्यार भरी झप्पी बिना कुछ कहे बता देती है, "मुझे तुमसे प्यार है।"
+  accept-en: hug, hugging, cuddle, love
+  accept-te: హత్తుకోవడం, కౌగిలి, హగ్, hug
+  accept-hi: झप्पी, गले लगाना, जादू की झप्पी, हग, hug
+ITEM helping-home
+  image: helping-home
+  en: Look! A child is helping at home, putting plates on the table. Helping is a lovely way to say thank you.
+  te: చూడు! ఈ చిన్నారి కంచాలు పెడుతూ ఇంట్లో సాయం చేస్తోంది. సాయం చేయడం కూడా థాంక్యూ చెప్పే మంచి పద్ధతి.
+  hi: देखो! एक बच्चा मेज़ पर थालियाँ रखकर घर में मदद कर रहा है। मदद करना धन्यवाद कहने का प्यारा तरीका है।
+  accept-en: helping, helping at home, setting plates, child helping, help
+  accept-te: సాయం, సహాయం, ఇంట్లో సాయం, కంచాలు పెట్టడం, help
+  accept-hi: मदद, घर में मदद, थालियाँ रखना, help
+ASK l1-name [name-it]
+  image: love-card
+  en: What is this? We make it to say thank you to someone who looks after us.
+  te: ఇది ఏమిటి? మనల్ని చూసుకునే వాళ్ళకి థాంక్యూ చెప్పడానికి దీన్ని తయారు చేస్తాం.
+  hi: यह क्या है? इसे हम देखभाल करने वाले को धन्यवाद कहने के लिए बनाते हैं।
+  answer: love-card
+ASK l1-which [which-one]
+  en: Which one shows a hug? Show me!
+  te: హత్తుకుంటున్న బొమ్మ ఏది? చూపించు!
+  hi: किस तस्वीर में झप्पी है? दिखाओ!
+  answer: hug
+  options: mother, hug, helping-home
+
+== LESSON 02: What we do ==
+SAY l2-card
+  en: Children make cards with hearts and flowers and write, "Thank you for looking after me!" A card made by your own hands is the best gift.
+  te: పిల్లలు గుండె బొమ్మలు, పువ్వులతో కార్డులు చేసి, "నన్ను చూసుకున్నందుకు థాంక్యూ!" అని రాస్తారు. నీ చేతులతో చేసిన కార్డే అన్నిటికంటే మంచి బహుమతి.
+  hi: बच्चे दिल और फूलों वाले कार्ड बनाते हैं और लिखते हैं, "मेरी देखभाल करने के लिए धन्यवाद!" अपने हाथों से बना कार्ड सबसे अच्छा तोहफ़ा है।
+SAY l2-help
+  en: We can help at home too: put away the toys, set the plates, fold small clothes or water the plants.
+  te: ఇంట్లో కూడా సాయం చేద్దాం: బొమ్మలు సర్దుదాం, కంచాలు పెడదాం, చిన్న బట్టలు మడతపెడదాం, మొక్కలకి నీళ్ళు పోద్దాం.
+  hi: चलो, घर में भी मदद करें: खिलौने समेटें, थालियाँ लगाएँ, छोटे कपड़े तह करें या पौधों को पानी दें।
+SAY l2-hug
+  en: A big hug and a kind word make amma, or anyone who looks after you, very happy.
+  te: ఒక గట్టి కౌగిలి, ఒక మంచి మాట అమ్మకి గానీ, నిన్ను చూసుకునే ఎవరికైనా గానీ చాలా సంతోషం ఇస్తాయి.
+  hi: एक बड़ी झप्पी और एक प्यारी बात माँ को, या जो भी तुम्हारी देखभाल करता है, उसे बहुत खुश कर देती है।
+ASK l2-talk [talk-time]
+  en: Who looks after you with love? How can we say thank you to them? Tell me!
+  te: నిన్ను ప్రేమగా ఎవరు చూసుకుంటారు? వాళ్ళకి థాంక్యూ ఎలా చెబుదాం? చెప్పు!
+  hi: तुम्हारी प्यार से देखभाल कौन करता है? उन्हें धन्यवाद कैसे कहें? बताओ!
+  ideas: amma, ammamma or nanamma, an aunt, nanna, a big sister, a caregiver or a teacher; a card, a drawing, a hug, a song, helping at home; never press a child about who is or is not at home; every answer is a good answer
+ASK l2-tos [true-or-silly]
+  en: On Mother's Day, we can say thank you to anyone who looks after us with love. True, or silly?
+  te: అమ్మల దినోత్సవం రోజు మనల్ని ప్రేమగా చూసుకునే ఎవరికైనా థాంక్యూ చెప్పొచ్చు. నిజమా, లేక సిల్లీనా?
+  hi: माँ के दिन हम हर उस इंसान को धन्यवाद कह सकते हैं जो प्यार से हमारी देखभाल करता है। सच है या सिल्ली बात?
+  answer: true
+
+== REVIEW: Mother's Day ==
+ASK r-name [name-it]
+  image: grandmother
+  en: Who is this? She cares for us like a mother too.
+  te: ఈవిడ ఎవరు? ఈవిడ కూడా మనల్ని అమ్మలా చూసుకుంటుంది.
+  hi: ये कौन हैं? ये भी माँ की तरह हमारी देखभाल करती हैं।
+  answer: grandmother
+ASK r-which [which-one]
+  en: Which one shows a child helping at home? Show me!
+  te: ఇంట్లో సాయం చేస్తున్న చిన్నారి బొమ్మ ఏది? చూపించు!
+  hi: किस तस्वीर में एक बच्चा घर में मदद कर रहा है? दिखाओ!
+  answer: helping-home
+  options: love-card, helping-home, hug
+ASK r-tos [true-or-silly]
+  en: Mother's Day comes on the second Sunday of May. True, or silly?
+  te: అమ్మల దినోత్సవం మే నెలలో రెండో ఆదివారం వస్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: मदर्स डे मई के दूसरे रविवार को आता है। सच है या सिल्ली बात?
+  answer: true

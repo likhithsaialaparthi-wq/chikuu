@@ -1,0 +1,142 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-fathers-day
+TITLE-EN: Father's Day, a thank-you day for nanna and everyone who cares for us
+TITLE-TE: నాన్నల దినోత్సవం, నాన్నకి, మనల్ని చూసుకునే అందరికీ థాంక్యూ చెప్పే రోజు
+TITLE-HI: फ़ादर्स डे / पिता का दिन, पापा और देखभाल करने वाले सबको धन्यवाद कहने का दिन
+AGES: 3-8
+AREA: festivals
+MONTHS: jun
+DAY: any
+TRADITION: all
+REGION: all
+GOAL: The child can say that Father's Day comes on the third Sunday of June, that it is a day to thank nanna and anyone who looks after them like a father, and can name simple ways to say thank you: a card, playing together, help at home, a hug.
+ACTIVITIES: name-it which-one true-or-silly talk-time
+TEACHER NOTES:
+  - When: Father's Day is kept on the third Sunday of June in India and many other countries. The date moves every year.
+  - Some children have no father at home: a father may work far away, may have died, or the child may live with a mother, grandparents, relatives or in a care home. Always say "nanna, or anyone who looks after you". Never ask a child where their father is.
+  - People who care like a father: grandfathers, uncles, big brothers, mothers who do it all, foster parents, caregivers and teachers in a home. Every one of them counts.
+  - Thank-you gifts: a handmade card, a drawing, help at home, playing together or a hug is enough. Never suggest that a child must buy a gift.
+  - Ages 3-4: Lesson 01 items and the talk-time. Ages 5-8: everything, and let the child make a card after Lesson 02.
+
+== LESSON 00: Father's Day is coming ==
+SAY intro
+  en: A special thank-you day is coming! On Father's Day we say thank you to nanna, and to anyone who looks after you with love. Let's learn about it!
+  te: ఒక ప్రత్యేకమైన థాంక్యూ రోజు వస్తోంది! నాన్నల దినోత్సవం రోజు నాన్నకి, నిన్ను ప్రేమగా చూసుకునే ఎవరికైనా థాంక్యూ చెబుతాం. దాని గురించి తెలుసుకుందాం!
+  hi: धन्यवाद कहने का एक खास दिन आने वाला है! फ़ादर्स डे / पिता के दिन हम पापा को, और जो भी तुम्हारी प्यार से देखभाल करता है, उसे धन्यवाद कहते हैं। चलो, इसके बारे में जानें!
+KIND cheer
+  en: Wonderful! You said it so well!
+  te: అద్భుతం! చాలా బాగా చెప్పావు!
+  hi: वाह! तुमने बहुत अच्छा बताया!
+KIND retry
+  en: Good try! Let's look at the picture again together.
+  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+
+== LESSON 01: What is Father's Day? ==
+SAY l1-what
+  en: Father's Day is a day to thank nanna, and anyone who looks after you like a father, for all their love and care.
+  te: నాన్నల దినోత్సవం నాన్నకి, నాన్నలా నిన్ను చూసుకునే ఎవరికైనా, వాళ్ళ ప్రేమకి, శ్రద్ధకి థాంక్యూ చెప్పే రోజు.
+  hi: फ़ादर्स डे / पिता का दिन पापा को, और जो भी पिता की तरह तुम्हारी देखभाल करता है, उसे प्यार और देखभाल के लिए धन्यवाद कहने का दिन है।
+SAY l1-when
+  en: Father's Day comes on the third Sunday of June, every year.
+  te: నాన్నల దినోత్సవం ప్రతి ఏడాది జూన్ నెలలో మూడో ఆదివారం వస్తుంది.
+  hi: फ़ादर्स डे हर साल जून महीने के तीसरे रविवार को आता है।
+SAY l1-who
+  en: Many people care for us like a father: grandfathers, uncles, big brothers, mothers and other kind grown-ups. We thank them all!
+  te: చాలా మంది మనల్ని నాన్నలా చూసుకుంటారు: తాతయ్య, మామయ్య, బాబాయి, అన్నయ్య, అమ్మ, ఇంకా మంచి పెద్దవాళ్ళు. అందరికీ థాంక్యూ చెబుదాం!
+  hi: बहुत-से लोग पिता की तरह हमारी देखभाल करते हैं: दादा, नाना, चाचा, मामा, बड़े भैया, माँ और दूसरे प्यारे बड़े लोग। हम सबको धन्यवाद कहते हैं!
+ITEM father
+  image: father
+  en: This is nanna. He looks after us, plays with us and loves us very much.
+  te: ఈయన నాన్న. మనల్ని చూసుకుంటారు, మనతో ఆడుకుంటారు, చాలా ప్రేమిస్తారు.
+  hi: ये पापा हैं। ये हमारी देखभाल करते हैं, हमारे साथ खेलते हैं और हमें बहुत प्यार करते हैं।
+  accept-en: father, nanna, dad, daddy, papa, appa, baba
+  accept-te: నాన్న, నాన్నగారు, తండ్రి, డాడీ, nanna
+  accept-hi: पापा, पिता, पिताजी, बाबा, डैडी, papa
+ITEM grandfather
+  image: grandfather
+  en: This is a grandfather, tatayya. Grandfathers care for us like a father too.
+  te: ఈయన తాతయ్య. తాతయ్యలు కూడా నాన్నలాగే మనల్ని చూసుకుంటారు.
+  hi: ये दादा या नाना हैं। दादा-नाना भी पिता की तरह हमारी देखभाल करते हैं।
+  accept-en: grandfather, grandpa, tatayya, thatha, dada, nana
+  accept-te: తాతయ్య, తాత, తాతగారు, tatayya
+  accept-hi: दादा, नाना, दादाजी, नानाजी, dada
+ITEM love-card
+  image: love-card
+  en: This is a card made by a child, with a big heart on it. It says, "Thank you for looking after me!"
+  te: ఇది పిల్లలు తయారు చేసిన కార్డు, దాని మీద పెద్ద గుండె బొమ్మ ఉంది. "నన్ను చూసుకున్నందుకు థాంక్యూ!" అని రాసి ఉంది.
+  hi: यह एक बच्चे का बनाया कार्ड है, इस पर एक बड़ा दिल बना है। इस पर लिखा है, "मेरी देखभाल करने के लिए धन्यवाद!"
+  accept-en: card, greeting card, thank you card, heart card, drawing
+  accept-te: కార్డు, గ్రీటింగ్ కార్డు, థాంక్యూ కార్డు, card
+  accept-hi: कार्ड, ग्रीटिंग कार्ड, धन्यवाद कार्ड, card
+ITEM hug
+  image: hug
+  en: This is a hug. A warm hug says "I love you" without any words.
+  te: ఇది హత్తుకోవడం. ప్రేమగా హత్తుకుంటే మాటలు లేకుండానే "నువ్వంటే నాకు ఇష్టం" అని చెప్పినట్టే.
+  hi: यह झप्पी है। प्यार भरी झप्पी बिना कुछ कहे बता देती है, "मुझे तुमसे प्यार है।"
+  accept-en: hug, hugging, cuddle, love
+  accept-te: హత్తుకోవడం, కౌగిలి, హగ్, hug
+  accept-hi: झप्पी, गले लगाना, जादू की झप्पी, हग, hug
+ITEM flying-kite-together
+  image: flying-kite-together
+  en: Look! A father and a child are flying a kite together. Playing together is a happy way to spend Father's Day.
+  te: చూడు! నాన్న, చిన్నారి కలిసి గాలిపటం ఎగరేస్తున్నారు. కలిసి ఆడుకోవడం నాన్నల దినోత్సవాన్ని సంతోషంగా గడిపే మంచి పద్ధతి.
+  hi: देखो! पापा और बच्चा साथ में पतंग उड़ा रहे हैं। साथ में खेलना फ़ादर्स डे मनाने का खुशी भरा तरीका है।
+  accept-en: kite, flying a kite, playing, playing together, kite flying
+  accept-te: గాలిపటం, గాలిపటం ఎగరేయడం, ఆడుకోవడం, kite
+  accept-hi: पतंग, पतंग उड़ाना, खेलना, साथ में खेलना, kite
+ASK l1-name [name-it]
+  image: love-card
+  en: What is this? We make it to say thank you to someone who looks after us.
+  te: ఇది ఏమిటి? మనల్ని చూసుకునే వాళ్ళకి థాంక్యూ చెప్పడానికి దీన్ని తయారు చేస్తాం.
+  hi: यह क्या है? इसे हम देखभाल करने वाले को धन्यवाद कहने के लिए बनाते हैं।
+  answer: love-card
+ASK l1-which [which-one]
+  en: Which one shows playing together with a kite? Show me!
+  te: కలిసి గాలిపటం ఎగరేస్తున్న బొమ్మ ఏది? చూపించు!
+  hi: किस तस्वीर में साथ में पतंग उड़ा रहे हैं? दिखाओ!
+  answer: flying-kite-together
+  options: grandfather, flying-kite-together, hug
+
+== LESSON 02: What we do ==
+SAY l2-card
+  en: Children make cards and drawings and write, "Thank you for looking after me!" A card made by your own hands is the best gift.
+  te: పిల్లలు కార్డులు, బొమ్మలు చేసి, "నన్ను చూసుకున్నందుకు థాంక్యూ!" అని రాస్తారు. నీ చేతులతో చేసిన కార్డే అన్నిటికంటే మంచి బహుమతి.
+  hi: बच्चे कार्ड और चित्र बनाते हैं और लिखते हैं, "मेरी देखभाल करने के लिए धन्यवाद!" अपने हाथों से बना कार्ड सबसे अच्छा तोहफ़ा है।
+SAY l2-play
+  en: Many families spend the day together: they play a game, go for a walk or cook something simple together.
+  te: చాలా కుటుంబాలు ఆ రోజు కలిసి గడుపుతాయి: ఒక ఆట ఆడుకుంటారు, నడకకి వెళ్తారు, కలిసి ఏదైనా చిన్న వంట చేస్తారు.
+  hi: बहुत-से परिवार यह दिन साथ में बिताते हैं: कोई खेल खेलते हैं, घूमने जाते हैं या साथ मिलकर कुछ आसान-सा पकाते हैं।
+SAY l2-hug
+  en: Helping at home, a big hug and a kind word make nanna, or anyone who looks after you, very happy.
+  te: ఇంట్లో సాయం చేయడం, ఒక గట్టి కౌగిలి, ఒక మంచి మాట నాన్నకి గానీ, నిన్ను చూసుకునే ఎవరికైనా గానీ చాలా సంతోషం ఇస్తాయి.
+  hi: घर में मदद, एक बड़ी झप्पी और एक प्यारी बात पापा को, या जो भी तुम्हारी देखभाल करता है, उसे बहुत खुश कर देती है।
+ASK l2-talk [talk-time]
+  en: Who looks after you like a father? What do you like to do together? Tell me!
+  te: నిన్ను నాన్నలా ఎవరు చూసుకుంటారు? మీరిద్దరూ కలిసి ఏం చేయడం నీకు ఇష్టం? చెప్పు!
+  hi: पिता की तरह तुम्हारी देखभाल कौन करता है? तुम्हें उनके साथ क्या करना अच्छा लगता है? बताओ!
+  ideas: nanna, tatayya, an uncle, a big brother, amma, a caregiver or a teacher; playing, walking, cooking, reading a story, riding a cycle; a card or a hug to say thank you; never press a child about who is or is not at home; every answer is a good answer
+ASK l2-tos [true-or-silly]
+  en: On Father's Day, we can say thank you to anyone who looks after us with love. True, or silly?
+  te: నాన్నల దినోత్సవం రోజు మనల్ని ప్రేమగా చూసుకునే ఎవరికైనా థాంక్యూ చెప్పొచ్చు. నిజమా, లేక సిల్లీనా?
+  hi: पिता के दिन हम हर उस इंसान को धन्यवाद कह सकते हैं जो प्यार से हमारी देखभाल करता है। सच है या सिल्ली बात?
+  answer: true
+
+== REVIEW: Father's Day ==
+ASK r-name [name-it]
+  image: grandfather
+  en: Who is this? He cares for us like a father too.
+  te: ఈయన ఎవరు? ఈయన కూడా మనల్ని నాన్నలా చూసుకుంటారు.
+  hi: ये कौन हैं? ये भी पिता की तरह हमारी देखभाल करते हैं।
+  answer: grandfather
+ASK r-which [which-one]
+  en: Which one shows a hug? Show me!
+  te: హత్తుకుంటున్న బొమ్మ ఏది? చూపించు!
+  hi: किस तस्वीर में झप्पी है? दिखाओ!
+  answer: hug
+  options: father, love-card, hug
+ASK r-tos [true-or-silly]
+  en: Father's Day comes on the third Sunday of June. True, or silly?
+  te: నాన్నల దినోత్సవం జూన్ నెలలో మూడో ఆదివారం వస్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: फ़ादर्स डे जून के तीसरे रविवार को आता है। सच है या सिल्ली बात?
+  answer: true

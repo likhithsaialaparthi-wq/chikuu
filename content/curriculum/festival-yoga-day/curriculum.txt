@@ -1,0 +1,151 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-yoga-day
+TITLE-EN: International Day of Yoga, a day to stretch and breathe together
+TITLE-TE: యోగా దినోత్సవం, అందరం కలిసి సాగదీసి, ఊపిరి పీల్చే రోజు
+TITLE-HI: योग दिवस, साथ मिलकर खिंचाव और साँस लेने का दिन
+AGES: 3-8
+AREA: festivals
+MONTHS: jun
+DAY: fri
+TRADITION: all
+REGION: all
+GOAL: The child can say that the International Day of Yoga is on 21 June, name and show two or three simple poses, breathe slowly in and out, and tell that yoga helps a healthy body and a calm mind.
+ACTIVITIES: name-it which-one true-or-silly talk-time
+TEACHER NOTES:
+  - When: the International Day of Yoga is on 21 June every year. The United Nations declared it in 2014 after India proposed it, and it was first kept in 2015. 21 June is the longest day of the year in India.
+  - Yoga Day is for everyone, of every faith. Keep it to simple movement and breathing; no chanting is needed.
+  - Safety: a mat or soft rug, bare feet, no yoga right after a big meal. Go slowly, never push a child's body, and stop if anything hurts. Wobbling in tree pose is part of the fun.
+  - Breathing for little ones: "smell the flower" (slow breath in through the nose), "blow out the candle" (slow breath out through the mouth), three times.
+  - More poses and movement games are in the movement-chikuu-says folder.
+  - Ages 3-4: Lesson 01 items, trying each pose once. Ages 5-8: everything, and let the child lead a pose for the family.
+
+== LESSON 00: Yoga Day is coming ==
+SAY intro
+  en: A happy, healthy day is coming! On Yoga Day, people all over the world stretch, balance and breathe together. Let's learn about it!
+  te: ఒక సంతోషమైన, ఆరోగ్యమైన రోజు వస్తోంది! యోగా దినోత్సవం రోజు ప్రపంచమంతా కలిసి సాగదీస్తారు, బ్యాలెన్స్ చేస్తారు, నెమ్మదిగా ఊపిరి పీలుస్తారు. దాని గురించి తెలుసుకుందాం!
+  hi: एक खुशी भरा, सेहत भरा दिन आने वाला है! योग दिवस पर पूरी दुनिया के लोग साथ मिलकर खिंचाव करते हैं, संतुलन बनाते हैं और साँस लेते हैं। चलो, इसके बारे में जानें!
+KIND cheer
+  en: Wonderful! You said it so well!
+  te: అద్భుతం! చాలా బాగా చెప్పావు!
+  hi: वाह! तुमने बहुत अच्छा बताया!
+KIND retry
+  en: Good try! Let's look at the picture again together.
+  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+
+== LESSON 01: What is Yoga Day? ==
+SAY l1-what
+  en: Yoga is gentle stretching, balancing and slow breathing. On Yoga Day, people do yoga together in parks, schools and homes.
+  te: యోగా అంటే నెమ్మదిగా సాగదీయడం, బ్యాలెన్స్ చేయడం, నెమ్మదిగా ఊపిరి పీల్చడం. యోగా దినోత్సవం రోజు అందరూ పార్కుల్లో, బడుల్లో, ఇళ్ళల్లో కలిసి యోగా చేస్తారు.
+  hi: योग का मतलब है धीरे-धीरे खिंचाव, संतुलन और धीमी साँस। योग दिवस पर लोग पार्कों, स्कूलों और घरों में साथ मिलकर योग करते हैं।
+SAY l1-when
+  en: The International Day of Yoga is on 21 June, every year. It is the longest day of the year in India.
+  te: యోగా దినోత్సవం ప్రతి ఏడాది జూన్ 21న వస్తుంది. మన దేశంలో ఏడాది మొత్తంలో అది అన్నిటికంటే పొడవైన పగలు.
+  hi: योग दिवस हर साल 21 जून को होता है। भारत में यह साल का सबसे लंबा दिन होता है।
+SAY l1-why
+  en: Yoga makes our body strong and bendy, and our mind calm and happy.
+  te: యోగా మన శరీరాన్ని బలంగా, వంగేలా చేస్తుంది, మనసుని ప్రశాంతంగా, సంతోషంగా ఉంచుతుంది.
+  hi: योग हमारे शरीर को मज़बूत और लचीला बनाता है, और मन को शांत और खुश रखता है।
+ITEM pose-mountain
+  image: pose-mountain
+  en: This is the mountain pose. We stand tall and still, like a big mountain.
+  te: ఇది తాడాసనం, అంటే కొండ ఆసనం. పెద్ద కొండలా నిటారుగా, కదలకుండా నిలబడతాం.
+  hi: यह ताड़ासन है, पहाड़ जैसी मुद्रा। हम एक बड़े पहाड़ की तरह सीधे और स्थिर खड़े होते हैं।
+  accept-en: mountain, mountain pose, tadasana, standing tall
+  accept-te: తాడాసనం, కొండ ఆసనం, కొండ, tadasana
+  accept-hi: ताड़ासन, पहाड़ मुद्रा, पहाड़, tadasana
+ITEM pose-tree
+  image: pose-tree
+  en: This is the tree pose. We stand on one foot and put our hands together, like a tall tree.
+  te: ఇది వృక్షాసనం, అంటే చెట్టు ఆసనం. ఒంటి కాలి మీద నిలబడి, చేతులు జోడిస్తాం, పొడవైన చెట్టులా.
+  hi: यह वृक्षासन है, पेड़ जैसी मुद्रा। हम एक पैर पर खड़े होकर हाथ जोड़ते हैं, एक ऊँचे पेड़ की तरह।
+  accept-en: tree, tree pose, vrikshasana, standing on one leg
+  accept-te: వృక్షాసనం, చెట్టు ఆసనం, చెట్టు, vrikshasana
+  accept-hi: वृक्षासन, पेड़ मुद्रा, पेड़, vrikshasana
+ITEM pose-butterfly
+  image: pose-butterfly
+  en: This is the butterfly pose. We sit, put the soles of our feet together and flap our knees like wings.
+  te: ఇది సీతాకోకచిలుక ఆసనం. కూర్చుని, అరికాళ్ళు కలిపి, మోకాళ్ళని రెక్కల్లా ఆడిస్తాం.
+  hi: यह तितली आसन है। हम बैठकर पैरों के तलवे मिलाते हैं और घुटनों को पंखों की तरह हिलाते हैं।
+  accept-en: butterfly, butterfly pose, sitting butterfly
+  accept-te: సీతాకోకచిలుక, సీతాకోకచిలుక ఆసనం, butterfly
+  accept-hi: तितली, तितली आसन, butterfly
+ITEM pose-cobra
+  image: pose-cobra
+  en: This is the cobra pose. We lie on our tummy and gently lift our chest, like a snake looking up.
+  te: ఇది భుజంగాసనం, అంటే పాము ఆసనం. పొట్ట మీద పడుకుని, పైకి చూసే పాములా ఛాతీని నెమ్మదిగా లేపుతాం.
+  hi: यह भुजंगासन है, साँप जैसी मुद्रा। हम पेट के बल लेटकर धीरे से छाती उठाते हैं, जैसे साँप ऊपर देख रहा हो।
+  accept-en: cobra, cobra pose, snake, snake pose, bhujangasana
+  accept-te: భుజంగాసనం, పాము ఆసనం, పాము, bhujangasana
+  accept-hi: भुजंगासन, साँप मुद्रा, साँप, bhujangasana
+ITEM pose-rest
+  image: pose-rest
+  en: This is the resting pose. We lie on our back like a starfish, close our eyes and breathe slowly.
+  te: ఇది విశ్రాంతి ఆసనం. వెల్లకిలా నక్షత్ర చేపలా పడుకుని, కళ్ళు మూసుకుని, నెమ్మదిగా ఊపిరి పీలుస్తాం.
+  hi: यह आराम की मुद्रा है। हम तारा मछली की तरह पीठ के बल लेटते हैं, आँखें बंद करते हैं और धीरे-धीरे साँस लेते हैं।
+  accept-en: rest, resting pose, starfish, lying down, relax
+  accept-te: విశ్రాంతి, విశ్రాంతి ఆసనం, పడుకోవడం, rest
+  accept-hi: आराम, आराम मुद्रा, लेटना, शवासन, rest
+ITEM yoga-park
+  image: yoga-park
+  en: Look! On Yoga Day, children and grown-ups do yoga together on mats in the park.
+  te: చూడు! యోగా దినోత్సవం రోజు పిల్లలు, పెద్దవాళ్ళు పార్కులో చాపల మీద కలిసి యోగా చేస్తున్నారు.
+  hi: देखो! योग दिवस पर बच्चे और बड़े पार्क में चटाइयों पर साथ मिलकर योग कर रहे हैं।
+  accept-en: yoga, yoga in the park, yoga together, park, yoga day
+  accept-te: యోగా, పార్కులో యోగా, కలిసి యోగా, yoga
+  accept-hi: योग, पार्क में योग, साथ में योग, yoga
+ASK l1-name [name-it]
+  image: pose-tree
+  en: What pose is this? We stand on one foot, tall like a tree.
+  te: ఇది ఏ ఆసనం? చెట్టులా పొడవుగా, ఒంటి కాలి మీద నిలబడతాం.
+  hi: यह कौन-सा आसन है? हम पेड़ की तरह ऊँचे, एक पैर पर खड़े होते हैं।
+  answer: pose-tree
+ASK l1-which [which-one]
+  en: Which one is the butterfly pose? Show me!
+  te: సీతాకోకచిలుక ఆసనం ఏది? చూపించు!
+  hi: तितली आसन कौन-सा है? दिखाओ!
+  answer: pose-butterfly
+  options: pose-cobra, pose-butterfly, pose-mountain
+
+== LESSON 02: What we do ==
+SAY l2-together
+  en: On Yoga Day, children and grown-ups roll out mats in parks and schools, and everyone does the same poses together.
+  te: యోగా దినోత్సవం రోజు పిల్లలు, పెద్దవాళ్ళు పార్కుల్లో, బడుల్లో చాపలు పరుచుకుని, అందరూ కలిసి ఒకే ఆసనాలు వేస్తారు.
+  hi: योग दिवस पर बच्चे और बड़े पार्कों और स्कूलों में चटाइयाँ बिछाते हैं, और सब साथ मिलकर एक जैसे आसन करते हैं।
+SAY l2-breathe
+  en: Let's breathe like yoga friends. Smell a flower, slowly, through your nose. Now blow out a candle, slowly. Once more!
+  te: యోగా స్నేహితుల్లా ఊపిరి తీసుకుందాం. ముక్కుతో నెమ్మదిగా ఒక పువ్వుని వాసన చూడు. ఇప్పుడు నెమ్మదిగా ఒక కొవ్వొత్తిని ఊదు. ఇంకోసారి!
+  hi: चलो, योग दोस्तों की तरह साँस लें। नाक से धीरे-धीरे एक फूल को सूँघो। अब धीरे से एक मोमबत्ती फूँको। एक बार और!
+SAY l2-gentle
+  en: In yoga we go slowly and gently. If something hurts, we stop and rest. A little wobble is fine!
+  te: యోగాలో నెమ్మదిగా, మెల్లగా చేస్తాం. ఎక్కడైనా నొప్పిగా ఉంటే ఆపి, విశ్రాంతి తీసుకుంటాం. కొంచెం తూలినా పర్వాలేదు!
+  hi: योग में हम धीरे-धीरे, आराम से चलते हैं। अगर कहीं दर्द हो, तो रुककर आराम करते हैं। थोड़ा डगमगाना भी ठीक है!
+ASK l2-talk [talk-time]
+  en: Which yoga pose do you like best? Show me and tell me!
+  te: నీకు ఏ యోగా ఆసనం బాగా ఇష్టం? చేసి చూపించు, చెప్పు!
+  hi: तुम्हें कौन-सा योग आसन सबसे अच्छा लगता है? करके दिखाओ और बताओ!
+  ideas: tree, mountain, butterfly, cobra, cat-cow, the resting pose; a pose named after an animal; doing yoga with amma, nanna or friends; how the body feels after; a wobble is fine, every try is a good try
+ASK l2-tos [true-or-silly]
+  en: In yoga, we breathe slowly and gently. True, or silly?
+  te: యోగాలో నెమ్మదిగా, మెల్లగా ఊపిరి పీలుస్తాం. నిజమా, లేక సిల్లీనా?
+  hi: योग में हम धीरे-धीरे, आराम से साँस लेते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== REVIEW: Yoga Day ==
+ASK r-name [name-it]
+  image: pose-cobra
+  en: What pose is this? We lift our chest like a snake looking up.
+  te: ఇది ఏ ఆసనం? పైకి చూసే పాములా ఛాతీని లేపుతాం.
+  hi: यह कौन-सा आसन है? हम ऊपर देखते साँप की तरह छाती उठाते हैं।
+  answer: pose-cobra
+ASK r-which [which-one]
+  en: Which one shows people doing yoga together in a park? Show me!
+  te: పార్కులో అందరూ కలిసి యోగా చేస్తున్న బొమ్మ ఏది? చూపించు!
+  hi: किस तस्वीर में लोग पार्क में साथ मिलकर योग कर रहे हैं? दिखाओ!
+  answer: yoga-park
+  options: pose-rest, yoga-park, pose-mountain
+ASK r-tos [true-or-silly]
+  en: The International Day of Yoga is on 21 June. True, or silly?
+  te: యోగా దినోత్సవం జూన్ 21న వస్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: योग दिवस 21 जून को होता है। सच है या सिल्ली बात?
+  answer: true
