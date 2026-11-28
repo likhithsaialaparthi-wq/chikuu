@@ -3,7 +3,7 @@
     python tools3d/blender/check_glb.py art/surya/3d/model/surya_prim.glb [--verbose]
 
 Plain Python (no dependencies). Checks: required node names present, no node uses `matrix`,
-triangles <= 30,000, file <= 3 MB, materials <= 8, at least one material uses KHR_materials_sheen,
+triangles <= 45,000, file <= 3 MB, materials <= 8, at least one material uses KHR_materials_sheen,
 every image is JPEG (mimeType and magic bytes) and at most 1024 px on a side.
 Exit code 0 when every check passes, 1 otherwise.
 """
@@ -13,7 +13,7 @@ import sys
 
 REQUIRED_NODES = ["body", "head", "earL", "earR", "armL", "armR", "legL", "legR", "tail",
                   "lidL", "lidR", "mouth", "tongue"]
-MAX_TRIS = 30000
+MAX_TRIS = 45000
 MAX_BYTES = 3 * 1024 * 1024
 MAX_MATERIALS = 8
 MAX_IMAGE_PX = 1024

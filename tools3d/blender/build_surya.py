@@ -56,12 +56,12 @@ TILE = 0.12            # world units per repeat of the fur detail texture
 EYE_CAP_DEG = 26.0     # half-angle of the visible eye bead on its (large, sunk) eyeball sphere; see eye_and_lid()
 TEX_FUR = 512
 TEX_PLAID = 256
-MAX_TRIS = 30000
+MAX_TRIS = 45000
 
 # Plush corrections on top of the silhouette fit (the fitter matches outlines, not fabric volume).
-ARM_R_SCALE = 1.2      # the fitted capsule hugs the outline's thin elbow; the reference arm reads ~20% fatter
-ARM_EXTEND = 0.014     # extra arm length past the fitted hand end (the reference mitten reaches further)
-PAW_SCALE = 1.15
+ARM_R_SCALE = 1.05     # the fitted capsule hugs the outline's thin elbow; the reference arm reads ~20% fatter
+ARM_EXTEND = -0.02     # extra arm length past the fitted hand end (the reference mitten reaches further)
+PAW_SCALE = 1.0
 MUZZLE_SCALE = (1.2, 1.07, 1.0)   # reference muzzle is wider and a touch taller than the fitted blob ...
 MUZZLE_PROTRUDE = 0.016           # ... and sits flatter on the face (front this far in front of the head)
 BELLY_RISE = 0.014     # belly panel height above the body surface
@@ -69,8 +69,11 @@ SCARF_MINOR = 0.031    # chunky knitted band (radial half-thickness; the fitter 
 SCARF_MINOR_Y = 0.034  # vertical half-height
 
 # Fur lengths (model units) per part: see the fur contract in the module docstring.
-FUR_LEN = {"head": 0.010, "lid": 0.010, "body": 0.012, "ear": 0.006, "arm": 0.009, "leg": 0.008,
-           "tail": 0.020, "tuft": 0.014, "muzzle": 0.004}
+FUR_LEN = {"head": 0.014, "lid": 0.0, "body": 0.016, "ear": 0.008, "arm": 0.013, "leg": 0.013, "foot": 0.012,
+           "tail": 0.024, "tuft": 0.018, "muzzle": 0.008}
+# The viewer's shell fur reads as an outline about FUR_FILL x fur beyond the mesh: each furry part's OUTER shape is
+# built to the picture's outline and the mesh is that shape inset by FUR_FILL x fur.
+FUR_FILL = 0.85
 
 # Plush shaping (stuffed fabric, not perfect spheres). Unit-sphere space unless noted.
 HEAD_SQUARE = 2.12     # superellipsoid exponent: a stuffed head is a little boxier than a sphere
@@ -79,7 +82,7 @@ HEAD_CHEEK = 0.07      # lower cheeks bulge sideways by this fraction near the m
 HEAD_BACK_NARROW = 0.07
 HEAD_SQUASH = 0.02     # y shrinks by this, x grows by half of it
 BODY_SQUARE = 2.15
-BODY_PEAR = 0.11       # x/z scale 1 - BODY_PEAR * y: wider bottom, narrower under the scarf (was egg 0.06)
+BODY_PEAR = 0.08       # x/z scale 1 - BODY_PEAR * y: wider bottom, narrower under the scarf (was egg 0.06)
 BODY_BELLY = 0.06      # front belly bulge
 EAR_WIDEN = 0.16       # ear half-width x (0.94 + EAR_WIDEN * sin(pi s)) along the ear
 EAR_FLAT = 0.9         # extra front/back flattening of the ear
@@ -817,7 +820,7 @@ def build():
     make_node("body", body.get("joint", [0, 0, 0]), None)
 
     def shrunk(radii, fur):
-        return np.asarray(radii, float) - fur
+        return np.asarray(radii, float) - FUR_FILL * fur
 
     def fit_report(name, outer, centre, radii):
         lo, hi = outer.v.min(0), outer.v.max(0)
@@ -851,7 +854,7 @@ def build():
         col = col * (1 - wc[:, None]) + CREAM * wc[:, None]
     bg.col = col
     make_mesh("body_skin", bg, M["plush"], "body", bf)
-    body_outer = offset(bg, bf)
+    body_outer = offset(bg, FUR_FILL * bf)
     fit_report("body", body_outer, body["centre"], body["radii"])
 
     sc = PARTS.get("scarf")
@@ -881,7 +884,7 @@ def build():
     hg = ellipsoid(head["centre"], shrunk(head["radii"], hf), N=14, shape=head_shape)
     face = smoothstep(0.45, 0.85, vertex_normals(hg)[:, 2])       # the face is stretched smooth
     lumps(hg, LUMP_AMP["head"], 21, weight=1 - 0.85 * face)
-    head_outer = offset(hg, hf)
+    head_outer = offset(hg, FUR_FILL * hf)
     head_hull = Hull(head_outer)
     fit_report("head", head_outer, head["centre"], head["radii"])
     col = np.tile(FUR, (len(hg.v), 1))
@@ -900,7 +903,7 @@ def build():
 
     # neck filler: a sphere centred on the neck pivot, so turning the head never opens a gap above the scarf
     neck_r = (sc["major"] - 0.5 * max(float(sc["minor"]), SCARF_MINOR)) if sc else 0.1
-    make_mesh("neck", paint(ellipsoid(head["joint"], [neck_r - hf] * 3, N=6), FUR), M["plush"], "head", hf)
+    make_mesh("neck", paint(ellipsoid(head["joint"], [neck_r - FUR_FILL * hf] * 3, N=6), FUR), M["plush"], "head", hf)
 
     mz = PARTS.get("muzzle")
     face_hull = head_hull
@@ -909,9 +912,9 @@ def build():
         r = np.asarray(mz["radii"], float) * MUZZLE_SCALE
         c = np.asarray(mz["centre"], float)
         c[2] = head_hull.front_z(c[0], c[1]) + MUZZLE_PROTRUDE - r[2]     # outer front as before
-        mg = ellipsoid(c, r - mf, N=10, shape=lambda u: squarer(u, 2.2))
+        mg = ellipsoid(c, r - FUR_FILL * mf, N=10, shape=lambda u: squarer(u, 2.2))
         make_mesh("muzzle", paint(mg, fabric(mz.get("colour", "cream"))), M["plush"], "head", mf)
-        face_hull = Hull(merge([head_outer, offset(mg, mf)]))
+        face_hull = Hull(merge([head_outer, offset(mg, FUR_FILL * mf)]))
 
     def face_z(x, y):
         return face_hull.front_z(x, y)
@@ -983,8 +986,8 @@ def build():
         L = np.linalg.norm(b - a)
         R = frame_from_axis(Y)
         a2 = joint - Y * 0.012                      # root reaches below the pivot, deep inside the head
-        rn = r - ef
-        eg = capsule(a2, b, rn, (r * flat - ef) / rn * EAR_FLAT, N=6)
+        rn = r - FUR_FILL * ef
+        eg = capsule(a2, b, rn, (r * flat - FUR_FILL * ef) / rn * EAR_FLAT, N=6)
         # plush ear: wider in the middle than a capsule, tip bending back and a little outward
         sa = (eg.v - a) @ Y / L
         wx = (eg.v - a) @ R[:, 0]
@@ -1012,7 +1015,7 @@ def build():
         Y = normalize(b - a)
         b = b + Y * ARM_EXTEND
         root = joint - Y * 0.006
-        rn = r - af
+        rn = r - FUR_FILL * af
         ag = lumps(capsule(root, b, rn, 1.0, N=6, taper=ARM_TAPER), LUMP_AMP["limb"], 31 if side == "L" else 32)
         make_mesh("arm" + side + "_skin", paint(ag, FUR), M["plush"], "arm" + side, af)
         R = frame_from_axis(Y)
@@ -1023,7 +1026,7 @@ def build():
             ring = torus(rt + 0.5 * af + 0.0005, 0.0062, nu=20, nv=5)    # sits in the fur, half buried
             make_mesh(f"arm{side}_band{k + 1}", ring.transform(R, p), M["band"], "arm" + side)
         pr = float(arm.get("paw", r * 1.25 / ARM_R_SCALE)) * PAW_SCALE
-        paw = ellipsoid(b + Y * pr * 0.25, np.array([pr * 0.95, pr * 1.08, pr * 0.8 * PAW_FLAT]) - af, N=8, R=R,
+        paw = ellipsoid(b + Y * pr * 0.25, np.array([pr * 0.95, pr * 1.08, pr * 0.8 * PAW_FLAT]) - FUR_FILL * af, N=8, R=R,
                         shape=lambda u: squarer(u, LIMB_SQUARE))
         make_mesh("paw" + side, paint(lumps(paw, LUMP_AMP["limb"], 33 if side == "L" else 34), FUR), M["plush"],
                   "arm" + side, af)
@@ -1035,11 +1038,11 @@ def build():
             continue
         a, b, r = np.asarray(leg["a"], float), np.asarray(leg["b"], float), float(leg["r"])
         make_node("leg" + side, leg.get("joint", a), "body")
-        lg = lumps(capsule(a, b, r - lf, 1.0, N=6, taper=LEG_TAPER), LUMP_AMP["limb"], 61 if side == "L" else 62)
-        make_mesh("leg" + side + "_skin", paint(lg, FUR), M["plush"], "leg" + side, lf)
+        lg = lumps(capsule(a, b, r - FUR_FILL * lf, 1.0, N=6, taper=LEG_TAPER), LUMP_AMP["limb"], 61 if side == "L" else 62)
+        make_mesh("leg" + side + "_skin", paint(lg, FUR), M["plush"], "leg" + side, FUR_LEN["foot"])
         ft = PARTS.get("foot" + side)
         if ft:
-            fg = ellipsoid(ft["centre"], shrunk(ft["radii"], lf), N=8, shape=lambda u: squarer(u, LIMB_SQUARE))
+            fg = ellipsoid(ft["centre"], shrunk(ft["radii"], FUR_LEN["foot"]), N=8, shape=lambda u: squarer(u, LIMB_SQUARE))
             make_mesh("foot" + side, paint(lumps(fg, LUMP_AMP["limb"], 63 if side == "L" else 64), FUR), M["plush"],
                       "leg" + side, lf)
 
@@ -1047,7 +1050,7 @@ def build():
     if tl:
         c, r = np.asarray(tl["centre"], float), float(tl["radius"])
         make_node("tail", c + np.array([0, 0, 0.6 * r]), "body")     # pivot from the fitted radius (unchanged)
-        tg = lumps(ellipsoid(c, [r - FUR_LEN["tail"]] * 3, N=8, shape=lambda u: squarer(u, 2.1)), LUMP_AMP["tail"], 51,
+        tg = lumps(ellipsoid(c, [r - FUR_FILL * FUR_LEN["tail"]] * 3, N=8, shape=lambda u: squarer(u, 2.1)), LUMP_AMP["tail"], 51,
                    wavelength=0.06)
         make_mesh("tail_skin", paint(tg, FUR), M["plush"], "tail", FUR_LEN["tail"])
 
