@@ -1,0 +1,85 @@
+# Assets for festival-guru-nanak-jayanti. Format: ../README.txt
+
+IMAGE gurdwara
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white gurdwara building with domes and the saffron Nishan Sahib flag on a tall pole, a few families with covered heads walking in; no picture of any Guru (real photo: free-licence site, note the source)
+
+IMAGE gurpurab-prabhat-pheri
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: an early-morning prabhat pheri in a quiet Indian street before sunrise, men, women and children with covered heads walking together and singing, one carrying a small harmonium, a neighbour at a doorway offering cups of tea, soft blue dawn light; no picture of any Guru (real photo: free-licence site with clear consent, note the source)
+
+IMAGE gurpurab-kirtan
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: kirtan inside a gurdwara hall, three musicians with covered heads singing on a low stage with a harmonium and tabla, families sitting on the carpet listening calmly; the holy book is not shown closely and no picture of any Guru (real photo: free-licence site with clear consent, note the source)
+
+IMAGE langar
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a langar hall with people of all ages sitting together in long rows on floor mats, heads covered, steel plates of dal, roti and kheer, volunteers serving from buckets; no picture of any Guru (real photo: free-licence site with clear consent, note the source)
+
+IMAGE gurpurab-karah-prashad
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's two cupped hands, head-covering scarf edge visible, holding a small portion of golden-brown karah prashad (soft wheat halwa with ghee), plain light background (real photo: free-licence site, note the source)
+
+IMAGE diya
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small clay oil lamp with a flame
+
+IMAGE gurpurab-seva
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: children with covered heads doing seva at a gurdwara, one pouring water into steel glasses, one stacking clean steel plates, a smiling grown-up helping, bright and cheerful; no picture of any Guru (real photo: free-licence site with clear consent, note the source)
+
+IMAGE fest-gurunanak-sacha-sauda-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a peaceful Punjabi village long ago with mud houses, fields and a well; young Nanak, a boy of about twelve in simple long kurta, seen from behind, sitting quietly under a tree looking at the sky, soft warm light, gentle respectful storybook style
+
+IMAGE fest-gurunanak-sacha-sauda-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: inside a simple village home, the father Mehta Kalu in a turban holding out a small cloth money pouch; young Nanak seen from behind, receiving it with both hands, soft light, gentle respectful storybook style
+
+IMAGE fest-gurunanak-sacha-sauda-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a dusty country road; a group of thin, tired holy men in simple saffron and white clothes resting in the shade of a big tree; young Nanak seen from behind, stopping to look at them with care, gentle respectful storybook style; nobody shown in a frightening or hurtful way
+
+IMAGE fest-gurunanak-sacha-sauda-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: a village shop with sacks of flour, dal and a pot of ghee; young Nanak, seen from the side in soft light with a calm kind face in the traditional respectful way, handing over the money pouch to the shopkeeper, gentle respectful storybook style
+
+IMAGE fest-gurunanak-sacha-sauda-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the holy men sitting in a row under the tree eating from leaf plates and smiling, one raising a hand in blessing; young Nanak seen from behind walking away down the road with empty hands, golden evening light, gentle respectful storybook style
+
+IMAGE fest-gurunanak-sacha-sauda-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the courtyard of the village home, the father with a puzzled, unhappy face and open empty palms; young Nanak seen from behind, standing calmly and speaking softly, soft light, gentle respectful storybook style
+
+IMAGE fest-gurunanak-sacha-sauda-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: a white gurdwara with a saffron Nishan Sahib flag in today's time, and inside a bright langar hall with people of every age sitting together in rows being served food, warm happy light, gentle storybook style; no picture of any Guru
