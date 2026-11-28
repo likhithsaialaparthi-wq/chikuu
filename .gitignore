@@ -5,3 +5,4 @@ node_modules/
 *.mp3
 *-result.json
 test/fixtures/wav/
+hf_token.txt
