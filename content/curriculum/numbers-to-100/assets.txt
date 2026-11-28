@@ -1,0 +1,97 @@
+# Assets for numbers-to-100. Format: ../README.txt
+
+IMAGE number-10
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 10 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-20
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 20 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-30
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 30 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-40
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 40 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-50
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 50 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-60
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 60 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-70
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 70 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-80
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 80 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-90
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 90 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-100
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 100 (three digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE numbers-to-100-bundles-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 3 bundles of 10 pencils, each tied with a rubber band, evenly spaced, plain bright background
+
+IMAGE numbers-to-100-bundles-7
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 7 bundles of 10 pencils, each tied with a rubber band, in two tidy rows, plain bright background
+
+IMAGE numbers-to-100-sticks-34
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 3 bundles of ten sticks (each bundle tied, clearly ten) and 4 single sticks beside them, plain bright background
+
+IMAGE numbers-to-100-sticks-52
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 5 bundles of ten sticks (each tied, clearly ten) and 2 single sticks beside them, plain bright background
+
+IMAGE numbers-to-100-chappal-pairs-5
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 5 pairs of colourful chappals in a row, each pair clearly together, plain bright background
+
+IMAGE numbers-to-100-hands-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 4 open child hands in a row, each with 5 fingers spread out, clear to count, plain bright background

@@ -1,0 +1,469 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: numbers-1-to-10
+TITLE-EN: Numbers 1 to 10
+TITLE-TE: సంఖ్యలు 1 నుండి 10
+TITLE-HI: संख्याएँ 1 से 10
+AGES: 3-5
+AREA: numbers
+MONTHS: all
+DAY: tue
+TRADITION: all
+REGION: all
+GOAL: The child says the numbers 1 to 10, counts up to 10 things, shows that many fingers and says what comes next.
+ACTIVITIES: count-it which-one chikuu-says more-or-less what-next show-and-find
+TEACHER NOTES:
+  - One number per lesson: the name, the big digit, then counting a scene, finding the picture, fingers and real life.
+  - Every number has a spoken name in en, te and hi. The child may answer in any of them, or in English; accept lists have digits, script and roman spellings.
+  - Drawn digit pictures (number-N) and counting scenes are graphic only. Real objects (eye, hand, cow, spoon) reuse the global pictures.
+  - Counting scenes show the objects spread out, never overlapping, so a small child can count them one by one.
+  - No answer is ever 'wrong'. The kind retry says it is okay and counts together, slowly, touching each object.
+  - Hindi number words 21 to 99 are irregular; a native speaker should check them once.
+
+== LESSON 00: Hello numbers ==
+SAY intro
+  en: Let's learn numbers! One, two, three, and more!
+  te: సంఖ్యలు నేర్చుకుందాం! ఒకటి, రెండు, మూడు, ఇంకా ఎన్నో!
+  hi: चलो संख्याएँ सीखें! एक, दो, तीन, और भी बहुत!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us try it together, slowly.
+  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
+  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+
+== LESSON 01: Number one ==
+SAY l1-intro
+  en: Let's meet number one! Look at the TV.
+  te: నంబర్ ఒకటి ని కలుద్దాం! టీవీ చూడు.
+  hi: चलो नंबर एक से मिलें! टीवी देखो।
+ITEM n1
+  image: number-1
+  en: One! Say it with me: one!
+  te: ఒకటి! నాతో చెప్పు: ఒకటి!
+  hi: एक! मेरे साथ बोलो: एक!
+  accept-en: 1, one
+  accept-te: 1, ఒకటి, okati, one
+  accept-hi: 1, एक, ek, one
+ASK l1-count [count-it]
+  image: numbers-1-to-10-one-elephant
+  en: How many elephants? Count with me!
+  te: ఎన్ని ఏనుగులు? నాతో లెక్కపెట్టు!
+  hi: कितने हाथी? मेरे साथ गिनो!
+  answer: n1
+ASK l1-which [which-one]
+  en: Which picture has one things? Show me!
+  te: ఏ బొమ్మలో ఒక వస్తువు ఉంది? చూపించు!
+  hi: किस तस्वीर में एक चीज़ है? दिखाओ!
+  answer: numbers-1-to-10-one-elephant
+  options: numbers-1-to-10-one-elephant, numbers-1-to-10-two-parrots, numbers-1-to-10-three-mangoes
+ASK l1-fingers [chikuu-says]
+  en: Chikuu says: Show me one finger!
+  te: చిక్కు చెబుతోంది: ఒక వేలు చూపించు!
+  hi: चिक्कू कहता है: एक उँगली दिखाओ!
+ASK l1-life [count-it]
+  en: How many suns are in the sky?
+  te: ఆకాశంలో ఎన్ని సూర్యులు ఉన్నాయి?
+  hi: आसमान में कितने सूरज हैं?
+  answer: n1
+
+== LESSON 02: Number two ==
+SAY l2-intro
+  en: Let's meet number two! Look at the TV.
+  te: నంబర్ రెండు ని కలుద్దాం! టీవీ చూడు.
+  hi: चलो नंबर दो से मिलें! टीवी देखो।
+ITEM n2
+  image: number-2
+  en: Two! Say it with me: two!
+  te: రెండు! నాతో చెప్పు: రెండు!
+  hi: दो! मेरे साथ बोलो: दो!
+  accept-en: 2, two
+  accept-te: 2, రెండు, rendu, two
+  accept-hi: 2, दो, do, two
+ASK l2-count [count-it]
+  image: numbers-1-to-10-two-parrots
+  en: How many parrots? Count with me!
+  te: ఎన్ని చిలుకలు? నాతో లెక్కపెట్టు!
+  hi: कितने तोते? मेरे साथ गिनो!
+  answer: n2
+ASK l2-which [which-one]
+  en: Which picture has two things? Show me!
+  te: ఏ బొమ్మలో రెండు వస్తువులు ఉన్నాయి? చూపించు!
+  hi: किस तस्वीर में दो चीज़ें हैं? दिखाओ!
+  answer: numbers-1-to-10-two-parrots
+  options: numbers-1-to-10-one-elephant, numbers-1-to-10-two-parrots, numbers-1-to-10-three-mangoes
+ASK l2-fingers [chikuu-says]
+  en: Chikuu says: Show me two fingers!
+  te: చిక్కు చెబుతోంది: రెండు వేళ్ళు చూపించు!
+  hi: चिक्कू कहता है: दो उँगलियाँ दिखाओ!
+ASK l2-life [count-it]
+  image: eye
+  en: How many eyes do you have?
+  te: నీకు ఎన్ని కళ్ళు ఉన్నాయి?
+  hi: तुम्हारी कितनी आँखें हैं?
+  answer: n2
+
+== LESSON 03: Number three ==
+SAY l3-intro
+  en: Let's meet number three! Look at the TV.
+  te: నంబర్ మూడు ని కలుద్దాం! టీవీ చూడు.
+  hi: चलो नंबर तीन से मिलें! टीवी देखो।
+ITEM n3
+  image: number-3
+  en: Three! Say it with me: three!
+  te: మూడు! నాతో చెప్పు: మూడు!
+  hi: तीन! मेरे साथ बोलो: तीन!
+  accept-en: 3, three
+  accept-te: 3, మూడు, moodu, three
+  accept-hi: 3, तीन, teen, three
+ASK l3-count [count-it]
+  image: numbers-1-to-10-three-mangoes
+  en: How many mangoes? Count with me!
+  te: ఎన్ని మామిడి పండ్లు? నాతో లెక్కపెట్టు!
+  hi: कितने आम? मेरे साथ गिनो!
+  answer: n3
+ASK l3-which [which-one]
+  en: Which picture has three things? Show me!
+  te: ఏ బొమ్మలో మూడు వస్తువులు ఉన్నాయి? చూపించు!
+  hi: किस तस्वीर में तीन चीज़ें हैं? दिखाओ!
+  answer: numbers-1-to-10-three-mangoes
+  options: numbers-1-to-10-two-parrots, numbers-1-to-10-three-mangoes, numbers-1-to-10-four-balloons
+ASK l3-fingers [chikuu-says]
+  en: Chikuu says: Show me three fingers!
+  te: చిక్కు చెబుతోంది: మూడు వేళ్ళు చూపించు!
+  hi: चिक्कू कहता है: तीन उँगलियाँ दिखाओ!
+ASK l3-life [count-it]
+  en: How many wheels does an auto have?
+  te: ఆటోకి ఎన్ని చక్రాలు ఉంటాయి?
+  hi: ऑटो के कितने पहिए होते हैं?
+  answer: n3
+
+== LESSON 04: Number four ==
+SAY l4-intro
+  en: Let's meet number four! Look at the TV.
+  te: నంబర్ నాలుగు ని కలుద్దాం! టీవీ చూడు.
+  hi: चलो नंबर चार से मिलें! टीवी देखो।
+ITEM n4
+  image: number-4
+  en: Four! Say it with me: four!
+  te: నాలుగు! నాతో చెప్పు: నాలుగు!
+  hi: चार! मेरे साथ बोलो: चार!
+  accept-en: 4, four
+  accept-te: 4, నాలుగు, naalugu, four
+  accept-hi: 4, चार, chaar, four
+ASK l4-count [count-it]
+  image: numbers-1-to-10-four-balloons
+  en: How many balloons? Count with me!
+  te: ఎన్ని బెలూన్లు? నాతో లెక్కపెట్టు!
+  hi: कितने गुब्बारे? मेरे साथ गिनो!
+  answer: n4
+ASK l4-which [which-one]
+  en: Which picture has four things? Show me!
+  te: ఏ బొమ్మలో నాలుగు వస్తువులు ఉన్నాయి? చూపించు!
+  hi: किस तस्वीर में चार चीज़ें हैं? दिखाओ!
+  answer: numbers-1-to-10-four-balloons
+  options: numbers-1-to-10-three-mangoes, numbers-1-to-10-four-balloons, numbers-1-to-10-five-flowers
+ASK l4-fingers [chikuu-says]
+  en: Chikuu says: Show me four fingers!
+  te: చిక్కు చెబుతోంది: నాలుగు వేళ్ళు చూపించు!
+  hi: चिक्कू कहता है: चार उँगलियाँ दिखाओ!
+ASK l4-life [count-it]
+  image: cow
+  en: How many legs does a cow have?
+  te: ఆవుకు ఎన్ని కాళ్ళు ఉంటాయి?
+  hi: गाय के कितने पैर होते हैं?
+  answer: n4
+
+== LESSON 05: Number five ==
+SAY l5-intro
+  en: Let's meet number five! Look at the TV.
+  te: నంబర్ ఐదు ని కలుద్దాం! టీవీ చూడు.
+  hi: चलो नंबर पाँच से मिलें! टीवी देखो।
+ITEM n5
+  image: number-5
+  en: Five! Say it with me: five!
+  te: ఐదు! నాతో చెప్పు: ఐదు!
+  hi: पाँच! मेरे साथ बोलो: पाँच!
+  accept-en: 5, five
+  accept-te: 5, ఐదు, aidu, five
+  accept-hi: 5, पाँच, paanch, five
+ASK l5-count [count-it]
+  image: numbers-1-to-10-five-flowers
+  en: How many flowers? Count with me!
+  te: ఎన్ని పువ్వులు? నాతో లెక్కపెట్టు!
+  hi: कितने फूल? मेरे साथ गिनो!
+  answer: n5
+ASK l5-which [which-one]
+  en: Which picture has five things? Show me!
+  te: ఏ బొమ్మలో ఐదు వస్తువులు ఉన్నాయి? చూపించు!
+  hi: किस तस्वीर में पाँच चीज़ें हैं? दिखाओ!
+  answer: numbers-1-to-10-five-flowers
+  options: numbers-1-to-10-four-balloons, numbers-1-to-10-five-flowers, numbers-1-to-10-six-laddus
+ASK l5-fingers [chikuu-says]
+  en: Chikuu says: Show me five fingers!
+  te: చిక్కు చెబుతోంది: ఐదు వేళ్ళు చూపించు!
+  hi: चिक्कू कहता है: पाँच उँगलियाँ दिखाओ!
+ASK l5-life [count-it]
+  image: hand
+  en: How many fingers on one hand?
+  te: ఒక చేతికి ఎన్ని వేళ్ళు ఉంటాయి?
+  hi: एक हाथ में कितनी उँगलियाँ होती हैं?
+  answer: n5
+
+== REVIEW: Numbers 1 to 5 ==
+SAY r5-intro
+  en: Let's play with numbers one to five!
+  te: ఒకటి నుండి ఐదు సంఖ్యలతో ఆడుకుందాం!
+  hi: चलो एक से पाँच तक की संख्याओं से खेलें!
+ASK r5-count [count-it]
+  image: numbers-1-to-10-four-balloons
+  en: How many balloons?
+  te: ఎన్ని బెలూన్లు?
+  hi: कितने गुब्बारे?
+  answer: n4
+ASK r5-more [more-or-less]
+  image: numbers-1-to-10-two-plates
+  en: Which plate has more laddus, red or blue?
+  te: ఏ ప్లేట్‌లో లడ్డూలు ఎక్కువ, ఎరుపా, నీలమా?
+  hi: किस प्लेट में लड्डू ज़्यादा हैं, लाल या नीली?
+  answer: blue plate
+  options: red plate, blue plate
+ASK r5-next [what-next]
+  en: one, two, three. What comes next?
+  te: ఒకటి, రెండు, మూడు. తర్వాత ఏది వస్తుంది?
+  hi: एक, दो, तीन। इसके बाद कौन सी संख्या आती है?
+  answer: n4
+ASK r5-next2 [what-next]
+  en: two, three, four. What comes next?
+  te: రెండు, మూడు, నాలుగు. తర్వాత ఏది వస్తుంది?
+  hi: दो, तीन, चार। इसके बाद कौन सी संख्या आती है?
+  answer: n5
+ASK r5-fingers [chikuu-says]
+  en: Chikuu says: Show me three fingers!
+  te: చిక్కు చెబుతోంది: మూడు వేళ్ళు చూపించు!
+  hi: चिक्कू कहता है: तीन उँगलियाँ दिखाओ!
+
+== LESSON 06: Number six ==
+SAY l6-intro
+  en: Let's meet number six! Look at the TV.
+  te: నంబర్ ఆరు ని కలుద్దాం! టీవీ చూడు.
+  hi: चलो नंबर छह से मिलें! टीवी देखो।
+ITEM n6
+  image: number-6
+  en: Six! Say it with me: six!
+  te: ఆరు! నాతో చెప్పు: ఆరు!
+  hi: छह! मेरे साथ बोलो: छह!
+  accept-en: 6, six
+  accept-te: 6, ఆరు, aaru, six
+  accept-hi: 6, छह, chhah, six
+ASK l6-count [count-it]
+  image: numbers-1-to-10-six-laddus
+  en: How many laddus? Count with me!
+  te: ఎన్ని లడ్డూలు? నాతో లెక్కపెట్టు!
+  hi: कितने लड्डू? मेरे साथ गिनो!
+  answer: n6
+ASK l6-which [which-one]
+  en: Which picture has six things? Show me!
+  te: ఏ బొమ్మలో ఆరు వస్తువులు ఉన్నాయి? చూపించు!
+  hi: किस तस्वीर में छह चीज़ें हैं? दिखाओ!
+  answer: numbers-1-to-10-six-laddus
+  options: numbers-1-to-10-five-flowers, numbers-1-to-10-six-laddus, numbers-1-to-10-seven-butterflies
+ASK l6-fingers [chikuu-says]
+  en: Chikuu says: Show me six fingers! Use both hands!
+  te: చిక్కు చెబుతోంది: ఆరు వేళ్ళు చూపించు! రెండు చేతులూ వాడు!
+  hi: चिक्कू कहता है: छह उँगलियाँ दिखाओ! दोनों हाथ लगाओ!
+ASK l6-life [show-and-find]
+  image: spoon
+  en: Find six spoons in the kitchen. Tell me what you found!
+  te: వంటగదిలో ఆరు చెంచాలు వెతుకు. ఏం దొరికాయో చెప్పు!
+  hi: रसोई में छह चम्मच ढूँढो। बताओ क्या मिला!
+  ideas: spoons, steel cups, any six things from the kitchen; the child says what they found
+
+== LESSON 07: Number seven ==
+SAY l7-intro
+  en: Let's meet number seven! Look at the TV.
+  te: నంబర్ ఏడు ని కలుద్దాం! టీవీ చూడు.
+  hi: चलो नंबर सात से मिलें! टीवी देखो।
+ITEM n7
+  image: number-7
+  en: Seven! Say it with me: seven!
+  te: ఏడు! నాతో చెప్పు: ఏడు!
+  hi: सात! मेरे साथ बोलो: सात!
+  accept-en: 7, seven
+  accept-te: 7, ఏడు, edu, seven
+  accept-hi: 7, सात, saat, seven
+ASK l7-count [count-it]
+  image: numbers-1-to-10-seven-butterflies
+  en: How many butterflies? Count with me!
+  te: ఎన్ని సీతాకోకచిలుకలు? నాతో లెక్కపెట్టు!
+  hi: कितनी तितलियाँ? मेरे साथ गिनो!
+  answer: n7
+ASK l7-which [which-one]
+  en: Which picture has seven things? Show me!
+  te: ఏ బొమ్మలో ఏడు వస్తువులు ఉన్నాయి? చూపించు!
+  hi: किस तस्वीर में सात चीज़ें हैं? दिखाओ!
+  answer: numbers-1-to-10-seven-butterflies
+  options: numbers-1-to-10-six-laddus, numbers-1-to-10-seven-butterflies, numbers-1-to-10-eight-diyas
+ASK l7-fingers [chikuu-says]
+  en: Chikuu says: Show me seven fingers! Use both hands!
+  te: చిక్కు చెబుతోంది: ఏడు వేళ్ళు చూపించు! రెండు చేతులూ వాడు!
+  hi: चिक्कू कहता है: सात उँगलियाँ दिखाओ! दोनों हाथ लगाओ!
+ASK l7-life [count-it]
+  en: How many days are in a week?
+  te: ఒక వారంలో ఎన్ని రోజులు ఉంటాయి?
+  hi: एक हफ़्ते में कितने दिन होते हैं?
+  answer: n7
+
+== LESSON 08: Number eight ==
+SAY l8-intro
+  en: Let's meet number eight! Look at the TV.
+  te: నంబర్ ఎనిమిది ని కలుద్దాం! టీవీ చూడు.
+  hi: चलो नंबर आठ से मिलें! टीवी देखो।
+ITEM n8
+  image: number-8
+  en: Eight! Say it with me: eight!
+  te: ఎనిమిది! నాతో చెప్పు: ఎనిమిది!
+  hi: आठ! मेरे साथ बोलो: आठ!
+  accept-en: 8, eight
+  accept-te: 8, ఎనిమిది, enimidi, eight
+  accept-hi: 8, आठ, aath, eight
+ASK l8-count [count-it]
+  image: numbers-1-to-10-eight-diyas
+  en: How many diyas? Count with me!
+  te: ఎన్ని దీపాలు? నాతో లెక్కపెట్టు!
+  hi: कितने दीये? मेरे साथ गिनो!
+  answer: n8
+ASK l8-which [which-one]
+  en: Which picture has eight things? Show me!
+  te: ఏ బొమ్మలో ఎనిమిది వస్తువులు ఉన్నాయి? చూపించు!
+  hi: किस तस्वीर में आठ चीज़ें हैं? दिखाओ!
+  answer: numbers-1-to-10-eight-diyas
+  options: numbers-1-to-10-seven-butterflies, numbers-1-to-10-eight-diyas, numbers-1-to-10-nine-fish
+ASK l8-fingers [chikuu-says]
+  en: Chikuu says: Show me eight fingers! Use both hands!
+  te: చిక్కు చెబుతోంది: ఎనిమిది వేళ్ళు చూపించు! రెండు చేతులూ వాడు!
+  hi: चिक्कू कहता है: आठ उँगलियाँ दिखाओ! दोनों हाथ लगाओ!
+ASK l8-life [show-and-find]
+  en: Line up eight toys, shoes or spoons. Tell me what you used!
+  te: ఎనిమిది బొమ్మలు, చెప్పులు లేదా చెంచాలు వరుసగా పెట్టు. ఏవి పెట్టావో చెప్పు!
+  hi: आठ खिलौने, जूते या चम्मच एक लाइन में रखो। बताओ किन्हें रखा!
+  ideas: toys, chappals, spoons, bangles, any eight things in a line
+
+== LESSON 09: Number nine ==
+SAY l9-intro
+  en: Let's meet number nine! Look at the TV.
+  te: నంబర్ తొమ్మిది ని కలుద్దాం! టీవీ చూడు.
+  hi: चलो नंबर नौ से मिलें! टीवी देखो।
+ITEM n9
+  image: number-9
+  en: Nine! Say it with me: nine!
+  te: తొమ్మిది! నాతో చెప్పు: తొమ్మిది!
+  hi: नौ! मेरे साथ बोलो: नौ!
+  accept-en: 9, nine
+  accept-te: 9, తొమ్మిది, tommidi, nine
+  accept-hi: 9, नौ, nau, nine
+ASK l9-count [count-it]
+  image: numbers-1-to-10-nine-fish
+  en: How many fish? Count with me!
+  te: ఎన్ని చేపలు? నాతో లెక్కపెట్టు!
+  hi: कितनी मछलियाँ? मेरे साथ गिनो!
+  answer: n9
+ASK l9-which [which-one]
+  en: Which picture has nine things? Show me!
+  te: ఏ బొమ్మలో తొమ్మిది వస్తువులు ఉన్నాయి? చూపించు!
+  hi: किस तस्वीर में नौ चीज़ें हैं? दिखाओ!
+  answer: numbers-1-to-10-nine-fish
+  options: numbers-1-to-10-eight-diyas, numbers-1-to-10-nine-fish, numbers-1-to-10-ten-stars
+ASK l9-fingers [chikuu-says]
+  en: Chikuu says: Show me nine fingers! Use both hands!
+  te: చిక్కు చెబుతోంది: తొమ్మిది వేళ్ళు చూపించు! రెండు చేతులూ వాడు!
+  hi: चिक्कू कहता है: नौ उँगलियाँ दिखाओ! दोनों हाथ लगाओ!
+ASK l9-life [show-and-find]
+  en: Find nine flowers, leaves or stones outside. Tell me what you found!
+  te: బయట తొమ్మిది పువ్వులు, ఆకులు లేదా రాళ్ళు వెతుకు. ఏం దొరికాయో చెప్పు!
+  hi: बाहर नौ फूल, पत्ते या पत्थर ढूँढो। बताओ क्या मिला!
+  ideas: flowers, leaves, stones, seeds, any nine small things from outside
+
+== LESSON 10: Number ten ==
+SAY l10-intro
+  en: Let's meet number ten! Look at the TV.
+  te: నంబర్ పది ని కలుద్దాం! టీవీ చూడు.
+  hi: चलो नंबर दस से मिलें! टीवी देखो।
+ITEM n10
+  image: number-10
+  en: Ten! Say it with me: ten!
+  te: పది! నాతో చెప్పు: పది!
+  hi: दस! मेरे साथ बोलो: दस!
+  accept-en: 10, ten
+  accept-te: 10, పది, padi, ten
+  accept-hi: 10, दस, das, ten
+ASK l10-count [count-it]
+  image: numbers-1-to-10-ten-stars
+  en: How many stars? Count with me!
+  te: ఎన్ని నక్షత్రాలు? నాతో లెక్కపెట్టు!
+  hi: कितने तारे? मेरे साथ गिनो!
+  answer: n10
+ASK l10-which [which-one]
+  en: Which picture has ten things? Show me!
+  te: ఏ బొమ్మలో పది వస్తువులు ఉన్నాయి? చూపించు!
+  hi: किस तस्वीर में दस चीज़ें हैं? दिखाओ!
+  answer: numbers-1-to-10-ten-stars
+  options: numbers-1-to-10-eight-diyas, numbers-1-to-10-nine-fish, numbers-1-to-10-ten-stars
+ASK l10-fingers [chikuu-says]
+  en: Chikuu says: Show me ten fingers! Use both hands!
+  te: చిక్కు చెబుతోంది: పది వేళ్ళు చూపించు! రెండు చేతులూ వాడు!
+  hi: चिक्कू कहता है: दस उँगलियाँ दिखाओ! दोनों हाथ लगाओ!
+ASK l10-life [count-it]
+  image: hand
+  en: How many fingers on both hands?
+  te: రెండు చేతులకు కలిపి ఎన్ని వేళ్ళు ఉంటాయి?
+  hi: दोनों हाथों में कुल कितनी उँगलियाँ होती हैं?
+  answer: n10
+
+== REVIEW: Numbers 1 to 10 ==
+SAY r10-intro
+  en: Let's play with numbers one to ten!
+  te: ఒకటి నుండి పది సంఖ్యలతో ఆడుకుందాం!
+  hi: चलो एक से दस तक की संख्याओं से खेलें!
+ASK r10-count [count-it]
+  image: numbers-1-to-10-seven-butterflies
+  en: How many butterflies?
+  te: ఎన్ని సీతాకోకచిలుకలు?
+  hi: कितनी तितलियाँ?
+  answer: n7
+ASK r10-more [more-or-less]
+  image: numbers-1-to-10-two-plates-b
+  en: Which plate has more laddus, red or blue?
+  te: ఏ ప్లేట్‌లో లడ్డూలు ఎక్కువ, ఎరుపా, నీలమా?
+  hi: किस प्लेट में लड्डू ज़्यादा हैं, लाल या नीली?
+  answer: red plate
+  options: red plate, blue plate
+ASK r10-next [what-next]
+  en: six, seven, eight. What comes next?
+  te: ఆరు, ఏడు, ఎనిమిది. తర్వాత ఏది వస్తుంది?
+  hi: छह, सात, आठ। इसके बाद कौन सी संख्या आती है?
+  answer: n9
+ASK r10-next2 [what-next]
+  en: seven, eight, nine. What comes next?
+  te: ఏడు, ఎనిమిది, తొమ్మిది. తర్వాత ఏది వస్తుంది?
+  hi: सात, आठ, नौ। इसके बाद कौन सी संख्या आती है?
+  answer: n10
+ASK r10-which [which-one]
+  en: Which picture has eight things? Show me!
+  te: ఏ బొమ్మలో ఎనిమిది వస్తువులు ఉన్నాయి? చూపించు!
+  hi: किस तस्वीर में आठ चीज़ें हैं? दिखाओ!
+  answer: numbers-1-to-10-eight-diyas
+  options: numbers-1-to-10-six-laddus, numbers-1-to-10-eight-diyas, numbers-1-to-10-ten-stars
+ASK r10-fingers [chikuu-says]
+  en: Chikuu says: Show me ten fingers! Use both hands!
+  te: చిక్కు చెబుతోంది: పది వేళ్ళు చూపించు! రెండు చేతులూ వాడు!
+  hi: चिक्कू कहता है: दस उँगलियाँ दिखाओ! दोनों हाथ लगाओ!
