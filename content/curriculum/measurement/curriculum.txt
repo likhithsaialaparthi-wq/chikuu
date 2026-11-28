@@ -1,0 +1,548 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: measurement
+TITLE-EN: Measuring: long, heavy, full
+TITLE-TE: కొలతలు: పొడవు, బరువు, నిండు
+TITLE-HI: नापना: लंबा, भारी, भरा
+AGES: 5-8
+AREA: numbers
+MONTHS: all
+DAY: tue
+TRADITION: all
+REGION: all
+GOAL: The child compares length, height, weight and amount of water, orders three things, measures with hand spans and footsteps, and knows centimetre, kilogram and litre.
+ACTIVITIES: measure-it order-it which-one show-and-find
+TEACHER NOTES:
+  - Lessons 01-02: long and short, tall and short. Lesson 03: hand spans and footsteps. Lesson 04: heavy and light on a balance (taraazu).
+  - Lesson 05: full, empty, more water and less water. Lesson 06: ordering three things. Lesson 07 (ages 7-8): centimetre, kilogram, litre.
+  - Most ITEMs are a picture pair (a long rope and a short rope). Answers point to the ITEM of the picture the child must pick.
+  - Show-and-find questions are open: the friend answers with a prepared kind line. They have 'ideas' and no 'answer'.
+  - Telugu: ఎత్తు is used for tall (height), పొడవు for long (length), so the two words never mix. Hindi लंबा is both tall and long.
+  - Telugu తేలిక (light in weight) is not the same as light (not dark); only weight is taught here.
+  - Hand span is జాన in Telugu and बित्ता in Hindi; a native speaker should check these everyday words.
+
+== LESSON 00: Measuring ==
+SAY intro
+  en: Hello, friend! Today we measure things. Is it long? Is it heavy? Let us see!
+  te: హలో! ఈరోజు వస్తువులను కొలుస్తాం. పొడవా? బరువా? చూద్దాం!
+  hi: नमस्ते! आज हम चीज़ें नापेंगे। लंबी है? भारी है? चलो देखें!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us try it together, slowly.
+  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
+  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+
+== LESSON 01: Long and short ==
+SAY l1-intro
+  en: Look at the ropes and pencils. Some are long. Some are short.
+  te: తాళ్ళు, పెన్సిళ్ళు చూడు. కొన్ని పొడవు. కొన్ని పొట్టి.
+  hi: रस्सियाँ और पेंसिलें देखो। कुछ लंबी हैं। कुछ छोटी हैं।
+ITEM long-rope
+  image: measure-long-rope
+  en: A long rope. This rope is long!
+  te: పొడవైన తాడు. ఈ తాడు పొడవుగా ఉంది!
+  hi: लंबी रस्सी। यह रस्सी लंबी है!
+  accept-en: long rope, long, the long one
+  accept-te: పొడవైన తాడు, పొడవు, podavu, long
+  accept-hi: लंबी रस्सी, लंबी, lambi, long
+ITEM short-rope
+  image: measure-short-rope
+  en: A short rope. This rope is short!
+  te: పొట్టి తాడు. ఈ తాడు పొట్టిగా ఉంది!
+  hi: छोटी रस्सी। यह रस्सी छोटी है!
+  accept-en: short rope, short, the short one
+  accept-te: పొట్టి తాడు, పొట్టి, potti, short
+  accept-hi: छोटी रस्सी, छोटी, chhoti, short
+ITEM long-pencil
+  image: measure-long-pencil
+  en: A long pencil. This pencil is long!
+  te: పొడవైన పెన్సిల్. ఈ పెన్సిల్ పొడవుగా ఉంది!
+  hi: लंबी पेंसिल। यह पेंसिल लंबी है!
+  accept-en: long pencil, long, the long one
+  accept-te: పొడవైన పెన్సిల్, పొడవు, podavu, long
+  accept-hi: लंबी पेंसिल, लंबी, lambi, long
+ITEM short-pencil
+  image: measure-short-pencil
+  en: A short pencil. This pencil is short!
+  te: పొట్టి పెన్సిల్. ఈ పెన్సిల్ పొట్టిగా ఉంది!
+  hi: छोटी पेंसिल। यह पेंसिल छोटी है!
+  accept-en: short pencil, short, the short one
+  accept-te: పొట్టి పెన్సిల్, పొట్టి, potti, short
+  accept-hi: छोटी पेंसिल, छोटी, chhoti, short
+ASK l1-rope [which-one]
+  en: Which rope is long?
+  te: ఏ తాడు పొడవుగా ఉంది?
+  hi: कौन सी रस्सी लंबी है?
+  answer: long-rope
+  options: long-rope, short-rope
+ASK l1-pencil [which-one]
+  en: Which pencil is short?
+  te: ఏ పెన్సిల్ పొట్టిగా ఉంది?
+  hi: कौन सी पेंसिल छोटी है?
+  answer: short-pencil
+  options: long-pencil, short-pencil
+ASK l1-longer [measure-it]
+  en: Look at the two pencils. Which one is longer?
+  te: రెండు పెన్సిళ్ళు చూడు. ఏది పొడవు?
+  hi: दोनों पेंसिलें देखो। कौन सी ज़्यादा लंबी है?
+  answer: long-pencil
+  options: long-pencil, short-pencil
+ASK l1-find [show-and-find]
+  en: Find something longer than your hand. Tell me what it is!
+  te: నీ చేతి కంటే పొడవైనది ఒకటి వెతుకు. అదేంటో చెప్పు!
+  hi: अपने हाथ से लंबी कोई चीज़ ढूँढो। बताओ वह क्या है!
+  ideas: a ruler, a broom, a rope, a stick, a towel, a bed, a pencil box lid; any thing clearly longer than a child's hand
+
+== LESSON 02: Tall and short ==
+SAY l2-intro
+  en: Tall is how high something stands. Let us look at tall and short.
+  te: ఎత్తు అంటే ఎంత పైకి ఉందో. ఎత్తు, పొట్టి చూద్దాం.
+  hi: लंबा यानी कितना ऊँचा खड़ा है। चलो लंबा और छोटा देखें।
+ITEM tall-tree
+  image: measure-tall-tree
+  en: A tall tree. This tree is tall!
+  te: ఎత్తైన చెట్టు. ఈ చెట్టు ఎత్తుగా ఉంది!
+  hi: लंबा पेड़। यह पेड़ लंबा है!
+  accept-en: tall tree, tall, the tall one
+  accept-te: ఎత్తైన చెట్టు, ఎత్తు, ettu, tall
+  accept-hi: लंबा पेड़, लंबा, lamba, tall
+ITEM short-plant
+  image: measure-short-plant
+  en: A short plant. This plant is short!
+  te: పొట్టి మొక్క. ఈ మొక్క పొట్టిగా ఉంది!
+  hi: छोटा पौधा। यह पौधा छोटा है!
+  accept-en: short plant, short, the short one
+  accept-te: పొట్టి మొక్క, పొట్టి, potti, short
+  accept-hi: छोटा पौधा, छोटा, chhota, short
+ITEM tall-giraffe
+  image: giraffe
+  en: A tall giraffe. The giraffe is very tall!
+  te: ఎత్తైన జిరాఫీ. జిరాఫీ చాలా ఎత్తుగా ఉంది!
+  hi: लंबा जिराफ़। जिराफ़ बहुत लंबा है!
+  accept-en: giraffe, tall giraffe, tall
+  accept-te: జిరాఫీ, ఎత్తు, jiraafee, tall
+  accept-hi: जिराफ़, लंबा, jiraaf, tall
+ITEM short-puppy
+  image: measure-short-puppy
+  en: A short puppy. The puppy is short!
+  te: పొట్టి కుక్కపిల్ల. కుక్కపిల్ల పొట్టిగా ఉంది!
+  hi: छोटा पिल्ला। पिल्ला छोटा है!
+  accept-en: puppy, short puppy, short
+  accept-te: కుక్కపిల్ల, పొట్టి, kukkapilla, short
+  accept-hi: पिल्ला, छोटा, pilla, short
+ASK l2-tree [which-one]
+  en: Which one is tall?
+  te: ఏది ఎత్తుగా ఉంది?
+  hi: कौन सा लंबा है?
+  answer: tall-tree
+  options: tall-tree, short-plant
+ASK l2-short [which-one]
+  en: Which one is short?
+  te: ఏది పొట్టిగా ఉంది?
+  hi: कौन सा छोटा है?
+  answer: short-puppy
+  options: tall-giraffe, short-puppy
+ASK l2-taller [measure-it]
+  en: Who is taller, the giraffe or the puppy?
+  te: ఎవరు ఎత్తు, జిరాఫీనా, కుక్కపిల్లనా?
+  hi: कौन ज़्यादा लंबा है, जिराफ़ या पिल्ला?
+  answer: tall-giraffe
+  options: tall-giraffe, short-puppy
+ASK l2-find [show-and-find]
+  en: Stand next to a door. Are you shorter or taller than the door?
+  te: తలుపు పక్కన నిలబడు. నువ్వు తలుపు కంటే పొట్టివా, ఎత్తువా?
+  hi: दरवाज़े के पास खड़े हो जाओ। तुम दरवाज़े से छोटे हो या बड़े?
+  ideas: shorter, the door is taller; the door is taller than me; any answer comparing the child's height with the door is fine
+
+== LESSON 03: Hand spans and footsteps ==
+SAY l3-intro
+  en: We can measure with our own body! Try your hand and your feet.
+  te: మన శరీరంతోనే కొలవచ్చు! నీ చేతిని, కాళ్ళను వాడు.
+  hi: हम अपने शरीर से भी नाप सकते हैं! अपना हाथ और पैर आज़माओ।
+ITEM hand-span
+  image: measure-hand-span
+  en: A hand span! Open your hand wide. That is one hand span.
+  te: జాన! నీ చేతిని పూర్తిగా తెరువు. అది ఒక జాన.
+  hi: बित्ता! अपना हाथ खूब खोलो। यह एक बित्ता है।
+  accept-en: hand span, span, one span
+  accept-te: జాన, చేతి జాన, jaana, span
+  accept-hi: बित्ता, हाथ का बित्ता, bitta, span
+ITEM footstep
+  image: measure-footstep
+  en: A footstep! Put one foot in front of the other and count.
+  te: అడుగు! ఒక కాలు ముందు ఇంకో కాలు పెట్టి లెక్కపెట్టు.
+  hi: कदम! एक पैर के आगे दूसरा पैर रखो और गिनो।
+  accept-en: footstep, step, one step
+  accept-te: అడుగు, adugu, step
+  accept-hi: कदम, qadam, kadam, step
+ITEM span-mat
+  image: span-mat-3
+  en: The mat is three hand spans long.
+  te: చాప మూడు జానలు పొడవు ఉంది.
+  hi: चटाई तीन बित्ते लंबी है।
+  accept-en: mat, the mat, three hand spans, 3
+  accept-te: చాప, చాప, chaapa, mat
+  accept-hi: चटाई, chatai, mat
+ITEM span-bed
+  image: span-bed-6
+  en: The bed is six hand spans long.
+  te: మంచం ఆరు జానలు పొడవు ఉంది.
+  hi: पलंग छह बित्ते लंबा है।
+  accept-en: bed, the bed, six hand spans, 6
+  accept-te: మంచం, manchamu, bed
+  accept-hi: पलंग, palang, bed
+ITEM steps-window
+  image: steps-window-5
+  en: From the door to the window is five footsteps.
+  te: తలుపు నుండి కిటికీ వరకు ఐదు అడుగులు.
+  hi: दरवाज़े से खिड़की तक पाँच कदम हैं।
+  accept-en: window, the window, five steps, 5
+  accept-te: కిటికీ, kitikee, window
+  accept-hi: खिड़की, khidki, window
+ITEM steps-kitchen
+  image: steps-kitchen-9
+  en: From the door to the kitchen is nine footsteps.
+  te: తలుపు నుండి వంటగది వరకు తొమ్మిది అడుగులు.
+  hi: दरवाज़े से रसोई तक नौ कदम हैं।
+  accept-en: kitchen, the kitchen, nine steps, 9
+  accept-te: వంటగది, vantagadi, kitchen
+  accept-hi: रसोई, rasoi, kitchen
+ASK l3-longer [measure-it]
+  en: The mat is three spans. The bed is six. Which is longer?
+  te: చాప మూడు జానలు. మంచం ఆరు జానలు. ఏది పొడవు?
+  hi: चटाई तीन बित्ते की है। पलंग छह बित्ते का है। कौन ज़्यादा लंबा है?
+  answer: span-bed
+  options: span-mat, span-bed
+ASK l3-shorter [measure-it]
+  en: Which is shorter, the mat or the bed?
+  te: ఏది పొట్టి, చాపనా, మంచమా?
+  hi: कौन सा छोटा है, चटाई या पलंग?
+  answer: span-mat
+  options: span-mat, span-bed
+ASK l3-farther [measure-it]
+  en: The window is five steps away, the kitchen nine. Which is farther?
+  te: కిటికీ ఐదు అడుగుల దూరం, వంటగది తొమ్మిది అడుగుల దూరం. ఏది ఎక్కువ దూరం?
+  hi: खिड़की पाँच कदम दूर है, रसोई नौ कदम। कौन सी ज़्यादा दूर है?
+  answer: steps-kitchen
+  options: steps-window, steps-kitchen
+ASK l3-find [show-and-find]
+  en: Measure your pillow with your hand spans. How many spans is it?
+  te: నీ దిండును నీ జానలతో కొలువు. ఎన్ని జానలు ఉంది?
+  hi: अपने तकिए को बित्ते से नापो। यह कितने बित्ते का है?
+  ideas: one, two, three; any number of hand spans the child says; praise measuring even if the number is different from the friend's
+
+== LESSON 04: Heavy and light ==
+SAY l4-intro
+  en: Some things are heavy. Some things are light. A balance can tell us!
+  te: కొన్ని వస్తువులు బరువు. కొన్ని తేలిక. తక్కెడ మనకు చెబుతుంది!
+  hi: कुछ चीज़ें भारी होती हैं। कुछ हल्की होती हैं। तराज़ू हमें बताता है!
+ITEM balance
+  image: measure-balance
+  en: A balance, or taraazu! The heavy side goes down.
+  te: తక్కెడ! బరువైన వైపు కిందికి వెళ్తుంది.
+  hi: तराज़ू! भारी वाला पलड़ा नीचे जाता है।
+  accept-en: balance, taraazu, scale, weighing scale
+  accept-te: తక్కెడ, తరాజు, takkeda, balance
+  accept-hi: तराज़ू, taraazu, balance
+ITEM heavy-stone
+  image: stone
+  en: A stone! It is heavy.
+  te: రాయి! ఇది బరువుగా ఉంది.
+  hi: पत्थर! यह भारी है।
+  accept-en: stone, heavy, the stone
+  accept-te: రాయి, బరువు, raayi, heavy
+  accept-hi: पत्थर, भारी, patthar, bhaari, heavy
+ITEM light-feather
+  image: measure-feather
+  en: A feather! It is light.
+  te: ఈక! ఇది తేలికగా ఉంది.
+  hi: पंख! यह हल्का है।
+  accept-en: feather, light, the feather
+  accept-te: ఈక, తేలిక, eeka, light
+  accept-hi: पंख, हल्का, pankh, halka, light
+ITEM heavy-pumpkin
+  image: pumpkin
+  en: A pumpkin! It is heavy.
+  te: గుమ్మడికాయ! ఇది బరువుగా ఉంది.
+  hi: कद्दू! यह भारी है।
+  accept-en: pumpkin, heavy, the pumpkin
+  accept-te: గుమ్మడికాయ, బరువు, gummadikaaya, heavy
+  accept-hi: कद्दू, भारी, kaddu, bhaari, heavy
+ITEM light-balloon
+  image: balloon
+  en: A balloon! It is light.
+  te: బెలూన్! ఇది తేలికగా ఉంది.
+  hi: गुब्बारा! यह हल्का है।
+  accept-en: balloon, light, the balloon
+  accept-te: బెలూన్, తేలిక, balloon, light
+  accept-hi: गुब्बारा, हल्का, gubbaara, halka, light
+ASK l4-down [measure-it]
+  image: measure-balance
+  en: A stone and a feather sit on the balance. Which side goes down?
+  te: తక్కెడలో రాయి, ఈక ఉన్నాయి. ఏ వైపు కిందికి వెళ్తుంది?
+  hi: तराज़ू पर पत्थर और पंख हैं। कौन सा पलड़ा नीचे जाता है?
+  answer: heavy-stone
+  options: heavy-stone, light-feather
+ASK l4-heavier [measure-it]
+  en: Which is heavier, the pumpkin or the balloon?
+  te: ఏది ఎక్కువ బరువు, గుమ్మడికాయనా, బెలూన్నా?
+  hi: कौन ज़्यादा भारी है, कद्दू या गुब्बारा?
+  answer: heavy-pumpkin
+  options: heavy-pumpkin, light-balloon
+ASK l4-light [which-one]
+  en: Which one is light?
+  te: ఏది తేలికగా ఉంది?
+  hi: कौन सा हल्का है?
+  answer: light-balloon
+  options: heavy-stone, light-balloon
+ASK l4-find [show-and-find]
+  en: Find something heavy at home. Tell me what it is!
+  te: ఇంట్లో బరువైనది ఒకటి వెతుకు. అదేంటో చెప్పు!
+  hi: घर में कोई भारी चीज़ ढूँढो। बताओ वह क्या है!
+  ideas: a bucket of water, a rice bag, a big book, a chair, a stone; praise any heavy thing and remind the child to lift with a grown-up
+
+== LESSON 05: Full, empty, more and less water ==
+SAY l5-intro
+  en: Vennela has glasses and jugs of water. Some are full. Some are empty.
+  te: వెన్నెల దగ్గర గ్లాసులు, జగ్గులు ఉన్నాయి. కొన్ని నిండుగా ఉన్నాయి. కొన్ని ఖాళీగా ఉన్నాయి.
+  hi: वेन्नेला के पास पानी के गिलास और जग हैं। कुछ भरे हैं। कुछ खाली हैं।
+ITEM full-glass
+  image: measure-full-glass
+  en: A full glass. The water is up to the top.
+  te: నిండు గ్లాసు. నీళ్ళు అంచు వరకు ఉన్నాయి.
+  hi: भरा गिलास। पानी ऊपर तक है।
+  accept-en: full glass, full, the full one
+  accept-te: నిండు గ్లాసు, నిండు, nindu, full
+  accept-hi: भरा गिलास, भरा, bhara, full
+ITEM empty-glass
+  image: glass
+  en: An empty glass. All the water is gone.
+  te: ఖాళీ గ్లాసు. నీళ్ళు అన్నీ అయిపోయాయి.
+  hi: खाली गिलास। सारा पानी ख़त्म हो गया।
+  accept-en: empty glass, empty, the empty one
+  accept-te: ఖాళీ గ్లాసు, ఖాళీ, khaali, empty
+  accept-hi: खाली गिलास, खाली, khaali, empty
+ITEM more-water
+  image: measure-more-water
+  en: More water! This jug has a lot of water.
+  te: ఎక్కువ నీళ్ళు! ఈ జగ్గులో చాలా నీళ్ళు ఉన్నాయి.
+  hi: ज़्यादा पानी! इस जग में बहुत पानी है।
+  accept-en: more water, more, the jug with more water
+  accept-te: ఎక్కువ నీళ్ళు, ఎక్కువ, ekkuva, more
+  accept-hi: ज़्यादा पानी, ज़्यादा, zyada, more
+ITEM less-water
+  image: measure-less-water
+  en: Less water! This jug has only a little water.
+  te: తక్కువ నీళ్ళు! ఈ జగ్గులో కొంచెం నీళ్ళే ఉన్నాయి.
+  hi: कम पानी! इस जग में थोड़ा ही पानी है।
+  accept-en: less water, less, the jug with less water
+  accept-te: తక్కువ నీళ్ళు, తక్కువ, takkuva, less
+  accept-hi: कम पानी, कम, kam, less
+ASK l5-full [which-one]
+  en: Which glass is full?
+  te: ఏ గ్లాసు నిండుగా ఉంది?
+  hi: कौन सा गिलास भरा है?
+  answer: full-glass
+  options: full-glass, empty-glass
+ASK l5-empty [which-one]
+  en: Which glass is empty?
+  te: ఏ గ్లాసు ఖాళీగా ఉంది?
+  hi: कौन सा गिलास खाली है?
+  answer: empty-glass
+  options: full-glass, empty-glass
+ASK l5-more [measure-it]
+  en: Which jug has more water?
+  te: ఏ జగ్గులో ఎక్కువ నీళ్ళు ఉన్నాయి?
+  hi: किस जग में ज़्यादा पानी है?
+  answer: more-water
+  options: more-water, less-water
+ASK l5-less [measure-it]
+  en: Which jug has less water?
+  te: ఏ జగ్గులో తక్కువ నీళ్ళు ఉన్నాయి?
+  hi: किस जग में कम पानी है?
+  answer: less-water
+  options: more-water, less-water
+
+== LESSON 06: Comparing three things ==
+SAY l6-intro
+  en: Now we compare three things. One is the shortest, one is in the middle.
+  te: ఇప్పుడు మూడు వస్తువులను పోలుద్దాం. ఒకటి అన్నిటికంటే పొట్టి, ఒకటి మధ్యలో.
+  hi: अब हम तीन चीज़ों की तुलना करेंगे। एक सबसे छोटी, एक बीच की।
+ITEM trio-short
+  image: measure-trio-short
+  en: The shortest pencil. Shortest!
+  te: అన్నిటికంటే పొట్టి పెన్సిల్. పొట్టిది!
+  hi: सबसे छोटी पेंसिल। सबसे छोटी!
+  accept-en: shortest pencil, shortest, the shortest
+  accept-te: పొట్టి పెన్సిల్, పొట్టిది, potti, shortest
+  accept-hi: सबसे छोटी पेंसिल, सबसे छोटी, sabse chhoti, shortest
+ITEM trio-middle
+  image: measure-trio-middle
+  en: The middle pencil. It sits between the shortest and the longest.
+  te: మధ్య పెన్సిల్. పొట్టిదానికి, పొడవైనదానికి మధ్యలో ఉంది.
+  hi: बीच की पेंसिल। यह सबसे छोटी और सबसे लंबी के बीच में है।
+  accept-en: middle pencil, middle, in the middle
+  accept-te: మధ్య పెన్సిల్, మధ్యది, madhya, middle
+  accept-hi: बीच की पेंसिल, बीच की, beech, middle
+ITEM trio-long
+  image: measure-trio-long
+  en: The longest pencil. Longest!
+  te: అన్నిటికంటే పొడవైన పెన్సిల్. పొడవైనది!
+  hi: सबसे लंबी पेंसिल। सबसे लंबी!
+  accept-en: longest pencil, longest, the longest
+  accept-te: పొడవైన పెన్సిల్, పొడవైనది, podavu, longest
+  accept-hi: सबसे लंबी पेंसिल, सबसे लंबी, sabse lambi, longest
+ITEM glass-least
+  image: measure-glass-least
+  en: The glass with the least water.
+  te: అన్నిటికంటే తక్కువ నీళ్ళు ఉన్న గ్లాసు.
+  hi: सबसे कम पानी वाला गिलास।
+  accept-en: least water, the least, little water
+  accept-te: తక్కువ నీళ్ళు, takkuva, least
+  accept-hi: सबसे कम, kam, least
+ITEM glass-middle
+  image: measure-glass-middle
+  en: The glass with some water, in the middle.
+  te: మధ్యలో కొన్ని నీళ్ళు ఉన్న గ్లాసు.
+  hi: बीच में पानी वाला गिलास।
+  accept-en: middle glass, some water, in the middle
+  accept-te: మధ్య గ్లాసు, madhya, middle
+  accept-hi: बीच वाला, beech, middle
+ITEM glass-most
+  image: measure-glass-most
+  en: The glass with the most water.
+  te: అన్నిటికంటే ఎక్కువ నీళ్ళు ఉన్న గ్లాసు.
+  hi: सबसे ज़्यादा पानी वाला गिलास।
+  accept-en: most water, the most, a lot of water
+  accept-te: ఎక్కువ నీళ్ళు, ekkuva, most
+  accept-hi: सबसे ज़्यादा, zyada, most
+ASK l6-first [order-it]
+  en: Put the pencils from short to long. Which comes first?
+  te: పెన్సిళ్ళను పొట్టి నుండి పొడవు వరకు పెట్టు. మొదట ఏది వస్తుంది?
+  hi: पेंसिलों को छोटी से लंबी की तरफ़ रखो। सबसे पहले कौन सी आती है?
+  answer: trio-short
+  options: trio-short, trio-middle, trio-long
+ASK l6-last [order-it]
+  en: Which pencil comes last, when we go from short to long?
+  te: పొట్టి నుండి పొడవు వరకు వెళ్తే చివరగా ఏ పెన్సిల్ వస్తుంది?
+  hi: छोटी से लंबी तक, आख़िर में कौन सी पेंसिल आती है?
+  answer: trio-long
+  options: trio-short, trio-middle, trio-long
+ASK l6-middle [order-it]
+  en: Which pencil is in the middle?
+  te: మధ్యలో ఏ పెన్సిల్ ఉంది?
+  hi: बीच में कौन सी पेंसिल है?
+  answer: trio-middle
+  options: trio-short, trio-middle, trio-long
+ASK l6-most [order-it]
+  en: Which glass has the most water?
+  te: ఏ గ్లాసులో అన్నిటికంటే ఎక్కువ నీళ్ళు ఉన్నాయి?
+  hi: किस गिलास में सबसे ज़्यादा पानी है?
+  answer: glass-most
+  options: glass-least, glass-middle, glass-most
+
+== LESSON 07: Centimetre, kilogram, litre ==
+SAY l7-intro
+  en: Grown-ups use special units to measure. Surya will show us three!
+  te: పెద్దవాళ్ళు కొలవడానికి ప్రత్యేక కొలతలు వాడతారు. సూర్య మనకు మూడు చూపిస్తాడు!
+  hi: बड़े लोग नापने के लिए ख़ास इकाइयाँ इस्तेमाल करते हैं। सूर्या हमें तीन दिखाएगा!
+ITEM centimetre
+  image: ruler
+  en: Centimetre! We measure small things with a ruler.
+  te: సెంటీమీటర్! చిన్న వాటిని స్కేలుతో కొలుస్తాం.
+  hi: सेंटीमीटर! छोटी चीज़ें हम स्केल से नापते हैं।
+  accept-en: centimetre, centimeter, cm, ruler
+  accept-te: సెంటీమీటర్, సెం.మీ, centimetre, cm, స్కేలు
+  accept-hi: सेंटीमीटर, सेमी, centimetre, cm, स्केल
+ITEM kilogram
+  image: measure-veg-scale
+  en: Kilogram! The vegetable seller weighs tomatoes in kilograms.
+  te: కిలో! కూరగాయల కొట్టులో టమాటాలను కిలోలతో తూస్తారు.
+  hi: किलो! सब्ज़ीवाला टमाटर किलो में तौलता है।
+  accept-en: kilogram, kilo, kg, kilos
+  accept-te: కిలో, కిలోగ్రాము, kilo, kg
+  accept-hi: किलो, किलोग्राम, kilo, kg
+ITEM litre
+  image: measure-milk-litre
+  en: Litre! We buy milk in litres.
+  te: లీటరు! పాలను లీటర్లలో కొంటాం.
+  hi: लीटर! दूध हम लीटर में लेते हैं।
+  accept-en: litre, liter, litres
+  accept-te: లీటరు, లీటర్, litre
+  accept-hi: लीटर, litre
+ITEM n6
+  en: Six! Say it with me: six!
+  te: ఆరు! నాతో చెప్పు: ఆరు!
+  hi: छह! मेरे साथ बोलो: छह!
+  accept-en: 6, six
+  accept-te: 6, ఆరు, aaru, six
+  accept-hi: 6, छह, chhah, six
+ASK l7-cm [measure-it]
+  image: measure-pencil-on-ruler-6
+  en: The pencil starts at zero. How many centimetres long is it?
+  te: పెన్సిల్ సున్నా దగ్గర మొదలవుతుంది. అది ఎన్ని సెంటీమీటర్లు ఉంది?
+  hi: पेंसिल शून्य से शुरू होती है। यह कितने सेंटीमीटर लंबी है?
+  answer: n6
+ASK l7-milk [which-one]
+  en: What do we use to measure milk?
+  te: పాలను కొలవడానికి ఏది వాడతాం?
+  hi: दूध नापने के लिए हम क्या इस्तेमाल करते हैं?
+  answer: litre
+  options: centimetre, kilogram, litre
+ASK l7-tomato [which-one]
+  en: What do we use to weigh tomatoes at the shop?
+  te: కొట్టులో టమాటాలను తూచడానికి ఏది వాడతాం?
+  hi: दुकान पर टमाटर तौलने के लिए हम क्या इस्तेमाल करते हैं?
+  answer: kilogram
+  options: centimetre, kilogram, litre
+ASK l7-pencil [which-one]
+  en: What do we use to measure a pencil?
+  te: పెన్సిల్‌ను కొలవడానికి ఏది వాడతాం?
+  hi: पेंसिल नापने के लिए हम क्या इस्तेमाल करते हैं?
+  answer: centimetre
+  options: centimetre, kilogram, litre
+
+== REVIEW: Measuring ==
+SAY r-intro
+  en: Let us measure and compare everything we know!
+  te: మనకు తెలిసినవన్నీ కొలుద్దాం, పోలుద్దాం!
+  hi: चलो जो कुछ हमें आता है, सब नापें और मिलाएँ!
+ASK r-rope [which-one]
+  en: Which rope is short?
+  te: ఏ తాడు పొట్టిగా ఉంది?
+  hi: कौन सी रस्सी छोटी है?
+  answer: short-rope
+  options: long-rope, short-rope
+ASK r-heavy [measure-it]
+  en: Which is heavier, the stone or the feather?
+  te: ఏది ఎక్కువ బరువు, రాయా, ఈకనా?
+  hi: कौन ज़्यादा भारी है, पत्थर या पंख?
+  answer: heavy-stone
+  options: heavy-stone, light-feather
+ASK r-order [order-it]
+  en: Which pencil is the longest?
+  te: ఏ పెన్సిల్ అన్నిటికంటే పొడవు?
+  hi: कौन सी पेंसिल सबसे लंबी है?
+  answer: trio-long
+  options: trio-short, trio-middle, trio-long
+ASK r-water [measure-it]
+  en: Which glass is full?
+  te: ఏ గ్లాసు నిండుగా ఉంది?
+  hi: कौन सा गिलास भरा है?
+  answer: full-glass
+  options: full-glass, empty-glass
+ASK r-find [show-and-find]
+  en: Find something shorter than your hand. Tell me what it is!
+  te: నీ చేతి కంటే పొట్టిదైనది ఒకటి వెతుకు. అదేంటో చెప్పు!
+  hi: अपने हाथ से छोटी कोई चीज़ ढूँढो। बताओ वह क्या है!
+  ideas: a pencil stub, an eraser, a coin, a button, a spoon, a key; any thing clearly shorter than a child's hand

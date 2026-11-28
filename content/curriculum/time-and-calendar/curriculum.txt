@@ -1,0 +1,821 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: time-and-calendar
+TITLE-EN: Time and the calendar
+TITLE-TE: సమయం మరియు క్యాలెండర్
+TITLE-HI: समय और कैलेंडर
+AGES: 5-8
+AREA: numbers
+MONTHS: jan jun dec
+DAY: tue
+TRADITION: all
+REGION: all
+GOAL: The child names the parts of the day, the days and the months, says before and after, today, yesterday and tomorrow, knows the seasons and reads the clock to the hour and half hour.
+ACTIVITIES: clock-time order-it what-next true-or-silly plan-it
+TEACHER NOTES:
+  - Lessons 01-02: parts of the day, before and after, a day's routine. Lessons 03-04: days of the week, today / yesterday / tomorrow.
+  - Lesson 05: the twelve months, with a fun extra about the Telugu and Hindi month names (not required). Lesson 06: seasons.
+  - Lessons 07-08 (best for ages 6-8): the clock to the hour, then half past. Younger children can enjoy lessons 01-06 only.
+  - Clock pictures (clock-N-00, clock-N-30) are drawn: short hand on the hour, long hand on 12 (o'clock) or on 6 (half past).
+  - Hindi 1:30 is डेढ़ and 2:30 is ढाई; other half hours are साढ़े. Telugu half hours are said as ఒకటిన్నర, రెండున్నర...
+  - Hindi 'kal' means both yesterday and tomorrow; the lessons say बीता हुआ कल and आने वाला कल to keep it clear.
+  - Answers for true-or-silly point to the ITEMs true and silly. Nobody ever hears 'wrong'.
+
+== LESSON 00: Time and the calendar ==
+SAY intro
+  en: Hello, friend! Akka has a big clock and a calendar. Let us learn about time!
+  te: హలో! అక్క దగ్గర పెద్ద గడియారం, క్యాలెండర్ ఉన్నాయి. సమయం గురించి నేర్చుకుందాం!
+  hi: नमस्ते! अक्का के पास बड़ी घड़ी और कैलेंडर है। चलो समय के बारे में सीखें!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us try it together, slowly.
+  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
+  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+
+== LESSON 01: Morning, afternoon, evening, night ==
+SAY l1-intro
+  en: Our day has four parts. Let us meet them!
+  te: మన రోజుకు నాలుగు భాగాలు ఉన్నాయి. వాటిని కలుద్దాం!
+  hi: हमारे दिन के चार हिस्से होते हैं। चलो उनसे मिलें!
+ITEM part-morning
+  image: time-morning
+  en: Morning! The sun comes up and we wake up.
+  te: ఉదయం! సూర్యుడు వస్తాడు, మనం లేస్తాం.
+  hi: सुबह! सूरज निकलता है और हम उठते हैं।
+  accept-en: morning, good morning
+  accept-te: ఉదయం, పొద్దున, పొద్దున్న, udayam, morning
+  accept-hi: सुबह, सवेरा, subah, morning
+ITEM part-afternoon
+  image: time-afternoon
+  en: Afternoon! The sun is high and we have lunch.
+  te: మధ్యాహ్నం! సూర్యుడు నెత్తి మీద ఉంటాడు, భోజనం చేస్తాం.
+  hi: दोपहर! सूरज ऊपर चमकता है और हम खाना खाते हैं।
+  accept-en: afternoon, good afternoon
+  accept-te: మధ్యాహ్నం, madhyaahnam, afternoon
+  accept-hi: दोपहर, dopahar, afternoon
+ITEM part-evening
+  image: time-evening
+  en: Evening! The sun goes down and we play.
+  te: సాయంత్రం! సూర్యుడు అస్తమిస్తాడు, మనం ఆడుకుంటాం.
+  hi: शाम! सूरज ढलता है और हम खेलते हैं।
+  accept-en: evening, good evening
+  accept-te: సాయంత్రం, saayantram, evening
+  accept-hi: शाम, shaam, evening
+ITEM part-night
+  image: time-night
+  en: Night! The moon and stars come out and we sleep.
+  te: రాత్రి! చంద్రుడు, నక్షత్రాలు వస్తాయి, మనం నిద్రపోతాం.
+  hi: रात! चाँद और तारे निकलते हैं और हम सोते हैं।
+  accept-en: night, good night
+  accept-te: రాత్రి, raatri, night
+  accept-hi: रात, raat, night
+ITEM true
+  en: True! That is how it is.
+  te: నిజం! అలాగే ఉంటుంది.
+  hi: सच! ऐसा ही होता है।
+  accept-en: true, yes, right
+  accept-te: నిజం, అవును, nijam, avunu, true, yes
+  accept-hi: सच, हाँ, sach, haan, true, yes
+ITEM silly
+  en: Silly! That would be funny.
+  te: సిల్లీ! అది తమాషాగా ఉంది.
+  hi: सिल्ली! यह तो मज़ेदार बात है।
+  accept-en: silly, funny, no
+  accept-te: సిల్లీ, తమాషా, లేదు, silly, kaadu
+  accept-hi: सिल्ली, मज़ाक, नहीं, silly, nahin
+ASK l1-first [order-it]
+  en: Which comes first in the day, morning or afternoon?
+  te: రోజులో ముందు ఏది వస్తుంది, ఉదయమా, మధ్యాహ్నమా?
+  hi: दिन में पहले क्या आता है, सुबह या दोपहर?
+  answer: part-morning
+  options: part-morning, part-afternoon
+ASK l1-next [what-next]
+  en: Morning, afternoon, evening. What comes next?
+  te: ఉదయం, మధ్యాహ్నం, సాయంత్రం. తర్వాత ఏది వస్తుంది?
+  hi: सुबह, दोपहर, शाम। इसके बाद क्या आता है?
+  answer: part-night
+  options: part-evening, part-night
+ASK l1-tos [true-or-silly]
+  image: time-night
+  en: The sun shines bright at night. True, or silly?
+  te: రాత్రి సూర్యుడు ప్రకాశిస్తాడు. నిజమా, లేక సిల్లీనా?
+  hi: रात में सूरज चमकता है। सच है या सिल्ली बात?
+  answer: silly
+ASK l1-tos2 [true-or-silly]
+  image: time-morning
+  en: We eat breakfast in the morning. True, or silly?
+  te: మనం ఉదయం టిఫిన్ తింటాం. నిజమా, లేక సిల్లీనా?
+  hi: हम सुबह नाश्ता करते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: Before and after ==
+SAY l2-intro
+  en: Every day we do things one after another. Let us see!
+  te: ప్రతి రోజు మనం పనులు ఒకదాని తర్వాత ఒకటి చేస్తాం. చూద్దాం!
+  hi: हर दिन हम काम एक के बाद एक करते हैं। चलो देखें!
+ITEM before
+  en: Before means first. We brush before we have breakfast.
+  te: ముందు అంటే మొదట. టిఫిన్ తినే ముందు బ్రష్ చేస్తాం.
+  hi: पहले का मतलब है शुरू में। नाश्ते से पहले हम ब्रश करते हैं।
+  accept-en: before, first
+  accept-te: ముందు, mundu, before
+  accept-hi: पहले, pehle, before
+ITEM after
+  en: After means later. We eat breakfast after we brush.
+  te: తర్వాత అంటే ఆ పైన. బ్రష్ చేసిన తర్వాత టిఫిన్ తింటాం.
+  hi: बाद का मतलब है फिर। ब्रश करने के बाद हम नाश्ता करते हैं।
+  accept-en: after, later, next
+  accept-te: తర్వాత, tarvaata, after
+  accept-hi: बाद, baad, after
+ITEM routine-wake
+  image: routine-wake
+  en: We wake up. Wake up!
+  te: మనం లేస్తాం. లేవడం!
+  hi: हम उठते हैं। उठना!
+  accept-en: wake up, waking up
+  accept-te: లేవడం, నిద్ర లేవడం, levadam, wake up
+  accept-hi: उठना, जागना, uthna, wake up
+ITEM routine-brush
+  image: action-brush
+  en: We brush our teeth. Brush!
+  te: పళ్ళు తోముకుంటాం. బ్రష్!
+  hi: हम दाँत साफ़ करते हैं। ब्रश!
+  accept-en: brush, brush teeth, brushing
+  accept-te: బ్రష్, పళ్ళు తోముకోవడం, brush
+  accept-hi: ब्रश, दाँत साफ़ करना, brush
+ITEM routine-bath
+  image: routine-bath
+  en: We have a bath. Bath!
+  te: స్నానం చేస్తాం. స్నానం!
+  hi: हम नहाते हैं। नहाना!
+  accept-en: bath, have a bath, bathing
+  accept-te: స్నానం, snaanam, bath
+  accept-hi: नहाना, nahana, bath
+ITEM routine-breakfast
+  image: routine-breakfast
+  en: We eat breakfast. Breakfast!
+  te: టిఫిన్ తింటాం. టిఫిన్!
+  hi: हम नाश्ता करते हैं। नाश्ता!
+  accept-en: breakfast, eat breakfast
+  accept-te: టిఫిన్, tiffin, breakfast
+  accept-hi: नाश्ता, naashta, breakfast
+ITEM routine-school
+  image: routine-school
+  en: We go to school. School!
+  te: బడికి వెళ్తాం. బడి!
+  hi: हम स्कूल जाते हैं। स्कूल!
+  accept-en: school, go to school
+  accept-te: బడి, స్కూల్, badi, school
+  accept-hi: स्कूल, school
+ITEM routine-sleep
+  image: action-sleep
+  en: We sleep at night. Sleep!
+  te: రాత్రి నిద్రపోతాం. నిద్ర!
+  hi: रात को हम सोते हैं। सोना!
+  accept-en: sleep, sleeping, go to sleep
+  accept-te: నిద్ర, నిద్రపోవడం, nidra, sleep
+  accept-hi: सोना, नींद, sona, sleep
+ASK l2-first [plan-it]
+  en: What do we do first in the morning?
+  te: ఉదయం మనం మొదట ఏం చేస్తాం?
+  hi: सुबह हम सबसे पहले क्या करते हैं?
+  answer: routine-wake
+  options: routine-wake, routine-school, routine-sleep
+ASK l2-after [plan-it]
+  en: What do we do after we brush our teeth?
+  te: పళ్ళు తోముకున్న తర్వాత మనం ఏం చేస్తాం?
+  hi: दाँत साफ़ करने के बाद हम क्या करते हैं?
+  answer: routine-bath
+  options: routine-bath, routine-sleep
+ASK l2-before [order-it]
+  en: What do we do before school, eat breakfast or sleep?
+  te: బడికి వెళ్లే ముందు ఏం చేస్తాం, టిఫిన్ తింటామా, నిద్రపోతామా?
+  hi: स्कूल जाने से पहले हम क्या करते हैं, नाश्ता या सोना?
+  answer: routine-breakfast
+  options: routine-breakfast, routine-sleep
+ASK l2-last [plan-it]
+  en: What do we do last, when it is night?
+  te: రాత్రి అయ్యాక చివరిగా ఏం చేస్తాం?
+  hi: रात होने पर हम आख़िर में क्या करते हैं?
+  answer: routine-sleep
+  options: routine-school, routine-bath, routine-sleep
+
+== LESSON 03: Days of the week ==
+SAY l3-intro
+  en: A week has seven days. Let us say them in a row!
+  te: ఒక వారంలో ఏడు రోజులు ఉన్నాయి. వరుసగా చెబుదాం!
+  hi: एक हफ़्ते में सात दिन होते हैं। चलो एक-एक करके बोलें!
+ITEM day-mon
+  image: calendar-week
+  en: Monday! Say it with me: Monday!
+  te: సోమవారం! నాతో చెప్పు: సోమవారం!
+  hi: सोमवार! मेरे साथ बोलो: सोमवार!
+  accept-en: monday, mon
+  accept-te: సోమవారం, somavaaram, monday
+  accept-hi: सोमवार, somvaar, monday
+ITEM day-tue
+  en: Tuesday! Say it with me: Tuesday!
+  te: మంగళవారం! నాతో చెప్పు: మంగళవారం!
+  hi: मंगलवार! मेरे साथ बोलो: मंगलवार!
+  accept-en: tuesday, tue
+  accept-te: మంగళవారం, mangalavaaram, tuesday
+  accept-hi: मंगलवार, mangalvaar, tuesday
+ITEM day-wed
+  en: Wednesday! Say it with me: Wednesday!
+  te: బుధవారం! నాతో చెప్పు: బుధవారం!
+  hi: बुधवार! मेरे साथ बोलो: बुधवार!
+  accept-en: wednesday, wed
+  accept-te: బుధవారం, budhavaaram, wednesday
+  accept-hi: बुधवार, budhvaar, wednesday
+ITEM day-thu
+  en: Thursday! Say it with me: Thursday!
+  te: గురువారం! నాతో చెప్పు: గురువారం!
+  hi: गुरुवार! मेरे साथ बोलो: गुरुवार!
+  accept-en: thursday, thu
+  accept-te: గురువారం, guruvaaram, thursday
+  accept-hi: गुरुवार, guruvaar, thursday
+ITEM day-fri
+  en: Friday! Say it with me: Friday!
+  te: శుక్రవారం! నాతో చెప్పు: శుక్రవారం!
+  hi: शुक्रवार! मेरे साथ बोलो: शुक्रवार!
+  accept-en: friday, fri
+  accept-te: శుక్రవారం, shukravaaram, friday
+  accept-hi: शुक्रवार, shukravaar, friday
+ITEM day-sat
+  en: Saturday! Say it with me: Saturday!
+  te: శనివారం! నాతో చెప్పు: శనివారం!
+  hi: शनिवार! मेरे साथ बोलो: शनिवार!
+  accept-en: saturday, sat
+  accept-te: శనివారం, shanivaaram, saturday
+  accept-hi: शनिवार, shanivaar, saturday
+ITEM day-sun
+  en: Sunday! Say it with me: Sunday!
+  te: ఆదివారం! నాతో చెప్పు: ఆదివారం!
+  hi: रविवार! मेरे साथ बोलो: रविवार!
+  accept-en: sunday, sun
+  accept-te: ఆదివారం, aadivaaram, sunday
+  accept-hi: रविवार, ravivaar, sunday
+ASK l3-a [what-next]
+  en: Monday, Tuesday. What day comes next?
+  te: సోమవారం, మంగళవారం. తర్వాత ఏ రోజు వస్తుంది?
+  hi: सोमवार, मंगलवार। इसके बाद कौन सा दिन आता है?
+  answer: day-wed
+  options: day-wed, day-fri
+ASK l3-b [what-next]
+  en: Friday, Saturday. What day comes next?
+  te: శుక్రవారం, శనివారం. తర్వాత ఏ రోజు వస్తుంది?
+  hi: शुक्रवार, शनिवार। इसके बाद कौन सा दिन आता है?
+  answer: day-sun
+  options: day-sun, day-mon
+ASK l3-c [what-next]
+  en: Saturday, Sunday. Then a new week starts! What day is next?
+  te: శనివారం, ఆదివారం. తర్వాత కొత్త వారం మొదలవుతుంది! ఏ రోజు వస్తుంది?
+  hi: शनिवार, रविवार। फिर नया हफ़्ता शुरू होता है! कौन सा दिन आता है?
+  answer: day-mon
+  options: day-mon, day-thu
+ASK l3-d [order-it]
+  en: Which day comes just before Friday?
+  te: శుక్రవారానికి ముందు ఏ రోజు వస్తుంది?
+  hi: शुक्रवार से ठीक पहले कौन सा दिन आता है?
+  answer: day-thu
+  options: day-thu, day-sat
+
+== LESSON 04: Today, yesterday, tomorrow ==
+SAY l4-intro
+  en: Some days are now, some are gone, some are coming!
+  te: కొన్ని రోజులు ఇప్పుడు, కొన్ని గడిచినవి, కొన్ని రాబోయేవి!
+  hi: कुछ दिन अभी हैं, कुछ बीत गए, कुछ आने वाले हैं!
+ITEM today
+  en: Today! Today is the day we are in.
+  te: ఈరోజు! ఈరోజు అంటే మనం ఇప్పుడు ఉన్న రోజు.
+  hi: आज! आज वह दिन है जिसमें हम अभी हैं।
+  accept-en: today
+  accept-te: ఈరోజు, ఇవాళ, eeroju, today
+  accept-hi: आज, aaj, today
+ITEM yesterday
+  en: Yesterday! It is the day that went by.
+  te: నిన్న! నిన్న అంటే గడిచిపోయిన రోజు.
+  hi: बीता हुआ कल! यह वह दिन है जो चला गया।
+  accept-en: yesterday
+  accept-te: నిన్న, ninna, yesterday
+  accept-hi: बीता हुआ कल, कल, kal, beeta hua kal, yesterday
+ITEM tomorrow
+  en: Tomorrow! It is the day that is coming.
+  te: రేపు! రేపు అంటే రాబోయే రోజు.
+  hi: आने वाला कल! यह वह दिन है जो आने वाला है।
+  accept-en: tomorrow
+  accept-te: రేపు, repu, tomorrow
+  accept-hi: आने वाला कल, कल, kal, aane wala kal, tomorrow
+ASK l4-a [what-next]
+  en: Today is Tuesday. What day is tomorrow?
+  te: ఈరోజు మంగళవారం. రేపు ఏ రోజు?
+  hi: आज मंगलवार है। आने वाला कल कौन सा दिन है?
+  answer: day-wed
+  options: day-wed, day-mon
+ASK l4-b [order-it]
+  en: Today is Friday. What day was yesterday?
+  te: ఈరోజు శుక్రవారం. నిన్న ఏ రోజు?
+  hi: आज शुक्रवार है। बीता हुआ कल कौन सा दिन था?
+  answer: day-thu
+  options: day-thu, day-sat
+ASK l4-c [what-next]
+  en: Today is Sunday. What day is tomorrow?
+  te: ఈరోజు ఆదివారం. రేపు ఏ రోజు?
+  hi: आज रविवार है। आने वाला कल कौन सा दिन है?
+  answer: day-mon
+  options: day-mon, day-sat
+ASK l4-d [order-it]
+  en: Today is Monday. What day was yesterday?
+  te: ఈరోజు సోమవారం. నిన్న ఏ రోజు?
+  hi: आज सोमवार है। बीता हुआ कल कौन सा दिन था?
+  answer: day-sun
+  options: day-sun, day-tue
+
+== LESSON 05: Months of the year ==
+SAY l5-intro
+  en: A year has twelve months. Say them with Surya!
+  te: ఒక సంవత్సరంలో పన్నెండు నెలలు ఉన్నాయి. సూర్యతో కలిసి చెప్పు!
+  hi: एक साल में बारह महीने होते हैं। सूर्या के साथ बोलो!
+ITEM month-jan
+  image: calendar-year
+  en: January! Say it with me: January!
+  te: జనవరి! నాతో చెప్పు: జనవరి!
+  hi: जनवरी! मेरे साथ बोलो: जनवरी!
+  accept-en: january, jan
+  accept-te: జనవరి, janavari, january
+  accept-hi: जनवरी, janvari, january
+ITEM month-feb
+  en: February! Say it with me: February!
+  te: ఫిబ్రవరి! నాతో చెప్పు: ఫిబ్రవరి!
+  hi: फ़रवरी! मेरे साथ बोलो: फ़रवरी!
+  accept-en: february, feb
+  accept-te: ఫిబ్రవరి, phibravari, february
+  accept-hi: फ़रवरी, farvari, february
+ITEM month-mar
+  en: March! Say it with me: March!
+  te: మార్చి! నాతో చెప్పు: మార్చి!
+  hi: मार्च! मेरे साथ बोलो: मार्च!
+  accept-en: march, mar
+  accept-te: మార్చి, maarchi, march
+  accept-hi: मार्च, maarch, march
+ITEM month-apr
+  en: April! Say it with me: April!
+  te: ఏప్రిల్! నాతో చెప్పు: ఏప్రిల్!
+  hi: अप्रैल! मेरे साथ बोलो: अप्रैल!
+  accept-en: april, apr
+  accept-te: ఏప్రిల్, eprilu, april
+  accept-hi: अप्रैल, april, april
+ITEM month-may
+  en: May! Say it with me: May!
+  te: మే! నాతో చెప్పు: మే!
+  hi: मई! मेरे साथ बोलो: मई!
+  accept-en: may, may
+  accept-te: మే, mey, may
+  accept-hi: मई, mai, may
+ITEM month-jun
+  en: June! Say it with me: June!
+  te: జూన్! నాతో చెప్పు: జూన్!
+  hi: जून! मेरे साथ बोलो: जून!
+  accept-en: june, jun
+  accept-te: జూన్, joon, june
+  accept-hi: जून, joon, june
+ITEM month-jul
+  en: July! Say it with me: July!
+  te: జూలై! నాతో చెప్పు: జూలై!
+  hi: जुलाई! मेरे साथ बोलो: जुलाई!
+  accept-en: july, jul
+  accept-te: జూలై, joolai, july
+  accept-hi: जुलाई, julai, july
+ITEM month-aug
+  en: August! Say it with me: August!
+  te: ఆగస్టు! నాతో చెప్పు: ఆగస్టు!
+  hi: अगस्त! मेरे साथ बोलो: अगस्त!
+  accept-en: august, aug
+  accept-te: ఆగస్టు, aagastu, august
+  accept-hi: अगस्त, agast, august
+ITEM month-sep
+  en: September! Say it with me: September!
+  te: సెప్టెంబర్! నాతో చెప్పు: సెప్టెంబర్!
+  hi: सितंबर! मेरे साथ बोलो: सितंबर!
+  accept-en: september, sep
+  accept-te: సెప్టెంబర్, septembar, september
+  accept-hi: सितंबर, sitambar, september
+ITEM month-oct
+  en: October! Say it with me: October!
+  te: అక్టోబర్! నాతో చెప్పు: అక్టోబర్!
+  hi: अक्टूबर! मेरे साथ बोलो: अक्टूबर!
+  accept-en: october, oct
+  accept-te: అక్టోబర్, aktobar, october
+  accept-hi: अक्टूबर, aktoobar, october
+ITEM month-nov
+  en: November! Say it with me: November!
+  te: నవంబర్! నాతో చెప్పు: నవంబర్!
+  hi: नवंबर! मेरे साथ बोलो: नवंबर!
+  accept-en: november, nov
+  accept-te: నవంబర్, navambar, november
+  accept-hi: नवंबर, navambar, november
+ITEM month-dec
+  en: December! Say it with me: December!
+  te: డిసెంబర్! నాతో చెప్పు: డిసెంబర్!
+  hi: दिसंबर! मेरे साथ बोलो: दिसंबर!
+  accept-en: december, dec
+  accept-te: డిసెంబర్, disembar, december
+  accept-hi: दिसंबर, disambar, december
+SAY l5-extra
+  en: Fun extra! The Telugu year starts in Chaitramu. It is not a test.
+  te: సరదా మాట! తెలుగు సంవత్సరం చైత్రంతో మొదలవుతుంది. ఇది పరీక్ష కాదు, సరదాగా.
+  hi: मज़ेदार बात! हिंदी साल चैत्र महीने से शुरू होता है। यह परीक्षा नहीं, बस मज़ा है।
+ASK l5-a [what-next]
+  en: January, February. What month comes next?
+  te: జనవరి, ఫిబ్రవరి. తర్వాత ఏ నెల వస్తుంది?
+  hi: जनवरी, फ़रवरी। इसके बाद कौन सा महीना आता है?
+  answer: month-mar
+  options: month-mar, month-jun
+ASK l5-b [what-next]
+  en: Which month comes after June?
+  te: జూన్ తర్వాత ఏ నెల వస్తుంది?
+  hi: जून के बाद कौन सा महीना आता है?
+  answer: month-jul
+  options: month-jul, month-dec
+ASK l5-c [what-next]
+  en: Which month comes after November?
+  te: నవంబర్ తర్వాత ఏ నెల వస్తుంది?
+  hi: नवंबर के बाद कौन सा महीना आता है?
+  answer: month-dec
+  options: month-dec, month-jan
+ASK l5-d [order-it]
+  en: Which comes first in the year, May or August?
+  te: సంవత్సరంలో ముందు ఏది వస్తుంది, మే నా, ఆగస్టా?
+  hi: साल में पहले कौन सा आता है, मई या अगस्त?
+  answer: month-may
+  options: month-may, month-aug
+
+== LESSON 06: Seasons ==
+SAY l6-intro
+  en: The year has seasons too. Each season brings new weather.
+  te: సంవత్సరంలో కాలాలు కూడా ఉన్నాయి. ప్రతి కాలంలో కొత్త వాతావరణం వస్తుంది.
+  hi: साल में मौसम भी होते हैं। हर मौसम नया हाल लाता है।
+ITEM season-summer
+  image: sunny-day
+  en: Summer! It is hot and sunny. We drink cold water.
+  te: వేసవి! ఎండగా, వేడిగా ఉంటుంది. చల్లని నీళ్ళు తాగుతాం.
+  hi: गर्मी! धूप तेज़ और गरम होती है। हम ठंडा पानी पीते हैं।
+  accept-en: summer, hot season
+  accept-te: వేసవి, ఎండాకాలం, vesavi, summer
+  accept-hi: गर्मी, गर्मियाँ, garmi, summer
+ITEM season-rainy
+  image: rainy-day
+  en: Rainy season! Rain falls and everything turns green.
+  te: వానాకాలం! వాన పడుతుంది, అంతా పచ్చగా అవుతుంది.
+  hi: बरसात! पानी बरसता है और सब हरा हो जाता है।
+  accept-en: rainy season, rain, monsoon
+  accept-te: వానాకాలం, వర్షాకాలం, vaanakaalam, rainy season
+  accept-hi: बरसात, बारिश, barsaat, rainy season
+ITEM season-winter
+  image: winter
+  en: Winter! The mornings are cool. We wear a sweater.
+  te: చలికాలం! పొద్దున్నే చల్లగా ఉంటుంది. స్వెటర్ వేసుకుంటాం.
+  hi: सर्दी! सुबह ठंड होती है। हम स्वेटर पहनते हैं।
+  accept-en: winter, cold season
+  accept-te: చలికాలం, chalikaalam, winter
+  accept-hi: सर्दी, सर्दियाँ, sardi, winter
+SAY l6-months
+  en: Rain starts in June or July. Winter comes in December.
+  te: జూన్, జూలైలో వాన మొదలవుతుంది. డిసెంబర్‌లో చలి వస్తుంది.
+  hi: जून या जुलाई में बरसात शुरू होती है। दिसंबर में सर्दी आती है।
+ASK l6-a [true-or-silly]
+  image: sunny-day
+  en: We wear a thick sweater in the hot summer. True, or silly?
+  te: వేడి వేసవిలో మందపాటి స్వెటర్ వేసుకుంటాం. నిజమా, లేక సిల్లీనా?
+  hi: गरम गर्मी में हम मोटा स्वेटर पहनते हैं। सच है या सिल्ली बात?
+  answer: silly
+ASK l6-b [true-or-silly]
+  image: rainy-day
+  en: It rains a lot in the rainy season. True, or silly?
+  te: వానాకాలంలో చాలా వాన పడుతుంది. నిజమా, లేక సిల్లీనా?
+  hi: बरसात में बहुत बारिश होती है। सच है या सिल्ली बात?
+  answer: true
+ASK l6-c [true-or-silly]
+  image: winter
+  en: December is a cool winter month. True, or silly?
+  te: డిసెంబర్ చల్లని చలికాలం నెల. నిజమా, లేక సిల్లీనా?
+  hi: दिसंबर ठंडी सर्दी का महीना है। सच है या सिल्ली बात?
+  answer: true
+ASK l6-d [what-next]
+  en: Summer, rainy season. What season comes next?
+  te: వేసవి, వానాకాలం. తర్వాత ఏ కాలం వస్తుంది?
+  hi: गर्मी, बरसात। इसके बाद कौन सा मौसम आता है?
+  answer: season-winter
+  options: season-winter, season-summer
+
+== LESSON 07: The clock, o'clock ==
+SAY l7-intro
+  en: Akka's clock has two hands. The short hand shows the hour.
+  te: అక్క గడియారానికి రెండు ముళ్ళు ఉన్నాయి. పొట్టి ముల్లు గంటను చూపిస్తుంది.
+  hi: अक्का की घड़ी में दो सुइयाँ हैं। छोटी सुई घंटा बताती है।
+SAY l7-oclock
+  en: When the long hand is on twelve, it is o'clock.
+  te: పొడవైన ముల్లు పన్నెండు మీద ఉంటే, అది గంట అవుతుంది.
+  hi: जब लंबी सुई बारह पर होती है, तब पूरा बजा होता है।
+ITEM time-1-00
+  image: clock-1-00
+  en: It is one o'clock. One o'clock!
+  te: ఒక గంట అయింది. ఒక గంట!
+  hi: एक बजा है। एक बजे!
+  accept-en: 1 o'clock, one o'clock, 1:00
+  accept-te: 1:00, ఒక గంట, okati gantalu, one o'clock
+  accept-hi: 1:00, एक बजे, ek baje, one o'clock
+ITEM time-2-00
+  image: clock-2-00
+  en: It is two o'clock. Two o'clock!
+  te: రెండు గంటలు అయింది. రెండు గంటలు!
+  hi: दो बजे हैं। दो बजे!
+  accept-en: 2 o'clock, two o'clock, 2:00
+  accept-te: 2:00, రెండు గంటలు, rendu gantalu, two o'clock
+  accept-hi: 2:00, दो बजे, do baje, two o'clock
+ITEM time-3-00
+  image: clock-3-00
+  en: It is three o'clock. Three o'clock!
+  te: మూడు గంటలు అయింది. మూడు గంటలు!
+  hi: तीन बजे हैं। तीन बजे!
+  accept-en: 3 o'clock, three o'clock, 3:00
+  accept-te: 3:00, మూడు గంటలు, moodu gantalu, three o'clock
+  accept-hi: 3:00, तीन बजे, teen baje, three o'clock
+ITEM time-4-00
+  image: clock-4-00
+  en: It is four o'clock. Four o'clock!
+  te: నాలుగు గంటలు అయింది. నాలుగు గంటలు!
+  hi: चार बजे हैं। चार बजे!
+  accept-en: 4 o'clock, four o'clock, 4:00
+  accept-te: 4:00, నాలుగు గంటలు, naalugu gantalu, four o'clock
+  accept-hi: 4:00, चार बजे, chaar baje, four o'clock
+ITEM time-5-00
+  image: clock-5-00
+  en: It is five o'clock. Five o'clock!
+  te: ఐదు గంటలు అయింది. ఐదు గంటలు!
+  hi: पाँच बजे हैं। पाँच बजे!
+  accept-en: 5 o'clock, five o'clock, 5:00
+  accept-te: 5:00, ఐదు గంటలు, aidu gantalu, five o'clock
+  accept-hi: 5:00, पाँच बजे, paanch baje, five o'clock
+ITEM time-6-00
+  image: clock-6-00
+  en: It is six o'clock. Six o'clock!
+  te: ఆరు గంటలు అయింది. ఆరు గంటలు!
+  hi: छह बजे हैं। छह बजे!
+  accept-en: 6 o'clock, six o'clock, 6:00
+  accept-te: 6:00, ఆరు గంటలు, aaru gantalu, six o'clock
+  accept-hi: 6:00, छह बजे, chhah baje, six o'clock
+ITEM time-7-00
+  image: clock-7-00
+  en: It is seven o'clock. Seven o'clock!
+  te: ఏడు గంటలు అయింది. ఏడు గంటలు!
+  hi: सात बजे हैं। सात बजे!
+  accept-en: 7 o'clock, seven o'clock, 7:00
+  accept-te: 7:00, ఏడు గంటలు, edu gantalu, seven o'clock
+  accept-hi: 7:00, सात बजे, saat baje, seven o'clock
+ITEM time-8-00
+  image: clock-8-00
+  en: It is eight o'clock. Eight o'clock!
+  te: ఎనిమిది గంటలు అయింది. ఎనిమిది గంటలు!
+  hi: आठ बजे हैं। आठ बजे!
+  accept-en: 8 o'clock, eight o'clock, 8:00
+  accept-te: 8:00, ఎనిమిది గంటలు, enimidi gantalu, eight o'clock
+  accept-hi: 8:00, आठ बजे, aath baje, eight o'clock
+ITEM time-9-00
+  image: clock-9-00
+  en: It is nine o'clock. Nine o'clock!
+  te: తొమ్మిది గంటలు అయింది. తొమ్మిది గంటలు!
+  hi: नौ बजे हैं। नौ बजे!
+  accept-en: 9 o'clock, nine o'clock, 9:00
+  accept-te: 9:00, తొమ్మిది గంటలు, tommidi gantalu, nine o'clock
+  accept-hi: 9:00, नौ बजे, nau baje, nine o'clock
+ITEM time-10-00
+  image: clock-10-00
+  en: It is ten o'clock. Ten o'clock!
+  te: పది గంటలు అయింది. పది గంటలు!
+  hi: दस बजे हैं। दस बजे!
+  accept-en: 10 o'clock, ten o'clock, 10:00
+  accept-te: 10:00, పది గంటలు, padi gantalu, ten o'clock
+  accept-hi: 10:00, दस बजे, das baje, ten o'clock
+ITEM time-11-00
+  image: clock-11-00
+  en: It is eleven o'clock. Eleven o'clock!
+  te: పదకొండు గంటలు అయింది. పదకొండు గంటలు!
+  hi: ग्यारह बजे हैं। ग्यारह बजे!
+  accept-en: 11 o'clock, eleven o'clock, 11:00
+  accept-te: 11:00, పదకొండు గంటలు, padakondu gantalu, eleven o'clock
+  accept-hi: 11:00, ग्यारह बजे, gyaarah baje, eleven o'clock
+ITEM time-12-00
+  image: clock-12-00
+  en: It is twelve o'clock. Twelve o'clock!
+  te: పన్నెండు గంటలు అయింది. పన్నెండు గంటలు!
+  hi: बारह बजे हैं। बारह बजे!
+  accept-en: 12 o'clock, twelve o'clock, 12:00
+  accept-te: 12:00, పన్నెండు గంటలు, pannendu gantalu, twelve o'clock
+  accept-hi: 12:00, बारह बजे, baarah baje, twelve o'clock
+ASK l7-3 [clock-time]
+  image: clock-3-00
+  en: The long hand is on twelve. What time is it?
+  te: పొడవైన ముల్లు పన్నెండు మీద ఉంది. సమయం ఎంత?
+  hi: लंबी सुई बारह पर है। कितने बजे हैं?
+  answer: time-3-00
+ASK l7-7 [clock-time]
+  image: clock-7-00
+  en: The long hand is on twelve. What time is it?
+  te: పొడవైన ముల్లు పన్నెండు మీద ఉంది. సమయం ఎంత?
+  hi: लंबी सुई बारह पर है। कितने बजे हैं?
+  answer: time-7-00
+ASK l7-10 [clock-time]
+  image: clock-10-00
+  en: The long hand is on twelve. What time is it?
+  te: పొడవైన ముల్లు పన్నెండు మీద ఉంది. సమయం ఎంత?
+  hi: लंबी सुई बारह पर है। कितने बजे हैं?
+  answer: time-10-00
+ASK l7-12 [clock-time]
+  image: clock-12-00
+  en: The long hand is on twelve. What time is it?
+  te: పొడవైన ముల్లు పన్నెండు మీద ఉంది. సమయం ఎంత?
+  hi: लंबी सुई बारह पर है। कितने बजे हैं?
+  answer: time-12-00
+
+== LESSON 08: The clock, half past ==
+SAY l8-intro
+  en: Now the long hand rests on six. That is half past!
+  te: ఇప్పుడు పొడవైన ముల్లు ఆరు మీద ఉంది. అంటే సగం గంట దాటింది!
+  hi: अब लंबी सुई छह पर है। इसे आधा घंटा बीता कहते हैं!
+SAY l8-half
+  en: Half past three means three and a half. Look at the short hand!
+  te: మూడున్నర అంటే మూడు గంటలు, సగం. పొట్టి ముల్లును చూడు!
+  hi: साढ़े तीन का मतलब है तीन और आधा। छोटी सुई देखो!
+ITEM time-1-30
+  image: clock-1-30
+  en: It is half past one. Half past one!
+  te: ఒకటిన్నర అయింది. ఒకటిన్నర!
+  hi: डेढ़ बजे हैं। डेढ़!
+  accept-en: half past one, one thirty, 1:30, 1.30
+  accept-te: 1:30, ఒకటిన్నర, okatinnara, half past one
+  accept-hi: 1:30, डेढ़ बजे, डेढ़, derh, half past one
+ITEM time-2-30
+  image: clock-2-30
+  en: It is half past two. Half past two!
+  te: రెండున్నర అయింది. రెండున్నర!
+  hi: ढाई बजे हैं। ढाई!
+  accept-en: half past two, two thirty, 2:30, 2.30
+  accept-te: 2:30, రెండున్నర, rendunnara, half past two
+  accept-hi: 2:30, ढाई बजे, ढाई, dhaai, half past two
+ITEM time-3-30
+  image: clock-3-30
+  en: It is half past three. Half past three!
+  te: మూడున్నర అయింది. మూడున్నర!
+  hi: साढ़े तीन बजे हैं। साढ़े तीन!
+  accept-en: half past three, three thirty, 3:30, 3.30
+  accept-te: 3:30, మూడున్నర, moodunnara, half past three
+  accept-hi: 3:30, साढ़े तीन बजे, साढ़े तीन, saadhe teen, half past three
+ITEM time-4-30
+  image: clock-4-30
+  en: It is half past four. Half past four!
+  te: నాలుగున్నర అయింది. నాలుగున్నర!
+  hi: साढ़े चार बजे हैं। साढ़े चार!
+  accept-en: half past four, four thirty, 4:30, 4.30
+  accept-te: 4:30, నాలుగున్నర, naalugunnara, half past four
+  accept-hi: 4:30, साढ़े चार बजे, साढ़े चार, saadhe chaar, half past four
+ITEM time-5-30
+  image: clock-5-30
+  en: It is half past five. Half past five!
+  te: ఐదున్నర అయింది. ఐదున్నర!
+  hi: साढ़े पाँच बजे हैं। साढ़े पाँच!
+  accept-en: half past five, five thirty, 5:30, 5.30
+  accept-te: 5:30, ఐదున్నర, aidunnara, half past five
+  accept-hi: 5:30, साढ़े पाँच बजे, साढ़े पाँच, saadhe paanch, half past five
+ITEM time-6-30
+  image: clock-6-30
+  en: It is half past six. Half past six!
+  te: ఆరున్నర అయింది. ఆరున్నర!
+  hi: साढ़े छह बजे हैं। साढ़े छह!
+  accept-en: half past six, six thirty, 6:30, 6.30
+  accept-te: 6:30, ఆరున్నర, aarunnara, half past six
+  accept-hi: 6:30, साढ़े छह बजे, साढ़े छह, saadhe chhah, half past six
+ITEM time-7-30
+  image: clock-7-30
+  en: It is half past seven. Half past seven!
+  te: ఏడున్నర అయింది. ఏడున్నర!
+  hi: साढ़े सात बजे हैं। साढ़े सात!
+  accept-en: half past seven, seven thirty, 7:30, 7.30
+  accept-te: 7:30, ఏడున్నర, edunnara, half past seven
+  accept-hi: 7:30, साढ़े सात बजे, साढ़े सात, saadhe saat, half past seven
+ITEM time-8-30
+  image: clock-8-30
+  en: It is half past eight. Half past eight!
+  te: ఎనిమిదిన్నర అయింది. ఎనిమిదిన్నర!
+  hi: साढ़े आठ बजे हैं। साढ़े आठ!
+  accept-en: half past eight, eight thirty, 8:30, 8.30
+  accept-te: 8:30, ఎనిమిదిన్నర, enimidinnara, half past eight
+  accept-hi: 8:30, साढ़े आठ बजे, साढ़े आठ, saadhe aath, half past eight
+ITEM time-9-30
+  image: clock-9-30
+  en: It is half past nine. Half past nine!
+  te: తొమ్మిదిన్నర అయింది. తొమ్మిదిన్నర!
+  hi: साढ़े नौ बजे हैं। साढ़े नौ!
+  accept-en: half past nine, nine thirty, 9:30, 9.30
+  accept-te: 9:30, తొమ్మిదిన్నర, tommidinnara, half past nine
+  accept-hi: 9:30, साढ़े नौ बजे, साढ़े नौ, saadhe nau, half past nine
+ITEM time-10-30
+  image: clock-10-30
+  en: It is half past ten. Half past ten!
+  te: పదిన్నర అయింది. పదిన్నర!
+  hi: साढ़े दस बजे हैं। साढ़े दस!
+  accept-en: half past ten, ten thirty, 10:30, 10.30
+  accept-te: 10:30, పదిన్నర, padinnara, half past ten
+  accept-hi: 10:30, साढ़े दस बजे, साढ़े दस, saadhe das, half past ten
+ITEM time-11-30
+  image: clock-11-30
+  en: It is half past eleven. Half past eleven!
+  te: పదకొండున్నర అయింది. పదకొండున్నర!
+  hi: साढ़े ग्यारह बजे हैं। साढ़े ग्यारह!
+  accept-en: half past eleven, eleven thirty, 11:30, 11.30
+  accept-te: 11:30, పదకొండున్నర, padakondunnara, half past eleven
+  accept-hi: 11:30, साढ़े ग्यारह बजे, साढ़े ग्यारह, saadhe gyaarah, half past eleven
+ITEM time-12-30
+  image: clock-12-30
+  en: It is half past twelve. Half past twelve!
+  te: పన్నెండున్నర అయింది. పన్నెండున్నర!
+  hi: साढ़े बारह बजे हैं। साढ़े बारह!
+  accept-en: half past twelve, twelve thirty, 12:30, 12.30
+  accept-te: 12:30, పన్నెండున్నర, pannendunnara, half past twelve
+  accept-hi: 12:30, साढ़े बारह बजे, साढ़े बारह, saadhe baarah, half past twelve
+ASK l8-2 [clock-time]
+  image: clock-2-30
+  en: The long hand is on six. What time is it?
+  te: పొడవైన ముల్లు ఆరు మీద ఉంది. సమయం ఎంత?
+  hi: लंबी सुई छह पर है। कितने बजे हैं?
+  answer: time-2-30
+ASK l8-5 [clock-time]
+  image: clock-5-30
+  en: The long hand is on six. What time is it?
+  te: పొడవైన ముల్లు ఆరు మీద ఉంది. సమయం ఎంత?
+  hi: लंबी सुई छह पर है। कितने बजे हैं?
+  answer: time-5-30
+ASK l8-8 [clock-time]
+  image: clock-8-30
+  en: The long hand is on six. What time is it?
+  te: పొడవైన ముల్లు ఆరు మీద ఉంది. సమయం ఎంత?
+  hi: लंबी सुई छह पर है। कितने बजे हैं?
+  answer: time-8-30
+ASK l8-12 [clock-time]
+  image: clock-12-30
+  en: The long hand is on six. What time is it?
+  te: పొడవైన ముల్లు ఆరు మీద ఉంది. సమయం ఎంత?
+  hi: लंबी सुई छह पर है। कितने बजे हैं?
+  answer: time-12-30
+
+== REVIEW: Time and the calendar ==
+SAY r-intro
+  en: Let us play with everything about time!
+  te: సమయం గురించి అన్నీ కలిసి ఆడుకుందాం!
+  hi: चलो समय के बारे में सब कुछ मिलकर खेलें!
+ASK r-order [order-it]
+  en: Which comes first in the day, evening or morning?
+  te: రోజులో ముందు ఏది వస్తుంది, సాయంత్రమా, ఉదయమా?
+  hi: दिन में पहले क्या आता है, शाम या सुबह?
+  answer: part-morning
+  options: part-evening, part-morning
+ASK r-plan [plan-it]
+  en: What do we do after breakfast, go to school or sleep?
+  te: టిఫిన్ తిన్న తర్వాత ఏం చేస్తాం, బడికి వెళ్తామా, నిద్రపోతామా?
+  hi: नाश्ते के बाद हम क्या करते हैं, स्कूल या सोना?
+  answer: routine-school
+  options: routine-school, routine-sleep
+ASK r-day [what-next]
+  en: Today is Wednesday. What day is tomorrow?
+  te: ఈరోజు బుధవారం. రేపు ఏ రోజు?
+  hi: आज बुधवार है। आने वाला कल कौन सा दिन है?
+  answer: day-thu
+  options: day-thu, day-tue
+ASK r-tos [true-or-silly]
+  image: calendar-year
+  en: A year has twelve months. True, or silly?
+  te: ఒక సంవత్సరంలో పన్నెండు నెలలు ఉంటాయి. నిజమా, లేక సిల్లీనా?
+  hi: एक साल में बारह महीने होते हैं। सच है या सिल्ली बात?
+  answer: true
+ASK r-clock [clock-time]
+  image: clock-5-00
+  en: The long hand is on twelve. What time is it?
+  te: పొడవైన ముల్లు పన్నెండు మీద ఉంది. సమయం ఎంత?
+  hi: लंबी सुई बारह पर है। कितने बजे हैं?
+  answer: time-5-00
+ASK r-half [clock-time]
+  image: clock-9-30
+  en: The long hand is on six. What time is it?
+  te: పొడవైన ముల్లు ఆరు మీద ఉంది. సమయం ఎంత?
+  hi: लंबी सुई छह पर है। कितने बजे हैं?
+  answer: time-9-30
