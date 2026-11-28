@@ -54,6 +54,14 @@ test('/dev/translate asks Sarvam mayura:v1 (modern-colloquial) and returns {text
   assert.equal(sent.mode, 'modern-colloquial');
 });
 
+test('/dev/translate takes an optional mode (studio drafts of new languages), validated', async () => {
+  const r = await post(app.base, '/dev/translate', { input: 'The elephant eats bananas.', from: 'en-IN', to: 'kn-IN', mode: 'formal' });
+  assert.equal(r.status, 200);
+  assert.equal(JSON.parse(fake.state.http.at(-1).body.toString('utf8')).mode, 'formal');
+  const bad = await post(app.base, '/dev/translate', { input: 'x', from: 'en-IN', to: 'kn-IN', mode: 'casual' });
+  assert.equal(bad.status, 400);
+});
+
 test('/dev/translate validates input and maps Sarvam errors', async () => {
   const bad = [
     { input: '', from: 'te-IN', to: 'en-IN' },

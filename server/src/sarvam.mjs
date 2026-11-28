@@ -95,7 +95,9 @@ export async function transliterate(cfg, { input, from, to }) {
  * only Sarvam translate model with colloquial/code-mixed modes; sarvam-translate:v1 is formal-only).
  * speaker_gender "Female" matches the default TTS voices (kavitha / simran), so Hindi verb forms agree with the voice.
  */
-export async function translate(cfg, { input, from, to }) {
+export const TRANSLATE_MODES = ['formal', 'modern-colloquial', 'classic-colloquial', 'code-mixed'];   // mayura:v1 only
+
+export async function translate(cfg, { input, from, to, mode = 'modern-colloquial' }) {
   const model = cfg.translateModel;
   const j = await call(cfg, '/translate', {
     method: 'POST',
@@ -105,7 +107,7 @@ export async function translate(cfg, { input, from, to }) {
       source_language_code: from,
       target_language_code: to,
       model,
-      ...(model === 'mayura:v1' ? { mode: 'modern-colloquial' } : {}),
+      ...(model === 'mayura:v1' ? { mode } : {}),
       speaker_gender: 'Female',
       numerals_format: 'international',
     }),
