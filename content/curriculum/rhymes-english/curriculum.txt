@@ -1,0 +1,411 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: rhymes-english
+TITLE-EN: English nursery rhymes
+TITLE-TE: ఇంగ్లీష్ రైమ్స్
+TITLE-HI: अंग्रेज़ी बाल कविताएँ
+AGES: 3-6
+AREA: music
+MONTHS: all
+DAY: sun
+TRADITION: all
+REGION: all
+GOAL: The child sings ten old English nursery rhymes, knows what each one is about, and finishes the last word of a line.
+ACTIVITIES: sing-along chant finish-it listen-repeat chikuu-says
+TEACHER NOTES:
+  - Every rhyme here is public domain: traditional English nursery rhymes with no known author, or (Twinkle, Twinkle) the 1806 poem by Jane Taylor (died 1824), or (Row, Row, Row Your Boat) the 1852 song credited to Eliphalet Oram Lyte (died 1913). Old MacDonald and Head, Shoulders, Knees and Toes are anonymous folk songs (Head, Shoulders printed as early as 1912). Johny, Johny, Yes Papa has no known author and is widely treated as traditional, but its early history is poorly documented; keep it only while no author claim appears.
+  - The en line holds the real rhyme words; te and hi hold a short meaning a friend says to explain the line. The TV shows the English words (karaoke) while the recorded song (RECORD sing-...) plays.
+  - Humpty Dumpty is kept gentle: friends say he fell and everyone tried to help. Never talk about breaking or hurting.
+  - Johny, Johny: the joke is that Johny says "no" with sugar in his mouth. Keep it playful; do not scold.
+  - Excluded on purpose: The Wheels on the Bus (written by Verna Hills, 1939; author not long dead, not public domain); Baby Shark and other modern YouTube songs (authored, recent); Lakdi ki kathi, Chanda mama door ke, Nani teri morni (Hindi film songs, see rhymes-hindi).
+  - Old MacDonald: only the cow verse is written here. A singer may add hen, goat or dog verses with the same traditional words.
+  - Ages 3-4: sing and do the actions. Ages 5-6: finish-it and talk about what the rhyme means.
+
+== LESSON 00: Hello rhymes ==
+SAY intro
+  en: Let us sing English rhymes! Listen, sing with me, and say the last word.
+  te: ఇంగ్లీష్ రైమ్స్ పాడుకుందాం! విను, నాతో పాడు, చివరి మాట చెప్పు.
+  hi: चलो अंग्रेज़ी कविताएँ गाएँ! सुनो, मेरे साथ गाओ, और आख़िरी शब्द बोलो।
+KIND cheer
+  en: Lovely singing! Akka and Tammudu are clapping for you!
+  te: చాలా బాగా పాడావు! అక్క, తమ్ముడు నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: बहुत सुंदर गाया! अक्का और तम्मुडु तुम्हारे लिए ताली बजा रहे हैं!
+KIND retry
+  en: Nice try! Let us sing that line once more, together.
+  te: మంచి ప్రయత్నం! ఆ లైన్ మళ్ళీ కలిసి పాడదాం.
+  hi: अच्छी कोशिश! चलो वह पंक्ति एक बार और साथ में गाएँ।
+
+== LESSON 01: Twinkle, Twinkle, Little Star ==
+SAY twinkle-1
+  image: rhyme-en-twinkle
+  en: Twinkle, twinkle, little star,
+  te: చిన్ని నక్షత్రం మెరుస్తోంది, మెరుస్తోంది.
+  hi: छोटा सा तारा टिमटिम चमक रहा है।
+SAY twinkle-2
+  en: How I wonder what you are!
+  te: నువ్వు ఏంటో అని నేను ఆశ్చర్యపోతున్నాను!
+  hi: मैं सोचता हूँ, तुम क्या हो!
+SAY twinkle-3
+  en: Up above the world so high,
+  te: భూమికి చాలా పైన, ఎత్తులో ఉన్నావు.
+  hi: तुम दुनिया से बहुत ऊपर हो।
+SAY twinkle-4
+  en: Like a diamond in the sky.
+  te: ఆకాశంలో వజ్రంలా మెరుస్తున్నావు.
+  hi: आसमान में हीरे जैसे चमकते हो।
+ITEM star
+  image: star
+  en: Star! A star shines in the night sky.
+  te: నక్షత్రం! రాత్రి ఆకాశంలో నక్షత్రం మెరుస్తుంది.
+  hi: तारा! रात के आसमान में तारा चमकता है।
+  accept-en: star, little star
+  accept-te: స్టార్, నక్షత్రం, చుక్క, star
+  accept-hi: स्टार, तारा, star, tara
+ASK twinkle-finish [finish-it]
+  image: star
+  en: Twinkle, twinkle, little...?
+  te: Twinkle, twinkle, little... ఏంటి? చెప్పు!
+  hi: Twinkle, twinkle, little... क्या? बोलो!
+  answer: star
+ASK twinkle-hands [chikuu-says]
+  en: Chikuu says: open and close your hands like a twinkling star!
+  te: చికూ చెప్తోంది: చేతులు తెరిచి మూసి, నక్షత్రంలా మెరిపించు!
+  hi: चिकू कहता है: हाथ खोलो और बंद करो, तारे की तरह टिमटिमाओ!
+
+== LESSON 02: Baa, Baa, Black Sheep ==
+SAY baa-1
+  image: rhyme-en-baa-baa
+  en: Baa, baa, black sheep, have you any wool?
+  te: నల్ల గొర్రె, నీ దగ్గర ఉన్ని ఉందా?
+  hi: काली भेड़, क्या तुम्हारे पास ऊन है?
+SAY baa-2
+  en: Yes sir, yes sir, three bags full;
+  te: ఉంది, ఉంది! మూడు సంచుల నిండా ఉంది.
+  hi: हाँ जी, हाँ जी! तीन थैले भरकर है।
+SAY baa-3
+  en: One for the master, and one for the dame,
+  te: ఒకటి యజమానికి, ఒకటి ఆ అమ్మగారికి.
+  hi: एक मालिक के लिए, एक मालकिन के लिए।
+SAY baa-4
+  en: And one for the little boy who lives down the lane.
+  te: ఇంకొకటి వీధి చివర ఉండే చిన్న బాబుకి.
+  hi: और एक गली में रहने वाले छोटे बच्चे के लिए।
+ITEM sheep
+  image: sheep
+  en: Sheep! A sheep gives us soft wool.
+  te: గొర్రె! గొర్రె మనకు మెత్తని ఉన్ని ఇస్తుంది.
+  hi: भेड़! भेड़ हमें नरम ऊन देती है।
+  accept-en: sheep, black sheep
+  accept-te: గొర్రె, షీప్, gorre, sheep
+  accept-hi: भेड़, शीप, bhed, sheep
+ASK baa-finish [finish-it]
+  image: sheep
+  en: Baa, baa, black...?
+  te: Baa, baa, black... ఏంటి? చెప్పు!
+  hi: Baa, baa, black... क्या? बोलो!
+  answer: sheep
+
+== LESSON 03: Humpty Dumpty ==
+SAY humpty-1
+  image: rhyme-en-humpty
+  en: Humpty Dumpty sat on a wall,
+  te: హంప్టీ డంప్టీ గోడ మీద కూర్చున్నాడు.
+  hi: हम्प्टी डम्प्टी दीवार पर बैठा था।
+SAY humpty-2
+  en: Humpty Dumpty had a great fall.
+  te: హంప్టీ డంప్టీ కింద పడ్డాడు.
+  hi: हम्प्टी डम्प्टी नीचे गिर गया।
+SAY humpty-3
+  en: All the king's horses and all the king's men
+  te: రాజుగారి గుర్రాలు, రాజుగారి మనుషులు అందరూ సాయం చేయడానికి వచ్చారు.
+  hi: राजा के सारे घोड़े और सारे लोग मदद करने आए।
+SAY humpty-4
+  en: Couldn't put Humpty together again.
+  te: అందరూ ప్రయత్నించారు, కానీ మళ్ళీ పైకి కూర్చోబెట్టలేకపోయారు.
+  hi: सबने बहुत कोशिश की, पर उसे फिर से ठीक नहीं बिठा पाए।
+SAY humpty-meaning
+  en: Humpty fell, and everyone came running to help. Friends always try to help!
+  te: హంప్టీ పడ్డాడు, అందరూ పరుగెత్తుకుంటూ సాయం చేయడానికి వచ్చారు. స్నేహితులు ఎప్పుడూ సాయం చేస్తారు!
+  hi: हम्प्टी गिरा, तो सब दौड़कर मदद करने आए। दोस्त हमेशा मदद करते हैं!
+ITEM egg
+  image: egg
+  en: Egg! Humpty Dumpty looks like a big egg.
+  te: గుడ్డు! హంప్టీ డంప్టీ పెద్ద గుడ్డులా ఉంటాడు.
+  hi: अंडा! हम्प्टी डम्प्टी एक बड़े अंडे जैसा दिखता है।
+  accept-en: egg
+  accept-te: గుడ్డు, ఎగ్, guddu, egg
+  accept-hi: अंडा, एग, anda, egg
+ASK humpty-finish [finish-it]
+  image: rhyme-en-humpty
+  en: Humpty Dumpty sat on a...?
+  te: Humpty Dumpty sat on a... ఏంటి? చెప్పు!
+  hi: Humpty Dumpty sat on a... क्या? बोलो!
+  answer: wall
+
+== LESSON 04: Rain, Rain, Go Away ==
+SAY rain-1
+  image: rhyme-en-rain
+  en: Rain, rain, go away,
+  te: వానా, వానా, ఇప్పుడు వెళ్ళిపో.
+  hi: बारिश, बारिश, अभी चली जाओ।
+SAY rain-2
+  en: Come again another day;
+  te: ఇంకో రోజు మళ్ళీ రా.
+  hi: किसी और दिन फिर आना।
+SAY rain-3
+  en: Little children want to play.
+  te: చిన్న పిల్లలు ఆడుకోవాలనుకుంటున్నారు.
+  hi: छोटे बच्चे खेलना चाहते हैं।
+ITEM rain
+  image: rain
+  en: Rain! Rain falls from the clouds.
+  te: వాన! మబ్బుల నుంచి వాన పడుతుంది.
+  hi: बारिश! बादलों से बारिश गिरती है।
+  accept-en: rain
+  accept-te: వాన, వర్షం, రెయిన్, vaana, rain
+  accept-hi: बारिश, बरसात, रेन, baarish, rain
+ASK rain-finish [finish-it]
+  image: rain
+  en: Rain, rain, go...?
+  te: Rain, rain, go... ఏంటి? చెప్పు!
+  hi: Rain, rain, go... क्या? बोलो!
+  answer: away
+
+== LESSON 05: Johny, Johny, Yes Papa ==
+SAY johny-1
+  image: rhyme-en-johny
+  en: Johny, Johny! Yes, Papa?
+  te: నాన్న పిలిచారు: జానీ! జానీ అన్నాడు: ఏంటి నాన్నా?
+  hi: पापा ने बुलाया: जॉनी! जॉनी बोला: हाँ पापा?
+SAY johny-2
+  en: Eating sugar? No, Papa.
+  te: చక్కెర తింటున్నావా? లేదు నాన్నా.
+  hi: चीनी खा रहे हो? नहीं पापा।
+SAY johny-3
+  en: Telling lies? No, Papa.
+  te: అబద్ధం చెప్తున్నావా? లేదు నాన్నా.
+  hi: झूठ बोल रहे हो? नहीं पापा।
+SAY johny-4
+  en: Open your mouth! Ha, ha, ha!
+  te: నోరు తెరువు! హ హ హ! నోట్లో చక్కెర కనిపించింది!
+  hi: मुँह खोलो! हा हा हा! मुँह में चीनी दिख गई!
+ITEM sugar
+  image: sugar
+  en: Sugar! Sugar is sweet.
+  te: చక్కెర! చక్కెర తియ్యగా ఉంటుంది.
+  hi: चीनी! चीनी मीठी होती है।
+  accept-en: sugar
+  accept-te: చక్కెర, పంచదార, షుగర్, chakkera, sugar
+  accept-hi: चीनी, शक्कर, शुगर, cheeni, sugar
+ASK johny-finish [finish-it]
+  image: rhyme-en-johny
+  en: Johny, Johny! Yes...?
+  te: Johny, Johny! Yes... ఏంటి? చెప్పు!
+  hi: Johny, Johny! Yes... क्या? बोलो!
+  answer: papa
+ASK johny-mouth [chikuu-says]
+  en: Chikuu says: open your mouth wide and laugh, ha, ha, ha!
+  te: చికూ చెప్తోంది: నోరు పెద్దగా తెరిచి నవ్వు, హ హ హ!
+  hi: चिकू कहता है: मुँह बड़ा खोलो और हँसो, हा हा हा!
+
+== LESSON 06: Hickory Dickory Dock ==
+SAY hickory-1
+  image: rhyme-en-hickory
+  en: Hickory, dickory, dock,
+  te: హికరీ డికరీ డాక్ అంటే గడియారం టిక్ టిక్ శబ్దం లాంటి ఆట మాటలు.
+  hi: हिकरी डिकरी डॉक, घड़ी की टिक टिक जैसे मज़ेदार शब्द।
+SAY hickory-2
+  en: The mouse ran up the clock.
+  te: ఎలుక గడియారం పైకి పరుగెత్తింది.
+  hi: चूहा दौड़कर घड़ी के ऊपर चढ़ गया।
+SAY hickory-3
+  en: The clock struck one,
+  te: గడియారం ఒక్కసారి గంట కొట్టింది.
+  hi: घड़ी ने एक बजाया, टन!
+SAY hickory-4
+  en: The mouse ran down,
+  te: ఎలుక కిందకి పరుగెత్తింది.
+  hi: चूहा दौड़कर नीचे आ गया।
+SAY hickory-5
+  en: Hickory, dickory, dock.
+  te: హికరీ డికరీ డాక్! మళ్ళీ అదే ఆట మాట.
+  hi: हिकरी डिकरी डॉक! फिर वही मज़ेदार शब्द।
+ITEM clock
+  image: clock
+  en: Clock! A clock tells us the time.
+  te: గడియారం! గడియారం సమయం చెప్తుంది.
+  hi: घड़ी! घड़ी हमें समय बताती है।
+  accept-en: clock
+  accept-te: గడియారం, క్లాక్, gadiyaram, clock
+  accept-hi: घड़ी, क्लॉक, ghadi, clock
+ASK hickory-finish [finish-it]
+  image: clock
+  en: The mouse ran up the...?
+  te: The mouse ran up the... ఏంటి? చెప్పు!
+  hi: The mouse ran up the... क्या? बोलो!
+  answer: clock
+
+== LESSON 07: Row, Row, Row Your Boat ==
+SAY row-1
+  image: rhyme-en-row-boat
+  en: Row, row, row your boat
+  te: నీ పడవని తెడ్డుతో నడుపు, నడుపు.
+  hi: अपनी नाव चलाओ, चलाओ।
+SAY row-2
+  en: Gently down the stream.
+  te: నీళ్ళలో మెల్లగా ముందుకు వెళ్ళు.
+  hi: पानी में धीरे-धीरे आगे बढ़ो।
+SAY row-3
+  en: Merrily, merrily, merrily, merrily,
+  te: సంతోషంగా, సంతోషంగా!
+  hi: ख़ुशी से, ख़ुशी से!
+SAY row-4
+  en: Life is but a dream.
+  te: అంతా ఒక అందమైన కలలా ఉంది.
+  hi: सब कुछ एक सुंदर सपने जैसा है।
+ITEM boat
+  image: boat
+  en: Boat! A boat goes on water.
+  te: పడవ! పడవ నీళ్ళ మీద వెళ్తుంది.
+  hi: नाव! नाव पानी पर चलती है।
+  accept-en: boat
+  accept-te: పడవ, బోట్, padava, boat
+  accept-hi: नाव, बोट, naav, boat
+ASK row-finish [finish-it]
+  image: boat
+  en: Row, row, row your...?
+  te: Row, row, row your... ఏంటి? చెప్పు!
+  hi: Row, row, row your... क्या? बोलो!
+  answer: boat
+ASK row-arms [chikuu-says]
+  en: Chikuu says: sit down and row your arms, slowly, slowly!
+  te: చికూ చెప్తోంది: కూర్చుని చేతులతో పడవ నడుపు, మెల్లగా, మెల్లగా!
+  hi: चिकू कहता है: बैठकर हाथों से नाव चलाओ, धीरे-धीरे!
+
+== LESSON 08: Old MacDonald Had a Farm ==
+SAY farm-1
+  image: rhyme-en-macdonald
+  en: Old MacDonald had a farm, E-I-E-I-O!
+  te: మెక్‌డొనాల్డ్ తాతకి ఒక పొలం ఉంది. ఈ-ఐ-ఈ-ఐ-ఓ అని పాడుతాం!
+  hi: मैकडॉनल्ड दादा का एक खेत था। ई-आई-ई-आई-ओ गाते हैं!
+SAY farm-2
+  en: And on that farm he had a cow, E-I-E-I-O!
+  te: ఆ పొలంలో ఒక ఆవు ఉంది.
+  hi: उस खेत में एक गाय थी।
+SAY farm-3
+  en: With a moo, moo here, and a moo, moo there,
+  te: ఇక్కడ అంబా, అక్కడ అంబా అని అరుస్తుంది.
+  hi: यहाँ भी मू मू, वहाँ भी मू मू।
+SAY farm-4
+  en: Here a moo, there a moo, everywhere a moo, moo!
+  te: ఎక్కడ చూసినా అంబా, అంబా!
+  hi: जहाँ देखो, मू मू!
+SAY farm-5
+  en: Old MacDonald had a farm, E-I-E-I-O!
+  te: మెక్‌డొనాల్డ్ తాతకి ఒక పొలం ఉంది!
+  hi: मैकडॉनल्ड दादा का एक खेत था!
+ITEM cow
+  image: cow
+  en: Cow! A cow says moo.
+  te: ఆవు! ఆవు అంబా అంటుంది.
+  hi: गाय! गाय मू करती है।
+  accept-en: cow
+  accept-te: ఆవు, కౌ, aavu, cow
+  accept-hi: गाय, काउ, gaay, cow
+ASK farm-finish [finish-it]
+  image: cow
+  en: And on that farm he had a...?
+  te: And on that farm he had a... ఏంటి? చెప్పు!
+  hi: And on that farm he had a... क्या? बोलो!
+  answer: cow
+
+== LESSON 09: Head, Shoulders, Knees and Toes ==
+SAY head-1
+  image: rhyme-en-head-toes
+  en: Head, shoulders, knees and toes, knees and toes!
+  te: తల, భుజాలు, మోకాళ్ళు, కాలి వేళ్ళు!
+  hi: सिर, कंधे, घुटने और पैर की उँगलियाँ!
+SAY head-2
+  en: Head, shoulders, knees and toes, knees and toes!
+  te: మళ్ళీ: తల, భుజాలు, మోకాళ్ళు, కాలి వేళ్ళు!
+  hi: फिर से: सिर, कंधे, घुटने, पैर की उँगलियाँ!
+SAY head-3
+  en: And eyes and ears and mouth and nose,
+  te: కళ్ళు, చెవులు, నోరు, ముక్కు!
+  hi: आँखें, कान, मुँह और नाक!
+SAY head-4
+  en: Head, shoulders, knees and toes, knees and toes!
+  te: తల, భుజాలు, మోకాళ్ళు, కాలి వేళ్ళు! బాగా ఆడావు!
+  hi: सिर, कंधे, घुटने, पैर की उँगलियाँ! बढ़िया खेला!
+ITEM head
+  image: head
+  en: Head! Touch your head.
+  te: తల! నీ తలను తాకు.
+  hi: सिर! अपना सिर छुओ।
+  accept-en: head
+  accept-te: తల, హెడ్, tala, head
+  accept-hi: सिर, हेड, sir, head
+ASK head-touch [chikuu-says]
+  en: Chikuu says: touch your head, shoulders, knees and toes!
+  te: చికూ చెప్తోంది: తల, భుజాలు, మోకాళ్ళు, కాలి వేళ్ళు తాకు!
+  hi: चिकू कहता है: सिर, कंधे, घुटने और पैर की उँगलियाँ छुओ!
+ASK head-finish [finish-it]
+  image: rhyme-en-head-toes
+  en: Head, shoulders, knees and...?
+  te: Head, shoulders, knees and... ఏంటి? చెప్పు!
+  hi: Head, shoulders, knees and... क्या? बोलो!
+  answer: toes
+
+== LESSON 10: Hot Cross Buns ==
+SAY buns-1
+  image: rhyme-en-hot-buns
+  en: Hot cross buns! Hot cross buns!
+  te: వేడి వేడి బన్నులు! పైన గుర్తు ఉన్న బన్నులు!
+  hi: गरम गरम बन! ऊपर क्रॉस वाले बन!
+SAY buns-2
+  en: One a penny, two a penny,
+  te: ఒక పైసాకి ఒకటి, ఒక పైసాకి రెండు!
+  hi: एक पैसे में एक, एक पैसे में दो!
+SAY buns-3
+  en: Hot cross buns!
+  te: వేడి వేడి బన్నులు!
+  hi: गरम गरम बन!
+ITEM hot-cross-bun
+  image: hot-cross-bun
+  en: Bun! A soft round bread.
+  te: బన్ను! మెత్తని గుండ్రని రొట్టె.
+  hi: बन! नरम गोल रोटी जैसा।
+  accept-en: bun, buns, hot cross buns
+  accept-te: బన్ను, బన్, bannu, bun, buns
+  accept-hi: बन, पाव, ban, bun, buns
+ASK buns-finish [finish-it]
+  image: hot-cross-bun
+  en: Hot cross...?
+  te: Hot cross... ఏంటి? చెప్పు!
+  hi: Hot cross... क्या? बोलो!
+  answer: hot-cross-bun
+
+== REVIEW: Finish the rhyme ==
+ASK rev-star [finish-it]
+  image: star
+  en: Up above the world so high, like a diamond in the sky. Twinkle, twinkle, little...?
+  te: Twinkle, twinkle, little... ఏంటి? చెప్పు!
+  hi: Twinkle, twinkle, little... क्या? बोलो!
+  answer: star
+ASK rev-clock [finish-it]
+  image: clock
+  en: Hickory, dickory, dock. The mouse ran up the...?
+  te: Hickory, dickory, dock. The mouse ran up the... ఏంటి?
+  hi: Hickory, dickory, dock. The mouse ran up the... क्या?
+  answer: clock
+ASK rev-boat [finish-it]
+  image: boat
+  en: Row, row, row your...?
+  te: Row, row, row your... ఏంటి? పాడు!
+  hi: Row, row, row your... क्या? गाओ!
+  answer: boat
+ASK rev-cow [finish-it]
+  image: cow
+  en: Old MacDonald had a farm, and on that farm he had a...?
+  te: Old MacDonald had a farm, and on that farm he had a... ఏంటి?
+  hi: Old MacDonald had a farm, and on that farm he had a... क्या?
+  answer: cow
