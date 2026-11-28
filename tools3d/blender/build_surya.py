@@ -53,8 +53,8 @@ RIG = P.get("face_rig", {})
 CLOSED_DEG = float(RIG.get("closed_deg", 75))
 
 TILE = 0.12            # world units per repeat of the fur detail texture
-EYE_R = 0.0255          # visible eye radius measured on surya_1_front.png (dark core 22 px + brown rim, 919 px per unit)
-EYE_SINK = 0.0025        # the bead sits this far below the fur's outer surface
+EYE_R = 0.0265          # visible eye radius measured on surya_1_front.png (outer 51 x 53 px with the brown rim, 919 px per unit)
+EYE_SINK = 0.0032        # the bead sits this far below the fur's outer surface
 EYE_CAP_DEG = 18.0     # half-angle of the visible eye bead on its (large, sunk) eyeball sphere; see eye_and_lid()
 TEX_FUR = 512
 TEX_PLAID = 256
@@ -751,7 +751,9 @@ def eye_and_lid(side, eye, hull, fur, skin):
             return e + radius * d
         return fn
 
-    ext = al + math.radians(9)
+    # the cap stops at the visible half-angle: a wider cap pokes through the head skin all round, so the eye reads
+    # bigger than EYE_R and its rim surfaces beside the eye as a faint arc
+    ext = al + math.radians(1)
     # the bead's rim wall reaches below the skin (outer surface - fur), so no gap opens under the fur
     bead = shell_patch(18, 18, cap(re, ext), cap(re - 0.008 - FUR_LEN["head"], ext), (2 * a, 2 * a))
 
@@ -761,7 +763,7 @@ def eye_and_lid(side, eye, hull, fur, skin):
     bd /= np.linalg.norm(bd, axis=1, keepdims=True)
     rho = np.arccos(np.clip(bd @ n, -1, 1)) / al
     core, rim, glow = np.array(lin("eye")), np.array(lin((58, 36, 22))), np.array(lin((150, 152, 158)))
-    col = core + (rim - core) * smoothstep(0.8, 1.0, rho)[:, None]
+    col = core + (rim - core) * smoothstep(0.72, 0.98, rho)[:, None]
     hl = np.exp(-(np.arccos(np.clip(bd @ hdir, -1, 1)) / (0.42 * al)) ** 2) * 0.32
     low = np.exp(-(np.arccos(np.clip(bd @ normalize(n + np.array([0.10, -0.16, 0.0])), -1, 1)) / (0.5 * al)) ** 2) * 0.10
     bead.col = col + (glow - col) * (hl + low)[:, None]
@@ -776,7 +778,7 @@ def eye_and_lid(side, eye, hull, fur, skin):
     vy = vis[:, 1] * re
     margin = math.radians(2.5)
     C = math.radians(CLOSED_DEG)
-    bot_needed = math.asin(max(-1.0, vy.min() / r_out)) - margin        # closed lower edge must reach this
+    bot_needed = math.asin(max(-1.0, vy.min() / r_out)) - 3 * margin    # closed lower edge must reach this (seen from slightly below too)
     top_needed = math.asin(min(1.0, vy.max() / r_out)) + margin         # rest lower edge must clear this
     lo_min, lo_max = top_needed - C, bot_needed
     if lo_min <= lo_max:
