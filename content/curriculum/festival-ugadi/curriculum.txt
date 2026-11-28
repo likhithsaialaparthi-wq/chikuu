@@ -1,0 +1,296 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-ugadi
+TITLE-EN: Ugadi, the Telugu new year
+TITLE-TE: ఉగాది, తెలుగు కొత్త సంవత్సరం
+TITLE-HI: उगादि, तेलुगु नया साल
+AGES: 3-8
+AREA: festivals
+MONTHS: mar apr
+DAY: fri
+TRADITION: hindu
+REGION: telangana andhra
+GOAL: The child can name Ugadi things (mango-leaf toranam, Ugadi pachadi and its six tastes, neem flowers, jaggery), say what families do on Ugadi, and tell why the pachadi has six tastes.
+ACTIVITIES: name-it which-one true-or-silly talk-time plan-it story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Ugadi comes on the first day of the month Chaitra in the moon calendar, so the date moves every year. Check the calendar and never say a date.
+  - The same new year is Ugadi in Telangana and Andhra, Yugadi in Karnataka and Gudi Padwa in Maharashtra. Talk about "families who celebrate Ugadi", never as better than another new year.
+  - Ugadi pachadi has six tastes: sweet (jaggery), sour (tamarind), bitter (neem flowers), salty (salt), spicy (pepper or green chilli; families differ) and tangy (raw mango). Each family makes it its own way; every way is right.
+  - Children only taste a tiny spoon of pachadi. Never push a child to eat neem or chilli.
+  - Oil bath: a grown-up oils and washes the child's hair. Keep oil and soap away from eyes.
+  - Panchanga sravanam: an elder or priest reads the new year's almanac aloud. We only say people listen to what the new year may bring.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Ugadi is coming ==
+SAY intro
+  en: Green mango leaves at the door, and a new year is here! Ugadi is coming. Let's learn about it!
+  te: గుమ్మానికి పచ్చటి మామిడి ఆకులు, కొత్త సంవత్సరం వచ్చేసింది! ఉగాది వస్తోంది. దాని గురించి తెలుసుకుందాం!
+  hi: दरवाज़े पर हरे आम के पत्ते, और नया साल शुरू! उगादि आ रहा है। चलो, इसके बारे में जानें!
+KIND cheer
+  en: Wonderful! You said it so well!
+  te: అద్భుతం! చాలా బాగా చెప్పావు!
+  hi: वाह! तुमने बहुत अच्छा बताया!
+KIND retry
+  en: Good try! Let's look at the picture again together.
+  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+
+== LESSON 01: What is Ugadi? ==
+SAY l1-what
+  en: Ugadi is the Telugu new year. It is the first day of a brand new year, so everything feels fresh and new.
+  te: ఉగాది తెలుగు వాళ్ళ కొత్త సంవత్సరం. కొత్త ఏడాది మొదటి రోజు, అందుకే అంతా కొత్తగా, తాజాగా ఉంటుంది.
+  hi: उगादि तेलुगु लोगों का नया साल है। यह नए साल का पहला दिन है, इसलिए सब कुछ नया और ताज़ा लगता है।
+SAY l1-when
+  en: Ugadi comes in spring. Neem trees have tiny white flowers, and mango trees have little green mangoes.
+  te: ఉగాది వసంత కాలంలో వస్తుంది. వేప చెట్లకి చిన్న తెల్లటి పూలు, మామిడి చెట్లకి చిన్న చిన్న మామిడికాయలు ఉంటాయి.
+  hi: उगादि बसंत में आता है। नीम के पेड़ों पर छोटे सफ़ेद फूल, और आम के पेड़ों पर छोटी हरी कैरियाँ लगती हैं।
+SAY l1-who
+  en: Families in Telangana and Andhra celebrate Ugadi. In Karnataka it is Yugadi, and in Maharashtra it is Gudi Padwa.
+  te: తెలంగాణ, ఆంధ్రలో కుటుంబాలు ఉగాది జరుపుకుంటారు. కర్ణాటకలో యుగాది, మహారాష్ట్రలో గుడి పడ్వా అంటారు.
+  hi: तेलंगाना और आंध्र के परिवार उगादि मनाते हैं। कर्नाटक में इसे युगादि, और महाराष्ट्र में गुड़ी पड़वा कहते हैं।
+SAY l1-pachadi
+  en: On Ugadi we eat a special dish, Ugadi pachadi. It has six tastes all in one spoon!
+  te: ఉగాది రోజు ప్రత్యేకంగా ఉగాది పచ్చడి తింటాం. ఒక్క చెంచాలోనే ఆరు రుచులు!
+  hi: उगादि पर हम एक खास चीज़ खाते हैं, उगादि पचड़ी। एक ही चम्मच में छह स्वाद!
+ITEM ugadi-pachadi
+  image: ugadi-pachadi
+  en: This is Ugadi pachadi. Sweet, sour, bitter, salty, spicy and tangy, all mixed together.
+  te: ఇది ఉగాది పచ్చడి. తీపి, పులుపు, చేదు, ఉప్పు, కారం, వగరు, అన్నీ కలిపి.
+  hi: यह उगादि पचड़ी है। मीठा, खट्टा, कड़वा, नमकीन, तीखा और कसैला, सब एक साथ।
+  accept-en: ugadi pachadi, pachadi, ugadi chutney, chutney, six tastes
+  accept-te: ఉగాది పచ్చడి, పచ్చడి, ఆరు రుచులు, ugadi pachadi, pachadi
+  accept-hi: उगादि पचड़ी, पचड़ी, चटनी, छह स्वाद, pachadi, ugadi pachadi
+ITEM mango-leaf-toranam
+  image: mango-leaf-toranam
+  en: This is a mamidi toranam, a string of green mango leaves. We hang it over the door to welcome the new year.
+  te: ఇది మామిడి తోరణం, పచ్చటి మామిడి ఆకుల వరుస. కొత్త ఏడాదికి స్వాగతం చెప్పడానికి గుమ్మానికి కడతాం.
+  hi: यह आम के पत्तों का तोरण है, हरे पत्तों की एक लड़ी। नए साल के स्वागत में इसे दरवाज़े पर बाँधते हैं।
+  accept-en: toranam, mango leaves, mango leaf toranam, leaves, toran, door hanging
+  accept-te: మామిడి తోరణం, తోరణం, మామిడి ఆకులు, ఆకులు, toranam, mamidi toranam
+  accept-hi: तोरण, आम के पत्ते, पत्ते, बंदनवार, toran, toranam
+ITEM jaggery
+  image: jaggery
+  en: This is jaggery, golden brown and sweet. It gives the pachadi its sweet taste.
+  te: ఇది బెల్లం, బంగారు గోధుమ రంగులో, తియ్యగా ఉంటుంది. పచ్చడికి తీపి రుచి ఇదే ఇస్తుంది.
+  hi: यह गुड़ है, सुनहरा भूरा और मीठा। पचड़ी को मीठा स्वाद यही देता है।
+  accept-en: jaggery, gud, bellam, sweet, sugar
+  accept-te: బెల్లం, తీపి, bellam, jaggery
+  accept-hi: गुड़, गुड, मीठा, gud, gur, jaggery
+ITEM tamarind
+  image: tamarind
+  en: This is tamarind, brown and sour. It gives the pachadi its sour taste.
+  te: ఇది చింతపండు, గోధుమ రంగులో, పుల్లగా ఉంటుంది. పచ్చడికి పులుపు రుచి ఇదే ఇస్తుంది.
+  hi: यह इमली है, भूरी और खट्टी। पचड़ी को खट्टा स्वाद यही देती है।
+  accept-en: tamarind, imli, chintapandu, sour
+  accept-te: చింతపండు, చింత, పులుపు, chintapandu, tamarind
+  accept-hi: इमली, खट्टा, imli, tamarind
+ITEM neem-flowers
+  image: neem-flowers
+  en: These are neem flowers, tiny and white. They taste bitter, so we add only a little.
+  te: ఇవి వేప పువ్వు, చిన్నగా, తెల్లగా ఉంటాయి. చేదుగా ఉంటాయి, అందుకే కొంచెమే వేస్తాం.
+  hi: ये नीम के फूल हैं, छोटे और सफ़ेद। ये कड़वे होते हैं, इसलिए थोड़े-से ही डालते हैं।
+  accept-en: neem flowers, neem flower, neem, flowers, bitter, vepa puvvu
+  accept-te: వేప పువ్వు, వేప పూత, వేప పూలు, వేప, చేదు, vepa puvvu, vepa
+  accept-hi: नीम के फूल, नीम, फूल, कड़वा, neem, neem ke phool
+ITEM raw-mango
+  image: raw-mango
+  en: This is a raw mango, green and hard. Small pieces make the pachadi tangy.
+  te: ఇది మామిడికాయ, పచ్చగా, గట్టిగా ఉంటుంది. చిన్న ముక్కలు పచ్చడికి వగరు రుచి ఇస్తాయి.
+  hi: यह कच्चा आम है, हरा और सख्त। इसके छोटे टुकड़े पचड़ी को कसैला-खट्टा बनाते हैं।
+  accept-en: raw mango, green mango, mango, kairi, mamidikaya
+  accept-te: మామిడికాయ, మామిడి, పచ్చి మామిడి, mamidikaya, mamidi
+  accept-hi: कच्चा आम, कैरी, कैरियाँ, आम, kairi, aam
+ITEM salt
+  image: salt
+  en: This is salt. Just a pinch gives the pachadi its salty taste.
+  te: ఇది ఉప్పు. చిటికెడు ఉప్పు పచ్చడికి ఉప్పు రుచి ఇస్తుంది.
+  hi: यह नमक है। बस एक चुटकी, और पचड़ी को नमकीन स्वाद मिलता है।
+  accept-en: salt, namak, uppu, salty
+  accept-te: ఉప్పు, uppu, salt
+  accept-hi: नमक, नमकीन, namak, salt
+ITEM chilli
+  image: chilli
+  en: This is a green chilli. Some families add chilli, some add pepper, for the spicy taste.
+  te: ఇది పచ్చిమిరపకాయ. కారం కోసం కొందరు మిరపకాయ వేస్తారు, కొందరు మిరియాలు వేస్తారు.
+  hi: यह हरी मिर्च है। तीखे स्वाद के लिए कुछ परिवार मिर्च डालते हैं, कुछ काली मिर्च।
+  accept-en: chilli, chili, green chilli, mirchi, pepper, spicy
+  accept-te: మిరపకాయ, పచ్చిమిరపకాయ, మిర్చి, మిరియాలు, కారం, mirapakaya, mirchi
+  accept-hi: मिर्च, हरी मिर्च, मिर्ची, काली मिर्च, तीखा, mirch, mirchi
+ASK l1-name [name-it]
+  image: neem-tree
+  en: The tiny bitter flowers come from this tree. What tree is it?
+  te: చిన్న చేదు పూలు ఈ చెట్టువే. ఇది ఏ చెట్టు?
+  hi: छोटे कड़वे फूल इसी पेड़ पर लगते हैं। यह कौन-सा पेड़ है?
+  answer: neem tree
+  accept-en: neem, neem tree, vepa, vepa chettu
+  accept-te: వేప, వేప చెట్టు, vepa, vepa chettu
+  accept-hi: नीम, नीम का पेड़, neem
+ASK l1-which [which-one]
+  en: Which one makes the pachadi sweet? Show me!
+  te: పచ్చడికి తీపి ఇచ్చేది ఏది? చూపించు!
+  hi: पचड़ी को मीठा कौन बनाता है? दिखाओ!
+  answer: jaggery
+  options: tamarind, jaggery, chilli
+ASK l1-taste [name-it]
+  image: taste-sour
+  en: Tamarind makes our face go like this! What taste is it?
+  te: చింతపండు తింటే ముఖం ఇలా అవుతుంది! ఇది ఏ రుచి?
+  hi: इमली खाकर चेहरा ऐसा हो जाता है! यह कौन-सा स्वाद है?
+  answer: sour
+  accept-en: sour, khatta, pulupu, tangy
+  accept-te: పులుపు, పుల్లగా, పుల్లన, pulupu
+  accept-hi: खट्टा, खट्टी, khatta, khatti
+
+== LESSON 02: What we do at home ==
+SAY l2-bath
+  en: Ugadi starts early. A grown-up puts oil in our hair, and we have a warm oil bath. Then we wear new clothes.
+  te: ఉగాది పొద్దున్నే మొదలవుతుంది. పెద్దవాళ్ళు తలకి నూనె పెట్టి, వెచ్చటి తలంటు స్నానం చేయిస్తారు. తర్వాత కొత్త బట్టలు వేసుకుంటాం.
+  hi: उगादि सुबह-सुबह शुरू होता है। कोई बड़ा बालों में तेल लगाता है, फिर गुनगुने पानी से तेल-स्नान होता है। फिर नए कपड़े पहनते हैं।
+SAY l2-door
+  en: We tie a mango-leaf toranam over the door and draw a bright rangoli in front of the house.
+  te: గుమ్మానికి మామిడి తోరణం కడతాం, ఇంటి ముందు రంగురంగుల ముగ్గు వేస్తాం.
+  hi: दरवाज़े पर आम के पत्तों का तोरण बाँधते हैं, और घर के आगे रंग-बिरंगी रंगोली बनाते हैं।
+SAY l2-pachadi
+  en: Grown-ups mix the Ugadi pachadi. Everyone takes a small spoon first thing, before any other food.
+  te: పెద్దవాళ్ళు ఉగాది పచ్చడి కలుపుతారు. వేరే ఏమీ తినకముందే అందరూ ఒక చిన్న చెంచా తీసుకుంటారు.
+  hi: बड़े लोग उगादि पचड़ी बनाते हैं। सबसे पहले, कुछ और खाने से पहले, सब एक छोटा चम्मच लेते हैं।
+SAY l2-meaning
+  en: Six tastes mean a year has all kinds of days: happy, sad, surprising. We welcome them all with a smile.
+  te: ఆరు రుచులు అంటే ఏడాదిలో అన్ని రకాల రోజులు ఉంటాయి: సంతోషం, బాధ, ఆశ్చర్యం. అన్నింటినీ నవ్వుతూ స్వాగతిద్దాం.
+  hi: छह स्वाद का मतलब है, साल में हर तरह के दिन आते हैं: खुशी के, उदासी के, हैरानी के। हम सबका मुस्कुराकर स्वागत करते हैं।
+SAY l2-panchangam
+  en: In the evening, families listen to panchanga sravanam. An elder reads from the new year's almanac about the year ahead.
+  te: సాయంత్రం కుటుంబాలు పంచాంగ శ్రవణం వింటారు. పెద్దవాళ్ళు కొత్త ఏడాది పంచాంగం చదివి, రాబోయే సంవత్సరం గురించి చెబుతారు.
+  hi: शाम को परिवार पंचांग श्रवण सुनते हैं। कोई बुज़ुर्ग नए साल का पंचांग पढ़कर आने वाले साल के बारे में बताते हैं।
+ASK l2-talk [talk-time]
+  image: taste-sweet
+  en: Sweet, sour, bitter, salty, spicy or tangy. Which taste do you like most? Tell me!
+  te: తీపి, పులుపు, చేదు, ఉప్పు, కారం, వగరు. నీకు ఏ రుచి అంటే ఎక్కువ ఇష్టం? చెప్పు!
+  hi: मीठा, खट्टा, कड़वा, नमकीन, तीखा या कसैला। तुम्हें कौन-सा स्वाद सबसे अच्छा लगता है? बताओ!
+  ideas: sweet like jaggery or laddu, sour like tamarind or lemon, salty like chips, spicy like chilli; any taste is a good answer; ask what food has that taste
+ASK l2-which [which-one]
+  image: mango
+  en: This mango is ripe and yellow. But the pachadi needs the hard green raw mango. Which one is it? Show me!
+  te: ఈ మామిడిపండు పండి, పసుపుగా ఉంది. కానీ పచ్చడికి గట్టి పచ్చటి మామిడికాయ కావాలి. అది ఏది? చూపించు!
+  hi: यह आम पका और पीला है। पर पचड़ी में सख्त हरा कच्चा आम डलता है। वह कौन-सा है? दिखाओ!
+  answer: raw-mango
+  options: mango, raw-mango, jaggery
+
+== STORY: fest-ugadi-six-tastes ==
+TITLE-EN: Nanamma's six-taste spoon
+TITLE-TE: నానమ్మ ఆరు రుచుల చెంచా
+TITLE-HI: दादी का छह स्वाद वाला चम्मच
+AGES: 3-8
+VALUE: accepting all kinds of days; patience; family wisdom
+SOURCE: Telugu tradition
+PAGE 01
+  image: fest-ugadi-six-tastes-p01
+  en: It was Ugadi morning. Mango leaves hung over the door, and a bright rangoli smiled outside. Sravya ran to the kitchen.
+  te: అది ఉగాది పొద్దున్న. గుమ్మానికి మామిడి తోరణం, బయట రంగురంగుల ముగ్గు నవ్వుతోంది. శ్రావ్య వంటింట్లోకి పరిగెత్తింది.
+  hi: उगादि की सुबह थी। दरवाज़े पर आम के पत्ते लटके थे, और बाहर रंग-बिरंगी रंगोली मुस्कुरा रही थी। श्रव्या दौड़कर रसोई में गई।
+PAGE 02
+  image: fest-ugadi-six-tastes-p02
+  en: Nanamma was making Ugadi pachadi. In went jaggery, tamarind water, a pinch of salt, a little pepper and tiny pieces of raw mango.
+  te: నానమ్మ ఉగాది పచ్చడి చేస్తోంది. బెల్లం, చింతపండు నీళ్ళు, చిటికెడు ఉప్పు, కొంచెం మిరియాలు, చిన్న మామిడికాయ ముక్కలు వేసింది.
+  hi: दादी उगादि पचड़ी बना रही थीं। उन्होंने गुड़, इमली का पानी, एक चुटकी नमक, थोड़ी काली मिर्च और कच्चे आम के छोटे टुकड़े डाले।
+PAGE 03
+  image: fest-ugadi-six-tastes-p03
+  en: Then Nanamma added tiny white neem flowers. "Nanamma, neem is bitter! Why put bitter in a festival dish?"
+  te: తర్వాత నానమ్మ చిన్న తెల్లటి వేప పువ్వు వేసింది. "నానమ్మా, వేప చేదు కదా! పండగ వంటలో చేదు ఎందుకు?"
+  hi: फिर दादी ने छोटे सफ़ेद नीम के फूल डाले। "दादी, नीम तो कड़वा है! त्योहार के खाने में कड़वा क्यों?"
+PAGE 04
+  image: fest-ugadi-six-tastes-p04
+  en: Nanamma smiled. "A whole year is like this pachadi, chinnari. Some days are sweet, like your birthday. Some days are bitter, like when we feel sick."
+  te: నానమ్మ నవ్వింది. "ఏడాది అంతా ఈ పచ్చడి లాంటిదే, చిన్నారీ. కొన్ని రోజులు తియ్యగా, నీ పుట్టినరోజు లాగా. కొన్ని రోజులు చేదుగా, ఒంట్లో బాగాలేనప్పుడు లాగా."
+  hi: दादी मुस्कुराईं। "पूरा साल इस पचड़ी जैसा होता है, बिटिया। कुछ दिन मीठे, तुम्हारे जन्मदिन जैसे। कुछ दिन कड़वे, जैसे जब तबीयत ठीक न हो।"
+PAGE 05
+  image: fest-ugadi-six-tastes-p05
+  en: "Some days are sour, when friends are cross. Some are spicy and full of surprises. Some are salty and tangy, just plain days."
+  te: "కొన్ని రోజులు పుల్లగా, స్నేహితులు అలిగినప్పుడు. కొన్ని కారంగా, ఆశ్చర్యాలతో నిండి. కొన్ని ఉప్పగా, వగరుగా, మామూలు రోజులు."
+  hi: "कुछ दिन खट्टे, जब दोस्त रूठ जाएँ। कुछ तीखे, हैरानियों से भरे। कुछ नमकीन और कसैले, बस आम दिन।"
+PAGE 06
+  image: fest-ugadi-six-tastes-p06
+  en: "We taste all six together on the first day. So we remember: every kind of day is part of a good year."
+  te: "మొదటి రోజే ఆరు రుచులూ కలిపి రుచి చూస్తాం. అందుకే గుర్తుంటుంది: ప్రతి రకం రోజూ మంచి ఏడాదిలో భాగమే."
+  hi: "पहले ही दिन छहों स्वाद साथ चखते हैं। ताकि याद रहे: हर तरह का दिन एक अच्छे साल का हिस्सा है।"
+PAGE 07
+  image: fest-ugadi-six-tastes-p07
+  en: Sravya took a tiny spoon. Sweet! Sour! A little bitter! She made a funny face, then laughed. "I am ready for every kind of day, Nanamma!"
+  te: శ్రావ్య చిన్న చెంచా తీసుకుంది. తీపి! పులుపు! కొంచెం చేదు! ముఖం వింతగా పెట్టి, తర్వాత నవ్వేసింది. "నేను అన్ని రకాల రోజులకీ రెడీ, నానమ్మా!"
+  hi: श्रव्या ने छोटा चम्मच लिया। मीठा! खट्टा! थोड़ा कड़वा! उसने मज़ेदार मुँह बनाया, फिर हँस पड़ी। "दादी, मैं हर तरह के दिन के लिए तैयार हूँ!"
+ASK us-bitter [story-ask]
+  en: What did Nanamma add that tasted bitter?
+  te: నానమ్మ వేసిన వాటిలో చేదుగా ఉండేది ఏది?
+  hi: दादी ने कौन-सी कड़वी चीज़ डाली?
+  answer: neem flowers
+  accept-en: neem, neem flowers, neem flower, flowers, vepa puvvu
+  accept-te: వేప పువ్వు, వేప పూత, వేప, vepa puvvu, vepa
+  accept-hi: नीम, नीम के फूल, फूल, neem
+ASK us-sweet [story-ask]
+  en: What did Nanamma add to make the pachadi sweet?
+  te: పచ్చడి తియ్యగా ఉండటానికి నానమ్మ ఏం వేసింది?
+  hi: पचड़ी को मीठा बनाने के लिए दादी ने क्या डाला?
+  answer: jaggery
+  accept-en: jaggery, gud, bellam, sugar
+  accept-te: బెల్లం, bellam
+  accept-hi: गुड़, गुड, gud, gur
+ASK us-why [story-why]
+  en: Nanamma put bitter neem in a happy festival dish. Why do you think she did that?
+  te: సంతోషాల పండగ వంటలో నానమ్మ చేదు వేప వేసింది. ఎందుకు అని నువ్వు అనుకుంటున్నావు?
+  hi: दादी ने खुशी के त्योहार के खाने में कड़वा नीम डाला। तुम्हें क्या लगता है, क्यों?
+  ideas: a year has all kinds of days; not every day is sweet; we can smile on hard days too; all tastes together make it complete; neem is good for us; to remember to be brave
+CHILD-ASKS us-q-eat
+  q-en: Do I have to eat a big spoon?
+  q-te: నేను పెద్ద చెంచా తినాలా?
+  q-hi: क्या बड़ा चम्मच खाना ज़रूरी है?
+  a-en: No, just a tiny taste is enough. Even a little lick counts! Grown-ups make sure it is gentle for children.
+  a-te: లేదు, కొంచెం రుచి చూస్తే చాలు. ఒక చిన్న నాకుడైనా సరే! పిల్లలకి ఇబ్బంది లేకుండా పెద్దవాళ్ళు చూసుకుంటారు.
+  a-hi: नहीं, बस ज़रा-सा चखना काफ़ी है। थोड़ा-सा चाटना भी चलेगा! बड़े लोग ध्यान रखते हैं कि बच्चों के लिए हल्का हो।
+CHILD-ASKS us-q-sad
+  q-en: Will there be sad days this year?
+  q-te: ఈ ఏడాది బాధ రోజులు కూడా ఉంటాయా?
+  q-hi: क्या इस साल उदास दिन भी होंगे?
+  a-en: Maybe a few, like a little neem in the pachadi. But there will be lots of sweet days too, and your family is always there to help.
+  a-te: కొన్ని ఉండొచ్చు, పచ్చడిలో కొంచెం వేప లాగా. కానీ తియ్యటి రోజులు చాలా ఉంటాయి, సాయం చేయడానికి నీ కుటుంబం ఎప్పుడూ ఉంటుంది.
+  a-hi: शायद कुछ, जैसे पचड़ी में थोड़ा-सा नीम। पर बहुत सारे मीठे दिन भी होंगे, और तुम्हारा परिवार हमेशा साथ है।
+CHILD-ASKS us-q-name
+  q-en: What does the word Ugadi mean?
+  q-te: ఉగాది అంటే అర్థం ఏమిటి?
+  q-hi: उगादि शब्द का मतलब क्या है?
+  a-en: It comes from "yuga adi", which means the start of a new age. It is the beginning of a brand new year.
+  a-te: "యుగ ఆది" నుండి వచ్చింది, అంటే కొత్త యుగం మొదలు. కొత్త సంవత్సరానికి మొదటి రోజు.
+  a-hi: यह "युग आदि" से बना है, मतलब नए युग की शुरुआत। यानी बिल्कुल नए साल की शुरुआत।
+CONTEXT:
+A gentle family story. On Ugadi morning, with a mango-leaf toranam over the door and a rangoli outside, Sravya runs into the kitchen where her grandmother (Nanamma) is making Ugadi pachadi with jaggery, tamarind water, salt, pepper and raw mango. When Nanamma adds bitter neem flowers, Sravya asks why a festival dish needs something bitter. Nanamma explains that a year is like the pachadi: sweet days like birthdays, bitter days like being unwell, sour days when friends are cross, spicy days full of surprises, and salty, tangy plain days. Tasting all six on the first day reminds us that every kind of day is part of a good year. Sravya tastes a tiny spoon, makes a funny face, laughs and says she is ready for every kind of day. The value is welcoming all kinds of days with a calm, happy heart. Words to use: Ugadi, pachadi, six tastes, sweet, sour, bitter, salty, spicy, tangy, neem flowers, jaggery, new year. Topics to avoid: frightening hard days, illness details, forcing a child to eat bitter or spicy food, saying any family's recipe is the only right one.
+changed: the meaning of the six tastes is the common Telugu family explanation, told here through a new grandmother-and-child scene; the spicy taste uses pepper, and families may use green chilli instead.
+
+== REVIEW: Ugadi ==
+ASK r-name [name-it]
+  image: rangoli
+  en: What is this pretty pattern in front of the house called?
+  te: ఇంటి ముందు వేసిన ఈ అందమైన బొమ్మని ఏమంటారు?
+  hi: घर के आगे बने इस सुंदर नमूने को क्या कहते हैं?
+  answer: rangoli
+  accept-en: rangoli, muggu, kolam, pattern
+  accept-te: ముగ్గు, రంగోలి, ముగ్గులు, muggu, rangoli
+  accept-hi: रंगोली, rangoli
+ASK r-which [which-one]
+  en: Which one do we hang over the door on Ugadi? Show me!
+  te: ఉగాది రోజు గుమ్మానికి కట్టేది ఏది? చూపించు!
+  hi: उगादि पर दरवाज़े पर क्या बाँधते हैं? दिखाओ!
+  answer: mango-leaf-toranam
+  options: neem-tree, mango-leaf-toranam, ugadi-pachadi
+ASK r-taste [name-it]
+  image: taste-salty
+  en: Just a pinch of salt in the pachadi. What taste is it?
+  te: పచ్చడిలో చిటికెడు ఉప్పు. ఇది ఏ రుచి?
+  hi: पचड़ी में बस एक चुटकी नमक। यह कौन-सा स्वाद है?
+  answer: salty
+  accept-en: salty, salt, uppu, namkeen
+  accept-te: ఉప్పు, ఉప్పగా, uppu
+  accept-hi: नमकीन, नमक, namkeen, namak
+ASK r-talk [talk-time]
+  image: taste-spicy
+  en: Ugadi pachadi has a spicy taste too. What spicy food have you tasted? Tell me!
+  te: ఉగాది పచ్చడిలో కారం రుచి కూడా ఉంది. నువ్వు రుచి చూసిన కారం వంట ఏది? చెప్పు!
+  hi: उगादि पचड़ी में तीखा स्वाद भी है। कोई तीखी चीज़ जो तुमने चखी हो, उसका नाम बताओ!
+  ideas: chilli, pickle, mirchi bajji, chutney, curry, pepper rasam; it is fine to say "I do not like spicy"; ask how their face looked

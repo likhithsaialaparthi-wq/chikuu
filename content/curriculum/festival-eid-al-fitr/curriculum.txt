@@ -1,0 +1,268 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-eid-al-fitr
+TITLE-EN: Eid al-Fitr, the sweet Eid after Ramzan
+TITLE-TE: రంజాన్, ఈద్ ఉల్ ఫితర్ పండుగ
+TITLE-HI: ईद-उल-फ़ित्र, रमज़ान के बाद की मीठी ईद
+AGES: 3-8
+AREA: festivals
+MONTHS: feb mar apr
+DAY: fri
+TRADITION: muslim
+REGION: all
+GOAL: The child can name Eid things (the new moon, dates, the mosque, sheer khurma, Eidi), say what families do in Ramzan and on Eid, and tell the Chikuu story about sharing.
+ACTIVITIES: name-it which-one true-or-silly talk-time plan-it story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Eid al-Fitr comes at the end of the month of Ramzan, when the new moon is seen. The Islamic calendar follows the moon, so Eid comes about 11 days earlier every year. Check the calendar and never say a date.
+  - Fasting (roza) is done by grown-ups and older children. Small children are not asked to fast. Never tell a child to fast or skip food.
+  - Never show, draw, describe or quote the Prophet or any holy figure. No pictures of them, ever. We talk only about what families do: the moon, prayers, food, clothes, gifts and sharing.
+  - Prayers: we only say people pray together at the mosque or the Eidgah. We do not act out or copy the prayer.
+  - Zakat and sadaqa (giving to people who need help) are a big part of Eid. Talk about it as kindness and sharing, never as pity.
+  - In Telangana and Andhra, many people call this festival రంజాన్. In Hindi it is also called मीठी ईद. Talk about "families who celebrate Eid", never as better than another festival.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Eid is coming ==
+SAY intro
+  en: Look up at the sky! When a thin new moon shines, Eid is here. Let's learn about this sweet festival!
+  te: ఆకాశం వైపు చూడు! సన్నటి కొత్త చంద్రుడు కనిపిస్తే, ఈద్ వచ్చేసినట్టే. ఈ తియ్యటి పండుగ గురించి తెలుసుకుందాం!
+  hi: आसमान की ओर देखो! जब पतला नया चाँद दिखता है, तो ईद होती है। चलो, इस मीठे त्योहार के बारे में जानें!
+KIND cheer
+  en: Wonderful! You said it so well!
+  te: అద్భుతం! చాలా బాగా చెప్పావు!
+  hi: वाह! तुमने बहुत अच्छा बताया!
+KIND retry
+  en: Good try! Let's look at the picture again together.
+  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+
+== LESSON 01: What is Eid? ==
+SAY l1-what
+  en: Eid al-Fitr is a happy festival. Families pray, eat sweets, wear new clothes and say "Eid Mubarak!"
+  te: ఈద్ ఉల్ ఫితర్ ఒక సంతోషాల పండుగ. కుటుంబాలు ప్రార్థన చేస్తారు, తీపి తింటారు, కొత్త బట్టలు వేసుకుని "ఈద్ ముబారక్!" అంటారు.
+  hi: ईद-उल-फ़ित्र खुशियों का त्योहार है। परिवार नमाज़ पढ़ते हैं, मिठाई खाते हैं, नए कपड़े पहनते हैं और कहते हैं, "ईद मुबारक!"
+SAY l1-ramzan
+  en: Before Eid comes a whole month called Ramzan. Grown-ups keep a roza: they do not eat or drink from early morning till sunset.
+  te: ఈద్ ముందు ఒక నెల అంతా రంజాన్ మాసం. పెద్దవాళ్ళు రోజా ఉంటారు: తెల్లవారుజాము నుండి సూర్యాస్తమయం వరకు ఏమీ తినరు, తాగరు.
+  hi: ईद से पहले पूरा एक महीना रमज़ान का होता है। बड़े लोग रोज़ा रखते हैं: सुबह-सुबह से सूरज ढलने तक कुछ नहीं खाते-पीते।
+SAY l1-moon
+  en: At the end of Ramzan, everyone looks for the thin new moon. That night is called chaand raat. Next morning is Eid!
+  te: రంజాన్ చివర్లో అందరూ సన్నటి కొత్త చంద్రుడి కోసం చూస్తారు. ఆ రాత్రిని చాంద్ రాత్ అంటారు. మర్నాడు పొద్దున్నే ఈద్!
+  hi: रमज़ान के आखिर में सब पतला नया चाँद ढूँढते हैं। उस रात को चाँद रात कहते हैं। अगली सुबह ईद!
+SAY l1-who
+  en: Muslim families celebrate Eid all over India and the world. Friends and neighbours from every home come to say "Eid Mubarak!"
+  te: ముస్లిం కుటుంబాలు దేశమంతా, ప్రపంచమంతా ఈద్ జరుపుకుంటారు. చుట్టుపక్కల స్నేహితులు, పొరుగువాళ్ళు కూడా వచ్చి "ఈద్ ముబారక్!" చెబుతారు.
+  hi: मुस्लिम परिवार पूरे भारत और दुनिया में ईद मनाते हैं। आस-पड़ोस के दोस्त भी आकर कहते हैं, "ईद मुबारक!"
+ITEM crescent-moon
+  image: crescent-moon
+  en: This is the new moon, thin and curved like a smile. When people see it, they know Eid is tomorrow.
+  te: ఇది కొత్త చంద్రుడు, నవ్వులా సన్నగా, వంకరగా ఉన్నాడు. ఇది కనిపిస్తే, రేపే ఈద్ అని తెలుస్తుంది.
+  hi: यह नया चाँद है, मुस्कान जैसा पतला और टेढ़ा। इसे देखकर सब जानते हैं कि कल ईद है।
+  accept-en: moon, new moon, crescent, crescent moon, chaand, chand, eid moon
+  accept-te: చంద్రుడు, చందమామ, కొత్త చంద్రుడు, నెలవంక, చాంద్, chandrudu, chandamama, chand
+  accept-hi: चाँद, चांद, नया चाँद, ईद का चाँद, हिलाल, chand, chaand
+ITEM moon
+  image: moon
+  en: This is the round moon. In Ramzan, the moon grows round and then thin again, and the month comes to an end.
+  te: ఇది గుండ్రటి చంద్రుడు. రంజాన్‌లో చంద్రుడు నిండుగా పెరిగి, మళ్ళీ సన్నబడతాడు, నెల ముగుస్తుంది.
+  hi: यह गोल चाँद है। रमज़ान में चाँद पूरा गोल होता है, फिर पतला होता जाता है, और महीना पूरा होता है।
+  accept-en: moon, full moon, round moon, chaand, chand
+  accept-te: చంద్రుడు, చందమామ, పౌర్ణమి, నిండు చంద్రుడు, chandamama, chandrudu
+  accept-hi: चाँद, चांद, पूरा चाँद, गोल चाँद, chand, chaand
+ITEM dates
+  image: dates
+  en: These are dates, soft and sweet. At sunset in Ramzan, people open their roza with a date. This meal is called iftar.
+  te: ఇవి ఖర్జూరాలు, మెత్తగా, తియ్యగా ఉంటాయి. రంజాన్‌లో సూర్యాస్తమయం వేళ ఖర్జూరంతో రోజా విడుస్తారు. ఆ భోజనాన్ని ఇఫ్తార్ అంటారు.
+  hi: ये खजूर हैं, नरम और मीठे। रमज़ान में सूरज ढलने पर लोग खजूर से रोज़ा खोलते हैं। इस खाने को इफ़्तार कहते हैं।
+  accept-en: dates, date, khajoor, khajur, fruit, iftar
+  accept-te: ఖర్జూరం, ఖర్జూరాలు, ఖర్జూర, పండు, kharjuram, khajoor, dates
+  accept-hi: खजूर, छुहारा, फल, khajoor, khajur, dates
+ITEM mosque
+  image: mosque
+  en: This is a mosque, with round domes and tall towers. On Eid morning, people pray together at the mosque or the Eidgah.
+  te: ఇది మసీదు, గుండ్రటి గుమ్మటాలు, ఎత్తైన మినార్లు. ఈద్ పొద్దున్న అందరూ మసీదులో గానీ, ఈద్గాలో గానీ కలిసి ప్రార్థన చేస్తారు.
+  hi: यह मस्जिद है, गोल गुंबद और ऊँची मीनारें। ईद की सुबह लोग मस्जिद या ईदगाह में साथ मिलकर नमाज़ पढ़ते हैं।
+  accept-en: mosque, masjid, eidgah, idgah, dome
+  accept-te: మసీదు, మస్జిద్, ఈద్గా, masjid, maseedu, mosque
+  accept-hi: मस्जिद, ईदगाह, masjid, eidgah, mosque
+ITEM sheer-khurma
+  image: sheer-khurma
+  en: This is sheer khurma, sweet vermicelli cooked in milk with dates and nuts. Some call it sewaiyan. Yum!
+  te: ఇది షీర్ ఖుర్మా, పాలలో సేమియా, ఖర్జూరాలు, గింజలు వేసి చేసే తీపి. సేమియా పాయసం లాంటిది. అబ్బా, ఎంత రుచి!
+  hi: यह शीर खुरमा है, दूध में सेवइयाँ, खजूर और मेवे डालकर बनी मिठाई। कई लोग इसे सेवइयाँ कहते हैं। वाह, कितनी मीठी!
+  accept-en: sheer khurma, sheer kurma, khurma, sewaiyan, sevaiyan, vermicelli, payasam, sweet, kheer
+  accept-te: షీర్ ఖుర్మా, ఖుర్మా, సేమియా, సేమియా పాయసం, పాయసం, తీపి, sheer khurma, semiya, payasam
+  accept-hi: शीर खुरमा, खुरमा, सेवइयाँ, सेवई, खीर, मिठाई, sheer khurma, sewaiyan, sevai
+ITEM eidi
+  image: eidi
+  en: This is Eidi, a little gift for children on Eid. Grown-ups give coins, notes or small presents with a big hug.
+  te: ఇది ఈదీ, ఈద్ రోజు పిల్లలకి ఇచ్చే చిన్న కానుక. పెద్దవాళ్ళు నాణేలు, నోట్లు లేదా చిన్న బహుమతులు ప్రేమగా ఇస్తారు.
+  hi: यह ईदी है, ईद पर बच्चों को मिलने वाला छोटा तोहफ़ा। बड़े लोग सिक्के, नोट या छोटे उपहार प्यार से देते हैं।
+  accept-en: eidi, idi, gift, present, money, coins, envelope
+  accept-te: ఈదీ, ఈది, కానుక, బహుమతి, డబ్బులు, నాణేలు, eidi, kanuka
+  accept-hi: ईदी, तोहफ़ा, तोहफा, उपहार, पैसे, सिक्के, eidi, tohfa
+ASK l1-name [name-it]
+  image: mosque
+  en: What is this? People pray here together on Eid morning.
+  te: ఇది ఏమిటి? ఈద్ పొద్దున్న అందరూ ఇక్కడ కలిసి ప్రార్థన చేస్తారు.
+  hi: यह क्या है? ईद की सुबह लोग यहाँ साथ मिलकर नमाज़ पढ़ते हैं।
+  answer: mosque
+ASK l1-which [which-one]
+  en: Which one do people eat at sunset to open the roza? Show me!
+  te: సూర్యాస్తమయం వేళ రోజా విడవడానికి ఏది తింటారు? చూపించు!
+  hi: सूरज ढलने पर रोज़ा खोलने के लिए क्या खाते हैं? दिखाओ!
+  answer: dates
+  options: eidi, dates, mosque
+ASK l1-tos [true-or-silly]
+  en: On Eid, people hug and say "Eid Mubarak!" True, or silly?
+  te: ఈద్ రోజు అందరూ కౌగిలించుకుని "ఈద్ ముబారక్!" అంటారు. నిజమా, లేక సిల్లీనా?
+  hi: ईद पर लोग गले मिलते हैं और कहते हैं, "ईद मुबारक!" सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What we do at home ==
+SAY l2-sehri
+  en: In Ramzan, grown-ups wake up before the sun for a meal called sehri. At sunset, the family shares iftar together.
+  te: రంజాన్‌లో పెద్దవాళ్ళు సూర్యుడు రాకముందే లేచి సెహ్రీ అనే భోజనం చేస్తారు. సాయంత్రం కుటుంబమంతా కలిసి ఇఫ్తార్ చేస్తారు.
+  hi: रमज़ान में बड़े लोग सूरज निकलने से पहले उठकर सहरी खाते हैं। शाम को पूरा परिवार साथ बैठकर इफ़्तार करता है।
+SAY l2-chaand
+  en: On chaand raat, families go up to the roof to look for the new moon. Hands get pretty mehendi, and shops stay open late.
+  te: చాంద్ రాత్ రోజు కుటుంబాలు మేడ మీదికి వెళ్ళి కొత్త చంద్రుడి కోసం చూస్తారు. చేతులకి అందమైన గోరింటాకు పెట్టుకుంటారు, దుకాణాలు రాత్రంతా తెరిచి ఉంటాయి.
+  hi: चाँद रात को परिवार छत पर जाकर नया चाँद ढूँढते हैं। हाथों पर सुंदर मेहंदी लगती है, और दुकानें देर रात तक खुली रहती हैं।
+SAY l2-morning
+  en: On Eid morning, everyone bathes and wears new clothes. Families go to the mosque or the Eidgah to pray together.
+  te: ఈద్ పొద్దున్న అందరూ స్నానం చేసి కొత్త బట్టలు వేసుకుంటారు. కుటుంబాలు మసీదుకో, ఈద్గాకో వెళ్ళి కలిసి ప్రార్థన చేస్తారు.
+  hi: ईद की सुबह सब नहाकर नए कपड़े पहनते हैं। परिवार मस्जिद या ईदगाह जाकर साथ में नमाज़ पढ़ते हैं।
+SAY l2-sweets
+  en: At home there is sheer khurma, biryani and many treats. Children get Eidi from grown-ups, and everyone hugs.
+  te: ఇంట్లో షీర్ ఖుర్మా, బిర్యానీ, ఇంకా ఎన్నో రుచులు. పెద్దవాళ్ళు పిల్లలకి ఈదీ ఇస్తారు, అందరూ కౌగిలించుకుంటారు.
+  hi: घर में शीर खुरमा, बिरयानी और ढेर सारे पकवान बनते हैं। बड़े बच्चों को ईदी देते हैं, और सब गले मिलते हैं।
+SAY l2-zakat
+  en: Eid is also for sharing. Before the prayer, families give zakat: food or money to help people who need it.
+  te: ఈద్ పంచుకునే పండుగ కూడా. ప్రార్థనకి ముందే కుటుంబాలు జకాత్ ఇస్తారు: అవసరం ఉన్నవాళ్ళకి ఆహారం గానీ, డబ్బు గానీ.
+  hi: ईद बाँटने का त्योहार भी है। नमाज़ से पहले परिवार ज़कात देते हैं: ज़रूरतमंद लोगों को खाना या पैसे।
+SAY l2-visit
+  en: Friends and neighbours visit each other. Bowls of sheer khurma go from house to house. "Eid Mubarak!"
+  te: స్నేహితులు, పొరుగువాళ్ళు ఒకరింటికి ఒకరు వెళ్తారు. షీర్ ఖుర్మా గిన్నెలు ఇంటింటికీ వెళ్తాయి. "ఈద్ ముబారక్!"
+  hi: दोस्त और पड़ोसी एक-दूसरे के घर जाते हैं। शीर खुरमा के कटोरे घर-घर जाते हैं। "ईद मुबारक!"
+ASK l2-talk [talk-time]
+  en: Eid is a day for sharing. What would you like to share with a friend? Tell me!
+  te: ఈద్ పంచుకునే రోజు. నువ్వు స్నేహితుడితో ఏం పంచుకోవాలనుకుంటున్నావు? చెప్పు!
+  hi: ईद बाँटने का दिन है। तुम्हें किसी दोस्त के साथ क्या बाँटना अच्छा लगेगा? बताओ!
+  ideas: sweets, sheer khurma, toys, crayons, a hug, a smile, a story, a game; any kind answer is a good answer; ask who they would share with
+ASK l2-plan [plan-it]
+  en: Getting ready for Eid! New clothes, looking for the new moon, sheer khurma with friends. What comes first?
+  te: ఈద్‌కి తయారవుదాం! కొత్త బట్టలు, కొత్త చంద్రుడి కోసం చూడటం, స్నేహితులతో షీర్ ఖుర్మా. ముందు ఏది?
+  hi: ईद की तैयारी! नए कपड़े, नया चाँद ढूँढना, दोस्तों के साथ शीर खुरमा। सबसे पहले क्या?
+  answer: look for the moon
+  options: look for the moon, new clothes, sheer khurma with friends
+  ideas: first look for the new moon on chaand raat, then wear new clothes on Eid morning, then share sheer khurma with friends
+
+== STORY: fest-eid-sharing ==
+TITLE-EN: Zoya's Eid bowl
+TITLE-TE: జోయా ఈద్ గిన్నె
+TITLE-HI: ज़ोया का ईद वाला कटोरा
+AGES: 3-8
+VALUE: sharing; kindness to neighbours; joy that grows when shared
+SOURCE: Chikuu story about Eid customs
+PAGE 01
+  image: fest-eid-sharing-p01
+  en: It was chaand raat. Zoya stood on the roof with Ammi and Abbu. "Look, there!" A thin new moon smiled in the sky. "Eid is tomorrow!"
+  te: అది చాంద్ రాత్. జోయా అమ్మీ, అబ్బూతో మేడ మీద నిలబడింది. "అదిగో, చూడండి!" ఆకాశంలో సన్నటి కొత్త చంద్రుడు నవ్వుతున్నాడు. "రేపే ఈద్!"
+  hi: चाँद रात थी। ज़ोया अम्मी और अब्बू के साथ छत पर खड़ी थी। "वो देखो!" आसमान में पतला नया चाँद मुस्कुरा रहा था। "कल ईद है!"
+PAGE 02
+  image: fest-eid-sharing-p02
+  en: In the morning, Zoya wore her new green dress. Ammi stirred a big pot of sheer khurma. The whole house smelled sweet.
+  te: పొద్దున్న జోయా కొత్త ఆకుపచ్చ గౌను వేసుకుంది. అమ్మీ పెద్ద గిన్నెలో షీర్ ఖుర్మా కలుపుతోంది. ఇల్లంతా తియ్యటి వాసన.
+  hi: सुबह ज़ोया ने अपनी नई हरी फ़्रॉक पहनी। अम्मी बड़े पतीले में शीर खुरमा चला रही थीं। पूरा घर मीठी खुशबू से भर गया।
+PAGE 03
+  image: fest-eid-sharing-p03
+  en: Dadi hugged Zoya. "Eid Mubarak, my little moon!" She put shiny coins in Zoya's hand. "Here is your Eidi."
+  te: దాదీ జోయాని కౌగిలించుకుంది. "ఈద్ ముబారక్, నా చిట్టి చందమామా!" జోయా చేతిలో మెరిసే నాణేలు పెట్టింది. "ఇదిగో నీ ఈదీ."
+  hi: दादी ने ज़ोया को गले लगाया। "ईद मुबारक, मेरी चाँद-सी बिटिया!" उन्होंने ज़ोया के हाथ में चमकते सिक्के रखे। "यह लो तुम्हारी ईदी।"
+PAGE 04
+  image: fest-eid-sharing-p04
+  en: From the window, Zoya saw her neighbour Ravi sitting on his step. His Amma was not well, so there were no sweets at his house today.
+  te: కిటికీలోంచి జోయా పక్కింటి రవిని చూసింది. రవి గుమ్మం మీద కూర్చున్నాడు. వాళ్ళ అమ్మకి ఒంట్లో బాగాలేదు, అందుకే ఈరోజు వాళ్ళింట్లో తీపి లేదు.
+  hi: खिड़की से ज़ोया ने अपने पड़ोसी रवि को सीढ़ी पर बैठे देखा। उसकी अम्मा की तबीयत ठीक नहीं थी, इसलिए आज उसके घर मिठाई नहीं बनी।
+PAGE 05
+  image: fest-eid-sharing-p05
+  en: Zoya had an idea. "Ammi, can we fill a bowl for Ravi's family?" Ammi smiled. "That is the best Eid idea!"
+  te: జోయాకి ఒక ఆలోచన వచ్చింది. "అమ్మీ, రవి వాళ్ళ కుటుంబానికి ఒక గిన్నె నింపుదామా?" అమ్మీ నవ్వింది. "ఈద్‌కి ఇంతకంటే మంచి ఆలోచన లేదు!"
+  hi: ज़ोया को एक बात सूझी। "अम्मी, रवि के परिवार के लिए एक कटोरा भर दें?" अम्मी मुस्कुराईं। "यह तो ईद की सबसे अच्छी सोच है!"
+PAGE 06
+  image: fest-eid-sharing-p06
+  en: Zoya carried the warm bowl next door. She also gave Ravi half of her shiny coins. "Eidi for you too, Ravi! Eid Mubarak!"
+  te: జోయా వెచ్చటి గిన్నె పక్కింటికి తీసుకెళ్ళింది. తన మెరిసే నాణేల్లో సగం రవికి ఇచ్చింది. "నీకూ ఈదీ, రవీ! ఈద్ ముబారక్!"
+  hi: ज़ोया गरम कटोरा लेकर पड़ोस में गई। उसने अपने आधे चमकते सिक्के भी रवि को दिए। "तुम्हारे लिए भी ईदी, रवि! ईद मुबारक!"
+PAGE 07
+  image: fest-eid-sharing-p07
+  en: Ravi's Amma smiled from her bed. Ravi gave Zoya a big hug. Zoya's coins were fewer now, but her heart felt so full and happy.
+  te: రవి వాళ్ళ అమ్మ మంచం మీద నుండే నవ్వింది. రవి జోయాని గట్టిగా కౌగిలించుకున్నాడు. జోయా నాణేలు తగ్గాయి, కానీ ఆమె మనసు సంతోషంతో నిండిపోయింది.
+  hi: रवि की अम्मा बिस्तर से मुस्कुराईं। रवि ने ज़ोया को कसकर गले लगाया। ज़ोया के सिक्के कम हो गए, पर उसका दिल खुशी से भर गया।
+ASK es-moon [story-ask]
+  en: What did Zoya see in the sky on chaand raat?
+  te: చాంద్ రాత్ రోజు జోయా ఆకాశంలో ఏం చూసింది?
+  hi: चाँद रात को ज़ोया ने आसमान में क्या देखा?
+  answer: new moon
+  accept-en: moon, new moon, the moon, crescent, chaand, chand
+  accept-te: చంద్రుడు, కొత్త చంద్రుడు, చందమామ, నెలవంక, చాంద్, chandamama, chand
+  accept-hi: चाँद, नया चाँद, ईद का चाँद, chand, chaand
+ASK es-gift [story-ask]
+  en: What did Dadi give Zoya on Eid?
+  te: ఈద్ రోజు దాదీ జోయాకి ఏం ఇచ్చింది?
+  hi: ईद पर दादी ने ज़ोया को क्या दिया?
+  answer: Eidi
+  accept-en: eidi, coins, money, gift, shiny coins, a hug
+  accept-te: ఈదీ, నాణేలు, డబ్బులు, కానుక, eidi, coins
+  accept-hi: ईदी, सिक्के, पैसे, तोहफ़ा, eidi, sikke
+ASK es-why [story-why]
+  en: Zoya had fewer coins, but she felt happy. Why do you think she felt so happy?
+  te: జోయా దగ్గర నాణేలు తగ్గాయి, అయినా సంతోషంగా ఉంది. ఎందుకు అని నువ్వు అనుకుంటున్నావు?
+  hi: ज़ोया के सिक्के कम हो गए, फिर भी वह खुश थी। तुम्हें क्या लगता है, वह इतनी खुश क्यों थी?
+  ideas: she made Ravi happy; sharing feels good; Ravi's Amma smiled; she got a big hug; Eid is about sharing; happiness grows when we share
+CHILD-ASKS es-q-fast
+  q-en: Why do grown-ups not eat all day in Ramzan?
+  q-te: రంజాన్‌లో పెద్దవాళ్ళు రోజంతా ఎందుకు తినరు?
+  q-hi: रमज़ान में बड़े लोग दिन भर क्यों नहीं खाते?
+  a-en: Keeping a roza is a way to pray, to be patient, and to remember people who do not have enough food. Little children eat their meals as usual.
+  a-te: రోజా ఉండటం ఒక ప్రార్థన లాంటిది. ఓపిక నేర్పుతుంది, తిండి సరిపోని వాళ్ళని గుర్తు చేస్తుంది. చిన్న పిల్లలు మాత్రం ఎప్పటిలాగే తింటారు.
+  a-hi: रोज़ा रखना इबादत का एक तरीका है। इससे सब्र आता है, और उन लोगों की याद आती है जिनके पास पूरा खाना नहीं होता। छोटे बच्चे रोज़ की तरह खाना खाते हैं।
+CHILD-ASKS es-q-moon
+  q-en: Why do we wait to see the moon?
+  q-te: చంద్రుడిని చూసేదాకా ఎందుకు ఆగుతాం?
+  q-hi: चाँद दिखने का इंतज़ार क्यों करते हैं?
+  a-en: The Islamic months follow the moon. When the thin new moon shows up, a new month begins, and that means Eid is here!
+  a-te: ఇస్లామీ నెలలు చంద్రుడిని బట్టి నడుస్తాయి. సన్నటి కొత్త చంద్రుడు కనిపిస్తే కొత్త నెల మొదలవుతుంది, అంటే ఈద్ వచ్చేసింది!
+  a-hi: इस्लामी महीने चाँद के हिसाब से चलते हैं। जब पतला नया चाँद दिखता है, तो नया महीना शुरू होता है, यानी ईद!
+CHILD-ASKS es-q-share
+  q-en: Do I have to give away all my Eidi?
+  q-te: నా ఈదీ అంతా ఇచ్చేయాలా?
+  q-hi: क्या अपनी सारी ईदी दे देनी होती है?
+  a-en: No. Eidi is your gift to enjoy. Zoya chose to share some because she wanted to. Sharing even a little, or a sweet, or a smile, is lovely.
+  a-te: లేదు. ఈదీ నీ కానుక, నువ్వు సంతోషంగా వాడుకో. జోయా తనకి ఇష్టమై కొంచెం పంచుకుంది. కొంచెమైనా, ఒక తీపైనా, ఒక నవ్వైనా పంచుకోవడం చాలా మంచిది.
+  a-hi: नहीं। ईदी तुम्हारा तोहफ़ा है, उसका मज़ा लो। ज़ोया ने अपनी मर्ज़ी से थोड़ी बाँटी। थोड़ा-सा भी बाँटना, एक मिठाई या एक मुस्कान भी, बहुत प्यारी बात है।
+CONTEXT:
+A new gentle Chikuu family story. On chaand raat, Zoya sees the thin new moon from the roof with Ammi and Abbu, so Eid is tomorrow. In the morning she wears a new dress, Ammi makes sheer khurma, and Dadi hugs her and gives her shiny coins as Eidi. From the window Zoya sees her neighbour Ravi sitting alone on his step; his Amma is unwell, so there are no sweets at his house. Zoya asks Ammi to fill a bowl for Ravi's family, carries it next door and shares half of her Eidi coins with Ravi. Ravi's Amma smiles and Ravi hugs Zoya; Zoya has fewer coins but a happy, full heart. The value is sharing and kindness to neighbours, in the spirit of zakat and Eid visits. Words to use: new moon, chaand raat, Eid Mubarak, Eidi, sheer khurma, share, neighbour, hug. Topics to avoid: any picture, words or quote of the Prophet or any holy figure; acting out the prayer; telling a child to fast; making Ravi's family look poor or pitiful; illness details. Ravi's family may be of any faith; neighbours of every home share Eid sweets. community check needed: a member of the Muslim community should read the Eid words, the fasting answer and the pictures before use.
+changed: none; this is an original Chikuu story built from common Eid customs (new moon, Eidi, sheer khurma, sharing with neighbours).
+
+== REVIEW: Eid ==
+ASK r-name [name-it]
+  image: crescent-moon
+  en: What is this thin moon called? Seeing it means Eid is tomorrow!
+  te: ఈ సన్నటి చంద్రుడిని ఏమంటారు? ఇది కనిపిస్తే రేపే ఈద్!
+  hi: इस पतले चाँद को क्या कहते हैं? यह दिखा, तो कल ईद!
+  answer: crescent-moon
+ASK r-which [which-one]
+  en: Which one is the sweet sheer khurma? Show me!
+  te: తియ్యటి షీర్ ఖుర్మా ఏది? చూపించు!
+  hi: मीठा शीर खुरमा कौन-सा है? दिखाओ!
+  answer: sheer-khurma
+  options: mosque, sheer-khurma, crescent-moon
+ASK r-tos [true-or-silly]
+  en: On Eid, we keep all the sweets and never share. True, or silly?
+  te: ఈద్ రోజు తీపి అంతా మనమే ఉంచుకుని, ఎవరికీ పంచం. నిజమా, లేక సిల్లీనా?
+  hi: ईद पर सारी मिठाई अपने पास रखते हैं, किसी को नहीं देते। सच है या सिल्ली बात?
+  answer: silly
+ASK r-talk [talk-time]
+  en: Who would you like to say "Eid Mubarak" to? Tell me!
+  te: నువ్వు ఎవరికి "ఈద్ ముబారక్" చెప్పాలనుకుంటున్నావు? చెప్పు!
+  hi: तुम्हें किसे "ईद मुबारक" कहना अच्छा लगेगा? बताओ!
+  ideas: Ammi, Abbu, Amma, Nanna, Dadi, Nani, friends, neighbours, teachers, cousins; it is lovely to wish friends of every family

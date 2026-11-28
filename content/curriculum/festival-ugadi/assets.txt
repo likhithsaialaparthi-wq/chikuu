@@ -1,0 +1,133 @@
+# Assets for festival-ugadi. Format: ../README.txt
+
+IMAGE ugadi-pachadi
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small steel or clay bowl of Ugadi pachadi, a brown liquid with tiny white neem flowers, small raw mango pieces and bits of jaggery, a little spoon beside it, a mango leaf under the bowl, plain light background
+
+IMAGE mango-leaf-toranam
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a string of fresh green mango leaves (mamidi toranam) tied across the top of a house doorway, with a few marigold flowers, morning light (real photo: free-licence site, note the source)
+
+IMAGE jaggery
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a block and a few pieces of golden brown jaggery on a small plate, plain light background
+
+IMAGE tamarind
+  kind: card
+  graphic: yes
+  real: yes
+  shows: brown tamarind pods
+
+IMAGE neem-flowers
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small bunch of tiny white neem flowers on a twig with a few pointed neem leaflets, plain light background
+
+IMAGE raw-mango
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one hard green raw mango with a few small chopped pieces beside it, plain light background
+
+IMAGE salt
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small bowl of white salt crystals with a tiny spoon, plain light background
+
+IMAGE chilli
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one chilli, fresh and easy to recognise, plain light background
+
+IMAGE neem-tree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a big neem tree with small pointed leaflets and cool shade, Indian village Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE mango
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one ripe mango
+
+IMAGE rangoli
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a colourful rangoli with flowers and dots that repeat around the circle, plain background (real photo: free-licence site, note the source)
+
+IMAGE taste-sweet
+  kind: card
+  graphic: yes
+  real: no
+  shows: a smiling Indian child happily eating a laddu, with tiny hearts around, plain light background, Indian setting
+
+IMAGE taste-sour
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian child making a funny scrunched-up face after tasting a lemon, a slice of lemon in hand, plain light background, Indian setting
+
+IMAGE taste-salty
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian child licking a tiny pinch of salt from a finger with a surprised face, a salt bowl nearby, plain light background, Indian setting
+
+IMAGE taste-spicy
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian child with wide open mouth and little steam puffs, holding a green chilli, a glass of water nearby, plain light background, Indian setting
+
+IMAGE fest-ugadi-six-tastes-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a Telugu home on Ugadi morning, a mango-leaf toranam over the doorway and a bright rangoli at the door, a little girl Sravya in a new pattu langa running inside, gentle bright storybook style
+
+IMAGE fest-ugadi-six-tastes-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a kind grandmother in a cotton saree with grey hair in a bun, mixing pachadi in a bowl in a home kitchen, small bowls of jaggery, tamarind water, salt, pepper and raw mango pieces around her, gentle bright storybook style
+
+IMAGE fest-ugadi-six-tastes-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the grandmother sprinkling tiny white neem flowers into the bowl, Sravya beside her with a puzzled face and one finger raised as she asks a question, gentle bright storybook style
+
+IMAGE fest-ugadi-six-tastes-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the grandmother sitting with Sravya on her lap, smiling and explaining; two soft thought bubbles above: a birthday cake on one side and a child resting in bed with a blanket on the other, gentle bright storybook style
+
+IMAGE fest-ugadi-six-tastes-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the grandmother counting on her fingers, little thought bubbles above showing two friends with crossed arms, a surprise gift box, and a quiet ordinary day with a child playing, gentle bright storybook style
+
+IMAGE fest-ugadi-six-tastes-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the bowl of Ugadi pachadi in the middle with six small round labels-free pictures around it: jaggery, tamarind, neem flowers, salt, pepper and raw mango, the grandmother and Sravya looking at it together, gentle bright storybook style
+
+IMAGE fest-ugadi-six-tastes-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Sravya tasting a tiny spoon of pachadi with a funny scrunched face turning into a big laugh, the grandmother laughing too, the family in new clothes behind them, gentle bright storybook style
