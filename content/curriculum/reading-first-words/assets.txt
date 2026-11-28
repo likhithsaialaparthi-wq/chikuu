@@ -1,0 +1,91 @@
+# Assets for reading-first-words. Format: ../README.txt
+
+IMAGE kite
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a colourful kite
+
+IMAGE cat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a cat sitting
+
+IMAGE dog
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly dog
+
+IMAGE cow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white Indian cow standing in a village
+
+IMAGE hen
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly hen, whole body, side view, plain light background
+
+IMAGE bus
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a red Indian bus
+
+IMAGE milk
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a glass of white milk
+
+IMAGE book
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open picture book
+
+IMAGE ball
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round coloured ball
+
+IMAGE fish
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one fish
+
+IMAGE chick
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a cute chick, whole body, plain light background
+
+IMAGE school
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian school building with children at the gate
+
+IMAGE water
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a glass of clear water
+
+IMAGE tree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one green leafy tree with a brown trunk, plain light background (real photo: own photo or a free-licence site such as Pexels or Unsplash; note the source)
+
+IMAGE reading-cat-ball
+  kind: page
+  graphic: yes
+  real: no
+  shows: a sunny courtyard: a small cat pushes a red ball, the ball rolls to a friendly dog, and the cat and the dog play with the ball together; Chikuu style story page

@@ -1,0 +1,684 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: vocab-food
+TITLE-EN: Food and the kitchen
+TITLE-TE: ఆహారం, వంటగది
+TITLE-HI: खाना और रसोई
+AGES: 3-6
+AREA: language
+MONTHS: sep
+DAY: mon
+TRADITION: all
+REGION: all
+GOAL: The child names everyday Indian foods and kitchen things, the four tastes and three healthy eating habits in English, Telugu or Hindi.
+ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out finish-it show-and-find talk-time
+TEACHER NOTES:
+  - Seven lessons, one a week on Mondays in September: five of everyday food and kitchen words, then tastes, then healthy habits, then a review.
+  - Foods are everyday Indian foods. Say the home-language word first, then the English word; accept all three.
+  - Never say a food is bad. Sweets and biscuits are sometimes foods: we enjoy them now and then.
+  - Many families eat with their hands. Praise that; never suggest a spoon is better.
+  - Some children may not eat egg or other foods at home. Do not insist; the word is only a word.
+  - Taste and habit pictures are drawn children only (no real photos). Foods and kitchen things have drawn and real pictures.
+  - Check with a Telugu speaker: పంచదార vs చక్కెర, గిన్నె (bowl) vs కుండ (pot), ఉప్పగా for salty. Hindi: शक्कर and चीनी are both fine.
+
+== LESSON 00: Hello friends ==
+SAY intro
+  en: Today we talk about food! Rice, roti, idli and yummy things!
+  te: ఈ రోజు ఆహారం గురించి మాట్లాడుకుందాం! అన్నం, రొట్టె, ఇడ్లీ ఇంకా రుచికరమైనవి!
+  hi: आज हम खाने की बातें करेंगे! चावल, रोटी, इडली और स्वादिष्ट चीज़ें!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Yay! You know so many words!
+  te: హుర్రే! నీకు ఎన్ని పదాలు తెలుసో!
+  hi: वाह! तुम्हें कितने सारे शब्द आते हैं!
+KIND cheer3
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us look at the picture together.
+  te: పర్వాలేదు! కలిసి బొమ్మ చూద్దాం.
+  hi: कोई बात नहीं! चलो साथ में तस्वीर देखते हैं।
+
+== LESSON 01: Rice, roti, dal, curd, sambar ==
+SAY l1-intro
+  en: Today's words: rice, roti, dal, curd, sambar.
+  te: ఈ రోజు పదాలు: అన్నం, రొట్టె, పప్పు, పెరుగు, సాంబారు.
+  hi: आज के शब्द: चावल, रोटी, दाल, दही, सांभर।
+ITEM rice
+  image: rice
+  en: This is rice. Say it with me: rice!
+  te: ఇది అన్నం. నాతో కలిసి చెప్పు: అన్నం!
+  hi: यह चावल है। मेरे साथ बोलो: चावल!
+  accept-en: rice
+  accept-te: అన్నం, బియ్యం, రైస్, annam, rice
+  accept-hi: चावल, राइस, chawal, chaawal, rice
+ITEM roti
+  image: roti
+  en: This is a roti. Say it with me: roti!
+  te: ఇది రొట్టె. నాతో కలిసి చెప్పు: రొట్టె!
+  hi: यह रोटी है। मेरे साथ बोलो: रोटी!
+  accept-en: roti, chapati, chapathi
+  accept-te: రొట్టె, చపాతీ, రోటీ, rotte, chapati, roti
+  accept-hi: रोटी, चपाती, roti, chapati
+ITEM dal
+  image: dal
+  en: This is dal. Say it with me: dal!
+  te: ఇది పప్పు. నాతో కలిసి చెప్పు: పప్పు!
+  hi: यह दाल है। मेरे साथ बोलो: दाल!
+  accept-en: dal, daal, lentils
+  accept-te: పప్పు, దాల్, pappu, dal
+  accept-hi: दाल, दाळ, dal, daal
+ITEM curd
+  image: curd
+  en: This is curd. Say it with me: curd!
+  te: ఇది పెరుగు. నాతో కలిసి చెప్పు: పెరుగు!
+  hi: यह दही है। मेरे साथ बोलो: दही!
+  accept-en: curd, yogurt, yoghurt, dahi
+  accept-te: పెరుగు, పెరుగన్నం, perugu, curd
+  accept-hi: दही, दहि, dahi, curd, yogurt
+ITEM sambar
+  image: sambar
+  en: This is sambar. Say it with me: sambar!
+  te: ఇది సాంబారు. నాతో కలిసి చెప్పు: సాంబారు!
+  hi: यह सांभर है। मेरे साथ बोलो: सांभर!
+  accept-en: sambar, sambhar
+  accept-te: సాంబారు, సాంబార్, sambaru, sambar
+  accept-hi: सांभर, सांबर, sambar, sambhar
+SAY l1-fact1
+  en: Rice and dal is a yummy meal in many homes.
+  te: చాలా ఇళ్ళలో అన్నం, పప్పు రుచికరమైన భోజనం.
+  hi: बहुत से घरों में चावल और दाल स्वादिष्ट खाना है।
+SAY l1-fact2
+  en: In Telugu we say annam. In Hindi, chawal!
+  te: అన్నాన్ని హిందీలో చావల్ అంటారు!
+  hi: चावल को तेलुगु में अन्नम कहते हैं!
+ASK l1-lr [listen-repeat]
+  en: Say it slowly: rice!
+  te: మెల్లగా చెప్పు: అన్నం!
+  hi: धीरे-धीरे बोलो: चावल!
+  answer: rice
+  accept-en: rice
+  accept-te: అన్నం, బియ్యం, రైస్, annam, rice
+  accept-hi: चावल, राइस, chawal, chaawal, rice
+ASK l1-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: roti
+  accept-en: roti, chapati, chapathi
+  accept-te: రొట్టె, చపాతీ, రోటీ, rotte, chapati, roti
+  accept-hi: रोटी, चपाती, roti, chapati
+ASK l1-which [which-one]
+  en: Which one is dal? Show me!
+  te: పప్పు ఏది? చూపించు!
+  hi: दाल कौन सी है? दिखाओ!
+  answer: dal
+  options: dal, rice, sambar
+  accept-en: dal, daal, lentils
+  accept-te: పప్పు, దాల్, pappu, dal
+  accept-hi: दाल, दाळ, dal, daal
+ASK l1-tos [true-or-silly]
+  en: We drink roti with a straw! True, or silly?
+  te: మనం రొట్టెను స్ట్రాతో తాగుతాం! నిజమా, లేక సిల్లీనా?
+  hi: हम रोटी को स्ट्रॉ से पीते हैं! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 02: Milk, water, egg, sugar, salt ==
+SAY l2-intro
+  en: Today's words: milk, water, egg, sugar, salt.
+  te: ఈ రోజు పదాలు: పాలు, నీళ్ళు, గుడ్డు, పంచదార, ఉప్పు.
+  hi: आज के शब्द: दूध, पानी, अंडा, चीनी, नमक।
+ITEM milk
+  image: milk
+  en: This is milk. Say it with me: milk!
+  te: ఇది పాలు. నాతో కలిసి చెప్పు: పాలు!
+  hi: यह दूध है। मेरे साथ बोलो: दूध!
+  accept-en: milk
+  accept-te: పాలు, పాల, పాలు తాగు, paalu, palu, milk
+  accept-hi: दूध, दुध, doodh, dudh, milk
+ITEM water
+  image: water
+  en: This is water. Say it with me: water!
+  te: ఇది నీళ్ళు. నాతో కలిసి చెప్పు: నీళ్ళు!
+  hi: यह पानी है। मेरे साथ बोलो: पानी!
+  accept-en: water
+  accept-te: నీళ్ళు, నీళ్లు, నీరు, వాటర్, neellu, neeru, water
+  accept-hi: पानी, वाटर, paani, pani, water
+ITEM egg
+  image: egg
+  en: This is an egg. Say it with me: egg!
+  te: ఇది గుడ్డు. నాతో కలిసి చెప్పు: గుడ్డు!
+  hi: यह अंडा है। मेरे साथ बोलो: अंडा!
+  accept-en: egg, eggs
+  accept-te: గుడ్డు, గుడ్లు, ఎగ్, guddu, egg
+  accept-hi: अंडा, अंडे, एग, anda, ande, egg
+ITEM sugar
+  image: sugar
+  en: This is sugar. Say it with me: sugar!
+  te: ఇది పంచదార. నాతో కలిసి చెప్పు: పంచదార!
+  hi: यह चीनी है। मेरे साथ बोलो: चीनी!
+  accept-en: sugar
+  accept-te: పంచదార, చక్కెర, షుగర్, panchadara, chakkera, sugar
+  accept-hi: चीनी, शक्कर, शुगर, cheeni, shakkar, sugar
+ITEM salt
+  image: salt
+  en: This is salt. Say it with me: salt!
+  te: ఇది ఉప్పు. నాతో కలిసి చెప్పు: ఉప్పు!
+  hi: यह नमक है। मेरे साथ बोलो: नमक!
+  accept-en: salt
+  accept-te: ఉప్పు, సాల్ట్, uppu, salt
+  accept-hi: नमक, सॉल्ट, namak, salt
+SAY l2-fact1
+  en: Curd is made from milk!
+  te: పాలతో పెరుగు తయారవుతుంది!
+  hi: दूध से दही बनता है!
+SAY l2-fact2
+  en: A hen lays eggs. A cow gives us milk!
+  te: కోడి గుడ్లు పెడుతుంది. ఆవు మనకు పాలు ఇస్తుంది!
+  hi: मुर्गी अंडे देती है। गाय हमें दूध देती है!
+ASK l2-which [which-one]
+  en: Which one is egg? Show me!
+  te: గుడ్డు ఏది? చూపించు!
+  hi: अंडा कौन सा है? दिखाओ!
+  answer: egg
+  options: egg, milk, salt
+  accept-en: egg, eggs
+  accept-te: గుడ్డు, గుడ్లు, ఎగ్, guddu, egg
+  accept-hi: अंडा, अंडे, एग, anda, ande, egg
+ASK l2-curd [finish-it]
+  en: Curd is made from...?
+  te: పెరుగు దేనితో తయారవుతుంది?
+  hi: दही किससे बनता है?
+  answer: milk
+  accept-en: milk
+  accept-te: పాలు, పాల, పాలు తాగు, paalu, palu, milk
+  accept-hi: दूध, दुध, doodh, dudh, milk
+ASK l2-sort [sort-it]
+  en: Is water something to drink, or something to eat?
+  te: నీళ్ళు తాగేవా, తినేవా?
+  hi: पानी पीने की चीज़ है या खाने की?
+  answer: drink
+  options: drink, eat
+ASK l2-find [show-and-find]
+  en: Find salt or sugar in your kitchen and tell me which you found!
+  te: మీ వంటగదిలో ఉప్పు లేదా పంచదార వెతికి, ఏది దొరికిందో చెప్పు!
+  hi: अपनी रसोई में नमक या चीनी ढूँढो और बताओ कि कौन सी मिली!
+  ideas: salt, sugar; either one; a jar or packet; friend says well done and that we use only a little
+
+== LESSON 03: Idli, dosa, upma, poori, chutney ==
+SAY l3-intro
+  en: Today's words: idli, dosa, upma, poori, chutney.
+  te: ఈ రోజు పదాలు: ఇడ్లీ, దోశ, ఉప్మా, పూరీ, చట్నీ.
+  hi: आज के शब्द: इडली, डोसा, उपमा, पूरी, चटनी।
+ITEM idli
+  image: idli
+  en: This is an idli. Say it with me: idli!
+  te: ఇది ఇడ్లీ. నాతో కలిసి చెప్పు: ఇడ్లీ!
+  hi: यह इडली है। मेरे साथ बोलो: इडली!
+  accept-en: idli, idly
+  accept-te: ఇడ్లీ, ఇడ్లి, idli, idly
+  accept-hi: इडली, इडली, idli, idly
+ITEM dosa
+  image: dosa
+  en: This is a dosa. Say it with me: dosa!
+  te: ఇది దోశ. నాతో కలిసి చెప్పు: దోశ!
+  hi: यह डोसा है। मेरे साथ बोलो: डोसा!
+  accept-en: dosa, dosai
+  accept-te: దోశ, దోసె, dosa, dosha
+  accept-hi: डोसा, डोसै, dosa
+ITEM upma
+  image: upma
+  en: This is upma. Say it with me: upma!
+  te: ఇది ఉప్మా. నాతో కలిసి చెప్పు: ఉప్మా!
+  hi: यह उपमा है। मेरे साथ बोलो: उपमा!
+  accept-en: upma, uppuma
+  accept-te: ఉప్మా, ఉప్మ, upma
+  accept-hi: उपमा, उपमा, upma
+ITEM poori
+  image: poori
+  en: This is a poori. Say it with me: poori!
+  te: ఇది పూరీ. నాతో కలిసి చెప్పు: పూరీ!
+  hi: यह पूरी है। मेरे साथ बोलो: पूरी!
+  accept-en: poori, puri
+  accept-te: పూరీ, పూరి, poori, puri
+  accept-hi: पूरी, पुरी, poori, puri
+ITEM chutney
+  image: chutney
+  en: This is chutney. Say it with me: chutney!
+  te: ఇది చట్నీ. నాతో కలిసి చెప్పు: చట్నీ!
+  hi: यह चटनी है। मेरे साथ बोलो: चटनी!
+  accept-en: chutney
+  accept-te: చట్నీ, పచ్చడి, chutney, pachadi
+  accept-hi: चटनी, चटणी, chutney
+SAY l3-fact1
+  en: Idli and dosa are made from rice and dal batter!
+  te: ఇడ్లీ, దోశ బియ్యం, మినప్పప్పు పిండితో చేస్తారు!
+  hi: इडली और डोसा चावल और दाल के घोल से बनते हैं!
+SAY l3-fact2
+  en: A hot poori puffs up like a balloon!
+  te: వేడి పూరీ బుడగలా ఉబ్బుతుంది!
+  hi: गरम पूरी गुब्बारे की तरह फूलती है!
+ASK l3-lr [listen-repeat]
+  en: Say it slowly: idli!
+  te: మెల్లగా చెప్పు: ఇడ్లీ!
+  hi: धीरे-धीरे बोलो: इडली!
+  answer: idli
+  accept-en: idli, idly
+  accept-te: ఇడ్లీ, ఇడ్లి, idli, idly
+  accept-hi: इडली, इडली, idli, idly
+ASK l3-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: dosa
+  accept-en: dosa, dosai
+  accept-te: దోశ, దోసె, dosa, dosha
+  accept-hi: डोसा, डोसै, dosa
+ASK l3-which [which-one]
+  en: Which one is upma? Show me!
+  te: ఉప్మా ఏది? చూపించు!
+  hi: उपमा कौन सा है? दिखाओ!
+  answer: upma
+  options: upma, idli, chutney
+  accept-en: upma, uppuma
+  accept-te: ఉప్మా, ఉప్మ, upma
+  accept-hi: उपमा, उपमा, upma
+ASK l3-idli [finish-it]
+  image: idli
+  en: We eat idli with chutney and...?
+  te: ఇడ్లీతో పాటు చట్నీ, ఇంకా ఏమి తింటాం?
+  hi: इडली के साथ चटनी और क्या खाते हैं?
+  answer: sambar
+  accept-en: sambar, sambhar
+  accept-te: సాంబారు, సాంబార్, sambaru, sambar
+  accept-hi: सांभर, सांबर, sambar, sambhar
+
+== LESSON 04: Laddu, kheer, biscuit, bread ==
+SAY l4-intro
+  en: Today's words: laddu, kheer, biscuit, bread.
+  te: ఈ రోజు పదాలు: లడ్డు, పాయసం, బిస్కెట్, బ్రెడ్.
+  hi: आज के शब्द: लड्डू, खीर, बिस्कुट, ब्रेड।
+ITEM laddu
+  image: laddu
+  en: This is a laddu. Say it with me: laddu!
+  te: ఇది లడ్డు. నాతో కలిసి చెప్పు: లడ్డు!
+  hi: यह लड्डू है। मेरे साथ बोलो: लड्डू!
+  accept-en: laddu, laddoo, ladoo
+  accept-te: లడ్డు, లడ్డూ, laddu, laddoo
+  accept-hi: लड्डू, लड्डु, laddu, laddoo
+ITEM kheer
+  image: kheer
+  en: This is kheer, or payasam in Telugu. It is sweet. Say: kheer!
+  te: ఇది పాయసం. హిందీలో ఖీర్ అంటారు. చాలా తీయగా ఉంటుంది. చెప్పు: పాయసం!
+  hi: यह खीर है। तेलुगु में इसे पायसम कहते हैं। यह मीठी होती है। बोलो: खीर!
+  accept-en: kheer, payasam, payasa
+  accept-te: పాయసం, ఖీర్, payasam, kheer
+  accept-hi: खीर, पायसम, kheer, payasam
+ITEM biscuit
+  image: biscuit
+  en: This is biscuit. Say it with me: biscuit!
+  te: ఇది బిస్కెట్. నాతో కలిసి చెప్పు: బిస్కెట్!
+  hi: यह बिस्कुट है। मेरे साथ बोलो: बिस्कुट!
+  accept-en: biscuit, biscuits, cookie
+  accept-te: బిస్కెట్, బిస్కెట్లు, biscuit
+  accept-hi: बिस्कुट, बिस्किट, biscuit
+ITEM bread
+  image: bread
+  en: This is bread. Say it with me: bread!
+  te: ఇది బ్రెడ్. నాతో కలిసి చెప్పు: బ్రెడ్!
+  hi: यह ब्रेड है। मेरे साथ बोलो: ब्रेड!
+  accept-en: bread
+  accept-te: బ్రెడ్, bread
+  accept-hi: ब्रेड, डबल रोटी, bread
+SAY l4-fact1
+  en: Laddu, kheer and biscuits are sometimes foods. We enjoy them now and then!
+  te: లడ్డు, పాయసం, బిస్కెట్లు అప్పుడప్పుడు తినే ఆహారాలు. మనం వాటిని అప్పుడప్పుడు ఆనందంగా తింటాం!
+  hi: लड्डू, खीर और बिस्कुट कभी-कभी खाने की चीज़ें हैं। हम इन्हें कभी-कभी मज़े से खाते हैं!
+SAY l4-fact2
+  en: Bread is made from flour. Roti is too!
+  te: బ్రెడ్‌ను పిండితో చేస్తారు. రొట్టె కూడా!
+  hi: ब्रेड आटे से बनती है। रोटी भी!
+ASK l4-lr [listen-repeat]
+  en: Say it slowly: laddu!
+  te: మెల్లగా చెప్పు: లడ్డు!
+  hi: धीरे-धीरे बोलो: लड्डू!
+  answer: laddu
+  accept-en: laddu, laddoo, ladoo
+  accept-te: లడ్డు, లడ్డూ, laddu, laddoo
+  accept-hi: लड्डू, लड्डु, laddu, laddoo
+ASK l4-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: kheer
+  accept-en: kheer, payasam, payasa
+  accept-te: పాయసం, ఖీర్, payasam, kheer
+  accept-hi: खीर, पायसम, kheer, payasam
+ASK l4-which [which-one]
+  en: Which one is biscuit? Show me!
+  te: బిస్కెట్ ఏది? చూపించు!
+  hi: बिस्कुट कौन सा है? दिखाओ!
+  answer: biscuit
+  options: biscuit, laddu, bread
+  accept-en: biscuit, biscuits, cookie
+  accept-te: బిస్కెట్, బిస్కెట్లు, biscuit
+  accept-hi: बिस्कुट, बिस्किट, biscuit
+ASK l4-tos [true-or-silly]
+  en: Bread grows on a tree! True, or silly?
+  te: బ్రెడ్ చెట్టు మీద పండుతుంది! నిజమా, లేక సిల్లీనా?
+  hi: ब्रेड पेड़ पर उगती है! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 05: Plate, glass, spoon, bowl, pot ==
+SAY l5-intro
+  en: Today's words: plate, glass, spoon, bowl, pot.
+  te: ఈ రోజు పదాలు: ప్లేటు, గ్లాసు, చెంచా, గిన్నె, కుండ.
+  hi: आज के शब्द: प्लेट, गिलास, चम्मच, कटोरी, पतीला।
+ITEM plate
+  image: plate
+  en: This is a plate. Say it with me: plate!
+  te: ఇది ప్లేటు. నాతో కలిసి చెప్పు: ప్లేటు!
+  hi: यह प्लेट है। मेरे साथ बोलो: प्लेट!
+  accept-en: plate
+  accept-te: ప్లేటు, ప్లేట్, పళ్ళెం, plate
+  accept-hi: प्लेट, थाली, plate, thali
+ITEM glass
+  image: glass
+  en: This is a glass. Say it with me: glass!
+  te: ఇది గ్లాసు. నాతో కలిసి చెప్పు: గ్లాసు!
+  hi: यह गिलास है। मेरे साथ बोलो: गिलास!
+  accept-en: glass
+  accept-te: గ్లాసు, గ్లాస్, glass
+  accept-hi: गिलास, ग्लास, glass
+ITEM spoon
+  image: spoon
+  en: This is a spoon. Say it with me: spoon!
+  te: ఇది చెంచా. నాతో కలిసి చెప్పు: చెంచా!
+  hi: यह चम्मच है। मेरे साथ बोलो: चम्मच!
+  accept-en: spoon
+  accept-te: చెంచా, స్పూన్, chencha, spoon
+  accept-hi: चम्मच, स्पून, chammach, spoon
+ITEM bowl
+  image: bowl
+  en: This is a bowl. Say it with me: bowl!
+  te: ఇది గిన్నె. నాతో కలిసి చెప్పు: గిన్నె!
+  hi: यह कटोरी है। मेरे साथ बोलो: कटोरी!
+  accept-en: bowl
+  accept-te: గిన్నె, గిన్నెలు, బౌల్, ginne, bowl
+  accept-hi: कटोरी, कटोरा, बाउल, katori, bowl
+ITEM pot
+  image: pot
+  en: This is a pot. Say it with me: pot!
+  te: ఇది కుండ. నాతో కలిసి చెప్పు: కుండ!
+  hi: यह पतीला है। मेरे साथ बोलो: पतीला!
+  accept-en: pot, cooking pot
+  accept-te: కుండ, గిన్నె, పాత్ర, పాట్, kunda, pot
+  accept-hi: पतीला, बर्तन, पॉट, pateela, pot
+SAY l5-fact1
+  en: We eat from a plate and drink from a glass!
+  te: ప్లేటులో తింటాం, గ్లాసులో తాగుతాం!
+  hi: हम प्लेट में खाते हैं और गिलास में पीते हैं!
+SAY l5-fact2
+  en: Many families eat with their hands, and that is lovely!
+  te: చాలా కుటుంబాలు చేతులతో తింటారు, అది చాలా బాగుంటుంది!
+  hi: बहुत से परिवार हाथ से खाते हैं, यह बहुत अच्छा है!
+ASK l5-lr [listen-repeat]
+  en: Say it slowly: plate!
+  te: మెల్లగా చెప్పు: ప్లేటు!
+  hi: धीरे-धीरे बोलो: प्लेट!
+  answer: plate
+  accept-en: plate
+  accept-te: ప్లేటు, ప్లేట్, పళ్ళెం, plate
+  accept-hi: प्लेट, थाली, plate, thali
+ASK l5-which [which-one]
+  en: Which one is spoon? Show me!
+  te: చెంచా ఏది? చూపించు!
+  hi: चम्मच कौन सा है? दिखाओ!
+  answer: spoon
+  options: spoon, plate, pot
+  accept-en: spoon
+  accept-te: చెంచా, స్పూన్, chencha, spoon
+  accept-hi: चम्मच, स्पून, chammach, spoon
+ASK l5-odd [odd-one-out]
+  image: food-odd-5
+  en: Which one is different from the others?
+  te: ఇందులో ఏది వేరుగా ఉంది?
+  hi: इनमें कौन अलग है?
+  answer: idli
+  options: plate, glass, spoon, idli
+ASK l5-glass [finish-it]
+  en: We drink water from a...?
+  te: నీళ్ళు తాగడానికి మనం ఏది వాడతాం?
+  hi: पानी पीने के लिए हम क्या इस्तेमाल करते हैं?
+  answer: glass
+  accept-en: glass
+  accept-te: గ్లాసు, గ్లాస్, glass
+  accept-hi: गिलास, ग्लास, glass
+
+== LESSON 06: Sweet, sour, salty, spicy ==
+SAY l6-intro
+  en: Today's tastes: sweet, sour, salty and spicy.
+  te: ఈ రోజు రుచులు: తీపి, పులుపు, ఉప్పగా, కారం.
+  hi: आज के स्वाद: मीठा, खट्टा, नमकीन, तीखा।
+ITEM taste-sweet
+  image: taste-sweet
+  en: This is sweet, like a laddu or sugar. Say: sweet!
+  te: ఇది తీపి. లడ్డు, పంచదార తీయగా ఉంటాయి. చెప్పు: తీపి!
+  hi: यह मीठा है। लड्डू और चीनी मीठे होते हैं। बोलो: मीठा!
+  accept-en: sweet
+  accept-te: తీపి, తీయగా, తియ్యగా, స్వీట్, teepi, sweet
+  accept-hi: मीठा, मीठी, स्वीट, meetha, sweet
+ITEM taste-sour
+  image: taste-sour
+  en: This is sour, like lemon and tamarind. Say: sour!
+  te: ఇది పులుపు. నిమ్మకాయ, చింతపండు పుల్లగా ఉంటాయి. చెప్పు: పులుపు!
+  hi: यह खट्टा है। नींबू और इमली खट्टे होते हैं। बोलो: खट्टा!
+  accept-en: sour
+  accept-te: పులుపు, పుల్లగా, సోర్, pulupu, sour
+  accept-hi: खट्टा, खट्टी, सावर, khatta, sour
+ITEM taste-salty
+  image: taste-salty
+  en: This is salty, like the salt in our dal. Say: salty!
+  te: ఇది ఉప్పగా ఉంటుంది. పప్పులో ఉప్పు ఉంటుంది. చెప్పు: ఉప్పగా!
+  hi: यह नमकीन है। दाल में नमक होता है। बोलो: नमकीन!
+  accept-en: salty
+  accept-te: ఉప్పగా, ఉప్పు, సాల్టీ, uppaga, salty
+  accept-hi: नमकीन, नमक वाला, सॉल्टी, namkeen, salty
+ITEM taste-spicy
+  image: taste-spicy
+  en: This is spicy, like a green chilli. Say: spicy!
+  te: ఇది కారం. పచ్చి మిర్చి కారంగా ఉంటుంది. చెప్పు: కారం!
+  hi: यह तीखा है। हरी मिर्च तीखी होती है। बोलो: तीखा!
+  accept-en: spicy, hot
+  accept-te: కారం, కారంగా, స్పైసీ, karam, spicy
+  accept-hi: तीखा, तीखी, मसालेदार, स्पाइसी, teekha, spicy
+SAY l6-fact1
+  en: Your tongue tastes sweet, sour, salty and spicy!
+  te: నీ నాలుక తీపి, పులుపు, ఉప్పు, కారం రుచి చూస్తుంది!
+  hi: तुम्हारी जीभ मीठा, खट्टा, नमकीन और तीखा स्वाद पहचानती है!
+SAY l6-fact2
+  en: A sour lemon makes a funny face!
+  te: పుల్లని నిమ్మకాయ తింటే నవ్వొచ్చే మొహం వస్తుంది!
+  hi: खट्टा नींबू खाओ तो मज़ेदार चेहरा बन जाता है!
+ASK l6-lr [listen-repeat]
+  en: Say it slowly: sweet!
+  te: మెల్లగా చెప్పు: తీపి!
+  hi: धीरे-धीरे बोलो: मीठा!
+  answer: taste-sweet
+  accept-en: sweet
+  accept-te: తీపి, తీయగా, తియ్యగా, స్వీట్, teepi, sweet
+  accept-hi: मीठा, मीठी, स्वीट, meetha, sweet
+ASK l6-which [which-one]
+  en: Which one is salty? Show me!
+  te: ఉప్పగా ఏది? చూపించు!
+  hi: नमकीन कौन सा है? दिखाओ!
+  answer: taste-salty
+  options: taste-salty, taste-sweet, taste-spicy
+  accept-en: salty
+  accept-te: ఉప్పగా, ఉప్పు, సాల్టీ, uppaga, salty
+  accept-hi: नमकीन, नमक वाला, सॉल्टी, namkeen, salty
+ASK l6-lemon [finish-it]
+  image: lemon
+  en: A lemon tastes...?
+  te: నిమ్మకాయ రుచి ఏమిటి?
+  hi: नींबू का स्वाद कैसा होता है?
+  answer: taste-sour
+  accept-en: sour
+  accept-te: పులుపు, పుల్లగా, సోర్, pulupu, sour
+  accept-hi: खट्टा, खट्टी, सावर, khatta, sour
+ASK l6-chilli [finish-it]
+  image: chilli
+  en: A green chilli tastes...?
+  te: పచ్చి మిర్చి రుచి ఏమిటి?
+  hi: हरी मिर्च का स्वाद कैसा होता है?
+  answer: taste-spicy
+  accept-en: spicy, hot
+  accept-te: కారం, కారంగా, స్పైసీ, karam, spicy
+  accept-hi: तीखा, तीखी, मसालेदार, स्पाइसी, teekha, spicy
+
+== LESSON 07: Healthy habits ==
+SAY l7-intro
+  en: Today we learn three healthy habits: wash hands, eat vegetables, drink water.
+  te: ఈ రోజు మూడు ఆరోగ్యకరమైన అలవాట్లు నేర్చుకుందాం: చేతులు కడుక్కో, కూరగాయలు తిను, నీళ్ళు తాగు.
+  hi: आज हम तीन अच्छी आदतें सीखेंगे: हाथ धोओ, सब्ज़ियाँ खाओ, पानी पियो।
+ITEM habit-wash-hands
+  image: habit-wash-hands
+  en: Wash your hands with soap before you eat. Say: wash hands!
+  te: తినే ముందు సబ్బుతో చేతులు కడుక్కో. చెప్పు: చేతులు కడుక్కో!
+  hi: खाने से पहले साबुन से हाथ धोओ। बोलो: हाथ धोओ!
+  accept-en: wash hands, wash your hands, washing hands
+  accept-te: చేతులు కడుక్కో, చేతులు కడుక్కోవాలి, చేతులు కడగాలి, chetulu kadukko, wash hands
+  accept-hi: हाथ धोओ, हाथ धोना, हाथ धोने, haath dho, wash hands
+ITEM habit-eat-vegetables
+  image: habit-eat-vegetables
+  en: Eat your vegetables. They make you strong. Say: eat vegetables!
+  te: కూరగాయలు తిను. అవి నిన్ను బలంగా చేస్తాయి. చెప్పు: కూరగాయలు తిను!
+  hi: सब्ज़ियाँ खाओ। वे तुम्हें मज़बूत बनाती हैं। बोलो: सब्ज़ियाँ खाओ!
+  accept-en: eat vegetables, vegetables, eat veggies
+  accept-te: కూరగాయలు తిను, కూరగాయలు, కూరగాయలు తినాలి, kooragayalu, vegetables
+  accept-hi: सब्ज़ियाँ खाओ, सब्ज़ी, सब्ज़ियाँ, sabzi, vegetables
+ITEM habit-drink-water
+  image: habit-drink-water
+  en: Drink water every day. It keeps you fresh. Say: drink water!
+  te: రోజూ నీళ్ళు తాగు. అది నిన్ను హుషారుగా ఉంచుతుంది. చెప్పు: నీళ్ళు తాగు!
+  hi: रोज़ पानी पियो। इससे तुम तरोताज़ा रहते हो। बोलो: पानी पियो!
+  accept-en: drink water, water, drinking water
+  accept-te: నీళ్ళు తాగు, నీళ్ళు తాగాలి, నీళ్ళు, neellu taagu, water
+  accept-hi: पानी पियो, पानी पीना, पानी, paani piyo, water
+SAY l7-fact1
+  en: Clean hands wash germs away before we eat.
+  te: తినే ముందు చేతులు కడుక్కుంటే క్రిములు పోతాయి.
+  hi: खाने से पहले हाथ धोने से कीटाणु धुल जाते हैं।
+SAY l7-fact2
+  en: Water and vegetables keep our body strong!
+  te: నీళ్ళు, కూరగాయలు మన శరీరాన్ని బలంగా ఉంచుతాయి!
+  hi: पानी और सब्ज़ियाँ हमारे शरीर को मज़बूत रखती हैं!
+ASK l7-lr [listen-repeat]
+  en: Say it slowly: wash hands!
+  te: మెల్లగా చెప్పు: చేతులు కడుక్కో!
+  hi: धीरे-धीरे बोलो: हाथ धोओ!
+  answer: habit-wash-hands
+  accept-en: wash hands, wash your hands, washing hands
+  accept-te: చేతులు కడుక్కో, చేతులు కడుక్కోవాలి, చేతులు కడగాలి, chetulu kadukko, wash hands
+  accept-hi: हाथ धोओ, हाथ धोना, हाथ धोने, haath dho, wash hands
+ASK l7-which [which-one]
+  en: Which one is drinking water? Show me!
+  te: నీళ్ళు తాగడం ఏది? చూపించు!
+  hi: पानी पीना कौन सा है? दिखाओ!
+  answer: habit-drink-water
+  options: habit-drink-water, habit-wash-hands, habit-eat-vegetables
+  accept-en: drink water, water, drinking water
+  accept-te: నీళ్ళు తాగు, నీళ్ళు తాగాలి, నీళ్ళు, neellu taagu, water
+  accept-hi: पानी पियो, पानी पीना, पानी, paani piyo, water
+ASK l7-before [finish-it]
+  en: Before we eat, we...?
+  te: తినే ముందు మనం ఏం చేయాలి?
+  hi: खाने से पहले हमें क्या करना चाहिए?
+  answer: habit-wash-hands
+  accept-en: wash hands, wash your hands, washing hands
+  accept-te: చేతులు కడుక్కో, చేతులు కడుక్కోవాలి, చేతులు కడగాలి, chetulu kadukko, wash hands
+  accept-hi: हाथ धोओ, हाथ धोना, हाथ धोने, haath dho, wash hands
+ASK l7-tos [true-or-silly]
+  en: We eat with dirty hands! True, or silly?
+  te: మనం మురికి చేతులతో తింటాం! నిజమా, లేక సిల్లీనా?
+  hi: हम गंदे हाथों से खाते हैं! सच है या सिल्ली बात?
+  answer: silly
+
+== REVIEW: Let's play with all our words ==
+SAY review-intro
+  en: Let us play with all our food words!
+  te: మనకు తెలిసిన ఆహారం పేర్లతో ఆడుకుందాం!
+  hi: चलो अपने जाने हुए खाने के शब्दों के साथ खेलते हैं!
+ASK r-which [which-one]
+  en: Which one is milk? Show me!
+  te: పాలు ఏది? చూపించు!
+  hi: दूध कौन सा है? दिखाओ!
+  answer: milk
+  options: milk, rice, habit-wash-hands
+  accept-en: milk
+  accept-te: పాలు, పాల, పాలు తాగు, paalu, palu, milk
+  accept-hi: दूध, दुध, doodh, dudh, milk
+ASK r-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: dosa
+  accept-en: dosa, dosai
+  accept-te: దోశ, దోసె, dosa, dosha
+  accept-hi: डोसा, डोसै, dosa
+ASK r-odd [odd-one-out]
+  image: food-odd-review
+  en: Which one is different from the others?
+  te: ఇందులో ఏది వేరుగా ఉంది?
+  hi: इनमें कौन अलग है?
+  answer: spoon
+  options: rice, roti, dal, spoon
+ASK r-sort [sort-it]
+  en: Is water something to drink, or something to eat?
+  te: నీళ్ళు తాగేవా, తినేవా?
+  hi: पानी पीने की चीज़ है या खाने की?
+  answer: drink
+  options: drink, eat
+ASK r-tos [true-or-silly]
+  en: Sugar is salty! True, or silly?
+  te: పంచదార ఉప్పగా ఉంటుంది! నిజమా, లేక సిల్లీనా?
+  hi: चीनी नमकीन होती है! सच है या सिल्ली बात?
+  answer: silly
+ASK r-sweet [finish-it]
+  en: Sugar tastes...?
+  te: పంచదార రుచి ఏమిటి?
+  hi: चीनी का स्वाद कैसा होता है?
+  answer: taste-sweet
+  accept-en: sweet
+  accept-te: తీపి, తీయగా, తియ్యగా, స్వీట్, teepi, sweet
+  accept-hi: मीठा, मीठी, स्वीट, meetha, sweet
+ASK r-glass [finish-it]
+  image: milk
+  en: We drink milk from a...?
+  te: పాలు తాగడానికి మనం ఏది వాడతాం?
+  hi: दूध पीने के लिए हम क्या इस्तेमाल करते हैं?
+  answer: glass
+  accept-en: glass
+  accept-te: గ్లాసు, గ్లాస్, glass
+  accept-hi: गिलास, ग्लास, glass
+ASK r-find [show-and-find]
+  en: Find a plate, a glass or a spoon in your kitchen and tell me what you found!
+  te: మీ వంటగదిలో ప్లేటు, గ్లాసు లేదా చెంచా వెతికి, ఏమి దొరికిందో చెప్పు!
+  hi: अपनी रसोई में प्लेट, गिलास या चम्मच ढूँढो और बताओ कि क्या मिला!
+  ideas: plate, glass, spoon, bowl, pot, katori, steel tumbler, thali; any real kitchen thing; friend says what a good find
+ASK r-talk [talk-time]
+  en: What is your favourite food? Tell me!
+  te: నీకు ఇష్టమైన ఆహారం ఏమిటి? చెప్పు!
+  hi: तुम्हारा पसंदीदा खाना कौन सा है? बताओ!
+  ideas: any food by name: rice, dosa, idli, roti, mango, biscuit, anything; friend says it sounds yummy and asks who makes it at home
+SAY review-outro
+  en: You know so many food words! Now go and enjoy a yummy meal with your family.
+  te: నీకు ఎన్ని ఆహారం పేర్లు తెలుసో! ఇప్పుడు కుటుంబంతో కలిసి రుచికరమైన భోజనం చెయ్యి.
+  hi: तुम्हें खाने के कितने सारे शब्द आते हैं! अब परिवार के साथ मज़ेदार खाना खाओ।
