@@ -1,0 +1,601 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: vocab-nature-weather
+TITLE-EN: Nature and weather
+TITLE-TE: ప్రకృతి, వాతావరణం
+TITLE-HI: प्रकृति और मौसम
+AGES: 3-6
+AREA: language
+MONTHS: jun
+DAY: mon
+TRADITION: all
+REGION: all
+GOAL: The child names 20 things in nature and 6 weather words in English, Telugu or Hindi, says where they are (sky or ground), and tells what the weather is today.
+ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out finish-it show-and-find talk-time
+TEACHER NOTES:
+  - Six lessons on Mondays in June: five things in the sky, five of rain and storms, five of water and land, five on the ground, four weather words, then hot and cold with what we use, then a review.
+  - Thunder and lightning are told calmly: a big sound and a bright flash, watched from inside with a grown-up. Never scare the child; if the child is nervous, say it is only a sound and it goes away.
+  - Fire is only a diya flame, seen from far. Say plainly that only grown-ups light it and children never touch it.
+  - Never look straight at the sun: the first fun fact says so.
+  - Weather words are short phrases in Telugu and Hindi (ఎండగా ఉంది, धूप खिली है), the way children hear them at home. English is just: sunny, rainy, cloudy, windy, hot, cold.
+  - Talk-time 'What is the weather today?' can be answered by looking out of the window together. Accept any honest answer.
+  - Sun, sky, rain, tree, umbrella, sweater and fan pictures already exist in the library and are reused.
+  - Check with a Telugu speaker: పర్వతం vs కొండ (mountain), కొండ vs గుట్ట (hill), ఉరుము sound word గుడుగుడు, నిప్పు vs మంట. Hindi: गरज (thunder), बिजली (lightning), पहाड़ी (hill), and the weather phrases.
+
+== LESSON 00: Hello friends ==
+SAY intro
+  en: Today we talk about nature and weather! Sun, moon, rain, river and more!
+  te: ఈ రోజు ప్రకృతి, వాతావరణం గురించి మాట్లాడుకుందాం! సూర్యుడు, చందమామ, వాన, నది ఇంకా ఎన్నో!
+  hi: आज हम प्रकृति और मौसम की बातें करेंगे! सूरज, चाँद, बारिश, नदी और बहुत कुछ!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Yay! You know so many words!
+  te: హుర్రే! నీకు ఎన్ని పదాలు తెలుసో!
+  hi: वाह! तुम्हें कितने सारे शब्द आते हैं!
+KIND cheer3
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us look at the picture together.
+  te: పర్వాలేదు! కలిసి బొమ్మ చూద్దాం.
+  hi: कोई बात नहीं! चलो साथ में तस्वीर देखते हैं।
+
+== LESSON 01: Sun, moon, star, sky, cloud ==
+SAY l1-intro
+  en: Today's words: sun, moon, star, sky, cloud.
+  te: ఈ రోజు పదాలు: సూర్యుడు, చందమామ, నక్షత్రం, ఆకాశం, మేఘం.
+  hi: आज के शब्द: सूरज, चाँद, तारा, आसमान, बादल।
+ITEM sun
+  image: sun
+  en: This is the sun. Say it with me: sun!
+  te: ఇది సూర్యుడు. నాతో కలిసి చెప్పు: సూర్యుడు!
+  hi: यह सूरज है। मेरे साथ बोलो: सूरज!
+  accept-en: sun, the sun
+  accept-te: సూర్యుడు, సూరీడు, సన్, suryudu, suridu, sun
+  accept-hi: सूरज, सूर्य, सन, suraj, sun
+ITEM moon
+  image: moon
+  en: This is the moon. Say it with me: moon!
+  te: ఇది చందమామ. నాతో కలిసి చెప్పు: చందమామ!
+  hi: यह चाँद है। मेरे साथ बोलो: चाँद!
+  accept-en: moon, the moon
+  accept-te: చందమామ, చంద్రుడు, చందమామా, మూన్, chandamama, chandrudu, moon
+  accept-hi: चाँद, चांद, चंदा, मून, chand, chanda, moon
+ITEM star
+  image: star
+  en: This is a star. Say it with me: star!
+  te: ఇది నక్షత్రం. నాతో కలిసి చెప్పు: నక్షత్రం!
+  hi: यह तारा है। मेरे साथ बोलो: तारा!
+  accept-en: star, stars
+  accept-te: నక్షత్రం, నక్షత్రాలు, చుక్క, చుక్కలు, స్టార్, nakshatram, chukka, star
+  accept-hi: तारा, तारे, सितारा, स्टार, tara, sitara, star
+ITEM sky
+  image: sky
+  en: This is the sky. Say it with me: sky!
+  te: ఇది ఆకాశం. నాతో కలిసి చెప్పు: ఆకాశం!
+  hi: यह आसमान है। मेरे साथ बोलो: आसमान!
+  accept-en: sky, the sky
+  accept-te: ఆకాశం, ఆకాశము, స్కై, aakasham, akasham, sky
+  accept-hi: आसमान, आकाश, स्काई, aasman, aakash, sky
+ITEM cloud
+  image: cloud
+  en: This is a cloud. Say it with me: cloud!
+  te: ఇది మేఘం. నాతో కలిసి చెప్పు: మేఘం!
+  hi: यह बादल है। मेरे साथ बोलो: बादल!
+  accept-en: cloud, clouds
+  accept-te: మేఘం, మేఘాలు, మబ్బు, మబ్బులు, క్లౌడ్, megham, mabbu, cloud
+  accept-hi: बादल, बादलों, क्लाउड, badal, cloud
+SAY l1-fact1
+  en: The sun gives us light and warmth. We never look straight at it.
+  te: సూర్యుడు వెలుగు, వేడి ఇస్తాడు. అతని వైపు నేరుగా చూడం.
+  hi: सूरज रोशनी और गरमाहट देता है। हम उसे सीधे नहीं देखते।
+SAY l1-fact2
+  en: At night we see the moon and stars. Twinkle, twinkle!
+  te: రాత్రి చందమామను, నక్షత్రాలను చూస్తాం. మిణుకు మిణుకు!
+  hi: रात को हम चाँद और तारे देखते हैं। टिमटिम, टिमटिम!
+ASK l1-lr [listen-repeat]
+  en: Say it slowly: sun!
+  te: మెల్లగా చెప్పు: సూర్యుడు!
+  hi: धीरे-धीरे बोलो: सूरज!
+  answer: sun
+  accept-en: sun, the sun
+  accept-te: సూర్యుడు, సూరీడు, సన్, suryudu, suridu, sun
+  accept-hi: सूरज, सूर्य, सन, suraj, sun
+ASK l1-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: moon
+  accept-en: moon, the moon
+  accept-te: చందమామ, చంద్రుడు, చందమామా, మూన్, chandamama, chandrudu, moon
+  accept-hi: चाँद, चांद, चंदा, मून, chand, chanda, moon
+ASK l1-which [which-one]
+  en: Where is the star? Show me!
+  te: నక్షత్రం ఏది? చూపించు!
+  hi: तारा कहाँ है? दिखाओ!
+  answer: star
+  options: star, sun, cloud
+  accept-en: star, stars
+  accept-te: నక్షత్రం, నక్షత్రాలు, చుక్క, చుక్కలు, స్టార్, nakshatram, chukka, star
+  accept-hi: तारा, तारे, सितारा, स्टार, tara, sitara, star
+ASK l1-tos [true-or-silly]
+  en: The sun shines bright at night! True, or silly?
+  te: రాత్రిపూట సూర్యుడు వెలుగుతాడు! నిజమా, లేక సిల్లీనా?
+  hi: रात को सूरज चमकता है! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 02: Rain, rainbow, wind, thunder, lightning ==
+SAY l2-intro
+  en: Today's words: rain, rainbow, wind, thunder, lightning.
+  te: ఈ రోజు పదాలు: వాన, ఇంద్రధనుస్సు, గాలి, ఉరుము, మెరుపు.
+  hi: आज के शब्द: बारिश, इंद्रधनुष, हवा, गरज, बिजली।
+ITEM rain
+  image: rain
+  en: Rain! Drip, drip, drip. Water falls from the clouds. Say: rain!
+  te: వాన! టప్ టప్ టప్. మేఘాల నుంచి నీళ్ళు పడతాయి. చెప్పు: వాన!
+  hi: बारिश! टप-टप-टप। बादलों से पानी गिरता है। बोलो: बारिश!
+  accept-en: rain
+  accept-te: వాన, వర్షం, రెయిన్, vaana, vana, varsham, rain
+  accept-hi: बारिश, वर्षा, रेन, baarish, barish, rain
+ITEM rainbow
+  image: rainbow
+  en: A rainbow! It has many colours. Say: rainbow!
+  te: ఇంద్రధనుస్సు! దీనిలో ఎన్నో రంగులు ఉంటాయి. చెప్పు: ఇంద్రధనుస్సు!
+  hi: इंद्रधनुष! इसमें बहुत सारे रंग होते हैं। बोलो: इंद्रधनुष!
+  accept-en: rainbow
+  accept-te: ఇంద్రధనుస్సు, హరివిల్లు, రెయిన్‌బో, indradhanussu, harivillu, rainbow
+  accept-hi: इंद्रधनुष, इन्द्रधनुष, रेनबो, indradhanush, rainbow
+ITEM wind
+  image: wind
+  en: Wind! Whoosh, whoosh. We cannot see it, but we feel it. Say: wind!
+  te: గాలి! ఫూ ఫూ. గాలి కనిపించదు, కానీ తగులుతుంది. చెప్పు: గాలి!
+  hi: हवा! सर-सर। हवा दिखती नहीं, पर महसूस होती है। बोलो: हवा!
+  accept-en: wind
+  accept-te: గాలి, గాలులు, విండ్, gaali, gali, wind
+  accept-hi: हवा, पवन, विंड, hawa, wind
+ITEM thunder
+  image: thunder
+  en: Thunder! Boom, boom. It is a big sound from the clouds. Say: thunder!
+  te: ఉరుము! గుడుగుడు. ఇది మేఘాల నుంచి వచ్చే పెద్ద శబ్దం. చెప్పు: ఉరుము!
+  hi: बादल की गरज! गड़-गड़। यह बादलों की बड़ी आवाज़ है। बोलो: गरज!
+  accept-en: thunder
+  accept-te: ఉరుము, ఉరుములు, థండర్, urumu, thunder
+  accept-hi: गरज, बादल की गरज, गड़गड़ाहट, थंडर, garaj, thunder
+ITEM lightning
+  image: lightning
+  en: Lightning! A quick, bright flash in the sky. We watch from inside. Say: lightning!
+  te: మెరుపు! ఆకాశంలో వేగంగా వెలిగే వెలుగు. మనం లోపల నుంచి చూద్దాం. చెప్పు: మెరుపు!
+  hi: बिजली! आसमान में तेज़ चमक। हम अंदर से देखते हैं। बोलो: बिजली!
+  accept-en: lightning
+  accept-te: మెరుపు, మెరుపులు, లైట్నింగ్, merupu, lightning
+  accept-hi: बिजली, बिजली की चमक, लाइटनिंग, bijli, lightning
+SAY l2-fact1
+  en: Thunder is only a big sound. We stay cosy inside and it goes away.
+  te: ఉరుము ఒక పెద్ద శబ్దం మాత్రమే. మనం ఇంట్లో హాయిగా ఉంటే అది వెళ్ళిపోతుంది.
+  hi: गरज बस एक बड़ी आवाज़ है। हम घर में आराम से रहें तो वह चली जाती है।
+SAY l2-fact2
+  en: Rain helps plants and trees grow.
+  te: వాన మొక్కలు, చెట్లు పెరగడానికి సహాయం చేస్తుంది.
+  hi: बारिश पौधों और पेड़ों को बढ़ने में मदद करती है।
+ASK l2-lr [listen-repeat]
+  en: Say it slowly: rain!
+  te: మెల్లగా చెప్పు: వాన!
+  hi: धीरे-धीरे बोलो: बारिश!
+  answer: rain
+  accept-en: rain
+  accept-te: వాన, వర్షం, రెయిన్, vaana, vana, varsham, rain
+  accept-hi: बारिश, वर्षा, रेन, baarish, barish, rain
+ASK l2-which [which-one]
+  en: Where is the wind? Show me!
+  te: గాలి ఏది? చూపించు!
+  hi: हवा कहाँ है? दिखाओ!
+  answer: wind
+  options: wind, rain, lightning
+  accept-en: wind
+  accept-te: గాలి, గాలులు, విండ్, gaali, gali, wind
+  accept-hi: हवा, पवन, विंड, hawa, wind
+ASK l2-fall [finish-it]
+  en: Rain falls from the...?
+  te: వాన దేని నుంచి పడుతుంది?
+  hi: बारिश किससे गिरती है?
+  answer: cloud
+  accept-en: cloud, clouds
+  accept-te: మేఘం, మేఘాలు, మబ్బు, మబ్బులు, క్లౌడ్, megham, mabbu, cloud
+  accept-hi: बादल, बादलों, क्लाउड, badal, cloud
+ASK l2-tos [true-or-silly]
+  en: We can see a rainbow after rain and sunshine! True, or silly?
+  te: వాన, ఎండ కలిసినప్పుడు ఇంద్రధనుస్సు కనిపిస్తుంది! నిజమా, లేక సిల్లీనా?
+  hi: बारिश और धूप साथ हों तो इंद्रधनुष दिखता है! सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 03: River, sea, mountain, hill, sand ==
+SAY l3-intro
+  en: Today's words: river, sea, mountain, hill, sand.
+  te: ఈ రోజు పదాలు: నది, సముద్రం, పర్వతం, కొండ, ఇసుక.
+  hi: आज के शब्द: नदी, समुद्र, पहाड़, पहाड़ी, रेत।
+ITEM river
+  image: river
+  en: This is a river. Say it with me: river!
+  te: ఇది నది. నాతో కలిసి చెప్పు: నది!
+  hi: यह नदी है। मेरे साथ बोलो: नदी!
+  accept-en: river, rivers
+  accept-te: నది, నదులు, రివర్, nadi, river
+  accept-hi: नदी, नदियाँ, रिवर, nadi, river
+ITEM sea
+  image: sea
+  en: This is the sea. Say it with me: sea!
+  te: ఇది సముద్రం. నాతో కలిసి చెప్పు: సముద్రం!
+  hi: यह समुद्र है। मेरे साथ बोलो: समुद्र!
+  accept-en: sea, ocean, the sea
+  accept-te: సముద్రం, సాగరం, సీ, samudram, sea
+  accept-hi: समुद्र, सागर, सी, samudra, sea
+ITEM mountain
+  image: mountain
+  en: This is a mountain. Say it with me: mountain!
+  te: ఇది పర్వతం. నాతో కలిసి చెప్పు: పర్వతం!
+  hi: यह पहाड़ है। मेरे साथ बोलो: पहाड़!
+  accept-en: mountain, mountains
+  accept-te: పర్వతం, పర్వతాలు, కొండ, పెద్ద కొండ, మౌంటెన్, parvatam, konda, mountain
+  accept-hi: पहाड़, पर्वत, माउंटेन, pahad, parvat, mountain
+ITEM hill
+  image: hill
+  en: This is a hill. Say it with me: hill!
+  te: ఇది కొండ. నాతో కలిసి చెప్పు: కొండ!
+  hi: यह पहाड़ी है। मेरे साथ बोलो: पहाड़ी!
+  accept-en: hill, hills
+  accept-te: కొండ, గుట్ట, చిన్న కొండ, హిల్, konda, gutta, hill
+  accept-hi: पहाड़ी, टीला, हिल, pahadi, hill
+ITEM sand
+  image: sand
+  en: This is sand. Say it with me: sand!
+  te: ఇది ఇసుక. నాతో కలిసి చెప్పు: ఇసుక!
+  hi: यह रेत है। मेरे साथ बोलो: रेत!
+  accept-en: sand
+  accept-te: ఇసుక, శాండ్, isuka, sand
+  accept-hi: रेत, बालू, सैंड, ret, baalu, sand
+SAY l3-fact1
+  en: A river flows along and joins the sea.
+  te: నది పారుతూ సముద్రంలో కలుస్తుంది.
+  hi: नदी बहती हुई समुद्र में मिल जाती है।
+SAY l3-fact2
+  en: A mountain is much taller than a hill.
+  te: కొండ కన్నా పర్వతం చాలా ఎత్తుగా ఉంటుంది.
+  hi: पहाड़ी से पहाड़ बहुत ऊँचा होता है।
+ASK l3-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: sea
+  accept-en: sea, ocean, the sea
+  accept-te: సముద్రం, సాగరం, సీ, samudram, sea
+  accept-hi: समुद्र, सागर, सी, samudra, sea
+ASK l3-which [which-one]
+  en: Where is the mountain? Show me!
+  te: పర్వతం ఏది? చూపించు!
+  hi: पहाड़ कहाँ है? दिखाओ!
+  answer: mountain
+  options: mountain, river, sand
+  accept-en: mountain, mountains
+  accept-te: పర్వతం, పర్వతాలు, కొండ, పెద్ద కొండ, మౌంటెన్, parvatam, konda, mountain
+  accept-hi: पहाड़, पर्वत, माउंटेन, pahad, parvat, mountain
+ASK l3-sort [sort-it]
+  en: Is a mountain on the ground or in the sky?
+  te: పర్వతం నేల మీదా, ఆకాశంలోనా?
+  hi: पहाड़ ज़मीन पर है या आसमान में?
+  answer: ground
+  options: ground, sky
+ASK l3-odd [odd-one-out]
+  image: nature-weather-odd-3
+  en: Which one is different from the others?
+  te: ఇందులో ఏది వేరుగా ఉంది?
+  hi: इनमें कौन अलग है?
+  answer: bus
+  options: river, sea, mountain, bus
+
+== LESSON 04: Tree, flower, grass, stone, fire ==
+SAY l4-intro
+  en: Today's words: tree, flower, grass, stone, fire.
+  te: ఈ రోజు పదాలు: చెట్టు, పువ్వు, గడ్డి, రాయి, నిప్పు.
+  hi: आज के शब्द: पेड़, फूल, घास, पत्थर, आग।
+ITEM tree
+  image: tree
+  en: This is a tree. Say it with me: tree!
+  te: ఇది చెట్టు. నాతో కలిసి చెప్పు: చెట్టు!
+  hi: यह पेड़ है। मेरे साथ बोलो: पेड़!
+  accept-en: tree, trees
+  accept-te: చెట్టు, చెట్లు, ట్రీ, chettu, tree
+  accept-hi: पेड़, पेड, पेड़ों, ट्री, ped, tree
+ITEM flower
+  image: flower
+  en: This is a flower. Say it with me: flower!
+  te: ఇది పువ్వు. నాతో కలిసి చెప్పు: పువ్వు!
+  hi: यह फूल है। मेरे साथ बोलो: फूल!
+  accept-en: flower, flowers
+  accept-te: పువ్వు, పువ్వులు, ఫ్లవర్, puvvu, flower
+  accept-hi: फूल, फूलों, फ्लावर, phool, flower
+ITEM grass
+  image: grass
+  en: This is grass. Say it with me: grass!
+  te: ఇది గడ్డి. నాతో కలిసి చెప్పు: గడ్డి!
+  hi: यह घास है। मेरे साथ बोलो: घास!
+  accept-en: grass
+  accept-te: గడ్డి, గ్రాస్, gaddi, grass
+  accept-hi: घास, ग्रास, ghaas, ghas, grass
+ITEM stone
+  image: stone
+  en: This is a stone. Say it with me: stone!
+  te: ఇది రాయి. నాతో కలిసి చెప్పు: రాయి!
+  hi: यह पत्थर है। मेरे साथ बोलो: पत्थर!
+  accept-en: stone, rock, stones
+  accept-te: రాయి, రాళ్ళు, బండ, స్టోన్, raayi, rayi, stone
+  accept-hi: पत्थर, पत्थरों, स्टोन, patthar, stone
+ITEM fire
+  image: fire
+  en: This is fire, a diya flame. It is hot. Only grown-ups light it. Say: fire!
+  te: ఇది నిప్పు, దీపం మంట. ఇది వేడిగా ఉంటుంది. పెద్దవాళ్ళే వెలిగిస్తారు. చెప్పు: నిప్పు!
+  hi: यह आग है, दीये की लौ। यह गरम होती है। बड़े ही इसे जलाते हैं। बोलो: आग!
+  accept-en: fire, flame, diya flame
+  accept-te: నిప్పు, మంట, దీపం మంట, ఫైర్, nippu, manta, fire
+  accept-hi: आग, लौ, ज्वाला, फ़ायर, फायर, aag, fire
+SAY l4-fact1
+  en: A tree gives us shade, fruit and fresh air.
+  te: చెట్టు మనకు నీడ, పండ్లు, మంచి గాలి ఇస్తుంది.
+  hi: पेड़ हमें छाँव, फल और ताज़ा हवा देता है।
+SAY l4-fact2
+  en: Flowers smell sweet and bees love them!
+  te: పువ్వులు మంచి వాసన వస్తాయి, తేనెటీగలకు చాలా ఇష్టం!
+  hi: फूल मीठी खुशबू देते हैं और मधुमक्खियों को बहुत पसंद हैं!
+ASK l4-lr [listen-repeat]
+  en: Say it slowly: tree!
+  te: మెల్లగా చెప్పు: చెట్టు!
+  hi: धीरे-धीरे बोलो: पेड़!
+  answer: tree
+  accept-en: tree, trees
+  accept-te: చెట్టు, చెట్లు, ట్రీ, chettu, tree
+  accept-hi: पेड़, पेड, पेड़ों, ट्री, ped, tree
+ASK l4-which [which-one]
+  en: Where is the grass? Show me!
+  te: గడ్డి ఏది? చూపించు!
+  hi: घास कहाँ है? दिखाओ!
+  answer: grass
+  options: grass, tree, fire
+  accept-en: grass
+  accept-te: గడ్డి, గ్రాస్, gaddi, grass
+  accept-hi: घास, ग्रास, ghaas, ghas, grass
+ASK l4-tos [true-or-silly]
+  en: We touch the diya flame with our hands! True, or silly?
+  te: మనం దీపం మంటను చేత్తో ముట్టుకుంటాం! నిజమా, లేక సిల్లీనా?
+  hi: हम दीये की लौ को हाथ से छूते हैं! सच है या सिल्ली बात?
+  answer: silly
+ASK l4-find [show-and-find]
+  en: Go outside with a grown-up. Find a stone, a leaf or a flower. Tell me!
+  te: పెద్దవాళ్ళతో బయటకు వెళ్ళు. రాయి, ఆకు లేదా పువ్వు వెతుకు. నాకు చెప్పు!
+  hi: बड़ों के साथ बाहर जाओ। पत्थर, पत्ता या फूल ढूँढो। मुझे बताओ!
+  ideas: stone, leaf, flower, grass, a stick; any one thing from outside; friend says well done and what it feels like
+
+== LESSON 05: Sunny, rainy, cloudy, windy ==
+SAY l5-intro
+  en: Today we talk about the weather: sunny, rainy, cloudy, windy.
+  te: ఈ రోజు వాతావరణం గురించి: ఎండగా, వానగా, మబ్బుగా, గాలిగా.
+  hi: आज मौसम की बातें: धूप, बारिश, बादल, हवा।
+ITEM sunny-day
+  image: sunny-day
+  en: The sun is out. It is a sunny day! Say: sunny!
+  te: సూర్యుడు వచ్చాడు. ఎండగా ఉంది! చెప్పు: ఎండగా ఉంది!
+  hi: सूरज निकला है। आज धूप खिली है! बोलो: धूप खिली है!
+  accept-en: sunny, sunny day, it is sunny
+  accept-te: ఎండగా ఉంది, ఎండగా, ఎండ, endaga undi, enda, sunny
+  accept-hi: धूप खिली है, धूप, धूप वाला दिन, dhoop, sunny
+ITEM rainy-day
+  image: rainy-day
+  en: Drip, drip! It is a rainy day. Say: rainy!
+  te: టప్ టప్! వానగా ఉంది. చెప్పు: వానగా ఉంది!
+  hi: टप-टप! बारिश हो रही है। बोलो: बारिश हो रही है!
+  accept-en: rainy, rainy day, raining, it is raining
+  accept-te: వానగా ఉంది, వానగా, వాన, vaanaga undi, vana, rainy
+  accept-hi: बारिश हो रही है, बारिश, बारिश वाला दिन, baarish, rainy
+ITEM cloudy-day
+  image: cloudy-day
+  en: Grey clouds are in the sky. It is cloudy. Say: cloudy!
+  te: ఆకాశంలో మబ్బులు ఉన్నాయి. మబ్బుగా ఉంది. చెప్పు: మబ్బుగా ఉంది!
+  hi: आसमान में बादल छाए हैं। बोलो: बादल छाए हैं!
+  accept-en: cloudy, cloudy day
+  accept-te: మబ్బుగా ఉంది, మబ్బుగా, మబ్బు, mabbuga undi, mabbu, cloudy
+  accept-hi: बादल छाए हैं, बादल, बादलों वाला दिन, badal, cloudy
+ITEM windy-day
+  image: windy-day
+  en: Whoosh! The trees are dancing. It is windy. Say: windy!
+  te: ఫూ! చెట్లు ఊగుతున్నాయి. గాలిగా ఉంది. చెప్పు: గాలిగా ఉంది!
+  hi: सर-सर! पेड़ झूम रहे हैं। हवा चल रही है। बोलो: हवा चल रही है!
+  accept-en: windy, windy day
+  accept-te: గాలిగా ఉంది, గాలిగా, గాలి, gaaliga undi, gaali, windy
+  accept-hi: हवा चल रही है, हवा, हवा वाला दिन, hawa, windy
+SAY l5-fact1
+  en: The weather can change in one day. It is sunny, then cloudy, then rainy!
+  te: ఒక్క రోజులోనే వాతావరణం మారిపోతుంది. ఎండ, మబ్బు, వాన!
+  hi: एक ही दिन में मौसम बदल जाता है। धूप, फिर बादल, फिर बारिश!
+ASK l5-lr [listen-repeat]
+  en: Say it slowly: sunny!
+  te: మెల్లగా చెప్పు: ఎండగా ఉంది!
+  hi: धीरे-धीरे बोलो: धूप खिली है!
+  answer: sunny-day
+  accept-en: sunny, sunny day, it is sunny
+  accept-te: ఎండగా ఉంది, ఎండగా, ఎండ, endaga undi, enda, sunny
+  accept-hi: धूप खिली है, धूप, धूप वाला दिन, dhoop, sunny
+ASK l5-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: rainy-day
+  accept-en: rainy, rainy day, raining, it is raining
+  accept-te: వానగా ఉంది, వానగా, వాన, vaanaga undi, vana, rainy
+  accept-hi: बारिश हो रही है, बारिश, बारिश वाला दिन, baarish, rainy
+ASK l5-which [which-one]
+  en: Which day is cloudy? Show me!
+  te: మబ్బుగా ఉన్న రోజు ఏది? చూపించు!
+  hi: बादलों वाला दिन कौन सा है? दिखाओ!
+  answer: cloudy-day
+  options: cloudy-day, sunny-day, windy-day
+  accept-en: cloudy, cloudy day
+  accept-te: మబ్బుగా ఉంది, మబ్బుగా, మబ్బు, mabbuga undi, mabbu, cloudy
+  accept-hi: बादल छाए हैं, बादल, बादलों वाला दिन, badal, cloudy
+ASK l5-sunrain [true-or-silly]
+  en: Does it rain from the sun?
+  te: సూర్యుడి నుంచి వాన పడుతుందా?
+  hi: क्या सूरज से बारिश होती है?
+  answer: silly
+
+== LESSON 06: Hot, cold, umbrella, sweater, fan ==
+SAY l6-intro
+  en: Today: hot, cold, umbrella, sweater and fan.
+  te: ఈ రోజు: వేడి, చలి, గొడుగు, స్వెటర్, ఫ్యాన్.
+  hi: आज: गरमी, ठंड, छाता, स्वेटर, पंखा।
+ITEM hot-day
+  image: hot-day
+  en: Phew! The sun is strong. It is hot. Say: hot!
+  te: అబ్బా! ఎండ ఎక్కువగా ఉంది. వేడిగా ఉంది. చెప్పు: వేడిగా ఉంది!
+  hi: उफ़! धूप तेज़ है। गरमी है। बोलो: गरमी है!
+  accept-en: hot, hot day
+  accept-te: వేడిగా ఉంది, వేడిగా, వేడి, vedigaa undi, vedi, hot
+  accept-hi: गरमी है, गर्मी है, गरमी, गर्मी, garmi, hot
+ITEM cold-day
+  image: cold-day
+  en: Brrr! We wear a sweater. It is cold. Say: cold!
+  te: బ్రర్! స్వెటర్ వేసుకుంటాం. చలిగా ఉంది. చెప్పు: చలిగా ఉంది!
+  hi: ब्र्र! हम स्वेटर पहनते हैं। ठंड है। बोलो: ठंड है!
+  accept-en: cold, cold day
+  accept-te: చలిగా ఉంది, చలిగా, చలి, chaliga undi, chali, cold
+  accept-hi: ठंड है, ठंडा, सर्दी है, सर्दी, thand, cold
+ITEM umbrella
+  image: umbrella
+  en: This is an umbrella. Say it with me: umbrella!
+  te: ఇది గొడుగు. నాతో కలిసి చెప్పు: గొడుగు!
+  hi: यह छाता है। मेरे साथ बोलो: छाता!
+  accept-en: umbrella
+  accept-te: గొడుగు, గొడుగులు, అంబ్రెల్లా, godugu, umbrella
+  accept-hi: छाता, छतरी, अम्ब्रेला, chhata, chhatri, umbrella
+ITEM sweater
+  image: sweater
+  en: This is a sweater. Say it with me: sweater!
+  te: ఇది స్వెటర్. నాతో కలిసి చెప్పు: స్వెటర్!
+  hi: यह स्वेटर है। मेरे साथ बोलो: स्वेटर!
+  accept-en: sweater, jumper
+  accept-te: స్వెటర్, స్వెట్టర్, sweater
+  accept-hi: स्वेटर, sweater
+ITEM fan
+  image: fan
+  en: This is a fan. Say it with me: fan!
+  te: ఇది ఫ్యాన్. నాతో కలిసి చెప్పు: ఫ్యాన్!
+  hi: यह पंखा है। मेरे साथ बोलो: पंखा!
+  accept-en: fan, ceiling fan
+  accept-te: ఫ్యాన్, ఫ్యాను, fan
+  accept-hi: पंखा, फैन, pankha, fan
+SAY l6-fact1
+  en: We open an umbrella in the rain and wear a sweater when it is cold.
+  te: వానలో గొడుగు తెరుస్తాం, చలిగా ఉంటే స్వెటర్ వేసుకుంటాం.
+  hi: बारिश में हम छाता खोलते हैं और ठंड में स्वेटर पहनते हैं।
+SAY l6-fact2
+  en: A fan keeps us cool when it is hot.
+  te: వేడిగా ఉన్నప్పుడు ఫ్యాన్ మనకు చల్లగా ఉంచుతుంది.
+  hi: गरमी में पंखा हमें ठंडक देता है।
+ASK l6-lr [listen-repeat]
+  en: Say it slowly: hot!
+  te: మెల్లగా చెప్పు: వేడిగా ఉంది!
+  hi: धीरे-धीरे बोलो: गरमी है!
+  answer: hot-day
+  accept-en: hot, hot day
+  accept-te: వేడిగా ఉంది, వేడిగా, వేడి, vedigaa undi, vedi, hot
+  accept-hi: गरमी है, गर्मी है, गरमी, गर्मी, garmi, hot
+ASK l6-rainuse [which-one]
+  en: What do we open when it rains?
+  te: వాన పడుతుంటే మనం ఏం తెరుస్తాం?
+  hi: बारिश हो तो हम क्या खोलते हैं?
+  answer: umbrella
+  options: umbrella, sweater, fan
+  accept-en: umbrella
+  accept-te: గొడుగు, గొడుగులు, అంబ్రెల్లా, godugu, umbrella
+  accept-hi: छाता, छतरी, अम्ब्रेला, chhata, chhatri, umbrella
+ASK l6-colduse [which-one]
+  en: What do we wear when it is cold?
+  te: చలిగా ఉంటే మనం ఏం వేసుకుంటాం?
+  hi: ठंड हो तो हम क्या पहनते हैं?
+  answer: sweater
+  options: umbrella, sweater, fan
+  accept-en: sweater, jumper
+  accept-te: స్వెటర్, స్వెట్టర్, sweater
+  accept-hi: स्वेटर, sweater
+ASK l6-fn [talk-time]
+  en: What is the weather today? Tell me!
+  te: ఈ రోజు వాతావరణం ఎలా ఉంది? చెప్పు!
+  hi: आज मौसम कैसा है? बताओ!
+  ideas: sunny, rainy, cloudy, windy, hot or cold, or a mix; friend repeats the weather word in English, Telugu and Hindi and says what to wear or take, like an umbrella or a sweater
+
+== REVIEW: Let's play with all our words ==
+SAY review-intro
+  en: Let us play with all our nature and weather words!
+  te: మనకు తెలిసిన ప్రకృతి, వాతావరణం మాటలతో ఆడుకుందాం!
+  hi: चलो अपने जाने हुए प्रकृति और मौसम के शब्दों के साथ खेलते हैं!
+ASK r-which [which-one]
+  en: Where is the rain? Show me!
+  te: వాన ఏది? చూపించు!
+  hi: बारिश कहाँ है? दिखाओ!
+  answer: rain
+  options: rain, sun, hot-day
+  accept-en: rain
+  accept-te: వాన, వర్షం, రెయిన్, vaana, vana, varsham, rain
+  accept-hi: बारिश, वर्षा, रेन, baarish, barish, rain
+ASK r-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: flower
+  accept-en: flower, flowers
+  accept-te: పువ్వు, పువ్వులు, ఫ్లవర్, puvvu, flower
+  accept-hi: फूल, फूलों, फ्लावर, phool, flower
+ASK r-sort [sort-it]
+  en: Is a tree on the ground or in the sky?
+  te: చెట్టు నేల మీదా, ఆకాశంలోనా?
+  hi: पेड़ ज़मीन पर है या आसमान में?
+  answer: ground
+  options: ground, sky
+ASK r-odd [odd-one-out]
+  image: nature-weather-odd-review
+  en: Which one is different from the others?
+  te: ఇందులో ఏది వేరుగా ఉంది?
+  hi: इनमें कौन अलग है?
+  answer: tree
+  options: sun, moon, star, tree
+ASK r-rain [finish-it]
+  en: A rainbow comes after the sun and the...?
+  te: ఎండ, ఇంకా దేని తర్వాత ఇంద్రధనుస్సు వస్తుంది?
+  hi: धूप और किसके बाद इंद्रधनुष आता है?
+  answer: rain
+  accept-en: rain
+  accept-te: వాన, వర్షం, రెయిన్, vaana, vana, varsham, rain
+  accept-hi: बारिश, वर्षा, रेन, baarish, barish, rain
+ASK r-flame [true-or-silly]
+  en: A diya flame is soft and cool. We can hold it! True, or silly?
+  te: దీపం మంట మెత్తగా, చల్లగా ఉంటుంది. చేత్తో పట్టుకోవచ్చు! నిజమా, లేక సిల్లీనా?
+  hi: दीये की लौ नरम और ठंडी होती है। हम उसे हाथ में पकड़ सकते हैं! सच है या सिल्ली बात?
+  answer: silly
+ASK r-find [show-and-find]
+  en: Go outside with a grown-up. Find a stone, a leaf or a flower. Tell me!
+  te: పెద్దవాళ్ళతో బయటకు వెళ్ళు. రాయి, ఆకు లేదా పువ్వు వెతుకు. నాకు చెప్పు!
+  hi: बड़ों के साथ बाहर जाओ। पत्थर, पत्ता या फूल ढूँढो। मुझे बताओ!
+  ideas: stone, leaf, flower, grass, a stick; any one thing from outside; friend says well done and what it feels like
+ASK r-talk [talk-time]
+  en: What do you like to see in nature? Tell me!
+  te: ప్రకృతిలో నీకు ఏం చూడటం ఇష్టం? చెప్పు!
+  hi: प्रकृति में तुम्हें क्या देखना पसंद है? बताओ!
+  ideas: sun, moon, rain, river, flowers, trees, birds, anything outdoors; friend says it sounds lovely and asks what the child likes about it
+SAY review-outro
+  en: You know so much about nature! Now go and look at the sky.
+  te: నీకు ప్రకృతి గురించి ఎంత తెలుసో! ఇప్పుడు వెళ్ళి ఆకాశాన్ని చూడు.
+  hi: तुम्हें प्रकृति के बारे में कितना कुछ आता है! अब जाकर आसमान को देखो।

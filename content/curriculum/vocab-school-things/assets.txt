@@ -1,0 +1,163 @@
+# Assets for vocab-school-things. Format: ../README.txt
+
+IMAGE school
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian school building with children at the gate
+
+IMAGE classroom
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian school classroom with children at desks and a blackboard
+
+IMAGE teacher
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a woman teacher holding a book beside a blackboard, smiling, plain light background
+
+IMAGE blackboard
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a green or black school blackboard on a wall with a few white chalk letters and a duster, plain light background
+
+IMAGE bench
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one long wooden school bench, side view, plain light background
+
+IMAGE book
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open picture book
+
+IMAGE notebook
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one closed notebook with a coloured cover and a small name label, plain light background
+
+IMAGE pencil
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one yellow pencil with a rubber at the end, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE eraser
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one small white eraser (rubber) with a little pencil rubbing beside it, plain light background
+
+IMAGE sharpener
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one small pencil sharpener with a sharpened pencil beside it, plain light background
+
+IMAGE pen
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a blue pen
+
+IMAGE crayons
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small open box of bright wax crayons in many colours, plain light background
+
+IMAGE ruler
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one clear plastic ruler (scale) with centimetre marks, plain light background
+
+IMAGE slate
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one small slate with a wooden frame and a few chalk letters, plain light background
+
+IMAGE chalk
+  kind: card
+  graphic: yes
+  real: yes
+  shows: two or three white chalk pieces, plain light background
+
+IMAGE school-bag
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one children's school bag with two straps, plain light background
+
+IMAGE water-bottle
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one steel or plastic water bottle with a cap, plain light background
+
+IMAGE tiffin-box
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one round steel tiffin box with a closed lid, plain light background
+
+IMAGE bell
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian school bell, a brass hand bell or a hanging bell, plain light background
+
+IMAGE playground
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian school playground with a slide, swings and children playing happily, sunny day
+
+IMAGE school-prayer
+  kind: card
+  graphic: yes
+  real: no
+  shows: school children in blue uniforms standing in rows in the school yard in the morning, hands folded for prayer, Indian school
+
+IMAGE school-class
+  kind: card
+  graphic: yes
+  real: no
+  shows: children sitting on benches in an Indian classroom listening to a teacher at the blackboard, cheerful
+
+IMAGE school-lunch
+  kind: card
+  graphic: yes
+  real: no
+  shows: children sitting in a group on the school veranda opening their tiffin boxes and sharing food, cheerful
+
+IMAGE school-play
+  kind: card
+  graphic: yes
+  real: no
+  shows: children running and playing catch on the school playground in uniform, laughing, sunny day
+
+IMAGE school-things-odd-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: book, notebook, pencil and a ball; clear, equal size, plain light background
+
+IMAGE school-things-odd-review
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: pencil, eraser, pen and a cow; clear, equal size, plain light background
+
+IMAGE spoon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel spoon
