@@ -21,16 +21,16 @@ html = r'''<title>Surya 3D</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Inter:wght@400;500&display=swap">
 <style>
 /* Layout: one stage card with the turning toy, a control strip beneath; warm toy-shop palette */
-:root { --bg:#fbf4e8; --card:#fffaf2; --fg:#3a2714; --muted:#86684a; --accent:#d9661f; --line:#efdcc0; --stage1:#fff3d9; --stage2:#f4cf98;
+:root { --bg:#fbf4e8; --card:#fffaf2; --fg:#3a2714; --muted:#86684a; --accent:#d9661f; --line:#efdcc0; --stage:#dbdbdb;
         --display:"Baloo 2", "Trebuchet MS", system-ui, sans-serif; --body:Inter, system-ui, sans-serif; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#1d1711; --card:#2a2118; --fg:#f6e9d6; --muted:#c3a885; --accent:#f08a43; --line:#3e3124; --stage1:#3a2c1d; --stage2:#20180f; color-scheme:dark } }
-:root[data-theme="dark"] { --bg:#1d1711; --card:#2a2118; --fg:#f6e9d6; --muted:#c3a885; --accent:#f08a43; --line:#3e3124; --stage1:#3a2c1d; --stage2:#20180f; color-scheme:dark }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#1d1711; --card:#2a2118; --fg:#f6e9d6; --muted:#c3a885; --accent:#f08a43; --line:#3e3124; color-scheme:dark } }
+:root[data-theme="dark"] { --bg:#1d1711; --card:#2a2118; --fg:#f6e9d6; --muted:#c3a885; --accent:#f08a43; --line:#3e3124; color-scheme:dark }
 body { background:var(--bg); color:var(--fg); font-family:var(--body); padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)); padding-block:16px; }
 main { max-width:980px; margin:0 auto; display:flex; flex-direction:column; gap:14px; }
 h1 { font-family:var(--display); font-size:1.9rem; margin:0; line-height:1.1; text-wrap:balance; }
 .sub { color:var(--muted); margin:0; max-width:65ch; line-height:1.5; }
 #stage { position:relative; width:100%; max-width:100%; aspect-ratio:4/3; max-height:72vh; border-radius:20px; overflow:hidden; border:1px solid var(--line);
-         background:radial-gradient(circle at 50% 35%, var(--stage1) 0%, var(--stage2) 100%); touch-action:none; }
+         background:var(--stage); touch-action:none; }   /* light studio grey in both themes, like the Gemini art */
 #stage canvas { width:100%; height:100%; display:block; }
 #status { position:absolute; left:12px; top:10px; font-size:12px; color:var(--muted); background:color-mix(in srgb, var(--card) 80%, transparent); padding:4px 8px; border-radius:8px; }
 .controls { display:flex; flex-wrap:wrap; gap:8px; }
@@ -42,6 +42,11 @@ button:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
 button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
 .note { font-size:13px; color:var(--muted); margin:0; line-height:1.5; max-width:70ch; }
 @media (prefers-reduced-motion: reduce) { * { transition:none !important; } }
+/* #compare: the stage alone, filling the window on the reference picture's grey (tools3d/compare_front.py) */
+.compare body { margin:0; padding:0; background:#dbdbdb; }
+.compare main { max-width:none; display:block; }
+.compare main > :not(#stage), .compare #status { display:none; }
+.compare #stage { position:fixed; left:0; top:0; width:1024px; height:1024px; max-height:none; aspect-ratio:auto; border:0; border-radius:0; background:#dbdbdb; }
 </style>
 <main>
   <h1>Surya in 3D</h1>
@@ -53,7 +58,7 @@ button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
     <div class="group"><span>Face</span><button id="b-talk">Talk</button><button id="b-blink">Blink</button></div>
     <div class="group"><span>Fur</span><button id="b-fur-on">On</button><button id="b-fur-off">Off</button><button data-furq="high">High</button><button data-furq="low">Low</button></div>
   </div>
-  <p class="note">__TRIS__ triangles, __MB__ MB. Head, ears, arms, legs, tail, eyelids and mouth are separate jointed parts that the app moves. The fur is drawn as stacked layers over the furry parts: 16 on High, 8 on Low, so each furry triangle is drawn 16 or 8 more times. Low is chosen automatically on touch screens and devices with 4 or fewer cores; it has not yet been timed on a real phone or TV box, so switch Fur off if it stutters.</p>
+  <p class="note">__TRIS__ triangles, __MB__ MB. Head, ears, arms, legs, tail, eyelids and mouth are separate jointed parts that the app moves. The fur is drawn as stacked layers over the furry parts: 24 on High, 8 on Low, so each furry triangle is drawn 24 or 8 more times. Low is chosen automatically on touch screens and devices with 4 or fewer cores; it has not yet been timed on a real phone or TV box, so switch Fur off if it stutters.</p>
 </main>
 <script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
 <script type="module">
@@ -66,24 +71,47 @@ const B64 = "__GLB__";
 __FUR__
 // ---- end of fur.js ----
 const D = Math.PI / 180;
+// URL options, in the hash or the query: #compare (still front view framed like the reference picture),
+// furScale=1.35 (multiply every fur length)
+const OPT = new URLSearchParams(location.hash.slice(1) + '&' + location.search.slice(1));
+const CMP = OPT.has('compare'), FUR_SCALE = Number(OPT.get('furScale')) || 1;
+const LIGHT = { env: 0.55, hemi: 0.7, key: 0.7 };   // light levels; tuned with tools3d/compare_front.py (light=env,hemi,key overrides)
+if (OPT.get('light')) OPT.get('light').split(',').map(Number).forEach((v, i) => { LIGHT[['env', 'hemi', 'key'][i]] = v; });
+if (CMP) {
+  document.documentElement.classList.add('compare');
+  const err = (m) => { console.log('PAGE_ERROR: ' + m); document.title = 'ERROR'; };
+  const ce = console.error.bind(console);
+  console.error = (...a) => { err(a.map(String).join(' ')); ce(...a); };
+  addEventListener('error', (e) => err(e.message));
+  addEventListener('unhandledrejection', (e) => err(String(e.reason)));
+}
 const stage = document.getElementById('stage'), status = document.getElementById('status');
-const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const renderer = new THREE.WebGLRenderer({ antialias: true });   // MSAA: the fur's soft strand tips use alpha-to-coverage
+renderer.setPixelRatio(CMP ? 1 : Math.min(devicePixelRatio, 2));
 renderer.outputColorSpace = THREE.SRGBColorSpace;
-renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.15;
+renderer.toneMapping = THREE.NoToneMapping;   // ACES darkened and browned the mustard yellow
 stage.appendChild(renderer.domElement);
 const scene = new THREE.Scene();
+// Soft, bright, low-contrast studio light like the Gemini art: a room environment, a white sky/grey floor
+// fill and a broad frontal key; the stage is the art's light grey
+scene.background = new THREE.Color(0xdbdbdb);
 scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
-scene.add(new THREE.HemisphereLight(0xfff4e6, 0xd9b98a, 1.0));
-const key = new THREE.DirectionalLight(0xffffff, 1.4); key.position.set(1.2, 2, 2.2); scene.add(key);
+scene.add(new THREE.HemisphereLight(0xffffff, 0xcfc8bd, LIGHT.hemi));
+const key = new THREE.DirectionalLight(0xffffff, LIGHT.key); key.position.set(0.4, 1.2, 2.5); scene.add(key);
 const camera = new THREE.PerspectiveCamera(28, 4 / 3, 0.01, 50);
 camera.position.set(0, 0.55, 2.7);
 const controls = new OrbitControls(camera, renderer.domElement);
 controls.target.set(0, 0.5, 0); controls.enableDamping = true; controls.autoRotate = true; controls.autoRotateSpeed = 1.6;
 controls.minDistance = 1.0; controls.maxDistance = 5;
-const shadow = new THREE.Mesh(new THREE.CircleGeometry(0.3, 48), new THREE.MeshBasicMaterial({ color: 0x4a2f14, transparent: true, opacity: 0.16 }));
+const shadowTex = (() => {   // soft contact shadow: a radial fade
+  const c = document.createElement('canvas'); c.width = c.height = 128;
+  const g = c.getContext('2d'), r = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+  r.addColorStop(0, 'rgba(0,0,0,1)'); r.addColorStop(0.45, 'rgba(0,0,0,0.6)'); r.addColorStop(1, 'rgba(0,0,0,0)');
+  g.fillStyle = r; g.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c);
+})();
+const shadow = new THREE.Mesh(new THREE.CircleGeometry(0.3, 48), new THREE.MeshBasicMaterial({ color: 0x5c5650, map: shadowTex, transparent: true, opacity: 0.45, depthWrite: false }));
 shadow.rotation.x = -Math.PI / 2; shadow.scale.set(1, 0.5, 1); scene.add(shadow);
-function size() { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+function size() { const w = CMP ? 1024 : stage.clientWidth, h = CMP ? 1024 : stage.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
 new ResizeObserver(size).observe(stage); size();
 
 const rig = {};
@@ -102,8 +130,10 @@ const bytes = Uint8Array.from(atob(B64), (c) => c.charCodeAt(0));
 new GLTFLoader().parse(bytes.buffer, '', (gltf) => {
   scene.add(gltf.scene); rig.root = gltf.scene;
   for (const n of ['body','head','earL','earR','armL','armR','legL','legR','tail','lidL','lidR','mouth']) rig[n] = gltf.scene.getObjectByName(n);
-  fur = addFur(gltf.scene, THREE); showFur();
+  gltf.scene.traverse((o) => { if (o.isMesh) o.material.envMapIntensity = LIGHT.env; });
+  fur = addFur(gltf.scene, THREE, { furScale: FUR_SCALE, strandsPerUnit: Number(OPT.get('spu')) || undefined, alphaToCoverage: OPT.get('a2c') === '1' }); showFur();
   status.textContent = 'Drag to turn';
+  if (CMP) frameCompare();
 }, (e) => { status.textContent = 'Could not load the model'; console.error(e); });
 
 // moods: degrees for joints; lids 0 open .. 1 closed; mouth 0..1
@@ -130,9 +160,37 @@ document.querySelectorAll('[data-view]').forEach((b) => b.onclick = () => {
 document.getElementById('b-talk').onclick = () => { talkUntil = performance.now() / 1000 + 2.4; };
 document.getElementById('b-blink').onclick = () => { blinkT = 0; };
 
+// #compare: front view, model height mapped to 919 px of a 1024 px window with the feet on row 959, like
+// art/surya/3d/surya_1_front.png. Solved on the projected vertices of the bare model (fur shells left out).
+function frameCompare() {
+  fs.on = true; fs.q = 'high'; showFur();
+  controls.enabled = false; controls.autoRotate = false;
+  const gl = renderer.getContext(); console.log('COMPARE_MSAA_SAMPLES ' + gl.getParameter(gl.SAMPLES));
+  const H = renderer.domElement.height, TOP = 39, BOT = 959, CX = 512;
+  camera.fov = 20; camera.updateProjectionMatrix();
+  rig.root.updateMatrixWorld(true);
+  const pts = [], v = new THREE.Vector3();
+  rig.root.traverse((o) => {
+    if (!o.isMesh || o.isInstancedMesh) return;
+    for (let n = o; n; n = n.parent) if (n.scale.y < 0.05) return;   // the closed mouth
+    const pa = o.geometry.attributes.position;
+    for (let i = 0; i < pa.count; i++) pts.push(v.fromBufferAttribute(pa, i).applyMatrix4(o.matrixWorld).clone());
+  });
+  let d = 3.2, cy = 0.5, cx = 0;
+  for (let it = 0; it < 8; it++) {
+    camera.position.set(cx, cy, d); camera.lookAt(cx, cy, 0); camera.updateMatrixWorld();
+    let y0 = Infinity, y1 = -Infinity, x0 = Infinity, x1 = -Infinity;
+    for (const q of pts) { v.copy(q).project(camera); y0 = Math.min(y0, v.y); y1 = Math.max(y1, v.y); x0 = Math.min(x0, v.x); x1 = Math.max(x1, v.x); }
+    const top = (1 - y1) / 2 * H, bot = (1 - y0) / 2 * H, mid = (x0 + x1) / 4 * H + H / 2;
+    const perPx = 2 * d * Math.tan(camera.fov * D / 2) / H;
+    d *= (bot - top) / (BOT - TOP);
+    cy -= ((bot + top) / 2 - (BOT + TOP) / 2) * perPx; cx += (mid - CX) * perPx;
+  }
+}
+let frames = 0;
 let last = performance.now() / 1000;
 renderer.setAnimationLoop(() => {
-  const now = performance.now() / 1000, dt = Math.min(0.05, now - last); last = now;
+  const now = CMP ? 0 : performance.now() / 1000, dt = Math.min(0.05, now - last); last = now;   // #compare: time stands still
   for (const k in BASE) p[k] += (target[k] - p[k]) * (1 - Math.exp(-7 * dt));
   if (fur) fur.update(now);
   if (rig.root) {
@@ -157,7 +215,9 @@ renderer.setAnimationLoop(() => {
     if (now < talkUntil) m = Math.max(m, 0.15 + 0.75 * Math.abs(Math.sin(now * 13)) * (0.6 + 0.4 * Math.sin(now * 5)));
     if (rig.mouth) rig.mouth.scale.y = Math.max(0.001, m);
   }
-  controls.update(); renderer.render(scene, camera);
+  if (!CMP) controls.update();
+  renderer.render(scene, camera);
+  if (CMP && rig.root && ++frames === 5) { window.__ready = true; console.log('COMPARE_READY'); }
 });
 </script>
 '''
