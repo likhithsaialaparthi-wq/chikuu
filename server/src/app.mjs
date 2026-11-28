@@ -1,0 +1,58 @@
+// Builds the HTTP + WebSocket server. Kept free of process-level side effects so tests can start it on any port.
+import http from 'node:http';
+import { checkAuth, RateLimiter } from './auth.mjs';
+import { HttpError, sendError, sendJson } from './http.mjs';
+import { handlePlan } from './plan.mjs';
+import { devStt, devTranslit, devTts } from './dev_routes.mjs';
+import { attachSttProxy } from './stt_proxy.mjs';
+import { log } from './log.mjs';
+
+export const VERSION = '0.1.0';
+
+export function createApp({ config, anthropic = null }) {
+  const limiter = new RateLimiter(config.rateLimitPerMin);
+  const ctx = { config, anthropic };
+
+  const routes = new Map([
+    ['GET /health', async (_req, res) => sendJson(res, 200, {
+      ok: true,
+      service: 'chikuu-server',
+      version: VERSION,
+      sarvam: Boolean(config.sarvamKey),
+      claude: Boolean(anthropic),
+      devRoutes: config.devRoutes,
+    })],
+    ['POST /plan', (req, res) => handlePlan(req, res, ctx)],
+    // Wispr Flow (LLD §12): added once Wispr access is approved and the token API is confirmed.
+    ['POST /voice-token', async () => {
+      throw new HttpError(501, 'not_configured', 'Wispr Flow access is not set up yet; the parent plan uses Sarvam for now');
+    }],
+  ]);
+  if (config.devRoutes) {
+    routes.set('POST /dev/tts', (req, res) => devTts(req, res, ctx));
+    routes.set('POST /dev/stt', (req, res, url) => devStt(req, res, ctx, url));
+    routes.set('POST /dev/translit', (req, res) => devTranslit(req, res, ctx));
+  }
+  const PUBLIC = new Set(['GET /health']);
+
+  const server = http.createServer(async (req, res) => {
+    const t0 = Date.now();
+    const url = new URL(req.url, 'http://local');
+    const key = `${req.method} ${url.pathname}`;
+    let status = 200;
+    try {
+      const handler = routes.get(key);
+      if (!handler) throw new HttpError(404, 'not_found', `No route for ${key}`);
+      if (!PUBLIC.has(key)) limiter.hit(checkAuth(req, config));
+      await handler(req, res, url);
+    } catch (e) {
+      status = e instanceof HttpError ? e.status : 500;
+      sendError(res, e);
+    } finally {
+      if (key !== 'GET /health') log.info('http', { route: key, status, ms: Date.now() - t0 });
+    }
+  });
+
+  attachSttProxy(server, { config, limiter });
+  return server;
+}

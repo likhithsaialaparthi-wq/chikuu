@@ -1,0 +1,7 @@
+node_modules/
+.env
+*.wav
+*.m4a
+*.mp3
+*-result.json
+test/fixtures/wav/

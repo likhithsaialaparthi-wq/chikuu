@@ -1,0 +1,18 @@
+{
+  "name": "chikuu-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Chikuu local backend: Sarvam speech relay and Claude plan helper",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "ws": "^8.23.1"
+  }
+}
