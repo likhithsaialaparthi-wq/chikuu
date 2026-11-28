@@ -54,6 +54,10 @@
     <div class="card"><h2>View</h2>
       <div class="grid"><button id="spin">Turn around</button><button id="front">Front</button><button id="parts">Show parts</button></div>
     </div>
+    <div class="card"><h2>Fur</h2>
+      <div class="grid"><button id="furOn">On</button><button id="furOff">Off</button><span></span><button data-furq="high">High</button><button data-furq="low">Low</button></div>
+      <p class="hint">Shell fur from <code>fur.js</code>: 16 layers on High, 8 on Low. Low is the default on touch screens and on 4 or fewer cores.</p>
+    </div>
     <div class="card"><h2>Trigger from outside</h2>
       <p class="hint">Same commands as the 2D Surya: <code>chikuu3d.setEmotion('happy')</code>, <code>chikuu3d.react('hop')</code>,
       <code>chikuu3d.say('ఏనుగు!')</code>, <code>postMessage({emotion:'hello'})</code>, or packets like <code>{"t":"cue","body":{"face":"happy"}}</code>.</p>
@@ -66,6 +70,7 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { addFur } from './fur.js';
 
 const D = Math.PI / 180;
 const { schedule, SHAPES } = window.ChikuuPuppet;
@@ -121,6 +126,17 @@ const mouth = { o: 0, w: 0.5, r: 0.2 };
 let speech = null;
 let blinkAt = 2, blinkT = -1;
 const status = document.getElementById('status');
+const furState = { on: true, q: (navigator.hardwareConcurrency <= 4 || matchMedia('(pointer: coarse)').matches) ? 'low' : 'high' };
+let fur = null;
+function showFur() {
+  if (fur) fur.setQuality(furState.on ? furState.q : 'off');
+  document.getElementById('furOn').classList.toggle('on', furState.on); document.getElementById('furOff').classList.toggle('on', !furState.on);
+  document.querySelectorAll('[data-furq]').forEach((x) => x.classList.toggle('on', furState.on && x.dataset.furq === furState.q));
+}
+document.getElementById('furOn').onclick = () => { furState.on = true; showFur(); };
+document.getElementById('furOff').onclick = () => { furState.on = false; showFur(); };
+document.querySelectorAll('[data-furq]').forEach((b) => b.onclick = () => { furState.on = true; furState.q = b.dataset.furq; showFur(); });
+showFur();
 
 const file = new URLSearchParams(location.search).get('file') || '../art/surya/3d/model/surya_prim.glb';
 new GLTFLoader().load(file, (gltf) => {
@@ -141,6 +157,7 @@ new GLTFLoader().load(file, (gltf) => {
     tris += o.geometry.index ? o.geometry.index.count / 3 : o.geometry.attributes.position.count / 3;
   });
   rig.root = gltf.scene;
+  fur = addFur(gltf.scene, THREE); showFur();   // after the clone pass above, so shells keep their fur shader
   status.textContent = `Ready: ${Math.round(tris).toLocaleString()} triangles, ${Object.keys(rig).length - 1} moving parts`;
 }, undefined, (e) => { status.textContent = 'Could not load the model'; console.error(e); });
 
@@ -240,6 +257,7 @@ let last = performance.now() / 1000;
 renderer.setAnimationLoop(() => {
   const now = performance.now() / 1000;
   const dt = Math.min(0.05, now - last); last = now;
+  if (fur) fur.update(now);
   const tgt = { ...target };
   let lift = 0, squash = 1, nodExtra = 0, tiltExtra = 0;
   for (let i = anims.length - 1; i >= 0; i--) {

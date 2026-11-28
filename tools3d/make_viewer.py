@@ -1,11 +1,21 @@
 """Builds docs/surya-3d.html: one self-contained page (GLB embedded as base64) showing the 3D Surya.
 Published as a claude.ai Artifact. Run: python tools3d/make_viewer.py"""
 import base64
+import json
 import pathlib
+import re
+import struct
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 glb = (ROOT / "art/surya/3d/model/surya_prim.glb").read_bytes()
 b64 = base64.b64encode(glb).decode()
+# triangle count for the note, from the GLB's JSON chunk
+gltf = json.loads(glb[20:20 + struct.unpack("<I", glb[12:16])[0]])
+tris = sum(gltf["accessors"][pr["indices"]]["count"] // 3 for m in gltf["meshes"] for pr in m["primitives"])
+# puppet/fur.js inlined: the page must have no relative imports, so drop its `export` keywords
+fur = (ROOT / "puppet/fur.js").read_text(encoding="utf-8")
+fur = re.sub(r"^export (?=(function|const|let|class) )", "", fur, flags=re.M)
+assert not re.search(r"^\s*(import|export)\b", fur, flags=re.M), "fur.js must stay import/export free"
 html = r'''<title>Surya 3D</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Inter:wght@400;500&display=swap">
@@ -41,8 +51,9 @@ button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
     <div class="group"><span>Look</span><button id="b-turn" class="on">Turning</button><button data-view="0">Front</button><button data-view="90">Side</button><button data-view="180">Back</button></div>
     <div class="group"><span>Mood</span><button data-mood="neutral" class="on">Calm</button><button data-mood="hello">Hello</button><button data-mood="cheer">Cheer</button><button data-mood="surprised">Surprised</button><button data-mood="sleepy">Sleepy</button></div>
     <div class="group"><span>Face</span><button id="b-talk">Talk</button><button id="b-blink">Blink</button></div>
+    <div class="group"><span>Fur</span><button id="b-fur-on">On</button><button id="b-fur-off">Off</button><button data-furq="high">High</button><button data-furq="low">Low</button></div>
   </div>
-  <p class="note">28,416 triangles, 0.9 MB: light enough for ordinary Android phones and TV boxes. Head, ears, arms, legs, tail, eyelids and mouth are separate jointed parts that the app moves.</p>
+  <p class="note">__TRIS__ triangles, __MB__ MB. Head, ears, arms, legs, tail, eyelids and mouth are separate jointed parts that the app moves. The fur is drawn as stacked layers over the furry parts: 16 on High, 8 on Low, so each furry triangle is drawn 16 or 8 more times. Low is chosen automatically on touch screens and devices with 4 or fewer cores; it has not yet been timed on a real phone or TV box, so switch Fur off if it stutters.</p>
 </main>
 <script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
 <script type="module">
@@ -51,6 +62,9 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 const B64 = "__GLB__";
+// ---- puppet/fur.js, inlined by tools3d/make_viewer.py ----
+__FUR__
+// ---- end of fur.js ----
 const D = Math.PI / 180;
 const stage = document.getElementById('stage'), status = document.getElementById('status');
 const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
@@ -73,10 +87,22 @@ function size() { const w = stage.clientWidth, h = stage.clientHeight; renderer.
 new ResizeObserver(size).observe(stage); size();
 
 const rig = {};
+const fs = { on: true, q: (navigator.hardwareConcurrency <= 4 || matchMedia('(pointer: coarse)').matches) ? 'low' : 'high' };
+let fur = null;
+function showFur() {
+  if (fur) fur.setQuality(fs.on ? fs.q : 'off');
+  document.getElementById('b-fur-on').classList.toggle('on', fs.on); document.getElementById('b-fur-off').classList.toggle('on', !fs.on);
+  document.querySelectorAll('[data-furq]').forEach((x) => x.classList.toggle('on', fs.on && x.dataset.furq === fs.q));
+}
+document.getElementById('b-fur-on').onclick = () => { fs.on = true; showFur(); };
+document.getElementById('b-fur-off').onclick = () => { fs.on = false; showFur(); };
+document.querySelectorAll('[data-furq]').forEach((b) => b.onclick = () => { fs.on = true; fs.q = b.dataset.furq; showFur(); });
+showFur();
 const bytes = Uint8Array.from(atob(B64), (c) => c.charCodeAt(0));
 new GLTFLoader().parse(bytes.buffer, '', (gltf) => {
   scene.add(gltf.scene); rig.root = gltf.scene;
   for (const n of ['body','head','earL','earR','armL','armR','legL','legR','tail','lidL','lidR','mouth']) rig[n] = gltf.scene.getObjectByName(n);
+  fur = addFur(gltf.scene, THREE); showFur();
   status.textContent = 'Drag to turn';
 }, (e) => { status.textContent = 'Could not load the model'; console.error(e); });
 
@@ -108,6 +134,7 @@ let last = performance.now() / 1000;
 renderer.setAnimationLoop(() => {
   const now = performance.now() / 1000, dt = Math.min(0.05, now - last); last = now;
   for (const k in BASE) p[k] += (target[k] - p[k]) * (1 - Math.exp(-7 * dt));
+  if (fur) fur.update(now);
   if (rig.root) {
     const bob = Math.sin(now * Math.PI) * p.bob;
     const hop = p.hop > 0.05 ? Math.abs(Math.sin(now * Math.PI * 1.6)) * 0.045 * p.hop : 0;
@@ -134,7 +161,7 @@ renderer.setAnimationLoop(() => {
 });
 </script>
 '''
-html = html.replace("__GLB__", b64)
+html = html.replace("__TRIS__", f"{tris:,}").replace("__MB__", f"{len(glb) / 1e6:.1f}").replace("__FUR__", fur).replace("__GLB__", b64)
 out = ROOT / "docs/surya-3d.html"
 open(out, "w", encoding="utf-8").write(html)
 print(out, len(html) // 1024, "KB")
