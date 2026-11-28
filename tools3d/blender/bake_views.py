@@ -51,6 +51,11 @@ VIEWS = [
 ]
 BANDS = [(0.1956, 0.3759), (0.2737, 0.3251)]   # elbow and wrist band centres (x, y) measured on the front picture
 FACING_POWER = 3.0
+# One even fur tone for every mustard part (sRGB 0..1): the picture's bright head fur (about 199, 163, 82) made ~7%
+# deeper with the chroma kept up, so it stays a fresh warm mustard and does not go brown. TONE_SHADE: how much of
+# the picture's own light/dark survives (exponent on the lightness ratio; 0 = perfectly flat).
+FUR_TONE = (0.752, 0.566, 0.262)
+TONE_SHADE = 0.38
 DEPTH_TOL = 0.008          # model units a texel may sit behind the z-buffer and still count as seen
 DETAIL_BOX = (410, 300, 610, 460)   # clean fur on the back of the head in surya_3_back.png (x0, y0, x1, y1)
 
@@ -280,6 +285,33 @@ def prepare_view(v):
     v["low"] = masked_blur(rgb, valid, 5)
 
 
+def even_tone(final, low, need, base, t, kind):
+    """One even fur tone: every mustard texel becomes FUR_TONE x its own fine fur detail x a very soft share of the
+    picture's shading (so it still reads as 3D); the cream of belly and muzzle is evened the same way towards its own
+    mean. Ear tips, blush (redder than fur, on head/ears) and the ear lining keep the picture's colour."""
+    low = low.copy(); low[need] = base * (1 - t) + low[need] * t
+    lum = lambda c: c @ np.array([0.30, 0.59, 0.11])
+    sm = lambda a, b, x: (lambda u: u * u * (3 - 2 * u))(np.clip((x - a) / (b - a), 0, 1))
+    r, g, b = low[:, 0], low[:, 1], low[:, 2]
+    sat = (low.max(1) - low.min(1)) / np.maximum(low.max(1), 1e-6)
+    red = (r - g) / np.maximum(g - b, 0.02)                  # fur < 0.8, orange ear tip ~1.3, blush well above
+    w_fur = sm(0.36, 0.48, sat) * (kind != 2)
+    w_fur = np.where(kind == 1, w_fur * (1 - sm(0.9, 1.2, red)), w_fur)
+    w_fur = np.where(kind == 0, 1.0, w_fur)                  # limbs, tail, tuft, neck: all fur
+    w_cream = (1 - sm(0.36, 0.48, sat)) * (kind == 3)
+    detail = np.clip(lum(final) / np.maximum(lum(low), 1e-3), 0.6, 1.5)[:, None]
+    out = final.copy()
+    for w, tone, keep in ((w_fur, np.asarray(FUR_TONE), TONE_SHADE), (w_cream, None, TONE_SHADE)):
+        if w.sum() < 1:
+            continue
+        if tone is None:
+            tone = (low * w[:, None]).sum(0) / w.sum()
+        shade = np.clip((lum(low) / lum(tone)) ** keep, 0.72, 1.08)[:, None]
+        out = out * (1 - w[:, None]) + (tone * shade * detail) * w[:, None]
+    print(f"even tone: fur {np.round(np.asarray(FUR_TONE) * 255)} on {(w_fur > 0.5).mean() * 100:.0f}% of texels, cream on {(w_cream > 0.5).mean() * 100:.0f}%")
+    return out
+
+
 def detail_tile():
     """Tiling fur detail (lightness ratio around 1) cut from the back picture, mirrored so it wraps."""
     rgb = load_rgba(os.path.join(ART, "surya_3_back.png"))[..., :3]
@@ -343,6 +375,7 @@ def main():
     all_tris = np.concatenate([mesh_arrays(o)[0] for o in meshes if min(abs(x) for x in o.matrix_world.to_scale()) > 0.05])
     pos_map = np.zeros((S, S, 3), np.float32); nrm_map = np.zeros((S, S, 3), np.float32); cover = np.zeros((S, S), bool)
     is_muzzle = np.zeros((S, S), bool)
+    kind_map = np.zeros((S, S), np.uint8)   # 1 head/ears (blush, ear tips keep their colour), 2 ear lining and muzzle (untouched), 3 body (fur + cream belly)
     area3 = area2 = 0.0
     for o in plush:
         P, N, UV = mesh_arrays(o)
@@ -357,8 +390,10 @@ def main():
             ok = (r >= 0) & (r < S) & (c >= 0) & (c < S)
             r, c, b = r[ok], c[ok], b[ok]
             pos_map[r, c] = b @ P[t]; nrm_map[r, c] = b @ N[t]; cover[r, c] = True
-            if o.name.split(".")[0] == "muzzle":
+            nm = o.name.split(".")[0]
+            if nm == "muzzle":
                 is_muzzle[r, c] = True
+            kind_map[r, c] = 2 if "inner" in nm or nm == "muzzle" else 1 if nm.startswith(("head", "ear")) else 3 if nm == "body_skin" else 0
     texels_per_unit = S * math.sqrt(area2 / area3)
     print(f"atlas {S} px: {cover.mean() * 100:.0f}% used, {texels_per_unit:.0f} texels per model unit (front picture: 919)")
     rr, cc = np.nonzero(cover)
@@ -419,6 +454,7 @@ def main():
         col, row, _ = view_project(P[mz], VIEWS[0])
         final[mz] = bilinear(VIEWS[0]["clean"], col, row)
         print(f"muzzle: {len(mz)} texels from the clean cream picture")
+    final = even_tone(final, low, need, base, t, kind_map[rr, cc])
     print(f"filled {len(need) / len(P) * 100:.0f}% of texels from neighbours (never seen: {(wmax <= 0).mean() * 100:.0f}%)")
 
     # ---- atlas image: pad the islands outward, the rest gets the mean colour
