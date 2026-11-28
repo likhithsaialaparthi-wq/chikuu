@@ -1,0 +1,43 @@
+{
+  "_doc": "Surya built from primitives. Units: model height 1.0 (front-view pixels / 919), feet at y=0, faces +z, x>0 = character's LEFT (image right in the front view). Ellipsoid: centre [x,y,z], radii [rx,ry,rz]. Capsule: from a to b with radius r (and optional flatten = z-scale). Colours sRGB 0-255. 'fit' lists which numbers the silhouette fitter may change. Starting values measured by hand from art/surya/3d/surya_1_front.png and surya_2_side.png.",
+  "colours": {
+    "fur": [214, 160, 68],
+    "fur_dark": [190, 128, 45],
+    "cream": [236, 222, 190],
+    "ear_inner": [238, 150, 118],
+    "ear_tip": [222, 118, 48],
+    "nose": [214, 128, 124],
+    "blush": [240, 140, 130],
+    "eye": [18, 14, 12],
+    "mouth": [70, 22, 18],
+    "tongue": [214, 112, 110],
+    "band": [200, 200, 205],
+    "scarf_red": [168, 52, 58],
+    "scarf_light": [236, 214, 205]
+  },
+  "parts": {
+    "head": {"type": "ellipsoid", "centre": [-0.0002, 0.6012, -0.0062], "radii": [0.1945, 0.1762, 0.1857], "parent": "body", "joint": [-0.0002, 0.4601, -0.0062]},
+    "muzzle": {"type": "ellipsoid", "centre": [0.0, 0.548, 0.1502], "radii": [0.0744, 0.0504, 0.0446], "parent": "head", "colour": "cream"},
+    "nose": {"type": "ellipsoid", "centre": [0.0, 0.577, 0.193], "radii": [0.018, 0.012, 0.012], "parent": "head", "colour": "nose"},
+    "eyeL": {"type": "sphere", "centre": [0.0745, 0.623, 0.16], "radius": 0.027, "parent": "head", "colour": "eye", "glossy": true},
+    "eyeR": {"type": "sphere", "centre": [-0.0745, 0.623, 0.16], "radius": 0.027, "parent": "head", "colour": "eye", "glossy": true},
+    "cheekL": {"type": "decal", "centre": [0.128, 0.565, 0.13], "radius": 0.045, "parent": "head", "colour": "blush"},
+    "cheekR": {"type": "decal", "centre": [-0.128, 0.565, 0.13], "radius": 0.045, "parent": "head", "colour": "blush"},
+    "smile": {"type": "curve", "points": [[-0.033, 0.54, 0.188], [-0.016, 0.531, 0.193], [0.0, 0.536, 0.195], [0.016, 0.531, 0.193], [0.033, 0.54, 0.188]], "thickness": 0.0035, "parent": "head", "colour": "mouth"},
+    "tuft": {"type": "spheres", "centres": [[-0.034, 0.79, 0.0], [0.0, 0.805, 0.0], [0.034, 0.79, 0.0]], "radius": 0.025, "parent": "head"},
+    "earL": {"type": "capsule", "a": [0.0741, 0.7605, -0.0463], "b": [0.1164, 0.9529, -0.0369], "r": 0.0462, "flatten": 0.55, "parent": "head", "joint": [0.0741, 0.7505, -0.0463], "inner": "ear_inner", "tip": "ear_tip"},
+    "earR": {"type": "capsule", "a": [-0.0725, 0.761, -0.0473], "b": [-0.1153, 0.9538, -0.0424], "r": 0.0466, "flatten": 0.55, "parent": "head", "joint": [-0.0725, 0.751, -0.0473], "inner": "ear_inner", "tip": "ear_tip"},
+    "body": {"type": "ellipsoid", "centre": [0.0003, 0.2965, -0.0012], "radii": [0.1687, 0.1633, 0.1561], "parent": null, "joint": [0.0, 0.0, 0.0]},
+    "belly": {"type": "decal", "centre": [0.0, 0.289, 0.13], "radii": [0.112, 0.118], "parent": "body", "colour": "cream"},
+    "scarf": {"type": "torus", "centre": [-0.0004, 0.4451, 0.0026], "major": 0.1122, "minor": 0.024, "tail": {"from": [-0.05, 0.45, 0.13], "to": [-0.058, 0.36, 0.145], "width": 0.05}, "parent": "body"},
+    "armL": {"type": "capsule", "a": [0.1377, 0.4102, 0.0012], "b": [0.3131, 0.2992, 0.0115], "r": 0.0355, "parent": "body", "joint": [0.1287, 0.4142, 0.0012], "bands": [0.35, 0.7], "paw": 0.046},
+    "armR": {"type": "capsule", "a": [-0.1374, 0.41, 0.0003], "b": [-0.3139, 0.2988, 0.0095], "r": 0.0358, "parent": "body", "joint": [-0.1284, 0.414, 0.0003], "bands": [0.35, 0.7], "paw": 0.046},
+    "legL": {"type": "capsule", "a": [0.0676, 0.1703, -0.0153], "b": [0.0645, 0.0745, -0.0108], "r": 0.0451, "parent": "body", "joint": [0.0676, 0.1703, -0.0153]},
+    "legR": {"type": "capsule", "a": [-0.0674, 0.1703, -0.0148], "b": [-0.0649, 0.075, -0.0101], "r": 0.0448, "parent": "body", "joint": [-0.0674, 0.1703, -0.0148]},
+    "footL": {"type": "ellipsoid", "centre": [0.0682, 0.0365, 0.0156], "radii": [0.0578, 0.0379, 0.0786], "parent": "legL"},
+    "footR": {"type": "ellipsoid", "centre": [-0.0675, 0.0343, 0.0149], "radii": [0.0574, 0.0366, 0.0788], "parent": "legR"},
+    "tail": {"type": "sphere", "centre": [-0.0019, 0.2465, -0.1738], "radius": 0.0556, "parent": "body"}
+  },
+  "face_rig": {"lids": "per eye: upper-eyelid shell (fur material) as node lidL/lidR with pivot at the eye centre; rest = open (lid tucked up), closed = rotation about local +x by 'closed_deg'", "closed_deg": 75, "mouth": "node 'mouth' at the smile centre: dark inner-mouth ellipsoid, rest scale y 0.001, open = scale y up to 1; child 'tongue'"},
+  "fit": ["head.centre", "head.radii", "body.centre", "body.radii", "earL.a", "earL.b", "earL.r", "earR.a", "earR.b", "earR.r", "armL.a", "armL.b", "armL.r", "armR.a", "armR.b", "armR.r", "legL", "legR", "footL", "footR", "tail", "muzzle", "scarf.major", "scarf.centre"]
+}
