@@ -1,0 +1,1202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chikuu screens</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Tammudu+2:wght@500;700;800&family=Noto+Sans+Telugu:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sun:#FFC83D; --mango:#FF8A1F; --leaf:#3BB273; --sky:#8ED8FF; --pink:#FF6FA3; --grape:#7B5CFF; --kid-ink:#2B1B4A;
+  --p-bg:#F6F4EF; --p-card:#FFFFFF; --p-ink:#1F2A37; --p-mute:#667085; --p-line:#E5E1D8; --p-teal:#1F6F65; --p-teal-soft:#E3F1EE; --p-amber:#B54708; --p-amber-soft:#FEF0C7;
+  --page:#ECEAE4; --page-ink:#1F2A37;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){ --page:#16181d; --page-ink:#E7E9EE; }
+}
+:root[data-theme="dark"]{ --page:#16181d; --page-ink:#E7E9EE; }
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--page);color:var(--page-ink);font-family:Inter,"Noto Sans Telugu",system-ui,sans-serif}
+button{font:inherit;cursor:pointer}
+.te,.kid{font-family:"Baloo Tammudu 2","Noto Sans Telugu",sans-serif}
+
+/* ---------- top bar ---------- */
+header.top{position:sticky;top:0;z-index:20;background:var(--page);border-bottom:1px solid rgba(127,127,127,.25);padding:10px 16px}
+.top-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:18px}
+.brand svg{width:32px;height:34px}
+.lang{margin-left:auto;display:flex;border:1px solid rgba(127,127,127,.4);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:transparent;color:inherit;padding:6px 12px;font-size:13px}
+.lang button.on{background:var(--page-ink);color:var(--page)}
+nav{display:flex;gap:6px;overflow-x:auto;padding-top:8px;scrollbar-width:thin}
+nav .grp{font-size:11px;text-transform:uppercase;letter-spacing:.06em;opacity:.6;align-self:center;padding:0 4px 0 10px;white-space:nowrap}
+nav button{white-space:nowrap;border:1px solid rgba(127,127,127,.35);background:transparent;color:inherit;border-radius:999px;padding:5px 11px;font-size:13px}
+nav button.cur{background:var(--page-ink);color:var(--page);border-color:transparent}
+
+main{padding:20px 16px 60px;max-width:1500px;margin:0 auto}
+.screen{display:none}
+.screen.on{display:block}
+.screen h2{margin:0 0 4px;font-size:20px}
+.screen .sub{margin:0 0 16px;opacity:.75;font-size:14px;max-width:820px;line-height:1.45}
+.stage{display:flex;gap:28px;align-items:flex-start;flex-wrap:wrap}
+.note{font-size:13px;line-height:1.5;max-width:300px;opacity:.85}
+.note b{display:block;margin-bottom:4px}
+.note ul{margin:4px 0 0;padding-left:18px}
+
+/* ---------- TV frame ---------- */
+.tv{flex:1 1 620px;max-width:1000px;min-width:0}
+.tv-bezel{background:#111;border-radius:14px;padding:10px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.tv-screen{position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;container-type:inline-size;font-family:"Baloo Tammudu 2","Noto Sans Telugu",sans-serif;color:var(--kid-ink)}
+.tv-stand{width:22%;height:14px;margin:0 auto;background:#222;border-radius:0 0 8px 8px}
+.tv-label{font-size:12px;opacity:.6;text-align:center;margin-top:6px}
+
+/* ---------- phone frame ---------- */
+.phone{width:340px;flex:0 0 auto;max-width:100%}
+.phone-body{height:700px;border:10px solid #111;border-radius:38px;overflow:hidden;background:var(--p-bg);color:var(--p-ink);position:relative;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.phone-body .notch{height:22px;flex:0 0 auto;display:flex;justify-content:center;align-items:center}
+.phone-body .notch::before{content:"";width:90px;height:6px;border-radius:9px;background:#111;opacity:.85}
+.phone-scroll{flex:1;overflow-y:auto;padding:6px 16px 16px}
+.phone-label{font-size:12px;opacity:.6;text-align:center;margin-top:6px}
+
+/* ---------- Chikuu character ---------- */
+.chikuu{display:block;filter:drop-shadow(0 .6cqw .4cqw rgba(0,0,0,.18))}
+.bob{animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4%)}}
+.bubble{position:relative;background:#fff;border-radius:2.2cqw;padding:1.4cqw 2cqw;font-size:2.5cqw;line-height:1.25;font-weight:700;box-shadow:0 .5cqw 0 rgba(0,0,0,.12)}
+.bubble::after{content:"";position:absolute;left:-1.6cqw;top:40%;border:1cqw solid transparent;border-right:1.8cqw solid #fff}
+.cap{display:none;font-family:Inter,sans-serif;font-weight:500;font-size:.55em;opacity:.75;margin-top:.2em}
+html[lang="en"] .cap{display:block}
+html[lang="en"] .cap.inline{display:inline}
+
+/* ---------- Home A : Mango Grove ---------- */
+.homeA{background:linear-gradient(#9FE0FF 0%,#CFF0FF 55%,#FFF4C9 100%)}
+.homeA .scene{position:absolute;inset:0}
+.homeA .grid{position:absolute;inset:0;display:grid;grid-template-columns:42% 58%;padding:4cqw 4cqw 3cqw}
+.homeA .left{display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:1cqw}
+.homeA .left .chikuu{width:22cqw;margin-left:3cqw}
+.homeA .left .bubble{margin-left:20cqw;margin-bottom:-14cqw;position:relative;z-index:2;max-width:20cqw;align-self:flex-start;transform:translateY(-22cqw)}
+.homeA .left .bubble::after{left:-1.6cqw;top:60%}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:2.2cqw;align-content:center}
+.tile{border:0;border-radius:3cqw;padding:1.6cqw;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6cqw;color:var(--kid-ink);font-family:inherit;font-weight:800;font-size:2.6cqw;line-height:1.1;box-shadow:0 .8cqw 0 rgba(0,0,0,.16);transition:transform .12s;min-height:15cqw;text-align:center}
+.tile:hover,.tile:focus-visible{transform:translateY(-.4cqw) rotate(-1deg);outline:.5cqw solid #fff}
+.tile svg{width:7.5cqw;height:7.5cqw}
+.t1{background:var(--sun)} .t2{background:#9BE7B0} .t3{background:#FFB3CF} .t4{background:#B9A8FF}
+.sunpath{position:absolute;top:1.6cqw;right:3cqw;width:16cqw;z-index:3}
+.say-hint{position:absolute;left:0;right:0;bottom:1.2cqw;text-align:center;font-size:1.7cqw;font-weight:700;opacity:.8;z-index:3}
+
+/* ---------- Home B : Chalk & Kolam ---------- */
+.homeB{background:radial-gradient(circle,rgba(255,255,255,.28) .18cqw,transparent .25cqw) 0 0/3.2cqw 3.2cqw,radial-gradient(ellipse at 50% 30%,#3C3A8F 0%,#24215E 60%,#17153F 100%);color:#fff}
+.homeB .wrap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;padding:3cqw 4cqw 3cqw}
+.homeB .hero{display:flex;align-items:center;gap:2.5cqw;margin-top:1cqw}
+.homeB .hero .chikuu{width:17cqw}
+.homeB .bubble{background:#FFF7E0;color:var(--kid-ink);max-width:28cqw;transform:rotate(-1.5deg)}
+.homeB .bubble::after{border-right-color:#FFF7E0}
+.homeB .row{display:grid;grid-template-columns:repeat(4,1fr);gap:2.4cqw;margin-top:auto;width:100%}
+.crayon{border:.35cqw dashed rgba(255,255,255,.9);border-radius:2.4cqw 1.6cqw 2.8cqw 1.4cqw;padding:1.6cqw 1cqw;display:flex;flex-direction:column;align-items:center;gap:.6cqw;font-family:inherit;font-weight:800;font-size:2.4cqw;color:var(--kid-ink);min-height:17cqw;justify-content:center;box-shadow:0 0 0 .6cqw rgba(255,255,255,.08);transition:transform .12s;text-align:center;line-height:1.1}
+.crayon:nth-child(odd){transform:rotate(-2deg)} .crayon:nth-child(even){transform:rotate(2deg)}
+.crayon:hover,.crayon:focus-visible{transform:rotate(0) scale(1.05);outline:none}
+.crayon svg{width:7cqw;height:7cqw}
+.c1{background:#FFD166}.c2{background:#B2F7A5}.c3{background:#FF9FC0}.c4{background:#8FE3F5}
+.chalk{position:absolute;pointer-events:none;opacity:.55}
+.homeB .say-hint{color:#fff;opacity:.85}
+
+/* ---------- activity scenes ---------- */
+.meadow{background:linear-gradient(#BDEBFF 0%,#E6F8FF 60%,#C8F0B5 60%,#A9E28F 100%)}
+.act{position:absolute;inset:0;display:grid;grid-template-columns:40% 60%;padding:3cqw 4cqw}
+.act .who{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:1.5cqw}
+.act .who .chikuu{width:19cqw}
+.act .who .bubble{max-width:34cqw}
+.word{font-size:5.6cqw;line-height:1;display:block}
+.translit{font-family:Inter,sans-serif;font-size:1.5cqw;font-weight:600;opacity:.6;letter-spacing:.04em}
+.pic-card{place-self:center;width:30cqw;aspect-ratio:1;background:#fff;border-radius:4cqw;display:grid;place-items:center;box-shadow:0 1cqw 0 rgba(0,0,0,.12);position:relative}
+.pic-card .q{font-size:14cqw;color:#D8D2E8;font-weight:800}
+.pic-card svg.art{width:78%;height:78%}
+.pic-card.reveal svg.art{animation:pop .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{0%{transform:scale(.2) rotate(-20deg);opacity:0}100%{transform:scale(1) rotate(0);opacity:1}}
+.sparkle{position:absolute;inset:-4cqw;pointer-events:none}
+.dots{position:absolute;bottom:2cqw;left:50%;transform:translateX(-50%);display:flex;gap:1cqw}
+.dots i{width:1.6cqw;height:1.6cqw;border-radius:50%;background:rgba(43,27,74,.18)}
+.dots i.d{background:var(--leaf)} .dots i.c{background:var(--mango)}
+.tv-btn{position:absolute;right:3cqw;bottom:2.4cqw;border:0;border-radius:99px;background:var(--grape);color:#fff;font-family:inherit;font-weight:800;font-size:2cqw;padding:.8cqw 2.4cqw;box-shadow:0 .5cqw 0 rgba(0,0,0,.2)}
+
+.odd .picks{display:grid;grid-template-columns:repeat(4,1fr);gap:2cqw;align-self:center}
+.odd{grid-template-columns:1fr !important;grid-template-rows:auto 1fr}
+.odd .who{flex-direction:row;align-items:center}
+.odd .who .chikuu{width:13cqw}
+.pick{border:0;background:#fff;border-radius:3cqw;aspect-ratio:1;display:grid;place-items:center;box-shadow:0 .8cqw 0 rgba(0,0,0,.12);transition:transform .12s;padding:1cqw}
+.pick:hover{transform:translateY(-.5cqw)}
+.pick svg{width:85%;height:85%}
+.pick.right{outline:.8cqw solid var(--leaf)} .pick.wrong{animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-1cqw)}75%{transform:translateX(1cqw)}}
+
+.storybg{background:linear-gradient(#FFE9C7 0 62%,#E0A96D 62% 100%)}
+.story-wrap{position:absolute;inset:0;display:grid;grid-template-rows:auto 1fr auto;padding:2.4cqw 3cqw;gap:1.4cqw}
+.story-text{background:rgba(255,255,255,.9);border-radius:2cqw;padding:1.2cqw 2cqw;font-size:2.5cqw;font-weight:700;line-height:1.3;display:flex;gap:1.5cqw;align-items:center}
+.story-text .chikuu{width:7cqw;flex:0 0 auto}
+.story-scene{position:relative}
+.story-scene svg{position:absolute;inset:0;width:100%;height:100%}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:3cqw}
+.choice{border:0;border-radius:2.4cqw;display:flex;align-items:center;gap:1.4cqw;padding:1cqw 1.6cqw;font-family:inherit;font-weight:800;font-size:2.4cqw;color:var(--kid-ink);box-shadow:0 .7cqw 0 rgba(0,0,0,.15);text-align:left;line-height:1.15}
+.choice .num{flex:0 0 auto;width:5cqw;height:5cqw;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:2.8cqw}
+.choice svg{width:7cqw;height:7cqw;flex:0 0 auto}
+.ch1{background:#9BE7B0}.ch2{background:#FFD36E}
+.outcome{position:absolute;inset:0;background:rgba(255,248,232,.96);display:none;flex-direction:column;align-items:center;justify-content:center;gap:2cqw;padding:4cqw;text-align:center}
+.outcome.on{display:flex}
+.outcome p{font-size:2.8cqw;font-weight:700;line-height:1.35;margin:0;max-width:70cqw}
+.outcome .chikuu{width:14cqw}
+
+.bookbg{background:linear-gradient(135deg,#FFDDE9,#E3DBFF)}
+.book{position:absolute;inset:3cqw 5cqw;background:#FFFDF6;border-radius:1.6cqw;box-shadow:0 1.2cqw 0 rgba(0,0,0,.12);display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.book .pg{padding:3cqw;position:relative}
+.book .pg+.pg{border-left:.3cqw dashed #E8DCC8}
+.book h3{margin:0 0 1.4cqw;font-size:4cqw;line-height:1.1;color:#C2410C}
+.book p{margin:0 0 1cqw;font-size:2.5cqw;line-height:1.45;font-weight:600}
+.book .by{position:absolute;bottom:2cqw;left:3cqw;font-size:1.6cqw;opacity:.7}
+.book .art-pg{display:grid;place-items:center;background:#E9F7FF}
+.book .art-pg svg{width:92%;height:92%}
+.listen-btn{position:absolute;bottom:1.8cqw;right:2.4cqw;border:0;border-radius:99px;background:var(--pink);color:#fff;font-family:inherit;font-weight:800;font-size:1.9cqw;padding:.6cqw 2cqw}
+
+.nightbg{background:radial-gradient(circle at 80% 20%,#3A4A9E,#141A3F 70%)}
+.night{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2cqw;color:#fff}
+.night h3{margin:0;font-size:6cqw}
+.night p{margin:0;font-size:2.4cqw;opacity:.85}
+.zz{position:absolute;font-size:3cqw;font-weight:800;color:#C9D4FF;animation:zz 3s ease-in-out infinite}
+@keyframes zz{0%{opacity:0;transform:translate(0,0)}50%{opacity:1}100%{opacity:0;transform:translate(3cqw,-5cqw)}}
+
+/* pairing TV */
+.pairbg{background:linear-gradient(160deg,#FFF1D6,#FFD9E6)}
+.pair{position:absolute;inset:0;display:grid;grid-template-columns:35% 65%;align-items:center;padding:4cqw}
+.pair .chikuu{width:24cqw}
+.pair h3{margin:0;font-size:3.6cqw}
+.code{display:flex;gap:1.6cqw;margin:2cqw 0}
+.code span{width:9cqw;height:11cqw;border-radius:2cqw;background:#fff;display:grid;place-items:center;font-family:Inter,sans-serif;font-weight:700;font-size:7cqw;box-shadow:0 .7cqw 0 rgba(0,0,0,.1)}
+.pair p{margin:0;font-size:2cqw;line-height:1.4;font-family:Inter,"Noto Sans Telugu",sans-serif}
+.paired-ok{display:none;font-size:3cqw;color:var(--leaf);font-weight:800}
+.pair.done .paired-ok{display:block} .pair.done .code{opacity:.3}
+
+/* ---------- phone: child mic mode ---------- */
+.mic-mode{background:linear-gradient(#2B1B4A,#4B2F86);color:#fff;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:20px;text-align:center;font-family:"Baloo Tammudu 2","Noto Sans Telugu",sans-serif}
+.mic-btn{width:200px;height:200px;border-radius:50%;border:0;background:radial-gradient(circle at 35% 30%,#FFD86B,#FF8A1F);box-shadow:0 0 0 14px rgba(255,200,61,.18),0 0 0 30px rgba(255,200,61,.08);display:grid;place-items:center;transition:transform .15s}
+.mic-btn svg{width:84px;height:84px}
+.mic-btn.listening{animation:pulse 1s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.06);box-shadow:0 0 0 22px rgba(255,200,61,.25),0 0 0 44px rgba(255,200,61,.1)}}
+.mic-say{font-size:24px;font-weight:800;line-height:1.2}
+.mic-heard{min-height:28px;font-size:20px;color:#FFE08A}
+.mic-small{font-size:12px;opacity:.6;font-family:Inter,sans-serif}
+.linkish{background:none;border:0;color:#CFC3FF;text-decoration:underline;font-size:13px;font-family:Inter,sans-serif}
+.waves{display:flex;gap:5px;height:30px;align-items:center}
+.waves i{width:6px;border-radius:3px;background:#FFE08A;height:8px}
+.listening-on .waves i{animation:wave .8s ease-in-out infinite}
+.waves i:nth-child(2){animation-delay:.1s}.waves i:nth-child(3){animation-delay:.2s}.waves i:nth-child(4){animation-delay:.3s}.waves i:nth-child(5){animation-delay:.4s}
+@keyframes wave{50%{height:28px}}
+.exit-hint{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-size:11px;opacity:.5;font-family:Inter,sans-serif}
+
+/* ---------- parent UI ---------- */
+.p h1{font-size:22px;margin:6px 0 2px;font-weight:700}
+.p .muted{color:var(--p-mute);font-size:13px}
+.card{background:var(--p-card);border:1px solid var(--p-line);border-radius:16px;padding:14px;margin-top:12px}
+.card h4{margin:0 0 8px;font-size:14px;font-weight:600}
+.row{display:flex;align-items:center;gap:10px}
+.row+.row{margin-top:10px}
+.grow{flex:1;min-width:0}
+.pill{align-self:flex-start;font-size:11px;font-weight:600;border-radius:999px;padding:2px 8px;background:var(--p-teal-soft);color:var(--p-teal);white-space:nowrap}
+.pill.amber{background:var(--p-amber-soft);color:var(--p-amber)}
+.pill.grey{background:#EEF0F3;color:var(--p-mute)}
+.btn{border:0;border-radius:12px;padding:12px 14px;font-weight:600;font-size:15px;width:100%;background:var(--p-teal);color:#fff}
+.btn.ghost{background:transparent;color:var(--p-teal);border:1px solid var(--p-teal)}
+.btn.sm{width:auto;padding:8px 12px;font-size:13px;border-radius:10px}
+.ico{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:0 0 auto;background:var(--p-teal-soft)}
+.ico svg{width:20px;height:20px;stroke:var(--p-teal);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tab-bar{display:flex;border-top:1px solid var(--p-line);background:#fff;flex:0 0 auto}
+.tab-bar button{flex:1;border:0;background:none;padding:8px 0 10px;font-size:11px;color:var(--p-mute);display:flex;flex-direction:column;align-items:center;gap:2px}
+.tab-bar button svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tab-bar button.cur{color:var(--p-teal);font-weight:600}
+.sw{width:44px;height:26px;border-radius:99px;border:0;background:#D0D5DD;position:relative;flex:0 0 auto;padding:0}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:left .15s;box-shadow:0 1px 2px rgba(0,0,0,.2)}
+.sw[aria-pressed="true"]{background:var(--p-teal)}
+.sw[aria-pressed="true"]::after{left:21px}
+.sw:disabled{opacity:.4;cursor:not-allowed}
+.seg{display:flex;background:#EEF0F3;border-radius:10px;padding:3px;gap:3px}
+.seg button{flex:1;border:0;background:transparent;border-radius:8px;padding:7px 4px;font-size:13px;color:var(--p-ink)}
+.seg button.on{background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.12);font-weight:600}
+.timeline .slot{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--p-line)}
+.timeline .slot:first-child{border-top:0;padding-top:0}
+.time{width:56px;flex:0 0 auto;font-size:13px;font-weight:600;color:var(--p-mute)}
+.wave-bar{display:flex;align-items:center;gap:2px;height:24px}
+.wave-bar i{width:3px;background:#C7D7D3;border-radius:2px}
+.chip{display:inline-flex;flex-direction:column;align-items:flex-start;border:1px solid var(--p-line);background:#fff;border-radius:10px;padding:6px 9px;margin:0 6px 6px 0}
+.chip b{font-family:"Noto Sans Telugu",sans-serif;font-size:15px;font-weight:600}
+.chip small{font-size:11px;color:var(--p-mute)}
+.map{position:relative;padding:4px 0}
+.node{display:flex;align-items:center;gap:12px;position:relative;padding:6px 0}
+.node .dot{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto;z-index:1;font-size:14px;font-weight:700}
+.node.done .dot{background:var(--p-teal);color:#fff}
+.node.prog .dot{background:conic-gradient(var(--p-teal) 0 60%,#D0E4E0 60% 100%);color:var(--p-ink)}
+.node.next .dot{background:#fff;border:2px dashed #B0B7C3;color:var(--p-mute)}
+.map::before{content:"";position:absolute;left:14px;top:20px;bottom:20px;width:2px;background:#D9DDE3}
+.node:nth-child(even){margin-left:26px}
+.approval{border:1px solid var(--p-line);background:#fff;border-radius:14px;padding:12px;margin-top:10px}
+.approval.gone{opacity:.5}
+.play{width:36px;height:36px;border-radius:50%;border:0;background:var(--p-teal);display:grid;place-items:center;flex:0 0 auto}
+.play svg{width:14px;height:14px;fill:#fff}
+.keypad{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.keypad button{border:1px solid var(--p-line);background:#fff;border-radius:12px;padding:12px 0;font-size:20px;font-weight:600}
+.boxes{display:flex;gap:10px;justify-content:center;margin-top:16px}
+.boxes span{width:52px;height:62px;border-radius:12px;border:2px solid var(--p-line);background:#fff;display:grid;place-items:center;font-size:28px;font-weight:700}
+.boxes span.f{border-color:var(--p-teal)}
+.boxes.bad{animation:shake .4s}
+.ok-banner{display:none;margin-top:16px;background:var(--p-teal-soft);color:var(--p-teal);border-radius:12px;padding:12px;font-weight:600;font-size:14px}
+.ok-banner.on{display:block}
+select,input[type=time]{font:inherit;border:1px solid var(--p-line);border-radius:10px;padding:7px 8px;background:#fff;color:var(--p-ink)}
+
+/* habit (phone, child) */
+.habit{background:linear-gradient(#FFF3C4,#FFD9A0);height:100%;display:flex;flex-direction:column;align-items:center;padding:18px;text-align:center;font-family:"Baloo Tammudu 2","Noto Sans Telugu",sans-serif;color:var(--kid-ink)}
+.habit .chikuu{width:150px}
+.habit h3{margin:6px 0 0;font-size:30px;line-height:1.1}
+.habit .line{font-size:22px;font-weight:700;min-height:60px;margin-top:10px;line-height:1.25}
+.brush-ring{width:150px;height:150px;border-radius:50%;background:conic-gradient(var(--leaf) var(--p,0%),rgba(255,255,255,.7) 0);display:grid;place-items:center;margin-top:10px}
+.brush-ring div{width:118px;height:118px;border-radius:50%;background:#FFF8E6;display:grid;place-items:center}
+.brush-ring svg{width:80px;height:80px}
+.brushing svg{animation:brush .5s ease-in-out infinite alternate}
+@keyframes brush{from{transform:translateX(-10px) rotate(-8deg)}to{transform:translateX(10px) rotate(8deg)}}
+.go-kid{margin-top:auto;border:0;border-radius:99px;background:var(--mango);color:#fff;font-family:inherit;font-weight:800;font-size:24px;padding:12px 40px;box-shadow:0 5px 0 rgba(0,0,0,.18)}
+
+/* live character */
+.live{aspect-ratio:400/520;filter:drop-shadow(0 .6cqw .5cqw rgba(0,0,0,.18))}
+.live svg{width:100%;height:100%;display:block;overflow:visible}
+.act .who .chikuu{width:16cqw}
+.story-text .chikuu{width:8cqw}
+.habit .chikuu{width:120px}
+[data-k]{opacity:.45;transition:opacity .1s,color .1s}
+.k-on{opacity:1;color:var(--pink)}
+.k-done{opacity:1}
+.f2f{background:radial-gradient(circle at 28% 18%,#FFF1DE 0,#FFD9E6 38%,#DCD4FF 74%,#BCCBFF 100%)}
+.f2f .bokeh{position:absolute;border-radius:50%;background:rgba(255,255,255,.4)}
+.f2f .stagec{position:absolute;inset:0 0 9cqw 0;display:grid;grid-template-columns:56% 44%;align-items:end}
+.f2f .chikuu{width:34cqw;justify-self:center;margin-bottom:-7cqw}
+.f2f .side{align-self:center;display:grid;place-items:center}
+.f2f .pic-card{width:22cqw;transform:scale(0) rotate(-10deg);transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.f2f .pic-card.on{transform:scale(1) rotate(0)}
+.caption-bar{position:absolute;left:4cqw;right:4cqw;bottom:1.8cqw;background:rgba(255,255,255,.9);border-radius:2cqw;padding:1cqw 2cqw;text-align:center;font-size:3cqw;font-weight:800;min-height:6cqw;line-height:1.3}
+.caption-bar .cap{font-size:1.5cqw}
+.ear-ind{position:absolute;top:2cqw;left:2cqw;background:#2B1B4A;color:#FFE08A;border-radius:99px;padding:.6cqw 1.6cqw;font-size:1.8cqw;font-weight:700;opacity:0;transition:opacity .2s}
+.ear-ind.on{opacity:1}
+.panel{max-width:330px}
+.panel b{margin-top:14px}
+.panel b:first-child{margin-top:0}
+.btns{display:flex;flex-wrap:wrap;gap:6px}
+.btns button,.panel>button{border:1px solid rgba(127,127,127,.45);background:transparent;color:inherit;border-radius:10px;padding:7px 10px;font-size:13px}
+.panel>button{margin-top:6px}
+.btns button:hover,.panel>button:hover{background:rgba(127,127,127,.15)}
+.panel .small{font-size:12px;opacity:.75;margin-top:4px}
+
+/* roadmap */
+.road{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;max-width:1100px}
+.road .col{background:rgba(127,127,127,.08);border-radius:16px;padding:14px}
+.road h3{margin:0 0 4px;font-size:16px}
+.road .rc{background:var(--p-card);color:var(--p-ink);border-radius:12px;padding:10px 12px;margin-top:10px;font-size:14px;border:1px solid var(--p-line)}
+.road .rc small{display:block;color:var(--p-mute);margin-top:2px;font-size:12px}
+.road .rc .te{font-size:16px}
+
+@media (max-width:700px){
+  .phone{width:100%}
+  .phone-body{height:640px}
+  .note{max-width:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= SVG library: original character and art ================= -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="mangoG" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#FFE066"/><stop offset=".55" stop-color="#FFB627"/><stop offset="1" stop-color="#FF8A1F"/>
+    </linearGradient>
+    <pattern id="check" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#E63946"/><rect width="5" height="10" fill="#C1121F"/><rect width="10" height="3" y="3.5" fill="rgba(255,255,255,.55)"/>
+    </pattern>
+    <radialGradient id="fruitG" cx=".35" cy=".3"><stop offset="0" stop-color="#FFE38A"/><stop offset="1" stop-color="#FF9A2E"/></radialGradient>
+  </defs>
+
+  <!-- Chikuu: a small mango friend wearing a checked kanduva (shoulder towel) -->
+  <symbol id="chikuu" viewBox="0 0 200 225">
+    <ellipse cx="100" cy="214" rx="56" ry="8" fill="rgba(0,0,0,.15)"/>
+    <ellipse cx="78" cy="204" rx="16" ry="9" fill="#E0701A"/>
+    <ellipse cx="124" cy="204" rx="16" ry="9" fill="#E0701A"/>
+    <path d="M34 128 C18 122 12 106 20 96" stroke="#F08A24" stroke-width="11" fill="none" stroke-linecap="round"/>
+    <g class="wave-arm"><path d="M166 122 C186 110 190 90 180 78" stroke="#F08A24" stroke-width="11" fill="none" stroke-linecap="round"/></g>
+    <path d="M100 34 C150 32 180 80 176 130 C172 182 136 206 100 206 C58 206 26 176 26 126 C26 74 54 36 100 34 Z" fill="url(#mangoG)"/>
+    <path d="M58 70 C66 54 80 46 94 44" stroke="rgba(255,255,255,.6)" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M100 36 C100 24 104 14 111 8" stroke="#7A4B1E" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M108 14 C122 -1 148 2 154 11 C143 25 121 28 108 14 Z" fill="#3BB273"/>
+    <path d="M110 14 C124 12 138 10 150 11" stroke="#23854F" stroke-width="2" fill="none"/>
+    <ellipse cx="78" cy="96" rx="17" ry="21" fill="#fff"/>
+    <ellipse cx="122" cy="96" rx="17" ry="21" fill="#fff"/>
+    <circle cx="81" cy="101" r="10" fill="#2B1B4A"/><circle cx="125" cy="101" r="10" fill="#2B1B4A"/>
+    <circle cx="85" cy="96" r="3.6" fill="#fff"/><circle cx="129" cy="96" r="3.6" fill="#fff"/>
+    <path d="M64 72 Q76 64 88 70" stroke="#7A4B1E" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M112 70 Q124 64 136 72" stroke="#7A4B1E" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <ellipse cx="58" cy="124" rx="11" ry="7" fill="#FF6FA3" opacity=".55"/>
+    <ellipse cx="142" cy="124" rx="11" ry="7" fill="#FF6FA3" opacity=".55"/>
+    <path d="M84 124 Q100 146 116 124 Z" fill="#8E1C3B"/>
+    <path d="M92 134 Q100 141 108 134 Q100 130 92 134 Z" fill="#FF7A90"/>
+    <path d="M38 148 C78 168 126 168 166 146 L170 160 C130 184 76 184 36 162 Z" fill="url(#check)"/>
+    <path d="M140 162 L150 196 L136 194 L130 166 Z" fill="url(#check)"/>
+  </symbol>
+
+  <symbol id="banana" viewBox="0 0 140 120">
+    <path d="M18 22 C22 78 72 104 122 78 C124 72 120 70 116 72 C80 86 46 64 34 20 Z" fill="#FFD84D" stroke="#C99A00" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M40 34 C52 62 78 76 108 76" stroke="#F2B90F" stroke-width="3" fill="none"/>
+    <path d="M18 22 L14 12 L26 10 L34 20 Z" fill="#6B4A1E"/>
+    <circle cx="121" cy="76" r="3" fill="#6B4A1E"/>
+  </symbol>
+  <symbol id="mango" viewBox="0 0 140 120">
+    <path d="M70 18 C108 16 126 50 118 80 C110 108 74 114 50 100 C24 86 22 46 40 30 C48 22 58 18 70 18 Z" fill="url(#fruitG)" stroke="#D9720E" stroke-width="3"/>
+    <path d="M70 18 C70 10 72 6 76 2" stroke="#6B4A1E" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M74 8 C90 -2 108 4 110 10 C98 18 84 18 74 8 Z" fill="#3BB273"/>
+    <ellipse cx="54" cy="44" rx="8" ry="5" fill="#fff" opacity=".55" transform="rotate(-30 54 44)"/>
+  </symbol>
+  <symbol id="apple" viewBox="0 0 140 120">
+    <path d="M70 30 C52 18 24 26 24 58 C24 92 48 116 70 106 C92 116 116 92 116 58 C116 26 88 18 70 30 Z" fill="#EF3B3B" stroke="#B91C1C" stroke-width="3"/>
+    <path d="M70 30 C70 20 72 12 78 6" stroke="#6B4A1E" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M76 16 C88 4 104 8 106 14 C96 22 84 22 76 16 Z" fill="#3BB273"/>
+    <ellipse cx="46" cy="52" rx="7" ry="11" fill="#fff" opacity=".4"/>
+  </symbol>
+  <symbol id="car" viewBox="0 0 140 120">
+    <path d="M14 78 L18 58 C20 52 26 50 32 50 L44 50 L58 32 C60 30 62 29 66 29 L96 29 C100 29 103 31 105 34 L116 50 C124 51 128 56 128 62 L128 78 Z" fill="#3B82F6" stroke="#1D4ED8" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M52 50 L64 36 L80 36 L80 50 Z" fill="#DBEAFE"/><path d="M86 36 L98 36 L108 50 L86 50 Z" fill="#DBEAFE"/>
+    <circle cx="40" cy="80" r="14" fill="#1F2937"/><circle cx="40" cy="80" r="6" fill="#D1D5DB"/>
+    <circle cx="104" cy="80" r="14" fill="#1F2937"/><circle cx="104" cy="80" r="6" fill="#D1D5DB"/>
+    <circle cx="124" cy="62" r="4" fill="#FDE68A"/>
+  </symbol>
+  <symbol id="elephant" viewBox="0 0 160 130">
+    <ellipse cx="88" cy="74" rx="50" ry="34" fill="#A7B4C6"/>
+    <rect x="52" y="90" width="14" height="28" rx="6" fill="#95A3B6"/><rect x="74" y="94" width="14" height="24" rx="6" fill="#95A3B6"/>
+    <rect x="100" y="94" width="14" height="24" rx="6" fill="#95A3B6"/><rect x="120" y="88" width="14" height="30" rx="6" fill="#95A3B6"/>
+    <circle cx="44" cy="56" r="28" fill="#A7B4C6"/>
+    <path d="M52 40 C76 30 82 70 58 74 C50 70 48 54 52 40 Z" fill="#8E9BB0"/>
+    <path d="M22 62 C10 74 10 94 20 108 C24 112 30 108 26 102 C20 92 22 80 30 72 Z" fill="#A7B4C6"/>
+    <circle cx="36" cy="50" r="4" fill="#2B1B4A"/><circle cx="37" cy="48" r="1.4" fill="#fff"/>
+    <ellipse cx="30" cy="62" rx="5" ry="3" fill="#FF6FA3" opacity=".5"/>
+    <path d="M138 70 C148 72 150 80 146 84" stroke="#95A3B6" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="toybox" viewBox="0 0 140 120">
+    <rect x="22" y="50" width="96" height="58" rx="6" fill="#C2783A" stroke="#8A4F1F" stroke-width="3"/>
+    <rect x="22" y="50" width="96" height="14" fill="#A8622C"/>
+    <circle cx="48" cy="44" r="14" fill="#EF3B3B"/><rect x="70" y="26" width="22" height="22" rx="3" fill="#3BB273"/><rect x="92" y="34" width="18" height="18" rx="3" fill="#FFC83D"/>
+    <path d="M60 80 Q70 90 80 80" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="ball" viewBox="0 0 140 120">
+    <circle cx="70" cy="62" r="44" fill="#EF3B3B"/><path d="M26 62 C50 46 90 46 114 62" stroke="#fff" stroke-width="8" fill="none"/>
+    <path d="M30 80 C54 66 88 66 110 80" stroke="#FFC83D" stroke-width="8" fill="none"/>
+    <ellipse cx="54" cy="40" rx="9" ry="6" fill="#fff" opacity=".5"/>
+  </symbol>
+  <symbol id="i-repeat" viewBox="0 0 80 80">
+    <circle cx="40" cy="40" r="36" fill="#fff"/><use href="#banana" x="8" y="12" width="64" height="56"/>
+  </symbol>
+  <symbol id="i-think" viewBox="0 0 80 80">
+    <circle cx="40" cy="40" r="36" fill="#fff"/>
+    <circle cx="26" cy="30" r="9" fill="#EF3B3B"/><rect x="45" y="21" width="18" height="18" rx="3" fill="#3BB273"/>
+    <path d="M18 60 L26 46 L34 60 Z" fill="#FFC83D"/><circle cx="54" cy="54" r="9" fill="#7B5CFF"/>
+    <path d="M44 58 L64 50" stroke="#2B1B4A" stroke-width="0" />
+  </symbol>
+  <symbol id="i-story" viewBox="0 0 80 80">
+    <circle cx="40" cy="40" r="36" fill="#fff"/>
+    <path d="M14 26 C24 22 34 22 40 28 L40 60 C34 54 24 54 14 58 Z" fill="#FF6FA3"/>
+    <path d="M66 26 C56 22 46 22 40 28 L40 60 C46 54 56 54 66 58 Z" fill="#FFB3CF"/>
+    <path d="M40 28 L40 60" stroke="#2B1B4A" stroke-width="2"/>
+  </symbol>
+  <symbol id="i-mystory" viewBox="0 0 80 80">
+    <circle cx="40" cy="40" r="36" fill="#fff"/>
+    <rect x="31" y="16" width="18" height="30" rx="9" fill="#7B5CFF"/>
+    <path d="M24 38 C24 50 32 56 40 56 C48 56 56 50 56 38" stroke="#2B1B4A" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M40 56 L40 64 M32 64 L48 64" stroke="#2B1B4A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M60 14 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5 z" fill="#FFC83D"/>
+  </symbol>
+  <symbol id="mic" viewBox="0 0 80 80">
+    <rect x="28" y="8" width="24" height="40" rx="12" fill="#2B1B4A"/>
+    <path d="M18 38 C18 54 28 62 40 62 C52 62 62 54 62 38" stroke="#2B1B4A" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M40 62 L40 72 M28 72 L52 72" stroke="#2B1B4A" stroke-width="5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="toothbrush" viewBox="0 0 80 80">
+    <rect x="8" y="44" width="56" height="10" rx="5" fill="#7B5CFF" transform="rotate(-30 36 49)"/>
+    <g transform="rotate(-30 36 49)"><rect x="52" y="32" width="16" height="12" rx="2" fill="#fff" stroke="#8ED8FF" stroke-width="2"/>
+    <path d="M54 32 v-6 M58 32 v-7 M62 32 v-7 M66 32 v-6" stroke="#8ED8FF" stroke-width="2.5" stroke-linecap="round"/></g>
+  </symbol>
+  <symbol id="sparkles" viewBox="0 0 100 100">
+    <path d="M12 18 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill="#FFC83D"/>
+    <path d="M86 12 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z" fill="#FF6FA3"/>
+    <path d="M90 78 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill="#3BB273"/>
+    <path d="M8 82 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z" fill="#7B5CFF"/>
+  </symbol>
+  <!-- original village backdrop for Home A -->
+  <symbol id="grove" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">
+    <circle cx="210" cy="170" r="80" fill="#FFE27A"/><circle cx="210" cy="170" r="110" fill="#FFE27A" opacity=".35"/>
+    <g fill="#fff" opacity=".9"><ellipse cx="560" cy="130" rx="90" ry="28"/><ellipse cx="620" cy="110" rx="60" ry="30"/><ellipse cx="1180" cy="90" rx="80" ry="24"/></g>
+    <path d="M0 640 C260 540 480 560 760 620 C1040 680 1300 560 1600 600 L1600 900 L0 900 Z" fill="#9EDC7A"/>
+    <path d="M0 720 C300 650 600 700 900 740 C1200 780 1400 700 1600 720 L1600 900 L0 900 Z" fill="#7CCB5E"/>
+    <g transform="translate(110 470)"><rect x="40" y="70" width="22" height="120" fill="#8A5A2B"/><circle cx="50" cy="60" r="70" fill="#4CAF50"/><circle cx="10" cy="90" r="45" fill="#43A047"/><circle cx="95" cy="88" r="45" fill="#43A047"/>
+      <ellipse cx="20" cy="60" rx="9" ry="12" fill="#FFB627"/><ellipse cx="80" cy="40" rx="9" ry="12" fill="#FFB627"/><ellipse cx="60" cy="100" rx="9" ry="12" fill="#FF8A1F"/></g>
+    <g transform="translate(1340 500)"><rect x="0" y="40" width="150" height="90" fill="#F4D6A0"/><path d="M-20 50 L75 -20 L170 50 Z" fill="#C2783A"/><rect x="58" y="70" width="34" height="60" fill="#8A5A2B"/><rect x="14" y="66" width="28" height="24" fill="#8ED8FF"/></g>
+    <g transform="translate(1250 560)"><rect x="40" y="40" width="16" height="100" fill="#8A5A2B"/><circle cx="48" cy="40" r="44" fill="#4CAF50"/><ellipse cx="30" cy="36" rx="7" ry="9" fill="#FFB627"/><ellipse cx="62" cy="54" rx="7" ry="9" fill="#FFB627"/></g>
+    <g fill="#FF6FA3"><circle cx="700" cy="780" r="10"/><circle cx="740" cy="800" r="8"/><circle cx="1000" cy="800" r="9"/></g>
+    <g fill="#FFC83D"><circle cx="720" cy="795" r="7"/><circle cx="1020" cy="785" r="7"/><circle cx="380" cy="810" r="8"/></g>
+  </symbol>
+</defs>
+</svg>
+
+<header class="top">
+  <div class="top-row">
+    <div class="brand">Chikuu <span class="te" style="font-weight:600;opacity:.7">చిక్కూ</span> <span style="font-weight:400;font-size:13px;opacity:.6">· screens v2 · live character</span></div>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-act="lang" data-l="en" class="on">English</button>
+      <button data-act="lang" data-l="te">తెలుగు</button>
+    </div>
+  </div>
+  <nav>
+    <span class="grp">Child · TV</span>
+    <button data-go="live" class="cur">★ Meet Chikuu (live)</button>
+    <button data-go="homeA">Home A: Mango Grove</button>
+    <button data-go="homeB">Home B: Chalk &amp; Kolam</button>
+    <button data-go="repeat">Repeat after me</button>
+    <button data-go="odd">Odd one out</button>
+    <button data-go="story">Story + choice</button>
+    <button data-go="mystory">My own story</button>
+    <button data-go="goodnight">Goodnight</button>
+    <span class="grp">Setup</span>
+    <button data-go="pairing">Pairing</button>
+    <span class="grp">Parent · phone</span>
+    <button data-go="phome">Parent home</button>
+    <button data-go="schedule">Schedule</button>
+    <button data-go="habit">Habit moment</button>
+    <button data-go="controls">Controls</button>
+    <button data-go="approvals">Approval queue</button>
+    <button data-go="progress">Progress</button>
+    <span class="grp">Plan</span>
+    <button data-go="roadmap">Roadmap</button>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ LIVE / FACE TO FACE ============ -->
+<section class="screen on" id="live">
+  <h2>Meet Chikuu: live and face to face on the TV</h2>
+  <p class="sub">Inspired by the <i>feel</i> of Meta's Muse video chat (a full-screen character that talks, moves and reacts while you speak), but Chikuu is our own original character. Everything is animated in code: blinking, breathing, eye darts, gestures, Telugu lip-sync syllable by syllable, karaoke captions, and little idle fidgets (the hair tuft boings, it hops, it looks around). Use the buttons. “Talk to Chikuu” listens to your microphone's <b>volume only</b>: Chikuu leans in and nods while you talk, then answers.</p>
+  <div class="stage">
+    <div class="tv"><div class="tv-bezel"><div class="tv-screen f2f" id="f2f">
+      <span class="bokeh" style="width:14cqw;height:14cqw;left:62%;top:6%"></span><span class="bokeh" style="width:7cqw;height:7cqw;left:8%;top:10%"></span><span class="bokeh" style="width:10cqw;height:10cqw;left:84%;top:52%"></span><span class="bokeh" style="width:5cqw;height:5cqw;left:44%;top:4%"></span>
+      <div class="ear-ind" id="ear">🎙️ వింటున్నాను…</div>
+      <div class="stagec"><div class="chikuu live" id="live-rig"></div><div class="side"><div class="pic-card" id="f2f-card"><svg class="art" viewBox="0 0 140 120"><use href="#banana"/></svg></div></div></div>
+      <div class="caption-bar" id="f2f-cap"></div>
+    </div></div><div class="tv-stand"></div><div class="tv-label">TV · full-screen “face to face” mode</div></div>
+    <div class="note panel">
+      <b>Make Chikuu…</b>
+      <div class="btns">
+        <button data-act="pose" data-s="wave">👋 Wave</button><button data-act="pose" data-s="listen">👂 Listen</button><button data-act="pose" data-s="think">🤔 Think</button>
+        <button data-act="pose" data-s="cheer">🎉 Cheer</button><button data-act="pose" data-s="point">👉 Point</button><button data-act="pose" data-s="sleepy">😴 Sleepy</button><button data-act="pose" data-s="idle">🙂 Idle</button>
+      </div>
+      <b>Say something</b>
+      <div class="btns">
+        <button data-act="line" data-l="hi">Hello</button><button data-act="line" data-l="joke">Tell a joke</button><button data-act="line" data-l="word">Teach a word</button>
+        <button data-act="line" data-l="story">Start a story</button><button data-act="line" data-l="oops">Gentle retry</button>
+      </div>
+      <b>Talk to Chikuu</b>
+      <button data-act="mic" id="mic-btn">🎙️ Start (uses your mic)</button>
+      <div class="small" id="mic-status">Volume only. Nothing is recorded or sent anywhere.</div>
+      <b>Voice</b>
+      <div class="small" id="voice-status">Checking for a Telugu voice…</div>
+      <button data-act="sound" id="sound-btn">🔊 Sound on</button>
+      <b>In the real build</b>
+      <ul><li>Chikuu's voice is the pre-made Sarvam Telugu audio.</li><li>Mouth shapes come from each syllable's vowel (అ/ఆ open, ఇ/ఈ wide, ఉ/ఊ round, ఎ/ఏ half, ఒ/ఓ oval; ప/బ/మ close the lips first), timed to that audio.</li><li>While the child talks, the phone sends only a loudness level to the TV, so Chikuu can nod along in real time.</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOME A ============ -->
+<section class="screen" id="homeA">
+  <h2>Child home, direction A: “Mango Grove”</h2>
+  <p class="sub">Warm daylight village: mango trees, a hut, flowers. Chikuu waves from the grass and asks what to play. Four huge tiles; the child can <b>say</b> the activity or tap it. The small sun at the top right moves toward the moon as the session runs out: time shown as a picture, not a number. Tap a tile.</p>
+  <div class="stage">
+    <div class="tv"><div class="tv-bezel"><div class="tv-screen homeA">
+      <svg class="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"><use href="#grove"/></svg>
+      <svg class="sunpath" viewBox="0 0 160 50"><path d="M8 44 Q80 -8 152 44" stroke="rgba(43,27,74,.35)" stroke-width="3" fill="none" stroke-dasharray="4 5"/><circle cx="40" cy="20" r="9" fill="#FFC83D" stroke="#fff" stroke-width="2"/><path d="M146 30 a8 8 0 1 0 8 12 a6 6 0 1 1 -8 -12z" fill="#5B5FC7"/></svg>
+      <div class="grid">
+        <div class="left">
+          <div class="bubble">హాయ్ అనూ! ఈ రోజు ఏం ఆడదాం?<span class="cap">Hi Anu! What shall we play today?</span></div>
+          <div class="chikuu live"></div>
+        </div>
+        <div class="tiles">
+          <button class="tile t1" data-go="repeat"><svg viewBox="0 0 80 80"><use href="#i-repeat"/></svg>నా తర్వాత చెప్పు<span class="cap">Repeat after me</span></button>
+          <button class="tile t2" data-go="odd"><svg viewBox="0 0 80 80"><use href="#i-think"/></svg>బుర్రకు పని<span class="cap">Thinking game</span></button>
+          <button class="tile t3" data-go="story"><svg viewBox="0 0 80 80"><use href="#i-story"/></svg>కథ వింటావా?<span class="cap">Story time</span></button>
+          <button class="tile t4" data-go="mystory"><svg viewBox="0 0 80 80"><use href="#i-mystory"/></svg>నా కథ<span class="cap">My own story</span></button>
+        </div>
+      </div>
+      <div class="say-hint">🎙️ చెప్పు లేదా నొక్కు <span class="cap inline">· say it or tap it</span></div>
+    </div></div><div class="tv-stand"></div><div class="tv-label">Living-room TV · 16:9</div></div>
+    <div class="note"><b>Why A</b>Feels like a sunny afternoon outdoors: familiar, local, cheerful. Best for 3–5 year olds. Tiles are big enough to tap on a touch TV or point at with a remote.
+      <ul><li>Chikuu's original design: an anime-style kid with a bouncy hair tuft, a mango-leaf clip, a mango-yellow kurta and a red checked kanduva (shoulder towel). Live-animated on every TV screen.</li><li>Tiles use picture + Telugu word. English captions appear only when the English helper is on.</li></ul></div>
+  </div>
+</section>
+
+<!-- ============ HOME B ============ -->
+<section class="screen" id="homeB">
+  <h2>Child home, direction B: “Chalk &amp; Kolam”</h2>
+  <p class="sub">Evening slate board with a kolam dot grid and chalk doodles. Chikuu sits in the middle; the tiles look like crayon cards. Calmer and softer on the eyes for an evening TV session, and it suits 6–8 year olds. Tap a card.</p>
+  <div class="stage">
+    <div class="tv"><div class="tv-bezel"><div class="tv-screen homeB">
+      <svg class="chalk" viewBox="0 0 1600 900" style="inset:0;width:100%;height:100%">
+        <g stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="2 10">
+          <path d="M120 140 C180 60 260 60 300 140 C340 220 260 260 210 220 C160 180 220 110 260 150"/>
+          <path d="M1320 120 C1380 60 1480 80 1480 160 C1480 240 1380 240 1360 190"/>
+          <path d="M520 300 C600 230 1000 230 1080 300"/>
+        </g>
+        <g fill="#fff"><circle cx="1400" cy="300" r="5"/><circle cx="1440" cy="270" r="3"/><circle cx="200" cy="330" r="4"/><circle cx="1500" cy="380" r="3"/></g>
+        <path d="M1440 70 a40 40 0 1 0 40 60 a30 30 0 1 1 -40 -60z" fill="#FFF3B0" opacity=".9"/>
+      </svg>
+      <div class="wrap">
+        <div class="hero">
+          <div class="chikuu live"></div>
+          <div class="bubble">అనూ! నాతో ఆడతావా? ఏది కావాలో చెప్పు!<span class="cap">Anu! Want to play with me? Tell me which one!</span></div>
+        </div>
+        <div class="row">
+          <button class="crayon c1" data-go="repeat"><svg viewBox="0 0 80 80"><use href="#i-repeat"/></svg>నా తర్వాత చెప్పు<span class="cap">Repeat after me</span></button>
+          <button class="crayon c2" data-go="odd"><svg viewBox="0 0 80 80"><use href="#i-think"/></svg>బుర్రకు పని<span class="cap">Thinking game</span></button>
+          <button class="crayon c3" data-go="story"><svg viewBox="0 0 80 80"><use href="#i-story"/></svg>కథ వింటావా?<span class="cap">Story time</span></button>
+          <button class="crayon c4" data-go="mystory"><svg viewBox="0 0 80 80"><use href="#i-mystory"/></svg>నా కథ<span class="cap">My own story</span></button>
+        </div>
+      </div>
+    </div></div><div class="tv-stand"></div><div class="tv-label">Living-room TV · 16:9</div></div>
+    <div class="note"><b>Why B</b>Feels like drawing on a slate at home, with the kolam dots as a cultural thread. Lower brightness suits the evening session before goodnight. The single row of cards is easy to choose from by voice ("the pink one", "కథ").
+      <ul><li>Same character, same tiles, same flow as A. Only the look changes, so either choice costs the same to build.</li></ul></div>
+  </div>
+</section>
+
+<!-- ============ REPEAT AFTER ME ============ -->
+<section class="screen" id="repeat">
+  <h2>Repeat after me (నా తర్వాత చెప్పు)</h2>
+  <p class="sub">Chikuu says the word; the picture is hidden. The child presses the big phone button (or the phone listens hands-free) and says it. When it matches, the picture pops in. Press <b>the phone's mic button</b> to try it, or “Didn't get it” to see the gentle help path.</p>
+  <div class="stage">
+    <div class="tv"><div class="tv-bezel"><div class="tv-screen meadow">
+      <div class="act">
+        <div class="who">
+          <div class="bubble" id="rp-bubble"><span class="word" id="rp-word">అరటిపండు</span><span class="translit" id="rp-tr">a · ra · ti · pan · du</span><span class="cap" id="rp-cap">Now you say it!</span></div>
+          <div class="chikuu live"></div>
+        </div>
+        <div class="pic-card" id="rp-card"><span class="q">?</span></div>
+      </div>
+      <div class="dots" id="rp-dots"><i class="c"></i><i></i><i></i></div>
+      <button class="tv-btn" id="rp-next" data-act="rpNext" style="display:none">తర్వాత ▶</button>
+    </div></div><div class="tv-stand"></div><div class="tv-label">TV</div></div>
+
+    <div class="phone"><div class="phone-body"><div class="notch"></div>
+      <div class="mic-mode" id="rp-phone">
+        <div class="mic-say">పట్టుకుని చెప్పు<span class="cap">Hold and say it</span></div>
+        <button class="mic-btn" data-act="rpMic" aria-label="Microphone"><svg viewBox="0 0 80 80"><use href="#mic"/></svg></button>
+        <div class="waves"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="mic-heard" id="rp-heard"></div>
+        <button class="linkish" data-act="rpMiss">Demo: “didn't get it”</button>
+        <div class="exit-hint">Parent: hold 3 s + PIN to leave</div>
+      </div>
+    </div><div class="phone-label">Phone in child-mic mode</div></div>
+
+    <div class="note"><b>Behaviour</b><ul>
+      <li>Wispr Flow gets this word as a <i>dictionary hint</i>, so recognition is biased toward it.</li>
+      <li>Six seconds of silence: Chikuu says it again, more slowly.</li>
+      <li>Two misses: Chikuu says it <i>with</i> the child and shows the picture anyway (“helped”). No failure screen, ever.</li>
+      <li>The dots show the words left in this round, not points.</li></ul></div>
+  </div>
+</section>
+
+<!-- ============ ODD ONE OUT ============ -->
+<section class="screen" id="odd">
+  <h2>Thinking block: odd one out (ఏది వేరు?)</h2>
+  <p class="sub">Level 1 thinking block. The child says the name (“కారు!”) or taps a picture. Try tapping the wrong one first.</p>
+  <div class="stage">
+    <div class="tv"><div class="tv-bezel"><div class="tv-screen meadow">
+      <div class="act odd">
+        <div class="who">
+          <div class="chikuu live"></div>
+          <div class="bubble" id="odd-bubble">వీటిలో ఏది వేరుగా ఉంది?<span class="cap">Which one is different?</span></div>
+        </div>
+        <div class="picks">
+          <button class="pick" data-act="odd" data-ok="0"><svg viewBox="0 0 140 120"><use href="#apple"/></svg></button>
+          <button class="pick" data-act="odd" data-ok="0"><svg viewBox="0 0 140 120"><use href="#banana"/></svg></button>
+          <button class="pick" data-act="odd" data-ok="1"><svg viewBox="0 0 140 120"><use href="#car"/></svg></button>
+          <button class="pick" data-act="odd" data-ok="0"><svg viewBox="0 0 140 120"><use href="#mango"/></svg></button>
+        </div>
+      </div>
+    </div></div><div class="tv-stand"></div><div class="tv-label">TV</div></div>
+    <div class="note"><b>Behaviour</b><ul><li>Answers are checked by rules, with no AI call: the spoken word is matched to one of the four items.</li><li>After a right answer, Chikuu explains why (“a car isn't a fruit!”), because the reasoning is the lesson.</li><li>Levels: L1 category (fruit vs. vehicle), L2 colour, L3 two features (big and red).</li></ul></div>
+  </div>
+</section>
+
+<!-- ============ STORY ============ -->
+<section class="screen" id="story">
+  <h2>Value story with one choice point</h2>
+  <p class="sub">“Chinnu's toys” (tidying up). The story is pre-written and approved. At the choice point the child says “ఒకటి / one” or “రెండు / two”, or what the picture shows. Both endings are kind; the second one simply shows why tidying helps. Pick a choice.</p>
+  <div class="stage">
+    <div class="tv"><div class="tv-bezel"><div class="tv-screen storybg">
+      <div class="story-wrap">
+        <div class="story-text"><div class="chikuu live"></div>
+          <div>చిన్నూ బొమ్మలన్నీ నేల మీద పడేశాడు. అమ్మ వస్తోంది! చిన్నూ ఏం చేయాలి?<span class="cap">Chinnu has thrown all his toys on the floor. Amma is coming! What should Chinnu do?</span></div></div>
+        <div class="story-scene">
+          <svg viewBox="0 0 800 260" preserveAspectRatio="xMidYMid meet">
+            <rect x="560" y="20" width="110" height="200" rx="6" fill="#B7793F"/><rect x="570" y="30" width="90" height="190" fill="#D8A167"/><circle cx="645" cy="130" r="6" fill="#8A4F1F"/>
+            <rect x="80" y="30" width="140" height="90" rx="6" fill="#8ED8FF" stroke="#fff" stroke-width="8"/><path d="M150 30 V120 M80 75 H220" stroke="#fff" stroke-width="6"/>
+            <!-- Chinnu -->
+            <g transform="translate(330 70)">
+              <circle cx="50" cy="40" r="34" fill="#A86B3C"/><path d="M16 36 C18 6 84 2 86 36 C76 22 30 20 16 36 Z" fill="#1F1A17"/>
+              <circle cx="38" cy="44" r="4" fill="#1F1A17"/><circle cx="62" cy="44" r="4" fill="#1F1A17"/><path d="M40 58 Q50 64 60 58" stroke="#1F1A17" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <rect x="20" y="74" width="60" height="62" rx="18" fill="#3BB273"/><rect x="26" y="130" width="18" height="40" rx="8" fill="#A86B3C"/><rect x="56" y="130" width="18" height="40" rx="8" fill="#A86B3C"/>
+              <path d="M22 86 L0 110 M78 86 L100 60" stroke="#A86B3C" stroke-width="12" stroke-linecap="round"/>
+            </g>
+            <use href="#ball" x="200" y="170" width="90" height="80"/><use href="#car" x="460" y="190" width="100" height="70"/>
+            <rect x="120" y="215" width="34" height="34" rx="4" fill="#7B5CFF" transform="rotate(-12 137 232)"/><rect x="250" y="222" width="28" height="28" rx="4" fill="#FFC83D" transform="rotate(18 264 236)"/><rect x="680" y="224" width="30" height="30" rx="4" fill="#3BB273"/>
+          </svg>
+        </div>
+        <div class="choices">
+          <button class="choice ch1" data-act="choose" data-c="1"><span class="num">1</span><svg viewBox="0 0 140 120"><use href="#toybox"/></svg><span>బొమ్మలు సర్దేద్దాం<span class="cap">Let's tidy the toys</span></span></button>
+          <button class="choice ch2" data-act="choose" data-c="2"><span class="num">2</span><svg viewBox="0 0 140 120"><use href="#ball"/></svg><span>ఇంకా ఆడదాం<span class="cap">Let's keep playing</span></span></button>
+        </div>
+      </div>
+      <div class="outcome" id="out1"><div class="chikuu live"></div>
+        <p>చిన్నూ బొమ్మలన్నీ పెట్టెలో పెట్టాడు. అమ్మ నవ్వింది: “భలే చిన్నూ! ఇప్పుడు ఇద్దరం కలిసి ఆడుకుందాం!”<span class="cap">Chinnu put all the toys in the box. Amma smiled: “Well done, Chinnu! Now let's play together!”</span></p>
+        <button class="tv-btn" style="position:static" data-act="storyReset">మళ్ళీ ↺</button></div>
+      <div class="outcome" id="out2"><div class="chikuu live"></div>
+        <p>అమ్మ వచ్చేసరికి నడవడానికి దారే లేదు! “అయ్యో, బంతి!” ఇద్దరూ నవ్వుకుని, కలిసి బొమ్మలు సర్దారు. ఇప్పుడు గది ఎంత బాగుందో!<span class="cap">When Amma came there was no room to walk! “Oops, the ball!” They both laughed and tidied up together. Now the room looks lovely!</span></p>
+        <button class="tv-btn" style="position:static" data-act="storyReset">మళ్ళీ ↺</button></div>
+    </div></div><div class="tv-stand"></div><div class="tv-label">TV</div></div>
+    <div class="note"><b>Content rules</b><ul><li>Each story is one JSON file: scenes, one choice, two endings, and the MP3 for each line, generated once and approved.</li><li>Neither ending scolds. The lesson comes through what happens, not through a lecture.</li><li>The report records only “heard the tidy-up story, chose 1”.</li></ul></div>
+  </div>
+</section>
+
+<!-- ============ MY OWN STORY ============ -->
+<section class="screen" id="mystory">
+  <h2>My own story (నా కథ)</h2>
+  <p class="sub">The child tells a story into the phone (up to 60 s). It comes back as a picture page in Telugu script, in the child's own words, with spelling tidied and nothing added. Pictures come from our illustration library; nothing is AI-drawn. Chikuu reads it back.</p>
+  <div class="stage">
+    <div class="tv"><div class="tv-bezel"><div class="tv-screen bookbg">
+      <div class="book">
+        <div class="pg art-pg"><svg viewBox="0 0 300 240">
+          <rect width="300" height="240" fill="#E9F7FF"/><path d="M0 180 C80 160 200 170 300 175 L300 240 L0 240Z" fill="#A9E28F"/>
+          <path d="M250 30 a22 22 0 1 0 22 32 a17 17 0 1 1 -22 -32z" fill="#FFE27A"/>
+          <use href="#elephant" x="40" y="70" width="190" height="150"/>
+          <use href="#banana" x="200" y="170" width="70" height="56"/><use href="#banana" x="10" y="180" width="60" height="48"/>
+          <text x="232" y="120" font-size="26" font-weight="800" fill="#7B5CFF" font-family="Inter">z z</text>
+        </svg></div>
+        <div class="pg">
+          <h3>ఆకలి ఏనుగు</h3>
+          <p>ఒక పెద్ద ఏనుగు ఉండేది.</p>
+          <p>దానికి చాలా ఆకలి వేసింది.</p>
+          <p>అది అరటిపళ్ళు అన్నీ తినేసింది!</p>
+          <p>తర్వాత హాయిగా నిద్రపోయింది.</p>
+          <span class="cap" style="font-size:1.6cqw">“The hungry elephant.” There was a big elephant. It got very hungry. It ate up all the bananas! Then it slept happily.</span>
+          <div class="by">కథ చెప్పింది: అను · 27 నవంబర్</div>
+          <button class="listen-btn">🔊 మళ్ళీ విను</button>
+        </div>
+      </div>
+    </div></div><div class="tv-stand"></div><div class="tv-label">TV: the finished page</div></div>
+
+    <div class="phone"><div class="phone-body"><div class="notch"></div>
+      <div class="mic-mode" id="ms-phone">
+        <div class="mic-say" id="ms-say">నీ కథ చెప్పు!<span class="cap">Tell me your story!</span></div>
+        <button class="mic-btn" data-act="msRec" aria-label="Record story"><svg viewBox="0 0 80 80"><use href="#mic"/></svg></button>
+        <div class="waves"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="mic-heard" id="ms-heard"></div>
+        <div class="mic-small">Up to 60 seconds · audio is not saved</div>
+        <div class="exit-hint">Parent: hold 3 s + PIN to leave</div>
+      </div>
+    </div><div class="phone-label">Phone while recording</div></div>
+    <div class="note"><b>Safety</b><ul><li>Claude is told: fix spelling and grammar only; keep every event and character; never add any. Output is checked against the transcript's word list.</li><li>Pages are saved for the parent, who can delete them. This is the only free text we keep.</li></ul></div>
+  </div>
+</section>
+
+<!-- ============ GOODNIGHT ============ -->
+<section class="screen" id="goodnight">
+  <h2>Goodnight (session ends on its own)</h2>
+  <p class="sub">When the session time is up, or at the parent's goodnight time, Chikuu yawns, says goodnight and the screen dims. No “one more?” button.</p>
+  <div class="stage">
+    <div class="tv"><div class="tv-bezel"><div class="tv-screen nightbg">
+      <div class="night">
+        <div class="chikuu live" data-state="sleepy" style="width:17cqw"></div>
+        <span class="zz" style="left:58%;top:24%">z</span><span class="zz" style="left:61%;top:20%;animation-delay:1s">z</span>
+        <h3>శుభరాత్రి అనూ!</h3>
+        <p>ఈ రోజు 3 కొత్త పదాలు చెప్పావు. రేపు మళ్ళీ ఆడదాం!</p>
+        <p class="cap" style="font-size:1.8cqw">Goodnight Anu! You said 3 new words today. Let's play again tomorrow!</p>
+      </div>
+    </div></div><div class="tv-stand"></div><div class="tv-label">TV</div></div>
+  </div>
+</section>
+
+<!-- ============ PAIRING ============ -->
+<section class="screen" id="pairing">
+  <h2>Pairing: TV shows a code, the parent types it</h2>
+  <p class="sub">Open <b>chikuu.app/tv</b> on the TV browser once. Type <b>4 7 2 9</b> on the phone keypad to pair (any other code shakes and clears).</p>
+  <div class="stage">
+    <div class="tv"><div class="tv-bezel"><div class="tv-screen pairbg">
+      <div class="pair" id="pair-tv">
+        <div class="chikuu live"></div>
+        <div>
+          <h3>నమస్తే! నేను చిక్కూ.</h3>
+          <p><span data-te="మీ ఫోన్‌లో chikuu.app తెరిచి ఈ కోడ్ నొక్కండి:">On your phone, open chikuu.app and enter this code:</span></p>
+          <div class="code"><span>4</span><span>7</span><span>2</span><span>9</span></div>
+          <p style="opacity:.6"><span data-te="కోడ్ 10 నిమిషాలు పనిచేస్తుంది">Code works for 10 minutes</span></p>
+          <div class="paired-ok">✓ <span data-te="జత కలిసింది! ఇక ఫోన్ నుంచి మొదలుపెట్టండి.">Paired! Start a session from your phone.</span></div>
+        </div>
+      </div>
+    </div></div><div class="tv-stand"></div><div class="tv-label">TV browser</div></div>
+
+    <div class="phone"><div class="phone-body"><div class="notch"></div><div class="phone-scroll p">
+      <h1 data-te="టీవీతో జత కలపండి">Pair with your TV</h1>
+      <div class="muted" data-te="టీవీ స్క్రీన్ మీద కనిపించే 4 అంకెలు నొక్కండి.">Type the 4 digits shown on the TV screen.</div>
+      <div class="boxes" id="boxes"><span></span><span></span><span></span><span></span></div>
+      <div class="keypad">
+        <button data-act="key">1</button><button data-act="key">2</button><button data-act="key">3</button>
+        <button data-act="key">4</button><button data-act="key">5</button><button data-act="key">6</button>
+        <button data-act="key">7</button><button data-act="key">8</button><button data-act="key">9</button>
+        <span></span><button data-act="key">0</button><button data-act="key" data-k="del">⌫</button>
+      </div>
+      <div class="ok-banner" id="pair-ok">✓ <span data-te="లివింగ్ రూమ్ టీవీతో జత కలిసింది">Paired with Living room TV</span>
+        <div style="margin-top:10px"><button class="btn sm" data-go="phome"><span data-te="హోమ్‌కు వెళ్ళండి">Go to parent home</span></button></div></div>
+    </div></div><div class="phone-label">Parent's phone (signed in)</div></div>
+    <div class="note"><b>Rules</b><ul><li>One use, 10 minutes, 5 wrong tries then a new code.</li><li>The TV gets a device token that can only show sessions. It can never open settings or reports.</li><li>Pairing happens once; the TV stays paired after reloads.</li></ul></div>
+  </div>
+</section>
+
+<!-- ============ PARENT HOME ============ -->
+<section class="screen" id="phome">
+  <h2>Parent home</h2>
+  <p class="sub">Calm, one glance: today's plan, the one big button to start the TV session, anything waiting for approval, and this week in two numbers.</p>
+  <div class="stage">
+    <div class="phone"><div class="phone-body"><div class="notch"></div><div class="phone-scroll p">
+      <div class="muted" data-te="శుభ సాయంత్రం">Good evening</div>
+      <h1><span data-te="అను ఈ రోజు">Anu's day</span></h1>
+      <div class="card timeline">
+        <div class="slot"><div class="time">7:30</div><div class="grow"><div style="font-weight:600" data-te="ఉదయం: పళ్ళు తోమే పాట">Morning: brushing song</div><div class="muted" data-te="ఫోన్ మాత్రమే · 2 నిమి">Phone only · 2 min</div></div><span class="pill" data-te="పూర్తయింది">Done</span></div>
+        <div class="slot"><div class="time">6:30</div><div class="grow"><div style="font-weight:600" data-te="టీవీ సెషన్">TV session</div><div class="muted" data-te="15 నిమి · దృష్టి: పదాలు">15 min · focus: words</div></div><span class="pill amber" data-te="ఇప్పుడు">Now</span></div>
+        <div class="slot"><div class="time">8:30</div><div class="grow"><div style="font-weight:600" data-te="శుభరాత్రి">Goodnight</div><div class="muted" data-te="తర్వాత టీవీ ఆగిపోతుంది">TV stops after this</div></div></div>
+      </div>
+      <div style="margin-top:12px"><button class="btn" data-go="repeat"><span data-te="▶ టీవీ సెషన్ మొదలుపెట్టండి">▶ Start TV session</span></button></div>
+      <div class="muted" style="text-align:center;margin-top:6px;font-size:12px" data-te="లివింగ్ రూమ్ టీవీ · జత కలిసి ఉంది">Living room TV · paired</div>
+
+      <div class="card" data-go="approvals" style="cursor:pointer">
+        <div class="row"><div class="ico" style="background:var(--p-amber-soft)"><svg viewBox="0 0 24 24" style="stroke:var(--p-amber)"><path d="M12 3v12M8 11l4 4 4-4M4 19h16"/></svg></div>
+          <div class="grow"><div style="font-weight:600" data-te="1 కథ మీ ఆమోదం కోసం">1 story waiting for you</div><div class="muted" data-te="అమ్మమ్మ నుండి · “తెలివైన కాకి”">From Ammamma · “The clever crow”</div></div><span>›</span></div>
+      </div>
+      <div class="card" data-go="progress" style="cursor:pointer">
+        <h4 data-te="ఈ వారం">This week</h4>
+        <div class="row"><div class="grow"><div style="font-size:26px;font-weight:700">8</div><div class="muted" data-te="పదాలు చెప్పింది">words said</div></div>
+          <div class="grow"><div style="font-size:26px;font-weight:700">2</div><div class="muted" data-te="బ్లాకులు పూర్తి">blocks done</div></div>
+          <div class="grow"><div style="font-size:26px;font-weight:700">1</div><div class="muted" data-te="సొంత కథ">own story</div></div></div>
+        <div style="margin-top:10px;color:var(--p-teal);font-weight:600;font-size:14px" data-te="ప్రగతి చూడండి ›">See progress ›</div>
+      </div>
+    </div>
+    <div class="tab-bar">
+      <button class="cur" data-go="phome"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9H3z"/></svg><span data-te="హోమ్">Home</span></button>
+      <button data-go="schedule"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span data-te="షెడ్యూల్">Schedule</span></button>
+      <button data-go="controls"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span data-te="నియంత్రణ">Controls</span></button>
+      <button data-go="progress"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span data-te="ప్రగతి">Progress</span></button>
+    </div></div><div class="phone-label">Parent · phone</div></div>
+    <div class="note"><b>Notes</b><ul><li>“Start TV session” is the only way the child side ever starts. Outside the scheduled window it asks “Start anyway? Ends at 8:30.”</li><li>This prototype's Start button jumps to “Repeat after me” to show the hand-off.</li><li>Use the language switch at the top to see the parent side in Telugu.</li></ul></div>
+  </div>
+</section>
+
+<!-- ============ SCHEDULE ============ -->
+<section class="screen" id="schedule">
+  <h2>Daily schedule</h2>
+  <p class="sub">Three short phone-only habit moments and one TV session a day. Only the morning moment is built this weekend; the others are marked “Next”.</p>
+  <div class="stage">
+    <div class="phone"><div class="phone-body"><div class="notch"></div><div class="phone-scroll p">
+      <h1 data-te="రోజువారీ షెడ్యూల్">Daily schedule</h1>
+      <div class="muted" data-te="సోమ–శుక్ర · శని, ఆది వేరుగా పెట్టొచ్చు">Mon–Fri · weekends can differ</div>
+      <div class="card">
+        <h4 data-te="ఫోన్‌లో చిన్న అలవాట్లు">Habit moments (phone only)</h4>
+        <div class="row"><div class="grow"><div style="font-weight:600" data-te="ఉదయం · పళ్ళు తోమే పాట">Morning · brushing song</div><div class="muted">2 min · <a href="#habit" data-go="habit" style="color:var(--p-teal)" data-te="చూడండి">preview</a></div></div><input type="time" value="07:30"><button class="sw" aria-pressed="true" data-act="sw"></button></div>
+        <div class="row"><div class="grow"><div style="font-weight:600" data-te="బడి తర్వాత · చిరుతిండి పదాలు">After school · snack words</div><div class="muted">3 min</div></div><span class="pill grey" data-te="తర్వాత">Next</span><button class="sw" disabled></button></div>
+        <div class="row"><div class="grow"><div style="font-weight:600" data-te="నిద్ర ముందు · చిన్న కథ">Bedtime · short story</div><div class="muted">4 min</div></div><span class="pill grey" data-te="తర్వాత">Next</span><button class="sw" disabled></button></div>
+      </div>
+      <div class="card">
+        <h4 data-te="టీవీ సెషన్">TV session</h4>
+        <div class="row"><div class="grow" data-te="ఎప్పుడు">Starts</div><input type="time" value="18:30"></div>
+        <div class="row"><div class="grow" data-te="నిడివి">Length</div><div class="seg" style="width:170px"><button data-act="seg">10</button><button data-act="seg" class="on">15</button><button data-act="seg">20</button></div></div>
+        <div class="row"><div class="grow" data-te="శుభరాత్రి సమయం">Goodnight time</div><input type="time" value="20:30"></div>
+        <div class="muted" style="margin-top:10px" data-te="సెషన్ ఎప్పుడూ శుభరాత్రితో ముగుస్తుంది.">A session always ends with goodnight, even if it started late.</div>
+      </div>
+    </div>
+    <div class="tab-bar">
+      <button data-go="phome"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9H3z"/></svg><span data-te="హోమ్">Home</span></button>
+      <button class="cur" data-go="schedule"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span data-te="షెడ్యూల్">Schedule</span></button>
+      <button data-go="controls"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span data-te="నియంత్రణ">Controls</span></button>
+      <button data-go="progress"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span data-te="ప్రగతి">Progress</span></button>
+    </div></div><div class="phone-label">Parent · phone</div></div>
+    <div class="note"><b>How a habit moment starts</b><ul><li>At the set time the parent's phone shows a gentle notification. The parent taps it and hands the phone to the child. Nothing starts by itself.</li></ul></div>
+  </div>
+</section>
+
+<!-- ============ HABIT ============ -->
+<section class="screen" id="habit">
+  <h2>Phone-only habit moment: morning brushing song</h2>
+  <p class="sub">Two minutes on the phone, no TV. Chikuu sings simple Telugu lines (top teeth, bottom teeth, left, right) while a ring fills. The reward is the song and the big smile at the end. Press Start.</p>
+  <div class="stage">
+    <div class="phone"><div class="phone-body"><div class="notch"></div>
+      <div class="habit" id="habit-box">
+        <div class="chikuu live"></div>
+        <h3>పళ్ళు తోముకుందాం!</h3><span class="cap" style="font-size:14px">Let's brush our teeth!</span>
+        <div class="brush-ring" id="ring"><div><svg viewBox="0 0 80 80"><use href="#toothbrush"/></svg></div></div>
+        <div class="line" id="habit-line">బ్రష్ పట్టుకో, సిద్ధమా?<span class="cap" style="font-size:14px">Hold your brush. Ready?</span></div>
+        <button class="go-kid" data-act="habit" id="habit-btn">మొదలు ▶</button>
+      </div>
+    </div><div class="phone-label">Phone, handed to the child</div></div>
+    <div class="note"><b>Notes</b><ul><li>The demo runs at 10× speed (12 s instead of 2 min).</li><li>Logged as “morning brushing song: finished”. Nothing more.</li></ul></div>
+  </div>
+</section>
+
+<!-- ============ CONTROLS ============ -->
+<section class="screen" id="controls">
+  <h2>Controls</h2>
+  <p class="sub">Everything the parent decides, on one screen. Switches and segments work.</p>
+  <div class="stage">
+    <div class="phone"><div class="phone-body"><div class="notch"></div><div class="phone-scroll p">
+      <h1 data-te="నియంత్రణలు">Controls</h1>
+      <div class="card">
+        <h4 data-te="ఆటలు">Activities</h4>
+        <div class="row"><div class="grow" data-te="నా తర్వాత చెప్పు">Repeat after me</div><button class="sw" aria-pressed="true" data-act="sw"></button></div>
+        <div class="row"><div class="grow" data-te="ఏది వేరు? (ఆలోచన)">Odd one out (thinking)</div><button class="sw" aria-pressed="true" data-act="sw"></button></div>
+        <div class="row"><div class="grow" data-te="విలువల కథలు">Value stories</div><button class="sw" aria-pressed="true" data-act="sw"></button></div>
+        <div class="row"><div class="grow" data-te="నా కథ">My own story</div><button class="sw" aria-pressed="true" data-act="sw"></button></div>
+        <div class="row"><div class="grow" data-te="పొడుపు కథలు">Riddles</div><span class="pill grey" data-te="తర్వాత">Next</span><button class="sw" disabled></button></div>
+        <div class="row"><div class="grow" data-te="“చిక్కూ చెప్పింది” ఆటలు">“Chikuu says” movement</div><span class="pill grey" data-te="తర్వాత">Next</span><button class="sw" disabled></button></div>
+      </div>
+      <div class="card">
+        <h4 data-te="ఈ రోజు దృష్టి">Today's focus</h4>
+        <div class="seg"><button data-act="seg" class="on" data-te="పదాలు">Words</button><button data-act="seg" data-te="ఆలోచన">Thinking</button><button data-act="seg" data-te="కథలు">Stories</button></div>
+        <div class="muted" style="margin-top:8px" data-te="దృష్టి వరుసను మాత్రమే మారుస్తుంది; ఏదీ లాక్ కాదు.">Focus only changes the order; nothing is locked away.</div>
+      </div>
+      <div class="card">
+        <h4 data-te="సెషన్">Session</h4>
+        <div class="row"><div class="grow" data-te="నిడివి (నిమి)">Length (min)</div><div class="seg" style="width:170px"><button data-act="seg">10</button><button data-act="seg" class="on">15</button><button data-act="seg">20</button></div></div>
+        <div class="row"><div class="grow" data-te="శుభరాత్రి సమయం">Goodnight time</div><input type="time" value="20:30"></div>
+      </div>
+      <div class="card">
+        <h4 data-te="చిక్కూ భాష">Chikuu's language</h4>
+        <div class="seg"><button data-act="seg" class="on" data-te="తెలుగు మాత్రమే">Telugu only</button><button data-act="seg" data-te="తెలుగు + ఇంగ్లీష్ సాయం">Telugu + English help</button></div>
+      </div>
+      <div class="card">
+        <h4 data-te="గోప్యత">Privacy</h4>
+        <div class="muted" style="line-height:1.5" data-te="మేము ఉంచేది: మారుపేరు, వయసు గుంపు, ఏం చేసింది. ఎప్పుడూ ఉంచనిది: ఆడియో, ఫోటోలు, పుట్టిన తేదీ.">We keep: nickname, age band, what Anu did. We never keep: audio, photos, birth date.</div>
+        <div style="margin-top:10px"><button class="btn ghost sm" data-te="అన్ని డేటా తొలగించు">Delete all data</button></div>
+      </div>
+    </div>
+    <div class="tab-bar">
+      <button data-go="phome"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9H3z"/></svg><span data-te="హోమ్">Home</span></button>
+      <button data-go="schedule"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span data-te="షెడ్యూల్">Schedule</span></button>
+      <button class="cur" data-go="controls"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span data-te="నియంత్రణ">Controls</span></button>
+      <button data-go="progress"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span data-te="ప్రగతి">Progress</span></button>
+    </div></div><div class="phone-label">Parent · phone</div></div>
+  </div>
+</section>
+
+<!-- ============ APPROVALS ============ -->
+<section class="screen" id="approvals">
+  <h2>Approval queue</h2>
+  <p class="sub">Grandparents and relatives record a story from an invite link (no account needed). Nothing reaches the child until a parent listens and approves. Try Approve or Not now. <i>(Screen only this weekend; wiring is on the roadmap.)</i></p>
+  <div class="stage">
+    <div class="phone"><div class="phone-body"><div class="notch"></div><div class="phone-scroll p">
+      <div class="row" style="margin-top:4px"><button class="btn ghost sm" data-go="phome">‹</button><h1 style="margin:0" data-te="ఆమోదాలు">Approvals</h1></div>
+      <div class="muted" style="margin-top:4px" data-te="మీరు ఆమోదించిన కథలు మాత్రమే అను వింటుంది.">Anu hears a story only after you approve it.</div>
+      <div class="approval" id="ap1">
+        <div class="row"><button class="play" aria-label="Play"><svg viewBox="0 0 10 10"><path d="M2 1l7 4-7 4z"/></svg></button>
+          <div class="grow"><div style="font-weight:600"><span data-te="తెలివైన కాకి">The clever crow</span> <span class="te" style="font-weight:500;color:var(--p-mute)">· తెలివైన కాకి</span></div><div class="muted" data-te="అమ్మమ్మ · 3:10 · నిన్న">Ammamma · 3:10 · yesterday</div></div></div>
+        <div class="wave-bar" style="margin:10px 0" id="wb1"></div>
+        <div class="row"><button class="btn sm" data-act="approve" data-t="ap1" data-te="ఆమోదించు">Approve</button><button class="btn ghost sm" data-act="decline" data-t="ap1" data-te="ఇప్పుడు వద్దు">Not now</button></div>
+      </div>
+      <div class="approval" id="ap2">
+        <div class="row"><button class="play" aria-label="Play"><svg viewBox="0 0 10 10"><path d="M2 1l7 4-7 4z"/></svg></button>
+          <div class="grow"><div style="font-weight:600"><span data-te="చందమామ పాట">Moon song</span> <span class="te" style="font-weight:500;color:var(--p-mute)">· చందమామ పాట</span></div><div class="muted" data-te="బాబాయ్ · 1:20 · 2 రోజుల క్రితం">Babai · 1:20 · 2 days ago</div></div></div>
+        <div class="wave-bar" style="margin:10px 0" id="wb2"></div>
+        <div class="row"><button class="btn sm" data-act="approve" data-t="ap2" data-te="ఆమోదించు">Approve</button><button class="btn ghost sm" data-act="decline" data-t="ap2" data-te="ఇప్పుడు వద్దు">Not now</button></div>
+      </div>
+      <div class="card"><h4 data-te="ఆమోదించినవి">Approved</h4><div id="approved-list" class="muted">Ammamma · “Two parrots” · 12 Nov</div></div>
+      <div class="card"><div class="row"><div class="ico"><svg viewBox="0 0 24 24"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg></div><div class="grow"><div style="font-weight:600" data-te="బంధువును ఆహ్వానించండి">Invite a relative</div><div class="muted" data-te="వాట్సాప్‌లో పంపే లింక్ · 7 రోజులు">Link to share on WhatsApp · 7 days</div></div></div></div>
+    </div></div><div class="phone-label">Parent · phone</div></div>
+  </div>
+</section>
+
+<!-- ============ PROGRESS ============ -->
+<section class="screen" id="progress">
+  <h2>Progress</h2>
+  <p class="sub">What Anu <b>did</b>, never how Anu <b>felt</b>. A map of blocks, the words said this week, the words that were hard, and one idea to practise together.</p>
+  <div class="stage">
+    <div class="phone"><div class="phone-body"><div class="notch"></div><div class="phone-scroll p">
+      <h1 data-te="అను ప్రగతి">Anu's progress</h1>
+      <div class="muted" data-te="ఈ వారం: 3 టీవీ సెషన్లు · 41 నిమి · 1 సొంత కథ">This week: 3 TV sessions · 41 min · 1 own story</div>
+      <div class="card">
+        <h4 data-te="బ్లాకుల దారి">Block map</h4>
+        <div class="map">
+          <div class="node done"><div class="dot">✓</div><div><div style="font-weight:600" data-te="పండ్ల పదాలు">Fruit words</div><div class="muted">5/5</div></div></div>
+          <div class="node done"><div class="dot">✓</div><div><div style="font-weight:600" data-te="జంతువుల పదాలు">Animal words</div><div class="muted">5/5</div></div></div>
+          <div class="node done"><div class="dot">✓</div><div><div style="font-weight:600" data-te="కథ: చిన్నూ బొమ్మలు">Story: Chinnu's toys</div><div class="muted" data-te="ఎంపిక: 1 (సర్దడం)">Chose 1 (tidy up)</div></div></div>
+          <div class="node prog"><div class="dot">3</div><div><div style="font-weight:600" data-te="ఏది వేరు? స్థాయి 1">Odd one out · level 1</div><div class="muted" data-te="3/5 · జరుగుతోంది">3/5 · in progress</div></div></div>
+          <div class="node next"><div class="dot">·</div><div><div style="font-weight:600" data-te="ఇంట్లో వస్తువులు">Things at home</div><div class="muted" data-te="తర్వాత">Next</div></div></div>
+          <div class="node next"><div class="dot">·</div><div><div style="font-weight:600" data-te="రంగులు">Colours</div><div class="muted" data-te="తర్వాత">Next</div></div></div>
+        </div>
+      </div>
+      <div class="card">
+        <h4 data-te="ఈ వారం చెప్పిన పదాలు (8)">Words said this week (8)</h4>
+        <span class="chip"><b>అరటిపండు</b><small>banana</small></span><span class="chip"><b>మామిడిపండు</b><small>mango</small></span><span class="chip"><b>ఏనుగు</b><small>elephant</small></span><span class="chip"><b>పిల్లి</b><small>cat</small></span><span class="chip"><b>కుక్క</b><small>dog</small></span><span class="chip"><b>చేప</b><small>fish</small></span><span class="chip"><b>పువ్వు</b><small>flower</small></span><span class="chip"><b>ఆపిల్</b><small>apple</small></span>
+      </div>
+      <div class="card">
+        <h4 data-te="కష్టంగా అనిపించిన పదాలు">Words that were hard</h4>
+        <div class="row"><span class="chip" style="margin:0"><b>కుర్చీ</b><small>chair</small></span><div class="muted grow" data-te="3 సార్లు ప్రయత్నించింది · సాయంతో చెప్పింది">Tried 3 times · said it with help</div></div>
+        <div class="row"><span class="chip" style="margin:0"><b>గడియారం</b><small>clock</small></span><div class="muted grow" data-te="2 సార్లు ప్రయత్నించింది">Tried 2 times</div></div>
+      </div>
+      <div class="card" style="background:var(--p-teal-soft);border-color:transparent">
+        <h4 data-te="ఈ రోజు కలిసి ప్రయత్నించండి">Try together today</h4>
+        <div style="font-size:14px;line-height:1.5" data-te="భోజనానికి కూర్చునేటప్పుడు కుర్చీ చూపించి “కుర్చీ” అని కలిసి చెప్పండి. ముందు అనూని చెప్పనివ్వండి.">At dinner, point to a chair and say <b>“కుర్చీ”</b> together. Let Anu say it first.</div>
+      </div>
+      <div class="card"><div class="row"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H4zM20 5h-4"/></svg></div><div class="grow"><div style="font-weight:600" data-te="అను కథల పేజీలు (1)">Anu's story pages (1)</div><div class="muted">ఆకలి ఏనుగు · 27 Nov</div></div><button class="btn ghost sm" data-go="mystory" data-te="చూడు">View</button></div></div>
+    </div>
+    <div class="tab-bar">
+      <button data-go="phome"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9H3z"/></svg><span data-te="హోమ్">Home</span></button>
+      <button data-go="schedule"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span data-te="షెడ్యూల్">Schedule</span></button>
+      <button data-go="controls"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span data-te="నియంత్రణ">Controls</span></button>
+      <button class="cur" data-go="progress"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span data-te="ప్రగతి">Progress</span></button>
+    </div></div><div class="phone-label">Parent · phone</div></div>
+    <div class="note"><b>Wording rules</b><ul><li>Only actions: “said”, “tried”, “chose”, “finished”. Never “enjoyed”, “was frustrated” or “was happy”.</li><li>“Hard” means tried at least twice without saying it alone, nothing more.</li><li>One suggestion only, taken from a template for the hardest word.</li></ul></div>
+  </div>
+</section>
+
+<!-- ============ ROADMAP ============ -->
+<section class="screen" id="roadmap">
+  <h2>Roadmap</h2>
+  <p class="sub">What the 30 Nov demo includes, and what comes next.</p>
+  <div class="road">
+    <div class="col"><h3>Demo · 30 Nov</h3><div class="muted" style="font-size:12px;opacity:.7">Built this weekend</div>
+      <div class="rc">Pairing (TV code + phone)</div>
+      <div class="rc">Repeat after me · <span class="te">నా తర్వాత చెప్పు</span></div>
+      <div class="rc">Thinking block: odd one out, level 1</div>
+      <div class="rc">Value story: Chinnu's toys (tidying up)</div>
+      <div class="rc">My own story → picture page</div>
+      <div class="rc">Parent controls + schedule (TV session)</div>
+      <div class="rc">Progress screen</div>
+      <div class="rc">Habit moment: morning brushing song</div>
+      <div class="rc">Goodnight ending</div></div>
+    <div class="col"><h3>Next</h3><div class="muted" style="font-size:12px;opacity:.7">December</div>
+      <div class="rc">Relative-story approval queue, wired up<small>Invite link, upload, parent review (screen exists)</small></div>
+      <div class="rc">Riddles · <span class="te">పొడుపు కథలు</span></div>
+      <div class="rc">Patterns · twenty questions</div>
+      <div class="rc">More value stories<small>Respect · gratitude · trying again</small></div>
+      <div class="rc">After-school and bedtime habit moments</div>
+      <div class="rc">Levels 2–3 for words and thinking</div></div>
+    <div class="col"><h3>Later</h3>
+      <div class="rc">Draw and tell<small>Draw on paper, then describe it to Chikuu</small></div>
+      <div class="rc">“Chikuu says” movement games<small>Off-screen: jump, clap, touch your nose</small></div>
+      <div class="rc">Second child profile per family</div>
+      <div class="rc">Android TV / Fire TV wrapper</div>
+      <div class="rc">Other languages (Kannada, Tamil)</div></div>
+  </div>
+</section>
+
+</main>
+
+<script src="chikuu-live.js"></script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+ChikuuLive.mountAll();
+const rigOf=sel=>ChikuuLive.get(typeof sel==='string'?$(sel):sel);
+let seq=0; /* cancels older speech sequences */
+function sayThen(r,text,during,after,opts){const my=++seq; r.setState(during); return r.speak(text,opts).then(()=>{if(my===seq&&after) r.setState(after)});}
+const ENTER={
+  live:()=>sayLine('hi'),
+  homeA:()=>sayThen(rigOf('#homeA .live'),'హాయ్ అనూ! ఈ రోజు ఏం ఆడదాం?','wave','idle'),
+  homeB:()=>sayThen(rigOf('#homeB .live'),'అనూ! నాతో ఆడతావా? ఏది కావాలో చెప్పు!','wave','idle'),
+  repeat:()=>rpRender(),
+  odd:()=>sayThen(rigOf('#odd .live'),'వీటిలో ఏది వేరుగా ఉంది?','think','think'),
+  story:()=>{acts.storyReset(); sayThen(rigOf('.story-text .live'),'చిన్నూ బొమ్మలన్నీ నేల మీద పడేశాడు. అమ్మ వస్తోంది! చిన్నూ ఏం చేయాలి?','idle','think',{rate:.95});},
+  goodnight:()=>sayThen(rigOf('#goodnight .live'),'శుభరాత్రి అనూ! రేపు మళ్ళీ ఆడదాం!','idle','sleepy',{rate:.85}),
+  pairing:()=>sayThen(rigOf('#pairing .live'),'నమస్తే! నేను చిక్కూ.','wave','idle'),
+  habit:()=>rigOf('#habit .live').setState('wave')
+};
+/* ---------- navigation ---------- */
+function go(id){
+  if(!document.getElementById(id)) id='live';
+  $$('.live').forEach(el=>el._rig&&el._rig.stopSpeech());
+  if(micCtl&&id!=='live') stopMic();
+  $$('.screen').forEach(s=>s.classList.toggle('on',s.id===id));
+  if(ENTER[id]) setTimeout(ENTER[id],250);
+  $$('nav [data-go]').forEach(b=>b.classList.toggle('cur',b.dataset.go===id));
+  const nb=$('nav [data-go="'+id+'"]'); if(nb) nb.scrollIntoView({block:'nearest',inline:'nearest'});
+  history.replaceState(null,'','#'+id); window.scrollTo(0,0);
+}
+/* ---------- language ---------- */
+$$('[data-te]').forEach(el=>{el.dataset.en=el.innerHTML});
+function setLang(l){
+  document.documentElement.lang=l;
+  $$('[data-te]').forEach(el=>{el.innerHTML=l==='te'?el.dataset.te:el.dataset.en});
+  $$('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+  try{localStorage.setItem('chikuu-lang',l)}catch(e){}
+}
+/* ---------- repeat after me ---------- */
+const WORDS=[
+  {te:'అరటిపండు',tr:'a · ra · ti · pan · du',en:'banana',art:'banana',help:'అ-ర-టి-పం-డు'},
+  {te:'మామిడిపండు',tr:'maa · mi · di · pan · du',en:'mango',art:'mango',help:'మా-మి-డి-పం-డు'},
+  {te:'ఏనుగు',tr:'ae · nu · gu',en:'elephant',art:'elephant',help:'ఏ-ను-గు'}];
+let wi=0,busy=false;
+function rpRender(){
+  const w=WORDS[wi];
+  $('#rp-bubble').innerHTML='<span class="word">'+w.te+'</span><span class="translit">'+w.tr+'</span><span class="cap">Now you say it!</span>';
+  $('#rp-card').className='pic-card'; $('#rp-card').innerHTML='<span class="q">?</span>';
+  $('#rp-heard').textContent=''; $('#rp-next').style.display='none';
+  $$('#rp-dots i').forEach((d,i)=>d.className=i<wi?'d':(i===wi?'c':''));
+  sayThen(rigOf('#repeat .live'),w.te+'! ఇప్పుడు నువ్వు చెప్పు!','point','listen',{rate:.85});
+}
+/* ---------- live screen ---------- */
+const LINES={
+  hi:{parts:[{te:'హాయ్ అనూ! నేను చిక్కూ.',en:'Hi Anu! I\'m Chikuu.',pose:'wave'},{te:'ఈ రోజు ఏం ఆడదాం?',en:'What shall we play today?',pose:'idle'}]},
+  joke:{parts:[{te:'ఏనుగుకి ఎన్ని కాళ్ళు?',en:'How many legs does an elephant have?',pose:'think'},{te:'నాలుగు!',en:'Four!',pose:'point'},{te:'మరి నాకు? రెండే! అందుకే నేను నెమ్మదిగా నడుస్తా!',en:'And me? Only two! That\'s why I walk so slowly!',pose:'cheer'}]},
+  word:{card:true,after:'listen',parts:[{te:'ఇది చూడు!',en:'Look at this!',pose:'point'},{te:'అరటిపండు!',en:'Banana!',pose:'point',rate:.8},{te:'ఇప్పుడు నువ్వు చెప్పు!',en:'Now you say it!',pose:'idle'}]},
+  story:{parts:[{te:'అనగనగా ఒక ఊరిలో, ఒక చిన్న ఏనుగు ఉండేది…',en:'Once upon a time, in a village, there lived a little elephant…',pose:'idle',rate:.9}]},
+  oops:{parts:[{te:'అయ్యో, ఫర్వాలేదు!',en:'Oops, that\'s okay!',pose:'idle'},{te:'మళ్ళీ కలిసి చెబుదాం!',en:'Let\'s say it again together!',pose:'wave'}]},
+  heard:{after:'listen',parts:[{te:'ఓహో! భలే చెప్పావు!',en:'Oho! You said that so well!',pose:'cheer'},{te:'ఇంకోసారి చెప్పు!',en:'Say it once more!',pose:'listen'}]}
+};
+async function sayLine(key){
+  const L=LINES[key], r=rigOf('#live-rig'), my=++seq;
+  $('#f2f-card').classList.toggle('on',!!L.card);
+  for(const p of L.parts){
+    if(my!==seq) return;
+    r.setState(p.pose||'idle');
+    await r.speak(p.te,{caption:$('#f2f-cap'),en:p.en,rate:p.rate});
+  }
+  if(my===seq) r.setState(L.after||'idle');
+}
+let micCtl=null,earTimer=null;
+function stopMic(){ if(micCtl){micCtl.stop();micCtl=null;} clearInterval(earTimer); $('#ear').classList.remove('on'); $('#mic-btn').textContent='🎙️ Start (uses your mic)'; }
+function rpReveal(helped){
+  const w=WORDS[wi];
+  $('#rp-card').className='pic-card reveal';
+  $('#rp-card').innerHTML='<svg class="sparkle" viewBox="0 0 100 100"><use href="#sparkles"/></svg><svg class="art" viewBox="'+(w.art==='elephant'?'0 0 160 130':'0 0 140 120')+'"><use href="#'+w.art+'"/></svg>';
+  $('#rp-bubble').innerHTML=helped
+    ?'<span>కలిసి చెప్పాం! <b>'+w.te+'</b></span><span class="cap">We said it together! ('+w.en+')</span>'
+    :'<span>భలే! <b>'+w.te+'</b>!</span><span class="cap">Great! '+w.en+'!</span>';
+  $$('#rp-dots i')[wi].className='d';
+  $('#rp-next').style.display='block';
+  if(wi===WORDS.length-1){$('#rp-next').textContent='🏠'}else{$('#rp-next').textContent='తర్వాత ▶'}
+}
+const acts={
+  lang:b=>setLang(b.dataset.l),
+  pose:b=>{++seq; const r=rigOf('#live-rig'); r.stopSpeech(); r.setState(b.dataset.s); if(b.dataset.s==='cheer') r.react('hop');},
+  line:b=>sayLine(b.dataset.l),
+  sound:b=>{ChikuuLive.sound=!ChikuuLive.sound; b.textContent=ChikuuLive.sound?'🔊 Sound on':'🔇 Sound off';},
+  mic:async b=>{
+    if(micCtl){stopMic(); rigOf('#live-rig').setState('idle'); return;}
+    const r=rigOf('#live-rig');
+    try{
+      micCtl=await ChikuuLive.startMic(r,()=>sayLine('heard'));
+      b.textContent='⏹ Stop listening';
+      $('#mic-status').textContent='Listening to volume… say anything in Telugu or English.';
+      r.setState('listen');
+      earTimer=setInterval(()=>$('#ear').classList.toggle('on',r.level>.05),100);
+    }catch(e){ $('#mic-status').textContent='Microphone not available here ('+(e.name||'error')+'). Everything else still works.'; }
+  },
+  rpMic:b=>{
+    if(busy) return; busy=true;
+    const r=rigOf('#repeat .live'); ++seq; r.stopSpeech(); r.setState('listen'); r.level=.6;
+    b.classList.add('listening'); $('#rp-phone').classList.add('listening-on'); $('#rp-heard').textContent='వింటున్నాను…';
+    setTimeout(()=>{b.classList.remove('listening'); $('#rp-phone').classList.remove('listening-on'); r.level=0;
+      $('#rp-heard').textContent='“'+WORDS[wi].te+'” ✓'; rpReveal(false); busy=false;
+      r.react('hop'); sayThen(r,'భలే! '+WORDS[wi].te+'!','cheer','idle');},1400);
+  },
+  rpMiss:()=>{
+    if(busy) return; const w=WORDS[wi]; busy=true;
+    $('#rp-bubble').innerHTML='<span>నాతో కలిసి చెప్పు: <b>'+w.help+'</b></span><span class="cap">Say it with me, slowly</span>';
+    $('#rp-heard').textContent='…';
+    const r=rigOf('#repeat .live');
+    sayThen(r,'నాతో కలిసి చెప్పు: '+w.te,'idle',null,{rate:.7}).then(()=>{rpReveal(true); busy=false; sayThen(r,'భలే! కలిసి చెప్పాం!','cheer','idle');});
+  },
+  rpNext:()=>{ if(wi===WORDS.length-1){wi=0;rpRender();go('homeA');return;} wi++; rpRender(); },
+  odd:b=>{
+    if(b.dataset.ok==='1'){
+      $$('.pick').forEach(p=>p.classList.remove('right'));
+      b.classList.add('right');
+      $('#odd-bubble').innerHTML='భలే! కారు పండు కాదు, మిగతావన్నీ పండ్లు!<span class="cap">Great! A car isn\'t a fruit; the others are all fruits!</span>';
+      const r=rigOf('#odd .live'); r.react('hop'); sayThen(r,'భలే! కారు పండు కాదు, మిగతావన్నీ పండ్లు!','cheer','idle');
+    }else{
+      b.classList.remove('wrong'); void b.offsetWidth; b.classList.add('wrong');
+      $('#odd-bubble').innerHTML='హ్మ్… ఇది తినొచ్చు కదా? మళ్ళీ చూద్దాం!<span class="cap">Hmm… you can eat this one, right? Let\'s look again!</span>';
+      sayThen(rigOf('#odd .live'),'హ్మ్… ఇది తినొచ్చు కదా? మళ్ళీ చూద్దాం!','think','think');
+    }
+  },
+  choose:b=>{const o=$('#out'+b.dataset.c); o.classList.add('on'); rigOf('.story-text .live').stopSpeech();
+    const r=rigOf(o.querySelector('.live')); r.react('hop'); sayThen(r,o.querySelector('p').firstChild.textContent,'cheer','idle',{rate:.95});},
+  storyReset:()=>{$$('.outcome').forEach(o=>o.classList.remove('on'))},
+  msRec:b=>{
+    if(b.classList.contains('listening')){
+      b.classList.remove('listening'); $('#ms-phone').classList.remove('listening-on');
+      $('#ms-say').innerHTML='భలే కథ! టీవీలో చూడు!<span class="cap">What a story! Look at the TV!</span>';
+      $('#ms-heard').textContent='✓';
+    }else{
+      b.classList.add('listening'); $('#ms-phone').classList.add('listening-on');
+      $('#ms-say').innerHTML='వింటున్నాను…<span class="cap">I\'m listening… (tap again to finish)</span>';
+      $('#ms-heard').textContent='“ఒక పెద్ద ఏనుగు ఉండేది…”';
+    }
+  },
+  key:b=>{
+    const boxes=$$('#boxes span'); const filled=boxes.filter(s=>s.textContent).length;
+    if(b.dataset.k==='del'){ if(filled){boxes[filled-1].textContent='';boxes[filled-1].classList.remove('f')} return; }
+    if(filled>=4) return;
+    boxes[filled].textContent=b.textContent; boxes[filled].classList.add('f');
+    if(filled===3){
+      const code=boxes.map(s=>s.textContent).join('');
+      if(code==='4729'){ $('#pair-ok').classList.add('on'); $('#pair-tv').classList.add('done'); }
+      else{ const bx=$('#boxes'); bx.classList.add('bad'); setTimeout(()=>{bx.classList.remove('bad');boxes.forEach(s=>{s.textContent='';s.classList.remove('f')})},450); }
+    }
+  },
+  sw:b=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true'),
+  seg:b=>{[...b.parentElement.children].forEach(x=>x.classList.toggle('on',x===b))},
+  approve:b=>{const c=document.getElementById(b.dataset.t); c.classList.add('gone');
+    c.querySelectorAll('.btn').forEach(x=>x.remove());
+    const t=c.querySelector('.grow div').textContent.split('·')[0].trim();
+    c.insertAdjacentHTML('beforeend','<div class="pill">✓ Approved: Anu can hear it now</div>');
+    $('#approved-list').insertAdjacentHTML('afterbegin','<div>'+t+' · just now</div>');},
+  decline:b=>{const c=document.getElementById(b.dataset.t); c.classList.add('gone');
+    c.querySelectorAll('.btn').forEach(x=>x.remove());
+    c.insertAdjacentHTML('beforeend','<div class="pill grey">Kept back: Anu won\'t hear it</div>');},
+  habit:b=>{
+    const lines=[['పైన పళ్ళు, పైన పళ్ళు, తోము తోము తోము!','Top teeth, top teeth, brush brush brush!'],
+      ['కింద పళ్ళు, కింద పళ్ళు, తోము తోము తోము!','Bottom teeth, bottom teeth, brush brush brush!'],
+      ['ఎడమ వైపు, కుడి వైపు, గుండ్రంగా తిప్పు!','Left side, right side, round and round!'],
+      ['ఇప్పుడు పుక్కిలించు… ఇప్పుడు నవ్వు! 😁','Now rinse… now smile!']];
+    b.disabled=true; b.style.opacity=.4; $('#ring').classList.add('brushing');
+    let t=0; const total=12000; const step=100;
+    const timer=setInterval(()=>{t+=step; const p=Math.min(100,t/total*100);
+      $('#ring').style.setProperty('--p',p+'%');
+      const li=Math.min(3,Math.floor(t/(total/4)));
+      if(li!==habitLi){habitLi=li; const hr=rigOf('#habit .live'); hr.react('hop'); sayThen(hr,lines[li][0],li===3?'cheer':'wave',null,{rate:1.1});}
+      $('#habit-line').innerHTML=lines[li][0]+'<span class="cap" style="font-size:14px">'+lines[li][1]+'</span>';
+      if(t>=total){clearInterval(timer);$('#ring').classList.remove('brushing'); habitLi=-1; sayThen(rigOf('#habit .live'),'మెరిసే పళ్ళు! శుభోదయం అనూ!','cheer','idle');
+        $('#habit-line').innerHTML='మెరిసే పళ్ళు! శుభోదయం అనూ! ✨<span class="cap" style="font-size:14px">Sparkly teeth! Good morning, Anu!</span>';
+        b.disabled=false;b.style.opacity=1;b.textContent='మళ్ళీ ↺';}
+    },step);
+  }
+};
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-act]'); if(a){acts[a.dataset.act]&&acts[a.dataset.act](a,e); return;}
+  const g=e.target.closest('[data-go]'); if(g){e.preventDefault(); go(g.dataset.go);}
+});
+/* fake waveforms */
+['#wb1','#wb2'].forEach((s,k)=>{let h='';for(let i=0;i<46;i++){h+='<i style="height:'+(4+Math.abs(Math.sin(i*0.7+k)*16+Math.sin(i*1.9)*4))+'px"></i>'}$(s).innerHTML=h});
+let saved='en'; try{saved=localStorage.getItem('chikuu-lang')||'en'}catch(e){}
+setLang(saved);
+let habitLi=-1;
+ChikuuLive.onvoice=v=>{$('#voice-status').textContent=v?('Telugu voice found: '+v.name+'. Chikuu speaks aloud.'):'No Telugu voice in this browser, so the lips move silently. Microsoft Edge on Windows often has one. The real build uses Sarvam audio.';};
+ChikuuLive.onvoice(ChikuuLive.voice);
+go(location.hash.slice(1)||'live');
+window.addEventListener('hashchange',()=>go(location.hash.slice(1)));
+</script>
+</body>
+</html>

@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Surya and Vennela</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;800&family=Baloo+Tammudu+2:wght@600;800&family=Noto+Sans+Telugu:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--ink:#F2F2F5;--mute:#9A9AA8;--line:rgba(255,255,255,.12);--sun:#FFB21E;--moon:#8FD8E0}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Outfit,"Noto Sans Telugu",system-ui,sans-serif}
+.te{font-family:"Baloo Tammudu 2","Noto Sans Telugu",sans-serif}
+header{padding:28px 16px 8px;text-align:center}
+header h1{margin:0;font-weight:800;font-size:clamp(26px,4vw,44px);letter-spacing:-.02em}
+header p{margin:8px auto 0;color:var(--mute);max-width:720px;line-height:1.5}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;max-width:1240px;margin:20px auto;padding:0 16px}
+.stage{position:relative;border-radius:28px;overflow:hidden;background:#000;border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;padding:24px 16px 22px}
+.stage::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 60% 55% at 50% 0%,rgba(255,255,255,.11),transparent 70%)}
+.stage.s::after,.stage.v::after{content:"";position:absolute;left:50%;bottom:90px;width:70%;height:60px;transform:translateX(-50%);filter:blur(30px);opacity:.35;pointer-events:none}
+.stage.s::after{background:var(--sun)} .stage.v::after{background:var(--moon)}
+svg.fig{height:min(74vh,700px);width:auto;max-width:100%;position:relative;z-index:1;
+  filter:drop-shadow(-2px -1px 0 rgba(150,175,255,.5)) drop-shadow(2px 0 0 rgba(255,190,120,.32))}
+.nameplate{position:relative;z-index:1;text-align:center;margin-top:-6px}
+.nameplate .n{font-size:34px;font-weight:800;letter-spacing:-.01em}
+.nameplate .n .te{font-weight:800;margin-left:10px;font-size:32px}
+.nameplate .r{color:var(--mute);font-size:15px;margin-top:2px}
+.s .n{color:#FFD27A} .v .n{color:#A9E8EE}
+
+.bible{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;max-width:1240px;margin:0 auto;padding:0 16px}
+.card{border:1px solid var(--line);border-radius:22px;padding:20px;background:#0B0B0E}
+.card h2{margin:0 0 4px;font-size:22px}
+.card h3{margin:16px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);font-weight:500}
+.card p,.card li{line-height:1.55;font-size:15px;color:#DCDCE4}
+.card ul{margin:0;padding-left:18px}
+.quote{border-left:3px solid var(--sun);padding:6px 12px;margin:8px 0;background:rgba(255,255,255,.03);border-radius:0 10px 10px 0}
+.v .quote,.card.v .quote{border-color:var(--moon)}
+.quote .te{font-size:20px;display:block}
+.quote small{color:var(--mute)}
+.together{max-width:1240px;margin:20px auto;padding:0 16px}
+.together .card{background:linear-gradient(90deg,rgba(255,178,30,.08),rgba(143,216,224,.08))}
+pre{white-space:pre-wrap;background:#121218;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:13px;line-height:1.5;color:#CFCFDA;margin:6px 0 0}
+.copy{float:right;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;padding:4px 10px;font:inherit;font-size:12px;cursor:pointer}
+footer{color:var(--mute);text-align:center;font-size:13px;padding:24px 16px 40px}
+
+/* ---------- walk cycle (1.1 s) ---------- */
+.bob{animation:bob .55s ease-in-out infinite alternate}
+@keyframes bob{from{transform:translateY(-5px)}to{transform:translateY(5px)}}
+.legL{animation:step 1.1s ease-in-out infinite}
+.legR{animation:step 1.1s ease-in-out infinite;animation-delay:-.55s}
+@keyframes step{0%{transform:translateY(0) scaleY(1)}25%{transform:translateY(-18px) scaleY(.95)}50%,100%{transform:translateY(0) scaleY(1)}}
+.armL{animation:swing 1.1s ease-in-out infinite}
+.armR{animation:swing 1.1s ease-in-out infinite;animation-delay:-.55s}
+@keyframes swing{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+.hips{animation:hips 1.1s ease-in-out infinite}
+@keyframes hips{0%,100%{transform:rotate(-1.4deg)}50%{transform:rotate(1.4deg)}}
+.head{animation:head 1.1s ease-in-out infinite}
+@keyframes head{0%,100%{transform:rotate(1.2deg)}50%{transform:rotate(-1.2deg)}}
+.braid{animation:braid 1.1s ease-in-out infinite;animation-delay:-.25s}
+@keyframes braid{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.scarfEnd{animation:braid 1.1s ease-in-out infinite;animation-delay:-.35s}
+.lid{transform-box:fill-box;transform-origin:50% 0;transform:scaleY(0);animation:blink 4.3s infinite}
+.s .lid{animation-duration:3.7s}
+@keyframes blink{0%,93%,100%{transform:scaleY(0)}95.5%{transform:scaleY(1)}}
+.glow{animation:glow 2.4s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.55}to{opacity:1}}
+.floor{animation:floor .55s ease-in-out infinite alternate}
+@keyframes floor{from{opacity:.55}to{opacity:.85}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Chikuu's two friends: <span style="color:#FFD27A">Surya</span> &amp; <span style="color:#A9E8EE">Vennela</span></h1>
+  <p>Original characters for Chikuu: a sun and a moon. Surya hosts the day, Vennela hosts the evening. They're drawn in code as shaded vector art, so the same figures can walk, talk and react live on the TV.</p>
+</header>
+
+<section class="pair">
+<!-- ===================== SURYA ===================== -->
+<div class="stage s" id="stage-surya">
+<svg class="fig" viewBox="0 0 400 1000" aria-label="Surya walking">
+ <defs>
+  <linearGradient id="sSkin" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8E5A3A"/><stop offset=".35" stop-color="#C08159"/><stop offset=".65" stop-color="#BD7E56"/><stop offset="1" stop-color="#835235"/></linearGradient>
+  <radialGradient id="sFace" cx=".5" cy=".42" r=".62"><stop offset="0" stop-color="#CF946B"/><stop offset=".7" stop-color="#B87A52"/><stop offset="1" stop-color="#94603E"/></radialGradient>
+  <linearGradient id="sHood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D97400"/><stop offset=".3" stop-color="#FFB524"/><stop offset=".6" stop-color="#FFA914"/><stop offset="1" stop-color="#C86A00"/></linearGradient>
+  <linearGradient id="sSleeve" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D47200"/><stop offset=".5" stop-color="#FFAE1C"/><stop offset="1" stop-color="#CC6E00"/></linearGradient>
+  <linearGradient id="sShorts" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3E4A2C"/><stop offset=".45" stop-color="#6A7A4C"/><stop offset="1" stop-color="#3A4529"/></linearGradient>
+  <linearGradient id="sHair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B211C"/><stop offset="1" stop-color="#110C0A"/></linearGradient>
+  <radialGradient id="sIris" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#9A5A26"/><stop offset=".55" stop-color="#4E2810"/><stop offset="1" stop-color="#1C0D05"/></radialGradient>
+  <radialGradient id="sFloor" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFD58A" stop-opacity=".55"/><stop offset="1" stop-color="#FFD58A" stop-opacity="0"/></radialGradient>
+  <pattern id="sChk" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(12)"><rect width="12" height="12" fill="#D7263D"/><rect width="6" height="12" fill="#A3132A"/><rect width="12" height="2.6" y="4.7" fill="rgba(255,255,255,.55)"/></pattern>
+  <clipPath id="sEyeL"><path d="M160 130 Q178 115 196 130 Q178 141 160 130Z"/></clipPath>
+  <clipPath id="sEyeR"><path d="M204 130 Q222 115 240 130 Q222 141 204 130Z"/></clipPath>
+  <linearGradient id="sFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <mask id="sRefl"><rect x="0" y="840" width="400" height="160" fill="url(#sFade)"/></mask>
+  <filter id="sSoft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+ </defs>
+ <ellipse class="floor" cx="200" cy="836" rx="130" ry="18" fill="url(#sFloor)"/>
+ <use href="#sFig" transform="translate(0 1672) scale(1 -1)" mask="url(#sRefl)" opacity=".4"/>
+ <g id="sFig"><g class="bob">
+  <!-- legs -->
+  <g class="legL" style="transform-origin:180px 470px">
+   <path d="M165 585 L195 585 L192 662 L189 786 L167 786 L164 662Z" fill="url(#sSkin)"/>
+   <path d="M171 650 Q180 660 189 650" stroke="#7E4E31" stroke-width="1.6" fill="none" opacity=".6"/>
+   <g transform="rotate(-18 179 664)"><rect x="169" y="659" width="21" height="10" rx="5" fill="#EAC59C"/><rect x="176" y="659" width="7" height="10" fill="#F3D9B8"/></g>
+   <path d="M166 768 L190 768 L190 792 L166 792Z" fill="#F7F5F0"/><path d="M166 775 L190 775" stroke="#FF6B3D" stroke-width="3"/>
+   <path d="M154 788 L194 788 Q203 806 200 822 L150 822 Q145 806 154 788Z" fill="#FF6B3D"/>
+   <path d="M150 818 L202 818 L202 830 Q176 835 148 830Z" fill="#F4F4F6"/>
+   <path d="M164 796 L186 793 M164 803 L188 800" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+   <path d="M156 792 Q160 808 158 818" stroke="rgba(0,0,0,.18)" stroke-width="4" fill="none"/>
+  </g>
+  <g class="legR" style="transform-origin:220px 470px">
+   <path d="M235 585 L205 585 L208 662 L211 786 L233 786 L236 662Z" fill="url(#sSkin)"/>
+   <path d="M211 650 Q220 660 229 650" stroke="#7E4E31" stroke-width="1.6" fill="none" opacity=".6"/>
+   <path d="M234 768 L210 768 L210 792 L234 792Z" fill="#F7F5F0"/><path d="M234 775 L210 775" stroke="#FF6B3D" stroke-width="3"/>
+   <path d="M246 788 L206 788 Q197 806 200 822 L250 822 Q255 806 246 788Z" fill="#FF6B3D"/>
+   <path d="M250 818 L198 818 L198 830 Q224 835 252 830Z" fill="#F4F4F6"/>
+   <path d="M236 796 L214 793 M236 803 L212 800" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+   <path d="M244 792 Q240 808 242 818" stroke="rgba(0,0,0,.18)" stroke-width="4" fill="none"/>
+  </g>
+  <!-- torso -->
+  <g class="hips" style="transform-origin:200px 470px">
+   <path d="M130 466 L270 466 L277 598 L208 602 L200 528 L192 602 L123 598Z" fill="url(#sShorts)"/>
+   <path d="M136 520 L164 520 L166 560 L138 560Z" fill="rgba(0,0,0,.18)" stroke="rgba(255,255,255,.12)"/>
+   <path d="M264 520 L236 520 L234 560 L262 560Z" fill="rgba(0,0,0,.18)" stroke="rgba(255,255,255,.12)"/>
+   <path d="M156 262 Q200 230 244 262 Q234 284 200 286 Q166 284 156 262Z" fill="#B85E00"/>
+   <rect x="184" y="196" width="32" height="74" rx="13" fill="url(#sSkin)"/>
+   <ellipse cx="200" cy="212" rx="19" ry="10" fill="#6E3F25" opacity=".4" filter="url(#sSoft)"/>
+   <path d="M150 260 Q200 276 250 260 Q273 266 277 298 L281 470 Q285 488 270 492 L130 492 Q115 488 119 470 L123 298 Q127 266 150 260Z" fill="url(#sHood)"/>
+   <path d="M121 470 L279 470 L279 492 Q200 501 121 492Z" fill="#D27000"/>
+   <path d="M130 478 L270 478 M130 485 L270 485" stroke="rgba(0,0,0,.12)" stroke-width="1.5"/>
+   <path d="M152 398 L248 398 L260 462 L140 462Z" fill="rgba(0,0,0,.08)" stroke="rgba(0,0,0,.18)" stroke-width="2"/>
+   <path d="M152 300 Q148 380 152 460 M248 300 Q252 380 248 460" stroke="rgba(0,0,0,.12)" stroke-width="3" fill="none"/>
+   <g transform="translate(200 342)">
+    <circle r="15" fill="#FFF3D2"/>
+    <g stroke="#FFF3D2" stroke-width="4" stroke-linecap="round">
+     <path d="M0 -21 V-28 M0 21 V28 M-21 0 H-28 M21 0 H28 M15 -15 L20 -20 M-15 15 L-20 20 M15 15 L20 20 M-15 -15 L-20 -20"/></g>
+    <path d="M-6 3 Q0 9 6 3" stroke="#E07C00" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <circle cx="-5" cy="-3" r="1.8" fill="#E07C00"/><circle cx="5" cy="-3" r="1.8" fill="#E07C00"/>
+   </g>
+   <path d="M188 284 L186 330 M212 284 L214 330" stroke="#FFF3D2" stroke-width="2.6" stroke-linecap="round"/>
+   <rect x="183" y="328" width="6" height="10" rx="2" fill="#C9C9D0"/><rect x="211" y="328" width="6" height="10" rx="2" fill="#C9C9D0"/>
+   <!-- kanduva (checked shoulder towel from his thatha) -->
+   <path d="M154 262 Q200 294 246 262 L250 277 Q200 312 150 277Z" fill="url(#sChk)"/>
+   <g class="scarfEnd" style="transform-origin:170px 280px">
+    <path d="M162 276 L152 392 L180 396 L186 284Z" fill="url(#sChk)"/>
+    <path d="M154 394 v9 M161 395 v10 M168 395 v9 M175 396 v9" stroke="#A3132A" stroke-width="2.6" stroke-linecap="round"/>
+   </g>
+  </g>
+  <!-- arms -->
+  <g class="armL" style="transform-origin:132px 282px">
+   <path d="M118 274 Q140 264 148 292 L138 432 Q126 438 112 432Z" fill="url(#sSleeve)"/>
+   <path d="M112 430 L138 430 L135 520 L114 520Z" fill="url(#sSleeve)"/>
+   <path d="M113 516 L136 516 L135 534 L114 534Z" fill="#C86A00"/>
+   <path d="M112 532 Q124 526 136 532 Q141 556 128 571 Q115 573 111 556Z" fill="url(#sSkin)"/>
+   <path d="M114 558 Q120 566 128 566" stroke="#7E4E31" stroke-width="1.4" fill="none" opacity=".6"/>
+  </g>
+  <g class="armR" style="transform-origin:268px 282px">
+   <path d="M282 274 Q260 264 252 292 L262 432 Q274 438 288 432Z" fill="url(#sSleeve)"/>
+   <path d="M288 430 L262 430 L265 520 L286 520Z" fill="url(#sSleeve)"/>
+   <path d="M287 516 L264 516 L265 534 L286 534Z" fill="#C86A00"/>
+   <path d="M288 532 Q276 526 264 532 Q259 556 272 571 Q285 573 289 556Z" fill="url(#sSkin)"/>
+   <path d="M286 558 Q280 566 272 566" stroke="#7E4E31" stroke-width="1.4" fill="none" opacity=".6"/>
+  </g>
+  <!-- head -->
+  <g class="head" style="transform-origin:200px 215px">
+   <path d="M144 124 C140 64 172 40 200 40 C228 40 260 64 256 124 C256 150 252 170 246 182 L154 182 C148 170 144 150 144 124Z" fill="url(#sHair)"/>
+   <ellipse cx="146" cy="138" rx="9.5" ry="18" fill="#AE714B"/><ellipse cx="254" cy="138" rx="9.5" ry="18" fill="#AE714B"/>
+   <path d="M146 140 Q150 134 148 128" stroke="#7E4E31" stroke-width="1.6" fill="none"/><path d="M254 140 Q250 134 252 128" stroke="#7E4E31" stroke-width="1.6" fill="none"/>
+   <path d="M146 116 C146 66 174 48 200 48 C226 48 254 66 254 116 C254 172 236 210 200 222 C164 210 146 172 146 116Z" fill="url(#sFace)"/>
+   <path d="M150 108 Q200 62 250 108" stroke="#5A321E" stroke-width="12" fill="none" opacity=".22" filter="url(#sSoft)"/>
+   <ellipse cx="166" cy="160" rx="13" ry="7" fill="#D9665A" opacity=".22" filter="url(#sSoft)"/><ellipse cx="234" cy="160" rx="13" ry="7" fill="#D9665A" opacity=".22" filter="url(#sSoft)"/>
+   <!-- eyes -->
+   <path d="M160 130 Q178 115 196 130 Q178 141 160 130Z" fill="#F5EFEA"/>
+   <g clip-path="url(#sEyeL)"><circle cx="179" cy="129" r="9.4" fill="url(#sIris)"/><circle cx="179" cy="129" r="4.4" fill="#090403"/><circle cx="176" cy="125.5" r="2.6" fill="#fff"/><circle cx="182" cy="132" r="1.1" fill="#fff"/></g>
+   <path d="M158 130 Q178 112 198 127" stroke="#21130C" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+   <path d="M162 121 Q178 108 194 119" stroke="#7D4E33" stroke-width="1.3" fill="none" opacity=".6"/>
+   <path d="M165 135 Q178 141 191 135" stroke="#6B4533" stroke-width="1" fill="none" opacity=".5"/>
+   <path class="lid" d="M160 130 Q178 115 196 130 Q178 141 160 130Z" fill="#B47650"/>
+   <path d="M204 130 Q222 115 240 130 Q222 141 204 130Z" fill="#F5EFEA"/>
+   <g clip-path="url(#sEyeR)"><circle cx="223" cy="129" r="9.4" fill="url(#sIris)"/><circle cx="223" cy="129" r="4.4" fill="#090403"/><circle cx="220" cy="125.5" r="2.6" fill="#fff"/><circle cx="226" cy="132" r="1.1" fill="#fff"/></g>
+   <path d="M242 130 Q222 112 202 127" stroke="#21130C" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+   <path d="M238 121 Q222 108 206 119" stroke="#7D4E33" stroke-width="1.3" fill="none" opacity=".6"/>
+   <path d="M235 135 Q222 141 209 135" stroke="#6B4533" stroke-width="1" fill="none" opacity=".5"/>
+   <path class="lid" d="M204 130 Q222 115 240 130 Q222 141 204 130Z" fill="#B47650"/>
+   <path d="M156 111 Q176 99 196 105 L195 112 Q176 107 158 116Z" fill="#1A120E"/>
+   <path d="M244 111 Q224 99 204 105 L205 112 Q224 107 242 116Z" fill="#1A120E"/>
+   <!-- nose -->
+   <ellipse cx="202" cy="146" rx="2.2" ry="7" fill="#DDA57C" opacity=".55"/>
+   <path d="M201 134 Q199 150 193 157" stroke="#86553A" stroke-width="1.6" fill="none" opacity=".6"/>
+   <path d="M191 158 Q196 163 200 160 Q204 163 209 158" stroke="#7A4A30" stroke-width="1.8" fill="none" stroke-linecap="round" opacity=".75"/>
+   <!-- grin with a gap tooth -->
+   <path d="M179 172 Q200 198 221 172 Q200 180 179 172Z" fill="#5A1F1F"/>
+   <path d="M183 174 Q200 181 217 174 L215 180 Q200 186 185 180Z" fill="#FFFDF8"/>
+   <path d="M200 176 L200 184" stroke="#5A1F1F" stroke-width="2"/>
+   <path d="M190 189 Q200 195 210 189" stroke="#A05A4C" stroke-width="2" fill="none" opacity=".55" stroke-linecap="round"/>
+   <path d="M178 171 q-3 -1 -4 -4 M222 171 q3 -1 4 -4" stroke="#7A4A30" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+   <!-- curly hair -->
+   <g id="sCurls"></g>
+  </g>
+ </g></g>
+</svg>
+<div class="nameplate"><div class="n">Surya <span class="te">సూర్య</span></div><div class="r">11 · the sun · hosts mornings, words and games</div></div>
+</div>
+
+<!-- ===================== VENNELA ===================== -->
+<div class="stage v" id="stage-vennela">
+<svg class="fig" viewBox="0 0 400 1000" aria-label="Vennela walking">
+ <defs>
+  <linearGradient id="vSkin" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9E6644"/><stop offset=".35" stop-color="#D39871"/><stop offset=".65" stop-color="#CF946C"/><stop offset="1" stop-color="#946040"/></linearGradient>
+  <radialGradient id="vFace" cx=".5" cy=".42" r=".62"><stop offset="0" stop-color="#DFA881"/><stop offset=".7" stop-color="#C98C65"/><stop offset="1" stop-color="#A46C4A"/></radialGradient>
+  <linearGradient id="vKurti" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#074650"/><stop offset=".3" stop-color="#14939C"/><stop offset=".62" stop-color="#0F7F89"/><stop offset="1" stop-color="#063F48"/></linearGradient>
+  <linearGradient id="vSleeve" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#08505A"/><stop offset=".5" stop-color="#139099"/><stop offset="1" stop-color="#074A53"/></linearGradient>
+  <linearGradient id="vLeg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1B1E3C"/><stop offset=".45" stop-color="#383E70"/><stop offset="1" stop-color="#181A35"/></linearGradient>
+  <linearGradient id="vHair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C2133"/><stop offset="1" stop-color="#110C12"/></linearGradient>
+  <radialGradient id="vIris" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#8E5124"/><stop offset=".55" stop-color="#47240F"/><stop offset="1" stop-color="#170A04"/></radialGradient>
+  <radialGradient id="vFloor" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#A9E8EE" stop-opacity=".5"/><stop offset="1" stop-color="#A9E8EE" stop-opacity="0"/></radialGradient>
+  <radialGradient id="vMoonG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF6D8" stop-opacity=".9"/><stop offset="1" stop-color="#FFF6D8" stop-opacity="0"/></radialGradient>
+  <clipPath id="vEyeL"><path d="M160 130 Q178 114 196 130 Q178 141 160 130Z"/></clipPath>
+  <clipPath id="vEyeR"><path d="M204 130 Q222 114 240 130 Q222 141 204 130Z"/></clipPath>
+  <linearGradient id="vFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <mask id="vRefl"><rect x="0" y="840" width="400" height="160" fill="url(#vFade)"/></mask>
+  <filter id="vSoft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+ </defs>
+ <ellipse class="floor" cx="200" cy="836" rx="130" ry="18" fill="url(#vFloor)"/>
+ <use href="#vFig" transform="translate(0 1672) scale(1 -1)" mask="url(#vRefl)" opacity=".4"/>
+ <g id="vFig"><g class="bob">
+  <!-- legs -->
+  <g class="legL" style="transform-origin:180px 470px">
+   <path d="M162 556 L196 556 L193 650 L189 792 L165 792 L163 650Z" fill="url(#vLeg)"/>
+   <ellipse cx="177" cy="782" rx="13.5" ry="3.6" fill="none" stroke="#DADDE8" stroke-width="2.2"/>
+   <circle cx="168" cy="786" r="1.8" fill="#DADDE8"/><circle cx="177" cy="787.5" r="1.8" fill="#DADDE8"/><circle cx="186" cy="786" r="1.8" fill="#DADDE8"/>
+   <path d="M157 790 L193 790 Q200 810 197 824 L153 824 Q148 806 157 790Z" fill="#F4F4F7"/>
+   <path d="M152 822 L199 822 L199 831 Q175 835 151 831Z" fill="#B9A6FF"/>
+   <path d="M159 796 Q162 810 160 820" stroke="rgba(0,0,0,.12)" stroke-width="4" fill="none"/>
+  </g>
+  <g class="legR" style="transform-origin:220px 470px">
+   <path d="M238 556 L204 556 L207 650 L211 792 L235 792 L237 650Z" fill="url(#vLeg)"/>
+   <ellipse cx="223" cy="782" rx="13.5" ry="3.6" fill="none" stroke="#DADDE8" stroke-width="2.2"/>
+   <circle cx="214" cy="786" r="1.8" fill="#DADDE8"/><circle cx="223" cy="787.5" r="1.8" fill="#DADDE8"/><circle cx="232" cy="786" r="1.8" fill="#DADDE8"/>
+   <path d="M243 790 L207 790 Q200 810 203 824 L247 824 Q252 806 243 790Z" fill="#F4F4F7"/>
+   <path d="M248 822 L201 822 L201 831 Q225 835 249 831Z" fill="#B9A6FF"/>
+   <path d="M241 796 Q238 810 240 820" stroke="rgba(0,0,0,.12)" stroke-width="4" fill="none"/>
+  </g>
+  <!-- torso -->
+  <g class="hips" style="transform-origin:200px 470px">
+   <rect x="186" y="196" width="28" height="74" rx="12" fill="url(#vSkin)"/>
+   <ellipse cx="200" cy="212" rx="17" ry="10" fill="#7A4A2E" opacity=".4" filter="url(#vSoft)"/>
+   <path d="M150 262 Q200 274 250 262 Q274 266 278 296 L280 420 Q290 500 296 572 Q200 590 104 572 Q110 500 120 420 L122 296 Q126 266 150 262Z" fill="url(#vKurti)"/>
+   <path d="M180 262 Q200 298 220 262 Q200 278 180 262Z" fill="url(#vSkin)"/>
+   <path d="M177 262 Q200 302 223 262" stroke="#E3B04B" stroke-width="3.2" fill="none"/>
+   <g fill="#E9EFF6" stroke="#E3B04B" stroke-width=".8">
+    <circle cx="181" cy="278" r="2.4"/><circle cx="187" cy="289" r="2.4"/><circle cx="194" cy="297" r="2.4"/><circle cx="206" cy="297" r="2.4"/><circle cx="213" cy="289" r="2.4"/><circle cx="219" cy="278" r="2.4"/></g>
+   <path d="M200 304 L200 420" stroke="#E3B04B" stroke-width="1.6" stroke-dasharray="3 6"/>
+   <path d="M150 430 Q145 500 136 566 M250 430 Q255 500 264 566 M200 470 Q203 525 198 580" stroke="rgba(0,0,0,.2)" stroke-width="3" fill="none"/>
+   <path d="M128 330 Q200 350 272 330" stroke="rgba(255,255,255,.07)" stroke-width="8" fill="none"/>
+   <path d="M104 572 Q200 590 296 572 L293 554 Q200 572 107 554Z" fill="#E3B04B"/>
+   <g fill="#A87A1C"><circle cx="124" cy="568" r="2"/><circle cx="148" cy="572" r="2"/><circle cx="174" cy="575" r="2"/><circle cx="200" cy="576" r="2"/><circle cx="226" cy="575" r="2"/><circle cx="252" cy="572" r="2"/><circle cx="276" cy="568" r="2"/></g>
+   <!-- moon pendant -->
+   <path d="M188 263 Q200 300 212 263" stroke="#DADDE8" stroke-width="1.2" fill="none"/>
+   <circle class="glow" cx="200" cy="306" r="16" fill="url(#vMoonG)"/>
+   <path d="M205 299 a8.5 8.5 0 1 0 0 14 a6.5 6.5 0 1 1 0 -14z" fill="#FFF6D8"/>
+   <!-- braid over the right shoulder, with jasmine -->
+   <g class="braid" style="transform-origin:238px 200px">
+    <path d="M250 168 Q256 190 240 210" stroke="#1A1219" stroke-width="18" fill="none" stroke-linecap="round"/>
+    <g id="vBraid"></g>
+   </g>
+  </g>
+  <!-- arms -->
+  <g class="armL" style="transform-origin:132px 282px">
+   <path d="M118 272 Q138 266 146 290 L136 430 Q124 436 112 430Z" fill="url(#vSleeve)"/>
+   <path d="M112 426 L137 426 L136 434 L112 434Z" fill="#E3B04B"/>
+   <path d="M114 432 L136 432 L132 538 L116 538Z" fill="url(#vSkin)"/>
+   <ellipse cx="124" cy="518" rx="11" ry="3.4" fill="none" stroke="#E3B04B" stroke-width="2.4"/><ellipse cx="124" cy="526" rx="11" ry="3.4" fill="none" stroke="#C93A5A" stroke-width="2.4"/>
+   <path d="M112 536 Q124 530 136 536 Q140 560 128 574 Q116 576 112 560Z" fill="url(#vSkin)"/>
+  </g>
+  <g class="armR" style="transform-origin:268px 282px">
+   <path d="M282 272 Q262 266 254 290 L264 430 Q276 436 288 430Z" fill="url(#vSleeve)"/>
+   <path d="M288 426 L263 426 L264 434 L288 434Z" fill="#E3B04B"/>
+   <path d="M286 432 L264 432 L268 538 L284 538Z" fill="url(#vSkin)"/>
+   <ellipse cx="276" cy="518" rx="11" ry="3.4" fill="none" stroke="#E3B04B" stroke-width="2.4"/><ellipse cx="276" cy="526" rx="11" ry="3.4" fill="none" stroke="#C93A5A" stroke-width="2.4"/>
+   <path d="M288 536 Q276 530 264 536 Q260 560 272 574 Q284 576 288 560Z" fill="url(#vSkin)"/>
+  </g>
+  <!-- head -->
+  <g class="head" style="transform-origin:200px 215px">
+   <path d="M140 122 C134 52 172 28 200 28 C230 28 268 52 262 124 C262 160 256 188 246 206 L154 206 C144 188 138 160 140 122Z" fill="url(#vHair)"/>
+   <ellipse cx="146" cy="138" rx="9" ry="17" fill="#BD8060"/><ellipse cx="254" cy="138" rx="9" ry="17" fill="#BD8060"/>
+   <g fill="#E3B04B"><circle cx="146" cy="157" r="2.6"/><path d="M140 168 Q146 159 152 168Z"/><circle cx="254" cy="157" r="2.6"/><path d="M248 168 Q254 159 260 168Z"/></g>
+   <g fill="#E3B04B"><circle cx="142" cy="170" r="1.2"/><circle cx="146" cy="171" r="1.2"/><circle cx="150" cy="170" r="1.2"/><circle cx="250" cy="170" r="1.2"/><circle cx="254" cy="171" r="1.2"/><circle cx="258" cy="170" r="1.2"/></g>
+   <path d="M146 118 C146 68 174 48 200 48 C226 48 254 68 254 118 C254 170 236 208 200 221 C164 208 146 170 146 118Z" fill="url(#vFace)"/>
+   <path d="M150 108 Q200 62 250 108" stroke="#5E3722" stroke-width="12" fill="none" opacity=".2" filter="url(#vSoft)"/>
+   <ellipse cx="166" cy="160" rx="13" ry="7" fill="#E07A6A" opacity=".28" filter="url(#vSoft)"/><ellipse cx="234" cy="160" rx="13" ry="7" fill="#E07A6A" opacity=".28" filter="url(#vSoft)"/>
+   <!-- eyes -->
+   <path d="M160 130 Q178 114 196 130 Q178 141 160 130Z" fill="#F6F0EC"/>
+   <g clip-path="url(#vEyeL)"><circle cx="179" cy="129" r="9.6" fill="url(#vIris)"/><circle cx="179" cy="129" r="4.4" fill="#090403"/><circle cx="176" cy="125.5" r="2.7" fill="#fff"/><circle cx="182" cy="132.5" r="1.1" fill="#fff"/></g>
+   <path d="M158 131 Q178 111 198 127" stroke="#1E110B" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+   <path d="M160 129 Q155 127 151 122 M164 124 Q159 121 157 116" stroke="#1E110B" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+   <path d="M162 120 Q178 106 194 118" stroke="#8A5A3E" stroke-width="1.3" fill="none" opacity=".6"/>
+   <path d="M165 135 Q178 141 191 135" stroke="#6B4533" stroke-width="1" fill="none" opacity=".5"/>
+   <path class="lid" d="M160 130 Q178 114 196 130 Q178 141 160 130Z" fill="#C48663"/>
+   <path d="M204 130 Q222 114 240 130 Q222 141 204 130Z" fill="#F6F0EC"/>
+   <g clip-path="url(#vEyeR)"><circle cx="223" cy="129" r="9.6" fill="url(#vIris)"/><circle cx="223" cy="129" r="4.4" fill="#090403"/><circle cx="220" cy="125.5" r="2.7" fill="#fff"/><circle cx="226" cy="132.5" r="1.1" fill="#fff"/></g>
+   <path d="M242 131 Q222 111 202 127" stroke="#1E110B" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+   <path d="M240 129 Q245 127 249 122 M236 124 Q241 121 243 116" stroke="#1E110B" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+   <path d="M238 120 Q222 106 206 118" stroke="#8A5A3E" stroke-width="1.3" fill="none" opacity=".6"/>
+   <path d="M235 135 Q222 141 209 135" stroke="#6B4533" stroke-width="1" fill="none" opacity=".5"/>
+   <path class="lid" d="M204 130 Q222 114 240 130 Q222 141 204 130Z" fill="#C48663"/>
+   <path d="M158 113 Q175 101 195 108 Q176 106 160 117Z" fill="#1F1418"/>
+   <path d="M242 113 Q225 101 205 108 Q224 106 240 117Z" fill="#1F1418"/>
+   <circle cx="200" cy="104" r="3" fill="#C81E3C"/>
+   <!-- nose and lips -->
+   <ellipse cx="202" cy="146" rx="2" ry="6.5" fill="#EBB892" opacity=".55"/>
+   <path d="M201 135 Q199 150 194 156" stroke="#91593C" stroke-width="1.5" fill="none" opacity=".6"/>
+   <path d="M192 158 Q197 162 200 160 Q203 162 208 158" stroke="#85512F" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".7"/>
+   <path d="M185 178 Q193 172 200 176 Q207 172 215 178 Q200 182 185 178Z" fill="#9E4B47"/>
+   <path d="M186 179 Q200 192 214 179 Q200 184 186 179Z" fill="#BC665E"/>
+   <ellipse cx="200" cy="185" rx="4.5" ry="1.4" fill="#EBAA9E" opacity=".7"/>
+   <path d="M184 177 q-3 -1 -4 -4 M216 177 q3 -1 4 -4" stroke="#85512F" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+   <!-- front hair with centre parting -->
+   <path d="M200 34 C168 34 143 60 142 124 C147 100 158 82 176 70 C187 63 195 54 200 44Z" fill="url(#vHair)"/>
+   <path d="M200 34 C232 34 257 60 258 124 C253 100 242 82 224 70 C213 63 205 54 200 44Z" fill="url(#vHair)"/>
+   <path d="M168 50 Q150 70 147 104 M232 50 Q250 70 253 104" stroke="#5B4868" stroke-width="3" fill="none" opacity=".55" stroke-linecap="round"/>
+   <path d="M144 120 Q140 150 150 180" stroke="#160F15" stroke-width="4" fill="none" stroke-linecap="round"/>
+   <path d="M256 120 Q260 150 250 178" stroke="#160F15" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+ </g></g>
+</svg>
+<div class="nameplate"><div class="n">Vennela <span class="te">వెన్నెల</span></div><div class="r">10 · the moonlight · hosts stories and goodnight</div></div>
+</div>
+</section>
+
+<section class="bible">
+ <div class="card s">
+  <h2>Surya <span class="te">సూర్య</span></h2>
+  <h3>Who he is</h3>
+  <p>An 11-year-old from a busy colony in Hyderabad. He wakes up before the sun ("that's why they named me Surya!"), wears a mango-yellow hoodie with a sun on it, and always has his <b>thatha's red checked kanduva</b> round his neck. He wears it like a superhero cape and keeps tripping over it. That's why there's a plaster on his knee.</p>
+  <h3>His story</h3>
+  <p>Surya carries a <b>word pocket</b> in his hoodie. Every new Telugu word he hears goes in, and he pulls them out to show you: “అరటిపండు! I found this one at the market!” He loves riddles, cricket in the lane, and making up silly games that make you jump and clap. His thatha taught him a riddle a day, and now he passes them on.</p>
+  <h3>Personality</h3>
+  <ul><li>Bouncy, loud, very funny, with a gap-toothed grin.</li><li>Gets things wrong <i>on purpose</i> so the child can correct him: “Is this an elephant? No? A very, very big cat?”</li><li>Never laughs <i>at</i> the child, only with them.</li></ul>
+  <h3>How he talks</h3>
+  <div class="quote"><span class="te">భలే భలే!</span><small>“Wow, wow!”: his big cheer</small></div>
+  <div class="quote"><span class="te">సూర్యుడు వచ్చేశాడు!</span><small>“The sun is here!”: his morning hello, a pun on his name</small></div>
+  <h3>His job in Chikuu</h3>
+  <p>Daytime host: the morning brushing song, <b>repeat after me</b>, <b>thinking blocks</b> (odd one out, riddles) and the off-screen “Chikuu says” movement games.</p>
+ </div>
+ <div class="card v">
+  <h2>Vennela <span class="te">వెన్నెల</span></h2>
+  <h3>Who she is</h3>
+  <p>A 10-year-old from a village on the banks of the Godavari. She wears a teal kurti with mirror-work and a gold border, silver anklets that jingle as she walks, and a long braid with a string of jasmine. Round her neck is a small <b>crescent-moon pendant</b> that glows softly whenever she is listening.</p>
+  <h3>Her story</h3>
+  <p>On summer nights Vennela slept on the terrace while her ammamma told stories under the moon. Now she carries a <b>sketchbook</b> everywhere. When a child tells her a story, she draws it as they speak, and that drawing becomes the child's own picture page. She believes every story has an “and then…”.</p>
+  <h3>Personality</h3>
+  <ul><li>Calm, curious, a giggler. She never rushes anyone.</li><li>Hums songs slightly off-key and laughs about it.</li><li>Loves a surprise ending, and always lets the child choose what happens.</li></ul>
+  <h3>How she talks</h3>
+  <div class="quote"><span class="te">ఆ తర్వాత ఏమైంది?</span><small>“And then what happened?”: her favourite question</small></div>
+  <div class="quote"><span class="te">కళ్ళు మూసుకో, కథ వినిపిస్తా.</span><small>“Close your eyes, I'll tell you a story.”</small></div>
+  <h3>Her job in Chikuu</h3>
+  <p>Evening host: <b>value stories</b> with a choice point, <b>my own story</b> (she draws it), draw and tell, and the <b>goodnight</b> that ends every TV session.</p>
+ </div>
+</section>
+
+<section class="together">
+ <div class="card">
+  <h2>How they work together: the sun and the moon</h2>
+  <ul>
+   <li><b>Day → night handover:</b> Surya runs the morning habit moment and the start of a session. When it's time to wind down, he yawns, “I'm sleepy, Vennela's turn!”, and Vennela walks in for the story and the goodnight. This matches the little sun-to-moon timer on the TV.</li>
+   <li><b>Parents choose in Controls:</b> “Both”, “Only Surya” or “Only Vennela”. The parent picks; nothing is assumed from the child's gender.</li>
+   <li><b>Two voices:</b> two different Telugu voices from Sarvam's Bulbul v4 list (one male, one female, chosen by ear). Both use the same voice pipeline and the same lip-sync rig.</li>
+   <li><b>Same rules for both:</b> no coins, streaks or "come back" nagging. Surya's word pocket and Vennela's sketchbook are story props, not things to collect.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="together">
+ <div class="card">
+  <h2>Optional: prompts for photoreal concept art</h2>
+  <p style="color:var(--mute);margin-top:0">I can't generate photographic images in this session. If you want a more cinematic, 3D-film-style render to pitch with, paste these into any image model. They describe the same original characters.</p>
+  <button class="copy" data-copy="p1">Copy</button><h3>Surya</h3>
+  <pre id="p1">Full-body character render of an ORIGINAL 11-year-old South Indian (Telugu) boy named Surya, walking toward the camera on a pure black background, stylised modern 3D animated-film look, soft studio key light with a cool blue rim light on the left and a warm orange rim light on the right, subtle reflection on a glossy black floor. Warm brown skin, short tight black curls, big expressive brown eyes, a wide gap-toothed grin, a small plaster on one knee. Mango-yellow hoodie with a simple white sun emblem on the chest, a red-and-white checked cotton kanduva (shoulder towel) draped round his neck with one end swinging, olive cargo shorts, white socks with an orange stripe, orange sneakers. Joyful, mid-stride, arms swinging. Child-friendly, wholesome, high detail, no text, not resembling any existing franchise character.</pre>
+  <button class="copy" data-copy="p2">Copy</button><h3>Vennela</h3>
+  <pre id="p2">Full-body character render of an ORIGINAL 10-year-old South Indian (Telugu) girl named Vennela, walking toward the camera on a pure black background, stylised modern 3D animated-film look, soft studio key light with a cool teal rim light and a warm rim light on the other side, subtle reflection on a glossy black floor. Warm brown skin, long black hair with a centre parting in one thick braid over her shoulder with a string of white jasmine flowers, gentle smile, big brown eyes, a small red bindi, tiny gold jhumka earrings. Teal knee-length kurti with mirror-work around the neckline and a gold border at the hem, dark indigo leggings, silver anklets, white sneakers with lilac soles, a small glowing crescent-moon pendant. Calm and curious, mid-stride. Child-friendly, wholesome, high detail, no text, not resembling any existing franchise character.</pre>
+ </div>
+</section>
+
+<footer>Surya and Vennela are original characters for Chikuu. Drawn as vector art in code, so they can animate live on the TV; the same art can later move to Rive, which plays on the web and in Flutter.</footer>
+
+<script>
+/* Surya's curls: built from layered circles with highlights */
+(function(){
+  const g=document.getElementById('sCurls'), ns='http://www.w3.org/2000/svg';
+  const add=(x,y,r,shade)=>{
+    const c=document.createElementNS(ns,'circle'); c.setAttribute('cx',x); c.setAttribute('cy',y); c.setAttribute('r',r); c.setAttribute('fill',shade?'#1A1310':'#241A15'); g.appendChild(c);
+    const h=document.createElementNS(ns,'path'); h.setAttribute('d',`M${x-r*.55} ${y-r*.2} A${r*.62} ${r*.62} 0 0 1 ${x+r*.2} ${y-r*.6}`);
+    h.setAttribute('stroke','#5A463A'); h.setAttribute('stroke-width','2.2'); h.setAttribute('fill','none'); h.setAttribute('stroke-linecap','round'); h.setAttribute('opacity','.75'); g.appendChild(h);
+  };
+  for(let a=192;a<=348;a+=13){ const t=a*Math.PI/180; add(200+Math.cos(t)*60, 104+Math.sin(t)*60, 17+((a/13)%3), a%26===0); }
+  for(let a=205;a<=335;a+=18){ const t=a*Math.PI/180; add(200+Math.cos(t)*40, 86+Math.sin(t)*36, 16, a%36===0); }
+  [[150,104,11],[165,90,12],[182,82,12],[200,79,12],[218,82,12],[235,90,12],[250,104,11]].forEach(([x,y,r])=>add(x,y,r,false));
+})();
+/* Vennela's braid: interlocking sections with jasmine */
+(function(){
+  const g=document.getElementById('vBraid'), ns='http://www.w3.org/2000/svg';
+  for(let i=0;i<11;i++){
+    const y=214+i*22, x=238+i*1.1, rx=13.5-i*.45, side=i%2?1:-1;
+    const e=document.createElementNS(ns,'ellipse');
+    e.setAttribute('cx',x+side*3); e.setAttribute('cy',y); e.setAttribute('rx',rx); e.setAttribute('ry',14);
+    e.setAttribute('transform',`rotate(${side*24} ${x} ${y})`); e.setAttribute('fill',i%2?'#1E1620':'#2A1F2E'); g.appendChild(e);
+    const h=document.createElementNS(ns,'path'); h.setAttribute('d',`M${x-rx*.5} ${y-6} Q${x} ${y-10} ${x+rx*.5} ${y-4}`);
+    h.setAttribute('stroke','#5B4868'); h.setAttribute('stroke-width','2'); h.setAttribute('fill','none'); h.setAttribute('opacity','.6'); g.appendChild(h);
+  }
+  const tie=document.createElementNS(ns,'rect'); tie.setAttribute('x',236); tie.setAttribute('y',452); tie.setAttribute('width',18); tie.setAttribute('height',7); tie.setAttribute('rx',3); tie.setAttribute('fill','#C93A5A'); g.appendChild(tie);
+  const tail=document.createElementNS(ns,'path'); tail.setAttribute('d','M238 458 Q245 480 236 494 M245 458 Q250 482 248 496 M251 458 Q258 478 258 492'); tail.setAttribute('stroke','#1E1620'); tail.setAttribute('stroke-width','4'); tail.setAttribute('fill','none'); tail.setAttribute('stroke-linecap','round'); g.appendChild(tail);
+  for(let i=0;i<7;i++){
+    const y=218+i*24, x=226+i*.8;
+    const f=document.createElementNS(ns,'g');
+    f.innerHTML=`<circle cx="${x}" cy="${y}" r="3.6" fill="#FFFDF4"/><circle cx="${x+3}" cy="${y+4}" r="3" fill="#F6F1E2"/><circle cx="${x-1}" cy="${y+6}" r="1.4" fill="#7BBF6A"/>`;
+    g.appendChild(f);
+  }
+})();
+/* export mode: ?only=surya or ?only=vennela shows one character, frozen mid-stride, filling the window */
+(function(){
+  const only=new URLSearchParams(location.search).get('only'); if(!only) return;
+  document.querySelectorAll('header,.bible,.together,footer').forEach(e=>e.remove());
+  document.querySelectorAll('.stage').forEach(s=>{ if(s.id!=='stage-'+only) s.remove(); });
+  const st=document.createElement('style');
+  st.textContent='.pair{display:block;max-width:none;margin:0;padding:0}.stage{border:0;border-radius:0;height:100vh;justify-content:center;padding:2vh 0}svg.fig{height:86vh}.nameplate .n{font-size:5vh}.nameplate .n .te{font-size:4.6vh}.nameplate .r{font-size:2.1vh}';
+  document.head.appendChild(st);
+  document.querySelectorAll('svg.fig').forEach(f=>f.setAttribute('viewBox','40 10 320 900'));
+  st.textContent+='.stage.s::after,.stage.v::after{bottom:16vh}';
+  document.getAnimations().forEach(a=>{a.currentTime=300; a.pause();});
+})();
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>{
+  const t=document.getElementById(b.dataset.copy).textContent;
+  try{navigator.clipboard.writeText(t); b.textContent='Copied'; setTimeout(()=>b.textContent='Copy',1500);}catch(e){}
+}));
+</script>
+</body>
+</html>

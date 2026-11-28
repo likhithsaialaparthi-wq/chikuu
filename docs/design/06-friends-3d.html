@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Surya and Vennela 3D</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;800&family=Baloo+Tammudu+2:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#F2F2F5;--mute:#8E8E9C}
+html,body{margin:0;background:#000;color:var(--ink);font-family:Outfit,system-ui,sans-serif}
+.te{font-family:"Baloo Tammudu 2",sans-serif}
+#view{position:relative;width:100%;height:100vh;overflow:hidden;background:#000}
+#view canvas{display:block;width:100%;height:100%}
+.names{position:absolute;left:0;right:0;bottom:4vh;display:flex;justify-content:space-around;pointer-events:none}
+.names div{text-align:center}
+.names .n{font-weight:800;font-size:clamp(22px,3.2vw,40px);letter-spacing:-.01em}
+.names .n .te{margin-left:.35em}
+.names .r{color:var(--mute);font-size:clamp(12px,1.3vw,16px);margin-top:2px}
+.sun{color:#FFC65A}.moon{color:#C9C2FF}
+.concept{max-width:980px;margin:0 auto;padding:40px 16px 60px;line-height:1.6}
+.concept h2{font-size:28px;margin:0 0 6px}
+.concept h3{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:500;margin:22px 0 6px}
+.concept p,.concept li{color:#D8D8E2;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:18px}
+.card{border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:18px;background:#0A0A0D}
+.quote .te{font-size:20px}
+body.export .concept{display:none}
+</style>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<div id="view">
+  <div class="names" id="names">
+    <div data-who="surya"><div class="n sun">Surya <span class="te">సూర్య</span></div><div class="r">the sunshine bunny · daytime friend</div></div>
+    <div data-who="vennela"><div class="n moon">Vennela <span class="te">వెన్నెల</span></div><div class="r">the moon rabbit · evening friend</div></div>
+  </div>
+</div>
+
+<section class="concept">
+  <h2>Friends who live inside the TV</h2>
+  <p>Chikuu's friends live in a little world behind the TV screen (<span class="te">టీవీ లోకం</span>). When a parent starts a session, there's a knock from inside the screen, and Surya or Vennela hops in, waves and says hello <b>by name</b>. They are the child's buddies, never teachers: they play, joke, get things wrong so the child can fix them, and hop back home when it's time. Then the screen goes quiet, with nothing left to keep watching.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Surya · <span class="te">సూర్య</span> · the sunshine bunny</h3>
+      <p>A golden bunny with sun-dipped ear tips, a tuft of hair like morning rays, and his thatha's red checked kanduva. He's up before everyone ("that's why I'm Surya!"), hops everywhere, collects new Telugu words like treasures, and gets them wrong on purpose so the child can correct him. Daytime friend: morning brushing song, repeat after me, thinking games, movement games.</p>
+      <p class="quote"><span class="te">భలే భలే!</span> “Wow, wow!”</p>
+    </div>
+    <div class="card">
+      <h3>Vennela · <span class="te">వెన్నెల</span> · the moon rabbit</h3>
+      <p>Every Telugu child has heard of the rabbit in the moon (<span class="te">చందమామలో కుందేలు</span>). That's Vennela. She came down from the moon because she missed hearing children's stories. She wears a glowing crescent clip, jasmine and a teal ribbon, and she draws every story a child tells her. Calm, curious, giggly. Evening friend: stories with a choice, my own story, goodnight.</p>
+      <p class="quote"><span class="te">ఆ తర్వాత ఏమైంది?</span> “And then what happened?”</p>
+    </div>
+  </div>
+  <h3>How the day goes</h3>
+  <ul>
+    <li><b>Morning:</b> Surya hops onto the phone for the 2-minute brushing song.</li>
+    <li><b>TV session:</b> Surya opens with words and games. Near the end he yawns, “Vennela's turn!”, and she hops in for the story and the goodnight, then goes back up to the moon.</li>
+    <li><b>Parents decide</b> in Controls: both friends, only Surya, or only Vennela.</li>
+    <li><b>Same rules:</b> no coins, streaks or "come back" nagging.</li>
+  </ul>
+</section>
+
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const qs = new URLSearchParams(location.search);
+const only = qs.get('only');
+const still = only !== null || qs.has('still');
+if (only) {
+  document.body.classList.add('export');
+  document.querySelectorAll('#names [data-who]').forEach(d => { if (d.dataset.who !== only) d.remove(); });
+}
+
+const view = document.getElementById('view');
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 0.95;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+view.prepend(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x000000);
+scene.fog = new THREE.Fog(0x000000, 9, 15);
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(renderer), 0.04).texture;
+const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
+
+const floor = new THREE.Mesh(new THREE.CircleGeometry(30, 64),
+  new THREE.MeshPhysicalMaterial({ color: 0x020203, roughness: 0.32, clearcoat: 1, clearcoatRoughness: 0.2, envMapIntensity: 0.05 }));
+floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
+
+scene.add(new THREE.HemisphereLight(0xffffff, 0x000000, 0.14));
+const key = new THREE.SpotLight(0xffffff, 300, 30, 0.45, 0.75, 2);
+key.position.set(0.8, 9.5, 6.5); key.target.position.set(0, 1.2, 0);
+key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.bias = -0.0004; key.shadow.radius = 6;
+scene.add(key, key.target);
+const rimCool = new THREE.DirectionalLight(0x8fb0ff, 3.4); rimCool.position.set(-5, 4, -5); scene.add(rimCool);
+const rimWarm = new THREE.DirectionalLight(0xffb070, 2.8); rimWarm.position.set(5, 3.5, -5); scene.add(rimWarm);
+const fill = new THREE.DirectionalLight(0xffffff, 0.6); fill.position.set(0, 2.5, 8); scene.add(fill);
+
+// ---------- materials & helpers ----------
+const fur = (color, extra = {}) => new THREE.MeshPhysicalMaterial(Object.assign({
+  color, roughness: 0.55, sheen: 1, sheenRoughness: 0.55, sheenColor: new THREE.Color(color).lerp(new THREE.Color(0xffffff), 0.45),
+  clearcoat: 0.12, clearcoatRoughness: 0.5, envMapIntensity: 0.45 }, extra));
+const glossBlack = new THREE.MeshPhysicalMaterial({ color: 0x0a0a10, roughness: 0.1, clearcoat: 1, clearcoatRoughness: 0.05, envMapIntensity: 1.3 });
+const white = new THREE.MeshBasicMaterial({ color: 0xffffff });
+function M(geo, mat, cast = true) { const m = new THREE.Mesh(geo, mat); m.castShadow = cast; m.receiveShadow = true; return m; }
+const sph = (r, seg = 48) => new THREE.SphereGeometry(r, seg, seg);
+const cap = (r, l) => new THREE.CapsuleGeometry(r, l, 16, 32);
+function checkTexture(rx, ry) {
+  const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d');
+  g.fillStyle = '#C8102E'; g.fillRect(0, 0, 64, 64);
+  g.fillStyle = 'rgba(255,255,255,.78)'; g.fillRect(0, 26, 64, 10); g.fillRect(26, 0, 10, 64);
+  g.fillStyle = '#8E0A1F'; g.fillRect(0, 0, 14, 64); g.fillRect(0, 0, 64, 14);
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rx, ry); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+}
+// pear-shaped torso
+const torsoGeo = new THREE.LatheGeometry([
+  [0, 0], [0.3, 0.02], [0.46, 0.12], [0.54, 0.32], [0.52, 0.55], [0.44, 0.76], [0.32, 0.9], [0.16, 0.98], [0, 1.0]
+].map(([x, y]) => new THREE.Vector2(x, y)), 72);
+
+// ---------- bunny builder ----------
+function makeBunny(cfg) {
+  const furMat = fur(cfg.fur, cfg.furExtra), creamMat = fur(cfg.cream), innerMat = fur(cfg.inner), footMat = fur(cfg.foot);
+  const root = new THREE.Group();
+
+  // legs + feet (pivot at hips)
+  const legs = [-1, 1].map(s => {
+    const p = new THREE.Group(); p.position.set(s * 0.2, 0.74, 0); root.add(p);
+    const leg = M(cap(0.13, 0.32), furMat); leg.position.y = -0.27; p.add(leg);
+    const foot = M(sph(0.2), footMat); foot.scale.set(0.95, 0.55, 1.6); foot.position.set(0, -0.62, 0.12); p.add(foot);
+    const pad = M(sph(0.08, 24), innerMat, false); pad.scale.set(1, 0.4, 0.6); pad.position.set(0, -0.6, 0.42); p.add(pad);
+    p.userData.foot = foot; return p;
+  });
+
+  // upper body (sways)
+  const upper = new THREE.Group(); upper.position.y = 0.74; root.add(upper);
+  const torso = M(torsoGeo, furMat); torso.position.y = -0.14; torso.scale.set(1, 0.98, 0.9); upper.add(torso);
+  const belly = M(sph(0.38), creamMat, false); belly.scale.set(0.9, 1.05, 0.38); belly.position.set(0, 0.24, 0.36); upper.add(belly);
+  const tail = M(sph(0.15), creamMat); tail.position.set(0, 0.08, -0.48); upper.add(tail);
+
+  const arms = [-1, 1].map(s => {
+    const p = new THREE.Group(); p.position.set(s * 0.4, 0.64, 0.02); p.rotation.z = s * 0.3; upper.add(p);
+    const a = M(cap(0.1, 0.3), furMat); a.position.y = -0.2; p.add(a);
+    const h = M(sph(0.115), furMat); h.position.y = -0.42; h.scale.set(1, 0.95, 0.9); p.add(h);
+    return p;
+  });
+
+  // head
+  const head = new THREE.Group(); head.position.set(0, 1.27, 0.03); upper.add(head);
+  const skull = M(sph(0.56, 72), furMat); skull.scale.set(1.06, 0.96, 0.98); head.add(skull);
+  [-1, 1].forEach(s => { const c = M(sph(0.22), furMat); c.position.set(s * 0.3, -0.2, 0.22); head.add(c); });
+  const muzzle = M(sph(0.17), creamMat, false); muzzle.scale.set(1.3, 0.82, 0.72); muzzle.position.set(0, -0.18, 0.46); head.add(muzzle);
+  const nose = M(sph(0.05, 24), new THREE.MeshPhysicalMaterial({ color: cfg.nose, roughness: 0.3, clearcoat: 1 }), false);
+  nose.scale.set(1.35, 0.85, 0.8); nose.position.set(0, -0.1, 0.575); head.add(nose);
+  const mouthMat = new THREE.MeshPhysicalMaterial({ color: 0x4a1424, roughness: 0.5 });
+  if (cfg.openSmile) {
+    const m = M(new THREE.CircleGeometry(0.075, 40, Math.PI, Math.PI), mouthMat, false); m.position.set(0, -0.2, 0.585); head.add(m);
+    const t = M(new THREE.CircleGeometry(0.04, 32, Math.PI, Math.PI), new THREE.MeshPhysicalMaterial({ color: 0xff7a8a }), false); t.position.set(0, -0.245, 0.587); t.scale.set(1.1, 0.7, 1); head.add(t);
+  } else {
+    const m = M(new THREE.TorusGeometry(0.05, 0.011, 12, 40, Math.PI * 0.9), mouthMat, false); m.rotation.z = Math.PI * 1.05; m.position.set(0, -0.19, 0.583); head.add(m);
+  }
+  const cheekMat = new THREE.MeshPhysicalMaterial({ color: cfg.cheek, roughness: 0.6, transparent: true, opacity: 0.5 });
+  [-1, 1].forEach(s => { const c = M(sph(0.075, 24), cheekMat, false); c.scale.set(1, 0.6, 0.25); c.position.set(s * 0.33, -0.12, 0.45); c.rotation.y = s * 0.6; head.add(c); });
+  const eyes = [-1, 1].map(s => {
+    const e = new THREE.Group(); e.position.set(s * 0.21, 0.05, 0.5); e.rotation.y = s * 0.35;
+    const b = M(sph(0.085), glossBlack, false); b.scale.set(1, 1.3, 0.55); e.add(b);
+    const h1 = M(sph(0.024, 16), white, false); h1.position.set(-0.025, 0.045, 0.045); e.add(h1);
+    const h2 = M(sph(0.01, 12), white, false); h2.position.set(0.028, -0.03, 0.045); e.add(h2);
+    if (cfg.lashes) for (let i = 0; i < 3; i++) {
+      const l = M(cap(0.008, 0.05), glossBlack, false); l.position.set(s * (0.05 + i * 0.022), 0.085 - i * 0.02, 0.01); l.rotation.z = s * (-0.6 - i * 0.35); e.add(l);
+    }
+    head.add(e); return e;
+  });
+
+  // ears
+  const ears = [-1, 1].map(s => {
+    const p = new THREE.Group(); p.position.set(s * 0.21, 0.42, -0.04); p.rotation.set(-0.12, 0, -s * 0.2); head.add(p);
+    const outer = M(cap(0.13, 0.52), furMat); outer.scale.set(1, 1, 0.62); outer.position.y = 0.36; p.add(outer);
+    const inner = M(cap(0.08, 0.4), innerMat, false); inner.scale.set(1, 1, 0.3); inner.position.set(0, 0.36, 0.06); p.add(inner);
+    if (cfg.earTip) { const tip = M(sph(0.132), fur(cfg.earTip, { emissive: new THREE.Color(cfg.earTip), emissiveIntensity: 0.15 })); tip.scale.set(1, 0.75, 0.64); tip.position.y = 0.72; p.add(tip); }
+    return p;
+  });
+
+  cfg.extras({ head, upper, furMat });
+  root.userData = { legs, upper, arms, head, ears, eyes, seed: cfg.seed, anim: cfg.anim || (() => {}) };
+  return root;
+}
+
+// ---------- Surya ----------
+const surya = makeBunny({
+  seed: 0, fur: 0xFFA21C, cream: 0xFFE3A8, inner: 0xFF8A5C, foot: 0xF08A1A, nose: 0xE0475A, cheek: 0xFF5E4E,
+  earTip: 0xF26A0C, openSmile: true, furExtra: { emissive: new THREE.Color(0xff8a00), emissiveIntensity: 0.05 },
+  extras({ head, upper }) {
+    const tuft = fur(0xFFC23A, { emissive: new THREE.Color(0xff9a00), emissiveIntensity: 0.2 });
+    [[-0.09, 0.5, 0.26, 0.4], [0, 0.55, 0.24, 0], [0.09, 0.5, 0.26, -0.4]].forEach(([x, y, z, r]) => {
+      const t = M(sph(0.07, 32), tuft); t.scale.set(0.8, 1.4, 0.8); t.position.set(x, y, z); t.rotation.z = r; head.add(t);
+    });
+    const kMat = new THREE.MeshPhysicalMaterial({ map: checkTexture(10, 1.5), roughness: 0.85, sheen: 1, sheenColor: new THREE.Color(0xffd0d0) });
+    const k = M(new THREE.TorusGeometry(0.33, 0.075, 24, 80), kMat); k.rotation.x = Math.PI / 2 - 0.12; k.position.y = 0.8; upper.add(k);
+    const tail = M(new THREE.BoxGeometry(0.15, 0.36, 0.04, 2, 4, 1), new THREE.MeshPhysicalMaterial({ map: checkTexture(1.5, 3), roughness: 0.85 }));
+    tail.position.set(-0.17, 0.6, 0.36); tail.rotation.set(-0.3, 0.3, 0.2); upper.add(tail); upper.userData.scarfTail = tail;
+  },
+  anim(u, t) { const st = u.upper.userData.scarfTail; if (st) st.rotation.z = 0.2 + Math.sin(t * 5.8) * 0.14; }
+});
+
+// ---------- Vennela ----------
+const vennela = makeBunny({
+  seed: 1.25, fur: 0xE2DCFF, cream: 0xFAF8FF, inner: 0xF6B8D6, foot: 0xB4A6F2, nose: 0xF07AA0, cheek: 0xFF8FB8,
+  lashes: true, furExtra: { emissive: new THREE.Color(0x6a5cff), emissiveIntensity: 0.06 },
+  extras({ head, upper }) {
+    const moonMat = new THREE.MeshPhysicalMaterial({ color: 0xFFE07A, emissive: new THREE.Color(0xffc93a), emissiveIntensity: 0.9, roughness: 0.3, clearcoat: 1 });
+    const moon = M(new THREE.TorusGeometry(0.11, 0.04, 24, 64, Math.PI * 1.25), moonMat);
+    moon.position.set(0.32, 0.38, 0.34); moon.rotation.set(-0.3, 0.35, 2.4); head.add(moon); head.userData.moon = moon;
+    const glow = new THREE.PointLight(0xffd36b, 1.4, 1.8, 2); glow.position.set(0.35, 0.45, 0.7); head.add(glow);
+    const jas = new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.4, sheen: 1, emissive: new THREE.Color(0xffffff), emissiveIntensity: 0.12 });
+    [[-0.3, 0.42, 0.3], [-0.37, 0.36, 0.3], [-0.26, 0.34, 0.38], [-0.34, 0.47, 0.22]].forEach(p => { const j = M(sph(0.042, 24), jas); j.position.set(...p); head.add(j); });
+    const leaf = M(sph(0.05, 24), new THREE.MeshPhysicalMaterial({ color: 0x4fb06a, roughness: 0.5 })); leaf.scale.set(1.8, 0.5, 0.9); leaf.position.set(-0.2, 0.44, 0.34); leaf.rotation.z = -0.5; head.add(leaf);
+    const rib = new THREE.MeshPhysicalMaterial({ color: 0x14A0A6, roughness: 0.35, sheen: 1, sheenColor: new THREE.Color(0x9ff3f6), clearcoat: 0.6 });
+    const band = M(new THREE.TorusGeometry(0.33, 0.045, 20, 80), rib); band.rotation.x = Math.PI / 2 - 0.12; band.position.y = 0.8; upper.add(band);
+    const bow = new THREE.Group(); bow.position.set(0.14, 0.76, 0.33); bow.rotation.y = 0.35; upper.add(bow);
+    [-1, 1].forEach(s => { const w = M(sph(0.085, 32), rib); w.scale.set(1.25, 0.75, 0.45); w.position.x = s * 0.085; w.rotation.z = s * 0.35; bow.add(w); });
+    bow.add(M(sph(0.04, 24), rib));
+  },
+  anim(u, t) { const m = u.head.userData.moon; if (m) m.material.emissiveIntensity = 0.75 + Math.sin(t * 2) * 0.2; }
+});
+
+scene.add(surya, vennela);
+if (only === 'surya') vennela.visible = false;
+if (only === 'vennela') surya.visible = false;
+
+function layout(w = view.clientWidth, h = view.clientHeight) {
+  renderer.setSize(w, h, false); camera.aspect = w / h;
+  const both = !only, portrait = w < h;
+  surya.position.x = both ? -1.15 : 0; vennela.position.x = both ? 1.15 : 0;
+  surya.rotation.y = both ? 0.12 : 0; vennela.rotation.y = both ? -0.12 : 0;
+  camera.fov = both ? (portrait ? 48 : 30) : (portrait ? 34 : 30);
+  camera.position.set(0, 1.55, both ? 9 : 7.2);
+  camera.lookAt(0, 1.4, 0);
+  camera.updateProjectionMatrix();
+}
+window.addEventListener('resize', () => layout()); layout();
+
+// ---------- walk cycle ----------
+function pose(ch, t) {
+  const u = ch.userData, ph = t * Math.PI * 2 * 0.9 + u.seed, s = Math.sin(ph), c = Math.cos(ph);
+  ch.position.y = Math.abs(c) * 0.06;
+  u.legs[0].rotation.x = s * 0.45; u.legs[1].rotation.x = -s * 0.45;
+  u.legs.forEach(l => { l.userData.foot.rotation.x = -l.rotation.x * 0.7; });
+  u.upper.rotation.z = s * 0.045; u.upper.rotation.y = s * 0.07; u.upper.rotation.x = 0.03;
+  u.arms[0].rotation.x = -s * 0.6; u.arms[1].rotation.x = s * 0.6;
+  u.head.rotation.z = -s * 0.04; u.head.rotation.x = 0.03 + Math.abs(c) * 0.02;
+  u.ears[0].rotation.x = -0.12 - Math.abs(Math.sin(ph + 0.6)) * 0.16; u.ears[1].rotation.x = -0.12 - Math.abs(Math.sin(ph + 0.9)) * 0.16;
+  u.ears[0].rotation.z = 0.2 + Math.sin(ph + 1) * 0.06; u.ears[1].rotation.z = -0.2 + Math.sin(ph + 1.3) * 0.06;
+  const b = ((t + u.seed) % 3.6) < 0.13 ? 0.12 : 1; u.eyes.forEach(e => e.scale.y = b);
+  u.anim(u, t);
+}
+
+const clock = new THREE.Clock();
+function frame() {
+  const t = still ? 0.32 : clock.getElapsedTime();
+  pose(surya, t); pose(vennela, t);
+  renderer.render(scene, camera);
+  requestAnimationFrame(frame);
+}
+frame();
+</script>
+</body>
+</html>
