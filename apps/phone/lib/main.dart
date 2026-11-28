@@ -31,6 +31,15 @@ class ChikuuPhone extends StatelessWidget {
       title: 'Chikuu',
       debugShowCheckedModeBanner: false,
       theme: parentTheme(),
+      // Follow the phone's text size only up to 1.15x: larger settings blew the designed
+      // layouts up past the screen (seen on a Samsung with big text).
+      builder: (context, child) {
+        final mq = MediaQuery.of(context);
+        return MediaQuery(
+          data: mq.copyWith(textScaler: mq.textScaler.clamp(minScaleFactor: 1.0, maxScaleFactor: 1.15)),
+          child: child!,
+        );
+      },
       home: SessionShell(app: controller),
     );
   }
