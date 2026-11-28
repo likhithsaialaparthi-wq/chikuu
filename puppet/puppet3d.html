@@ -15,7 +15,11 @@
   @media (max-width: 880px) { main { grid-template-columns:1fr; } }
   .stagewrap { position:relative; }
   #stage { height:80vh; border-radius:20px; overflow:hidden;
-           background: radial-gradient(circle at 50% 30%, #fff3d6 0%, #ffe2b0 55%, #f3c98d 100%); }
+           background:#dbdbdb; }   /* light studio grey, like the Gemini art */
+  /* #compare: the stage alone at 1024 px, like tools3d/compare_front.py's page */
+  .compare header, .compare aside, .compare #caption { display:none; }
+  .compare main { display:block; padding:0; }
+  .compare #stage { position:fixed; left:0; top:0; width:1024px; height:1024px; border-radius:0; }
   #caption { position:absolute; left:6%; right:6%; bottom:4%; text-align:center; font-size:min(3vw, 28px); font-weight:600;
              color:#fff; text-shadow:0 2px 6px rgba(0,0,0,.6); opacity:0; transition:opacity .2s; pointer-events:none; }
   #caption.show { opacity:1; }
@@ -56,7 +60,7 @@
     </div>
     <div class="card"><h2>Fur</h2>
       <div class="grid"><button id="furOn">On</button><button id="furOff">Off</button><span></span><button data-furq="high">High</button><button data-furq="low">Low</button></div>
-      <p class="hint">Shell fur from <code>fur.js</code>: 16 layers on High, 8 on Low. Low is the default on touch screens and on 4 or fewer cores.</p>
+      <p class="hint">Shell fur from <code>fur.js</code>: 24 layers on High, 8 on Low. Low is the default on touch screens and on 4 or fewer cores.</p>
     </div>
     <div class="card"><h2>Trigger from outside</h2>
       <p class="hint">Same commands as the 2D Surya: <code>chikuu3d.setEmotion('happy')</code>, <code>chikuu3d.react('hop')</code>,
@@ -73,6 +77,10 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { addFur } from './fur.js';
 
 const D = Math.PI / 180;
+// URL options (hash or query): #compare = still front view framed like art/surya/3d/surya_1_front.png; furScale=1.35
+const OPT = new URLSearchParams(location.hash.slice(1) + '&' + location.search.slice(1));
+const CMP = OPT.has('compare'), FUR_SCALE = Number(OPT.get('furScale')) || 1;
+if (CMP) document.documentElement.classList.add('compare');
 const { schedule, SHAPES } = window.ChikuuPuppet;
 // Joint angles in degrees. aL/aR raise the arms from their resting A-pose (0 resting, ~90 up beside the head).
 // tilt = head sideways, nod = head down (+), turn = look aside; ears: spread outward, droop backward (+) / forward (−).
@@ -94,23 +102,32 @@ const EMOTIONS = {
 
 // ---------- scene ----------
 const stage = document.getElementById('stage');
-const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(CMP ? 1 : Math.min(devicePixelRatio, 2));
 renderer.setSize(stage.clientWidth, stage.clientHeight);
 renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.NoToneMapping;   // keep the mustard yellow (ACES browned it)
 stage.appendChild(renderer.domElement);
 const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xdbdbdb);
 const camera = new THREE.PerspectiveCamera(30, stage.clientWidth / stage.clientHeight, 0.01, 50);
 camera.position.set(0, 0.55, 2.5);
 const controls = new OrbitControls(camera, renderer.domElement);
 controls.target.set(0, 0.5, 0);
 controls.enableDamping = true;
-// PBR plush (rough, sheen): a soft room environment so the sheen reads, a hemisphere fill and one soft key light
+// Soft, bright, low-contrast studio light like the Gemini art (same levels as tools3d/make_viewer.py's page)
+const LIGHT = { env: 0.55, hemi: 0.7, key: 0.7 };
 const pmrem = new THREE.PMREMGenerator(renderer);
 scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
-scene.add(new THREE.HemisphereLight(0xfff4e6, 0xe8d2b0, 0.9));
-const sun = new THREE.DirectionalLight(0xfff1e0, 1.3); sun.position.set(-1.2, 2, 2.2); scene.add(sun);
-const shadow = new THREE.Mesh(new THREE.CircleGeometry(0.28, 48), new THREE.MeshBasicMaterial({ color: 0x5a3a1a, transparent: true, opacity: 0.18 }));
+scene.add(new THREE.HemisphereLight(0xffffff, 0xcfc8bd, LIGHT.hemi));
+const sun = new THREE.DirectionalLight(0xffffff, LIGHT.key); sun.position.set(0.4, 1.2, 2.5); scene.add(sun);
+const shadowTex = (() => {   // soft contact shadow: a radial fade
+  const c = document.createElement('canvas'); c.width = c.height = 128;
+  const g = c.getContext('2d'), r = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+  r.addColorStop(0, 'rgba(0,0,0,1)'); r.addColorStop(0.45, 'rgba(0,0,0,0.6)'); r.addColorStop(1, 'rgba(0,0,0,0)');
+  g.fillStyle = r; g.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c);
+})();
+const shadow = new THREE.Mesh(new THREE.CircleGeometry(0.28, 48), new THREE.MeshBasicMaterial({ color: 0x5c5650, map: shadowTex, transparent: true, opacity: 0.45, depthWrite: false }));
 shadow.rotation.x = -Math.PI / 2; shadow.scale.set(1, 0.45, 1); scene.add(shadow);
 
 const PARTS = ['body', 'head', 'earL', 'earR', 'armL', 'armR', 'lidL', 'lidR', 'mouth', 'tongue'];
@@ -152,12 +169,13 @@ new GLTFLoader().load(file, (gltf) => {
     if (!o.geometry.attributes.normal) o.geometry.computeVertexNormals();
     // keep the loader's material (PBR with sheen for the plush model, MeshBasicMaterial for unlit models);
     // clone it so "Show parts" can tint each mesh even where meshes share one material
-    o.material = o.material.clone();
+    o.material = o.material.clone(); o.material.envMapIntensity = LIGHT.env;
     baseColour.set(o, o.material.color.clone());
     tris += o.geometry.index ? o.geometry.index.count / 3 : o.geometry.attributes.position.count / 3;
   });
   rig.root = gltf.scene;
-  fur = addFur(gltf.scene, THREE); showFur();   // after the clone pass above, so shells keep their fur shader
+  fur = addFur(gltf.scene, THREE, { furScale: FUR_SCALE }); showFur();   // after the clone pass above, so shells keep their fur shader
+  if (CMP) frameCompare();
   status.textContent = `Ready: ${Math.round(tris).toLocaleString()} triangles, ${Object.keys(rig).length - 1} moving parts`;
 }, undefined, (e) => { status.textContent = 'Could not load the model'; console.error(e); });
 
@@ -248,14 +266,39 @@ document.getElementById('parts').onclick = (e) => {
   }
 };
 addEventListener('resize', () => {
+  if (CMP) return;
   renderer.setSize(stage.clientWidth, stage.clientHeight);
   camera.aspect = stage.clientWidth / stage.clientHeight; camera.updateProjectionMatrix();
 });
 
+// #compare: model height mapped to 919 px of 1024 with the feet on row 959, solved on the projected vertices
+function frameCompare() {
+  renderer.setSize(1024, 1024); camera.aspect = 1; camera.fov = 20; camera.updateProjectionMatrix();
+  controls.enabled = false;
+  rig.root.updateMatrixWorld(true);
+  const pts = [], v = new THREE.Vector3();
+  rig.root.traverse((o) => {
+    if (!o.isMesh || o.isInstancedMesh) return;
+    for (let n = o; n; n = n.parent) if (n.scale.y < 0.05) return;   // the closed mouth
+    const pa = o.geometry.attributes.position;
+    for (let i = 0; i < pa.count; i++) pts.push(v.fromBufferAttribute(pa, i).applyMatrix4(o.matrixWorld).clone());
+  });
+  let d = 3.2, cy = 0.5, cx = 0;
+  for (let it = 0; it < 8; it++) {
+    camera.position.set(cx, cy, d); camera.lookAt(cx, cy, 0); camera.updateMatrixWorld();
+    let y0 = Infinity, y1 = -Infinity, x0 = Infinity, x1 = -Infinity;
+    for (const q of pts) { v.copy(q).project(camera); y0 = Math.min(y0, v.y); y1 = Math.max(y1, v.y); x0 = Math.min(x0, v.x); x1 = Math.max(x1, v.x); }
+    const top = (1 - y1) * 512, bot = (1 - y0) * 512, mid = (x0 + x1) * 256 + 512, perPx = 2 * d * Math.tan(10 * D) / 1024;
+    d *= (bot - top) / 920;
+    cy -= ((bot + top) / 2 - 499) * perPx; cx += (mid - 512) * perPx;
+  }
+}
+let frames = 0;
+
 // ---------- animation ----------
 let last = performance.now() / 1000;
 renderer.setAnimationLoop(() => {
-  const now = performance.now() / 1000;
+  const now = CMP ? 0 : performance.now() / 1000;   // #compare: time stands still
   const dt = Math.min(0.05, now - last); last = now;
   if (fur) fur.update(now);
   const tgt = { ...target };
@@ -320,8 +363,9 @@ renderer.setAnimationLoop(() => {
   const open = mouth.o > 0.03 ? mouth.o : 0.001;
   rig.mouth.scale.set((0.55 + 0.6 * mouth.w) * (1 - 0.35 * mouth.r), open, 1);
 
-  controls.update();
+  if (!CMP) controls.update();
   renderer.render(scene, camera);
+  if (CMP && ++frames === 5) { window.__ready = true; console.log('COMPARE_READY'); }
 });
 </script>
 </body>

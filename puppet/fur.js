@@ -1,24 +1,25 @@
 // Shell-textured fur for the Surya plush (three.js 0.160). No imports: THREE is passed in, so
 // tools3d/make_viewer.py can inline this file into the self-contained page (it strips the `export`s).
 //
-// addFur(root, THREE, { quality, strandsPerUnit }) -> { setQuality('high'|'low'|'off'), update(timeSeconds) }
+// addFur(root, THREE, { quality, strandsPerUnit, furScale, alphaToCoverage }) -> { setQuality('high'|'low'|'off'), update(timeSeconds) }
 //
 // Each furry mesh gets one InstancedMesh beside it (same parent, so it follows the rig): instance i is
 // shell i, pushed out along the normal by fur * h (h = shell height 0..1). Strands come from a tiling
-// height texture made once; a fragment is kept where its strand is taller than the shell (alpha test,
-// no blending). The shell material is a clone of the part's own material, so map, colour, vertex
+// height texture made once, grouped into tufts by a second texture; a fragment is kept where its strand is
+// taller than the shell (alpha test, or alpha-to-coverage when asked; no blending). The shell material is a clone of the part's own material, so map, colour, vertex
 // colours, sheen and scene lighting all carry over.
 
-const FUR_HIGH = 16, FUR_LOW = 8;           // shells per furry mesh; FUR_HIGH must be a multiple of FUR_LOW
+const FUR_HIGH = 24, FUR_LOW = 8;           // shells per furry mesh; FUR_HIGH must be a multiple of FUR_LOW
 const FUR_TILE = 64;                        // strands across one tile of the strand texture
 const FUR_TEX = 256;                        // strand texture size (texels)
+const FUR_CLUMPS = 9;                       // tufts across one tile: strands lean together into soft tufts
 
 // Fallback fur lengths in model units (Surya is 1.0 tall), by the first "_"-separated word of the
 // nearest named node: head_skin -> head, lidL_shell -> lidL, pawL -> (parent) armL, neck -> (parent) head.
 export const FUR_BY_NAME = {
-  head: 0.010, lidL: 0.010, lidR: 0.010, body: 0.012, earL: 0.006, earR: 0.006, armL: 0.009, armR: 0.009,
-  legL: 0.008, legR: 0.008, footL: 0.008, footR: 0.008, foot: 0.008, feet: 0.008,
-  tail: 0.020, tuft: 0.014, muzzle: 0.004,
+  head: 0.014, lidL: 0.014, lidR: 0.014, body: 0.016, earL: 0.008, earR: 0.008, armL: 0.013, armR: 0.013,
+  legL: 0.013, legR: 0.013, footL: 0.012, footR: 0.012, foot: 0.012, feet: 0.012,
+  tail: 0.024, tuft: 0.018, muzzle: 0.008,
 };
 export const NO_FUR = /eye|nose|mouth|smile|tongue|band|scarf|inner|blush/i;
 
@@ -97,6 +98,59 @@ function makeStrandTexture(THREE) {
   return strandTex;
 }
 
+// Tiling tuft texture (same tile as the strands): RG = vector from the texel to its tuft's centre, in tuft
+// radii (0.5 = no offset), B = a shade per tuft for subtle colour variation. Tufts are jittered Voronoi cells.
+let clumpTex = null;
+function makeClumpTexture(THREE) {
+  if (clumpTex) return clumpTex;
+  let seed = 0xc1a5;
+  const rnd = () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  const cell = FUR_TEX / FUR_CLUMPS, tufts = [];
+  for (let i = 0; i < FUR_CLUMPS * FUR_CLUMPS; i++) tufts.push({ x: (i % FUR_CLUMPS + 0.15 + 0.7 * rnd()) * cell, y: (Math.floor(i / FUR_CLUMPS) + 0.15 + 0.7 * rnd()) * cell, s: rnd() });
+  const data = new Uint8Array(FUR_TEX * FUR_TEX * 4);
+  for (let y = 0; y < FUR_TEX; y++) for (let x = 0; x < FUR_TEX; x++) {
+    let best = Infinity, bx = 0, by = 0, bs = 0;
+    const cx0 = Math.floor(x / cell), cy0 = Math.floor(y / cell);
+    for (let oy = -1; oy <= 1; oy++) for (let ox = -1; ox <= 1; ox++) {
+      const t = tufts[((cy0 + oy + FUR_CLUMPS) % FUR_CLUMPS) * FUR_CLUMPS + (cx0 + ox + FUR_CLUMPS) % FUR_CLUMPS];
+      let dx = t.x - x - 0.5, dy = t.y - y - 0.5;
+      dx -= Math.round(dx / FUR_TEX) * FUR_TEX; dy -= Math.round(dy / FUR_TEX) * FUR_TEX;
+      if (dx * dx + dy * dy < best) { best = dx * dx + dy * dy; bx = dx; by = dy; bs = t.s; }
+    }
+    const o = (y * FUR_TEX + x) * 4, clamp = (v) => Math.max(0, Math.min(255, Math.round(v)));
+    data[o] = clamp(128 + 127 * bx / cell); data[o + 1] = clamp(128 + 127 * by / cell); data[o + 2] = Math.round(bs * 255); data[o + 3] = 255;
+  }
+  clumpTex = new THREE.DataTexture(data, FUR_TEX, FUR_TEX, THREE.RGBAFormat);
+  clumpTex.wrapS = clumpTex.wrapT = THREE.RepeatWrapping;
+  clumpTex.magFilter = clumpTex.minFilter = THREE.NearestFilter; clumpTex.needsUpdate = true;
+  return clumpTex;
+}
+
+// A normal map that decodes to all zeros (a black image) tilts every normal into the surface and turns the
+// plush dark brown; drop it so the part shades as smooth. Images we may not read are left alone.
+export function dropBlankNormalMaps(root) {
+  const seen = new Map();
+  root.traverse((o) => {
+    if (!o.isMesh) return;
+    for (const m of Array.isArray(o.material) ? o.material : [o.material]) {
+      const img = m?.normalMap?.image;
+      if (!img || typeof document === 'undefined') continue;
+      if (!seen.has(img)) {
+        let blank = false;
+        try {
+          const c = document.createElement('canvas'); c.width = c.height = 16;
+          const g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(img, 0, 0, 16, 16);
+          const d = g.getImageData(0, 0, 16, 16).data; let sum = 0;
+          for (let i = 0; i < d.length; i += 4) sum += d[i] + d[i + 1] + d[i + 2];
+          blank = sum / (d.length / 4 * 3) < 8;
+        } catch { blank = false; }                               // cross-origin image: cannot tell
+        seen.set(img, blank);
+      }
+      if (seen.get(img)) { m.normalMap = null; m.needsUpdate = true; }
+    }
+  });
+}
+
 // Average model units per UV unit along u and v (area-weighted), so strands are the same size on every part.
 function uvScale(THREE, geo) {
   const P = geo.attributes.position, U = geo.attributes.uv, I = geo.index;
@@ -145,29 +199,53 @@ vFurH = furShell; vFurK = furMask; vFurUv = furUv * furDensity;
 `;
 const FUR_FRAG_HEAD = /* glsl */`
 uniform sampler2D furTex;
+uniform sampler2D furClump;
+uniform float furA2C;
 varying float vFurH;
 varying float vFurK;
 varying vec2 vFurUv;
+float furA, furShade;
 `;
+// Coverage of this shell fragment, 0..1: strands lean into their tuft's centre as they rise (sampled where the
+// strand under this point is rooted), tufts are dome-shaped, and each strand tapers to a soft tip. With MSAA
+// the coverage goes out as alpha-to-coverage (soft, no 1-px dots); without it, a plain cut at 0.5.
 const FUR_FRAG_MAIN = /* glsl */`void main() {
   {
-    vec4 fs = texture2D(furTex, vFurUv, -0.75);
-    if (vFurK < 0.25 || fs.r < vFurH) discard;                 // no strand reaches this shell
-    if (fs.g > 1.0 - 0.75 * (vFurH / max(fs.r, 0.001))) discard; // strands thin toward the tip
+    vec4 cl = texture2D(furClump, vFurUv);
+    vec2 toC = (cl.rg - 0.502) * (2.0 / ${FUR_CLUMPS}.0);           // to the tuft centre, in tiles
+    float lean = 0.55 * vFurH;
+    vec4 fs = texture2D(furTex, vFurUv - toC * lean / (1.0 - lean));
+    float tuft = 1.0 - 0.9 * dot(toC, toC) * ${FUR_CLUMPS * FUR_CLUMPS}.0;   // tufts: taller in the middle
+    float strandH = fs.r * tuft;
+    float edge = 1.0 - 0.8 * (vFurH / max(strandH, 0.001));
+    furA = smoothstep(vFurH - 0.06, vFurH + 0.02, strandH) * (1.0 - smoothstep(edge - 0.3, edge + 0.05, fs.g))
+         * smoothstep(0.2, 0.4, vFurK);
+    furShade = cl.b;
+    if (furA < (furA2C > 0.5 ? 0.04 : 0.5)) discard;
   }
 `;
 const FUR_FRAG_COLOUR = /* glsl */`
 #include <color_fragment>
-diffuseColor.rgb *= mix(0.85, 1.05, vFurH) * (1.0 + 0.15 * smoothstep(0.7, 1.0, vFurH));   // slightly darker roots, light tips; hue unchanged (0.6 roots read as dull brown, 28 Nov)
+// roots only a little darker, tips a little lighter, tufts +-4%: the hue stays (darker roots read brown, 28 Nov)
+diffuseColor.rgb *= mix(0.9, 1.0, vFurH) * (1.0 + 0.08 * smoothstep(0.6, 1.0, vFurH)) * (0.96 + 0.08 * furShade);
+`;
+// Grazing view (the silhouette): outer shells thin out, so the outline is a soft fuzz rather than a hard edge.
+const FUR_FRAG_OUT = /* glsl */`
+{
+  float rim = 1.0 - abs(dot(normal, normalize(vViewPosition)));
+  float a = furA * mix(1.0, 1.0 - 0.7 * vFurH, smoothstep(0.55, 0.95, rim));
+  gl_FragColor = vec4(outgoingLight, furA2C > 0.5 ? a : 1.0);
+}
 `;
 function furCompile(shader) {
   Object.assign(shader.uniforms, this.userData.furUniforms);
   shader.vertexShader = FUR_VERT_HEAD + shader.vertexShader.replace('#include <begin_vertex>', FUR_VERT_BODY);
   shader.fragmentShader = FUR_FRAG_HEAD + shader.fragmentShader
     .replace('void main() {', FUR_FRAG_MAIN)
-    .replace('#include <color_fragment>', FUR_FRAG_COLOUR);
+    .replace('#include <color_fragment>', FUR_FRAG_COLOUR)
+    .replace('#include <opaque_fragment>', FUR_FRAG_OUT);
 }
-const furCacheKey = () => 'chikuu-fur-1';
+const furCacheKey = () => 'chikuu-fur-2';
 
 // Matrix from a node to `anchor`, with collapsed scales (the closed mouth is scaled to 0.001) read as 1,
 // so parts hidden at rest are measured fully open.
@@ -192,9 +270,14 @@ function anchorSpace(THREE, mesh, anchor) {
 
 export function addFur(root, THREE, opts = {}) {
   const strandsPerUnit = opts.strandsPerUnit || 250;          // strands per model unit along the surface
-  const time = { value: 0 }, tex = { value: makeStrandTexture(THREE) };
+  const time = { value: 0 }, tex = { value: makeStrandTexture(THREE) }, clump = { value: makeClumpTexture(THREE) };
+  // alpha-to-coverage soft tips: opt-in. Under SwiftShader (headless Edge) it dithers per pixel into grain
+  // (compare_front.py grain 7-8 vs 1.6 without), and it needs an antialias: true renderer.
+  const a2c = opts.alphaToCoverage === true;
+  dropBlankNormalMaps(root);
   const meshes = [];
-  root.traverse((o) => { if (o.isMesh && !o.isInstancedMesh && o.visible) meshes.push({ o, fur: furLengthFor(o) }); });
+  const furScale = opts.furScale || 1;                         // preview longer or shorter fur on any model
+  root.traverse((o) => { if (o.isMesh && !o.isInstancedMesh && o.visible) meshes.push({ o, fur: furLengthFor(o) * furScale }); });
   const furry = meshes.filter((m) => m.fur > 0 && m.o.geometry.attributes.uv && m.o.geometry.attributes.normal && !Array.isArray(m.o.material));
   const furryParents = new Set(furry.map((m) => m.o.parent));
   const anchorOf = (o) => { let a = o.parent; while (a && !furryParents.has(a)) a = a.parent; return a; };
@@ -218,7 +301,8 @@ export function addFur(root, THREE, opts = {}) {
     const mat = o.material.clone();
     mat.color = o.material.color;                              // share the colour object: tints follow the part
     Object.assign(mat, { side: THREE.FrontSide, transparent: false, depthWrite: true, alphaTest: 0 });
-    mat.userData = { furUniforms: { furLen: { value: fur }, furTime: time, furTex: tex,
+    mat.alphaToCoverage = a2c;
+    mat.userData = { furUniforms: { furLen: { value: fur }, furTime: time, furTex: tex, furClump: clump, furA2C: { value: a2c ? 1 : 0 },
       furDensity: { value: new THREE.Vector2(scale[0], scale[1]).multiplyScalar(strandsPerUnit / FUR_TILE) } } };
     mat.onBeforeCompile = furCompile; mat.customProgramCacheKey = furCacheKey;
     const shell = new THREE.InstancedMesh(geo, mat, FUR_HIGH);

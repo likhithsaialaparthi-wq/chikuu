@@ -3,16 +3,16 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Inter:wght@400;500&display=swap">
 <style>
 /* Layout: one stage card with the turning toy, a control strip beneath; warm toy-shop palette */
-:root { --bg:#fbf4e8; --card:#fffaf2; --fg:#3a2714; --muted:#86684a; --accent:#d9661f; --line:#efdcc0; --stage1:#fff3d9; --stage2:#f4cf98;
+:root { --bg:#fbf4e8; --card:#fffaf2; --fg:#3a2714; --muted:#86684a; --accent:#d9661f; --line:#efdcc0; --stage:#dbdbdb;
         --display:"Baloo 2", "Trebuchet MS", system-ui, sans-serif; --body:Inter, system-ui, sans-serif; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#1d1711; --card:#2a2118; --fg:#f6e9d6; --muted:#c3a885; --accent:#f08a43; --line:#3e3124; --stage1:#3a2c1d; --stage2:#20180f; color-scheme:dark } }
-:root[data-theme="dark"] { --bg:#1d1711; --card:#2a2118; --fg:#f6e9d6; --muted:#c3a885; --accent:#f08a43; --line:#3e3124; --stage1:#3a2c1d; --stage2:#20180f; color-scheme:dark }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#1d1711; --card:#2a2118; --fg:#f6e9d6; --muted:#c3a885; --accent:#f08a43; --line:#3e3124; color-scheme:dark } }
+:root[data-theme="dark"] { --bg:#1d1711; --card:#2a2118; --fg:#f6e9d6; --muted:#c3a885; --accent:#f08a43; --line:#3e3124; color-scheme:dark }
 body { background:var(--bg); color:var(--fg); font-family:var(--body); padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)); padding-block:16px; }
 main { max-width:980px; margin:0 auto; display:flex; flex-direction:column; gap:14px; }
 h1 { font-family:var(--display); font-size:1.9rem; margin:0; line-height:1.1; text-wrap:balance; }
 .sub { color:var(--muted); margin:0; max-width:65ch; line-height:1.5; }
 #stage { position:relative; width:100%; max-width:100%; aspect-ratio:4/3; max-height:72vh; border-radius:20px; overflow:hidden; border:1px solid var(--line);
-         background:radial-gradient(circle at 50% 35%, var(--stage1) 0%, var(--stage2) 100%); touch-action:none; }
+         background:var(--stage); touch-action:none; }   /* light studio grey in both themes, like the Gemini art */
 #stage canvas { width:100%; height:100%; display:block; }
 #status { position:absolute; left:12px; top:10px; font-size:12px; color:var(--muted); background:color-mix(in srgb, var(--card) 80%, transparent); padding:4px 8px; border-radius:8px; }
 .controls { display:flex; flex-wrap:wrap; gap:8px; }
@@ -24,6 +24,11 @@ button:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
 button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
 .note { font-size:13px; color:var(--muted); margin:0; line-height:1.5; max-width:70ch; }
 @media (prefers-reduced-motion: reduce) { * { transition:none !important; } }
+/* #compare: the stage alone, filling the window on the reference picture's grey (tools3d/compare_front.py) */
+.compare body { margin:0; padding:0; background:#dbdbdb; }
+.compare main { max-width:none; display:block; }
+.compare main > :not(#stage), .compare #status { display:none; }
+.compare #stage { position:fixed; left:0; top:0; width:1024px; height:1024px; max-height:none; aspect-ratio:auto; border:0; border-radius:0; background:#dbdbdb; }
 </style>
 <main>
   <h1>Surya in 3D</h1>
@@ -35,7 +40,7 @@ button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
     <div class="group"><span>Face</span><button id="b-talk">Talk</button><button id="b-blink">Blink</button></div>
     <div class="group"><span>Fur</span><button id="b-fur-on">On</button><button id="b-fur-off">Off</button><button data-furq="high">High</button><button data-furq="low">Low</button></div>
   </div>
-  <p class="note">29,856 triangles, 1.0 MB. Head, ears, arms, legs, tail, eyelids and mouth are separate jointed parts that the app moves. The fur is drawn as stacked layers over the furry parts: 16 on High, 8 on Low, so each furry triangle is drawn 16 or 8 more times. Low is chosen automatically on touch screens and devices with 4 or fewer cores; it has not yet been timed on a real phone or TV box, so switch Fur off if it stutters.</p>
+  <p class="note">29,856 triangles, 1.0 MB. Head, ears, arms, legs, tail, eyelids and mouth are separate jointed parts that the app moves. The fur is drawn as stacked layers over the furry parts: 24 on High, 8 on Low, so each furry triangle is drawn 24 or 8 more times. Low is chosen automatically on touch screens and devices with 4 or fewer cores; it has not yet been timed on a real phone or TV box, so switch Fur off if it stutters.</p>
 </main>
 <script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
 <script type="module">
@@ -48,24 +53,25 @@ const B64 = "Z2xURgIAAABQ8A4AOIcAAEpTT057ImFzc2V0Ijp7ImdlbmVyYXRvciI6Iktocm9ub3M
 // Shell-textured fur for the Surya plush (three.js 0.160). No imports: THREE is passed in, so
 // tools3d/make_viewer.py can inline this file into the self-contained page (it strips the `export`s).
 //
-// addFur(root, THREE, { quality, strandsPerUnit }) -> { setQuality('high'|'low'|'off'), update(timeSeconds) }
+// addFur(root, THREE, { quality, strandsPerUnit, furScale, alphaToCoverage }) -> { setQuality('high'|'low'|'off'), update(timeSeconds) }
 //
 // Each furry mesh gets one InstancedMesh beside it (same parent, so it follows the rig): instance i is
 // shell i, pushed out along the normal by fur * h (h = shell height 0..1). Strands come from a tiling
-// height texture made once; a fragment is kept where its strand is taller than the shell (alpha test,
-// no blending). The shell material is a clone of the part's own material, so map, colour, vertex
+// height texture made once, grouped into tufts by a second texture; a fragment is kept where its strand is
+// taller than the shell (alpha test, or alpha-to-coverage when asked; no blending). The shell material is a clone of the part's own material, so map, colour, vertex
 // colours, sheen and scene lighting all carry over.
 
-const FUR_HIGH = 16, FUR_LOW = 8;           // shells per furry mesh; FUR_HIGH must be a multiple of FUR_LOW
+const FUR_HIGH = 24, FUR_LOW = 8;           // shells per furry mesh; FUR_HIGH must be a multiple of FUR_LOW
 const FUR_TILE = 64;                        // strands across one tile of the strand texture
 const FUR_TEX = 256;                        // strand texture size (texels)
+const FUR_CLUMPS = 9;                       // tufts across one tile: strands lean together into soft tufts
 
 // Fallback fur lengths in model units (Surya is 1.0 tall), by the first "_"-separated word of the
 // nearest named node: head_skin -> head, lidL_shell -> lidL, pawL -> (parent) armL, neck -> (parent) head.
 const FUR_BY_NAME = {
-  head: 0.010, lidL: 0.010, lidR: 0.010, body: 0.012, earL: 0.006, earR: 0.006, armL: 0.009, armR: 0.009,
-  legL: 0.008, legR: 0.008, footL: 0.008, footR: 0.008, foot: 0.008, feet: 0.008,
-  tail: 0.020, tuft: 0.014, muzzle: 0.004,
+  head: 0.014, lidL: 0.014, lidR: 0.014, body: 0.016, earL: 0.008, earR: 0.008, armL: 0.013, armR: 0.013,
+  legL: 0.013, legR: 0.013, footL: 0.012, footR: 0.012, foot: 0.012, feet: 0.012,
+  tail: 0.024, tuft: 0.018, muzzle: 0.008,
 };
 const NO_FUR = /eye|nose|mouth|smile|tongue|band|scarf|inner|blush/i;
 
@@ -144,6 +150,59 @@ function makeStrandTexture(THREE) {
   return strandTex;
 }
 
+// Tiling tuft texture (same tile as the strands): RG = vector from the texel to its tuft's centre, in tuft
+// radii (0.5 = no offset), B = a shade per tuft for subtle colour variation. Tufts are jittered Voronoi cells.
+let clumpTex = null;
+function makeClumpTexture(THREE) {
+  if (clumpTex) return clumpTex;
+  let seed = 0xc1a5;
+  const rnd = () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  const cell = FUR_TEX / FUR_CLUMPS, tufts = [];
+  for (let i = 0; i < FUR_CLUMPS * FUR_CLUMPS; i++) tufts.push({ x: (i % FUR_CLUMPS + 0.15 + 0.7 * rnd()) * cell, y: (Math.floor(i / FUR_CLUMPS) + 0.15 + 0.7 * rnd()) * cell, s: rnd() });
+  const data = new Uint8Array(FUR_TEX * FUR_TEX * 4);
+  for (let y = 0; y < FUR_TEX; y++) for (let x = 0; x < FUR_TEX; x++) {
+    let best = Infinity, bx = 0, by = 0, bs = 0;
+    const cx0 = Math.floor(x / cell), cy0 = Math.floor(y / cell);
+    for (let oy = -1; oy <= 1; oy++) for (let ox = -1; ox <= 1; ox++) {
+      const t = tufts[((cy0 + oy + FUR_CLUMPS) % FUR_CLUMPS) * FUR_CLUMPS + (cx0 + ox + FUR_CLUMPS) % FUR_CLUMPS];
+      let dx = t.x - x - 0.5, dy = t.y - y - 0.5;
+      dx -= Math.round(dx / FUR_TEX) * FUR_TEX; dy -= Math.round(dy / FUR_TEX) * FUR_TEX;
+      if (dx * dx + dy * dy < best) { best = dx * dx + dy * dy; bx = dx; by = dy; bs = t.s; }
+    }
+    const o = (y * FUR_TEX + x) * 4, clamp = (v) => Math.max(0, Math.min(255, Math.round(v)));
+    data[o] = clamp(128 + 127 * bx / cell); data[o + 1] = clamp(128 + 127 * by / cell); data[o + 2] = Math.round(bs * 255); data[o + 3] = 255;
+  }
+  clumpTex = new THREE.DataTexture(data, FUR_TEX, FUR_TEX, THREE.RGBAFormat);
+  clumpTex.wrapS = clumpTex.wrapT = THREE.RepeatWrapping;
+  clumpTex.magFilter = clumpTex.minFilter = THREE.NearestFilter; clumpTex.needsUpdate = true;
+  return clumpTex;
+}
+
+// A normal map that decodes to all zeros (a black image) tilts every normal into the surface and turns the
+// plush dark brown; drop it so the part shades as smooth. Images we may not read are left alone.
+function dropBlankNormalMaps(root) {
+  const seen = new Map();
+  root.traverse((o) => {
+    if (!o.isMesh) return;
+    for (const m of Array.isArray(o.material) ? o.material : [o.material]) {
+      const img = m?.normalMap?.image;
+      if (!img || typeof document === 'undefined') continue;
+      if (!seen.has(img)) {
+        let blank = false;
+        try {
+          const c = document.createElement('canvas'); c.width = c.height = 16;
+          const g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(img, 0, 0, 16, 16);
+          const d = g.getImageData(0, 0, 16, 16).data; let sum = 0;
+          for (let i = 0; i < d.length; i += 4) sum += d[i] + d[i + 1] + d[i + 2];
+          blank = sum / (d.length / 4 * 3) < 8;
+        } catch { blank = false; }                               // cross-origin image: cannot tell
+        seen.set(img, blank);
+      }
+      if (seen.get(img)) { m.normalMap = null; m.needsUpdate = true; }
+    }
+  });
+}
+
 // Average model units per UV unit along u and v (area-weighted), so strands are the same size on every part.
 function uvScale(THREE, geo) {
   const P = geo.attributes.position, U = geo.attributes.uv, I = geo.index;
@@ -192,29 +251,53 @@ vFurH = furShell; vFurK = furMask; vFurUv = furUv * furDensity;
 `;
 const FUR_FRAG_HEAD = /* glsl */`
 uniform sampler2D furTex;
+uniform sampler2D furClump;
+uniform float furA2C;
 varying float vFurH;
 varying float vFurK;
 varying vec2 vFurUv;
+float furA, furShade;
 `;
+// Coverage of this shell fragment, 0..1: strands lean into their tuft's centre as they rise (sampled where the
+// strand under this point is rooted), tufts are dome-shaped, and each strand tapers to a soft tip. With MSAA
+// the coverage goes out as alpha-to-coverage (soft, no 1-px dots); without it, a plain cut at 0.5.
 const FUR_FRAG_MAIN = /* glsl */`void main() {
   {
-    vec4 fs = texture2D(furTex, vFurUv, -0.75);
-    if (vFurK < 0.25 || fs.r < vFurH) discard;                 // no strand reaches this shell
-    if (fs.g > 1.0 - 0.75 * (vFurH / max(fs.r, 0.001))) discard; // strands thin toward the tip
+    vec4 cl = texture2D(furClump, vFurUv);
+    vec2 toC = (cl.rg - 0.502) * (2.0 / ${FUR_CLUMPS}.0);           // to the tuft centre, in tiles
+    float lean = 0.55 * vFurH;
+    vec4 fs = texture2D(furTex, vFurUv - toC * lean / (1.0 - lean));
+    float tuft = 1.0 - 0.9 * dot(toC, toC) * ${FUR_CLUMPS * FUR_CLUMPS}.0;   // tufts: taller in the middle
+    float strandH = fs.r * tuft;
+    float edge = 1.0 - 0.8 * (vFurH / max(strandH, 0.001));
+    furA = smoothstep(vFurH - 0.06, vFurH + 0.02, strandH) * (1.0 - smoothstep(edge - 0.3, edge + 0.05, fs.g))
+         * smoothstep(0.2, 0.4, vFurK);
+    furShade = cl.b;
+    if (furA < (furA2C > 0.5 ? 0.04 : 0.5)) discard;
   }
 `;
 const FUR_FRAG_COLOUR = /* glsl */`
 #include <color_fragment>
-diffuseColor.rgb *= mix(0.85, 1.05, vFurH) * (1.0 + 0.15 * smoothstep(0.7, 1.0, vFurH));   // slightly darker roots, light tips; hue unchanged (0.6 roots read as dull brown, 28 Nov)
+// roots only a little darker, tips a little lighter, tufts +-4%: the hue stays (darker roots read brown, 28 Nov)
+diffuseColor.rgb *= mix(0.9, 1.0, vFurH) * (1.0 + 0.08 * smoothstep(0.6, 1.0, vFurH)) * (0.96 + 0.08 * furShade);
+`;
+// Grazing view (the silhouette): outer shells thin out, so the outline is a soft fuzz rather than a hard edge.
+const FUR_FRAG_OUT = /* glsl */`
+{
+  float rim = 1.0 - abs(dot(normal, normalize(vViewPosition)));
+  float a = furA * mix(1.0, 1.0 - 0.7 * vFurH, smoothstep(0.55, 0.95, rim));
+  gl_FragColor = vec4(outgoingLight, furA2C > 0.5 ? a : 1.0);
+}
 `;
 function furCompile(shader) {
   Object.assign(shader.uniforms, this.userData.furUniforms);
   shader.vertexShader = FUR_VERT_HEAD + shader.vertexShader.replace('#include <begin_vertex>', FUR_VERT_BODY);
   shader.fragmentShader = FUR_FRAG_HEAD + shader.fragmentShader
     .replace('void main() {', FUR_FRAG_MAIN)
-    .replace('#include <color_fragment>', FUR_FRAG_COLOUR);
+    .replace('#include <color_fragment>', FUR_FRAG_COLOUR)
+    .replace('#include <opaque_fragment>', FUR_FRAG_OUT);
 }
-const furCacheKey = () => 'chikuu-fur-1';
+const furCacheKey = () => 'chikuu-fur-2';
 
 // Matrix from a node to `anchor`, with collapsed scales (the closed mouth is scaled to 0.001) read as 1,
 // so parts hidden at rest are measured fully open.
@@ -239,9 +322,14 @@ function anchorSpace(THREE, mesh, anchor) {
 
 function addFur(root, THREE, opts = {}) {
   const strandsPerUnit = opts.strandsPerUnit || 250;          // strands per model unit along the surface
-  const time = { value: 0 }, tex = { value: makeStrandTexture(THREE) };
+  const time = { value: 0 }, tex = { value: makeStrandTexture(THREE) }, clump = { value: makeClumpTexture(THREE) };
+  // alpha-to-coverage soft tips: opt-in. Under SwiftShader (headless Edge) it dithers per pixel into grain
+  // (compare_front.py grain 7-8 vs 1.6 without), and it needs an antialias: true renderer.
+  const a2c = opts.alphaToCoverage === true;
+  dropBlankNormalMaps(root);
   const meshes = [];
-  root.traverse((o) => { if (o.isMesh && !o.isInstancedMesh && o.visible) meshes.push({ o, fur: furLengthFor(o) }); });
+  const furScale = opts.furScale || 1;                         // preview longer or shorter fur on any model
+  root.traverse((o) => { if (o.isMesh && !o.isInstancedMesh && o.visible) meshes.push({ o, fur: furLengthFor(o) * furScale }); });
   const furry = meshes.filter((m) => m.fur > 0 && m.o.geometry.attributes.uv && m.o.geometry.attributes.normal && !Array.isArray(m.o.material));
   const furryParents = new Set(furry.map((m) => m.o.parent));
   const anchorOf = (o) => { let a = o.parent; while (a && !furryParents.has(a)) a = a.parent; return a; };
@@ -265,7 +353,8 @@ function addFur(root, THREE, opts = {}) {
     const mat = o.material.clone();
     mat.color = o.material.color;                              // share the colour object: tints follow the part
     Object.assign(mat, { side: THREE.FrontSide, transparent: false, depthWrite: true, alphaTest: 0 });
-    mat.userData = { furUniforms: { furLen: { value: fur }, furTime: time, furTex: tex,
+    mat.alphaToCoverage = a2c;
+    mat.userData = { furUniforms: { furLen: { value: fur }, furTime: time, furTex: tex, furClump: clump, furA2C: { value: a2c ? 1 : 0 },
       furDensity: { value: new THREE.Vector2(scale[0], scale[1]).multiplyScalar(strandsPerUnit / FUR_TILE) } } };
     mat.onBeforeCompile = furCompile; mat.customProgramCacheKey = furCacheKey;
     const shell = new THREE.InstancedMesh(geo, mat, FUR_HIGH);
@@ -286,24 +375,47 @@ function addFur(root, THREE, opts = {}) {
 
 // ---- end of fur.js ----
 const D = Math.PI / 180;
+// URL options, in the hash or the query: #compare (still front view framed like the reference picture),
+// furScale=1.35 (multiply every fur length)
+const OPT = new URLSearchParams(location.hash.slice(1) + '&' + location.search.slice(1));
+const CMP = OPT.has('compare'), FUR_SCALE = Number(OPT.get('furScale')) || 1;
+const LIGHT = { env: 0.55, hemi: 0.7, key: 0.7 };   // light levels; tuned with tools3d/compare_front.py (light=env,hemi,key overrides)
+if (OPT.get('light')) OPT.get('light').split(',').map(Number).forEach((v, i) => { LIGHT[['env', 'hemi', 'key'][i]] = v; });
+if (CMP) {
+  document.documentElement.classList.add('compare');
+  const err = (m) => { console.log('PAGE_ERROR: ' + m); document.title = 'ERROR'; };
+  const ce = console.error.bind(console);
+  console.error = (...a) => { err(a.map(String).join(' ')); ce(...a); };
+  addEventListener('error', (e) => err(e.message));
+  addEventListener('unhandledrejection', (e) => err(String(e.reason)));
+}
 const stage = document.getElementById('stage'), status = document.getElementById('status');
-const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const renderer = new THREE.WebGLRenderer({ antialias: true });   // MSAA: the fur's soft strand tips use alpha-to-coverage
+renderer.setPixelRatio(CMP ? 1 : Math.min(devicePixelRatio, 2));
 renderer.outputColorSpace = THREE.SRGBColorSpace;
-renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.15;
+renderer.toneMapping = THREE.NoToneMapping;   // ACES darkened and browned the mustard yellow
 stage.appendChild(renderer.domElement);
 const scene = new THREE.Scene();
+// Soft, bright, low-contrast studio light like the Gemini art: a room environment, a white sky/grey floor
+// fill and a broad frontal key; the stage is the art's light grey
+scene.background = new THREE.Color(0xdbdbdb);
 scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
-scene.add(new THREE.HemisphereLight(0xfff4e6, 0xd9b98a, 1.0));
-const key = new THREE.DirectionalLight(0xffffff, 1.4); key.position.set(1.2, 2, 2.2); scene.add(key);
+scene.add(new THREE.HemisphereLight(0xffffff, 0xcfc8bd, LIGHT.hemi));
+const key = new THREE.DirectionalLight(0xffffff, LIGHT.key); key.position.set(0.4, 1.2, 2.5); scene.add(key);
 const camera = new THREE.PerspectiveCamera(28, 4 / 3, 0.01, 50);
 camera.position.set(0, 0.55, 2.7);
 const controls = new OrbitControls(camera, renderer.domElement);
 controls.target.set(0, 0.5, 0); controls.enableDamping = true; controls.autoRotate = true; controls.autoRotateSpeed = 1.6;
 controls.minDistance = 1.0; controls.maxDistance = 5;
-const shadow = new THREE.Mesh(new THREE.CircleGeometry(0.3, 48), new THREE.MeshBasicMaterial({ color: 0x4a2f14, transparent: true, opacity: 0.16 }));
+const shadowTex = (() => {   // soft contact shadow: a radial fade
+  const c = document.createElement('canvas'); c.width = c.height = 128;
+  const g = c.getContext('2d'), r = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+  r.addColorStop(0, 'rgba(0,0,0,1)'); r.addColorStop(0.45, 'rgba(0,0,0,0.6)'); r.addColorStop(1, 'rgba(0,0,0,0)');
+  g.fillStyle = r; g.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c);
+})();
+const shadow = new THREE.Mesh(new THREE.CircleGeometry(0.3, 48), new THREE.MeshBasicMaterial({ color: 0x5c5650, map: shadowTex, transparent: true, opacity: 0.45, depthWrite: false }));
 shadow.rotation.x = -Math.PI / 2; shadow.scale.set(1, 0.5, 1); scene.add(shadow);
-function size() { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+function size() { const w = CMP ? 1024 : stage.clientWidth, h = CMP ? 1024 : stage.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
 new ResizeObserver(size).observe(stage); size();
 
 const rig = {};
@@ -322,8 +434,10 @@ const bytes = Uint8Array.from(atob(B64), (c) => c.charCodeAt(0));
 new GLTFLoader().parse(bytes.buffer, '', (gltf) => {
   scene.add(gltf.scene); rig.root = gltf.scene;
   for (const n of ['body','head','earL','earR','armL','armR','legL','legR','tail','lidL','lidR','mouth']) rig[n] = gltf.scene.getObjectByName(n);
-  fur = addFur(gltf.scene, THREE); showFur();
+  gltf.scene.traverse((o) => { if (o.isMesh) o.material.envMapIntensity = LIGHT.env; });
+  fur = addFur(gltf.scene, THREE, { furScale: FUR_SCALE, strandsPerUnit: Number(OPT.get('spu')) || undefined, alphaToCoverage: OPT.get('a2c') === '1' }); showFur();
   status.textContent = 'Drag to turn';
+  if (CMP) frameCompare();
 }, (e) => { status.textContent = 'Could not load the model'; console.error(e); });
 
 // moods: degrees for joints; lids 0 open .. 1 closed; mouth 0..1
@@ -350,9 +464,37 @@ document.querySelectorAll('[data-view]').forEach((b) => b.onclick = () => {
 document.getElementById('b-talk').onclick = () => { talkUntil = performance.now() / 1000 + 2.4; };
 document.getElementById('b-blink').onclick = () => { blinkT = 0; };
 
+// #compare: front view, model height mapped to 919 px of a 1024 px window with the feet on row 959, like
+// art/surya/3d/surya_1_front.png. Solved on the projected vertices of the bare model (fur shells left out).
+function frameCompare() {
+  fs.on = true; fs.q = 'high'; showFur();
+  controls.enabled = false; controls.autoRotate = false;
+  const gl = renderer.getContext(); console.log('COMPARE_MSAA_SAMPLES ' + gl.getParameter(gl.SAMPLES));
+  const H = renderer.domElement.height, TOP = 39, BOT = 959, CX = 512;
+  camera.fov = 20; camera.updateProjectionMatrix();
+  rig.root.updateMatrixWorld(true);
+  const pts = [], v = new THREE.Vector3();
+  rig.root.traverse((o) => {
+    if (!o.isMesh || o.isInstancedMesh) return;
+    for (let n = o; n; n = n.parent) if (n.scale.y < 0.05) return;   // the closed mouth
+    const pa = o.geometry.attributes.position;
+    for (let i = 0; i < pa.count; i++) pts.push(v.fromBufferAttribute(pa, i).applyMatrix4(o.matrixWorld).clone());
+  });
+  let d = 3.2, cy = 0.5, cx = 0;
+  for (let it = 0; it < 8; it++) {
+    camera.position.set(cx, cy, d); camera.lookAt(cx, cy, 0); camera.updateMatrixWorld();
+    let y0 = Infinity, y1 = -Infinity, x0 = Infinity, x1 = -Infinity;
+    for (const q of pts) { v.copy(q).project(camera); y0 = Math.min(y0, v.y); y1 = Math.max(y1, v.y); x0 = Math.min(x0, v.x); x1 = Math.max(x1, v.x); }
+    const top = (1 - y1) / 2 * H, bot = (1 - y0) / 2 * H, mid = (x0 + x1) / 4 * H + H / 2;
+    const perPx = 2 * d * Math.tan(camera.fov * D / 2) / H;
+    d *= (bot - top) / (BOT - TOP);
+    cy -= ((bot + top) / 2 - (BOT + TOP) / 2) * perPx; cx += (mid - CX) * perPx;
+  }
+}
+let frames = 0;
 let last = performance.now() / 1000;
 renderer.setAnimationLoop(() => {
-  const now = performance.now() / 1000, dt = Math.min(0.05, now - last); last = now;
+  const now = CMP ? 0 : performance.now() / 1000, dt = Math.min(0.05, now - last); last = now;   // #compare: time stands still
   for (const k in BASE) p[k] += (target[k] - p[k]) * (1 - Math.exp(-7 * dt));
   if (fur) fur.update(now);
   if (rig.root) {
@@ -377,6 +519,8 @@ renderer.setAnimationLoop(() => {
     if (now < talkUntil) m = Math.max(m, 0.15 + 0.75 * Math.abs(Math.sin(now * 13)) * (0.6 + 0.4 * Math.sin(now * 5)));
     if (rig.mouth) rig.mouth.scale.y = Math.max(0.001, m);
   }
-  controls.update(); renderer.render(scene, camera);
+  if (!CMP) controls.update();
+  renderer.render(scene, camera);
+  if (CMP && rig.root && ++frames === 5) { window.__ready = true; console.log('COMPARE_READY'); }
 });
 </script>
