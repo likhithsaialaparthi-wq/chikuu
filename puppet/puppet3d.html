@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surya 3D puppet</title>
+<style>
+  :root { --bg:#fff8ec; --ink:#3b2a1a; --muted:#8a7560; --line:#f0e2cc; --accent:#e8742c; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:14px 20px; display:flex; gap:12px; align-items:baseline; flex-wrap:wrap; }
+  header h1 { font-size:20px; margin:0; }
+  header span { color:var(--muted); font-size:14px; }
+  main { display:grid; grid-template-columns:minmax(300px, 1fr) 340px; gap:16px; padding:0 20px 20px; }
+  @media (max-width: 880px) { main { grid-template-columns:1fr; } }
+  #stage { height:80vh; border-radius:20px; overflow:hidden;
+           background: radial-gradient(circle at 50% 30%, #fff3d6 0%, #ffe2b0 55%, #f3c98d 100%); }
+  aside { display:flex; flex-direction:column; gap:12px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:12px 14px; }
+  .card h2 { font-size:14px; margin:0 0 8px; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; }
+  .grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:6px; }
+  button { font:inherit; font-size:14px; border:1px solid var(--line); background:#fffaf2; padding:8px 6px; border-radius:10px; cursor:pointer; }
+  button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .hint { font-size:12px; color:var(--muted); margin:0; }
+  code { font:12px ui-monospace, Consolas, monospace; background:#fbf1e1; padding:1px 4px; border-radius:4px; }
+</style>
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+                 "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+</script>
+</head>
+<body>
+<header>
+  <h1>Surya 3D puppet</h1>
+  <span>The real 3D model, cut into head, ears, arms and body. Code moves each part around its joint. Drag to look around.</span>
+</header>
+<main>
+  <div id="stage"></div>
+  <aside>
+    <div class="card"><h2>Emotion</h2><div class="grid" id="emotions"></div></div>
+    <div class="card"><h2>Reaction</h2><div class="grid" id="reactions"></div></div>
+    <div class="card"><h2>View</h2>
+      <div class="grid"><button id="spin">Turn around</button><button id="front">Front</button><button id="parts">Show parts</button></div>
+    </div>
+    <div class="card"><h2>Trigger from outside</h2>
+      <p class="hint">Same commands as the 2D Surya: <code>chikuu3d.setEmotion('happy')</code>, <code>chikuu3d.react('hop')</code>,
+      <code>postMessage({emotion:'hello'})</code>, or packets like <code>{"t":"cue","body":{"face":"happy"}}</code>.</p>
+      <p class="hint" id="status">Loading…</p>
+    </div>
+  </aside>
+</main>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const D = Math.PI / 180;
+// Emotions: joint angles in degrees. aL/aR raise the arms (0 hanging, 90 sideways, 140 up),
+// head tilt (sideways), nod (down +), turn (look left/right); ears: spread (outward), droop (backward +, forward −).
+const BASE = { bobAmp: 0.006, bobHz: 0.5, breath: 0.01, aL: 0, aR: 0, armSwing: 3, armHz: 0.5, waveL: 0, waveR: 0,
+  tilt: 0, nod: 0, turn: 0, earSpread: 0, earDroop: 0, earSway: 4, hopLoop: 0, scale: 1 };
+const EMOTIONS = {
+  neutral: {},
+  happy: { bobAmp: 0.014, bobHz: 0.9, aL: 22, aR: 22, armSwing: 8, armHz: 0.9, tilt: 6, earSpread: 6, earSway: 8 },
+  excited: { aL: 90, aR: 90, armSwing: 14, armHz: 1.67, hopLoop: 0.6, earSpread: 10, earSway: 10 },
+  hello: { aL: 88, waveL: 18, tilt: 5, earSway: 8, bobHz: 0.8 },
+  listening: { tilt: 11, nod: 5, earDroop: -14, earSpread: -4, armSwing: 2, bobAmp: 0.003 },
+  thinking: { tilt: -9, turn: -14, nod: -4, earSpread: 4, armSwing: 1, bobHz: 0.3 },
+  surprised: { aL: 40, aR: 40, earSpread: -6, earDroop: -8, scale: 1.03, nod: -6, bobAmp: 0.002 },
+  proud: { aL: 28, aR: 28, nod: -9, scale: 1.04, earSpread: 4 },
+  sleepy: { nod: 20, tilt: 9, earDroop: 38, earSpread: 16, earSway: 2, aL: -4, aR: -4, armSwing: 1, bobHz: 0.25, breath: 0.02 },
+  oh: { tilt: 9, nod: 6, earDroop: 14, aL: 8, aR: 32, armSwing: 2 },
+};
+
+// ---------- scene ----------
+const stage = document.getElementById('stage');
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(stage.clientWidth, stage.clientHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+stage.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(30, stage.clientWidth / stage.clientHeight, 0.01, 50);
+camera.position.set(0, 0.55, 2.5);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(0, 0.5, 0);
+controls.enableDamping = true;
+scene.add(new THREE.HemisphereLight(0xffffff, 0xe8d2b0, 2.2));
+const sun = new THREE.DirectionalLight(0xffffff, 0.6); sun.position.set(1, 2, 2); scene.add(sun);
+const shadow = new THREE.Mesh(new THREE.CircleGeometry(0.28, 48), new THREE.MeshBasicMaterial({ color: 0x5a3a1a, transparent: true, opacity: 0.18 }));
+shadow.rotation.x = -Math.PI / 2; shadow.scale.set(1, 0.45, 1); scene.add(shadow);
+
+const rig = {};
+const p = { ...BASE };
+let target = { ...BASE };
+let emotion = 'neutral';
+const anims = [];
+const status = document.getElementById('status');
+
+new GLTFLoader().load('../art/surya/3d/model/surya_rig.glb', (gltf) => {
+  scene.add(gltf.scene);
+  for (const name of ['body', 'head', 'earL', 'earR', 'armL', 'armR']) {
+    rig[name] = gltf.scene.getObjectByName(name);
+    if (!rig[name]) { status.textContent = `Part "${name}" missing in the model`; return; }
+  }
+  gltf.scene.traverse((o) => {
+    if (o.isMesh) {
+      if (!o.geometry.attributes.normal) o.geometry.computeVertexNormals();
+      o.material = new THREE.MeshStandardMaterial({ map: o.material.map, roughness: 1, metalness: 0, side: THREE.DoubleSide });
+    }
+  });
+  rig.root = gltf.scene;
+  status.textContent = 'Ready: neutral';
+}, undefined, (e) => { status.textContent = 'Could not load the model'; console.error(e); });
+
+// ---------- controls ----------
+function setEmotion(name) {
+  if (!EMOTIONS[name]) throw new Error(`Unknown emotion ${name}`);
+  emotion = name;
+  target = { ...BASE, ...EMOTIONS[name] };
+  document.querySelectorAll('#emotions button').forEach((b) => b.classList.toggle('on', b.dataset.e === name));
+  status.textContent = `Emotion: ${name}`;
+}
+function react(kind) {
+  const dur = { hop: 0.6, nod: 0.7, giggle: 0.6, wave: 1.8, cheer: 1.4 }[kind];
+  if (!dur) throw new Error(`Unknown reaction ${kind}`);
+  anims.push({ kind, t0: performance.now() / 1000, dur });
+}
+function handle(msg) {
+  if (!msg || typeof msg !== 'object') return;
+  const b = msg.body || msg;
+  if (msg.emotion) setEmotion(msg.emotion);
+  if (msg.react) react(msg.react);
+  if (msg.t === 'cue' && b.face) setEmotion(b.face);
+  if (msg.t === 'react' && b.kind) react(b.kind);
+}
+window.chikuu3d = { setEmotion, react, handle, rig, get params() { return { ...p }; } };
+addEventListener('message', (e) => { try { handle(typeof e.data === 'string' ? JSON.parse(e.data) : e.data); } catch (err) { console.warn(err); } });
+
+const emoBox = document.getElementById('emotions');
+for (const e of Object.keys(EMOTIONS)) {
+  const b = document.createElement('button'); b.textContent = e; b.dataset.e = e; b.onclick = () => setEmotion(e); emoBox.appendChild(b);
+}
+const reBox = document.getElementById('reactions');
+for (const r of ['hop', 'nod', 'giggle', 'wave', 'cheer']) {
+  const b = document.createElement('button'); b.textContent = r; b.onclick = () => react(r); reBox.appendChild(b);
+}
+setEmotion('neutral');
+let turning = false;
+document.getElementById('spin').onclick = (e) => { turning = !turning; controls.autoRotate = turning; e.target.classList.toggle('on', turning); };
+document.getElementById('front').onclick = () => { camera.position.set(0, 0.55, 2.5); controls.target.set(0, 0.5, 0); };
+document.getElementById('parts').onclick = (e) => {
+  e.target.classList.toggle('on');
+  const on = e.target.classList.contains('on');
+  const tint = { head: 0x8fd3ff, earL: 0xff9fd0, earR: 0xff9fd0, armL: 0x9fffa8, armR: 0x9fffa8, body: 0xffffff };
+  for (const [name, node] of Object.entries(rig)) {
+    if (name === 'root' || !node) continue;
+    node.children.concat([node]).forEach((o) => { if (o.isMesh) o.material.color.setHex(on ? tint[name] : 0xffffff); });
+  }
+};
+addEventListener('resize', () => {
+  renderer.setSize(stage.clientWidth, stage.clientHeight);
+  camera.aspect = stage.clientWidth / stage.clientHeight; camera.updateProjectionMatrix();
+});
+
+// ---------- animation ----------
+let last = performance.now() / 1000;
+renderer.setAnimationLoop(() => {
+  const now = performance.now() / 1000;
+  const dt = Math.min(0.05, now - last); last = now;
+  const tgt = { ...target };
+  let lift = 0, squash = 1, nodExtra = 0, tiltExtra = 0;
+  for (let i = anims.length - 1; i >= 0; i--) {
+    const a = anims[i]; const u = (now - a.t0) / a.dur;
+    if (u >= 1) { anims.splice(i, 1); continue; }
+    if (a.kind === 'hop' || a.kind === 'cheer') {
+      lift += Math.sin(Math.PI * u) * 0.08;
+      if (u < 0.12 || u > 0.88) squash *= 0.94;
+      if (a.kind === 'cheer') { tgt.aL = 90; tgt.aR = 90; }
+    } else if (a.kind === 'nod') nodExtra += Math.sin(u * Math.PI * 2) * 12;
+    else if (a.kind === 'giggle') tiltExtra += Math.sin(u * Math.PI * 10) * 5 * (1 - u);
+    else if (a.kind === 'wave') { tgt.aL = 88; tgt.waveL = 18; }
+  }
+  for (const k of Object.keys(BASE)) p[k] += (tgt[k] - p[k]) * (1 - Math.exp(-7 * dt));
+  if (!rig.body) { controls.update(); renderer.render(scene, camera); return; }
+
+  const bob = Math.sin(now * 2 * Math.PI * p.bobHz) * p.bobAmp;
+  if (p.hopLoop > 0.05) { const u = (now % 0.6) / 0.6; lift += Math.abs(Math.sin(u * Math.PI)) * 0.04 * p.hopLoop / 0.6; }
+  const breath = 1 + Math.sin(now * 2 * Math.PI * 0.25) * p.breath;
+  rig.root.position.y = Math.max(0, bob) + lift;
+  rig.root.scale.set(p.scale * (2 - squash), p.scale * breath * squash, p.scale * (2 - squash));
+  shadow.scale.set(1 - lift * 2, 0.45 * (1 - lift * 2), 1);
+
+  const swing = (phase) => p.armSwing * Math.sin(now * 2 * Math.PI * p.armHz + phase);
+  const wave = Math.sin(now * 2 * Math.PI * 2.2);
+  rig.armL.rotation.z = (p.aL + swing(0) + p.waveL * wave) * D;           // character's left arm (+X): up = +z
+  rig.armR.rotation.z = -(p.aR + swing(0.5) + p.waveR * wave) * D;        // character's right arm (−X): up = −z
+  rig.head.rotation.set((p.nod + nodExtra) * D, p.turn * D, (p.tilt + tiltExtra) * D);
+  const sway = p.earSway * Math.sin(now * 2 * Math.PI * 0.55);
+  rig.earL.rotation.set(-p.earDroop * D, 0, -(p.earSpread + sway) * D);
+  rig.earR.rotation.set(-p.earDroop * D, 0, (p.earSpread + sway) * D);
+
+  controls.update();
+  renderer.render(scene, camera);
+});
+</script>
+</body>
+</html>
