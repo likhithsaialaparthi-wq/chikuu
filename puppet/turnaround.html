@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surya turnaround</title>
+<style>
+  :root { --bg:#fff8ec; --ink:#3b2a1a; --muted:#8a7560; --accent:#e8742c; --line:#f0e2cc; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:14px 20px; display:flex; gap:12px; align-items:baseline; flex-wrap:wrap; }
+  header h1 { font-size:20px; margin:0; }
+  header span { color:var(--muted); font-size:14px; }
+  .wrap { padding:0 20px 20px; display:grid; grid-template-columns:minmax(300px, 1fr) 320px; gap:16px; }
+  @media (max-width: 860px) { .wrap { grid-template-columns:1fr; } }
+  .stage { position:relative; aspect-ratio:1/1; max-height:84vh; border-radius:20px; overflow:hidden; cursor:grab;
+           background: radial-gradient(circle at 50% 30%, #fff3d6 0%, #ffe2b0 55%, #f3c98d 100%); touch-action:none; }
+  .stage:active { cursor:grabbing; }
+  canvas { width:100%; height:100%; display:block; }
+  .panel { background:#fff; border:1px solid var(--line); border-radius:16px; padding:12px 14px; display:flex; flex-direction:column; gap:10px; }
+  .panel h2 { font-size:14px; margin:0; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; }
+  button { font:inherit; font-size:14px; border:1px solid var(--line); background:#fffaf2; padding:8px 10px; border-radius:10px; cursor:pointer; }
+  button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .row { display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+  input[type=range] { width:100%; }
+  .views { display:grid; grid-template-columns:repeat(4, 1fr); gap:6px; font-size:12px; }
+  .views div { border:1px solid var(--line); border-radius:8px; padding:4px; text-align:center; }
+  .views .have { background:#e9f7e9; border-color:#9fd49f; }
+  .views .mirror { background:#fff6dc; border-color:#f0d48a; }
+  .views .none { background:#fde9e7; border-color:#f2b3ab; }
+  .hint { font-size:12px; color:var(--muted); margin:0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Surya 360°</h1>
+  <span>Drag left or right to turn Surya. Made from Gemini turnaround images; missing sides are mirrored.</span>
+</header>
+<div class="wrap">
+  <div class="stage" id="stage"><canvas id="view" width="1000" height="1000"></canvas></div>
+  <div class="panel">
+    <h2>Turn</h2>
+    <input id="angle" type="range" min="0" max="359" value="0">
+    <div class="row"><button id="spin" class="on">Auto spin</button><span id="deg">0°</span></div>
+    <h2>Views found</h2>
+    <div class="views" id="views"></div>
+    <p class="hint">Green = Gemini image. Yellow = mirrored from the other side (the scarf tail flips). Red = missing.
+    Files go in <code>chikuu/art/surya/turn/</code> as <code>000.png</code>, <code>045.png</code> … <code>315.png</code>.</p>
+  </div>
+</div>
+<script src="puppet.js"></script>
+<script>
+(async () => {
+  const ANGLES = [0, 45, 90, 135, 180, 225, 270, 315];
+  const S = 1024;
+  const load = (src) => new Promise((res) => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = src; });
+
+  // 1) load what exists; the front view falls back to the master image
+  const raw = {};
+  for (const a of ANGLES) {
+    const name = String(a).padStart(3, '0');
+    raw[a] = await load(`../art/surya/turn/${name}.png`);
+    if (!raw[a] && a === 0) raw[a] = await load('../art/surya/master.png');
+  }
+
+  // 2) key out the green; find each figure's box so every view stands on the same spot at the same height
+  const keyed = {};
+  const kind = {};
+  const boxOf = (c) => {
+    const d = c.getContext('2d').getImageData(0, 0, S, S).data;
+    let x0 = S, y0 = S, x1 = 0, y1 = 0;
+    for (let y = 0; y < S; y += 2) for (let x = 0; x < S; x += 2) {
+      if (d[(y * S + x) * 4 + 3] > 128) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+    }
+    return { x0, y0, x1, y1, cx: (x0 + x1) / 2, h: y1 - y0 };
+  };
+  for (const a of ANGLES) if (raw[a]) { keyed[a] = ChikuuPuppet.keyImage(raw[a], S, [850, 850]); kind[a] = 'have'; }
+  // 3) mirror a missing side from its partner (45↔315, 90↔270, 135↔225)
+  for (const a of ANGLES) {
+    if (keyed[a]) continue;
+    const partner = (360 - a) % 360;
+    if (keyed[partner] && kind[partner] === 'have') {
+      const c = document.createElement('canvas'); c.width = c.height = S;
+      const x = c.getContext('2d'); x.translate(S, 0); x.scale(-1, 1); x.drawImage(keyed[partner], 0, 0);
+      keyed[a] = c; kind[a] = 'mirror';
+    } else kind[a] = 'none';
+  }
+  const front = keyed[0] ? boxOf(keyed[0]) : null;
+  const fit = {};
+  for (const a of ANGLES) if (keyed[a]) {
+    const b = boxOf(keyed[a]);
+    const s = front ? front.h / Math.max(1, b.h) : 1;            // same height as the front view
+    fit[a] = { s, dx: (front ? front.cx : S / 2) - b.cx * s, dy: (front ? front.y1 : 950) - b.y1 * s };
+  }
+  document.getElementById('views').innerHTML = ANGLES.map((a) => `<div class="${kind[a]}">${a}°</div>`).join('');
+
+  // 4) draw: blend the two nearest views for a smooth turn
+  const view = document.getElementById('view');
+  const vx = view.getContext('2d');
+  const avail = ANGLES.filter((a) => keyed[a]);
+  let angle = 0, spinning = true, last = performance.now();
+  const drawView = (a, alpha) => {
+    const f = fit[a];
+    vx.save();
+    vx.globalAlpha = alpha;
+    const k = (view.height * 0.9) / S;
+    vx.translate(view.width / 2 - (S / 2) * k, view.height * 0.94 - 950 * k);
+    vx.scale(k, k);
+    vx.translate(f.dx, f.dy);
+    vx.scale(f.s, f.s);
+    vx.drawImage(keyed[a], 0, 0);
+    vx.restore();
+  };
+  const frame = (now) => {
+    const dt = (now - last) / 1000; last = now;
+    if (spinning) angle = (angle + dt * 40) % 360;
+    vx.clearRect(0, 0, view.width, view.height);
+    // floor shadow
+    vx.fillStyle = 'rgba(60,40,20,.2)';
+    vx.beginPath(); vx.ellipse(view.width / 2, view.height * 0.94, 140, 22, 0, 0, Math.PI * 2); vx.fill();
+    if (avail.length) {
+      // nearest available views on each side of the current angle
+      let lo = avail[0], hi = avail[0], dLo = 999, dHi = 999;
+      for (const a of avail) {
+        const back = (angle - a + 360) % 360, fwd = (a - angle + 360) % 360;
+        if (back < dLo) { dLo = back; lo = a; }
+        if (fwd < dHi) { dHi = fwd; hi = a; }
+      }
+      const span = dLo + dHi;
+      const t = span ? dLo / span : 0;
+      const ease = t * t * (3 - 2 * t);
+      drawView(lo, 1);
+      if (hi !== lo) drawView(hi, ease);
+    }
+    document.getElementById('deg').textContent = `${Math.round(angle)}°`;
+    document.getElementById('angle').value = Math.round(angle);
+    requestAnimationFrame(frame);
+  };
+  requestAnimationFrame(frame);
+
+  // controls: drag, slider, spin toggle
+  const spinBtn = document.getElementById('spin');
+  const setSpin = (on) => { spinning = on; spinBtn.classList.toggle('on', on); };
+  spinBtn.onclick = () => setSpin(!spinning);
+  document.getElementById('angle').oninput = (e) => { setSpin(false); angle = Number(e.target.value); };
+  const stage = document.getElementById('stage');
+  let dragX = null;
+  stage.addEventListener('pointerdown', (e) => { dragX = e.clientX; setSpin(false); stage.setPointerCapture(e.pointerId); });
+  stage.addEventListener('pointermove', (e) => { if (dragX === null) return; angle = (angle - (e.clientX - dragX) * 0.6 + 360) % 360; dragX = e.clientX; });
+  stage.addEventListener('pointerup', () => { dragX = null; });
+  window.turnaround = { get angle() { return angle; }, set angle(v) { angle = v; setSpin(false); }, kind };
+})();
+</script>
+</body>
+</html>
