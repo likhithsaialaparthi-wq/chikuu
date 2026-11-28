@@ -1,0 +1,274 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-republic-day
+TITLE-EN: Republic Day: 26 January
+TITLE-TE: గణతంత్ర దినోత్సవం: జనవరి 26
+TITLE-HI: गणतंत्र दिवस: 26 जनवरी
+AGES: 3-8
+AREA: festivals
+MONTHS: jan
+DAY: fri
+TRADITION: all
+REGION: all
+GOAL: The child can say that Republic Day is on 26 January, that it celebrates our Constitution, the rule book for everyone, and name the flag, the parade and the tableaux.
+ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Republic Day is fixed: 26 January every year. Teach this on the Friday before.
+  - Facts we use: the Drafting Committee was set up on 29 August 1947 with Dr B. R. Ambedkar as chair; the Constitution was adopted on 26 November 1949 and came into force on 26 January 1950; the whole work took 2 years, 11 months and 18 days. Do not give the number of Assembly members.
+  - The main parade is in New Delhi on Kartavya Path. The President unfurls the flag and watches the parade; soldiers and bands march; states send tableaux (decorated floats); planes fly past. Schools unfurl the flag, sing Jana Gana Mana and share sweets.
+  - Respect for the flag: stand still and quiet while the flag goes up and the anthem plays. Keep paper flags safely after the day; never leave them on the ground.
+  - Speak of the Constitution simply: a rule book that keeps everyone equal and safe, whoever they are, whatever their religion or language. No party politics, and no present-day leaders by name.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Republic Day is coming ==
+SAY intro
+  en: Look, our flag is flying high! Republic Day is here. Let's learn about it together!
+  te: చూడు, మన జెండా ఎత్తుగా ఎగురుతోంది! గణతంత్ర దినోత్సవం వచ్చేసింది. కలిసి తెలుసుకుందాం!
+  hi: देखो, हमारा तिरंगा ऊँचा लहरा रहा है! गणतंत्र दिवस आ गया। चलो, साथ में इसके बारे में जानें!
+KIND cheer
+  en: Wonderful! You said it so well!
+  te: అద్భుతం! చాలా బాగా చెప్పావు!
+  hi: वाह! तुमने बहुत अच्छा बताया!
+KIND retry
+  en: Good try! Let's look at the picture again together.
+  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+
+== LESSON 01: What is Republic Day? ==
+SAY l1-what
+  en: Republic Day is a big day for our whole country. It comes every year on 26 January.
+  te: గణతంత్ర దినోత్సవం మన దేశం అంతటికీ పెద్ద పండుగ. ఇది ప్రతి సంవత్సరం జనవరి 26న వస్తుంది.
+  hi: गणतंत्र दिवस हमारे पूरे देश का बड़ा दिन है। यह हर साल 26 जनवरी को आता है।
+SAY l1-rules
+  en: On this day in 1950, our Constitution began. The Constitution is India's rule book, for everyone.
+  te: 1950లో ఇదే రోజు మన రాజ్యాంగం అమలులోకి వచ్చింది. రాజ్యాంగం అంటే మన దేశంలో అందరి కోసం ఉన్న నియమాల పుస్తకం.
+  hi: 1950 में इसी दिन हमारा संविधान लागू हुआ। संविधान भारत की नियमों की किताब है, सबके लिए।
+SAY l1-equal
+  en: The rule book says every person is equal: every girl and every boy, every religion, every language.
+  te: ఆ నియమాల పుస్తకం చెప్తుంది: ప్రతి ఒక్కరూ సమానమే. ప్రతి అమ్మాయి, ప్రతి అబ్బాయి, ప్రతి మతం, ప్రతి భాష.
+  hi: नियमों की यह किताब कहती है: हर इंसान बराबर है। हर लड़की, हर लड़का, हर धर्म, हर भाषा।
+SAY l1-all
+  en: People all over India celebrate it together, in every state and in every school.
+  te: భారతదేశం అంతటా అందరూ కలిసి జరుపుకుంటారు, ప్రతి రాష్ట్రంలో, ప్రతి బడిలో.
+  hi: पूरे भारत में लोग इसे मिलकर मनाते हैं, हर राज्य में, हर स्कूल में।
+ITEM flag
+  image: flag
+  en: This is our flag, the tricolour: saffron, white and green, with a blue wheel in the middle.
+  te: ఇది మన జెండా, మువ్వన్నెల జెండా: కాషాయం, తెలుపు, ఆకుపచ్చ, మధ్యలో నీలి చక్రం.
+  hi: यह हमारा झंडा है, तिरंगा: केसरिया, सफ़ेद और हरा, बीच में नीला चक्र।
+  accept-en: flag, tricolour, tricolor, indian flag, national flag, tiranga
+  accept-te: జెండా, మువ్వన్నెల జెండా, త్రివర్ణ పతాకం, జాతీయ జెండా, jenda, tiranga, flag
+  accept-hi: झंडा, तिरंगा, राष्ट्रीय ध्वज, jhanda, tiranga, flag
+ITEM constitution
+  image: constitution-book
+  en: This is the Constitution, India's big rule book. It keeps everyone equal and safe.
+  te: ఇది రాజ్యాంగం, మన దేశపు పెద్ద నియమాల పుస్తకం. అందరినీ సమానంగా, క్షేమంగా ఉంచుతుంది.
+  hi: यह संविधान है, भारत की नियमों की बड़ी किताब। यह सबको बराबर और सुरक्षित रखती है।
+  accept-en: constitution, rule book, book, samvidhan
+  accept-te: రాజ్యాంగం, నియమాల పుస్తకం, పుస్తకం, rajyangam, constitution
+  accept-hi: संविधान, नियमों की किताब, किताब, samvidhan, constitution
+ITEM parade
+  image: republic-day
+  en: This is the Republic Day parade in Delhi, on Kartavya Path. So many people marching, so much music!
+  te: ఇది ఢిల్లీలో కర్తవ్య పథ్ మీద జరిగే గణతంత్ర దినోత్సవ పరేడ్. ఎంత మంది కవాతు చేస్తున్నారో, ఎంత సంగీతమో!
+  hi: यह दिल्ली में कर्तव्य पथ पर होने वाली गणतंत्र दिवस की परेड है। कितने लोग कदम मिलाकर चल रहे हैं, कितना संगीत!
+  accept-en: parade, republic day parade, march, marching
+  accept-te: పరేడ్, కవాతు, parade, kavatu
+  accept-hi: परेड, गणतंत्र दिवस परेड, parade
+ITEM tableau
+  image: tableau
+  en: This is a tableau, a big decorated float. States show their dances, crafts and stories on it.
+  te: ఇది శకటం, అందంగా అలంకరించిన పెద్ద బండి. రాష్ట్రాలు తమ నాట్యాలు, కళలు, కథలు దాని మీద చూపిస్తాయి.
+  hi: यह झाँकी है, एक बड़ी सजी हुई गाड़ी। राज्य इस पर अपने नाच, कला और कहानियाँ दिखाते हैं।
+  accept-en: tableau, tableaux, float, decorated float, jhanki
+  accept-te: శకటం, శకటాలు, అలంకరించిన బండి, బండి, shakatam, tableau
+  accept-hi: झाँकी, झांकी, सजी हुई गाड़ी, jhanki, tableau
+ITEM president
+  image: president-salute
+  en: This is the President of India, the head of our country. On Republic Day, the President unfurls the flag in Delhi and watches the parade.
+  te: వీరు భారత రాష్ట్రపతి, మన దేశానికి పెద్ద. గణతంత్ర దినోత్సవం రోజు రాష్ట్రపతి ఢిల్లీలో జెండా ఎగరేసి, పరేడ్ చూస్తారు.
+  hi: ये भारत के राष्ट्रपति हैं, हमारे देश के प्रमुख। गणतंत्र दिवस पर राष्ट्रपति दिल्ली में झंडा फहराते हैं और परेड देखते हैं।
+  accept-en: president, president of india, rashtrapati
+  accept-te: రాష్ట్రపతి, ప్రెసిడెంట్, rashtrapati, president
+  accept-hi: राष्ट्रपति, प्रेसिडेंट, rashtrapati, president
+ITEM school-flag
+  image: flag-hoisting-school
+  en: At school, the flag goes up, and we stand tall and sing the national anthem, Jana Gana Mana. Then, sweets!
+  te: బడిలో జెండా ఎగరేస్తారు. మనం నిటారుగా నిలబడి జాతీయ గీతం జనగణమన పాడతాం. తర్వాత మిఠాయిలు!
+  hi: स्कूल में झंडा फहराया जाता है। हम सीधे खड़े होकर राष्ट्रगान, जन गण मन, गाते हैं। फिर मिठाई!
+  accept-en: flag hoisting, hoisting the flag, flag, school, jana gana mana
+  accept-te: జెండా ఎగరేయడం, జెండా వందనం, జెండా, బడి, స్కూల్, jenda, flag
+  accept-hi: झंडा फहराना, झंडा वंदन, झंडा, स्कूल, jhanda, flag
+ITEM soldier
+  image: soldier
+  en: Soldiers march in the parade, step by step, all together. They keep our country safe.
+  te: సైనికులు పరేడ్‌లో అడుగులో అడుగు వేస్తూ అందరూ కలిసి కవాతు చేస్తారు. వాళ్ళు మన దేశాన్ని కాపాడతారు.
+  hi: सैनिक परेड में कदम से कदम मिलाकर चलते हैं। वे हमारे देश की रक्षा करते हैं।
+  accept-en: soldier, soldiers, army, jawan
+  accept-te: సైనికుడు, సైనికురాలు, సైనికులు, సైన్యం, జవాన్, sainikudu, jawan, soldier
+  accept-hi: सैनिक, फ़ौजी, फौजी, जवान, sainik, fauji, jawan, soldier
+ITEM india-map
+  image: india-map
+  en: This is India. People from every corner of this map wrote our Constitution together.
+  te: ఇది మన భారతదేశం. ఈ పటంలో అన్ని మూలల నుండి వచ్చిన వాళ్ళు కలిసి మన రాజ్యాంగం రాశారు.
+  hi: यह हमारा भारत है। इस नक्शे के हर कोने से आए लोगों ने मिलकर हमारा संविधान लिखा।
+  accept-en: india, map, map of india, our country, bharat
+  accept-te: భారతదేశం, భారత్, ఇండియా, మ్యాప్, పటం, bharat, india
+  accept-hi: भारत, इंडिया, नक्शा, हिंदुस्तान, bharat, india, naksha
+ASK l1-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: flag
+ASK l1-which [which-one]
+  en: Where is the tableau, the big decorated float? Show me!
+  te: అలంకరించిన పెద్ద బండి, శకటం ఏది? చూపించు!
+  hi: बड़ी सजी हुई गाड़ी, झाँकी, कहाँ है? दिखाओ!
+  answer: tableau
+  options: tableau, constitution, flag
+ASK l1-tos [true-or-silly]
+  en: Republic Day comes on 26 January. True, or silly?
+  te: గణతంత్ర దినోత్సవం జనవరి 26న వస్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: गणतंत्र दिवस 26 जनवरी को आता है। सच है या सिल्ली बात?
+  answer: yes
+
+== LESSON 02: What we do on Republic Day ==
+SAY l2-school
+  en: In the morning, children go to school in clean clothes. The flag is unfurled, and everyone sings Jana Gana Mana.
+  te: పొద్దున్నే పిల్లలు శుభ్రమైన బట్టలు వేసుకుని బడికి వెళ్తారు. జెండా ఎగరేస్తారు, అందరూ కలిసి జనగణమన పాడతారు.
+  hi: सुबह बच्चे साफ़-सुथरे कपड़े पहनकर स्कूल जाते हैं। झंडा फहराया जाता है, और सब मिलकर जन गण मन गाते हैं।
+SAY l2-still
+  en: When the flag goes up and the anthem plays, we stand still and tall. That is how we show respect.
+  te: జెండా ఎగిరేటప్పుడు, జాతీయ గీతం వినిపించేటప్పుడు మనం కదలకుండా నిటారుగా నిలబడతాం. అలా మన గౌరవం చూపిస్తాం.
+  hi: जब झंडा ऊपर जाता है और राष्ट्रगान बजता है, तब हम बिना हिले सीधे खड़े रहते हैं। ऐसे हम सम्मान दिखाते हैं।
+SAY l2-parade
+  en: On TV, we watch the big parade from Delhi: soldiers marching, bands playing, tableaux from many states, and planes flying across the sky!
+  te: టీవీలో ఢిల్లీ పరేడ్ చూస్తాం: కవాతు చేసే సైనికులు, మోగే బ్యాండ్లు, ఎన్నో రాష్ట్రాల శకటాలు, ఆకాశంలో ఎగిరే విమానాలు!
+  hi: टीवी पर हम दिल्ली की बड़ी परेड देखते हैं: कदम मिलाते सैनिक, बजते बैंड, कई राज्यों की झाँकियाँ, और आसमान में उड़ते हवाई जहाज़!
+SAY l2-sweets
+  en: After the flag, everyone shares sweets. Some children make paper flags, sing songs or dress up as freedom fighters.
+  te: జెండా వందనం తర్వాత అందరూ మిఠాయిలు పంచుకుంటారు. కొంతమంది పిల్లలు కాగితం జెండాలు చేస్తారు, పాటలు పాడతారు, స్వాతంత్ర్య సమరయోధుల్లా వేషం వేసుకుంటారు.
+  hi: झंडा फहराने के बाद सब मिठाई बाँटते हैं। कुछ बच्चे कागज़ के झंडे बनाते हैं, गीत गाते हैं या स्वतंत्रता सेनानियों की तरह तैयार होते हैं।
+SAY l2-flagcare
+  en: After the day, keep your paper flag safely at home. Our flag never goes on the ground.
+  te: పండుగ అయ్యాక నీ కాగితం జెండాని ఇంట్లో జాగ్రత్తగా దాచుకో. మన జెండా ఎప్పుడూ నేల మీద పడకూడదు.
+  hi: दिन पूरा होने पर अपना कागज़ का झंडा घर में संभालकर रखो। हमारा झंडा कभी ज़मीन पर नहीं रखा जाता।
+ASK l2-talk [talk-time]
+  en: What do you like best on Republic Day: the flag, the parade, the songs or the sweets? Tell me!
+  te: గణతంత్ర దినోత్సవం రోజు నీకు ఏది బాగా నచ్చుతుంది: జెండా, పరేడ్, పాటలు, లేక మిఠాయిలు? నాకు చెప్పు!
+  hi: गणतंत्र दिवस पर तुम्हें सबसे अच्छा क्या लगता है: झंडा, परेड, गीत या मिठाई? मुझे बताओ!
+  ideas: the flag going up, singing Jana Gana Mana, the parade on TV, soldiers, bands, tableaux, planes in the sky, the President, sweets at school, paper flags, dressing up, a holiday with family; any answer is welcome, and "I have not seen it yet" is fine too
+ASK l2-find [show-and-find]
+  en: Find three things at home, one saffron, one white and one green, just like our flag! Tell me what you found!
+  te: ఇంట్లో మూడు వస్తువులు వెతుకు: ఒకటి కాషాయం రంగు, ఒకటి తెలుపు, ఒకటి ఆకుపచ్చ, మన జెండా లాగా! ఏం దొరికాయో చెప్పు!
+  hi: घर में तीन चीज़ें ढूँढो: एक केसरिया, एक सफ़ेद और एक हरी, बिल्कुल हमारे झंडे जैसी! बताओ, क्या-क्या मिला!
+  ideas: anything orange or saffron (carrot, orange, a cloth), anything white (rice, milk, paper, a shirt), anything green (a leaf, chilli, a pencil); one or two colours found is also a good answer
+
+== STORY: fest-republic-day-rule-book ==
+TITLE-EN: The rule book we wrote together
+TITLE-TE: అందరం కలిసి రాసిన నియమాల పుస్తకం
+TITLE-HI: मिलकर लिखी नियमों की किताब
+AGES: 5-8
+VALUE: fairness and equality; working together; listening to everyone
+SOURCE: true history of how the Constitution of India was written (Constituent Assembly and its Drafting Committee, adopted 26 November 1949, in force 26 January 1950); our own simple telling
+PAGE 01
+  image: fest-republic-day-rule-book-p01
+  en: In 1947, India became free. "Now our whole country needs a rule book," people said. "Rules that are fair to everyone."
+  te: 1947లో భారతదేశానికి స్వాతంత్ర్యం వచ్చింది. "ఇప్పుడు మన దేశం మొత్తానికి ఒక నియమాల పుస్తకం కావాలి. అందరికీ న్యాయంగా ఉండే నియమాలు" అన్నారు ప్రజలు.
+  hi: 1947 में भारत आज़ाद हुआ। लोगों ने कहा, "अब हमारे पूरे देश को नियमों की एक किताब चाहिए। ऐसे नियम, जो सबके लिए बराबर हों।"
+PAGE 02
+  image: fest-republic-day-rule-book-p02
+  en: Wise people came to Delhi from every part of India: from the mountains and the seaside, from villages and cities. Women and men, from many religions, speaking many languages.
+  te: భారతదేశం నలుమూలల నుండి పెద్దలు ఢిల్లీకి వచ్చారు: కొండల నుండి, సముద్రం ఒడ్డు నుండి, పల్లెల నుండి, పట్టణాల నుండి. ఆడవాళ్ళు, మగవాళ్ళు, ఎన్నో మతాల వాళ్ళు, ఎన్నో భాషలు మాట్లాడేవాళ్ళు.
+  hi: भारत के हर कोने से समझदार लोग दिल्ली आए: पहाड़ों से, समुद्र किनारे से, गाँवों से, शहरों से। औरतें और आदमी, कई धर्मों के लोग, कई भाषाएँ बोलने वाले।
+PAGE 03
+  image: fest-republic-day-rule-book-p03
+  en: They sat together in one big hall. On 29 August 1947, they chose a small team to write the rule book. Its leader was Dr B. R. Ambedkar.
+  te: వాళ్ళంతా ఒక పెద్ద హాల్లో కలిసి కూర్చున్నారు. 1947 ఆగస్టు 29న నియమాల పుస్తకం రాయడానికి ఒక చిన్న బృందాన్ని ఎంచుకున్నారు. ఆ బృందానికి నాయకులు డాక్టర్ బి. ఆర్. అంబేద్కర్.
+  hi: वे सब एक बड़े हॉल में साथ बैठे। 29 अगस्त 1947 को उन्होंने नियमों की किताब लिखने के लिए एक छोटी टीम चुनी। उस टीम के अध्यक्ष थे डॉक्टर बी. आर. आंबेडकर।
+PAGE 04
+  image: fest-republic-day-rule-book-p04
+  en: Everyone talked, and everyone listened. They asked questions, changed words and thought hard. From the first day in the hall to the last, it took 2 years, 11 months and 18 days!
+  te: అందరూ మాట్లాడారు, అందరూ విన్నారు. ప్రశ్నలు అడిగారు, మాటలు మార్చారు, బాగా ఆలోచించారు. ఆ హాల్లో మొదటి రోజు నుండి చివరి రోజు వరకు 2 సంవత్సరాల 11 నెలల 18 రోజులు పట్టింది!
+  hi: सबने अपनी बात कही, और सबने सुना। उन्होंने सवाल पूछे, शब्द बदले और खूब सोचा। हॉल में पहले दिन से आख़िरी दिन तक इसमें 2 साल, 11 महीने और 18 दिन लगे!
+PAGE 05
+  image: fest-republic-day-rule-book-p05
+  en: The rule book said: every person is equal. Every religion is respected. Every language belongs. Every grown-up can vote.
+  te: ఆ నియమాల పుస్తకం ఇలా చెప్పింది: ప్రతి మనిషీ సమానమే. ప్రతి మతానికీ గౌరవం. ప్రతి భాషా మనదే. పెద్దవాళ్ళందరికీ ఓటు వేసే హక్కు ఉంది.
+  hi: नियमों की किताब ने कहा: हर इंसान बराबर है। हर धर्म का सम्मान है। हर भाषा अपनी है। हर बड़े को वोट देने का हक़ है।
+PAGE 06
+  image: fest-republic-day-rule-book-p06
+  en: On 26 November 1949, they all said yes to the rule book. On 26 January 1950, it began. India became a republic, where the people choose their leaders!
+  te: 1949 నవంబర్ 26న అందరూ ఆ నియమాల పుస్తకానికి సరే అన్నారు. 1950 జనవరి 26న అది అమలులోకి వచ్చింది. భారతదేశం గణతంత్ర దేశం అయింది, అంటే ప్రజలే తమ నాయకులను ఎంచుకుంటారు!
+  hi: 26 नवंबर 1949 को सबने नियमों की इस किताब को अपनाया। 26 जनवरी 1950 को यह लागू हुई। भारत गणतंत्र बन गया, जहाँ लोग अपने नेता खुद चुनते हैं!
+PAGE 07
+  image: fest-republic-day-rule-book-p07
+  en: That is why, every 26 January, we raise our flag and sing together. The rule book belongs to all of us, and it keeps us all together.
+  te: అందుకే ప్రతి జనవరి 26న మనం జెండా ఎగరేసి కలిసి పాడతాం. ఆ నియమాల పుస్తకం మనందరిదీ. అది మనందరినీ కలిపి ఉంచుతుంది.
+  hi: इसीलिए हर 26 जनवरी को हम झंडा फहराते हैं और साथ मिलकर गाते हैं। नियमों की यह किताब हम सबकी है, और यह हम सबको जोड़े रखती है।
+ASK s-leader [story-ask]
+  en: Who led the small team that wrote the rule book?
+  te: నియమాల పుస్తకం రాసిన చిన్న బృందానికి నాయకులు ఎవరు?
+  hi: नियमों की किताब लिखने वाली छोटी टीम के अध्यक्ष कौन थे?
+  answer: Ambedkar
+  accept-en: ambedkar, dr ambedkar, b r ambedkar, babasaheb, babasaheb ambedkar
+  accept-te: అంబేద్కర్, అంబేడ్కర్, బాబాసాహెబ్, ambedkar, babasaheb
+  accept-hi: आंबेडकर, अंबेडकर, बाबासाहेब, ambedkar, babasaheb
+ASK s-day [story-ask]
+  en: On which day did the rule book begin?
+  te: నియమాల పుస్తకం ఏ రోజు అమలులోకి వచ్చింది?
+  hi: नियमों की किताब किस दिन लागू हुई?
+  answer: 26 January
+  accept-en: 26 january, january 26, twenty six january, 26, republic day
+  accept-te: జనవరి 26, 26 జనవరి, ఇరవై ఆరు, 26, గణతంత్ర దినోత్సవం, january 26
+  accept-hi: 26 जनवरी, छब्बीस जनवरी, जनवरी 26, 26, गणतंत्र दिवस, chhabbis january
+ASK s-why [story-why]
+  en: Why is it good that the same rules are for everyone?
+  te: అందరికీ ఒకే నియమాలు ఉండటం ఎందుకు మంచిది?
+  hi: सबके लिए एक जैसे नियम होना क्यों अच्छा है?
+  ideas: it is fair; nobody is left out; rich and poor are the same; girls and boys are the same; every religion and language is respected; we can live together happily; nobody is bigger than the rules
+CHILD-ASKS s-q-book
+  q-en: Is the Constitution a real book?
+  q-te: రాజ్యాంగం నిజమైన పుస్తకమా?
+  q-hi: क्या संविधान सच में एक किताब है?
+  a-en: Yes! The first copies were written beautifully by hand and decorated with pictures. They are kept very safely in Delhi. Today you can find it printed in many languages too.
+  a-te: అవును! మొదటి ప్రతులు చేత్తో అందంగా రాసి, బొమ్మలతో అలంకరించారు. వాటిని ఢిల్లీలో చాలా జాగ్రత్తగా దాచారు. ఇప్పుడు అది ఎన్నో భాషల్లో అచ్చులో కూడా దొరుకుతుంది.
+  a-hi: हाँ! इसकी पहली प्रतियाँ हाथ से सुंदर लिखावट में लिखी गईं और चित्रों से सजाई गईं। वे दिल्ली में बहुत संभालकर रखी हैं। आज यह कई भाषाओं में छपी हुई भी मिलती है।
+CHILD-ASKS s-q-change
+  q-en: Can the rules ever change?
+  q-te: ఆ నియమాలు ఎప్పుడైనా మారతాయా?
+  q-hi: क्या ये नियम कभी बदलते हैं?
+  a-en: Yes, but very carefully. Grown-ups chosen by the people talk about it in Parliament, and many of them must agree. That keeps the rule book fair.
+  a-te: మారతాయి, కానీ చాలా జాగ్రత్తగా. ప్రజలు ఎంచుకున్న పెద్దవాళ్ళు పార్లమెంట్‌లో దాని గురించి మాట్లాడతారు, చాలా మంది ఒప్పుకోవాలి. అలా నియమాల పుస్తకం న్యాయంగా ఉంటుంది.
+  a-hi: हाँ, पर बहुत सोच-समझकर। लोगों के चुने हुए बड़े संसद में इस पर बात करते हैं, और उनमें से बहुतों को सहमत होना पड़ता है। इससे नियमों की किताब सबके लिए ठीक रहती है।
+CHILD-ASKS s-q-ambedkar
+  q-en: Who was Dr Ambedkar?
+  q-te: డాక్టర్ అంబేద్కర్ ఎవరు?
+  q-hi: डॉक्टर आंबेडकर कौन थे?
+  a-en: He was a very wise man who loved books and studied a lot. As a child, he was not always treated fairly, so he worked hard for rules that are fair to everyone. People lovingly call him Babasaheb.
+  a-te: ఆయన పుస్తకాలంటే ఇష్టపడే, చాలా చదువుకున్న గొప్ప జ్ఞాని. చిన్నప్పుడు ఆయనతో అందరూ న్యాయంగా ఉండలేదు. అందుకే అందరికీ న్యాయం చేసే నియమాల కోసం కష్టపడ్డారు. ప్రజలు ప్రేమగా ఆయన్ని బాబాసాహెబ్ అంటారు.
+  a-hi: वे बहुत समझदार थे, उन्हें किताबें बहुत पसंद थीं और उन्होंने खूब पढ़ाई की। बचपन में उनके साथ हमेशा बराबरी का बर्ताव नहीं हुआ, इसलिए उन्होंने सबके लिए बराबर नियमों के लिए मेहनत की। लोग उन्हें प्यार से बाबासाहेब कहते हैं।
+CONTEXT:
+After India became free in 1947, the country needed one rule book that would be fair to everyone. People from every part of India, women and men of many religions and languages, from mountains, coasts, villages and cities, met together in a big hall in Delhi (the Constituent Assembly). On 29 August 1947 they chose a small team, the Drafting Committee, to write it, with Dr B. R. Ambedkar as its chair. Everyone spoke, listened, asked questions and changed words; from the first day to the last the work took 2 years, 11 months and 18 days. The Constitution says every person is equal, every religion is respected, every language belongs, and every grown-up can vote. It was adopted on 26 November 1949 and came into force on 26 January 1950, when India became a republic, a country where the people choose their leaders; so 26 January is Republic Day. The value is fairness and equality, and doing big work together by listening to everyone. Words to use: Constitution (రాజ్యాంగం / संविधान), rule book (నియమాల పుస్తకం / नियमों की किताब), equal (సమానం / बराबर), flag (జెండా / तिरंगा), Republic Day (గణతంత్ర దినోత్సవం / गणतंत्र दिवस). Topics to avoid: the number of Assembly members, Partition and its violence, wars, party politics, present-day leaders by name, and caste details beyond "he was not always treated fairly as a child".
+
+== REVIEW: Republic Day fun ==
+ASK r-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: constitution
+ASK r-which [which-one]
+  en: Where is the soldier? Show me!
+  te: సైనికురాలు ఎక్కడ? చూపించు!
+  hi: सैनिक कहाँ है? दिखाओ!
+  answer: soldier
+  options: soldier, tableau, india-map
+ASK r-tos [true-or-silly]
+  en: When the flag goes up, we stand still and tall. True, or silly?
+  te: జెండా ఎగిరేటప్పుడు మనం కదలకుండా నిటారుగా నిలబడతాం. నిజమా, లేక సిల్లీనా?
+  hi: जब झंडा ऊपर जाता है, हम बिना हिले सीधे खड़े रहते हैं। सच है या सिल्ली बात?
+  answer: yes
+ASK r-tos2 [true-or-silly]
+  en: Our rule book is only for grown-ups, not for children. True, or silly?
+  te: మన నియమాల పుస్తకం పెద్దవాళ్ళకి మాత్రమే, పిల్లలకి కాదు. నిజమా, లేక సిల్లీనా?
+  hi: हमारी नियमों की किताब सिर्फ़ बड़ों के लिए है, बच्चों के लिए नहीं। सच है या सिल्ली बात?
+  answer: silly

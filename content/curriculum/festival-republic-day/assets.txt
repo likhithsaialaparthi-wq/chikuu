@@ -1,0 +1,94 @@
+# Assets for festival-republic-day. Format: ../README.txt
+
+IMAGE flag
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the Indian national flag on a pole
+
+IMAGE constitution-book
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the Constitution of India as a big book, open at a beautifully hand-written page with a painted decorated border, plain light background (real photo: public domain image of the original copy, note the source)
+
+IMAGE republic-day
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a colourful Republic Day parade on a wide road with decorated floats and dancers, children waving small tricolour flags Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE tableau
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one colourful Republic Day tableau: a big decorated float covered with a state's crafts, flowers and folk dancers, moving along a wide road (real photo: free-licence or public domain, note the source)
+
+IMAGE president-salute
+  kind: card
+  graphic: yes
+  real: no
+  shows: a friendly drawn figure of the President of India (not the likeness of any real person) standing on a decorated stage on Kartavya Path, saluting the tricolour, small flags around, drawn in Chikuu's warm style, plain light background
+
+IMAGE flag-hoisting-school
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: children in clean school uniforms standing tall in rows in an Indian school yard on 26 January, a teacher unfurling the tricolour on a pole with flower petals falling from it, a plate of sweets on a table nearby, cheerful (real photo: own school photo with permission, or free-licence site; note the source)
+
+IMAGE soldier
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian woman soldier in army uniform standing proudly, friendly, plain light background
+
+IMAGE india-map
+  kind: card
+  graphic: yes
+  real: no
+  shows: a simple map of India in soft colours with its states shown as different light colours, no labels, drawn in the Chikuu style, plain light background
+
+IMAGE fest-republic-day-rule-book-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: happy Indian people of 1947 in many kinds of clothes gathered in a town square under the tricolour, a few of them pointing at an empty book with blank pages, gentle bright storybook style
+
+IMAGE fest-republic-day-rule-book-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a soft map of India with friendly travellers walking and riding trains towards Delhi from the mountains, the seaside, villages and cities; women and men in many different regional clothes, gentle bright storybook style
+
+IMAGE fest-republic-day-rule-book-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big round hall with many people sitting together at desks; at the front, Dr B. R. Ambedkar with round glasses, a dark suit and tie, holding a thick book, with a small team around him, gentle bright storybook style
+
+IMAGE fest-republic-day-rule-book-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: people in the hall talking, listening, raising hands and writing on papers, piles of papers and pens on the desks, a wall calendar with many pages turned, gentle bright storybook style
+
+IMAGE fest-republic-day-rule-book-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big open book glowing softly, around it a happy circle of Indian people of different ages, religions and regional clothes holding hands, one grown-up dropping a paper into a voting box, gentle bright storybook style
+
+IMAGE fest-republic-day-rule-book-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: two calendar pages, 26 November 1949 and 26 January 1950, beside the finished decorated book; the people in the hall clapping happily, the tricolour above them, gentle bright storybook style
+
+IMAGE fest-republic-day-rule-book-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: today's children in a school yard saluting the tricolour on a pole on Republic Day, the decorated rule book drawn softly in the sky behind them, gentle bright storybook style
+
+RECORD national-anthem
+  what: the national anthem "Jana Gana Mana", sung in full by one person, steadily and respectfully, at the proper pace (about 52 seconds); name only here
