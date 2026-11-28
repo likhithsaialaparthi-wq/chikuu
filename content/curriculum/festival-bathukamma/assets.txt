@@ -1,0 +1,94 @@
+# Assets for festival-bathukamma. Format: ../README.txt
+
+IMAGE bathukamma
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bathukamma: a cone-shaped stack of flowers in round coloured rows on a wide brass plate, yellow tangedu, pink and green gunuka, orange marigolds, a small yellow turmeric Gauramma on top, plain light background (real photo: free-licence site, note the source)
+
+IMAGE tangedu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a branch of bright yellow tangedu flowers (Senna auriculata, tanner's cassia) with small green leaves, plain light background
+
+IMAGE gunuka
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small bunch of gunuka (gunugu, Celosia) flowers: soft feathery silvery-white plumes, some dyed pink and green, plain light background
+
+IMAGE marigold
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a few bright orange and yellow marigold (banti) flowers, plain light background
+
+IMAGE chamanti
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a yellow chrysanthemum (chamanti) flower with many thin petals, plain light background
+
+IMAGE lotus
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a pink lotus flower on water
+
+IMAGE bathukamma-circle
+  kind: card
+  graphic: yes
+  real: yes
+  shows: women and girls in bright sarees and langa voni standing in a circle, clapping and singing happily around several flower bathukammas placed on the ground in the evening (real photo: free-licence site, note the source)
+
+IMAGE bathukamma-float
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a flower bathukamma floating gently on a calm lake at dusk, a few more floating behind it, families watching from the steps of the bank (real photo: free-licence site, note the source)
+
+IMAGE fest-bathukamma-come-alive-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a little girl, Harika, in a langa and her mother stacking yellow, pink and orange flowers in round rows on a wide brass plate on the floor of a home, gentle bright storybook style
+
+IMAGE fest-bathukamma-come-alive-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Harika looking up and asking a question, her mother smiling and sitting down beside her next to a half-made bathukamma, gentle bright storybook style
+
+IMAGE fest-bathukamma-come-alive-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: an old-time Telangana village in a hot dry summer: a small shrunken pond, brown fields, flower plants with closed sleepy buds, a big soft sun, not scary, gentle bright storybook style
+
+IMAGE fest-bathukamma-come-alive-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: soft rain falling on the same village, now turning green, a happy little girl running out among yellow tangedu, fluffy gunuka and orange marigolds, gentle bright storybook style
+
+IMAGE fest-bathukamma-come-alive-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the little girl beside a small tower of flowers she has made, village women standing around it in a circle, clapping and singing with happy faces, gentle bright storybook style
+
+IMAGE fest-bathukamma-come-alive-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: flowers floating on a clear, full pond, smiling fish and frogs in the water, green fields and trees around, gentle bright storybook style
+
+IMAGE fest-bathukamma-come-alive-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: evening at a lakeside: Harika and her friends clapping in a circle, then Harika holding her mother's hand and gently placing a bathukamma on the water, lamps glowing on the bank, gentle bright storybook style
+
+RECORD bathukamma-song
+  what: the traditional Bathukamma song "బతుకమ్మ బతుకమ్మ ఉయ్యాలో" (Bathukamma Bathukamma Uyyalo), name only; one or two people sing the opening refrain slowly and happily, with soft clapping
