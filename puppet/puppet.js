@@ -53,22 +53,30 @@
   }
 
   // ---------- emotions: each is a set of targets; the puppet glides to them ----------
+  // Arm angles are degrees away from the resting (hanging) arm: 0 = hanging, 90 = out to the side, 150 = up high.
+  // Negative = the arm swings inward across the body (drawn in front), e.g. a paw to the chin.
+  // armSwing/armHz: gentle swing on both arms; waveR/waveL: a waving swing on one arm only.
   const BASE = {
     bobAmp: 4, bobHz: 0.5, tilt: 0, breath: 0.012, happy: 0, wide: 0, closed: 0, blush: 0.3,
     earSway: 6, earLean: 0, earStretch: 1, swayRot: 0, scale: 1, hopLoop: 0,
+    aL: 0, aR: 0, armSwing: 3, armHz: 0.5, waveR: 0, waveL: 0,
   };
   const EMOTIONS = {
-    neutral: { pose: 'master' },
-    happy: { pose: 'master', bobAmp: 8, bobHz: 0.9, tilt: 3, happy: 0.85, blush: 0.9, earSway: 12 },
-    excited: { pose: 'cheer', bobAmp: 2, bobHz: 1.2, happy: 0.9, blush: 1, earSway: 16, earStretch: 1.04, hopLoop: 0.6, fx: 'sparkle' },
-    hello: { pose: 'wave', swayRot: 4, happy: 0.5, blush: 0.6, earSway: 10, bobHz: 0.8 },
-    listening: { pose: 'master', tilt: 7, bobAmp: 2, bobHz: 0.4, earLean: 16, happy: 0.15, blush: 0.4 },
-    thinking: { pose: 'master', tilt: -6, bobAmp: 2, bobHz: 0.3, swayRot: 1.5, earLean: -10, fx: 'think' },
-    surprised: { pose: 'master', wide: 1, earStretch: 1.1, blush: 0.5, mouth: 'O', fx: 'bang', bobAmp: 1 },
-    proud: { pose: 'master', scale: 1.035, tilt: -2, happy: 0.6, blush: 0.8, earStretch: 1.05, fx: 'sparkle' },
-    sleepy: { pose: 'master', closed: 0.92, earStretch: 0.84, earSway: 3, bobHz: 0.25, bobAmp: 3, tilt: 8, breath: 0.022, blush: 0.2, fx: 'zzz' },
-    oh: { pose: 'master', tilt: 5, earStretch: 0.93, mouth: 'U', blush: 0.4, bobAmp: 2 }, // gentle "oh!" for a retry: never sad
+    neutral: {},
+    happy: { bobAmp: 8, bobHz: 0.9, tilt: 3, happy: 0.85, blush: 0.9, earSway: 12, aL: 22, aR: 22, armSwing: 8, armHz: 0.9 },
+    excited: { bobAmp: 2, bobHz: 1.2, happy: 0.9, blush: 1, earSway: 16, earStretch: 1.04, hopLoop: 0.6, fx: 'sparkle', aL: 118, aR: 118, armSwing: 12, armHz: 1.67 },
+    hello: { swayRot: 2, happy: 0.5, blush: 0.6, earSway: 10, bobHz: 0.8, aL: 4, aR: 112, waveR: 16 },
+    listening: { tilt: 7, bobAmp: 2, bobHz: 0.4, earLean: 16, happy: 0.15, blush: 0.4, aL: 6, aR: 6, armSwing: 2 },
+    thinking: { tilt: -6, bobAmp: 2, bobHz: 0.3, swayRot: 1.5, earLean: -10, fx: 'think', aL: 4, aR: 10, armSwing: 1.5, armHz: 0.3 },
+    surprised: { wide: 1, earStretch: 1.1, blush: 0.5, mouth: 'O', fx: 'bang', bobAmp: 1, aL: 60, aR: 60, armSwing: 2 },
+    proud: { scale: 1.035, tilt: -2, happy: 0.6, blush: 0.8, earStretch: 1.05, fx: 'sparkle', aL: 28, aR: 28, armSwing: 2 },
+    sleepy: { closed: 0.92, earStretch: 0.84, earSway: 3, bobHz: 0.25, bobAmp: 3, tilt: 8, breath: 0.022, blush: 0.2, fx: 'zzz', aL: -4, aR: -4, armSwing: 1 },
+    oh: { tilt: 5, earStretch: 0.93, mouth: 'U', blush: 0.4, bobAmp: 2, aL: 8, aR: 38, armSwing: 2 }, // gentle "oh!" for a retry: never sad
+    point: { tilt: -3, happy: 0.4, blush: 0.6, aL: 4, aR: 80, armSwing: 2, earLean: 6 }, // points to the picture card on the right
+    yawn: { closed: 0.55, mouth: 'A', earStretch: 0.9, tilt: 6, aL: 45, aR: 45, armSwing: 1, bobAmp: 1, scale: 1.02 },
   };
+  // Old pose names (LLD cue "pose") map onto arm presets.
+  const POSE_ARMS = { master: null, wave: { aR: 112, waveR: 16 }, cheer: { aL: 118, aR: 118, armSwing: 12, armHz: 1.67 } };
 
   const lerpK = (cur, tgt, k, dt) => cur + (tgt - cur) * (1 - Math.exp(-k * dt));
 
@@ -131,6 +139,9 @@
       this.lastT = performance.now() / 1000;
       this.onevent = null;
       this.paused = false;
+      this.stageX = 0;        // where on the stage the friend stands (art pixels from the centre)
+      this.stageTarget = 0;
+      this.arrive = null;
     }
 
     async load() {
@@ -147,8 +158,58 @@
         const i = (Math.round(e.y + e.ry + 12) * this.S + Math.round(e.x)) * 4;
         return `rgb(${d[i]},${d[i + 1]},${d[i + 2]})`;
       });
+      this.buildArms();
       this.setEmotion('neutral');
       return this;
+    }
+
+    /**
+     * Cuts the hanging arms out of the master image so code can rotate them at the shoulder, and builds an
+     * armless body from the cheer image (where the arms are up, so the body's sides are visible).
+     * The head and scarf come from the master image, so the face matches the rig exactly.
+     */
+    buildArms() {
+      const { S, rig } = this;
+      const A = rig.arms;
+      const md = this.layers.master.getContext('2d').getImageData(0, 0, S, S).data;
+      const cd = this.layers.cheer.getContext('2d').getImageData(0, 0, S, S).data;
+      const fg = (d, i) => d[i + 3] > 128;
+      const inBox = (b, x, y) => x >= b[0] && x <= b[2] && y >= b[1] && y <= b[3];
+
+      // body: master above headCut; cheer below it, without the raised arms
+      const torso = canvas(S);
+      const tx = torso.getContext('2d');
+      const tImg = tx.createImageData(S, S);
+      const td = tImg.data;
+      for (let i = 0; i < td.length; i += 4) {
+        const y = (i / 4 / S) | 0;
+        const src = y < A.headCut ? md : cd;
+        td[i] = src[i]; td[i + 1] = src[i + 1]; td[i + 2] = src[i + 2]; td[i + 3] = src[i + 3];
+        if (src === cd && fg(cd, i) && !fg(md, i)) td[i + 3] = 0; // raised arm in the cheer image
+      }
+      tx.putImageData(tImg, 0, 0);
+      this.layers.torso = torso;
+
+      // arms: the master image cut along a hand-drawn outline per arm, with a soft (blurred) edge so no seam shows
+      this.arms = {};
+      for (const side of ['L', 'R']) {
+        const poly = A.polys[side];
+        const c = canvas(S);
+        const cx = c.getContext('2d');
+        cx.filter = `blur(${A.feather}px)`;
+        cx.fillStyle = '#000';
+        cx.beginPath();
+        poly.forEach(([x, y], i) => (i ? cx.lineTo(x, y) : cx.moveTo(x, y)));
+        cx.closePath();
+        cx.fill();
+        cx.filter = 'none';
+        cx.globalCompositeOperation = 'source-in';
+        cx.drawImage(this.layers.master, 0, 0);
+        cx.globalCompositeOperation = 'source-over';
+        const [px, py] = A.pivots[side];
+        this.arms[side] = { canvas: c, pivot: { x: px, y: py }, side: side === 'L' ? 1 : -1 };
+      }
+      this.armPose = null; // temporary arm override from a reaction
     }
 
     start() {
@@ -165,14 +226,24 @@
       if (!e) throw new Error(`Unknown emotion "${name}". Known: ${Object.keys(EMOTIONS).join(', ')}`);
       this.emotionName = name;
       this.target = { ...BASE, ...e };
-      this.setPose(e.pose || 'master');
+      this.armPose = null;
       this.fxName = e.fx || null;
       this.emit('emotion', name);
     }
 
+    /** Put the friend at a spot instantly (art pixels from the centre; ±1100 is off-stage). */
+    placeAt(x) { this.stageX = this.stageTarget = x; }
+
+    /** Hop along to a spot; resolves on arrival. */
+    moveTo(x) {
+      this.stageTarget = x;
+      return new Promise((resolve) => { this.arrive = resolve; });
+    }
+
+    /** LLD cue "pose": master | wave | cheer → arm presets on top of the current emotion. */
     setPose(name) {
-      if (!this.layers[name] || name === this.pose.cur) return;
-      this.pose = { prev: this.pose.cur, cur: name, fade: 0 };
+      if (!(name in POSE_ARMS)) return;
+      this.armPose = POSE_ARMS[name] ? { ...POSE_ARMS[name] } : null;
     }
 
     /** One-shot reactions: hop, nod, gasp, giggle, cheer, wave, blink */
@@ -182,9 +253,9 @@
       if (!(kind in known)) throw new Error(`Unknown reaction "${kind}". Known: ${Object.keys(known).join(', ')}`);
       if (kind === 'blink') { this.blink.t = 0; return; }
       if (kind === 'cheer' || kind === 'wave') {
-        const back = this.pose.cur;
-        this.setPose(kind === 'cheer' ? 'cheer' : 'wave');
-        setTimeout(() => this.setPose(EMOTIONS[this.emotionName].pose || back), known[kind] * 1000);
+        const pose = { ...POSE_ARMS[kind] };
+        this.armPose = pose;
+        setTimeout(() => { if (this.armPose === pose) this.armPose = null; }, known[kind] * 1000);
       }
       this.anims.push({ kind: kind === 'cheer' ? 'hop' : kind, t0: now, dur: known[kind] });
       this.emit('react', kind);
@@ -266,8 +337,11 @@
       const dt = Math.min(0.05, now - this.lastT);
       this.lastT = now;
       const p = this.p;
-      for (const k of Object.keys(BASE)) p[k] = lerpK(p[k], this.target[k], 7, dt);
-      this.pose.fade = Math.min(1, this.pose.fade + dt / 0.22);
+      const tgt = this.armPose ? { ...this.target, ...this.armPose } : this.target;
+      for (const k of Object.keys(BASE)) {
+        const speed = k === 'aL' || k === 'aR' ? 9 : 7;
+        p[k] = lerpK(p[k], tgt[k], speed, dt);
+      }
       this.levelSmooth = lerpK(this.levelSmooth, this.level, 12, dt);
       this.fxAlpha = lerpK(this.fxAlpha, this.fxName ? 1 : 0, 5, dt);
       if (!this.fxName && this.fxAlpha < 0.02) this.fxDrawn = null; else if (this.fxName) this.fxDrawn = this.fxName;
@@ -312,6 +386,18 @@
         if (u > 0.9 || u < 0.05) squashY *= 0.97;
       }
 
+      // walking: hop along to the target spot
+      const gap = this.stageTarget - this.stageX;
+      if (Math.abs(gap) > 1) {
+        const stepPx = Math.sign(gap) * Math.min(Math.abs(gap), 620 * dt);
+        this.stageX += stepPx;
+        if (!this.anims.some((a) => a.kind === 'hop')) this.anims.push({ kind: 'hop', t0: now, dur: 0.42 });
+      } else if (this.arrive) {
+        const r = this.arrive;
+        this.arrive = null;
+        r();
+      }
+
       // mouth target
       let shape = this.target.mouth ? SHAPES[this.target.mouth] : null;
       let amp = 1;
@@ -345,11 +431,25 @@
     drawBody(now, closedA, wide) {
       const { bx, S, rig, p } = this;
       bx.clearRect(0, 0, S, S);
-      // poses: previous underneath, current fading in
-      if (this.pose.fade < 1) bx.drawImage(this.layers[this.pose.prev], 0, 0);
-      bx.globalAlpha = this.pose.fade;
-      bx.drawImage(this.layers[this.pose.cur], 0, 0);
-      bx.globalAlpha = 1;
+      // arms rotate at the shoulder; behind the body when raised outward, in front when crossing inward
+      const angle = (side, base) => base
+        + p.armSwing * Math.sin(now * 2 * Math.PI * p.armHz + (side === 'L' ? 0 : Math.PI * 0.15))
+        + (side === 'R' ? p.waveR : p.waveL) * Math.sin(now * 2 * Math.PI * 2.2);
+      const armA = { L: angle('L', p.aL), R: angle('R', p.aR) };
+      const drawArm = (side) => {
+        const arm = this.arms[side];
+        const rot = (arm.side * armA[side] * Math.PI) / 180;
+        bx.save();
+        bx.translate(arm.pivot.x, arm.pivot.y);
+        bx.rotate(rot);
+        bx.translate(-arm.pivot.x, -arm.pivot.y);
+        bx.drawImage(arm.canvas, 0, 0);
+        bx.restore();
+      };
+      const behind = (side) => armA[side] > 25;
+      for (const s of ['L', 'R']) if (behind(s)) drawArm(s);
+      bx.drawImage(this.layers.torso, 0, 0);
+      for (const s of ['L', 'R']) if (!behind(s)) drawArm(s);
 
       for (let k = 0; k < rig.eyes.length; k++) {
         const e = rig.eyes[k];
@@ -359,7 +459,7 @@
           bx.save();
           bx.beginPath(); bx.ellipse(e.x, e.y, e.rx + 7, e.ry + 7, 0, 0, Math.PI * 2); bx.clip();
           bx.translate(e.x, e.y); bx.scale(s, s); bx.translate(-e.x, -e.y);
-          bx.drawImage(this.layers[this.pose.cur], e.x - e.rx - 8, e.y - e.ry - 8, (e.rx + 8) * 2, (e.ry + 8) * 2,
+          bx.drawImage(this.layers.master, e.x - e.rx - 8, e.y - e.ry - 8, (e.rx + 8) * 2, (e.ry + 8) * 2,
             e.x - e.rx - 8, e.y - e.ry - 8, (e.rx + 8) * 2, (e.ry + 8) * 2);
           bx.restore();
         }
@@ -460,14 +560,15 @@
       const fx = W / 2, fy = H * 0.94;
       // floor shadow (shrinks when the friend hops)
       const sh = Math.max(0.35, 1 + lift / 160);
+      const sx = fx + this.stageX * k;
       vx.fillStyle = `rgba(60,40,20,${0.22 * sh})`;
-      vx.beginPath(); vx.ellipse(fx, fy, 150 * k * sh * p.scale, 22 * k * sh, 0, 0, Math.PI * 2); vx.fill();
+      vx.beginPath(); vx.ellipse(sx, fy, 150 * k * sh * p.scale, 22 * k * sh, 0, 0, Math.PI * 2); vx.fill();
 
       const bob = Math.sin(now * 2 * Math.PI * p.bobHz) * p.bobAmp;
       const breath = 1 + Math.sin(now * 2 * Math.PI * 0.25) * p.breath;
       const rot = p.tilt + p.swayRot * Math.sin(now * 2 * Math.PI * 0.6) + rotExtra;
       vx.save();
-      vx.translate(fx, fy + (lift + Math.min(0, bob)) * k);
+      vx.translate(sx, fy + (lift + Math.min(0, bob)) * k);
       vx.rotate((rot * Math.PI) / 180);
       vx.scale(k * p.scale * (2 - squashY), k * p.scale * breath * squashY);
       vx.translate(-rig.feet.x, -rig.feet.y);

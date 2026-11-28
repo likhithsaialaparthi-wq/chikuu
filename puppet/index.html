@@ -32,6 +32,21 @@
   #log { font: 12px ui-monospace, Consolas, monospace; color:var(--muted); max-height:120px; overflow:auto; white-space:pre-wrap; margin:0; }
   code { font: 12px ui-monospace, Consolas, monospace; background:#fbf1e1; padding:1px 4px; border-radius:4px; }
   .hint { font-size:12px; color:var(--muted); margin:6px 0 0; }
+  #card { position:absolute; z-index:2; right:7%; top:22%; width:30%; background:#fff; border-radius:22px; padding:4% 2% 3%;
+          box-shadow:0 10px 30px rgba(120,70,20,.25); text-align:center; transform:scale(0) rotate(-8deg); transition:transform .45s cubic-bezier(.3,1.6,.5,1); }
+  #card.show { transform:scale(1) rotate(-3deg); }
+  #card .pic { font-size:min(12vw, 120px); line-height:1.1; }
+  #card .word { font-size:min(4vw, 40px); font-weight:700; color:#3b2a1a; }
+  #card .roman { font-size:min(2vw, 18px); color:var(--muted); }
+  #caption { position:absolute; z-index:3; left:8%; right:8%; bottom:5%; text-align:center; font-size:min(3.2vw, 30px); font-weight:600;
+             color:#fff; text-shadow:0 2px 6px rgba(0,0,0,.6); opacity:0; transition:opacity .2s; }
+  #caption.show { opacity:1; }
+  #kid { position:absolute; z-index:3; left:5%; bottom:20%; background:#e9f6ff; color:#18435e; border-radius:18px 18px 18px 4px; padding:10px 16px;
+         font-size:min(3vw, 26px); font-weight:700; box-shadow:0 6px 16px rgba(0,0,0,.15); transform:scale(0); transition:transform .3s; }
+  #kid.show { transform:scale(1); }
+  #dim { position:absolute; inset:0; z-index:2; background:#0b1030; opacity:0; pointer-events:none; transition:opacity 1.2s; }
+  .script { font: 12px ui-monospace, Consolas, monospace; background:#fbf1e1; border-radius:10px; padding:8px; margin:8px 0 0; max-height:210px; overflow:auto; white-space:pre-wrap; }
+  .script .now { background:#e8742c; color:#fff; border-radius:4px; }
 </style>
 </head>
 <body>
@@ -43,8 +58,17 @@
   <div class="stage">
     <canvas id="view" width="1000" height="1000"></canvas>
     <div id="status">Loading Surya…</div>
+    <div id="card"><div class="pic"></div><div class="word"></div><div class="roman"></div></div>
+    <div id="kid"></div>
+    <div id="caption"></div>
+    <div id="dim"></div>
   </div>
   <aside>
+    <div class="card">
+      <h2>Example cartoons</h2>
+      <div class="grid" id="scenes"></div>
+      <pre id="script" class="script">Pick a cartoon. Its script shows here, step by step.</pre>
+    </div>
     <div class="card">
       <h2>Emotion (stays until changed)</h2>
       <div class="grid" id="emotions"></div>
@@ -84,11 +108,23 @@
   // Surya's rig: positions measured on the 1024×1024 master image.
   const rig = {
     size: 1024,
-    images: { master: ART + 'master.png', eyesclosed: ART + 'eyesclosed.png', wave: ART + 'wave.png', cheer: ART + 'cheer.png' },
+    // master = face and resting arms; cheer = only used to see the body's sides behind the arms
+    images: { master: ART + 'master.png', eyesclosed: ART + 'eyesclosed.png', cheer: ART + 'cheer.png' },
     wipe: [850, 850],                         // hide the Gemini sparkle mark in the corner
     eyes: [{ x: 443, y: 385, rx: 24, ry: 26 }, { x: 580, y: 386, rx: 26, ry: 28 }],
     cheeks: [{ x: 398, y: 442, r: 42 }, { x: 628, y: 442, r: 42 }],
-    mouth: { x: 511, y: 452, w: 44, h: 28 },
+    // the drawn smile runs x 470–558 at y ≈ 457–468; the open mouth hangs from that line
+    mouth: { x: 513, y: 461, w: 66, h: 30 },
+    // arm outlines traced on the master image; pivots sit inside the shoulder
+    arms: {
+      headCut: 560,
+      feather: 2.5,
+      polys: {
+        L: [[352, 575], [400, 566], [420, 590], [412, 630], [392, 660], [368, 690], [362, 720], [355, 752], [325, 768], [296, 758], [287, 725], [298, 690], [322, 650], [336, 610]],
+        R: [[672, 575], [624, 566], [604, 590], [612, 630], [632, 660], [656, 690], [662, 720], [669, 752], [699, 768], [728, 758], [737, 725], [726, 690], [702, 650], [688, 610]],
+      },
+      pivots: { L: [376, 595], R: [648, 595] },
+    },
     earBand: { top: 36, bottom: 262 },
     feet: { x: 512, y: 952 },
     headTop: { x: 512, y: 240 },
@@ -205,8 +241,125 @@
     }
   };
 
+  // ---------- example cartoons: a cartoon is just a list of steps ----------
+  // Each step is what the phone will send to the TV later (emotion, words, reaction, picture card, lights).
+  // Telugu lines must be checked by a native speaker before the demo.
+  const SCENES = {
+    'Hello!': [
+      { place: -1100 }, { emotion: 'happy' }, { move: 0 },
+      { emotion: 'hello' }, { say: 'నమస్తే! నేను సూర్య.' },
+      { emotion: 'happy' }, { say: 'నీతో ఆడుకోవడానికి వచ్చాను!' },
+      { react: 'hop' }, { wait: 700 }, { emotion: 'neutral' },
+    ],
+    'Repeat after me': [
+      { emotion: 'neutral' }, { move: -200 },
+      { card: { pic: '🐘', word: 'ఏనుగు', roman: 'enugu' } },
+      { emotion: 'point' }, { say: 'ఇది చూడు!' },
+      { say: 'ఏనుగు... ఏనుగు...' },
+      { emotion: 'listening' }, { say: 'ఇప్పుడు నువ్వు చెప్పు!' },
+      { child: 'ఏనుగు!' },
+      { emotion: 'surprised' }, { react: 'gasp' }, { wait: 500 },
+      { emotion: 'excited' }, { say: 'చాలా బాగుంది!' }, { wait: 900 },
+      { card: null }, { move: 0 }, { emotion: 'happy' }, { wait: 800 }, { emotion: 'neutral' },
+    ],
+    'Try again (kind)': [
+      { emotion: 'neutral' }, { move: -200 },
+      { card: { pic: '🥭', word: 'మామిడి', roman: 'mamidi' } },
+      { emotion: 'point' }, { say: 'మామిడి... మామిడి...' },
+      { emotion: 'listening' }, { child: 'మా...డి' },
+      { emotion: 'oh' }, { say: 'ఓ! మళ్ళీ చెబుదాం. మామిడి!' },
+      { emotion: 'listening' }, { child: 'మామిడి!' },
+      { emotion: 'excited' }, { say: 'భలే!' }, { wait: 900 },
+      { card: null }, { move: 0 }, { emotion: 'neutral' },
+    ],
+    'Goodnight': [
+      { emotion: 'yawn' }, { say: 'ఆ...', durMs: 1500 },
+      { emotion: 'sleepy' }, { dim: 0.5 }, { say: 'శుభరాత్రి, నేస్తమా!' },
+      { wait: 600 }, { emotion: 'hello' }, { wait: 1500 },
+      { emotion: 'sleepy' }, { move: 1100 }, { dim: 0.85 }, { wait: 1200 },
+      { dim: 0 }, { place: 0 }, { emotion: 'neutral' },
+    ],
+  };
+
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  const cardEl = document.getElementById('card');
+  const capEl = document.getElementById('caption');
+  const kidEl = document.getElementById('kid');
+  const dimEl = document.getElementById('dim');
+  const scriptEl = document.getElementById('script');
+  let playing = 0;
+
+  function speakWithVoice(text, durMs) {
+    const lang = /[ऀ-ॿ]/.test(text) ? 'hi' : /[ఀ-౿]/.test(text) ? 'te' : 'en';
+    const voice = (window.speechSynthesis ? speechSynthesis.getVoices() : []).find((v) => v.lang.toLowerCase().startsWith(lang));
+    if (!voice || durMs) return puppet.say(text, { durMs });
+    return new Promise((resolve) => {
+      const u = new SpeechSynthesisUtterance(text);
+      u.voice = voice; u.lang = voice.lang; u.rate = 0.9;
+      u.onstart = () => puppet.say(text);
+      u.onend = () => { puppet.endSpeech(); resolve(); };
+      u.onerror = () => resolve();
+      speechSynthesis.speak(u);
+    });
+  }
+
+  async function runStep(s) {
+    if ('place' in s) puppet.placeAt(s.place);
+    if (s.emotion) puppet.setEmotion(s.emotion);
+    if (s.react) puppet.react(s.react);
+    if ('move' in s) await puppet.moveTo(s.move);
+    if ('card' in s) {
+      if (s.card) {
+        cardEl.querySelector('.pic').textContent = s.card.pic;
+        cardEl.querySelector('.word').textContent = s.card.word;
+        cardEl.querySelector('.roman').textContent = s.card.roman;
+        cardEl.classList.add('show');
+      } else cardEl.classList.remove('show');
+      await sleep(400);
+    }
+    if ('dim' in s) dimEl.style.opacity = s.dim;
+    if (s.say) {
+      capEl.textContent = s.say; capEl.classList.add('show');
+      await speakWithVoice(s.say, s.durMs);
+      capEl.classList.remove('show');
+      await sleep(250);
+    }
+    if (s.child) {               // pretend child answer: the friends hear the voice level move
+      kidEl.textContent = `🧒 ${s.child}`; kidEl.classList.add('show');
+      for (let i = 0; i < 14; i++) { puppet.setLevel(0.3 + 0.6 * Math.abs(Math.sin(i * 1.3))); await sleep(80); }
+      puppet.setLevel(0);
+      await sleep(400);
+      kidEl.classList.remove('show');
+    }
+    if (s.wait) await sleep(s.wait);
+  }
+
+  async function playScene(name) {
+    const run = ++playing;
+    const steps = SCENES[name];
+    const lines = steps.map((s) => JSON.stringify(s));
+    for (let i = 0; i < steps.length; i++) {
+      if (run !== playing) return;
+      scriptEl.innerHTML = lines.map((l, j) => (j === i ? `<span class="now">${l}</span>` : l)
+        .replace(/</g, (m) => m)).join('\n');
+      scriptEl.querySelector('.now')?.scrollIntoView({ block: 'nearest' });
+      log(`scene "${name}" step ${i + 1}/${steps.length}`);
+      await runStep(steps[i]);
+    }
+    scriptEl.innerHTML = lines.join('\n');
+  }
+  const sceneBox = document.getElementById('scenes');
+  for (const name of Object.keys(SCENES)) {
+    const b = document.createElement('button');
+    b.textContent = name;
+    b.onclick = () => playScene(name);
+    sceneBox.appendChild(b);
+  }
+
   // outside triggers
   window.chikuu = {
+    playScene,
+    SCENES,
     puppet,
     setEmotion: (e) => puppet.setEmotion(e),
     react: (r) => puppet.react(r),
