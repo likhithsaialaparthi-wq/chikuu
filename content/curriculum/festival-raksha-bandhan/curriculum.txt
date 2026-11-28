@@ -1,0 +1,266 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-raksha-bandhan
+TITLE-EN: Raksha Bandhan: the festival of rakhi
+TITLE-TE: రాఖీ పండుగ: రక్షా బంధన్
+TITLE-HI: रक्षाबंधन: राखी का त्योहार
+AGES: 3-8
+AREA: festivals
+MONTHS: aug
+DAY: fri
+TRADITION: hindu
+REGION: all
+GOAL: The child can say that on Raksha Bandhan a rakhi is tied on the wrist and siblings promise to care for each other, and name the rakhi, the thali, the tilak, sweets and gifts.
+ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: the date moves every year. Raksha Bandhan falls on the full moon day (Purnima) of the month of Shravan, usually in August, sometimes late July. Check this year's calendar and teach it on the Friday before.
+  - What families do: a sister ties a rakhi on her brother's wrist, puts a tilak on his forehead, does a small aarti and feeds him a sweet; the brother gives a gift, and both promise to care for each other. Siblings of any kind take part: sisters tie rakhi to sisters, cousins tie rakhi to each other, and in many families brothers tie rakhi to sisters too.
+  - Be gentle with children who have no brother or sister, or whose sibling lives far away: a cousin, a friend or a family member can be part of the day, and a rakhi can travel by post.
+  - Speak of protection as caring for each other, both ways, not as one person guarding another. Rakhis can be simple threads made at home.
+  - The story is a well-loved retelling about Krishna and Draupadi; tell only the cut finger, the saree strip and the promise. Do not tell the court scene.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Raksha Bandhan is coming ==
+SAY intro
+  en: Look at these bright, pretty threads! Raksha Bandhan is here. Let's learn about it together!
+  te: చూడు, ఎంత అందమైన రంగురంగుల దారాలో! రాఖీ పండుగ వచ్చేసింది. కలిసి తెలుసుకుందాం!
+  hi: देखो, कितने सुंदर, रंग-बिरंगे धागे! रक्षाबंधन आ गया। चलो, साथ में इसके बारे में जानें!
+KIND cheer
+  en: Lovely! You said it so well!
+  te: భలే! చాలా బాగా చెప్పావు!
+  hi: बहुत प्यारा! तुमने बहुत अच्छा बताया!
+KIND retry
+  en: Good try! Let's look at the picture again together.
+  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+
+== LESSON 01: What is Raksha Bandhan? ==
+SAY l1-what
+  en: Raksha Bandhan is the festival of brothers and sisters. Raksha means care and protection, and bandhan means a loving tie.
+  te: రక్షా బంధన్ అన్నదమ్ములు, అక్కచెల్లెళ్ళ పండుగ. రక్ష అంటే కాపాడటం, బంధన్ అంటే ప్రేమతో కట్టే బంధం.
+  hi: रक्षाबंधन भाई-बहन का त्योहार है। रक्षा का मतलब है देखभाल और सुरक्षा, और बंधन का मतलब है प्यार का रिश्ता।
+SAY l1-who
+  en: A sister ties a rakhi on her brother's wrist. Sisters tie rakhi to sisters, cousins tie rakhi too, and in many families brothers tie rakhi to sisters as well.
+  te: అక్క లేదా చెల్లి అన్న లేదా తమ్ముడి మణికట్టుకి రాఖీ కడుతుంది. అక్కచెల్లెళ్ళు ఒకరికొకరు కడతారు, కజిన్స్ కూడా కడతారు. చాలా కుటుంబాల్లో అన్నదమ్ములు కూడా అక్కచెల్లెళ్ళకి రాఖీ కడతారు.
+  hi: बहन अपने भाई की कलाई पर राखी बाँधती है। बहनें बहनों को राखी बाँधती हैं, चचेरे-ममेरे भाई-बहन भी बाँधते हैं, और कई परिवारों में भाई भी बहनों को राखी बाँधते हैं।
+SAY l1-promise
+  en: When the rakhi is tied, they make a promise: we will always care for each other.
+  te: రాఖీ కట్టినప్పుడు ఒక మాట ఇచ్చుకుంటారు: మనం ఎప్పుడూ ఒకరినొకరు జాగ్రత్తగా చూసుకుందాం.
+  hi: राखी बाँधते समय वे एक वादा करते हैं: हम हमेशा एक-दूसरे का ख़याल रखेंगे।
+SAY l1-when
+  en: Raksha Bandhan comes on a full moon day, most often in August. Its date changes a little every year.
+  te: రాఖీ పండుగ పౌర్ణమి రోజు వస్తుంది, ఎక్కువగా ఆగస్టులో. దాని తేదీ ప్రతి సంవత్సరం కొంచెం మారుతుంది.
+  hi: रक्षाबंधन पूर्णिमा के दिन आता है, ज़्यादातर अगस्त में। इसकी तारीख हर साल थोड़ी बदलती है।
+ITEM rakhi
+  image: rakhi
+  en: This is a rakhi, a pretty thread with a bright flower or beads in the middle. It is tied on the wrist.
+  te: ఇది రాఖీ, మధ్యలో రంగుల పువ్వు లేదా పూసలు ఉన్న అందమైన దారం. దీన్ని మణికట్టుకి కడతారు.
+  hi: यह राखी है, एक सुंदर धागा जिसके बीच में चमकीला फूल या मोती होते हैं। इसे कलाई पर बाँधा जाता है।
+  accept-en: rakhi, rakhee, thread, raksha sutra, band
+  accept-te: రాఖీ, దారం, రక్ష, rakhi, thread
+  accept-hi: राखी, धागा, रक्षा सूत्र, rakhi, dhaga
+ITEM rakhi-tying
+  image: rakhi-tying
+  en: Here a sister is tying a rakhi on her brother's wrist. Look how happy they are!
+  te: ఇక్కడ అక్క తమ్ముడి మణికట్టుకి రాఖీ కడుతోంది. వాళ్ళు ఎంత సంతోషంగా ఉన్నారో చూడు!
+  hi: यहाँ बहन अपने भाई की कलाई पर राखी बाँध रही है। देखो, दोनों कितने खुश हैं!
+  accept-en: tying rakhi, rakhi, brother and sister, sister, brother, wrist
+  accept-te: రాఖీ కట్టడం, రాఖీ, అక్క తమ్ముడు, అన్న చెల్లెలు, మణికట్టు, rakhi
+  accept-hi: राखी बाँधना, राखी, भाई बहन, बहन, भाई, कलाई, rakhi
+ITEM rakhi-thali
+  image: rakhi-thali
+  en: This is the rakhi plate. It holds rakhis, red kumkum, rice grains, a small lamp and sweets.
+  te: ఇది రాఖీ పళ్ళెం. దీంట్లో రాఖీలు, ఎర్రటి కుంకుమ, అక్షింతలు, చిన్న దీపం, మిఠాయిలు ఉంటాయి.
+  hi: यह राखी की थाली है। इसमें राखियाँ, लाल रोली, चावल, छोटा दीया और मिठाई होती है।
+  accept-en: thali, plate, rakhi plate, rakhi thali, puja plate
+  accept-te: పళ్ళెం, రాఖీ పళ్ళెం, తాంబాళం, ప్లేట్, thali, plate
+  accept-hi: थाली, राखी की थाली, पूजा की थाली, प्लेट, thali, plate
+ITEM tilak
+  image: tilak
+  en: This is a tilak, a little red dot on the forehead. It is put on with love before the rakhi is tied.
+  te: ఇది బొట్టు, నుదుటి మీద చిన్న ఎర్రటి బొట్టు. రాఖీ కట్టే ముందు ప్రేమగా పెడతారు.
+  hi: यह तिलक है, माथे पर छोटा-सा लाल टीका। राखी बाँधने से पहले इसे प्यार से लगाया जाता है।
+  accept-en: tilak, tika, teeka, bottu, red dot, kumkum
+  accept-te: బొట్టు, తిలకం, కుంకుమ, bottu, tilak
+  accept-hi: तिलक, टीका, रोली, tilak, tika
+ITEM diya
+  image: diya
+  en: This is a diya, a small clay lamp. Its little flame is waved in a circle for aarti.
+  te: ఇది ప్రమిద, చిన్న మట్టి దీపం. దాని చిన్న వెలుగుతో హారతి ఇస్తారు.
+  hi: यह दीया है, मिट्टी का छोटा दीपक। इसकी छोटी-सी लौ से आरती की जाती है।
+  accept-en: diya, lamp, deepam, oil lamp, light
+  accept-te: దీపం, ప్రమిద, దివ్వె, deepam, diya, lamp
+  accept-hi: दीया, दिया, दीपक, diya, deepak, lamp
+ITEM laddu
+  image: laddu
+  en: These are laddus. After the rakhi, everyone shares something sweet.
+  te: ఇవి లడ్డూలు. రాఖీ కట్టాక అందరూ ఏదో ఒక తీపి పంచుకుంటారు.
+  hi: ये लड्डू हैं। राखी के बाद सब मिलकर कुछ मीठा खाते हैं।
+  accept-en: laddu, laddoo, ladoo, laddus, sweet, sweets
+  accept-te: లడ్డూ, లడ్డు, లడ్డూలు, మిఠాయి, మిఠాయిలు, స్వీట్, laddu, sweet
+  accept-hi: लड्डू, मिठाई, laddu, ladoo, mithai, sweet
+ITEM gift
+  image: gift-box
+  en: This is a gift, wrapped in bright paper with a ribbon. Gifts are given on Raksha Bandhan to say "I love you".
+  te: ఇది బహుమతి, రంగు కాగితంలో చుట్టి రిబ్బన్ కట్టారు. రాఖీ పండుగ రోజు "నువ్వంటే నాకు ఇష్టం" అని చెప్పడానికి బహుమతులు ఇస్తారు.
+  hi: यह तोहफ़ा है, चमकीले कागज़ में लिपटा और रिबन से बँधा। रक्षाबंधन पर "मुझे तुमसे प्यार है" कहने के लिए तोहफ़े दिए जाते हैं।
+  accept-en: gift, present, gift box, box
+  accept-te: బహుమతి, కానుక, గిఫ్ట్, gift, bahumathi
+  accept-hi: तोहफ़ा, तोहफा, उपहार, गिफ़्ट, tohfa, gift
+ASK l1-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: rakhi
+ASK l1-which [which-one]
+  en: Where is the gift? Show me!
+  te: బహుమతి ఏది? చూపించు!
+  hi: तोहफ़ा कहाँ है? दिखाओ!
+  answer: gift
+  options: gift, diya, laddu
+ASK l1-tos [true-or-silly]
+  en: On Raksha Bandhan, a rakhi is tied on the wrist. True, or silly?
+  te: రాఖీ పండుగ రోజు రాఖీని మణికట్టుకి కడతారు. నిజమా, లేక సిల్లీనా?
+  hi: रक्षाबंधन पर राखी कलाई पर बाँधी जाती है। सच है या सिल्ली बात?
+  answer: yes
+
+== LESSON 02: What we do on Raksha Bandhan ==
+SAY l2-morning
+  en: In the morning, everyone has a bath and wears nice clothes. The rakhi plate is made ready with rakhis, kumkum, rice, a lamp and sweets.
+  te: పొద్దున్నే అందరూ స్నానం చేసి మంచి బట్టలు వేసుకుంటారు. రాఖీలు, కుంకుమ, అక్షింతలు, దీపం, మిఠాయిలతో రాఖీ పళ్ళెం సిద్ధం చేస్తారు.
+  hi: सुबह सब नहाकर अच्छे कपड़े पहनते हैं। राखियों, रोली, चावल, दीये और मिठाई से राखी की थाली सजाई जाती है।
+SAY l2-tie
+  en: The sister puts a tilak on her brother's forehead, does a little aarti, ties the rakhi and feeds him a sweet.
+  te: అక్క లేదా చెల్లి తమ్ముడి లేదా అన్న నుదుటిన బొట్టు పెట్టి, చిన్న హారతి ఇచ్చి, రాఖీ కట్టి, మిఠాయి తినిపిస్తుంది.
+  hi: बहन भाई के माथे पर तिलक लगाती है, छोटी-सी आरती करती है, राखी बाँधती है और उसे मिठाई खिलाती है।
+SAY l2-gift
+  en: Then the brother gives a gift. They hug and promise to care for each other, always.
+  te: తర్వాత అన్న లేదా తమ్ముడు బహుమతి ఇస్తాడు. ఇద్దరూ హత్తుకుని, ఎప్పుడూ ఒకరినొకరు జాగ్రత్తగా చూసుకుంటామని మాట ఇచ్చుకుంటారు.
+  hi: फिर भाई एक तोहफ़ा देता है। दोनों गले मिलते हैं और हमेशा एक-दूसरे का ख़याल रखने का वादा करते हैं।
+SAY l2-far
+  en: If a brother or sister lives far away, a rakhi can travel by post, and families talk on a video call.
+  te: అన్న, అక్క దూరంగా ఉంటే రాఖీని పోస్టులో పంపుతారు, వీడియో కాల్‌లో మాట్లాడుకుంటారు.
+  hi: अगर भाई या बहन दूर रहते हैं, तो राखी डाक से भेजी जाती है, और परिवार वीडियो कॉल पर बात करते हैं।
+SAY l2-make
+  en: Children can make their own rakhi with a coloured thread, a few beads and lots of love. A simple rakhi is just as special.
+  te: పిల్లలు రంగు దారం, కొన్ని పూసలు, బోలెడంత ప్రేమతో సొంతంగా రాఖీ తయారు చేయొచ్చు. చిన్న రాఖీ కూడా అంతే ప్రత్యేకం.
+  hi: बच्चे रंगीन धागे, कुछ मोतियों और ढेर सारे प्यार से अपनी राखी खुद बना लेते हैं। सादी राखी भी उतनी ही खास होती है।
+ASK l2-talk [talk-time]
+  en: Who would you like to tie a rakhi to this year? Tell me!
+  te: ఈ సంవత్సరం నువ్వు ఎవరికి రాఖీ కట్టాలనుకుంటున్నావు? నాకు చెప్పు!
+  hi: इस साल तुम्हें किसे राखी बाँधना अच्छा लगेगा? मुझे बताओ!
+  ideas: a brother, a sister, a cousin, a baby in the family, a friend, a grandparent, a parent; or who they would like to get a rakhi from; making a rakhi at home; sending one by post; any answer is welcome, and "I do not know yet" is fine too
+ASK l2-find [show-and-find]
+  en: Let's make a rakhi! Find a thread, a ribbon or a bead at home and show me!
+  te: రాఖీ తయారు చేద్దాం! ఇంట్లో ఒక దారం గానీ, రిబ్బన్ గానీ, పూస గానీ వెతికి చూపించు!
+  hi: चलो, राखी बनाएँ! घर में कोई धागा, रिबन या मोती ढूँढो और मुझे दिखाओ!
+  ideas: a piece of thread or wool, a ribbon, a bead, a button, a small paper flower, a bit of shiny paper; one thing found is a good answer
+
+== STORY: fest-raksha-bandhan-krishna-draupadi ==
+TITLE-EN: The strip of saree
+TITLE-TE: చీర అంచు
+TITLE-HI: साड़ी की एक पट्टी
+AGES: 3-8
+VALUE: caring for each other; keeping a promise
+SOURCE: a well-loved traditional retelling about Krishna and Draupadi told at Raksha Bandhan; our own simple telling
+PAGE 01
+  image: fest-raksha-bandhan-krishna-draupadi-p01
+  en: Long ago, Krishna and Draupadi were dear friends. They cared for each other just like a brother and a sister.
+  te: చాలా కాలం క్రితం కృష్ణుడు, ద్రౌపది మంచి స్నేహితులు. వాళ్ళు అన్నాచెల్లెళ్ళలా ఒకరినొకరు ప్రేమగా చూసుకునేవారు.
+  hi: बहुत पहले, कृष्ण और द्रौपदी गहरे दोस्त थे। वे भाई-बहन की तरह एक-दूसरे का ख़याल रखते थे।
+PAGE 02
+  image: fest-raksha-bandhan-krishna-draupadi-p02
+  en: One day, Krishna cut his finger by mistake. "Ouch!" A little blood came out.
+  te: ఒక రోజు పొరపాటున కృష్ణుడి వేలు తెగింది. "అబ్బా!" కొంచెం రక్తం వచ్చింది.
+  hi: एक दिन अनजाने में कृष्ण की उँगली कट गई। "आह!" थोड़ा-सा खून निकल आया।
+PAGE 03
+  image: fest-raksha-bandhan-krishna-draupadi-p03
+  en: Everyone ran here and there, looking for a cloth. But Draupadi did not wait. She tore a strip from the edge of her saree.
+  te: అందరూ ఒక గుడ్డ కోసం అటూ ఇటూ పరుగెత్తారు. కానీ ద్రౌపది ఆగలేదు. తన చీర అంచు నుండి ఒక పట్టీ చింపింది.
+  hi: सब कपड़ा ढूँढने के लिए इधर-उधर दौड़े। पर द्रौपदी ने इंतज़ार नहीं किया। उसने अपनी साड़ी के किनारे से एक पट्टी फाड़ी।
+PAGE 04
+  image: fest-raksha-bandhan-krishna-draupadi-p04
+  en: Gently, she tied the strip around Krishna's finger. "There," she said softly. "Now it will feel better."
+  te: మెల్లగా ఆ పట్టీని కృష్ణుడి వేలికి కట్టింది. "ఇదిగో, ఇప్పుడు నొప్పి తగ్గుతుంది" అంది మెత్తగా.
+  hi: उसने धीरे से वह पट्टी कृष्ण की उँगली पर बाँधी। "लो," उसने प्यार से कहा, "अब अच्छा लगेगा।"
+PAGE 05
+  image: fest-raksha-bandhan-krishna-draupadi-p05
+  en: Krishna looked at the little strip and smiled. "Draupadi, you gave me a piece of your own saree without a second thought."
+  te: కృష్ణుడు ఆ చిన్న పట్టీని చూసి నవ్వాడు. "ద్రౌపదీ, ఒక్క క్షణం కూడా ఆలోచించకుండా నీ సొంత చీర ముక్కని నాకు ఇచ్చావు" అన్నాడు.
+  hi: कृष्ण ने उस छोटी-सी पट्टी को देखा और मुस्कुराए। "द्रौपदी, तुमने बिना एक पल सोचे अपनी ही साड़ी का टुकड़ा मुझे दे दिया।"
+PAGE 06
+  image: fest-raksha-bandhan-krishna-draupadi-p06
+  en: "I promise you," said Krishna, "whenever you need me, I will always be there to protect you." And Krishna kept his promise.
+  te: "నీకు మాట ఇస్తున్నాను. నీకు ఎప్పుడు అవసరమైనా, నిన్ను కాపాడటానికి నేను ఎప్పుడూ ఉంటాను" అన్నాడు కృష్ణుడు. కృష్ణుడు ఆ మాట నిలబెట్టుకున్నాడు.
+  hi: कृष्ण ने कहा, "मैं तुमसे वादा करता हूँ, जब भी तुम्हें मेरी ज़रूरत होगी, मैं तुम्हारी रक्षा के लिए हमेशा रहूँगा।" और कृष्ण ने अपना वादा निभाया।
+PAGE 07
+  image: fest-raksha-bandhan-krishna-draupadi-p07
+  en: So on Raksha Bandhan, a little thread on the wrist reminds us: we care for each other, and we keep our promises.
+  te: అందుకే రాఖీ పండుగ రోజు మణికట్టుకి కట్టే చిన్న దారం మనకు గుర్తు చేస్తుంది: మనం ఒకరినొకరు జాగ్రత్తగా చూసుకుంటాం, ఇచ్చిన మాట నిలబెట్టుకుంటాం.
+  hi: इसीलिए रक्षाबंधन पर कलाई का छोटा-सा धागा हमें याद दिलाता है: हम एक-दूसरे का ख़याल रखते हैं, और अपने वादे निभाते हैं।
+ASK s-saree [story-ask]
+  en: What did Draupadi tie around Krishna's finger?
+  te: ద్రౌపది కృష్ణుడి వేలికి ఏమి కట్టింది?
+  hi: द्रौपदी ने कृष्ण की उँगली पर क्या बाँधा?
+  answer: a strip of her saree
+  accept-en: saree, sari, a strip of saree, strip, cloth, piece of saree
+  accept-te: చీర, చీర అంచు, చీర ముక్క, పట్టీ, గుడ్డ, cheera, saree
+  accept-hi: साड़ी, साड़ी की पट्टी, साड़ी का टुकड़ा, पट्टी, कपड़ा, saree, sari
+ASK s-promise [story-ask]
+  en: What did Krishna promise Draupadi?
+  te: కృష్ణుడు ద్రౌపదికి ఏమని మాట ఇచ్చాడు?
+  hi: कृष्ण ने द्रौपदी से क्या वादा किया?
+  answer: to protect her always
+  accept-en: protect her, to protect her, he will protect her, keep her safe, always be there, help her, take care of her
+  accept-te: కాపాడతానని, కాపాడటం, ఎప్పుడూ కాపాడతాను, తోడుగా ఉంటానని, సాయం చేస్తానని, kapadatanu
+  accept-hi: रक्षा करेंगे, रक्षा, हमेशा रक्षा करना, साथ रहेंगे, मदद करेंगे, raksha
+ASK s-why [story-why]
+  en: Draupadi tore her own saree to help Krishna, without waiting. Why do you think she did that?
+  te: ద్రౌపది ఆగకుండా కృష్ణుడికి సాయం చేయడానికి తన సొంత చీరనే చింపింది. ఆమె అలా ఎందుకు చేసింది అనుకుంటున్నావు? చెప్పు!
+  hi: द्रौपदी ने बिना रुके कृष्ण की मदद के लिए अपनी ही साड़ी फाड़ दी। तुम्हें क्या लगता है, उसने ऐसा क्यों किया? बताओ!
+  ideas: she loved him; he was hurt and she wanted to help fast; a friend matters more than a saree; caring people help right away; she was kind; family looks after each other
+CHILD-ASKS s-q-finger
+  q-en: Did Krishna's finger get better?
+  q-te: కృష్ణుడి వేలు బాగైందా?
+  q-hi: क्या कृष्ण की उँगली ठीक हो गई?
+  a-en: Yes! The little cut healed. When someone we love gets hurt, a quick, kind hand helps a lot.
+  a-te: అవును! ఆ చిన్న గాయం మానిపోయింది. మనకు ఇష్టమైన వాళ్ళకు దెబ్బ తగిలినప్పుడు వెంటనే ప్రేమగా సాయం చేస్తే చాలా మేలు జరుగుతుంది.
+  a-hi: हाँ! वह छोटी-सी चोट ठीक हो गई। जब किसी अपने को चोट लगती है, तो जल्दी से प्यार भरी मदद बहुत काम आती है।
+CHILD-ASKS s-q-siblings
+  q-en: Were Krishna and Draupadi really brother and sister?
+  q-te: కృష్ణుడు, ద్రౌపది నిజంగా అన్నాచెల్లెళ్ళా?
+  q-hi: क्या कृष्ण और द्रौपदी सच में भाई-बहन थे?
+  a-en: Not by birth. They were dear friends who cared for each other like a brother and a sister. Anyone who loves and looks after us can feel like family.
+  a-te: పుట్టుకతో కాదు. వాళ్ళు అన్నాచెల్లెళ్ళలా ఒకరినొకరు చూసుకునే ప్రియమైన స్నేహితులు. మనల్ని ప్రేమించి, జాగ్రత్తగా చూసుకునే ఎవరైనా మన కుటుంబం లాంటి వాళ్ళే.
+  a-hi: जन्म से नहीं। वे गहरे दोस्त थे, जो भाई-बहन की तरह एक-दूसरे का ख़याल रखते थे। जो भी हमसे प्यार करे और हमारा ख़याल रखे, वह परिवार जैसा ही होता है।
+CHILD-ASKS s-q-fancy
+  q-en: Does a rakhi have to be big and fancy?
+  q-te: రాఖీ పెద్దగా, మెరుస్తూ ఉండాలా?
+  q-hi: क्या राखी बड़ी और चमकीली होनी चाहिए?
+  a-en: Not at all! Draupadi's was just a strip of cloth. A simple thread tied with love is a perfect rakhi.
+  a-te: అస్సలు అక్కర్లేదు! ద్రౌపది కట్టింది ఒక చిన్న గుడ్డ పట్టీ మాత్రమే. ప్రేమతో కట్టే మామూలు దారమే చక్కని రాఖీ.
+  a-hi: बिल्कुल नहीं! द्रौपदी ने तो बस कपड़े की एक पट्टी बाँधी थी। प्यार से बाँधा गया सादा धागा भी सबसे अच्छी राखी है।
+CONTEXT:
+This is a well-loved traditional retelling, often told at Raksha Bandhan, and it is not set out in this form in the main Mahabharata text. Krishna and Draupadi were dear friends who cared for each other like a brother and a sister. One day Krishna cut his finger by accident; while others ran to find a cloth, Draupadi at once tore a strip from the edge of her saree and tied it around his finger. Moved by her care, Krishna promised to protect her whenever she needed him, and he kept that promise. The strip of cloth on his finger is remembered as an early rakhi, a thread of care tied with love. In some tellings the cut happens in a fight or while cutting sugarcane; we leave out how it happened. The value is caring for each other and keeping a promise. Words to use: rakhi (రాఖీ / राखी), Raksha Bandhan (రాఖీ పండుగ, రక్షా బంధన్ / रक्षाबंधन), promise (మాట / वादा), care (జాగ్రత్త / ख़याल), saree (చీర / साड़ी). Topics to avoid: the court scene and how Krishna later kept the promise, the slaying of Shishupala, and any frightening detail about the cut.
+
+== REVIEW: Raksha Bandhan fun ==
+ASK r-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: rakhi-thali
+ASK r-which [which-one]
+  en: Where is the tilak? Show me!
+  te: బొట్టు ఎక్కడ? చూపించు!
+  hi: तिलक कहाँ है? दिखाओ!
+  answer: tilak
+  options: tilak, rakhi, diya
+ASK r-tos [true-or-silly]
+  en: Cousins can tie rakhi to each other too. True, or silly?
+  te: కజిన్స్ కూడా ఒకరికొకరు రాఖీ కట్టొచ్చు. నిజమా, లేక సిల్లీనా?
+  hi: चचेरे-ममेरे भाई-बहन भी एक-दूसरे को राखी बाँध सकते हैं। सच है या सिल्ली बात?
+  answer: yes
+ASK r-tos2 [true-or-silly]
+  en: On Raksha Bandhan, we promise to fight with each other every day. True, or silly?
+  te: రాఖీ పండుగ రోజు మనం రోజూ గొడవ పడతామని మాట ఇచ్చుకుంటాం. నిజమా, లేక సిల్లీనా?
+  hi: रक्षाबंधन पर हम रोज़ एक-दूसरे से लड़ने का वादा करते हैं। सच है या सिल्ली बात?
+  answer: silly

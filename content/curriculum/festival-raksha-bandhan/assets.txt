@@ -1,0 +1,85 @@
+# Assets for festival-raksha-bandhan. Format: ../README.txt
+
+IMAGE rakhi
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one bright rakhi: a red and gold thread with a round decorated flower of beads in the middle, laid flat, plain light background
+
+IMAGE rakhi-tying
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a smiling Indian girl tying a rakhi on the wrist of her smiling younger brother at home, both in festive clothes, a rakhi plate beside them, warm and happy (real photo: own family photo with permission, or free-licence site; note the source)
+
+IMAGE rakhi-thali
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel or brass plate holding two or three rakhis, a small bowl of red kumkum, a few rice grains, a small lit clay lamp and two sweets, plain light background
+
+IMAGE tilak
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the smiling face of an Indian child with a small red tilak dot and a few rice grains on the forehead, plain light background
+
+IMAGE diya
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small clay oil lamp with a flame
+
+IMAGE laddu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: three round yellow laddus on a plate
+
+IMAGE gift-box
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one small gift box wrapped in bright coloured paper with a ribbon and bow on top, plain light background
+
+IMAGE fest-raksha-bandhan-krishna-draupadi-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: smiling Krishna (soft blue-tinted skin, peacock feather in his hair, yellow clothes) and Draupadi (kind young woman in a bright saree with a colourful border) talking happily in a sunny palace garden, gentle bright storybook style
+
+IMAGE fest-raksha-bandhan-krishna-draupadi-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Krishna looking at his raised finger with a tiny red mark on it, saying "ouch" with a small surprised face, nothing frightening, gentle bright storybook style
+
+IMAGE fest-raksha-bandhan-krishna-draupadi-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: palace helpers hurrying here and there looking in boxes for a cloth, while Draupadi calmly tears a thin strip from the colourful border of her saree, gentle bright storybook style
+
+IMAGE fest-raksha-bandhan-krishna-draupadi-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Draupadi gently tying the colourful saree strip around Krishna's finger, both looking at it kindly, soft warm light, gentle bright storybook style
+
+IMAGE fest-raksha-bandhan-krishna-draupadi-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Krishna smiling warmly as he looks at the little cloth strip on his finger, Draupadi smiling back, gentle bright storybook style
+
+IMAGE fest-raksha-bandhan-krishna-draupadi-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Krishna with one hand on his heart making a promise to Draupadi, a soft golden glow around them, gentle bright storybook style
+
+IMAGE fest-raksha-bandhan-krishna-draupadi-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: today's Indian children, a sister tying a rakhi on her brother's wrist and two cousins tying rakhis on each other, the story of Krishna and Draupadi drawn softly in the clouds above them, gentle bright storybook style
