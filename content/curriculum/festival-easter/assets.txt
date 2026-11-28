@@ -1,0 +1,82 @@
+# Assets for festival-easter. Format: ../README.txt
+
+IMAGE church
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a church with a tall tower and a cross on top, calm and peaceful, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE easter-egg
+  kind: card
+  graphic: yes
+  real: yes
+  shows: three hand-painted Easter eggs in a small basket, bright yellow with dots, blue with stripes and pink with flowers, plain light background (real photo: free-licence site, note the source)
+
+IMAGE easter-lily
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bunch of white Easter lilies with green leaves in a simple vase, plain light background (real photo: free-licence site, note the source)
+
+IMAGE seed
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a few seeds in a child's open palm, plain light background Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE easter-candle
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tall white Easter (paschal) candle with a soft golden flame on a stand in a church, decorated with simple spring flowers around its base, calm and bright (real photo: free-licence site, note the source)
+
+IMAGE easter-meal
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: an Indian Christian family of grandparents, parents and children at a festive table with a cake, plates of food and a bowl of painted eggs, everyone smiling and passing dishes (real photo: free-licence site with clear consent, note the source)
+
+IMAGE fest-easter-seed-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: an Indian girl, Sara, about six, and her grandmother sitting at a kitchen table with a basket of white boiled eggs, little pots of paint and brushes, morning light, gentle bright storybook style
+
+IMAGE fest-easter-seed-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Sara holding up a yellow egg with dots and a blue egg with stripes, paint on her fingers, looking up at her grandmother with a curious face, gentle bright storybook style
+
+IMAGE fest-easter-seed-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the grandmother smiling and talking, a dreamy thought bubble above them showing a fluffy yellow chick peeping out of a cracked shell, Sara listening wide-eyed, gentle bright storybook style
+
+IMAGE fest-easter-seed-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the grandmother placing a small clay pot of brown soil on the windowsill in front of Sara, sunlight streaming in, gentle bright storybook style
+
+IMAGE fest-easter-seed-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: close-up of Sara peeping into the pot with delight, a tiny green sprout with two leaves rising from the soil, gentle bright storybook style
+
+IMAGE fest-easter-seed-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the grandmother hugging Sara by the window, the sprout pot and the painted eggs beside them, spring flowers outside, a warm hopeful glow, gentle bright storybook style
+
+IMAGE fest-easter-seed-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: outside a small church on a sunny Easter morning, families in their best clothes, Sara giving her yellow painted egg to a smiling friend, flowers by the church door, gentle bright storybook style
+
+RECORD christ-the-lord-is-risen-today
+  what: the traditional Easter hymn "Christ the Lord Is Risen Today", name only; one person sings it joyfully

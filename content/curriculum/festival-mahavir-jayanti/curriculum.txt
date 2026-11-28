@@ -1,0 +1,264 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-mahavir-jayanti
+TITLE-EN: Mahavir Jayanti, the birthday of Bhagwan Mahavira
+TITLE-TE: మహావీర్ జయంతి, భగవాన్ మహావీరుడి పుట్టినరోజు
+TITLE-HI: महावीर जयंती, भगवान महावीर का जन्मदिन
+AGES: 3-8
+AREA: festivals
+MONTHS: mar apr
+DAY: fri
+TRADITION: jain
+REGION: all
+GOAL: The child can say whose birthday Mahavir Jayanti is, name its things (the Jain temple, the rath yatra, sharing, simple food), say what ahimsa means, and tell the gentle story of Mahavira and the snake Chandkaushik.
+ACTIVITIES: name-it which-one true-or-silly talk-time plan-it story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Mahavir Jayanti comes on the thirteenth day of the bright half of the month Chaitra, so the date moves every year (usually March or April). Check the calendar and never say a date.
+  - Bhagwan Mahavira is the 24th Tirthankara of the Jains. Always speak of him with respect: "Bhagwan Mahavira", and in Telugu and Hindi use the respectful forms.
+  - Ahimsa is the heart of this lesson: not hurting any living being, even tiny insects. Keep it positive ("we are gentle with every creature"), never frightening.
+  - Many Jain families eat simple food on this day; some fast, and many eat before sunset. We describe this, we never tell a child to fast.
+  - The story is told gently. The snake is "angry" and "cross", the bite is mentioned once and Mahavira is fine. No pain, no blood, no snake being hurt. Always add: if we see a snake, we stay away and call a grown-up.
+  - Jain families in every part of India celebrate this day. Talk about "Jain families", never as better than another tradition. Community check needed before this goes to children.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Mahavir Jayanti is coming ==
+SAY intro
+  en: A special birthday is coming! Mahavir Jayanti is the birthday of Bhagwan Mahavira. Let's learn about it!
+  te: ఒక ప్రత్యేకమైన పుట్టినరోజు వస్తోంది! మహావీర్ జయంతి భగవాన్ మహావీరుడి పుట్టినరోజు. దాని గురించి తెలుసుకుందాం!
+  hi: एक खास जन्मदिन आ रहा है! महावीर जयंती भगवान महावीर का जन्मदिन है। चलो, इसके बारे में जानें!
+KIND cheer
+  en: Wonderful! You said it so well!
+  te: అద్భుతం! చాలా బాగా చెప్పావు!
+  hi: वाह! तुमने बहुत अच्छा बताया!
+KIND retry
+  en: Good try! Let's look at the picture again together.
+  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
+  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+
+== LESSON 01: What is Mahavir Jayanti? ==
+SAY l1-what
+  en: Mahavir Jayanti is a Jain festival. It is the birthday of Bhagwan Mahavira, a great and gentle teacher.
+  te: మహావీర్ జయంతి జైనుల పండుగ. ఇది గొప్ప, సౌమ్యమైన గురువు భగవాన్ మహావీరుడి పుట్టినరోజు.
+  hi: महावीर जयंती जैन त्योहार है। यह भगवान महावीर का जन्मदिन है, जो एक महान और शांत गुरु थे।
+SAY l1-who
+  en: Jain families call him the 24th Tirthankara. He showed people how to be good, truthful and peaceful.
+  te: జైన కుటుంబాలు ఆయనను 24వ తీర్థంకరుడు అంటారు. మంచిగా, నిజాయితీగా, శాంతిగా ఎలా ఉండాలో ఆయన చూపించారు.
+  hi: जैन परिवार उन्हें चौबीसवें तीर्थंकर कहते हैं। उन्होंने लोगों को अच्छा, सच्चा और शांत रहना सिखाया।
+SAY l1-ahimsa
+  en: Mahavira taught ahimsa. Ahimsa means not hurting any living being, not even a tiny ant.
+  te: మహావీరుడు అహింస నేర్పించారు. అహింస అంటే ఏ ప్రాణినీ బాధ పెట్టకపోవడం, చిన్న చీమను కూడా.
+  hi: महावीर ने अहिंसा सिखाई। अहिंसा का मतलब है किसी भी जीव को चोट न पहुँचाना, एक छोटी चींटी को भी नहीं।
+SAY l1-when
+  en: Mahavir Jayanti comes in spring. The date moves a little every year.
+  te: మహావీర్ జయంతి వసంత కాలంలో వస్తుంది. ప్రతి ఏడాది తేదీ కొంచెం మారుతుంది.
+  hi: महावीर जयंती बसंत में आती है। इसकी तारीख हर साल थोड़ी बदलती है।
+ITEM bhagwan-mahavira
+  image: bhagwan-mahavira
+  en: This is Bhagwan Mahavira. He sits very still and calm, with a peaceful face.
+  te: ఈయన భగవాన్ మహావీరుడు. చాలా నిశ్చలంగా, ప్రశాంతమైన ముఖంతో కూర్చున్నారు.
+  hi: ये भगवान महावीर हैं। वे बिल्कुल शांत होकर बैठे हैं, उनके चेहरे पर शांति है।
+  accept-en: mahavira, mahavir, mahaveer, bhagwan mahavira, mahavir swami, tirthankara, bhagwan, god
+  accept-te: మహావీరుడు, మహావీర్, భగవాన్ మహావీర్, తీర్థంకరుడు, దేవుడు, mahavir, mahaveer
+  accept-hi: महावीर, भगवान महावीर, महावीर स्वामी, तीर्थंकर, भगवान, mahavir, mahaveer
+ITEM jain-temple
+  image: jain-temple
+  en: This is a Jain temple. Families visit, pray quietly and bow to Bhagwan Mahavira.
+  te: ఇది జైన దేవాలయం. కుటుంబాలు వెళ్ళి, నిశ్శబ్దంగా ప్రార్థించి, భగవాన్ మహావీరుడికి నమస్కరిస్తారు.
+  hi: यह जैन मंदिर है। परिवार यहाँ आते हैं, चुपचाप प्रार्थना करते हैं और भगवान महावीर को प्रणाम करते हैं।
+  accept-en: temple, jain temple, mandir, derasar, basadi
+  accept-te: గుడి, దేవాలయం, జైన గుడి, జైన దేవాలయం, బసది, gudi, temple
+  accept-hi: मंदिर, जैन मंदिर, देरासर, mandir, temple
+ITEM mahavir-rath-yatra
+  image: mahavir-rath-yatra
+  en: This is a rath yatra, a happy procession. A decorated chariot moves slowly down the street with music.
+  te: ఇది రథ యాత్ర, సంతోషమైన ఊరేగింపు. అలంకరించిన రథం పాటలతో వీధిలో మెల్లగా కదులుతుంది.
+  hi: यह रथ यात्रा है, खुशी भरी शोभा यात्रा। सजा हुआ रथ गाने-बजाने के साथ गली में धीरे-धीरे चलता है।
+  accept-en: rath yatra, chariot, rath, procession, parade, shobha yatra
+  accept-te: రథం, రథ యాత్ర, ఊరేగింపు, ratham, rath yatra
+  accept-hi: रथ, रथ यात्रा, शोभा यात्रा, जुलूस, rath, rath yatra
+ITEM ant
+  image: ant
+  en: This is a tiny ant. Ahimsa means we are gentle even with an ant. We let it walk away safely.
+  te: ఇది చిన్న చీమ. అహింస అంటే చీమతో కూడా మెత్తగా ఉండటం. దాన్ని క్షేమంగా వెళ్ళనిస్తాం.
+  hi: यह छोटी-सी चींटी है। अहिंसा का मतलब है चींटी के साथ भी प्यार से रहना। हम उसे आराम से जाने देते हैं।
+  accept-en: ant, ants, insect, bug, chinti
+  accept-te: చీమ, చీమలు, పురుగు, cheema, ant
+  accept-hi: चींटी, चींटियाँ, कीड़ा, chinti, ant
+ITEM mahavir-giving
+  image: mahavir-giving
+  en: On this day, many people give food and clothes to people who need them. Sharing makes everyone happy.
+  te: ఈ రోజు చాలా మంది అవసరమైన వాళ్ళకి అన్నం, బట్టలు ఇస్తారు. పంచుకుంటే అందరికీ సంతోషం.
+  hi: इस दिन बहुत लोग ज़रूरतमंद लोगों को खाना और कपड़े देते हैं। बाँटने से सब खुश होते हैं।
+  accept-en: giving, sharing, food, helping, charity, daan
+  accept-te: దానం, పంచుకోవడం, ఇవ్వడం, సాయం, అన్నం, danam, sharing
+  accept-hi: दान, बाँटना, मदद, खाना, daan, sharing
+ITEM jain-simple-meal
+  image: jain-simple-meal
+  en: This is a simple meal: rice, dal, roti and green vegetables. Many Jain families eat simple food on this day.
+  te: ఇది సాదా భోజనం: అన్నం, పప్పు, రొట్టె, ఆకుకూర. ఈ రోజు చాలా జైన కుటుంబాలు సాదా భోజనం చేస్తారు.
+  hi: यह सादा खाना है: चावल, दाल, रोटी और हरी सब्ज़ी। इस दिन बहुत-से जैन परिवार सादा खाना खाते हैं।
+  accept-en: food, meal, simple food, rice, dal, roti, thali
+  accept-te: భోజనం, అన్నం, పప్పు, రొట్టె, సాదా భోజనం, bhojanam, annam
+  accept-hi: खाना, भोजन, सादा खाना, दाल, रोटी, थाली, khana, thali
+ASK l1-name [name-it]
+  image: ant
+  en: What is this tiny friend? We are gentle with it.
+  te: ఈ చిన్న నేస్తం ఏమిటి? దీనితో మెత్తగా ఉంటాం.
+  hi: यह छोटा-सा दोस्त कौन है? हम इसके साथ प्यार से रहते हैं।
+  answer: ant
+ASK l1-which [which-one]
+  en: Which one is a Jain temple? Show me!
+  te: జైన దేవాలయం ఏది? చూపించు!
+  hi: जैन मंदिर कौन-सा है? दिखाओ!
+  answer: jain-temple
+  options: ant, jain-temple, mahavir-rath-yatra
+ASK l1-tos [true-or-silly]
+  en: Ahimsa means we are kind to every living being, big or small. True, or silly?
+  te: అహింస అంటే పెద్దదైనా, చిన్నదైనా ప్రతి ప్రాణితో దయగా ఉండటం. నిజమా, లేక సిల్లీనా?
+  hi: अहिंसा का मतलब है हर जीव पर दया करना, बड़ा हो या छोटा। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What we do on Mahavir Jayanti ==
+SAY l2-temple
+  en: In the morning, families take a bath, wear clean clothes and go to the temple to pray.
+  te: పొద్దున్నే కుటుంబాలు స్నానం చేసి, శుభ్రమైన బట్టలు వేసుకుని, ప్రార్థించడానికి గుడికి వెళ్తారు.
+  hi: सुबह परिवार नहाते हैं, साफ़ कपड़े पहनते हैं और प्रार्थना करने मंदिर जाते हैं।
+SAY l2-rath
+  en: In many towns there is a rath yatra. People walk along the chariot and sing bhajans happily.
+  te: చాలా ఊళ్ళలో రథ యాత్ర జరుగుతుంది. ప్రజలు రథంతో పాటు నడుస్తూ సంతోషంగా భజనలు పాడతారు.
+  hi: कई शहरों में रथ यात्रा निकलती है। लोग रथ के साथ चलते हैं और खुशी से भजन गाते हैं।
+SAY l2-give
+  en: Families give food and clothes to people who need them. Some also give food and water to animals and birds.
+  te: కుటుంబాలు అవసరమైన వాళ్ళకి అన్నం, బట్టలు ఇస్తారు. కొందరు జంతువులకి, పక్షులకి కూడా తిండి, నీళ్ళు పెడతారు.
+  hi: परिवार ज़रूरतमंद लोगों को खाना और कपड़े देते हैं। कुछ लोग जानवरों और पक्षियों को भी दाना-पानी देते हैं।
+SAY l2-food
+  en: Many Jain families eat simple food that day. Many eat their dinner before the sun goes down.
+  te: ఆ రోజు చాలా జైన కుటుంబాలు సాదా భోజనం చేస్తారు. చాలా మంది సూర్యుడు అస్తమించక ముందే రాత్రి భోజనం చేస్తారు.
+  hi: उस दिन बहुत-से जैन परिवार सादा खाना खाते हैं। कई लोग सूरज ढलने से पहले ही रात का खाना खा लेते हैं।
+SAY l2-kind
+  en: Everyone remembers Mahavira's lessons: be kind, tell the truth, share, and do not hurt anyone.
+  te: అందరూ మహావీరుడి మాటలు గుర్తు చేసుకుంటారు: దయగా ఉండు, నిజం చెప్పు, పంచుకో, ఎవరినీ బాధ పెట్టకు.
+  hi: सब महावीर की सीख याद करते हैं: दयालु बनो, सच बोलो, बाँटो, और किसी को चोट मत पहुँचाओ।
+ASK l2-talk [talk-time]
+  en: How can we be gentle with a tiny creature, like an ant or a bird? Tell me!
+  te: చీమ, పిట్ట లాంటి చిన్న ప్రాణులతో మెత్తగా ఎలా ఉండాలి? చెప్పు!
+  hi: चींटी या चिड़िया जैसे छोटे जीवों के साथ प्यार से कैसे रहें? बताओ!
+  ideas: walk around the ants; let an insect go outside instead of hurting it; put out water for birds; do not pull leaves or flowers for fun; speak softly to animals; any kind idea is a good answer
+ASK l2-plan [plan-it]
+  en: Going to the temple! A bath, clean clothes, praying at the temple. What comes first?
+  te: గుడికి వెళ్దాం! స్నానం, శుభ్రమైన బట్టలు, గుడిలో ప్రార్థన. ముందు ఏది?
+  hi: मंदिर चलते हैं! नहाना, साफ़ कपड़े, मंदिर में प्रार्थना। सबसे पहले क्या?
+  answer: bath
+  options: bath, clean clothes, pray at the temple
+  ideas: a bath first, then clean clothes, then praying at the temple
+
+== STORY: fest-mahavir-chandkaushik ==
+TITLE-EN: Mahavira and the angry snake
+TITLE-TE: మహావీరుడు, కోపిష్టి పాము
+TITLE-HI: महावीर और गुस्सैल साँप
+AGES: 4-8
+VALUE: ahimsa; staying calm; love is stronger than anger
+SOURCE: Jain tradition of Mahavira's life (the Chandkaushik episode as told in Shvetambara accounts), retold gently
+PAGE 01
+  image: fest-mahavir-chandkaushik-p01
+  en: Long ago, Mahavira walked from village to village. He was calm and kind to everyone, even to tiny insects.
+  te: చాలా కాలం క్రితం మహావీరుడు ఊరి నుండి ఊరికి నడుస్తూ వెళ్ళేవారు. ఆయన అందరితో, చిన్న పురుగులతో కూడా, ప్రశాంతంగా, దయగా ఉండేవారు.
+  hi: बहुत पहले महावीर गाँव-गाँव पैदल जाते थे। वे सबके साथ शांत और दयालु रहते थे, छोटे-छोटे कीड़ों के साथ भी।
+PAGE 02
+  image: fest-mahavir-chandkaushik-p02
+  en: One day he came to a quiet forest path. People said, "Please don't go there! An angry snake called Chandkaushik lives there."
+  te: ఒక రోజు ఆయన ఒక నిశ్శబ్దమైన అడవి దారికి వచ్చారు. ప్రజలు "దయచేసి అటు వెళ్ళకండి! అక్కడ చండకౌశికుడు అనే కోపిష్టి పాము ఉంది" అన్నారు.
+  hi: एक दिन वे जंगल के एक शांत रास्ते पर पहुँचे। लोगों ने कहा, "उधर मत जाइए! वहाँ चंडकौशिक नाम का एक गुस्सैल साँप रहता है।"
+PAGE 03
+  image: fest-mahavir-chandkaushik-p03
+  en: Mahavira smiled softly. He walked into the forest and stood very still near the snake's home, thinking peaceful thoughts.
+  te: మహావీరుడు మెల్లగా నవ్వారు. అడవిలోకి వెళ్ళి, పాము ఇంటి దగ్గర చాలా నిశ్చలంగా నిలబడ్డారు, మనసులో ప్రశాంతమైన ఆలోచనలతో.
+  hi: महावीर धीरे से मुस्कुराए। वे जंगल में गए और साँप के घर के पास बिल्कुल शांत खड़े हो गए, मन में शांति भरे विचार लेकर।
+PAGE 04
+  image: fest-mahavir-chandkaushik-p04
+  en: Chandkaushik came out, hissing loudly. "Who is this? Go away!" He was very cross, and he bit Mahavira's foot.
+  te: చండకౌశికుడు బుస కొడుతూ బయటికి వచ్చింది. "ఎవరు నువ్వు? వెళ్ళిపో!" దానికి చాలా కోపం వచ్చి, మహావీరుడి కాలిని కాటేసింది.
+  hi: चंडकौशिक ज़ोर से फुफकारता हुआ बाहर निकला। "यह कौन है? चले जाओ!" वह बहुत नाराज़ था, और उसने महावीर के पैर में काट लिया।
+PAGE 05
+  image: fest-mahavir-chandkaushik-p05
+  en: But Mahavira did not get angry, and he did not run. He looked at the snake with love and said gently, "Understand, Chandkaushik. Be calm."
+  te: కానీ మహావీరుడికి కోపం రాలేదు, ఆయన పారిపోలేదు. పాము వైపు ప్రేమగా చూసి, మెల్లగా "అర్థం చేసుకో, చండకౌశికా. శాంతంగా ఉండు" అన్నారు.
+  hi: पर महावीर को गुस्सा नहीं आया, वे भागे भी नहीं। उन्होंने साँप को प्यार से देखा और धीरे से कहा, "समझो, चंडकौशिक। शांत हो जाओ।"
+PAGE 06
+  image: fest-mahavir-chandkaushik-p06
+  en: The snake looked at Mahavira's kind face. Slowly, his anger melted away. He lowered his head and became quiet and peaceful.
+  te: పాము మహావీరుడి దయగల ముఖం వైపు చూసింది. మెల్లమెల్లగా దాని కోపం కరిగిపోయింది. తల వంచి, నెమ్మదిగా, ప్రశాంతంగా అయిపోయింది.
+  hi: साँप ने महावीर का दयालु चेहरा देखा। धीरे-धीरे उसका गुस्सा पिघल गया। उसने सिर झुका लिया और शांत हो गया।
+PAGE 07
+  image: fest-mahavir-chandkaushik-p07
+  en: From that day, Chandkaushik never hurt anyone again. Love was stronger than anger. That is ahimsa!
+  te: ఆ రోజు నుండి చండకౌశికుడు ఇంకెవరినీ బాధ పెట్టలేదు. కోపం కంటే ప్రేమే బలమైనది. అదే అహింస!
+  hi: उस दिन से चंडकौशिक ने फिर कभी किसी को चोट नहीं पहुँचाई। गुस्से से प्यार ज़्यादा ताकतवर है। यही अहिंसा है!
+ASK mc-name [story-ask]
+  en: What was the angry snake called?
+  te: కోపిష్టి పాము పేరు ఏమిటి?
+  hi: गुस्सैल साँप का नाम क्या था?
+  answer: Chandkaushik
+  accept-en: chandkaushik, chandakaushik, chandkaushika, chand kaushik, snake
+  accept-te: చండకౌశికుడు, చండకౌశిక, చండకౌశిక్, పాము, chandkaushik
+  accept-hi: चंडकौशिक, चण्डकौशिक, साँप, chandkaushik
+ASK mc-calm [story-ask]
+  en: When the snake bit his foot, did Mahavira get angry?
+  te: పాము కాటేసినప్పుడు మహావీరుడికి కోపం వచ్చిందా?
+  hi: जब साँप ने पैर में काटा, तो क्या महावीर को गुस्सा आया?
+  answer: no
+  accept-en: no, no he did not, he stayed calm, calm, he was kind, he was gentle
+  accept-te: లేదు, రాలేదు, కోపం రాలేదు, ప్రశాంతంగా ఉన్నారు, ledu, raledu
+  accept-hi: नहीं, गुस्सा नहीं आया, शांत रहे, वे शांत रहे, nahi, nahin
+ASK mc-why [story-why]
+  en: The angry snake became peaceful. Why do you think that happened?
+  te: కోపిష్టి పాము ప్రశాంతంగా అయిపోయింది. అలా ఎందుకు జరిగింది అని నువ్వు అనుకుంటున్నావు?
+  hi: गुस्सैल साँप शांत हो गया। तुम्हें क्या लगता है, ऐसा क्यों हुआ?
+  ideas: Mahavira was not angry back; he looked at the snake with love; kindness calms anger; the snake felt Mahavira was not his enemy; he spoke gently; love is stronger than anger
+CHILD-ASKS mc-q-hurt
+  q-en: Was Mahavira all right after the bite?
+  q-te: కాటు తర్వాత మహావీరుడు బాగానే ఉన్నారా?
+  q-hi: काटने के बाद क्या महावीर ठीक थे?
+  a-en: Yes, he was all right. He stayed calm and peaceful the whole time. The story remembers how his love helped the snake become gentle.
+  a-te: అవును, ఆయన బాగానే ఉన్నారు. మొత్తం సమయం ప్రశాంతంగానే ఉన్నారు. ఆయన ప్రేమ పామును ఎలా మెత్తగా మార్చిందో కథ గుర్తు చేసుకుంటుంది.
+  a-hi: हाँ, वे ठीक थे। वे पूरे समय शांत रहे। कहानी याद करती है कि कैसे उनके प्यार ने साँप को शांत बना दिया।
+CHILD-ASKS mc-q-snake
+  q-en: What should I do if I see a snake?
+  q-te: పాము కనిపిస్తే ఏం చేయాలి?
+  q-hi: अगर साँप दिखे तो क्या करना चाहिए?
+  a-en: Stay still, then move back slowly and call a grown-up. Never touch a snake. Snakes are not bad; they just want to be left alone, so we stay away and let them go.
+  a-te: కదలకుండా ఉండి, తర్వాత మెల్లగా వెనక్కి జరిగి, పెద్దవాళ్ళని పిలువు. పామును ఎప్పుడూ ముట్టుకోవద్దు. పాములు చెడ్డవి కావు; వాటిని వదిలేస్తే చాలు. అందుకే మనం దూరంగా ఉండి, వాటిని వెళ్ళనిస్తాం.
+  a-hi: पहले रुक जाओ, फिर धीरे-धीरे पीछे हटो और किसी बड़े को बुलाओ। साँप को कभी मत छूना। साँप बुरे नहीं होते; वे बस अकेले रहना चाहते हैं, इसलिए हम दूर रहते हैं और उन्हें जाने देते हैं।
+CHILD-ASKS mc-q-ant
+  q-en: Why are Jain families so careful not to hurt even ants?
+  q-te: జైన కుటుంబాలు చీమలను కూడా బాధ పెట్టకుండా ఎందుకు జాగ్రత్తగా ఉంటారు?
+  q-hi: जैन परिवार चींटियों को भी चोट न पहुँचे, इसका इतना ध्यान क्यों रखते हैं?
+  a-en: Because every living being, big or small, wants to live happily, just like us. Bhagwan Mahavira taught ahimsa: be gentle with all of them.
+  a-te: ఎందుకంటే పెద్దదైనా, చిన్నదైనా ప్రతి ప్రాణీ మనలాగే సంతోషంగా బతకాలనుకుంటుంది. అందరితో మెత్తగా ఉండు అని భగవాన్ మహావీరుడు అహింస నేర్పించారు.
+  a-hi: क्योंकि हर जीव, बड़ा हो या छोटा, हमारी तरह खुशी से जीना चाहता है। भगवान महावीर ने अहिंसा सिखाई: सबके साथ प्यार से रहो।
+CONTEXT:
+Bhagwan Mahavira (born Vardhamana) is the 24th Tirthankara of the Jains; Mahavir Jayanti celebrates his birth. In this story he walks from village to village as a monk, calm and kind even to tiny insects. Villagers warn him not to take a forest path because an angry snake, Chandkaushik, lives there. Mahavira goes anyway and stands still in peaceful meditation near the snake's home. The snake comes out hissing, is very cross, and bites Mahavira's foot. Mahavira does not get angry or run; he looks at the snake with love and gently says "Understand, Chandkaushik" (in the tradition, "Bujjh, bujjh"). The snake's anger melts away, it lowers its head and becomes peaceful, and it never hurts anyone again. The value is ahimsa: love and calm are stronger than anger. Words to use: calm, gentle, kind, angry, cross, peaceful, ahimsa, Bhagwan Mahavira. Topics to avoid: pain, blood or poison; any harm to the snake (in the tradition people later throw stones and ants trouble the snake, which it bears patiently; leave this out); the snake's past lives; making snakes seem like pets. Always add: if we see a real snake, we stay away and call a grown-up. Speak of Mahavira with respect. Community check needed: Jain sects tell Mahavira's life differently (this episode comes from Shvetambara accounts), so a Jain community member should review this telling.
+changed: in the tradition milk, not blood, flows from the bite and the snake remembers its past lives before turning peaceful; here the bite is mentioned once without detail, and only Mahavira's calm love and the snake's change are told.
+
+== REVIEW: Mahavir Jayanti ==
+ASK r-name [name-it]
+  image: mahavir-rath-yatra
+  en: What is this happy procession with a decorated chariot called?
+  te: అలంకరించిన రథంతో జరిగే ఈ సంతోషమైన ఊరేగింపును ఏమంటారు?
+  hi: सजे हुए रथ वाली इस खुशी भरी यात्रा को क्या कहते हैं?
+  answer: rath yatra
+ASK r-which [which-one]
+  en: Which picture shows sharing with people who need it? Show me!
+  te: అవసరమైన వాళ్ళతో పంచుకోవడం ఏ బొమ్మలో ఉంది? చూపించు!
+  hi: किस तस्वीर में ज़रूरतमंद लोगों के साथ बाँटना दिख रहा है? दिखाओ!
+  answer: mahavir-giving
+  options: jain-simple-meal, mahavir-giving, jain-temple
+ASK r-tos [true-or-silly]
+  en: Ahimsa means we step on ants for fun. True, or silly?
+  te: అహింస అంటే సరదాకి చీమల మీద కాలు వేయడం. నిజమా, లేక సిల్లీనా?
+  hi: अहिंसा का मतलब है मज़े के लिए चींटियों पर पैर रखना। सच है या सिल्ली बात?
+  answer: silly
+ASK r-talk [talk-time]
+  en: Mahavira was calm when the snake was angry. When do you feel calm? Tell me!
+  te: పాముకి కోపం వచ్చినా మహావీరుడు ప్రశాంతంగా ఉన్నారు. నీకు ఎప్పుడు ప్రశాంతంగా అనిపిస్తుంది? చెప్పు!
+  hi: साँप गुस्से में था, पर महावीर शांत रहे। तुम्हें कब शांति महसूस होती है? बताओ!
+  ideas: with Amma or Nanna; at bedtime; taking slow deep breaths; in a garden; praying; hearing a song; when someone hugs me; counting to five when cross; any answer is a good answer

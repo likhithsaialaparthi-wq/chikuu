@@ -1,0 +1,82 @@
+# Assets for festival-mahavir-jayanti. Format: ../README.txt
+
+IMAGE bhagwan-mahavira
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a respectful image of Bhagwan Mahavira seated in calm meditation (padmasana), eyes gently lowered, peaceful face, a lion symbol at the base, soft halo, plain light background; drawn simply and reverently (real photo: a temple idol photographed with permission or a free-licence site, note the source)
+
+IMAGE jain-temple
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white marble Jain temple with carved pillars and a small spire, a five-colour Jain flag on top, families with folded hands at the steps, calm and bright (real photo: free-licence site, note the source)
+
+IMAGE mahavir-rath-yatra
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a Mahavir Jayanti procession: a decorated silver or wooden chariot moving slowly down a street, people in white and saffron walking beside it, some singing with small cymbals, children holding a grown-up's hand, happy faces (real photo: free-licence site with clear consent, note the source)
+
+IMAGE ant
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tiny ant shown big and friendly, clear, plain light background
+
+IMAGE mahavir-giving
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a family sharing food packets and folded clothes with neighbours who need them, everyone smiling and respectful, a bowl of water and grain for birds nearby; nobody shown as sad or poor in a hurtful way (real photo: free-licence site with clear consent, note the source)
+
+IMAGE jain-simple-meal
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a simple steel thali with rice, yellow dal, two rotis and a green leafy vegetable; no onion, garlic or potato in sight, plain light background
+
+IMAGE fest-mahavir-chandkaushik-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: Mahavira, a calm monk with a peaceful face, walking barefoot on a village path, carefully stepping around a line of tiny ants, villagers watching kindly, gentle bright storybook style, drawn respectfully
+
+IMAGE fest-mahavir-chandkaushik-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: worried villagers pointing toward a quiet forest path and warning Mahavira, who listens calmly; the forest edge in the background, gentle bright storybook style, drawn respectfully
+
+IMAGE fest-mahavir-chandkaushik-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Mahavira standing very still in calm meditation in a sunny forest clearing near a small snake hole, birds on branches, a soft peaceful glow, gentle bright storybook style, drawn respectfully
+
+IMAGE fest-mahavir-chandkaushik-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big cartoon cobra with a cross face and raised hood hissing near Mahavira's foot, Mahavira calm and still; no wound, no blood, not scary, gentle bright storybook style
+
+IMAGE fest-mahavir-chandkaushik-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Mahavira looking down at the snake with a loving, gentle face, one hand raised in blessing, soft light around him, the snake pausing in surprise, gentle bright storybook style, drawn respectfully
+
+IMAGE fest-mahavir-chandkaushik-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the snake with its hood lowered and a calm, peaceful face, resting quietly before Mahavira, flowers and soft light around them, gentle bright storybook style
+
+IMAGE fest-mahavir-chandkaushik-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the peaceful snake resting quietly in the forest while birds, a squirrel and villagers pass by safely and happily, a feeling of calm everywhere, gentle bright storybook style
+
+RECORD navkar-mantra
+  what: the Navkar (Namokar) Mantra, the Jain prayer chanted on Mahavir Jayanti; name only, to be recorded by a member of the Jain community
