@@ -31,6 +31,7 @@ TRILINGUAL = {"SAY", "ITEM", "ASK", "KIND", "PAGE"}
 CHILD_ASKS = ["q-en", "q-te", "q-hi", "a-en", "a-te", "a-hi"]
 TE = re.compile(r"[ఀ-౿]")
 HI = re.compile(r"[ऀ-ॿ]")
+KN = re.compile(r"[ಀ-೿]")  # Kannada is optional: checked only where a kn line exists
 ENTRY = re.compile(r"^(SAY|ITEM|ASK|KIND|PAGE|CHILD-ASKS)\s+(\S+)(?:\s+\[([a-z0-9-]+)\])?\s*$")
 FIELD = re.compile(r"^\s+([a-z][a-z0-9-]*):\s?(.*)$")
 
@@ -129,7 +130,7 @@ def parse_curriculum(path: Path, acts: set[str], errs: list[str]):
         for lg in langs:
             if not e["f"].get(lg):
                 errs.append(f"{where}: no {lg}")
-        for lg, rx, name in (("te", TE, "Telugu"), ("hi", HI, "Devanagari")):
+        for lg, rx, name in (("te", TE, "Telugu"), ("hi", HI, "Devanagari"), ("kn", KN, "Kannada")):
             for k in (lg, f"q-{lg}", f"a-{lg}"):
                 if e["f"].get(k) and not rx.search(e["f"][k]):
                     errs.append(f"{where}: {k} has no {name} letters")
@@ -169,7 +170,9 @@ def main(argv=None) -> int:
             if sid in story_home:
                 errs.append(f"{cpath}:{n}: story '{sid}' already in {story_home[sid]}")
             story_home[sid] = d.name
-        for lg in ("te", "hi"):
+        langs = ["te", "hi"] + (["kn"] if (ROOT / "content" / "kn" / "banned_feedback.txt").exists()
+                                and any(e["f"].get("kn") or e["f"].get("a-kn") for e in entries) else [])
+        for lg in langs:
             texts = {f"{d.name}:{e['kind']}:{e['id']}": e["f"].get(lg, "")
                      for e in entries if e["kind"] in ("SAY", "ASK", "KIND")}
             texts.update({f"{d.name}:CHILD-ASKS:{e['id']}": e["f"].get(f"a-{lg}", "")
