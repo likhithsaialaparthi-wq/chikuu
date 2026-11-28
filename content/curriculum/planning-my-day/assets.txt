@@ -1,0 +1,205 @@
+# Assets for planning-my-day. Format: ../README.txt
+
+IMAGE planning-my-day-seed-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 1: a child digging a small hole in a flower pot of soil with a little spade; a small 1 in the corner
+
+IMAGE planning-my-day-seed-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 2: a child's fingers dropping a seed into the hole in the pot; a small 2 in the corner
+
+IMAGE planning-my-day-seed-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 3: a child pouring water from a small can onto the soil in the pot; a small 3 in the corner
+
+IMAGE planning-my-day-morning-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 1: an Indian child sitting up in bed stretching, morning sun at the window; a small 1 in the corner
+
+IMAGE planning-my-day-morning-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 2: the child brushing teeth at a wash basin; a small 2 in the corner
+
+IMAGE planning-my-day-morning-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 3: the child having a bucket bath with a mug, seen from the shoulders up; a small 3 in the corner
+
+IMAGE planning-my-day-morning-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 4: the child putting on a clean shirt; a small 4 in the corner
+
+IMAGE planning-my-day-morning-5
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 5: the child eating idli at the table, smiling; a small 5 in the corner
+
+IMAGE planning-my-day-school-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 1: an Indian child buttoning a school uniform shirt; a small 1 in the corner
+
+IMAGE planning-my-day-school-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 2: the child in uniform combing hair in front of a mirror; a small 2 in the corner
+
+IMAGE planning-my-day-school-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 3: the child sitting on a step putting on socks and shoes; a small 3 in the corner
+
+IMAGE planning-my-day-school-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 4: the child at the front door with school bag and water bottle, waving bye to amma; a small 4 in the corner
+
+IMAGE planning-my-day-bag-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 1: a child looking at a simple picture timetable stuck on the wall; a small 1 in the corner
+
+IMAGE planning-my-day-bag-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 2: the child putting books into an open school bag; a small 2 in the corner
+
+IMAGE planning-my-day-bag-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 3: the child putting a pencil box, a steel tiffin box and a water bottle into the bag; a small 3 in the corner
+
+IMAGE planning-my-day-bag-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 4: the child closing the zip of a full school bag, smiling; a small 4 in the corner
+
+IMAGE planning-my-day-cook-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 1: a child washing tomatoes and carrots in a bowl of water at the kitchen sink; a small 1 in the corner
+
+IMAGE planning-my-day-cook-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 2: a grown-up's hands guiding a child's hands to cut a soft vegetable on a board; a small 2 in the corner
+
+IMAGE planning-my-day-cook-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 3: a grown-up cooking at the stove; the child standing safely on the side stirring a cool bowl of batter; a small 3 in the corner
+
+IMAGE planning-my-day-cook-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 4: a family sitting together, the child serving food onto plates; a small 4 in the corner
+
+IMAGE planning-my-day-picnic-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 1: a child and a parent drawing a picture list on paper; a small 1 in the corner
+
+IMAGE planning-my-day-picnic-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 2: the child putting tiffin boxes and water bottles into a picnic basket; a small 2 in the corner
+
+IMAGE planning-my-day-picnic-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 3: the child adding a rolled mat, a ball and a cap to the bag; a small 3 in the corner
+
+IMAGE planning-my-day-picnic-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 4: the child ticking the picture list next to a packed picnic bag; a small 4 in the corner
+
+IMAGE planning-my-day-party-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 1: a child pointing at a calendar date while drawing an invitation card; a small 1 in the corner
+
+IMAGE planning-my-day-party-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 2: the child and family hanging balloons and a marigold garland; a small 2 in the corner
+
+IMAGE planning-my-day-party-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 3: friends singing around a cake, the child sharing slices; a small 3 in the corner
+
+IMAGE planning-my-day-party-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 4: the child waving thank you and putting paper plates in a bin; a small 4 in the corner
+
+IMAGE planning-my-day-draw-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 1: a child taking paper and a box of crayons from a shelf; a small 1 in the corner
+
+IMAGE planning-my-day-draw-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 2: the child drawing and colouring a sun and a house; a small 2 in the corner
+
+IMAGE planning-my-day-draw-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 3: the child putting crayons back into their box; a small 3 in the corner
+
+IMAGE planning-my-day-check-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 1: a child holding a picture checklist next to a packed school bag; a small 1 in the corner
+
+IMAGE planning-my-day-check-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 2: the child ticking pictures on the checklist with a pencil; a small 2 in the corner
+
+IMAGE planning-my-day-check-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 3: the child putting a water bottle, left on the table, into the bag; a small 3 in the corner

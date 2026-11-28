@@ -1,0 +1,592 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: planning-my-day
+TITLE-EN: Planning my day
+TITLE-TE: నా రోజు ప్లాన్
+TITLE-HI: मेरे दिन का प्लान
+AGES: 4-7
+AREA: thinking
+MONTHS: all
+DAY: wed
+TRADITION: all
+REGION: all
+GOAL: The child puts the steps of daily tasks in order (first, next, last), makes a simple 3-step plan and checks the plan at the end.
+ACTIVITIES: plan-it true-or-silly what-would-you-do
+TEACHER NOTES:
+  - Each task has numbered step pictures planning-my-day-<set>-<n> (seed, morning, school, bag, cook, picnic, party, draw, check). Each step is an ITEM; plan-it asks show some step pictures and the answer is one step.
+  - Options are chosen so only one answer fits: families do morning tasks in different orders (bath before or after breakfast), so we never ask about two steps that can swap.
+  - Cooking: children wash and stir; cutting only with a grown-up's help; grown-ups handle the stove.
+  - Birthday plans vary by family (pooja, new clothes, payasam, cake). Accept every family's way in open asks.
+  - Open what-would-you-do asks accept any sensible plan; the KIND <id>-reply models first, next, last.
+
+== LESSON 00: Hello ==
+SAY intro
+  en: A plan helps us do things step by step. Let's plan!
+  te: ప్లాన్ ఉంటే పనులు ఒక్కొక్కటిగా చేస్తాం. ప్లాన్ చేద్దాం!
+  hi: प्लान से हम काम एक-एक करके करते हैं। चलो प्लान बनाएँ!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us try it together, slowly.
+  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
+  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+
+== LESSON 01: First, next, last ==
+SAY l1-intro
+  en: A plan tells us what to do: first, next, last.
+  te: ప్లాన్ అంటే: ఏది ముందు, ఏది తర్వాత, ఏది చివర.
+  hi: प्लान बताता है: पहले क्या, फिर क्या, आख़िर में क्या।
+ITEM planning-my-day-seed-1
+  image: planning-my-day-seed-1
+  en: First, dig a small hole in the soil.
+  te: ముందు మట్టిలో చిన్న గుంట తవ్వు.
+  hi: पहले मिट्टी में छोटा गड्ढा खोदो।
+  accept-en: dig, hole, dig a hole
+  accept-te: తవ్వడం, గుంట, తవ్వు
+  accept-hi: खोदना, गड्ढा, खोदो
+ITEM planning-my-day-seed-2
+  image: planning-my-day-seed-2
+  en: Next, put the seed in and cover it.
+  te: తర్వాత విత్తనం వేసి, మట్టి కప్పు.
+  hi: फिर बीज डालो और मिट्टी से ढको।
+  accept-en: seed, put the seed
+  accept-te: విత్తనం, విత్తనం వేయడం
+  accept-hi: बीज, बीज डालना
+ITEM planning-my-day-seed-3
+  image: planning-my-day-seed-3
+  en: Last, pour some water. Done!
+  te: చివరగా, కొంచెం నీళ్ళు పొయ్యి. అయిపోయింది!
+  hi: आख़िर में थोड़ा पानी डालो। हो गया!
+  accept-en: water, pour water
+  accept-te: నీళ్ళు, నీళ్ళు పోయడం
+  accept-hi: पानी, पानी डालना
+ASK l1-first [plan-it]
+  en: Planting a seed! What do we do first?
+  te: విత్తనం నాటుదాం! ముందు ఏం చేస్తాం?
+  hi: बीज लगाते हैं! सबसे पहले क्या करते हैं?
+  answer: planning-my-day-seed-1
+  options: planning-my-day-seed-3, planning-my-day-seed-1, planning-my-day-seed-2
+ASK l1-last [plan-it]
+  en: What do we do last?
+  te: చివరగా ఏం చేస్తాం?
+  hi: आख़िर में क्या करते हैं?
+  answer: planning-my-day-seed-3
+  options: planning-my-day-seed-2, planning-my-day-seed-3
+ASK l1-tos [true-or-silly]
+  en: We put the seed in before we dig the hole. True, or silly?
+  te: గుంట తవ్వకముందే విత్తనం వేస్తాం. నిజమా, లేక సిల్లీనా?
+  hi: गड्ढा खोदने से पहले बीज डालते हैं। सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 02: My morning ==
+SAY l2-intro
+  en: Good morning! Let's plan the morning.
+  te: గుడ్ మార్నింగ్! పొద్దున్న పనులు ప్లాన్ చేద్దాం.
+  hi: गुड मॉर्निंग! चलो सुबह का प्लान बनाएँ।
+ITEM planning-my-day-morning-1
+  image: planning-my-day-morning-1
+  en: Wake up and stretch. Good morning!
+  te: నిద్ర లేచి, ఒళ్ళు విరుచుకో. గుడ్ మార్నింగ్!
+  hi: उठो और अंगड़ाई लो। गुड मॉर्निंग!
+  accept-en: wake up, get up
+  accept-te: నిద్ర లేవడం, లేవడం, లేచి
+  accept-hi: उठना, उठो, जागना
+ITEM planning-my-day-morning-2
+  image: planning-my-day-morning-2
+  en: Brush your teeth.
+  te: పళ్ళు తోముకో.
+  hi: ब्रश करो।
+  accept-en: brush, brush teeth
+  accept-te: బ్రష్, పళ్ళు తోముకోవడం
+  accept-hi: ब्रश, दाँत साफ़
+ITEM planning-my-day-morning-3
+  image: planning-my-day-morning-3
+  en: Take a bath.
+  te: స్నానం చెయ్యి.
+  hi: नहाओ।
+  accept-en: bath, take a bath
+  accept-te: స్నానం
+  accept-hi: नहाना, नहाओ
+ITEM planning-my-day-morning-4
+  image: planning-my-day-morning-4
+  en: Get dressed.
+  te: బట్టలు వేసుకో.
+  hi: कपड़े पहनो।
+  accept-en: dress, get dressed, clothes
+  accept-te: బట్టలు, డ్రెస్
+  accept-hi: कपड़े, ड्रेस
+ITEM planning-my-day-morning-5
+  image: planning-my-day-morning-5
+  en: Eat a good breakfast.
+  te: కడుపు నిండా టిఫిన్ తిను.
+  hi: अच्छा नाश्ता करो।
+  accept-en: breakfast, eat, tiffin
+  accept-te: టిఫిన్, తినడం, బ్రేక్‌ఫాస్ట్
+  accept-hi: नाश्ता, खाना, ब्रेकफ़ास्ट
+ASK l2-first [plan-it]
+  en: Morning time! What do we do first?
+  te: పొద్దున్న అయింది! ముందు ఏం చేస్తాం?
+  hi: सुबह हो गई! सबसे पहले क्या करते हैं?
+  answer: planning-my-day-morning-1
+  options: planning-my-day-morning-3, planning-my-day-morning-1, planning-my-day-morning-5
+ASK l2-dressed [plan-it]
+  en: We are dressed now. What comes next?
+  te: బట్టలు వేసుకున్నాం. తర్వాత ఏమిటి?
+  hi: कपड़े पहन लिए। अब आगे क्या?
+  answer: planning-my-day-morning-5
+  options: planning-my-day-morning-1, planning-my-day-morning-5
+ASK l2-tos [true-or-silly]
+  en: We put on clothes before our bath! True, or silly?
+  te: స్నానానికి ముందే బట్టలు వేసుకుంటాం! నిజమా, లేక సిల్లీనా?
+  hi: हम नहाने से पहले कपड़े पहनते हैं! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 03: Ready for school ==
+SAY l3-intro
+  en: School time! Let's get ready step by step.
+  te: స్కూల్ టైమ్! ఒక్కొక్కటిగా రెడీ అవుదాం.
+  hi: स्कूल का समय! एक-एक करके तैयार होते हैं।
+ITEM planning-my-day-school-1
+  image: planning-my-day-school-1
+  en: Put on your school uniform.
+  te: స్కూల్ యూనిఫాం వేసుకో.
+  hi: स्कूल की यूनिफ़ॉर्म पहनो।
+  accept-en: uniform
+  accept-te: యూనిఫాం, uniform
+  accept-hi: यूनिफ़ॉर्म, वर्दी, uniform
+ITEM planning-my-day-school-2
+  image: planning-my-day-school-2
+  en: Comb your hair.
+  te: తల దువ్వుకో.
+  hi: बाल बनाओ।
+  accept-en: comb, hair, comb hair
+  accept-te: తల దువ్వడం, దువ్వెన
+  accept-hi: कंघी, बाल
+ITEM planning-my-day-school-3
+  image: planning-my-day-school-3
+  en: Wear socks, then shoes.
+  te: ముందు సాక్స్, తర్వాత షూస్ వేసుకో.
+  hi: पहले मोज़े, फिर जूते पहनो।
+  accept-en: socks, shoes
+  accept-te: సాక్స్, షూస్, బూట్లు
+  accept-hi: मोज़े, जूते
+ITEM planning-my-day-school-4
+  image: planning-my-day-school-4
+  en: Take your bag and bottle. Bye-bye!
+  te: బ్యాగ్, బాటిల్ తీసుకో. బై బై!
+  hi: बैग और बोतल लो। बाय-बाय!
+  accept-en: bag, bottle, bye
+  accept-te: బ్యాగ్, బాటిల్, బై
+  accept-hi: बैग, बोतल, बाय
+ASK l3-first [plan-it]
+  en: Getting ready for school. What do we do first?
+  te: స్కూల్‌కి రెడీ అవుతున్నాం. ముందు ఏం చేస్తాం?
+  hi: स्कूल के लिए तैयार हो रहे हैं। सबसे पहले क्या करते हैं?
+  answer: planning-my-day-school-1
+  options: planning-my-day-school-4, planning-my-day-school-1, planning-my-day-school-3
+ASK l3-last [plan-it]
+  en: What do we do last, at the door?
+  te: తలుపు దగ్గర, చివరగా ఏం చేస్తాం?
+  hi: दरवाज़े पर, आख़िर में क्या करते हैं?
+  answer: planning-my-day-school-4
+  options: planning-my-day-school-2, planning-my-day-school-4
+ASK l3-tos [true-or-silly]
+  en: We wear shoes first, then socks! True, or silly?
+  te: ముందు షూస్, తర్వాత సాక్స్ వేసుకుంటాం! నిజమా, లేక సిల్లీనా?
+  hi: पहले जूते, फिर मोज़े पहनते हैं! सच है या सिल्ली बात?
+  answer: silly
+ASK l3-wwyd [what-would-you-do]
+  en: How can mornings be easy? What can we do the night before?
+  te: పొద్దున్న హడావుడి లేకుండా ఎలా? ముందు రాత్రే ఏం చేయొచ్చు?
+  hi: सुबह आसान कैसे हो? रात को पहले से क्या कर सकते हैं?
+  ideas: pack the bag; keep the uniform ready; keep shoes and socks together; sleep on time; fill the water bottle
+KIND l3-wwyd-reply
+  en: Great plan! Bag, uniform and shoes ready at night.
+  te: సూపర్ ప్లాన్! రాత్రే బ్యాగ్, యూనిఫాం, షూస్ రెడీ.
+  hi: बढ़िया प्लान! रात को ही बैग, यूनिफ़ॉर्म और जूते तैयार।
+
+== LESSON 04: Packing the school bag ==
+SAY l4-intro
+  en: Let's pack the school bag. Nothing left behind!
+  te: స్కూల్ బ్యాగ్ సర్దుదాం. ఏదీ మర్చిపోకుండా!
+  hi: चलो स्कूल बैग सजाएँ। कुछ न छूटे!
+ITEM planning-my-day-bag-1
+  image: planning-my-day-bag-1
+  en: Look at the timetable.
+  te: టైమ్ టేబుల్ చూడు.
+  hi: टाइम टेबल देखो।
+  accept-en: timetable
+  accept-te: టైమ్ టేబుల్
+  accept-hi: टाइम टेबल
+ITEM planning-my-day-bag-2
+  image: planning-my-day-bag-2
+  en: Put in today's books and notebooks.
+  te: ఈరోజు పుస్తకాలు, నోట్‌బుక్స్ పెట్టు.
+  hi: आज की किताबें और कॉपियाँ रखो।
+  accept-en: books, notebooks
+  accept-te: పుస్తకాలు, నోట్‌బుక్స్, బుక్స్
+  accept-hi: किताबें, कॉपी, बुक
+ITEM planning-my-day-bag-3
+  image: planning-my-day-bag-3
+  en: Add the pencil box, tiffin and water bottle.
+  te: పెన్సిల్ బాక్స్, టిఫిన్, నీళ్ళ బాటిల్ పెట్టు.
+  hi: पेंसिल बॉक्स, टिफ़िन और पानी की बोतल रखो।
+  accept-en: pencil box, tiffin, bottle
+  accept-te: పెన్సిల్ బాక్స్, టిఫిన్, బాటిల్
+  accept-hi: पेंसिल बॉक्स, टिफ़िन, बोतल
+ITEM planning-my-day-bag-4
+  image: planning-my-day-bag-4
+  en: Close the zip. Bag ready!
+  te: జిప్ మూసెయ్యి. బ్యాగ్ రెడీ!
+  hi: ज़िप बंद करो। बैग तैयार!
+  accept-en: zip, close, close the zip
+  accept-te: జిప్, మూయడం
+  accept-hi: ज़िप, बंद
+ASK l4-first [plan-it]
+  en: Packing the bag. What do we do first?
+  te: బ్యాగ్ సర్దుతున్నాం. ముందు ఏం చేస్తాం?
+  hi: बैग तैयार कर रहे हैं। सबसे पहले क्या करते हैं?
+  answer: planning-my-day-bag-1
+  options: planning-my-day-bag-2, planning-my-day-bag-1, planning-my-day-bag-4
+ASK l4-last [plan-it]
+  en: What do we do last?
+  te: చివరగా ఏం చేస్తాం?
+  hi: आख़िर में क्या करते हैं?
+  answer: planning-my-day-bag-4
+  options: planning-my-day-bag-4, planning-my-day-bag-3
+ASK l4-tos [true-or-silly]
+  en: We close the zip before we put the books in. True, or silly?
+  te: పుస్తకాలు పెట్టకముందే జిప్ మూసేస్తాం. నిజమా, లేక సిల్లీనా?
+  hi: किताबें रखने से पहले ज़िप बंद कर देते हैं। सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 05: Helping cook ==
+SAY l5-intro
+  en: Let's help in the kitchen, safely!
+  te: వంటింట్లో జాగ్రత్తగా సాయం చేద్దాం!
+  hi: चलो रसोई में ध्यान से मदद करें!
+ITEM planning-my-day-cook-1
+  image: planning-my-day-cook-1
+  en: Wash hands, then wash the vegetables.
+  te: చేతులు కడుక్కో, తర్వాత కూరగాయలు కడుగు.
+  hi: हाथ धोओ, फिर सब्ज़ियाँ धोओ।
+  accept-en: wash, wash hands, wash vegetables
+  accept-te: కడగడం, కడుగు
+  accept-hi: धोना, धोओ
+ITEM planning-my-day-cook-2
+  image: planning-my-day-cook-2
+  en: Cut, with a grown-up's help.
+  te: పెద్దవాళ్ళ సాయంతో కూరగాయలు తరుగు.
+  hi: बड़ों की मदद से काटो।
+  accept-en: cut, chop
+  accept-te: తరగడం, కోయడం, కట్
+  accept-hi: काटना, काटो
+ITEM planning-my-day-cook-3
+  image: planning-my-day-cook-3
+  en: A grown-up cooks. We stir with care.
+  te: పెద్దవాళ్ళు వండుతారు. మనం జాగ్రత్తగా కలుపుతాం.
+  hi: बड़े पकाते हैं। हम ध्यान से चलाते हैं।
+  accept-en: cook, stir
+  accept-te: వంట, వండడం, కలపడం
+  accept-hi: पकाना, खाना बनाना, चलाना
+ITEM planning-my-day-cook-4
+  image: planning-my-day-cook-4
+  en: Serve the food and eat together.
+  te: వడ్డించి, అందరం కలిసి తిందాం.
+  hi: खाना परोसो और साथ में खाओ।
+  accept-en: serve, eat, eat together
+  accept-te: వడ్డించడం, తినడం
+  accept-hi: परोसना, खाना
+ASK l5-first [plan-it]
+  en: Cooking time! What do we do first?
+  te: వంట సమయం! ముందు ఏం చేస్తాం?
+  hi: खाना बनाने का समय! सबसे पहले क्या करते हैं?
+  answer: planning-my-day-cook-1
+  options: planning-my-day-cook-3, planning-my-day-cook-1, planning-my-day-cook-4
+ASK l5-next [plan-it]
+  en: The vegetables are washed. What comes next?
+  te: కూరగాయలు కడిగాం. తర్వాత ఏమిటి?
+  hi: सब्ज़ियाँ धुल गईं। अब आगे क्या?
+  answer: planning-my-day-cook-2
+  options: planning-my-day-cook-2, planning-my-day-cook-4
+ASK l5-tos [true-or-silly]
+  image: planning-my-day-cook-2
+  en: A grown-up helps us when we cut. True, or silly?
+  te: కోసేటప్పుడు పెద్దవాళ్ళు సాయం చేస్తారు. నిజమా, లేక సిల్లీనా?
+  hi: काटते समय बड़े मदद करते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 06: Packing a picnic bag ==
+SAY l6-intro
+  en: Picnic day! A good plan makes it fun.
+  te: పిక్నిక్ రోజు! మంచి ప్లాన్ ఉంటే సరదా.
+  hi: पिकनिक का दिन! अच्छा प्लान हो तो मज़ा आता है।
+ITEM planning-my-day-picnic-1
+  image: planning-my-day-picnic-1
+  en: Make a list: what do we need?
+  te: లిస్ట్ రాద్దాం: మనకు ఏం కావాలి?
+  hi: लिस्ट बनाओ: हमें क्या चाहिए?
+  accept-en: list, make a list
+  accept-te: లిస్ట్, జాబితా
+  accept-hi: लिस्ट, सूची
+ITEM planning-my-day-picnic-2
+  image: planning-my-day-picnic-2
+  en: Pack food and water.
+  te: తిండి, నీళ్ళు సర్దు.
+  hi: खाना और पानी रखो।
+  accept-en: food, water
+  accept-te: తిండి, నీళ్ళు, టిఫిన్
+  accept-hi: खाना, पानी
+ITEM planning-my-day-picnic-3
+  image: planning-my-day-picnic-3
+  en: Pack a mat, a ball and a cap.
+  te: చాప, బంతి, టోపీ సర్దు.
+  hi: चटाई, गेंद और टोपी रखो।
+  accept-en: mat, ball, cap
+  accept-te: చాప, బంతి, టోపీ
+  accept-hi: चटाई, गेंद, टोपी
+ITEM planning-my-day-picnic-4
+  image: planning-my-day-picnic-4
+  en: Check the list. Everything is in!
+  te: లిస్ట్ చెక్ చెయ్యి. అన్నీ ఉన్నాయి!
+  hi: लिस्ट चेक करो। सब कुछ आ गया!
+  accept-en: check, check the list
+  accept-te: చెక్, చూడటం
+  accept-hi: चेक, देखना
+ASK l6-first [plan-it]
+  en: Packing for the picnic. What do we do first?
+  te: పిక్నిక్‌కి సర్దుతున్నాం. ముందు ఏం చేస్తాం?
+  hi: पिकनिक का सामान रख रहे हैं। सबसे पहले क्या करते हैं?
+  answer: planning-my-day-picnic-1
+  options: planning-my-day-picnic-2, planning-my-day-picnic-3, planning-my-day-picnic-1
+ASK l6-last [plan-it]
+  en: What do we do last?
+  te: చివరగా ఏం చేస్తాం?
+  hi: आख़िर में क्या करते हैं?
+  answer: planning-my-day-picnic-4
+  options: planning-my-day-picnic-4, planning-my-day-picnic-2
+ASK l6-tos [true-or-silly]
+  en: We pack a big bed for the picnic! True, or silly?
+  te: పిక్నిక్‌కి పెద్ద మంచం సర్దుకుంటాం! నిజమా, లేక సిల్లీనా?
+  hi: पिकनिक के लिए बड़ा पलंग रखते हैं! सच है या सिल्ली बात?
+  answer: silly
+ASK l6-wwyd [what-would-you-do]
+  en: What else can we take for a picnic? Tell me!
+  te: పిక్నిక్‌కి ఇంకేం తీసుకెళ్ళొచ్చు? చెప్పు!
+  hi: पिकनिक पर और क्या ले जा सकते हैं? बताओ!
+  ideas: fruits, snacks, a towel, a book, a kite, a bag for rubbish, a cap, plates
+KIND l6-wwyd-reply
+  en: Good idea! Let's add it to our list.
+  te: మంచి ఐడియా! లిస్ట్‌లో రాసేద్దాం.
+  hi: अच्छा आइडिया! लिस्ट में लिख लेते हैं।
+
+== LESSON 07: Planning a birthday party ==
+SAY l7-intro
+  en: A birthday is coming! Let's plan the party.
+  te: పుట్టినరోజు వస్తోంది! పార్టీ ప్లాన్ చేద్దాం.
+  hi: जन्मदिन आ रहा है! चलो पार्टी का प्लान बनाएँ।
+ITEM planning-my-day-party-1
+  image: planning-my-day-party-1
+  en: Choose the day and invite friends.
+  te: రోజు ఎంచుకుని, ఫ్రెండ్స్‌ని పిలువు.
+  hi: दिन चुनो और दोस्तों को बुलाओ।
+  accept-en: invite, invite friends, choose the day
+  accept-te: పిలవడం, ఆహ్వానం, రోజు
+  accept-hi: बुलाना, न्योता, दिन
+ITEM planning-my-day-party-2
+  image: planning-my-day-party-2
+  en: Decorate with balloons and flowers.
+  te: బెలూన్లు, పూలతో అలంకరించు.
+  hi: गुब्बारों और फूलों से सजाओ।
+  accept-en: decorate, balloons, flowers
+  accept-te: అలంకరణ, బెలూన్లు, పూలు
+  accept-hi: सजाना, गुब्बारे, फूल
+ITEM planning-my-day-party-3
+  image: planning-my-day-party-3
+  en: Sing, cut the cake and share it.
+  te: పాట పాడి, కేక్ కోసి, అందరికీ పంచు.
+  hi: गाना गाओ, केक काटो और बाँटो।
+  accept-en: cake, sing, share
+  accept-te: కేక్, పాట, పంచడం
+  accept-hi: केक, गाना, बाँटना
+ITEM planning-my-day-party-4
+  image: planning-my-day-party-4
+  en: Say thank you and tidy up together.
+  te: థాంక్యూ చెప్పి, కలిసి సర్దుదాం.
+  hi: थैंक यू बोलो और साथ में सफ़ाई करो।
+  accept-en: thank you, tidy up
+  accept-te: థాంక్యూ, సర్దడం
+  accept-hi: थैंक यू, सफ़ाई
+ASK l7-first [plan-it]
+  en: Party plan! What do we do first?
+  te: పార్టీ ప్లాన్! ముందు ఏం చేస్తాం?
+  hi: पार्टी का प्लान! सबसे पहले क्या करते हैं?
+  answer: planning-my-day-party-1
+  options: planning-my-day-party-3, planning-my-day-party-1, planning-my-day-party-2
+ASK l7-last [plan-it]
+  en: What do we do last?
+  te: చివరగా ఏం చేస్తాం?
+  hi: आख़िर में क्या करते हैं?
+  answer: planning-my-day-party-4
+  options: planning-my-day-party-3, planning-my-day-party-4
+ASK l7-wwyd [what-would-you-do]
+  en: Plan a party for your teddy! What will you do first?
+  te: నీ టెడ్డీకి పార్టీ ప్లాన్ చెయ్యి! ముందు ఏం చేస్తావు?
+  hi: अपने टेडी के लिए पार्टी प्लान करो! सबसे पहले क्या करना है?
+  ideas: invite toys; make a paper cake; decorate; sing; choose a day
+KIND l7-wwyd-reply
+  en: What a fun plan! Your teddy will be so happy.
+  te: ఎంత సరదా ప్లాన్! నీ టెడ్డీ చాలా సంతోషపడుతుంది.
+  hi: कितना मज़ेदार प्लान! तुम्हारा टेडी बहुत खुश होगा।
+
+== LESSON 08: My own 3-step plan ==
+SAY l8-intro
+  en: Now you make plans! Just three steps.
+  te: ఇప్పుడు నువ్వే ప్లాన్ చెయ్యి! మూడే అడుగులు.
+  hi: अब तुम प्लान बनाओ! बस तीन कदम।
+ITEM planning-my-day-draw-1
+  image: planning-my-day-draw-1
+  en: Get paper and crayons.
+  te: కాగితం, క్రేయాన్స్ తెచ్చుకో.
+  hi: काग़ज़ और क्रेयॉन लाओ।
+  accept-en: paper, crayons
+  accept-te: కాగితం, క్రేయాన్స్, పేపర్
+  accept-hi: काग़ज़, क्रेयॉन, पेपर
+ITEM planning-my-day-draw-2
+  image: planning-my-day-draw-2
+  en: Draw and colour your picture.
+  te: బొమ్మ గీసి, రంగులు వెయ్యి.
+  hi: चित्र बनाओ और रंग भरो।
+  accept-en: draw, colour
+  accept-te: బొమ్మ గీయడం, రంగులు
+  accept-hi: चित्र बनाना, रंग भरना
+ITEM planning-my-day-draw-3
+  image: planning-my-day-draw-3
+  en: Put the crayons back in the box.
+  te: క్రేయాన్స్ మళ్ళీ డబ్బాలో పెట్టు.
+  hi: क्रेयॉन वापस डिब्बे में रखो।
+  accept-en: put back, tidy up
+  accept-te: తిరిగి పెట్టడం, సర్దడం
+  accept-hi: वापस रखना, समेटना
+ASK l8-first [plan-it]
+  en: Drawing time! What do we do first?
+  te: బొమ్మలు గీసే సమయం! ముందు ఏం చేస్తాం?
+  hi: चित्र बनाने का समय! सबसे पहले क्या करते हैं?
+  answer: planning-my-day-draw-1
+  options: planning-my-day-draw-2, planning-my-day-draw-3, planning-my-day-draw-1
+ASK l8-wwyd [what-would-you-do]
+  en: Plan to build a block tower. What is step one?
+  te: బ్లాక్స్ గోపురం కట్టడానికి ప్లాన్ చెయ్యి. మొదటి అడుగు ఏమిటి?
+  hi: ब्लॉक की मीनार बनाने का प्लान करो। पहला कदम क्या है?
+  ideas: take out the blocks; choose a place on the floor; open the block box
+KIND l8-wwyd-reply
+  en: Great step one! Next, build. Last, put the blocks away.
+  te: మంచి మొదటి అడుగు! తర్వాత కట్టు. చివరగా బ్లాక్స్ సర్దు.
+  hi: बढ़िया पहला कदम! फिर बनाओ। आख़िर में ब्लॉक समेटो।
+ASK l8-wwyd2 [what-would-you-do]
+  en: Plan to water the plants. Tell me three steps!
+  te: మొక్కలకు నీళ్ళు పోయడానికి ప్లాన్ చెయ్యి. మూడు అడుగులు చెప్పు!
+  hi: पौधों को पानी देने का प्लान करो। तीन कदम बताओ!
+  ideas: fill the can; water the plants; put the can back
+KIND l8-wwyd2-reply
+  en: First fill, next water, last put back. A perfect plan!
+  te: ముందు నింపు, తర్వాత పొయ్యి, చివర తిరిగి పెట్టు. సూపర్ ప్లాన్!
+  hi: पहले भरो, फिर पानी दो, आख़िर में वापस रखो। बढ़िया प्लान!
+
+== LESSON 09: Checking the plan ==
+SAY l9-intro
+  en: Plans have a last secret step: check!
+  te: ప్లాన్‌లో చివరి రహస్య అడుగు: చెక్ చేయడం!
+  hi: प्लान का आख़िरी राज़ वाला कदम: चेक करना!
+ITEM planning-my-day-check-1
+  image: planning-my-day-check-1
+  en: At the end, look at the plan again.
+  te: చివర్లో ప్లాన్ మళ్ళీ చూడు.
+  hi: आख़िर में प्लान फिर से देखो।
+  accept-en: look at the plan, check
+  accept-te: ప్లాన్ చూడటం, చెక్
+  accept-hi: प्लान देखना, चेक
+ITEM planning-my-day-check-2
+  image: planning-my-day-check-2
+  en: Tick each thing that is done.
+  te: అయిపోయిన ప్రతిదానికీ టిక్ పెట్టు.
+  hi: जो हो गया, उस पर टिक लगाओ।
+  accept-en: tick, tick it
+  accept-te: టిక్, టిక్ పెట్టడం
+  accept-hi: टिक, टिक लगाना
+ITEM planning-my-day-check-3
+  image: planning-my-day-check-3
+  en: Something left? Do it now. All done!
+  te: ఏదైనా మిగిలిందా? ఇప్పుడే చెయ్యి. అంతా అయిపోయింది!
+  hi: कुछ बाक़ी है? अभी कर लो। सब हो गया!
+  accept-en: do it now, finish it
+  accept-te: ఇప్పుడే చెయ్యి, పూర్తి చెయ్యి
+  accept-hi: अभी कर लो, पूरा करो
+ASK l9-wwyd [what-would-you-do]
+  image: planning-my-day-check-3
+  en: The plan says water bottle. It is still on the table! What would you do?
+  te: ప్లాన్‌లో నీళ్ళ బాటిల్ ఉంది. అది ఇంకా టేబుల్ మీదే ఉంది! ఏం చేస్తావు?
+  hi: प्लान में पानी की बोतल है। वह अभी मेज़ पर है! तब क्या करना चाहिए?
+  ideas: put it in the bag; pack it now; tick it on the list
+KIND l9-wwyd-reply
+  en: Yes! Put it in. Checking helps us remember.
+  te: అవును! బ్యాగ్‌లో పెట్టు. చెక్ చేస్తే గుర్తుంటుంది.
+  hi: हाँ! बैग में रख दो। चेक करने से याद रहता है।
+ASK l9-first [plan-it]
+  en: The work is done. How do we start checking?
+  te: పని అయిపోయింది. చెక్ చేయడం ఎలా మొదలుపెడతాం?
+  hi: काम हो गया। चेक करना कैसे शुरू करें?
+  answer: planning-my-day-check-1
+  options: planning-my-day-check-3, planning-my-day-check-1
+ASK l9-tos [true-or-silly]
+  en: Checking the plan helps us remember things. True, or silly?
+  te: ప్లాన్ చెక్ చేస్తే అన్నీ గుర్తుంటాయి. నిజమా, లేక సిల్లీనా?
+  hi: प्लान चेक करने से सब याद रहता है। सच है या सिल्ली बात?
+  answer: true
+
+== REVIEW: Super planner ==
+SAY review-intro
+  en: You are a super planner! Let's play!
+  te: నువ్వు సూపర్ ప్లానర్! ఆడదాం!
+  hi: तुम सुपर प्लानर हो! चलो खेलें!
+ASK r-morning [plan-it]
+  en: Morning! What do we do first?
+  te: పొద్దున్న! ముందు ఏం చేస్తాం?
+  hi: सुबह! सबसे पहले क्या करते हैं?
+  answer: planning-my-day-morning-1
+  options: planning-my-day-morning-4, planning-my-day-morning-2, planning-my-day-morning-1
+ASK r-bag [plan-it]
+  en: School bag! What comes after the books?
+  te: స్కూల్ బ్యాగ్! పుస్తకాల తర్వాత ఏమిటి?
+  hi: स्कूल बैग! किताबों के बाद क्या?
+  answer: planning-my-day-bag-3
+  options: planning-my-day-bag-1, planning-my-day-bag-3
+ASK r-seed [plan-it]
+  en: Planting a seed. What do we do last?
+  te: విత్తనం నాటుతున్నాం. చివరగా ఏం చేస్తాం?
+  hi: बीज लगा रहे हैं। आख़िर में क्या करते हैं?
+  answer: planning-my-day-seed-3
+  options: planning-my-day-seed-1, planning-my-day-seed-3
+ASK r-tos [true-or-silly]
+  en: At the end of a plan, we check it. True, or silly?
+  te: ప్లాన్ చివర్లో ఒకసారి చెక్ చేస్తాం. నిజమా, లేక సిల్లీనా?
+  hi: प्लान के आख़िर में उसे चेक करते हैं। सच है या सिल्ली बात?
+  answer: true
+ASK r-wwyd [what-would-you-do]
+  en: Make a plan for bedtime. What do you do first, next and last?
+  te: పడుకునే ముందు ప్లాన్ చెప్పు. ముందు, తర్వాత, చివర ఏం చేస్తావు?
+  hi: सोने का प्लान बताओ। पहले, फिर, और आख़िर में क्या करना है?
+  ideas: brush teeth; change clothes; story; say good night; sleep
+KIND r-wwyd-reply
+  en: Lovely plan! Brush, story, then sweet dreams.
+  te: చక్కని ప్లాన్! బ్రష్, కథ, తర్వాత హాయిగా నిద్ర.
+  hi: प्यारा प्लान! ब्रश, कहानी, फिर मीठे सपने।

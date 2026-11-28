@@ -1,0 +1,613 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: manners-and-habits
+TITLE-EN: Good manners, good habits
+TITLE-TE: మంచి మర్యాద, మంచి అలవాట్లు
+TITLE-HI: अच्छे संस्कार, अच्छी आदतें
+AGES: 3-6
+AREA: feelings
+MONTHS: all
+DAY: sat
+TRADITION: all
+REGION: all
+GOAL: The child uses please, thank you, sorry and excuse me, greets elders, shares and waits, and keeps simple daily habits of cleanliness, health, tidiness and kindness.
+ACTIVITIES: manners-say what-would-you-do true-or-silly order-it chikuu-says
+TEACHER NOTES:
+  - Saturday family time: play these with a grown-up nearby, and practise the words in real life the same day.
+  - Magic words are accepted in every form children say: please / ప్లీజ్ / దయచేసి / प्लीज़ / कृपया; thank you / థాంక్యూ / ధన్యవాదాలు / धन्यवाद / शुक्रिया; sorry / సారీ / క్షమించండి / सॉरी / माफ़ कीजिए.
+  - Greeting: namaste / namaskaram with folded hands is taught. Touching elders' feet is a family choice: mention it neutrally, never ask the child to show it or judge either way.
+  - what-would-you-do asks are open: accept any kind, sensible idea (see ideas:). The KIND <id>-reply line follows every answer and gently models one good idea.
+  - order-it asks use the hand-washing step pictures (habit-handwash-1..4) and the bedtime pair.
+  - Never shame a child who forgets a word; friends model the word and smile.
+  - Animals: children help street animals only with a grown-up (water bowl), never alone.
+
+== LESSON 00: Hello ==
+SAY intro
+  en: Today we learn magic words and happy habits!
+  te: ఈరోజు మ్యాజిక్ మాటలు, మంచి అలవాట్లు నేర్చుకుందాం!
+  hi: आज सीखेंगे जादुई शब्द और अच्छी आदतें!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us try it together, slowly.
+  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
+  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+
+== LESSON 01: Please and thank you ==
+SAY l1-intro
+  en: Some words are magic. They make everyone smile!
+  te: కొన్ని మాటలు మ్యాజిక్ మాటలు. అందరినీ నవ్విస్తాయి!
+  hi: कुछ शब्द जादुई होते हैं। सबको मुस्कुरा देते हैं!
+ITEM manners-please
+  image: manners-please
+  en: Please! We say please when we ask for something.
+  te: దయచేసి! ఏదైనా అడిగేటప్పుడు ప్లీజ్ అంటాం.
+  hi: प्लीज़! कुछ माँगते समय हम प्लीज़ बोलते हैं।
+  accept-en: please
+  accept-te: దయచేసి, ప్లీజ్, please, dayachesi
+  accept-hi: कृपया, प्लीज़, please, kripya, kripaya
+ITEM manners-thank-you
+  image: manners-thank-you
+  en: Thank you! We say it when someone gives or helps.
+  te: థాంక్యూ! ఎవరైనా ఇచ్చినా, సాయం చేసినా ధన్యవాదాలు అంటాం.
+  hi: थैंक यू! कोई कुछ दे या मदद करे, तो धन्यवाद बोलते हैं।
+  accept-en: thank you, thanks
+  accept-te: థాంక్యూ, ధన్యవాదాలు, థాంక్స్, thank you, thanks, dhanyavaadaalu
+  accept-hi: धन्यवाद, थैंक यू, शुक्रिया, थैंक्स, dhanyavaad, shukriya, thank you
+ITEM manners-welcome
+  en: You're welcome! We say it when someone thanks us.
+  te: పర్వాలేదు! ఎవరైనా థాంక్యూ చెప్తే, వెల్కమ్ అంటాం.
+  hi: वेलकम! कोई धन्यवाद बोले, तो हम वेलकम बोलते हैं।
+  accept-en: you're welcome, welcome
+  accept-te: వెల్కమ్, పర్వాలేదు, welcome
+  accept-hi: वेलकम, कोई बात नहीं, welcome
+ASK l1-say [manners-say]
+  image: manners-thank-you
+  en: Ammamma gives you a laddu. What do you say?
+  te: అమ్మమ్మ నీకు లడ్డూ ఇచ్చింది. ఏం చెప్పాలి?
+  hi: नानी ने तुम्हें लड्डू दिया। तब क्या बोलना है?
+  answer: manners-thank-you
+ASK l1-say2 [manners-say]
+  image: manners-please
+  en: You want some water. How do you ask?
+  te: నీకు నీళ్ళు కావాలి. ఎలా అడగాలి?
+  hi: तुम्हें पानी चाहिए। कैसे माँगना है?
+  answer: manners-please
+ASK l1-tos [true-or-silly]
+  en: Please and thank you make people sad. True, or silly?
+  te: ప్లీజ్, థాంక్యూ వింటే అందరూ బాధపడతారు. నిజమా, లేక సిల్లీనా?
+  hi: प्लीज़ और थैंक यू सुनकर लोग उदास होते हैं। सच है या सिल्ली बात?
+  answer: silly
+ASK l1-cs [chikuu-says]
+  en: Chikuu says: smile big and say thank you!
+  te: చిక్కు చెబుతోంది: బాగా నవ్వి, థాంక్యూ అను!
+  hi: चिक्कू कहता है: बड़ी मुस्कान के साथ थैंक यू बोलो!
+
+== LESSON 02: Sorry and excuse me ==
+SAY l2-intro
+  en: Two more magic words: sorry and excuse me!
+  te: ఇంకో రెండు మ్యాజిక్ మాటలు: సారీ, ఎక్స్‌క్యూజ్ మీ!
+  hi: दो और जादुई शब्द: सॉरी और एक्सक्यूज़ मी!
+ITEM manners-sorry
+  image: manners-sorry
+  en: Sorry! We say sorry when we hurt someone, even by mistake.
+  te: సారీ! పొరపాటున ఎవరినైనా బాధపెడితే సారీ చెప్తాం.
+  hi: सॉरी! अनजाने में भी किसी को चोट लगे, तो सॉरी बोलते हैं।
+  accept-en: sorry, I am sorry
+  accept-te: సారీ, క్షమించండి, క్షమించు, sorry, kshaminchandi
+  accept-hi: सॉरी, माफ़ कीजिए, माफ़ करना, माफ़ी, sorry, maaf kijiye
+ITEM manners-sorry-help
+  en: After sorry, we help to make it better.
+  te: సారీ చెప్పాక, సరిచేయడానికి సాయం చేస్తాం.
+  hi: सॉरी के बाद, ठीक करने में मदद करते हैं।
+  accept-en: help, help fix it, make it better
+  accept-te: సాయం, సహాయం, సరిచేయడం, help
+  accept-hi: मदद, ठीक करना, help
+ITEM manners-excuse-me
+  image: manners-excuse-me
+  en: Excuse me! We say it to pass by, or to talk to busy people.
+  te: ఎక్స్‌క్యూజ్ మీ! దారి కావాలన్నా, పనిలో ఉన్నవాళ్ళతో మాట్లాడాలన్నా అంటాం.
+  hi: एक्सक्यूज़ मी! रास्ता चाहिए, या व्यस्त लोगों से बात करनी हो, तब बोलते हैं।
+  accept-en: excuse me
+  accept-te: ఎక్స్‌క్యూజ్ మీ, excuse me, కొంచెం దారి ఇవ్వండి
+  accept-hi: एक्सक्यूज़ मी, excuse me, ज़रा सुनिए, ज़रा हटिए
+ASK l2-say [manners-say]
+  image: manners-sorry
+  en: You bumped into your friend by mistake. What do you say?
+  te: పొరపాటున నీ ఫ్రెండ్‌కి తగిలావు. ఏం చెప్పాలి?
+  hi: अनजाने में दोस्त को धक्का लग गया। क्या बोलना है?
+  answer: manners-sorry
+ASK l2-say2 [manners-say]
+  en: Amma is busy talking. You need her. What do you say first?
+  te: అమ్మ ఎవరితోనో మాట్లాడుతోంది. నీకు అమ్మ కావాలి. ముందు ఏం అనాలి?
+  hi: मम्मी किसी से बात कर रही हैं। तुम्हें उनसे काम है। पहले क्या बोलना है?
+  answer: manners-excuse-me
+ASK l2-wwyd [what-would-you-do]
+  image: manners-tower-fall
+  en: Your ball knocked down your friend's block tower. What would you do?
+  te: నీ బంతి తగిలి, ఫ్రెండ్ కట్టిన బ్లాక్స్ గోపురం పడిపోయింది. ఏం చేస్తావు?
+  hi: तुम्हारी गेंद से दोस्त की ब्लॉक वाली मीनार गिर गई। तब क्या करना चाहिए?
+  ideas: say sorry; help build it again; ask if the friend is okay; build it together
+KIND l2-wwyd-reply
+  en: Lovely thinking! Say sorry, then build it again together.
+  te: చక్కని ఆలోచన! సారీ చెప్పి, కలిసి మళ్ళీ కట్టండి.
+  hi: बहुत अच्छा सोचा! सॉरी बोलो, फिर साथ में दोबारा बनाओ।
+ASK l2-tos [true-or-silly]
+  en: We say excuse me to walk past people. True, or silly?
+  te: ఎవరినైనా దాటి వెళ్ళేటప్పుడు ఎక్స్‌క్యూజ్ మీ అంటాం. నిజమా, లేక సిల్లీనా?
+  hi: लोगों के बीच से निकलते समय एक्सक्यूज़ मी बोलते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 03: Greeting elders ==
+SAY l3-intro
+  en: Elders love it when we greet them warmly!
+  te: మనం ప్రేమగా పలకరిస్తే పెద్దవాళ్ళకు చాలా ఇష్టం!
+  hi: प्यार से नमस्ते करो, तो बड़ों को बहुत अच्छा लगता है!
+ITEM manners-namaste
+  image: manners-namaste
+  en: Namaste! Fold your hands and greet elders with a smile.
+  te: నమస్కారం! చేతులు జోడించి, నవ్వుతూ పెద్దవాళ్ళకు నమస్కారం చెప్పు.
+  hi: नमस्ते! हाथ जोड़कर, मुस्कुराकर बड़ों को नमस्ते करो।
+  accept-en: namaste, namaskaram, namaskar, hello, good morning
+  accept-te: నమస్కారం, నమస్తే, namaskaram, namaste, హలో
+  accept-hi: नमस्ते, नमस्कार, प्रणाम, namaste, namaskar, pranam, हैलो
+ITEM manners-blessings
+  en: Some families touch elders' feet for blessings. Your family will show you.
+  te: కొన్ని ఇళ్ళలో ఆశీర్వాదం కోసం పెద్దల కాళ్ళకు దండం పెడతారు. మీ ఇంట్లో అడుగు.
+  hi: कुछ परिवारों में आशीर्वाद के लिए बड़ों के पैर छूते हैं। घर पर पूछो।
+  accept-en: touch feet, blessings, blessing
+  accept-te: కాళ్ళకు దండం, ఆశీర్వాదం, దండం
+  accept-hi: पैर छूना, आशीर्वाद, पैर छूते हैं
+ITEM manners-offer-water
+  image: manners-offer-water
+  en: We give elders a chair and a glass of water.
+  te: పెద్దవాళ్ళకు కుర్చీ, మంచినీళ్ళు ఇస్తాం.
+  hi: बड़ों को कुर्सी और पानी देते हैं।
+  accept-en: chair, water, seat
+  accept-te: కుర్చీ, నీళ్ళు, మంచినీళ్ళు
+  accept-hi: कुर्सी, पानी
+ASK l3-say [manners-say]
+  image: manners-namaste
+  en: Tatayya comes to visit. What do you say?
+  te: తాతయ్య మనింటికి వచ్చారు. ఏం చెప్పాలి?
+  hi: दादाजी घर आए हैं। क्या बोलना है?
+  answer: manners-namaste
+ASK l3-cs [chikuu-says]
+  en: Chikuu says: fold your hands and say namaste!
+  te: చిక్కు చెబుతోంది: చేతులు జోడించి నమస్కారం అను!
+  hi: चिक्कू कहता है: हाथ जोड़ो और नमस्ते बोलो!
+ASK l3-tos [true-or-silly]
+  en: When guests come, we hide under the bed! True, or silly?
+  te: అతిథులు వస్తే మంచం కింద దాక్కుంటాం! నిజమా, లేక సిల్లీనా?
+  hi: मेहमान आएँ तो हम पलंग के नीचे छिप जाते हैं! सच है या सिल्ली बात?
+  answer: silly
+ASK l3-wwyd [what-would-you-do]
+  en: Ammamma is tired after a long bus ride. What can you do?
+  te: బస్సు ప్రయాణంతో అమ్మమ్మ అలసిపోయింది. నువ్వు ఏం చేయొచ్చు?
+  hi: बस के लंबे सफ़र से नानी थक गई हैं। तब क्या कर सकते हैं? बताओ!
+  ideas: bring water; give a chair; carry a small bag; say namaste; let her rest; press her hands
+KIND l3-wwyd-reply
+  en: So kind! A glass of water and a chair help a lot.
+  te: ఎంత మంచి మనసు! మంచినీళ్ళు, కుర్చీ చాలా సాయం చేస్తాయి.
+  hi: कितना प्यारा! पानी और कुर्सी से बहुत मदद होती है।
+
+== LESSON 04: Sharing, turns and waiting ==
+SAY l4-intro
+  en: Playing together is more fun. Let's share and take turns!
+  te: కలిసి ఆడితే ఇంకా సరదా. పంచుకుందాం, వంతులు వేసుకుందాం!
+  hi: साथ खेलने में ज़्यादा मज़ा है। चलो बाँटें और बारी-बारी खेलें!
+ITEM manners-share
+  image: manners-share
+  en: Sharing! I have two crayons. One is for you!
+  te: పంచుకోవడం! నా దగ్గర రెండు క్రేయాన్స్ ఉన్నాయి. ఒకటి నీకు!
+  hi: बाँटना! मेरे पास दो क्रेयॉन हैं। एक तुम्हारे लिए!
+  accept-en: share, sharing
+  accept-te: పంచుకోవడం, పంచుకో, షేర్, share
+  accept-hi: बाँटना, बाँटो, शेयर, share
+ITEM manners-turns
+  image: manners-turns
+  en: Taking turns! On the swing: first you, then me.
+  te: వంతులు! ఉయ్యాల మీద ముందు నువ్వు, తర్వాత నేను.
+  hi: बारी-बारी! झूले पर पहले तुम, फिर मैं।
+  accept-en: turns, take turns, my turn, your turn
+  accept-te: వంతు, వంతులు, నా వంతు, నీ వంతు, turn
+  accept-hi: बारी, मेरी बारी, तुम्हारी बारी, turn
+ITEM manners-wait
+  image: manners-wait
+  en: Waiting! We stand in a line and wait calmly.
+  te: ఎదురుచూడటం! వరుసలో నిలబడి, ఓపికగా ఆగుతాం.
+  hi: इंतज़ार! हम लाइन में खड़े होकर आराम से रुकते हैं।
+  accept-en: wait, waiting, line, queue
+  accept-te: ఆగడం, ఆగు, వరుస, లైన్, ఓపిక, wait
+  accept-hi: इंतज़ार, रुको, लाइन, wait
+ASK l4-wwyd [what-would-you-do]
+  image: manners-share
+  en: Your friend has no crayons. You have many. What would you do?
+  te: నీ ఫ్రెండ్ దగ్గర క్రేయాన్స్ లేవు. నీ దగ్గర చాలా ఉన్నాయి. ఏం చేస్తావు?
+  hi: दोस्त के पास क्रेयॉन नहीं हैं। तुम्हारे पास बहुत हैं। तब क्या करना चाहिए?
+  ideas: share some crayons; colour together; give a few; take turns with the colours
+KIND l4-wwyd-reply
+  en: Sharing is lovely! Now you both can colour.
+  te: పంచుకోవడం ఎంత బాగుందో! ఇప్పుడు ఇద్దరూ రంగులు వేయొచ్చు.
+  hi: बाँटना कितना अच्छा है! अब दोनों रंग भर सकते हैं।
+ASK l4-say [manners-say]
+  image: manners-turns
+  en: Your friend gives you a turn on the swing. What do you say?
+  te: నీ ఫ్రెండ్ ఉయ్యాలలో నీకు వంతు ఇచ్చారు. ఏం చెప్పాలి?
+  hi: दोस्त ने झूले पर तुम्हें बारी दी। क्या बोलना है?
+  answer: manners-thank-you
+ASK l4-tos [true-or-silly]
+  en: We push everyone to be first on the slide! True, or silly?
+  te: జారుడుబల్ల దగ్గర అందరినీ తోసి ముందుకు వెళ్తాం! నిజమా, లేక సిల్లీనా?
+  hi: फिसलपट्टी पर पहले जाने के लिए सबको धक्का देते हैं! सच है या सिल्ली बात?
+  answer: silly
+ASK l4-tos2 [true-or-silly]
+  image: manners-wait
+  en: Waiting for our turn is kind. True, or silly?
+  te: మన వంతు కోసం ఆగడం మంచి పని. నిజమా, లేక సిల్లీనా?
+  hi: अपनी बारी का इंतज़ार करना अच्छी बात है। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 05: Listening ==
+SAY l5-intro
+  en: Good listeners have a secret. Let's learn it!
+  te: బాగా వినేవాళ్ళకు ఒక రహస్యం ఉంది. నేర్చుకుందాం!
+  hi: अच्छे सुनने वालों का एक राज़ है। चलो सीखें!
+ITEM manners-listen-look
+  image: manners-listen
+  en: When someone talks, we look at them.
+  te: ఎవరైనా మాట్లాడుతుంటే, వాళ్ళ వైపు చూస్తాం.
+  hi: जब कोई बोल रहा हो, हम उनकी तरफ़ देखते हैं।
+  accept-en: look, look at them, eyes
+  accept-te: చూడటం, చూస్తాం, కళ్ళు
+  accept-hi: देखना, देखते हैं, आँखें
+ITEM manners-listen-quiet
+  en: Our mouth rests and our ears listen.
+  te: నోరు విశ్రాంతి తీసుకుంటుంది, చెవులు వింటాయి.
+  hi: मुँह आराम करता है, कान सुनते हैं।
+  accept-en: quiet, listen, ears
+  accept-te: వినడం, వింటాం, చెవులు, నిశ్శబ్దం
+  accept-hi: सुनना, चुप, कान
+ITEM manners-listen-turn
+  en: Then we talk when it is our turn.
+  te: తర్వాత మన వంతు వచ్చినప్పుడు మాట్లాడతాం.
+  hi: फिर अपनी बारी आने पर बोलते हैं।
+  accept-en: my turn, talk, raise my hand
+  accept-te: నా వంతు, మాట్లాడటం, చేయి ఎత్తడం
+  accept-hi: मेरी बारी, बोलना, हाथ उठाना
+ASK l5-cs [chikuu-says]
+  en: Chikuu says: show me your listening ears! Now zip your lips!
+  te: చిక్కు చెబుతోంది: నీ వినే చెవులు చూపించు! ఇప్పుడు పెదవులకు జిప్ వెయ్యి!
+  hi: चिक्कू कहता है: अपने सुनने वाले कान दिखाओ! अब होंठों पर ज़िप लगाओ!
+ASK l5-tos [true-or-silly]
+  en: We shout while teacher reads a story. True, or silly?
+  te: టీచర్ కథ చదువుతుంటే మనం గట్టిగా అరుస్తాం. నిజమా, లేక సిల్లీనా?
+  hi: टीचर कहानी पढ़ें, तब हम ज़ोर से चिल्लाते हैं। सच है या सिल्ली बात?
+  answer: silly
+ASK l5-wwyd [what-would-you-do]
+  image: manners-listen
+  en: Teacher is telling a story. You want to say something. What would you do?
+  te: టీచర్ కథ చెప్తున్నారు. నీకు ఏదో చెప్పాలని ఉంది. ఏం చేస్తావు?
+  hi: टीचर कहानी सुना रही हैं। तुम्हें कुछ कहना है। तब क्या करना चाहिए?
+  ideas: raise my hand; wait for my turn; wait till the story ends; ask after the story
+KIND l5-wwyd-reply
+  en: Good idea! Raise your hand and wait for your turn.
+  te: మంచి ఆలోచన! చేయి ఎత్తి, నీ వంతు కోసం ఆగు.
+  hi: अच्छा सोचा! हाथ उठाओ और अपनी बारी का इंतज़ार करो।
+
+== LESSON 06: Clean hands ==
+SAY l6-intro
+  en: We wash hands before eating and after the toilet.
+  te: తినే ముందు, టాయిలెట్ తర్వాత చేతులు కడుక్కుంటాం.
+  hi: खाने से पहले और टॉयलेट के बाद हाथ धोते हैं।
+ITEM habit-handwash-1
+  image: habit-handwash-1
+  en: Wet your hands with water.
+  te: నీళ్ళతో చేతులు తడుపుకో.
+  hi: हाथ पानी से गीले करो।
+  accept-en: wet, water, wet hands
+  accept-te: తడపడం, నీళ్ళు, తడి
+  accept-hi: गीले, पानी, गीला करना
+ITEM habit-handwash-2
+  image: habit-handwash-2
+  en: Rub soap on your hands.
+  te: చేతులకు సబ్బు రాసుకో.
+  hi: हाथों पर साबुन लगाओ।
+  accept-en: soap
+  accept-te: సబ్బు, soap
+  accept-hi: साबुन, soap
+ITEM habit-handwash-3
+  image: habit-handwash-3
+  en: Rub, rub, rub! Fronts, backs, fingers and nails.
+  te: రుద్దు, రుద్దు! ముందు, వెనక, వేళ్ళు, గోళ్ళు.
+  hi: रगड़ो, रगड़ो! आगे, पीछे, उँगलियाँ और नाखून।
+  accept-en: rub, scrub, bubbles
+  accept-te: రుద్దడం, రుద్దు, నురగ
+  accept-hi: रगड़ना, रगड़ो, झाग
+ITEM habit-handwash-4
+  image: habit-handwash-4
+  en: Rinse with water and dry with a towel.
+  te: నీళ్ళతో కడిగి, టవల్‌తో తుడుచుకో.
+  hi: पानी से धोओ और तौलिये से पोंछो।
+  accept-en: rinse, dry, towel
+  accept-te: కడగడం, తుడవడం, టవల్
+  accept-hi: धोना, पोंछना, तौलिया
+ASK l6-order [order-it]
+  en: Washing hands! What do we do first?
+  te: చేతులు కడుక్కుందాం! ముందు ఏం చేస్తాం?
+  hi: हाथ धोने हैं! सबसे पहले क्या करते हैं?
+  answer: habit-handwash-1
+  options: habit-handwash-3, habit-handwash-1, habit-handwash-4, habit-handwash-2
+ASK l6-order2 [order-it]
+  en: And what do we do last?
+  te: మరి చివరగా ఏం చేస్తాం?
+  hi: और आख़िर में क्या करते हैं?
+  answer: habit-handwash-4
+  options: habit-handwash-2, habit-handwash-4, habit-handwash-1
+ASK l6-tos [true-or-silly]
+  image: habit-wash-hands
+  en: We wash our hands before we eat. True, or silly?
+  te: తినే ముందు చేతులు కడుక్కుంటాం. నిజమా, లేక సిల్లీనా?
+  hi: खाने से पहले हम हाथ धोते हैं। सच है या सिल्ली बात?
+  answer: true
+ASK l6-cs [chikuu-says]
+  en: Chikuu says: pretend to wash your hands! Rub, rub, rub!
+  te: చిక్కు చెబుతోంది: చేతులు కడుక్కుంటున్నట్టు చెయ్యి! రుద్దు, రుద్దు!
+  hi: चिक्कू कहता है: हाथ धोने का नाटक करो! रगड़ो, रगड़ो!
+
+== LESSON 07: Brush, bath and sleep ==
+SAY l7-intro
+  en: Happy bodies love three things: brushing, bathing and sleeping!
+  te: మన శరీరానికి మూడు ఇష్టం: పళ్ళు తోముకోవడం, స్నానం, నిద్ర!
+  hi: हमारे शरीर को तीन चीज़ें पसंद हैं: ब्रश, नहाना और सोना!
+ITEM habit-brush
+  image: action-brush
+  en: Brush your teeth twice: morning and night.
+  te: రోజుకు రెండుసార్లు పళ్ళు తోముకో: పొద్దున, రాత్రి.
+  hi: दिन में दो बार ब्रश करो: सुबह और रात।
+  accept-en: brush, brush teeth, twice
+  accept-te: పళ్ళు తోముకోవడం, బ్రష్, రెండుసార్లు
+  accept-hi: ब्रश, दाँत साफ़, दो बार
+ITEM habit-bath
+  image: habit-bath
+  en: Take a bath every day. Fresh and clean!
+  te: రోజూ స్నానం చెయ్యి. తాజాగా, శుభ్రంగా!
+  hi: रोज़ नहाओ। ताज़ा और साफ़!
+  accept-en: bath, take a bath
+  accept-te: స్నానం, snaanam, bath
+  accept-hi: नहाना, स्नान, nahana, bath
+ITEM habit-sleep
+  image: action-sleep
+  en: Sleep on time. Our body grows while we sleep.
+  te: సమయానికి నిద్రపో. నిద్రలో మన శరీరం పెరుగుతుంది.
+  hi: समय पर सो जाओ। सोते समय हमारा शरीर बढ़ता है।
+  accept-en: sleep, sleep on time, bed
+  accept-te: నిద్ర, నిద్రపోవడం
+  accept-hi: सोना, नींद
+ASK l7-tos [true-or-silly]
+  en: We brush our teeth once a week! True, or silly?
+  te: వారానికి ఒక్కసారే పళ్ళు తోముకుంటాం! నిజమా, లేక సిల్లీనా?
+  hi: हम हफ़्ते में एक बार ब्रश करते हैं! सच है या सिल्ली बात?
+  answer: silly
+ASK l7-tos2 [true-or-silly]
+  en: We brush at night before sleeping. True, or silly?
+  te: రాత్రి పడుకునే ముందు పళ్ళు తోముకుంటాం. నిజమా, లేక సిల్లీనా?
+  hi: रात को सोने से पहले ब्रश करते हैं। सच है या सिल्ली बात?
+  answer: true
+ASK l7-order [order-it]
+  en: Night time! Brush or sleep: what comes first?
+  te: రాత్రి అయింది! బ్రష్, నిద్ర: ఏది ముందు?
+  hi: रात हो गई! ब्रश या सोना: पहले क्या?
+  answer: habit-brush
+  options: habit-sleep, habit-brush
+ASK l7-cs [chikuu-says]
+  en: Chikuu says: brush up and down, round and round!
+  te: చిక్కు చెబుతోంది: పైకి కిందకి, గుండ్రంగా బ్రష్ చెయ్యి!
+  hi: चिक्कू कहता है: ऊपर-नीचे, गोल-गोल ब्रश करो!
+
+== LESSON 08: Water, vegetables and play ==
+SAY l8-intro
+  en: Let's make our body strong!
+  te: మన శరీరాన్ని బలంగా చేద్దాం!
+  hi: चलो अपने शरीर को मज़बूत बनाएँ!
+ITEM habit-water
+  image: habit-drink-water
+  en: Drink water many times a day.
+  te: రోజంతా చాలాసార్లు నీళ్ళు తాగు.
+  hi: दिन में कई बार पानी पियो।
+  accept-en: water, drink water
+  accept-te: నీళ్ళు, మంచినీళ్ళు, neellu, water
+  accept-hi: पानी, paani, water
+ITEM habit-vegetables
+  image: habit-eat-vegetables
+  en: Eat vegetables and fruits. They make you strong.
+  te: కూరగాయలు, పండ్లు తిను. బలం వస్తుంది.
+  hi: सब्ज़ियाँ और फल खाओ। ताकत मिलती है।
+  accept-en: vegetables, fruits
+  accept-te: కూరగాయలు, పండ్లు, vegetables
+  accept-hi: सब्ज़ी, सब्ज़ियाँ, फल, vegetables
+ITEM habit-play
+  image: school-play
+  en: Play outside and run every day.
+  te: రోజూ బయట ఆడుకో, పరిగెత్తు.
+  hi: रोज़ बाहर खेलो और दौड़ो।
+  accept-en: play, run, play outside
+  accept-te: ఆడుకోవడం, ఆట, పరిగెత్తడం
+  accept-hi: खेलना, दौड़ना, खेल
+ASK l8-wwyd [what-would-you-do]
+  en: You played a lot. You feel thirsty. What would you do?
+  te: చాలా సేపు ఆడావు. దాహం వేస్తోంది. ఏం చేస్తావు?
+  hi: बहुत खेल लिया। प्यास लगी है। तब क्या करना चाहिए?
+  ideas: drink water; ask amma for water; drink from my water bottle
+KIND l8-wwyd-reply
+  en: Yes! Cool water is the best drink.
+  te: అవును! చల్లని మంచినీళ్ళే బెస్ట్.
+  hi: हाँ! ठंडा पानी सबसे अच्छा है।
+ASK l8-tos [true-or-silly]
+  en: Carrots and spinach help us grow strong. True, or silly?
+  te: క్యారెట్, పాలకూర మనల్ని బలంగా పెంచుతాయి. నిజమా, లేక సిల్లీనా?
+  hi: गाजर और पालक हमें मज़बूत बनाते हैं। सच है या सिल्ली बात?
+  answer: true
+ASK l8-tos2 [true-or-silly]
+  en: We drink water only once a month! True, or silly?
+  te: నెలకు ఒక్కసారే నీళ్ళు తాగుతాం! నిజమా, లేక సిల్లీనా?
+  hi: हम महीने में एक बार पानी पीते हैं! सच है या सिल्ली बात?
+  answer: silly
+ASK l8-cs [chikuu-says]
+  en: Chikuu says: pretend to drink a big glass of water!
+  te: చిక్కు చెబుతోంది: పెద్ద గ్లాసు నీళ్ళు తాగుతున్నట్టు చెయ్యి!
+  hi: चिक्कू कहता है: बड़ा गिलास पानी पीने का नाटक करो!
+
+== LESSON 09: Tidy up ==
+SAY l9-intro
+  en: Everything has a home. Let's put things back!
+  te: ప్రతి వస్తువుకు ఒక చోటు ఉంది. తిరిగి పెడదాం!
+  hi: हर चीज़ का एक घर है। चलो वापस रखें!
+ITEM habit-tidy-toys
+  image: habit-tidy
+  en: After play, toys go back in the box.
+  te: ఆడుకున్నాక బొమ్మలు పెట్టెలో పెట్టేయ్.
+  hi: खेलने के बाद खिलौने डिब्बे में रखो।
+  accept-en: tidy, toys, box, clean up
+  accept-te: బొమ్మలు సర్దడం, సర్దు, పెట్టె
+  accept-hi: खिलौने समेटना, डिब्बा, समेटो
+ITEM habit-shoes
+  image: habit-shoes
+  en: Shoes and chappals go neatly on the rack.
+  te: చెప్పులు, బూట్లు ర్యాక్‌లో చక్కగా పెడతాం.
+  hi: जूते-चप्पल रैक पर ठीक से रखते हैं।
+  accept-en: shoes, chappals, rack
+  accept-te: చెప్పులు, బూట్లు, ర్యాక్
+  accept-hi: जूते, चप्पल, रैक
+ITEM habit-plate
+  image: habit-plate
+  en: After eating, we take our plate to the sink.
+  te: తిన్నాక మన ప్లేటు సింక్ దగ్గర పెడతాం.
+  hi: खाने के बाद अपनी थाली सिंक में रखते हैं।
+  accept-en: plate, sink
+  accept-te: ప్లేటు, కంచం, సింక్
+  accept-hi: थाली, प्लेट, सिंक
+ASK l9-wwyd [what-would-you-do]
+  image: habit-tidy
+  en: Toys are all over the floor. It is dinner time. What would you do?
+  te: బొమ్మలన్నీ నేల మీద ఉన్నాయి. భోజనం టైమ్ అయింది. ఏం చేస్తావు?
+  hi: खिलौने ज़मीन पर बिखरे हैं। खाने का समय हो गया। तब क्या करना चाहिए?
+  ideas: put the toys in the box; tidy up; ask brother or sister to help; then eat dinner
+KIND l9-wwyd-reply
+  en: Super helper! Toys in the box, then dinner.
+  te: సూపర్ హెల్పర్! బొమ్మలు పెట్టెలోకి, తర్వాత భోజనం.
+  hi: सुपर हेल्पर! खिलौने डिब्बे में, फिर खाना।
+ASK l9-tos [true-or-silly]
+  en: Toys like to sleep on the floor all night! True, or silly?
+  te: బొమ్మలకు రాత్రంతా నేల మీద పడుకోవడం ఇష్టం! నిజమా, లేక సిల్లీనా?
+  hi: खिलौनों को रात भर ज़मीन पर सोना पसंद है! सच है या सिल्ली बात?
+  answer: silly
+ASK l9-cs [chikuu-says]
+  en: Chikuu says: pick up a toy and put it in its home!
+  te: చిక్కు చెబుతోంది: ఒక బొమ్మ తీసి దాని చోటులో పెట్టు!
+  hi: चिक्कू कहता है: एक खिलौना उठाओ और उसकी जगह रखो!
+
+== LESSON 10: Kind to animals and plants ==
+SAY l10-intro
+  en: Animals and plants are our friends too!
+  te: జంతువులు, మొక్కలు కూడా మన ఫ్రెండ్సే!
+  hi: जानवर और पौधे भी हमारे दोस्त हैं!
+ITEM kind-animals
+  image: kind-animals
+  en: We are gentle with animals. Soft, slow hands.
+  te: జంతువులతో మెల్లగా, ప్రేమగా ఉంటాం.
+  hi: जानवरों से प्यार से, धीरे-धीरे पेश आते हैं।
+  accept-en: gentle, kind, soft
+  accept-te: ప్రేమగా, మెల్లగా, జాగ్రత్తగా
+  accept-hi: प्यार से, धीरे से, नरमी से
+ITEM kind-birds
+  image: kind-birds
+  en: In summer, we keep water for birds.
+  te: ఎండాకాలంలో పక్షులకు నీళ్ళు పెడతాం.
+  hi: गर्मी में चिड़ियों के लिए पानी रखते हैं।
+  accept-en: water for birds, birds
+  accept-te: పక్షులు, నీళ్ళు
+  accept-hi: चिड़िया, पानी
+ITEM kind-plants
+  image: kind-plants
+  en: We water plants and let flowers stay on them.
+  te: మొక్కలకు నీళ్ళు పోస్తాం. పూలను మొక్క మీదే ఉండనిస్తాం.
+  hi: पौधों को पानी देते हैं। फूलों को पौधे पर रहने देते हैं।
+  accept-en: water plants, plants
+  accept-te: మొక్కలు, నీళ్ళు పోయడం
+  accept-hi: पौधे, पानी देना
+ASK l10-wwyd [what-would-you-do]
+  image: kind-animals
+  en: A puppy outside looks thirsty on a hot day. What would you do?
+  te: ఎండలో బయట ఒక కుక్కపిల్లకి దాహంగా ఉంది. ఏం చేస్తావు?
+  hi: गर्मी में बाहर एक पिल्ला प्यासा है। तब क्या करना चाहिए?
+  ideas: ask a grown-up; put water in a bowl with a grown-up; keep the bowl in the shade
+KIND l10-wwyd-reply
+  en: Kind heart! With a grown-up, put out a bowl of water.
+  te: మంచి మనసు! పెద్దవాళ్ళతో కలిసి ఒక గిన్నెలో నీళ్ళు పెట్టు.
+  hi: कितना प्यारा दिल! बड़ों के साथ एक कटोरी पानी रख दो।
+ASK l10-tos [true-or-silly]
+  en: Cats love it when we pull their tails! True, or silly?
+  te: తోక లాగితే పిల్లులకు చాలా ఇష్టం! నిజమా, లేక సిల్లీనా?
+  hi: पूँछ खींचो तो बिल्लियों को बहुत अच्छा लगता है! सच है या सिल्ली बात?
+  answer: silly
+ASK l10-tos2 [true-or-silly]
+  image: kind-plants
+  en: Plants drink water through their roots. True, or silly?
+  te: మొక్కలు వేళ్ళతో నీళ్ళు తాగుతాయి. నిజమా, లేక సిల్లీనా?
+  hi: पौधे जड़ों से पानी पीते हैं। सच है या सिल्ली बात?
+  answer: true
+ASK l10-cs [chikuu-says]
+  en: Chikuu says: pretend to water the plants! Now fly like a happy bird!
+  te: చిక్కు చెబుతోంది: మొక్కలకు నీళ్ళు పోస్తున్నట్టు చెయ్యి! ఇప్పుడు పక్షిలా ఎగురు!
+  hi: चिक्कू कहता है: पौधों को पानी देने का नाटक करो! अब चिड़िया जैसे उड़ो!
+
+== REVIEW: Magic words and happy habits ==
+SAY review-intro
+  en: Let's play with all our magic words and habits!
+  te: మన మ్యాజిక్ మాటలు, అలవాట్లతో ఆడదాం!
+  hi: चलो सारे जादुई शब्दों और आदतों से खेलें!
+ASK r-say [manners-say]
+  en: Someone holds the door open for you. What do you say?
+  te: ఎవరో నీ కోసం తలుపు తెరిచి పట్టుకున్నారు. ఏం చెప్పాలి?
+  hi: किसी ने तुम्हारे लिए दरवाज़ा खोलकर रखा। क्या बोलना है?
+  answer: manners-thank-you
+ASK r-say2 [manners-say]
+  en: You want your friend's pencil. How do you ask?
+  te: నీకు ఫ్రెండ్ పెన్సిల్ కావాలి. ఎలా అడగాలి?
+  hi: तुम्हें दोस्त की पेंसिल चाहिए। कैसे माँगना है?
+  answer: manners-please
+ASK r-order [order-it]
+  en: Hand washing! What comes after soap?
+  te: చేతులు కడగడం! సబ్బు తర్వాత ఏమిటి?
+  hi: हाथ धोना! साबुन के बाद क्या?
+  answer: habit-handwash-3
+  options: habit-handwash-1, habit-handwash-3
+ASK r-tos [true-or-silly]
+  en: We say namaste to greet elders. True, or silly?
+  te: పెద్దవాళ్ళకు నమస్కారం చెప్పి పలకరిస్తాం. నిజమా, లేక సిల్లీనా?
+  hi: बड़ों को नमस्ते करके मिलते हैं। सच है या सिल्ली बात?
+  answer: true
+ASK r-wwyd [what-would-you-do]
+  image: manners-friend-sad
+  en: Your friend sits alone and looks sad. What would you do?
+  te: నీ ఫ్రెండ్ ఒంటరిగా, బాధగా కూర్చున్నారు. ఏం చేస్తావు?
+  hi: दोस्त अकेले उदास बैठे हैं। तब क्या करना चाहिए?
+  ideas: sit with them; ask what happened; share a toy; invite them to play; tell the teacher
+KIND r-wwyd-reply
+  en: How kind! Sit with your friend and ask, 'Shall we play?'
+  te: ఎంత మంచిది! పక్కన కూర్చుని, 'ఆడుకుందామా?' అని అడుగు.
+  hi: कितना अच्छा! पास बैठो और पूछो, 'चलो खेलें?'
+SAY review-outro
+  en: You know magic words and happy habits. Use them today!
+  te: నీకు మ్యాజిక్ మాటలు, మంచి అలవాట్లు తెలుసు. ఈరోజే వాడు!
+  hi: तुम्हें जादुई शब्द और अच्छी आदतें आती हैं। आज ही इस्तेमाल करो!
