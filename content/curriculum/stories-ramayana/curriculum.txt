@@ -1,0 +1,744 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: stories-ramayana
+TITLE-EN: Stories from the Ramayana
+TITLE-TE: రామాయణం కథలు
+TITLE-HI: रामायण की कहानियाँ
+AGES: 5-8
+AREA: stories
+MONTHS: apr oct
+DAY: fri
+TRADITION: hindu
+REGION: all
+GOAL: The child knows seven gentle Ramayana stories and can say in their own words what each one teaches: respect, love, courage, believing in yourself and that every help matters.
+ACTIVITIES: story-listen story-ask story-why story-choice story-talk
+TEACHER NOTES:
+  - One story per Friday, in this order. April (around Rama Navami) and October (before Diwali). Two to three stories a month; repeat a favourite on the extra Friday.
+  - The war is skipped on purpose. Between hanuman-leap / squirrel-bridge and rama-comes-home we only say "Rama brought Sita home".
+  - Ravana is never shown as scary. He "took Sita without asking"; we never describe fighting, injury or death in detail.
+  - Ages 5-6: tell the pages and ask the story-ask questions. Ages 7-8: add the story-why and story-choice questions and let the child ask freely (story-talk).
+  - Rama is called రాముడు in Telugu and राम (with respectful plural verbs) in Hindi. Sita is సీతమ్మ / सीता माँ.
+
+== LESSON 00: Story time ==
+SAY intro
+  en: Come, sit close! Today Akka will tell you a story from the Ramayana, the story of Rama and Sita.
+  te: రా, దగ్గరగా కూర్చో! ఈ రోజు అక్క నీకు రామాయణం నుండి ఒక కథ చెప్తుంది. రాముడు, సీతమ్మల కథ.
+  hi: आओ, पास बैठो! आज दीदी तुम्हें रामायण से एक कहानी सुनाएगी, राम और सीता माँ की कहानी।
+KIND cheer
+  en: Wonderful! You thought about it so well!
+  te: అద్భుతం! చాలా బాగా ఆలోచించి చెప్పావు!
+  hi: वाह! तुमने बहुत अच्छा सोचकर बताया!
+KIND retry
+  en: Good try! Let's look at the picture again and think together.
+  te: మంచి ప్రయత్నం! మళ్ళీ బొమ్మ చూసి, కలిసి ఆలోచిద్దాం.
+  hi: अच्छी कोशिश! चलो, तस्वीर फिर से देखें और साथ में सोचें।
+
+== STORY: young-rama-gurukul ==
+TITLE-EN: Rama goes to school
+TITLE-TE: రాముడి గురుకులం
+TITLE-HI: राम का गुरुकुल
+AGES: 5-8
+VALUE: respect for teachers; sharing
+SOURCE: Valmiki Ramayana, Bala Kanda (the princes' learning with Vasishtha and Vishwamitra); the sharing scene is our own small addition
+PAGE 01
+  image: young-rama-gurukul-p01
+  en: Long ago in Ayodhya, King Dasharatha had four little sons: Rama, Lakshmana, Bharata and Shatrughna. The four brothers loved each other very much.
+  te: చాలా కాలం క్రితం, అయోధ్యలో దశరథ మహారాజుకి నలుగురు చిన్న కొడుకులు ఉండేవాళ్ళు: రాముడు, లక్ష్మణుడు, భరతుడు, శత్రుఘ్నుడు. ఆ నలుగురు అన్నదమ్ములకీ ఒకరంటే ఒకరికి చాలా ప్రేమ.
+  hi: बहुत समय पहले, अयोध्या में राजा दशरथ के चार छोटे बेटे थे: राम, लक्ष्मण, भरत और शत्रुघ्न। चारों भाई एक-दूसरे से बहुत प्यार करते थे।
+PAGE 02
+  image: young-rama-gurukul-p02
+  en: When they grew a little bigger, they went to learn at the ashram of Guru Vasishtha. It was a quiet place with tall trees, cows and little huts.
+  te: కొంచెం పెద్దయ్యాక, వాళ్ళు వసిష్ఠ గురువుగారి ఆశ్రమానికి చదువుకోవడానికి వెళ్ళారు. అక్కడ పెద్ద పెద్ద చెట్లు, ఆవులు, చిన్న చిన్న గుడిసెలు ఉండేవి. చాలా ప్రశాంతంగా ఉండేది.
+  hi: थोड़ा बड़े होने पर वे गुरु वशिष्ठ के आश्रम में पढ़ने गए। वहाँ ऊँचे-ऊँचे पेड़, गाएँ और छोटी-छोटी कुटियाएँ थीं। बड़ी शांत जगह थी।
+PAGE 03
+  image: young-rama-gurukul-p03
+  en: Every morning the brothers woke up early and folded their hands to greet their guru. When he spoke, they listened carefully, without talking in between.
+  te: ప్రతి రోజు పొద్దున్నే లేచి, అన్నదమ్ములు చేతులు జోడించి గురువుగారికి నమస్కారం చేసేవాళ్ళు. ఆయన మాట్లాడుతుంటే, మధ్యలో మాట్లాడకుండా శ్రద్ధగా వినేవాళ్ళు.
+  hi: हर सुबह चारों भाई जल्दी उठते और हाथ जोड़कर गुरु जी को प्रणाम करते। जब गुरु जी बोलते, तो वे बीच में बोले बिना ध्यान से सुनते।
+PAGE 04
+  image: young-rama-gurukul-p04
+  en: At the ashram, princes and other children did the same work. Together they fetched water, swept the yard and fed the cows.
+  te: ఆశ్రమంలో రాకుమారులైనా, మిగతా పిల్లలైనా అందరూ ఒకే పని చేసేవాళ్ళు. కలిసి నీళ్ళు తెచ్చేవాళ్ళు, వాకిలి ఊడ్చేవాళ్ళు, ఆవులకి గడ్డి వేసేవాళ్ళు.
+  hi: आश्रम में राजकुमार हों या दूसरे बच्चे, सब एक जैसा काम करते थे। सब मिलकर पानी भरते, आँगन बुहारते और गायों को चारा खिलाते।
+PAGE 05
+  image: young-rama-gurukul-p05
+  en: One day, a boy at the ashram dropped his fruits in the mud. Rama quietly gave him half of his own fruits. "Come, let's eat together," he said.
+  te: ఒక రోజు, ఆశ్రమంలో ఒక అబ్బాయి పండ్లు బురదలో పడిపోయాయి. రాముడు మెల్లగా తన పండ్లలో సగం అతనికి ఇచ్చాడు. "రా, కలిసి తిందాం," అన్నాడు.
+  hi: एक दिन आश्रम के एक लड़के के फल कीचड़ में गिर गए। राम ने चुपचाप अपने आधे फल उसे दे दिए और कहा, "आओ, साथ में खाते हैं।"
+PAGE 06
+  image: young-rama-gurukul-p06
+  en: Later, the sage Vishwamitra took Rama and Lakshmana to his forest ashram. He taught them many new things, and the two brothers kept watch so the sages could pray in peace.
+  te: తర్వాత, విశ్వామిత్ర మహర్షి రామలక్ష్మణులను తన అడవి ఆశ్రమానికి తీసుకెళ్ళాడు. వాళ్ళకి ఎన్నో కొత్త విద్యలు నేర్పించాడు. ఋషులు ప్రశాంతంగా పూజ చేసుకునేలా అన్నదమ్ములిద్దరూ కాపలా కాశారు.
+  hi: बाद में ऋषि विश्वामित्र राम और लक्ष्मण को अपने जंगल वाले आश्रम ले गए। उन्होंने दोनों को बहुत-सी नई बातें सिखाईं, और दोनों भाइयों ने पहरा दिया ताकि ऋषि शांति से पूजा कर सकें।
+PAGE 07
+  image: young-rama-gurukul-p07
+  en: When their learning was done, the gurus blessed them. "Respect everyone, and share what you have." The brothers remembered these words all their lives.
+  te: చదువు పూర్తయ్యాక గురువులు వాళ్ళని ఆశీర్వదించారు. "అందరినీ గౌరవించండి, మీ దగ్గర ఉన్నది పంచుకోండి," అన్నారు. ఈ మాటలు ఆ అన్నదమ్ములు జీవితాంతం గుర్తుంచుకున్నారు.
+  hi: पढ़ाई पूरी होने पर गुरुओं ने उन्हें आशीर्वाद दिया: "सबका आदर करो, और जो तुम्हारे पास है उसे बाँटो।" भाइयों ने ये बातें सारी ज़िंदगी याद रखीं।
+ASK yr-where [story-ask]
+  en: Where did Rama and his brothers go to learn?
+  te: రాముడు, అతని తమ్ముళ్ళు చదువుకోవడానికి ఎక్కడికి వెళ్ళారు?
+  hi: राम और उनके भाई पढ़ने के लिए कहाँ गए?
+  answer: ashram, gurukul, ఆశ్రమం, గురుకులం, aashramam, आश्रम, गुरुकुल, ashram
+ASK yr-morning [story-ask]
+  en: What did the brothers do every morning when they saw their guru?
+  te: ప్రతి రోజు పొద్దున గురువుగారిని చూడగానే అన్నదమ్ములు ఏం చేసేవాళ్ళు?
+  hi: हर सुबह गुरु जी को देखकर भाई क्या करते थे?
+  answer: namaste, namaskaram, folded hands, greeted, నమస్కారం, నమస్తే, చేతులు జోడించారు, नमस्ते, प्रणाम, हाथ जोड़े
+ASK yr-why [story-why]
+  en: The princes swept and carried water, just like the other children. Why do you think that is a good thing?
+  te: రాకుమారులు కూడా మిగతా పిల్లల్లాగే ఊడ్చారు, నీళ్ళు మోశారు. అది ఎందుకు మంచి విషయం అని నువ్వు అనుకుంటున్నావు?
+  hi: राजकुमारों ने भी बाकी बच्चों की तरह झाड़ू लगाई और पानी भरा। तुम्हें क्यों लगता है कि यह अच्छी बात है?
+  ideas: everyone is equal; no work is too small; working together makes friends; they learned to help; being a prince does not make you better than others; they learned to do things themselves
+ASK yr-choice [story-choice]
+  en: A boy's fruits fell in the mud. What should Rama do: eat his own fruits alone, or share with the boy?
+  te: ఒక అబ్బాయి పండ్లు బురదలో పడిపోయాయి. రాముడు ఏం చేయాలి: తన పండ్లు ఒంటరిగా తినాలా, లేక ఆ అబ్బాయితో పంచుకోవాలా?
+  hi: एक लड़के के फल कीचड़ में गिर गए। राम को क्या करना चाहिए: अपने फल अकेले खाएँ, या उस लड़के के साथ बाँटें?
+  options: eat alone, share
+  answer: share
+CHILD-ASKS yr-q-ashram
+  q-en: What is an ashram?
+  q-te: ఆశ్రమం అంటే ఏంటి?
+  q-hi: आश्रम क्या होता है?
+  a-en: An ashram is the quiet home of a guru, often in a forest. Children lived there, learned from the guru and helped with the work. It was their school and their home together.
+  a-te: ఆశ్రమం అంటే గురువుగారి ప్రశాంతమైన ఇల్లు, ఎక్కువగా అడవిలో ఉంటుంది. పిల్లలు అక్కడే ఉండి, గురువు దగ్గర నేర్చుకుంటూ, పనుల్లో సాయం చేసేవాళ్ళు. అదే వాళ్ళకి బడి, అదే ఇల్లు.
+  a-hi: आश्रम गुरु जी का शांत घर होता था, अक्सर जंगल में। बच्चे वहीं रहते, गुरु जी से सीखते और काम में मदद करते। वही उनका स्कूल था और वही घर।
+CHILD-ASKS yr-q-bag
+  q-en: Did Rama have a school bag?
+  q-te: రాముడికి స్కూల్ బ్యాగ్ ఉండేదా?
+  q-hi: क्या राम के पास स्कूल बैग था?
+  a-en: No school bags then! They learned by listening to the guru, saying the lessons aloud and doing things with their hands.
+  a-te: అప్పుడు స్కూల్ బ్యాగులు లేవు! గురువుగారు చెప్పేది విని, పాఠాలు గట్టిగా పైకి చెప్పి, చేతులతో చేసి నేర్చుకునేవాళ్ళు.
+  a-hi: तब स्कूल बैग नहीं होते थे! वे गुरु जी की बात सुनकर, पाठ ज़ोर से बोलकर और हाथों से काम करके सीखते थे।
+CHILD-ASKS yr-q-eldest
+  q-en: Who was the biggest brother?
+  q-te: అన్నదమ్ముల్లో పెద్దవాడు ఎవరు?
+  q-hi: चारों में सबसे बड़ा भाई कौन था?
+  a-en: Rama was the eldest. Lakshmana always stayed close to Rama, and Bharata and Shatrughna were best friends too.
+  a-te: రాముడే అందరికంటే పెద్దవాడు. లక్ష్మణుడు ఎప్పుడూ రాముడి పక్కనే ఉండేవాడు. భరతుడు, శత్రుఘ్నుడు కూడా మంచి స్నేహితుల్లా ఉండేవాళ్ళు.
+  a-hi: राम सबसे बड़े थे। लक्ष्मण हमेशा राम के साथ रहते थे, और भरत और शत्रुघ्न भी पक्के दोस्त थे।
+CHILD-ASKS yr-q-namaste
+  q-en: Why did they fold their hands for the guru?
+  q-te: వాళ్ళు గురువుగారికి ఎందుకు చేతులు జోడించారు?
+  q-hi: उन्होंने गुरु जी को हाथ क्यों जोड़े?
+  a-en: Folding hands is a way of saying, "Thank you for teaching me," with respect. You can say namaste to your teacher too!
+  a-te: చేతులు జోడించడం అంటే "నాకు నేర్పిస్తున్నందుకు ధన్యవాదాలు" అని గౌరవంగా చెప్పడం. నువ్వు కూడా మీ టీచర్‌కి నమస్తే చెప్పొచ్చు!
+  a-hi: हाथ जोड़ना आदर से यह कहना है कि "मुझे सिखाने के लिए धन्यवाद।" अपनी टीचर को तुम भी नमस्ते करके देखो!
+CHILD-ASKS yr-q-rich
+  q-en: They were princes. Why did they sweep the floor?
+  q-te: వాళ్ళు రాకుమారులు కదా. మరి ఎందుకు ఊడ్చారు?
+  q-hi: वे तो राजकुमार थे। फिर उन्होंने झाड़ू क्यों लगाई?
+  a-en: At the ashram, everyone lived simply and helped. The guru wanted them to learn that no work is small, and that a good king first learns to help others.
+  a-te: ఆశ్రమంలో అందరూ సింపుల్‌గా ఉంటూ పనుల్లో సాయం చేసేవాళ్ళు. ఏ పనీ చిన్నది కాదు, మంచి రాజు ముందు ఇతరులకి సాయం చేయడం నేర్చుకోవాలి అని గురువుగారు నేర్పించారు.
+  a-hi: आश्रम में सब सादगी से रहते और काम में हाथ बँटाते थे। गुरु जी सिखाना चाहते थे कि कोई काम छोटा नहीं होता, और अच्छा राजा पहले दूसरों की मदद करना सीखता है।
+CONTEXT:
+Rama, Lakshmana, Bharata and Shatrughna, the four sons of King Dasharatha of Ayodhya, learn at Guru Vasishtha's ashram: they greet the guru every morning, listen without interrupting, and do the same chores as all the other children. Rama shares his fruits with a boy whose fruits fell in the mud. Later the sage Vishwamitra takes Rama and Lakshmana to his forest ashram, teaches them, and they keep watch over the sages' prayers. The value is respect (for teachers and for every kind of work) and sharing. Words to use: guru, ashram, namaste/namaskaram, share, help, respect. Topics to avoid: the demons (Tataka, Maricha, Subahu) that Rama and Lakshmana fought at Vishwamitra's ashram; say only that they "kept watch". Do not compare the brothers or call one better.
+changed: the scene of Rama sharing his fruits is our own small addition (it is not in Valmiki); the fights with demons at Vishwamitra's ashram are left out.
+
+== STORY: bharata-and-the-sandals ==
+TITLE-EN: Bharata and Rama's sandals
+TITLE-TE: భరతుడు, రాముడి పాదుకలు
+TITLE-HI: भरत और राम की खड़ाऊँ
+AGES: 5-8
+VALUE: love between brothers; keeping your duty and your word
+SOURCE: Valmiki Ramayana, Ayodhya Kanda
+PAGE 01
+  image: bharata-and-the-sandals-p01
+  en: King Dasharatha was getting old. "Rama will be the next king," he said. All of Ayodhya was happy and decorated the streets with flowers.
+  te: దశరథ మహారాజుకి వయసైపోతోంది. "రాముడే తర్వాతి రాజు," అని చెప్పాడు. అయోధ్య అంతా సంతోషంగా వీధులన్నీ పూలతో అలంకరించింది.
+  hi: राजा दशरथ बूढ़े हो रहे थे। उन्होंने कहा, "अगले राजा राम होंगे।" पूरी अयोध्या खुश हो गई और गलियाँ फूलों से सजा दीं।
+PAGE 02
+  image: bharata-and-the-sandals-p02
+  en: But Queen Kaikeyi reminded the king of an old promise. She asked that Rama live in the forest for fourteen years, and that her son Bharata be king. The king was very sad, but a promise is a promise.
+  te: కానీ కైకేయి రాణి, రాజు ఎప్పుడో ఇచ్చిన ఒక మాటను గుర్తు చేసింది. రాముడు పద్నాలుగు సంవత్సరాలు అడవిలో ఉండాలి, తన కొడుకు భరతుడు రాజు కావాలి అని అడిగింది. రాజుకి చాలా బాధ కలిగింది, కానీ ఇచ్చిన మాట నిలబెట్టుకోవాలి కదా.
+  hi: पर रानी कैकेयी ने राजा को एक पुराना वचन याद दिलाया। उन्होंने माँगा कि राम चौदह साल जंगल में रहें, और उनके बेटे भरत राजा बनें। राजा बहुत दुखी हुए, पर वचन तो वचन होता है।
+PAGE 03
+  image: bharata-and-the-sandals-p03
+  en: Rama was not angry. He smiled and said, "I will keep my father's word." Sita and Lakshmana went to the forest with him.
+  te: రాముడికి కోపం రాలేదు. చిరునవ్వుతో "నాన్నగారి మాట నేను నిలబెడతాను," అన్నాడు. సీతమ్మ, లక్ష్మణుడు కూడా అతనితో అడవికి వెళ్ళారు.
+  hi: राम को गुस्सा नहीं आया। उन्होंने मुस्कुराकर कहा, "मैं पिता जी का वचन निभाऊँगा।" सीता माँ और लक्ष्मण भी उनके साथ जंगल चले गए।
+PAGE 04
+  image: bharata-and-the-sandals-p04
+  en: Bharata was far away at his grandfather's house. When he came back and heard everything, he was very sad. "The kingdom belongs to my brother Rama, not to me!" he said.
+  te: ఆ సమయంలో భరతుడు దూరంగా తాతగారి ఇంట్లో ఉన్నాడు. తిరిగి వచ్చి జరిగింది విని చాలా బాధపడ్డాడు. "ఈ రాజ్యం మా అన్నయ్య రాముడిది, నాది కాదు!" అన్నాడు.
+  hi: उस समय भरत दूर अपने नाना जी के घर थे। लौटकर जब उन्होंने सब सुना, तो बहुत दुखी हुए। बोले, "यह राज्य मेरे बड़े भाई राम का है, मेरा नहीं!"
+PAGE 05
+  image: bharata-and-the-sandals-p05
+  en: Bharata walked all the way to the forest of Chitrakoot to bring Rama home. When the brothers saw each other, they hugged for a long, long time.
+  te: రాముణ్ణి ఇంటికి తీసుకురావడానికి భరతుడు చిత్రకూటం అడవి దాకా నడిచి వెళ్ళాడు. అన్నదమ్ములు ఒకరినొకరు చూసుకోగానే, చాలాసేపు గట్టిగా కౌగిలించుకున్నారు.
+  hi: राम को घर वापस लाने के लिए भरत पैदल चलकर चित्रकूट के जंगल तक गए। दोनों भाइयों ने एक-दूसरे को देखा, तो बड़ी देर तक गले मिलते रहे।
+PAGE 06
+  image: bharata-and-the-sandals-p06
+  en: "Please come home and be king," said Bharata. Rama said gently, "I must keep our father's word. I will come back after fourteen years."
+  te: "అన్నయ్యా, ఇంటికి రా, నువ్వే రాజువి," అని భరతుడు బతిమాలాడు. రాముడు మెల్లగా "నాన్నగారి మాట నిలబెట్టాలి. పద్నాలుగు ఏళ్ళ తర్వాత తప్పకుండా వస్తాను," అన్నాడు.
+  hi: भरत ने कहा, "भैया, घर चलिए और राजा बनिए।" राम ने प्यार से कहा, "मुझे पिता जी का वचन निभाना है। चौदह साल बाद मैं ज़रूर लौटूँगा।"
+PAGE 07
+  image: bharata-and-the-sandals-p07
+  en: "Then give me your sandals," said Bharata. Rama gave him his wooden sandals, and Bharata carried them home on his head, with great love.
+  te: "అయితే నీ పాదుకలు నాకు ఇవ్వు," అన్నాడు భరతుడు. రాముడు తన చెక్క పాదుకలు ఇచ్చాడు. భరతుడు వాటిని ఎంతో ప్రేమగా తల మీద పెట్టుకుని అయోధ్యకి తీసుకెళ్ళాడు.
+  hi: भरत बोले, "तो मुझे अपनी खड़ाऊँ दे दीजिए।" राम ने अपनी लकड़ी की खड़ाऊँ दे दीं, और भरत उन्हें बड़े प्यार से सिर पर रखकर अयोध्या ले गए।
+PAGE 08
+  image: bharata-and-the-sandals-p08
+  en: Bharata put Rama's sandals on the throne. He did not sit on it himself. He looked after the kingdom for Rama, lived simply, and waited every day for his brother to come home.
+  te: భరతుడు రాముడి పాదుకలను సింహాసనం మీద పెట్టాడు. తను మాత్రం దాని మీద కూర్చోలేదు. రాముడి తరఫున రాజ్యాన్ని చూసుకుంటూ, సాదాసీదాగా ఉంటూ, అన్నయ్య కోసం రోజూ ఎదురుచూశాడు.
+  hi: भरत ने राम की खड़ाऊँ सिंहासन पर रख दीं। खुद उस पर नहीं बैठे। वे राम की तरफ़ से राज्य सँभालते रहे, सादगी से रहे, और रोज़ अपने भाई के लौटने का इंतज़ार करते रहे।
+ASK bs-what [story-ask]
+  en: What did Bharata take home from Rama?
+  te: భరతుడు రాముడి దగ్గర నుండి ఏం తీసుకెళ్ళాడు?
+  hi: भरत राम से क्या लेकर घर गए?
+  answer: sandals, paduka, padukalu, chappals, పాదుకలు, చెప్పులు, खड़ाऊँ, पादुका, चप्पल, khadaun
+ASK bs-years [story-ask]
+  en: For how many years did Rama live in the forest?
+  te: రాముడు అడవిలో ఎన్ని సంవత్సరాలు ఉన్నాడు?
+  hi: राम कितने साल जंगल में रहे?
+  answer: 14, fourteen, పద్నాలుగు, padnalugu, चौदह, chaudah
+ASK bs-why [story-why]
+  en: Bharata could have sat on the throne. Why do you think he put Rama's sandals there instead?
+  te: భరతుడు సింహాసనం మీద కూర్చోవచ్చు కదా. మరి రాముడి పాదుకలు ఎందుకు అక్కడ పెట్టాడని నువ్వు అనుకుంటున్నావు?
+  hi: भरत खुद सिंहासन पर बैठ सकते थे। तुम्हें क्या लगता है, उन्होंने वहाँ राम की खड़ाऊँ क्यों रखीं?
+  ideas: he loved his brother; the kingdom was Rama's; to remember Rama every day; he did not want to take what belongs to someone else; to show respect; he was keeping it safe for Rama
+CHILD-ASKS bs-q-kaikeyi
+  q-en: Why did Kaikeyi ask for that?
+  q-te: కైకేయి ఎందుకు అలా అడిగింది?
+  q-hi: कैकेयी ने ऐसा क्यों माँगा?
+  a-en: She wanted her own son to be king, and she did not think about how sad it would make everyone. Later she felt sorry. Even grown-ups sometimes choose unkindly, and they can say sorry.
+  a-te: తన కొడుకే రాజు కావాలని ఆమె అనుకుంది. అందరూ ఎంత బాధపడతారో ఆలోచించలేదు. తర్వాత ఆమెకి చాలా బాధ కలిగింది. పెద్దవాళ్ళు కూడా ఒక్కోసారి మంచిది కాని పని చేస్తారు, తర్వాత క్షమించమని అడగొచ్చు.
+  a-hi: वे चाहती थीं कि उनका अपना बेटा राजा बने, और उन्होंने नहीं सोचा कि सब कितने दुखी होंगे। बाद में उन्हें बहुत पछतावा हुआ। बड़े भी कभी-कभी अच्छा नहीं चुनते, और फिर माफ़ी माँग सकते हैं।
+CHILD-ASKS bs-q-angry
+  q-en: Did Rama get angry?
+  q-te: రాముడికి కోపం వచ్చిందా?
+  q-hi: क्या राम को गुस्सा आया?
+  a-en: No. Rama stayed calm. He said keeping his father's word was more important than being king.
+  a-te: లేదు. రాముడు ప్రశాంతంగా ఉన్నాడు. రాజు కావడం కంటే నాన్నగారి మాట నిలబెట్టడమే ముఖ్యం అన్నాడు.
+  a-hi: नहीं। राम शांत रहे। उन्होंने कहा कि राजा बनने से ज़्यादा ज़रूरी पिता जी का वचन निभाना है।
+CHILD-ASKS bs-q-sandals
+  q-en: Why sandals? Can sandals be a king?
+  q-te: పాదుకలే ఎందుకు? పాదుకలు రాజు అవుతాయా?
+  q-hi: खड़ाऊँ ही क्यों? क्या खड़ाऊँ राजा बन सकती हैं?
+  a-en: The sandals were a sign of Rama, like keeping a photo of someone you love. Bharata did all the work, but he said, "This kingdom is Rama's."
+  a-te: ఆ పాదుకలు రాముడికి గుర్తు. మనకి ఇష్టమైన వాళ్ళ ఫోటో దగ్గర పెట్టుకుంటాం కదా, అలాగ. పని అంతా భరతుడే చేశాడు, కానీ "ఈ రాజ్యం రాముడిది" అన్నాడు.
+  a-hi: खड़ाऊँ राम की निशानी थीं, जैसे हम किसी प्यारे की फ़ोटो पास रखते हैं। सारा काम भरत ने किया, पर कहते रहे, "यह राज्य राम का है।"
+CHILD-ASKS bs-q-paduka
+  q-en: What are paduka?
+  q-te: పాదుకలు అంటే ఏంటి?
+  q-hi: खड़ाऊँ क्या होती हैं?
+  a-en: Paduka are old-style wooden sandals with a little knob you hold between your toes. Long ago people wore them at home and in the forest.
+  a-te: పాదుకలు అంటే చెక్కతో చేసిన పాత కాలపు చెప్పులు. కాలి వేళ్ళ మధ్య పట్టుకోవడానికి చిన్న గుబ్బ ఉంటుంది. పూర్వం ఇంట్లో, అడవిలో వాటినే వేసుకునేవాళ్ళు.
+  a-hi: खड़ाऊँ लकड़ी की पुराने ज़माने की चप्पल होती है, जिसमें उँगलियों के बीच पकड़ने के लिए छोटी-सी घुंडी होती है। पहले लोग इन्हें घर और जंगल में पहनते थे।
+CHILD-ASKS bs-q-miss
+  q-en: Did Bharata miss Rama?
+  q-te: భరతుడికి రాముడు గుర్తొచ్చేవాడా?
+  q-hi: क्या भरत को राम की याद आती थी?
+  a-en: Every single day! He lived simply, like Rama in the forest, and counted the days until his brother came home.
+  a-te: ప్రతి రోజూ! అడవిలో రాముడిలాగే తను కూడా సాదాసీదాగా ఉంటూ, అన్నయ్య వచ్చే రోజు కోసం రోజులు లెక్కపెట్టాడు.
+  a-hi: हर रोज़! वे जंगल में रह रहे राम की तरह सादगी से रहे, और भाई के लौटने तक दिन गिनते रहे।
+CONTEXT:
+King Dasharatha plans to crown Rama. Queen Kaikeyi reminds him of an old promise (two boons) and asks that Rama live in the forest for fourteen years and that her son Bharata be king. The king is very sad but keeps his word; Rama accepts calmly and goes to the forest with Sita and Lakshmana. Bharata, who was away at his grandfather's (mother's father's) house, refuses the throne, walks to Chitrakoot and begs Rama to come back. Rama will keep his father's word, so Bharata takes Rama's wooden sandals (paduka), places them on the throne and rules on Rama's behalf, living simply (in Valmiki he stays at Nandigram) until Rama returns. Values: love between brothers, duty, keeping your word, not taking what belongs to another. Words to use: promise / maata / vachan, sandals / paadukalu / khadaun, duty, love. Avoid: Manthara as a villain, calling Kaikeyi "bad" (say she chose unkindly and was sorry later), and King Dasharatha's death from grief.
+changed: King Dasharatha's death is left out (we only say he was very sad); Manthara is not mentioned; Nandigram is not named.
+
+== STORY: shabari-berries ==
+TITLE-EN: Shabari's sweet berries
+TITLE-TE: శబరి ఇచ్చిన తియ్యటి రేగుపండ్లు
+TITLE-HI: शबरी के मीठे बेर
+AGES: 5-8
+VALUE: love matters more than rules; patience
+SOURCE: Valmiki Ramayana, Aranya Kanda (Shabari waits for Rama and welcomes him); the tasted berries come from later folk and devotional retellings (first in Odisha, now told all over India)
+PAGE 01
+  image: shabari-berries-p01
+  en: In a forest near Lake Pampa lived an old lady called Shabari. Her guru, the sage Matanga, once told her, "One day Rama will come to see you."
+  te: పంపా సరస్సు దగ్గర ఒక అడవిలో శబరి అనే ఒక ముసలమ్మ ఉండేది. ఆమె గురువు మతంగ మహర్షి ఒకసారి "ఒక రోజు రాముడు నిన్ను చూడటానికి వస్తాడు," అని చెప్పాడు.
+  hi: पंपा सरोवर के पास एक जंगल में शबरी नाम की एक बूढ़ी अम्मा रहती थीं। उनके गुरु, ऋषि मतंग ने एक बार कहा था, "एक दिन राम तुमसे मिलने आएँगे।"
+PAGE 02
+  image: shabari-berries-p02
+  en: So every day, Shabari swept the path and put flowers on it. "Maybe Rama will come today!" she said. Days, months and years went by, and still she waited happily.
+  te: అందుకే శబరి రోజూ దారి ఊడ్చి, దారి నిండా పూలు పరిచేది. "ఈ రోజు రాముడు వస్తాడేమో!" అనుకునేది. రోజులు, నెలలు, సంవత్సరాలు గడిచాయి. అయినా ఆమె సంతోషంగా ఎదురుచూస్తూనే ఉంది.
+  hi: इसलिए शबरी रोज़ रास्ता बुहारतीं और उस पर फूल बिछातीं। सोचतीं, "शायद राम आज आएँगे!" दिन, महीने, साल बीत गए, फिर भी वे खुशी-खुशी इंतज़ार करती रहीं।
+PAGE 03
+  image: shabari-berries-p03
+  en: Every day she also picked berries for Rama. She tasted each one. The sweet ones went into her basket; the sour ones she put aside. "Only the sweetest for my Rama!"
+  te: రాముడి కోసం రోజూ రేగుపండ్లు కూడా కోసేది. ప్రతి పండునీ కొంచెం రుచి చూసేది. తియ్యటివి బుట్టలో వేసేది, పుల్లటివి పక్కన పెట్టేది. "నా రాముడికి అన్నిటికంటే తియ్యటివే!" అనేది.
+  hi: वे राम के लिए रोज़ बेर भी तोड़तीं। हर बेर को चखकर देखतीं। मीठे बेर टोकरी में रखतीं, खट्टे अलग कर देतीं। कहतीं, "मेरे राम के लिए सिर्फ़ सबसे मीठे!"
+PAGE 04
+  image: shabari-berries-p04
+  en: One day, Rama and Lakshmana really came! Shabari's eyes filled with happy tears. She washed their feet and gave them a place to sit.
+  te: ఒక రోజు, నిజంగానే రాముడు, లక్ష్మణుడు వచ్చారు! సంతోషంతో శబరి కళ్ళలో నీళ్ళు తిరిగాయి. వాళ్ళ కాళ్ళు కడిగి, కూర్చోడానికి చోటు ఇచ్చింది.
+  hi: एक दिन सच में राम और लक्ष्मण आ गए! खुशी से शबरी की आँखें भर आईं। उन्होंने दोनों के पैर धोए और उन्हें बैठने की जगह दी।
+PAGE 05
+  image: shabari-berries-p05
+  en: She gave Rama her basket of berries. Lakshmana whispered, "Brother, she has already tasted these!"
+  te: తన రేగుపండ్ల బుట్టను రాముడికి ఇచ్చింది. లక్ష్మణుడు మెల్లగా "అన్నయ్యా, ఆమె ఇవి ముందే రుచి చూసింది!" అన్నాడు.
+  hi: उन्होंने बेरों की टोकरी राम को दी। लक्ष्मण ने धीरे से कहा, "भैया, इन्हें तो पहले ही चखा गया है!"
+PAGE 06
+  image: shabari-berries-p06
+  en: Rama smiled and ate them happily, one by one. "These are the sweetest berries I have ever eaten," he said, "because they are full of love."
+  te: రాముడు చిరునవ్వుతో ఒక్కొక్కటీ ఇష్టంగా తిన్నాడు. "నేను ఇప్పటిదాకా తిన్న పండ్లన్నిటికంటే ఇవే తియ్యగా ఉన్నాయి. ఎందుకంటే వీటి నిండా ప్రేమ ఉంది," అన్నాడు.
+  hi: राम ने मुस्कुराकर एक-एक बेर बड़े प्यार से खाया। बोले, "इतने मीठे बेर मैंने कभी नहीं खाए, क्योंकि इनमें प्यार भरा है।"
+PAGE 07
+  image: shabari-berries-p07
+  en: Shabari was so happy. She told Rama where to find Sugriva, a monkey king who would help him find Sita. Her long wait was over, and her heart was full.
+  te: శబరికి ఎంతో సంతోషం కలిగింది. సీతమ్మను వెతకడంలో సాయం చేసే వానర రాజు సుగ్రీవుడు ఎక్కడ ఉంటాడో రాముడికి చెప్పింది. ఆమె ఎదురుచూపు ఫలించింది, మనసు నిండిపోయింది.
+  hi: शबरी बहुत खुश हुईं। उन्होंने राम को बताया कि वानर राजा सुग्रीव कहाँ मिलेंगे, जो सीता माँ को ढूँढने में मदद करेंगे। उनका लंबा इंतज़ार पूरा हुआ और मन खुशी से भर गया।
+ASK sb-fruit [story-ask]
+  en: What did Shabari keep in her basket for Rama?
+  te: శబరి రాముడి కోసం బుట్టలో ఏం పెట్టింది?
+  hi: शबरी ने राम के लिए टोकरी में क्या रखा?
+  answer: berries, ber, fruits, regu pandlu, రేగుపండ్లు, రేగు, పండ్లు, बेर, फल
+ASK sb-who [story-ask]
+  en: Who came with Rama to Shabari's home?
+  te: రాముడితో పాటు శబరి ఇంటికి ఎవరు వచ్చారు?
+  hi: राम के साथ शबरी के घर कौन आया?
+  answer: Lakshmana, లక్ష్మణుడు, lakshmanudu, लक्ष्मण, lakshman
+ASK sb-why [story-why]
+  en: Lakshmana was worried because the berries were tasted. Why do you think Rama still ate them so happily?
+  te: పండ్లు రుచి చూసినవి అని లక్ష్మణుడు కంగారుపడ్డాడు. అయినా రాముడు అంత సంతోషంగా ఎందుకు తిన్నాడని నువ్వు అనుకుంటున్నావు?
+  hi: लक्ष्मण को चिंता हुई कि बेर चखे हुए हैं। तुम्हें क्या लगता है, फिर भी राम ने उन्हें इतनी खुशी से क्यों खाया?
+  ideas: they were given with love; Shabari wanted him to have only sweet ones; love matters more than rules; he did not want to hurt her feelings; she waited so long for him; the feeling matters more than the gift
+CHILD-ASKS sb-q-tasted
+  q-en: Is it OK to eat food someone has already bitten?
+  q-te: ఎవరైనా కొరికిన పండు తినొచ్చా?
+  q-hi: क्या किसी का चखा हुआ खाना खा सकते हैं?
+  a-en: At home we give food that nobody has bitten, to keep everyone healthy. Shabari's story is about love: she only wanted Rama to get sweet berries. The lesson is that love matters most.
+  a-te: మన ఇంట్లో అయితే, అందరూ ఆరోగ్యంగా ఉండాలని, ఎవరూ కొరకని ఆహారమే ఇస్తాం. శబరి కథ ప్రేమ గురించి. రాముడికి తియ్యటి పండ్లే దక్కాలని ఆమె కోరిక. ప్రేమే అన్నిటికంటే ముఖ్యం, అదే ఈ కథ చెప్పేది.
+  a-hi: घर पर हम सबकी सेहत के लिए बिना चखा खाना ही देते हैं। शबरी की कहानी प्यार की कहानी है: वे बस चाहती थीं कि राम को मीठे बेर मिलें। सीख यह है कि प्यार सबसे बड़ा है।
+CHILD-ASKS sb-q-ber
+  q-en: What is a ber fruit?
+  q-te: రేగుపండు అంటే ఏంటి?
+  q-hi: बेर क्या होता है?
+  a-en: Ber is a small round fruit, green or reddish-brown, that grows on thorny trees. Some are sweet and some are sour. You may see them in the market in winter.
+  a-te: రేగుపండు చిన్నగా, గుండ్రంగా ఉండే పండు. ఆకుపచ్చగానో, ఎర్రగానో ఉంటుంది. ముళ్ళ చెట్లకి కాస్తుంది. కొన్ని తియ్యగా, కొన్ని పుల్లగా ఉంటాయి. చలికాలంలో మార్కెట్‌లో కనిపిస్తాయి.
+  a-hi: बेर एक छोटा, गोल फल है, हरा या लाल-भूरा, जो काँटों वाले पेड़ पर उगता है। कुछ मीठे होते हैं, कुछ खट्टे। सर्दियों में बाज़ार में मिलते हैं।
+CHILD-ASKS sb-q-wait
+  q-en: How long did Shabari wait?
+  q-te: శబరి ఎంత కాలం ఎదురుచూసింది?
+  q-hi: शबरी ने कितना इंतज़ार किया?
+  a-en: Many, many years, until she was very old. She never gave up, and she kept smiling while she waited.
+  a-te: చాలా చాలా సంవత్సరాలు, ముసలమ్మ అయ్యేదాకా. ఆమె ఎప్పుడూ ఆశ వదులుకోలేదు, నవ్వుతూనే ఎదురుచూసింది.
+  a-hi: बहुत-बहुत साल, बूढ़ी होने तक। उन्होंने कभी उम्मीद नहीं छोड़ी, और मुस्कुराते हुए इंतज़ार करती रहीं।
+CHILD-ASKS sb-q-sita
+  q-en: Where was Sita?
+  q-te: సీతమ్మ ఎక్కడ ఉంది?
+  q-hi: सीता माँ कहाँ थीं?
+  a-en: Ravana had taken Sita far away without asking. Taking without asking is not kind. Rama was looking for her, and Shabari helped by telling him where to find friends.
+  a-te: రావణుడు అడగకుండా సీతమ్మను దూరంగా తీసుకెళ్ళాడు. అడగకుండా తీసుకెళ్ళడం మంచిది కాదు. రాముడు ఆమెను వెతుకుతున్నాడు. సాయం చేసే స్నేహితులు ఎక్కడ ఉంటారో చెప్పి శబరి సాయం చేసింది.
+  a-hi: रावण सीता माँ को बिना पूछे दूर ले गया था। बिना पूछे ले जाना अच्छी बात नहीं है। राम उन्हें ढूँढ रहे थे, और शबरी ने बताया कि मदद करने वाले दोस्त कहाँ मिलेंगे।
+CHILD-ASKS sb-q-lakshmana
+  q-en: Was Lakshmana being rude?
+  q-te: లక్ష్మణుడు మర్యాద లేకుండా మాట్లాడాడా?
+  q-hi: क्या लक्ष्मण ने बदतमीज़ी की?
+  a-en: No, he was just worried about his brother. Then he saw Rama smiling, and he understood that Shabari's gift was full of love.
+  a-te: లేదు, అన్నయ్య గురించి కంగారుపడ్డాడు అంతే. రాముడు నవ్వుతూ తినడం చూసి, శబరి ఇచ్చింది ప్రేమతో నిండిన కానుక అని అర్థం చేసుకున్నాడు.
+  a-hi: नहीं, उन्हें बस अपने भाई की चिंता थी। फिर राम को मुस्कुराते देखा, तो समझ गए कि शबरी का तोहफ़ा प्यार से भरा है।
+CONTEXT:
+Shabari, an old woman of a forest tribe, served the sage Matanga near Lake Pampa. Her guru told her Rama would visit, so she waited for years, sweeping the path and gathering forest fruit every day. In the popular retelling she tastes each ber (Indian jujube) and keeps only the sweet ones. When Rama and Lakshmana (searching for Sita) arrive, she welcomes them; Lakshmana hesitates because the berries were tasted, and Rama eats them gladly, saying love makes them the sweetest. Shabari then tells Rama to go to Sugriva at Rishyamuka hill. Values: love and sincerity matter more than rules or rank; patience. Words to use: ber / regupandu / ber, waiting, love, welcome. Avoid: caste talk, Shabari's own departure from the world at the end of the Valmiki chapter, and any message that eating bitten food is fine (see the prepared answer about health).
+changed: the tasted-berries scene is from later folk retellings, not Valmiki; Shabari's passing at the end of the episode is left out.
+
+== STORY: jatayu-courage ==
+TITLE-EN: Brave old Jatayu
+TITLE-TE: ధైర్యవంతుడు జటాయువు
+TITLE-HI: बहादुर बूढ़ा जटायु
+AGES: 5-8
+VALUE: courage; helping when someone needs it, even when it is hard
+SOURCE: Valmiki Ramayana, Aranya Kanda
+PAGE 01
+  image: jatayu-courage-p01
+  en: In the Panchavati forest lived Jatayu, a big, old, kind bird. He was a friend of King Dasharatha, and he watched over Rama's little hut like a grandfather.
+  te: పంచవటి అడవిలో జటాయువు అనే పెద్ద, ముసలి, మంచి పక్షి ఉండేది. అది దశరథ మహారాజుకి స్నేహితుడు. ఒక తాతయ్యలాగ రాముడి చిన్న కుటీరాన్ని కనిపెట్టుకుని ఉండేది.
+  hi: पंचवटी के जंगल में जटायु नाम का एक बड़ा, बूढ़ा और दयालु पक्षी रहता था। वह राजा दशरथ का दोस्त था, और दादा जी की तरह राम की छोटी-सी कुटिया का ध्यान रखता था।
+PAGE 02
+  image: jatayu-courage-p02
+  en: One day, while Rama and Lakshmana were away, Ravana came in his flying chariot and took Sita away without asking. "Rama! Lakshmana!" Sita called.
+  te: ఒక రోజు రాముడు, లక్ష్మణుడు బయటికి వెళ్ళినప్పుడు, రావణుడు తన ఎగిరే రథంలో వచ్చి, అడగకుండా సీతమ్మను తీసుకెళ్ళిపోయాడు. "రామా! లక్ష్మణా!" అని సీతమ్మ పిలిచింది.
+  hi: एक दिन जब राम और लक्ष्मण बाहर गए थे, रावण अपने उड़ने वाले रथ में आया और बिना पूछे सीता माँ को ले गया। सीता माँ ने पुकारा, "राम! लक्ष्मण!"
+PAGE 03
+  image: jatayu-courage-p03
+  en: Old Jatayu heard her. "I am old and tired," he thought, "but Sita needs help. I must try!" He spread his big wings and flew up high.
+  te: ముసలి జటాయువు ఆ పిలుపు విన్నాడు. "నేను ముసలివాణ్ణి, అలిసిపోయాను. కానీ సీతమ్మకి సాయం కావాలి. ప్రయత్నించాలి!" అనుకున్నాడు. తన పెద్ద రెక్కలు విప్పి పైకి ఎగిరాడు.
+  hi: बूढ़े जटायु ने उनकी आवाज़ सुनी। उसने सोचा, "मैं बूढ़ा और थका हुआ हूँ, पर सीता माँ को मदद चाहिए। मुझे कोशिश करनी ही होगी!" उसने अपने बड़े पंख फैलाए और ऊँचा उड़ गया।
+PAGE 04
+  image: jatayu-courage-p04
+  en: "Stop, Ravana!" Jatayu called. "Taking someone away is not kind. Let her go home!" He flapped his wings in front of the chariot to block the way.
+  te: "ఆగు, రావణా!" అని జటాయువు అరిచాడు. "ఒకరిని ఇలా తీసుకెళ్ళడం మంచిది కాదు. ఆమెను ఇంటికి వెళ్ళనివ్వు!" రథానికి అడ్డంగా రెక్కలు ఆడిస్తూ దారి కట్టేశాడు.
+  hi: जटायु ने पुकारा, "रुको, रावण! किसी को ऐसे ले जाना अच्छी बात नहीं। उन्हें घर जाने दो!" उसने रथ के आगे पंख फड़फड़ाकर रास्ता रोक दिया।
+PAGE 05
+  image: jatayu-courage-p05
+  en: But Ravana was much stronger, and the chariot flew on. Jatayu was too tired to follow. Slowly, he came down and rested on the ground.
+  te: కానీ రావణుడు చాలా బలవంతుడు. రథం ముందుకు ఎగిరిపోయింది. జటాయువు బాగా అలిసిపోయి వెంబడించలేకపోయాడు. మెల్లగా కిందికి దిగి, నేల మీద విశ్రాంతిగా పడుకున్నాడు.
+  hi: पर रावण बहुत ज़्यादा ताकतवर था, और रथ आगे उड़ गया। जटायु इतना थक गया था कि पीछा नहीं कर सका। धीरे-धीरे वह नीचे उतरा और ज़मीन पर लेट गया।
+PAGE 06
+  image: jatayu-courage-p06
+  en: Rama and Lakshmana came looking for Sita and found Jatayu. "Ravana took Sita towards the south," Jatayu told them. Rama held his friend gently. "Thank you. You were so brave."
+  te: సీతమ్మను వెతుక్కుంటూ వచ్చిన రాముడు, లక్ష్మణుడు జటాయువుని చూశారు. "రావణుడు సీతమ్మను దక్షిణం వైపు తీసుకెళ్ళాడు," అని జటాయువు చెప్పాడు. రాముడు తన స్నేహితుణ్ణి మెల్లగా ఒళ్ళోకి తీసుకుని, "ధన్యవాదాలు. నువ్వు ఎంతో ధైర్యం చూపించావు," అన్నాడు.
+  hi: सीता माँ को ढूँढते हुए राम और लक्ष्मण वहाँ पहुँचे और जटायु को देखा। जटायु ने बताया, "रावण सीता माँ को दक्षिण की ओर ले गया है।" राम ने अपने दोस्त को प्यार से थाम लिया और बोले, "धन्यवाद। तुमने बड़ी बहादुरी दिखाई।"
+PAGE 07
+  image: jatayu-courage-p07
+  en: Jatayu rested peacefully in Rama's arms, happy that he had helped. Rama never forgot him. Even today, we remember brave old Jatayu, who tried to help when it was hard.
+  te: జటాయువు రాముడి ఒళ్ళో ప్రశాంతంగా విశ్రాంతి తీసుకున్నాడు. సాయం చేయగలిగానని అతనికి సంతోషం. రాముడు అతన్ని ఎప్పుడూ మర్చిపోలేదు. కష్టమైనా సాయం చేయడానికి ప్రయత్నించిన జటాయువుని ఈ రోజుకీ మనం గుర్తుచేసుకుంటాం.
+  hi: जटायु ने राम की गोद में शांति से आराम किया, खुश था कि उसने मदद की। राम उसे कभी नहीं भूले। आज भी हम बहादुर बूढ़े जटायु को याद करते हैं, जिसने मुश्किल होने पर भी मदद की कोशिश की।
+ASK jt-who [story-ask]
+  en: Who tried to stop Ravana's chariot?
+  te: రావణుడి రథాన్ని ఆపడానికి ఎవరు ప్రయత్నించారు?
+  hi: रावण के रथ को किसने रोकने की कोशिश की?
+  answer: Jatayu, జటాయువు, jatayuvu, जटायु, bird, పక్షి, पक्षी
+ASK jt-told [story-ask]
+  en: What did Jatayu tell Rama?
+  te: జటాయువు రాముడికి ఏం చెప్పాడు?
+  hi: जटायु ने राम को क्या बताया?
+  answer: Ravana took Sita, south, where Sita went, సీతమ్మను తీసుకెళ్ళాడు, దక్షిణం, रावण सीता को ले गया, दक्षिण
+ASK jt-why [story-why]
+  en: Jatayu was old and tired, but he still tried to help. Why do you think he did that?
+  te: జటాయువు ముసలివాడు, అలిసిపోయాడు. అయినా సాయం చేయడానికి ప్రయత్నించాడు. ఎందుకు అని నువ్వు అనుకుంటున్నావు?
+  hi: जटायु बूढ़ा और थका हुआ था, फिर भी उसने मदद की कोशिश की। तुम्हें क्या लगता है, उसने ऐसा क्यों किया?
+  ideas: he loved Sita and Rama; Sita was calling for help; he was brave; he could not just watch; he was a friend of the family; doing the right thing even when it is hard; trying is important even if you cannot win
+ASK jt-choice [story-choice]
+  en: Imagine a big child takes a little child's toy without asking. What is the best thing to do: look away, or tell a grown-up and help?
+  te: ఒక పెద్ద పిల్లవాడు చిన్న పిల్లవాడి బొమ్మను అడగకుండా తీసుకున్నాడనుకో. ఏం చేయడం మంచిది: చూసీచూడనట్టు ఉండటమా, లేక పెద్దవాళ్ళకి చెప్పి సాయం చేయడమా?
+  hi: सोचो, एक बड़ा बच्चा एक छोटे बच्चे का खिलौना बिना पूछे ले लेता है। सबसे अच्छा क्या है: अनदेखा करना, या किसी बड़े को बताकर मदद करना?
+  options: look away, tell a grown-up
+  answer: tell a grown-up
+CHILD-ASKS jt-q-ravana
+  q-en: Why did Ravana take Sita?
+  q-te: రావణుడు సీతమ్మను ఎందుకు తీసుకెళ్ళాడు?
+  q-hi: रावण सीता माँ को क्यों ले गया?
+  a-en: He did not ask; taking without asking is not kind. Rama went to bring her home.
+  a-te: అతను అడగలేదు. అడగకుండా తీసుకెళ్ళడం మంచిది కాదు. రాముడు ఆమెను ఇంటికి తీసుకురావడానికి వెళ్ళాడు.
+  a-hi: उसने पूछा नहीं; बिना पूछे ले जाना अच्छी बात नहीं है। राम उन्हें घर वापस लाने गए।
+CHILD-ASKS jt-q-scared
+  q-en: Was Jatayu scared?
+  q-te: జటాయువుకి భయం వేసిందా?
+  q-hi: क्या जटायु को डर लगा?
+  a-en: Maybe a little. Being brave does not mean you are never scared. It means you still try to help, even when your heart is beating fast.
+  a-te: కొంచెం వేసి ఉండొచ్చు. ధైర్యం అంటే అసలు భయం లేకపోవడం కాదు. గుండె దడదడలాడుతున్నా సాయం చేయడానికి ప్రయత్నించడమే ధైర్యం.
+  a-hi: शायद थोड़ा-सा। बहादुर होने का मतलब यह नहीं कि कभी डर न लगे। मतलब है कि दिल धक-धक करे, फिर भी मदद की कोशिश करना।
+CHILD-ASKS jt-q-rest
+  q-en: Did Jatayu die?
+  q-te: జటాయువు చనిపోయాడా?
+  q-hi: क्या जटायु मर गया?
+  a-en: Jatayu was very, very old and very tired. He went to rest forever, peacefully, in Rama's arms, happy that he had helped. Rama never forgot his brave friend.
+  a-te: జటాయువు చాలా చాలా ముసలివాడు, బాగా అలిసిపోయాడు. సాయం చేశానన్న సంతోషంతో, రాముడి ఒళ్ళో ప్రశాంతంగా శాశ్వతంగా విశ్రాంతి తీసుకున్నాడు. తన ధైర్యవంతుడైన స్నేహితుణ్ణి రాముడు ఎప్పుడూ మర్చిపోలేదు.
+  a-hi: जटायु बहुत-बहुत बूढ़ा और बहुत थका हुआ था। वह राम की गोद में शांति से हमेशा के लिए सो गया, खुश था कि उसने मदद की। राम अपने बहादुर दोस्त को कभी नहीं भूले।
+CHILD-ASKS jt-q-me
+  q-en: Can I be brave like Jatayu?
+  q-te: నేను కూడా జటాయువులా ధైర్యంగా ఉండగలనా?
+  q-hi: क्या मुझमें भी जटायु जैसी हिम्मत है?
+  a-en: Yes! For children, being brave means telling a grown-up when someone needs help, standing next to a friend who is sad, and saying "Please stop, that is not kind."
+  a-te: తప్పకుండా! పిల్లలకి ధైర్యం అంటే, ఎవరికైనా సాయం కావాలంటే పెద్దవాళ్ళకి చెప్పడం, బాధలో ఉన్న ఫ్రెండ్ పక్కన నిలబడటం, "ఆపు, అది మంచిది కాదు" అని చెప్పడం.
+  a-hi: हाँ, बिल्कुल! बच्चों के लिए बहादुरी का मतलब है: किसी को मदद चाहिए तो किसी बड़े को बताना, उदास दोस्त के साथ खड़े रहना, और कहना, "रुको, यह अच्छी बात नहीं है।"
+CHILD-ASKS jt-q-bird
+  q-en: What kind of bird was Jatayu?
+  q-te: జటాయువు ఏ రకం పక్షి?
+  q-hi: जटायु कौन-सा पक्षी था?
+  a-en: Jatayu was a giant vulture, a big bird with wide wings that flies very high. In the stories he could talk, like a wise grandfather.
+  a-te: జటాయువు ఒక పెద్ద గద్ద లాంటి పక్షి. రాబందు జాతి. వెడల్పాటి రెక్కలతో చాలా ఎత్తుగా ఎగురుతుంది. కథలో అది ఒక తెలివైన తాతయ్యలా మాట్లాడేది.
+  a-hi: जटायु एक बहुत बड़ा गिद्ध था, चौड़े पंखों वाला पक्षी जो बहुत ऊँचा उड़ता है। कहानी में वह एक समझदार दादा जी की तरह बात करता था।
+CONTEXT:
+Jatayu, king of the vultures and an old friend of King Dasharatha, lives near Rama's hut at Panchavati. When Ravana carries Sita away in his flying chariot (Pushpaka), Jatayu hears her call, tries to stop Ravana and tells him to let her go. Ravana is stronger and flies on. When Rama and Lakshmana come searching, Jatayu tells them that Ravana took Sita south, and he passes away peacefully in Rama's arms; Rama honours him. Value: courage and helping someone in need even when it is hard; for children, courage means telling a grown-up and speaking up kindly, never fighting. Words to use: brave, help, try, friend, "took her without asking". Avoid: any description of the fight, Ravana cutting Jatayu's wings, injury, blood, the golden deer trick, Ravana's disguise as a sage, and any scary image of Ravana. If a child asks about death, answer honestly and softly (see the prepared answer) and do not dwell on it.
+changed: the fight and Jatayu's wounds are left out; we say he became too tired to follow and rested; his death is told only as resting peacefully in Rama's arms.
+
+== STORY: hanuman-leap ==
+TITLE-EN: Hanuman's big jump
+TITLE-TE: హనుమంతుడి పెద్ద దూకు
+TITLE-HI: हनुमान की लंबी छलाँग
+AGES: 5-8
+VALUE: believing in yourself; good friends remind us of our strength
+SOURCE: Valmiki Ramayana, end of Kishkindha Kanda and start of Sundara Kanda
+PAGE 01
+  image: hanuman-leap-p01
+  en: Rama's monkey friends were searching for Sita. They came to the very edge of the land and saw the sea, so big and so wide. "Sita is in Lanka, across this sea. How will we get there?"
+  te: రాముడి వానర స్నేహితులు సీతమ్మను వెతుకుతున్నారు. నేల చివరికి వచ్చి చూస్తే, ఎదురుగా పెద్ద, వెడల్పాటి సముద్రం. "సీతమ్మ ఈ సముద్రం అవతల లంకలో ఉంది. అక్కడికి ఎలా వెళ్ళాలి?"
+  hi: राम के वानर दोस्त सीता माँ को ढूँढ रहे थे। वे धरती के बिल्कुल किनारे पहुँचे और देखा, सामने बहुत बड़ा, चौड़ा समंदर। "सीता माँ इस समंदर के उस पार लंका में हैं। वहाँ कैसे पहुँचें?"
+PAGE 02
+  image: hanuman-leap-p02
+  en: One by one, the monkeys said how far they could jump. "I can jump only a little way." "I can go far, but not that far!" Everyone looked worried.
+  te: ఒక్కొక్క కోతి తను ఎంత దూరం దూకగలదో చెప్పింది. "నేను కొంచెం దూరమే దూకగలను." "నేను దూరం దూకగలను, కానీ అంత దూరం కాదు!" అందరి ముఖాల్లో దిగులు.
+  hi: एक-एक करके बंदरों ने बताया कि वे कितनी दूर कूद सकते हैं। "मैं बस थोड़ी दूर कूद सकता हूँ।" "मैं दूर तक जा सकता हूँ, पर इतनी दूर नहीं!" सबके चेहरे पर चिंता थी।
+PAGE 03
+  image: hanuman-leap-p03
+  en: Hanuman sat quietly on a rock. When he was little, he was so playful with his powers that the sages made him forget them, until the right time came.
+  te: హనుమంతుడు ఒక బండ మీద నిశ్శబ్దంగా కూర్చున్నాడు. చిన్నప్పుడు తన శక్తులతో మరీ అల్లరి చేసేవాడని, సరైన సమయం వచ్చేదాకా అవి గుర్తుండకుండా ఋషులు చేశారు.
+  hi: हनुमान एक चट्टान पर चुपचाप बैठे थे। बचपन में वे अपनी शक्तियों से इतनी शरारत करते थे कि ऋषियों ने उन्हें ये शक्तियाँ भुला दी थीं, सही समय आने तक।
+PAGE 04
+  image: hanuman-leap-p04
+  en: Wise old Jambavan, the bear, came to him. "Hanuman, you are the son of the Wind! You can fly across this sea. Remember who you are!"
+  te: తెలివైన ముసలి ఎలుగుబంటి జాంబవంతుడు అతని దగ్గరికి వచ్చాడు. "హనుమా, నువ్వు వాయుదేవుడి కొడుకువి! ఈ సముద్రం మీదుగా ఎగిరి వెళ్ళగలవు. నువ్వెవరో గుర్తు తెచ్చుకో!" అన్నాడు.
+  hi: समझदार बूढ़े भालू जाम्बवान उनके पास आए। बोले, "हनुमान, तुम पवन देव के बेटे हो! तुम इस समंदर के ऊपर से उड़कर जा सकते हो। याद करो, तुम कौन हो!"
+PAGE 05
+  image: hanuman-leap-p05
+  en: Hanuman remembered! He stood up, and he grew bigger and bigger, his heart full of courage. "Jai Shri Ram!" he called, and all the monkeys cheered.
+  te: హనుమంతుడికి గుర్తొచ్చింది! లేచి నిలబడ్డాడు. పెద్దగా, ఇంకా పెద్దగా పెరిగాడు. గుండె నిండా ధైర్యం. "జై శ్రీరామ్!" అన్నాడు. కోతులన్నీ సంతోషంతో కేరింతలు కొట్టాయి.
+  hi: हनुमान को याद आ गया! वे खड़े हुए और बड़े, और बड़े होते गए, दिल हिम्मत से भर गया। उन्होंने पुकारा, "जय श्री राम!" और सारे बंदर खुशी से चिल्ला उठे।
+PAGE 06
+  image: hanuman-leap-p06
+  en: He climbed Mount Mahendra, bent his knees, and leapt! Whoosh! He flew over the sea like the wind, with the clouds all around him.
+  te: మహేంద్ర పర్వతం ఎక్కాడు, మోకాళ్ళు వంచి, ఒక్క దూకు దూకాడు! వూష్! మేఘాల మధ్యలోంచి, గాలిలా సముద్రం మీదుగా ఎగిరిపోయాడు.
+  hi: वे महेंद्र पर्वत पर चढ़े, घुटने मोड़े और छलाँग लगा दी! सूँऽऽ! बादलों के बीच से, हवा की तरह, वे समंदर के ऊपर उड़ चले।
+PAGE 07
+  image: hanuman-leap-p07
+  en: On the way, a mountain called Mainaka rose up from the sea. "Rest on me for a while!" it said. "Thank you, friend," said Hanuman, "but I must keep going for Rama."
+  te: దారిలో మైనాకుడు అనే పర్వతం సముద్రంలోంచి పైకి లేచింది. "కాసేపు నా మీద విశ్రాంతి తీసుకో!" అంది. "ధన్యవాదాలు మిత్రమా, కానీ రాముడి కోసం నేను ముందుకు వెళ్ళాలి," అన్నాడు హనుమంతుడు.
+  hi: रास्ते में मैनाक नाम का एक पहाड़ समंदर से ऊपर उठा। बोला, "थोड़ी देर मुझ पर आराम कर लो!" हनुमान ने कहा, "धन्यवाद दोस्त, पर राम के लिए मुझे आगे जाना है।"
+PAGE 08
+  image: hanuman-leap-p08
+  en: Hanuman landed in Lanka and found Sita sitting under a tree in a garden. He gave her Rama's ring. "Rama is coming for you," he said. Sita smiled for the first time in many days.
+  te: హనుమంతుడు లంకలో దిగి, ఒక తోటలో చెట్టు కింద కూర్చున్న సీతమ్మను కనుక్కున్నాడు. రాముడి ఉంగరం ఆమెకి ఇచ్చాడు. "రాముడు మీ కోసం వస్తున్నాడు, అమ్మా," అన్నాడు. చాలా రోజుల తర్వాత సీతమ్మ నవ్వింది.
+  hi: हनुमान लंका में उतरे और एक बगीचे में पेड़ के नीचे बैठी सीता माँ को ढूँढ लिया। उन्होंने उन्हें राम की अँगूठी दी और कहा, "माँ, राम आपको लेने आ रहे हैं।" बहुत दिनों बाद सीता माँ मुस्कुराईं।
+ASK hn-remind [story-ask]
+  en: Who reminded Hanuman how strong he was?
+  te: హనుమంతుడికి అతని బలం గురించి ఎవరు గుర్తు చేశారు?
+  hi: हनुमान को किसने याद दिलाया कि वे कितने ताकतवर हैं?
+  answer: Jambavan, the bear, జాంబవంతుడు, jambavantudu, ఎలుగుబంటి, जाम्बवान, जामवंत, भालू, jamvant
+ASK hn-ring [story-ask]
+  en: What did Hanuman give to Sita?
+  te: హనుమంతుడు సీతమ్మకి ఏం ఇచ్చాడు?
+  hi: हनुमान ने सीता माँ को क्या दिया?
+  answer: ring, Rama's ring, ఉంగరం, ungaram, अँगूठी, अंगूठी, anguthi
+ASK hn-why [story-why]
+  en: Hanuman was strong all along, but he needed Jambavan to remind him. Why do you think a friend's words helped him so much?
+  te: హనుమంతుడికి బలం ఎప్పుడూ ఉంది, కానీ జాంబవంతుడు గుర్తు చేయాల్సి వచ్చింది. ఒక స్నేహితుడి మాటలు అతనికి అంతగా ఎందుకు సాయపడ్డాయని నువ్వు అనుకుంటున్నావు?
+  hi: हनुमान में ताकत तो हमेशा से थी, पर जाम्बवान को याद दिलाना पड़ा। तुम्हें क्या लगता है, एक दोस्त की बात से उन्हें इतनी मदद क्यों मिली?
+  ideas: he forgot his strength; when someone believes in you, you believe in yourself; kind words give courage; friends see the good in us; he needed encouragement; believing in yourself makes you try
+ASK hn-choice [story-choice]
+  en: The sea looks very, very big. What should Hanuman do: say "I can't" and sit down, or believe in himself and try?
+  te: సముద్రం చాలా చాలా పెద్దగా ఉంది. హనుమంతుడు ఏం చేయాలి: "నా వల్ల కాదు" అని కూర్చోవాలా, లేక తన మీద నమ్మకంతో ప్రయత్నించాలా?
+  hi: समंदर बहुत-बहुत बड़ा है। हनुमान को क्या करना चाहिए: "मुझसे नहीं होगा" कहकर बैठ जाएँ, या खुद पर भरोसा करके कोशिश करें?
+  options: sit down, try
+  answer: try
+CHILD-ASKS hn-q-fly
+  q-en: Can Hanuman really fly?
+  q-te: హనుమంతుడు నిజంగా ఎగరగలడా?
+  q-hi: क्या हनुमान सच में उड़ सकते हैं?
+  a-en: In the story, yes! He is the son of Vayu, the wind god. We cannot fly, but when we believe in ourselves and try, we can do big things too.
+  a-te: కథలో అయితే, ఎగరగలడు! అతను వాయుదేవుడి కొడుకు. మనం ఎగరలేం, కానీ మన మీద మనకి నమ్మకం ఉండి ప్రయత్నిస్తే, మనం కూడా పెద్ద పెద్ద పనులు చేయగలం.
+  a-hi: कहानी में तो हाँ! वे पवन देव, यानी हवा के देवता के बेटे हैं। हम उड़ नहीं सकते, पर जब हम खुद पर भरोसा करके कोशिश करते हैं, तो हम भी बड़े काम कर सकते हैं।
+CHILD-ASKS hn-q-forget
+  q-en: Why did Hanuman forget his powers?
+  q-te: హనుమంతుడు తన శక్తులు ఎందుకు మర్చిపోయాడు?
+  q-hi: हनुमान अपनी शक्तियाँ क्यों भूल गए?
+  a-en: When he was a little monkey, he played so many pranks with his powers that the sages said, "You will forget them until the right time." When Rama needed him, the right time came.
+  a-te: చిన్నప్పుడు తన శక్తులతో బోలెడు అల్లరి చేసేవాడు. అందుకే ఋషులు "సరైన సమయం వచ్చేదాకా నీకు ఇవి గుర్తుండవు" అన్నారు. రాముడికి అవసరం వచ్చినప్పుడు, ఆ సరైన సమయం వచ్చింది.
+  a-hi: जब वे छोटे थे, अपनी शक्तियों से खूब शरारतें करते थे। इसलिए ऋषियों ने कहा, "सही समय आने तक तुम इन्हें भूल जाओगे।" जब राम को उनकी ज़रूरत पड़ी, तो वह सही समय आ गया।
+CHILD-ASKS hn-q-jambavan
+  q-en: Who is Jambavan?
+  q-te: జాంబవంతుడు ఎవరు?
+  q-hi: जाम्बवान कौन हैं?
+  a-en: Jambavan is a very old, very wise bear, the king of the bears. He was Rama's friend and helped search for Sita, like a kind grandfather to all the monkeys.
+  a-te: జాంబవంతుడు చాలా ముసలి, చాలా తెలివైన ఎలుగుబంటి, ఎలుగుబంట్ల రాజు. రాముడికి స్నేహితుడు. సీతమ్మను వెతకడంలో సాయం చేశాడు. కోతులందరికీ ఒక మంచి తాతయ్యలాంటి వాడు.
+  a-hi: जाम्बवान एक बहुत बूढ़े और बहुत समझदार भालू हैं, भालुओं के राजा। वे राम के दोस्त थे और सीता माँ को ढूँढने में मदद की, सारे बंदरों के लिए एक प्यारे दादा जी जैसे।
+CHILD-ASKS hn-q-ring
+  q-en: Why did Hanuman give Sita a ring?
+  q-te: హనుమంతుడు సీతమ్మకి ఉంగరం ఎందుకు ఇచ్చాడు?
+  q-hi: हनुमान ने सीता माँ को अँगूठी क्यों दी?
+  a-en: Rama gave Hanuman his ring so that Sita would know, "This friend really comes from Rama." When she saw it, she felt safe and happy.
+  a-te: "ఈ స్నేహితుడు నిజంగా రాముడే పంపించాడు" అని సీతమ్మకి తెలియాలని రాముడు తన ఉంగరం హనుమంతుడికి ఇచ్చాడు. అది చూడగానే సీతమ్మకి ధైర్యం, సంతోషం కలిగాయి.
+  a-hi: राम ने हनुमान को अपनी अँगूठी दी थी ताकि सीता माँ जान लें, "यह दोस्त सच में राम ने भेजा है।" अँगूठी देखकर उन्हें हिम्मत और खुशी मिली।
+CHILD-ASKS hn-q-me
+  q-en: Can I be strong like Hanuman?
+  q-te: నేను హనుమంతుడిలా బలంగా ఉండగలనా?
+  q-hi: क्या मुझमें भी हनुमान जैसी ताकत है?
+  a-en: You already have a lot of strength inside you! Every time you try something new, like riding a cycle or reading a word, you are taking your own big jump.
+  a-te: నీలో ఇప్పటికే చాలా బలం ఉంది! సైకిల్ తొక్కడం, ఒక పదం చదవడం లాంటి కొత్త పని ప్రయత్నించిన ప్రతిసారీ, నువ్వు కూడా నీ సొంత పెద్ద దూకు దూకుతున్నావు.
+  a-hi: तुम्हारे अंदर पहले से ही बहुत ताकत है! जब भी तुम कुछ नया करने की कोशिश करो, जैसे साइकिल चलाना या कोई शब्द पढ़ना, तो वही तुम्हारी अपनी लंबी छलाँग है।
+CONTEXT:
+The monkey search party (led by Angada, with Hanuman and the old bear Jambavan) reaches the southern shore and learns from Sampati that Sita is in Lanka across the sea. Each monkey says how far he can jump; nobody can cross. Hanuman sits quietly because, as a mischievous child, he was cursed by sages to forget his powers until reminded. Jambavan praises him and reminds him that he is the son of Vayu, the wind; Hanuman grows huge, climbs Mount Mahendra and leaps. The mountain Mainaka rises to offer rest; Hanuman thanks it and goes on. In Lanka he finds Sita in the Ashoka garden and gives her Rama's ring. Value: believing in yourself; good friends remind us of our strength. Words to use: believe, try, strong, remember, "Jai Shri Ram". Avoid: Surasa and Simhika (sea monsters), Hanuman setting Lanka on fire with his tail, the rakshasis guarding Sita, and any scary picture of Ravana or Lanka.
+changed: Sampati's part and the sea monsters on the way are left out; the curse is told as "the sages made him forget his powers until the right time".
+
+== STORY: squirrel-bridge ==
+TITLE-EN: The little squirrel's big help
+TITLE-TE: చిన్ని ఉడుత పెద్ద సాయం
+TITLE-HI: नन्ही गिलहरी की बड़ी मदद
+AGES: 5-8
+VALUE: every help matters, big or small; kindness
+SOURCE: folk retelling, South India (told in Tamil, Telugu and Kannada homes; not in Valmiki's text, which tells of the bridge itself in Yuddha Kanda)
+PAGE 01
+  image: squirrel-bridge-p01
+  en: Rama stood at the edge of the big blue sea. Sita was far away, on the island of Lanka. "We will build a bridge across the sea," said Rama.
+  te: రాముడు పెద్ద నీలి సముద్రం ఒడ్డున నిలబడ్డాడు. సీతమ్మ చాలా దూరంలో, లంక అనే దీవిలో ఉంది. "సముద్రం మీద ఒక వంతెన కడదాం," అన్నాడు రాముడు.
+  hi: राम बड़े नीले समंदर के किनारे खड़े थे। सीता माँ बहुत दूर, लंका नाम के द्वीप पर थीं। राम ने कहा, "हम समंदर पर एक पुल बनाएँगे।"
+PAGE 02
+  image: squirrel-bridge-p02
+  en: The monkeys and bears got to work. They carried big, big rocks and wrote Rama's name on each one. And look! The rocks floated on the water!
+  te: కోతులు, ఎలుగుబంట్లు పనిలోకి దిగాయి. పెద్ద పెద్ద బండరాళ్ళు మోసుకొచ్చి, ఒక్కో రాయి మీద "రామ" అని రాశాయి. చూడు! ఆ రాళ్ళు నీళ్ళ మీద తేలాయి!
+  hi: बंदर और भालू काम में जुट गए। वे बड़े-बड़े पत्थर उठाकर लाए और हर पत्थर पर राम का नाम लिखा। और देखो! पत्थर पानी पर तैरने लगे!
+PAGE 03
+  image: squirrel-bridge-p03
+  en: A tiny squirrel was watching from a coconut tree. "Everyone is helping Rama," she thought. "I want to help too! But I am so small."
+  te: ఒక కొబ్బరి చెట్టు మీద నుండి ఒక చిన్ని ఉడుత ఇదంతా చూస్తోంది. "అందరూ రాముడికి సాయం చేస్తున్నారు. నేను కూడా సాయం చేయాలి! కానీ నేను చాలా చిన్నదాన్ని," అనుకుంది.
+  hi: एक नारियल के पेड़ से एक नन्ही गिलहरी यह सब देख रही थी। उसने सोचा, "सब राम जी की मदद कर रहे हैं। मैं भी मदद करना चाहती हूँ! पर मैं तो बहुत छोटी हूँ।"
+PAGE 04
+  image: squirrel-bridge-p04
+  en: Then she had an idea! She dipped in the sea, rolled in the sand, ran to the bridge and shook, shook, shook. The sand fell into the little gaps between the rocks.
+  te: అప్పుడు దానికి ఒక ఆలోచన వచ్చింది! సముద్రంలో మునిగి, ఇసుకలో దొర్లి, వంతెన దగ్గరికి పరిగెత్తి, ఒళ్ళు దులుపుకుంది, దులుపుకుంది, దులుపుకుంది. ఇసుక రాళ్ళ మధ్య ఉన్న చిన్న సందుల్లో పడింది.
+  hi: तभी उसे एक तरकीब सूझी! वह समंदर में डुबकी लगाती, रेत में लोटती, पुल तक दौड़ती और खुद को झाड़ती, झाड़ती, झाड़ती। रेत पत्थरों के बीच की छोटी-छोटी दरारों में गिर जाती।
+PAGE 05
+  image: squirrel-bridge-p05
+  en: Back and forth, back and forth, the little squirrel ran all day. Her sand filled the tiny gaps, and the bridge became strong and smooth.
+  te: అటూ ఇటూ, అటూ ఇటూ, రోజంతా ఆ చిన్ని ఉడుత పరిగెత్తుతూనే ఉంది. దాని ఇసుక చిన్న చిన్న సందులన్నీ నింపింది. వంతెన గట్టిగా, నున్నగా తయారైంది.
+  hi: इधर से उधर, उधर से इधर, नन्ही गिलहरी पूरे दिन दौड़ती रही। उसकी रेत ने छोटी-छोटी दरारें भर दीं, और पुल मज़बूत और चिकना बन गया।
+PAGE 06
+  image: squirrel-bridge-p06
+  en: A big monkey laughed. "Little one, move aside! What can your tiny bit of sand do?" The squirrel felt a little sad, but she did not stop.
+  te: ఒక పెద్ద కోతి నవ్వింది. "చిన్నదానా, పక్కకి జరుగు! నీ కాస్త ఇసుకతో ఏమవుతుంది?" అంది. ఉడుతకి కొంచెం బాధ కలిగింది, కానీ అది పని ఆపలేదు.
+  hi: एक बड़ा बंदर हँसा। "ओ छोटी, एक तरफ़ हटो! तुम्हारी ज़रा-सी रेत से क्या होगा?" गिलहरी थोड़ी उदास हुई, पर उसने काम नहीं रोका।
+PAGE 07
+  image: squirrel-bridge-p07
+  en: Rama saw everything. He gently picked up the squirrel in his hands. "Every help matters," he said. "Your sand fills the gaps that big rocks cannot."
+  te: రాముడు అంతా చూశాడు. ఉడుతను మెల్లగా తన చేతుల్లోకి తీసుకున్నాడు. "ప్రతి సాయమూ విలువైనదే. పెద్ద రాళ్ళు నింపలేని సందులను నీ ఇసుక నింపుతోంది," అన్నాడు.
+  hi: राम जी ने सब देखा। उन्होंने गिलहरी को प्यार से अपने हाथों में उठा लिया और कहा, "हर मदद कीमती होती है। तुम्हारी रेत वे दरारें भरती है, जो बड़े पत्थर नहीं भर सकते।"
+PAGE 08
+  image: squirrel-bridge-p08
+  en: Rama softly stroked her back with three fingers. And look! Three light stripes appeared. That is why our squirrels have stripes, even today.
+  te: రాముడు తన మూడు వేళ్ళతో దాని వీపు మీద మెల్లగా నిమిరాడు. చూడు! మూడు తెల్లటి చారలు వచ్చాయి. అందుకే ఈ రోజుకీ మన ఉడుతలకు వీపు మీద చారలు ఉంటాయి.
+  hi: राम जी ने अपनी तीन उँगलियों से उसकी पीठ को धीरे से सहलाया। और देखो! तीन हल्की धारियाँ बन गईं। इसीलिए आज भी हमारी गिलहरियों की पीठ पर धारियाँ होती हैं।
+ASK sq-who [story-ask]
+  en: Who was the tiniest helper at the bridge?
+  te: వంతెన కట్టినప్పుడు అందరికంటే చిన్ని సహాయకురాలు ఎవరు?
+  hi: पुल बनाने में सबसे छोटी मददगार कौन थी?
+  answer: squirrel, ఉడుత, udata, गिलहरी, gilahari, gilhari
+ASK sq-carry [story-ask]
+  en: What did the squirrel carry to the bridge?
+  te: ఉడుత వంతెన దగ్గరికి ఏం తీసుకెళ్ళింది?
+  hi: गिलहरी पुल तक क्या लेकर जाती थी?
+  answer: sand, ఇసుక, isuka, रेत, ret, बालू, baalu
+ASK sq-choice [story-choice]
+  en: The big monkey laughed at the squirrel. What should she do now: go home, or keep helping?
+  te: పెద్ద కోతి ఉడుతను చూసి నవ్వింది. ఇప్పుడు ఉడుత ఏం చేయాలి: ఇంటికి వెళ్ళిపోవాలా, లేక సాయం చేస్తూనే ఉండాలా?
+  hi: बड़ा बंदर गिलहरी पर हँसा। अब उसे क्या करना चाहिए: घर चली जाए, या मदद करती रहे?
+  options: go home, keep helping
+  answer: keep helping
+ASK sq-why [story-why]
+  en: The monkey laughed, but the squirrel kept on helping. Why do you think she did not stop?
+  te: కోతి నవ్వింది, అయినా ఉడుత సాయం చేస్తూనే ఉంది. అది ఎందుకు ఆపలేదని నువ్వు అనుకుంటున్నావు?
+  hi: बंदर हँसा, फिर भी गिलहरी मदद करती रही। तुम्हें क्या लगता है, उसने काम क्यों नहीं रोका?
+  ideas: she loved Rama; she wanted to help; small help also matters; she knew her sand filled the gaps; she did not give up; she did her best; what others say does not stop a kind heart
+CHILD-ASKS sq-q-stripes
+  q-en: Do all squirrels have stripes?
+  q-te: అన్ని ఉడుతలకీ చారలు ఉంటాయా?
+  q-hi: क्या सारी गिलहरियों पर धारियाँ होती हैं?
+  a-en: The little squirrels we see in India have three light stripes on their backs. Grandmas say these are the marks of Rama's fingers, a sign of his love. Look for them on a tree or a wall!
+  a-te: మన దేశంలో కనిపించే చిన్న ఉడుతలకి వీపు మీద మూడు తెల్లటి చారలు ఉంటాయి. అవి రాముడి వేళ్ళ గుర్తులు, ఆయన ప్రేమకి గుర్తు అని అమ్మమ్మలు చెప్తారు. చెట్టు మీదో, గోడ మీదో ఉడుత కనిపిస్తే చూడు!
+  a-hi: भारत में दिखने वाली छोटी गिलहरियों की पीठ पर तीन हल्की धारियाँ होती हैं। दादी-नानी कहती हैं कि ये राम जी की उँगलियों के निशान हैं, उनके प्यार की निशानी। किसी पेड़ या दीवार पर गिलहरी दिखे तो देखना!
+CHILD-ASKS sq-q-float
+  q-en: How did the stones float?
+  q-te: రాళ్ళు నీళ్ళ మీద ఎలా తేలాయి?
+  q-hi: पत्थर पानी पर कैसे तैरे?
+  a-en: In the story, Rama's name was written on them, so they floated. It is a story about faith. In real life most stones sink. Try it with a pebble in a bucket of water, with a grown-up!
+  a-te: కథలో, వాటి మీద రాముడి పేరు రాశారు, అందుకే తేలాయి. ఇది నమ్మకం గురించిన కథ. నిజంగా అయితే చాలా రాళ్ళు మునిగిపోతాయి. పెద్దవాళ్ళతో కలిసి బకెట్ నీళ్ళలో ఒక గులకరాయి వేసి చూడు!
+  a-hi: कहानी में उन पर राम जी का नाम लिखा था, इसलिए वे तैर गए। यह भरोसे की कहानी है। असल में ज़्यादातर पत्थर डूब जाते हैं। किसी बड़े के साथ बाल्टी के पानी में एक कंकड़ डालकर देखो!
+CHILD-ASKS sq-q-sita
+  q-en: Why was Sita on the island?
+  q-te: సీతమ్మ ఆ దీవిలో ఎందుకు ఉంది?
+  q-hi: सीता माँ उस द्वीप पर क्यों थीं?
+  a-en: Ravana took her there without asking. Taking without asking is not kind. So Rama and all his friends built the bridge to bring her home.
+  a-te: రావణుడు అడగకుండా ఆమెను అక్కడికి తీసుకెళ్ళాడు. అడగకుండా తీసుకెళ్ళడం మంచిది కాదు. అందుకే ఆమెను ఇంటికి తీసుకురావడానికి రాముడు, అతని స్నేహితులందరూ కలిసి వంతెన కట్టారు.
+  a-hi: रावण उन्हें बिना पूछे वहाँ ले गया था। बिना पूछे ले जाना अच्छी बात नहीं है। इसलिए राम जी और उनके सारे दोस्तों ने मिलकर पुल बनाया, ताकि सीता माँ को घर ला सकें।
+CHILD-ASKS sq-q-monkey
+  q-en: Was the big monkey mean?
+  q-te: ఆ పెద్ద కోతి చెడ్డదా?
+  q-hi: क्या वह बड़ा बंदर बुरा था?
+  a-en: He just did not understand at first. When Rama thanked the squirrel, the monkey and everyone learned that small help matters too. After that, they all worked together happily.
+  a-te: మొదట దానికి అర్థం కాలేదు అంతే. రాముడు ఉడుతకి ధన్యవాదాలు చెప్పినప్పుడు, ఆ కోతితో పాటు అందరూ చిన్న సాయం కూడా విలువైనదే అని తెలుసుకున్నారు. ఆ తర్వాత అందరూ కలిసి సంతోషంగా పని చేశారు.
+  a-hi: पहले उसे बस समझ नहीं आया था। जब राम जी ने गिलहरी को धन्यवाद कहा, तो उस बंदर ने और सबने सीखा कि छोटी मदद भी कीमती होती है। उसके बाद सबने मिलकर खुशी-खुशी काम किया।
+CHILD-ASKS sq-q-me
+  q-en: Can I help like the squirrel?
+  q-te: నేను కూడా ఉడుతలా సాయం చేయగలనా?
+  q-hi: गिलहरी की तरह मैं भी कैसे मदद करूँ?
+  a-en: Yes, every day! Put your toys away, water a plant, help Amma set the plates, or share your crayons. Small help is big help.
+  a-te: అవును, రోజూ చేయొచ్చు! నీ బొమ్మలు సర్దిపెట్టు, మొక్కకి నీళ్ళు పోయి, అమ్మకి కంచాలు పెట్టడంలో సాయం చెయ్యి, నీ క్రేయాన్స్ పంచుకో. చిన్న సాయమే పెద్ద సాయం.
+  a-hi: हाँ, हर दिन! अपने खिलौने समेटो, पौधे को पानी दो, मम्मी के साथ थालियाँ लगाओ, या अपने क्रेयॉन बाँटो। छोटी मदद भी बड़ी मदद है।
+CONTEXT:
+Rama and his army of monkeys and bears (the vanara sena, led in the building by Nala and Nila) build a bridge (Rama Setu) from the shore at Rameswaram to Lanka to bring Sita home. Stones marked with Rama's name float. A small squirrel wants to help: she wets herself in the sea, rolls in the sand and shakes it off between the stones, again and again. A monkey laughs at her tiny effort; she keeps going. Rama sees her, picks her up, thanks her and strokes her back with three fingers, which leaves the three light stripes that Indian palm squirrels have. Value: every help matters, however small; do your best even when others laugh; kindness to small creatures. Words to use: help, small, sand, bridge, stripes, "every help matters", thank you. Avoid: anything about the war or the fight in Lanka; Ravana as scary; making the monkey a villain (he simply did not understand). Good follow-up: ask the child about one small way they can help at home today.
+changed: this is a folk story, not in Valmiki; we kept the common version (wet fur, sand, three-finger stroke) and made the laughing monkey gentle.
+
+== STORY: rama-comes-home ==
+TITLE-EN: Rama comes home: the first Diwali
+TITLE-TE: రాముడు ఇంటికి వచ్చాడు: మొదటి దీపావళి
+TITLE-HI: राम घर लौटे: पहली दीवाली
+AGES: 5-8
+VALUE: love and welcome; light over darkness
+SOURCE: Valmiki Ramayana, Yuddha Kanda (the return to Ayodhya); the lamps and Diwali come from popular North and South Indian tradition
+PAGE 01
+  image: rama-comes-home-p01
+  en: Rama brought Sita home. The fourteen years in the forest were over, and it was time to go back to Ayodhya at last.
+  te: రాముడు సీతమ్మను ఇంటికి తీసుకొచ్చాడు. అడవిలో పద్నాలుగు ఏళ్ళు పూర్తయ్యాయి. ఇక అయోధ్యకి తిరిగి వెళ్ళే సమయం వచ్చింది.
+  hi: राम सीता माँ को घर ले आए। जंगल के चौदह साल पूरे हो गए थे, और आखिरकार अयोध्या लौटने का समय आ गया।
+PAGE 02
+  image: rama-comes-home-p02
+  en: Rama, Sita and Lakshmana flew home in a beautiful flying chariot called the Pushpaka Vimana, with Hanuman and their friends.
+  te: రాముడు, సీతమ్మ, లక్ష్మణుడు, హనుమంతుడు, ఇంకా స్నేహితులందరితో కలిసి పుష్పక విమానం అనే అందమైన ఎగిరే రథంలో ఇంటికి బయలుదేరారు.
+  hi: राम, सीता माँ और लक्ष्मण, हनुमान और सारे दोस्तों के साथ पुष्पक विमान नाम के एक सुंदर उड़ने वाले रथ में घर की ओर उड़ चले।
+PAGE 03
+  image: rama-comes-home-p03
+  en: In Ayodhya, Bharata was waiting, holding Rama's sandals. He ran to his brother, and they hugged for a long, long time.
+  te: అయోధ్యలో భరతుడు రాముడి పాదుకలు పట్టుకుని ఎదురుచూస్తున్నాడు. అన్నయ్యను చూడగానే పరిగెత్తుకుంటూ వెళ్ళాడు. ఇద్దరూ చాలాసేపు కౌగిలించుకున్నారు.
+  hi: अयोध्या में भरत राम की खड़ाऊँ लिए इंतज़ार कर रहे थे। वे दौड़कर अपने भाई के पास गए, और दोनों बड़ी देर तक गले मिले।
+PAGE 04
+  image: rama-comes-home-p04
+  en: It was a dark night with no moon. "Let us light lamps," said the people, "so Rama can see his way home!"
+  te: అది చంద్రుడు లేని చీకటి రాత్రి. "దీపాలు వెలిగిద్దాం, రాముడికి ఇంటి దారి కనిపించాలి కదా!" అన్నారు ప్రజలు.
+  hi: वह बिना चाँद वाली अँधेरी रात थी। लोगों ने कहा, "चलो दीये जलाएँ, ताकि राम को घर का रास्ता दिखे!"
+PAGE 05
+  image: rama-comes-home-p05
+  en: Every house lit rows and rows of little clay lamps. The whole city sparkled like the stars in the sky.
+  te: ప్రతి ఇంట్లో వరుసలు వరుసలుగా చిన్న మట్టి దీపాలు వెలిగించారు. నగరమంతా ఆకాశంలో నక్షత్రాల్లా మెరిసిపోయింది.
+  hi: हर घर में मिट्टी के छोटे-छोटे दीयों की कतारें जल उठीं। पूरा शहर आसमान के तारों की तरह जगमगा उठा।
+PAGE 06
+  image: rama-comes-home-p06
+  en: Bharata put the sandals back on Rama's feet. Rama became king, with Sita by his side, and everyone in Ayodhya was full of joy.
+  te: భరతుడు పాదుకలను మళ్ళీ రాముడి పాదాలకి తొడిగాడు. సీతమ్మ పక్కనే ఉండగా రాముడు రాజయ్యాడు. అయోధ్యలో అందరూ ఆనందంతో పొంగిపోయారు.
+  hi: भरत ने खड़ाऊँ फिर से राम के पैरों में पहना दीं। सीता माँ के साथ राम राजा बने, और अयोध्या में सब खुशी से भर गए।
+PAGE 07
+  image: rama-comes-home-p07
+  en: That is why, on Diwali, we light lamps at home. We welcome light, love and goodness into our hearts, just like Ayodhya welcomed Rama.
+  te: అందుకే దీపావళి రోజు మనం ఇంట్లో దీపాలు వెలిగిస్తాం. అయోధ్య రాముడికి స్వాగతం పలికినట్టే, మనం కూడా వెలుగుకి, ప్రేమకి, మంచితనానికి మనసులోకి స్వాగతం పలుకుతాం.
+  hi: इसीलिए दीवाली पर हम घर में दीये जलाते हैं। जैसे अयोध्या ने राम का स्वागत किया, वैसे ही हम भी रोशनी, प्यार और अच्छाई का अपने दिल में स्वागत करते हैं।
+ASK rh-light [story-ask]
+  en: What did the people of Ayodhya light for Rama?
+  te: అయోధ్య ప్రజలు రాముడి కోసం ఏం వెలిగించారు?
+  hi: अयोध्या के लोगों ने राम के लिए क्या जलाया?
+  answer: lamps, diyas, deepalu, ప్రమిదలు, దీపాలు, దీపం, दीये, दीया, दीपक, diya
+ASK rh-wait [story-ask]
+  en: Who was waiting in Ayodhya with Rama's sandals?
+  te: రాముడి పాదుకలు పట్టుకుని అయోధ్యలో ఎవరు ఎదురుచూస్తున్నారు?
+  hi: अयोध्या में राम की खड़ाऊँ लेकर कौन इंतज़ार कर रहा था?
+  answer: Bharata, భరతుడు, bharatudu, भरत, bharat
+ASK rh-why [story-why]
+  en: The people lit so many, many lamps for Rama. Why do you think they did that? And how would you welcome someone you love?
+  te: ప్రజలు రాముడి కోసం ఎన్నో ఎన్నో దీపాలు వెలిగించారు. ఎందుకు అలా చేశారని నువ్వు అనుకుంటున్నావు? నువ్వైతే నీకు ఇష్టమైన వాళ్ళకి ఎలా స్వాగతం చెప్తావు?
+  hi: लोगों ने राम के लिए ढेर सारे दीये जलाए। तुम्हें क्या लगता है, उन्होंने ऐसा क्यों किया? और बताओ, तुम्हें किसी प्यारे का स्वागत कैसे करना अच्छा लगेगा?
+  ideas: so Rama could see the way in the dark; they were very happy; to welcome him; they had missed him for fourteen years; light means happiness; child's own welcome ideas: a hug, a drawing, flowers, a rangoli, a song
+CHILD-ASKS rh-q-ravana
+  q-en: What happened to Ravana?
+  q-te: రావణుడికి ఏమైంది?
+  q-hi: रावण का क्या हुआ?
+  a-en: Ravana did not listen when people asked him to be kind and send Sita home. In the end, good won, and Rama brought Sita home. You can hear the long story when you are bigger.
+  a-te: సీతమ్మను ఇంటికి పంపించు, మంచిగా ఉండు అని ఎంతమంది చెప్పినా రావణుడు వినలేదు. చివరికి మంచే గెలిచింది, రాముడు సీతమ్మను ఇంటికి తీసుకొచ్చాడు. ఆ పెద్ద కథ నువ్వు ఇంకొంచెం పెద్దయ్యాక వినొచ్చు.
+  a-hi: लोगों ने रावण से बहुत कहा कि अच्छे बनो और सीता माँ को घर भेज दो, पर उसने नहीं सुना। आखिर में अच्छाई जीती, और राम सीता माँ को घर ले आए। पूरी लंबी कहानी तुम थोड़ा बड़े होकर सुनना।
+CHILD-ASKS rh-q-diwali
+  q-en: Is Diwali only about Rama?
+  q-te: దీపావళి రాముడి కోసమేనా?
+  q-hi: क्या दीवाली सिर्फ़ राम जी के लिए है?
+  a-en: Families remember different stories on Diwali. Many remember Rama coming home; many in the South remember Krishna and Satyabhama. All the stories say the same thing: light is stronger than darkness.
+  a-te: దీపావళి రోజు ఒక్కో కుటుంబం ఒక్కో కథ గుర్తుచేసుకుంటుంది. చాలామంది రాముడు ఇంటికి రావడం గుర్తుచేసుకుంటారు. మన దక్షిణాదిలో చాలామంది కృష్ణుడు, సత్యభామల కథ చెప్పుకుంటారు. అన్ని కథలూ చెప్పేది ఒక్కటే: చీకటి కంటే వెలుగే గొప్పది.
+  a-hi: दीवाली पर अलग-अलग परिवार अलग-अलग कहानियाँ याद करते हैं। बहुत से लोग राम जी के घर लौटने को याद करते हैं; दक्षिण में बहुत से लोग कृष्ण और सत्यभामा की कहानी कहते हैं। सब कहानियाँ एक ही बात कहती हैं: रोशनी अँधेरे से ज़्यादा ताकतवर है।
+CHILD-ASKS rh-q-vimana
+  q-en: What is the Pushpaka Vimana?
+  q-te: పుష్పక విమానం అంటే ఏంటి?
+  q-hi: पुष्पक विमान क्या है?
+  a-en: In the story, it is a beautiful flying chariot, decorated like a flower, that carries people through the sky. A bit like a magic aeroplane!
+  a-te: కథలో, అది పువ్వులా అలంకరించిన అందమైన ఎగిరే రథం. మనుషులను ఆకాశంలో తీసుకెళ్తుంది. ఒక మాయా విమానం లాంటిది!
+  a-hi: कहानी में यह फूलों की तरह सजा एक सुंदर उड़ने वाला रथ है, जो लोगों को आसमान में ले जाता है। एक जादुई हवाई जहाज़ जैसा!
+CHILD-ASKS rh-q-diya
+  q-en: Can I light a diya?
+  q-te: నేను దీపం వెలిగించొచ్చా?
+  q-hi: क्या दीया मैं भी जला लूँ?
+  a-en: Yes, together with a grown-up! Fire is hot, so a grown-up holds the matchstick, and you can help place the diyas in a pretty row.
+  a-te: అవును, పెద్దవాళ్ళతో కలిసి! నిప్పు వేడిగా ఉంటుంది, అందుకే అగ్గిపుల్ల పెద్దవాళ్ళే పట్టుకుంటారు. దీపాలను అందంగా వరుసలో పెట్టడంలో నువ్వు సాయం చేయొచ్చు.
+  a-hi: हाँ, किसी बड़े के साथ! आग गरम होती है, इसलिए माचिस बड़े पकड़ेंगे, और दीयों को सुंदर कतार में रखने में तुम्हारी मदद बहुत काम आएगी।
+CHILD-ASKS rh-q-happy
+  q-en: Was Bharata happy to give back the kingdom?
+  q-te: రాజ్యం తిరిగి ఇచ్చేయడం భరతుడికి సంతోషమేనా?
+  q-hi: क्या भरत राज्य वापस देकर खुश थे?
+  a-en: Very happy! He had been keeping it safe for his brother all along. Giving it back was the happiest day of his life.
+  a-te: చాలా సంతోషం! ఇంతకాలం అన్నయ్య కోసమే దాన్ని జాగ్రత్తగా చూసుకున్నాడు. తిరిగి ఇచ్చిన రోజే అతని జీవితంలో అన్నిటికంటే సంతోషమైన రోజు.
+  a-hi: बहुत खुश! वे इतने समय से अपने भाई के लिए ही उसे सँभाल रहे थे। राज्य लौटाने का दिन उनकी ज़िंदगी का सबसे खुशी वाला दिन था।
+CONTEXT:
+After the war (which we never tell), Rama brings Sita home: we say only "Rama brought Sita home". The fourteen years are over; Rama, Sita and Lakshmana fly back to Ayodhya with Hanuman and friends in the Pushpaka Vimana. Bharata, who kept Rama's sandals on the throne, welcomes him with great love and gives the kingdom back. The people light rows of clay lamps on the dark new-moon night; this is told as the beginning of Diwali. Rama is crowned with Sita beside him. Values: love, welcome, joy, light over darkness. Words to use: home, lamps / deepalu / diye, welcome, Diwali, joy. Avoid: the war, Ravana's death, Sita's fire test (agni pariksha), and later sad parts of the Uttara Kanda. Diwali safety: lamps and crackers only with grown-ups. Respect that South Indian families often link Diwali (Naraka Chaturdashi) with Krishna and Satyabhama.
+changed: the war is skipped and summarised as "Rama brought Sita home"; the lamps on the return night are from popular tradition rather than Valmiki's text.

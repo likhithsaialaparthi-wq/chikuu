@@ -1,0 +1,395 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: vocab-birds-insects
+TITLE-EN: Birds and insects
+TITLE-TE: పక్షులు, పురుగులు
+TITLE-HI: पक्षी और कीड़े
+AGES: 3-6
+AREA: language
+MONTHS: jun
+DAY: mon
+TRADITION: all
+REGION: all
+GOAL: The child names 20 birds, insects and small creatures in English, Telugu or Hindi.
+ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out show-and-find talk-time
+TEACHER NOTES:
+  - Four lessons on Mondays in June: common birds, more birds, flying insects, then tiny garden creatures.
+  - Be gentle about mosquito and spider; say we keep away from mosquitoes but spiders are good gardeners.
+  - Eagle is taught as eagle (Hindi: chil); a native speaker may prefer another Hindi word.
+
+== LESSON 00: Hello friends ==
+SAY intro
+  en: Today we look at birds in the sky and tiny creatures in the garden!
+  te: ఈ రోజు ఆకాశంలో పక్షులను, తోటలో చిన్న పురుగులను చూద్దాం!
+  hi: आज हम आसमान के पक्षियों और बगीचे के छोटे कीड़ों को देखेंगे!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Yay! You know so many words!
+  te: హుర్రే! నీకు ఎన్ని పదాలు తెలుసో!
+  hi: वाह! तुम्हें कितने सारे शब्द आते हैं!
+KIND cheer3
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us look at the picture together.
+  te: పర్వాలేదు! కలిసి బొమ్మ చూద్దాం.
+  hi: कोई बात नहीं! चलो साथ में तस्वीर देखते हैं।
+
+== LESSON 01: Crow, sparrow, parrot, peacock, pigeon ==
+SAY l1-intro
+  en: Today's words: crow, sparrow, parrot, peacock, pigeon.
+  te: ఈ రోజు పదాలు: కాకి, పిచ్చుక, చిలుక, నెమలి, పావురం.
+  hi: आज के शब्द: कौआ, गौरैया, तोता, मोर, कबूतर।
+ITEM crow
+  image: crow
+  en: This is a crow. Say it with me: crow!
+  te: ఇది కాకి. నాతో కలిసి చెప్పు: కాకి!
+  hi: यह कौआ है। मेरे साथ बोलो: कौआ!
+  accept-en: crow, crows
+  accept-te: కాకి, కాకులు, క్రో, kaaki, crow
+  accept-hi: कौआ, कौवा, क्रो, kauaa, crow
+ITEM sparrow
+  image: sparrow
+  en: This is a sparrow. Say it with me: sparrow!
+  te: ఇది పిచ్చుక. నాతో కలిసి చెప్పు: పిచ్చుక!
+  hi: यह गौरैया है। मेरे साथ बोलो: गौरैया!
+  accept-en: sparrow, sparrows
+  accept-te: పిచ్చుక, పిచ్చుకలు, స్పారో, pichuka, sparrow
+  accept-hi: गौरैया, चिड़िया, स्पैरो, gauraiya, sparrow
+ITEM parrot
+  image: parrot
+  en: This is a parrot. Say it with me: parrot!
+  te: ఇది చిలుక. నాతో కలిసి చెప్పు: చిలుక!
+  hi: यह तोता है। मेरे साथ बोलो: तोता!
+  accept-en: parrot, parrots
+  accept-te: చిలుక, చిలకలు, పారట్, chiluka, parrot
+  accept-hi: तोता, पैरट, tota, parrot
+ITEM peacock
+  image: peacock
+  en: This is a peacock. Say it with me: peacock!
+  te: ఇది నెమలి. నాతో కలిసి చెప్పు: నెమలి!
+  hi: यह मोर है। मेरे साथ बोलो: मोर!
+  accept-en: peacock, peacocks
+  accept-te: నెమలి, నెమళ్ళు, పీకాక్, nemali, peacock
+  accept-hi: मोर, पीकॉक, mor, peacock
+ITEM pigeon
+  image: pigeon
+  en: This is a pigeon. Say it with me: pigeon!
+  te: ఇది పావురం. నాతో కలిసి చెప్పు: పావురం!
+  hi: यह कबूतर है। मेरे साथ बोलो: कबूतर!
+  accept-en: pigeon, pigeons
+  accept-te: పావురం, పావురాలు, పిజియన్, pavuram, pigeon
+  accept-hi: कबूतर, पिजन, kabutar, pigeon
+SAY l1-fact1
+  en: A parrot can copy what we say!
+  te: చిలుక మనం చెప్పింది అనుకరించగలదు!
+  hi: तोता हमारी बात दोहरा सकता है!
+SAY l1-fact2
+  en: A peacock is our national bird. It dances in the rain.
+  te: నెమలి మన జాతీయ పక్షి. అది వానలో నాట్యం చేస్తుంది.
+  hi: मोर हमारा राष्ट्रीय पक्षी है। वह बारिश में नाचता है।
+ASK l1-lr [listen-repeat]
+  en: Say it slowly: crow!
+  te: మెల్లగా చెప్పు: కాకి!
+  hi: धीरे-धीरे बोलो: कौआ!
+  answer: crow
+ASK l1-which [which-one]
+  en: Where is the parrot? Show me!
+  te: చిలుక ఏది? చూపించు!
+  hi: तोता कहाँ है? दिखाओ!
+  answer: parrot
+  options: parrot, crow, pigeon
+ASK l1-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: sparrow
+ASK l1-tos [true-or-silly]
+  en: A crow says meow! True, or silly?
+  te: కాకి 'మ్యావ్' అంటుంది! నిజమా, లేక సిల్లీనా?
+  hi: कौआ 'म्याऊँ' बोलता है! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 02: Eagle, owl, duck, swan, kingfisher ==
+SAY l2-intro
+  en: Today's words: eagle, owl, duck, swan, kingfisher.
+  te: ఈ రోజు పదాలు: గద్ద, గుడ్లగూబ, బాతు, హంస, కింగ్‌ఫిషర్.
+  hi: आज के शब्द: चील, उल्लू, बत्तख, हंस, किंगफ़िशर।
+ITEM eagle
+  image: eagle
+  en: This is an eagle. Say it with me: eagle!
+  te: ఇది గద్ద. నాతో కలిసి చెప్పు: గద్ద!
+  hi: यह चील है। मेरे साथ बोलो: चील!
+  accept-en: eagle, eagles
+  accept-te: గద్ద, గద్దలు, ఈగల్, gadda, eagle
+  accept-hi: चील, उकाब, ईगल, cheel, eagle
+ITEM owl
+  image: owl
+  en: This is an owl. Say it with me: owl!
+  te: ఇది గుడ్లగూబ. నాతో కలిసి చెప్పు: గుడ్లగూబ!
+  hi: यह उल्लू है। मेरे साथ बोलो: उल्लू!
+  accept-en: owl, owls
+  accept-te: గుడ్లగూబ, ఔల్, gudlaguba, owl
+  accept-hi: उल्लू, आउल, ullu, owl
+ITEM duck
+  image: duck
+  en: This is a duck. Say it with me: duck!
+  te: ఇది బాతు. నాతో కలిసి చెప్పు: బాతు!
+  hi: यह बत्तख है। मेरे साथ बोलो: बत्तख!
+  accept-en: duck, ducks
+  accept-te: బాతు, బాతులు, డక్, batu, duck
+  accept-hi: बत्तख, डक, batakh, duck
+ITEM swan
+  image: swan
+  en: This is a swan. Say it with me: swan!
+  te: ఇది హంస. నాతో కలిసి చెప్పు: హంస!
+  hi: यह हंस है। मेरे साथ बोलो: हंस!
+  accept-en: swan, swans
+  accept-te: హంస, హంసలు, స్వాన్, hamsa, swan
+  accept-hi: हंस, स्वान, hans, swan
+ITEM kingfisher
+  image: kingfisher
+  en: This is a kingfisher. Say it with me: kingfisher!
+  te: ఇది కింగ్‌ఫిషర్. నాతో కలిసి చెప్పు: కింగ్‌ఫిషర్!
+  hi: यह किंगफ़िशर है। मेरे साथ बोलो: किंगफ़िशर!
+  accept-en: kingfisher, kingfishers
+  accept-te: కింగ్‌ఫిషర్, కింగ్ ఫిషర్, kingfisher
+  accept-hi: किंगफ़िशर, किंगफिशर, किलकिला, kingfisher
+SAY l2-fact1
+  en: An owl can see at night.
+  te: గుడ్లగూబ రాత్రి కూడా చూడగలదు.
+  hi: उल्लू रात में भी देख सकता है।
+SAY l2-fact2
+  en: A swan has a long neck and white feathers.
+  te: హంసకు పొడవైన మెడ, తెల్లని ఈకలు ఉంటాయి.
+  hi: हंस की गर्दन लंबी और पंख सफ़ेद होते हैं।
+ASK l2-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: owl
+ASK l2-which [which-one]
+  en: Where is the duck? Show me!
+  te: బాతు ఏది? చూపించు!
+  hi: बत्तख कहाँ है? दिखाओ!
+  answer: duck
+  options: duck, eagle, kingfisher
+ASK l2-sort [sort-it]
+  en: Is an eagle a bird or an insect?
+  te: గద్ద పక్షా, పురుగా?
+  hi: चील पक्षी है या कीड़ा?
+  answer: bird
+  options: bird, insect
+ASK l2-tos [true-or-silly]
+  en: An eagle flies very high in the sky. True, or silly?
+  te: గద్ద ఆకాశంలో చాలా ఎత్తున ఎగురుతుంది. నిజమా, లేక సిల్లీనా?
+  hi: चील आसमान में बहुत ऊँचा उड़ती है। सच है या सिल्ली बात?
+  answer: yes
+
+== LESSON 03: Ant, bee, butterfly, mosquito, fly ==
+SAY l3-intro
+  en: Today's words: ant, bee, butterfly, mosquito, fly.
+  te: ఈ రోజు పదాలు: చీమ, తేనెటీగ, సీతాకోకచిలుక, దోమ, ఈగ.
+  hi: आज के शब्द: चींटी, मधुमक्खी, तितली, मच्छर, मक्खी।
+ITEM ant
+  image: ant
+  en: This is an ant. Say it with me: ant!
+  te: ఇది చీమ. నాతో కలిసి చెప్పు: చీమ!
+  hi: यह चींटी है। मेरे साथ बोलो: चींटी!
+  accept-en: ant, ants
+  accept-te: చీమ, చీమలు, యాంట్, cheema, ant
+  accept-hi: चींटी, चींटियाँ, एंट, cheenti, ant
+ITEM bee
+  image: bee
+  en: This is a bee. Say it with me: bee!
+  te: ఇది తేనెటీగ. నాతో కలిసి చెప్పు: తేనెటీగ!
+  hi: यह मधुमक्खी है। मेरे साथ बोलो: मधुमक्खी!
+  accept-en: bee, bees, honey bee
+  accept-te: తేనెటీగ, తేనెటీగలు, బీ, tenetega, bee
+  accept-hi: मधुमक्खी, मक्खी, बी, madhumakkhi, bee
+ITEM butterfly
+  image: butterfly
+  en: This is a butterfly. Say it with me: butterfly!
+  te: ఇది సీతాకోకచిలుక. నాతో కలిసి చెప్పు: సీతాకోకచిలుక!
+  hi: यह तितली है। मेरे साथ बोलो: तितली!
+  accept-en: butterfly, butterflies
+  accept-te: సీతాకోకచిలుక, సీతాకోక చిలుక, బటర్‌ఫ్లై, seethakokachiluka, butterfly
+  accept-hi: तितली, तितलियाँ, बटरफ़्लाई, titli, butterfly
+ITEM mosquito
+  image: mosquito
+  en: This is a mosquito. Say it with me: mosquito!
+  te: ఇది దోమ. నాతో కలిసి చెప్పు: దోమ!
+  hi: यह मच्छर है। मेरे साथ बोलो: मच्छर!
+  accept-en: mosquito, mosquitoes
+  accept-te: దోమ, దోమలు, మస్కిటో, doma, mosquito
+  accept-hi: मच्छर, मॉस्किटो, machhar, mosquito
+ITEM fly
+  image: fly
+  en: This is a fly. Say it with me: fly!
+  te: ఇది ఈగ. నాతో కలిసి చెప్పు: ఈగ!
+  hi: यह मक्खी है। मेरे साथ बोलो: मक्खी!
+  accept-en: fly, flies, housefly
+  accept-te: ఈగ, ఈగలు, ఫ్లై, eega, fly
+  accept-hi: मक्खी, मक्खियाँ, फ्लाई, makkhi, fly
+SAY l3-fact1
+  en: A bee makes sweet honey.
+  te: తేనెటీగ తియ్యని తేనె తయారుచేస్తుంది.
+  hi: मधुमक्खी मीठा शहद बनाती है।
+SAY l3-fact2
+  en: A butterfly has colourful wings.
+  te: సీతాకోకచిలుకకు రంగురంగుల రెక్కలు ఉంటాయి.
+  hi: तितली के पंख रंग-बिरंगे होते हैं।
+ASK l3-lr [listen-repeat]
+  en: Say it slowly: ant!
+  te: మెల్లగా చెప్పు: చీమ!
+  hi: धीरे-धीरे बोलो: चींटी!
+  answer: ant
+ASK l3-which [which-one]
+  en: Where is the butterfly? Show me!
+  te: సీతాకోకచిలుక ఏది? చూపించు!
+  hi: तितली कहाँ है? दिखाओ!
+  answer: butterfly
+  options: butterfly, ant, fly
+ASK l3-odd [odd-one-out]
+  image: birds-insects-odd-3
+  en: Which one is different from the others?
+  te: ఇందులో ఏది వేరుగా ఉంది?
+  hi: इनमें कौन अलग है?
+  answer: cow
+  options: ant, bee, butterfly, cow
+ASK l3-tos [true-or-silly]
+  en: An ant is bigger than an elephant! True, or silly?
+  te: చీమ ఏనుగు కంటే పెద్దది! నిజమా, లేక సిల్లీనా?
+  hi: चींटी हाथी से बड़ी होती है! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 04: Spider, ladybird, dragonfly, earthworm, snail ==
+SAY l4-intro
+  en: Today's words: spider, ladybird, dragonfly, earthworm, snail.
+  te: ఈ రోజు పదాలు: సాలెపురుగు, లేడీబర్డ్, తూనీగ, వానపాము, నత్త.
+  hi: आज के शब्द: मकड़ी, लेडीबर्ड, ड्रैगनफ़्लाई, केंचुआ, घोंघा।
+ITEM spider
+  image: spider
+  en: This is a spider. Say it with me: spider!
+  te: ఇది సాలెపురుగు. నాతో కలిసి చెప్పు: సాలెపురుగు!
+  hi: यह मकड़ी है। मेरे साथ बोलो: मकड़ी!
+  accept-en: spider, spiders
+  accept-te: సాలెపురుగు, సాలీడు, స్పైడర్, saalepurugu, spider
+  accept-hi: मकड़ी, स्पाइडर, makdi, spider
+ITEM ladybird
+  image: ladybird
+  en: This is a ladybird. Say it with me: ladybird!
+  te: ఇది లేడీబర్డ్. నాతో కలిసి చెప్పు: లేడీబర్డ్!
+  hi: यह लेडीबर्ड है। मेरे साथ बोलो: लेडीबर्ड!
+  accept-en: ladybird, ladybug, ladybirds
+  accept-te: లేడీబర్డ్, లేడీబగ్, ladybird
+  accept-hi: लेडीबर्ड, लेडीबग, ladybird
+ITEM dragonfly
+  image: dragonfly
+  en: This is a dragonfly. Say it with me: dragonfly!
+  te: ఇది తూనీగ. నాతో కలిసి చెప్పు: తూనీగ!
+  hi: यह ड्रैगनफ़्लाई है। मेरे साथ बोलो: ड्रैगनफ़्लाई!
+  accept-en: dragonfly, dragonflies
+  accept-te: తూనీగ, తూనీగలు, డ్రాగన్‌ఫ్లై, tuneega, dragonfly
+  accept-hi: ड्रैगनफ़्लाई, ड्रैगनफ्लाई, dragonfly
+ITEM earthworm
+  image: earthworm
+  en: This is an earthworm. Say it with me: earthworm!
+  te: ఇది వానపాము. నాతో కలిసి చెప్పు: వానపాము!
+  hi: यह केंचुआ है। मेरे साथ बोलो: केंचुआ!
+  accept-en: earthworm, earthworms, worm
+  accept-te: వానపాము, వానపాములు, వార్మ్, vanapamu, earthworm
+  accept-hi: केंचुआ, केंचुए, वर्म, kenchua, earthworm
+ITEM snail
+  image: snail
+  en: This is a snail. Say it with me: snail!
+  te: ఇది నత్త. నాతో కలిసి చెప్పు: నత్త!
+  hi: यह घोंघा है। मेरे साथ बोलो: घोंघा!
+  accept-en: snail, snails
+  accept-te: నత్త, నత్తలు, స్నెయిల్, natta, snail
+  accept-hi: घोंघा, घोंघे, स्नेल, ghongha, snail
+SAY l4-fact1
+  en: A spider makes a web like a tiny net.
+  te: సాలెపురుగు చిన్న వల లాంటి గూడు అల్లుతుంది.
+  hi: मकड़ी छोटे जाल जैसा जाला बुनती है।
+SAY l4-fact2
+  en: A snail carries its house on its back.
+  te: నత్త తన ఇంటిని వీపు మీద మోస్తుంది.
+  hi: घोंघा अपना घर पीठ पर लेकर चलता है।
+ASK l4-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: ladybird
+ASK l4-which [which-one]
+  en: Where is the dragonfly? Show me!
+  te: తూనీగ ఏది? చూపించు!
+  hi: ड्रैगनफ़्लाई कहाँ है? दिखाओ!
+  answer: dragonfly
+  options: dragonfly, spider, snail
+ASK l4-find [show-and-find]
+  en: Look out of the window. Do you see a bird or an insect? Tell me!
+  te: కిటికీ లోంచి చూడు. పక్షి లేదా పురుగు కనిపిస్తోందా? చెప్పు!
+  hi: खिड़की से बाहर देखो। कोई पक्षी या कीड़ा दिखता है? बताओ!
+  ideas: crow, sparrow, ant, fly, butterfly, or any bird or insect; if nothing is seen, any one the child remembers
+ASK l4-tos [true-or-silly]
+  en: An earthworm lives in the soil and is good for plants. True, or silly?
+  te: వానపాము మట్టిలో ఉంటుంది, మొక్కలకు మంచిది. నిజమా, లేక సిల్లీనా?
+  hi: केंचुआ मिट्टी में रहता है और पौधों के लिए अच्छा है। सच है या सिल्ली बात?
+  answer: yes
+
+== REVIEW: Let's play with all our words ==
+SAY review-intro
+  en: Let us play with all our birds and insects!
+  te: మన పక్షులు, పురుగులందరితో ఆడుకుందాం!
+  hi: चलो अपने सभी पक्षियों और कीड़ों के साथ खेलते हैं!
+ASK r-which [which-one]
+  en: Where is the eagle? Show me!
+  te: గద్ద ఏది? చూపించు!
+  hi: चील कहाँ है? दिखाओ!
+  answer: eagle
+  options: eagle, crow, spider
+ASK r-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: snail
+ASK r-sort [sort-it]
+  en: Is a butterfly an insect or a bird?
+  te: సీతాకోకచిలుక పురుగా, పక్షా?
+  hi: तितली कीड़ा है या पक्षी?
+  answer: insect
+  options: insect, bird
+ASK r-odd [odd-one-out]
+  image: birds-insects-odd-review
+  en: Which one is different from the others?
+  te: ఇందులో ఏది వేరుగా ఉంది?
+  hi: इनमें कौन अलग है?
+  answer: cow
+  options: crow, parrot, owl, cow
+ASK r-tos [true-or-silly]
+  en: A bee makes sweet honey.
+  te: తేనెటీగ తియ్యని తేనె తయారుచేస్తుంది.
+  hi: मधुमक्खी मीठा शहद बनाती है।
+  answer: yes
+ASK r-find [show-and-find]
+  en: Look out of the window. Do you see a bird or an insect? Tell me!
+  te: కిటికీ లోంచి చూడు. పక్షి లేదా పురుగు కనిపిస్తోందా? చెప్పు!
+  hi: खिड़की से बाहर देखो। कोई पक्षी या कीड़ा दिखता है? बताओ!
+  ideas: crow, sparrow, ant, fly, butterfly, or any bird or insect; if nothing is seen, any one the child remembers
+ASK r-talk [talk-time]
+  en: Which bird or insect do you like? Tell me!
+  te: నీకు ఏ పక్షి లేదా పురుగు ఇష్టం? చెప్పు!
+  hi: तुम्हें कौन सा पक्षी या कीड़ा पसंद है? बताओ!
+  ideas: any bird or insect; friend says one friendly fact about it
+SAY review-outro
+  en: You know so many birds and insects! Look for one in the garden today.
+  te: నీకు ఎన్ని పక్షులు, పురుగులు తెలుసో! ఈ రోజు తోటలో ఒకటి వెతుకు.
+  hi: तुम्हें कितने सारे पक्षी और कीड़े आते हैं! आज बगीचे में एक ढूँढो।

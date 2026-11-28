@@ -1,0 +1,178 @@
+# Assets for vocab-animals-home. Format: ../README.txt
+
+IMAGE cow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly cow, whole body, side view, plain light background
+
+IMAGE buffalo
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly buffalo, whole body, side view, plain light background
+
+IMAGE bull
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly bull, whole body, side view, plain light background
+
+IMAGE goat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly goat, whole body, side view, plain light background
+
+IMAGE sheep
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly sheep, whole body, side view, plain light background
+
+IMAGE hen
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly hen, whole body, side view, plain light background
+
+IMAGE rooster
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly rooster, whole body, side view, plain light background
+
+IMAGE duck
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly duck, whole body, side view, plain light background
+
+IMAGE horse
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly horse, whole body, side view, plain light background
+
+IMAGE donkey
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly donkey, whole body, side view, plain light background
+
+IMAGE dog
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly dog, whole body, side view, plain light background
+
+IMAGE cat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly cat, whole body, side view, plain light background
+
+IMAGE pig
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly pig, whole body, side view, plain light background
+
+IMAGE camel
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly camel, whole body, side view, plain light background
+
+IMAGE rabbit
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly rabbit, whole body, side view, plain light background
+
+IMAGE calf
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a cute calf, whole body, plain light background
+
+IMAGE chick
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a cute chick, whole body, plain light background
+
+IMAGE puppy
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a cute puppy, whole body, plain light background
+
+IMAGE kitten
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a cute kitten, whole body, plain light background
+
+IMAGE goat-kid
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a cute baby goat, whole body, plain light background
+
+IMAGE lamb
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a cute lamb, whole body, plain light background
+
+IMAGE animals-home-odd-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: hen, rooster, duck and a mango; clear, equal size, plain light background
+
+IMAGE animals-home-odd-review
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: cow, goat, dog and mango; clear, equal size, plain light background
+
+SOUND cow-sound
+  what: a cow making its sound (moo), short and clear, about 2 seconds
+
+SOUND buffalo-sound
+  what: a buffalo making its sound (moo, in a deep slow voice), short and clear, about 2 seconds
+
+SOUND bull-sound
+  what: a bull making its sound (moo, in a very deep voice), short and clear, about 2 seconds
+
+SOUND goat-sound
+  what: a goat making its sound (meh meh), short and clear, about 2 seconds
+
+SOUND sheep-sound
+  what: a sheep making its sound (baa baa), short and clear, about 2 seconds
+
+SOUND hen-sound
+  what: a hen making its sound (cluck cluck), short and clear, about 2 seconds
+
+SOUND rooster-sound
+  what: a rooster making its sound (cock-a-doodle-doo), short and clear, about 2 seconds
+
+SOUND duck-sound
+  what: a duck making its sound (quack quack), short and clear, about 2 seconds
+
+SOUND horse-sound
+  what: a horse making its sound (neigh), short and clear, about 2 seconds
+
+SOUND donkey-sound
+  what: a donkey making its sound (hee-haw), short and clear, about 2 seconds
+
+SOUND dog-sound
+  what: a dog making its sound (woof woof), short and clear, about 2 seconds
+
+SOUND cat-sound
+  what: a cat making its sound (meow), short and clear, about 2 seconds
+
+SOUND pig-sound
+  what: a pig making its sound (oink oink), short and clear, about 2 seconds

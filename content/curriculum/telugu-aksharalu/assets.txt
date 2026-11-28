@@ -1,0 +1,709 @@
+# Assets for telugu-aksharalu. Format: ../README.txt
+
+IMAGE te-letter-a
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter అ, drawn big and clear in one bright colour
+
+IMAGE mother
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian mother in a saree, smiling
+
+IMAGE te-letter-aa
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ఆ, drawn big and clear in one bright colour
+
+IMAGE cow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white Indian cow standing in a village
+
+IMAGE te-letter-i
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ఇ, drawn big and clear in one bright colour
+
+IMAGE house
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small Indian house with a door and two windows
+
+IMAGE te-letter-ii
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ఈ, drawn big and clear in one bright colour
+
+IMAGE housefly
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one housefly, big and clear
+
+IMAGE te-letter-u
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ఉ, drawn big and clear in one bright colour
+
+IMAGE squirrel
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian palm squirrel with three stripes on its back
+
+IMAGE te-letter-uu
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ఊ, drawn big and clear in one bright colour
+
+IMAGE swing
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a wooden swing hanging from a tree branch
+
+IMAGE te-letter-ru
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ఋ, drawn big and clear in one bright colour
+
+IMAGE sage
+  kind: card
+  graphic: yes
+  real: no
+  shows: a kind old Indian sage with a white beard, sitting under a tree
+
+IMAGE te-letter-e
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ఎ, drawn big and clear in one bright colour
+
+IMAGE mouse
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small grey mouse
+
+IMAGE te-letter-ee
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ఏ, drawn big and clear in one bright colour
+
+IMAGE elephant
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian elephant
+
+IMAGE te-letter-ai
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ఐ, drawn big and clear in one bright colour
+
+IMAGE hand
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's open hand showing five fingers
+
+IMAGE te-letter-o
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ఒ, drawn big and clear in one bright colour
+
+IMAGE camel
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a camel standing in the desert
+
+IMAGE te-letter-oo
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ఓ, drawn big and clear in one bright colour
+
+IMAGE ship
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a big ship on the sea
+
+IMAGE te-letter-au
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ఔ, drawn big and clear in one bright colour
+
+IMAGE medicine
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small medicine bottle with a spoon
+
+IMAGE te-letter-am
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter అం, drawn big and clear in one bright colour
+
+IMAGE shop
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small Indian street shop with jars of sweets
+
+IMAGE te-letter-aha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter అః, drawn big and clear in one bright colour
+
+IMAGE te-letter-ka
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter క, drawn big and clear in one bright colour
+
+IMAGE frog
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a green frog sitting on a leaf
+
+IMAGE te-letter-ga
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter గ, drawn big and clear in one bright colour
+
+IMAGE egg
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one white egg
+
+IMAGE te-letter-cha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter చ, drawn big and clear in one bright colour
+
+IMAGE fish
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one fish
+
+IMAGE te-letter-ja
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter జ, drawn big and clear in one bright colour
+
+IMAGE deer
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a spotted deer in a forest
+
+IMAGE te-letter-kha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ఖ, drawn big and clear in one bright colour
+
+IMAGE dates
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small bowl of brown dates
+
+IMAGE te-letter-gha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ఘ, drawn big and clear in one bright colour
+
+IMAGE clay-pot
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round brown clay pot
+
+IMAGE te-letter-chha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ఛ, drawn big and clear in one bright colour
+
+IMAGE umbrella
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open umbrella
+
+IMAGE te-letter-jha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ఝ, drawn big and clear in one bright colour
+
+IMAGE flag
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the Indian national flag on a pole
+
+IMAGE te-letter-tta
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ట, drawn big and clear in one bright colour
+
+IMAGE tomato
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one red tomato
+
+IMAGE te-letter-dda
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter డ, drawn big and clear in one bright colour
+
+IMAGE dappu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round flat Telugu dappu drum with a stick
+
+IMAGE te-letter-nna
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ణ, drawn big and clear in one bright colour
+
+IMAGE arrow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one arrow
+
+IMAGE te-letter-ta
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter త, drawn big and clear in one bright colour
+
+IMAGE tortoise
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tortoise walking slowly
+
+IMAGE te-letter-tha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter థ, drawn big and clear in one bright colour
+
+IMAGE chariot
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a decorated wooden temple chariot
+
+IMAGE te-letter-da
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ద, drawn big and clear in one bright colour
+
+IMAGE diya
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small clay oil lamp with a flame
+
+IMAGE te-letter-dha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ధ, drawn big and clear in one bright colour
+
+IMAGE archery-bow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a wooden bow for shooting arrows
+
+IMAGE te-letter-na
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter న, drawn big and clear in one bright colour
+
+IMAGE peacock
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a peacock with its tail open
+
+IMAGE te-letter-pa
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ప, drawn big and clear in one bright colour
+
+IMAGE boat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small wooden boat on a river
+
+IMAGE te-letter-pha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ఫ, drawn big and clear in one bright colour
+
+IMAGE fruit-basket
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a basket of mixed fruits
+
+IMAGE te-letter-ba
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter బ, drawn big and clear in one bright colour
+
+IMAGE ball
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round coloured ball
+
+IMAGE te-letter-bha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter భ, drawn big and clear in one bright colour
+
+IMAGE building
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tall building with many windows
+
+IMAGE te-letter-ma
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter మ, drawn big and clear in one bright colour
+
+IMAGE mango
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one ripe mango
+
+IMAGE te-letter-ya
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter య, drawn big and clear in one bright colour
+
+IMAGE yoga-pose
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child doing a simple yoga pose on a mat
+
+IMAGE te-letter-ra
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ర, drawn big and clear in one bright colour
+
+IMAGE train
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a train with many coaches
+
+IMAGE te-letter-la
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ల, drawn big and clear in one bright colour
+
+IMAGE laddu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: three round yellow laddus on a plate
+
+IMAGE te-letter-va
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter వ, drawn big and clear in one bright colour
+
+IMAGE brinjal
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one purple brinjal
+
+IMAGE te-letter-sha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter శ, drawn big and clear in one bright colour
+
+IMAGE conch
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white conch shell
+
+IMAGE te-letter-ssha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ష, drawn big and clear in one bright colour
+
+IMAGE shirt
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's shirt with buttons
+
+IMAGE te-letter-sa
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter స, drawn big and clear in one bright colour
+
+IMAGE lion
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a lion (friendly face)
+
+IMAGE te-letter-ha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter హ, drawn big and clear in one bright colour
+
+IMAGE swan
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white swan on water
+
+IMAGE te-letter-lla
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter ళ, drawn big and clear in one bright colour
+
+IMAGE lock
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a metal padlock with a key
+
+IMAGE te-letter-ksha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter క్ష, drawn big and clear in one bright colour
+
+IMAGE milk
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a glass of white milk
+
+IMAGE te-letter-kaa
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter కా (క with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE crow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a black crow sitting on a wall
+
+IMAGE te-letter-ki
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter కి (క with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE window
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open window of an Indian house
+
+IMAGE te-letter-kii
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter కీ (క with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE te-letter-ku
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter కు (క with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE dog
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly dog
+
+IMAGE te-letter-kuu
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter కూ (క with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE te-letter-kru
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter కృ (క with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE te-letter-ke
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter కె (క with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE te-letter-kee
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter కే (క with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE cake
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round birthday cake with candles
+
+IMAGE te-letter-kai
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter కై (క with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE te-letter-ko
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter కొ (క with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE coconut
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one brown coconut
+
+IMAGE te-letter-koo
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter కో (క with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE monkey
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a monkey sitting on a branch
+
+IMAGE te-letter-kau
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter కౌ (క with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE te-letter-kam
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter కం (క with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE te-letter-kaha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Telugu letter కః (క with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE father
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian father in a shirt, smiling
+
+IMAGE grandfather
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian grandfather with grey hair
+
+IMAGE goat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a brown goat
+
+IMAGE school
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian school building with children at the gate
+
+IMAGE temple
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small South Indian temple with a gopuram
+
+IMAGE water
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a glass of clear water
+
+IMAGE banana
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one yellow banana

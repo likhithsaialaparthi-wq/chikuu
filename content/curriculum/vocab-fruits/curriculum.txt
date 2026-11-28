@@ -1,0 +1,395 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: vocab-fruits
+TITLE-EN: Fruits we eat
+TITLE-TE: మనం తినే పండ్లు
+TITLE-HI: हम जो फल खाते हैं
+AGES: 3-6
+AREA: language
+MONTHS: may
+DAY: mon
+TRADITION: all
+REGION: all
+GOAL: The child names 20 common fruits in English, Telugu or Hindi and knows a fruit from other things.
+ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out show-and-find talk-time
+TEACHER NOTES:
+  - Four lessons of five fruits each, one a week on Mondays in May, then a review.
+  - Say the name in the child's home language first, then the English word; accept all three.
+  - Show-and-find: a real fruit from the kitchen or fruit bowl is best. A picture in a book is fine too.
+
+== LESSON 00: Hello friends ==
+SAY intro
+  en: Today we play with fruits! Yummy, juicy fruits!
+  te: ఈ రోజు పండ్లతో ఆడుకుందాం! రుచిగా, రసంగా ఉండే పండ్లు!
+  hi: आज हम फलों के साथ खेलेंगे! मीठे, रसीले फल!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Yay! You know so many words!
+  te: హుర్రే! నీకు ఎన్ని పదాలు తెలుసో!
+  hi: वाह! तुम्हें कितने सारे शब्द आते हैं!
+KIND cheer3
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us look at the picture together.
+  te: పర్వాలేదు! కలిసి బొమ్మ చూద్దాం.
+  hi: कोई बात नहीं! चलो साथ में तस्वीर देखते हैं।
+
+== LESSON 01: Mango, banana, apple, grapes, guava ==
+SAY l1-intro
+  en: Today's words: mango, banana, apple, grapes, guava.
+  te: ఈ రోజు పదాలు: మామిడి పండు, అరటి పండు, ఆపిల్, ద్రాక్ష, జామ పండు.
+  hi: आज के शब्द: आम, केला, सेब, अंगूर, अमरूद।
+ITEM mango
+  image: mango
+  en: This is a mango. Say it with me: mango!
+  te: ఇది మామిడి పండు. నాతో కలిసి చెప్పు: మామిడి పండు!
+  hi: यह आम है। मेरे साथ बोलो: आम!
+  accept-en: mango, mangoes, mangos
+  accept-te: మామిడి పండు, మామిడి, మ్యాంగో, mamidi, mamidi pandu, mango
+  accept-hi: आम, मैंगो, aam, mango
+ITEM banana
+  image: banana
+  en: This is a banana. Say it with me: banana!
+  te: ఇది అరటి పండు. నాతో కలిసి చెప్పు: అరటి పండు!
+  hi: यह केला है। मेरे साथ बोलो: केला!
+  accept-en: banana, bananas
+  accept-te: అరటి పండు, అరటి, బనానా, arati, arati pandu, banana
+  accept-hi: केला, बनाना, kela, banana
+ITEM apple
+  image: apple
+  en: This is an apple. Say it with me: apple!
+  te: ఇది ఆపిల్. నాతో కలిసి చెప్పు: ఆపిల్!
+  hi: यह सेब है। मेरे साथ बोलो: सेब!
+  accept-en: apple, apples
+  accept-te: ఆపిల్, యాపిల్, aapil, apple
+  accept-hi: सेब, एप्पल, seb, apple
+ITEM grapes
+  image: grapes
+  en: These are grapes. Say it with me: grapes!
+  te: ఇది ద్రాక్ష. నాతో కలిసి చెప్పు: ద్రాక్ష!
+  hi: ये अंगूर हैं। मेरे साथ बोलो: अंगूर!
+  accept-en: grapes, grape
+  accept-te: ద్రాక్ష, ద్రాక్షలు, గ్రేప్స్, draksha, grapes
+  accept-hi: अंगूर, ग्रेप्स, angoor, angur, grapes
+ITEM guava
+  image: guava
+  en: This is a guava. Say it with me: guava!
+  te: ఇది జామ పండు. నాతో కలిసి చెప్పు: జామ పండు!
+  hi: यह अमरूद है। मेरे साथ बोलो: अमरूद!
+  accept-en: guava, guavas
+  accept-te: జామ పండు, జామ, జామకాయ, గువా, jaama, jama, guava
+  accept-hi: अमरूद, ग्वावा, amrood, amrud, guava
+SAY l1-fact1
+  en: A mango is sweet and juicy. It is the king of fruits!
+  te: మామిడి పండు తియ్యగా, రసంగా ఉంటుంది. అది పండ్ల రాజు!
+  hi: आम मीठा और रसीला होता है। यह फलों का राजा है!
+SAY l1-fact2
+  en: A banana is yellow and soft. Peel it and eat!
+  te: అరటి పండు పసుపు రంగులో, మెత్తగా ఉంటుంది. తొక్క తీసి తిను!
+  hi: केला पीला और नरम होता है। छिलका उतारो और खाओ!
+ASK l1-lr [listen-repeat]
+  en: Say it slowly: mango!
+  te: మెల్లగా చెప్పు: మామిడి పండు!
+  hi: धीरे-धीरे बोलो: आम!
+  answer: mango
+ASK l1-which [which-one]
+  en: Where is the apple? Show me!
+  te: ఆపిల్ ఏది? చూపించు!
+  hi: सेब कहाँ है? दिखाओ!
+  answer: apple
+  options: apple, mango, guava
+ASK l1-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: banana
+ASK l1-tos [true-or-silly]
+  en: A mango says moo moo! True, or silly?
+  te: మామిడి పండు 'అంబా' అంటుంది! నిజమా, లేక సిల్లీనా?
+  hi: आम 'मूँ मूँ' बोलता है! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 02: Papaya, watermelon, orange, pomegranate, coconut ==
+SAY l2-intro
+  en: Today's words: papaya, watermelon, orange, pomegranate, coconut.
+  te: ఈ రోజు పదాలు: బొప్పాయి, పుచ్చకాయ, నారింజ పండు, దానిమ్మ పండు, కొబ్బరికాయ.
+  hi: आज के शब्द: पपीता, तरबूज़, संतरा, अनार, नारियल।
+ITEM papaya
+  image: papaya
+  en: This is a papaya. Say it with me: papaya!
+  te: ఇది బొప్పాయి. నాతో కలిసి చెప్పు: బొప్పాయి!
+  hi: यह पपीता है। मेरे साथ बोलो: पपीता!
+  accept-en: papaya, papayas
+  accept-te: బొప్పాయి, పపాయా, boppayi, papaya
+  accept-hi: पपीता, पपाया, papita, papaya
+ITEM watermelon
+  image: watermelon
+  en: This is a watermelon. Say it with me: watermelon!
+  te: ఇది పుచ్చకాయ. నాతో కలిసి చెప్పు: పుచ్చకాయ!
+  hi: यह तरबूज़ है। मेरे साथ बोलो: तरबूज़!
+  accept-en: watermelon, watermelons
+  accept-te: పుచ్చకాయ, పుచ్చ, వాటర్ మెలన్, puchakaya, watermelon
+  accept-hi: तरबूज़, तरबूज, वॉटरमेलन, tarbooz, watermelon
+ITEM orange
+  image: orange
+  en: This is an orange. Say it with me: orange!
+  te: ఇది నారింజ పండు. నాతో కలిసి చెప్పు: నారింజ పండు!
+  hi: यह संतरा है। मेरे साथ बोलो: संतरा!
+  accept-en: orange, oranges
+  accept-te: నారింజ పండు, నారింజ, కమలా పండు, ఆరెంజ్, naringa, orange
+  accept-hi: संतरा, ऑरेंज, santara, orange
+ITEM pomegranate
+  image: pomegranate
+  en: This is a pomegranate. Say it with me: pomegranate!
+  te: ఇది దానిమ్మ పండు. నాతో కలిసి చెప్పు: దానిమ్మ పండు!
+  hi: यह अनार है। मेरे साथ बोलो: अनार!
+  accept-en: pomegranate, pomegranates
+  accept-te: దానిమ్మ పండు, దానిమ్మ, danimma, pomegranate
+  accept-hi: अनार, anar, pomegranate
+ITEM coconut
+  image: coconut
+  en: This is a coconut. Say it with me: coconut!
+  te: ఇది కొబ్బరికాయ. నాతో కలిసి చెప్పు: కొబ్బరికాయ!
+  hi: यह नारियल है। मेरे साथ बोलो: नारियल!
+  accept-en: coconut, coconuts
+  accept-te: కొబ్బరికాయ, కొబ్బరి, కోకనట్, kobbari, coconut
+  accept-hi: नारियल, कोकोनट, nariyal, coconut
+SAY l2-fact1
+  en: A watermelon is green outside and red inside.
+  te: పుచ్చకాయ బయట ఆకుపచ్చగా, లోపల ఎర్రగా ఉంటుంది.
+  hi: तरबूज़ बाहर से हरा और अंदर से लाल होता है।
+SAY l2-fact2
+  en: A coconut has sweet water inside. Yum!
+  te: కొబ్బరికాయ లోపల తియ్యని నీళ్ళు ఉంటాయి. యమ్!
+  hi: नारियल के अंदर मीठा पानी होता है। यम!
+ASK l2-lr [listen-repeat]
+  en: Say it slowly: papaya!
+  te: మెల్లగా చెప్పు: బొప్పాయి!
+  hi: धीरे-धीरे बोलो: पपीता!
+  answer: papaya
+ASK l2-which [which-one]
+  en: Where is the orange? Show me!
+  te: నారింజ పండు ఏది? చూపించు!
+  hi: संतरा कहाँ है? दिखाओ!
+  answer: orange
+  options: orange, papaya, coconut
+ASK l2-sort [sort-it]
+  en: Is an orange a fruit or an animal?
+  te: నారింజ పండు పండా, జంతువా?
+  hi: संतरा फल है या जानवर?
+  answer: fruit
+  options: fruit, animal
+ASK l2-tos [true-or-silly]
+  en: A pomegranate has many tiny red seeds inside. True, or silly?
+  te: దానిమ్మ పండు లోపల చాలా చిన్న ఎర్రని గింజలు ఉంటాయి. నిజమా, లేక సిల్లీనా?
+  hi: अनार के अंदर बहुत सारे छोटे लाल दाने होते हैं। सच है या सिल्ली बात?
+  answer: yes
+
+== LESSON 03: Jackfruit, pineapple, custard apple, chikoo, jamun ==
+SAY l3-intro
+  en: Today's words: jackfruit, pineapple, custard apple, chikoo, jamun.
+  te: ఈ రోజు పదాలు: పనస పండు, అనాస పండు, సీతాఫలం, సపోటా, నేరేడు పండు.
+  hi: आज के शब्द: कटहल, अनानास, शरीफ़ा, चीकू, जामुन।
+ITEM jackfruit
+  image: jackfruit
+  en: This is a jackfruit. Say it with me: jackfruit!
+  te: ఇది పనస పండు. నాతో కలిసి చెప్పు: పనస పండు!
+  hi: यह कटहल है। मेरे साथ बोलो: कटहल!
+  accept-en: jackfruit, jack fruit
+  accept-te: పనస పండు, పనస, పనసకాయ, జాక్ ఫ్రూట్, panasa, jackfruit
+  accept-hi: कटहल, जैकफ्रूट, kathal, jackfruit
+ITEM pineapple
+  image: pineapple
+  en: This is a pineapple. Say it with me: pineapple!
+  te: ఇది అనాస పండు. నాతో కలిసి చెప్పు: అనాస పండు!
+  hi: यह अनानास है। मेरे साथ बोलो: अनानास!
+  accept-en: pineapple, pineapples
+  accept-te: అనాస పండు, అనాస, పైనాపిల్, anasa, pineapple
+  accept-hi: अनानास, पाइनएप्पल, ananas, pineapple
+ITEM custard-apple
+  image: custard-apple
+  en: This is a custard apple. Say it with me: custard apple!
+  te: ఇది సీతాఫలం. నాతో కలిసి చెప్పు: సీతాఫలం!
+  hi: यह शरीफ़ा है। मेरे साथ बोलो: शरीफ़ा!
+  accept-en: custard apple, sugar apple, sitaphal
+  accept-te: సీతాఫలం, సీతాఫలము, కస్టర్డ్ ఆపిల్, sitaphalam, custard apple
+  accept-hi: शरीफ़ा, शरीफा, सीताफल, sharifa, sitafal, custard apple
+ITEM chikoo
+  image: chikoo
+  en: This is a chikoo. Say it with me: chikoo!
+  te: ఇది సపోటా. నాతో కలిసి చెప్పు: సపోటా!
+  hi: यह चीकू है। मेरे साथ बोलो: चीकू!
+  accept-en: chikoo, chiku, sapota
+  accept-te: సపోటా, చికూ, sapota, chikoo
+  accept-hi: चीकू, सपोटा, chiku, chikoo, sapota
+ITEM jamun
+  image: jamun
+  en: This is a jamun. Say it with me: jamun!
+  te: ఇది నేరేడు పండు. నాతో కలిసి చెప్పు: నేరేడు పండు!
+  hi: यह जामुन है। मेरे साथ बोलो: जामुन!
+  accept-en: jamun, black plum, java plum
+  accept-te: నేరేడు పండు, నేరేడు, జామున్, neredu, jamun
+  accept-hi: जामुन, jamun
+SAY l3-fact1
+  en: A jackfruit is very big. It grows on a tree.
+  te: పనస పండు చాలా పెద్దగా ఉంటుంది. అది చెట్టుకు కాస్తుంది.
+  hi: कटहल बहुत बड़ा होता है। यह पेड़ पर लगता है।
+SAY l3-fact2
+  en: A jamun makes your tongue purple!
+  te: నేరేడు పండు తింటే నాలుక ఊదా రంగులోకి మారుతుంది!
+  hi: जामुन खाने से जीभ बैंगनी हो जाती है!
+ASK l3-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: pineapple
+ASK l3-which [which-one]
+  en: Where is the custard apple? Show me!
+  te: సీతాఫలం ఏది? చూపించు!
+  hi: शरीफ़ा कहाँ है? दिखाओ!
+  answer: custard-apple
+  options: custard-apple, jackfruit, jamun
+ASK l3-odd [odd-one-out]
+  image: fruits-odd-3
+  en: Which one is different from the others?
+  te: ఇందులో ఏది వేరుగా ఉంది?
+  hi: इनमें कौन अलग है?
+  answer: cow
+  options: jackfruit, pineapple, custard-apple, cow
+ASK l3-tos [true-or-silly]
+  en: A pineapple wears a green crown! True, or silly?
+  te: అనాస పండుకు ఆకుపచ్చ కిరీటం ఉంటుంది! నిజమా, లేక సిల్లీనా?
+  hi: अनानास के सिर पर हरा ताज होता है! सच है या सिल्ली बात?
+  answer: yes
+
+== LESSON 04: Lemon, strawberry, pear, cherry, muskmelon ==
+SAY l4-intro
+  en: Today's words: lemon, strawberry, pear, cherry, muskmelon.
+  te: ఈ రోజు పదాలు: నిమ్మకాయ, స్ట్రాబెర్రీ, బేరి పండు, చెర్రీ, ఖర్బూజా.
+  hi: आज के शब्द: नींबू, स्ट्रॉबेरी, नाशपाती, चेरी, खरबूज़ा।
+ITEM lemon
+  image: lemon
+  en: This is a lemon. Say it with me: lemon!
+  te: ఇది నిమ్మకాయ. నాతో కలిసి చెప్పు: నిమ్మకాయ!
+  hi: यह नींबू है। मेरे साथ बोलो: नींबू!
+  accept-en: lemon, lemons, lime
+  accept-te: నిమ్మకాయ, నిమ్మ, లెమన్, nimmakaya, lemon
+  accept-hi: नींबू, लेमन, nimbu, lemon
+ITEM strawberry
+  image: strawberry
+  en: This is a strawberry. Say it with me: strawberry!
+  te: ఇది స్ట్రాబెర్రీ. నాతో కలిసి చెప్పు: స్ట్రాబెర్రీ!
+  hi: यह स्ट्रॉबेरी है। मेरे साथ बोलो: स्ट्रॉबेरी!
+  accept-en: strawberry, strawberries
+  accept-te: స్ట్రాబెర్రీ, strawberry
+  accept-hi: स्ट्रॉबेरी, strawberry
+ITEM pear
+  image: pear
+  en: This is a pear. Say it with me: pear!
+  te: ఇది బేరి పండు. నాతో కలిసి చెప్పు: బేరి పండు!
+  hi: यह नाशपाती है। मेरे साथ बोलो: नाशपाती!
+  accept-en: pear, pears
+  accept-te: బేరి పండు, బేరి, పియర్, beri, pear
+  accept-hi: नाशपाती, nashpati, pear
+ITEM cherry
+  image: cherry
+  en: This is a cherry. Say it with me: cherry!
+  te: ఇది చెర్రీ. నాతో కలిసి చెప్పు: చెర్రీ!
+  hi: यह चेरी है। मेरे साथ बोलो: चेरी!
+  accept-en: cherry, cherries
+  accept-te: చెర్రీ, cherry
+  accept-hi: चेरी, cherry
+ITEM muskmelon
+  image: muskmelon
+  en: This is a muskmelon. Say it with me: muskmelon!
+  te: ఇది ఖర్బూజా. నాతో కలిసి చెప్పు: ఖర్బూజా!
+  hi: यह खरबूज़ा है। मेरे साथ बोलो: खरबूज़ा!
+  accept-en: muskmelon, melon, cantaloupe
+  accept-te: ఖర్బూజా, కర్బూజా, మస్క్ మెలన్, kharbuja, muskmelon
+  accept-hi: खरबूज़ा, खरबूजा, kharbooja, kharbuza, muskmelon
+SAY l4-fact1
+  en: A lemon is yellow and very sour. Sour, sour!
+  te: నిమ్మకాయ పసుపు రంగులో, చాలా పుల్లగా ఉంటుంది. పులుపు, పులుపు!
+  hi: नींबू पीला और बहुत खट्टा होता है। खट्टा-खट्टा!
+SAY l4-fact2
+  en: A strawberry is red and has tiny seeds outside.
+  te: స్ట్రాబెర్రీ ఎర్రగా ఉంటుంది, బయట చిన్న గింజలు ఉంటాయి.
+  hi: स्ट्रॉबेरी लाल होती है और उसके बाहर छोटे बीज होते हैं।
+ASK l4-lr [listen-repeat]
+  en: Say it slowly: lemon!
+  te: మెల్లగా చెప్పు: నిమ్మకాయ!
+  hi: धीरे-धीरे बोलो: नींबू!
+  answer: lemon
+ASK l4-which [which-one]
+  en: Where is the pear? Show me!
+  te: బేరి పండు ఏది? చూపించు!
+  hi: नाशपाती कहाँ है? दिखाओ!
+  answer: pear
+  options: pear, lemon, muskmelon
+ASK l4-find [show-and-find]
+  en: Find a fruit in your kitchen and tell me its name!
+  te: నీ వంటగదిలో ఒక పండు వెతికి, దాని పేరు చెప్పు!
+  hi: रसोई में एक फल ढूँढो और मुझे उसका नाम बताओ!
+  ideas: any fruit name in English, Telugu or Hindi; if no fruit at home, any fruit the child remembers
+ASK l4-tos [true-or-silly]
+  en: A cherry is as big as a football! True, or silly?
+  te: చెర్రీ ఫుట్‌బాల్ అంత పెద్దది! నిజమా, లేక సిల్లీనా?
+  hi: चेरी फ़ुटबॉल जितनी बड़ी होती है! सच है या सिल्ली बात?
+  answer: silly
+
+== REVIEW: Let's play with all our words ==
+SAY review-intro
+  en: Let us play with all the fruits we know!
+  te: మనకు తెలిసిన అన్ని పండ్లతో ఆడుకుందాం!
+  hi: चलो अपने जाने हुए सभी फलों के साथ खेलते हैं!
+ASK r-which [which-one]
+  en: Where is the papaya? Show me!
+  te: బొప్పాయి ఏది? చూపించు!
+  hi: पपीता कहाँ है? दिखाओ!
+  answer: papaya
+  options: papaya, mango, lemon
+ASK r-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: muskmelon
+ASK r-sort [sort-it]
+  en: Is a jackfruit a fruit or an animal?
+  te: పనస పండు పండా, జంతువా?
+  hi: कटहल फल है या जानवर?
+  answer: fruit
+  options: fruit, animal
+ASK r-odd [odd-one-out]
+  image: fruits-odd-review
+  en: Which one is different from the others?
+  te: ఇందులో ఏది వేరుగా ఉంది?
+  hi: इनमें कौन अलग है?
+  answer: cow
+  options: mango, pineapple, lemon, cow
+ASK r-tos [true-or-silly]
+  en: A watermelon grows on a tree and says moo! True, or silly?
+  te: పుచ్చకాయ చెట్టు మీద కాస్తుంది, 'అంబా' అంటుంది! నిజమా, లేక సిల్లీనా?
+  hi: तरबूज़ पेड़ पर लगता है और 'मूँ' बोलता है! सच है या सिल्ली बात?
+  answer: silly
+ASK r-find [show-and-find]
+  en: Find a fruit in your kitchen and tell me its name!
+  te: నీ వంటగదిలో ఒక పండు వెతికి, దాని పేరు చెప్పు!
+  hi: रसोई में एक फल ढूँढो और मुझे उसका नाम बताओ!
+  ideas: any fruit name in English, Telugu or Hindi; if no fruit at home, any fruit the child remembers
+ASK r-talk [talk-time]
+  en: What fruit do you like to eat? Tell me!
+  te: నీకు ఏ పండు తినడం ఇష్టం? చెప్పు!
+  hi: तुम्हें कौन सा फल खाना पसंद है? बताओ!
+  ideas: any fruit; friend says it also likes that fruit or asks what colour it is
+SAY review-outro
+  en: You know so many fruits! Eat a fruit today and tell me its name.
+  te: నీకు ఎన్ని పండ్లు తెలుసో! ఈ రోజు ఒక పండు తిని, దాని పేరు చెప్పు.
+  hi: तुम्हें कितने सारे फल आते हैं! आज एक फल खाओ और उसका नाम बताओ।

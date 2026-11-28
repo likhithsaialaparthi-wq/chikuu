@@ -1,0 +1,313 @@
+# Assets for stories-ramayana. Format: ../README.txt
+
+IMAGE young-rama-gurukul-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: four small princes (Rama with blue-tinted skin, Lakshmana, Bharata, Shatrughna) playing together happily in a bright Ayodhya palace courtyard; Indian setting, gentle storybook style
+
+IMAGE young-rama-gurukul-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the four brothers walking into a calm forest ashram with tall trees, grass huts and cows; Guru Vasishtha with white beard smiling at the gate; Indian setting, gentle storybook style
+
+IMAGE young-rama-gurukul-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: early morning at the ashram, the four boys folding hands in namaste before the smiling guru seated under a tree; Indian setting, gentle storybook style
+
+IMAGE young-rama-gurukul-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: princes and ordinary ashram children together carrying water pots, sweeping the yard with brooms and feeding cows; Indian setting, gentle storybook style
+
+IMAGE young-rama-gurukul-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: a boy looking sad at fruits fallen in mud; young Rama kindly holding out half of his own fruits to him; Indian setting, gentle storybook style
+
+IMAGE young-rama-gurukul-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the sage Vishwamitra walking with young Rama and Lakshmana (small bows on their backs, not aimed) to a forest ashram; sages praying peacefully by a fire; Indian setting, gentle storybook style
+
+IMAGE young-rama-gurukul-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: two gurus blessing the four grown boys with raised hands; warm sunset light; no weapons in use; Indian setting, gentle storybook style
+
+IMAGE bharata-and-the-sandals-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: old King Dasharatha on his throne smiling; Ayodhya streets decorated with flowers and happy people; Indian setting, gentle storybook style
+
+IMAGE bharata-and-the-sandals-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Queen Kaikeyi speaking to the sad king in a palace room; not angry-faced, just serious; soft colours; Indian setting, gentle storybook style
+
+IMAGE bharata-and-the-sandals-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Rama calmly smiling as he leaves the palace with Sita and Lakshmana, dressed simply, towards the forest; Indian setting, gentle storybook style
+
+IMAGE bharata-and-the-sandals-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Bharata returning home, looking sad and saying the kingdom is Rama's; palace in background; Indian setting, gentle storybook style
+
+IMAGE bharata-and-the-sandals-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Bharata and Rama hugging warmly in the Chitrakoot forest; Sita, Lakshmana and a few townspeople watching kindly; Indian setting, gentle storybook style
+
+IMAGE bharata-and-the-sandals-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Rama gently speaking to kneeling Bharata in the forest, hand on his shoulder; Indian setting, gentle storybook style
+
+IMAGE bharata-and-the-sandals-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Bharata carrying Rama's wooden sandals (paduka) on his head with folded hands, walking home; Indian setting, gentle storybook style
+
+IMAGE bharata-and-the-sandals-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: Rama's wooden sandals placed on the golden throne; Bharata in simple clothes standing respectfully beside it; Indian setting, gentle storybook style
+
+IMAGE shabari-berries-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: an old tribal lady, Shabari, in a simple forest hut near a lake; an old sage (Matanga) speaking kindly to her; Indian setting, gentle storybook style
+
+IMAGE shabari-berries-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Shabari sweeping a forest path and scattering flowers on it, smiling and looking down the path; Indian setting, gentle storybook style
+
+IMAGE shabari-berries-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Shabari tasting berries from a ber tree, putting sweet ones in a small basket and sour ones aside; Indian setting, gentle storybook style
+
+IMAGE shabari-berries-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Rama and Lakshmana arriving at Shabari's hut; Shabari with happy tears, folding hands and washing their feet; Indian setting, gentle storybook style
+
+IMAGE shabari-berries-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Shabari offering a basket of red-brown ber fruits to Rama; Lakshmana whispering to Rama; Indian setting, gentle storybook style
+
+IMAGE shabari-berries-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Rama smiling and eating a berry happily while Shabari watches with joy; Indian setting, gentle storybook style
+
+IMAGE shabari-berries-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Shabari pointing the way towards a hill while Rama and Lakshmana listen; warm evening light; Indian setting, gentle storybook style
+
+IMAGE jatayu-courage-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big, kind old vulture (Jatayu) with grey-white feathers sitting on a tree above a small forest hut at Panchavati; Indian setting, gentle storybook style
+
+IMAGE jatayu-courage-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a flying golden chariot high in the sky with Sita looking back and calling out; Ravana shown small, from behind, not scary; Indian setting, gentle storybook style
+
+IMAGE jatayu-courage-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: old Jatayu spreading his big wings and flying up bravely from the tree; Indian setting, gentle storybook style
+
+IMAGE jatayu-courage-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Jatayu flapping his wings in front of the flying chariot to block its way; no fighting, no weapons; Indian setting, gentle storybook style
+
+IMAGE jatayu-courage-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the chariot far away in the sky; tired Jatayu gently settling down on soft grass, eyes half closed, no wounds; Indian setting, gentle storybook style
+
+IMAGE jatayu-courage-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Rama kneeling and gently holding Jatayu's head in his lap while Lakshmana listens; calm, tender scene; Indian setting, gentle storybook style
+
+IMAGE jatayu-courage-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: a peaceful sunset over the forest; Rama with folded hands looking at the sky where a soft glow shines; no body shown; Indian setting, gentle storybook style
+
+IMAGE hanuman-leap-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: monkeys and bears standing at the seashore looking at the huge wide ocean, a tiny island far away; Indian setting, gentle storybook style
+
+IMAGE hanuman-leap-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: monkeys one by one showing short jumps on the beach, looking worried; Indian setting, gentle storybook style
+
+IMAGE hanuman-leap-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Hanuman sitting quietly on a rock by the sea, thinking; small inset of baby Hanuman playfully reaching for the sun; Indian setting, gentle storybook style
+
+IMAGE hanuman-leap-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: old wise bear Jambavan with a kind face, hand on Hanuman's shoulder, speaking encouragingly; Indian setting, gentle storybook style
+
+IMAGE hanuman-leap-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Hanuman standing tall and growing big, smiling and confident; monkeys cheering around him; Indian setting, gentle storybook style
+
+IMAGE hanuman-leap-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Hanuman leaping high over the blue sea from a mountain top, flying through white clouds; Indian setting, gentle storybook style
+
+IMAGE hanuman-leap-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: a green mountain rising out of the sea offering rest; Hanuman in the air with folded hands, saying thank you; Indian setting, gentle storybook style
+
+IMAGE hanuman-leap-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: a beautiful garden in Lanka; Sita sitting under a tree; Hanuman kneeling and giving her a ring; no guards shown; Indian setting, gentle storybook style
+
+IMAGE squirrel-bridge-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: Rama with Lakshmana, Hanuman and many friendly monkeys standing on a sunny beach looking at the wide blue sea; a small island far away on the horizon; Indian setting, gentle storybook style
+
+IMAGE squirrel-bridge-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: monkeys and bears happily carrying big rocks with 'Rama' (राम) written on them; the rocks floating on the water in a growing line; Indian setting, gentle storybook style
+
+IMAGE squirrel-bridge-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a tiny brown squirrel with no stripes yet, sitting on a coconut tree, watching the busy bridge builders with wide hopeful eyes; Indian setting, gentle storybook style
+
+IMAGE squirrel-bridge-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the little squirrel dipping in the sea, rolling in sand, and shaking sand off onto the bridge between the rocks (three small action pictures in one scene); Indian setting, gentle storybook style
+
+IMAGE squirrel-bridge-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the squirrel running back and forth along the bridge, small trails of sand filling gaps; the bridge looking smooth and strong; Indian setting, gentle storybook style
+
+IMAGE squirrel-bridge-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big monkey carrying a rock laughing at the tiny squirrel; the squirrel looking a little sad but still carrying sand; gentle, not mean; Indian setting, gentle storybook style
+
+IMAGE squirrel-bridge-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Rama kneeling and holding the squirrel gently in his cupped hands, smiling warmly; monkeys watching in surprise; Indian setting, gentle storybook style
+
+IMAGE squirrel-bridge-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: Rama softly stroking the squirrel's back with three fingers; three light stripes glowing on its back; inset of a modern Indian palm squirrel on a garden wall; Indian setting, gentle storybook style
+
+IMAGE rama-comes-home-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: Rama, Sita and Lakshmana standing together smiling at the forest edge, ready to go home; Indian setting, gentle storybook style
+
+IMAGE rama-comes-home-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a beautiful flower-shaped flying chariot (Pushpaka Vimana) in the sky carrying Rama, Sita, Lakshmana, Hanuman and monkey friends; Indian setting, gentle storybook style
+
+IMAGE rama-comes-home-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Bharata running with Rama's wooden sandals in his hands to hug Rama at the gate of Ayodhya; Indian setting, gentle storybook style
+
+IMAGE rama-comes-home-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: a dark night with no moon over Ayodhya; people holding the first little clay lamps; Indian setting, gentle storybook style
+
+IMAGE rama-comes-home-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the whole city of Ayodhya glowing with rows of clay diyas on every house and wall, like stars; Indian setting, gentle storybook style
+
+IMAGE rama-comes-home-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Bharata placing the sandals on Rama's feet; Rama and Sita seated on the throne; happy people with flowers; Indian setting, gentle storybook style
+
+IMAGE rama-comes-home-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: a present-day Indian family at home lighting rows of diyas together on Diwali, with a rangoli; a grown-up holding the match; Indian setting, gentle storybook style

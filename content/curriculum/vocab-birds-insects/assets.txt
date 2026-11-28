@@ -1,0 +1,133 @@
+# Assets for vocab-birds-insects. Format: ../README.txt
+
+IMAGE crow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a crow, whole, shown big and clear, plain light background
+
+IMAGE sparrow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a sparrow, whole, shown big and clear, plain light background
+
+IMAGE parrot
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a parrot, whole, shown big and clear, plain light background
+
+IMAGE peacock
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a peacock, whole, shown big and clear, plain light background
+
+IMAGE pigeon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a pigeon, whole, shown big and clear, plain light background
+
+IMAGE eagle
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a eagle, whole, shown big and clear, plain light background
+
+IMAGE owl
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a owl, whole, shown big and clear, plain light background
+
+IMAGE duck
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a duck, whole, shown big and clear, plain light background
+
+IMAGE swan
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a swan, whole, shown big and clear, plain light background
+
+IMAGE kingfisher
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a kingfisher, whole, shown big and clear, plain light background
+
+IMAGE ant
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tiny ant shown big and friendly, clear, plain light background
+
+IMAGE bee
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tiny bee shown big and friendly, clear, plain light background
+
+IMAGE butterfly
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tiny butterfly shown big and friendly, clear, plain light background
+
+IMAGE mosquito
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tiny mosquito shown big and friendly, clear, plain light background
+
+IMAGE fly
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tiny fly shown big and friendly, clear, plain light background
+
+IMAGE spider
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tiny spider shown big and friendly, clear, plain light background
+
+IMAGE ladybird
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tiny ladybird shown big and friendly, clear, plain light background
+
+IMAGE dragonfly
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tiny dragonfly shown big and friendly, clear, plain light background
+
+IMAGE earthworm
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tiny earthworm shown big and friendly, clear, plain light background
+
+IMAGE snail
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tiny snail shown big and friendly, clear, plain light background
+
+IMAGE birds-insects-odd-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: ant, bee, butterfly and a cow; clear, equal size, plain light background
+
+IMAGE birds-insects-odd-review
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: crow, parrot, owl and cow; clear, equal size, plain light background

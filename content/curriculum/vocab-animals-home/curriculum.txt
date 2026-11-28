@@ -1,0 +1,510 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: vocab-animals-home
+TITLE-EN: Pets and farm animals
+TITLE-TE: పెంపుడు, పొలం జంతువులు
+TITLE-HI: पालतू और खेत के जानवर
+AGES: 3-5
+AREA: language
+MONTHS: jan
+DAY: mon
+TRADITION: all
+REGION: all
+GOAL: The child names 15 pets and farm animals, knows their sounds, and matches mothers with babies.
+ACTIVITIES: listen-repeat name-it which-one finish-it sort-it true-or-silly odd-one-out match-it show-and-find talk-time
+TEACHER NOTES:
+  - Five lessons on Mondays in January: farm animals, birds and horses, pets, then baby animals in two lessons.
+  - Animal sounds are in the SOUND files. Play each sound after the friend says it.
+  - Camel and rabbit have no famous sound; we say what they look like instead.
+  - Match-it: the TV shows the mother and three babies; the child says the baby's name.
+
+== LESSON 00: Hello friends ==
+SAY intro
+  en: Today we meet animals from the farm and the home!
+  te: ఈ రోజు పొలంలో, ఇంట్లో ఉండే జంతువులను కలుద్దాం!
+  hi: आज हम खेत और घर के जानवरों से मिलेंगे!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Yay! You know so many words!
+  te: హుర్రే! నీకు ఎన్ని పదాలు తెలుసో!
+  hi: वाह! तुम्हें कितने सारे शब्द आते हैं!
+KIND cheer3
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us look at the picture together.
+  te: పర్వాలేదు! కలిసి బొమ్మ చూద్దాం.
+  hi: कोई बात नहीं! चलो साथ में तस्वीर देखते हैं।
+
+== LESSON 01: Cow, buffalo, bull, goat, sheep ==
+SAY l1-intro
+  en: Today's words: cow, buffalo, bull, goat, sheep.
+  te: ఈ రోజు పదాలు: ఆవు, గేదె, ఎద్దు, మేక, గొర్రె.
+  hi: आज के शब्द: गाय, भैंस, बैल, बकरी, भेड़।
+ITEM cow
+  image: cow
+  sound: cow-sound
+  en: This is a cow. Say it with me: cow!
+  te: ఇది ఆవు. నాతో కలిసి చెప్పు: ఆవు!
+  hi: यह गाय है। मेरे साथ बोलो: गाय!
+  accept-en: cow, cows
+  accept-te: ఆవు, ఆవులు, కౌ, aavu, cow
+  accept-hi: गाय, गैया, काउ, gaay, cow
+SAY cow-says
+  en: A cow says moo!
+  te: ఆవు 'అంబా' అంటుంది!
+  hi: गाय 'मूँ' बोलती है!
+ITEM buffalo
+  image: buffalo
+  sound: buffalo-sound
+  en: This is a buffalo. Say it with me: buffalo!
+  te: ఇది గేదె. నాతో కలిసి చెప్పు: గేదె!
+  hi: यह भैंस है। मेरे साथ बोलो: भैंस!
+  accept-en: buffalo, buffaloes
+  accept-te: గేదె, గేదెలు, బఫెలో, gede, buffalo
+  accept-hi: भैंस, बफ़ैलो, bhains, buffalo
+SAY buffalo-says
+  en: A buffalo says moo, in a deep slow voice!
+  te: గేదె 'అంబా, గట్టిగా మెల్లగా' అంటుంది!
+  hi: भैंस 'मूँ, गहरी आवाज़ में' बोलती है!
+ITEM bull
+  image: bull
+  sound: bull-sound
+  en: This is a bull. Say it with me: bull!
+  te: ఇది ఎద్దు. నాతో కలిసి చెప్పు: ఎద్దు!
+  hi: यह बैल है। मेरे साथ बोलो: बैल!
+  accept-en: bull, ox
+  accept-te: ఎద్దు, ఎద్దులు, బుల్, eddu, bull
+  accept-hi: बैल, सांड, बुल, bail, bull
+SAY bull-says
+  en: A bull says moo, in a very deep voice!
+  te: ఎద్దు 'అంబా, చాలా గంభీరంగా' అంటుంది!
+  hi: बैल 'मूँ, बहुत गहरी आवाज़ में' बोलता है!
+ITEM goat
+  image: goat
+  sound: goat-sound
+  en: This is a goat. Say it with me: goat!
+  te: ఇది మేక. నాతో కలిసి చెప్పు: మేక!
+  hi: यह बकरी है। मेरे साथ बोलो: बकरी!
+  accept-en: goat, goats
+  accept-te: మేక, మేకలు, గోట్, meka, goat
+  accept-hi: बकरी, गोट, bakri, goat
+SAY goat-says
+  en: A goat says meh meh!
+  te: మేక 'మే మే' అంటుంది!
+  hi: बकरी 'में में' बोलती है!
+ITEM sheep
+  image: sheep
+  sound: sheep-sound
+  en: This is sheep. Say it with me: sheep!
+  te: ఇది గొర్రె. నాతో కలిసి చెప్పు: గొర్రె!
+  hi: यह भेड़ है। मेरे साथ बोलो: भेड़!
+  accept-en: sheep
+  accept-te: గొర్రె, గొర్రెలు, షీప్, gorre, sheep
+  accept-hi: भेड़, भेड़ें, शीप, bhed, sheep
+SAY sheep-says
+  en: Sheep says baa baa!
+  te: గొర్రె 'బే బే' అంటుంది!
+  hi: भेड़ 'बैं बैं' बोलती है!
+SAY l1-fact1
+  en: A cow gives us milk.
+  te: ఆవు మనకు పాలు ఇస్తుంది.
+  hi: गाय हमें दूध देती है।
+SAY l1-fact2
+  en: A sheep has soft wool that keeps us warm.
+  te: గొర్రెకు మెత్తని ఉన్ని ఉంటుంది, అది మనల్ని వెచ్చగా ఉంచుతుంది.
+  hi: भेड़ के नरम बाल होते हैं, जिनसे ऊन बनती है।
+ASK l1-lr [listen-repeat]
+  en: Say it slowly: cow!
+  te: మెల్లగా చెప్పు: ఆవు!
+  hi: धीरे-धीरे बोलो: गाय!
+  answer: cow
+ASK l1-which [which-one]
+  en: Where is the bull? Show me!
+  te: ఎద్దు ఏది? చూపించు!
+  hi: बैल कहाँ है? दिखाओ!
+  answer: bull
+  options: bull, cow, sheep
+ASK l1-snd [finish-it]
+  en: A cow says... what?
+  te: ఆవు ఏమంటుంది?
+  hi: गाय क्या बोलती है?
+  answer: moo
+ASK l1-tos [true-or-silly]
+  en: A goat says woof woof! True, or silly?
+  te: మేక 'భౌ భౌ' అంటుంది! నిజమా, లేక సిల్లీనా?
+  hi: बकरी 'भौं भौं' बोलती है! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 02: Hen, rooster, duck, horse, donkey ==
+SAY l2-intro
+  en: Today's words: hen, rooster, duck, horse, donkey.
+  te: ఈ రోజు పదాలు: కోడి, కోడిపుంజు, బాతు, గుర్రం, గాడిద.
+  hi: आज के शब्द: मुर्गी, मुर्गा, बत्तख, घोड़ा, गधा।
+ITEM hen
+  image: hen
+  sound: hen-sound
+  en: This is a hen. Say it with me: hen!
+  te: ఇది కోడి. నాతో కలిసి చెప్పు: కోడి!
+  hi: यह मुर्गी है। मेरे साथ बोलो: मुर्गी!
+  accept-en: hen, chicken, hens
+  accept-te: కోడి, కోళ్ళు, హెన్, kodi, hen
+  accept-hi: मुर्गी, चिकन, हेन, murgi, hen
+SAY hen-says
+  en: A hen says cluck cluck!
+  te: కోడి 'కొక్ కొక్' అంటుంది!
+  hi: मुर्गी 'कुक कुक' बोलती है!
+ITEM rooster
+  image: rooster
+  sound: rooster-sound
+  en: This is a rooster. Say it with me: rooster!
+  te: ఇది కోడిపుంజు. నాతో కలిసి చెప్పు: కోడిపుంజు!
+  hi: यह मुर्गा है। मेरे साथ बोलो: मुर्गा!
+  accept-en: rooster, cock
+  accept-te: కోడిపుంజు, పుంజు, రూస్టర్, kodipunju, rooster
+  accept-hi: मुर्गा, रूस्टर, murga, rooster
+SAY rooster-says
+  en: A rooster says cock-a-doodle-doo!
+  te: కోడిపుంజు 'కొక్కొరొక్కో' అంటుంది!
+  hi: मुर्गा 'कुकड़ू कूँ' बोलता है!
+ITEM duck
+  image: duck
+  sound: duck-sound
+  en: This is a duck. Say it with me: duck!
+  te: ఇది బాతు. నాతో కలిసి చెప్పు: బాతు!
+  hi: यह बत्तख है। मेरे साथ बोलो: बत्तख!
+  accept-en: duck, ducks
+  accept-te: బాతు, బాతులు, డక్, batu, duck
+  accept-hi: बत्तख, डक, batakh, duck
+SAY duck-says
+  en: A duck says quack quack!
+  te: బాతు 'క్వాక్ క్వాక్' అంటుంది!
+  hi: बत्तख 'क्वैक क्वैक' बोलती है!
+ITEM horse
+  image: horse
+  sound: horse-sound
+  en: This is a horse. Say it with me: horse!
+  te: ఇది గుర్రం. నాతో కలిసి చెప్పు: గుర్రం!
+  hi: यह घोड़ा है। मेरे साथ बोलो: घोड़ा!
+  accept-en: horse, horses
+  accept-te: గుర్రం, గుర్రాలు, హార్స్, gurram, horse
+  accept-hi: घोड़ा, हॉर्स, ghoda, horse
+SAY horse-says
+  en: A horse says neigh!
+  te: గుర్రం 'హీ హీ హీ' అంటుంది!
+  hi: घोड़ा 'हिन-हिन' बोलता है!
+ITEM donkey
+  image: donkey
+  sound: donkey-sound
+  en: This is a donkey. Say it with me: donkey!
+  te: ఇది గాడిద. నాతో కలిసి చెప్పు: గాడిద!
+  hi: यह गधा है। मेरे साथ बोलो: गधा!
+  accept-en: donkey, donkeys
+  accept-te: గాడిద, డాంకీ, gadida, donkey
+  accept-hi: गधा, डॉन्की, gadha, donkey
+SAY donkey-says
+  en: A donkey says hee-haw!
+  te: గాడిద 'హీ-హా హీ-హా' అంటుంది!
+  hi: गधा 'ढेंचू ढेंचू' बोलता है!
+SAY l2-fact1
+  en: A hen lays eggs.
+  te: కోడి గుడ్లు పెడుతుంది.
+  hi: मुर्गी अंडे देती है।
+SAY l2-fact2
+  en: A duck loves water. It swims!
+  te: బాతుకు నీళ్ళంటే ఇష్టం. అది ఈదుతుంది!
+  hi: बत्तख को पानी पसंद है। वह तैरती है!
+ASK l2-which [which-one]
+  en: Where is the duck? Show me!
+  te: బాతు ఏది? చూపించు!
+  hi: बत्तख कहाँ है? दिखाओ!
+  answer: duck
+  options: duck, hen, donkey
+ASK l2-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: rooster
+ASK l2-snd [finish-it]
+  en: A rooster says... what?
+  te: కోడిపుంజు ఏమంటుంది?
+  hi: मुर्गा क्या बोलता है?
+  answer: cock-a-doodle-doo
+ASK l2-odd [odd-one-out]
+  image: animals-home-odd-2
+  en: Which one is different from the others?
+  te: ఇందులో ఏది వేరుగా ఉంది?
+  hi: इनमें कौन अलग है?
+  answer: mango
+  options: hen, rooster, duck, mango
+
+== LESSON 03: Dog, cat, pig, camel, rabbit ==
+SAY l3-intro
+  en: Today's words: dog, cat, pig, camel, rabbit.
+  te: ఈ రోజు పదాలు: కుక్క, పిల్లి, పంది, ఒంటె, కుందేలు.
+  hi: आज के शब्द: कुत्ता, बिल्ली, सूअर, ऊँट, खरगोश।
+ITEM dog
+  image: dog
+  sound: dog-sound
+  en: This is a dog. Say it with me: dog!
+  te: ఇది కుక్క. నాతో కలిసి చెప్పు: కుక్క!
+  hi: यह कुत्ता है। मेरे साथ बोलो: कुत्ता!
+  accept-en: dog, dogs, doggy
+  accept-te: కుక్క, కుక్కలు, డాగ్, kukka, dog
+  accept-hi: कुत्ता, कुत्ते, डॉग, kutta, dog
+SAY dog-says
+  en: A dog says woof woof!
+  te: కుక్క 'భౌ భౌ' అంటుంది!
+  hi: कुत्ता 'भौं भौं' बोलता है!
+ITEM cat
+  image: cat
+  sound: cat-sound
+  en: This is a cat. Say it with me: cat!
+  te: ఇది పిల్లి. నాతో కలిసి చెప్పు: పిల్లి!
+  hi: यह बिल्ली है। मेरे साथ बोलो: बिल्ली!
+  accept-en: cat, cats, kitty
+  accept-te: పిల్లి, పిల్లులు, క్యాట్, pilli, cat
+  accept-hi: बिल्ली, कैट, billi, cat
+SAY cat-says
+  en: A cat says meow!
+  te: పిల్లి 'మ్యావ్ మ్యావ్' అంటుంది!
+  hi: बिल्ली 'म्याऊँ म्याऊँ' बोलती है!
+ITEM pig
+  image: pig
+  sound: pig-sound
+  en: This is a pig. Say it with me: pig!
+  te: ఇది పంది. నాతో కలిసి చెప్పు: పంది!
+  hi: यह सूअर है। मेरे साथ बोलो: सूअर!
+  accept-en: pig, pigs, piggy
+  accept-te: పంది, పందులు, పిగ్, pandi, pig
+  accept-hi: सूअर, पिग, suar, pig
+SAY pig-says
+  en: A pig says oink oink!
+  te: పంది 'ఓంక్ ఓంక్' అంటుంది!
+  hi: सूअर 'ओंक ओंक' बोलता है!
+ITEM camel
+  image: camel
+  en: This is a camel. Say it with me: camel!
+  te: ఇది ఒంటె. నాతో కలిసి చెప్పు: ఒంటె!
+  hi: यह ऊँट है। मेरे साथ बोलो: ऊँट!
+  accept-en: camel, camels
+  accept-te: ఒంటె, ఒంటెలు, కేమెల్, onte, camel
+  accept-hi: ऊँट, ऊंट, कैमल, oont, camel
+ITEM rabbit
+  image: rabbit
+  en: This is a rabbit. Say it with me: rabbit!
+  te: ఇది కుందేలు. నాతో కలిసి చెప్పు: కుందేలు!
+  hi: यह खरगोश है। मेरे साथ बोलो: खरगोश!
+  accept-en: rabbit, rabbits, bunny
+  accept-te: కుందేలు, కుందేళ్ళు, ర్యాబిట్, kundelu, rabbit
+  accept-hi: खरगोश, रैबिट, khargosh, rabbit
+SAY l3-fact1
+  en: A dog is our friend. It guards the house.
+  te: కుక్క మన స్నేహితుడు. అది ఇంటిని కాపాడుతుంది.
+  hi: कुत्ता हमारा दोस्त है। वह घर की रखवाली करता है।
+SAY l3-fact2
+  en: A camel has a hump. It lives in the desert.
+  te: ఒంటెకు మూపురం ఉంటుంది. అది ఎడారిలో ఉంటుంది.
+  hi: ऊँट की पीठ पर कूबड़ होता है। वह रेगिस्तान में रहता है।
+ASK l3-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: cat
+ASK l3-snd [finish-it]
+  en: A cat says... what?
+  te: పిల్లి ఏమంటుంది?
+  hi: बिल्ली क्या बोलती है?
+  answer: meow
+ASK l3-sort [sort-it]
+  en: Is a dog an animal or a fruit?
+  te: కుక్క జంతువా, పండా?
+  hi: कुत्ता जानवर है या फल?
+  answer: animal
+  options: animal, fruit
+ASK l3-tos [true-or-silly]
+  en: A cat says oink oink! True, or silly?
+  te: పిల్లి 'ఓంక్ ఓంక్' అంటుంది! నిజమా, లేక సిల్లీనా?
+  hi: बिल्ली 'ओंक ओंक' बोलती है! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 04: Calf, chick, puppy: mothers and babies ==
+SAY l4-intro
+  en: Every animal mother has a baby. Let us meet the babies!
+  te: ప్రతి జంతువు అమ్మకు ఒక పిల్ల ఉంటుంది. పిల్లలను కలుద్దాం!
+  hi: हर जानवर माँ का एक बच्चा होता है। चलो बच्चों से मिलते हैं!
+ITEM calf
+  image: calf
+  en: A calf is a baby cow. Say it with me: calf!
+  te: దూడ అంటే ఆవు పిల్ల. నాతో కలిసి చెప్పు: దూడ!
+  hi: बछड़ा गाय का बच्चा है। मेरे साथ बोलो: बछड़ा!
+  accept-en: calf, baby cow
+  accept-te: దూడ, ఆవు పిల్ల, కాఫ్, dooda, calf
+  accept-hi: बछड़ा, बछिया, काफ, bachhda, calf
+ITEM chick
+  image: chick
+  en: A chick is a baby hen. Say it with me: chick!
+  te: కోడిపిల్ల అంటే కోడి పిల్ల. నాతో కలిసి చెప్పు: కోడిపిల్ల!
+  hi: चूज़ा मुर्गी का बच्चा है। मेरे साथ बोलो: चूज़ा!
+  accept-en: chick, baby hen
+  accept-te: కోడిపిల్ల, కోడి పిల్ల, చిక్, kodipilla, chick
+  accept-hi: चूज़ा, चूजा, चिक, chooja, chick
+ITEM puppy
+  image: puppy
+  en: A puppy is a baby dog. Say it with me: puppy!
+  te: కుక్కపిల్ల అంటే కుక్క పిల్ల. నాతో కలిసి చెప్పు: కుక్కపిల్ల!
+  hi: पिल्ला कुत्ते का बच्चा है। मेरे साथ बोलो: पिल्ला!
+  accept-en: puppy, baby dog
+  accept-te: కుక్కపిల్ల, కుక్క పిల్ల, పప్పీ, kukkapilla, puppy
+  accept-hi: पिल्ला, पप्पी, pilla, puppy
+SAY l4-fact1
+  en: A calf drinks milk from its mother.
+  te: దూడ తన అమ్మ పాలు తాగుతుంది.
+  hi: बछड़ा अपनी माँ का दूध पीता है।
+SAY l4-fact2
+  en: A chick comes out of an egg!
+  te: కోడిపిల్ల గుడ్డులోంచి బయటకు వస్తుంది!
+  hi: चूज़ा अंडे से बाहर निकलता है!
+ASK l4-lr [listen-repeat]
+  en: Say it slowly: calf!
+  te: మెల్లగా చెప్పు: దూడ!
+  hi: धीरे-धीरे बोलो: बछड़ा!
+  answer: calf
+ASK l4-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: chick
+ASK l4-match [match-it]
+  en: Which baby belongs to the cow?
+  te: ఆవు పిల్ల ఏది?
+  hi: गाय का बच्चा कौन है?
+  answer: calf
+  options: calf, chick, puppy
+ASK l4-tos [true-or-silly]
+  en: A puppy is a baby cow! True, or silly?
+  te: కుక్కపిల్ల ఆవు పిల్ల! నిజమా, లేక సిల్లీనా?
+  hi: पिल्ला गाय का बच्चा है! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 05: Kitten, baby goat, lamb: more babies ==
+SAY l5-intro
+  en: Today's words: kitten, baby goat, lamb.
+  te: ఈ రోజు పదాలు: పిల్లిపిల్ల, మేకపిల్ల, గొర్రెపిల్ల.
+  hi: आज के शब्द: बिल्ली का बच्चा, बकरी का बच्चा, मेमना।
+ITEM kitten
+  image: kitten
+  en: A kitten is a baby cat. Say it with me: kitten!
+  te: పిల్లిపిల్ల అంటే పిల్లి పిల్ల. నాతో కలిసి చెప్పు: పిల్లిపిల్ల!
+  hi: बिल्ली का बच्चा छोटा होता है। मेरे साथ बोलो: किटन!
+  accept-en: kitten, baby cat
+  accept-te: పిల్లిపిల్ల, పిల్లి పిల్ల, కిట్టెన్, pillipilla, kitten
+  accept-hi: बिल्ली का बच्चा, बिल्ली के बच्चे, किटन, kitten
+ITEM goat-kid
+  image: goat-kid
+  en: A baby goat is called a kid. Say it: baby goat!
+  te: మేక పిల్లను మేకపిల్ల అంటాం. నాతో కలిసి చెప్పు: మేకపిల్ల!
+  hi: बकरी के बच्चे को मेमना भी कहते हैं। बोलो: बकरी का बच्चा!
+  accept-en: baby goat, goat kid, kid
+  accept-te: మేకపిల్ల, మేక పిల్ల, కిడ్, mekapilla, baby goat
+  accept-hi: बकरी का बच्चा, मेमना, बच्चा बकरी, kid, baby goat
+ITEM lamb
+  image: lamb
+  en: A lamb is a baby sheep. Say it with me: lamb!
+  te: గొర్రెపిల్ల అంటే గొర్రె పిల్ల. నాతో కలిసి చెప్పు: గొర్రెపిల్ల!
+  hi: मेमना भेड़ का बच्चा है। मेरे साथ बोलो: मेमना!
+  accept-en: lamb, baby sheep
+  accept-te: గొర్రెపిల్ల, గొర్రె పిల్ల, లాంబ్, gorrepilla, lamb
+  accept-hi: मेमना, भेड़ का बच्चा, लैम्ब, memna, lamb
+SAY l5-fact1
+  en: A kitten is a very small cat. It loves to play.
+  te: పిల్లిపిల్ల చాలా చిన్న పిల్లి. దానికి ఆడుకోవడం ఇష్టం.
+  hi: बिल्ली का बच्चा बहुत छोटा होता है। उसे खेलना पसंद है।
+SAY l5-fact2
+  en: A lamb jumps and skips on soft legs.
+  te: గొర్రెపిల్ల మెత్తని కాళ్ళతో గెంతుతుంది.
+  hi: मेमना नरम पैरों से उछलता-कूदता है।
+ASK l5-which [which-one]
+  en: Where is the lamb? Show me!
+  te: గొర్రెపిల్ల ఏది? చూపించు!
+  hi: मेमना कहाँ है? दिखाओ!
+  answer: lamb
+  options: lamb, kitten, goat-kid
+ASK l5-match [match-it]
+  en: Which baby belongs to the cat?
+  te: పిల్లి పిల్ల ఏది?
+  hi: बिल्ली का बच्चा कौन है?
+  answer: kitten
+  options: kitten, goat-kid, lamb
+ASK l5-tos [true-or-silly]
+  en: A kitten is the baby of a cat. True, or silly?
+  te: పిల్లిపిల్ల పిల్లి పిల్ల. నిజమా, లేక సిల్లీనా?
+  hi: बिल्ली का बच्चा बिल्ली की ही संतान है। सच है या सिल्ली बात?
+  answer: yes
+ASK l5-find [show-and-find]
+  en: Find a toy animal or a picture of an animal and tell me its name!
+  te: ఒక బొమ్మ జంతువును లేదా జంతువు బొమ్మను వెతికి, దాని పేరు చెప్పు!
+  hi: कोई खिलौने वाला जानवर या जानवर की तस्वीर ढूँढो और उसका नाम बताओ!
+  ideas: any animal name in English, Telugu or Hindi
+
+== REVIEW: Let's play with all our words ==
+SAY review-intro
+  en: Let us play with all our farm and home animals!
+  te: మన పొలం, ఇంటి జంతువులందరితో ఆడుకుందాం!
+  hi: चलो अपने खेत और घर के सभी जानवरों के साथ खेलते हैं!
+ASK r-which [which-one]
+  en: Where is the hen? Show me!
+  te: కోడి ఏది? చూపించు!
+  hi: मुर्गी कहाँ है? दिखाओ!
+  answer: hen
+  options: hen, cow, kitten
+ASK r-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: lamb
+ASK r-sort [sort-it]
+  en: Is a camel an animal or a fruit?
+  te: ఒంటె జంతువా, పండా?
+  hi: ऊँट जानवर है या फल?
+  answer: animal
+  options: animal, fruit
+ASK r-odd [odd-one-out]
+  image: animals-home-odd-review
+  en: Which one is different from the others?
+  te: ఇందులో ఏది వేరుగా ఉంది?
+  hi: इनमें कौन अलग है?
+  answer: mango
+  options: cow, goat, dog, mango
+ASK r-match [match-it]
+  en: Which baby belongs to the sheep?
+  te: గొర్రె పిల్ల ఏది?
+  hi: भेड़ का बच्चा कौन है?
+  answer: lamb
+  options: lamb, kitten, chick
+ASK r-tos [true-or-silly]
+  en: A hen has a baby called a puppy.
+  te: కోడి పిల్లను కుక్కపిల్ల అంటారు.
+  hi: मुर्गी के बच्चे को पिल्ला कहते हैं।
+  answer: silly
+ASK r-find [show-and-find]
+  en: Find a toy animal or a picture of an animal and tell me its name!
+  te: ఒక బొమ్మ జంతువును లేదా జంతువు బొమ్మను వెతికి, దాని పేరు చెప్పు!
+  hi: कोई खिलौने वाला जानवर या जानवर की तस्वीर ढूँढो और उसका नाम बताओ!
+  ideas: any animal name in English, Telugu or Hindi
+ASK r-talk [talk-time]
+  en: Which animal do you like? What does it say?
+  te: నీకు ఏ జంతువు ఇష్టం? అది ఏమంటుంది?
+  hi: तुम्हें कौन सा जानवर पसंद है? वह क्या बोलता है?
+  ideas: any animal and its sound; friend repeats the sound happily
+SAY review-outro
+  en: You know so many animals! Say their sounds to someone at home.
+  te: నీకు ఎన్ని జంతువులు తెలుసో! ఇంట్లో ఎవరికైనా వాటి శబ్దాలు చెప్పు.
+  hi: तुम्हें कितने सारे जानवर आते हैं! घर में किसी को उनकी आवाज़ें सुनाओ।
