@@ -126,8 +126,9 @@ new GLTFLoader().load(file, (gltf) => {
   gltf.scene.traverse((o) => {
     if (!o.isMesh) return;
     if (!o.geometry.attributes.normal) o.geometry.computeVertexNormals();
-    const old = o.material;
-    o.material = new THREE.MeshStandardMaterial({ map: old.map || null, color: old.map ? 0xffffff : old.color, roughness: 1, metalness: 0, side: THREE.DoubleSide });
+    // keep the loader's material (KHR_materials_unlit -> MeshBasicMaterial, the art carries its own shading);
+    // clone it so "Show parts" can tint each mesh even where meshes share one material
+    o.material = o.material.clone();
     baseColour.set(o, o.material.color.getHex());
     tris += o.geometry.index ? o.geometry.index.count / 3 : o.geometry.attributes.position.count / 3;
   });
@@ -211,12 +212,13 @@ document.getElementById('front').onclick = () => { camera.position.set(0, 0.55, 
 document.getElementById('parts').onclick = (e) => {
   e.target.classList.toggle('on');
   const on = e.target.classList.contains('on');
-  const tint = { head: 0x8fd3ff, earL: 0xff9fd0, earR: 0xff9fd0, armL: 0x9fffa8, armR: 0x9fffa8, lidL: 0xfff36b, lidR: 0xfff36b, mouth: 0xff6b6b };
-  for (const [name, node] of Object.entries(rig)) {
-    if (!node || name === 'root') continue;
-    node.children.concat([node]).forEach((o) => {
-      if (o.isMesh) o.material.color.setHex(on && tint[name] ? tint[name] : baseColour.get(o));
-    });
+  const tint = { face: 0x6fb8ff, head: 0x8fd3ff, earL: 0xff9fd0, earR: 0xff9fd0, armL: 0x9fffa8, armR: 0x9fffa8, lidL: 0xfff36b, lidR: 0xfff36b, mouth: 0xff6b6b };
+  // each mesh takes the tint of the nearest moving part above it (joint balls belong to their parent part)
+  for (const o of baseColour.keys()) {
+    let n = o;
+    while (n && !(n.name in tint) && !PARTS.includes(n.name)) n = n.parent;
+    const t = n && tint[n.name];
+    o.material.color.setHex(on && t ? t : baseColour.get(o));
   }
 };
 addEventListener('resize', () => {

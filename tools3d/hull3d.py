@@ -164,7 +164,14 @@ def carve_volume(views, front_h, step, tolerance, carve_list):
 def bake_texture(mesh, painter, size, **paint_kw):
     """Unwrap the light mesh and paint each texel from the views."""
     import xatlas
-    vmap, idx, uvs = xatlas.parametrize(mesh.vertices, mesh.faces)
+    atlas = xatlas.Atlas()
+    atlas.add_mesh(mesh.vertices.astype(np.float32), mesh.faces.astype(np.uint32))
+    pack = xatlas.PackOptions()
+    pack.padding, pack.resolution = 4, size      # texels between charts so mipmaps do not bleed across seams
+    atlas.generate(pack_options=pack)
+    if atlas.atlas_count != 1:
+        raise RuntimeError(f"xatlas made {atlas.atlas_count} atlases; expected one")
+    vmap, idx, uvs = atlas[0]
     V = mesh.vertices[vmap]
     Nv = mesh.vertex_normals[vmap]
     tex_pos, tex_nrm, tex_px = [], [], []

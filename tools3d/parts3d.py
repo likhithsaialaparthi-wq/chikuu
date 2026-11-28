@@ -19,30 +19,58 @@ import argparse
 import numpy as np
 import trimesh
 
-FRONT_H = 919.0  # Surya's front-view height in pixels (ears to feet)
+FRONT_H = 919.0      # Surya's reference front-view height in pixels (ears to feet); every pixel number below is
+FRONT_H_TOL = 0.03   # in this reference scale and is scaled by (measured front height / FRONT_H)
 
-JOINTS = {   # pixels → divided by FRONT_H below
-    "head": (0, 440, 0),
-    "earL": (92, 705, 0),
-    "earR": (-92, 705, 0),
-    "armL": (150, 395, 0),
-    "armR": (-150, 395, 0),
+JOINTS = {   # reference pixels; surya3d.py replaces the arm and ear joints with measured ones
+    "head": (0, 440, 0),          # neck: centre of the cut at the bottom of the head
+    "earL": (86, 752, -48),       # ear base on top of the head (the ears sit behind the face)
+    "earR": (-86, 752, -48),
+    "armL": (150, 362, -4),       # shoulder: centre of the round arm where it enters the body
+    "armR": (-150, 362, -4),
 }
 PARENT = {"head": "body", "earL": "head", "earR": "head", "armL": "body", "armR": "body"}
+CUT = {               # reference pixels
+    "head_y": 440,    # neck cut plane
+    "ear_y": 752,     # ears start where the dome of the head ends
+    "ear_x": 40,      # |X| beyond this above ear_y is ear (the tuft in the middle stays head)
+    "arm_y": (190, 440),
+}
+ARM_AXIS = (0.8, -0.6)  # left arm direction (X, Y) in the A-pose, shoulder -> paw; the right arm is mirrored
 
 
-def classify(c):
-    """Part name for each triangle centre c (N×3, in front pixels)."""
+def check_front_height(front_h):
+    """The pixel thresholds are tuned for Surya's front view; refuse a front view that is not the same scale."""
+    if abs(front_h / FRONT_H - 1) > FRONT_H_TOL:
+        raise ValueError(f"front view is {front_h:.0f} px tall but the part rules are tuned for {FRONT_H:.0f} px "
+                         f"(allowed {FRONT_H_TOL:.0%}): re-crop the views or retune JOINTS/CUT in parts3d.py")
+    return front_h / FRONT_H
+
+
+def scaled_joints(front_h):
+    k = front_h / FRONT_H
+    return {n: np.array(v, float) * k for n, v in JOINTS.items()}
+
+
+def classify(c, front_h=FRONT_H, joints=None, arm_axis=None):
+    """Part name for each triangle centre c (N×3, in front pixels).
+
+    Arms are cut by the plane through the shoulder joint perpendicular to the arm, so the arm's open end is a
+    circle around the joint (hidden by the shoulder ball). joints / arm_axis: measured values (front pixels)."""
+    k = front_h / FRONT_H
+    joints = joints or scaled_joints(front_h)
+    ax = np.asarray(arm_axis if arm_axis is not None else ARM_AXIS, float)
     X, Y = c[:, 0], c[:, 1]
     part = np.full(len(c), "body", dtype=object)
-    head = Y > 440
-    part[head] = "head"
-    ear = (Y > 770) | ((Y > 705) & (np.abs(X) > 58))
+    part[Y > CUT["head_y"] * k] = "head"
+    ear = (Y > CUT["ear_y"] * k) & (np.abs(X) > CUT["ear_x"] * k)
     part[ear & (X >= 0)] = "earL"
     part[ear & (X < 0)] = "earR"
-    arm = (np.abs(X) > 168) & (Y > 200) & (Y < 440)   # cut a little outside the shoulder joint (150) so the joint stays round
-    part[arm & (X > 0)] = "armL"
-    part[arm & (X < 0)] = "armR"
+    for name, side in (("armL", 1), ("armR", -1)):
+        j = joints[name]
+        along = (X - j[0]) * ax[0] * side + (Y - j[1]) * ax[1]
+        arm = (side * X > side * j[0]) & (along > 0) & (Y > CUT["arm_y"][0] * k) & (Y < CUT["arm_y"][1] * k)
+        part[arm] = name
     return part
 
 

@@ -18,8 +18,10 @@ from pathlib import Path
 
 import numpy as np
 from scipy import ndimage
+from scipy.spatial import cKDTree
 import trimesh
 
+import glbpost
 import hull3d as H
 import parts3d as R
 
@@ -28,8 +30,9 @@ GROUPS = {  # texture groups: parts sharing one texture image
     "body": (["body"], 1024, {}),
     "arms": (["armL", "armR"], 512, {"only": {"front", "back", "three_quarter"}, "sharpness": 2}),
 }
-ARM_MIN_X = 145   # front pixels from the centre where the arm starts
-ARM_Y = (190, 450)  # front pixels above the feet
+ARM_MIN_X = 145   # reference front pixels (see parts3d.FRONT_H) from the centre where the arm starts
+ARM_Y = (190, 450)  # reference front pixels above the feet
+BALL_FIT = 0.92   # joint ball radius / distance from the joint to the nearest surface (stays inside at rest)
 
 
 # ---------- arms ----------
@@ -38,7 +41,8 @@ def trace_arm(front, side, front_h):
     ys, xs = np.nonzero(front["mask"])
     X = xs - front["centre"]
     Y = front["bot"] - ys
-    sel = (side * X > ARM_MIN_X) & (Y > ARM_Y[0]) & (Y < ARM_Y[1])
+    k = front_h / R.FRONT_H
+    sel = (side * X > ARM_MIN_X * k) & (Y > ARM_Y[0] * k) & (Y < ARM_Y[1] * k)
     pts = np.stack([X[sel], Y[sel]], 1).astype(float)
     mu = pts.mean(0)
     w, v = np.linalg.eigh(np.cov((pts - mu).T))
@@ -57,11 +61,13 @@ def trace_arm(front, side, front_h):
         tc.append((lo + hi) / 2)
         sc.append((s[m].min() + s[m].max()) / 2)
         rr.append((s[m].max() - s[m].min()) / 2)
+    if len(tc) < 3:
+        raise RuntimeError(f"arm trace found only {len(tc)} usable rings (side {side}): check ARM_MIN_X / ARM_Y")
     tc, sc, rr = map(np.asarray, (tc, sc, rr))
     sc = ndimage.uniform_filter1d(sc, 5, mode="nearest")
     rr = ndimage.uniform_filter1d(rr, 5, mode="nearest")
     # extend the tube inward to the shoulder joint so it merges with the body
-    sh = np.array([side * R.JOINTS["armL"][0], R.JOINTS["armL"][1]], float)
+    sh = np.array([side * R.JOINTS["armL"][0], R.JOINTS["armL"][1]], float) * k
     t_sh = (sh - mu) @ a
     if t_sh < tc[0]:
         tc = np.concatenate([[t_sh], tc])
@@ -79,13 +85,14 @@ def arm_depth_centre(side_view, front_h, y_px):
 
 
 def replace_arms(inside, xs, ys, zs, views, front_h):
-    X, Y, Z = np.meshgrid(xs, ys, zs, indexing="ij")
-    z0 = arm_depth_centre(views["side"], front_h, R.JOINTS["armL"][1])
+    k = front_h / R.FRONT_H
+    X, Y, Z = np.meshgrid(xs.astype(np.float32), ys.astype(np.float32), zs.astype(np.float32), indexing="ij")
+    z0 = arm_depth_centre(views["side"], front_h, R.JOINTS["armL"][1] * k)
     for side in (1, -1):
         arm = trace_arm(views["front"], side, front_h)
-        zone = (side * X > ARM_MIN_X) & (Y > ARM_Y[0] - 20) & (Y < ARM_Y[1])
+        zone = (side * X > ARM_MIN_X * k) & (Y > (ARM_Y[0] - 20) * k) & (Y < ARM_Y[1] * k)
         inside[zone] = False
-        px = np.stack([X, Y], -1) - arm["mu"]
+        px = np.stack([X, Y], -1) - arm["mu"].astype(np.float32)
         t = px @ arm["a"]
         tcl = np.clip(t, arm["t"][0], arm["t"][-1])
         sc = np.interp(tcl, arm["t"], arm["s"])
@@ -106,7 +113,8 @@ def find_face(front):
     top, bot = front["top"], front["bot"]
     H_ = bot - top
     band = np.zeros_like(front["mask"])
-    band[int(top + 0.30 * H_):int(top + 0.55 * H_)] = True
+    band[int(top + 0.30 * H_):int(top + 0.55 * H_)] = True    # eye band, as fractions of the front height
+    k2 = (H_ / R.FRONT_H) ** 2                                    # blob areas scale with height squared
     dark = (L < 70) & front["mask"] & band
     lab, n = ndimage.label(dark)
     blobs = []
@@ -115,7 +123,7 @@ def find_face(front):
         w, h = np.ptp(xx) + 1, np.ptp(yy) + 1
         blobs.append({"u": xx.mean(), "v": yy.mean(), "w": w, "h": h, "size": len(xx)})
     # eyes: the two biggest roughly round dark blobs (the scarf is wide and flat, so it is skipped)
-    round_ = [b for b in blobs if 300 < b["size"] < 8000 and 0.7 < b["w"] / b["h"] < 1.4]
+    round_ = [b for b in blobs if 300 * k2 < b["size"] < 8000 * k2 and 0.7 < b["w"] / b["h"] < 1.4]
     round_.sort(key=lambda b: -b["size"])
     if len(round_) < 2:
         raise RuntimeError("could not find two eyes in the front view")
@@ -180,7 +188,7 @@ def coloured(mesh, rgb):
     return mesh
 
 
-def ellipsoid(rx, ry, rz, sub=3):
+def ellipsoid(rx, ry, rz, sub=2):
     m = trimesh.creation.icosphere(subdivisions=sub, radius=1.0)
     m.apply_scale([rx, ry, rz])
     return m
@@ -198,6 +206,7 @@ def main():
     views = {k: H.load_view(Path(args.views) / f) for k, (f, _) in H.VIEWS.items()}
     front = views["front"]
     front_h = float(front["bot"] - front["top"])
+    R.check_front_height(front_h)
     S = 1.0 / front_h
 
     print("1. carving the body")
@@ -213,7 +222,9 @@ def main():
     light.fix_normals()
     if (((light.vertices - light.vertices.mean(0)) * light.vertex_normals).sum(1)).mean() < 0:
         light.invert()
-    labels = R.classify(light.triangles_center)       # mesh is still in front pixels here
+    labels = R.classify(light.triangles_center, front_h)   # mesh is still in front pixels here
+    light_nrm = light.vertex_normals.copy()                    # smooth normals shared by every part across seams
+    light_tree = cKDTree(light.vertices)
     part_meshes = {}
     for gname, (members, size, kw) in GROUPS.items():
         idx = np.nonzero(np.isin(labels, members))[0]
@@ -223,21 +234,19 @@ def main():
         for name in members:
             fi = np.nonzero(lab == name)[0]
             if len(fi):
-                pm = textured.submesh([fi], append=True)
-                pm.visual.material.doubleSided = True
-                part_meshes[name] = pm
+                part_meshes[name] = textured.submesh([fi], append=True)
         print(f"   {gname}: {len(idx)} triangles, texture {size} px")
 
     print("4. face rig")
     eyes, nose, mouth_px = find_face(front)
     face_nodes = []
-    head_pivot = np.array(R.JOINTS["head"], float)
+    head_pivot = R.scaled_joints(front_h)["head"]
     for side_name, e in zip(["lidR", "lidL"], eyes):   # image-left eye = character's right
         X, Y = e["u"] - front["centre"], front["bot"] - e["v"]
         p, nrm = surface_hit(full, X, Y)
         r = e["r"]
-        fur = ring_colour(front, e["u"], e["v"], 1.5 * r, 2.2 * r) * 0.88   # a touch darker: lids catch more light than the painted fur
-        lid = ellipsoid(1.35 * r, 1.25 * r, 0.5 * r)
+        fur = ring_colour(front, e["u"], e["v"] - 2 * r, 0, 0.9 * r)   # the fur above the eye (unlit, so no shading)
+        lid = ellipsoid(1.5 * r, 1.25 * r, 0.5 * r)
         lid.apply_translation([0, -1.25 * r, 0])        # pivot at the lid's top edge
         coloured(lid, fur)
         M = basis(nrm)
@@ -249,21 +258,23 @@ def main():
     er = np.mean([e["r"] for e in eyes])
     mouth = coloured(ellipsoid(0.95 * er, 0.75 * er, 0.35 * er), (70, 22, 18))
     M = basis(nrm)
-    M[:3, 3] = p - nrm * 0.12 * er - head_pivot
+    M[:3, 3] = p - nrm * 0.30 * er - head_pivot          # sunk so it does not bulge in profile
     face_nodes.append(("mouth", mouth, M, [1, 0.001, 1]))
     tongue = coloured(ellipsoid(0.55 * er, 0.4 * er, 0.25 * er), (214, 112, 110))
     Mt = np.eye(4)
-    Mt[:3, 3] = [0, -0.35 * er, 0.05 * er]
+    Mt[:3, 3] = [0, -0.45 * er, 0.08 * er]   # low in the mouth: in front of the mouth's lower curve, behind its front
     print(f"   mouth at ({X:.0f},{Y:.0f}); nose at ({nose['u'] - front['centre']:.0f},{front['bot'] - nose['v']:.0f})")
 
     print("5. export")
-    pivots = {k: np.array(v, float) for k, v in R.JOINTS.items()}
+    pivots = R.scaled_joints(front_h)
     pivots["body"] = np.zeros(3)
+    head_pivot = pivots["head"]
     scene = trimesh.Scene()
     for name in ["body", "head", "earL", "earR", "armL", "armR"]:
         m = part_meshes[name].copy()
         m.apply_translation(-pivots[name])
         m.apply_scale(S)
+        m.vertex_normals = light_nrm[light_tree.query(m.vertices / S + pivots[name])[1]]
         parent = R.PARENT.get(name)
         local = (pivots[name] - (pivots[parent] if parent else 0)) * S
         scene.add_geometry(m, node_name=name, geom_name=name, parent_node_name=parent,
@@ -273,12 +284,32 @@ def main():
         T = M.copy(); T[:3, 3] *= S
         T = T @ np.diag(scale + [1])
         scene.add_geometry(g, node_name=name, geom_name=name, parent_node_name="head", transform=T)
+    # joint balls: closed fur spheres in the parent part, so a turned part never opens a see-through hole
+    fur_eye = ring_colour(front, eyes[0]["u"], eyes[0]["v"] - 2 * eyes[0]["r"], 0, 0.9 * eyes[0]["r"])
+    for ball, joint, parent in (("ballNeck", "head", "body"), ("ballArmL", "armL", "body"), ("ballArmR", "armR", "body"),
+                                ("ballEarL", "earL", "head"), ("ballEarR", "earR", "head")):
+        # the fattest spot within 24 px of the joint, so the ball fills the cut as fully as it can
+        g = np.mgrid[-24:25:4, -24:25:4, -24:25:4].reshape(3, -1).T + pivots[joint]
+        d = light_tree.query(g)[0]
+        c = g[np.argmax(d)]
+        r = BALL_FIT * d.max()
+        if joint.startswith("arm"):     # shoulder fur right at the joint; neck (scarf) and ears (pink inside) use head fur
+            col = ring_colour(front, front["centre"] + c[0], front["bot"] - c[1], 0, 0.5 * r)
+        else:
+            col = fur_eye
+        g = coloured(trimesh.creation.icosphere(subdivisions=2, radius=r * S), col)
+        local = (c - pivots[parent]) * S
+        scene.add_geometry(g, node_name=ball, geom_name=ball, parent_node_name=parent,
+                           transform=trimesh.transformations.translation_matrix(local))
+        print(f"   {ball}: radius {r:.0f} px, colour {np.round(col)}")
     tg = tongue.copy(); tg.apply_scale(S)
     Mt2 = Mt.copy(); Mt2[:3, 3] *= S
     scene.add_geometry(tg, node_name="tongue", geom_name="tongue", parent_node_name="mouth", transform=Mt2)
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     scene.export(out, include_normals=True)
+    glbpost.finalize(out, single_sided={"body", "head", "face", "earL", "earR", "armL", "armR",
+                                        "ballNeck", "ballArmL", "ballArmR", "ballEarL", "ballEarR"})
     tris = sum(len(g.faces) for g in scene.geometry.values())
     print(f"saved {out}: {out.stat().st_size // 1024} KB, {tris} triangles, {len(scene.geometry)} parts")
 
