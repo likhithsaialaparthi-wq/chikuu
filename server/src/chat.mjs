@@ -29,14 +29,24 @@ function validate(body) {
   // Last 10 messages, each cut to 500 characters; the conversation must start with the child (a user turn).
   const recent = history.slice(-MAX_HISTORY).map((m) => ({ role: m.role, content: m.content.slice(0, MAX_CONTENT) }));
   while (recent.length && recent[0].role !== 'user') recent.shift();
-  return { text, lang, history: recent };
+  const original = body.original == null ? null : requireString(body, 'original', { max: MAX_CONTENT });
+  return { text, lang, history: recent, original };
+}
+
+/** The child's turn as Claude sees it: the transcript in their own language (when sent) plus Sarvam's English. */
+export function childTurn({ text, lang, original }) {
+  if (!original) return text;
+  return `The child said (${LANG_NAMES[lang]}, speech-to-text): "${original}"\n`
+    + `Machine translation to English (may contain mistakes): "${text}"`;
 }
 
 export async function devChat(req, res, { config, anthropic }) {
   const input = validate(await readJson(req));
   if (!anthropic) throw new HttpError(501, 'not_configured', 'ANTHROPIC_API_KEY is not set in .env');
 
-  const system = `${CHAT_SYSTEM} The child speaks ${LANG_NAMES[input.lang]}; you see their words translated into English.`;
+  const system = `${CHAT_SYSTEM} The child speaks ${LANG_NAMES[input.lang]}. You get their words as transcribed by`
+    + ` speech-to-text plus a machine translation into English; trust the original ${LANG_NAMES[input.lang]} where the`
+    + ' translation looks wrong. Always reply in simple English only (it is translated back for the child).';
   const t0 = Date.now();
   let resp;
   try {
@@ -46,7 +56,7 @@ export async function devChat(req, res, { config, anthropic }) {
       thinking: { type: 'disabled' },
       output_config: { effort: 'low' },
       system,
-      messages: [...input.history, { role: 'user', content: input.text }],
+      messages: [...input.history, { role: 'user', content: childTurn(input) }],
     }, { timeout: config.chatTimeoutMs });
   } catch (e) {
     if (e instanceof Anthropic.APIConnectionTimeoutError) throw new HttpError(504, 'timeout', 'Surya (Claude) took too long to answer');

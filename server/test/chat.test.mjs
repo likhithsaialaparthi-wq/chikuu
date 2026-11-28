@@ -96,6 +96,18 @@ test('/dev/chat: Claude Haiku as Surya, thinking off, low effort, ~200 tokens, 6
   assert.ok(!('temperature' in lastParams));
 });
 
+test('/dev/chat: the original Telugu goes to Claude next to the English translation', async () => {
+  nextReply = claudeSays('Mangoes!');
+  const r = await post(app.base, '/dev/chat', { text: 'Which fruit do you like?', original: 'నీకు ఏ పండు ఇష్టం?', lang: 'te-IN' });
+  assert.equal(r.status, 200);
+  const content = lastParams.messages.at(-1).content;
+  assert.match(content, /నీకు ఏ పండు ఇష్టం\?/);
+  assert.match(content, /Which fruit do you like\?/);
+  assert.match(lastParams.system, /trust the original Telugu/);
+  const bad = await post(app.base, '/dev/chat', { text: 'x', original: 42, lang: 'te-IN' });
+  assert.equal(bad.status, 400);
+});
+
 test('/dev/chat: history capped to the last 10 messages, each cut to 500 chars, starting with the child', async () => {
   nextReply = claudeSays('Hop hop!');
   const history = [];

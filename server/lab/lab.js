@@ -324,8 +324,8 @@ async function runChat(text, turn) {
     const english = await translateHop(text, lang, 'en-IN', turn, 'in');
 
     step = 'Claude /dev/chat';
-    const req = { text: english.slice(0, 500), history: state.chat, lang };
-    log('claude', `🤖 → Claude /dev/chat: "${req.text}" (${state.chat.length} earlier messages)`, req);
+    const req = { text: english.slice(0, 500), original: text.slice(0, 500), history: state.chat, lang };
+    log('claude', `🤖 → Claude /dev/chat: "${req.original}" + English "${req.text}" (${state.chat.length} earlier messages)`, req);
     emote('thinking');
     const t0 = now();
     const res = await api('/dev/chat', { json: req });
