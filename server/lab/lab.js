@@ -477,7 +477,7 @@ async function pressTalk() {
     turn.queue = [];
   };
   ws.onmessage = (ev) => onProxyMessage(turn, JSON.parse(ev.data));
-  ws.onerror = () => log('error', 'WebSocket error (is the backend running? token ok?)');
+  ws.onerror = () => { if (!turn.final?.cancelled) log('error', 'WebSocket error (is the backend running? token ok?)'); };
   ws.onclose = (ev) => {
     if (!turn.final) {
       log('error', `socket closed before a final (code ${ev.code}${ev.reason ? `, ${ev.reason}` : ''})`);
@@ -503,11 +503,36 @@ async function pressTalk() {
 }
 var micBlocked = false; // eslint-disable-line no-var -- hoisted: refreshTalk may run before this line
 
-async function startMic(turn) {
-  const stream = await navigator.mediaDevices.getUserMedia({
+// The microphone is asked for once and then kept open, so every later press starts instantly. (Opening it per press
+// cost ~10 s the first time while Chrome showed its permission prompt, and a quick release then sent 0 frames.)
+// Audio still only goes to Sarvam while the button is held.
+let micStream = null;
+let micPending = null;
+async function ensureMic() {
+  if (micStream && micStream.getAudioTracks().some((t) => t.readyState === 'live')) return micStream;
+  micPending ??= navigator.mediaDevices.getUserMedia({
     audio: { channelCount: 1, echoCancellation: true, noiseSuppression: true, autoGainControl: true },
-  });
+  }).finally(() => { micPending = null; });
+  micStream = await micPending;
+  return micStream;
+}
+// Ask for the microphone at the first click on the page (a mode tab, a word…), before the first hold-to-talk.
+document.addEventListener('pointerdown', (e) => {
+  if (micStream || e.target.closest?.('#talk')) return;
+  ensureMic().then(() => log('mic', '🎤 microphone allowed and ready')).catch(() => { /* explained on the first press */ });
+}, { capture: true });
+
+async function startMic(turn) {
+  const hadMic = Boolean(micStream);
+  const stream = await ensureMic();
   const ctx = await micContext();
+  if (!hadMic && now() - turn.t0 > 1500) {
+    // The permission prompt (or a slow device) ate the press: the child was not being recorded meanwhile.
+    turn.micJustAllowed = true;
+    log('mic', `🎤 microphone switched on (${Math.round(now() - turn.t0)} ms, permission prompt). This press is skipped: hold the button again and speak.`);
+    $('talkHint').textContent = '✅ Microphone is on now. Hold the button again and speak.';
+    return;
+  }
   const src = ctx.createMediaStreamSource(stream);
   const node = new AudioWorkletNode(ctx, 'chikuu-down');
   src.connect(node);
@@ -515,7 +540,6 @@ async function startMic(turn) {
   turn.stopMic = () => {
     src.disconnect();
     node.disconnect();
-    stream.getTracks().forEach((t) => t.stop());
     puppet.setLevel(0);
   };
   turn.node = node;
@@ -545,6 +569,21 @@ async function releaseTalk() {
     await new Promise((r) => { turn.onFlushed = r; turn.node.port.postMessage('flush'); setTimeout(r, 300); });
     turn.stopMic();
   }
+  const seconds = turn.samples / 16000;
+  if (turn.micJustAllowed || seconds < 0.4) {
+    // Nothing worth transcribing: cancel instead of sending Sarvam empty audio (it answers "Transcription failed").
+    if (!turn.micJustAllowed) {
+      log('mic', `🎤 released after only ${seconds.toFixed(1)} s of audio → cancelled, nothing sent. Keep holding the button while you speak.`);
+      $('talkHint').textContent = 'Keep holding the button while you speak, then let go.';
+    }
+    turn.send(JSON.stringify({ type: 'cancel' }));
+    turn.final = { cancelled: true };
+    try { turn.ws.close(1000); } catch { /* closed */ }
+    endMicTurn(turn);
+    emote('neutral');
+    return;
+  }
+  $('talkHint').textContent = '';
   turn.releaseAt = now();
   log('mic', `🎤 released: ${turn.frames} frames (${(turn.samples / 16000).toFixed(1)} s audio) → {type:"finish"}`);
   turn.send(JSON.stringify({ type: 'finish' }));
