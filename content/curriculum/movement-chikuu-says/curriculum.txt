@@ -1,0 +1,358 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: movement-chikuu-says
+TITLE-EN: Chikuu says: move and play
+TITLE-TE: చిక్కు చెబుతోంది: కదులుదాం, ఆడుకుందాం
+TITLE-HI: चिक्कू कहता है: चलो हिलें-डुलें
+AGES: 3-6
+AREA: body
+MONTHS: all
+DAY: any
+TRADITION: all
+REGION: all
+GOAL: The child plays the Chikuu says listening game with body parts, big moves and animal moves, plays freeze-dance, tries six gentle kid yoga poses with slow breathing, and ends with a calm cool-down.
+ACTIVITIES: chikuu-says freeze-dance true-or-silly
+TEACHER NOTES:
+  - The rule: do the move only when the friend says "Chikuu says". If the friend does not say it, keep still. A child who moves anyway is never out; everyone laughs together and the game goes on.
+  - Safety first: clear a space, move away from tables and sharp corners, and move slowly near furniture. Bare feet or socks off on a smooth floor.
+  - Yoga is gentle. Never push a child into a pose; any part of a pose is fine. Tree pose: let the child hold a wall or a grown-up's hand. Stop if anything hurts.
+  - A child who cannot stand or jump can do every move sitting: wave arms, nod, wiggle fingers. Praise any movement.
+  - Pose pictures: graphic drawings and real photos of Indian children doing each pose (own family with permission, or Pexels / Unsplash with a clear licence; note the source).
+  - No answer is needed for chikuu-says and freeze-dance; a parent can tap done.
+
+== LESSON 00: Hello, let us move ==
+SAY intro
+  en: Let us play Chikuu says! Stand up and get ready to move!
+  te: "చిక్కు చెబుతోంది" ఆట ఆడుకుందాం! లేచి నిలబడు, కదలడానికి సిద్ధంగా ఉండు!
+  hi: चलो "चिक्कू कहता है" खेलें! खड़े हो जाओ, हिलने-डुलने को तैयार!
+SAY rules
+  en: The rule: move only when you hear "Chikuu says". If I do not say it, keep still! If you move anyway, no problem. We laugh together and play on.
+  te: నియమం: "చిక్కు చెబుతోంది" అని వింటేనే కదులు. నేను అలా అనకపోతే, కదలకుండా ఉండు! కదిలినా పర్వాలేదు. కలిసి నవ్వుకుని ఆట కొనసాగిద్దాం.
+  hi: नियम: तभी हिलो जब सुनो "चिक्कू कहता है"। अगर मैं यह न कहूँ, तो बिल्कुल स्थिर रहो! हिल भी जाओ तो कोई बात नहीं। हम साथ हँसेंगे और खेलते रहेंगे।
+SAY safety
+  en: First, let us make some space. Move away from tables and sharp corners. Near furniture, move slowly.
+  te: ముందు కొంచెం చోటు చేసుకుందాం. బల్లలకు, మొనదేలిన మూలలకు దూరంగా జరుగు. సామాన్ల దగ్గర మెల్లగా కదులు.
+  hi: पहले थोड़ी जगह बना लें। मेज़ और नुकीले कोनों से दूर हटो। फ़र्नीचर के पास धीरे-धीरे हिलो।
+KIND cheer
+  en: Wow, great moving!
+  te: వావ్, భలే కదిలావు!
+  hi: वाह, बहुत बढ़िया!
+KIND retry
+  en: Oops, Chikuu did not say it! Ha ha, let us laugh and play again!
+  te: అయ్యో, చిక్కు చెప్పలేదు కదా! హహ్హ, నవ్వుకుని మళ్ళీ ఆడదాం!
+  hi: अरे, चिक्कू ने तो कहा ही नहीं! हा हा, चलो हँसें और फिर खेलें!
+
+== LESSON 01: Touch your nose ==
+SAY l1-intro
+  en: Let us touch our body parts. Listen for "Chikuu says"!
+  te: మన శరీర భాగాలు ముట్టుకుందాం. "చిక్కు చెబుతోంది" అని వినబడుతుందేమో విను!
+  hi: चलो शरीर के अंग छुएँ। ध्यान से सुनो "चिक्कू कहता है"!
+ASK l1-nose [chikuu-says]
+  image: nose
+  en: Chikuu says: touch your nose!
+  te: చిక్కు చెబుతోంది: నీ ముక్కు ముట్టుకో!
+  hi: चिक्कू कहता है: अपनी नाक छुओ!
+ASK l1-ears [chikuu-says]
+  image: ear
+  en: Chikuu says: hold your ears!
+  te: చిక్కు చెబుతోంది: నీ చెవులు పట్టుకో!
+  hi: चिक्कू कहता है: अपने कान पकड़ो!
+ASK l1-head [chikuu-says]
+  image: head
+  en: Chikuu says: pat your head, pat pat pat!
+  te: చిక్కు చెబుతోంది: నీ తల మీద తట్టు, తట్ తట్ తట్!
+  hi: चिक्कू कहता है: अपना सिर थपथपाओ, थप थप थप!
+ASK l1-shoulders [chikuu-says]
+  image: shoulder
+  en: Chikuu says: touch your shoulders!
+  te: చిక్కు చెబుతోంది: నీ భుజాలు ముట్టుకో!
+  hi: चिक्कू कहता है: अपने कंधे छुओ!
+ASK l1-trick [chikuu-says]
+  en: Touch your tummy! ... Oh, Chikuu did not say it! Ha ha, let us laugh together!
+  te: నీ పొట్ట ముట్టుకో! ... అరె, చిక్కు చెప్పలేదు! హహ్హ, కలిసి నవ్వుకుందాం!
+  hi: अपना पेट छुओ! ... अरे, चिक्कू ने तो कहा ही नहीं! हा हा, साथ में हँसें!
+ASK l1-knees [chikuu-says]
+  image: knee
+  en: Chikuu says: touch your knees!
+  te: చిక్కు చెబుతోంది: నీ మోకాళ్ళు ముట్టుకో!
+  hi: चिक्कू कहता है: अपने घुटने छुओ!
+ASK l1-toes [chikuu-says]
+  image: toe
+  en: Chikuu says: bend down slowly and touch your toes!
+  te: చిక్కు చెబుతోంది: మెల్లగా వంగి, నీ కాలి వేళ్ళు ముట్టుకో!
+  hi: चिक्कू कहता है: धीरे से झुको और पैरों की उँगलियाँ छुओ!
+ASK l1-eyes [chikuu-says]
+  image: eye
+  en: Chikuu says: close your eyes... now open them!
+  te: చిక్కు చెబుతోంది: కళ్ళు మూసుకో... ఇప్పుడు తెరువు!
+  hi: चिक्कू कहता है: आँखें बंद करो... अब खोलो!
+ASK l1-sky [true-or-silly]
+  en: Chikuu says: touch your... sky! Is the sky a part of our body? True, or silly?
+  te: చిక్కు చెబుతోంది: నీ... ఆకాశం ముట్టుకో! ఆకాశం మన శరీరంలో భాగమా? నిజమా, లేక సిల్లీనా?
+  hi: चिक्कू कहता है: अपना... आसमान छुओ! क्या आसमान हमारे शरीर का अंग है? सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 02: Big moves ==
+SAY l2-intro
+  en: Now big moves! Jump, hop, spin, march and stretch.
+  te: ఇప్పుడు పెద్ద కదలికలు! ఎగురు, గెంతు, తిరుగు, కవాతు చెయ్యి, సాగు.
+  hi: अब बड़ी हरकतें! कूदो, फुदको, घूमो, क़दमताल करो और खिंचो।
+ASK l2-jump [chikuu-says]
+  image: action-jump
+  en: Chikuu says: jump up high, three times!
+  te: చిక్కు చెబుతోంది: మూడు సార్లు ఎత్తుకు ఎగురు!
+  hi: चिक्कू कहता है: तीन बार ऊँचा कूदो!
+ASK l2-hop [chikuu-says]
+  image: action-hop
+  en: Chikuu says: hop on one foot! Now hop on the other foot!
+  te: చిక్కు చెబుతోంది: ఒంటికాలి మీద గెంతు! ఇప్పుడు ఇంకో కాలి మీద!
+  hi: चिक्कू कहता है: एक पैर पर फुदको! अब दूसरे पैर पर!
+ASK l2-spin [chikuu-says]
+  image: action-spin
+  en: Chikuu says: spin around slowly, just one time!
+  te: చిక్కు చెబుతోంది: మెల్లగా ఒక్కసారి గుండ్రంగా తిరుగు!
+  hi: चिक्कू कहता है: धीरे से बस एक बार गोल घूमो!
+ASK l2-trick [chikuu-says]
+  en: Jump! ... Hee hee, Chikuu did not say it! Let us laugh together!
+  te: ఎగురు! ... హిహి, చిక్కు చెప్పలేదు! కలిసి నవ్వుకుందాం!
+  hi: कूदो! ... ही ही, चिक्कू ने तो कहा ही नहीं! चलो साथ में हँसें!
+ASK l2-march [chikuu-says]
+  image: action-march
+  en: Chikuu says: march like a soldier, left, right, left, right!
+  te: చిక్కు చెబుతోంది: సైనికుడిలా కవాతు చెయ్యి, ఎడమ, కుడి, ఎడమ, కుడి!
+  hi: चिक्कू कहता है: सिपाही की तरह क़दमताल करो, बायाँ, दायाँ, बायाँ, दायाँ!
+ASK l2-stretch [chikuu-says]
+  image: action-stretch
+  en: Chikuu says: reach your arms up and stretch tall like a giraffe!
+  te: చిక్కు చెబుతోంది: చేతులు పైకి చాచి, జిరాఫీలా పొడవుగా సాగు!
+  hi: चिक्कू कहता है: हाथ ऊपर फैलाओ और जिराफ़ जैसे लंबे खिंचो!
+ASK l2-clap [chikuu-says]
+  image: action-clap
+  en: Chikuu says: clap five times! One, two, three, four, five!
+  te: చిక్కు చెబుతోంది: ఐదు సార్లు చప్పట్లు కొట్టు! ఒకటి, రెండు, మూడు, నాలుగు, ఐదు!
+  hi: चिक्कू कहता है: पाँच बार ताली बजाओ! एक, दो, तीन, चार, पाँच!
+ASK l2-stomp [chikuu-says]
+  image: action-stomp
+  en: Chikuu says: stomp your feet, stomp stomp stomp!
+  te: చిక్కు చెబుతోంది: కాళ్ళతో నేల మీద దబ దబ దబ తట్టు!
+  hi: चिक्कू कहता है: पैर पटको, धम धम धम!
+ASK l2-ears [true-or-silly]
+  en: Chikuu says: jump with your ears! Can we jump with our ears? True, or silly?
+  te: చిక్కు చెబుతోంది: చెవులతో ఎగురు! మనం చెవులతో ఎగరగలమా? నిజమా, లేక సిల్లీనా?
+  hi: चिक्कू कहता है: कानों से कूदो! क्या हम कानों से कूदते हैं? सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 03: Animal moves ==
+SAY l3-intro
+  en: Let us move like animals! Big ones, small ones, flying ones!
+  te: జంతువుల్లా కదులుదాం! పెద్దవి, చిన్నవి, ఎగిరేవి!
+  hi: चलो जानवरों की तरह चलें! बड़े, छोटे और उड़ने वाले!
+ASK l3-elephant [chikuu-says]
+  image: move-elephant
+  en: Chikuu says: walk like a big elephant! Swing your arm like a trunk.
+  te: చిక్కు చెబుతోంది: పెద్ద ఏనుగులా నడువు! చేతిని తొండంలా ఊపు.
+  hi: चिक्कू कहता है: बड़े हाथी की तरह चलो! हाथ को सूँड जैसा झुलाओ।
+ASK l3-frog [chikuu-says]
+  image: move-frog
+  en: Chikuu says: squat down and hop like a frog! Ribbit, ribbit!
+  te: చిక్కు చెబుతోంది: కిందికి కూర్చుని కప్పలా గెంతు! బెక బెక!
+  hi: चिक्कू कहता है: नीचे बैठकर मेंढक की तरह कूदो! टर्र टर्र!
+ASK l3-bird [chikuu-says]
+  image: move-bird
+  en: Chikuu says: open your wings and fly like a bird!
+  te: చిక్కు చెబుతోంది: రెక్కలు చాచి పక్షిలా ఎగురు!
+  hi: चिक्कू कहता है: पंख फैलाओ और चिड़िया की तरह उड़ो!
+ASK l3-trick [chikuu-says]
+  en: Fly like a bird! ... Oh-ho, Chikuu did not say it! Ha ha!
+  te: పక్షిలా ఎగురు! ... ఓహో, చిక్కు చెప్పలేదు! హహ్హ!
+  hi: चिड़िया की तरह उड़ो! ... ओहो, चिक्कू ने तो कहा ही नहीं! हा हा!
+ASK l3-snake [chikuu-says]
+  image: move-snake
+  en: Chikuu says: lie on your tummy and slither like a snake! Sss!
+  te: చిక్కు చెబుతోంది: బోర్లా పడుకుని పాములా పాకు! స్స్స్!
+  hi: चिक्कू कहता है: पेट के बल लेटो और साँप की तरह सरको! स्स्स!
+ASK l3-duck [chikuu-says]
+  image: move-duck
+  en: Chikuu says: waddle like a duck! Quack, quack!
+  te: చిక్కు చెబుతోంది: బాతులా అటూ ఇటూ ఊగుతూ నడువు! క్వాక్, క్వాక్!
+  hi: चिक्कू कहता है: बत्तख की तरह मटक-मटककर चलो! क्वैक, क्वैक!
+ASK l3-flyelephant [true-or-silly]
+  en: An elephant flies like a bird! True, or silly?
+  te: ఏనుగు పక్షిలా ఎగురుతుంది! నిజమా, లేక సిల్లీనా?
+  hi: हाथी चिड़िया की तरह उड़ता है! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 04: Slow and fast ==
+SAY l4-intro
+  en: Now slow and fast! Slow like a tortoise, fast like a rabbit.
+  te: ఇప్పుడు మెల్లగా, వేగంగా! తాబేలులా మెల్లగా, కుందేలులా వేగంగా.
+  hi: अब धीरे और तेज़! कछुए जैसे धीरे, ख़रगोश जैसे तेज़।
+ASK l4-tortoise [chikuu-says]
+  image: tortoise
+  en: Chikuu says: walk slowly, slowly, like a tortoise.
+  te: చిక్కు చెబుతోంది: తాబేలులా మెల్లగా, మెల్లగా నడువు.
+  hi: चिक्कू कहता है: कछुए की तरह धीरे-धीरे चलो।
+ASK l4-run [chikuu-says]
+  image: action-run
+  en: Chikuu says: run fast on the spot! Stay in one place.
+  te: చిక్కు చెబుతోంది: ఉన్న చోటే వేగంగా పరిగెత్తు! ముందుకు వెళ్ళకు.
+  hi: चिक्कू कहता है: अपनी जगह पर ही तेज़ दौड़ो! आगे मत जाओ।
+ASK l4-clap [chikuu-says]
+  en: Chikuu says: clap slowly... now fast, fast, fast!
+  te: చిక్కు చెబుతోంది: మెల్లగా చప్పట్లు కొట్టు... ఇప్పుడు వేగంగా, వేగంగా, వేగంగా!
+  hi: चिक्कू कहता है: धीरे-धीरे ताली बजाओ... अब तेज़, तेज़, तेज़!
+ASK l4-tree [chikuu-says]
+  en: Chikuu says: wave your arms slowly, like a tree in the wind.
+  te: చిక్కు చెబుతోంది: గాలికి ఊగే చెట్టులా చేతులు మెల్లగా ఊపు.
+  hi: चिक्कू कहता है: हवा में पेड़ की तरह धीरे-धीरे हाथ हिलाओ।
+ASK l4-trick [chikuu-says]
+  en: Run fast! ... Ha ha, Chikuu did not say it!
+  te: వేగంగా పరిగెత్తు! ... హహ్హ, చిక్కు చెప్పలేదు!
+  hi: तेज़ दौड़ो! ... हा हा, चिक्कू ने तो कहा ही नहीं!
+ASK l4-statue [chikuu-says]
+  image: action-stand
+  en: Chikuu says: walk fast... and stop! Stand still like a statue.
+  te: చిక్కు చెబుతోంది: వేగంగా నడువు... ఆగు! బొమ్మలా కదలకుండా నిలబడు.
+  hi: चिक्कू कहता है: तेज़ चलो... और रुको! मूर्ति की तरह स्थिर खड़े रहो।
+
+== LESSON 05: Freeze dance ==
+SAY l5-intro
+  en: Freeze dance! When the music plays, dance. When I say "Freeze!", stop like a statue.
+  te: ఫ్రీజ్ డాన్స్! పాట వస్తుంటే డాన్స్ చెయ్యి. నేను "ఫ్రీజ్!" అనగానే బొమ్మలా ఆగిపో.
+  hi: फ़्रीज़ डांस! संगीत बजे तो नाचो। मैं "फ़्रीज़!" कहूँ तो मूर्ति की तरह रुक जाओ।
+ASK l5-fd1 [freeze-dance]
+  image: action-dance
+  en: Dance, dance, dance... Freeze!
+  te: డాన్స్, డాన్స్, డాన్స్... ఫ్రీజ్!
+  hi: नाचो, नाचो, नाचो... फ़्रीज़!
+ASK l5-fd2 [freeze-dance]
+  en: Dance like a happy monkey... Freeze!
+  te: సంతోషంగా ఉన్న కోతిలా డాన్స్ చెయ్యి... ఫ్రీజ్!
+  hi: ख़ुश बंदर की तरह नाचो... फ़्रीज़!
+ASK l5-fd3 [freeze-dance]
+  en: Dance with your arms up high... Freeze! Keep your arms up!
+  te: చేతులు పైకెత్తి డాన్స్ చెయ్యి... ఫ్రీజ్! చేతులు పైనే ఉంచు!
+  hi: हाथ ऊपर करके नाचो... फ़्रीज़! हाथ ऊपर ही रखो!
+ASK l5-fd4 [freeze-dance]
+  en: Dance very slowly, like slow motion... Freeze!
+  te: స్లో మోషన్‌లా చాలా మెల్లగా డాన్స్ చెయ్యి... ఫ్రీజ్!
+  hi: स्लो मोशन में बहुत धीरे-धीरे नाचो... फ़्रीज़!
+ASK l5-fd5 [freeze-dance]
+  en: Dance and make a funny face... Freeze with your funny face!
+  te: డాన్స్ చేస్తూ నవ్వొచ్చే ముఖం పెట్టు... అదే ముఖంతో ఫ్రీజ్!
+  hi: नाचते हुए मज़ेदार चेहरा बनाओ... उसी चेहरे के साथ फ़्रीज़!
+SAY l5-done
+  en: What wonderful statues! Big claps for you!
+  te: ఎంత అందమైన బొమ్మలు! నీకు పెద్ద చప్పట్లు!
+  hi: क्या शानदार मूर्ति! तुम्हारे लिए ज़ोरदार तालियाँ!
+
+== LESSON 06: Kid yoga ==
+SAY l6-intro
+  en: Now kid yoga! Move slowly and breathe gently. Never push hard. If anything hurts, stop.
+  te: ఇప్పుడు పిల్లల యోగా! మెల్లగా కదులు, నెమ్మదిగా ఊపిరి తీసుకో. గట్టిగా లాగకు. ఎక్కడైనా నొప్పి అనిపిస్తే ఆపేయి.
+  hi: अब बच्चों का योग! धीरे-धीरे करो, आराम से साँस लो। ज़ोर मत लगाओ। कहीं दर्द हो तो रुक जाओ।
+SAY l6-breath
+  en: Breathe in through your nose, like smelling a flower. Breathe out softly, like blowing a candle.
+  te: పువ్వు వాసన చూసినట్టు ముక్కుతో గాలి పీల్చు. కొవ్వొత్తిని ఊదినట్టు మెల్లగా గాలి వదులు.
+  hi: फूल सूँघने की तरह नाक से साँस अंदर लो। मोमबत्ती फूँकने की तरह धीरे से साँस बाहर छोड़ो।
+ASK l6-mountain [chikuu-says]
+  image: pose-mountain
+  en: Chikuu says: mountain pose! Stand tall, feet together, arms by your sides. Breathe in... breathe out.
+  te: చిక్కు చెబుతోంది: తాడాసనం! కొండలా నిటారుగా నిలబడు, పాదాలు దగ్గరగా, చేతులు పక్కన. గాలి పీల్చు... వదులు.
+  hi: चिक्कू कहता है: ताड़ासन! पहाड़ की तरह सीधे खड़े हो जाओ, पैर पास-पास, हाथ बगल में। साँस लो... छोड़ो।
+ASK l6-tree [chikuu-says]
+  image: pose-tree
+  en: Chikuu says: tree pose! Stand on one foot and rest the other foot on your leg. Hands together. Hold a wall if you like.
+  te: చిక్కు చెబుతోంది: వృక్షాసనం! ఒంటికాలి మీద నిలబడి, ఇంకో పాదాన్ని కాలి మీద ఆనించు. చేతులు జోడించు. కావాలంటే గోడ పట్టుకో.
+  hi: चिक्कू कहता है: वृक्षासन! एक पैर पर खड़े हो, दूसरा पैर टाँग पर टिकाओ। हाथ जोड़ो। चाहो तो दीवार पकड़ लो।
+ASK l6-butterfly [chikuu-says]
+  image: pose-butterfly
+  en: Chikuu says: butterfly pose! Sit down, put the soles of your feet together, and flap your knees gently like wings.
+  te: చిక్కు చెబుతోంది: సీతాకోకచిలుక ఆసనం! కూర్చుని, అరికాళ్ళు కలిపి, మోకాళ్ళను రెక్కల్లా మెల్లగా ఊపు.
+  hi: चिक्कू कहता है: तितली आसन! बैठ जाओ, पैरों के तलवे मिलाओ और घुटनों को पंखों की तरह धीरे से हिलाओ।
+ASK l6-catcow [chikuu-says]
+  image: pose-cat-cow
+  en: Chikuu says: cat and cow! On hands and knees, breathe in and look up, moo! Breathe out and round your back, meow!
+  te: చిక్కు చెబుతోంది: పిల్లి, ఆవు! చేతులు, మోకాళ్ళ మీద ఉండి, గాలి పీల్చి పైకి చూడు, అంబా! గాలి వదిలి వీపు గుండ్రంగా వంచు, మియావ్!
+  hi: चिक्कू कहता है: बिल्ली और गाय! हाथों और घुटनों पर आओ, साँस लेकर ऊपर देखो, बाँ! साँस छोड़कर पीठ गोल करो, म्याऊँ!
+ASK l6-cobra [chikuu-says]
+  image: pose-cobra
+  en: Chikuu says: cobra pose! Lie on your tummy, hands under your shoulders, and gently lift your chest. Hiss softly, sss!
+  te: చిక్కు చెబుతోంది: భుజంగాసనం! బోర్లా పడుకుని, చేతులు భుజాల కింద పెట్టి, ఛాతీని మెల్లగా పైకి ఎత్తు. మెల్లగా బుస, స్స్స్!
+  hi: चिक्कू कहता है: भुजंगासन! पेट के बल लेटो, हाथ कंधों के नीचे रखो और धीरे से छाती ऊपर उठाओ। धीरे से फुफकारो, स्स्स!
+ASK l6-child [chikuu-says]
+  image: pose-child
+  en: Chikuu says: child's pose! Kneel, sit back on your heels, fold forward and rest your forehead on the floor. Breathe slowly.
+  te: చిక్కు చెబుతోంది: బాలాసనం! మోకాళ్ళ మీద కూర్చుని, మడమల మీదకు వెనక్కి వాలి, ముందుకు వంగి నుదురు నేలకు ఆనించు. మెల్లగా ఊపిరి తీసుకో.
+  hi: चिक्कू कहता है: बालासन! घुटनों के बल बैठो, एड़ियों पर पीछे टिको, आगे झुककर माथा ज़मीन पर रखो। धीरे-धीरे साँस लो।
+ASK l6-head [true-or-silly]
+  en: In tree pose, we stand on our head! True, or silly?
+  te: వృక్షాసనంలో తల మీద నిలబడతాం! నిజమా, లేక సిల్లీనా?
+  hi: वृक्षासन में हम सिर के बल खड़े होते हैं! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 07: Calm down ==
+SAY l7-intro
+  en: Our bodies worked hard. Time to calm down, slowly and quietly.
+  te: మన శరీరం బాగా కష్టపడింది. ఇప్పుడు మెల్లగా, నిశ్శబ్దంగా విశ్రాంతి తీసుకుందాం.
+  hi: हमारे शरीर ने ख़ूब मेहनत की। अब धीरे-धीरे, चुपचाप आराम करें।
+ASK l7-balloon [chikuu-says]
+  en: Chikuu says: breathe in slowly and fill your tummy like a balloon... now breathe out slowly, sss.
+  te: చిక్కు చెబుతోంది: మెల్లగా గాలి పీల్చి పొట్టను బుడగలా నింపు... ఇప్పుడు మెల్లగా వదులు, స్స్స్.
+  hi: चिक्कू कहता है: धीरे से साँस लेकर पेट को गुब्बारे जैसा फुलाओ... अब धीरे से छोड़ो, स्स्स।
+ASK l7-shake [chikuu-says]
+  en: Chikuu says: gently shake your hands, then your feet, then let them rest.
+  te: చిక్కు చెబుతోంది: చేతులు మెల్లగా విదిలించు, తర్వాత కాళ్ళు, తర్వాత విశ్రాంతి ఇవ్వు.
+  hi: चिक्कू कहता है: धीरे से हाथ झटको, फिर पैर, फिर उन्हें आराम दो।
+ASK l7-rest [chikuu-says]
+  image: pose-rest
+  en: Chikuu says: lie on your back like a sleepy starfish, arms and legs out, and close your eyes.
+  te: చిక్కు చెబుతోంది: నిద్రపోయే నక్షత్ర చేపలా వెల్లకిలా పడుకుని, చేతులు కాళ్ళు చాపి, కళ్ళు మూసుకో.
+  hi: चिक्कू कहता है: सोती हुई तारामछली की तरह पीठ के बल लेटो, हाथ-पैर फैलाओ और आँखें बंद करो।
+SAY l7-quiet
+  en: Listen... what sounds can you hear? Breathe slowly. Now wiggle your fingers and toes, and sit up slowly.
+  te: విను... ఏ శబ్దాలు వినిపిస్తున్నాయి? మెల్లగా ఊపిరి తీసుకో. ఇప్పుడు చేతి వేళ్ళు, కాలి వేళ్ళు కదిలించి, మెల్లగా లేచి కూర్చో.
+  hi: सुनो... कौन-सी आवाज़ें सुनाई दे रही हैं? धीरे-धीरे साँस लो। अब हाथ-पैर की उँगलियाँ हिलाओ और धीरे से उठकर बैठो।
+
+== REVIEW: Chikuu says ==
+SAY review-intro
+  en: One more round of Chikuu says! Listen carefully!
+  te: ఇంకో రౌండ్ చిక్కు చెబుతోంది ఆట! జాగ్రత్తగా విను!
+  hi: "चिक्कू कहता है" का एक और दौर! ध्यान से सुनो!
+ASK r-nose [chikuu-says]
+  image: nose
+  en: Chikuu says: touch your nose, then your toes!
+  te: చిక్కు చెబుతోంది: ముక్కు ముట్టుకో, తర్వాత కాలి వేళ్ళు!
+  hi: चिक्कू कहता है: नाक छुओ, फिर पैरों की उँगलियाँ!
+ASK r-trick [chikuu-says]
+  en: Clap your hands! ... Ha ha, Chikuu did not say it!
+  te: చప్పట్లు కొట్టు! ... హహ్హ, చిక్కు చెప్పలేదు!
+  hi: ताली बजाओ! ... हा हा, चिक्कू ने तो कहा ही नहीं!
+ASK r-frog [chikuu-says]
+  image: move-frog
+  en: Chikuu says: hop like a frog, three hops!
+  te: చిక్కు చెబుతోంది: కప్పలా మూడు గెంతులు గెంతు!
+  hi: चिक्कू कहता है: मेंढक की तरह तीन बार कूदो!
+ASK r-fd [freeze-dance]
+  image: action-dance
+  en: Dance, dance, dance... Freeze!
+  te: డాన్స్, డాన్స్, డాన్స్... ఫ్రీజ్!
+  hi: नाचो, नाचो, नाचो... फ़्रीज़!
+ASK r-tree [chikuu-says]
+  image: pose-tree
+  en: Chikuu says: tree pose! Stand on one foot, tall and still.
+  te: చిక్కు చెబుతోంది: వృక్షాసనం! ఒంటికాలి మీద నిటారుగా, కదలకుండా నిలబడు.
+  hi: चिक्कू कहता है: वृक्षासन! एक पैर पर सीधे और स्थिर खड़े रहो।
+ASK r-duck [true-or-silly]
+  en: A duck says moo! True, or silly?
+  te: బాతు అంబా అంటుంది! నిజమా, లేక సిల్లీనా?
+  hi: बत्तख बाँ बोलती है! सच है या सिल्ली बात?
+  answer: silly
+ASK r-child [chikuu-says]
+  image: pose-child
+  en: Chikuu says: child's pose, and rest. Breathe in... breathe out.
+  te: చిక్కు చెబుతోంది: బాలాసనం, విశ్రాంతి తీసుకో. గాలి పీల్చు... వదులు.
+  hi: चिक्कू कहता है: बालासन, और आराम करो। साँस लो... छोड़ो।
+SAY review-bye
+  en: Thank you for playing Chikuu says! You moved like a star.
+  te: చిక్కు చెబుతోంది ఆట ఆడినందుకు థాంక్యూ! నక్షత్రంలా మెరిసేలా కదిలావు.
+  hi: "चिक्कू कहता है" खेलने के लिए धन्यवाद! तुमने बहुत बढ़िया खेल खेला!
