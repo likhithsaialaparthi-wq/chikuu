@@ -58,7 +58,7 @@ order-it          3-4 pictures of steps or story parts; child says what       Ju
 memory-game       3-5 pictures show, then one hides; "Which one went away?"   Judge: code   Shows: pictures
 match-it          Match pairs: real photo to drawing, mother to baby animal,  Judge: code   Shows: 2 rows
                   animal to home, object to shadow.
-what-would-you-do A small situation: "Your friend fell down. What will you   Judge: haiku  Shows: scene
+what-would-you-do  A small situation: "Your friend fell down. What will you   Judge: haiku  Shows: scene
                   do?" Open answer; friend replies with a prepared kind line.
 riddle            Friend gives clues; child guesses.                         Judge: code   Shows: clue picture
                                                                               (answer word)

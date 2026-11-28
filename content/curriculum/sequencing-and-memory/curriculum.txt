@@ -1,0 +1,516 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: sequencing-and-memory
+TITLE-EN: First, next, last
+TITLE-TE: ముందు ఏది, తర్వాత ఏది?
+TITLE-HI: पहले क्या, फिर क्या?
+AGES: 4-7
+AREA: thinking
+MONTHS: all
+DAY: wed
+TRADITION: all
+REGION: all
+GOAL: The child puts 3-4 picture steps in order with first, next and last, says which picture went away, and guesses what happens next.
+ACTIVITIES: order-it plan-it memory-game talk-time
+TEACHER NOTES:
+  - Step pictures are drawn scenes named sequencing-and-memory-<set>-<n>; the ITEM id is <set>-<n>.
+  - order-it options list the steps shuffled; answer is the step ITEM. Words: first / next / last = మొదట / తర్వాత / చివర = पहले / फिर / आखिर में.
+  - Accept lists of neighbouring steps never share a word, so the code judge can tell them apart.
+  - memory-game: show the pictures in options for a few seconds, hide the answer picture, then ask.
+  - Tea and roti: a grown-up works at the stove; children watch from a safe distance in every picture.
+
+== LESSON 00: First, next, last ==
+SAY intro
+  en: Hello! Today we put pictures in order. First, next, last!
+  te: హలో! ఈరోజు బొమ్మలను వరుసలో పెడదాం. మొదట, తర్వాత, చివర!
+  hi: नमस्ते! आज हम तस्वीरें क्रम में लगाएँगे। पहले, फिर, आखिर में!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Look at the pictures again.
+  te: మంచి ప్రయత్నం! బొమ్మలు మళ్ళీ చూడు.
+  hi: अच्छी कोशिश! तस्वीरें फिर से देखो।
+KIND retry2
+  en: That is okay! Let us try it together, slowly.
+  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
+  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+
+== LESSON 01: Seed to tree ==
+SAY l1-intro
+  en: A tree grows slowly. Let us see how!
+  te: చెట్టు మెల్లగా పెరుగుతుంది. ఎలాగో చూద్దాం!
+  hi: पेड़ धीरे-धीरे बड़ा होता है। चलो देखें कैसे!
+ITEM seed-1
+  image: sequencing-and-memory-seed-1
+  en: First, we put a seed in the soil.
+  te: మొదట, మట్టిలో విత్తనం వేస్తాం.
+  hi: पहले, हम मिट्टी में बीज डालते हैं।
+  accept-en: seed, soil
+  accept-te: విత్తనం, విత్తు, మట్టి, vittanam, seed
+  accept-hi: बीज, मिट्टी, beej, seed
+ITEM seed-2
+  image: sequencing-and-memory-seed-2
+  en: Next, a tiny sprout comes out.
+  te: తర్వాత, చిన్న మొలక వస్తుంది.
+  hi: फिर, एक छोटा अंकुर निकलता है।
+  accept-en: sprout, tiny leaves, two leaves
+  accept-te: మొలక, molaka, sprout
+  accept-hi: अंकुर, कोंपल, ankur, sprout
+ITEM seed-3
+  image: sequencing-and-memory-seed-3
+  en: Then it becomes a small plant.
+  te: ఆ తర్వాత అది చిన్న మొక్క అవుతుంది.
+  hi: उसके बाद वह छोटा पौधा बनता है।
+  accept-en: plant, small plant
+  accept-te: మొక్క, mokka, plant
+  accept-hi: पौधा, paudha, plant
+ITEM seed-4
+  image: sequencing-and-memory-seed-4
+  en: Last, it is a big tree!
+  te: చివరికి, అది పెద్ద చెట్టు!
+  hi: आखिर में, वह बड़ा पेड़ बन जाता है!
+  accept-en: tree, big tree
+  accept-te: చెట్టు, chettu, tree
+  accept-hi: पेड़, ped, tree
+ASK l1-first [order-it]
+  en: Look at the pictures. What comes first?
+  te: బొమ్మలు చూడు. మొదట ఏది వస్తుంది?
+  hi: तस्वीरें देखो। सबसे पहले क्या आता है?
+  answer: seed-1
+  options: seed-3, seed-1, seed-4, seed-2
+ASK l1-last [order-it]
+  en: What comes last?
+  te: చివర ఏది వస్తుంది?
+  hi: आखिर में क्या आता है?
+  answer: seed-4
+  options: seed-2, seed-4, seed-1, seed-3
+ASK l1-next [order-it]
+  en: The sprout came out. What comes next?
+  te: మొలక వచ్చింది. తర్వాత ఏమిటి?
+  hi: अंकुर निकल आया। उसके बाद क्या?
+  answer: seed-3
+  options: seed-4, seed-1, seed-3, seed-2
+
+== LESSON 02: Making tea ==
+SAY l2-intro
+  en: Amma is making tea. Let us watch her!
+  te: అమ్మ టీ చేస్తోంది. చూద్దాం రా!
+  hi: माँ चाय बना रही हैं। चलो देखते हैं!
+ITEM tea-1
+  image: sequencing-and-memory-tea-1
+  en: First, Amma boils water with tea leaves.
+  te: మొదట, అమ్మ టీ పొడి వేసి నీళ్ళు మరిగిస్తుంది.
+  hi: पहले, माँ चायपत्ती डालकर पानी उबालती हैं।
+  accept-en: boil, water, tea leaves, boiling
+  accept-te: నీళ్ళు, మరిగించు, టీ పొడి, neellu
+  accept-hi: पानी, उबाल, चायपत्ती, paani, ubaal
+ITEM tea-2
+  image: sequencing-and-memory-tea-2
+  en: Next, she adds milk and sugar.
+  te: తర్వాత, పాలు, చక్కెర వేస్తుంది.
+  hi: फिर, वे दूध और चीनी डालती हैं।
+  accept-en: milk, sugar, milk and sugar
+  accept-te: పాలు, చక్కెర, paalu, chakkera
+  accept-hi: दूध, चीनी, doodh, cheeni
+ITEM tea-3
+  image: sequencing-and-memory-tea-3
+  en: Last, she pours the tea into cups.
+  te: చివరికి, టీని కప్పుల్లో పోస్తుంది.
+  hi: आखिर में, वे चाय कप में डालती हैं।
+  accept-en: pour, cup, cups, tea in cup
+  accept-te: కప్పు, కప్పులు, పోస్తుంది, cup
+  accept-hi: कप, cup, डालती
+ASK l2-first [order-it]
+  en: Look at the pictures. What comes first?
+  te: బొమ్మలు చూడు. మొదట ఏది వస్తుంది?
+  hi: तस्वीरें देखो। सबसे पहले क्या आता है?
+  answer: tea-1
+  options: tea-2, tea-3, tea-1
+ASK l2-next [order-it]
+  en: The water is boiling. What comes next?
+  te: నీళ్ళు మరుగుతున్నాయి. తర్వాత ఏమిటి?
+  hi: पानी उबल रहा है। उसके बाद क्या?
+  answer: tea-2
+  options: tea-3, tea-1, tea-2
+ASK l2-last [order-it]
+  en: What comes last?
+  te: చివర ఏది వస్తుంది?
+  hi: आखिर में क्या आता है?
+  answer: tea-3
+  options: tea-1, tea-3, tea-2
+
+== LESSON 03: Getting ready for school ==
+SAY l3-intro
+  en: Good morning! Let us get ready for school.
+  te: శుభోదయం! బడికి తయారవుదాం.
+  hi: सुप्रभात! चलो स्कूल के लिए तैयार हों।
+ITEM school-1
+  image: sequencing-and-memory-school-1
+  en: First, we wake up and stretch.
+  te: మొదట, నిద్ర లేచి ఒళ్ళు విరుచుకుంటాం.
+  hi: पहले, हम उठते हैं और अंगड़ाई लेते हैं।
+  accept-en: wake up, get up, stretch
+  accept-te: లేవడం, నిద్ర లేవడం, లేచి, lechi
+  accept-hi: उठना, उठते, जागना, uthna
+ITEM school-2
+  image: sequencing-and-memory-school-2
+  en: Next, we brush our teeth.
+  te: తర్వాత, పళ్ళు తోముకుంటాం.
+  hi: फिर, हम दाँत साफ़ करते हैं।
+  accept-en: brush, brush teeth, teeth
+  accept-te: పళ్ళు, బ్రష్, pallu, brush
+  accept-hi: दाँत, ब्रश, daant, brush
+ITEM school-3
+  image: sequencing-and-memory-school-3
+  en: Then, we wear our uniform.
+  te: ఆ తర్వాత, యూనిఫాం వేసుకుంటాం.
+  hi: उसके बाद, हम यूनिफ़ॉर्म पहनते हैं।
+  accept-en: uniform, dress, clothes
+  accept-te: యూనిఫాం, బట్టలు, uniform
+  accept-hi: यूनिफ़ॉर्म, यूनिफॉर्म, कपड़े, uniform
+ITEM school-4
+  image: sequencing-and-memory-school-4
+  en: Last, we take our bag and go!
+  te: చివరికి, బ్యాగ్ తీసుకుని బడికి వెళ్తాం!
+  hi: आखिर में, हम बस्ता लेकर निकलते हैं!
+  accept-en: bag, school bag, go to school
+  accept-te: బ్యాగ్, బడి, bag
+  accept-hi: बस्ता, बैग, bag, स्कूल
+ASK l3-first [plan-it]
+  en: It is morning. What do we do first?
+  te: పొద్దున అయ్యింది. మొదట ఏం చేస్తాం?
+  hi: सुबह हो गई। सबसे पहले क्या करते हैं?
+  answer: school-1
+  options: school-3, school-1, school-4, school-2
+ASK l3-next [plan-it]
+  en: Teeth are clean. What comes next?
+  te: పళ్ళు శుభ్రమయ్యాయి. తర్వాత ఏమిటి?
+  hi: दाँत साफ़ हो गए। उसके बाद क्या?
+  answer: school-3
+  options: school-4, school-3, school-2, school-1
+ASK l3-last [plan-it]
+  en: What comes last?
+  te: చివర ఏది వస్తుంది?
+  hi: आखिर में क्या आता है?
+  answer: school-4
+  options: school-2, school-4, school-1, school-3
+
+== LESSON 04: Making a roti ==
+SAY l4-intro
+  en: Nanna is making rotis. Yum!
+  te: నాన్న చపాతీలు చేస్తున్నారు. యమ్మీ!
+  hi: पापा रोटियाँ बना रहे हैं। वाह!
+ITEM roti-1
+  image: sequencing-and-memory-roti-1
+  en: First, make a soft ball of dough.
+  te: మొదట, పిండిని మెత్తని ముద్దగా చేయాలి.
+  hi: पहले, आटे की नरम लोई बनाते हैं।
+  accept-en: dough, ball, dough ball
+  accept-te: పిండి, ముద్ద, pindi, mudda
+  accept-hi: आटा, लोई, aata, loi
+ITEM roti-2
+  image: sequencing-and-memory-roti-2
+  en: Next, roll it flat and round.
+  te: తర్వాత, దాన్ని గుండ్రంగా వత్తాలి.
+  hi: फिर, उसे गोल-गोल बेलते हैं।
+  accept-en: roll, rolling, flat
+  accept-te: వత్తడం, వత్తు, vattu, roll
+  accept-hi: बेलना, बेलते, belna, roll
+ITEM roti-3
+  image: sequencing-and-memory-roti-3
+  en: Then, cook it on the hot tawa.
+  te: ఆ తర్వాత, వేడి పెనం మీద కాల్చాలి.
+  hi: उसके बाद, गरम तवे पर सेंकते हैं।
+  accept-en: cook, tawa, pan, hot pan
+  accept-te: పెనం, కాల్చడం, penam, tawa
+  accept-hi: तवा, तवे, सेंकना, tawa
+ITEM roti-4
+  image: sequencing-and-memory-roti-4
+  en: Last, the roti is ready to eat!
+  te: చివరికి, చపాతీ తినడానికి రెడీ!
+  hi: आखिर में, रोटी खाने के लिए तैयार!
+  accept-en: eat, ready, roti on plate
+  accept-te: చపాతీ, తినడం, రెడీ, chapati, roti
+  accept-hi: रोटी, खाना, तैयार, roti
+ASK l4-first [order-it]
+  en: Look at the pictures. What comes first?
+  te: బొమ్మలు చూడు. మొదట ఏది వస్తుంది?
+  hi: तस्वीरें देखो। सबसे पहले क्या आता है?
+  answer: roti-1
+  options: roti-2, roti-4, roti-1, roti-3
+ASK l4-next [order-it]
+  en: The roti is rolled flat. What comes next?
+  te: చపాతీ వత్తాం. తర్వాత ఏమిటి?
+  hi: रोटी बेल ली। उसके बाद क्या?
+  answer: roti-3
+  options: roti-3, roti-1, roti-4, roti-2
+ASK l4-last [order-it]
+  en: What comes last?
+  te: చివర ఏది వస్తుంది?
+  hi: आखिर में क्या आता है?
+  answer: roti-4
+  options: roti-1, roti-3, roti-2, roti-4
+
+== LESSON 05: A chick is born ==
+SAY l5-intro
+  en: Mother hen sits on her egg. What will happen?
+  te: తల్లి కోడి గుడ్డు మీద కూర్చుంది. ఏమవుతుంది?
+  hi: मुर्गी माँ अंडे पर बैठी है। क्या होगा?
+ITEM chick-1
+  image: sequencing-and-memory-chick-1
+  en: First, there is a white egg.
+  te: మొదట, ఒక తెల్లని గుడ్డు ఉంది.
+  hi: पहले, एक सफ़ेद अंडा है।
+  accept-en: egg
+  accept-te: గుడ్డు, guddu, egg
+  accept-hi: अंडा, anda, egg
+ITEM chick-2
+  image: sequencing-and-memory-chick-2
+  en: Next, the egg cracks. Tak, tak!
+  te: తర్వాత, గుడ్డు పగులుతుంది. టక్ టక్!
+  hi: फिर, अंडे में दरार आती है। टक टक!
+  accept-en: crack, cracks, broken egg
+  accept-te: పగులు, పగిలింది, పగులుతుంది, pagulu
+  accept-hi: दरार, टूटा, toota, crack
+ITEM chick-3
+  image: sequencing-and-memory-chick-3
+  en: Then, a little chick peeps out.
+  te: ఆ తర్వాత, ఒక బుజ్జి పిల్ల తొంగి చూస్తుంది.
+  hi: उसके बाद, एक नन्हा बच्चा झाँकता है।
+  accept-en: peep, peeps out, comes out, head out
+  accept-te: తొంగి, బయటకు, tongi
+  accept-hi: झाँकता, झाँकना, बाहर, jhaank
+ITEM chick-4
+  image: sequencing-and-memory-chick-4
+  en: Last, the fluffy chick walks with mother hen!
+  te: చివరికి, బుజ్జి కోడిపిల్ల అమ్మతో నడుస్తుంది!
+  hi: आखिर में, रोएँदार चूज़ा माँ के साथ चलता है!
+  accept-en: chick, walks, with mother
+  accept-te: కోడిపిల్ల, kodipilla, chick
+  accept-hi: चूज़ा, चूजा, chooza, chick
+ASK l5-first [order-it]
+  en: Look at the pictures. What comes first?
+  te: బొమ్మలు చూడు. మొదట ఏది వస్తుంది?
+  hi: तस्वीरें देखो। सबसे पहले क्या आता है?
+  answer: chick-1
+  options: chick-4, chick-2, chick-1, chick-3
+ASK l5-next [order-it]
+  en: The egg cracked. What happens next?
+  te: గుడ్డు పగిలింది. తర్వాత ఏమవుతుంది?
+  hi: अंडे में दरार आ गई। आगे क्या होगा?
+  answer: chick-3
+  options: chick-1, chick-3, chick-4, chick-2
+ASK l5-last [order-it]
+  en: What comes last?
+  te: చివర ఏది వస్తుంది?
+  hi: आखिर में क्या आता है?
+  answer: chick-4
+  options: chick-3, chick-1, chick-2, chick-4
+
+== LESSON 06: A sandcastle ==
+SAY l6-intro
+  en: We are at the beach! Let us make a sandcastle.
+  te: మనం సముద్రం ఒడ్డున ఉన్నాం! ఇసుక కోట కడదాం.
+  hi: हम समुद्र किनारे हैं! चलो रेत का महल बनाएँ।
+ITEM sand-1
+  image: sequencing-and-memory-sand-1
+  en: First, fill the bucket with wet sand.
+  te: మొదట, బకెట్‌లో తడి ఇసుక నింపాలి.
+  hi: पहले, बाल्टी में गीली रेत भरते हैं।
+  accept-en: fill, sand, fill sand, wet sand
+  accept-te: ఇసుక, నింపాలి, నింపు, isuka
+  accept-hi: रेत, भरना, भरते, ret
+ITEM sand-2
+  image: sequencing-and-memory-sand-2
+  en: Next, turn the bucket upside down.
+  te: తర్వాత, బకెట్‌ను బోర్లా పెట్టాలి.
+  hi: फिर, बाल्टी को उल्टा रखते हैं।
+  accept-en: turn, upside down, flip, turn over
+  accept-te: బోర్లా, తిప్పు, borla
+  accept-hi: उल्टा, पलटना, ulta
+ITEM sand-3
+  image: sequencing-and-memory-sand-3
+  en: Then, lift the bucket slowly.
+  te: ఆ తర్వాత, బకెట్‌ను మెల్లగా పైకి తీయాలి.
+  hi: उसके बाद, बाल्टी धीरे से उठाते हैं।
+  accept-en: lift, take off, pull up
+  accept-te: పైకి, ఎత్తు, తీయాలి, paiki
+  accept-hi: उठाना, उठाते, uthana
+ITEM sand-4
+  image: sequencing-and-memory-sand-4
+  en: Last, put a little flag on top!
+  te: చివరికి, పైన చిన్న జెండా పెట్టాలి!
+  hi: आखिर में, ऊपर एक छोटा झंडा लगाते हैं!
+  accept-en: flag, castle, flag on top
+  accept-te: జెండా, కోట, jenda
+  accept-hi: झंडा, महल, jhanda
+ASK l6-first [order-it]
+  en: Look at the pictures. What comes first?
+  te: బొమ్మలు చూడు. మొదట ఏది వస్తుంది?
+  hi: तस्वीरें देखो। सबसे पहले क्या आता है?
+  answer: sand-1
+  options: sand-2, sand-1, sand-4, sand-3
+ASK l6-next [order-it]
+  en: The bucket is upside down. What comes next?
+  te: బకెట్ బోర్లా ఉంది. తర్వాత ఏమిటి?
+  hi: बाल्टी उल्टी रखी है। उसके बाद क्या?
+  answer: sand-3
+  options: sand-4, sand-3, sand-2, sand-1
+ASK l6-last [order-it]
+  en: What comes last?
+  te: చివర ఏది వస్తుంది?
+  hi: आखिर में क्या आता है?
+  answer: sand-4
+  options: sand-3, sand-1, sand-4, sand-2
+
+== LESSON 07: Memory game ==
+SAY l7-intro
+  en: Look at the pictures. Remember them! One will hide.
+  te: బొమ్మలు చూడు. గుర్తు పెట్టుకో! ఒకటి దాక్కుంటుంది.
+  hi: तस्वीरें देखो। याद रखो! एक छिप जाएगी।
+ITEM ball
+  image: ball
+  en: This is a ball.
+  te: ఇది బంతి.
+  hi: यह गेंद है।
+  accept-en: ball
+  accept-te: బంతి, banthi, ball
+  accept-hi: गेंद, gend, ball
+ITEM cup
+  image: cup
+  en: This is a cup.
+  te: ఇది కప్పు.
+  hi: यह कप है।
+  accept-en: cup
+  accept-te: కప్పు, kappu, cup
+  accept-hi: कप, प्याला, cup
+ITEM kite
+  image: kite
+  en: This is a kite.
+  te: ఇది గాలిపటం.
+  hi: यह पतंग है।
+  accept-en: kite
+  accept-te: గాలిపటం, galipatam, kite
+  accept-hi: पतंग, patang, kite
+ITEM cat
+  image: cat
+  en: This is a cat.
+  te: ఇది పిల్లి.
+  hi: यह बिल्ली है।
+  accept-en: cat
+  accept-te: పిల్లి, pilli, cat
+  accept-hi: बिल्ली, billi, cat
+ITEM umbrella
+  image: umbrella
+  en: This is an umbrella.
+  te: ఇది గొడుగు.
+  hi: यह छाता है।
+  accept-en: umbrella
+  accept-te: గొడుగు, godugu, umbrella
+  accept-hi: छाता, chhata, umbrella
+ASK l7-mem1 [memory-game]
+  en: Three pictures. Close your eyes! Which one went away?
+  te: మూడు బొమ్మలు. కళ్ళు మూసుకో! ఏది వెళ్ళిపోయింది?
+  hi: तीन तस्वीरें। आँखें बंद करो! कौन सी गायब हुई?
+  answer: kite
+  options: ball, cup, kite
+ASK l7-mem2 [memory-game]
+  en: Four pictures now. Which one is hiding?
+  te: ఇప్పుడు నాలుగు బొమ్మలు. ఏది దాక్కుంది?
+  hi: अब चार तस्वीरें। कौन सी छिपी है?
+  answer: cup
+  options: cat, ball, umbrella, cup
+ASK l7-mem3 [memory-game]
+  en: Five pictures! Look well. Which one went away?
+  te: ఐదు బొమ్మలు! బాగా చూడు. ఏది వెళ్ళిపోయింది?
+  hi: पाँच तस्वीरें! ध्यान से देखो। कौन सी गायब हुई?
+  answer: umbrella
+  options: kite, cat, cup, umbrella, ball
+
+== LESSON 08: What happens next? ==
+SAY l8-intro
+  en: Look at the picture. What will happen next?
+  te: బొమ్మ చూడు. తర్వాత ఏమవుతుంది?
+  hi: तस्वीर देखो। आगे क्या होगा?
+ITEM rain-2
+  image: sequencing-and-memory-rain-2
+  en: It rains! Open the umbrella!
+  te: వాన పడుతుంది! గొడుగు తెరువు!
+  hi: बारिश होती है! छाता खोलो!
+  accept-en: rain, it rains, raining
+  accept-te: వాన, వర్షం, vaana, rain
+  accept-hi: बारिश, barish, rain
+ITEM icecream-2
+  image: sequencing-and-memory-icecream-2
+  en: The ice cream melts. Drip, drip!
+  te: ఐస్ క్రీమ్ కరిగిపోతుంది. బొట్టు బొట్టు!
+  hi: आइसक्रीम पिघल जाती है। टप टप!
+  accept-en: melt, melts, melting
+  accept-te: కరుగుతుంది, కరిగిపోతుంది, కరిగింది, karugu
+  accept-hi: पिघल, पिघलना, pighal
+ITEM kite-2
+  image: sequencing-and-memory-kite-2
+  en: The wind blows. The kite flies high!
+  te: గాలి వీస్తుంది. గాలిపటం పైకి ఎగురుతుంది!
+  hi: हवा चलती है। पतंग ऊँची उड़ती है!
+  accept-en: fly, flies, goes up, high
+  accept-te: ఎగురుతుంది, పైకి, egurutundi
+  accept-hi: उड़ती, उड़ना, ऊपर, udti
+ASK l8-rain [order-it]
+  image: sequencing-and-memory-rain-1
+  en: Dark clouds are coming. What happens next?
+  te: నల్లని మబ్బులు వస్తున్నాయి. తర్వాత ఏమవుతుంది?
+  hi: काले बादल आ रहे हैं। आगे क्या होगा?
+  answer: rain-2
+ASK l8-icecream [order-it]
+  image: sequencing-and-memory-icecream-1
+  en: An ice cream in the hot sun. What happens next?
+  te: ఎండలో ఐస్ క్రీమ్ ఉంది. తర్వాత ఏమవుతుంది?
+  hi: तेज़ धूप में आइसक्रीम है। आगे क्या होगा?
+  answer: icecream-2
+ASK l8-kite [order-it]
+  image: sequencing-and-memory-kite-1
+  en: A kite, and the wind is coming. What happens next?
+  te: గాలిపటం ఉంది, గాలి వస్తోంది. తర్వాత ఏమవుతుంది?
+  hi: पतंग है, हवा आ रही है। आगे क्या होगा?
+  answer: kite-2
+
+== REVIEW: First, next, last ==
+SAY r-intro
+  en: Let us play all our games once more!
+  te: మన ఆటలన్నీ మళ్ళీ ఒకసారి ఆడదాం!
+  hi: चलो, सारे खेल एक बार फिर खेलते हैं!
+ASK r-seed [order-it]
+  en: Seed to tree. What comes first?
+  te: విత్తనం నుంచి చెట్టు. మొదట ఏది?
+  hi: बीज से पेड़। सबसे पहले क्या?
+  answer: seed-1
+  options: seed-4, seed-2, seed-1, seed-3
+ASK r-chick [order-it]
+  en: The little chick. What comes last?
+  te: బుజ్జి కోడిపిల్ల. చివర ఏది?
+  hi: नन्हा चूज़ा। आखिर में क्या?
+  answer: chick-4
+  options: chick-2, chick-4, chick-1, chick-3
+ASK r-school [plan-it]
+  en: Teeth are brushed. What comes next?
+  te: పళ్ళు తోముకున్నాం. తర్వాత ఏమిటి?
+  hi: दाँत साफ़ कर लिए। उसके बाद क्या?
+  answer: school-3
+  options: school-1, school-4, school-3, school-2
+ASK r-mem [memory-game]
+  en: Four pictures. Close your eyes! Which one went away?
+  te: నాలుగు బొమ్మలు. కళ్ళు మూసుకో! ఏది వెళ్ళిపోయింది?
+  hi: चार तस्वीरें। आँखें बंद करो! कौन सी गायब हुई?
+  answer: cat
+  options: umbrella, kite, ball, cat
+ASK r-talk [talk-time]
+  en: Tell me: what do you do first in the morning?
+  te: చెప్పు, పొద్దున నువ్వు మొదట ఏం చేస్తావు?
+  hi: बताओ, सुबह तुम सबसे पहले क्या करते हो?
+  ideas: wake up, brush teeth, drink milk, say good morning to Amma; the friend then asks what comes next

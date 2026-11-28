@@ -1,0 +1,169 @@
+# Assets for odd-one-out. Format: ../README.txt
+
+IMAGE apple
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one red apple
+
+IMAGE banana
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one yellow banana
+
+IMAGE mango
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one ripe mango
+
+IMAGE cow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white Indian cow standing in a village
+
+IMAGE dog
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly dog
+
+IMAGE tomato
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one red tomato
+
+IMAGE strawberry
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one strawberry, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE cucumber
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one cucumber, fresh and easy to recognise, plain light background
+
+IMAGE carrot
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one carrot, fresh and easy to recognise, plain light background
+
+IMAGE shirt
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's shirt with buttons
+
+IMAGE cap
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one cap with a small peak, plain light background
+
+IMAGE socks
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one pair of children's socks, side by side, plain light background
+
+IMAGE idli
+  kind: card
+  graphic: yes
+  real: yes
+  shows: three white idlis on a steel plate with chutney, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE dosa
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one golden crispy dosa on a plate with coconut chutney, plain light background
+
+IMAGE fish
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one fish
+
+IMAGE goat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a brown goat
+
+IMAGE boat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small wooden boat on a river
+
+IMAGE ship
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a big ship on the sea
+
+IMAGE bus
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a red Indian bus
+
+IMAGE ball
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round coloured ball
+
+IMAGE plate
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one round steel plate, empty and shining, plain light background
+
+IMAGE book
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open picture book
+
+IMAGE door
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a wooden door of an Indian house
+
+IMAGE window
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open window of an Indian house
+
+IMAGE hen
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly hen, whole body, side view, plain light background
+
+IMAGE crow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a black crow sitting on a wall
+
+IMAGE parrot
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a green parrot
+
+IMAGE butterfly
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a colourful butterfly

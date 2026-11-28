@@ -1,0 +1,384 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: feelings
+TITLE-EN: Feelings
+TITLE-TE: మన భావాలు
+TITLE-HI: हमारी भावनाएँ
+AGES: 3-7
+AREA: feelings
+MONTHS: all
+DAY: sat
+TRADITION: all
+REGION: all
+GOAL: The child names ten feelings from a face, says how a small situation feels, knows ways to calm down, and thinks of kind things to do for a sad friend.
+ACTIVITIES: feelings-face chikuu-says talk-time
+TEACHER NOTES:
+  - All feelings are okay. The friend never says a feeling is bad and never shames a child for crying or anger.
+  - Faces are drawn friends: Surya (happy, angry, proud), Vennela (sad, surprised, shy), Tammudu (scared, excited, worried), Akka (calm). Gentle, never frightening.
+  - 'How would you feel if...?' ASKs are open: any feeling word is accepted and praised; ideas show likely ones.
+  - If a child says something worrying (someone hurts them, they are often scared), the friend says kindly: 'Thank you for telling me. Please tell Amma or Nanna too.'
+  - Hindi: तुम्हें कैसा लगता है / लगेगा keeps the child's gender out. Telugu: నీకు ఎలా అనిపిస్తుంది.
+  - Close words: happy / excited, scared / worried. A near answer is cheered, then the friend names the face.
+
+== LESSON 00: How do we feel? ==
+SAY intro
+  en: Hello! Today we talk about feelings. Every feeling is okay!
+  te: హలో! ఈరోజు మన భావాల గురించి మాట్లాడుకుందాం. ఏ భావమైనా పర్వాలేదు!
+  hi: नमस्ते! आज हम भावनाओं की बात करेंगे। हर भावना ठीक है!
+KIND cheer
+  en: Super! You know feelings so well!
+  te: సూపర్! నీకు భావాలు బాగా తెలుసు!
+  hi: शाबाश! तुम्हें भावनाएँ बहुत अच्छी तरह पता हैं!
+KIND cheer2
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Look at the face once more.
+  te: మంచి ప్రయత్నం! ముఖం మళ్ళీ ఒకసారి చూడు.
+  hi: अच्छी कोशिश! चेहरा एक बार फिर देखो।
+KIND retry2
+  en: That is okay! Let us try it together, slowly.
+  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
+  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+
+== LESSON 01: Happy, sad, angry ==
+SAY l1-intro
+  en: Every feeling is okay. We all have them!
+  te: ఏ భావం వచ్చినా పర్వాలేదు. అందరికీ వస్తాయి!
+  hi: हर भावना ठीक है। सबको ऐसा लगता है!
+ITEM feeling-happy
+  image: feeling-happy
+  en: Surya is happy. See his big smile!
+  te: సూర్య సంతోషంగా ఉన్నాడు. పెద్ద నవ్వు చూడు!
+  hi: सूर्या ख़ुश है। उसकी बड़ी मुस्कान देखो!
+  accept-en: happy, glad, smiling
+  accept-te: సంతోషం, సంతోషంగా, ఆనందం, ఆనందంగా, santosham, happy
+  accept-hi: ख़ुश, खुश, ख़ुशी, खुशी, khush, happy
+ITEM feeling-sad
+  image: feeling-sad
+  en: Vennela is sad. A little tear falls.
+  te: వెన్నెల బాధగా ఉంది. ఒక చిన్న కన్నీటి చుక్క.
+  hi: वेन्नेला उदास है। एक छोटा आँसू गिरा।
+  accept-en: sad, unhappy, crying
+  accept-te: బాధ, బాధగా, ఏడుపు, badha, sad
+  accept-hi: उदास, दुखी, udaas, sad
+ITEM feeling-angry
+  image: feeling-angry
+  en: Surya is angry. His face is red. Grr!
+  te: సూర్యకి కోపం వచ్చింది. ముఖం ఎర్రగా ఉంది.
+  hi: सूर्या को ग़ुस्सा आया है। चेहरा लाल है।
+  accept-en: angry, cross, mad
+  accept-te: కోపం, కోపంగా, kopam, angry
+  accept-hi: ग़ुस्सा, गुस्सा, नाराज़, gussa, angry
+ASK l1-face1 [feelings-face]
+  image: feeling-sad
+  en: How does Vennela feel?
+  te: వెన్నెలకి ఎలా అనిపిస్తోంది?
+  hi: वेन्नेला को कैसा लग रहा है?
+  answer: feeling-sad
+  options: feeling-happy, feeling-sad, feeling-angry
+ASK l1-face2 [feelings-face]
+  image: feeling-angry
+  en: How does Surya feel?
+  te: సూర్యకి ఎలా అనిపిస్తోంది?
+  hi: सूर्या को कैसा लग रहा है?
+  answer: feeling-angry
+  options: feeling-angry, feeling-happy, feeling-sad
+ASK l1-if [what-would-you-do]
+  image: feelings-scene-hug
+  en: Amma gives you a big hug. How do you feel?
+  te: అమ్మ నిన్ను గట్టిగా హత్తుకుంది. నీకు ఎలా అనిపిస్తుంది?
+  hi: माँ ने तुम्हें प्यार से गले लगाया। तुम्हें कैसा लगता है?
+  ideas: happy, loved, warm, safe; any feeling word is fine
+
+== LESSON 02: Scared, surprised, excited ==
+SAY l2-intro
+  en: Three new feelings today. Look at the faces!
+  te: ఈరోజు మూడు కొత్త భావాలు. ముఖాలు చూడు!
+  hi: आज तीन नई भावनाएँ। चेहरे देखो!
+ITEM feeling-scared
+  image: feeling-scared
+  en: Tammudu is scared. The thunder went boom!
+  te: తమ్ముడికి భయం వేసింది. ఉరుము గట్టిగా ఉరిమింది!
+  hi: तम्मुडु डर गया। बादल ज़ोर से गरजे!
+  accept-en: scared, afraid, frightened, fear
+  accept-te: భయం, భయంగా, bhayam, scared
+  accept-hi: डर, डरा, डर गया, dar, scared
+ITEM feeling-surprised
+  image: feeling-surprised
+  en: Vennela is surprised. Oh! A gift!
+  te: వెన్నెల ఆశ్చర్యపోయింది. ఓహ్! బహుమతి!
+  hi: वेन्नेला हैरान है। अरे! एक तोहफ़ा!
+  accept-en: surprised, surprise, wow
+  accept-te: ఆశ్చర్యం, ఆశ్చర్యంగా, ఆశ్చర్యపోయింది, ascharyam
+  accept-hi: हैरान, आश्चर्य, अचंभा, hairaan, surprised
+ITEM feeling-excited
+  image: feeling-excited
+  en: Tammudu is excited. Today is the fair!
+  te: తమ్ముడు ఉత్సాహంగా ఉన్నాడు. ఈరోజు జాతర!
+  hi: तम्मुडु बहुत जोश में है। आज मेला है!
+  accept-en: excited, so happy
+  accept-te: ఉత్సాహం, ఉత్సాహంగా, utsaham, excited
+  accept-hi: उत्साहित, जोश, उत्साह, josh, excited
+ASK l2-face1 [feelings-face]
+  image: feeling-scared
+  en: How does Tammudu feel?
+  te: తమ్ముడికి ఎలా అనిపిస్తోంది?
+  hi: तम्मुडु को कैसा लग रहा है?
+  answer: feeling-scared
+  options: feeling-surprised, feeling-scared, feeling-happy
+ASK l2-face2 [feelings-face]
+  image: feeling-surprised
+  en: How does Vennela feel?
+  te: వెన్నెలకి ఎలా అనిపిస్తోంది?
+  hi: वेन्नेला को कैसा लग रहा है?
+  answer: feeling-surprised
+  options: feeling-excited, feeling-sad, feeling-surprised
+ASK l2-face3 [feelings-face]
+  image: feeling-excited
+  en: How does Tammudu feel?
+  te: తమ్ముడికి ఎలా అనిపిస్తోంది?
+  hi: तम्मुडु को कैसा लग रहा है?
+  answer: feeling-excited
+  options: feeling-excited, feeling-scared, feeling-angry
+ASK l2-if [what-would-you-do]
+  image: feelings-scene-birthday
+  en: Tomorrow is your birthday! How do you feel?
+  te: రేపు నీ పుట్టినరోజు! నీకు ఎలా అనిపిస్తుంది?
+  hi: कल तुम्हारा जन्मदिन है! तुम्हें कैसा लगता है?
+  ideas: excited, happy, surprised; any feeling word is fine
+
+== LESSON 03: Shy, proud, worried, calm ==
+SAY l3-intro
+  en: Some feelings are quiet ones. Let us look.
+  te: కొన్ని భావాలు నెమ్మదిగా ఉంటాయి. చూద్దాం.
+  hi: कुछ भावनाएँ धीमी होती हैं। चलो देखें।
+ITEM feeling-shy
+  image: feeling-shy
+  en: Vennela feels shy. She hides behind her hands.
+  te: వెన్నెలకు సిగ్గుగా ఉంది. చేతుల వెనుక దాక్కుంది.
+  hi: वेन्नेला को शर्म आ रही है। हाथों के पीछे छिपी है।
+  accept-en: shy
+  accept-te: సిగ్గు, సిగ్గుగా, siggu, shy
+  accept-hi: शर्म, शर्मीली, शर्मीला, sharm, shy
+ITEM feeling-proud
+  image: feeling-proud
+  en: Surya feels proud. He drew a lovely tree!
+  te: సూర్యకి గర్వంగా ఉంది. అందమైన చెట్టు గీశాడు!
+  hi: सूर्या को गर्व है। उसने सुंदर पेड़ बनाया!
+  accept-en: proud
+  accept-te: గర్వం, గర్వంగా, garvam, proud
+  accept-hi: गर्व, garv, proud
+ITEM feeling-worried
+  image: feeling-worried
+  en: Tammudu feels worried. Where is his toy?
+  te: తమ్ముడికి దిగులుగా ఉంది. బొమ్మ ఎక్కడ?
+  hi: तम्मुडु को चिंता है। उसका खिलौना कहाँ है?
+  accept-en: worried, upset, nervous
+  accept-te: దిగులు, దిగులుగా, బెంగ, digulu, worried
+  accept-hi: चिंता, परेशान, chinta, worried
+ITEM feeling-calm
+  image: feeling-calm
+  en: Akka feels calm. She breathes slowly.
+  te: అక్క ప్రశాంతంగా ఉంది. మెల్లగా ఊపిరి తీసుకుంటోంది.
+  hi: अक्का शांत है। वह धीरे-धीरे साँस ले रही है।
+  accept-en: calm, peaceful, relaxed
+  accept-te: ప్రశాంతం, ప్రశాంతంగా, prashantam, calm
+  accept-hi: शांत, shaant, calm
+ASK l3-face1 [feelings-face]
+  image: feeling-shy
+  en: How does Vennela feel?
+  te: వెన్నెలకి ఎలా అనిపిస్తోంది?
+  hi: वेन्नेला को कैसा लग रहा है?
+  answer: feeling-shy
+  options: feeling-proud, feeling-shy, feeling-calm
+ASK l3-face2 [feelings-face]
+  image: feeling-worried
+  en: How does Tammudu feel?
+  te: తమ్ముడికి ఎలా అనిపిస్తోంది?
+  hi: तम्मुडु को कैसा लग रहा है?
+  answer: feeling-worried
+  options: feeling-worried, feeling-happy, feeling-calm
+ASK l3-if [what-would-you-do]
+  image: feelings-scene-drawing
+  en: You made a lovely drawing all by yourself. How do you feel?
+  te: నువ్వే స్వయంగా అందమైన బొమ్మ గీశావు. నీకు ఎలా అనిపిస్తుంది?
+  hi: तुमने ख़ुद एक सुंदर चित्र बनाया। तुम्हें कैसा लगता है?
+  ideas: proud, happy, excited; any feeling word is fine
+
+== LESSON 04: When we feel angry ==
+SAY l4-intro
+  en: Feeling angry is okay. We do not hit. We calm down.
+  te: కోపం రావడం పర్వాలేదు. మనం కొట్టం. మెల్లగా శాంతిస్తాం.
+  hi: ग़ुस्सा आना ठीक है। हम मारते नहीं। हम शांत होते हैं।
+ITEM help-breath
+  image: feelings-help-breath
+  en: Take a deep breath. Blow slowly, like a candle.
+  te: గట్టిగా ఊపిరి పీల్చు. కొవ్వొత్తిని ఊదినట్టు మెల్లగా ఊదు.
+  hi: गहरी साँस लो। मोमबत्ती की तरह धीरे से फूँको।
+  accept-en: deep breath, breathe, blow, candle
+  accept-te: ఊపిరి, ఊదు, కొవ్వొత్తి, oopiri
+  accept-hi: साँस, फूँक, मोमबत्ती, saans
+ITEM help-count
+  image: feelings-help-count
+  en: Count slowly to five. One, two, three, four, five.
+  te: మెల్లగా ఐదు వరకు లెక్కపెట్టు. ఒకటి, రెండు, మూడు, నాలుగు, ఐదు.
+  hi: धीरे-धीरे पाँच तक गिनो। एक, दो, तीन, चार, पाँच।
+  accept-en: count, count to five, five
+  accept-te: లెక్క, ఐదు, లెక్కపెట్టు, aidu
+  accept-hi: गिनो, गिनती, पाँच, paanch
+ITEM help-water
+  image: habit-drink-water
+  en: Drink a glass of cool water.
+  te: ఒక గ్లాసు చల్లని నీళ్ళు తాగు.
+  hi: एक गिलास ठंडा पानी पियो।
+  accept-en: water, drink water
+  accept-te: నీళ్ళు, తాగు, neellu
+  accept-hi: पानी, पियो, paani
+ASK l4-breathe [chikuu-says]
+  en: Chikuu says: smell the flower, then blow out the candle!
+  te: చికూ చెబుతోంది: పువ్వు వాసన చూడు, తర్వాత కొవ్వొత్తి ఊదు!
+  hi: चिकू कहता है: फूल सूँघो, फिर मोमबत्ती फूँको!
+ASK l4-crayon [what-would-you-do]
+  image: feelings-scene-crayon
+  en: Your friend took your crayon. You feel angry. What can help?
+  te: నీ స్నేహితుడు నీ క్రేయాన్ తీసుకున్నాడు. నీకు కోపం వచ్చింది. ఏం చేయొచ్చు?
+  hi: दोस्त ने तुम्हारा क्रेयॉन ले लिया। तुम्हें ग़ुस्सा आया। तब क्या करें?
+  ideas: take a deep breath; count to five; say 'please give it back'; ask a big person for help; share and take turns
+ASK l4-talk [talk-time]
+  en: What helps you when you feel angry?
+  te: నీకు కోపం వచ్చినప్పుడు ఏది సహాయం చేస్తుంది?
+  hi: जब ग़ुस्सा आता है, तब तुम्हें क्या मदद करता है?
+  ideas: deep breath, counting, drinking water, a hug, going to Amma or Nanna; every honest answer is welcome
+
+== LESSON 05: When we feel sad ==
+SAY l5-intro
+  en: Feeling sad is okay. Crying is okay too.
+  te: బాధ రావడం పర్వాలేదు. ఏడవడం కూడా పర్వాలేదు.
+  hi: उदास होना ठीक है। रोना भी ठीक है।
+ITEM help-talk
+  image: feelings-help-talk
+  en: Talk to Amma or Nanna. Tell them how you feel.
+  te: అమ్మతో లేదా నాన్నతో మాట్లాడు. నీకు ఎలా ఉందో చెప్పు.
+  hi: माँ या पापा से बात करो। बताओ, तुम्हें कैसा लग रहा है।
+  accept-en: talk, tell amma, tell nanna, talk to amma
+  accept-te: మాట్లాడు, చెప్పు, అమ్మ, నాన్న, matladu
+  accept-hi: बात, बताओ, माँ, पापा, baat
+ITEM help-hug
+  image: feelings-help-hug
+  en: A big hug helps. Ask for one!
+  te: గట్టి కౌగిలింత బాగుంటుంది. అడుగు!
+  hi: एक बड़ी झप्पी मदद करती है। माँग लो!
+  accept-en: hug, a hug
+  accept-te: కౌగిలింత, హత్తుకో, hug
+  accept-hi: झप्पी, गले लगना, jhappi, hug
+ITEM help-draw
+  image: feelings-help-draw
+  en: Draw a picture of your feeling.
+  te: నీ భావాన్ని బొమ్మగా గీయి.
+  hi: अपनी भावना का चित्र बनाओ।
+  accept-en: draw, drawing, picture
+  accept-te: బొమ్మ, గీయి, బొమ్మ గీయడం, bomma
+  accept-hi: चित्र, ड्रॉइंग, chitra, drawing
+ASK l5-face [feelings-face]
+  image: feeling-sad
+  en: Vennela's balloon flew away. How does she feel?
+  te: వెన్నెల బెలూన్ ఎగిరిపోయింది. తనకి ఎలా అనిపిస్తోంది?
+  hi: वेन्नेला का गुब्बारा उड़ गया। उसे कैसा लग रहा है?
+  answer: feeling-sad
+  options: feeling-happy, feeling-sad, feeling-proud
+ASK l5-balloon [what-would-you-do]
+  image: feelings-scene-balloon
+  en: Your balloon flew away. You feel sad. What can help?
+  te: నీ బెలూన్ ఎగిరిపోయింది. నీకు బాధగా ఉంది. ఏం చేయొచ్చు?
+  hi: तुम्हारा गुब्बारा उड़ गया। तुम उदास हो। तब क्या करें?
+  ideas: tell Amma or Nanna; ask for a hug; cry a little, it is okay; draw the balloon; play something else
+
+== LESSON 06: Being kind when a friend is sad ==
+SAY l6-intro
+  en: When a friend is sad, we can be kind.
+  te: స్నేహితులు బాధగా ఉంటే, మనం దయగా ఉండాలి.
+  hi: जब दोस्त उदास हो, हम प्यार से मदद करें।
+ITEM kind-ask
+  image: feelings-kind-ask
+  en: Ask, 'Are you okay?'
+  te: 'బాగున్నావా?' అని అడుగు.
+  hi: पूछो, 'तुम ठीक हो?'
+  accept-en: are you okay, ask
+  accept-te: బాగున్నావా, అడుగు, bagunnava
+  accept-hi: ठीक हो, पूछो, theek ho
+ITEM kind-share
+  image: feelings-kind-share
+  en: Share a toy or a snack.
+  te: ఒక బొమ్మ లేదా తిండి పంచుకో.
+  hi: खिलौना या नाश्ता बाँटो।
+  accept-en: share, give toy, share toy
+  accept-te: పంచుకో, ఇవ్వు, panchuko
+  accept-hi: बाँटो, बाँटना, दो, baanto
+ITEM kind-play
+  image: feelings-kind-play
+  en: Sit with them. Hold their hand.
+  te: వాళ్ళ పక్కన కూర్చో. చెయ్యి పట్టుకో.
+  hi: उनके पास बैठो। हाथ पकड़ो।
+  accept-en: sit with them, hold hand, play together
+  accept-te: పక్కన కూర్చో, చెయ్యి, కూర్చో
+  accept-hi: पास बैठो, हाथ पकड़ो, बैठो
+ASK l6-cry [what-would-you-do]
+  image: feelings-scene-friend-sad
+  en: Your friend is crying in the playground. What can you do?
+  te: నీ స్నేహితుడు ఆటస్థలంలో ఏడుస్తున్నాడు. నువ్వు ఏం చేయొచ్చు?
+  hi: तुम्हारा दोस्त मैदान में रो रहा है। तब क्या करें?
+  ideas: ask 'are you okay?'; sit with them; give a hug; share a toy; call a teacher or a big person
+ASK l6-new [what-would-you-do]
+  image: feelings-scene-new-child
+  en: A new child is shy on the first day. What can you do?
+  te: కొత్త పిల్ల మొదటి రోజు సిగ్గుపడుతోంది. నువ్వు ఏం చేయొచ్చు?
+  hi: पहले दिन एक नया बच्चा शर्मा रहा है। तब क्या करें?
+  ideas: say hello; tell your name; ask them to play; sit with them; share crayons
+ASK l6-talk [talk-time]
+  en: What made you happy today?
+  te: ఈరోజు నిన్ను ఏది సంతోషపెట్టింది?
+  hi: आज तुम्हें किस बात से ख़ुशी मिली?
+  ideas: playing, a friend, food, a story, Amma or Nanna, school; the friend shares one happy thing too
+
+== REVIEW: All our feelings ==
+SAY r-intro
+  en: Let us look at all our feelings again!
+  te: మన భావాలన్నీ మళ్ళీ చూద్దాం!
+  hi: चलो, सारी भावनाएँ फिर से देखते हैं!
+ASK r-face1 [feelings-face]
+  image: feeling-happy
+  en: How does Surya feel?
+  te: సూర్యకి ఎలా అనిపిస్తోంది?
+  hi: सूर्या को कैसा लग रहा है?
+  answer: feeling-happy
+  options: feeling-sad, feeling-happy, feeling-worried
+ASK r-face2 [feelings-face]
+  image: feeling-proud
+  en: How does Surya feel?
+  te: సూర్యకి ఎలా అనిపిస్తోంది?
+  hi: सूर्या को कैसा लग रहा है?
+  answer: feeling-proud
+  options: feeling-proud, feeling-scared, feeling-shy
+ASK r-face3 [feelings-face]
+  image: feeling-calm
+  en: How does Akka feel?
+  te: అక్కకి ఎలా అనిపిస్తోంది?
+  hi: अक्का को कैसा लग रहा है?
+  answer: feeling-calm
+  options: feeling-angry, feeling-calm, feeling-excited
+ASK r-if [what-would-you-do]
+  image: feeling-worried
+  en: You lost your toy at the park. How do you feel?
+  te: పార్కులో నీ బొమ్మ పోయింది. నీకు ఎలా అనిపిస్తుంది?
+  hi: पार्क में तुम्हारा खिलौना खो गया। तुम्हें कैसा लगेगा?
+  ideas: sad, worried, upset; any feeling word is fine; then: tell Amma or Nanna
+ASK r-breathe [chikuu-says]
+  en: Chikuu says: take a big breath, and count to five!
+  te: చికూ చెబుతోంది: గట్టిగా ఊపిరి పీల్చు, ఐదు వరకు లెక్కపెట్టు!
+  hi: चिकू कहता है: गहरी साँस लो, और पाँच तक गिनो!
+ASK r-talk [talk-time]
+  en: What made you happy today?
+  te: ఈరోజు నిన్ను ఏది సంతోషపెట్టింది?
+  hi: आज तुम्हें किस बात से ख़ुशी मिली?
+  ideas: any happy moment; the friend listens, repeats it warmly and shares one of its own

@@ -1,0 +1,205 @@
+# Assets for sequencing-and-memory. Format: ../README.txt
+
+IMAGE sequencing-and-memory-seed-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 1 of 4: a child's hand pressing one seed into a small patch of brown soil, a little watering can beside
+
+IMAGE sequencing-and-memory-seed-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 2 of 4: the same patch of soil with a tiny green sprout with two small leaves
+
+IMAGE sequencing-and-memory-seed-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 3 of 4: the same spot with a small leafy plant, knee high to a child
+
+IMAGE sequencing-and-memory-seed-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 4 of 4: the same spot with a big shady tree, a child sitting under it
+
+IMAGE sequencing-and-memory-tea-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 1 of 3: an Indian mother at a kitchen stove, water with tea leaves boiling in a small steel pan; a child watching from a safe distance
+
+IMAGE sequencing-and-memory-tea-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 2 of 3: the same mother pouring milk into the pan and adding a spoon of sugar
+
+IMAGE sequencing-and-memory-tea-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 3 of 3: the mother pouring hot tea through a strainer into two cups on a tray
+
+IMAGE sequencing-and-memory-school-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 1 of 4: an Indian child sitting up in bed, stretching arms, morning sun at the window
+
+IMAGE sequencing-and-memory-school-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 2 of 4: the same child brushing teeth at a wash basin
+
+IMAGE sequencing-and-memory-school-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 3 of 4: the same child putting on a school uniform shirt
+
+IMAGE sequencing-and-memory-school-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 4 of 4: the same child in uniform with a school bag, waving bye at the door
+
+IMAGE sequencing-and-memory-roti-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 1 of 4: an Indian father's hands making a small round ball of wheat dough, a bowl of dough beside
+
+IMAGE sequencing-and-memory-roti-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 2 of 4: the dough being rolled flat and round with a rolling pin on a round board
+
+IMAGE sequencing-and-memory-roti-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 3 of 4: the round roti puffing up on a hot iron tawa on the stove, the father holding tongs
+
+IMAGE sequencing-and-memory-roti-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 4 of 4: a warm roti on a steel plate with a little dal, ready to eat
+
+IMAGE sequencing-and-memory-chick-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 1 of 4: one white egg in a straw nest, the mother hen beside it
+
+IMAGE sequencing-and-memory-chick-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 2 of 4: the same egg with a zigzag crack and a tiny hole
+
+IMAGE sequencing-and-memory-chick-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 3 of 4: a little yellow chick's head peeping out of the broken shell
+
+IMAGE sequencing-and-memory-chick-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 4 of 4: a fluffy yellow chick walking beside the mother hen on grass, empty shell behind
+
+IMAGE sequencing-and-memory-sand-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 1 of 4: an Indian child on a beach filling a small plastic bucket with wet sand using a spade
+
+IMAGE sequencing-and-memory-sand-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 2 of 4: the same child turning the full bucket upside down on the sand
+
+IMAGE sequencing-and-memory-sand-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 3 of 4: the child lifting the bucket; a bucket-shaped sand tower stands below
+
+IMAGE sequencing-and-memory-sand-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 4 of 4: the finished sandcastle with a small paper flag on top, the child clapping
+
+IMAGE ball
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round coloured ball
+
+IMAGE cup
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel or china cup with a handle, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE kite
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a colourful kite
+
+IMAGE cat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a cat sitting
+
+IMAGE umbrella
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open umbrella
+
+IMAGE sequencing-and-memory-rain-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: what happens next, picture 2: a village street in the rain, the same child under an open umbrella, splashing in a puddle
+
+IMAGE sequencing-and-memory-icecream-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: what happens next, picture 2: the same ice cream cone melting in the sun, drips running down the cone
+
+IMAGE sequencing-and-memory-kite-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: what happens next, picture 2: the same child on the rooftop, the kite flying high in a blue sky
+
+IMAGE sequencing-and-memory-rain-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: what happens next, picture 1: a village street, dark grey clouds rolling in, a child looking up at the sky, no rain yet
+
+IMAGE sequencing-and-memory-icecream-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: what happens next, picture 1: an ice cream cone on a bench in hot bright sunshine, full and round
+
+IMAGE sequencing-and-memory-kite-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: what happens next, picture 1: a child on a rooftop holding a kite string, the kite on the floor, trees starting to sway in the wind
