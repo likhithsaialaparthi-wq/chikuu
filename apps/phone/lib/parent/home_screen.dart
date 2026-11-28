@@ -43,14 +43,18 @@ class _HomeScreenState extends State<HomeScreen> {
             child: Image.asset('assets/surya.png'),
           ),
           const SizedBox(width: 12),
-          Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
-            Row(children: [
-              Text('Chikuu', style: headStyle(size: 22)),
-              const SizedBox(width: 8),
-              const StatusPill('Safe & Private'),
+          // Expanded + Flexible + FittedBox: the title row shrinks instead of overflowing on narrow screens or large text sizes
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
+              Row(children: [
+                Text('Chikuu', style: headStyle(size: 22)),
+                const SizedBox(width: 8),
+                const Flexible(child: FittedBox(fit: BoxFit.scaleDown, child: StatusPill('Safe & Private'))),
+              ]),
+              Text('Parent Space • Home',
+                  maxLines: 1, overflow: TextOverflow.ellipsis, style: bodyStyle(size: 13, color: C.pMute)),
             ]),
-            Text('Parent Space • Home', style: bodyStyle(size: 13, color: C.pMute)),
-          ]),
+          ),
         ]),
         actions: [
           PopupMenuButton<String>(
