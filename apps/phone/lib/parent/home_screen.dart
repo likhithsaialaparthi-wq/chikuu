@@ -21,108 +21,294 @@ class _HomeScreenState extends State<HomeScreen> {
     final app = widget.app;
     final p = app.prefs;
     final link = app.link;
+    final nick = p.nickname.trim();
+    Future<void> menu(String v) async {
+      if (v == 'forget') await link.forget();
+      if (v == 'delete') await _confirmDelete();
+      setState(() {});
+    }
+
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Chikuu', style: TextStyle(fontWeight: FontWeight.w800)),
+        toolbarHeight: 72,
+        titleSpacing: 20,
+        title: Row(children: [
+          Container(
+            width: 48,
+            height: 48,
+            padding: const EdgeInsets.all(6),
+            decoration: cardBox(radius: 24, shadow: false),
+            child: Image.asset('assets/surya.png'),
+          ),
+          const SizedBox(width: 12),
+          Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
+            Row(children: [
+              Text('Chikuu', style: headStyle(size: 22)),
+              const SizedBox(width: 8),
+              const StatusPill('Safe & Private'),
+            ]),
+            Text('Parent Space • Home', style: bodyStyle(size: 13, color: C.pMute)),
+          ]),
+        ]),
         actions: [
           PopupMenuButton<String>(
-            onSelected: (v) async {
-              if (v == 'forget') await link.forget();
-              if (v == 'delete') await _confirmDelete();
-              setState(() {});
-            },
+            onSelected: menu,
+            icon: Container(
+              width: 44,
+              height: 44,
+              decoration: cardBox(radius: 22, shadow: false),
+              child: const Icon(Icons.person_outline, color: C.pInk),
+            ),
             itemBuilder: (_) => const [
               PopupMenuItem(value: 'forget', child: Text('Forget this TV')),
               PopupMenuItem(value: 'delete', child: Text('Delete everything')),
             ],
           ),
+          const SizedBox(width: 12),
         ],
       ),
       body: ListView(
-        padding: const EdgeInsets.all(16),
+        padding: const EdgeInsets.fromLTRB(16, 12, 16, 24),
         children: [
-          Row(children: [
-            Image.asset('assets/surya.png', height: 96),
-            const SizedBox(width: 12),
-            const Expanded(
-              child: Text('Good evening!\nSurya is ready to play.',
-                  style: TextStyle(fontSize: 20, fontWeight: FontWeight.w700, color: C.pInk)),
-            ),
-          ]),
+          // greeting
+          Container(
+            padding: const EdgeInsets.all(20),
+            decoration: cardBox(radius: 24),
+            child: Row(children: [
+              Container(
+                width: 96,
+                height: 96,
+                padding: const EdgeInsets.all(8),
+                decoration: BoxDecoration(
+                  color: C.biscuit,
+                  borderRadius: BorderRadius.circular(20),
+                  border: Border.all(color: C.pLine, width: 1.5),
+                ),
+                child: Image.asset('assets/surya.png'),
+              ),
+              const SizedBox(width: 16),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Row(children: [
+                    const Icon(Icons.circle, size: 9, color: C.green),
+                    const SizedBox(width: 6),
+                    Flexible(child: Text('Surya is ready to play', style: labelStyle(color: C.green))),
+                  ]),
+                  const SizedBox(height: 4),
+                  Text('Good evening!', style: headStyle(size: 28)),
+                  const SizedBox(height: 2),
+                  Text(nick.isEmpty ? 'Pick a language and start the story.' : '$nick\'s story is waiting.',
+                      style: bodyStyle(size: 15, color: C.pMute)),
+                ]),
+              ),
+            ]),
+          ),
           const SizedBox(height: 16),
-          Card(
-            child: Padding(
-              padding: const EdgeInsets.all(16),
-              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                const Text('Your child', style: TextStyle(fontWeight: FontWeight.w700, fontSize: 16)),
-                const SizedBox(height: 8),
-                TextField(
-                  controller: _nick,
-                  decoration: const InputDecoration(labelText: 'Nickname (stays on this phone)'),
-                  onChanged: (v) => p.nickname = v,
+          // child profile
+          Container(
+            padding: const EdgeInsets.all(20),
+            decoration: cardBox(radius: 24),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Row(children: [
+                Container(
+                  width: 40,
+                  height: 40,
+                  decoration: BoxDecoration(color: C.biscuit, borderRadius: BorderRadius.circular(12)),
+                  child: const Icon(Icons.sentiment_satisfied_alt_outlined, color: C.orange),
                 ),
-                const SizedBox(height: 12),
-                const Text('Age', style: TextStyle(color: C.pMute)),
-                Wrap(spacing: 8, children: [
-                  for (final a in ['3-5', '6-8'])
-                    ChoiceChip(
-                      label: Text('$a years'),
-                      selected: p.ageBand == a,
-                      onSelected: (_) => setState(() => p.ageBand = a),
-                    ),
-                ]),
-                const SizedBox(height: 8),
-                const Text('Language', style: TextStyle(color: C.pMute)),
-                Wrap(spacing: 8, children: [
-                  for (final l in ['te', 'hi'])
-                    ChoiceChip(
-                      label: Text(langNames[l]!),
-                      selected: p.lang == l,
-                      onSelected: (_) => setState(() => p.lang = l),
-                    ),
-                ]),
+                const SizedBox(width: 12),
+                Expanded(child: Text('Child Profile', style: headStyle(size: 20))),
+                if (nick.isNotEmpty) StatusPill(nick, fg: C.orange, bg: C.biscuit),
               ]),
-            ),
-          ),
-          const SizedBox(height: 12),
-          Card(
-            child: ListTile(
-              leading: Icon(Icons.tv,
-                  color: link.status == LinkStatus.ready ? C.leaf : C.pMute, size: 32),
-              title: Text(switch (link.status) {
-                LinkStatus.ready => link.tvName ?? 'TV connected',
-                LinkStatus.connecting => 'Connecting to ${link.address}…',
-                LinkStatus.needsCode => 'TV is asking for its code',
-                LinkStatus.off => p.tvHost == null ? 'No TV paired yet' : 'TV not connected',
-              }),
-              subtitle: Text(link.status == LinkStatus.ready ? 'Paired · ready' : 'You can pair when you start'),
-            ),
-          ),
-          if (!AppConfig.hasBackend)
-            Card(
-              color: C.pAmberSoft,
-              child: const Padding(
-                padding: EdgeInsets.all(12),
-                child: Text(
-                  'Practice mode: no backend address was built in, so the child\'s words are typed on the phone. '
-                  'Build with --dart-define=BACKEND_URL=… and BACKEND_TOKEN=… for real speech.',
-                  style: TextStyle(color: C.pAmber),
+              const SizedBox(height: 20),
+              Text('NICKNAME', style: labelStyle()),
+              const SizedBox(height: 8),
+              TextField(
+                controller: _nick,
+                style: bodyStyle(size: 17, weight: FontWeight.w700),
+                decoration: InputDecoration(
+                  hintText: 'Nickname (stays on this phone)',
+                  hintStyle: bodyStyle(size: 15, color: C.pMute),
+                  suffixIcon: const Icon(Icons.edit_outlined, color: C.pMute, size: 20),
                 ),
+                onChanged: (v) => setState(() => p.nickname = v),
+              ),
+              const SizedBox(height: 20),
+              Text('AGE GROUP', style: labelStyle()),
+              const SizedBox(height: 8),
+              Row(children: [
+                for (final a in ['3-5', '6-8']) ...[
+                  Expanded(
+                    child: GestureDetector(
+                      onTap: () => setState(() => p.ageBand = a),
+                      child: Container(
+                        height: 56,
+                        alignment: Alignment.center,
+                        decoration: BoxDecoration(
+                          color: p.ageBand == a ? C.orange : Colors.white,
+                          borderRadius: BorderRadius.circular(18),
+                          border: Border.all(color: p.ageBand == a ? C.orange : C.pLine, width: 1.5),
+                        ),
+                        child: Row(mainAxisSize: MainAxisSize.min, children: [
+                          if (p.ageBand == a) ...[
+                            const Icon(Icons.check, size: 20, color: Colors.white),
+                            const SizedBox(width: 6),
+                          ],
+                          Text('$a years',
+                              style: bodyStyle(
+                                  size: 16,
+                                  weight: FontWeight.w800,
+                                  color: p.ageBand == a ? Colors.white : C.pInk)),
+                        ]),
+                      ),
+                    ),
+                  ),
+                  if (a == '3-5') const SizedBox(width: 12),
+                ],
+              ]),
+              const SizedBox(height: 20),
+              Text('COMPANION LANGUAGE', style: labelStyle()),
+              const SizedBox(height: 8),
+              for (final l in ['te', 'hi'])
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 10),
+                  child: GestureDetector(
+                    onTap: () => setState(() => p.lang = l),
+                    child: Container(
+                      height: 60,
+                      padding: const EdgeInsets.symmetric(horizontal: 14),
+                      decoration: BoxDecoration(
+                        color: p.lang == l ? C.greenSoft : Colors.white,
+                        borderRadius: BorderRadius.circular(18),
+                        border: Border.all(color: p.lang == l ? C.green : C.pLine, width: 1.5),
+                      ),
+                      child: Row(children: [
+                        Icon(p.lang == l ? Icons.check_circle : Icons.radio_button_unchecked,
+                            color: p.lang == l ? C.green : C.pLine, size: 28),
+                        const SizedBox(width: 12),
+                        Text(langNames[l]!, style: bodyStyle(size: 20, weight: FontWeight.w800)),
+                        const Spacer(),
+                        if (p.lang == l)
+                          Container(
+                            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 4),
+                            decoration: BoxDecoration(
+                              color: Colors.white,
+                              borderRadius: BorderRadius.circular(12),
+                              border: Border.all(color: C.green),
+                            ),
+                            child: Text('Selected', style: bodyStyle(size: 13, weight: FontWeight.w700, color: C.green)),
+                          )
+                        else
+                          Text('Tap to choose', style: bodyStyle(size: 14, color: C.pMute)),
+                      ]),
+                    ),
+                  ),
+                ),
+            ]),
+          ),
+          const SizedBox(height: 16),
+          // TV status
+          Container(
+            padding: const EdgeInsets.all(16),
+            decoration: cardBox(radius: 24),
+            child: Row(children: [
+              Container(
+                width: 52,
+                height: 52,
+                decoration: BoxDecoration(
+                  color: link.status == LinkStatus.ready ? C.greenSoft : C.biscuit,
+                  borderRadius: BorderRadius.circular(16),
+                  border: Border.all(color: C.pLine, width: 1.5),
+                ),
+                child: Icon(Icons.tv, color: link.status == LinkStatus.ready ? C.green : C.pMute, size: 28),
+              ),
+              const SizedBox(width: 14),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(
+                    switch (link.status) {
+                      LinkStatus.ready => link.tvName ?? 'TV connected',
+                      LinkStatus.connecting => 'Connecting to ${link.address}…',
+                      LinkStatus.needsCode => 'TV is asking for its code',
+                      LinkStatus.off => p.tvHost == null ? 'No TV paired yet' : 'TV not connected',
+                    },
+                    style: headStyle(size: 17),
+                  ),
+                  const SizedBox(height: 2),
+                  Text(link.status == LinkStatus.ready ? 'Paired · ready' : 'You can pair when you start',
+                      style: bodyStyle(size: 14, color: C.pMute)),
+                ]),
+              ),
+              if (link.status == LinkStatus.ready) const StatusPill('Ready'),
+            ]),
+          ),
+          if (!AppConfig.hasBackend) ...[
+            const SizedBox(height: 16),
+            Container(
+              padding: const EdgeInsets.all(16),
+              decoration: cardBox(color: C.pAmberSoft, radius: 20, shadow: false),
+              child: Text(
+                'Practice mode: no backend address was built in, so the child\'s words are typed on the phone. '
+                'Build with --dart-define=BACKEND_URL=… and BACKEND_TOKEN=… for real speech.',
+                style: bodyStyle(size: 14, color: C.pAmber),
               ),
             ),
+          ],
           const SizedBox(height: 20),
-          FilledButton.icon(
-            icon: const Icon(Icons.play_arrow_rounded, size: 28),
-            label: const Text('Start TV session'),
+          BigButton(
+            label: 'Start TV Session',
+            icon: Icons.play_arrow_rounded,
             onPressed: () {
               app.sessionLang = p.lang;
               app.machine.startTapped();
             },
           ),
+          const SizedBox(height: 10),
+          Text('Surya will appear on screen and play in ${langNames[p.lang] ?? p.lang}.',
+              textAlign: TextAlign.center, style: bodyStyle(size: 14, color: C.pMute)),
+          const SizedBox(height: 20),
+          // controls
+          Container(
+            padding: const EdgeInsets.all(16),
+            decoration: cardBox(radius: 24),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Row(children: [
+                const Icon(Icons.shield_outlined, size: 20, color: C.pMute),
+                const SizedBox(width: 8),
+                Text('PARENT CONTROLS', style: labelStyle()),
+              ]),
+              const SizedBox(height: 12),
+              _controlRow(Icons.tv_off_outlined, 'Forget this TV', C.pInk, C.pLine, Colors.white,
+                  Icons.chevron_right, () => menu('forget')),
+              const SizedBox(height: 10),
+              _controlRow(Icons.delete_outline, 'Delete everything', C.danger, const Color(0xFFF3C9C4),
+                  C.dangerSoft, Icons.arrow_forward, () => menu('delete')),
+            ]),
+          ),
         ],
       ),
     );
   }
+
+  Widget _controlRow(IconData icon, String text, Color fg, Color border, Color bg, IconData tail, VoidCallback onTap) =>
+      GestureDetector(
+        onTap: onTap,
+        child: Container(
+          height: 58,
+          padding: const EdgeInsets.symmetric(horizontal: 16),
+          decoration: BoxDecoration(
+            color: bg,
+            borderRadius: BorderRadius.circular(18),
+            border: Border.all(color: border, width: 1.5),
+          ),
+          child: Row(children: [
+            Icon(icon, color: fg, size: 22),
+            const SizedBox(width: 12),
+            Expanded(child: Text(text, style: bodyStyle(size: 16, weight: FontWeight.w700, color: fg))),
+            Icon(tail, color: fg, size: 20),
+          ]),
+        ),
+      );
 
   Future<void> _confirmDelete() async {
     final ok = await showDialog<bool>(
