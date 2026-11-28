@@ -9,6 +9,20 @@ Geometry is built in the params' space (model height 1, feet at y=0, faces +z, x
 converted to Blender's z-up space only when meshes and nodes are created; the glTF exporter (+Y up) converts it back.
 Node names and pivots are the ones the three.js puppet drives: body > head > earL/earR/lidL/lidR/mouth > tongue,
 body > armL/armR/legL/legR/tail. --poses also renders pose checks (blink, open mouth, swung limbs).
+
+Fur contract (the three.js viewer grows shell fur on top of these meshes):
+  - Every exported mesh node carries extras.fur (three.js: mesh.userData.fur; the mesh's own extras say the same):
+    the fur length in model units, 0 = no fur. FUR_LEN below is the single source:
+      head_skin, neck, lidL/lidR_shell 0.010 | body_skin 0.012 | earL/earR_skin 0.006 | armL/armR_skin, pawL/pawR 0.009
+      legL/legR_skin, footL/footR 0.008 | tail_skin 0.020 | tuft 0.014 | muzzle 0.004
+      0 for eyeL/eyeR (+ _shine), nose, smile, mouth_inner, tongue_mesh, arm bands, scarf, scarf_tail, ear inners.
+  - Each furry primitive is the fitted one shrunk inward by its fur length (radii and capsule radius minus fur,
+    same centre), so mesh + fur matches the fitted silhouette. Eyes, nose, smile, mouth pivot, cheek blush, scarf
+    tail and arm bands are placed on the OUTER surface (mesh offset by its fur), so the fur never buries them.
+  - Decals painted into a furry mesh's vertex colours (belly, cheek blush, ear tips, darker underside) are fur
+    too: tint the fur from the vertex colour x texture.
+  - Every mesh node has exactly one primitive and one material, so there is no per-material fur: the shared
+    `plush` material spans several fur lengths and carries no fur value.
 """
 import json
 import math
@@ -53,6 +67,29 @@ MUZZLE_PROTRUDE = 0.016           # ... and sits flatter on the face (front this
 BELLY_RISE = 0.014     # belly panel height above the body surface
 SCARF_MINOR = 0.031    # chunky knitted band (radial half-thickness; the fitter only places the ring)
 SCARF_MINOR_Y = 0.034  # vertical half-height
+
+# Fur lengths (model units) per part: see the fur contract in the module docstring.
+FUR_LEN = {"head": 0.010, "lid": 0.010, "body": 0.012, "ear": 0.006, "arm": 0.009, "leg": 0.008,
+           "tail": 0.020, "tuft": 0.014, "muzzle": 0.004}
+
+# Plush shaping (stuffed fabric, not perfect spheres). Unit-sphere space unless noted.
+HEAD_SQUARE = 2.12     # superellipsoid exponent: a stuffed head is a little boxier than a sphere
+HEAD_TOP_FLAT = 0.045  # crown drops by this fraction of the y radius (flatter forehead/top)
+HEAD_CHEEK = 0.07      # lower cheeks bulge sideways by this fraction near the muzzle line
+HEAD_BACK_NARROW = 0.07
+HEAD_SQUASH = 0.02     # y shrinks by this, x grows by half of it
+BODY_SQUARE = 2.15
+BODY_PEAR = 0.11       # x/z scale 1 - BODY_PEAR * y: wider bottom, narrower under the scarf (was egg 0.06)
+BODY_BELLY = 0.06      # front belly bulge
+EAR_WIDEN = 0.16       # ear half-width x (0.94 + EAR_WIDEN * sin(pi s)) along the ear
+EAR_FLAT = 0.9         # extra front/back flattening of the ear
+EAR_CURL = (0.018, 0.006)   # tip bends back / outward by these (model units) at the very tip
+ARM_TAPER = (1.07, 0.92)    # radius factor at shoulder / at the hand
+LEG_TAPER = (1.05, 0.95)
+PAW_FLAT = 0.85
+LIMB_SQUARE = 2.4      # paws and feet
+LUMP_WAVE = 0.11       # wavelength of the stuffed-fabric lumpiness
+LUMP_AMP = {"head": 0.003, "body": 0.0035, "limb": 0.002, "tail": 0.004}
 
 # ---------------------------------------------------------------- colour helpers
 def lin(name_or_rgb):
@@ -215,12 +252,13 @@ def frame_from_axis(Y, front=(0.0, 0.0, 1.0)):
     return np.column_stack([X, Y, Z])
 
 
-def ellipsoid(centre, radii, N=10, R=None, egg=0.0):
+def ellipsoid(centre, radii, N=10, R=None, egg=0.0, shape=None):
+    """shape(u) -> u reshapes the unit sphere before the radii are applied (plush deformations)."""
     radii = np.asarray(radii, float)
     g = rounded_box(1.0, N=N)
     for k in range(len(g.uv)):  # scale UV arc lengths to the mean radius
         g.uv[k] = (g.uv[k][0] * radii.mean(), g.uv[k][1] * radii.mean())
-    p = g.v
+    p = g.v if shape is None else shape(g.v)
     if egg:
         s = 1.0 - egg * p[:, 1]
         p[:, 0] *= s
@@ -229,12 +267,77 @@ def ellipsoid(centre, radii, N=10, R=None, egg=0.0):
     return g.transform(R, centre)
 
 
-def capsule(a, b, r, flatten=1.0, N=8):
+def capsule(a, b, r, flatten=1.0, N=8, taper=None):
+    """taper=(fa, fb): the radius is scaled from fa at a to fb at b (linear along the axis, caps follow)."""
     a, b = np.asarray(a, float), np.asarray(b, float)
     L = np.linalg.norm(b - a)
     g = rounded_box(r, cores=(0.0, L / 2, 0.0), N=N)
     g.v[:, 2] *= flatten
+    if taper:
+        s = np.clip(g.v[:, 1] / L + 0.5, 0, 1)
+        f = taper[0] + (taper[1] - taper[0]) * s
+        g.v[:, 0] *= f
+        g.v[:, 2] *= f
     return g.transform(frame_from_axis(b - a), (a + b) / 2)
+
+
+def squarer(u, p):
+    """Unit-sphere points -> superellipsoid of exponent p (p > 2: boxier, axis extremes unchanged)."""
+    return u / ((np.abs(u) ** p).sum(-1, keepdims=True) ** (1.0 / p))
+
+
+def vertex_normals(geo):
+    T = np.array([(f[0], f[k], f[k + 1]) for f in geo.f for k in range(1, len(f) - 1)])
+    v = geo.v
+    c = np.cross(v[T[:, 1]] - v[T[:, 0]], v[T[:, 2]] - v[T[:, 0]])
+    n = np.zeros_like(v)
+    for k in range(3):
+        np.add.at(n, T[:, k], c)
+    return normalize(n)
+
+
+def offset(geo, d):
+    """The surface `d` outward along the vertex normals (for a furry mesh: where the fur tips end)."""
+    return Geo(geo.v + vertex_normals(geo) * d, geo.f, geo.uv)
+
+
+def lumps(geo, amp, seed, weight=None, wavelength=LUMP_WAVE):
+    """Low-frequency stuffed-fabric lumpiness: a smooth sum of plane waves (seamless), displaced along normals."""
+    rng = np.random.default_rng(seed)
+    k = normalize(rng.normal(size=(7, 3))) * (2 * np.pi / wavelength) * rng.uniform(0.75, 1.3, (7, 1))
+    h = np.tanh(np.cos(geo.v @ k.T + rng.uniform(0, 2 * np.pi, 7)).sum(1) / np.sqrt(3.5))
+    if weight is not None:
+        h = h * weight
+    geo.v = geo.v + vertex_normals(geo) * (amp * h)[:, None]
+    return geo
+
+
+class Hull:
+    """Ray/inside queries on an outer (mesh + fur) surface, in params space."""
+
+    def __init__(self, geo):
+        self.bvh = geo.bvh()
+
+    def front_z(self, x, y):
+        hit = self.bvh.ray_cast(Vector((float(x), float(y), 2.0)), Vector((0.0, 0.0, -1.0)), 4.0)[0]
+        return hit[2] if hit is not None else -np.inf
+
+    def top_y(self, x, z):
+        hit = self.bvh.ray_cast(Vector((float(x), 2.0, float(z))), Vector((0.0, -1.0, 0.0)), 4.0)[0]
+        return hit[1] if hit is not None else -np.inf
+
+    def front_point(self, x, y, d=0.008):
+        """Point seen from the front at (x, y) and a smooth normal from neighbouring hits (not one facet's)."""
+        P = lambda a, b: np.array([a, b, self.front_z(a, b)])
+        n = normalize(np.cross(P(x + d, y) - P(x - d, y), P(x, y + d) - P(x, y - d)))
+        return P(x, y), n
+
+    def inside(self, pts):
+        out = np.zeros(len(pts), bool)
+        for i, p in enumerate(pts):
+            loc, nrm, _, _ = self.bvh.find_nearest(Vector(p))
+            out[i] = loc is not None and (Vector(p) - loc).dot(nrm) < 0
+        return out
 
 
 def torus(major, minor, nu=48, nv=12, minor_y=None, wobble=0.0, square=1.0, knit=0.0, ribs=0):
@@ -352,24 +455,6 @@ def conform_patch(host, centre, axis_x, axis_y, rx, ry, height, nu=10, nv=12, si
         return p - Nrm * depth
 
     return shell_patch(nu, nv, outer, inner, (2 * rx, 2 * ry))
-
-
-# ---------------------------------------------------------------- analytic host surfaces
-def ell_front_z(part, x, y):
-    """z of the front (+z) surface of an ellipsoid part at (x, y), or -inf outside its silhouette."""
-    c, r = np.asarray(part["centre"], float), np.asarray(part["radii"], float)
-    q = 1 - ((x - c[0]) / r[0]) ** 2 - ((y - c[1]) / r[1]) ** 2
-    return np.where(q > 0, c[2] + r[2] * np.sqrt(np.maximum(q, 0)), -np.inf)
-
-
-def ell_inside(part, p):
-    c, r = np.asarray(part["centre"], float), np.asarray(part["radii"], float)
-    return (((p - c) / r) ** 2).sum(-1) < 1.0
-
-
-def ell_normal(part, p):
-    c, r = np.asarray(part["centre"], float), np.asarray(part["radii"], float)
-    return normalize((p - c) / r ** 2)
 
 
 # ---------------------------------------------------------------- textures
@@ -569,9 +654,11 @@ def make_node(name, joint, parent):
     return obj
 
 
-def make_mesh(name, geo, material, node):
+def make_mesh(name, geo, material, node, fur=0.0):
+    """fur: fur length (model units) exported as glTF extras on the node and the mesh (three.js userData.fur)."""
     pobj, pjoint = NODES[node]
     me = bpy.data.meshes.new(name)
+    me["fur"] = float(fur)
     me.from_pydata([tuple(p) for p in to_b(geo.v - pjoint)], [], geo.f)
     me.polygons.foreach_set("use_smooth", [True] * len(me.polygons))
     uv = me.uv_layers.new(name="UVMap")
@@ -584,6 +671,7 @@ def make_mesh(name, geo, material, node):
     me.materials.append(material)
     me.update()
     obj = bpy.data.objects.new(name, me)
+    obj["fur"] = float(fur)
     bpy.context.scene.collection.objects.link(obj)
     obj.parent = pobj
     MESHES.append((obj, geo.tris()))
@@ -603,18 +691,18 @@ def fib_dirs(n):
     return np.stack([np.cos(th) * np.sin(phi), np.cos(phi), np.sin(th) * np.sin(phi)], 1)
 
 
-def eye_and_lid(side, eye, head, fur):
+def eye_and_lid(side, eye, hull, fur):
     """Glossy bead eye + highlight + upper-lid shell.
 
     A rigid lid that swings closed by only `closed_deg` about the eye centre can cover the whole visible bead only
     if the bead spans less than that angle as seen from the pivot. So the bead is the visible cap (half-angle
     EYE_CAP_DEG) of a larger eyeball sunk into the head: same visible size as the params' sphere (radius = visible
-    radius), centred on the head surface at the params' (x, y); the lidL/lidR pivot is that eyeball's centre."""
+    radius), centred on the head's OUTER (skin + fur) surface at the params' (x, y), so the fur never buries it;
+    the lidL/lidR pivot is that eyeball's centre."""
     a = float(eye["radius"])
     al = math.radians(EYE_CAP_DEG)
     x, y = eye["centre"][0], eye["centre"][1]
-    s = np.array([x, y, float(ell_front_z(head, x, y))])
-    n = ell_normal(head, s)
+    s, n = hull.front_point(x, y)
     re = a / math.sin(al)
     e = s - n * re * math.cos(al)
     F = frame_from_axis(np.cross(n, [1.0, 0, 0]), n)   # columns: t1, t2, n
@@ -632,16 +720,18 @@ def eye_and_lid(side, eye, head, fur):
         return fn
 
     ext = al + math.radians(9)
-    bead = shell_patch(10, 10, cap(re, ext), cap(re - 0.008, ext), (2 * a, 2 * a))
+    # the bead's rim wall reaches below the skin (outer surface - fur), so no gap opens under the fur
+    bead = shell_patch(10, 10, cap(re, ext), cap(re - 0.008 - FUR_LEN["head"], ext), (2 * a, 2 * a))
 
     hdir = normalize(n + np.array([-0.13, 0.17, 0.0]))
     shine = ellipsoid(e + hdir * (re + 0.0003), (0.0065, 0.0065, 0.0018), N=4, R=frame_from_axis(np.cross(hdir, [1.0, 0, 0]), hdir))
 
-    # lid shell: lune between two meridian planes through the x axis at the eye centre
-    r_out, r_in = re + 0.005, re + 0.0025
+    # lid shell: lune between two meridian planes through the x axis at the eye centre; thinner than before
+    # (fur grows on top of it), still clear of the bead
+    r_out, r_in = re + 0.0035, re + 0.0015
     dirs = fib_dirs(40000)
-    vis = dirs[~ell_inside(head, e + dirs * re)]
-    vis = vis[(vis @ n) > math.cos(ext)]
+    dirs = dirs[(dirs @ n) > math.cos(ext)]
+    vis = dirs[~hull.inside(e + dirs * re)]
     vy = vis[:, 1] * re
     margin = math.radians(2.5)
     C = math.radians(CLOSED_DEG)
@@ -726,16 +816,33 @@ def build():
     head, body = PARTS["head"], PARTS["body"]
     make_node("body", body.get("joint", [0, 0, 0]), None)
 
-    # body: egg, a little darker underneath, with the belly as a soft raised cream panel of the same skin
-    # (displaced and painted, so it blends into the body instead of reading as a stuck-on disc)
-    bg = ellipsoid(body["centre"], body["radii"], N=20, egg=0.06)
+    def shrunk(radii, fur):
+        return np.asarray(radii, float) - fur
+
+    def fit_report(name, outer, centre, radii):
+        lo, hi = outer.v.min(0), outer.v.max(0)
+        c, r = np.asarray(centre, float), np.asarray(radii, float)
+        print(f"fit {name}: outer (mesh+fur) min {np.round(lo, 3)} max {np.round(hi, 3)} | "
+              f"fitted min {np.round(c - r, 3)} max {np.round(c + r, 3)}")
+
+    # body: pear-shaped plush shrunk by its fur; a little darker underneath, with the belly as a soft raised
+    # cream panel of the same skin (displaced and painted, so it blends into the body instead of a stuck-on disc)
+    def body_shape(u):
+        u = squarer(u, BODY_SQUARE)
+        x, y, z = u[:, 0], u[:, 1], u[:, 2]
+        s = 1 - BODY_PEAR * y
+        belly = BODY_BELLY * np.exp(-((y + 0.15) / 0.5) ** 2) * np.clip(z, 0, None) ** 2
+        return np.stack([x * s, y, z * s + belly], 1)
+
+    bf = FUR_LEN["body"]
+    bg = lumps(ellipsoid(body["centre"], shrunk(body["radii"], bf), N=20, shape=body_shape), LUMP_AMP["body"], 11)
     yb = bg.v[:, 1]
     w = 0.35 * smoothstep(body["centre"][1] - 0.2 * body["radii"][1], body["centre"][1] - body["radii"][1], yb)
     col = FUR * (1 - w[:, None]) + DARK * w[:, None]
     bl = PARTS.get("belly")
     if bl:
         rx, ry = bl.get("radii", [bl.get("radius", 0.1)] * 2)
-        nrm = ell_normal(body, bg.v)
+        nrm = vertex_normals(bg)
         front = smoothstep(0.05, 0.35, nrm[:, 2])
         rho = np.sqrt(((bg.v[:, 0] - bl["centre"][0]) / rx) ** 2 + ((bg.v[:, 1] - bl["centre"][1]) / ry) ** 2)
         rise = BELLY_RISE * smoothstep(1.12, 0.72, rho) * (0.8 + 0.2 * np.clip(1 - rho * rho, 0, 1)) * front
@@ -743,7 +850,9 @@ def build():
         wc = smoothstep(1.03, 0.93, rho) * front
         col = col * (1 - wc[:, None]) + CREAM * wc[:, None]
     bg.col = col
-    make_mesh("body_skin", bg, M["plush"], "body")
+    make_mesh("body_skin", bg, M["plush"], "body", bf)
+    body_outer = offset(bg, bf)
+    fit_report("body", body_outer, body["centre"], body["radii"])
 
     sc = PARTS.get("scarf")
     if sc:
@@ -755,12 +864,26 @@ def build():
         ring.transform(Rx, sc["centre"])
         make_mesh("scarf", ring, M["scarf"], "body")
         tl = sc.get("tail")
-        if tl:
-            make_mesh("scarf_tail", scarf_tail(tl, merge([bg, ring])), M["scarf"], "body")
+        if tl:   # drapes over the body's fur, not its skin
+            make_mesh("scarf_tail", scarf_tail(tl, merge([body_outer, ring])), M["scarf"], "body")
 
-    # head and face
+    # head and face: a stuffed head, not a sphere -- boxier, flatter crown, chubby lower cheeks, narrower at the back
+    def head_shape(u):
+        u = squarer(u, HEAD_SQUARE)
+        x, y, z = u[:, 0], u[:, 1], u[:, 2]
+        y = y - HEAD_TOP_FLAT * np.clip(y, 0, None) ** 3
+        cheek = np.exp(-((u[:, 1] + 0.32) / 0.3) ** 2) * smoothstep(-0.4, 0.4, z)
+        x = x * (1 + HEAD_CHEEK * cheek) * (1 - HEAD_BACK_NARROW * np.clip(-z, 0, None) ** 2)
+        return np.stack([x * (1 + 0.5 * HEAD_SQUASH), y * (1 - HEAD_SQUASH), z], 1)
+
+    hf = FUR_LEN["head"]
     make_node("head", head["joint"], "body")
-    hg = ellipsoid(head["centre"], head["radii"], N=14)
+    hg = ellipsoid(head["centre"], shrunk(head["radii"], hf), N=14, shape=head_shape)
+    face = smoothstep(0.45, 0.85, vertex_normals(hg)[:, 2])       # the face is stretched smooth
+    lumps(hg, LUMP_AMP["head"], 21, weight=1 - 0.85 * face)
+    head_outer = offset(hg, hf)
+    head_hull = Hull(head_outer)
+    fit_report("head", head_outer, head["centre"], head["radii"])
     col = np.tile(FUR, (len(hg.v), 1))
     w = 0.3 * smoothstep(head["centre"][1] - 0.35 * head["radii"][1], head["centre"][1] - head["radii"][1], hg.v[:, 1])
     col = col * (1 - w[:, None]) + DARK * w[:, None]
@@ -768,57 +891,56 @@ def build():
         c = PARTS.get(ck)
         if not c:
             continue
-        p = np.array([c["centre"][0], c["centre"][1], float(ell_front_z(head, c["centre"][0], c["centre"][1]))])
-        d = np.linalg.norm(hg.v - p, axis=1)
+        p, n = head_hull.front_point(c["centre"][0], c["centre"][1])
+        d = np.linalg.norm(hg.v - (p - n * hf), axis=1)
         wb = 0.75 * np.exp(-(d / (0.75 * c.get("radius", 0.045))) ** 2)
         col = col * (1 - wb[:, None]) + fabric(c.get("colour", "blush")) * wb[:, None]
     hg.col = col
-    make_mesh("head_skin", hg, M["plush"], "head")
+    make_mesh("head_skin", hg, M["plush"], "head", hf)
 
     # neck filler: a sphere centred on the neck pivot, so turning the head never opens a gap above the scarf
     neck_r = (sc["major"] - 0.5 * max(float(sc["minor"]), SCARF_MINOR)) if sc else 0.1
-    make_mesh("neck", paint(ellipsoid(head["joint"], [neck_r] * 3, N=6), FUR), M["plush"], "head")
+    make_mesh("neck", paint(ellipsoid(head["joint"], [neck_r - hf] * 3, N=6), FUR), M["plush"], "head", hf)
 
     mz = PARTS.get("muzzle")
+    face_hull = head_hull
     if mz:
+        mf = FUR_LEN["muzzle"]
         r = np.asarray(mz["radii"], float) * MUZZLE_SCALE
         c = np.asarray(mz["centre"], float)
-        c[2] = float(ell_front_z(head, c[0], c[1])) + MUZZLE_PROTRUDE - r[2]
-        mz = dict(mz, centre=list(c), radii=list(r))
-        make_mesh("muzzle", paint(ellipsoid(mz["centre"], mz["radii"], N=10), fabric(mz.get("colour", "cream"))),
-                  M["plush"], "head")
+        c[2] = head_hull.front_z(c[0], c[1]) + MUZZLE_PROTRUDE - r[2]     # outer front as before
+        mg = ellipsoid(c, r - mf, N=10, shape=lambda u: squarer(u, 2.2))
+        make_mesh("muzzle", paint(mg, fabric(mz.get("colour", "cream"))), M["plush"], "head", mf)
+        face_hull = Hull(merge([head_outer, offset(mg, mf)]))
 
     def face_z(x, y):
-        z = ell_front_z(head, x, y)
-        if mz:
-            z = np.maximum(z, ell_front_z(mz, x, y))
-        return z
+        return face_hull.front_z(x, y)
 
     ns = PARTS.get("nose")
     if ns:
         c = np.array(ns["centre"], float)
-        c[2] = float(face_z(c[0], c[1])) + 0.5 * ns["radii"][2]
+        c[2] = face_z(c[0], c[1]) + 0.5 * ns["radii"][2]
         make_mesh("nose", ellipsoid(c, ns["radii"], N=6), M["nose"], "head")
 
     for side in ("L", "R"):
         eye = PARTS.get("eye" + side)
         if not eye:
             continue
-        e, bead, shine, lid = eye_and_lid(side, eye, head, FUR)
+        e, bead, shine, lid = eye_and_lid(side, eye, head_hull, FUR)
         make_mesh("eye" + side, bead, M["eye"], "head")
         make_mesh("eye" + side + "_shine", shine, M["shine"], "head")
         make_node("lid" + side, e, "head")
-        make_mesh("lid" + side + "_shell", lid, M["plush"], "lid" + side)
+        make_mesh("lid" + side + "_shell", lid, M["plush"], "lid" + side, FUR_LEN["lid"])
 
     sm = PARTS.get("smile")
     mouth_col, tongue_col = lin("mouth"), lin("tongue")
     if sm:
         pts = np.asarray(sm["points"], float)
         path = catmull_rom(pts, 28)
-        path[:, 2] = face_z(path[:, 0], path[:, 1])
+        path[:, 2] = [face_z(x, y) for x, y in path[:, :2]]
         make_mesh("smile", paint(tube(path, 0.75 * sm.get("thickness", 0.0035), nring=8), mouth_col), M["mouth"], "head")
         mc = pts.mean(0)
-        mouth_joint = np.array([mc[0], mc[1], float(face_z(mc[0], mc[1])) - 0.010])
+        mouth_joint = np.array([mc[0], mc[1], face_z(mc[0], mc[1]) - 0.010])
     else:
         mouth_joint = np.array([0.0, head["centre"][1] - 0.6 * head["radii"][1], head["radii"][2]])
     mouth = make_node("mouth", mouth_joint, "head")
@@ -829,10 +951,26 @@ def build():
 
     tf = PARTS.get("tuft")
     if tf:
-        balls = [paint(ellipsoid(c, [tf["radius"] * (1.12 if i == len(tf["centres"]) // 2 else 1.0)] * 3, N=4), FUR)
-                 for i, c in enumerate(tf["centres"])]
-        make_mesh("tuft", merge(balls), M["plush"], "head")
+        # a few uneven lumps rooted in the scalp (the long tuft fur makes them fluffy): base point, offset,
+        # mesh radii (fur excluded), lean outward about z (deg)
+        C = np.asarray(tf["centres"], float)
+        mid = lambda i, j: (C[i] + C[j]) / 2
+        skin = Hull(hg)
+        spec = [(C[0], (-0.004, 0.0, 0.004), (0.011, 0.019, 0.010), 16),
+                (C[1], (0.002, 0.0, -0.003), (0.013, 0.024, 0.012), -4),
+                (C[2], (0.005, 0.0, 0.002), (0.010, 0.017, 0.010), -20),
+                (mid(0, 1), (0.0, 0.0, 0.016), (0.008, 0.012, 0.008), 8),
+                (mid(1, 2), (0.0, 0.0, -0.014), (0.009, 0.014, 0.009), -12)]
+        balls = []
+        for base, off, rad, lean in spec:
+            x, z = base[0] + off[0], base[2] + off[2]
+            cl, sl = math.cos(math.radians(lean)), math.sin(math.radians(lean))
+            Rz = np.array([[cl, -sl, 0], [sl, cl, 0], [0, 0, 1]])
+            c = np.array([x, skin.top_y(x, z) - 0.004 + rad[1] * cl, z])     # rooted 4 mm into the scalp
+            balls.append(paint(ellipsoid(c, rad, N=4, R=Rz), FUR))
+        make_mesh("tuft", merge(balls), M["plush"], "head", FUR_LEN["tuft"])
 
+    ef = FUR_LEN["ear"]
     for side in ("L", "R"):
         ear = PARTS.get("ear" + side)
         if not ear:
@@ -843,17 +981,27 @@ def build():
         make_node("ear" + side, joint, "head")
         Y = normalize(b - a)
         L = np.linalg.norm(b - a)
+        R = frame_from_axis(Y)
         a2 = joint - Y * 0.012                      # root reaches below the pivot, deep inside the head
-        eg = capsule(a2, b, r, flat, N=6)
+        rn = r - ef
+        eg = capsule(a2, b, rn, (r * flat - ef) / rn * EAR_FLAT, N=6)
+        # plush ear: wider in the middle than a capsule, tip bending back and a little outward
         sa = (eg.v - a) @ Y / L
+        wx = (eg.v - a) @ R[:, 0]
+        eg.v = eg.v + np.outer(wx * (0.94 + EAR_WIDEN * np.sin(np.pi * np.clip(sa, 0, 1)) - 1), R[:, 0])
+        bend = np.clip((sa - 0.6) / 0.6, 0, 1) ** 2
+        out = np.array([1.0 if side == "L" else -1.0, 0.0, 0.0])
+        eg.v = eg.v + np.outer(bend, -R[:, 2] * EAR_CURL[0] + out * EAR_CURL[1])
+        lumps(eg, LUMP_AMP["limb"], 41 if side == "L" else 42)
         tip = smoothstep(0.86, 0.90, sa)
         eg.col = FUR * (1 - tip[:, None]) + fabric(ear.get("tip", "ear_tip")) * tip[:, None]
-        make_mesh("ear" + side + "_skin", eg, M["plush"], "ear" + side)
-        R = frame_from_axis(Y)
-        inner = conform_patch(eg, a + Y * L * 0.46 + R[:, 2] * r, R[:, 0], Y, 0.58 * r, 0.40 * L,
-                              height=0.004, nu=8, nv=12, sink=0.0015, depth=0.006)
+        make_mesh("ear" + side + "_skin", eg, M["plush"], "ear" + side, ef)
+        # inner ear (no fur) raised to the fur tips so the ear's fur does not cover it
+        inner = conform_patch(eg, a + Y * L * 0.46 + R[:, 2] * rn, R[:, 0], Y, 0.62 * rn, 0.40 * L,
+                              height=ef + 0.0015, nu=8, nv=12, sink=0.0015, depth=0.006)
         make_mesh("ear" + side + "_inner", paint(inner, fabric(ear.get("inner", "ear_inner"))), M["plush"], "ear" + side)
 
+    af = FUR_LEN["arm"]
     for side in ("L", "R"):
         arm = PARTS.get("arm" + side)
         if not arm:
@@ -863,31 +1011,45 @@ def build():
         make_node("arm" + side, joint, "body")
         Y = normalize(b - a)
         b = b + Y * ARM_EXTEND
-        make_mesh("arm" + side + "_skin", paint(capsule(joint - Y * 0.006, b, r, 1.0, N=6), FUR), M["plush"], "arm" + side)
+        root = joint - Y * 0.006
+        rn = r - af
+        ag = lumps(capsule(root, b, rn, 1.0, N=6, taper=ARM_TAPER), LUMP_AMP["limb"], 31 if side == "L" else 32)
+        make_mesh("arm" + side + "_skin", paint(ag, FUR), M["plush"], "arm" + side, af)
         R = frame_from_axis(Y)
         for k, t in enumerate(arm.get("bands", [])):
-            ring = torus(r + 0.0005, 0.0062, nu=20, nv=5)
-            make_mesh(f"arm{side}_band{k + 1}", ring.transform(R, a + (b - a) * t), M["band"], "arm" + side)
+            p = a + (b - a) * t
+            s = np.linalg.norm(p - root) / np.linalg.norm(b - root)
+            rt = rn * (ARM_TAPER[0] + (ARM_TAPER[1] - ARM_TAPER[0]) * s)
+            ring = torus(rt + 0.5 * af + 0.0005, 0.0062, nu=20, nv=5)    # sits in the fur, half buried
+            make_mesh(f"arm{side}_band{k + 1}", ring.transform(R, p), M["band"], "arm" + side)
         pr = float(arm.get("paw", r * 1.25 / ARM_R_SCALE)) * PAW_SCALE
-        paw = ellipsoid(b + Y * pr * 0.25, (pr * 0.95, pr * 1.08, pr * 0.8), N=8, R=R)
-        make_mesh("paw" + side, paint(paw, FUR), M["plush"], "arm" + side)
+        paw = ellipsoid(b + Y * pr * 0.25, np.array([pr * 0.95, pr * 1.08, pr * 0.8 * PAW_FLAT]) - af, N=8, R=R,
+                        shape=lambda u: squarer(u, LIMB_SQUARE))
+        make_mesh("paw" + side, paint(lumps(paw, LUMP_AMP["limb"], 33 if side == "L" else 34), FUR), M["plush"],
+                  "arm" + side, af)
 
+    lf = FUR_LEN["leg"]
     for side in ("L", "R"):
         leg = PARTS.get("leg" + side)
         if not leg:
             continue
         a, b, r = np.asarray(leg["a"], float), np.asarray(leg["b"], float), float(leg["r"])
         make_node("leg" + side, leg.get("joint", a), "body")
-        make_mesh("leg" + side + "_skin", paint(capsule(a, b, r, 1.0, N=6), FUR), M["plush"], "leg" + side)
+        lg = lumps(capsule(a, b, r - lf, 1.0, N=6, taper=LEG_TAPER), LUMP_AMP["limb"], 61 if side == "L" else 62)
+        make_mesh("leg" + side + "_skin", paint(lg, FUR), M["plush"], "leg" + side, lf)
         ft = PARTS.get("foot" + side)
         if ft:
-            make_mesh("foot" + side, paint(ellipsoid(ft["centre"], ft["radii"], N=8), FUR), M["plush"], "leg" + side)
+            fg = ellipsoid(ft["centre"], shrunk(ft["radii"], lf), N=8, shape=lambda u: squarer(u, LIMB_SQUARE))
+            make_mesh("foot" + side, paint(lumps(fg, LUMP_AMP["limb"], 63 if side == "L" else 64), FUR), M["plush"],
+                      "leg" + side, lf)
 
     tl = PARTS.get("tail")
     if tl:
         c, r = np.asarray(tl["centre"], float), float(tl["radius"])
-        make_node("tail", c + np.array([0, 0, 0.6 * r]), "body")
-        make_mesh("tail_skin", paint(ellipsoid(c, [r] * 3, N=8), FUR), M["plush"], "tail")
+        make_node("tail", c + np.array([0, 0, 0.6 * r]), "body")     # pivot from the fitted radius (unchanged)
+        tg = lumps(ellipsoid(c, [r - FUR_LEN["tail"]] * 3, N=8, shape=lambda u: squarer(u, 2.1)), LUMP_AMP["tail"], 51,
+                   wavelength=0.06)
+        make_mesh("tail_skin", paint(tg, FUR), M["plush"], "tail", FUR_LEN["tail"])
 
     mouth.scale = (1.0, 1.0, 0.001)     # Blender z = glTF y: closed mouth at rest
     total = sum(t for _, t in MESHES)
@@ -908,7 +1070,7 @@ def export(path):
               export_apply=True, export_texcoords=True, export_normals=True, export_tangents=False,
               export_materials="EXPORT", export_vertex_color="MATERIAL", export_all_vertex_colors=False,
               export_image_format="JPEG", export_jpeg_quality=88, export_cameras=False, export_lights=False,
-              export_animations=False, export_skins=False, export_morph=False, export_extras=False)
+              export_animations=False, export_skins=False, export_morph=False, export_extras=True)
     props = bpy.ops.export_scene.gltf.get_rna_type().properties.keys()
     bpy.ops.export_scene.gltf(**{k: v for k, v in kw.items() if k in props})
     print(f"wrote {path} ({os.path.getsize(path)} bytes)")
