@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surya emotion test</title>
+<style>
+  :root { --bg:#fff8ec; --card:#ffffff; --ink:#3b2a1a; --muted:#8a7560; --accent:#e8742c; --line:#f0e2cc; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, "Noto Sans Telugu", "Noto Sans Devanagari", sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:14px 20px; display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  header h1 { font-size:20px; margin:0; }
+  header span { color:var(--muted); font-size:14px; }
+  main { display:grid; grid-template-columns: minmax(320px, 1fr) 380px; gap:16px; padding:0 20px 20px; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  .stage { position:relative; border-radius:20px; overflow:hidden; aspect-ratio:1/1; max-height:86vh;
+           background: radial-gradient(circle at 50% 30%, #fff3d6 0%, #ffe2b0 55%, #f3c98d 100%); }
+  .stage::after { content:""; position:absolute; left:0; right:0; bottom:0; height:16%; background:linear-gradient(#e9b878,#d9a362); z-index:0; }
+  #view { position:relative; z-index:1; width:100%; height:100%; display:block; }
+  #status { position:absolute; left:14px; top:12px; z-index:2; background:rgba(255,255,255,.85); padding:6px 10px; border-radius:10px; font-size:13px; }
+  aside { display:flex; flex-direction:column; gap:12px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:12px 14px; }
+  .card h2 { font-size:14px; margin:0 0 8px; color:var(--muted); font-weight:600; text-transform:uppercase; letter-spacing:.04em; }
+  .grid { display:grid; grid-template-columns: repeat(3, 1fr); gap:6px; }
+  button { font:inherit; font-size:14px; border:1px solid var(--line); background:#fffaf2; color:var(--ink); padding:8px 6px; border-radius:10px; cursor:pointer; }
+  button:hover { border-color:var(--accent); }
+  button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  textarea { width:100%; font:inherit; font-size:16px; border:1px solid var(--line); border-radius:10px; padding:8px; resize:vertical; min-height:54px; }
+  .row { display:flex; gap:6px; align-items:center; flex-wrap:wrap; margin-top:6px; }
+  .row label { font-size:13px; color:var(--muted); }
+  input[type=range] { flex:1; }
+  #log { font: 12px ui-monospace, Consolas, monospace; color:var(--muted); max-height:120px; overflow:auto; white-space:pre-wrap; margin:0; }
+  code { font: 12px ui-monospace, Consolas, monospace; background:#fbf1e1; padding:1px 4px; border-radius:4px; }
+  .hint { font-size:12px; color:var(--muted); margin:6px 0 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Surya: emotion test</h1>
+  <span>Chikuu puppet engine, made from your Gemini images. Click an emotion, or send one from outside.</span>
+</header>
+<main>
+  <div class="stage">
+    <canvas id="view" width="1000" height="1000"></canvas>
+    <div id="status">Loading Surya…</div>
+  </div>
+  <aside>
+    <div class="card">
+      <h2>Emotion (stays until changed)</h2>
+      <div class="grid" id="emotions"></div>
+    </div>
+    <div class="card">
+      <h2>Reaction (one moment)</h2>
+      <div class="grid" id="reactions"></div>
+    </div>
+    <div class="card">
+      <h2>Talk (lip-sync)</h2>
+      <textarea id="line">ఏనుగు... ఏనుగు... ఇప్పుడు నువ్వు చెప్పు!</textarea>
+      <div class="row">
+        <button id="speak">Speak</button>
+        <button id="pickAudio">Speak with a voice file…</button>
+        <input id="audioFile" type="file" accept="audio/*" hidden>
+      </div>
+      <p class="hint">Voice files come from <code>say.cmd</code> in the backend (Sarvam's Telugu voice). Without one, the browser's voice is used if it has Telugu; otherwise the mouth moves silently.</p>
+    </div>
+    <div class="card">
+      <h2>Listening</h2>
+      <div class="row"><label for="level">Child's voice level</label><input id="level" type="range" min="0" max="1" step="0.01" value="0"></div>
+      <div class="row"><button id="mic">Use my microphone</button><button id="demo">Auto demo</button><button id="export">Export cut-outs</button></div>
+    </div>
+    <div class="card">
+      <h2>Trigger from outside</h2>
+      <p class="hint" style="margin-top:0">From code: <code>chikuu.setEmotion('happy')</code>, <code>chikuu.react('hop')</code>, <code>chikuu.say('ఏనుగు!')</code>.<br>
+      From another window or app: <code>postMessage({emotion:'thinking'})</code>.<br>
+      Live from the phone app later: open this page with <code>?ws=ws://&lt;host&gt;:&lt;port&gt;</code> and send packets like <code>{"t":"cue","body":{"face":"happy"}}</code>.</p>
+      <pre id="log"></pre>
+    </div>
+  </aside>
+</main>
+<script src="puppet.js"></script>
+<script>
+(async () => {
+  const ART = '../art/surya/';
+  // Surya's rig: positions measured on the 1024×1024 master image.
+  const rig = {
+    size: 1024,
+    images: { master: ART + 'master.png', eyesclosed: ART + 'eyesclosed.png', wave: ART + 'wave.png', cheer: ART + 'cheer.png' },
+    wipe: [850, 850],                         // hide the Gemini sparkle mark in the corner
+    eyes: [{ x: 443, y: 385, rx: 24, ry: 26 }, { x: 580, y: 386, rx: 26, ry: 28 }],
+    cheeks: [{ x: 398, y: 442, r: 42 }, { x: 628, y: 442, r: 42 }],
+    mouth: { x: 511, y: 452, w: 44, h: 28 },
+    earBand: { top: 36, bottom: 262 },
+    feet: { x: 512, y: 952 },
+    headTop: { x: 512, y: 240 },
+    colors: { mouthInside: '#3b1410', tongue: '#e07b7b', lip: '#6b2c1c' },
+  };
+
+  const log = (msg) => {
+    const el = document.getElementById('log');
+    el.textContent = `${new Date().toLocaleTimeString()}  ${msg}\n` + el.textContent.split('\n').slice(0, 12).join('\n');
+  };
+  const status = document.getElementById('status');
+  const puppet = new ChikuuPuppet.Puppet(document.getElementById('view'), rig);
+  try {
+    await puppet.load();
+  } catch (e) {
+    status.textContent = e.message;
+    return;
+  }
+  puppet.start();
+  status.textContent = 'Surya: neutral';
+  puppet.onevent = (type, data) => {
+    if (type === 'emotion') {
+      status.textContent = `Surya: ${data}`;
+      document.querySelectorAll('#emotions button').forEach((b) => b.classList.toggle('on', b.dataset.e === data));
+    }
+    log(`${type}${data ? ' ' + JSON.stringify(data) : ''}`);
+  };
+
+  const EMO_LABELS = { neutral: 'Neutral', happy: 'Happy', excited: 'Excited', hello: 'Hello', listening: 'Listening',
+    thinking: 'Thinking', surprised: 'Surprised', proud: 'Proud', sleepy: 'Sleepy', oh: '"Oh!" (retry)' };
+  const emoBox = document.getElementById('emotions');
+  for (const e of Object.keys(ChikuuPuppet.EMOTIONS)) {
+    const b = document.createElement('button');
+    b.textContent = EMO_LABELS[e] || e; b.dataset.e = e;
+    b.onclick = () => puppet.setEmotion(e);
+    emoBox.appendChild(b);
+  }
+  emoBox.querySelector('[data-e=neutral]').classList.add('on');
+  const reBox = document.getElementById('reactions');
+  for (const r of ['hop', 'nod', 'gasp', 'giggle', 'cheer', 'wave']) {
+    const b = document.createElement('button');
+    b.textContent = r[0].toUpperCase() + r.slice(1);
+    b.onclick = () => puppet.react(r);
+    reBox.appendChild(b);
+  }
+
+  // talking
+  const lineEl = document.getElementById('line');
+  document.getElementById('speak').onclick = () => {
+    const text = lineEl.value.trim();
+    if (!text) return;
+    const isHi = /[ऀ-ॿ]/.test(text);
+    const lang = isHi ? 'hi' : /[ఀ-౿]/.test(text) ? 'te' : 'en';
+    const voice = (window.speechSynthesis ? speechSynthesis.getVoices() : []).find((v) => v.lang.toLowerCase().startsWith(lang));
+    if (voice) {
+      const u = new SpeechSynthesisUtterance(text);
+      u.voice = voice; u.lang = voice.lang; u.rate = 0.9;
+      u.onstart = () => puppet.say(text);
+      u.onend = () => puppet.endSpeech();
+      speechSynthesis.cancel(); speechSynthesis.speak(u);
+    } else {
+      log(`no browser voice for "${lang}": moving the mouth silently`);
+      puppet.say(text);
+    }
+  };
+  const fileEl = document.getElementById('audioFile');
+  document.getElementById('pickAudio').onclick = () => fileEl.click();
+  fileEl.onchange = () => {
+    const f = fileEl.files[0];
+    if (!f) return;
+    const audio = new Audio(URL.createObjectURL(f));
+    puppet.say(lineEl.value.trim() || 'ఏనుగు', { audio });
+    log(`voice file ${f.name}`);
+  };
+
+  // listening level
+  const levelEl = document.getElementById('level');
+  levelEl.oninput = () => puppet.setLevel(levelEl.value);
+  let micStop = null;
+  document.getElementById('mic').onclick = async (ev) => {
+    if (micStop) { micStop(); micStop = null; ev.target.classList.remove('on'); puppet.setLevel(0); return; }
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      const ac = new AudioContext(); const an = ac.createAnalyser(); an.fftSize = 512;
+      ac.createMediaStreamSource(stream).connect(an);
+      const buf = new Float32Array(an.fftSize);
+      const iv = setInterval(() => {
+        an.getFloatTimeDomainData(buf); let s = 0; for (const v of buf) s += v * v;
+        const v = Math.min(1, Math.sqrt(s / buf.length) * 8); puppet.setLevel(v); levelEl.value = v;
+      }, 66);
+      puppet.setEmotion('listening');
+      micStop = () => { clearInterval(iv); stream.getTracks().forEach((t) => t.stop()); ac.close(); };
+      ev.target.classList.add('on');
+    } catch (e) { log('microphone not allowed'); }
+  };
+
+  // auto demo
+  let demoTimer = null;
+  document.getElementById('demo').onclick = (ev) => {
+    if (demoTimer) { clearInterval(demoTimer); demoTimer = null; ev.target.classList.remove('on'); return; }
+    const seq = [['emotion', 'hello'], ['say', 'నమస్తే! నేను సూర్య.'], ['emotion', 'listening'], ['emotion', 'thinking'],
+      ['emotion', 'surprised'], ['react', 'gasp'], ['emotion', 'excited'], ['emotion', 'happy'], ['say', 'ఏనుగు! చాలా బాగుంది!'],
+      ['emotion', 'oh'], ['emotion', 'proud'], ['emotion', 'sleepy'], ['emotion', 'neutral']];
+    let i = 0;
+    const step = () => { const [k, v] = seq[i++ % seq.length]; puppet.handle({ [k]: v }); };
+    step(); demoTimer = setInterval(step, 2600); ev.target.classList.add('on');
+  };
+
+  // export the cut-out layers (transparent PNGs) for the Flutter TV app
+  document.getElementById('export').onclick = () => {
+    for (const [k, c] of Object.entries(puppet.layers)) {
+      const a = document.createElement('a');
+      a.download = `surya_${k}.png`; a.href = c.toDataURL('image/png'); a.click();
+    }
+  };
+
+  // outside triggers
+  window.chikuu = {
+    puppet,
+    setEmotion: (e) => puppet.setEmotion(e),
+    react: (r) => puppet.react(r),
+    say: (t, o) => puppet.say(t, o),
+    level: (v) => puppet.setLevel(v),
+    handle: (m) => puppet.handle(m),
+  };
+  window.addEventListener('message', (e) => { try { puppet.handle(typeof e.data === 'string' ? JSON.parse(e.data) : e.data); } catch (err) { log(err.message); } });
+  const wsUrl = new URLSearchParams(location.search).get('ws');
+  if (wsUrl) {
+    const connect = () => {
+      const ws = new WebSocket(wsUrl);
+      ws.onopen = () => log(`listening to ${wsUrl}`);
+      ws.onmessage = (m) => { try { puppet.handle(JSON.parse(m.data)); } catch (err) { log(err.message); } };
+      ws.onclose = () => setTimeout(connect, 2000);
+    };
+    connect();
+  }
+})();
+</script>
+</body>
+</html>
