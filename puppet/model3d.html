@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surya 3D model</title>
+<style>
+  :root { --bg:#fff8ec; --ink:#3b2a1a; --muted:#8a7560; --line:#f0e2cc; --accent:#e8742c; }
+  body { margin:0; font-family:system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:14px 20px; display:flex; gap:12px; align-items:baseline; flex-wrap:wrap; }
+  header h1 { font-size:20px; margin:0; }
+  header span, #info { color:var(--muted); font-size:14px; }
+  #stage { margin:0 20px; height:78vh; border-radius:20px; overflow:hidden;
+           background: radial-gradient(circle at 50% 30%, #fff3d6 0%, #ffe2b0 55%, #f3c98d 100%); }
+  .row { display:flex; gap:8px; padding:10px 20px; align-items:center; flex-wrap:wrap; }
+  button { font:inherit; font-size:14px; border:1px solid var(--line); background:#fffaf2; padding:8px 12px; border-radius:10px; cursor:pointer; }
+  button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+</style>
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+                 "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }
+</script>
+</head>
+<body>
+<header>
+  <h1>Surya: real 3D model</h1>
+  <span>Built on this PC from the four Gemini views (no AI): carved from outlines, painted from the pictures. Drag to turn, scroll to zoom.</span>
+</header>
+<div id="stage"></div>
+<div class="row">
+  <button id="spin" class="on">Auto spin</button>
+  <button id="wire">Show triangles</button>
+  <button data-view="0">Front</button><button data-view="90">Side</button><button data-view="180">Back</button>
+  <span id="info">Loading…</span>
+</div>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const file = new URLSearchParams(location.search).get('file') || '../art/surya/3d/model/surya_phone.glb';
+const stage = document.getElementById('stage');
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(stage.clientWidth, stage.clientHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+stage.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(30, stage.clientWidth / stage.clientHeight, 0.01, 50);
+camera.position.set(0, 0.55, 2.4);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.target.set(0, 0.5, 0);
+controls.enableDamping = true;
+controls.autoRotate = true;
+controls.autoRotateSpeed = 2.0;
+
+// The colours already contain the picture's lighting, so keep scene light soft and even.
+scene.add(new THREE.HemisphereLight(0xffffff, 0xe8d2b0, 2.2));
+const key = new THREE.DirectionalLight(0xffffff, 0.6);
+key.position.set(1, 2, 2);
+scene.add(key);
+// soft round floor shadow
+const shadow = new THREE.Mesh(new THREE.CircleGeometry(0.28, 48),
+  new THREE.MeshBasicMaterial({ color: 0x5a3a1a, transparent: true, opacity: 0.18 }));
+shadow.rotation.x = -Math.PI / 2;
+shadow.scale.set(1, 0.45, 1);
+scene.add(shadow);
+
+let model = null;
+new GLTFLoader().load(file, (gltf) => {
+  model = gltf.scene;
+  let tris = 0;
+  model.traverse((o) => {
+    if (o.isMesh) {
+      if (!o.geometry.attributes.normal) o.geometry.computeVertexNormals();
+      const map = o.material && o.material.map;
+      o.material = map
+        ? new THREE.MeshStandardMaterial({ map, roughness: 1, metalness: 0 })
+        : new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 1, metalness: 0 });
+      tris += o.geometry.index ? o.geometry.index.count / 3 : o.geometry.attributes.position.count / 3;
+    }
+  });
+  scene.add(model);
+  const box = new THREE.Box3().setFromObject(model);
+  document.getElementById('info').textContent =
+    `${file.split('/').pop()} · ${Math.round(tris).toLocaleString()} triangles · height ${(box.max.y - box.min.y).toFixed(2)}`;
+}, undefined, (e) => { document.getElementById('info').textContent = 'Could not load ' + file; console.error(e); });
+
+const spin = document.getElementById('spin');
+spin.onclick = () => { controls.autoRotate = !controls.autoRotate; spin.classList.toggle('on', controls.autoRotate); };
+document.getElementById('wire').onclick = (e) => {
+  if (!model) return;
+  e.target.classList.toggle('on');
+  model.traverse((o) => { if (o.isMesh) o.material.wireframe = e.target.classList.contains('on'); });
+};
+document.querySelectorAll('[data-view]').forEach((b) => b.onclick = () => {
+  const a = Number(b.dataset.view) * Math.PI / 180;   // 90 = the character's right side
+  const r = 2.4;
+  camera.position.set(-Math.sin(a) * r, 0.55, Math.cos(a) * r);
+  controls.autoRotate = false; spin.classList.remove('on');
+});
+addEventListener('resize', () => {
+  renderer.setSize(stage.clientWidth, stage.clientHeight);
+  camera.aspect = stage.clientWidth / stage.clientHeight; camera.updateProjectionMatrix();
+});
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+window.viewer = { camera, controls, get model() { return model; } };
+</script>
+</body>
+</html>
