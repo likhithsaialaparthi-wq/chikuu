@@ -1,0 +1,169 @@
+# Assets for sky-and-space. Format: ../README.txt
+
+IMAGE sunny-day
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bright sunny day in an Indian street, blue sky, strong sun, a child with a cap walking happily, cheerful
+
+IMAGE time-night
+  kind: card
+  graphic: yes
+  real: no
+  shows: the night: a dark blue sky with moon and stars, a child sleeping in bed, drawn in the Chikuu style, plain light background
+
+IMAGE sun
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the bright sun
+
+IMAGE moon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the round moon shining in a dark blue night sky, a few small stars, plain and calm
+
+IMAGE star
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one bright yellow star with five points, twinkling on a dark blue night sky
+
+IMAGE sunrise
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the sun rising over green Indian fields in the early morning, orange sky, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE sunset
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the sun going down behind Indian rooftops in the evening, orange and pink sky, birds flying home, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE earth-turning
+  kind: card
+  graphic: yes
+  real: no
+  shows: the Earth as a blue and green ball with a small curved arrow showing it turning, one half bright with the sun's light, the other half dark, drawn in the Chikuu style, plain light background
+
+IMAGE clothes-drying
+  kind: card
+  graphic: yes
+  real: yes
+  shows: colourful clothes drying on a line in bright sunshine in an Indian courtyard, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE sun-safe
+  kind: card
+  graphic: yes
+  real: no
+  shows: a smiling Indian child in a cap and dark glasses looking down at the ground on a bright sunny day, the sun high up, drawn in the Chikuu style, plain light background
+
+IMAGE moon-half
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the half moon, one side bright, in a dark blue night sky, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE moon-crescent
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a thin curved crescent moon in a dark blue night sky, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE moon-new
+  kind: card
+  graphic: yes
+  real: no
+  shows: a dark blue night sky with many stars and no moon at all, a calm village below, drawn in the Chikuu style, plain light background
+
+IMAGE constellation
+  kind: card
+  graphic: yes
+  real: no
+  shows: a dark blue night sky with a few bright stars joined by thin lines to make the shape of a kite, drawn in the Chikuu style, plain light background
+
+IMAGE saptarishi
+  kind: card
+  graphic: yes
+  real: no
+  shows: seven bright stars in a dark blue sky joined by thin lines in the shape of a big spoon (the Big Dipper, Saptarishi), drawn in the Chikuu style, plain light background
+
+IMAGE solar-system
+  kind: scene
+  graphic: yes
+  real: no
+  shows: the sun on the left and the eight planets in a row going round it, in order and each with its own colour, simple and bright, no labels
+
+IMAGE planet-earth
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the Earth, blue with white clouds and green land, shown big in dark space, drawn in the Chikuu style, plain light background. Real: NASA image, public domain Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE planet-mars
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the planet Mars, red-orange and dusty, shown big in dark space, drawn in the Chikuu style, plain light background. Real: NASA image, public domain Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE planet-saturn
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the planet Saturn with its big flat rings, shown big in dark space, drawn in the Chikuu style, plain light background. Real: NASA image, public domain Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE planet-jupiter
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the planet Jupiter, the biggest, with brown and cream stripes, shown big in dark space, drawn in the Chikuu style, plain light background. Real: NASA image, public domain Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE planet-mercury
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the small grey planet Mercury, with craters, shown big in dark space, drawn in the Chikuu style, plain light background. Real: NASA image, public domain Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE planet-venus
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the planet Venus, bright pale yellow and cloudy, shown big in dark space, drawn in the Chikuu style, plain light background. Real: NASA image, public domain Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE planet-uranus
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the planet Uranus, pale blue-green and smooth, shown big in dark space, drawn in the Chikuu style, plain light background. Real: NASA image, public domain Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE planet-neptune
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the planet Neptune, deep blue, shown big in dark space, drawn in the Chikuu style, plain light background. Real: NASA image, public domain Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE rocket
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a rocket going up from the ground with fire and white smoke, side view, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE astronaut
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an astronaut in a white space suit and helmet floating in space with the Earth behind, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE isro-launch
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: an Indian rocket lifting off from a launch pad at Sriharikota with fire and smoke, people watching from far away, Indian flag nearby Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE chandrayaan
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small lander with four legs standing on the grey Moon with a little rover beside it, the Indian flag painted on the lander, Earth small in the black sky, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.

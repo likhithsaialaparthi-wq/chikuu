@@ -1,0 +1,563 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: india-my-country
+TITLE-EN: India, my country
+TITLE-TE: భారతదేశం, మా దేశం
+TITLE-HI: भारत, मेरा देश
+AGES: 6-8
+AREA: world
+MONTHS: jan aug
+DAY: fri
+TRADITION: all
+REGION: all
+GOAL: The child knows the tricolour and the Ashoka chakra, our national symbols and days, that India has many states, languages, foods and clothes, three big rivers and the Himalayas, and that we respect everyone equally.
+ACTIVITIES: name-it which-one match-it sort-it order-it true-or-silly show-and-find talk-time
+TEACHER NOTES:
+  - Lessons 01-03: the flag, national symbols, the anthem, song and national days (26 January and 15 August). Lessons 04-07: states and languages, food and clothes, rivers and mountains, unity in diversity.
+  - Anthem and national song: only the names. No lyrics anywhere. We stand still and straight when the anthem plays.
+  - Flag: saffron on top (courage), white in the middle (peace), green at the bottom (growth), blue Ashoka chakra with 24 spokes in the white band.
+  - National symbols: tiger (animal), peacock (bird), lotus (flower), banyan (tree), mango (fruit).
+  - Facts: India became free on 15 August 1947; the Constitution began on 26 January 1950; India has 28 states.
+  - Languages are listed side by side with no order of importance. Telugu in Telangana and Andhra Pradesh; Hindi in many states; Tamil, Kannada, Malayalam, Bengali, Marathi, Punjabi, Gujarati, Urdu and more.
+  - Festival list names festivals of every religion together and equally. Never rank a language, a state, a food or a religion.
+  - Rivers: Ganga (from the Himalayas), Godavari (through Telangana and Andhra Pradesh), Krishna (through Telangana and Andhra Pradesh as well). All three end in the Bay of Bengal.
+  - Answers point to ITEM ids. Open asks use ideas: for the judge.
+
+== LESSON 00: Hello, India! ==
+SAY intro
+  en: Hello! Today we learn about India, our beautiful country!
+  te: హలో! ఇవాళ మన అందమైన దేశం భారతదేశం గురించి నేర్చుకుందాం!
+  hi: नमस्ते! आज हम अपने सुंदर देश भारत के बारे में सीखेंगे!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us try it together, slowly.
+  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
+  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+
+== LESSON 01: Our flag ==
+SAY l1-intro
+  en: Our flag has three colours. It is called the Tiranga!
+  te: మన జెండాలో మూడు రంగులు ఉన్నాయి. దాన్ని మువ్వన్నెల జెండా అంటారు!
+  hi: हमारे झंडे में तीन रंग हैं। इसे तिरंगा कहते हैं!
+ITEM tiranga
+  image: flag
+  en: Our flag is the Tiranga, the tricolour.
+  te: మన జెండా మువ్వన్నెల జెండా, తిరంగా.
+  hi: हमारा झंडा तिरंगा है।
+  accept-en: tiranga, tricolour, flag, the flag
+  accept-te: మువ్వన్నెల జెండా, జెండా, తిరంగా, tiranga
+  accept-hi: तिरंगा, झंडा, tiranga, jhanda
+ITEM saffron
+  image: colour-orange
+  en: Saffron is on top. It stands for courage.
+  te: కాషాయం రంగు పైన ఉంటుంది. అది ధైర్యానికి గుర్తు.
+  hi: केसरिया रंग ऊपर है। यह साहस की निशानी है।
+  accept-en: saffron, orange
+  accept-te: కాషాయం, కాషాయ రంగు, kashayam, saffron
+  accept-hi: केसरिया, kesariya, saffron
+ITEM white
+  image: colour-white
+  en: White is in the middle. It stands for peace.
+  te: తెలుపు రంగు మధ్యలో ఉంటుంది. అది శాంతికి గుర్తు.
+  hi: सफ़ेद रंग बीच में है। यह शांति की निशानी है।
+  accept-en: white
+  accept-te: తెలుపు, తెల్ల, telupu, white
+  accept-hi: सफ़ेद, safed, white
+ITEM green
+  image: colour-green
+  en: Green is at the bottom. It stands for growth.
+  te: ఆకుపచ్చ రంగు కింద ఉంటుంది. అది పచ్చదనానికి, ఎదుగుదలకు గుర్తు.
+  hi: हरा रंग नीचे है। यह हरियाली और बढ़ने की निशानी है।
+  accept-en: green
+  accept-te: ఆకుపచ్చ, akupacha, green
+  accept-hi: हरा, hara, green
+ITEM chakra
+  image: ashoka-chakra
+  en: The blue Ashoka chakra is in the white band. It has 24 spokes.
+  te: తెలుపు పట్టీ మధ్యలో నీలం అశోక చక్రం ఉంటుంది. దానికి 24 ఆకులు ఉంటాయి.
+  hi: सफ़ेद पट्टी के बीच में नीला अशोक चक्र है। इसमें 24 तीलियाँ हैं।
+  accept-en: ashoka chakra, chakra, wheel, 24
+  accept-te: అశోక చక్రం, చక్రం, ashoka chakram, 24
+  accept-hi: अशोक चक्र, चक्र, ashok chakra, 24
+ASK l1-name [name-it]
+  image: ashoka-chakra
+  en: What is this blue wheel in the middle of our flag?
+  te: మన జెండా మధ్యలో ఉన్న ఈ నీలం చక్రం ఏమిటి?
+  hi: हमारे झंडे के बीच का यह नीला चक्र क्या है?
+  answer: chakra
+ASK l1-order [order-it]
+  image: flag
+  en: Say the colours of our flag from the top to the bottom.
+  te: మన జెండా రంగులను పై నుంచి కిందికి చెప్పు.
+  hi: हमारे झंडे के रंग ऊपर से नीचे बताओ।
+  answer: saffron, white, green
+  options: green, saffron, white
+ASK l1-tos [true-or-silly]
+  en: The Ashoka chakra has 24 spokes. True, or silly?
+  te: అశోక చక్రానికి 24 ఆకులు ఉన్నాయి. నిజమా, లేక సిల్లీనా?
+  hi: अशोक चक्र में 24 तीलियाँ हैं। सच है या सिल्ली बात?
+  answer: true
+ASK l1-find [show-and-find]
+  en: Find our flag at home or at school. Tell me its colours!
+  te: ఇంట్లో లేదా బడిలో మన జెండాను వెతుకు. దాని రంగులు చెప్పు!
+  hi: घर या स्कूल में हमारा झंडा ढूँढो। उसके रंग बताओ!
+  ideas: saffron, white, green, blue wheel; కాషాయం, తెలుపు, ఆకుపచ్చ; केसरिया, सफ़ेद, हरा
+
+== LESSON 02: National symbols ==
+SAY l2-intro
+  en: Every country has special symbols. India has them too!
+  te: ప్రతి దేశానికి ప్రత్యేక గుర్తులు ఉంటాయి. భారతదేశానికీ ఉన్నాయి!
+  hi: हर देश के अपने खास प्रतीक होते हैं। भारत के भी हैं!
+ITEM tiger
+  image: tiger
+  en: The tiger is our national animal.
+  te: పులి మన జాతీయ జంతువు.
+  hi: बाघ हमारा राष्ट्रीय पशु है।
+  accept-en: tiger, national animal
+  accept-te: పులి, పెద్దపులి, puli, tiger
+  accept-hi: बाघ, शेर, bagh, tiger
+ITEM peacock
+  image: peacock
+  en: The peacock is our national bird.
+  te: నెమలి మన జాతీయ పక్షి.
+  hi: मोर हमारा राष्ट्रीय पक्षी है।
+  accept-en: peacock, national bird
+  accept-te: నెమలి, nemali, peacock
+  accept-hi: मोर, mor, peacock
+ITEM lotus
+  image: lotus
+  en: The lotus is our national flower.
+  te: తామర పువ్వు మన జాతీయ పుష్పం.
+  hi: कमल हमारा राष्ट्रीय फूल है।
+  accept-en: lotus, national flower
+  accept-te: తామర, తామర పువ్వు, tamara, lotus
+  accept-hi: कमल, kamal, lotus
+ITEM banyan
+  image: banyan-tree
+  en: The banyan is our national tree.
+  te: మర్రి చెట్టు మన జాతీయ వృక్షం.
+  hi: बरगद हमारा राष्ट्रीय पेड़ है।
+  accept-en: banyan, banyan tree, national tree
+  accept-te: మర్రి, మర్రి చెట్టు, marri, banyan
+  accept-hi: बरगद, bargad, banyan
+ITEM mango
+  image: mango
+  en: The mango is our national fruit.
+  te: మామిడి పండు మన జాతీయ ఫలం.
+  hi: आम हमारा राष्ट्रीय फल है।
+  accept-en: mango, national fruit
+  accept-te: మామిడి, మామిడి పండు, mamidi, mango
+  accept-hi: आम, aam, mango
+ASK l2-which [which-one]
+  en: Show me our national bird!
+  te: మన జాతీయ పక్షిని చూపించు!
+  hi: हमारा राष्ट्रीय पक्षी दिखाओ!
+  answer: peacock
+  options: peacock, tiger, lotus
+ASK l2-name [name-it]
+  image: banyan-tree
+  en: What is the name of our national tree, with hanging roots?
+  te: వేలాడే వేర్లు ఉన్న మన జాతీయ వృక్షం పేరు ఏమిటి?
+  hi: लटकती जड़ों वाले हमारे राष्ट्रीय पेड़ का नाम क्या है?
+  answer: banyan
+ASK l2-sort [sort-it]
+  image: tiger
+  en: Is the tiger our national animal or our national bird?
+  te: పులి మన జాతీయ జంతువా, జాతీయ పక్షా?
+  hi: बाघ हमारा राष्ट्रीय पशु है या राष्ट्रीय पक्षी?
+  answer: animal
+  options: animal, bird
+ASK l2-match [match-it]
+  en: Match it! Which one is our national flower?
+  te: జతచెయ్యి! మన జాతీయ పుష్పం ఏది?
+  hi: मिलाओ! हमारा राष्ट्रीय फूल कौन सा है?
+  answer: lotus
+  options: mango, lotus, banyan
+
+== LESSON 03: Songs and special days ==
+SAY l3-intro
+  en: Some things we say and sing with respect. Some days we celebrate together!
+  te: కొన్నిటిని గౌరవంగా చెబుతాం, పాడతాం. కొన్ని రోజులు అందరం కలిసి చేసుకుంటాం!
+  hi: कुछ चीज़ें हम आदर से बोलते और गाते हैं। कुछ दिन सब मिलकर मनाते हैं!
+ITEM anthem
+  image: stand-for-anthem
+  en: Jana Gana Mana is our national anthem. We stand still when we hear it.
+  te: జన గణ మన మన జాతీయ గీతం. అది వినిపిస్తే మనం నిశ్చలంగా నిలబడతాం.
+  hi: जन गण मन हमारा राष्ट्रगान है। उसे सुनकर हम सीधे और शांत खड़े होते हैं।
+  accept-en: jana gana mana, national anthem, anthem
+  accept-te: జన గణ మన, జాతీయ గీతం, jana gana mana
+  accept-hi: जन गण मन, राष्ट्रगान, jana gana mana
+ITEM song
+  en: Vande Mataram is our national song.
+  te: వందేమాతరం మన జాతీయ గేయం.
+  hi: वंदे मातरम् हमारा राष्ट्रीय गीत है।
+  accept-en: vande mataram, national song
+  accept-te: వందేమాతరం, జాతీయ గేయం, vande mataram
+  accept-hi: वंदे मातरम्, राष्ट्रीय गीत, vande mataram
+ITEM emblem
+  image: national-emblem
+  en: Four lions on a pillar. This is our national emblem.
+  te: స్తంభం మీద నాలుగు సింహాలు. ఇది మన జాతీయ చిహ్నం.
+  hi: खंभे पर चार शेर। यह हमारा राष्ट्रीय चिह्न है।
+  accept-en: national emblem, emblem, four lions
+  accept-te: జాతీయ చిహ్నం, నాలుగు సింహాలు, jatiya chihnam
+  accept-hi: राष्ट्रीय चिह्न, चार शेर, rashtriya chinh
+ITEM independence-day
+  image: independence-day
+  en: 15 August is Independence Day. India became free in 1947.
+  te: ఆగస్టు 15 స్వాతంత్ర్య దినోత్సవం. 1947లో భారతదేశం స్వతంత్రమైంది.
+  hi: 15 अगस्त स्वतंत्रता दिवस है। 1947 में भारत आज़ाद हुआ।
+  accept-en: independence day, 15 august
+  accept-te: స్వాతంత్ర్య దినోత్సవం, ఆగస్టు 15, swatantrya dinotsavam
+  accept-hi: स्वतंत्रता दिवस, 15 अगस्त, swatantrata diwas
+ITEM republic-day
+  image: republic-day
+  en: 26 January is Republic Day. We remember our Constitution.
+  te: జనవరి 26 గణతంత్ర దినోత్సవం. మనం మన రాజ్యాంగాన్ని గుర్తు చేసుకుంటాం.
+  hi: 26 जनवरी गणतंत्र दिवस है। हम अपने संविधान को याद करते हैं।
+  accept-en: republic day, 26 january
+  accept-te: గణతంత్ర దినోత్సవం, జనవరి 26, ganatantra dinotsavam
+  accept-hi: गणतंत्र दिवस, 26 जनवरी, ganatantra diwas
+ASK l3-sort [sort-it]
+  en: Jana Gana Mana is our national anthem or our national song?
+  te: జన గణ మన మన జాతీయ గీతమా, జాతీయ గేయమా?
+  hi: जन गण मन हमारा राष्ट्रगान है या राष्ट्रीय गीत?
+  answer: anthem
+  options: anthem, song
+ASK l3-match [match-it]
+  en: Match it! 15 August goes with which day?
+  te: జతచెయ్యి! ఆగస్టు 15 ఏ రోజుతో సరిపోతుంది?
+  hi: मिलाओ! 15 अगस्त किस दिन के साथ मिलता है?
+  answer: independence-day
+  options: independence-day, republic-day
+ASK l3-which [which-one]
+  en: Show me the Republic Day parade!
+  te: గణతంత్ర దినోత్సవ కవాతును చూపించు!
+  hi: गणतंत्र दिवस की परेड दिखाओ!
+  answer: republic-day
+  options: independence-day, republic-day, emblem
+ASK l3-tos [true-or-silly]
+  en: When our anthem plays, we run and shout. True, or silly?
+  te: జాతీయ గీతం వినిపించినప్పుడు మనం పరుగెత్తి అరుస్తాం. నిజమా, లేక సిల్లీనా?
+  hi: राष्ट्रगान बजे तो हम दौड़ते और चिल्लाते हैं। सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 04: States and languages ==
+SAY l4-intro
+  en: India has many states. People speak many languages!
+  te: భారతదేశంలో ఎన్నో రాష్ట్రాలు ఉన్నాయి. ఎన్నో భాషలు మాట్లాడతారు!
+  hi: भारत में कई राज्य हैं। लोग कई भाषाएँ बोलते हैं!
+ITEM states-many
+  image: india-map
+  en: India has 28 states. Each state is special.
+  te: భారతదేశంలో 28 రాష్ట్రాలు ఉన్నాయి. ప్రతి రాష్ట్రం ప్రత్యేకమైనదే.
+  hi: भारत में 28 राज्य हैं। हर राज्य खास है।
+  accept-en: states, 28, twenty eight
+  accept-te: రాష్ట్రాలు, 28, rashtralu
+  accept-hi: राज्य, 28, rajya
+ITEM telugu-lang
+  image: lang-telugu
+  en: Telangana and Andhra Pradesh speak Telugu.
+  te: తెలంగాణ, ఆంధ్రప్రదేశ్ రాష్ట్రాల్లో తెలుగు మాట్లాడతారు.
+  hi: तेलंगाना और आंध्र प्रदेश में तेलुगु बोली जाती है।
+  accept-en: telugu
+  accept-te: తెలుగు, telugu
+  accept-hi: तेलुगु, telugu
+ITEM hindi-lang
+  image: lang-hindi
+  en: Hindi is spoken in many states, like Uttar Pradesh and Bihar.
+  te: ఉత్తర్ ప్రదేశ్, బిహార్ వంటి ఎన్నో రాష్ట్రాల్లో హిందీ మాట్లాడతారు.
+  hi: उत्तर प्रदेश और बिहार जैसे कई राज्यों में हिंदी बोली जाती है।
+  accept-en: hindi
+  accept-te: హిందీ, hindi
+  accept-hi: हिंदी, hindi
+ITEM tamil-lang
+  image: lang-tamil
+  en: Tamil Nadu speaks Tamil.
+  te: తమిళనాడులో తమిళం మాట్లాడతారు.
+  hi: तमिलनाडु में तमिल बोली जाती है।
+  accept-en: tamil
+  accept-te: తమిళం, తమిళ్, tamil
+  accept-hi: तमिल, tamil
+ITEM many-lang
+  image: lang-many
+  en: Kannada, Malayalam, Bengali, Marathi, Punjabi, Gujarati and more!
+  te: కన్నడ, మలయాళం, బెంగాలీ, మరాఠీ, పంజాబీ, గుజరాతీ ఇంకా ఎన్నో!
+  hi: कन्नड़, मलयालम, बंगाली, मराठी, पंजाबी, गुजराती और भी कई!
+  accept-en: many languages, more languages
+  accept-te: ఎన్నో భాషలు, ఇంకా ఎన్నో, enno bhashalu
+  accept-hi: कई भाषाएँ, और भी, kai bhashayen
+SAY l4-hello
+  en: Namaskaram, Namaste, Vanakkam, Sat Sri Akal, Salaam: all mean hello!
+  te: నమస్కారం, నమస్తే, వణక్కం, సత్ శ్రీ అకాల్, సలామ్: అన్నీ హలో అనే అర్థం!
+  hi: नमस्कारम्, नमस्ते, वणक्कम, सत श्री अकाल, सलाम: सबका मतलब हेलो!
+ASK l4-which [which-one]
+  en: Show me the language of Telangana and Andhra Pradesh!
+  te: తెలంగాణ, ఆంధ్రప్రదేశ్ భాషను చూపించు!
+  hi: तेलंगाना और आंध्र प्रदेश की भाषा दिखाओ!
+  answer: telugu-lang
+  options: telugu-lang, hindi-lang, tamil-lang
+ASK l4-match [match-it]
+  en: Match it! Tamil Nadu goes with which language?
+  te: జతచెయ్యి! తమిళనాడుకు ఏ భాష సరిపోతుంది?
+  hi: मिलाओ! तमिलनाडु के साथ कौन सी भाषा मिलती है?
+  answer: tamil-lang
+  options: hindi-lang, tamil-lang, telugu-lang
+ASK l4-tos [true-or-silly]
+  en: Only one language is spoken in all of India. True, or silly?
+  te: భారతదేశమంతా ఒకే భాష మాట్లాడతారు. నిజమా, లేక సిల్లీనా?
+  hi: पूरे भारत में सिर्फ़ एक ही भाषा बोली जाती है। सच है या सिल्ली बात?
+  answer: silly
+ASK l4-talk [talk-time]
+  en: Which language do you speak at home? Say hello in it!
+  te: ఇంట్లో నువ్వు ఏ భాష మాట్లాడతావు? అందులో హలో చెప్పు!
+  hi: घर में तुम कौन सी भाषा बोलते हो? उसमें हेलो बोलो!
+  ideas: Telugu, Hindi, Urdu, Tamil, English or any language; any hello is a good answer: namaskaram, namaste, salaam, vanakkam
+
+== LESSON 05: Food and clothes ==
+SAY l5-intro
+  en: Every part of India has its own food and clothes. All are lovely!
+  te: భారతదేశంలో ప్రతి ప్రాంతానికి తన సొంత ఆహారం, బట్టలు ఉన్నాయి. అన్నీ చాలా బాగుంటాయి!
+  hi: भारत के हर इलाके का अपना खाना और अपने कपड़े हैं। सब बहुत सुंदर हैं!
+ITEM food-dosa
+  image: dosa
+  en: Dosa and idli are loved in the South.
+  te: దక్షిణ భారతదేశంలో దోశ, ఇడ్లీ అంటే అందరికీ ఇష్టం.
+  hi: दक्षिण भारत में डोसा और इडली सबको पसंद हैं।
+  accept-en: dosa, idli
+  accept-te: దోశ, ఇడ్లీ, dosa, idli
+  accept-hi: डोसा, इडली, dosa, idli
+ITEM food-roti
+  image: roti
+  en: Roti is eaten with dal and vegetables in many homes.
+  te: చాలా ఇళ్లలో రోటీని పప్పుతో, కూరతో తింటారు.
+  hi: कई घरों में रोटी दाल और सब्ज़ी के साथ खाई जाती है।
+  accept-en: roti, chapati
+  accept-te: రోటీ, చపాతీ, roti, chapati
+  accept-hi: रोटी, चपाती, roti, chapati
+ITEM food-dhokla
+  image: dhokla
+  en: Dhokla is a soft, tasty snack from Gujarat.
+  te: ఢోక్లా గుజరాత్‌లో దొరికే మెత్తని, రుచికరమైన తినుబండారం.
+  hi: ढोकला गुजरात का नरम और स्वादिष्ट नाश्ता है।
+  accept-en: dhokla
+  accept-te: ఢోక్లా, dhokla
+  accept-hi: ढोकला, dhokla
+ITEM cloth-saree
+  image: saree
+  en: A saree is a long cloth, worn in many styles.
+  te: చీర పొడవైన బట్ట. దాన్ని ఎన్నో రకాలుగా కట్టుకుంటారు.
+  hi: साड़ी एक लंबा कपड़ा है। इसे कई तरह से पहना जाता है।
+  accept-en: saree, sari
+  accept-te: చీర, cheera, saree
+  accept-hi: साड़ी, saree
+ITEM cloth-dhoti
+  image: dhoti-kurta
+  en: Dhoti and kurta are worn in many parts of India.
+  te: భారతదేశంలో చాలా చోట్ల ధోతీ, కుర్తా వేసుకుంటారు.
+  hi: भारत के कई हिस्सों में धोती और कुर्ता पहना जाता है।
+  accept-en: dhoti, kurta, dhoti kurta
+  accept-te: ధోతీ, కుర్తా, dhoti, kurta
+  accept-hi: धोती, कुर्ता, dhoti, kurta
+ASK l5-which [which-one]
+  en: Show me the dosa!
+  te: దోశను చూపించు!
+  hi: डोसा दिखाओ!
+  answer: food-dosa
+  options: food-dosa, food-roti, food-dhokla
+ASK l5-sort [sort-it]
+  image: saree
+  en: Is a saree food or clothes?
+  te: చీర ఆహారమా, బట్టలా?
+  hi: साड़ी खाना है या कपड़े?
+  answer: clothes
+  options: food, clothes
+ASK l5-match [match-it]
+  en: Match it! Which one is a famous snack of Gujarat?
+  te: జతచెయ్యి! గుజరాత్ ప్రసిద్ధ తినుబండారం ఏది?
+  hi: मिलाओ! गुजरात का मशहूर नाश्ता कौन सा है?
+  answer: food-dhokla
+  options: food-dosa, food-dhokla, cloth-saree
+ASK l5-talk [talk-time]
+  en: What is your favourite food at home? What do you wear on festivals?
+  te: ఇంట్లో నీకు ఇష్టమైన ఆహారం ఏది? పండుగలకు ఏం వేసుకుంటావు?
+  hi: घर का तुम्हारा पसंदीदा खाना क्या है? त्योहार पर क्या पहनते हो?
+  ideas: any food and clothes: rice and pappu, biryani, roti, idli, dosa, sweets; new clothes, saree, lehenga, kurta, pattu langa
+
+== LESSON 06: Rivers and mountains ==
+SAY l6-intro
+  en: India has big rivers and tall mountains!
+  te: భారతదేశంలో పెద్ద నదులు, ఎత్తైన పర్వతాలు ఉన్నాయి!
+  hi: भारत में बड़ी नदियाँ और ऊँचे पहाड़ हैं!
+ITEM ganga
+  image: rivers-map
+  en: The Ganga starts in the Himalayas and flows far to the sea.
+  te: గంగా నది హిమాలయాల్లో మొదలై చాలా దూరం ప్రవహించి సముద్రంలో కలుస్తుంది.
+  hi: गंगा हिमालय से शुरू होकर दूर समुद्र तक बहती है।
+  accept-en: ganga, ganges
+  accept-te: గంగా, గంగ, ganga
+  accept-hi: गंगा, ganga
+ITEM godavari
+  image: rivers-map
+  en: The Godavari flows through Telangana and Andhra Pradesh.
+  te: గోదావరి తెలంగాణ, ఆంధ్రప్రదేశ్ గుండా ప్రవహిస్తుంది.
+  hi: गोदावरी तेलंगाना और आंध्र प्रदेश से होकर बहती है।
+  accept-en: godavari
+  accept-te: గోదావరి, godavari
+  accept-hi: गोदावरी, godavari
+ITEM krishna
+  image: rivers-map
+  en: The Krishna also flows through Telangana and Andhra Pradesh.
+  te: కృష్ణా నది కూడా తెలంగాణ, ఆంధ్రప్రదేశ్ గుండా ప్రవహిస్తుంది.
+  hi: कृष्णा नदी भी तेलंगाना और आंध्र प्रदेश से होकर बहती है।
+  accept-en: krishna
+  accept-te: కృష్ణా, కృష్ణ, krishna
+  accept-hi: कृष्णा, krishna
+ITEM himalayas
+  image: himalayas
+  en: The Himalayas are the tallest mountains in the world. They have snow on top.
+  te: హిమాలయాలు ప్రపంచంలో అన్నిటికంటే ఎత్తైన పర్వతాలు. పైన మంచు ఉంటుంది.
+  hi: हिमालय दुनिया के सबसे ऊँचे पहाड़ हैं। ऊपर बर्फ़ होती है।
+  accept-en: himalayas, himalaya
+  accept-te: హిమాలయాలు, himalayalu
+  accept-hi: हिमालय, himalaya
+ITEM river-use
+  image: river
+  en: Rivers give us water to drink and to grow food.
+  te: నదులు మనకు తాగడానికి, పంటలు పండించడానికి నీళ్లు ఇస్తాయి.
+  hi: नदियाँ हमें पीने और फ़सल उगाने के लिए पानी देती हैं।
+  accept-en: water, rivers give water
+  accept-te: నీళ్లు, నీరు, neellu
+  accept-hi: पानी, paani
+ASK l6-name [name-it]
+  image: himalayas
+  en: What are these tall, snowy mountains?
+  te: మంచుతో నిండిన ఈ ఎత్తైన పర్వతాలు ఏవి?
+  hi: बर्फ़ से ढके ये ऊँचे पहाड़ कौन से हैं?
+  answer: himalayas
+ASK l6-match [match-it]
+  en: Match it! Which river flows through Telangana and Andhra Pradesh?
+  te: జతచెయ్యి! తెలంగాణ, ఆంధ్రప్రదేశ్ గుండా ప్రవహించే నది ఏది?
+  hi: मिलाओ! तेलंगाना और आंध्र प्रदेश से कौन सी नदी बहती है?
+  answer: godavari
+  options: ganga, godavari
+ASK l6-sort [sort-it]
+  en: Are the Himalayas rivers or mountains?
+  te: హిమాలయాలు నదులా, పర్వతాలా?
+  hi: हिमालय नदियाँ हैं या पहाड़?
+  answer: mountains
+  options: river, mountains
+ASK l6-tos [true-or-silly]
+  en: Rivers give us water. True, or silly?
+  te: నదులు మనకు నీళ్లు ఇస్తాయి. నిజమా, లేక సిల్లీనా?
+  hi: नदियाँ हमें पानी देती हैं। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 07: Many, but one ==
+SAY l7-intro
+  en: We are many, but we are one India!
+  te: మనం ఎందరో, కానీ మనమంతా ఒకే భారతదేశం!
+  hi: हम कई हैं, लेकिन हम सब एक भारत हैं!
+ITEM unity
+  image: india-children
+  en: Many states, many languages, one India. This is unity in diversity.
+  te: ఎన్నో రాష్ట్రాలు, ఎన్నో భాషలు, ఒకే భారతదేశం. దీన్ని భిన్నత్వంలో ఏకత్వం అంటారు.
+  hi: कई राज्य, कई भाषाएँ, एक भारत। इसे अनेकता में एकता कहते हैं।
+  accept-en: unity, unity in diversity, one india
+  accept-te: ఏకత్వం, భిన్నత్వంలో ఏకత్వం, ekatvam
+  accept-hi: एकता, अनेकता में एकता, ekta
+ITEM festivals-all
+  image: india-children
+  en: Diwali, Eid, Christmas, Sankranti, Gurpurab: we all enjoy festivals together.
+  te: దీపావళి, ఈద్, క్రిస్మస్, సంక్రాంతి, గురుపురబ్: పండుగలన్నీ కలిసి చేసుకుంటాం.
+  hi: दिवाली, ईद, क्रिसमस, संक्रांति, गुरुपर्व: हम सब त्योहार मिलकर मनाते हैं।
+  accept-en: festivals, together
+  accept-te: పండుగలు, కలిసి, pandugalu
+  accept-hi: त्योहार, मिलकर, tyohar
+ITEM respect-all
+  image: india-children
+  en: We respect every language, food, dress and prayer.
+  te: ప్రతి భాషను, ఆహారాన్ని, బట్టలను, ప్రార్థనను మనం గౌరవిస్తాం.
+  hi: हम हर भाषा, खाने, पहनावे और प्रार्थना का आदर करते हैं।
+  accept-en: respect, we respect everyone
+  accept-te: గౌరవం, గౌరవిస్తాం, gauravam
+  accept-hi: आदर, सम्मान, aadar
+ITEM help-all
+  image: india-children
+  en: We help each other and share. India is one big family.
+  te: మనం ఒకరికొకరు సహాయం చేసుకుంటాం, పంచుకుంటాం. భారతదేశం ఒక పెద్ద కుటుంబం.
+  hi: हम एक-दूसरे की मदद करते हैं और बाँटते हैं। भारत एक बड़ा परिवार है।
+  accept-en: help, share, family
+  accept-te: సహాయం, పంచుకోవడం, sahayam
+  accept-hi: मदद, बाँटना, madad
+ASK l7-tos [true-or-silly]
+  en: We respect every language and every prayer. True, or silly?
+  te: మనం ప్రతి భాషను, ప్రతి ప్రార్థనను గౌరవిస్తాం. నిజమా, లేక సిల్లీనా?
+  hi: हम हर भाषा और हर प्रार्थना का आदर करते हैं। सच है या सिल्ली बात?
+  answer: true
+ASK l7-which [which-one]
+  en: Show me: many states, many languages, one India!
+  te: చూపించు: ఎన్నో రాష్ట్రాలు, ఎన్నో భాషలు, ఒకే భారతదేశం!
+  hi: दिखाओ: कई राज्य, कई भाषाएँ, एक भारत!
+  answer: unity
+  options: unity, festivals-all, help-all
+ASK l7-talk [talk-time]
+  en: Which festival do you like best? Who celebrates it with you?
+  te: నీకు ఏ పండుగ ఎక్కువ ఇష్టం? నీతో ఎవరు జరుపుకుంటారు?
+  hi: तुम्हें कौन सा त्योहार सबसे अच्छा लगता है? तुम्हारे साथ कौन मनाता है?
+  ideas: any festival of any religion: Sankranti, Diwali, Eid, Christmas, Ugadi, Dasara, Holi, Gurpurab; friends, family, neighbours
+ASK l7-find [show-and-find]
+  en: Ask a grown-up: which languages do our neighbours speak? Tell me!
+  te: పెద్దవాళ్లను అడుగు: మన పొరుగువాళ్లు ఏ భాషలు మాట్లాడతారు? చెప్పు!
+  hi: किसी बड़े से पूछो: हमारे पड़ोसी कौन सी भाषाएँ बोलते हैं? बताओ!
+  ideas: Telugu, Hindi, Urdu, Tamil, Kannada, English, any language
+
+== REVIEW: India, my country ==
+SAY review-intro
+  en: Let us remember all about India! Ready?
+  te: భారతదేశం గురించి అన్నీ గుర్తు చేసుకుందాం! రెడీనా?
+  hi: चलो भारत के बारे में सब याद करें! तैयार?
+ASK r-order [order-it]
+  en: Say the colours of our flag from the top.
+  te: మన జెండా రంగులను పై నుంచి చెప్పు.
+  hi: हमारे झंडे के रंग ऊपर से बताओ।
+  answer: saffron, white, green
+  options: white, green, saffron
+ASK r-which [which-one]
+  en: Show me our national flower!
+  te: మన జాతీయ పుష్పాన్ని చూపించు!
+  hi: हमारा राष्ट्रीय फूल दिखाओ!
+  answer: lotus
+  options: lotus, peacock, tiger
+ASK r-match [match-it]
+  en: Match it! Which language is spoken in Telangana?
+  te: జతచెయ్యి! తెలంగాణలో ఏ భాష మాట్లాడతారు?
+  hi: मिलाओ! तेलंगाना में कौन सी भाषा बोली जाती है?
+  answer: telugu-lang
+  options: tamil-lang, telugu-lang
+ASK r-sort [sort-it]
+  en: Is the Godavari a river or a mountain?
+  te: గోదావరి నదా, పర్వతమా?
+  hi: गोदावरी नदी है या पहाड़?
+  answer: river
+  options: river, mountains
+ASK r-tos [true-or-silly]
+  en: The Himalayas are in the south of India. True, or silly?
+  te: హిమాలయాలు భారతదేశానికి దక్షిణాన ఉన్నాయి. నిజమా, లేక సిల్లీనా?
+  hi: हिमालय भारत के दक्षिण में हैं। सच है या सिल्ली बात?
+  answer: silly
+ASK r-talk [talk-time]
+  en: What do you love most about India? Tell me!
+  te: భారతదేశంలో నీకు ఎక్కువగా ఏది ఇష్టం? చెప్పు!
+  hi: भारत में तुम्हें सबसे ज़्यादा क्या पसंद है? बताओ!
+  ideas: any kind answer: food, festivals, flag, rivers, mountains, people, languages

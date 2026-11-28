@@ -1,0 +1,490 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: my-neighbourhood
+TITLE-EN: My neighbourhood
+TITLE-TE: మన చుట్టుపక్కల ప్రదేశాలు
+TITLE-HI: मेरा मोहल्ला
+AGES: 4-7
+AREA: world
+MONTHS: jul
+DAY: wed
+TRADITION: all
+REGION: all
+GOAL: The child names the places near home and what we do there, finds the way with left, right, near and far, knows their city and a grown-up's phone number, and helps keep the street clean.
+ACTIVITIES: name-it which-one match-it sort-it order-it true-or-silly show-and-find talk-time
+TEACHER NOTES:
+  - Lessons 01-03: home, school, park, market; hospital, post office, police station, bank; bus stop, railway station, zebra crossing. Lesson 04: places of worship. Lesson 05: finding the way. Lesson 06: our address. Lesson 07: a clean street.
+  - Places of worship (lesson 04): temple, mosque, church and gurudwara are taught together and equally, always in one list. The friends say each is a special place and we are quiet and kind there.
+  - Address and phone: the child learns the city name and a grown-up's number. Say 'amma, nanna or another grown-up at home' so every family fits. Do not make the child say the number to a stranger: if lost, stay put and tell a police officer, a shopkeeper or a helper.
+  - Left and right: always tied to the child's own hands, never to a drawing's left or right.
+  - Pictures show an ordinary Indian town street with a mixed, friendly crowd. Keep every place respectful and unbranded.
+  - Answers point to ITEM ids. Open asks use ideas: for the judge.
+
+== LESSON 00: Hello, neighbourhood! ==
+SAY intro
+  en: Hello! Today we visit the places near our home!
+  te: హలో! ఇవాళ మన ఇంటి దగ్గరి ప్రదేశాలకు వెళ్దాం!
+  hi: नमस्ते! आज हम अपने घर के पास की जगहें देखने चलेंगे!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us try it together, slowly.
+  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
+  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+
+== LESSON 01: Home, school, park, market ==
+SAY l1-intro
+  en: Our neighbourhood is the place around our home. Let us look!
+  te: మన చుట్టుపక్కల ప్రదేశం అంటే ఇంటి చుట్టూ ఉన్న ప్రాంతం. చూద్దాం!
+  hi: हमारा मोहल्ला हमारे घर के आसपास की जगह है। चलो देखें!
+ITEM home
+  image: house
+  en: Home. We eat, sleep and live with our family.
+  te: ఇల్లు. ఇక్కడ మనం కుటుంబంతో తింటాం, నిద్రపోతాం, ఉంటాం.
+  hi: घर। यहाँ हम परिवार के साथ खाते, सोते और रहते हैं।
+  accept-en: home, house
+  accept-te: ఇల్లు, illu, home
+  accept-hi: घर, ghar, home
+ITEM school
+  image: school
+  en: School. We learn and play with friends.
+  te: బడి. ఇక్కడ మనం నేర్చుకుంటాం, స్నేహితులతో ఆడుకుంటాం.
+  hi: स्कूल। यहाँ हम सीखते और दोस्तों के साथ खेलते हैं।
+  accept-en: school
+  accept-te: బడి, స్కూలు, badi, school
+  accept-hi: स्कूल, school
+ITEM park
+  image: park
+  en: Park. We run, swing and play.
+  te: పార్కు. ఇక్కడ మనం పరుగెడతాం, ఊగుతాం, ఆడుకుంటాం.
+  hi: पार्क। यहाँ हम दौड़ते, झूलते और खेलते हैं।
+  accept-en: park, garden
+  accept-te: పార్కు, తోట, park
+  accept-hi: पार्क, बाग़, park
+ITEM market
+  image: market
+  en: Market. We buy vegetables, fruits and many things.
+  te: మార్కెట్. ఇక్కడ మనం కూరగాయలు, పండ్లు, ఎన్నో వస్తువులు కొంటాం.
+  hi: बाज़ार। यहाँ हम सब्ज़ियाँ, फल और बहुत सी चीज़ें खरीदते हैं।
+  accept-en: market
+  accept-te: మార్కెట్, market
+  accept-hi: बाज़ार, बजार, market
+ASK l1-name [name-it]
+  image: market
+  en: What is this place? We buy vegetables here!
+  te: ఇది ఏ ప్రదేశం? ఇక్కడ కూరగాయలు కొంటాం!
+  hi: यह कौन सी जगह है? यहाँ हम सब्ज़ियाँ खरीदते हैं!
+  answer: market
+ASK l1-which [which-one]
+  en: Show me where we run and swing!
+  te: మనం పరుగెత్తి ఊగే చోటును చూపించు!
+  hi: जहाँ हम दौड़ते और झूलते हैं, वह जगह दिखाओ!
+  answer: park
+  options: park, school, home
+ASK l1-match [match-it]
+  en: Match it! Where do we learn with our friends?
+  te: జతచెయ్యి! స్నేహితులతో కలిసి ఎక్కడ నేర్చుకుంటాం?
+  hi: मिलाओ! दोस्तों के साथ हम कहाँ सीखते हैं?
+  answer: school
+  options: market, school, park
+
+== LESSON 02: Places that help us ==
+SAY l2-intro
+  en: Some places help us. People work there to help everyone!
+  te: కొన్ని ప్రదేశాలు మనకు సహాయం చేస్తాయి. అక్కడ ఉన్నవాళ్లు అందరికీ సహాయం చేస్తారు!
+  hi: कुछ जगहें हमारी मदद करती हैं। वहाँ लोग सबकी मदद करते हैं!
+ITEM hospital
+  image: hospital
+  en: Hospital. Doctors and nurses help us when we are sick.
+  te: ఆసుపత్రి. మనకు జబ్బు చేస్తే డాక్టర్లు, నర్సులు సహాయం చేస్తారు.
+  hi: अस्पताल। बीमार होने पर डॉक्टर और नर्स हमारी मदद करते हैं।
+  accept-en: hospital
+  accept-te: ఆసుపత్రి, హాస్పిటల్, aasupatri, hospital
+  accept-hi: अस्पताल, हॉस्पिटल, aspataal, hospital
+ITEM post-office
+  image: post-office
+  en: Post office. We send and get letters here.
+  te: పోస్టాఫీసు. ఇక్కడ ఉత్తరాలు పంపుతాం, అందుకుంటాం.
+  hi: डाकघर। यहाँ से हम चिट्ठियाँ भेजते और पाते हैं।
+  accept-en: post office
+  accept-te: పోస్టాఫీసు, post office
+  accept-hi: डाकघर, पोस्ट ऑफिस, dakghar, post office
+ITEM police-station
+  image: police-station
+  en: Police station. Police officers keep us safe.
+  te: పోలీస్ స్టేషన్. పోలీసులు మనల్ని సురక్షితంగా ఉంచుతారు.
+  hi: पुलिस थाना। पुलिस हमें सुरक्षित रखती है।
+  accept-en: police station, police
+  accept-te: పోలీస్ స్టేషన్, పోలీసు, police station
+  accept-hi: पुलिस थाना, थाना, पुलिस स्टेशन, police station
+ITEM bank
+  image: bank
+  en: Bank. We keep our money safe here.
+  te: బ్యాంకు. ఇక్కడ మన డబ్బును భద్రంగా దాచుకుంటాం.
+  hi: बैंक। यहाँ हम अपने पैसे सुरक्षित रखते हैं।
+  accept-en: bank
+  accept-te: బ్యాంకు, bank
+  accept-hi: बैंक, bank
+ASK l2-which [which-one]
+  en: Show me where doctors help us!
+  te: డాక్టర్లు సహాయం చేసే చోటును చూపించు!
+  hi: जहाँ डॉक्टर हमारी मदद करते हैं, वह जगह दिखाओ!
+  answer: hospital
+  options: hospital, bank, post-office
+ASK l2-name [name-it]
+  image: police-station
+  en: What is this place? Police officers keep us safe here!
+  te: ఇది ఏ ప్రదేశం? ఇక్కడ పోలీసులు మనల్ని సురక్షితంగా ఉంచుతారు!
+  hi: यह कौन सी जगह है? यहाँ पुलिस हमें सुरक्षित रखती है!
+  answer: police-station
+ASK l2-match [match-it]
+  en: Match it! Where do we send a letter?
+  te: జతచెయ్యి! ఉత్తరాన్ని ఎక్కడ పంపుతాం?
+  hi: मिलाओ! चिट्ठी हम कहाँ भेजते हैं?
+  answer: post-office
+  options: bank, post-office, hospital
+ASK l2-tos [true-or-silly]
+  en: We keep our money safe in a hospital. True, or silly?
+  te: మన డబ్బును ఆసుపత్రిలో భద్రంగా దాచుకుంటాం. నిజమా, లేక సిల్లీనా?
+  hi: हम अपने पैसे अस्पताल में सुरक्षित रखते हैं। सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 03: Going places ==
+SAY l3-intro
+  en: How do we go to far places? By bus or by train!
+  te: దూరం ప్రదేశాలకు ఎలా వెళ్తాం? బస్సులో లేదా రైలులో!
+  hi: दूर की जगहों पर कैसे जाते हैं? बस से या रेल से!
+ITEM bus-stop
+  image: bus-stop
+  en: Bus stop. We wait here for the bus.
+  te: బస్ స్టాప్. ఇక్కడ బస్సు కోసం ఎదురుచూస్తాం.
+  hi: बस स्टॉप। यहाँ हम बस का इंतज़ार करते हैं।
+  accept-en: bus stop
+  accept-te: బస్ స్టాప్, bus stop
+  accept-hi: बस स्टॉप, bus stop
+ITEM railway-station
+  image: railway-station
+  en: Railway station. We get on the train here.
+  te: రైల్వే స్టేషన్. ఇక్కడ రైలు ఎక్కుతాం.
+  hi: रेलवे स्टेशन। यहाँ हम रेल में चढ़ते हैं।
+  accept-en: railway station, station
+  accept-te: రైల్వే స్టేషన్, స్టేషన్, railway station
+  accept-hi: रेलवे स्टेशन, स्टेशन, railway station
+ITEM zebra
+  image: zebra-crossing
+  en: Zebra crossing. We hold a grown-up's hand and look both ways.
+  te: జీబ్రా క్రాసింగ్. పెద్దవాళ్ల చెయ్యి పట్టుకుని రెండు వైపులా చూస్తాం.
+  hi: ज़ेबरा क्रॉसिंग। हम किसी बड़े का हाथ पकड़ते और दोनों तरफ़ देखते हैं।
+  accept-en: zebra crossing, crossing
+  accept-te: జీబ్రా క్రాసింగ్, zebra crossing
+  accept-hi: ज़ेबरा क्रॉसिंग, zebra crossing
+ASK l3-which [which-one]
+  en: Show me where we wait for the bus!
+  te: బస్సు కోసం ఎదురుచూసే చోటును చూపించు!
+  hi: जहाँ हम बस का इंतज़ार करते हैं, वह जगह दिखाओ!
+  answer: bus-stop
+  options: bus-stop, railway-station
+ASK l3-match [match-it]
+  en: Match it! Where do we get on a train?
+  te: జతచెయ్యి! రైలు ఎక్కడ ఎక్కుతాం?
+  hi: मिलाओ! रेल में हम कहाँ चढ़ते हैं?
+  answer: railway-station
+  options: bus-stop, railway-station, zebra
+ASK l3-tos [true-or-silly]
+  en: We cross the road by running. True, or silly?
+  te: మనం రోడ్డును పరుగెత్తుతూ దాటుతాం. నిజమా, లేక సిల్లీనా?
+  hi: हम सड़क दौड़कर पार करते हैं। सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 04: Places of worship ==
+SAY l4-intro
+  en: People pray in special places. Every place of prayer is special.
+  te: ప్రజలు ప్రత్యేక ప్రదేశాల్లో ప్రార్థన చేస్తారు. ప్రతి ప్రార్థనా స్థలం ప్రత్యేకమైనదే.
+  hi: लोग खास जगहों पर प्रार्थना करते हैं। हर प्रार्थना की जगह खास है।
+ITEM temple
+  image: temple
+  en: Temple. People pray here.
+  te: గుడి. ఇక్కడ ప్రజలు ప్రార్థన చేస్తారు.
+  hi: मंदिर। यहाँ लोग प्रार्थना करते हैं।
+  accept-en: temple
+  accept-te: గుడి, ఆలయం, gudi, temple
+  accept-hi: मंदिर, mandir, temple
+ITEM mosque
+  image: mosque
+  en: Mosque. People pray here.
+  te: మసీదు. ఇక్కడ ప్రజలు ప్రార్థన చేస్తారు.
+  hi: मस्जिद। यहाँ लोग प्रार्थना करते हैं।
+  accept-en: mosque
+  accept-te: మసీదు, masjid, mosque
+  accept-hi: मस्जिद, masjid, mosque
+ITEM church
+  image: church
+  en: Church. People pray here.
+  te: చర్చి. ఇక్కడ ప్రజలు ప్రార్థన చేస్తారు.
+  hi: चर्च। यहाँ लोग प्रार्थना करते हैं।
+  accept-en: church
+  accept-te: చర్చి, church
+  accept-hi: चर्च, church
+ITEM gurudwara
+  image: gurudwara
+  en: Gurudwara. People pray here.
+  te: గురుద్వారా. ఇక్కడ ప్రజలు ప్రార్థన చేస్తారు.
+  hi: गुरुद्वारा। यहाँ लोग प्रार्थना करते हैं।
+  accept-en: gurudwara, gurdwara
+  accept-te: గురుద్వారా, gurudwara
+  accept-hi: गुरुद्वारा, gurudwara
+ITEM worship-all
+  image: places-of-worship
+  en: All are special places. We are quiet and kind there.
+  te: అన్నీ ప్రత్యేకమైన ప్రదేశాలే. అక్కడ మనం నిశ్శబ్దంగా, దయగా ఉంటాం.
+  hi: सब खास जगहें हैं। वहाँ हम शांत और प्यार से रहते हैं।
+  accept-en: quiet, kind, special, all
+  accept-te: నిశ్శబ్దంగా, దయగా, ప్రత్యేకం, అన్నీ
+  accept-hi: शांत, प्यार से, खास, सब
+ASK l4-which [which-one]
+  en: Show me the mosque!
+  te: మసీదును చూపించు!
+  hi: मस्जिद दिखाओ!
+  answer: mosque
+  options: temple, mosque, church, gurudwara
+ASK l4-which2 [which-one]
+  en: Show me the gurudwara!
+  te: గురుద్వారాను చూపించు!
+  hi: गुरुद्वारा दिखाओ!
+  answer: gurudwara
+  options: church, gurudwara, temple, mosque
+ASK l4-tos [true-or-silly]
+  en: We shout and run in a place of prayer. True, or silly?
+  te: ప్రార్థనా స్థలంలో మనం అరుస్తూ పరుగెత్తుతాం. నిజమా, లేక సిల్లీనా?
+  hi: प्रार्थना की जगह पर हम चिल्लाते और दौड़ते हैं। सच है या सिल्ली बात?
+  answer: silly
+ASK l4-talk [talk-time]
+  en: Which place of prayer is near your home? Tell me!
+  te: నీ ఇంటి దగ్గర ఏ ప్రార్థనా స్థలం ఉంది? చెప్పు!
+  hi: तुम्हारे घर के पास प्रार्थना की कौन सी जगह है? बताओ!
+  ideas: temple, mosque, church, gurudwara, more than one, none nearby; any kind answer
+
+== LESSON 05: Finding the way ==
+SAY l5-intro
+  en: Left or right? Near or far? Let us find the way!
+  te: ఎడమా, కుడా? దగ్గరా, దూరమా? దారి కనుక్కుందాం!
+  hi: बाएँ या दाएँ? पास या दूर? चलो रास्ता ढूँढें!
+ITEM left
+  image: hands-left-right
+  en: This is your left hand. Left!
+  te: ఇది నీ ఎడమ చెయ్యి. ఎడమ!
+  hi: यह तुम्हारा बायाँ हाथ है। बाएँ!
+  accept-en: left
+  accept-te: ఎడమ, edama, left
+  accept-hi: बायाँ, बाएँ, baayen, left
+ITEM right
+  image: hands-left-right
+  en: This is your right hand. Right!
+  te: ఇది నీ కుడి చెయ్యి. కుడి!
+  hi: यह तुम्हारा दायाँ हाथ है। दाएँ!
+  accept-en: right
+  accept-te: కుడి, kudi, right
+  accept-hi: दायाँ, दाएँ, daayen, right
+ITEM near
+  image: near-house
+  en: The school is right next to the house. Near!
+  te: బడి ఇంటి పక్కనే ఉంది. దగ్గర!
+  hi: स्कूल घर के बिल्कुल पास है। पास!
+  accept-en: near, close
+  accept-te: దగ్గర, daggara, near
+  accept-hi: पास, paas, near
+ITEM far
+  image: far-school
+  en: The school is a long way from the house. Far!
+  te: బడి ఇంటికి చాలా దూరంలో ఉంది. దూరం!
+  hi: स्कूल घर से बहुत दूर है। दूर!
+  accept-en: far, far away
+  accept-te: దూరం, dooram, far
+  accept-hi: दूर, door, far
+ASK l5-name [name-it]
+  image: hands-left-right
+  en: Look at the hands. Which hand has the red band: left or right?
+  te: చేతులు చూడు. ఎర్ర బ్యాండ్ ఉన్న చెయ్యి ఏది: ఎడమా, కుడా?
+  hi: हाथ देखो। लाल पट्टी वाला हाथ कौन सा है: बायाँ या दायाँ?
+  answer: right
+ASK l5-sort [sort-it]
+  image: far-school
+  en: Is the school in this picture near or far?
+  te: ఈ బొమ్మలో బడి దగ్గరా, దూరమా?
+  hi: इस तस्वीर में स्कूल पास है या दूर?
+  answer: far
+  options: near, far
+ASK l5-find [show-and-find]
+  en: Touch your left hand. Then touch your right hand. Say them!
+  te: నీ ఎడమ చెయ్యి తాకు. తర్వాత కుడి చెయ్యి తాకు. చెప్పు!
+  hi: अपना बायाँ हाथ छुओ। फिर दायाँ हाथ छुओ। बोलो!
+  ideas: left, right, ఎడమ, కుడి, बायाँ, दायाँ, बाएँ, दाएँ
+ASK l5-which [which-one]
+  en: Show me: the school is near the house!
+  te: చూపించు: బడి ఇంటికి దగ్గరగా ఉంది!
+  hi: दिखाओ: स्कूल घर के पास है!
+  answer: near
+  options: near, far
+
+== LESSON 06: Our address ==
+SAY l6-intro
+  en: Our address tells where we live. Every home has one!
+  te: మన చిరునామా మనం ఎక్కడ ఉంటామో చెబుతుంది. ప్రతి ఇంటికి ఒక చిరునామా ఉంటుంది!
+  hi: हमारा पता बताता है कि हम कहाँ रहते हैं। हर घर का एक पता होता है!
+ITEM address
+  image: my-address
+  en: An address has a house number, a street and a city.
+  te: చిరునామాలో ఇంటి నంబరు, వీధి, నగరం ఉంటాయి.
+  hi: पते में घर का नंबर, गली और शहर होता है।
+  accept-en: address
+  accept-te: చిరునామా, chirunama, address
+  accept-hi: पता, pata, address
+ITEM my-city
+  en: Do you know the name of your city or town? Say it!
+  te: నీ నగరం లేదా ఊరి పేరు నీకు తెలుసా? చెప్పు!
+  hi: क्या तुम्हें अपने शहर या गाँव का नाम पता है? बोलो!
+  accept-en: city, town, village
+  accept-te: నగరం, ఊరు, పట్టణం, nagaram, vooru
+  accept-hi: शहर, गाँव, shehar, gaon
+ITEM phone-number
+  image: phone
+  en: Learn the phone number of your amma, nanna or another grown-up.
+  te: నీ అమ్మ, నాన్న లేదా ఇంట్లో పెద్దవాళ్ల ఫోన్ నంబరు నేర్చుకో.
+  hi: अपनी मम्मी, पापा या घर के किसी बड़े का फ़ोन नंबर सीखो।
+  accept-en: phone number, phone, number
+  accept-te: ఫోన్ నంబరు, ఫోన్, phone number
+  accept-hi: फ़ोन नंबर, फ़ोन, phone number
+ITEM if-lost
+  image: police-officer
+  en: If we get lost, we stay still. We ask a police officer or a shopkeeper for help.
+  te: తప్పిపోతే ఉన్న చోటే ఉంటాం. పోలీసును లేదా కొట్టు వాళ్లను సహాయం అడుగుతాం.
+  hi: खो जाएँ तो हम वहीं रुकते हैं। पुलिस या दुकानदार से मदद माँगते हैं।
+  accept-en: stay, ask police, ask for help, ask a shopkeeper
+  accept-te: ఉన్న చోటే ఉండాలి, సహాయం అడగాలి, sahayam
+  accept-hi: वहीं रुकना, मदद माँगना, madad
+ASK l6-which [which-one]
+  en: Show me: house number, street and city make an address!
+  te: చూపించు: ఇంటి నంబరు, వీధి, నగరం కలిస్తే చిరునామా!
+  hi: दिखाओ: घर का नंबर, गली और शहर मिलकर पता बनता है!
+  answer: address
+  options: address, phone-number
+ASK l6-sort [sort-it]
+  en: If we get lost, do we stay still or run away?
+  te: తప్పిపోతే ఉన్న చోటే ఉంటామా, పరుగెత్తి వెళ్లిపోతామా?
+  hi: खो जाएँ तो हम वहीं रुकते हैं या भाग जाते हैं?
+  answer: stay
+  options: stay, run
+ASK l6-talk [talk-time]
+  en: Tell me the name of your city or town!
+  te: నీ నగరం లేదా ఊరి పేరు చెప్పు!
+  hi: अपने शहर या गाँव का नाम बताओ!
+  ideas: any real city, town or village name: Hyderabad, Vijayawada, Warangal, Visakhapatnam, Delhi, a village name; accept any
+ASK l6-find [show-and-find]
+  en: Ask a grown-up for their phone number. Say it with them!
+  te: ఒక పెద్దవాళ్లను వాళ్ల ఫోన్ నంబరు అడుగు. వాళ్లతో కలిసి చెప్పు!
+  hi: किसी बड़े से उनका फ़ोन नंबर पूछो। उनके साथ बोलो!
+  ideas: a ten digit number said with the grown-up; any attempt is a good answer
+
+== LESSON 07: A clean street ==
+SAY l7-intro
+  en: A clean street is happy and healthy. We can all help!
+  te: శుభ్రమైన వీధి సంతోషంగా, ఆరోగ్యంగా ఉంటుంది. అందరం సహాయం చేద్దాం!
+  hi: साफ़ गली खुश और सेहतमंद रहती है। हम सब मदद कर सकते हैं!
+ITEM dustbin
+  image: dustbin
+  en: We put litter in the dustbin.
+  te: చెత్తను చెత్త బుట్టలో వేస్తాం.
+  hi: हम कचरा कूड़ेदान में डालते हैं।
+  accept-en: dustbin, bin, litter bin
+  accept-te: చెత్త బుట్ట, డస్ట్‌బిన్, chetta butta, dustbin
+  accept-hi: कूड़ेदान, डस्टबिन, koodedan, dustbin
+ITEM keep-clean
+  image: street-litter
+  en: We keep wrappers in our bag until we find a bin.
+  te: చెత్త బుట్ట దొరికే వరకు కవర్లను బ్యాగులో ఉంచుకుంటాం.
+  hi: जब तक कूड़ेदान न मिले, हम रैपर अपने बैग में रखते हैं।
+  accept-en: keep wrappers, bag, wait for a bin
+  accept-te: బ్యాగులో ఉంచుకుంటాం, bagulo
+  accept-hi: बैग में रखते हैं, bag mein
+ITEM sweeper
+  image: sweeper
+  en: The street cleaner works hard. We say thank you!
+  te: వీధి శుభ్రం చేసేవాళ్లు కష్టపడి పని చేస్తారు. మనం ధన్యవాదాలు చెబుతాం!
+  hi: सफ़ाई करने वाले मेहनत से काम करते हैं। हम उन्हें धन्यवाद कहते हैं!
+  accept-en: sweeper, street cleaner, thank you
+  accept-te: వీధి శుభ్రం చేసేవాళ్లు, ధన్యవాదాలు, dhanyavaadaalu
+  accept-hi: सफ़ाई वाले, धन्यवाद, dhanyavaad
+ITEM clean-street
+  image: street-clean
+  en: A clean street! Everyone is happy.
+  te: శుభ్రమైన వీధి! అందరూ సంతోషంగా ఉంటారు.
+  hi: साफ़ गली! सब खुश हैं।
+  accept-en: clean, clean street
+  accept-te: శుభ్రం, శుభ్రమైన వీధి, shubhram
+  accept-hi: साफ़, साफ़ गली, saaf
+ASK l7-which [which-one]
+  en: Show me where we put litter!
+  te: చెత్తను ఎక్కడ వేస్తామో చూపించు!
+  hi: हम कचरा कहाँ डालते हैं, दिखाओ!
+  answer: dustbin
+  options: dustbin, sweeper, clean-street
+ASK l7-tos [true-or-silly]
+  en: We throw wrappers on the road. True, or silly?
+  te: మనం కవర్లను రోడ్డు మీద పడేస్తాం. నిజమా, లేక సిల్లీనా?
+  hi: हम रैपर सड़क पर फेंकते हैं। सच है या सिल्ली बात?
+  answer: silly
+ASK l7-talk [talk-time]
+  en: How can you keep your street clean? Tell me!
+  te: నీ వీధిని శుభ్రంగా ఉంచడానికి నువ్వు ఏం చేయగలవు? చెప్పు!
+  hi: अपनी गली को साफ़ रखने के लिए तुम क्या कर सकते हो? बताओ!
+  ideas: put litter in the bin, pick up a wrapper, do not throw things, keep wrappers in the bag, thank the sweeper
+
+== REVIEW: My neighbourhood ==
+SAY review-intro
+  en: Let us visit our neighbourhood again! Ready?
+  te: మళ్ళీ మన చుట్టుపక్కల ప్రదేశాలకు వెళ్దాం! రెడీనా?
+  hi: चलो अपने मोहल्ले में फिर घूमें! तैयार?
+ASK r-which [which-one]
+  en: Show me where doctors help us!
+  te: డాక్టర్లు సహాయం చేసే చోటును చూపించు!
+  hi: जहाँ डॉक्टर हमारी मदद करते हैं, वह जगह दिखाओ!
+  answer: hospital
+  options: hospital, bank, school, market
+ASK r-match [match-it]
+  en: Match it! Where do we wait for the bus?
+  te: జతచెయ్యి! బస్సు కోసం ఎక్కడ ఎదురుచూస్తాం?
+  hi: मिलाओ! बस का इंतज़ार हम कहाँ करते हैं?
+  answer: bus-stop
+  options: park, bus-stop, bank
+ASK r-sort [sort-it]
+  image: mosque
+  en: Is a mosque a place of prayer or a market?
+  te: మసీదు ప్రార్థనా స్థలమా, మార్కెట్టా?
+  hi: मस्जिद प्रार्थना की जगह है या बाज़ार?
+  answer: prayer
+  options: prayer, market
+ASK r-order [order-it]
+  en: We go from home to the bus stop, then to school. Say the places in order.
+  te: ఇంటి నుంచి బస్ స్టాప్‌కి, తర్వాత బడికి వెళ్తాం. ప్రదేశాలను వరుసగా చెప్పు.
+  hi: हम घर से बस स्टॉप, फिर स्कूल जाते हैं। जगहों को क्रम से बताओ।
+  answer: home, bus-stop, school
+  options: school, home, bus-stop
+ASK r-tos [true-or-silly]
+  en: A dustbin is for litter. True, or silly?
+  te: చెత్త బుట్ట చెత్త కోసం. నిజమా, లేక సిల్లీనా?
+  hi: कूड़ेदान कचरे के लिए होता है। सच है या सिल्ली बात?
+  answer: true
+ASK r-talk [talk-time]
+  en: Which place near your home do you like best? Tell me!
+  te: నీ ఇంటి దగ్గర నీకు ఏ ప్రదేశం ఎక్కువ ఇష్టం? చెప్పు!
+  hi: तुम्हारे घर के पास तुम्हें कौन सी जगह सबसे अच्छी लगती है? बताओ!
+  ideas: park, school, market, temple, mosque, church, gurudwara, any place; any kind answer

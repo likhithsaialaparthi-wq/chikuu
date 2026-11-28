@@ -1,0 +1,157 @@
+# Assets for my-neighbourhood. Format: ../README.txt
+
+IMAGE house
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small Indian house with a door and two windows
+
+IMAGE school
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian school building with children at the gate
+
+IMAGE police-officer
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian police officer in khaki uniform and cap (a man), standing friendly, plain light background
+
+IMAGE temple
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small South Indian temple with a gopuram
+
+IMAGE zebra-crossing
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian road with a zebra crossing; a woman and a child holding hands wait while a man stands beside them; cars stopped, cheerful
+
+IMAGE sweeper
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a man street sweeper with a long broom in a clean Indian street, wearing gloves, smiling
+
+IMAGE phone
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a mobile phone with a clear screen, plain light background
+
+IMAGE park
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a green Indian park with a slide, swings, trees and children playing, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE market
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a busy Indian vegetable market with stalls, baskets of vegetables and fruits, and shoppers, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE hospital
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian hospital building with a red cross sign and an ambulance in front, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE post-office
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small Indian post office with a red postbox in front, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE police-station
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian police station building with a signboard and a police officer standing outside, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE bank
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian bank building with a signboard and a counter inside, a smiling bank worker, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE bus-stop
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian bus stop with a shelter and people waiting, a red bus coming, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE railway-station
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian railway station platform with a train arriving and people with bags, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE mosque
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a mosque with a dome and a tall minaret, calm and peaceful, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE church
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a church with a tall tower and a cross on top, calm and peaceful, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE gurudwara
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a gurudwara with a golden dome and a saffron flag (Nishan Sahib), calm and peaceful, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE places-of-worship
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a temple, a mosque, a church and a gurudwara standing side by side in a row, equal size, calm sky
+
+IMAGE hands-left-right
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian child holding up both hands in front, the left hand with a small blue band, the right hand with a small red band, seen from the child's own side, drawn in the Chikuu style, plain light background
+
+IMAGE near-house
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a small house with a school right next to it on the same lane, a child at the gate, very close together
+
+IMAGE far-school
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a small house on one side and a school far away on a long road with a bus on it, clearly far apart
+
+IMAGE my-address
+  kind: card
+  graphic: yes
+  real: no
+  shows: a house with a nameplate showing a house number, a street sign and a small city skyline behind, drawn in the Chikuu style, plain light background
+
+IMAGE dustbin
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a green dustbin with a lid, with a child dropping a wrapper in, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE street-clean
+  kind: card
+  graphic: yes
+  real: no
+  shows: a clean, tidy Indian street with a dustbin, neat houses, a few plants and smiling neighbours, drawn in the Chikuu style, plain light background
+
+IMAGE street-litter
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian street with paper and wrappers on the ground and a child picking them up and putting them in a bin, drawn in the Chikuu style, plain light background

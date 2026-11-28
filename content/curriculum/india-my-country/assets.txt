@@ -1,0 +1,169 @@
+# Assets for india-my-country. Format: ../README.txt
+
+IMAGE river
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a wide river flowing through green Indian countryside with a small boat and trees on the bank
+
+IMAGE flag
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the Indian national flag on a pole
+
+IMAGE colour-orange
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of orange colour filling the whole picture, soft round edges, nothing else
+
+IMAGE colour-white
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of white colour filling the whole picture, soft round edges, nothing else
+
+IMAGE colour-green
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of green colour filling the whole picture, soft round edges, nothing else
+
+IMAGE tiger
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tiger (friendly face)
+
+IMAGE peacock
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a peacock with its tail open
+
+IMAGE lotus
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a pink lotus flower on water
+
+IMAGE mango
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one ripe mango
+
+IMAGE dosa
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one golden crispy dosa on a plate with coconut chutney, plain light background
+
+IMAGE roti
+  kind: card
+  graphic: yes
+  real: yes
+  shows: two soft round rotis (chapatis) stacked on a plate, plain light background
+
+IMAGE saree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a beautiful saree in bright colours with a border, draped neatly, plain light background
+
+IMAGE ashoka-chakra
+  kind: card
+  graphic: yes
+  real: no
+  shows: a blue Ashoka chakra wheel with 24 evenly spaced spokes on a plain white round background, big and clear, drawn in the Chikuu style, plain light background
+
+IMAGE banyan-tree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a huge banyan tree with long hanging roots, Indian village Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE stand-for-anthem
+  kind: card
+  graphic: yes
+  real: no
+  shows: Indian school children in uniform standing straight in rows facing the national flag in morning assembly, drawn in the Chikuu style, plain light background
+
+IMAGE national-emblem
+  kind: card
+  graphic: yes
+  real: no
+  shows: the Lion Capital of Ashoka, four lions back to back on a round base with a small wheel, drawn simply in gold, drawn in the Chikuu style, plain light background
+
+IMAGE independence-day
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: children and teachers at an Indian school on 15 August, the tricolour flag being raised on a pole, children saluting and holding small flags Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE republic-day
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a colourful Republic Day parade on a wide road with decorated floats and dancers, children waving small tricolour flags Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE india-map
+  kind: card
+  graphic: yes
+  real: no
+  shows: a simple map of India in soft colours with its states shown as different light colours, no labels, drawn in the Chikuu style, plain light background
+
+IMAGE lang-telugu
+  kind: card
+  graphic: yes
+  real: no
+  shows: a speech bubble with the word Telugu written big in Telugu script, drawn in the Chikuu style, plain light background
+
+IMAGE lang-hindi
+  kind: card
+  graphic: yes
+  real: no
+  shows: a speech bubble with the word Hindi written big in Devanagari script, drawn in the Chikuu style, plain light background
+
+IMAGE lang-tamil
+  kind: card
+  graphic: yes
+  real: no
+  shows: a speech bubble with the word Tamil written big in Tamil script, drawn in the Chikuu style, plain light background
+
+IMAGE lang-many
+  kind: scene
+  graphic: yes
+  real: no
+  shows: many colourful speech bubbles in a cloud, each with the word hello in a different Indian script, simple and bright
+
+IMAGE dhokla
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a plate of soft yellow square dhokla pieces with green chutney, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE dhoti-kurta
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white dhoti and a kurta, laid out neatly together, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE rivers-map
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a simple map of India with three blue rivers drawn clearly, Ganga in the north, Godavari and Krishna in the south, all ending in the sea, no labels
+
+IMAGE himalayas
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the tall snowy Himalaya mountains in the north of India, big white peaks and blue sky, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE india-children
+  kind: scene
+  graphic: yes
+  real: no
+  shows: Indian children from different parts of the country in different dresses, holding hands in a circle round a small tricolour flag, smiling
