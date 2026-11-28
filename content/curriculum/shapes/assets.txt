@@ -1,0 +1,145 @@
+# Assets for shapes. Format: ../README.txt
+
+IMAGE shape-circle
+  kind: card
+  graphic: yes
+  real: no
+  shows: a circle shape, one bright colour, plain light background
+
+IMAGE shape-square
+  kind: card
+  graphic: yes
+  real: no
+  shows: a square shape, one bright colour, plain light background
+
+IMAGE shape-triangle
+  kind: card
+  graphic: yes
+  real: no
+  shows: a triangle shape, one bright colour, plain light background
+
+IMAGE shape-rectangle
+  kind: card
+  graphic: yes
+  real: no
+  shows: a rectangle shape, one bright colour, plain light background
+
+IMAGE shape-oval
+  kind: card
+  graphic: yes
+  real: no
+  shows: an oval shape, one bright colour, plain light background
+
+IMAGE shape-star
+  kind: card
+  graphic: yes
+  real: no
+  shows: a five-pointed star shape, one bright colour, plain light background
+
+IMAGE shape-heart
+  kind: card
+  graphic: yes
+  real: no
+  shows: a heart shape, one bright colour, plain light background
+
+IMAGE shape-diamond
+  kind: card
+  graphic: yes
+  real: no
+  shows: a diamond shape (a tilted square), one bright colour, plain light background
+
+IMAGE samosa
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one golden samosa, easy to recognise, plain background (real photo: free-licence site, note the source)
+
+IMAGE can
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a metal tin can with a plain label, plain background (real photo: free-licence site, note the source)
+
+IMAGE roti
+  kind: card
+  graphic: yes
+  real: yes
+  shows: two soft round rotis (chapatis) stacked on a plate, plain light background
+
+IMAGE plate
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one round steel plate, empty and shining, plain light background
+
+IMAGE tv
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a television showing a cartoon, in an Indian living room, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE egg
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one white egg
+
+IMAGE kite
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a colourful kite
+
+IMAGE clock
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round wall clock with big clear numbers and two hands, plain light background
+
+IMAGE sun
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the bright sun
+
+IMAGE window
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open window of an Indian house
+
+IMAGE book
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open picture book
+
+IMAGE ball
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round coloured ball
+
+IMAGE box
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a closed cardboard box
+
+IMAGE orange
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one orange
+
+IMAGE glass
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one empty steel glass, tall and shining, plain light background
+
+IMAGE ice-cream
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an ice cream cone

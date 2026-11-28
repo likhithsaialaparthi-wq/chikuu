@@ -1,0 +1,579 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: vocab-vehicles
+TITLE-EN: Vehicles
+TITLE-TE: వాహనాలు
+TITLE-HI: गाड़ियाँ
+AGES: 3-6
+AREA: language
+MONTHS: may
+DAY: mon
+TRADITION: all
+REGION: all
+GOAL: The child names 16 vehicles in English, Telugu or Hindi, knows their sounds, knows where they go (road, rail, water, sky) and says simple road-safety rules.
+ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out finish-it show-and-find
+TEACHER NOTES:
+  - Five lessons on Mondays in May: four of four vehicles, then road safety, then a review.
+  - Vehicle sounds are in the SOUND files. Play each sound after the friend says it.
+  - Road safety is told as gentle habits (hold a grown-up's hand, look both ways, wear a helmet). Never scare the child.
+  - Car, bus, train, boat and ship pictures already exist in the library and are reused.
+  - Show-and-find is a look-from-the-window or look-in-a-book hunt; the child never goes near the road alone.
+  - Check with a Telugu speaker: sound words (బుర్ర్, ఛుక్ ఛుక్, గణ గణ) and ఫైర్ ఇంజిన్. Hindi: ट्रक for lorry, दमकल for fire engine, पुलिस की जीप.
+
+== LESSON 00: Hello friends ==
+SAY intro
+  en: Today we talk about vehicles! Cycle, bus, train, aeroplane and more!
+  te: ఈ రోజు వాహనాల గురించి మాట్లాడుకుందాం! సైకిల్, బస్సు, రైలు, విమానం ఇంకా ఎన్నో!
+  hi: आज हम गाड़ियों की बातें करेंगे! साइकिल, बस, रेलगाड़ी, हवाई जहाज़ और बहुत कुछ!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Yay! You know so many words!
+  te: హుర్రే! నీకు ఎన్ని పదాలు తెలుసో!
+  hi: वाह! तुम्हें कितने सारे शब्द आते हैं!
+KIND cheer3
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us look at the picture together.
+  te: పర్వాలేదు! కలిసి బొమ్మ చూద్దాం.
+  hi: कोई बात नहीं! चलो साथ में तस्वीर देखते हैं।
+
+== LESSON 01: Cycle, scooter, bike, car ==
+SAY l1-intro
+  en: Today's words: cycle, scooter, bike, car.
+  te: ఈ రోజు పదాలు: సైకిల్, స్కూటర్, బైక్, కారు.
+  hi: आज के शब्द: साइकिल, स्कूटर, बाइक, कार।
+ITEM cycle
+  image: cycle
+  sound: cycle-sound
+  en: This is a cycle. Say it with me: cycle!
+  te: ఇది సైకిల్. నాతో కలిసి చెప్పు: సైకిల్!
+  hi: यह साइकिल है। मेरे साथ बोलो: साइकिल!
+  accept-en: cycle, bicycle
+  accept-te: సైకిల్, సైకిలు, సైకిల్ బండి, cycle
+  accept-hi: साइकिल, सायकल, cycle, bicycle
+SAY cycle-says
+  en: A cycle says ring ring!
+  te: సైకిల్ 'రింగ్ రింగ్' అంటుంది!
+  hi: साइकिल 'ट्रिन ट्रिन' बोलती है!
+ITEM scooter
+  image: scooter
+  sound: scooter-sound
+  en: This is a scooter. Say it with me: scooter!
+  te: ఇది స్కూటర్. నాతో కలిసి చెప్పు: స్కూటర్!
+  hi: यह स्कूटर है। मेरे साथ बोलो: स्कूटर!
+  accept-en: scooter
+  accept-te: స్కూటర్, స్కూటీ, scooter
+  accept-hi: स्कूटर, स्कूटी, scooter
+SAY scooter-says
+  en: A scooter says vroom vroom!
+  te: స్కూటర్ 'బుర్ర్ బుర్ర్' అంటుంది!
+  hi: स्कूटर 'भर्र भर्र' बोलता है!
+ITEM bike
+  image: bike
+  sound: bike-sound
+  en: This is a bike. Say it with me: bike!
+  te: ఇది బైక్. నాతో కలిసి చెప్పు: బైక్!
+  hi: यह बाइक है। मेरे साथ बोलो: बाइक!
+  accept-en: bike, motorbike, motorcycle
+  accept-te: బైక్, బైకు, మోటార్ సైకిల్, bike
+  accept-hi: बाइक, मोटरसाइकिल, मोटर साइकिल, bike
+SAY bike-says
+  en: A bike says brrm brrm!
+  te: బైక్ 'బ్రూమ్ బ్రూమ్' అంటుంది!
+  hi: बाइक 'ब्रूम ब्रूम' बोलती है!
+ITEM car
+  image: car
+  sound: car-sound
+  en: This is a car. Say it with me: car!
+  te: ఇది కారు. నాతో కలిసి చెప్పు: కారు!
+  hi: यह कार है। मेरे साथ बोलो: कार!
+  accept-en: car, cars
+  accept-te: కారు, కార్, car
+  accept-hi: कार, गाड़ी, car
+SAY car-says
+  en: A car says beep beep!
+  te: కారు 'పీప్ పీప్' అంటుంది!
+  hi: कार 'पीं पीं' बोलती है!
+SAY l1-fact1
+  en: A cycle has two wheels and a bell. Ring ring!
+  te: సైకిల్‌కు రెండు చక్రాలు, ఒక బెల్ ఉంటాయి. రింగ్ రింగ్!
+  hi: साइकिल में दो पहिए और एक घंटी होती है। ट्रिन ट्रिन!
+SAY l1-fact2
+  en: A car usually has four wheels.
+  te: కారుకు సాధారణంగా నాలుగు చక్రాలు ఉంటాయి.
+  hi: कार में आमतौर पर चार पहिए होते हैं।
+ASK l1-lr [listen-repeat]
+  en: Say it slowly: cycle!
+  te: మెల్లగా చెప్పు: సైకిల్!
+  hi: धीरे-धीरे बोलो: साइकिल!
+  answer: cycle
+  accept-en: cycle, bicycle
+  accept-te: సైకిల్, సైకిలు, సైకిల్ బండి, cycle
+  accept-hi: साइकिल, सायकल, cycle, bicycle
+ASK l1-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: scooter
+  accept-en: scooter
+  accept-te: స్కూటర్, స్కూటీ, scooter
+  accept-hi: स्कूटर, स्कूटी, scooter
+ASK l1-which [which-one]
+  en: Where is the bike? Show me!
+  te: బైక్ ఏది? చూపించు!
+  hi: बाइक कहाँ है? दिखाओ!
+  answer: bike
+  options: bike, cycle, car
+  accept-en: bike, motorbike, motorcycle
+  accept-te: బైక్, బైకు, మోటార్ సైకిల్, bike
+  accept-hi: बाइक, मोटरसाइकिल, मोटर साइकिल, bike
+ASK l1-sort [sort-it]
+  en: Is a cycle a road vehicle or a rail vehicle?
+  te: సైకిల్ రోడ్డు మీద వెళ్తుందా, పట్టాల మీద వెళ్తుందా?
+  hi: साइकिल सड़क वाली गाड़ी है या पटरी वाली गाड़ी?
+  answer: road
+  options: road, rail
+
+== LESSON 02: Auto, bus, lorry, tractor ==
+SAY l2-intro
+  en: Today's words: auto, bus, lorry, tractor.
+  te: ఈ రోజు పదాలు: ఆటో, బస్సు, లారీ, ట్రాక్టర్.
+  hi: आज के शब्द: ऑटो, बस, ट्रक, ट्रैक्टर।
+ITEM auto
+  image: auto
+  sound: auto-sound
+  en: This is an auto. Say it with me: auto!
+  te: ఇది ఆటో. నాతో కలిసి చెప్పు: ఆటో!
+  hi: यह ऑटो है। मेरे साथ बोलो: ऑटो!
+  accept-en: auto, auto rickshaw, rickshaw
+  accept-te: ఆటో, ఆటోరిక్షా, auto
+  accept-hi: ऑटो, आटो, ऑटो रिक्शा, रिक्शा, auto
+SAY auto-says
+  en: An auto says put put put!
+  te: ఆటో 'పుట్ పుట్ పుట్' అంటుంది!
+  hi: ऑटो 'फट फट फट' बोलता है!
+ITEM bus
+  image: bus
+  sound: bus-sound
+  en: This is a bus. Say it with me: bus!
+  te: ఇది బస్సు. నాతో కలిసి చెప్పు: బస్సు!
+  hi: यह बस है। मेरे साथ बोलो: बस!
+  accept-en: bus, buses
+  accept-te: బస్సు, బస్, bus
+  accept-hi: बस, बस्स, bus
+SAY bus-says
+  en: A bus says honk honk!
+  te: బస్సు 'పాం పాం' అంటుంది!
+  hi: बस 'पाँ पाँ' बोलती है!
+ITEM lorry
+  image: lorry
+  sound: lorry-sound
+  en: This is a lorry. Say it with me: lorry!
+  te: ఇది లారీ. నాతో కలిసి చెప్పు: లారీ!
+  hi: यह ट्रक है। मेरे साथ बोलो: ट्रक!
+  accept-en: lorry, truck
+  accept-te: లారీ, ట్రక్కు, ట్రక్, lorry
+  accept-hi: ट्रक, लॉरी, truck, lorry
+SAY lorry-says
+  en: A lorry says pom pom!
+  te: లారీ 'పోం పోం' అంటుంది!
+  hi: ट्रक 'पों पों' बोलता है!
+ITEM tractor
+  image: tractor
+  sound: tractor-sound
+  en: This is a tractor. Say it with me: tractor!
+  te: ఇది ట్రాక్టర్. నాతో కలిసి చెప్పు: ట్రాక్టర్!
+  hi: यह ट्रैक्टर है। मेरे साथ बोलो: ट्रैक्टर!
+  accept-en: tractor
+  accept-te: ట్రాక్టర్, ట్రాక్టరు, tractor
+  accept-hi: ट्रैक्टर, ट्रेक्टर, tractor
+SAY tractor-says
+  en: A tractor says tuk tuk tuk!
+  te: ట్రాక్టర్ 'టక్ టక్ టక్' అంటుంది!
+  hi: ट्रैक्टर 'धक धक धक' बोलता है!
+SAY l2-fact1
+  en: A tractor helps the farmer in the field.
+  te: ట్రాక్టర్ పొలంలో రైతుకు సహాయం చేస్తుంది.
+  hi: ट्रैक्टर खेत में किसान की मदद करता है।
+SAY l2-fact2
+  en: A big lorry carries heavy things from place to place.
+  te: పెద్ద లారీ బరువైన సామాన్లను ఒక చోటి నుంచి ఇంకో చోటికి తీసుకెళ్తుంది.
+  hi: बड़ा ट्रक भारी सामान एक जगह से दूसरी जगह ले जाता है।
+ASK l2-lr [listen-repeat]
+  en: Say it slowly: auto!
+  te: మెల్లగా చెప్పు: ఆటో!
+  hi: धीरे-धीरे बोलो: ऑटो!
+  answer: auto
+  accept-en: auto, auto rickshaw, rickshaw
+  accept-te: ఆటో, ఆటోరిక్షా, auto
+  accept-hi: ऑटो, आटो, ऑटो रिक्शा, रिक्शा, auto
+ASK l2-which [which-one]
+  en: Where is the lorry? Show me!
+  te: లారీ ఏది? చూపించు!
+  hi: ट्रक कहाँ है? दिखाओ!
+  answer: lorry
+  options: lorry, auto, tractor
+  accept-en: lorry, truck
+  accept-te: లారీ, ట్రక్కు, ట్రక్, lorry
+  accept-hi: ट्रक, लॉरी, truck, lorry
+ASK l2-odd [odd-one-out]
+  image: vehicles-odd-2
+  en: Which one is different from the others?
+  te: ఇందులో ఏది వేరుగా ఉంది?
+  hi: इनमें कौन अलग है?
+  answer: aeroplane
+  options: auto, bus, lorry, aeroplane
+ASK l2-tos [true-or-silly]
+  en: A bus flies in the sky! True, or silly?
+  te: బస్సు ఆకాశంలో ఎగురుతుంది! నిజమా, లేక సిల్లీనా?
+  hi: बस आसमान में उड़ती है! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 03: Train, aeroplane, boat, ship ==
+SAY l3-intro
+  en: Today's words: train, aeroplane, boat, ship.
+  te: ఈ రోజు పదాలు: రైలు, విమానం, పడవ, ఓడ.
+  hi: आज के शब्द: रेलगाड़ी, हवाई जहाज़, नाव, जहाज़।
+ITEM train
+  image: train
+  sound: train-sound
+  en: This is a train. Say it with me: train!
+  te: ఇది రైలు. నాతో కలిసి చెప్పు: రైలు!
+  hi: यह रेलगाड़ी है। मेरे साथ बोलो: रेलगाड़ी!
+  accept-en: train, trains
+  accept-te: రైలు, రైలు బండి, ట్రైన్, train
+  accept-hi: रेलगाड़ी, ट्रेन, रेल, train
+SAY train-says
+  en: A train says choo choo!
+  te: రైలు 'ఛుక్ ఛుక్' అంటుంది!
+  hi: रेलगाड़ी 'छुक छुक' बोलती है!
+ITEM aeroplane
+  image: aeroplane
+  sound: aeroplane-sound
+  en: This is an aeroplane. Say it with me: aeroplane!
+  te: ఇది విమానం. నాతో కలిసి చెప్పు: విమానం!
+  hi: यह हवाई जहाज़ है। मेरे साथ बोलो: हवाई जहाज़!
+  accept-en: aeroplane, airplane, plane
+  accept-te: విమానం, విమానము, ఫ్లైట్, aeroplane
+  accept-hi: हवाई जहाज़, हवाई जहाज, जहाज़, प्लेन, plane
+SAY aeroplane-says
+  en: An aeroplane says zoom!
+  te: విమానం 'ఝూం' అంటుంది!
+  hi: हवाई जहाज़ 'ज़ूँ' बोलता है!
+ITEM boat
+  image: boat
+  sound: boat-sound
+  en: This is a boat. Say it with me: boat!
+  te: ఇది పడవ. నాతో కలిసి చెప్పు: పడవ!
+  hi: यह नाव है। मेरे साथ बोलो: नाव!
+  accept-en: boat, boats
+  accept-te: పడవ, బోటు, boat
+  accept-hi: नाव, बोट, boat
+SAY boat-says
+  en: A boat says splash splash!
+  te: పడవ 'ఛప్ ఛప్' అంటుంది!
+  hi: नाव 'छप छप' बोलती है!
+ITEM ship
+  image: ship
+  sound: ship-sound
+  en: This is a ship. Say it with me: ship!
+  te: ఇది ఓడ. నాతో కలిసి చెప్పు: ఓడ!
+  hi: यह जहाज़ है। मेरे साथ बोलो: जहाज़!
+  accept-en: ship, ships
+  accept-te: ఓడ, షిప్, ship
+  accept-hi: जहाज़, जहाज, शिप, ship
+SAY ship-says
+  en: A ship says toot toot!
+  te: ఓడ 'భూ భూ' అంటుంది!
+  hi: जहाज़ 'भों भों' बोलता है!
+SAY l3-fact1
+  en: A train runs on long iron tracks.
+  te: రైలు పొడవైన ఇనుప పట్టాల మీద నడుస్తుంది.
+  hi: रेलगाड़ी लंबी लोहे की पटरियों पर चलती है।
+SAY l3-fact2
+  en: An aeroplane flies high in the sky, above the clouds!
+  te: విమానం మేఘాల పైన ఆకాశంలో ఎత్తుగా ఎగురుతుంది!
+  hi: हवाई जहाज़ बादलों के ऊपर आसमान में ऊँचा उड़ता है!
+ASK l3-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: aeroplane
+  accept-en: aeroplane, airplane, plane
+  accept-te: విమానం, విమానము, ఫ్లైట్, aeroplane
+  accept-hi: हवाई जहाज़, हवाई जहाज, जहाज़, प्लेन, plane
+ASK l3-which [which-one]
+  en: Where is the boat? Show me!
+  te: పడవ ఏది? చూపించు!
+  hi: नाव कहाँ है? दिखाओ!
+  answer: boat
+  options: boat, train, ship
+  accept-en: boat, boats
+  accept-te: పడవ, బోటు, boat
+  accept-hi: नाव, बोट, boat
+ASK l3-sort [sort-it]
+  en: Is a boat a water vehicle or a road vehicle?
+  te: పడవ నీళ్ళలో వెళ్తుందా, రోడ్డు మీద వెళ్తుందా?
+  hi: नाव पानी वाली गाड़ी है या सड़क वाली गाड़ी?
+  answer: water
+  options: water, road
+ASK l3-snd [finish-it]
+  en: A train says... what?
+  te: రైలు ఏమంటుంది?
+  hi: रेलगाड़ी क्या बोलती है?
+  answer: choo
+
+== LESSON 04: Ambulance, fire engine, police jeep, bullock cart ==
+SAY l4-intro
+  en: Today's words: ambulance, fire engine, police jeep, bullock cart.
+  te: ఈ రోజు పదాలు: అంబులెన్స్, ఫైర్ ఇంజిన్, పోలీస్ జీప్, ఎడ్ల బండి.
+  hi: आज के शब्द: एंबुलेंस, दमकल, पुलिस की जीप, बैलगाड़ी।
+ITEM ambulance
+  image: ambulance
+  sound: ambulance-sound
+  en: This is an ambulance. Say it with me: ambulance!
+  te: ఇది అంబులెన్స్. నాతో కలిసి చెప్పు: అంబులెన్స్!
+  hi: यह एंबुलेंस है। मेरे साथ बोलो: एंबुलेंस!
+  accept-en: ambulance
+  accept-te: అంబులెన్స్, అంబులెన్సు, ambulance
+  accept-hi: एंबुलेंस, एम्बुलेंस, ambulance
+SAY ambulance-says
+  en: An ambulance says ee-oo ee-oo!
+  te: అంబులెన్స్ 'ఈ-ఊ ఈ-ఊ' అంటుంది!
+  hi: एंबुलेंस 'ई-ऊ ई-ऊ' बोलती है!
+ITEM fire-engine
+  image: fire-engine
+  sound: fire-engine-sound
+  en: This is a fire engine. Say it with me: fire engine!
+  te: ఇది ఫైర్ ఇంజిన్. నాతో కలిసి చెప్పు: ఫైర్ ఇంజిన్!
+  hi: यह दमकल है। मेरे साथ बोलो: दमकल!
+  accept-en: fire engine, fire truck
+  accept-te: ఫైర్ ఇంజిన్, ఫైర్ ఇంజన్, అగ్నిమాపక వాహనం, fire engine
+  accept-hi: दमकल, फ़ायर इंजन, फायर ब्रिगेड, fire engine
+SAY fire-engine-says
+  en: A fire engine says ting ting!
+  te: ఫైర్ ఇంజిన్ 'టింగ్ టింగ్' అంటుంది!
+  hi: दमकल 'टन टन' बोलती है!
+ITEM police-jeep
+  image: police-jeep
+  sound: police-jeep-sound
+  en: This is a police jeep. Say it with me: police jeep!
+  te: ఇది పోలీస్ జీప్. నాతో కలిసి చెప్పు: పోలీస్ జీప్!
+  hi: यह पुलिस की जीप है। मेरे साथ बोलो: पुलिस की जीप!
+  accept-en: police jeep, police car, jeep
+  accept-te: పోలీస్ జీప్, పోలీసు జీపు, జీపు, police jeep
+  accept-hi: पुलिस की जीप, पुलिस जीप, जीप, police jeep
+SAY police-jeep-says
+  en: A police jeep says wee-woo wee-woo!
+  te: పోలీస్ జీప్ 'వీ-వూ వీ-వూ' అంటుంది!
+  hi: पुलिस की जीप 'वी-वू वी-वू' बोलती है!
+ITEM bullock-cart
+  image: bullock-cart
+  sound: bullock-cart-sound
+  en: This is a bullock cart. Say it with me: bullock cart!
+  te: ఇది ఎడ్ల బండి. నాతో కలిసి చెప్పు: ఎడ్ల బండి!
+  hi: यह बैलगाड़ी है। मेरे साथ बोलो: बैलगाड़ी!
+  accept-en: bullock cart, bullock-cart, ox cart
+  accept-te: ఎడ్ల బండి, ఎద్దుల బండి, bullock cart
+  accept-hi: बैलगाड़ी, बैल गाड़ी, bullock cart
+SAY bullock-cart-says
+  en: A bullock cart says jingle jingle!
+  te: ఎడ్ల బండి 'గణ గణ' అంటుంది!
+  hi: बैलगाड़ी 'छन छन' बोलती है!
+SAY l4-fact1
+  en: An ambulance takes sick people to the hospital.
+  te: అంబులెన్స్ జబ్బుపడినవాళ్ళను ఆసుపత్రికి తీసుకెళ్తుంది.
+  hi: एंबुलेंस बीमार लोगों को अस्पताल ले जाती है।
+SAY l4-fact2
+  en: A bullock cart is pulled by two bulls, slowly and steadily.
+  te: ఎడ్ల బండిని రెండు ఎద్దులు నెమ్మదిగా లాగుతాయి.
+  hi: बैलगाड़ी को दो बैल धीरे-धीरे खींचते हैं।
+ASK l4-lr [listen-repeat]
+  en: Say it slowly: ambulance!
+  te: మెల్లగా చెప్పు: అంబులెన్స్!
+  hi: धीरे-धीरे बोलो: एंबुलेंस!
+  answer: ambulance
+  accept-en: ambulance
+  accept-te: అంబులెన్స్, అంబులెన్సు, ambulance
+  accept-hi: एंबुलेंस, एम्बुलेंस, ambulance
+ASK l4-which [which-one]
+  en: Where is the police jeep? Show me!
+  te: పోలీస్ జీప్ ఏది? చూపించు!
+  hi: पुलिस की जीप कहाँ है? दिखाओ!
+  answer: police-jeep
+  options: police-jeep, ambulance, bullock-cart
+  accept-en: police jeep, police car, jeep
+  accept-te: పోలీస్ జీప్, పోలీసు జీపు, జీపు, police jeep
+  accept-hi: पुलिस की जीप, पुलिस जीप, जीप, police jeep
+ASK l4-snd [finish-it]
+  en: An ambulance says... what?
+  te: అంబులెన్స్ ఏమంటుంది?
+  hi: एंबुलेंस क्या बोलती है?
+  answer: ee-oo
+ASK l4-fire [which-one]
+  en: Which vehicle helps to put out a fire?
+  te: మంటను ఆర్పడానికి సహాయం చేసే వాహనం ఏది?
+  hi: आग बुझाने में कौन सी गाड़ी मदद करती है?
+  answer: fire-engine
+  options: fire-engine, bullock-cart, ambulance
+  accept-en: fire engine, fire truck
+  accept-te: ఫైర్ ఇంజిన్, ఫైర్ ఇంజన్, అగ్నిమాపక వాహనం, fire engine
+  accept-hi: दमकल, फ़ायर इंजन, फायर ब्रिगेड, fire engine
+
+== LESSON 05: Road safety ==
+SAY l5-intro
+  en: Today we learn how to stay safe near the road.
+  te: ఈ రోజు రోడ్డు దగ్గర ఎలా జాగ్రత్తగా ఉండాలో నేర్చుకుందాం.
+  hi: आज हम सीखेंगे कि सड़क के पास कैसे सुरक्षित रहते हैं।
+ITEM helmet
+  image: helmet
+  en: A helmet keeps our head safe. Say: helmet!
+  te: హెల్మెట్ మన తలను కాపాడుతుంది. చెప్పు: హెల్మెట్!
+  hi: हेलमेट हमारे सिर को सुरक्षित रखता है। बोलो: हेलमेट!
+  accept-en: helmet
+  accept-te: హెల్మెట్, helmet
+  accept-hi: हेलमेट, helmet
+ITEM zebra-crossing
+  image: zebra-crossing
+  en: We cross the road at the zebra crossing. Say: zebra crossing!
+  te: జీబ్రా క్రాసింగ్ దగ్గర మనం రోడ్డు దాటుతాం. చెప్పు: జీబ్రా క్రాసింగ్!
+  hi: हम ज़ेबरा क्रॉसिंग पर सड़क पार करते हैं। बोलो: ज़ेबरा क्रॉसिंग!
+  accept-en: zebra crossing, crossing
+  accept-te: జీబ్రా క్రాసింగ్, క్రాసింగ్, zebra crossing
+  accept-hi: ज़ेबरा क्रॉसिंग, क्रॉसिंग, zebra crossing
+ITEM traffic-light
+  image: traffic-light
+  en: Red light says stop. Green light says go. Say: traffic light!
+  te: ఎరుపు లైట్ ఆగమంటుంది. ఆకుపచ్చ లైట్ వెళ్ళమంటుంది. చెప్పు: ట్రాఫిక్ లైట్!
+  hi: लाल बत्ती रुकने को कहती है। हरी बत्ती चलने को कहती है। बोलो: ट्रैफ़िक लाइट!
+  accept-en: traffic light, signal
+  accept-te: ట్రాఫిక్ లైట్, సిగ్నల్, traffic light
+  accept-hi: ट्रैफ़िक लाइट, सिग्नल, बत्ती, traffic light
+ITEM seat-belt
+  image: seat-belt
+  en: A seat belt keeps us safe in a car. Say: seat belt!
+  te: సీట్ బెల్ట్ కారులో మనల్ని సురక్షితంగా ఉంచుతుంది. చెప్పు: సీట్ బెల్ట్!
+  hi: सीट बेल्ट कार में हमें सुरक्षित रखती है। बोलो: सीट बेल्ट!
+  accept-en: seat belt, seatbelt
+  accept-te: సీట్ బెల్ట్, బెల్ట్, seat belt
+  accept-hi: सीट बेल्ट, बेल्ट, seat belt
+SAY l5-fact1
+  en: Near the road, hold a grown-up's hand.
+  te: రోడ్డు దగ్గర పెద్దవాళ్ళ చెయ్యి పట్టుకో.
+  hi: सड़क के पास किसी बड़े का हाथ पकड़ो।
+SAY l5-fact2
+  en: Wear a helmet on a cycle or a bike. Look both ways before you cross.
+  te: సైకిల్ లేదా బైక్ మీద హెల్మెట్ పెట్టుకో. రోడ్డు దాటే ముందు రెండు వైపులా చూడు.
+  hi: साइकिल या बाइक पर हेलमेट पहनो। सड़क पार करने से पहले दोनों तरफ़ देखो।
+ASK l5-lr [listen-repeat]
+  en: Say it slowly: helmet!
+  te: మెల్లగా చెప్పు: హెల్మెట్!
+  hi: धीरे-धीरे बोलो: हेलमेट!
+  answer: helmet
+  accept-en: helmet
+  accept-te: హెల్మెట్, helmet
+  accept-hi: हेलमेट, helmet
+ASK l5-which [which-one]
+  en: Where is the traffic light? Show me!
+  te: ట్రాఫిక్ లైట్ ఏది? చూపించు!
+  hi: ट्रैफ़िक लाइट कहाँ है? दिखाओ!
+  answer: traffic-light
+  options: traffic-light, helmet, seat-belt
+  accept-en: traffic light, signal
+  accept-te: ట్రాఫిక్ లైట్, సిగ్నల్, traffic light
+  accept-hi: ट्रैफ़िक लाइट, सिग्नल, बत्ती, traffic light
+ASK l5-both [finish-it]
+  image: zebra-crossing
+  en: Before we cross the road, we look... ways?
+  te: రోడ్డు దాటే ముందు మనం ఎన్ని వైపులా చూస్తాం?
+  hi: सड़क पार करने से पहले हम कितनी तरफ़ देखते हैं?
+  answer: both
+  accept-en: both, two, left and right
+  accept-te: రెండు, రెండు వైపులా, both
+  accept-hi: दोनों, दो, दोनों तरफ़, both
+ASK l5-tos [true-or-silly]
+  en: Near the road, we hold a grown-up's hand! True, or silly?
+  te: రోడ్డు దగ్గర మనం పెద్దవాళ్ళ చెయ్యి పట్టుకుంటాం! నిజమా, లేక సిల్లీనా?
+  hi: सड़क के पास हम बड़ों का हाथ पकड़ते हैं! सच है या सिल्ली बात?
+  answer: true
+
+== REVIEW: Let's play with all our words ==
+SAY review-intro
+  en: Let us play with all our vehicle words!
+  te: మనకు తెలిసిన వాహనాల పేర్లతో ఆడుకుందాం!
+  hi: चलो अपने जाने हुए गाड़ियों के शब्दों के साथ खेलते हैं!
+ASK r-which [which-one]
+  en: Where is the auto? Show me!
+  te: ఆటో ఏది? చూపించు!
+  hi: ऑटो कहाँ है? दिखाओ!
+  answer: auto
+  options: auto, cycle, helmet
+  accept-en: auto, auto rickshaw, rickshaw
+  accept-te: ఆటో, ఆటోరిక్షా, auto
+  accept-hi: ऑटो, आटो, ऑटो रिक्शा, रिक्शा, auto
+ASK r-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: tractor
+  accept-en: tractor
+  accept-te: ట్రాక్టర్, ట్రాక్టరు, tractor
+  accept-hi: ट्रैक्टर, ट्रेक्टर, tractor
+ASK r-sort [sort-it]
+  en: Is a train a rail vehicle or a road vehicle?
+  te: రైలు పట్టాల మీద వెళ్తుందా, రోడ్డు మీద వెళ్తుందా?
+  hi: रेलगाड़ी पटरी वाली गाड़ी है या सड़क वाली गाड़ी?
+  answer: rail
+  options: rail, road
+ASK r-odd [odd-one-out]
+  image: vehicles-odd-review
+  en: Which one is different from the others?
+  te: ఇందులో ఏది వేరుగా ఉంది?
+  hi: इनमें कौन अलग है?
+  answer: boat
+  options: cycle, bus, car, boat
+ASK r-tos [true-or-silly]
+  en: A boat goes on the water! True, or silly?
+  te: పడవ నీళ్ళలో వెళ్తుంది! నిజమా, లేక సిల్లీనా?
+  hi: नाव पानी में चलती है! सच है या सिल्ली बात?
+  answer: true
+ASK r-sick [which-one]
+  en: Which vehicle takes a sick person to the hospital?
+  te: జబ్బుపడినవాళ్ళను ఆసుపత్రికి తీసుకెళ్ళే వాహనం ఏది?
+  hi: बीमार लोगों को अस्पताल कौन सी गाड़ी ले जाती है?
+  answer: ambulance
+  options: ambulance, tractor, ship
+  accept-en: ambulance
+  accept-te: అంబులెన్స్, అంబులెన్సు, ambulance
+  accept-hi: एंबुलेंस, एम्बुलेंस, ambulance
+ASK r-red [finish-it]
+  image: traffic-light
+  en: At a red light, we...?
+  te: ఎరుపు లైట్ వస్తే మనం ఏం చేస్తాం?
+  hi: लाल बत्ती पर हम क्या करते हैं?
+  answer: stop
+  accept-en: stop, stand, wait
+  accept-te: ఆగుతాం, ఆగు, stop
+  accept-hi: रुकते हैं, रुको, रुकना, stop
+ASK r-find [show-and-find]
+  en: Look from the window or in a book. Find a vehicle and tell me what it is!
+  te: కిటికీ నుంచి లేదా పుస్తకంలో చూడు. ఒక వాహనం వెతికి, అదేమిటో చెప్పు!
+  hi: खिड़की से या किताब में देखो। एक गाड़ी ढूँढो और बताओ कि वह क्या है!
+  ideas: any vehicle: bus, car, auto, cycle, bike, lorry, train, aeroplane; friend says what a good eye and asks where it goes
+ASK r-talk [talk-time]
+  en: How do you go to school or to the market? Tell me!
+  te: నువ్వు స్కూలుకు లేదా మార్కెట్‌కు ఎలా వెళ్తావు? చెప్పు!
+  hi: तुम स्कूल या बाज़ार कैसे जाते हो? बताओ!
+  ideas: walk, cycle, bus, auto, car, bike, with a grown-up; friend says that sounds lovely and asks what the child sees on the way
+SAY review-outro
+  en: You know so many vehicles! Next time, spot one and say its name. Stay safe!
+  te: నీకు ఎన్ని వాహనాలు తెలుసో! ఈసారి ఒకటి చూసి దాని పేరు చెప్పు. జాగ్రత్తగా ఉండు!
+  hi: तुम्हें कितनी सारी गाड़ियाँ आती हैं! अगली बार एक देखकर उसका नाम बताओ। सावधान रहना!

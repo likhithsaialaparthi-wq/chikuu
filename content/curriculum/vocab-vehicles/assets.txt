@@ -1,0 +1,181 @@
+# Assets for vocab-vehicles. Format: ../README.txt
+
+IMAGE cycle
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one child's cycle with two wheels, a bell and a basket, side view, plain light background
+
+IMAGE scooter
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one scooter (a two-wheeler with a footboard), side view, plain light background
+
+IMAGE bike
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one motorbike, side view, plain light background
+
+IMAGE car
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small red car, side view, plain light background
+
+IMAGE auto
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one Indian auto rickshaw in yellow and black, side view, plain light background
+
+IMAGE bus
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a red Indian bus, side view, plain light background
+
+IMAGE lorry
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one big Indian lorry (truck) with a load of sacks, side view, plain light background
+
+IMAGE tractor
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one tractor with big back wheels, side view, plain light background
+
+IMAGE train
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a train with many coaches on a track, side view
+
+IMAGE aeroplane
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one passenger aeroplane flying in a blue sky with a few clouds
+
+IMAGE boat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small wooden boat on a river
+
+IMAGE ship
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a big ship on the sea
+
+IMAGE ambulance
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one Indian ambulance, white with a red cross and a roof light, side view, plain light background
+
+IMAGE fire-engine
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one red fire engine with a ladder and a hose, side view, plain light background
+
+IMAGE police-jeep
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one Indian police jeep with a roof light and the word POLICE, side view, plain light background
+
+IMAGE bullock-cart
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one Indian bullock cart with two bulls and big wooden wheels, side view, plain light background
+
+IMAGE helmet
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one bright children's cycle helmet, plain light background
+
+IMAGE zebra-crossing
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian road with a zebra crossing; a woman and a child holding hands wait while a man stands beside them; cars stopped, cheerful
+
+IMAGE traffic-light
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one traffic light on a pole showing red, plain light background
+
+IMAGE seat-belt
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child in a car seat in a car, wearing a seat belt, smiling, a grown-up beside the child
+
+IMAGE vehicles-odd-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: auto, bus, lorry and an aeroplane flying in the sky; clear, equal size, plain light background
+
+IMAGE vehicles-odd-review
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: cycle, bus, car and a boat; clear, equal size, plain light background
+
+SOUND cycle-sound
+  what: a cycle making its sound (ring ring), short and clear, about 2 seconds
+
+SOUND scooter-sound
+  what: a scooter making its sound (vroom vroom), short and clear, about 2 seconds
+
+SOUND bike-sound
+  what: a bike making its sound (brrm brrm), short and clear, about 2 seconds
+
+SOUND car-sound
+  what: a car making its sound (beep beep), short and clear, about 2 seconds
+
+SOUND auto-sound
+  what: a auto making its sound (put put put), short and clear, about 2 seconds
+
+SOUND bus-sound
+  what: a bus making its sound (honk honk), short and clear, about 2 seconds
+
+SOUND lorry-sound
+  what: a lorry making its sound (pom pom), short and clear, about 2 seconds
+
+SOUND tractor-sound
+  what: a tractor making its sound (tuk tuk tuk), short and clear, about 2 seconds
+
+SOUND train-sound
+  what: a train making its sound (choo choo), short and clear, about 2 seconds
+
+SOUND aeroplane-sound
+  what: a aeroplane making its sound (zoom), short and clear, about 2 seconds
+
+SOUND boat-sound
+  what: a boat making its sound (splash splash), short and clear, about 2 seconds
+
+SOUND ship-sound
+  what: a ship making its sound (toot toot), short and clear, about 2 seconds
+
+SOUND ambulance-sound
+  what: a ambulance making its sound (ee-oo ee-oo), short and clear, about 2 seconds
+
+SOUND fire-engine-sound
+  what: a fire engine making its sound (ting ting), short and clear, about 2 seconds
+
+SOUND police-jeep-sound
+  what: a police jeep making its sound (wee-woo wee-woo), short and clear, about 2 seconds
+
+SOUND bullock-cart-sound
+  what: a bullock cart making its sound (jingle jingle), short and clear, about 2 seconds

@@ -1,0 +1,175 @@
+# Assets for compare-and-sort. Format: ../README.txt
+
+IMAGE compare-mangoes
+  kind: scene
+  graphic: yes
+  real: no
+  shows: two baskets side by side: a red basket with five mangoes and a blue basket with two mangoes
+
+IMAGE compare-birds
+  kind: scene
+  graphic: yes
+  real: no
+  shows: two trees: the left tree has one small bird, the right tree has four birds
+
+IMAGE compare-balloons
+  kind: scene
+  graphic: yes
+  real: no
+  shows: two groups side by side, each with three balloons (red, yellow, green) held by a child
+
+IMAGE compare-line-kids
+  kind: scene
+  graphic: yes
+  real: no
+  shows: three children standing in a line for a slide: first a boy in a red shirt, then a girl in a yellow shirt, last a boy in a blue shirt
+
+IMAGE compare-three-sizes
+  kind: scene
+  graphic: yes
+  real: no
+  shows: three watermelons in a row: small, medium and big; the medium one has a soft yellow glow
+
+IMAGE balloon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one red balloon on a string, plain background (real photo: free-licence site, note the source)
+
+IMAGE vegetable-basket
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a basket of vegetables: carrot, brinjal, cabbage, tomato, plain background (real photo: free-licence site, note the source)
+
+IMAGE opposite-big
+  kind: card
+  graphic: yes
+  real: no
+  shows: two watermelons side by side, one big and one small; the big one has a soft yellow glow, plain light background
+
+IMAGE opposite-small
+  kind: card
+  graphic: yes
+  real: no
+  shows: the same two watermelons; the small one has a soft yellow glow, plain light background
+
+IMAGE elephant
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian elephant
+
+IMAGE ant
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tiny ant shown big and friendly, clear, plain light background
+
+IMAGE opposite-long
+  kind: card
+  graphic: yes
+  real: no
+  shows: two sticks side by side, one long and one short; the long one has a soft yellow glow, plain light background
+
+IMAGE opposite-short-length
+  kind: card
+  graphic: yes
+  real: no
+  shows: the same two sticks; the short one has a soft yellow glow, plain light background
+
+IMAGE train
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a train with many coaches
+
+IMAGE pencil
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one yellow pencil with a rubber at the end, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE opposite-heavy
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big full sack of rice sitting heavy on the floor, plain light background
+
+IMAGE opposite-light
+  kind: card
+  graphic: yes
+  real: no
+  shows: a feather floating in the air, plain light background
+
+IMAGE watermelon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one watermelon, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE colour-red
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of red colour filling the whole picture, soft round edges, nothing else
+
+IMAGE colour-yellow
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of yellow colour filling the whole picture, soft round edges, nothing else
+
+IMAGE colour-green
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of green colour filling the whole picture, soft round edges, nothing else
+
+IMAGE tomato
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one red tomato
+
+IMAGE banana
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one yellow banana
+
+IMAGE cucumber
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one cucumber, fresh and easy to recognise, plain light background
+
+IMAGE fruit-basket
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a basket of mixed fruits
+
+IMAGE cow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white Indian cow standing in a village
+
+IMAGE mango
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one ripe mango
+
+IMAGE carrot
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one carrot, fresh and easy to recognise, plain light background
+
+IMAGE brinjal
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one purple brinjal

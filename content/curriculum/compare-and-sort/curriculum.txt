@@ -1,0 +1,524 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: compare-and-sort
+TITLE-EN: Compare and sort
+TITLE-TE: పోల్చి చూద్దాం, వేరు చేద్దాం
+TITLE-HI: तुलना करें और छाँटें
+AGES: 3-5
+AREA: numbers
+MONTHS: all
+DAY: tue
+TRADITION: all
+REGION: all
+GOAL: The child compares big and small, more and less, long and short, heavy and light, says first, middle and last, and sorts things by colour, size and kind.
+ACTIVITIES: more-or-less sort-it which-one order-it measure-it show-and-find
+TEACHER NOTES:
+  - Lessons 01-04: compare (size, amount, length, weight). 05: first, middle, last. 06-08: sort by colour, size, kind.
+  - Answers point to ITEM ids (big, more, train-long, kind-fruit...). Keep every question to two or three choices.
+  - Hindi लंबा/छोटा are also used for tall/small; here they mean long/short. Telugu పొడవు is long, పొట్టి is short.
+  - Fruits versus vegetables stays simple: mango, apple, banana are fruits; carrot, brinjal, spinach are vegetables.
+
+== LESSON 00: Hello ==
+SAY intro
+  en: Hello! Today we compare things, and sort them into groups!
+  te: హలో! ఈ రోజు వస్తువులను పోల్చి చూసి, గుంపులుగా వేరు చేద్దాం!
+  hi: नमस्ते! आज हम चीज़ों की तुलना करेंगे और उन्हें अलग-अलग समूह में रखेंगे!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us try it together, slowly.
+  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
+  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+
+== LESSON 01: Big and small ==
+SAY l1-intro
+  en: Some things are big. Some things are small!
+  te: కొన్ని వస్తువులు పెద్దవి. కొన్ని చిన్నవి!
+  hi: कुछ चीज़ें बड़ी होती हैं। कुछ छोटी!
+ITEM big
+  image: opposite-big
+  en: Big! This watermelon is big.
+  te: పెద్ద! ఈ పుచ్చకాయ పెద్దది.
+  hi: बड़ा! यह तरबूज़ बड़ा है।
+  accept-en: big, large
+  accept-te: పెద్ద, పెద్దది, pedda, big
+  accept-hi: बड़ा, बड़ी, bada, badi, big
+ITEM small
+  image: opposite-small
+  en: Small! This watermelon is small.
+  te: చిన్న! ఈ పుచ్చకాయ చిన్నది.
+  hi: छोटा! यह तरबूज़ छोटा है।
+  accept-en: small, little, tiny
+  accept-te: చిన్న, చిన్నది, chinna, small
+  accept-hi: छोटा, छोटी, chhota, small
+ITEM elephant-big
+  image: elephant
+  en: An elephant is big.
+  te: ఏనుగు పెద్దది.
+  hi: हाथी बड़ा होता है।
+  accept-en: elephant
+  accept-te: ఏనుగు, enugu, elephant
+  accept-hi: हाथी, haathi, elephant
+ITEM ant-small
+  image: ant
+  en: An ant is very small.
+  te: చీమ చాలా చిన్నది.
+  hi: चींटी बहुत छोटी होती है।
+  accept-en: ant
+  accept-te: చీమ, cheema, ant
+  accept-hi: चींटी, cheenti, ant
+ASK l1-which [which-one]
+  en: Which one is big?
+  te: ఏది పెద్దది?
+  hi: कौन-सा बड़ा है?
+  answer: big
+  options: big, small
+ASK l1-meas [measure-it]
+  en: Who is bigger, the elephant or the ant?
+  te: ఎవరు పెద్దది, ఏనుగా, చీమా?
+  hi: कौन बड़ा है, हाथी या चींटी?
+  answer: elephant-big
+  options: elephant-big, ant-small
+ASK l1-meas2 [measure-it]
+  en: Who is smaller, the elephant or the ant?
+  te: ఎవరు చిన్నది, ఏనుగా, చీమా?
+  hi: कौन छोटा है, हाथी या चींटी?
+  answer: ant-small
+  options: elephant-big, ant-small
+
+== LESSON 02: More, less and same ==
+SAY l2-intro
+  en: Which has more? Which has less? Let's count and see!
+  te: ఎందులో ఎక్కువ? ఎందులో తక్కువ? లెక్కపెట్టి చూద్దాం!
+  hi: किसमें ज़्यादा है? किसमें कम? चलो गिनकर देखें!
+ITEM more
+  image: compare-mangoes
+  en: More! This basket has more mangoes.
+  te: ఎక్కువ! ఈ బుట్టలో ఎక్కువ మామిడి పండ్లు ఉన్నాయి.
+  hi: ज़्यादा! इस टोकरी में ज़्यादा आम हैं।
+  accept-en: more, many
+  accept-te: ఎక్కువ, ekkuva, more
+  accept-hi: ज़्यादा, ज्यादा, zyada, more
+ITEM less
+  image: compare-birds
+  en: Less! The left tree has fewer birds.
+  te: తక్కువ! ఎడమ చెట్టు మీద తక్కువ పిట్టలు ఉన్నాయి.
+  hi: कम! बाएँ पेड़ पर कम चिड़ियाँ हैं।
+  accept-en: less, fewer, few
+  accept-te: తక్కువ, takkuva, less
+  accept-hi: कम, kam, less
+ITEM same
+  image: compare-balloons
+  en: Same! Both have three balloons.
+  te: సమానం! రెండింటిలోనూ మూడు బెలూన్లు ఉన్నాయి.
+  hi: बराबर! दोनों में तीन गुब्बारे हैं।
+  accept-en: same, equal
+  accept-te: సమానం, సమానంగా, సేమ్, samanam, same
+  accept-hi: बराबर, सेम, barabar, same
+ASK l2-more [more-or-less]
+  image: compare-mangoes
+  en: The red basket has five mangoes. The blue has two. Does red have more or less?
+  te: ఎరుపు బుట్టలో ఐదు మామిడి పండ్లు, నీలం బుట్టలో రెండు. ఎరుపు బుట్టలో ఎక్కువా, తక్కువా?
+  hi: लाल टोकरी में पाँच आम हैं, नीली में दो। लाल में ज़्यादा हैं या कम?
+  answer: more
+  options: more, less
+ASK l2-less [more-or-less]
+  image: compare-mangoes
+  en: Does the blue basket have more or less?
+  te: నీలం బుట్టలో ఎక్కువా, తక్కువా?
+  hi: नीली टोकरी में ज़्यादा हैं या कम?
+  answer: less
+  options: more, less
+ASK l2-same [more-or-less]
+  image: compare-balloons
+  en: Three balloons and three balloons. More, less, or same?
+  te: మూడు బెలూన్లు, మూడు బెలూన్లు. ఎక్కువా, తక్కువా, సమానమా?
+  hi: तीन गुब्बारे और तीन गुब्बारे। ज़्यादा, कम या बराबर?
+  answer: same
+  options: more, less, same
+
+== LESSON 03: Long and short ==
+SAY l3-intro
+  en: A train is long. A pencil is short!
+  te: రైలు పొడవుగా ఉంటుంది. పెన్సిల్ పొట్టిగా ఉంటుంది!
+  hi: रेलगाड़ी लंबी होती है। पेंसिल छोटी होती है!
+ITEM long
+  image: opposite-long
+  en: Long! This stick is long.
+  te: పొడవు! ఈ కర్ర పొడవుగా ఉంది.
+  hi: लंबा! यह डंडा लंबा है।
+  accept-en: long
+  accept-te: పొడవు, పొడవుగా, podavu, long
+  accept-hi: लंबा, लंबी, lamba, long
+ITEM short
+  image: opposite-short-length
+  en: Short! This stick is short.
+  te: పొట్టి! ఈ కర్ర పొట్టిగా ఉంది.
+  hi: छोटा! यह डंडा छोटा है।
+  accept-en: short
+  accept-te: పొట్టి, పొట్టిగా, potti, short
+  accept-hi: छोटा, छोटी, chhota, short
+ITEM train-long
+  image: train
+  en: A train is very long.
+  te: రైలు చాలా పొడవుగా ఉంటుంది.
+  hi: रेलगाड़ी बहुत लंबी होती है।
+  accept-en: train
+  accept-te: రైలు, railu, train
+  accept-hi: रेलगाड़ी, ट्रेन, train
+ITEM pencil-short
+  image: pencil
+  en: A pencil is short.
+  te: పెన్సిల్ పొట్టిగా ఉంటుంది.
+  hi: पेंसिल छोटी होती है।
+  accept-en: pencil
+  accept-te: పెన్సిల్, pencil
+  accept-hi: पेंसिल, pencil
+ASK l3-which [which-one]
+  en: Which stick is long?
+  te: ఏ కర్ర పొడవుగా ఉంది?
+  hi: कौन-सा डंडा लंबा है?
+  answer: long
+  options: long, short
+ASK l3-meas [measure-it]
+  en: What is longer, a train or a pencil?
+  te: ఏది పొడవు, రైలా, పెన్సిలా?
+  hi: कौन लंबा है, रेलगाड़ी या पेंसिल?
+  answer: train-long
+  options: train-long, pencil-short
+ASK l3-meas2 [measure-it]
+  en: What is shorter, a train or a pencil?
+  te: ఏది పొట్టి, రైలా, పెన్సిలా?
+  hi: कौन छोटा है, रेलगाड़ी या पेंसिल?
+  answer: pencil-short
+  options: train-long, pencil-short
+
+== LESSON 04: Heavy and light ==
+SAY l4-intro
+  en: Some things are heavy. Some things are light!
+  te: కొన్ని బరువుగా ఉంటాయి. కొన్ని తేలికగా ఉంటాయి!
+  hi: कुछ चीज़ें भारी होती हैं। कुछ हल्की!
+ITEM heavy
+  image: opposite-heavy
+  en: Heavy! The rice bag is heavy.
+  te: బరువు! బియ్యం బస్తా బరువుగా ఉంది.
+  hi: भारी! चावल की बोरी भारी है।
+  accept-en: heavy
+  accept-te: బరువు, బరువుగా, baruvu, heavy
+  accept-hi: भारी, bhaari, heavy
+ITEM light
+  image: opposite-light
+  en: Light! The feather is light.
+  te: తేలిక! ఈక తేలికగా ఉంది.
+  hi: हल्का! पंख हल्का है।
+  accept-en: light
+  accept-te: తేలిక, తేలికగా, telika, light
+  accept-hi: हल्का, हल्की, halka, light
+ITEM watermelon-heavy
+  image: watermelon
+  en: A watermelon is heavy.
+  te: పుచ్చకాయ బరువుగా ఉంటుంది.
+  hi: तरबूज़ भारी होता है।
+  accept-en: watermelon
+  accept-te: పుచ్చకాయ, puchchakaya, watermelon
+  accept-hi: तरबूज़, tarbooz, watermelon
+ITEM balloon-light
+  image: balloon
+  en: A balloon is very light.
+  te: బెలూన్ చాలా తేలికగా ఉంటుంది.
+  hi: गुब्बारा बहुत हल्का होता है।
+  accept-en: balloon
+  accept-te: బెలూన్, బుడగ, balloon
+  accept-hi: गुब्बारा, बलून, gubbara, balloon
+ASK l4-which [which-one]
+  en: Which one is heavy?
+  te: ఏది బరువుగా ఉంది?
+  hi: कौन-सा भारी है?
+  answer: heavy
+  options: heavy, light
+ASK l4-meas [measure-it]
+  en: What is heavier, a watermelon or a balloon?
+  te: ఏది బరువు, పుచ్చకాయా, బెలూనా?
+  hi: कौन भारी है, तरबूज़ या गुब्बारा?
+  answer: watermelon-heavy
+  options: watermelon-heavy, balloon-light
+ASK l4-meas2 [measure-it]
+  en: What is lighter, a watermelon or a balloon?
+  te: ఏది తేలిక, పుచ్చకాయా, బెలూనా?
+  hi: कौन हल्का है, तरबूज़ या गुब्बारा?
+  answer: balloon-light
+  options: watermelon-heavy, balloon-light
+
+== LESSON 05: First, middle and last ==
+SAY l5-intro
+  en: Friends wait in a line for the slide. Who is first? Who is last?
+  te: స్నేహితులు జారుడుబండ కోసం వరుసలో నిలబడ్డారు. మొదట ఎవరు? చివర ఎవరు?
+  hi: दोस्त स्लाइड के लिए लाइन में खड़े हैं। पहला कौन है? आखिरी कौन है?
+ITEM first
+  en: First! The one at the front is first.
+  te: మొదటి! ముందు ఉన్నవారు మొదటివారు.
+  hi: पहला! सबसे आगे वाला पहला है।
+  accept-en: first, 1st
+  accept-te: మొదటి, మొదట, modati, first
+  accept-hi: पहला, पहली, pehla, first
+ITEM middle
+  en: Middle! The one in the centre is in the middle.
+  te: మధ్యలో! నడుమ ఉన్నవారు మధ్యలో ఉన్నారు.
+  hi: बीच में! बीच वाला बीच में है।
+  accept-en: middle, centre, center
+  accept-te: మధ్య, మధ్యలో, నడుమ, madhya, middle
+  accept-hi: बीच, बीच में, beech, middle
+ITEM last
+  en: Last! The one at the end is last.
+  te: చివర! వరుస చివర ఉన్నవారు చివరివారు.
+  hi: आखिरी! लाइन में सबसे पीछे वाला आखिरी है।
+  accept-en: last, end
+  accept-te: చివర, చివరి, chivara, last
+  accept-hi: आखिरी, आख़िरी, aakhiri, last
+ASK l5-order [order-it]
+  image: compare-line-kids
+  en: The child in the yellow shirt. First, middle, or last?
+  te: పసుపు చొక్కా వేసుకున్నవారు. మొదటా, మధ్యలోనా, చివరా?
+  hi: पीली शर्ट वाला। पहला, बीच में, या आखिरी?
+  answer: middle
+  options: first, middle, last
+ASK l5-order2 [order-it]
+  image: compare-line-kids
+  en: The child in the red shirt. First, middle, or last?
+  te: ఎరుపు చొక్కా వేసుకున్నవారు. మొదటా, మధ్యలోనా, చివరా?
+  hi: लाल शर्ट वाला। पहला, बीच में, या आखिरी?
+  answer: first
+  options: first, middle, last
+ASK l5-order3 [order-it]
+  image: compare-line-kids
+  en: The child in the blue shirt. First, middle, or last?
+  te: నీలం చొక్కా వేసుకున్నవారు. మొదటా, మధ్యలోనా, చివరా?
+  hi: नीली शर्ट वाला। पहला, बीच में, या आखिरी?
+  answer: last
+  options: first, middle, last
+
+== LESSON 06: Sort by colour ==
+SAY l6-intro
+  en: We can put things in groups by colour. Red together, yellow together!
+  te: రంగుల ప్రకారం వస్తువులను గుంపులుగా పెట్టవచ్చు. ఎరుపు ఒకచోట, పసుపు ఒకచోట!
+  hi: रंग के हिसाब से चीज़ों के समूह बना सकते हैं। लाल एक साथ, पीला एक साथ!
+ITEM red-group
+  image: colour-red
+  en: Red things go together. Tomato, apple, strawberry!
+  te: ఎరుపు వస్తువులు ఒకచోట. టమాటా, ఆపిల్, స్ట్రాబెర్రీ!
+  hi: लाल चीज़ें एक साथ। टमाटर, सेब, स्ट्रॉबेरी!
+  accept-en: red, red things
+  accept-te: ఎరుపు, ఎర్ర, రెడ్, erupu, red
+  accept-hi: लाल, रेड, laal, red
+ITEM yellow-group
+  image: colour-yellow
+  en: Yellow things go together. Banana, lemon, corn!
+  te: పసుపు వస్తువులు ఒకచోట. అరటి, నిమ్మ, మొక్కజొన్న!
+  hi: पीली चीज़ें एक साथ। केला, नींबू, मक्का!
+  accept-en: yellow, yellow things
+  accept-te: పసుపు, ఎల్లో, pasupu, yellow
+  accept-hi: पीला, येलो, peela, yellow
+ITEM green-group
+  image: colour-green
+  en: Green things go together. Cucumber, spinach, peas!
+  te: ఆకుపచ్చ వస్తువులు ఒకచోట. దోసకాయ, పాలకూర, బఠానీ!
+  hi: हरी चीज़ें एक साथ। खीरा, पालक, मटर!
+  accept-en: green, green things
+  accept-te: ఆకుపచ్చ, గ్రీన్, aakupachcha, green
+  accept-hi: हरा, हरी, ग्रीन, hara, green
+ASK l6-sort [sort-it]
+  image: tomato
+  en: Is a tomato red or yellow?
+  te: టమాటా ఎరుపా, పసుపా?
+  hi: टमाटर लाल है या पीला?
+  answer: red-group
+  options: red-group, yellow-group
+ASK l6-sort2 [sort-it]
+  image: banana
+  en: Is a banana red or yellow?
+  te: అరటి పండు ఎరుపా, పసుపా?
+  hi: केला लाल है या पीला?
+  answer: yellow-group
+  options: red-group, yellow-group
+ASK l6-sort3 [sort-it]
+  image: cucumber
+  en: Is a cucumber green or red?
+  te: దోసకాయ ఆకుపచ్చా, ఎరుపా?
+  hi: खीरा हरा है या लाल?
+  answer: green-group
+  options: green-group, red-group
+
+== LESSON 07: Sort by size ==
+SAY l7-intro
+  en: We can sort by size too. Big, medium, small!
+  te: సైజు ప్రకారం కూడా వేరు చేయవచ్చు. పెద్ద, మధ్యరకం, చిన్న!
+  hi: साइज़ के हिसाब से भी छाँट सकते हैं। बड़ा, बीच का, छोटा!
+ITEM sort-big
+  image: opposite-big
+  en: Big things go in the big group. Elephant, bus!
+  te: పెద్ద వస్తువులు పెద్ద గుంపులోకి. ఏనుగు, బస్సు!
+  hi: बड़ी चीज़ें बड़े समूह में। हाथी, बस!
+  accept-en: big
+  accept-te: పెద్ద, pedda, big
+  accept-hi: बड़ा, बड़ी, bada, big
+ITEM sort-small
+  image: opposite-small
+  en: Small things go in the small group. Ant, bee!
+  te: చిన్న వస్తువులు చిన్న గుంపులోకి. చీమ, తేనెటీగ!
+  hi: छोटी चीज़ें छोटे समूह में। चींटी, मधुमक्खी!
+  accept-en: small
+  accept-te: చిన్న, chinna, small
+  accept-hi: छोटा, छोटी, chhota, small
+ITEM sort-medium
+  image: compare-three-sizes
+  en: Medium! Not big, not small. In the middle.
+  te: మధ్యరకం! పెద్దది కాదు, చిన్నది కాదు. మధ్యలో.
+  hi: बीच का! न बड़ा, न छोटा। बीच में।
+  accept-en: medium, middle size
+  accept-te: మధ్యరకం, మీడియం, medium
+  accept-hi: बीच का, मीडियम, medium
+ASK l7-sort [sort-it]
+  image: elephant
+  en: Is an elephant big or small?
+  te: ఏనుగు పెద్దదా, చిన్నదా?
+  hi: हाथी बड़ा है या छोटा?
+  answer: sort-big
+  options: sort-big, sort-small
+ASK l7-sort2 [sort-it]
+  image: ant
+  en: Is an ant big or small?
+  te: చీమ పెద్దదా, చిన్నదా?
+  hi: चींटी बड़ी है या छोटी?
+  answer: sort-small
+  options: sort-big, sort-small
+ASK l7-which [which-one]
+  image: compare-three-sizes
+  en: Show me the medium watermelon!
+  te: మధ్యరకం పుచ్చకాయ చూపించు!
+  hi: बीच के साइज़ का तरबूज़ दिखाओ!
+  answer: sort-medium
+  options: sort-big, sort-small, sort-medium
+
+== LESSON 08: Sort by kind ==
+SAY l8-intro
+  en: Fruits, vegetables and animals are different kinds!
+  te: పండ్లు, కూరగాయలు, జంతువులు వేరు వేరు రకాలు!
+  hi: फल, सब्ज़ियाँ और जानवर अलग-अलग तरह के होते हैं!
+ITEM kind-fruit
+  image: fruit-basket
+  en: Fruits are sweet and juicy. Mango, apple!
+  te: పండ్లు తియ్యగా, రసంగా ఉంటాయి. మామిడి, ఆపిల్!
+  hi: फल मीठे और रसीले होते हैं। आम, सेब!
+  accept-en: fruit, fruits
+  accept-te: పండు, పండ్లు, pandu, fruit
+  accept-hi: फल, phal, fruit
+ITEM kind-vegetable
+  image: vegetable-basket
+  en: Vegetables go into our curry. Carrot, brinjal!
+  te: కూరగాయలతో కూర వండుతాం. క్యారెట్, వంకాయ!
+  hi: सब्ज़ियों से हम सब्ज़ी बनाते हैं। गाजर, बैंगन!
+  accept-en: vegetable, vegetables
+  accept-te: కూరగాయ, కూరగాయలు, kooragaya, vegetable
+  accept-hi: सब्ज़ी, सब्जी, सब्ज़ियाँ, sabzi, vegetable
+ITEM kind-animal
+  image: cow
+  en: Animals can move and eat. Cow, dog!
+  te: జంతువులు కదులుతాయి, తింటాయి. ఆవు, కుక్క!
+  hi: जानवर चलते हैं और खाते हैं। गाय, कुत्ता!
+  accept-en: animal, animals
+  accept-te: జంతువు, జంతువులు, jantuvu, animal
+  accept-hi: जानवर, janwar, animal
+ASK l8-sort [sort-it]
+  image: mango
+  en: Is a mango a fruit or a vegetable?
+  te: మామిడి పండు పండా, కూరగాయా?
+  hi: आम फल है या सब्ज़ी?
+  answer: kind-fruit
+  options: kind-fruit, kind-vegetable
+ASK l8-sort2 [sort-it]
+  image: carrot
+  en: Is a carrot a fruit or a vegetable?
+  te: క్యారెట్ పండా, కూరగాయా?
+  hi: गाजर फल है या सब्ज़ी?
+  answer: kind-vegetable
+  options: kind-fruit, kind-vegetable
+ASK l8-sort3 [sort-it]
+  image: cow
+  en: Is a cow a fruit or an animal?
+  te: ఆవు పండా, జంతువా?
+  hi: गाय फल है या जानवर?
+  answer: kind-animal
+  options: kind-fruit, kind-animal
+ASK l8-sort4 [sort-it]
+  image: brinjal
+  en: Is a brinjal a vegetable or an animal?
+  te: వంకాయ కూరగాయా, జంతువా?
+  hi: बैंगन सब्ज़ी है या जानवर?
+  answer: kind-vegetable
+  options: kind-vegetable, kind-animal
+
+== REVIEW: Compare and sort ==
+SAY review-intro
+  en: Let's play with comparing and sorting! Ready?
+  te: పోల్చడం, వేరు చేయడం ఆడదాం! రెడీనా?
+  hi: चलो तुलना और छाँटने का खेल खेलें! तैयार?
+ASK r-more [more-or-less]
+  image: compare-mangoes
+  en: Five mangoes or two mangoes. Which is more?
+  te: ఐదు మామిడి పండ్లా, రెండు మామిడి పండ్లా? ఏది ఎక్కువ?
+  hi: पाँच आम या दो आम? कौन-से ज़्यादा हैं?
+  answer: more
+  options: more, less
+ASK r-meas [measure-it]
+  en: What is heavier, a watermelon or a balloon?
+  te: ఏది బరువు, పుచ్చకాయా, బెలూనా?
+  hi: कौन भारी है, तरबूज़ या गुब्बारा?
+  answer: watermelon-heavy
+  options: watermelon-heavy, balloon-light
+ASK r-meas2 [measure-it]
+  en: What is longer, a train or a pencil?
+  te: ఏది పొడవు, రైలా, పెన్సిలా?
+  hi: कौन लंबा है, रेलगाड़ी या पेंसिल?
+  answer: train-long
+  options: train-long, pencil-short
+ASK r-order [order-it]
+  image: compare-line-kids
+  en: The child in the blue shirt. First, middle, or last?
+  te: నీలం చొక్కా వేసుకున్నవారు. మొదటా, మధ్యలోనా, చివరా?
+  hi: नीली शर्ट वाला। पहला, बीच में, या आखिरी?
+  answer: last
+  options: first, middle, last
+ASK r-sort [sort-it]
+  image: banana
+  en: Is a banana red or yellow?
+  te: అరటి పండు ఎరుపా, పసుపా?
+  hi: केला लाल है या पीला?
+  answer: yellow-group
+  options: red-group, yellow-group
+ASK r-sort2 [sort-it]
+  image: carrot
+  en: Is a carrot a fruit or a vegetable?
+  te: క్యారెట్ పండా, కూరగాయా?
+  hi: गाजर फल है या सब्ज़ी?
+  answer: kind-vegetable
+  options: kind-fruit, kind-vegetable
+ASK r-which [which-one]
+  en: Which one is small?
+  te: ఏది చిన్నది?
+  hi: कौन-सा छोटा है?
+  answer: small
+  options: big, small
+ASK r-find [show-and-find]
+  en: Find a big thing and a small thing at home. Tell me both!
+  te: ఇంట్లో ఒక పెద్ద వస్తువు, ఒక చిన్న వస్తువు వెతుకు. రెండూ చెప్పు!
+  hi: घर में एक बड़ी चीज़ और एक छोटी चीज़ ढूँढो। दोनों बताओ!
+  ideas: big: bed, table, door, almirah; small: button, spoon, coin, bead; మంచం, టేబుల్, గుండీ, చెంచా; पलंग, मेज़, बटन, चम्मच

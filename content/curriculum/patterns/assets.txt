@@ -1,0 +1,139 @@
+# Assets for patterns. Format: ../README.txt
+
+IMAGE patterns-ab-beads
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a string of round beads in a red, blue, red, blue, red, blue pattern; the last bead place is empty
+
+IMAGE patterns-ab-flowers
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a garland of flowers in a yellow, green, yellow, green, yellow pattern, one green flower missing at the end
+
+IMAGE patterns-abb-fruits
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a row on a table: apple, banana, banana, apple, banana, banana, then a gap
+
+IMAGE patterns-abc-fruits
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a row on a table: mango, banana, apple, mango, banana, apple, then a gap
+
+IMAGE patterns-shapes-row
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a row of big shapes: circle, square, circle, square, circle, then a gap
+
+IMAGE patterns-clap-stomp
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a happy child clapping hands, then stomping one foot, with small clap and stomp sound marks
+
+IMAGE patterns-number-line
+  kind: scene
+  graphic: yes
+  real: no
+  shows: five stepping stones across a stream with the numbers 2, 4, 6, 8, 10 written big on them
+
+IMAGE action-stomp
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child stomping one foot on the ground, plain light background
+
+IMAGE rangoli
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a colourful rangoli with flowers and dots that repeat around the circle, plain background (real photo: free-licence site, note the source)
+
+IMAGE saree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a beautiful saree in bright colours with a border, draped neatly, plain light background
+
+IMAGE bangles
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a stack of bangles in a red, green, red, green pattern on a wrist, plain background (real photo: free-licence site, note the source)
+
+IMAGE colour-red
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of red colour filling the whole picture, soft round edges, nothing else
+
+IMAGE colour-blue
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of blue colour filling the whole picture, soft round edges, nothing else
+
+IMAGE colour-yellow
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of yellow colour filling the whole picture, soft round edges, nothing else
+
+IMAGE colour-green
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of green colour filling the whole picture, soft round edges, nothing else
+
+IMAGE apple
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one red apple
+
+IMAGE banana
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one yellow banana
+
+IMAGE mango
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one ripe mango
+
+IMAGE orange
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one orange
+
+IMAGE action-clap
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, clapping his hands and smiling, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE shape-circle
+  kind: card
+  graphic: yes
+  real: no
+  shows: a circle shape, one bright colour, plain light background
+
+IMAGE shape-square
+  kind: card
+  graphic: yes
+  real: no
+  shows: a square shape, one bright colour, plain light background
+
+IMAGE shape-triangle
+  kind: card
+  graphic: yes
+  real: no
+  shows: a triangle shape, one bright colour, plain light background

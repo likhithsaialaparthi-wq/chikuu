@@ -1,0 +1,468 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: vocab-helpers
+TITLE-EN: People who help us
+TITLE-TE: మనకు సహాయం చేసేవారు
+TITLE-HI: हमारी मदद करने वाले लोग
+AGES: 4-6
+AREA: world
+MONTHS: jul
+DAY: mon
+TRADITION: all
+REGION: all
+GOAL: The child names 20 community helpers in English, Telugu or Hindi, says what each one does and which tool goes with some of them, and says thank you to helpers.
+ACTIVITIES: listen-repeat name-it which-one true-or-silly odd-one-out finish-it match-it manners-say show-and-find talk-time
+TEACHER NOTES:
+  - Four lessons of five helpers on Mondays in July, then a review.
+  - Every job is for everyone. Pictures show both women and men across the set; never say a job is for a boy or a girl, a man or a woman.
+  - Role words are neutral: the Telugu and Hindi lines use the respectful plural (చేస్తారు, करते हैं) for every helper.
+  - Tool pictures (stethoscope, plough, sewing machine...) have drawn and real versions and are used in the match-it games.
+  - Thank-you lines end each lesson and the review: we thank helpers, big or small.
+  - Check with a native speaker: Telugu పాలమ్మేవారు, కూరగాయలు అమ్మేవారు, చెప్పులు కుట్టేవారు, చెత్త ఊడ్చేవారు, జవాన్. Hindi दूध वाले, सब्ज़ी वाले, चप्पल सिलने वाले, बार्बर, सफ़ाई कर्मचारी. We avoid caste-linked words for cobbler and barber.
+
+== LESSON 00: Hello friends ==
+SAY intro
+  en: Today we meet people who help us! Doctor, farmer, teacher, postman and more!
+  te: ఈ రోజు మనకు సహాయం చేసేవారిని కలుద్దాం! డాక్టర్, రైతు, టీచర్, పోస్ట్‌మ్యాన్ ఇంకా ఎందరో!
+  hi: आज हम अपनी मदद करने वालों से मिलेंगे! डॉक्टर, किसान, टीचर, डाकिया और बहुत से लोग!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Yay! You know so many words!
+  te: హుర్రే! నీకు ఎన్ని పదాలు తెలుసో!
+  hi: वाह! तुम्हें कितने सारे शब्द आते हैं!
+KIND cheer3
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us look at the picture together.
+  te: పర్వాలేదు! కలిసి బొమ్మ చూద్దాం.
+  hi: कोई बात नहीं! चलो साथ में तस्वीर देखते हैं।
+
+== LESSON 01: Doctor, nurse, teacher, police officer, firefighter ==
+SAY l1-intro
+  en: Today's words: doctor, nurse, teacher, police officer, firefighter.
+  te: ఈ రోజు పదాలు: డాక్టర్, నర్సు, టీచర్, పోలీసు, అగ్నిమాపక సిబ్బంది.
+  hi: आज के शब्द: डॉक्टर, नर्स, टीचर, पुलिस, दमकलकर्मी।
+ITEM doctor
+  image: doctor
+  en: A doctor helps us when we are sick. Say: doctor!
+  te: డాక్టర్ మనకు జబ్బు చేసినప్పుడు సహాయం చేస్తారు. చెప్పు: డాక్టర్!
+  hi: डॉक्टर बीमार होने पर हमारी मदद करते हैं। बोलो: डॉक्टर!
+  accept-en: doctor
+  accept-te: డాక్టర్, డాక్టరు, doctor
+  accept-hi: डॉक्टर, डाक्टर, doctor
+ITEM nurse
+  image: nurse
+  en: A nurse takes care of people in the hospital. Say: nurse!
+  te: నర్సు ఆసుపత్రిలో రోగులను జాగ్రత్తగా చూసుకుంటారు. చెప్పు: నర్సు!
+  hi: नर्स अस्पताल में मरीज़ों की देखभाल करते हैं। बोलो: नर्स!
+  accept-en: nurse
+  accept-te: నర్సు, నర్స్, nurse
+  accept-hi: नर्स, nurse
+ITEM teacher
+  image: teacher
+  en: A teacher helps us learn at school. Say: teacher!
+  te: టీచర్ స్కూల్లో మనకు నేర్పిస్తారు. చెప్పు: టీచర్!
+  hi: टीचर स्कूल में हमें सिखाते हैं। बोलो: टीचर!
+  accept-en: teacher
+  accept-te: టీచర్, టీచరు, teacher
+  accept-hi: टीचर, शिक्षक, teacher
+ITEM police-officer
+  image: police-officer
+  en: A police officer keeps everyone safe. Say: police officer!
+  te: పోలీసు అందరినీ సురక్షితంగా ఉంచుతారు. చెప్పు: పోలీసు!
+  hi: पुलिस सबको सुरक्षित रखते हैं। बोलो: पुलिस!
+  accept-en: police officer, police, policeman, policewoman
+  accept-te: పోలీసు, పోలీస్, police
+  accept-hi: पुलिस, पुलिसवाले, police
+ITEM firefighter
+  image: firefighter
+  en: A firefighter puts out fires and helps people. Say: firefighter!
+  te: అగ్నిమాపక సిబ్బంది మంటలను ఆర్పి, ప్రజలకు సహాయం చేస్తారు. చెప్పు: అగ్నిమాపక సిబ్బంది!
+  hi: दमकलकर्मी आग बुझाते हैं और लोगों की मदद करते हैं। बोलो: दमकलकर्मी!
+  accept-en: firefighter, fire fighter, fireman
+  accept-te: అగ్నిమాపక సిబ్బంది, ఫైర్ ఫైటర్, firefighter
+  accept-hi: दमकलकर्मी, फ़ायरफ़ाइटर, फायर फाइटर, firefighter
+SAY l1-fact1
+  en: Doctors and nurses work in hospitals and clinics, day and night.
+  te: డాక్టర్లు, నర్సులు ఆసుపత్రుల్లో పగలు రాత్రి పని చేస్తారు.
+  hi: डॉक्टर और नर्स अस्पताल में दिन-रात काम करते हैं।
+SAY l1-fact2
+  en: We say thank you to people who help us.
+  te: మనకు సహాయం చేసేవారికి థాంక్యూ చెప్తాం.
+  hi: जो हमारी मदद करते हैं, हम उन्हें धन्यवाद कहते हैं।
+ASK l1-lr [listen-repeat]
+  en: Say it slowly: doctor!
+  te: మెల్లగా చెప్పు: డాక్టర్!
+  hi: धीरे-धीरे बोलो: डॉक्टर!
+  answer: doctor
+  accept-en: doctor
+  accept-te: డాక్టర్, డాక్టరు, doctor
+  accept-hi: डॉक्टर, डाक्टर, doctor
+ASK l1-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: nurse
+  accept-en: nurse
+  accept-te: నర్సు, నర్స్, nurse
+  accept-hi: नर्स, nurse
+ASK l1-sick [which-one]
+  en: Who helps when we are sick?
+  te: మనకు జబ్బు చేస్తే ఎవరు సహాయం చేస్తారు?
+  hi: बीमार होने पर कौन मदद करते हैं?
+  answer: doctor
+  options: doctor, teacher, firefighter
+  accept-en: doctor
+  accept-te: డాక్టర్, డాక్టరు, doctor
+  accept-hi: डॉक्टर, डाक्टर, doctor
+ASK l1-stet [match-it]
+  image: stethoscope
+  en: What does the doctor use to listen to our heart?
+  te: డాక్టర్ మన గుండె శబ్దం వినడానికి ఏం వాడతారు?
+  hi: डॉक्टर हमारा दिल सुनने के लिए क्या इस्तेमाल करते हैं?
+  answer: stethoscope
+  options: stethoscope, plough, sewing-machine
+
+== LESSON 02: Farmer, cook, milkman, vegetable seller, shopkeeper ==
+SAY l2-intro
+  en: Today's words: farmer, cook, milkman, vegetable seller, shopkeeper.
+  te: ఈ రోజు పదాలు: రైతు, కుక్, పాలమ్మేవారు, కూరగాయలు అమ్మేవారు, దుకాణదారు.
+  hi: आज के शब्द: किसान, कुक, दूध वाले, सब्ज़ी वाले, दुकानदार।
+ITEM farmer
+  image: farmer
+  en: A farmer grows rice, vegetables and fruit for us. Say: farmer!
+  te: రైతు మనకు వరి, కూరగాయలు, పండ్లు పండిస్తారు. చెప్పు: రైతు!
+  hi: किसान हमारे लिए धान, सब्ज़ियाँ और फल उगाते हैं। बोलो: किसान!
+  accept-en: farmer
+  accept-te: రైతు, రైతులు, farmer
+  accept-hi: किसान, farmer
+ITEM cook
+  image: cook
+  en: A cook makes tasty food for us. Say: cook!
+  te: కుక్ మనకు రుచికరమైన వంట చేస్తారు. చెప్పు: కుక్!
+  hi: कुक हमारे लिए स्वादिष्ट खाना बनाते हैं। बोलो: कुक!
+  accept-en: cook, chef
+  accept-te: కుక్, వంట చేసేవారు, cook
+  accept-hi: कुक, रसोइया, cook
+ITEM milkman
+  image: milkman
+  en: A milkman brings fresh milk to our home. Say: milkman!
+  te: పాలమ్మేవారు మన ఇంటికి తాజా పాలు తెస్తారు. చెప్పు: పాలమ్మేవారు!
+  hi: दूध वाले हमारे घर ताज़ा दूध लाते हैं। बोलो: दूध वाले!
+  accept-en: milkman, milk seller
+  accept-te: పాలమ్మేవారు, పాలవాడు, పాల అమ్మేవారు, milkman
+  accept-hi: दूध वाले, दूधवाला, दूध वाला, दूधवाली, milkman
+ITEM vegetable-seller
+  image: vegetable-seller
+  en: A vegetable seller sells fresh vegetables. Say: vegetable seller!
+  te: కూరగాయలు అమ్మేవారు తాజా కూరగాయలు అమ్ముతారు. చెప్పు: కూరగాయలు అమ్మేవారు!
+  hi: सब्ज़ी वाले ताज़ा सब्ज़ियाँ बेचते हैं। बोलो: सब्ज़ी वाले!
+  accept-en: vegetable seller, vegetable vendor
+  accept-te: కూరగాయలు అమ్మేవారు, కూరగాయల వాళ్ళు, vegetable seller
+  accept-hi: सब्ज़ी वाले, सब्ज़ीवाला, सब्ज़ीवाली, सब्जी वाले, vegetable seller
+ITEM shopkeeper
+  image: shopkeeper
+  en: A shopkeeper sells us things we need. Say: shopkeeper!
+  te: దుకాణదారు మనకు కావలసిన వస్తువులు అమ్ముతారు. చెప్పు: దుకాణదారు!
+  hi: दुकानदार हमें ज़रूरी चीज़ें बेचते हैं। बोलो: दुकानदार!
+  accept-en: shopkeeper, shop owner
+  accept-te: దుకాణదారు, షాపు వాళ్ళు, shopkeeper
+  accept-hi: दुकानदार, दुकान वाले, shopkeeper
+SAY l2-fact1
+  en: A farmer grows the rice we eat. Thank you, farmers!
+  te: మనం తినే వరిని రైతు పండిస్తారు. రైతులకు థాంక్యూ!
+  hi: हम जो धान खाते हैं, उसे किसान उगाते हैं। किसानों को धन्यवाद!
+SAY l2-fact2
+  en: A vegetable seller brings fresh vegetables near our home.
+  te: కూరగాయలు అమ్మేవారు మన ఇంటి దగ్గరకే తాజా కూరగాయలు తెస్తారు.
+  hi: सब्ज़ी वाले हमारे घर के पास ताज़ा सब्ज़ियाँ लाते हैं।
+ASK l2-lr [listen-repeat]
+  en: Say it slowly: farmer!
+  te: మెల్లగా చెప్పు: రైతు!
+  hi: धीरे-धीरे बोलो: किसान!
+  answer: farmer
+  accept-en: farmer
+  accept-te: రైతు, రైతులు, farmer
+  accept-hi: किसान, farmer
+ASK l2-odd [odd-one-out]
+  image: helpers-odd-2
+  en: Which one is different from the others?
+  te: ఇందులో ఏది వేరుగా ఉంది?
+  hi: इनमें कौन अलग है?
+  answer: car
+  options: farmer, cook, milkman, car
+ASK l2-grow [which-one]
+  en: Who grows rice in the field?
+  te: పొలంలో వరిని ఎవరు పండిస్తారు?
+  hi: खेत में धान कौन उगाते हैं?
+  answer: farmer
+  options: farmer, cook, shopkeeper
+  accept-en: farmer
+  accept-te: రైతు, రైతులు, farmer
+  accept-hi: किसान, farmer
+ASK l2-plough [match-it]
+  image: plough
+  en: What does the farmer use in the field?
+  te: రైతు పొలంలో ఏం వాడతారు?
+  hi: किसान खेत में क्या इस्तेमाल करते हैं?
+  answer: plough
+  options: plough, stethoscope, post-letters
+
+== LESSON 03: Tailor, carpenter, cobbler, barber, electrician ==
+SAY l3-intro
+  en: Today's words: tailor, carpenter, cobbler, barber, electrician.
+  te: ఈ రోజు పదాలు: దర్జీ, వడ్రంగి, చెప్పులు కుట్టేవారు, బార్బర్, ఎలక్ట్రీషియన్.
+  hi: आज के शब्द: दर्ज़ी, बढ़ई, चप्पल सिलने वाले, बार्बर, इलेक्ट्रीशियन।
+ITEM tailor
+  image: tailor
+  en: A tailor sews our clothes. Say: tailor!
+  te: దర్జీ మన బట్టలు కుడతారు. చెప్పు: దర్జీ!
+  hi: दर्ज़ी हमारे कपड़े सिलते हैं। बोलो: दर्ज़ी!
+  accept-en: tailor
+  accept-te: దర్జీ, టైలర్, tailor
+  accept-hi: दर्ज़ी, दर्जी, टेलर, tailor
+ITEM carpenter
+  image: carpenter
+  en: A carpenter makes tables, chairs and doors from wood. Say: carpenter!
+  te: వడ్రంగి కర్రతో బల్లలు, కుర్చీలు, తలుపులు చేస్తారు. చెప్పు: వడ్రంగి!
+  hi: बढ़ई लकड़ी से मेज़, कुर्सी और दरवाज़े बनाते हैं। बोलो: बढ़ई!
+  accept-en: carpenter
+  accept-te: వడ్రంగి, కార్పెంటర్, carpenter
+  accept-hi: बढ़ई, कारपेंटर, carpenter
+ITEM cobbler
+  image: cobbler
+  en: A cobbler mends our shoes and chappals. Say: cobbler!
+  te: చెప్పులు కుట్టేవారు మన బూట్లు, చెప్పులు బాగు చేస్తారు. చెప్పు: చెప్పులు కుట్టేవారు!
+  hi: चप्पल सिलने वाले हमारे जूते-चप्पल ठीक करते हैं। बोलो: चप्पल सिलने वाले!
+  accept-en: cobbler, shoe repairer
+  accept-te: చెప్పులు కుట్టేవారు, చెప్పులు కుట్టేవాడు, cobbler
+  accept-hi: चप्पल सिलने वाले, मोची, कॉब्लर, cobbler
+ITEM barber
+  image: barber
+  en: A barber cuts our hair. Say: barber!
+  te: బార్బర్ మన జుట్టు కత్తిరిస్తారు. చెప్పు: బార్బర్!
+  hi: बार्बर हमारे बाल काटते हैं। बोलो: बार्बर!
+  accept-en: barber, hair cutter
+  accept-te: బార్బర్, బార్బరు, barber
+  accept-hi: बार्बर, नाई, बाल काटने वाले, barber
+ITEM electrician
+  image: electrician
+  en: An electrician fixes our lights and fans. Say: electrician!
+  te: ఎలక్ట్రీషియన్ మన లైట్లు, ఫ్యాన్లు బాగు చేస్తారు. చెప్పు: ఎలక్ట్రీషియన్!
+  hi: इलेक्ट्रीशियन हमारी बत्तियाँ और पंखे ठीक करते हैं। बोलो: इलेक्ट्रीशियन!
+  accept-en: electrician
+  accept-te: ఎలక్ట్రీషియన్, electrician
+  accept-hi: इलेक्ट्रीशियन, electrician
+SAY l3-fact1
+  en: A tailor can make a shirt, a frock or a kurta.
+  te: దర్జీ చొక్కా, ఫ్రాక్ లేదా కుర్తా కుట్టగలరు.
+  hi: दर्ज़ी कमीज़, फ़्रॉक या कुर्ता सिल सकते हैं।
+SAY l3-fact2
+  en: An electrician fixes lights, fans and switches safely.
+  te: ఎలక్ట్రీషియన్ లైట్లు, ఫ్యాన్లు, స్విచ్‌లను జాగ్రత్తగా బాగు చేస్తారు.
+  hi: इलेक्ट्रीशियन बत्तियाँ, पंखे और स्विच सावधानी से ठीक करते हैं।
+ASK l3-which [which-one]
+  en: Where is the cobbler? Show me!
+  te: చెప్పులు కుట్టేవారు ఏది? చూపించు!
+  hi: चप्पल सिलने वाले कहाँ है? दिखाओ!
+  answer: cobbler
+  options: cobbler, tailor, electrician
+  accept-en: cobbler, shoe repairer
+  accept-te: చెప్పులు కుట్టేవారు, చెప్పులు కుట్టేవాడు, cobbler
+  accept-hi: चप्पल सिलने वाले, मोची, कॉब्लर, cobbler
+ASK l3-cloth [which-one]
+  en: Who sews our clothes?
+  te: మన బట్టలు ఎవరు కుడతారు?
+  hi: हमारे कपड़े कौन सिलते हैं?
+  answer: tailor
+  options: tailor, carpenter, barber
+  accept-en: tailor
+  accept-te: దర్జీ, టైలర్, tailor
+  accept-hi: दर्ज़ी, दर्जी, टेलर, tailor
+ASK l3-sew [match-it]
+  image: sewing-machine
+  en: What does the tailor use to sew?
+  te: దర్జీ కుట్టడానికి ఏం వాడతారు?
+  hi: दर्ज़ी सिलने के लिए क्या इस्तेमाल करते हैं?
+  answer: sewing-machine
+  options: sewing-machine, plough, stethoscope
+ASK l3-tos [true-or-silly]
+  en: A carpenter makes a wooden table! True, or silly?
+  te: వడ్రంగి కర్రతో బల్ల చేస్తారు! నిజమా, లేక సిల్లీనా?
+  hi: बढ़ई लकड़ी की मेज़ बनाते हैं! सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 04: Postman, driver, pilot, soldier, sweeper ==
+SAY l4-intro
+  en: Today's words: postman, driver, pilot, soldier, sweeper.
+  te: ఈ రోజు పదాలు: పోస్ట్‌మ్యాన్, డ్రైవర్, పైలట్, జవాన్, చెత్త ఊడ్చేవారు.
+  hi: आज के शब्द: डाकिया, ड्राइवर, पायलट, जवान, सफ़ाई कर्मचारी।
+ITEM postman
+  image: postman
+  en: A postman brings letters to our home. Say: postman!
+  te: పోస్ట్‌మ్యాన్ మన ఇంటికి ఉత్తరాలు తెస్తారు. చెప్పు: పోస్ట్‌మ్యాన్!
+  hi: डाकिया हमारे घर चिट्ठियाँ लाते हैं। बोलो: डाकिया!
+  accept-en: postman, postal worker, mail carrier
+  accept-te: పోస్ట్‌మ్యాన్, పోస్ట్ మ్యాన్, postman
+  accept-hi: डाकिया, पोस्टमैन, postman
+ITEM driver
+  image: driver
+  en: A driver takes us to places in a bus, an auto or a car. Say: driver!
+  te: డ్రైవర్ బస్సు, ఆటో, కారులో మనల్ని వెళ్ళాల్సిన చోటికి తీసుకెళ్తారు. చెప్పు: డ్రైవర్!
+  hi: ड्राइवर बस, ऑटो या कार में हमें जगह-जगह ले जाते हैं। बोलो: ड्राइवर!
+  accept-en: driver
+  accept-te: డ్రైవర్, డ్రైవరు, driver
+  accept-hi: ड्राइवर, driver
+ITEM pilot
+  image: pilot
+  en: A pilot flies an aeroplane high in the sky. Say: pilot!
+  te: పైలట్ విమానాన్ని ఆకాశంలో ఎత్తుగా నడుపుతారు. చెప్పు: పైలట్!
+  hi: पायलट हवाई जहाज़ को आसमान में ऊँचा उड़ाते हैं। बोलो: पायलट!
+  accept-en: pilot
+  accept-te: పైలట్, pilot
+  accept-hi: पायलट, pilot
+ITEM soldier
+  image: soldier
+  en: A soldier keeps our country safe. Say: soldier!
+  te: జవాన్లు మన దేశాన్ని కాపాడతారు. చెప్పు: జవాన్!
+  hi: जवान हमारे देश की रक्षा करते हैं। बोलो: जवान!
+  accept-en: soldier, jawan
+  accept-te: జవాన్, సైనికుడు, సైనికులు, సోల్జర్, soldier
+  accept-hi: जवान, सिपाही, सैनिक, soldier
+ITEM sweeper
+  image: sweeper
+  en: A sweeper keeps our streets clean. Say: sweeper!
+  te: చెత్త ఊడ్చేవారు మన వీధులను శుభ్రంగా ఉంచుతారు. చెప్పు: చెత్త ఊడ్చేవారు!
+  hi: सफ़ाई कर्मचारी हमारी गलियों को साफ़ रखते हैं। बोलो: सफ़ाई कर्मचारी!
+  accept-en: sweeper, street sweeper, cleaner
+  accept-te: చెత్త ఊడ్చేవారు, స్వీపర్, శుభ్రం చేసేవారు, sweeper
+  accept-hi: सफ़ाई कर्मचारी, सफाईवाले, झाड़ू वाले, स्वीपर, sweeper
+SAY l4-fact1
+  en: A pilot flies an aeroplane above the clouds!
+  te: పైలట్ మేఘాల పైన విమానం నడుపుతారు!
+  hi: पायलट बादलों के ऊपर हवाई जहाज़ उड़ाते हैं!
+SAY l4-fact2
+  en: A sweeper keeps our streets clean. Thank you, helpers!
+  te: చెత్త ఊడ్చేవారు మన వీధులను శుభ్రంగా ఉంచుతారు. థాంక్యూ!
+  hi: सफ़ाई कर्मचारी हमारी गलियों को साफ़ रखते हैं। धन्यवाद!
+ASK l4-lr [listen-repeat]
+  en: Say it slowly: postman!
+  te: మెల్లగా చెప్పు: పోస్ట్‌మ్యాన్!
+  hi: धीरे-धीरे बोलो: डाकिया!
+  answer: postman
+  accept-en: postman, postal worker, mail carrier
+  accept-te: పోస్ట్‌మ్యాన్, పోస్ట్ మ్యాన్, postman
+  accept-hi: डाकिया, पोस्टमैन, postman
+ASK l4-which [which-one]
+  en: Where is the pilot? Show me!
+  te: పైలట్ ఏది? చూపించు!
+  hi: पायलट कहाँ है? दिखाओ!
+  answer: pilot
+  options: pilot, postman, sweeper
+  accept-en: pilot
+  accept-te: పైలట్, pilot
+  accept-hi: पायलट, pilot
+ASK l4-mail [match-it]
+  image: post-letters
+  en: What does the postman bring us?
+  te: పోస్ట్‌మ్యాన్ మన కోసం ఏం తెస్తారు?
+  hi: डाकिया हमारे लिए क्या लाते हैं?
+  answer: post-letters
+  options: post-letters, sewing-machine, plough
+ASK l4-thanks [manners-say]
+  en: A helper helped you. What do you say?
+  te: ఒకరు నీకు సహాయం చేశారు. నువ్వు ఏమంటావు?
+  hi: किसी ने तुम्हारी मदद की। तुम क्या कहते हो?
+  answer: thank you
+  accept-en: thank you, thanks
+  accept-te: థాంక్యూ, ధన్యవాదాలు, థాంక్స్, thank you
+  accept-hi: धन्यवाद, थैंक्यू, शुक्रिया, thank you
+
+== REVIEW: Let's play with all our words ==
+SAY review-intro
+  en: Let us play with all our helpers!
+  te: మనకు తెలిసిన సహాయం చేసేవారితో ఆడుకుందాం!
+  hi: चलो अपने जाने हुए मददगारों के साथ खेलते हैं!
+ASK r-which [which-one]
+  en: Where is the farmer? Show me!
+  te: రైతు ఏది? చూపించు!
+  hi: किसान कहाँ है? दिखाओ!
+  answer: farmer
+  options: farmer, doctor, postman
+  accept-en: farmer
+  accept-te: రైతు, రైతులు, farmer
+  accept-hi: किसान, farmer
+ASK r-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: pilot
+  accept-en: pilot
+  accept-te: పైలట్, pilot
+  accept-hi: पायलट, pilot
+ASK r-odd [odd-one-out]
+  image: helpers-odd-review
+  en: Which one is different from the others?
+  te: ఇందులో ఏది వేరుగా ఉంది?
+  hi: इनमें कौन अलग है?
+  answer: apple
+  options: doctor, teacher, farmer, apple
+ASK r-sick [which-one]
+  en: Who helps when we are sick?
+  te: మనకు జబ్బు చేస్తే ఎవరు సహాయం చేస్తారు?
+  hi: बीमार होने पर कौन मदद करते हैं?
+  answer: doctor
+  options: doctor, tailor, pilot
+  accept-en: doctor
+  accept-te: డాక్టర్, డాక్టరు, doctor
+  accept-hi: डॉक्टर, डाक्टर, doctor
+ASK r-fly [finish-it]
+  image: pilot
+  en: Who flies the aeroplane?
+  te: విమానాన్ని ఎవరు నడుపుతారు?
+  hi: हवाई जहाज़ कौन उड़ाते हैं?
+  answer: pilot
+  accept-en: pilot
+  accept-te: పైలట్, pilot
+  accept-hi: पायलट, pilot
+ASK r-mt [match-it]
+  en: What does the tailor use?
+  te: దర్జీ దేన్ని వాడతారు?
+  hi: दर्ज़ी किसका इस्तेमाल करते हैं?
+  answer: sewing-machine
+  options: sewing-machine, plough, stethoscope
+ASK r-tos [true-or-silly]
+  en: A farmer helps us by growing food! True, or silly?
+  te: రైతు ఆహారం పండించి మనకు సహాయం చేస్తారు! నిజమా, లేక సిల్లీనా?
+  hi: किसान खाना उगाकर हमारी मदद करते हैं! सच है या सिल्ली बात?
+  answer: true
+ASK r-thanks [manners-say]
+  en: A helper helped you. What do you say?
+  te: ఒకరు నీకు సహాయం చేశారు. నువ్వు ఏమంటావు?
+  hi: किसी ने तुम्हारी मदद की। तुम क्या कहते हो?
+  answer: thank you
+  accept-en: thank you, thanks
+  accept-te: థాంక్యూ, ధన్యవాదాలు, థాంక్స్, thank you
+  accept-hi: धन्यवाद, थैंक्यू, शुक्रिया, thank you
+ASK r-find [show-and-find]
+  en: Who helps in your street or school? Look and tell me!
+  te: మీ వీధిలో లేదా స్కూల్లో ఎవరు సహాయం చేస్తారు? చూసి చెప్పు!
+  hi: तुम्हारी गली या स्कूल में कौन मदद करता है? देखकर बताओ!
+  ideas: shopkeeper, postman, sweeper, teacher, driver, vegetable seller, any helper; friend says what a good eye and asks what that helper does
+ASK r-talk [talk-time]
+  en: Who is your favourite helper? Tell me why!
+  te: నీకు ఇష్టమైన సహాయం చేసేవారు ఎవరు? ఎందుకో చెప్పు!
+  hi: तुम्हारे पसंदीदा मददगार कौन हैं? क्यों, बताओ!
+  ideas: any helper: doctor, teacher, farmer, pilot, cook; friend says that is a great helper and asks what the helper does for us
+SAY review-outro
+  en: You know so many helpers! Next time you meet one, say thank you!
+  te: నీకు ఎందరు సహాయం చేసేవారు తెలుసో! ఈసారి ఎవరైనా కలిస్తే థాంక్యూ చెప్పు!
+  hi: तुम्हें कितने सारे मददगार आते हैं! अगली बार कोई मिले तो धन्यवाद कहना!
