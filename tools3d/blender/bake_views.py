@@ -8,7 +8,8 @@ Works on whatever GLB build_surya.py produced: every mesh whose material is `plu
 orthographically. Per texel the views are blended by visibility (z-buffer of ALL meshes from that view), facing
 (dot(normal, view)^3) and a per-view priority (front and back first). Picture pixels that are background, or
 that show something the model has as its own mesh (eyes, nose, scarf, arm bands: recognised by colour), are not
-used. Texels no view sees well get the smoothed colour of the nearest seen fur in 3D times a tiling fur-detail
+used. The muzzle mesh gets a clean cream picture of its own: the front picture with nose, mouth line and
+everything that is not cream painted over from the surrounding cream fur (the model has its own nose and smile). Texels no view sees well get the smoothed colour of the nearest seen fur in 3D times a tiling fur-detail
 patch cut from the back picture. Vertex colours are removed (the picture carries belly, blush, ear tips), and
 the plush material becomes unlit (--lit keeps it lit): the picture's own soft shading carries the look.
 
@@ -38,7 +39,7 @@ ART = os.path.join(ROOT, "art", "surya", "3d")
 # power: exponent on dot(normal, view); the front view gets 1 and a high priority so it wins wherever it sees.
 VIEWS = [
     dict(name="front", file="surya_1_front.png", cutout="surya_1_front_cutout.png", az=0.0, scale=919.0, cx=511.5,
-         row0=958.0, prio=3.0, power=1.0, fit=(), reject=[]),
+         row0=958.0, prio=3.0, power=1.0, fit=(), reject=[(405, 535, 488, 655)]),   # the scarf tail and its (white) fringe threads
     dict(name="back", file="surya_3_back.png", az=180.0, scale=915.0, cx=511.0, row0=955.0, prio=1.0,
          fit=("cx", "row0", "scale"), reject=[]),
     dict(name="side", file="surya_2_side.png", az=-90.0, scale=937.0, cx=515.0, row0=962.0, prio=0.6,
@@ -240,6 +241,21 @@ def prepare_view(v):
         fg = morph(morph(fg, 2, False), 2, True)          # drop specks
     r, g, b = rgb[..., 0] * 255, rgb[..., 1] * 255, rgb[..., 2] * 255
     lum = 0.3 * r + 0.59 * g + 0.11 * b
+    if v["name"] == "front":           # clean muzzle picture: only cream fur survives, the rest is repainted from it
+        H, W = lum.shape
+        yy, xx = np.mgrid[0:H, 0:W]
+        soft = box_blur(box_blur(lum.astype(np.float64), 7), 7)
+        box = (xx > 405) & (xx < 619) & (yy > 395) & (yy < 512)
+        nose = (np.abs(xx - 512) < 36) & (yy > 404) & (yy < 454) & (((g - b) < 16) | ((r - g) > 45))
+        line = (xx > 436) & (xx < 588) & (yy > 436) & (yy < 488) & (lum < 0.9 * soft)
+        cream = box & ((r - b) < 105) & ~morph(nose | line, 4, True)
+        cream = morph(cream, 2, False)
+        fillc = masked_blur(rgb, cream, 9, passes=3)
+        tile = detail_tile()
+        det = tile[yy % tile.shape[0], xx % tile.shape[1]][..., None]
+        t = box_blur(box_blur(cream.astype(np.float64), 2), 2)[..., None].astype(np.float32)
+        clean = rgb * t + np.clip(fillc * (1 + 0.6 * (det - 1)), 0, 1) * (1 - t)
+        v["clean"] = np.where(box[..., None], clean, fillc).astype(np.float32)
     # not fur: scarf reds and pinkish whites, nose, metal bands, eye highlights (green ~ blue); eyes (dark, no colour);
     # bands again (bright, nearly grey)
     notfur = ((g - b) < 14) | ((lum < 70) & ((r - b) < 40)) | ((lum > 150) & ((r - b) < 42))
@@ -326,6 +342,7 @@ def main():
     # ---- texel -> surface point
     all_tris = np.concatenate([mesh_arrays(o)[0] for o in meshes if min(abs(x) for x in o.matrix_world.to_scale()) > 0.05])
     pos_map = np.zeros((S, S, 3), np.float32); nrm_map = np.zeros((S, S, 3), np.float32); cover = np.zeros((S, S), bool)
+    is_muzzle = np.zeros((S, S), bool)
     area3 = area2 = 0.0
     for o in plush:
         P, N, UV = mesh_arrays(o)
@@ -340,6 +357,8 @@ def main():
             ok = (r >= 0) & (r < S) & (c >= 0) & (c < S)
             r, c, b = r[ok], c[ok], b[ok]
             pos_map[r, c] = b @ P[t]; nrm_map[r, c] = b @ N[t]; cover[r, c] = True
+            if o.name.split(".")[0] == "muzzle":
+                is_muzzle[r, c] = True
     texels_per_unit = S * math.sqrt(area2 / area3)
     print(f"atlas {S} px: {cover.mean() * 100:.0f}% used, {texels_per_unit:.0f} texels per model unit (front picture: 919)")
     rr, cc = np.nonzero(cover)
@@ -395,6 +414,11 @@ def main():
     t = np.clip((wmax[need] - 0.02) / 0.18, 0, 1); t = (t * t * (3 - 2 * t))[:, None]
     final = proj.copy()
     final[need] = fill * (1 - t) + proj[need] * t
+    mz = np.nonzero(is_muzzle[rr, cc])[0]
+    if len(mz) and "clean" in VIEWS[0]:
+        col, row, _ = view_project(P[mz], VIEWS[0])
+        final[mz] = bilinear(VIEWS[0]["clean"], col, row)
+        print(f"muzzle: {len(mz)} texels from the clean cream picture")
     print(f"filled {len(need) / len(P) * 100:.0f}% of texels from neighbours (never seen: {(wmax <= 0).mean() * 100:.0f}%)")
 
     # ---- atlas image: pad the islands outward, the rest gets the mean colour

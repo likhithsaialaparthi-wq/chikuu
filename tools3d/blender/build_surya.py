@@ -54,7 +54,7 @@ CLOSED_DEG = float(RIG.get("closed_deg", 75))
 
 TILE = 0.12            # world units per repeat of the fur detail texture
 EYE_R = 0.0255          # visible eye radius measured on surya_1_front.png (dark core 22 px + brown rim, 919 px per unit)
-EYE_SINK = 0.002        # the bead sits this far below the fur's outer surface
+EYE_SINK = 0.0025        # the bead sits this far below the fur's outer surface
 EYE_CAP_DEG = 18.0     # half-angle of the visible eye bead on its (large, sunk) eyeball sphere; see eye_and_lid()
 TEX_FUR = 512
 TEX_PLAID = 256
@@ -72,8 +72,8 @@ PAW_R = 0.026                     # mitten half-width (its half-length comes fro
 MUZZLE_SCALE = (1.2, 1.07, 1.0)   # reference muzzle is wider and a touch taller than the fitted blob ...
 MUZZLE_PROTRUDE = 0.016           # ... and sits flatter on the face (front this far in front of the head)
 BELLY_RISE = 0.014     # belly panel height above the body surface
-SCARF_MINOR = 0.031    # chunky knitted band (radial half-thickness; the fitter only places the ring)
-SCARF_MINOR_Y = 0.034  # vertical half-height
+SCARF_MINOR = 0.025    # soft knitted band, 52 px tall on the picture (radial half-thickness; the fitter only places the ring)
+SCARF_MINOR_Y = 0.026  # vertical half-height
 
 # Fur lengths (model units) per part: see the fur contract in the module docstring.
 FUR_LEN = {"head": 0.014, "lid": 0.0, "body": 0.016, "ear": 0.008, "arm": 0.013, "leg": 0.013, "foot": 0.012,
@@ -525,14 +525,16 @@ def fur_textures():
 def plaid_texture():
     n = TEX_PLAID
     red, light = np.asarray(COLOURS["scarf_red"], float), np.asarray(COLOURS["scarf_light"], float)
-    dark = red * 0.62
-    t = np.arange(n) % 128
+    red = red * 0.88 + light * 0.12                  # muted, like the picture's washed wool
+    dark = red * 0.78
+    t = (np.arange(n) * 3 // 2) % 128               # three repeats per tile: a finer check
 
     def stripe(t):
         c = np.tile(red, (len(t), 1))
-        c[(t < 8)] = light
-        c[(t >= 72) & (t < 76)] = light
-        c[(t >= 100) & (t < 120)] = dark
+        c[(t < 30)] = red * 0.5 + light * 0.5        # broad soft cream band
+        c[(t >= 12) & (t < 17)] = red * 0.15 + light * 0.85
+        c[(t >= 70) & (t < 75)] = red * 0.3 + light * 0.7
+        c[(t >= 96) & (t < 118)] = dark
         return c
 
     warp = stripe(t)[None, :, :].repeat(n, 0)       # varies along x
@@ -608,15 +610,15 @@ def make_materials(fur_albedo, fur_normal, plaid):
 
     m, nt, b = new_material("eye")
     vertex_colour_base(nt, b)             # painted in eye_and_lid(): dark core, brown rim, soft reflection
-    b.inputs["Roughness"].default_value = 0.32
-    b.inputs["Specular IOR Level"].default_value = 0.3
+    b.inputs["Roughness"].default_value = 0.55      # soft, not a mirror: the picture shows only a faint reflection
+    b.inputs["Specular IOR Level"].default_value = 0.15
     M["eye"] = m
 
     m, nt, b = new_material("eye_shine")
     b.inputs["Base Color"].default_value = (1, 1, 1, 1)
     b.inputs["Roughness"].default_value = 0.3
     b.inputs["Emission Color"].default_value = (1, 1, 1, 1)
-    b.inputs["Emission Strength"].default_value = 0.8
+    b.inputs["Emission Strength"].default_value = 0.45
     M["shine"] = m
 
     m, nt, b = new_material("nose")
@@ -722,7 +724,7 @@ def eye_and_lid(side, eye, hull, fur, skin):
     radius), centred on the head's OUTER (skin + fur) surface at the params' (x, y), so the fur never buries it;
     the lidL/lidR pivot is that eyeball's centre. At rest the whole lid sits inside the head skin (`skin`, a Hull
     of the head mesh), so no brow shows above the open eye; the build stops if any resting lid vertex is outside."""
-    a = min(float(eye["radius"]), EYE_R)
+    a = min(float(eye["radius"]), EYE_R) * 1.01    # the deeper-set rim hides a little under the fur
     al = math.radians(EYE_CAP_DEG)
     x, y = eye["centre"][0], eye["centre"][1]
     s, n = hull.front_point(x, y)
@@ -754,10 +756,10 @@ def eye_and_lid(side, eye, hull, fur, skin):
     rho = np.arccos(np.clip(bd @ n, -1, 1)) / al
     core, rim, glow = np.array(lin("eye")), np.array(lin((58, 36, 22))), np.array(lin((150, 152, 158)))
     col = core + (rim - core) * smoothstep(0.8, 1.0, rho)[:, None]
-    hl = np.exp(-(np.arccos(np.clip(bd @ hdir, -1, 1)) / (0.42 * al)) ** 2) * 0.55
+    hl = np.exp(-(np.arccos(np.clip(bd @ hdir, -1, 1)) / (0.42 * al)) ** 2) * 0.32
     low = np.exp(-(np.arccos(np.clip(bd @ normalize(n + np.array([0.10, -0.16, 0.0])), -1, 1)) / (0.5 * al)) ** 2) * 0.10
     bead.col = col + (glow - col) * (hl + low)[:, None]
-    shine = ellipsoid(e + hdir * (re + 0.0002), (0.0032, 0.0032, 0.001), N=4, R=frame_from_axis(np.cross(hdir, [1.0, 0, 0]), hdir))
+    shine = ellipsoid(e + hdir * (re + 0.0002), (0.0023, 0.0023, 0.0008), N=4, R=frame_from_axis(np.cross(hdir, [1.0, 0, 0]), hdir))
 
     # lid shell: lune between two meridian planes through the x axis at the eye centre; thinner than before
     # (fur grows on top of it), still clear of the bead
@@ -851,7 +853,7 @@ def scarf_tail(tl, host, thick=0.006, nu=10, nv=14):
         p0 = np.array([*(q["bl"] + (q["br"] - q["bl"]) * u), Z[i, nv] + 0.5 * thick])
         p0[:2] -= down[:2] * 0.003
         ln = TAIL_FRINGE * (0.55 + 0.6 * rng.random())
-        splay = np.array([rng.normal(0, 0.18), 0.0, rng.normal(0.05, 0.12)])
+        splay = np.array([rng.normal(0, 0.18), 0.0, 0.3 + abs(rng.normal(0.0, 0.12))])   # outward: clear of the belly fur
         d = normalize(np.array([down[0], down[1], 0.0]) + splay)
         mid = p0 + d * ln * 0.5 + np.array([rng.normal(0, 0.0012), 0, rng.normal(0, 0.0012)])
         thread = tube(np.array([p0, mid, p0 + d * ln + (mid - p0 - d * ln * 0.5) * 2.0]), 0.0013, nring=5)
@@ -920,7 +922,7 @@ def build():
         Rx = np.array([[1, 0, 0], [0, math.cos(tilt), -math.sin(tilt)], [0, math.sin(tilt), math.cos(tilt)]])
         minor = max(float(sc["minor"]), SCARF_MINOR)
         ring = torus(sc["major"], minor, nu=72, nv=12, minor_y=max(float(sc["minor"]) * 1.1, SCARF_MINOR_Y),
-                     wobble=0.03, square=0.7, knit=0.07, ribs=18)
+                     wobble=0.02, square=0.8, knit=0.025, ribs=18)
         ring.transform(Rx, sc["centre"])
         make_mesh("scarf", ring, M["scarf"], "body")
         tl = sc.get("tail")
