@@ -429,10 +429,22 @@ async function pressTalk() {
   };
 
   turn.mic = startMic(turn).catch((e) => {
-    log('error', `microphone: ${e.message}`);
     turn.micFailed = true;
+    micBlocked = /denied|not ?allowed|permission/i.test(`${e.name} ${e.message}`);
+    const help = micBlocked
+      ? 'Microphone is blocked for this page. Click the 🔒 / ⓘ icon left of the address bar → Microphone → Allow, then reload the page.'
+      : e.name === 'NotFoundError' ? 'No microphone found. Plug one in (or check Windows Settings → Privacy → Microphone), then reload.'
+      : `Microphone could not start: ${e.message}`;
+    log('error', `microphone: ${e.name}: ${e.message} → turn cancelled. ${help}`);
+    $('talkHint').textContent = `⚠ ${help}`;
+    turn.send(JSON.stringify({ type: 'cancel' }));
+    try { turn.ws.close(1000); } catch { /* closed */ }
+    turn.final = { cancelled: true }; // stops onclose / release from treating it as a failed transcription
+    endMicTurn(turn);
+    emote('neutral');
   });
 }
+var micBlocked = false; // eslint-disable-line no-var -- hoisted: refreshTalk may run before this line
 
 async function startMic(turn) {
   const stream = await navigator.mediaDevices.getUserMedia({
@@ -471,6 +483,7 @@ async function releaseTalk() {
   turn.released = true;
   talkBtn.classList.remove('live');
   await turn.mic;
+  if (turn.micFailed) return; // already cancelled and explained
   if (turn.node && !turn.micFailed) {
     await new Promise((r) => { turn.onFlushed = r; turn.node.port.postMessage('flush'); setTimeout(r, 300); });
     turn.stopMic();
@@ -561,6 +574,11 @@ function refreshTalk() {
   const busy = state.speaking || (state.turn && (state.turn.released || state.turn.typed));
   talkBtn.disabled = state.mode === 'C' || needsWord || Boolean(busy);
   talkBtn.hidden = state.mode === 'C';
+  if (!micBlocked) {
+    $('talkHint').textContent = state.mode === 'C' ? ''
+      : needsWord ? '👆 Pick a word above first; then the button turns on.'
+      : busy ? (state.speaking ? 'Surya is speaking…' : 'Working…') : '';
+  }
   $('ask').disabled = !state.word || state.speaking || Boolean(state.turn);
   $('typedAnswer').disabled = state.speaking || Boolean(state.turn);
   $('typedPlan').disabled = state.speaking || Boolean(state.turn);
