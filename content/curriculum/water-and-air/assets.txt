@@ -1,0 +1,181 @@
+# Assets for water-and-air. Format: ../README.txt
+
+IMAGE use-drink
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child drinking water from a steel glass Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE use-bath
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child having a bath with soap bubbles, splashing, cheerful
+
+IMAGE use-cook
+  kind: card
+  graphic: yes
+  real: no
+  shows: a pot of rice cooking on a stove with a grown-up stirring, child standing back
+
+IMAGE use-wash
+  kind: card
+  graphic: yes
+  real: no
+  shows: a person washing clothes in a bucket of water with soap
+
+IMAGE use-plants
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child watering plants with a small watering can Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE well
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a village well with a stone rim and a rope and bucket Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE close-tap
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child brushing teeth with the tap closed, a small foam on the lips
+
+IMAGE bucket-bath
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child sitting and bathing with a bucket and a mug
+
+IMAGE leaking-tap
+  kind: card
+  graphic: yes
+  real: no
+  shows: a tap with a drop falling, drip drip, a puddle below
+
+IMAGE water-for-plants
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child pouring leftover water from a bucket into a plant pot
+
+IMAGE muddy-water
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a pot of muddy brown water with dirt floating in it Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE boil-water
+  kind: card
+  graphic: yes
+  real: no
+  shows: a steel pot of water boiling on a stove with steam, a grown-up holding the handle, child standing back
+
+IMAGE water-filter
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a household water filter with clean water coming out of its tap Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE float-leaf-bowl
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a green leaf floating on top of water in a clear bowl Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE sink-stone-bowl
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a grey stone resting at the bottom of water in a clear bowl Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE blow-hand
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child blowing on their own hand, curved lines showing air moving
+
+IMAGE smoke-sky
+  kind: card
+  graphic: yes
+  real: no
+  shows: a vehicle and a chimney puffing grey smoke into the sky, not scary
+
+IMAGE tree-planting
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child and a parent planting a small sapling with a little spade
+
+IMAGE water
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a glass of clear water
+
+IMAGE rain
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian street on a rainy day, grey clouds, falling rain and puddles, a child in a raincoat splashing, cheerful
+
+IMAGE river
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a wide river flowing through green Indian countryside with a small boat and trees on the bank
+
+IMAGE tap
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a water tap with a drop of water
+
+IMAGE leaf
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one big green leaf, plain light background Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE stone
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one smooth grey river stone, plain light background
+
+IMAGE ball
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round coloured ball
+
+IMAGE balloon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one red balloon on a string, plain background (real photo: free-licence site, note the source)
+
+IMAGE wind
+  kind: card
+  graphic: yes
+  real: no
+  shows: a windy day in an Indian village: trees bending, clothes on a line flapping, a child's kite flying, no storm
+
+IMAGE kite
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a colourful kite
+
+IMAGE tree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one green leafy tree with a brown trunk, plain light background (real photo: own photo or a free-licence site such as Pexels or Unsplash; note the source)
+
+IMAGE cycle
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one child's cycle with two wheels, a bell and a basket, side view, plain light background

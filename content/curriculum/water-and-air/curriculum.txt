@@ -1,0 +1,608 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: water-and-air
+TITLE-EN: Water and air
+TITLE-TE: నీళ్ళు, గాలి
+TITLE-HI: पानी और हवा
+AGES: 5-8
+AREA: world
+MONTHS: mar jun
+DAY: wed
+TRADITION: all
+REGION: all
+GOAL: The child tells how we use water, where it comes from, how to save it, which water is safe, what floats and sinks, that air is all around us, and how to keep air clean.
+ACTIVITIES: name-it which-one match-it sort-it true-or-silly show-and-find talk-time
+TEACHER NOTES:
+  - Seven lessons on Wednesdays from March to June, the hot months when water matters most: uses, sources, saving, clean and dirty, float and sink, air, clean air.
+  - Boiling water is only for grown-ups; children stay back from the hot pot. Children never drink pond or puddle water.
+  - Float and sink (lesson 05) is a home experiment with a bowl of water and a grown-up nearby. Kite flying: open ground, away from roads.
+  - Check with a native speaker: Telugu కుళాయి/నల్లా, మునగడం, ఊదడం; Hindi फूँकना, उबालना, कचरा.
+
+== LESSON 00: Hello friends ==
+SAY intro
+  en: Today we learn about water and air. We need both every day!
+  te: ఈ రోజు నీళ్ళు, గాలి గురించి తెలుసుకుందాం. రెండూ మనకు రోజూ కావాలి!
+  hi: आज हम पानी और हवा के बारे में जानेंगे। दोनों हमें रोज़ चाहिए!
+KIND cheer
+  en: Super! You said it so well!
+  te: సూపర్! చాలా బాగా చెప్పావు!
+  hi: शाबाश! तुमने बहुत अच्छा बताया!
+KIND cheer2
+  en: Wonderful! Surya and Vennela are clapping for you!
+  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
+  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+KIND retry
+  en: Nice try! Listen once more and say it with me.
+  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
+  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+KIND retry2
+  en: That is okay! Let us try it together, slowly.
+  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
+  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+
+== LESSON 01: Uses of water ==
+SAY l1-intro
+  en: Today: how we use water.
+  te: ఈ రోజు: నీళ్ళను మనం ఎలా వాడతామో చూద్దాం.
+  hi: आज: हम पानी का कैसे उपयोग करते हैं।
+ITEM use-drink
+  image: use-drink
+  en: We drink water when we are thirsty. Say: drink!
+  te: దాహం వేసినప్పుడు నీళ్ళు తాగుతాం. చెప్పు: తాగడం!
+  hi: प्यास लगने पर हम पानी पीते हैं। बोलो: पीना!
+  accept-en: drink, drinking
+  accept-te: తాగడం, తాగు, thaagadam
+  accept-hi: पीना, पीते हैं, peena
+ITEM use-bath
+  image: use-bath
+  en: We take a bath with water. Splash! Say: bath!
+  te: నీళ్ళతో స్నానం చేస్తాం. చప్ చప్! చెప్పు: స్నానం!
+  hi: हम पानी से नहाते हैं। छप-छप! बोलो: नहाना!
+  accept-en: bath, bathe, wash
+  accept-te: స్నానం, snanam
+  accept-hi: नहाना, नहाते, nahana
+ITEM use-cook
+  image: use-cook
+  en: We cook rice and dal with water. Say: cook!
+  te: నీళ్ళతో అన్నం, పప్పు వండుతాం. చెప్పు: వంట!
+  hi: पानी से चावल और दाल पकाते हैं। बोलो: खाना पकाना!
+  accept-en: cook, cooking
+  accept-te: వంట, వండడం, vanta
+  accept-hi: पकाना, खाना पकाना, pakana
+ITEM use-wash
+  image: use-wash
+  en: We wash clothes and plates with water. Say: wash!
+  te: నీళ్ళతో బట్టలు, గిన్నెలు కడుగుతాం. చెప్పు: కడగడం!
+  hi: पानी से कपड़े और बर्तन धोते हैं। बोलो: धोना!
+  accept-en: wash, washing
+  accept-te: కడగడం, ఉతకడం, kadagadam
+  accept-hi: धोना, धोते हैं, dhona
+ITEM use-plants
+  image: use-plants
+  en: Plants and animals drink water too. Say: water the plants!
+  te: మొక్కలు, జంతువులు కూడా నీళ్ళు తాగుతాయి. చెప్పు: మొక్కలకు నీళ్ళు!
+  hi: पौधे और जानवर भी पानी पीते हैं। बोलो: पौधों को पानी!
+  accept-en: water the plants, plants
+  accept-te: మొక్కలకు నీళ్ళు, మొక్కలు, mokkalu
+  accept-hi: पौधों को पानी, पौधे, paudhe
+SAY l1-fact
+  en: Water is life. Nobody can live without water!
+  te: నీళ్ళే ప్రాణం. నీళ్ళు లేకుండా ఎవరూ బతకలేరు!
+  hi: पानी ही जीवन है। पानी के बिना कोई नहीं जी सकता!
+ASK l1-name [name-it]
+  image: use-plants
+  en: What is the child doing with water?
+  te: పిల్లలు నీళ్ళతో ఏం చేస్తున్నారు?
+  hi: बच्चा पानी से क्या कर रहा है?
+  accept-en: water the plants, plants
+  accept-te: మొక్కలకు నీళ్ళు, మొక్కలు, mokkalu
+  accept-hi: पौधों को पानी, पौधे, paudhe
+  answer: use-plants
+ASK l1-which [which-one]
+  en: What do we do when we are thirsty?
+  te: దాహం వేసినప్పుడు మనం ఏం చేస్తాం?
+  hi: प्यास लगने पर हम क्या करते हैं?
+  accept-en: drink, drinking
+  accept-te: తాగడం, తాగు, thaagadam
+  accept-hi: पीना, पीते हैं, peena
+  answer: use-drink
+  options: use-drink, use-bath, use-wash
+ASK l1-match [match-it]
+  en: Which use of water is for rice and dal?
+  te: అన్నం, పప్పు కోసం నీళ్ళను ఎలా వాడతాం?
+  hi: चावल और दाल के लिए पानी का कौन सा उपयोग है?
+  accept-en: cook, cooking
+  accept-te: వంట, వండడం, vanta
+  accept-hi: पकाना, खाना पकाना, pakana
+  answer: use-cook
+  options: use-cook, use-bath, use-drink
+ASK l1-tos [true-or-silly]
+  en: We can live a whole year without water! True, or silly?
+  te: నీళ్ళు లేకుండా ఏడాది మొత్తం బతకవచ్చు! నిజమా, లేక సిల్లీనా?
+  hi: हम पानी के बिना पूरा साल जी सकते हैं! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 02: Where water comes from ==
+SAY l2-intro
+  en: Today: where our water comes from.
+  te: ఈ రోజు: మన నీళ్ళు ఎక్కడి నుంచి వస్తాయో చూద్దాం.
+  hi: आज: हमारा पानी कहाँ से आता है।
+ITEM src-rain
+  image: rain
+  en: Rain brings water from the clouds. Say: rain!
+  te: వాన మేఘాల నుంచి నీళ్ళు తెస్తుంది. చెప్పు: వాన!
+  hi: बारिश बादलों से पानी लाती है। बोलो: बारिश!
+  accept-en: rain
+  accept-te: వాన, vaana, rain
+  accept-hi: बारिश, baarish, rain
+ITEM src-river
+  image: river
+  en: A river carries water across the land. Say: river!
+  te: నది నేల మీద నీళ్ళను మోసుకెళ్తుంది. చెప్పు: నది!
+  hi: नदी ज़मीन पर पानी बहाकर ले जाती है। बोलो: नदी!
+  accept-en: river
+  accept-te: నది, nadi, river
+  accept-hi: नदी, nadi, river
+ITEM src-well
+  image: well
+  en: A well keeps water deep under the ground. Say: well!
+  te: బావిలో నేల లోపలి నీళ్ళు ఉంటాయి. చెప్పు: బావి!
+  hi: कुएँ में ज़मीन के नीचे का पानी होता है। बोलो: कुआँ!
+  accept-en: well, water well
+  accept-te: బావి, baavi
+  accept-hi: कुआँ, कुँआ, kuan, well
+ITEM src-tap
+  image: tap
+  en: A tap gives water in our homes. Say: tap!
+  te: కుళాయి మన ఇళ్ళలో నీళ్ళు ఇస్తుంది. చెప్పు: కుళాయి!
+  hi: नल हमारे घरों में पानी देता है। बोलो: नल!
+  accept-en: tap
+  accept-te: కుళాయి, నల్లా, ట్యాప్, kulayi, nalla, tap
+  accept-hi: नल, टैप, nal, tap
+SAY l2-fact
+  en: Rain fills rivers and wells. Water goes round and round.
+  te: వాన నదులను, బావులను నింపుతుంది. నీళ్ళు తిరిగి తిరిగి వస్తూ ఉంటాయి.
+  hi: बारिश नदियों और कुओं को भरती है। पानी घूम-घूमकर लौटता है।
+ASK l2-name [name-it]
+  image: river
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  accept-en: river
+  accept-te: నది, nadi, river
+  accept-hi: नदी, nadi, river
+  answer: src-river
+ASK l2-which [which-one]
+  en: Which one brings water from the clouds?
+  te: మేఘాల నుంచి నీళ్ళు తెచ్చేది ఏది?
+  hi: बादलों से पानी कौन लाता है?
+  accept-en: rain
+  accept-te: వాన, vaana, rain
+  accept-hi: बारिश, baarish, rain
+  answer: src-rain
+  options: src-rain, src-well, src-tap
+ASK l2-match [match-it]
+  en: Where is water deep under the ground?
+  te: నేల లోపల లోతుగా నీళ్ళు ఎక్కడ ఉంటాయి?
+  hi: ज़मीन के नीचे गहराई में पानी कहाँ होता है?
+  accept-en: well, water well
+  accept-te: బావి, baavi
+  accept-hi: कुआँ, कुँआ, kuan, well
+  answer: src-well
+  options: src-well, src-tap, src-rain
+ASK l2-tos [true-or-silly]
+  en: Rain falls up from the ground to the clouds! True, or silly?
+  te: వాన నేల నుంచి మేఘాల వైపు పైకి పడుతుంది! నిజమా, లేక సిల్లీనా?
+  hi: बारिश ज़मीन से बादलों की ओर ऊपर गिरती है! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 03: Saving water ==
+SAY l3-intro
+  en: Today: how we save water.
+  te: ఈ రోజు: నీళ్ళను ఎలా ఆదా చేయాలో చూద్దాం.
+  hi: आज: पानी कैसे बचाएँ।
+ITEM save-tap
+  image: close-tap
+  en: Close the tap when you brush your teeth. Say: close the tap!
+  te: పళ్ళు తోముకునేటప్పుడు కుళాయి కట్టేద్దాం. చెప్పు: కుళాయి కట్టేయి!
+  hi: दाँत साफ़ करते समय नल बंद कर दो। बोलो: नल बंद करो!
+  accept-en: close the tap, close tap, tap off
+  accept-te: కుళాయి కట్టేయి, కట్టేయి, kulayi katteyi
+  accept-hi: नल बंद करो, नल बंद, nal band
+ITEM save-bucket
+  image: bucket-bath
+  en: Take a bucket bath. It uses less water than a shower. Say: bucket bath!
+  te: బకెట్‌తో స్నానం చేద్దాం. షవర్ కన్నా తక్కువ నీళ్ళు పడతాయి. చెప్పు: బకెట్ స్నానం!
+  hi: बाल्टी से नहाते हैं। शावर से कम पानी लगता है। बोलो: बाल्टी से नहाना!
+  accept-en: bucket bath, bucket
+  accept-te: బకెట్ స్నానం, బకెట్, bucket
+  accept-hi: बाल्टी से नहाना, बाल्टी, balti
+ITEM save-leak
+  image: leaking-tap
+  en: A dripping tap wastes water. Tell a grown-up. Say: tell a grown-up!
+  te: చుక్కలు కారే కుళాయి నీళ్ళు వృథా చేస్తుంది. పెద్దవాళ్ళకు చెబుదాం. చెప్పు: పెద్దవాళ్ళకు చెప్పు!
+  hi: टपकता नल पानी बर्बाद करता है। बड़ों को बताओ। बोलो: बड़ों को बताओ!
+  accept-en: tell a grown-up, tell
+  accept-te: పెద్దవాళ్ళకు చెప్పు, చెప్పు, peddavallaku cheppu
+  accept-hi: बड़ों को बताओ, बताओ, bado ko batao
+ITEM save-plants
+  image: water-for-plants
+  en: Use leftover water for the plants. Say: water for plants!
+  te: మిగిలిన నీళ్ళను మొక్కలకు పోద్దాం. చెప్పు: మొక్కలకు నీళ్ళు!
+  hi: बचा हुआ पानी पौधों में डालते हैं। बोलो: पौधों के लिए पानी!
+  accept-en: water for plants, plants
+  accept-te: మొక్కలకు నీళ్ళు, mokkalaku neellu
+  accept-hi: पौधों के लिए पानी, पौधे, paudhe
+SAY l3-fact
+  en: Every drop counts. Saving water helps everyone.
+  te: ప్రతి చుక్క విలువైనదే. నీళ్ళు ఆదా చేస్తే అందరికీ మేలు.
+  hi: हर बूँद कीमती है। पानी बचाने से सबका भला होता है।
+ASK l3-name [name-it]
+  image: bucket-bath
+  en: What kind of bath is this?
+  te: ఇది ఏ రకం స్నానం?
+  hi: यह कैसा नहाना है?
+  accept-en: bucket bath, bucket
+  accept-te: బకెట్ స్నానం, బకెట్, bucket
+  accept-hi: बाल्टी से नहाना, बाल्टी, balti
+  answer: save-bucket
+ASK l3-which [which-one]
+  en: What do we do while brushing our teeth?
+  te: పళ్ళు తోముకునేటప్పుడు మనం ఏం చేస్తాం?
+  hi: दाँत साफ़ करते समय हम क्या करते हैं?
+  accept-en: close the tap, close tap, tap off
+  accept-te: కుళాయి కట్టేయి, కట్టేయి, kulayi katteyi
+  accept-hi: नल बंद करो, नल बंद, nal band
+  answer: save-tap
+  options: save-tap, save-bucket, save-leak
+ASK l3-tos [true-or-silly]
+  en: Leaving the tap open saves water! True, or silly?
+  te: కుళాయి తెరిచి ఉంచితే నీళ్ళు ఆదా అవుతాయి! నిజమా, లేక సిల్లీనా?
+  hi: नल खुला छोड़ने से पानी बचता है! सच है या सिल्ली बात?
+  answer: silly
+ASK l3-talk [talk-time]
+  en: How do you save water at home? Tell me!
+  te: ఇంట్లో నీళ్ళను ఎలా ఆదా చేస్తారు? చెప్పు!
+  hi: घर में पानी कैसे बचाते हैं? बताओ!
+  ideas: close the tap, bucket bath, reuse water for plants, tell about leaks; కుళాయి కట్టేయడం, బకెట్ స్నానం; नल बंद करना, बाल्टी से नहाना
+
+== LESSON 04: Clean and dirty water ==
+SAY l4-intro
+  en: Today: clean water and dirty water.
+  te: ఈ రోజు: శుభ్రమైన నీళ్ళు, మురికి నీళ్ళు.
+  hi: आज: साफ़ पानी और गंदा पानी।
+ITEM clean-water
+  image: water
+  en: This water is clear and clean. It is good to drink. Say: clean water!
+  te: ఈ నీళ్ళు తేటగా, శుభ్రంగా ఉన్నాయి. తాగడానికి మంచివి. చెప్పు: శుభ్రమైన నీళ్ళు!
+  hi: यह पानी साफ़ है। यह पीने के लिए अच्छा है। बोलो: साफ़ पानी!
+  accept-en: clean water, clean, clear
+  accept-te: శుభ్రమైన నీళ్ళు, శుభ్రం, shubhram
+  accept-hi: साफ़ पानी, साफ़, saaf paani
+ITEM dirty-water
+  image: muddy-water
+  en: This water is muddy. It is not for drinking. Say: dirty water!
+  te: ఈ నీళ్ళు బురదగా ఉన్నాయి. తాగడానికి కావు. చెప్పు: మురికి నీళ్ళు!
+  hi: यह पानी गंदा है। यह पीने के लिए नहीं है। बोलो: गंदा पानी!
+  accept-en: dirty water, dirty, muddy
+  accept-te: మురికి నీళ్ళు, మురికి, బురద, muriki neellu
+  accept-hi: गंदा पानी, गंदा, ganda paani
+ITEM boil
+  image: boil-water
+  en: A grown-up boils water. Boiling makes it safe to drink. Say: boil!
+  te: పెద్దవాళ్ళు నీళ్ళు మరిగిస్తారు. మరిగిస్తే తాగడానికి సురక్షితం. చెప్పు: మరిగించు!
+  hi: बड़े पानी को उबालते हैं। उबालने से वह पीने के लिए सुरक्षित हो जाता है। बोलो: उबालना!
+  accept-en: boil, boiling
+  accept-te: మరిగించు, మరగడం, marigincu
+  accept-hi: उबालना, उबाल, ubaalna
+ITEM filter
+  image: water-filter
+  en: A filter takes the dirt out of water. Say: filter!
+  te: ఫిల్టర్ నీళ్ళలోని మురికిని తీసేస్తుంది. చెప్పు: ఫిల్టర్!
+  hi: फ़िल्टर पानी की गंदगी निकाल देता है। बोलो: फ़िल्टर!
+  accept-en: filter
+  accept-te: ఫిల్టర్, filter
+  accept-hi: फ़िल्टर, फिल्टर, filter
+SAY l4-fact1
+  en: Only a grown-up touches the hot pot. We stay back.
+  te: వేడి గిన్నెను పెద్దవాళ్ళే ముట్టుకుంటారు. మనం దూరంగా ఉందాం.
+  hi: गरम बर्तन को सिर्फ़ बड़े छूते हैं। हम दूर रहते हैं।
+SAY l4-fact2
+  en: We never drink water from a puddle or a pond.
+  te: గుంటలోని నీళ్ళు, చెరువు నీళ్ళు మనం ఎప్పుడూ తాగం.
+  hi: गड्ढे या तालाब का पानी हम कभी नहीं पीते।
+ASK l4-name [name-it]
+  image: boil-water
+  en: What is happening to the water?
+  te: నీళ్ళకు ఏం జరుగుతోంది?
+  hi: पानी के साथ क्या हो रहा है?
+  accept-en: boil, boiling
+  accept-te: మరిగించు, మరగడం, marigincu
+  accept-hi: उबालना, उबाल, ubaalna
+  answer: boil
+ASK l4-sort [sort-it]
+  image: muddy-water
+  en: Is this water clean or dirty?
+  te: ఈ నీళ్ళు శుభ్రమైనవా, మురికివా?
+  hi: यह पानी साफ़ है या गंदा?
+  accept-en: dirty water, dirty, muddy
+  accept-te: మురికి నీళ్ళు, మురికి, బురద, muriki neellu
+  accept-hi: गंदा पानी, गंदा, ganda paani
+  answer: dirty-water
+  options: clean-water, dirty-water
+ASK l4-which [which-one]
+  en: Which one takes the dirt out of water?
+  te: నీళ్ళలోని మురికిని తీసేసేది ఏది?
+  hi: पानी की गंदगी कौन निकालता है?
+  accept-en: filter
+  accept-te: ఫిల్టర్, filter
+  accept-hi: फ़िल्टर, फिल्टर, filter
+  answer: filter
+  options: filter, boil, dirty-water
+ASK l4-tos [true-or-silly]
+  en: We can drink muddy water from a puddle! True, or silly?
+  te: గుంటలోని బురద నీళ్ళు తాగవచ్చు! నిజమా, లేక సిల్లీనా?
+  hi: गड्ढे का गंदा पानी पी सकते हैं! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 05: Floating and sinking ==
+SAY l5-intro
+  en: Today: what floats and what sinks.
+  te: ఈ రోజు: ఏది తేలుతుంది, ఏది మునుగుతుంది.
+  hi: आज: क्या तैरता है और क्या डूबता है।
+ITEM fs-float
+  image: float-leaf-bowl
+  en: Some things float. They stay on top of the water. Say: float!
+  te: కొన్ని వస్తువులు తేలుతాయి. అవి నీళ్ళ పైన ఉంటాయి. చెప్పు: తేలడం!
+  hi: कुछ चीज़ें तैरती हैं। वे पानी के ऊपर रहती हैं। बोलो: तैरना!
+  accept-en: float, floats, floating
+  accept-te: తేలడం, తేలుతుంది, teladam
+  accept-hi: तैरना, तैरती, tairna
+ITEM fs-sink
+  image: sink-stone-bowl
+  en: Some things sink. They go down to the bottom. Say: sink!
+  te: కొన్ని వస్తువులు మునుగుతాయి. అవి అడుగుకు వెళ్తాయి. చెప్పు: మునగడం!
+  hi: कुछ चीज़ें डूबती हैं। वे नीचे चली जाती हैं। बोलो: डूबना!
+  accept-en: sink, sinks
+  accept-te: మునగడం, మునుగుతుంది, munagadam
+  accept-hi: डूबना, डूबती, doobna
+ITEM fs-leaf
+  image: leaf
+  en: A leaf floats. It is very light. Say: leaf!
+  te: ఆకు తేలుతుంది. అది చాలా తేలిక. చెప్పు: ఆకు!
+  hi: पत्ती तैरती है। वह बहुत हल्की है। बोलो: पत्ती!
+  accept-en: leaf
+  accept-te: ఆకు, aaku
+  accept-hi: पत्ती, patti
+ITEM fs-stone
+  image: stone
+  en: A stone sinks. It is heavy. Say: stone!
+  te: రాయి మునిగిపోతుంది. అది బరువుగా ఉంటుంది. చెప్పు: రాయి!
+  hi: पत्थर डूब जाता है। वह भारी होता है। बोलो: पत्थर!
+  accept-en: stone
+  accept-te: రాయి, raayi
+  accept-hi: पत्थर, patthar
+ITEM fs-ball
+  image: ball
+  en: A plastic ball floats. It is full of air. Say: ball!
+  te: ప్లాస్టిక్ బంతి తేలుతుంది. దాని లోపల గాలి ఉంటుంది. చెప్పు: బంతి!
+  hi: प्लास्टिक की गेंद तैरती है। उसके अंदर हवा भरी है। बोलो: गेंद!
+  accept-en: ball
+  accept-te: బంతి, bantu
+  accept-hi: गेंद, gend
+ASK l5-which [which-one]
+  en: Which one sinks?
+  te: ఏది మునుగుతుంది?
+  hi: कौन सी चीज़ डूबती है?
+  accept-en: stone
+  accept-te: రాయి, raayi
+  accept-hi: पत्थर, patthar
+  answer: fs-stone
+  options: fs-leaf, fs-stone, fs-ball
+ASK l5-sort [sort-it]
+  en: Does a leaf float or sink?
+  te: ఆకు తేలుతుందా, మునుగుతుందా?
+  hi: पत्ती तैरती है या डूबती है?
+  accept-en: float, floats, floating
+  accept-te: తేలడం, తేలుతుంది, teladam
+  accept-hi: तैरना, तैरती, tairna
+  answer: fs-float
+  options: fs-float, fs-sink
+ASK l5-tos [true-or-silly]
+  en: A stone floats on top of the water! True, or silly?
+  te: రాయి నీళ్ళ పైన తేలుతుంది! నిజమా, లేక సిల్లీనా?
+  hi: पत्थर पानी के ऊपर तैरता है! सच है या सिल्ली बात?
+  answer: silly
+ASK l5-find [show-and-find]
+  en: Take a bowl of water. Try a leaf, a spoon and a coin. Tell me what floats!
+  te: ఒక గిన్నెలో నీళ్ళు తీసుకో. ఆకు, చెంచా, నాణెం వేసి చూడు. ఏది తేలిందో చెప్పు!
+  hi: एक कटोरे में पानी लो। पत्ती, चम्मच और सिक्का डालकर देखो। क्या तैरा, बताओ!
+  ideas: leaf floats; spoon and coin sink; cork, feather, plastic float; ఆకు తేలింది, చెంచా నాణెం మునిగాయి; पत्ती तैरी, चम्मच और सिक्का डूबे
+
+== LESSON 06: Air is all around ==
+SAY l6-intro
+  en: Today: air is everywhere.
+  te: ఈ రోజు: గాలి అన్ని చోట్లా ఉంటుంది.
+  hi: आज: हवा हर जगह है।
+ITEM air-all
+  image: blow-hand
+  en: Air is all around us. We cannot see it. Say: air!
+  te: గాలి మన చుట్టూ ఉంటుంది. అది మనకు కనిపించదు. చెప్పు: గాలి!
+  hi: हवा हमारे चारों ओर है। वह हमें दिखती नहीं। बोलो: हवा!
+  accept-en: air
+  accept-te: గాలి, gaali
+  accept-hi: हवा, hawa
+ITEM air-blow
+  image: blow-hand
+  en: Blow on your hand. Feel the air! Say: blow!
+  te: చేతి మీద ఊదు. గాలి తగులుతుంది! చెప్పు: ఊదడం!
+  hi: हाथ पर फूँको। हवा महसूस होगी! बोलो: फूँकना!
+  accept-en: blow
+  accept-te: ఊదడం, ఊదు, oodadam
+  accept-hi: फूँकना, फूँक, phoonkna
+ITEM air-balloon
+  image: balloon
+  en: A balloon is full of air. It gets big! Say: balloon!
+  te: బెలూన్ నిండా గాలి ఉంటుంది. అది పెద్దదవుతుంది! చెప్పు: బెలూన్!
+  hi: गुब्बारे में हवा भरी होती है। वह बड़ा हो जाता है! बोलो: गुब्बारा!
+  accept-en: balloon
+  accept-te: బెలూన్, balloon
+  accept-hi: गुब्बारा, gubbara
+ITEM air-wind
+  image: wind
+  en: Moving air is wind. It makes leaves dance. Say: wind!
+  te: కదిలే గాలి వీస్తుంది. అది ఆకులను ఆడిస్తుంది. చెప్పు: గాలి వీస్తోంది!
+  hi: चलती हुई हवा पत्तों को नचाती है। बोलो: हवा चल रही है!
+  accept-en: wind, windy
+  accept-te: గాలి వీస్తోంది, గాలి, gaali
+  accept-hi: हवा चल रही है, हवा, hawa
+ITEM air-kite
+  image: kite
+  en: Wind lifts a kite up high. Say: kite!
+  te: గాలి గాలిపటాన్ని ఎత్తుకు ఎగరేస్తుంది. చెప్పు: గాలిపటం!
+  hi: हवा पतंग को ऊँचा उड़ाती है। बोलो: पतंग!
+  accept-en: kite
+  accept-te: గాలిపటం, పతంగి, galipatam
+  accept-hi: पतंग, patang
+SAY l6-fact
+  en: We fly kites in an open place, far from roads.
+  te: గాలిపటాలను ఖాళీ మైదానంలో, రోడ్డుకు దూరంగా ఎగరేద్దాం.
+  hi: पतंग खुले मैदान में, सड़क से दूर उड़ाते हैं।
+ASK l6-which [which-one]
+  en: What makes a kite fly?
+  te: గాలిపటం ఎగరడానికి ఏది కారణం?
+  hi: पतंग को कौन उड़ाता है?
+  accept-en: wind, windy
+  accept-te: గాలి వీస్తోంది, గాలి, gaali
+  accept-hi: हवा चल रही है, हवा, hawa
+  answer: air-wind
+  options: air-wind, air-balloon, air-blow
+ASK l6-tos [true-or-silly]
+  en: There is no air inside a balloon! True, or silly?
+  te: బెలూన్ లోపల గాలి ఉండదు! నిజమా, లేక సిల్లీనా?
+  hi: गुब्बारे के अंदर हवा नहीं होती! सच है या सिल्ली बात?
+  answer: silly
+ASK l6-find [show-and-find]
+  en: Wave a paper like a fan near your face. What do you feel? Tell me!
+  te: కాగితాన్ని విసనకర్రలా ముఖం దగ్గర ఊపు. నీకు ఏం తెలుస్తోంది? చెప్పు!
+  hi: कागज़ को पंखे की तरह चेहरे के पास हिलाओ। तुम्हें क्या महसूस होता है? बताओ!
+  ideas: air, wind, breeze, cool; గాలి, చల్లగా; हवा, ठंडक
+
+== LESSON 07: Clean air ==
+SAY l7-intro
+  en: Today: how we keep air clean.
+  te: ఈ రోజు: గాలిని శుభ్రంగా ఎలా ఉంచాలో చూద్దాం.
+  hi: आज: हवा को साफ़ कैसे रखें।
+ITEM cl-trees
+  image: tree
+  en: Trees give us fresh, clean air. Say: trees!
+  te: చెట్లు మనకు మంచి, శుభ్రమైన గాలి ఇస్తాయి. చెప్పు: చెట్లు!
+  hi: पेड़ हमें ताज़ी, साफ़ हवा देते हैं। बोलो: पेड़!
+  accept-en: trees, tree
+  accept-te: చెట్లు, చెట్టు, chettu
+  accept-hi: पेड़, पेड़ों, ped
+ITEM cl-smoke
+  image: smoke-sky
+  en: Smoke makes the air dirty. Say: smoke!
+  te: పొగ గాలిని మురికి చేస్తుంది. చెప్పు: పొగ!
+  hi: धुआँ हवा को गंदा करता है। बोलो: धुआँ!
+  accept-en: smoke
+  accept-te: పొగ, poga
+  accept-hi: धुआँ, धुंआ, dhuan
+ITEM cl-cycle
+  image: cycle
+  en: For a short trip, walk or ride a cycle. Less smoke! Say: cycle!
+  te: దగ్గరకు నడిచి లేదా సైకిల్ మీద వెళ్దాం. పొగ తక్కువ! చెప్పు: సైకిల్!
+  hi: पास जाना हो तो पैदल या साइकिल से चलते हैं। धुआँ कम! बोलो: साइकिल!
+  accept-en: cycle, bicycle, walk
+  accept-te: సైకిల్, నడక, cycle
+  accept-hi: साइकिल, पैदल, cycle
+ITEM cl-plant
+  image: tree-planting
+  en: Let us plant a tree. More trees mean cleaner air. Say: plant a tree!
+  te: ఒక చెట్టు నాటుదాం. ఎక్కువ చెట్లు ఉంటే గాలి శుభ్రంగా ఉంటుంది. చెప్పు: చెట్టు నాటడం!
+  hi: चलो एक पेड़ लगाते हैं। ज़्यादा पेड़ हों तो हवा साफ़ रहती है। बोलो: पेड़ लगाना!
+  accept-en: plant a tree, plant
+  accept-te: చెట్టు నాటడం, నాటు, chettu natadam
+  accept-hi: पेड़ लगाना, पेड़, ped lagana
+SAY l7-fact
+  en: We do not burn rubbish. Ask a grown-up to put it in the bin.
+  te: చెత్తను కాల్చం. చెత్తబుట్టలో వేయమని పెద్దవాళ్ళను అడుగు.
+  hi: हम कचरा नहीं जलाते। बड़ों से कहो कि कचरा कूड़ेदान में डालें।
+ASK l7-which [which-one]
+  en: What gives us clean air?
+  te: మనకు శుభ్రమైన గాలి ఇచ్చేది ఏది?
+  hi: हमें साफ़ हवा कौन देता है?
+  accept-en: trees, tree
+  accept-te: చెట్లు, చెట్టు, chettu
+  accept-hi: पेड़, पेड़ों, ped
+  answer: cl-trees
+  options: cl-trees, cl-smoke
+ASK l7-sort [sort-it]
+  image: smoke-sky
+  en: Does smoke make air clean or dirty?
+  te: పొగ గాలిని శుభ్రం చేస్తుందా, మురికి చేస్తుందా?
+  hi: धुआँ हवा को साफ़ करता है या गंदा?
+  answer: dirty-air
+  options: clean-air, dirty-air
+ASK l7-tos [true-or-silly]
+  en: Cutting all the trees makes the air fresh! True, or silly?
+  te: చెట్లన్నీ నరికేస్తే గాలి తాజాగా ఉంటుంది! నిజమా, లేక సిల్లీనా?
+  hi: सारे पेड़ काट देने से हवा ताज़ी रहती है! सच है या सिल्ली बात?
+  answer: silly
+ASK l7-talk [talk-time]
+  en: Where can we plant a tree? Tell me!
+  te: మనం ఒక చెట్టు ఎక్కడ నాటవచ్చు? చెప్పు!
+  hi: हम एक पेड़ कहाँ लगा सकते हैं? बताओ!
+  ideas: home garden, school, near the river, park, roadside with a grown-up; ఇంటి దగ్గర, బడిలో, నది దగ్గర; घर, स्कूल, नदी के पास
+
+== REVIEW: Water and air ==
+SAY review-intro
+  en: Let us play with water and air!
+  te: నీళ్ళు, గాలితో ఆడుకుందాం!
+  hi: चलो पानी और हवा के साथ खेलते हैं!
+ASK r-which [which-one]
+  en: Which one brings water from the clouds?
+  te: మేఘాల నుంచి నీళ్ళు తెచ్చేది ఏది?
+  hi: बादलों से पानी कौन लाता है?
+  accept-en: rain
+  accept-te: వాన, vaana, rain
+  accept-hi: बारिश, baarish, rain
+  answer: src-rain
+  options: src-rain, src-well, src-tap
+ASK r-sort [sort-it]
+  en: Does a stone float or sink?
+  te: రాయి తేలుతుందా, మునుగుతుందా?
+  hi: पत्थर तैरता है या डूबता है?
+  accept-en: sink, sinks
+  accept-te: మునగడం, మునుగుతుంది, munagadam
+  accept-hi: डूबना, डूबती, doobna
+  answer: fs-sink
+  options: fs-float, fs-sink
+ASK r-match [match-it]
+  en: What makes water safe to drink?
+  te: నీళ్ళు తాగడానికి సురక్షితంగా మారాలంటే ఏం చేయాలి?
+  hi: पानी को पीने के लिए सुरक्षित क्या बनाता है?
+  accept-en: boil, boiling
+  accept-te: మరిగించు, మరగడం, marigincu
+  accept-hi: उबालना, उबाल, ubaalna
+  answer: boil
+  options: boil, dirty-water, save-leak
+ASK r-tos [true-or-silly]
+  en: We close the tap when we brush our teeth. True, or silly?
+  te: పళ్ళు తోముకునేటప్పుడు కుళాయి కట్టేస్తాం. నిజమా, లేక సిల్లీనా?
+  hi: दाँत साफ़ करते समय हम नल बंद करते हैं। सच है या सिल्ली बात?
+  answer: true
+ASK r-find [show-and-find]
+  en: Find a place at home where we can save water. Tell me!
+  te: ఇంట్లో నీళ్ళను ఆదా చేయగల ఒక చోటు వెతుకు. చెప్పు!
+  hi: घर में एक ऐसी जगह ढूँढो जहाँ हम पानी बचा सकते हैं। बताओ!
+  ideas: tap, bucket, bathroom, kitchen sink, garden; కుళాయి, బకెట్, వంటగది; नल, बाल्टी, रसोई
+ASK r-talk [talk-time]
+  en: How will you keep our air clean? Tell me!
+  te: మన గాలిని శుభ్రంగా ఉంచడానికి ఏం చేద్దాం? చెప్పు!
+  hi: हम अपनी हवा को साफ़ रखने के लिए क्या करें? बताओ!
+  ideas: plant a tree, walk or cycle, do not burn rubbish; చెట్టు నాటడం, నడవడం; पेड़ लगाना, पैदल चलना
+SAY review-outro
+  en: You know so much about water and air! Close the tap fully today.
+  te: నీళ్ళు, గాలి గురించి నీకు ఎంత తెలుసో! ఈ రోజు కుళాయిని పూర్తిగా కట్టేయి.
+  hi: तुम्हें पानी और हवा के बारे में कितना कुछ आता है! आज नल पूरी तरह बंद करो।
