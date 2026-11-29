@@ -1,10 +1,4 @@
-# Assets for proverbs. Format: ../README.txt
-
-IMAGE prov-guava-basket
-  kind: card
-  graphic: yes
-  real: yes
-  shows: a woven basket full of green guavas, an Indian brother and sister smiling beside it under a guava tree, plain light background
+# Assets for proverbs-hindi. Format: ../README.txt
 
 IMAGE prov-bundle-sticks
   kind: card
@@ -12,35 +6,17 @@ IMAGE prov-bundle-sticks
   real: yes
   shows: a bundle of thin wooden sticks tied together with a rope, one single stick lying beside it, plain light background
 
-IMAGE prov-tomato-pot
-  kind: card
-  graphic: yes
-  real: yes
-  shows: a small tomato plant in a clay pot with several ripe red tomatoes, plain light background
-
 IMAGE prov-cycle-ride
   kind: scene
   graphic: yes
   real: no
   shows: an Indian boy, about 7, riding a small bicycle by himself on a quiet colony lane, smiling proudly, his father clapping behind him; gentle bright storybook style
 
-IMAGE prov-buttermilk-tray
-  kind: card
-  graphic: yes
-  real: yes
-  shows: a steel tray with four steel glasses of white buttermilk, full to the top, plain light background
-
 IMAGE prov-neat-notebook
   kind: card
   graphic: yes
   real: yes
   shows: an open school notebook with neat, tidy handwriting and a pencil beside it, plain light background
-
-IMAGE prov-clothes-line
-  kind: scene
-  graphic: yes
-  real: no
-  shows: colourful clothes drying on a line on an Indian house terrace, dark grey rain clouds gathering in the sky; gentle bright storybook style
 
 IMAGE prov-birds-wheat
   kind: scene
@@ -54,23 +30,11 @@ IMAGE prov-gullak
   real: yes
   shows: a round clay piggy bank (gullak) with a slot on top, a few rupee coins beside it, plain light background
 
-IMAGE prov-share-crayons
-  kind: scene
-  graphic: yes
-  real: no
-  shows: two Indian schoolgirls, about 7, sitting together at a classroom desk, smiling and sharing a box of crayons; gentle bright storybook style
-
 IMAGE prov-dog-ball
   kind: scene
   graphic: yes
   real: no
   shows: a happy brown street dog coming out of green bushes with a red ball in its mouth, tail wagging, an Indian boy smiling with open arms; gentle bright storybook style
-
-IMAGE prov-fruit-plate
-  kind: card
-  graphic: yes
-  real: yes
-  shows: a steel plate with fresh fruits: a banana, a guava, papaya pieces and a bunch of green grapes, plain light background
 
 IMAGE prov-morning-walk
   kind: scene
@@ -78,20 +42,8 @@ IMAGE prov-morning-walk
   real: no
   shows: an Indian girl, about 7, walking happily with her grandfather in a green park in the early morning sun; gentle bright storybook style
 
-IMAGE prov-muggu
-  kind: card
-  graphic: yes
-  real: yes
-  shows: a big colourful muggu (rangoli) drawn with white lines and bright colours on the ground in front of a house door Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
-
 IMAGE prov-coconut-bat
   kind: card
   graphic: yes
   real: no
   shows: a simple cricket bat carved from a coconut palm branch, with a tennis ball beside it, plain light background
-
-IMAGE diya
-  kind: card
-  graphic: yes
-  real: yes
-  shows: a small clay oil lamp with a flame

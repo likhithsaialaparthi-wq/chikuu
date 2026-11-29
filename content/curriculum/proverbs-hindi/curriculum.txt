@@ -1,0 +1,227 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: proverbs-hindi
+TITLE-EN: Hindi sayings (kahavaten)
+AGES: 7-8
+AREA: language
+MONTHS: all
+DAY: sat
+TRADITION: all
+REGION: all
+HOST: surya
+LANG: hi
+GOAL: The child learns eight well-known kind Hindi kahavaten, hears a tiny story for each, talks about when to use it, and finishes the saying from memory.
+ACTIVITIES: talk-time finish-it
+TEACHER NOTES:
+  - LANG: hi. The whole topic is in Hindi only. The Telugu sayings are in proverbs-telugu.
+  - Traditional folk sayings with no author: एकता में बल है, मेहनत का फल मीठा होता है, जल्दी का काम शैतान का, अब पछताए होत क्या जब चिड़िया चुग गई खेत, बूँद-बूँद से घड़ा भरता है, जैसी करनी वैसी भरनी, पहला सुख निरोगी काया, जहाँ चाह वहाँ राह.
+  - जल्दी का काम शैतान का: here शैतान means mischief, things going badly. Say it lightly, not as something scary.
+  - Only kind, useful sayings were chosen. Sayings that mock people, castes, women or bodies are left out on purpose.
+  - One saying per lesson, with a tiny story and a picture.
+  - Finish-it: accept the ending in the script or in roman letters. Big words are new; praise any try that is close.
+  - Talk-time: any sensible situation is fine. Ages 7-8 enjoy giving their own example from home or school.
+
+== LESSON 00: Hello wise sayings ==
+SAY intro
+  hi: दादाजी और नानी को छोटी-छोटी कहावतें बहुत आती हैं। हम हिंदी की आठ कहावतें सीखेंगे।
+KIND cheer
+  hi: अंत तुम्हें पहले से याद था। वेन्नेला मुस्कुरा रही है।
+KIND retry
+  hi: लगभग आ गया। सोचो कहावत क्या कह रही है, फिर आख़िरी शब्द दोबारा बोलो।
+
+== LESSON 01: Together we are strong ==
+SAY l1-intro
+  hi: साथ रहने से काम हल्का हो जाता है। यही बताती एक कहावत सुनो।
+SAY ekta-say
+  hi: एकता में बल है।
+SAY ekta-st1
+  hi: एक बूढ़े किसान ने अपने तीनों बच्चों को एक-एक डंडी दी और कहा, "इसे तोड़ो।" चट! डंडी आसानी से टूट गई।
+SAY ekta-st2
+  hi: फिर उसने बहुत सारी डंडियाँ एक गट्ठर में बाँधीं। उस गट्ठर को कोई नहीं तोड़ पाया।
+SAY ekta-st3
+  hi: किसान बोला, "इस गट्ठर की तरह साथ रहो, तो तुम्हें कोई नहीं तोड़ पाएगा।" एकता में बल है!
+ITEM prov-bundle-sticks
+  image: prov-bundle-sticks
+  hi: रस्सी से बँधा डंडियों का गट्ठर।
+  accept-hi: डंडियाँ, गट्ठर, लकड़ियाँ, डंडी, dandiyan, gatthar, sticks
+ASK ekta-talk [talk-time]
+  hi: "एकता में बल है" क्या कभी ऐसा हुआ? कब हुआ, बताओ।
+  ideas: lifting a heavy box together; a tug of war team; the whole class cleaning the school ground; मिलकर भारी डिब्बा उठाना; रस्साकशी की टीम
+ASK ekta-fin [finish-it]
+  hi: कहावत पूरी करो: एकता में...?
+  answer: bal hai
+  accept-hi: बल है, बल, bal hai
+
+== LESSON 02: Hard work ==
+SAY l2-intro
+  hi: रोज़ थोड़ी-थोड़ी मेहनत जुड़कर बड़ी बन जाती है। इसी पर एक कहावत।
+SAY mehnat-say
+  hi: मेहनत का फल मीठा होता है।
+SAY mehnat-st1
+  hi: अर्जुन साइकिल चलाना चाहता था, पर बार-बार डगमगा जाता था।
+SAY mehnat-st2
+  hi: वह रोज़ शाम अभ्यास करता, पापा सीट पकड़े रहते।
+SAY mehnat-st3
+  hi: एक दिन उसने अकेले साइकिल चला ली! उसे बहुत ख़ुशी हुई। मेहनत का फल मीठा होता है!
+ITEM prov-cycle-ride
+  image: prov-cycle-ride
+  hi: अकेले साइकिल चलाता अर्जुन।
+  accept-hi: साइकिल, cycle
+ASK mehnat-talk [talk-time]
+  hi: "मेहनत का फल मीठा होता है" यह कहावत घर या स्कूल में कहाँ बोलें?
+  ideas: after learning to swim or ride a cycle; when practice for a dance show works out; when a drawing comes out well after many tries; साइकिल सीखने के बाद; नाच के अभ्यास के बाद
+ASK mehnat-fin [finish-it]
+  hi: कहावत पूरी करो: मेहनत का फल...?
+  answer: meetha hota hai
+  accept-hi: मीठा होता है, मीठा, meetha
+
+== LESSON 03: Slow and careful ==
+SAY l3-intro
+  hi: भरा गिलास हाथ में हो तो हम धीरे चलते हैं। हड़बड़ी न करने पर एक कहावत।
+SAY jaldi-say
+  hi: जल्दी का काम शैतान का।
+SAY jaldi-st1
+  hi: कबीर को खेलना था, इसलिए उसने होमवर्क बहुत जल्दी-जल्दी लिखा।
+SAY jaldi-st2
+  hi: अक्षर टेढ़े-मेढ़े हो गए और दो सवाल छूट गए। उसे सब फिर से लिखना पड़ा!
+SAY jaldi-st3
+  hi: अगले दिन उसने धीरे-धीरे साफ़-साफ़ लिखा, और खेलने का समय भी बचा। जल्दी का काम शैतान का!
+ITEM prov-neat-notebook
+  image: prov-neat-notebook
+  hi: साफ़-सुथरे अक्षरों वाली खुली कॉपी।
+  accept-hi: कॉपी, किताब, होमवर्क, copy, notebook
+ASK jaldi-talk [talk-time]
+  hi: "जल्दी का काम शैतान का" यह कहावत कब बोलें?
+  ideas: rushing homework; packing the school bag in a hurry and forgetting a book; tying shoelaces too fast; जल्दी में होमवर्क; जल्दी में बस्ता भरना
+ASK jaldi-fin [finish-it]
+  hi: कहावत पूरी करो: जल्दी का काम...?
+  answer: shaitan ka
+  accept-hi: शैतान का, शैतान, shaitan ka
+
+== LESSON 04: On time ==
+SAY l4-intro
+  hi: स्कूल की बस किसी का इंतज़ार नहीं करती। समय पर काम करने की एक कहावत।
+SAY chidiya-say
+  hi: अब पछताए होत क्या, जब चिड़िया चुग गई खेत।
+SAY chidiya-st1
+  hi: दादाजी ने छत पर गेहूँ सुखाने को फैलाया और मोहन से रखवाली करने को कहा।
+SAY chidiya-st2
+  hi: मोहन अंदर जाकर खेल में लग गया। चिड़ियाँ ढेर सारा गेहूँ चुग गईं!
+SAY chidiya-st3
+  hi: मोहन को अफ़सोस हुआ। दादाजी ने प्यार से कहा, "बाद में पछताने से कुछ नहीं होता। अगली बार समय पर करना।"
+ITEM prov-birds-wheat
+  image: prov-birds-wheat
+  hi: छत पर गेहूँ चुगती चिड़ियाँ।
+  accept-hi: चिड़िया, चिड़ियाँ, गेहूँ, दाना, chidiya
+ASK chidiya-talk [talk-time]
+  hi: "अब पछताए होत क्या, जब चिड़िया चुग गई खेत" क्या कभी ऐसा हुआ? कब हुआ, बताओ।
+  ideas: not studying and then feeling sad on test day; forgetting to cover the food and the ants came; not saving the drawing before the paper got wet; परीक्षा से पहले न पढ़ना; खाना न ढकने पर चींटियाँ लगना
+ASK chidiya-fin [finish-it]
+  hi: कहावत पूरी करो: अब पछताए होत क्या, जब चिड़िया चुग गई...?
+  answer: khet
+  accept-hi: खेत, khet
+
+== LESSON 05: Small things grow big ==
+SAY l5-intro
+  hi: छोटा सिक्का, छोटी बूँद। छोटी चीज़ें भी बड़ा काम करती हैं। एक कहावत सुनो।
+SAY boond-say
+  hi: बूँद-बूँद से घड़ा भरता है।
+SAY boond-st1
+  hi: प्रिया रोज़ अपनी मिट्टी की गुल्लक में एक सिक्का डालती थी।
+SAY boond-st2
+  hi: एक सिक्का बहुत छोटा लगता था, फिर भी वह रोज़ डालती रही।
+SAY boond-st3
+  hi: दिवाली तक गुल्लक भर गई और उसने छोटे भाई के लिए कहानी की किताब ख़रीदी! बूँद-बूँद से घड़ा भरता है!
+ITEM prov-gullak
+  image: prov-gullak
+  hi: सिक्कों के साथ मिट्टी की गुल्लक।
+  accept-hi: गुल्लक, सिक्के, सिक्का, gullak
+ASK boond-talk [talk-time]
+  hi: "बूँद-बूँद से घड़ा भरता है" यह कहावत घर या स्कूल में कहाँ बोलें?
+  ideas: saving coins; learning two new words every day; collecting rain water; turning off the tap to save water; सिक्के बचाना; रोज़ दो नए शब्द सीखना
+ASK boond-fin [finish-it]
+  hi: कहावत पूरी करो: बूँद-बूँद से...?
+  answer: ghada bharta hai
+  accept-hi: घड़ा भरता है, घड़ा, ghada bharta hai
+
+== LESSON 06: Kind words, kind deeds ==
+SAY l6-intro
+  hi: जैसा काम करो, वैसा ही लौटकर आता है। इस पर एक कहावत।
+SAY jaisi-say
+  hi: जैसी करनी वैसी भरनी।
+SAY jaisi-st1
+  hi: रोज़ दोपहर राजू गली के एक कुत्ते के लिए कटोरे में पानी रखता था।
+SAY jaisi-st2
+  hi: एक दिन राजू की गेंद झाड़ियों में लुढ़क गई। बहुत ढूँढने पर भी नहीं मिली।
+SAY jaisi-st3
+  hi: कुत्ता दौड़कर झाड़ियों में गया और गेंद मुँह में लेकर लौटा, पूँछ हिलाते हुए! जैसी करनी वैसी भरनी!
+ITEM prov-dog-ball
+  image: prov-dog-ball
+  hi: गेंद लौटाता ख़ुश कुत्ता।
+  accept-hi: कुत्ता, गेंद, kutta
+ASK jaisi-talk [talk-time]
+  hi: "जैसी करनी वैसी भरनी" यह कहावत कब बोलें?
+  ideas: helping a friend who later helps us; sharing lunch and getting shared with; caring for a plant that gives flowers; दोस्त की मदद करना; पौधे की देखभाल से फूल खिलना
+ASK jaisi-fin [finish-it]
+  hi: कहावत पूरी करो: जैसी करनी...?
+  answer: vaisi bharni
+  accept-hi: वैसी भरनी, vaisi bharni
+
+== LESSON 07: Healthy and happy ==
+SAY l7-intro
+  hi: सेहत खिलौनों और मिठाइयों से भी बड़ा ख़ज़ाना है, यह बताती एक कहावत।
+SAY kaya-say
+  hi: पहला सुख निरोगी काया।
+SAY kaya-st1
+  hi: नेहा हर सुबह दादाजी के साथ पार्क तक सैर करने जाती थी।
+SAY kaya-st2
+  hi: वह खाने से पहले हाथ धोती और ख़ूब पानी पीती।
+SAY kaya-st3
+  hi: नेहा हमेशा ख़ुश और फुर्तीली रहती। दादाजी बोले, "पहला सुख निरोगी काया!"
+ITEM prov-morning-walk
+  image: prov-morning-walk
+  hi: पार्क में दादाजी के साथ सुबह की सैर।
+  accept-hi: सैर, पार्क, दादाजी, sair, walk
+ASK kaya-talk [talk-time]
+  hi: "पहला सुख निरोगी काया" क्या कभी ऐसा हुआ? कब हुआ, बताओ।
+  ideas: going for a walk with family; washing hands before eating; doing yoga in the morning; परिवार के साथ सैर; खाने से पहले हाथ धोना
+ASK kaya-fin [finish-it]
+  hi: कहावत पूरी करो: पहला सुख...?
+  answer: nirogi kaya
+  accept-hi: निरोगी काया, nirogi kaya
+
+== LESSON 08: Keep trying ==
+SAY l8-intro
+  hi: पहली रंगोली टेढ़ी बनती है, दसवीं बहुत सुंदर। हार न मानने पर एक कहावत।
+SAY chah-say
+  hi: जहाँ चाह वहाँ राह।
+SAY chah-st1
+  hi: समीर और उसके दोस्त क्रिकेट खेलना चाहते थे, पर उनके पास बल्ला नहीं था।
+SAY chah-st2
+  hi: उन्हें नारियल की गिरी हुई डाल मिली, और दादाजी ने उसे बल्ले जैसा बना दिया।
+SAY chah-st3
+  hi: वे शाम भर खेलते रहे! जहाँ चाह वहाँ राह!
+ITEM prov-coconut-bat
+  image: prov-coconut-bat
+  hi: नारियल की डाल से बना बल्ला।
+  accept-hi: बल्ला, बैट, क्रिकेट, balla, bat
+ASK chah-talk [talk-time]
+  hi: "जहाँ चाह वहाँ राह" यह कहावत घर या स्कूल में कहाँ बोलें?
+  ideas: making a toy from a cardboard box; finding a new way to reach a high shelf with a grown-up's help; learning something hard step by step; गत्ते के डिब्बे से खिलौना बनाना; मुश्किल चीज़ धीरे-धीरे सीखना
+ASK chah-fin [finish-it]
+  hi: कहावत पूरी करो: जहाँ चाह...?
+  answer: vahan raah
+  accept-hi: वहाँ राह, राह, vahan raah
+
+== REVIEW: Wise sayings ==
+SAY review-intro
+  hi: पहला हिस्सा सुनो, आख़िरी हिस्सा तुम बोलो। देखें कौन-सी कहावतें याद हैं।
+ASK r-boond [finish-it]
+  hi: बूँद-बूँद से...?
+  answer: ghada bharta hai
+  accept-hi: घड़ा भरता है, घड़ा, ghada bharta hai
+ASK r-jaisi [finish-it]
+  hi: जैसी करनी...?
+  answer: vaisi bharni
+  accept-hi: वैसी भरनी, vaisi bharni
+SAY review-bye
+  hi: दो कहावतें तुमने पूरी कीं। इस हफ़्ते घर पर एक बोलो और दादाजी या नानी को मतलब समझाओ।

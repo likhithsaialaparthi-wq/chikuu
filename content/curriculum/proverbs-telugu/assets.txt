@@ -1,0 +1,49 @@
+# Assets for proverbs-telugu. Format: ../README.txt
+
+IMAGE prov-guava-basket
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a woven basket full of green guavas, an Indian brother and sister smiling beside it under a guava tree, plain light background
+
+IMAGE prov-tomato-pot
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small tomato plant in a clay pot with several ripe red tomatoes, plain light background
+
+IMAGE prov-buttermilk-tray
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel tray with four steel glasses of white buttermilk, full to the top, plain light background
+
+IMAGE prov-clothes-line
+  kind: scene
+  graphic: yes
+  real: no
+  shows: colourful clothes drying on a line on an Indian house terrace, dark grey rain clouds gathering in the sky; gentle bright storybook style
+
+IMAGE prov-share-crayons
+  kind: scene
+  graphic: yes
+  real: no
+  shows: two Indian schoolgirls, about 7, sitting together at a classroom desk, smiling and sharing a box of crayons; gentle bright storybook style
+
+IMAGE prov-fruit-plate
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel plate with fresh fruits: a banana, a guava, papaya pieces and a bunch of green grapes, plain light background
+
+IMAGE prov-muggu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a big colourful muggu (rangoli) drawn with white lines and bright colours on the ground in front of a house door Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE diya
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small clay oil lamp with a flame
