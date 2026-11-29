@@ -20,17 +20,17 @@ TEACHER NOTES:
 
 == LESSON 00: Story time ==
 SAY intro
-  en: Come, sit close, just like at grandma's side! Today Akka will tell you a story that grandmothers in Telugu and Hindi homes tell little ones. Listen, and think with me!
-  te: రా, అవ్వ పక్కన కూర్చున్నట్టు దగ్గరగా కూర్చో! ఈ రోజు అక్క నీకు మన ఇళ్ళల్లో అవ్వలు, అమ్మమ్మలు చిన్నపిల్లలకి చెప్పే ఒక కథ చెప్తుంది. బాగా విను, నాతో కలిసి ఆలోచించు!
-  hi: आओ, पास बैठो, जैसे दादी-नानी के पास बैठते हैं! आज दीदी तुम्हें एक ऐसी कहानी सुनाएगी जो हमारे घरों में दादी-नानी बच्चों को सुनाती हैं। ध्यान से सुनो, और मेरे साथ सोचो!
+  en: Come, sit close, like at grandma's side. Vennela has a story that grandmothers in Telugu and Hindi homes tell little ones. Listen, and think along with us.
+  te: రా, అవ్వ పక్కన కూర్చున్నట్టు దగ్గరగా కూర్చో. మన ఇళ్ళల్లో అవ్వలు, అమ్మమ్మలు చిన్నపిల్లలకి చెప్పే ఒక కథ వెన్నెల దగ్గర ఉంది. బాగా విను, మాతో కలిసి ఆలోచించు.
+  hi: आओ, पास बैठो, जैसे दादी-नानी के पास बैठते हैं। वेन्नेला के पास एक कहानी है, जो हमारे घरों में दादी-नानी बच्चों को सुनाती हैं। ध्यान से सुनो, और साथ में सोचो।
 KIND cheer
-  en: Wonderful! You listened and thought so well!
-  te: అద్భుతం! ఎంత బాగా విని, ఆలోచించి చెప్పావు!
-  hi: वाह! तुमने कितने ध्यान से सुना और सोचकर बताया!
+  en: You followed the whole story and thought about it too. That is how grandma's tales stay with us.
+  te: కథంతా విని, ఆలోచించావు కూడా. అలాగే అవ్వ కథలు మనసులో నిలిచిపోతాయి.
+  hi: तुमने पूरी कहानी सुनी और सोची भी। ऐसे ही दादी की कहानियाँ मन में बस जाती हैं।
 KIND retry
-  en: Good try! Let's look at the picture again and think together.
-  te: మంచి ప్రయత్నం! బొమ్మని ఇంకోసారి చూసి, కలిసి ఆలోచిద్దాం.
-  hi: अच्छी कोशिश! चलो, तस्वीर फिर से देखें और साथ में सोचें।
+  en: Hmm, let's look at the picture once more. Who is in it, and what are they doing?
+  te: హ్మ్, బొమ్మని ఇంకోసారి చూద్దాం. అందులో ఎవరున్నారు, ఏం చేస్తున్నారు?
+  hi: हम्म, तस्वीर को एक बार और देखते हैं। इसमें कौन है, और क्या कर रहा है?
 
 == STORY: folk-sparrow-and-dal ==
 TITLE-EN: The Sparrow and the Grain of Dal
@@ -96,9 +96,9 @@ ASK sd-helper [story-ask]
   accept-te: ఎలుక, చిట్టి ఎలుక, eluka, elaka, mouse
   accept-hi: चूहा, नन्हा चूहा, chuha, chooha, mouse
 ASK sd-why [story-why]
-  en: The sparrow asked again and again. Why was that a good idea?
-  te: పిచ్చుక మళ్ళీ మళ్ళీ అడిగింది. అది ఎందుకు మంచి ఆలోచన?
-  hi: चिड़िया ने बार-बार पूछा। यह अच्छी बात क्यों थी?
+  en: Three friends said no, but the sparrow asked once more. What did asking again give her?
+  te: ముగ్గురు వద్దన్నా పిచ్చుక ఇంకోసారి అడిగింది. మళ్ళీ అడగడం వల్ల ఆమెకి ఏం దొరికింది?
+  hi: तीन ने मना किया, फिर भी चिड़िया ने एक बार और पूछा। दोबारा पूछने से उसे क्या मिला?
   ideas: she did not give up; if she stopped she would not get her dal; one friend said yes in the end; asking nicely again helps; a small friend helped; keep trying
 CHILD-ASKS sd-ca-dal
   q-en: What is dal?
@@ -139,9 +139,9 @@ VALUE: slow, careful work lasts; open your door to a neighbour in trouble
 SOURCE: Telugu folk tale (Kaaki-Pichuka katha), also told in Hindi homes as Kauwa aur Chidiya
 PAGE 01
   image: folk-crow-and-sparrow-p01
-  en: A crow and a sparrow lived side by side. The crow said, "I will build my house quickly!" He made it out of salt. Pat, pat, done!
-  te: ఒక కాకి, ఒక పిచ్చుక పక్క పక్కనే ఉండేవి. "నేను నా ఇల్లు గబగబా కట్టేస్తా!" అంది కాకి. ఉప్పుతో ఇల్లు కట్టింది. టప టప, అయిపోయింది!
-  hi: एक कौआ और एक चिड़िया पास-पास रहते थे। कौए ने कहा, "मैं अपना घर झटपट बनाऊँगा!" उसने नमक से घर बना लिया। थप-थप, हो गया!
+  en: A crow and a sparrow lived side by side. "I will build my house quickly," said the crow. He made it out of salt. Pat, pat, pat, done.
+  te: ఒక కాకి, ఒక పిచ్చుక పక్క పక్కనే ఉండేవి. "నేను నా ఇల్లు గబగబా కట్టేస్తా," అంది కాకి. ఉప్పుతో ఇల్లు కట్టింది. టప టప టప, అయిపోయింది.
+  hi: एक कौआ और एक चिड़िया पास-पास रहते थे। "मैं अपना घर झटपट बनाऊँगा," कौए ने कहा। उसने नमक से घर बना लिया। थप-थप-थप, हो गया।
 PAGE 02
   image: folk-crow-and-sparrow-p02
   en: The sparrow built her house slowly, twig by twig, with clay in between. "Slow and strong," she sang.
@@ -247,9 +247,9 @@ PAGE 02
   hi: किसान ने थोड़ा सोचा। "ठीक है भालू। तुम्हें कौन-सा आधा चाहिए: ऊपर वाला या नीचे वाला?" "ऊपर वाला, और क्या!" भालू बोला।
 PAGE 03
   image: folk-farmer-and-bear-p03
-  en: The farmer planted potatoes. At harvest, the bear got a pile of green leaves. The farmer dug up the potatoes from under the ground.
-  te: రైతు బంగాళాదుంపలు నాటాడు. పంట తీసే రోజు ఎలుగుబంటికి పచ్చని ఆకుల కుప్ప వచ్చింది. రైతు నేల కింద నుంచి బంగాళాదుంపలు తవ్వుకున్నాడు.
-  hi: किसान ने आलू बोए। फ़सल के दिन भालू को हरी पत्तियों का ढेर मिला। किसान ने ज़मीन के नीचे से आलू खोद लिए।
+  en: The bear looked at a heap of green leaves. The farmer dug and dug, and out came round brown potatoes from under the ground.
+  te: ఎలుగుబంటికి పచ్చని ఆకుల కుప్ప దొరికింది. రైతు తవ్వుతూనే ఉన్నాడు, నేల కింద నుంచి గుండ్రని గోధుమ రంగు బంగాళాదుంపలు బయటికి వచ్చాయి.
+  hi: भालू के हिस्से हरी पत्तियों का ढेर आया। किसान खोदता गया, खोदता गया, और ज़मीन के नीचे से गोल भूरे आलू निकल आए।
 PAGE 04
   image: folk-farmer-and-bear-p04
   en: "Hmph!" said the bear. "Next time, I want the bottom!" "As you wish," smiled the farmer.
@@ -314,9 +314,9 @@ CHILD-ASKS fb-ca-corn
   q-en: What is a corn cob?
   q-te: మొక్కజొన్న కండె అంటే ఏంటి?
   q-hi: भुट्टा क्या होता है?
-  a-en: It is the bhutta: a long cob with yellow seeds in neat rows, wrapped in green leaves. In the rainy season people roast it on coals with lemon and salt. Yum!
-  a-te: పొడవాటి కండె, దాని మీద పసుపు రంగు గింజలు వరుసగా ఉంటాయి, చుట్టూ పచ్చని ఆకులు. వానాకాలంలో బొగ్గుల మీద కాల్చి, నిమ్మకాయ, ఉప్పు రాసి తింటారు. ఆహా!
-  a-hi: भुट्टा एक लंबा-सा होता है, जिस पर पीले दाने लाइन से लगे होते हैं, और ऊपर हरे पत्ते लिपटे होते हैं। बारिश में लोग इसे कोयले पर भूनकर, नींबू-नमक लगाकर खाते हैं। वाह!
+  a-en: It is the bhutta: a long cob with yellow seeds in neat rows, wrapped in green leaves. In the rainy season people roast it on coals with lemon and salt. Ask for one on the next rainy day.
+  a-te: పొడవాటి కండె, దాని మీద పసుపు రంగు గింజలు వరుసగా ఉంటాయి, చుట్టూ పచ్చని ఆకులు. వానాకాలంలో బొగ్గుల మీద కాల్చి, నిమ్మకాయ, ఉప్పు రాసి తింటారు. వాన పడిన రోజు ఒకటి అడిగి చూడు.
+  a-hi: भुट्टा एक लंबा-सा होता है, जिस पर पीले दाने लाइन से लगे होते हैं, और ऊपर हरे पत्ते लिपटे होते हैं। बारिश में लोग इसे कोयले पर भूनकर, नींबू-नमक लगाकर खाते हैं। अगली बारिश में एक माँगकर देखना।
 CHILD-ASKS fb-ca-bear
   q-en: Do bears eat corn?
   q-te: ఎలుగుబంట్లు మొక్కజొన్న తింటాయా?
@@ -515,9 +515,9 @@ CHILD-ASKS pg-ca-laddoo
   q-en: What is a laddoo?
   q-te: లడ్డూ అంటే ఏంటి?
   q-hi: लड्डू क्या होता है?
-  a-en: A round, sweet ball, made of besan or rava with sugar and ghee. We make laddoos for festivals and happy days.
-  a-te: గుండ్రని తియ్యటి ఉండ. శనగపిండి గానీ రవ్వ గానీ, పంచదార, నెయ్యి కలిపి చేస్తారు. పండగలకి, సంతోషమైన రోజులకి లడ్డూలు చేసుకుంటాం.
-  a-hi: गोल, मीठा-सा गोला, जो बेसन या सूजी में चीनी और घी मिलाकर बनता है। त्योहारों और ख़ुशी के दिनों में हम लड्डू बनाते हैं।
+  a-en: A round, sweet ball made of besan or rava with sugar and ghee. Fresh ones smell of warm ghee. We make laddoos for festivals and happy days.
+  a-te: గుండ్రని తియ్యటి ఉండ. శనగపిండి గానీ రవ్వ గానీ, పంచదార, నెయ్యి కలిపి చేస్తారు. తాజా లడ్డూలకి వేడి నెయ్యి వాసన వస్తుంది. పండగలకి, సంతోషమైన రోజులకి లడ్డూలు చేసుకుంటాం.
+  a-hi: गोल, मीठा-सा गोला, जो बेसन या सूजी में चीनी और घी मिलाकर बनता है। ताज़े लड्डू से गरम घी की ख़ुशबू आती है। त्योहारों और ख़ुशी के दिनों में हम लड्डू बनाते हैं।
 CHILD-ASKS pg-ca-tunak
   q-en: What does tunak-tunak mean?
   q-te: టునక్ టునక్ అంటే ఏంటి?
@@ -541,9 +541,9 @@ PAGE 01
   hi: एक टोपीवाला सिर पर टोपियों की बड़ी टोकरी लेकर गाँव-गाँव घूमता था। "टोपी ले लो, टोपी! लाल टोपी, नीली टोपी, हरी टोपी!"
 PAGE 02
   image: folk-cap-seller-p02
-  en: One hot afternoon he felt tired. He put his basket down under a big tree, kept one cap on his own head, and fell fast asleep.
-  te: ఒక మధ్యాహ్నం బాగా ఎండగా ఉంది, అతనికి అలసటగా అనిపించింది. ఒక పెద్ద చెట్టు కింద బుట్ట దించి, ఒక టోపీ తన తల మీద పెట్టుకుని, గాఢంగా నిద్రపోయాడు.
-  hi: एक गरम दोपहर उसे थकान हुई। उसने एक बड़े पेड़ के नीचे टोकरी रखी, एक टोपी अपने सिर पर पहने रखी, और गहरी नींद सो गया।
+  en: One hot afternoon he felt tired. He put his basket down under a big tree, kept one cap on his own head, and fell fast asleep. Snore, snore.
+  te: ఒక మధ్యాహ్నం బాగా ఎండగా ఉంది, అతనికి అలసటగా అనిపించింది. ఒక పెద్ద చెట్టు కింద బుట్ట దించి, ఒక టోపీ తన తల మీద పెట్టుకుని, గాఢంగా నిద్రపోయాడు. ఘుర్ర్, ఘుర్ర్.
+  hi: एक गरम दोपहर उसे थकान हुई। उसने एक बड़े पेड़ के नीचे टोकरी रखी, एक टोपी अपने सिर पर पहने रखी, और गहरी नींद सो गया। खर्र-खर्र।
 PAGE 03
   image: folk-cap-seller-p03
   en: The tree was full of monkeys. Down they came, very quietly. Each monkey took a cap, put it on, and climbed back up the tree.

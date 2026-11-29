@@ -21,17 +21,17 @@ TEACHER NOTES:
 
 == LESSON 00: Story time ==
 SAY intro
-  en: Story time! These stories are true. Every great person was once a child, just like you. They asked questions, they worked hard and they never stopped dreaming. Let's meet them!
-  te: కథల సమయం! ఈ కథలన్నీ నిజంగా జరిగినవే. ప్రతి గొప్ప మనిషీ ఒకప్పుడు నీలాగే చిన్నపిల్లలే. వాళ్ళు ప్రశ్నలు అడిగారు, కష్టపడ్డారు, కలలు కనడం ఎప్పుడూ ఆపలేదు. రా, వాళ్ళని కలుద్దాం!
-  hi: कहानी का समय! ये कहानियाँ सच्ची हैं। हर महान इंसान कभी तुम्हारी तरह एक बच्चा था। उन्होंने सवाल पूछे, मेहनत की और सपने देखना कभी नहीं छोड़ा। चलो, उनसे मिलते हैं!
+  en: Eight true stories, one for each Friday. Every great person was once a child like you, with a school bag and a head full of questions. Shall we meet them?
+  te: ఎనిమిది నిజమైన కథలు, ఒక్కో శుక్రవారం ఒక్కోటి. ప్రతి గొప్ప మనిషీ ఒకప్పుడు నీలాగే చిన్నపిల్లే, బడి సంచీతో, బోలెడు ప్రశ్నలతో. కలుద్దామా వాళ్ళని?
+  hi: आठ सच्ची कहानियाँ, हर शुक्रवार एक। हर महान इंसान कभी तुम्हारी तरह बच्चा था, स्कूल बैग और ढेर सारे सवालों के साथ। मिलें उनसे?
 KIND cheer
-  en: Wonderful! You listened so well. That is how great people learn too!
-  te: అద్భుతం! ఎంత బాగా విన్నావు! గొప్పవాళ్ళు కూడా ఇలాగే నేర్చుకుంటారు!
-  hi: वाह! तुमने कितने ध्यान से सुना! महान लोग भी ऐसे ही सीखते हैं!
+  en: You listened to the whole story. Great people learn just like that, by listening and wondering.
+  te: కథ మొత్తం విన్నావు. గొప్పవాళ్ళు కూడా ఇలాగే వింటూ, ఆలోచిస్తూ నేర్చుకుంటారు.
+  hi: तुमने पूरी कहानी सुनी। महान लोग भी ऐसे ही सुनकर और सोचकर सीखते हैं।
 KIND retry
-  en: Good try! Let's look at the picture again and think together.
-  te: మంచి ప్రయత్నం! బొమ్మని ఇంకోసారి చూసి, కలిసి ఆలోచిద్దాం.
-  hi: अच्छी कोशिश! चलो, तस्वीर फिर से देखें और साथ में सोचें।
+  en: Hmm, let's look at the picture again. What is happening in it?
+  te: హ్మ్, బొమ్మని మళ్ళీ చూద్దాం. అందులో ఏం జరుగుతోంది?
+  hi: हम्म, तस्वीर फिर से देखते हैं। इसमें क्या हो रहा है?
 
 == STORY: kalam-newspaper-boy ==
 TITLE-EN: Kalam, the Newspaper Boy
@@ -47,9 +47,9 @@ PAGE 01
   hi: बहुत साल पहले, तमिलनाडु में समुद्र के किनारे बसे छोटे-से शहर रामेश्वरम में अब्दुल कलाम नाम का एक लड़का रहता था। उसके घर में पैसे कम थे, पर प्यार बहुत था।
 PAGE 02
   image: kalam-newspaper-boy-p02
-  en: To help his family, little Kalam sold newspapers. Early every morning, bundles of papers were thrown from a passing train, and Kalam ran to catch them.
-  te: కుటుంబానికి సాయం చేయడానికి చిన్నారి కలాం పేపర్లు అమ్మేవాడు. రోజూ పొద్దున్నే వెళ్ళే రైలు నుంచి పేపర్ కట్టలు కిందకి విసిరేవాళ్ళు. కలాం పరుగెత్తి వాటిని పట్టుకునేవాడు.
-  hi: परिवार की मदद के लिए नन्हा कलाम अख़बार बेचता था। रोज़ सुबह-सुबह चलती ट्रेन से अख़बारों के बंडल नीचे फेंके जाते, और कलाम दौड़कर उन्हें पकड़ लेता।
+  en: To help his family, little Kalam sold newspapers. Early every morning, a train rushed past and bundles of papers came flying down. Thud! Kalam ran and caught them.
+  te: కుటుంబానికి సాయం చేయడానికి చిన్నారి కలాం పేపర్లు అమ్మేవాడు. రోజూ పొద్దున్నే రైలు దూసుకెళ్తుంటే, పేపర్ కట్టలు కిందకి వచ్చి పడేవి. ధప్! కలాం పరుగెత్తి వాటిని పట్టుకునేవాడు.
+  hi: परिवार की मदद के लिए नन्हा कलाम अख़बार बेचता था। रोज़ सुबह-सुबह ट्रेन गुज़रती और अख़बारों के बंडल नीचे आ गिरते। धप! कलाम दौड़कर उन्हें पकड़ लेता।
 PAGE 03
   image: kalam-newspaper-boy-p03
   en: He took the papers from house to house, and then he ran to school. Kalam loved to learn, and he asked his teachers lots of questions.
@@ -62,9 +62,9 @@ PAGE 04
   hi: एक दिन उसके टीचर शिवसुब्रमण्य अय्यर जी ने बोर्ड पर एक चिड़िया बनाई और समझाया कि चिड़िया कैसे उड़ती है। पर बहुत से बच्चों को समझ नहीं आया।
 PAGE 05
   image: kalam-newspaper-boy-p05
-  en: So that evening, the teacher took the class to the seashore. They watched seabirds flap their wings, turn their tails and glide across the sky. Now Kalam understood!
-  te: అందుకే ఆ సాయంత్రం టీచర్ గారు పిల్లలందరినీ సముద్రం ఒడ్డుకి తీసుకెళ్ళారు. సముద్ర పక్షులు రెక్కలు ఆడిస్తూ, తోక తిప్పుతూ, ఆకాశంలో తేలుతూ ఎగరడం అందరూ చూశారు. ఇప్పుడు కలాంకి బాగా అర్థమైంది!
-  hi: तो उस शाम टीचर जी पूरी क्लास को समुद्र के किनारे ले गए। सबने देखा कि समुद्री पंछी कैसे पंख फड़फड़ाते हैं, पूँछ घुमाते हैं और आसमान में तैरते हैं। अब कलाम को सब समझ आ गया!
+  en: So that evening, the teacher took the class to the seashore. Waves rolled in, and seabirds flapped their wings, turned their tails and glided across the sky. Now Kalam understood!
+  te: అందుకే ఆ సాయంత్రం టీచర్ గారు పిల్లలందరినీ సముద్రం ఒడ్డుకి తీసుకెళ్ళారు. అలలు వస్తున్నాయి, సముద్ర పక్షులు రెక్కలు ఆడిస్తూ, తోక తిప్పుతూ, ఆకాశంలో తేలుతూ ఎగిరాయి. ఇప్పుడు కలాంకి బాగా అర్థమైంది!
+  hi: तो उस शाम टीचर जी पूरी क्लास को समुद्र के किनारे ले गए। लहरें आ रही थीं, और समुद्री पंछी पंख फड़फड़ाते, पूँछ घुमाते और आसमान में तैरते दिखे। अब कलाम को सब समझ आ गया!
 PAGE 06
   image: kalam-newspaper-boy-p06
   en: That day Kalam decided, "I want to learn all about flying." He grew up to build rockets for India, and he became the President of our country.
@@ -95,9 +95,9 @@ CHILD-ASKS kl-ca-school
   q-en: Did Kalam still go to school after selling papers?
   q-te: పేపర్లు అమ్మాక కూడా కలాం బడికి వెళ్ళేవాడా?
   q-hi: अख़बार बेचने के बाद भी कलाम स्कूल जाता था?
-  a-en: Yes! He finished his newspaper round early in the morning and then went to school. He worked hard and he studied hard, both.
-  a-te: అవును! పొద్దున్నే పేపర్లు వేసేసి, తర్వాత బడికి వెళ్ళేవాడు. కష్టపడి పని చేశాడు, కష్టపడి చదువుకున్నాడు కూడా.
-  a-hi: हाँ! वह सुबह-सुबह अख़बार बाँटकर फिर स्कूल जाता था। उसने मेहनत से काम भी किया और मेहनत से पढ़ाई भी।
+  a-en: Yes. He finished his newspaper round early in the morning, and then off he went to school. He worked hard and he studied hard, both.
+  a-te: అవును. పొద్దున్నే పేపర్లు వేసేసి, తర్వాత బడికి వెళ్ళేవాడు. కష్టపడి పని చేశాడు, కష్టపడి చదువుకున్నాడు కూడా.
+  a-hi: हाँ। वह सुबह-सुबह अख़बार बाँटकर फिर स्कूल चल देता था। उसने मेहनत से काम भी किया और मेहनत से पढ़ाई भी।
 CHILD-ASKS kl-ca-president
   q-en: What does a President do?
   q-te: రాష్ట్రపతి అంటే ఏం చేస్తారు?
@@ -138,9 +138,9 @@ PAGE 03
   hi: घर के एक बूढ़े दादाजी चाहते थे कि बच्चे पेड़ पर न चढ़ें। इसलिए उन्होंने कहा, "इस पेड़ पर एक भूत रहता है, और उसे पेड़ पर चढ़ने वाले बच्चे बिल्कुल पसंद नहीं!" बाकी बच्चे डरकर भाग गए।
 PAGE 04
   image: vivekananda-fearless-p04
-  en: But Naren thought, "Is this really true? Let me find out." He climbed the tree again and sat on a branch.
-  te: కానీ నరేన్ ఆలోచించాడు: "ఇది నిజమేనా? నేనే తెలుసుకుంటాను." మళ్ళీ చెట్టు ఎక్కి ఒక కొమ్మ మీద కూర్చున్నాడు.
-  hi: पर नरेन ने सोचा, "क्या यह बात सच है? मैं ख़ुद पता लगाऊँगा।" वह फिर से पेड़ पर चढ़ा और एक डाल पर बैठ गया।
+  en: But Naren thought, "Is this really true? Let me find out." Rustle, rustle, up he climbed again, and sat down on a branch.
+  te: కానీ నరేన్ ఆలోచించాడు: "ఇది నిజమేనా? నేనే తెలుసుకుంటాను." గలగలమంటూ మళ్ళీ చెట్టు ఎక్కి, ఒక కొమ్మ మీద కూర్చున్నాడు.
+  hi: पर नरेन ने सोचा, "क्या यह बात सच है? मैं ख़ुद पता लगाऊँगा।" सरसर करता वह फिर से पेड़ पर चढ़ा और एक डाल पर बैठ गया।
 PAGE 05
   image: vivekananda-fearless-p05
   en: A worried friend called out, "Naren, the ghost!" Naren laughed. "We have played here so many days and never met a ghost. If there was one, we would have met it long ago!"
@@ -214,9 +214,9 @@ PAGE 02
   hi: एक दिन, जब वह ग्यारह साल की थी, सरोजिनी गणित का एक मुश्किल सवाल हल कर रही थी। उसने बहुत कोशिश की, पर जवाब आ ही नहीं रहा था।
 PAGE 03
   image: sarojini-naidu-poems-p03
-  en: Then suddenly, instead of the answer, a whole poem came into her head! She wrote it down, line by line. That was the start of her poems.
-  te: అప్పుడు హఠాత్తుగా, జవాబుకి బదులు ఒక కవిత మొత్తం ఆమె మనసులోకి వచ్చేసింది! దాన్ని ఒక్కో లైనుగా రాసేసింది. అలా మొదలయ్యాయి ఆమె కవితలు.
-  hi: तभी अचानक, जवाब की जगह एक पूरी कविता उसके मन में आ गई! उसने उसे लाइन-दर-लाइन लिख डाला। यहीं से उसकी कविताओं की शुरुआत हुई।
+  en: Then suddenly, instead of the answer, a whole poem came into her head. She picked up her pen and wrote it down, line by line. That was the start of her poems.
+  te: అప్పుడు హఠాత్తుగా, జవాబుకి బదులు ఒక కవిత మొత్తం ఆమె మనసులోకి వచ్చేసింది. పెన్ను తీసుకుని, ఒక్కో లైనుగా రాసేసింది. అలా మొదలయ్యాయి ఆమె కవితలు.
+  hi: तभी अचानक, जवाब की जगह एक पूरी कविता उसके मन में आ गई। उसने पेन उठाया और लाइन-दर-लाइन लिख डाला। यहीं से उसकी कविताओं की शुरुआत हुई।
 PAGE 04
   image: sarojini-naidu-poems-p04
   en: After that, she wrote and wrote. When she was thirteen, she wrote one very long poem, with thirteen hundred lines, in just six days!
@@ -249,9 +249,9 @@ ASK sn-days [story-ask]
   accept-te: ఆరు, ఆరు రోజులు, ఆరు రోజుల్లో, 6, aaru
   accept-hi: छह, छः, छह दिन, छह दिनों में, 6, chhah, chhe
 ASK sn-why [story-why]
-  en: The poem came when the sum would not. If you wrote a poem today, what would it be about? Tell me one line!
-  te: లెక్క రానప్పుడు కవిత వచ్చింది. నువ్వు ఈ రోజు ఒక కవిత రాస్తే, దేని గురించి రాస్తావు? ఒక్క లైను చెప్పు!
-  hi: सवाल का जवाब नहीं आया, पर कविता आ गई। अगर आज तुम्हें एक कविता लिखनी हो, तो किस बारे में होगी? एक लाइन बताओ!
+  en: The sum would not come, but a poem did. If you wrote a poem right now, what would it be about? Say one line.
+  te: లెక్క రాలేదు, కానీ కవిత వచ్చింది. నువ్వు ఇప్పుడు ఒక కవిత రాస్తే, దేని గురించి రాస్తావు? ఒక్క లైను చెప్పు.
+  hi: सवाल का जवाब नहीं आया, पर कविता आ गई। अगर तुम अभी एक कविता लिखो, तो वह किस बारे में होगी? एक लाइन बताओ।
   ideas: any topic is lovely: mother, rain, the moon, a cat, mangoes, a festival, a friend; any line the child says is a poem; why it came: her mind was full of words, she loved words and nature, sometimes when we rest from one hard thing a new idea comes
 CHILD-ASKS sn-ca-poem
   q-en: What is a poem?
@@ -295,9 +295,9 @@ PAGE 02
   hi: रमन बड़े होकर वैज्ञानिक बने। 1921 में वे एक बड़े जहाज़ पर समुद्र पार करके इंग्लैंड गए, और वापस आए।
 PAGE 03
   image: cv-raman-blue-sea-p03
-  en: On the ship, he stood on the deck and looked at the water. It was a deep, beautiful blue. "Why is the sea so blue?" he wondered.
-  te: ఓడ మీద నిలబడి ఆయన నీళ్ళని చూశారు. సముద్రం ముదురు నీలంగా, ఎంతో అందంగా ఉంది. "సముద్రం ఇంత నీలంగా ఎందుకు ఉంది?" అని ఆలోచించారు.
-  hi: जहाज़ के डेक पर खड़े होकर उन्होंने पानी को देखा। वह गहरा, सुंदर नीला था। "समुद्र इतना नीला क्यों है?" वे सोचने लगे।
+  en: On the ship, he stood on the deck with the wind in his face and looked at the water. It was a deep, beautiful blue. "Why is the sea so blue?" he wondered.
+  te: ఓడ మీద, గాలి ముఖానికి తగులుతుంటే, నిలబడి ఆయన నీళ్ళని చూశారు. సముద్రం ముదురు నీలంగా, ఎంతో అందంగా ఉంది. "సముద్రం ఇంత నీలంగా ఎందుకు ఉంది?" అని ఆలోచించారు.
+  hi: जहाज़ के डेक पर, चेहरे से हवा टकराती रही, और वे खड़े होकर पानी को देखते रहे। वह गहरा, सुंदर नीला था। "समुद्र इतना नीला क्यों है?" वे सोचने लगे।
 PAGE 04
   image: cv-raman-blue-sea-p04
   en: Many people said, "The sea is blue because it shows the blue sky, like a mirror." But Raman wanted to check. He took out a small tool for looking at light, and looked at the sea through it.
@@ -345,9 +345,9 @@ CHILD-ASKS cr-ca-glass
   q-en: Is the water in my glass blue too?
   q-te: నా గ్లాసులో నీళ్ళు కూడా నీలంగా ఉంటాయా?
   q-hi: क्या मेरे गिलास का पानी भी नीला है?
-  a-en: A glass of water looks clear, because there is so little water. Only lots and lots of deep water, like the sea, shows its blue. What a good question!
-  a-te: గ్లాసులో నీళ్ళు కొంచెమే ఉంటాయి కదా, అందుకే తెల్లగా, స్వచ్ఛంగా కనిపిస్తాయి. సముద్రం లాగా బోలెడు లోతైన నీళ్ళు ఉంటేనే నీలి రంగు కనిపిస్తుంది. భలే ప్రశ్న అడిగావు!
-  a-hi: गिलास में पानी थोड़ा-सा होता है, इसलिए वह साफ़ दिखता है। समुद्र जैसा ढेर सारा गहरा पानी हो, तभी उसका नीला रंग दिखता है। कितना अच्छा सवाल पूछा!
+  a-en: A glass of water looks clear, because there is so little water. Only lots and lots of deep water, like the sea, shows its blue. Next time you fill a glass, look at the water closely.
+  a-te: గ్లాసులో నీళ్ళు కొంచెమే ఉంటాయి కదా, అందుకే తెల్లగా, స్వచ్ఛంగా కనిపిస్తాయి. సముద్రం లాగా బోలెడు లోతైన నీళ్ళు ఉంటేనే నీలి రంగు కనిపిస్తుంది. ఈసారి గ్లాసు నింపినప్పుడు, నీళ్ళని బాగా చూడు.
+  a-hi: गिलास में पानी थोड़ा-सा होता है, इसलिए वह साफ़ दिखता है। समुद्र जैसा ढेर सारा गहरा पानी हो, तभी उसका नीला रंग दिखता है। अगली बार गिलास भरो, तो पानी को ध्यान से देखना।
 CHILD-ASKS cr-ca-nobel
   q-en: What is the Nobel Prize?
   q-te: నోబెల్ బహుమతి అంటే ఏంటి?
@@ -371,9 +371,9 @@ PAGE 01
   hi: हरियाणा के करनाल शहर में कल्पना नाम की एक छोटी लड़की रहती थी। उसे बड़े, खुले आसमान को निहारना बहुत अच्छा लगता था।
 PAGE 02
   image: kalpana-chawla-dreams-p02
-  en: Near her town was a flying club. When small aeroplanes flew overhead, Kalpana ran outside to watch them. She dreamed, "One day, I will fly too!"
-  te: వాళ్ళ ఊరి దగ్గర ఒక ఫ్లయింగ్ క్లబ్ ఉండేది. చిన్న విమానాలు పైన ఎగురుతుంటే, కల్పన బయటికి పరుగెత్తి వాటిని చూసేది. "ఏదో ఒక రోజు నేను కూడా ఎగురుతాను!" అని కలలు కనేది.
-  hi: उसके शहर के पास एक फ़्लाइंग क्लब था। जब छोटे हवाई जहाज़ ऊपर से उड़ते, कल्पना दौड़कर बाहर आती और उन्हें देखती। वह सपना देखती, "एक दिन मैं भी उड़ूँगी!"
+  en: Near her town was a flying club. When small aeroplanes buzzed overhead, Kalpana ran outside and shaded her eyes to watch them. She dreamed, "One day, I will fly too!"
+  te: వాళ్ళ ఊరి దగ్గర ఒక ఫ్లయింగ్ క్లబ్ ఉండేది. చిన్న విమానాలు పైన రొద చేస్తూ ఎగురుతుంటే, కల్పన బయటికి పరుగెత్తి, కళ్ళ మీద చెయ్యి అడ్డం పెట్టుకుని చూసేది. "ఏదో ఒక రోజు నేను కూడా ఎగురుతాను!" అని కలలు కనేది.
+  hi: उसके शहर के पास एक फ़्लाइंग क्लब था। जब छोटे हवाई जहाज़ गूँजते हुए ऊपर से उड़ते, कल्पना दौड़कर बाहर आती और आँखों पर हाथ रखकर उन्हें देखती। वह सपना देखती, "एक दिन मैं भी उड़ूँगी!"
 PAGE 03
   image: kalpana-chawla-dreams-p03
   en: Kalpana read every book about aeroplanes she could find. She worked hard at school, and later studied how to build aeroplanes, in Chandigarh.
@@ -467,9 +467,9 @@ PAGE 04
   hi: यह सबको अच्छा नहीं लगा। स्कूल जाते समय कुछ लोग उन पर चिल्लाते और उन पर कीचड़ फेंकते। फिर भी सावित्रीबाई रुकीं नहीं।
 PAGE 05
   image: savitribai-phule-school-p05
-  en: She had a calm, clever plan. She carried an extra saree in her bag. At school she changed into the clean saree, and taught the girls with a smile.
-  te: ఆమె దగ్గర ఒక ప్రశాంతమైన, తెలివైన ఉపాయం ఉంది. సంచిలో ఇంకో చీర పెట్టుకుని వెళ్ళేవారు. బడికి వెళ్ళాక శుభ్రమైన చీర కట్టుకుని, చిరునవ్వుతో అమ్మాయిలకి పాఠాలు చెప్పేవారు.
-  hi: उनके पास एक शांत, समझदारी भरा उपाय था। वे अपने थैले में एक और साड़ी रखकर ले जातीं। स्कूल पहुँचकर साफ़ साड़ी पहनतीं, और मुस्कुराते हुए लड़कियों को पढ़ातीं।
+  en: She had a calm, clever plan. In her bag she carried an extra saree. At school she changed into the clean one, and taught the girls with a smile.
+  te: ఆమె దగ్గర ఒక ప్రశాంతమైన, తెలివైన ఉపాయం ఉంది. సంచిలో ఇంకో చీర పెట్టుకుని వెళ్ళేవారు. బడిలో శుభ్రమైన చీర కట్టుకుని, చిరునవ్వుతో అమ్మాయిలకి పాఠాలు చెప్పేవారు.
+  hi: उनके पास एक शांत, समझदारी भरा उपाय था। थैले में वे एक और साड़ी रखकर ले जातीं। स्कूल में साफ़ साड़ी पहनतीं, और मुस्कुराते हुए लड़कियों को पढ़ातीं।
 PAGE 06
   image: savitribai-phule-school-p06
   en: Savitribai and Jyotirao opened many more schools. Many people call her India's first woman teacher. Today, crores of girls go to school, thanks to brave people like her.
@@ -543,9 +543,9 @@ PAGE 03
   hi: सड़क के किनारे मील के पत्थर नाम के छोटे पत्थर लगे थे। हर पत्थर पर एक अंग्रेज़ी अंक लिखा था, जो बताता था कि शहर कितना दूर है।
 PAGE 04
   image: vidyasagar-milestones-p04
-  en: Ishwar looked at each stone carefully and asked his father about the numbers. Stone by stone, he learned to read the English numbers, all on the way!
-  te: ఈశ్వర్ ప్రతి రాయినీ జాగ్రత్తగా చూసి, ఆ అంకెల గురించి నాన్నగారిని అడిగాడు. ఒక్కో రాయి చూస్తూ, దారిలోనే ఇంగ్లీష్ అంకెలు చదవడం నేర్చేసుకున్నాడు!
-  hi: ईश्वर हर पत्थर को ध्यान से देखता और पिताजी से अंकों के बारे में पूछता। पत्थर-दर-पत्थर, रास्ते में ही उसने अंग्रेज़ी अंक पढ़ना सीख लिया!
+  en: At every stone, Ishwar stopped, looked closely and asked his father, "What does this number say?" Stone by stone, he learned to read the English numbers, all on the way!
+  te: ప్రతి రాయి దగ్గరా ఈశ్వర్ ఆగి, దగ్గరగా చూసి, "ఈ అంకె ఏం చెప్తోంది నాన్నా?" అని అడిగాడు. ఒక్కో రాయి చూస్తూ, దారిలోనే ఇంగ్లీష్ అంకెలు చదవడం నేర్చేసుకున్నాడు!
+  hi: हर पत्थर के पास ईश्वर रुकता, ध्यान से देखता और पिताजी से पूछता, "यह अंक क्या कह रहा है?" पत्थर-दर-पत्थर, रास्ते में ही उसने अंग्रेज़ी अंक पढ़ना सीख लिया!
 PAGE 05
   image: vidyasagar-milestones-p05
   en: When they reached Kolkata, his father was amazed. Little Ishwar could already read the English numbers, and nobody had given him a single book!
@@ -614,9 +614,9 @@ PAGE 01
   hi: बहुत साल पहले, तमिलनाडु के मंदिरों वाले शहर कुंभकोणम में रामानुजन नाम का एक लड़का रहता था। उसे सबसे ज़्यादा प्यार संख्याओं से था।
 PAGE 02
   image: ramanujan-numbers-p02
-  en: Paper cost a lot, so Ramanujan did his sums on a slate. He wrote, wiped it clean, and wrote again, over and over.
-  te: అప్పట్లో కాగితం ఖరీదు. అందుకే రామానుజన్ పలక మీద లెక్కలు చేసేవాడు. రాసి, తుడిచి, మళ్ళీ రాసి, అలా మళ్ళీ మళ్ళీ చేసేవాడు.
-  hi: काग़ज़ महँगा था, इसलिए रामानुजन स्लेट पर सवाल हल करता था। लिखता, मिटाता, फिर लिखता, बार-बार।
+  en: Paper cost a lot, so Ramanujan did his sums on a slate. Scratch, scratch, he wrote. Swish, he wiped it clean. Then he wrote again, over and over.
+  te: అప్పట్లో కాగితం ఖరీదు. అందుకే రామానుజన్ పలక మీద లెక్కలు చేసేవాడు. గీ గీ మని రాసేవాడు, తుడిచేసేవాడు, మళ్ళీ రాసేవాడు, అలా మళ్ళీ మళ్ళీ.
+  hi: काग़ज़ महँगा था, इसलिए रामानुजन स्लेट पर सवाल हल करता था। खट-खट लिखता, सटासट मिटाता, फिर लिखता, बार-बार।
 PAGE 03
   image: ramanujan-numbers-p03
   en: When he was about fifteen, he found a thick maths book full of rules about numbers. He tried to work out every single one by himself!
