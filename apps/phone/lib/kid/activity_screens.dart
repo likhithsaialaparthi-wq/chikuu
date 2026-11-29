@@ -65,6 +65,21 @@ class _QuizScreenState extends State<QuizScreen> {
   int _i = 0, _tries = 0;
   final Set<String> _wrong = {};
   bool _right = false;
+  final _scroll = ScrollController();
+
+  @override
+  void dispose() {
+    _scroll.dispose();
+    super.dispose();
+  }
+
+  /// Bring "Well done! / Try again!" and Next into view (they sit under the options).
+  void _showNote() => WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (_scroll.hasClients) {
+          _scroll.animateTo(_scroll.position.maxScrollExtent,
+              duration: const Duration(milliseconds: 300), curve: Curves.easeOut);
+        }
+      });
 
   void _tap(KidQuestion q, KidOption o) {
     _tries++;
@@ -75,13 +90,17 @@ class _QuizScreenState extends State<QuizScreen> {
       _moods.play('surprised');
       setState(() => _wrong.add(o.id));
     }
+    _showNote();
   }
 
-  void _next() => setState(() {
-        _i++;
-        _wrong.clear();
-        _right = false;
-      });
+  void _next() {
+    setState(() {
+      _i++;
+      _wrong.clear();
+      _right = false;
+    });
+    if (_scroll.hasClients) _scroll.jumpTo(0);
+  }
 
   String? _line(List<String> lines) => lines.isEmpty ? null : lines[(_i + _tries) % lines.length];
 
@@ -108,9 +127,13 @@ class _QuizScreenState extends State<QuizScreen> {
               );
             }
             final q = all[_i];
-            return ListView(padding: const EdgeInsets.fromLTRB(16, 4, 16, 16), children: [
-              KidPictureCard(picture: q.picture, icon: widget.activity.icon, height: _cardHeight(context)),
-              const SizedBox(height: 12),
+            return ListView(controller: _scroll, padding: const EdgeInsets.fromLTRB(16, 4, 16, 16), children: [
+              // no picture for this question: no empty card, so the options and Next fit on screen
+              if (q.picture != null) ...[
+                KidPictureCard(picture: q.picture, icon: widget.activity.icon, height: _cardHeight(context)),
+                const SizedBox(height: 12),
+              ] else
+                const SizedBox(height: 8),
               Text(q.text, key: const Key('quiz-question'), textAlign: TextAlign.center, style: headStyle(size: 22)),
               const SizedBox(height: 12),
               for (var r = 0; r < q.options.length; r += 2)

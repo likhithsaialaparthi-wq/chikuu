@@ -8,6 +8,7 @@ For each image id used in the packs with no file in images/graphic or images/rea
   number  - number-N: the digit(s)
   clock   - clock-H-MM: a clock face at that time
   colour  - colour-<name>: a colour swatch
+  coins / notes - coin-5, coins-5-2-1, note-10: each coin or note with its value
   photo   - the closest real photo we already have, by the words in the id (e.g. bee-flower-garden -> bee-flower)
   emoji   - a matching emoji (with a count when the brief asks for N things, e.g. "eight small clay diyas")
 Ids with no match get nothing; the app then shows its plain placeholder.
@@ -157,6 +158,16 @@ def stand_in(image_id, shows, photos):
     m = re.fullmatch(r"clock-(\d{1,2})-(\d{2})", image_id)
     if m:
         return {"clock": f"{int(m.group(1))}:{m.group(2)}"}
+    # money: coins/notes drawn with their value, so "which is the 5 rupee coin?" can be answered
+    m = re.fullmatch(r"coin-(\d+)", image_id) or re.fullmatch(r"coins((?:-\d+)+)", image_id)
+    if m:
+        return {"coins": [int(v) for v in m.group(1).strip("-").split("-")]}
+    m = re.fullmatch(r"coins-count-(\d+)", image_id)
+    if m:
+        return {"coins": [1] * min(int(m.group(1)), 20)}
+    m = re.fullmatch(r"note-(\d+)", image_id)
+    if m:
+        return {"notes": [int(m.group(1))]}
     m = re.fullmatch(r"colour-([a-z]+)", image_id)
     if m and m.group(1) in COLOURS:
         return {"colour": "grey" if m.group(1) == "gray" else m.group(1)}

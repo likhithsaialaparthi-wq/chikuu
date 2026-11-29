@@ -13,7 +13,19 @@ import '../app/theme.dart';
 class StandIn {
   final String? letter, clock, colour, photo, emoji;
   final int? number, count;
-  const StandIn({this.letter, this.number, this.clock, this.colour, this.photo, this.emoji, this.count});
+
+  /// Coin or note values, drawn each with its number (e.g. [5, 2, 1]).
+  final List<int> coins, notes;
+  const StandIn(
+      {this.letter,
+      this.number,
+      this.clock,
+      this.colour,
+      this.photo,
+      this.emoji,
+      this.count,
+      this.coins = const [],
+      this.notes = const []});
 
   factory StandIn.fromJson(Map<String, dynamic> j) => StandIn(
         letter: j['letter'] as String?,
@@ -23,6 +35,8 @@ class StandIn {
         photo: j['photo'] as String?,
         emoji: j['emoji'] as String?,
         count: (j['count'] as num?)?.toInt(),
+        coins: [for (final v in (j['coins'] as List? ?? const [])) (v as num).toInt()],
+        notes: [for (final v in (j['notes'] as List? ?? const [])) (v as num).toInt()],
       );
 }
 
@@ -106,6 +120,7 @@ class StandInPicture extends StatelessWidget {
     if (s.clock != null) {
       return SizedBox.square(dimension: side * 0.84, child: CustomPaint(painter: _ClockPainter(s.clock!)));
     }
+    if (s.coins.isNotEmpty || s.notes.isNotEmpty) return _money(side);
     final e = s.emoji ?? '⭐';
     final n = (s.count ?? 1).clamp(1, 20);
     if (n == 1) return FittedBox(child: Text(e, style: TextStyle(fontSize: side * 0.6)));
@@ -121,6 +136,36 @@ class StandInPicture extends StatelessWidget {
           SizedBox.square(dimension: cell, child: FittedBox(child: Text(e, style: TextStyle(fontSize: cell * 0.8)))),
       ],
     );
+  }
+}
+
+extension on StandInPicture {
+  /// Coins: gold circles with the value; notes: green notes with ₹ and the value.
+  Widget _money(double side) {
+    final items = [for (final v in s.coins) (v, false), for (final v in s.notes) (v, true)];
+    final perRow = items.length <= 3 ? items.length : (items.length <= 6 ? 3 : 5);
+    final cell = side * 0.84 / perRow;
+    return Wrap(alignment: WrapAlignment.center, runAlignment: WrapAlignment.center, children: [
+      for (final (v, note) in items)
+        Padding(
+          padding: EdgeInsets.all(cell * 0.05),
+          child: Container(
+            width: note ? cell * 0.9 : cell * 0.82,
+            height: note ? cell * 0.5 : cell * 0.82,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              color: note ? C.greenSoft : C.sun,
+              shape: note ? BoxShape.rectangle : BoxShape.circle,
+              borderRadius: note ? BorderRadius.circular(cell * 0.06) : null,
+              border: Border.all(color: note ? C.green : C.orangeDeep, width: cell * 0.04),
+            ),
+            child: Padding(
+              padding: EdgeInsets.all(cell * 0.1),
+              child: FittedBox(child: Text(note ? '₹$v' : '$v', style: headStyle(size: cell * 0.4, color: C.pInk))),
+            ),
+          ),
+        ),
+    ]);
   }
 }
 
