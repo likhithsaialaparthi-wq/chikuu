@@ -1,0 +1,304 @@
+// The kid side from the wireframe: Kid -> greeting -> Start -> six activities.
+import 'dart:convert';
+import 'dart:ui' show PointerDeviceKind;
+
+import 'package:chikuu_phone/app/content.dart';
+import 'package:chikuu_phone/app/controller.dart';
+import 'package:chikuu_phone/app/theme.dart';
+import 'package:chikuu_phone/kid/activity_screens.dart';
+import 'package:chikuu_phone/kid/friend_3d_view.dart';
+import 'package:chikuu_phone/kid/kid_home.dart';
+import 'package:chikuu_phone/library/library_store.dart';
+import 'package:chikuu_phone/library/models.dart';
+import 'package:chikuu_phone/parent/friends_3d_screen.dart';
+import 'package:chikuu_phone/parent/parent_entry.dart';
+import 'package:chikuu_phone/store/prefs.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import '../library/fixtures.dart';
+
+/// Bundled core from the fixtures; topics and packs from memory (no DB).
+class _Store extends LibraryStore {
+  final Map<String, TopicPack> packs;
+  _Store(String core, this.packs) : super(null, () async => core);
+  @override
+  Future<List<TopicTags>> topics() async => [for (final p in packs.values) p.tags];
+  @override
+  Future<TopicPack?> topicPack(String id) async => packs[id];
+}
+
+Map<String, Object?> _topic(String id, String area, List<Map<String, Object?>> blocks) => {
+      'id': id,
+      'title': {'en': id},
+      'ages': [3, 8],
+      'area': area,
+      'months': ['all'],
+      'tradition': ['all'],
+      'region': ['all'],
+      'languages': ['en', 'te', 'hi'],
+      'images': {},
+      'blocks': blocks,
+    };
+
+Map<String, Object?> _e(String kind, String id, String text, [Map<String, Object?> more = const {}]) =>
+    {'kind': kind, 'id': id, 'text': {'en': text}, ...more};
+
+Map<String, Object?> _item(String id, String word) =>
+    _e('ITEM', id, 'This is $word.', {'image': 'img-$id', 'accept': {'en': [word]}});
+
+final _maths = _topic('addition', 'numbers', [
+  {
+    'type': 'lesson',
+    'entries': [
+      _e('KIND', 'cheer', '{surya} claps for you.'),
+      _e('KIND', 'retry', 'Count once more, slowly.'),
+      _item('n3', '3'),
+      _item('n4', '4'),
+      _item('n5', '5'),
+      _e('ASK', 'q1', 'Two and two make?', {'options': ['n3', 'n4', 'n5'], 'answer': 'n4'}),
+      _e('ASK', 'q-open', 'What do you count at home?'), // no options: not a tap question
+      _e('ASK', 'q2', 'Two and three make?', {'options': ['n5', 'n3'], 'answer': 'n5'}),
+    ],
+  },
+]);
+
+final _stories = _topic('stories-aesop', 'stories', [
+  {
+    'type': 'story',
+    'id': 'crow',
+    'title': {'en': 'The Thirsty Crow'},
+    'entries': [
+      _e('PAGE', 'p1', 'A crow was very thirsty.', {'image': 'crow-p1'}),
+      _e('PAGE', 'p2', 'It found a pot with a little water.', {'image': 'crow-p2'}),
+      _e('PAGE', 'p3', 'Pebble by pebble, the water came up.', {'image': 'crow-p3'}),
+    ],
+  },
+  {
+    'type': 'story',
+    'id': 'lion',
+    'title': {'en': 'The Lion and the Mouse'},
+    'entries': [_e('PAGE', 'l1', 'A lion was sleeping.', {'image': 'lion-p1'})],
+  },
+]);
+
+final _words = _topic('vocab-fruits', 'language', [
+  {
+    'type': 'lesson',
+    'entries': [_item('mango', 'mango'), _item('banana', 'banana')],
+  },
+]);
+
+final _letters = _topic('english-alphabet', 'literacy', [
+  {
+    'type': 'lesson',
+    'entries': [_item('letter-a', 'a'), _item('apple', 'apple')],
+  },
+]);
+
+late String _core;
+late Map<String, Object?> _chhath;
+final List<String> _friendsAsked = [];
+
+Future<AppController> _pump(WidgetTester t, {String nickname = 'Asha', bool realFestival = false}) async {
+  t.view.physicalSize = const Size(1080, 2400);
+  t.view.devicePixelRatio = 2.0;
+  addTearDown(t.view.reset);
+  final app = (await t.runAsync(() async {
+    SharedPreferences.setMockInitialValues({
+      'nickname': nickname,
+      'lang': 'en',
+      // the parent chose the Chhath topic's tradition and region
+      if (realFestival) 'library_filter': '{"traditions":["hindu"],"regions":["north"]}',
+    });
+    final prefs = await Prefs.open();
+    final packs = {
+      for (final j in [_maths, _stories, _words, _letters, if (realFestival) _chhath]) j['id'] as String: TopicPack.fromJson(j),
+    };
+    return AppController(prefs, await Content.load(_Store(_core, packs)));
+  }))!;
+  await t.pumpWidget(MaterialApp(theme: parentTheme(), home: ParentEntry(app: app, session: ParentSession())));
+  await t.pumpAndSettle();
+  return app;
+}
+
+Future<void> _tap(WidgetTester t, Finder f) async {
+  await t.ensureVisible(f);
+  await t.pumpAndSettle();
+  await t.tap(f);
+  await t.pumpAndSettle();
+}
+
+Future<void> _openMenu(WidgetTester t) async {
+  await _tap(t, find.byKey(const Key('login-kid')));
+  await _tap(t, find.byKey(const Key('kid-start')));
+}
+
+Future<void> _openActivity(WidgetTester t, KidActivity a) async {
+  await _openMenu(t);
+  await _tap(t, find.byKey(Key('kid-activity-${a.name}')));
+  await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
+  await t.pumpAndSettle();
+}
+
+String _question(WidgetTester t) => t.widget<Text>(find.byKey(const Key('quiz-question'))).data!;
+
+KidChoiceButton _choice(WidgetTester t, String id) => t.widget<KidChoiceButton>(find.byKey(Key('quiz-option-$id')));
+
+String? _mood(WidgetTester t) => t.widget<Friend3dView>(find.byType(Friend3dView)).moods?.last;
+
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+  setUpAll(() {
+    final lib = FakeLibrary();
+    _core = lib.coreBody;
+    _chhath = (jsonDecode(utf8.decode(lib.files.entries.firstWhere((e) => e.key.startsWith('packs/festival-chhath')).value)) as Map)
+        .cast();
+  });
+  setUp(() {
+    TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
+        .setMockMethodCallHandler(const MethodChannel('flutter_tts'), (_) async => 1);
+    _friendsAsked.clear();
+    Friend3dView.debugBuilder = (_, id) {
+      _friendsAsked.add(id);
+      return Center(child: Text('3D $id'));
+    };
+  });
+  tearDown(() => Friend3dView.debugBuilder = null);
+
+  testWidgets('Kid -> greeting with the child name and the lead friend -> Start -> six activities', (t) async {
+    final app = await _pump(t);
+    await _tap(t, find.byKey(const Key('login-kid')));
+    expect(find.text('Hello, Asha!'), findsOneWidget);
+    expect(_friendsAsked.last, app.content.registry.lead!.id);
+    expect(find.byKey(const Key('login-parent')), findsNothing);
+
+    await _tap(t, find.byKey(const Key('kid-start')));
+    for (final a in KidActivity.values) {
+      expect(find.byKey(Key('kid-activity-${a.name}')), findsOneWidget, reason: a.title);
+      expect(find.text(a.title), findsOneWidget);
+    }
+    expect(KidActivity.values.map((a) => a.title),
+        ['Daily Questions', 'Stories', 'Word Training', 'Language', 'Maths', 'Creativity']);
+    // Labels are not clipped: every tile title draws in full (no overflow, no ellipsis).
+    expect(t.takeException(), isNull);
+
+    // back goes greeting -> Login, never into the parent space
+    await t.state<NavigatorState>(find.byType(Navigator)).maybePop();
+    await t.pumpAndSettle();
+    expect(find.byKey(const Key('kid-hello')), findsOneWidget);
+    await t.state<NavigatorState>(find.byType(Navigator)).maybePop();
+    await t.pumpAndSettle();
+    expect(find.byKey(const Key('login-kid')), findsOneWidget);
+  });
+
+  testWidgets('no child name: the greeting just says hello', (t) async {
+    await _pump(t, nickname: '');
+    await _tap(t, find.byKey(const Key('login-kid')));
+    expect(find.text('Hello!'), findsOneWidget);
+  });
+
+  testWidgets('Maths: a wrong tap greys that option, the right tap cheers and Next advances', (t) async {
+    await _pump(t);
+    await _openActivity(t, KidActivity.maths);
+    expect(_question(t), 'Two and two make?');
+    expect(find.text('What do you count at home?'), findsNothing);
+    for (final w in ['3', '4', '5']) {
+      expect(find.descendant(of: find.byType(KidChoiceButton), matching: find.text(w)), findsOneWidget);
+    }
+
+    await _tap(t, find.byKey(const Key('quiz-option-n3')));
+    expect(_choice(t, 'n3').enabled, isFalse);
+    expect(_choice(t, 'n3').state, ChoiceState.wrong);
+    expect(_choice(t, 'n4').enabled, isTrue);
+    expect(find.text('Count once more, slowly.'), findsOneWidget);
+    expect(_mood(t), 'surprised');
+    expect(find.text('Well done!'), findsNothing);
+
+    await _tap(t, find.byKey(const Key('quiz-option-n4')));
+    expect(find.text('Well done!'), findsOneWidget);
+    expect(find.text('Surya claps for you.'), findsOneWidget); // {surya} rendered from the registry
+    expect(_mood(t), 'cheer');
+
+    await _tap(t, find.byKey(const Key('kid-next')));
+    expect(_question(t), 'Two and three make?');
+    expect(_choice(t, 'n3').enabled, isTrue);
+    expect(_friendsAsked.toSet(), contains(kActivityFriend[KidActivity.maths]));
+  });
+
+  testWidgets('Daily Questions: a real festival pack question with its option words', (t) async {
+    await _pump(t, realFestival: true);
+    await _openActivity(t, KidActivity.dailyQuestions);
+    expect(_question(t), 'Which one is the soop basket? Show me!');
+    for (final w in ['sugarcane', 'soop', 'diya']) {
+      expect(find.descendant(of: find.byType(KidChoiceButton), matching: find.text(w)), findsOneWidget, reason: w);
+    }
+    expect(_friendsAsked.last, 'surya');
+  });
+
+  testWidgets('Stories: Next and Back change the page; the friend is Vennela', (t) async {
+    await _pump(t);
+    await _openActivity(t, KidActivity.stories);
+    expect(_friendsAsked.last, 'vennela');
+    expect(find.text('The Thirsty Crow'), findsOneWidget);
+    expect(find.text('A crow was very thirsty.'), findsOneWidget);
+    await _tap(t, find.byKey(const Key('kid-next')));
+    expect(find.text('It found a pot with a little water.'), findsOneWidget);
+    expect(find.text('A crow was very thirsty.'), findsNothing);
+    await _tap(t, find.byKey(const Key('kid-back')));
+    expect(find.text('A crow was very thirsty.'), findsOneWidget);
+    await _tap(t, find.byKey(const Key('story-another')));
+    expect(find.text('A lion was sleeping.'), findsOneWidget);
+  });
+
+  testWidgets('Word Training and Language show picture words with Next; each has its friend', (t) async {
+    await _pump(t);
+    await _openActivity(t, KidActivity.wordTraining);
+    expect(_friendsAsked.last, 'akka');
+    expect(find.text('mango'), findsOneWidget);
+    await _tap(t, find.byKey(const Key('kid-next')));
+    expect(find.text('banana'), findsOneWidget);
+
+    await t.state<NavigatorState>(find.byType(Navigator)).maybePop();
+    await t.pumpAndSettle();
+    await _tap(t, find.byKey(const Key('kid-activity-language')));
+    await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
+    await t.pumpAndSettle();
+    expect(_friendsAsked.last, 'vennela');
+    expect(find.text('A a'), findsOneWidget);
+    expect(find.text('Elder sister'), findsNothing);
+  });
+
+  testWidgets('Creativity: a drag draws a stroke, Clear empties the pad', (t) async {
+    await _pump(t);
+    await _openActivity(t, KidActivity.creativity);
+    expect(_friendsAsked.last, 'akka');
+    expect(find.text('Elder sister'), findsOneWidget); // akka's name from kPrototype3dNames
+    expect(find.text('Draw the mango!'), findsOneWidget);
+    DrawPainter painter() => t.widget<CustomPaint>(find.byKey(const Key('draw-pad'))).painter! as DrawPainter;
+    expect(painter().strokes, isEmpty);
+
+    await t.tap(find.byKey(const Key('crayon-2')));
+    await t.pump();
+    await t.drag(find.byKey(const Key('draw-pad')), const Offset(120, 40), kind: PointerDeviceKind.touch);
+    await t.pumpAndSettle();
+    expect(painter().strokes, hasLength(1));
+    expect(painter().strokes.single.color, kCrayons[2]);
+    expect(painter().strokes.single.points.length, greaterThan(1));
+
+    await _tap(t, find.byKey(const Key('draw-clear')));
+    expect(painter().strokes, isEmpty);
+  });
+
+  testWidgets('the parent 3D friends screen still switches friends through Friend3dView', (t) async {
+    final app = await _pump(t);
+    await t.pumpWidget(MaterialApp(theme: parentTheme(), home: Friends3dScreen(app: app)));
+    await t.pumpAndSettle();
+    expect(_friendsAsked.last, 'surya');
+    await t.tap(find.byKey(const Key('friend3d-akka')));
+    await t.pumpAndSettle();
+    expect(_friendsAsked.last, 'akka');
+  });
+}

@@ -7,7 +7,7 @@ import 'package:flutter/material.dart';
 
 import '../app/controller.dart';
 import '../app/theme.dart';
-import 'friends_3d_screen.dart';
+import '../kid/kid_home.dart';
 import 'parent_shell.dart';
 
 /// Which parent is unlocked in this app run. Kept outside the widget so a
@@ -254,7 +254,7 @@ class _ParentEntryState extends State<ParentEntry> with SingleTickerProviderStat
         key: const Key('login-kid'),
         label: 'Kid',
         icon: Icons.child_care,
-        onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => Friends3dScreen(app: widget.app))),
+        onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => KidGreetingScreen(app: widget.app))),
       ),
     ]);
   }

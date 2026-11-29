@@ -1,0 +1,237 @@
+// The kid side: greeting ("Hello, <child>!", the lead friend, Start), the menu
+// of six activities, and the frame every activity screen shares (wavy title
+// band, content, the activity's 3D friend at the bottom). Text and taps only:
+// no voice, no AI. No way from here to the parent screens.
+import 'package:flutter/material.dart';
+
+import '../app/controller.dart';
+import '../app/theme.dart';
+import '../library/library_image.dart';
+import 'activity_screens.dart';
+import 'friend_3d_view.dart';
+import 'kid_library.dart';
+
+enum KidActivity {
+  dailyQuestions('Daily Questions', Icons.lightbulb_outline, C.sun),
+  stories('Stories', Icons.auto_stories_outlined, C.grape),
+  wordTraining('Word Training', Icons.image_search, C.leaf),
+  language('Language', Icons.abc, C.sky),
+  maths('Maths', Icons.calculate_outlined, C.orange),
+  creativity('Creativity', Icons.brush_outlined, C.pink);
+
+  final String title;
+  final IconData icon;
+  final Color color;
+  const KidActivity(this.title, this.icon, this.color);
+}
+
+/// Which 3D friend joins each activity (ids from the friend registry / kFriend3dPages).
+const Map<KidActivity, String> kActivityFriend = {
+  KidActivity.dailyQuestions: 'surya',
+  KidActivity.maths: 'surya',
+  KidActivity.stories: 'vennela',
+  KidActivity.language: 'vennela',
+  KidActivity.wordTraining: 'akka',
+  KidActivity.creativity: 'akka',
+};
+
+/// Library areas behind the question activities.
+const Set<String> kDailyQuestionAreas = {'world', 'festivals', 'thinking', 'feelings', 'body'};
+
+class KidGreetingScreen extends StatelessWidget {
+  final AppController app;
+  const KidGreetingScreen({super.key, required this.app});
+
+  @override
+  Widget build(BuildContext context) {
+    final name = app.prefs.nickname.trim();
+    final lead = app.content.registry.lead?.id;
+    return Scaffold(
+      backgroundColor: C.pBg,
+      body: SafeArea(
+        child: Column(children: [
+          Align(
+            alignment: Alignment.centerLeft,
+            child: IconButton(
+                tooltip: 'Back', icon: const Icon(Icons.arrow_back), onPressed: () => Navigator.maybePop(context)),
+          ),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 20),
+            child: Text(name.isEmpty ? 'Hello!' : 'Hello, $name!',
+                key: const Key('kid-hello'), textAlign: TextAlign.center, style: headStyle(size: 34)),
+          ),
+          const SizedBox(height: 12),
+          Expanded(child: lead == null ? const SizedBox.shrink() : Friend3dView(friendId: lead)),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(24, 12, 24, 24),
+            child: BigButton(
+              key: const Key('kid-start'),
+              label: 'Start',
+              icon: Icons.play_arrow_rounded,
+              onPressed: () =>
+                  Navigator.push(context, MaterialPageRoute(builder: (_) => KidMenuScreen(app: app))),
+            ),
+          ),
+        ]),
+      ),
+    );
+  }
+}
+
+class KidMenuScreen extends StatelessWidget {
+  final AppController app;
+  const KidMenuScreen({super.key, required this.app});
+
+  Widget _tile(BuildContext context, KidActivity a) => Material(
+        color: Colors.transparent,
+        child: InkWell(
+          key: Key('kid-activity-${a.name}'),
+          borderRadius: BorderRadius.circular(26),
+          onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => activityScreen(app, a))),
+          child: Container(
+            // No fixed height: a two-line label makes the tile taller instead of clipping.
+            padding: const EdgeInsets.fromLTRB(10, 18, 10, 16),
+            decoration: cardBox(radius: 26),
+            child: Column(mainAxisSize: MainAxisSize.min, children: [
+              Container(
+                width: 84,
+                height: 84,
+                decoration: BoxDecoration(color: a.color, shape: BoxShape.circle),
+                child: Icon(a.icon, size: 46, color: Colors.white),
+              ),
+              const SizedBox(height: 10),
+              Text(a.title, textAlign: TextAlign.center, maxLines: 2, style: headStyle(size: 19)),
+            ]),
+          ),
+        ),
+      );
+
+  @override
+  Widget build(BuildContext context) {
+    final all = KidActivity.values;
+    return Scaffold(
+      backgroundColor: C.pBg,
+      appBar: AppBar(backgroundColor: C.pBg, title: Text('What shall we do?', style: headStyle(size: 22))),
+      body: ListView(padding: const EdgeInsets.fromLTRB(16, 4, 16, 24), children: [
+        for (var i = 0; i < all.length; i += 2)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 14),
+            child: IntrinsicHeight(
+              child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                Expanded(child: _tile(context, all[i])),
+                const SizedBox(width: 14),
+                Expanded(child: i + 1 < all.length ? _tile(context, all[i + 1]) : const SizedBox.shrink()),
+              ]),
+            ),
+          ),
+      ]),
+    );
+  }
+}
+
+/// Soft wave along the bottom of the title band.
+class _WaveClipper extends CustomClipper<Path> {
+  @override
+  Path getClip(Size s) => Path()
+    ..lineTo(0, s.height - 18)
+    ..quadraticBezierTo(s.width * 0.25, s.height, s.width * 0.5, s.height - 14)
+    ..quadraticBezierTo(s.width * 0.75, s.height - 28, s.width, s.height - 10)
+    ..lineTo(s.width, 0)
+    ..close();
+  @override
+  bool shouldReclip(covariant CustomClipper<Path> old) => false;
+}
+
+/// The layout every activity shares: wavy title band, [child], the activity's friend.
+class KidActivityFrame extends StatelessWidget {
+  final AppController app;
+  final KidActivity activity;
+  final FriendMoods moods;
+  final Widget child;
+  final double friendHeight;
+  const KidActivityFrame(
+      {super.key, required this.app, required this.activity, required this.moods, required this.child, this.friendHeight = 170});
+
+  @override
+  Widget build(BuildContext context) {
+    final friend = kActivityFriend[activity]!;
+    final name = friendDisplayName(app, friend, app.prefs.lang);
+    return Scaffold(
+      backgroundColor: C.pBg,
+      body: Column(children: [
+        ClipPath(
+          clipper: _WaveClipper(),
+          child: Container(
+            color: activity.color,
+            padding: EdgeInsets.fromLTRB(4, MediaQuery.paddingOf(context).top + 4, 16, 30),
+            child: Row(children: [
+              IconButton(
+                tooltip: 'Back',
+                icon: const Icon(Icons.arrow_back, color: Colors.white),
+                onPressed: () => Navigator.maybePop(context),
+              ),
+              Expanded(child: Text(activity.title, maxLines: 2, style: headStyle(size: 26, color: Colors.white))),
+            ]),
+          ),
+        ),
+        Expanded(child: child),
+        SizedBox(
+          height: friendHeight,
+          child: Stack(children: [
+            Positioned.fill(child: Friend3dView(friendId: friend, moods: moods)),
+            if (name.isNotEmpty)
+              Positioned(left: 12, bottom: 8, child: StatusPill(name, fg: C.pInk, bg: C.biscuit)),
+          ]),
+        ),
+      ]),
+    );
+  }
+}
+
+/// A big rounded white card holding a library picture (or a soft placeholder).
+class KidPictureCard extends StatelessWidget {
+  final KidPicture? picture;
+  final IconData icon;
+  final double height;
+  const KidPictureCard({super.key, required this.picture, required this.icon, required this.height});
+
+  @override
+  Widget build(BuildContext context) {
+    final placeholder = Container(
+      height: height,
+      width: double.infinity,
+      color: C.biscuit,
+      child: Icon(icon, size: 72, color: C.pMute),
+    );
+    final p = picture;
+    return Container(
+      height: height,
+      width: double.infinity,
+      decoration: cardBox(radius: 28),
+      clipBehavior: Clip.antiAlias,
+      child: p == null
+          ? placeholder
+          : LibraryImage(path: p.path, fallbackPath: p.fallback, placeholder: placeholder),
+    );
+  }
+}
+
+/// A short message under the picture: well done (green) or try again (amber).
+class KidNote extends StatelessWidget {
+  final String title;
+  final String? text;
+  final bool good;
+  const KidNote({super.key, required this.title, this.text, required this.good});
+
+  @override
+  Widget build(BuildContext context) => Container(
+        width: double.infinity,
+        padding: const EdgeInsets.all(14),
+        decoration: BoxDecoration(color: good ? C.greenSoft : C.pAmberSoft, borderRadius: BorderRadius.circular(20)),
+        child: Column(children: [
+          Text(title, textAlign: TextAlign.center, style: headStyle(size: 22, color: good ? C.green : C.pAmber)),
+          if (text != null && text!.isNotEmpty)
+            Text(text!, textAlign: TextAlign.center, style: bodyStyle(size: 16)),
+        ]),
+      );
+}

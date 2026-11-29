@@ -1,0 +1,486 @@
+// The six kid activities. Questions (Daily Questions, Maths), story pages,
+// picture words (Word Training, Language) and a finger drawing pad (Creativity).
+// Content comes from the library through KidLibrary; text and taps only.
+import 'dart:math';
+
+import 'package:flutter/material.dart';
+
+import '../app/controller.dart';
+import '../app/theme.dart';
+import '../library/library_image.dart';
+import 'friend_3d_view.dart';
+import 'kid_home.dart';
+import 'kid_library.dart';
+
+Widget activityScreen(AppController app, KidActivity a) => switch (a) {
+      KidActivity.dailyQuestions => QuizScreen(app: app, activity: a, areas: kDailyQuestionAreas),
+      KidActivity.maths => QuizScreen(app: app, activity: a, areas: const {'numbers'}),
+      KidActivity.stories => StoryScreen(app: app),
+      KidActivity.wordTraining => ItemsScreen(app: app, activity: a, areas: const {'language'}),
+      KidActivity.language => ItemsScreen(app: app, activity: a, areas: const {'literacy'}, letters: true),
+      KidActivity.creativity => DrawScreen(app: app),
+    };
+
+double _cardHeight(BuildContext context) {
+  final s = MediaQuery.sizeOf(context);
+  return min(s.width * 0.7, s.height * 0.3);
+}
+
+Widget _loading(AsyncSnapshot<Object?> snap) => Center(
+      child: snap.connectionState == ConnectionState.done
+          ? Padding(
+              padding: const EdgeInsets.all(24),
+              child: Text('Nothing here yet.', textAlign: TextAlign.center, style: headStyle(size: 20, color: C.pMute)),
+            )
+          : const CircularProgressIndicator(),
+    );
+
+Widget _navRow({VoidCallback? onBack, VoidCallback? onNext, String nextLabel = 'Next'}) => Row(children: [
+      Expanded(
+        child: OutlinedButton.icon(
+          key: const Key('kid-back'),
+          onPressed: onBack,
+          icon: const Icon(Icons.arrow_back),
+          label: const Text('Back'),
+        ),
+      ),
+      const SizedBox(width: 12),
+      Expanded(child: BigButton(key: const Key('kid-next'), label: nextLabel, icon: Icons.arrow_forward, onPressed: onNext)),
+    ]);
+
+// ---- questions --------------------------------------------------------------
+
+class QuizScreen extends StatefulWidget {
+  final AppController app;
+  final KidActivity activity;
+  final Set<String> areas;
+  const QuizScreen({super.key, required this.app, required this.activity, required this.areas});
+  @override
+  State<QuizScreen> createState() => _QuizScreenState();
+}
+
+class _QuizScreenState extends State<QuizScreen> {
+  late final Future<List<KidQuestion>> _questions = KidLibrary(widget.app).questions(widget.areas);
+  final _moods = FriendMoods();
+  int _i = 0, _tries = 0;
+  final Set<String> _wrong = {};
+  bool _right = false;
+
+  void _tap(KidQuestion q, KidOption o) {
+    _tries++;
+    if (o.id == q.answer) {
+      _moods.play('cheer');
+      setState(() => _right = true);
+    } else {
+      _moods.play('surprised');
+      setState(() => _wrong.add(o.id));
+    }
+  }
+
+  void _next() => setState(() {
+        _i++;
+        _wrong.clear();
+        _right = false;
+      });
+
+  String? _line(List<String> lines) => lines.isEmpty ? null : lines[(_i + _tries) % lines.length];
+
+  @override
+  Widget build(BuildContext context) => KidActivityFrame(
+        app: widget.app,
+        activity: widget.activity,
+        moods: _moods,
+        child: FutureBuilder<List<KidQuestion>>(
+          future: _questions,
+          builder: (context, snap) {
+            final all = snap.data ?? const [];
+            if (all.isEmpty) return _loading(snap);
+            if (_i >= all.length) {
+              return Center(
+                child: Padding(
+                  padding: const EdgeInsets.all(24),
+                  child: Column(mainAxisSize: MainAxisSize.min, children: [
+                    Text('All done!', style: headStyle(size: 30)),
+                    const SizedBox(height: 16),
+                    BigButton(key: const Key('kid-again'), label: 'Again', icon: Icons.replay, onPressed: () => setState(() => _i = 0)),
+                  ]),
+                ),
+              );
+            }
+            final q = all[_i];
+            return ListView(padding: const EdgeInsets.fromLTRB(16, 4, 16, 16), children: [
+              KidPictureCard(picture: q.picture, icon: widget.activity.icon, height: _cardHeight(context)),
+              const SizedBox(height: 12),
+              Text(q.text, key: const Key('quiz-question'), textAlign: TextAlign.center, style: headStyle(size: 22)),
+              const SizedBox(height: 12),
+              for (var r = 0; r < q.options.length; r += 2)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 10),
+                  child: IntrinsicHeight(
+                    child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                      for (var c = r; c < r + 2; c++) ...[
+                        if (c > r) const SizedBox(width: 10),
+                        Expanded(
+                          child: c < q.options.length
+                              ? KidChoiceButton(
+                                  key: Key('quiz-option-${q.options[c].id}'),
+                                  option: q.options[c],
+                                  state: _right && q.options[c].id == q.answer
+                                      ? ChoiceState.right
+                                      : _wrong.contains(q.options[c].id)
+                                          ? ChoiceState.wrong
+                                          : ChoiceState.open,
+                                  onTap: _right ? null : () => _tap(q, q.options[c]),
+                                )
+                              : const SizedBox.shrink(),
+                        ),
+                      ],
+                    ]),
+                  ),
+                ),
+              if (_right) ...[
+                KidNote(title: 'Well done!', text: _line(q.cheers), good: true),
+                const SizedBox(height: 10),
+                BigButton(key: const Key('kid-next'), label: 'Next', icon: Icons.arrow_forward, onPressed: _next),
+              ] else if (_wrong.isNotEmpty)
+                KidNote(title: 'Try again!', text: _line(q.retries), good: false),
+            ]);
+          },
+        ),
+      );
+}
+
+enum ChoiceState { open, wrong, right }
+
+/// One answer: its picture when there is one, and its word. A wrong answer greys out.
+class KidChoiceButton extends StatelessWidget {
+  final KidOption option;
+  final ChoiceState state;
+  final VoidCallback? onTap;
+  const KidChoiceButton({super.key, required this.option, required this.state, required this.onTap});
+
+  bool get enabled => state == ChoiceState.open && onTap != null;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = option.picture;
+    final (bg, line, ink) = switch (state) {
+      ChoiceState.wrong => (C.pLine, C.pLine, C.pMute),
+      ChoiceState.right => (C.greenSoft, C.green, C.green),
+      ChoiceState.open => (C.pCard, C.pLine, C.pInk),
+    };
+    return Material(
+      color: Colors.transparent,
+      child: InkWell(
+        borderRadius: BorderRadius.circular(22),
+        onTap: enabled ? onTap : null,
+        child: Container(
+          constraints: const BoxConstraints(minHeight: 72),
+          padding: const EdgeInsets.all(10),
+          decoration: BoxDecoration(
+            color: bg,
+            borderRadius: BorderRadius.circular(22),
+            border: Border.all(color: line, width: 2),
+          ),
+          child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+            if (p != null)
+              Opacity(
+                opacity: state == ChoiceState.wrong ? 0.4 : 1,
+                child: SizedBox(
+                  height: 76,
+                  child: LibraryImage(path: p.path, fallbackPath: p.fallback, placeholder: const SizedBox.shrink()),
+                ),
+              ),
+            Text(option.label, textAlign: TextAlign.center, maxLines: 2, style: headStyle(size: 20, color: ink)),
+          ]),
+        ),
+      ),
+    );
+  }
+}
+
+// ---- stories ----------------------------------------------------------------
+
+class StoryScreen extends StatefulWidget {
+  final AppController app;
+  const StoryScreen({super.key, required this.app});
+  @override
+  State<StoryScreen> createState() => _StoryScreenState();
+}
+
+class _StoryScreenState extends State<StoryScreen> {
+  late final Future<List<KidStory>> _stories = KidLibrary(widget.app).stories();
+  final _moods = FriendMoods();
+  int _story = 0, _page = 0;
+
+  @override
+  Widget build(BuildContext context) => KidActivityFrame(
+        app: widget.app,
+        activity: KidActivity.stories,
+        moods: _moods,
+        child: FutureBuilder<List<KidStory>>(
+          future: _stories,
+          builder: (context, snap) {
+            final all = snap.data ?? const [];
+            if (all.isEmpty) return _loading(snap);
+            final s = all[_story % all.length];
+            final page = s.pages[_page];
+            final last = _page == s.pages.length - 1;
+            return ListView(padding: const EdgeInsets.fromLTRB(16, 4, 16, 16), children: [
+              Text(s.title, textAlign: TextAlign.center, style: headStyle(size: 20, color: C.pMute)),
+              const SizedBox(height: 8),
+              KidPictureCard(picture: page.picture, icon: KidActivity.stories.icon, height: _cardHeight(context)),
+              const SizedBox(height: 12),
+              Text(page.text, key: const Key('story-text'), textAlign: TextAlign.center, style: bodyStyle(size: 19)),
+              const SizedBox(height: 14),
+              _navRow(
+                onBack: _page == 0 ? null : () => setState(() => _page--),
+                onNext: last ? null : () => setState(() => _page++),
+              ),
+              if (last || all.length > 1)
+                TextButton.icon(
+                  key: const Key('story-another'),
+                  onPressed: () {
+                    if (last) _moods.play('cheer');
+                    setState(() {
+                      _story++;
+                      _page = 0;
+                    });
+                  },
+                  icon: const Icon(Icons.shuffle),
+                  label: const Text('Another story'),
+                ),
+            ]);
+          },
+        ),
+      );
+}
+
+// ---- picture words and letters ----------------------------------------------
+
+class ItemsScreen extends StatefulWidget {
+  final AppController app;
+  final KidActivity activity;
+  final Set<String> areas;
+
+  /// Letters: the word is drawn very big and an alphabet stays in order.
+  final bool letters;
+  const ItemsScreen({super.key, required this.app, required this.activity, required this.areas, this.letters = false});
+  @override
+  State<ItemsScreen> createState() => _ItemsScreenState();
+}
+
+class _ItemsScreenState extends State<ItemsScreen> {
+  late final Future<List<KidItem>> _items = KidLibrary(widget.app).items(widget.areas, mix: !widget.letters);
+  final _moods = FriendMoods();
+  int _i = 0;
+
+  /// A single Latin letter is shown as capital and small ("A a").
+  String _big(String w) => w.length == 1 && RegExp('[a-zA-Z]').hasMatch(w) ? '${w.toUpperCase()} ${w.toLowerCase()}' : w;
+
+  @override
+  Widget build(BuildContext context) => KidActivityFrame(
+        app: widget.app,
+        activity: widget.activity,
+        moods: _moods,
+        child: FutureBuilder<List<KidItem>>(
+          future: _items,
+          builder: (context, snap) {
+            final all = snap.data ?? const [];
+            if (all.isEmpty) return _loading(snap);
+            final it = all[_i % all.length];
+            return ListView(padding: const EdgeInsets.fromLTRB(16, 4, 16, 16), children: [
+              if (widget.letters)
+                Text(_big(it.word), key: const Key('item-word'), textAlign: TextAlign.center, style: headStyle(size: 72)),
+              KidPictureCard(
+                  picture: it.picture,
+                  icon: widget.activity.icon,
+                  height: widget.letters ? _cardHeight(context) * 0.7 : _cardHeight(context)),
+              const SizedBox(height: 12),
+              if (!widget.letters)
+                Text(it.word, key: const Key('item-word'), textAlign: TextAlign.center, style: headStyle(size: 40)),
+              if (it.text.isNotEmpty) Text(it.text, textAlign: TextAlign.center, style: bodyStyle(size: 17, color: C.pMute)),
+              const SizedBox(height: 14),
+              _navRow(
+                onBack: _i == 0 ? null : () => setState(() => _i--),
+                onNext: () {
+                  _moods.play('hello');
+                  setState(() => _i++);
+                },
+              ),
+            ]);
+          },
+        ),
+      );
+}
+
+// ---- drawing ----------------------------------------------------------------
+
+class Stroke {
+  final Color color;
+  final double width;
+  final List<Offset> points;
+  Stroke(this.color, this.width, this.points);
+}
+
+/// Paints the child's strokes on white. The eraser is a wide white stroke.
+class DrawPainter extends CustomPainter {
+  final List<Stroke> strokes;
+  final int version;
+  DrawPainter(this.strokes, this.version);
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    canvas.clipRect(Offset.zero & size);
+    for (final s in strokes) {
+      final paint = Paint()
+        ..color = s.color
+        ..strokeWidth = s.width
+        ..strokeCap = StrokeCap.round
+        ..strokeJoin = StrokeJoin.round
+        ..style = PaintingStyle.stroke;
+      if (s.points.length == 1) {
+        canvas.drawCircle(s.points.first, s.width / 2, paint..style = PaintingStyle.fill);
+        continue;
+      }
+      final path = Path()..moveTo(s.points.first.dx, s.points.first.dy);
+      for (final p in s.points.skip(1)) {
+        path.lineTo(p.dx, p.dy);
+      }
+      canvas.drawPath(path, paint);
+    }
+  }
+
+  @override
+  bool shouldRepaint(DrawPainter old) => old.version != version;
+}
+
+/// Crayon colours from the theme palette.
+const List<Color> kCrayons = [C.orange, C.leaf, C.sky, C.grape, C.pink];
+
+class DrawScreen extends StatefulWidget {
+  final AppController app;
+  const DrawScreen({super.key, required this.app});
+  @override
+  State<DrawScreen> createState() => _DrawScreenState();
+}
+
+class _DrawScreenState extends State<DrawScreen> {
+  // Picture words from the vocabulary topics, else any picture item.
+  late final Future<List<KidItem>> _items = _load();
+  Future<List<KidItem>> _load() async {
+    final lib = KidLibrary(widget.app);
+    final words = await lib.items({'language'});
+    return words.isNotEmpty ? words : await lib.items({'world', 'festivals', 'thinking', 'numbers', 'literacy'});
+  }
+
+  final _moods = FriendMoods();
+  final List<Stroke> _strokes = [];
+  int _version = 0, _i = 0;
+  Color _color = kCrayons.first;
+  bool _eraser = false;
+
+  void _start(Offset p) => setState(() {
+        _strokes.add(Stroke(_eraser ? C.pCard : _color, _eraser ? 28 : 9, [p]));
+        _version++;
+      });
+
+  void _move(Offset p) => setState(() {
+        if (_strokes.isEmpty) return;
+        _strokes.last.points.add(p);
+        _version++;
+      });
+
+  void _clear() => setState(() {
+        _strokes.clear();
+        _version++;
+      });
+
+  Widget _crayon(Color c, int n) {
+    final on = !_eraser && _color == c;
+    return GestureDetector(
+      key: Key('crayon-$n'),
+      onTap: () => setState(() {
+        _color = c;
+        _eraser = false;
+      }),
+      child: Container(
+        width: 40,
+        height: 40,
+        decoration: BoxDecoration(
+          color: c,
+          shape: BoxShape.circle,
+          border: Border.all(color: on ? C.pInk : C.pCard, width: 3),
+        ),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) => KidActivityFrame(
+        app: widget.app,
+        activity: KidActivity.creativity,
+        moods: _moods,
+        friendHeight: 120,
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+          child: Column(children: [
+            FutureBuilder<List<KidItem>>(
+              future: _items,
+              builder: (context, snap) {
+                final all = snap.data ?? const [];
+                if (all.isEmpty) return const SizedBox.shrink();
+                final it = all[_i % all.length];
+                return Row(children: [
+                  SizedBox(
+                    width: 110,
+                    child: KidPictureCard(picture: it.picture, icon: KidActivity.creativity.icon, height: 90),
+                  ),
+                  const SizedBox(width: 12),
+                  Expanded(child: Text('Draw the ${it.word}!', key: const Key('draw-prompt'), style: headStyle(size: 22))),
+                  IconButton(
+                    key: const Key('draw-another'),
+                    tooltip: 'Another picture',
+                    icon: const Icon(Icons.refresh),
+                    onPressed: () => setState(() => _i++),
+                  ),
+                ]);
+              },
+            ),
+            const SizedBox(height: 8),
+            Expanded(
+              child: Container(
+                decoration: cardBox(radius: 24),
+                clipBehavior: Clip.antiAlias,
+                child: GestureDetector(
+                  onPanStart: (d) => _start(d.localPosition),
+                  onPanUpdate: (d) => _move(d.localPosition),
+                  child: CustomPaint(
+                    key: const Key('draw-pad'),
+                    painter: DrawPainter(_strokes, _version),
+                    size: Size.infinite,
+                  ),
+                ),
+              ),
+            ),
+            const SizedBox(height: 8),
+            Wrap(spacing: 8, runSpacing: 8, crossAxisAlignment: WrapCrossAlignment.center, children: [
+              for (var n = 0; n < kCrayons.length; n++) _crayon(kCrayons[n], n),
+              IconButton.outlined(
+                key: const Key('draw-eraser'),
+                tooltip: 'Eraser',
+                isSelected: _eraser,
+                onPressed: () => setState(() => _eraser = true),
+                icon: const Icon(Icons.cleaning_services_outlined),
+              ),
+              TextButton.icon(
+                key: const Key('draw-clear'),
+                onPressed: _clear,
+                icon: const Icon(Icons.delete_outline),
+                label: const Text('Clear'),
+              ),
+            ]),
+          ]),
+        ),
+      );
+}
