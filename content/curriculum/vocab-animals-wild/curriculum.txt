@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: vocab-animals-wild
 TITLE-EN: Wild animals
-TITLE-TE: అడవి జంతువులు
-TITLE-HI: जंगली जानवर
 AGES: 3-6
 AREA: language
 MONTHS: apr

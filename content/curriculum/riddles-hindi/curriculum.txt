@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: riddles-hindi
 TITLE-EN: Hindi riddles
-TITLE-TE: హిందీ పొడుపు కథలు
-TITLE-HI: पहेलियाँ
 AGES: 4-8
 AREA: thinking
 MONTHS: all

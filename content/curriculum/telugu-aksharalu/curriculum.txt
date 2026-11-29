@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: telugu-aksharalu
 TITLE-EN: Telugu letters: achulu, hallulu and guninthalu
-TITLE-TE: తెలుగు అక్షరాలు: అచ్చులు, హల్లులు, గుణింతాలు
-TITLE-HI: तेलुगु वर्णमाला: स्वर, व्यंजन और मात्राएँ
 AGES: 4-7
 AREA: literacy
 MONTHS: all

@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: vocab-body
 TITLE-EN: Our body
-TITLE-TE: మన శరీరం
-TITLE-HI: हमारा शरीर
 AGES: 3-5
 AREA: body
 MONTHS: feb

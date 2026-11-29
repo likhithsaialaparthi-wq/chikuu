@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: rhymes-english
 TITLE-EN: English nursery rhymes
-TITLE-TE: ఇంగ్లీష్ రైమ్స్
-TITLE-HI: अंग्रेज़ी बाल कविताएँ
 AGES: 3-6
 AREA: music
 MONTHS: all

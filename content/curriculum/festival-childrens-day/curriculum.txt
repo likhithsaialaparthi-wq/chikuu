@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-childrens-day
 TITLE-EN: Children's Day: 14 November
-TITLE-TE: బాలల దినోత్సవం: నవంబర్ 14
-TITLE-HI: बाल दिवस: 14 नवंबर
 AGES: 3-8
 AREA: festivals
 MONTHS: nov

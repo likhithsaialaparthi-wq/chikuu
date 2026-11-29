@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-ganesh-chaturthi
 TITLE-EN: Ganesh Chaturthi, Ganesha's birthday
-TITLE-TE: వినాయక చవితి, గణపతి పుట్టినరోజు
-TITLE-HI: गणेश चतुर्थी, गणपति बप्पा का जन्मदिन
 AGES: 3-8
 AREA: festivals
 MONTHS: aug sep

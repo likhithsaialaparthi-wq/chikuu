@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-sankranti
 TITLE-EN: Sankranti: Bhogi, Sankranti and Kanuma
-TITLE-TE: సంక్రాంతి: భోగి, సంక్రాంతి, కనుమ
-TITLE-HI: संक्रांति: भोगी, संक्रांति और कनुमा
 AGES: 3-8
 AREA: festivals
 MONTHS: jan

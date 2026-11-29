@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: vocab-vehicles
 TITLE-EN: Vehicles
-TITLE-TE: వాహనాలు
-TITLE-HI: गाड़ियाँ
 AGES: 3-6
 AREA: language
 MONTHS: may

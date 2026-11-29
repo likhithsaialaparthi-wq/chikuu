@@ -1,9 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: kannada-aksharagalu
 TITLE-EN: Kannada letters: swaragalu, vyanjanagalu and gunitaakshara
-TITLE-TE: కన్నడ అక్షరాలు: అచ్చులు, హల్లులు, గుణింతాలు
-TITLE-HI: कन्नड़ वर्णमाला: स्वर, व्यंजन और मात्राएँ
-TITLE-KN: ಕನ್ನಡ ಅಕ್ಷರಗಳು: ಸ್ವರಗಳು, ವ್ಯಂಜನಗಳು, ಗುಣಿತಾಕ್ಷರ
 AGES: 4-7
 AREA: literacy
 MONTHS: all

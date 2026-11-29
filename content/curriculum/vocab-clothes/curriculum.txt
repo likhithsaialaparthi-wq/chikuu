@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: vocab-clothes
 TITLE-EN: Clothes
-TITLE-TE: బట్టలు
-TITLE-HI: कपड़े
 AGES: 3-5
 AREA: language
 MONTHS: dec

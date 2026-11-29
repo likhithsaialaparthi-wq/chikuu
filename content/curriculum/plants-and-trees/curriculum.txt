@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: plants-and-trees
 TITLE-EN: Plants and trees
-TITLE-TE: మొక్కలు, చెట్లు
-TITLE-HI: पौधे और पेड़
 AGES: 4-8
 AREA: world
 MONTHS: jun jul

@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: vocab-food
 TITLE-EN: Food and the kitchen
-TITLE-TE: ఆహారం, వంటగది
-TITLE-HI: खाना और रसोई
 AGES: 3-6
 AREA: language
 MONTHS: sep

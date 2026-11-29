@@ -96,7 +96,7 @@ class LibraryBuild(unittest.TestCase):
             self.assertEqual(t["region"], h["REGION"].split())
             self.assertEqual(t.get("host"), h.get("HOST"), t["id"])
             self.assertIn(t["host"], ("surya", "vennela"), t["id"])
-            self.assertEqual(t["title"]["en"], h["TITLE-EN"])
+            self.assertEqual(t["title"], {"en": h["TITLE-EN"]})  # parent side: English only
             self.assertEqual(t.get("lang"), h.get("LANG"), t["id"])
             if h.get("LANG"):  # a one-language topic: only that language, nothing else
                 self.assertEqual(t["languages"], [h["LANG"]], t["id"])
@@ -110,6 +110,10 @@ class LibraryBuild(unittest.TestCase):
         self.assertEqual(by_id["rhymes-english"]["languages"], ["en"])
         self.assertEqual(by_id["telugu-aksharalu"]["lang"], "te")
         self.assertNotIn("kn", by_id["vocab-fruits"]["languages"])
+        self.assertTrue(all(t["lang"] == "te" for t in self.manifest["topics"] if t["id"].startswith("stories-")))
+        names = {a["id"]: a["name"] for a in self.manifest["areas"]}
+        self.assertEqual(names["numbers"], "Numbers & Maths")
+        self.assertTrue({t["area"] for t in self.manifest["topics"]} <= set(names))
 
     def test_lang_topic_word_uses_stay_plain(self):
         """In a LANG topic the topic's own language decides tokens: moonlight and sun stay words."""
@@ -133,15 +137,28 @@ class LibraryBuild(unittest.TestCase):
             cc.parse_curriculum(p, cc.activity_ids(), errs)
         self.assertTrue(any("LANG is en, so drop hi" in e for e in errs), errs)
 
+    def test_checker_rejects_non_english_topic_title(self):
+        src = (cc.CUR / "vocab-fruits" / "curriculum.txt").read_text(encoding="utf-8")
+        bad = src.replace("\nAGES:", "\nTITLE-TE: పండ్లు\nAGES:", 1)
+        self.assertNotEqual(bad, src)
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "vocab-fruits" / "curriculum.txt"
+            p.parent.mkdir()
+            p.write_text(bad, encoding="utf-8")
+            errs: list[str] = []
+            cc.parse_curriculum(p, cc.activity_ids(), errs)
+        self.assertTrue(any("TITLE-TE" in e and "English only" in e for e in errs), errs)
+
     def test_story_carries_live_reply_context(self):
         pack = self.pack(next(t for t in self.manifest["topics"] if t["id"] == "stories-panchatantra"))
         story = next(b for b in pack["blocks"] if b["type"] == "story")
         self.assertEqual(story["id"], "monkey-and-crocodile")
         self.assertTrue(story["context"].startswith("A monkey lives"))
-        self.assertEqual(set(story["title"]), {"en", "te", "hi"})
+        self.assertEqual(set(story["title"]), {"en", "te"})  # en for the parent, te for the child
+        self.assertEqual(pack["lang"], "te")
         self.assertTrue(story["value"] and story["source"])
         asks = [e for e in story["entries"] if e["kind"] == "CHILD-ASKS"]
-        self.assertTrue(asks and set(asks[0]["q"]) == {"en", "te", "hi"} == set(asks[0]["a"]))
+        self.assertTrue(asks and set(asks[0]["q"]) == {"te"} == set(asks[0]["a"]))
         self.assertTrue(pack["goal"] and pack["teacherNotes"])
 
     def test_entry_fields(self):

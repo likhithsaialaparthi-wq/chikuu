@@ -20,10 +20,9 @@ from keys_and_collisions import banned_hits  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 CUR = ROOT / "content" / "curriculum"
 
-HEADER = ["ID", "TITLE-EN", "TITLE-TE", "TITLE-HI", "AGES", "AREA", "MONTHS", "DAY", "TRADITION",
+HEADER = ["ID", "TITLE-EN", "AGES", "AREA", "MONTHS", "DAY", "TRADITION",
           "REGION", "GOAL", "ACTIVITIES"]
-AREAS = {"language", "literacy", "numbers", "thinking", "world", "feelings", "body", "culture", "stories",
-         "festivals", "music"}
+AREAS = {a["id"] for a in __import__("json").loads((ROOT / "content" / "areas.json").read_text(encoding="utf-8"))["areas"]}
 MONTHS = {"jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec", "all"}
 DAYS = {"mon", "tue", "wed", "thu", "fri", "sat", "sun", "any"}
 TRADITIONS = {"all", "hindu", "muslim", "christian", "sikh", "buddhist", "jain"}
@@ -114,6 +113,9 @@ def parse_curriculum(path: Path, acts: set[str], errs: list[str]):
     for k in HEADER:
         if not header.get(k):
             errs.append(f"{path}: header {k} missing")
+    for k in ("TITLE-TE", "TITLE-HI", "TITLE-KN"):
+        if k in header:
+            errs.append(f"{path}: header {k}: the topic title is for parents, English only (TITLE-EN)")
     if header.get("ID") and header["ID"] != path.parent.name:
         errs.append(f"{path}: ID '{header['ID']}' differs from folder name '{path.parent.name}'")
     ages = header.get("AGES", "")

@@ -157,10 +157,10 @@ def _entry(e: dict) -> dict:
 
 
 def _languages(title: dict, entries: list[dict]) -> list[str]:
-    """Languages in which the whole topic can be played: title and every spoken line present."""
+    """Languages in which the whole topic can be played: every spoken line present (the title is parent-side, English)."""
     langs = []
     for lg in LANGS:
-        ok = bool(title.get(lg))
+        ok = True
         for e in entries:
             if e["kind"] == "CHILD-ASKS":
                 ok = ok and bool(e["f"].get(f"q-{lg}")) and bool(e["f"].get(f"a-{lg}"))
@@ -414,6 +414,7 @@ def build(out_dir: Path = DEFAULT_OUT, check: bool = True) -> dict:
         "images": IMAGE_URLS,
         "core": core,
         "topics": topics,
+        "areas": json.loads((ROOT / "content" / "areas.json").read_text(encoding="utf-8"))["areas"],
         "audio": None,  # reserved for the separate audio interface; apps ignore it until minApp says otherwise
     }
 

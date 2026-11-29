@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-buddha-purnima
 TITLE-EN: Buddha Purnima, the Buddha's full-moon day
-TITLE-TE: బుద్ధ పూర్ణిమ, బుద్ధుడి పౌర్ణమి
-TITLE-HI: बुद्ध पूर्णिमा, बुद्ध की पूर्णिमा
 AGES: 3-8
 AREA: festivals
 MONTHS: apr may

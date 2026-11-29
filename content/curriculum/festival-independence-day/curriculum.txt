@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-independence-day
 TITLE-EN: Independence Day: 15 August
-TITLE-TE: స్వాతంత్ర్య దినోత్సవం: ఆగస్టు 15
-TITLE-HI: स्वतंत्रता दिवस: 15 अगस्त
 AGES: 3-8
 AREA: festivals
 MONTHS: aug

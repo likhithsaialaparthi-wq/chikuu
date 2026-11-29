@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-muharram
 TITLE-EN: Muharram, the first month of the Islamic year
-TITLE-TE: మొహర్రం, ఇస్లామిక్ సంవత్సరంలో మొదటి నెల
-TITLE-HI: मुहर्रम, इस्लामी साल का पहला महीना
 AGES: 3-8
 AREA: festivals
 MONTHS: jun jul aug

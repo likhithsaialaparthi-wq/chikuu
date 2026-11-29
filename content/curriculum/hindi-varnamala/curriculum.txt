@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: hindi-varnamala
 TITLE-EN: Hindi letters: swar, vyanjan and matras
-TITLE-TE: హిందీ అక్షరాలు: అచ్చులు, హల్లులు, మాత్రలు
-TITLE-HI: हिंदी वर्णमाला: स्वर, व्यंजन और मात्राएँ
 AGES: 4-7
 AREA: literacy
 MONTHS: all

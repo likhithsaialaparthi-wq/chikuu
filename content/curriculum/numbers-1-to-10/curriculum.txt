@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: numbers-1-to-10
 TITLE-EN: Numbers 1 to 10
-TITLE-TE: సంఖ్యలు 1 నుండి 10
-TITLE-HI: संख्याएँ 1 से 10
 AGES: 3-5
 AREA: numbers
 MONTHS: all

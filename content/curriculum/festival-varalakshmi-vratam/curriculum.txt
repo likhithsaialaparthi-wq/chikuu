@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-varalakshmi-vratam
 TITLE-EN: Varalakshmi Vratam, a prayer to Goddess Lakshmi
-TITLE-TE: వరలక్ష్మీ వ్రతం, లక్ష్మీదేవి పూజ
-TITLE-HI: वरलक्ष्मी व्रत, लक्ष्मी माता की पूजा
 AGES: 3-8
 AREA: festivals
 MONTHS: aug

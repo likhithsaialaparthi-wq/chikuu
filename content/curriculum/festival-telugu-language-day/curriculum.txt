@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-telugu-language-day
 TITLE-EN: Telugu Language Day
-TITLE-TE: తెలుగు భాషా దినోత్సవం
-TITLE-HI: तेलुगु भाषा दिवस
 AGES: 4-8
 AREA: festivals
 MONTHS: aug

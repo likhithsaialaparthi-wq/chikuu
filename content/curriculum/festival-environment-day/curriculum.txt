@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-environment-day
 TITLE-EN: World Environment Day, a day to care for our Earth
-TITLE-TE: పర్యావరణ దినోత్సవం, మన భూమిని కాపాడుకునే రోజు
-TITLE-HI: पर्यावरण दिवस, अपनी धरती की देखभाल का दिन
 AGES: 3-8
 AREA: festivals
 MONTHS: jun

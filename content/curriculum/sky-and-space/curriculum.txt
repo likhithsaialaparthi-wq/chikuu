@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: sky-and-space
 TITLE-EN: The sky and space
-TITLE-TE: ఆకాశం మరియు అంతరిక్షం
-TITLE-HI: आसमान और अंतरिक्ष
 AGES: 5-8
 AREA: world
 MONTHS: dec jan

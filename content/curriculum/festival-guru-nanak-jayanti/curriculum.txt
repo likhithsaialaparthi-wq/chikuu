@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-guru-nanak-jayanti
 TITLE-EN: Guru Nanak Jayanti, the birthday of the first Sikh Guru
-TITLE-TE: గురునానక్ జయంతి, మొదటి సిక్కు గురువు పుట్టినరోజు
-TITLE-HI: गुरु नानक जयंती, पहले सिख गुरु का जन्मदिन
 AGES: 3-8
 AREA: festivals
 MONTHS: nov

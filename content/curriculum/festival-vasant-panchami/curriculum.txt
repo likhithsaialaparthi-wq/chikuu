@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-vasant-panchami
 TITLE-EN: Vasant Panchami: spring and Saraswati
-TITLE-TE: వసంత పంచమి: వసంతం, సరస్వతీ దేవి
-TITLE-HI: बसंत पंचमी: बसंत और माँ सरस्वती
 AGES: 3-8
 AREA: festivals
 MONTHS: jan feb

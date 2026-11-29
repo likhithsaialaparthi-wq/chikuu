@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: odd-one-out
 TITLE-EN: Odd one out
-TITLE-TE: ఏది వేరు?
-TITLE-HI: कौन अलग है?
 AGES: 4-7
 AREA: thinking
 MONTHS: all

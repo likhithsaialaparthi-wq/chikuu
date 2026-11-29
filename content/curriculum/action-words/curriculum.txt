@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: action-words
 TITLE-EN: Action words
-TITLE-TE: చేసే పనుల పదాలు
-TITLE-HI: काम वाले शब्द
 AGES: 3-6
 AREA: language
 MONTHS: all

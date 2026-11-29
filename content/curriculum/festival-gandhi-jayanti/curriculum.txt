@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-gandhi-jayanti
 TITLE-EN: Gandhi Jayanti: 2 October
-TITLE-TE: గాంధీ జయంతి: అక్టోబర్ 2
-TITLE-HI: गांधी जयंती: 2 अक्टूबर
 AGES: 3-8
 AREA: festivals
 MONTHS: oct

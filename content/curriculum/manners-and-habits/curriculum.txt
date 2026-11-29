@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: manners-and-habits
 TITLE-EN: Good manners, good habits
-TITLE-TE: మంచి మర్యాద, మంచి అలవాట్లు
-TITLE-HI: अच्छे संस्कार, अच्छी आदतें
 AGES: 3-6
 AREA: feelings
 MONTHS: all

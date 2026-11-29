@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-maha-shivaratri
 TITLE-EN: Maha Shivaratri: the night of Shiva
-TITLE-TE: మహాశివరాత్రి: శివుడి రాత్రి
-TITLE-HI: महाशिवरात्रि: भगवान शिव की रात
 AGES: 3-8
 AREA: festivals
 MONTHS: feb mar

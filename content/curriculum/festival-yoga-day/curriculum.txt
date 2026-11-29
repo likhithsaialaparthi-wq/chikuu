@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-yoga-day
 TITLE-EN: International Day of Yoga, a day to stretch and breathe together
-TITLE-TE: యోగా దినోత్సవం, అందరం కలిసి సాగదీసి, ఊపిరి పీల్చే రోజు
-TITLE-HI: योग दिवस, साथ मिलकर खिंचाव और साँस लेने का दिन
 AGES: 3-8
 AREA: festivals
 MONTHS: jun

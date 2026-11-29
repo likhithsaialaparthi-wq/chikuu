@@ -1,9 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: rhymes-kannada
 TITLE-EN: Kannada rhymes
-TITLE-TE: కన్నడ పాటలు
-TITLE-HI: कन्नड़ बाल कविताएँ
-TITLE-KN: ಕನ್ನಡ ಶಿಶುಗೀತೆಗಳು
 AGES: 3-6
 AREA: music
 MONTHS: all

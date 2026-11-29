@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-eid-al-adha
 TITLE-EN: Eid al-Adha, the Eid of sharing (Bakrid)
-TITLE-TE: బక్రీద్, ఈద్ ఉల్ అదా పండుగ
-TITLE-HI: बक़रीद, ईद-उल-अज़हा, बाँटने वाली ईद
 AGES: 3-8
 AREA: festivals
 MONTHS: may jun

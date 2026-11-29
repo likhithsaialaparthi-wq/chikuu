@@ -1,0 +1,16 @@
+{
+ "note": "Topic categories (curriculum AREA). Parent side is English only, so one English name each. The id is stable; rename by editing the name.",
+ "areas": [
+  {"id": "language", "name": "Words & Talking"},
+  {"id": "literacy", "name": "Letters & Reading"},
+  {"id": "numbers", "name": "Numbers & Maths"},
+  {"id": "thinking", "name": "Thinking Games"},
+  {"id": "world", "name": "Our World"},
+  {"id": "feelings", "name": "Feelings & Manners"},
+  {"id": "body", "name": "Body & Movement"},
+  {"id": "culture", "name": "Culture"},
+  {"id": "stories", "name": "Stories"},
+  {"id": "festivals", "name": "Festivals"},
+  {"id": "music", "name": "Rhymes & Songs"}
+ ]
+}

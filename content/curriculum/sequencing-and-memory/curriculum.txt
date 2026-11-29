@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: sequencing-and-memory
 TITLE-EN: First, next, last
-TITLE-TE: ముందు ఏది, తర్వాత ఏది?
-TITLE-HI: पहले क्या, फिर क्या?
 AGES: 4-7
 AREA: thinking
 MONTHS: all

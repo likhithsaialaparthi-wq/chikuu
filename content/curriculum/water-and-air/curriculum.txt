@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: water-and-air
 TITLE-EN: Water and air
-TITLE-TE: నీళ్ళు, గాలి
-TITLE-HI: पानी और हवा
 AGES: 5-8
 AREA: world
 MONTHS: mar jun

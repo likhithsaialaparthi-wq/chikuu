@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: riddles-telugu
 TITLE-EN: Telugu riddles
-TITLE-TE: పొడుపు కథలు
-TITLE-HI: तेलुगु पहेलियाँ
 AGES: 4-8
 AREA: thinking
 MONTHS: all

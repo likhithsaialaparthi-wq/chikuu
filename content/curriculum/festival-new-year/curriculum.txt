@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-new-year
 TITLE-EN: New Year, a fresh start
-TITLE-TE: కొత్త సంవత్సరం, కొత్త మొదలు
-TITLE-HI: नया साल, एक नई शुरुआत
 AGES: 3-8
 AREA: festivals
 MONTHS: dec jan

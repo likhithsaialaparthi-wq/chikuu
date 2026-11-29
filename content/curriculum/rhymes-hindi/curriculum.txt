@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: rhymes-hindi
 TITLE-EN: Hindi rhymes
-TITLE-TE: హిందీ పాటలు
-TITLE-HI: हिंदी बाल कविताएँ
 AGES: 3-6
 AREA: music
 MONTHS: all

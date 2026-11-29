@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: riddles-english
 TITLE-EN: English riddles
-TITLE-TE: ఇంగ్లీష్ పొడుపు కథలు
-TITLE-HI: अंग्रेज़ी पहेलियाँ
 AGES: 4-8
 AREA: thinking
 MONTHS: all

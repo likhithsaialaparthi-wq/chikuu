@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-republic-day
 TITLE-EN: Republic Day: 26 January
-TITLE-TE: గణతంత్ర దినోత్సవం: జనవరి 26
-TITLE-HI: गणतंत्र दिवस: 26 जनवरी
 AGES: 3-8
 AREA: festivals
 MONTHS: jan

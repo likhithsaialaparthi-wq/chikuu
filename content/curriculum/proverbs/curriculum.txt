@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: proverbs
 TITLE-EN: Wise sayings
-TITLE-TE: సామెతలు
-TITLE-HI: कहावतें
 AGES: 7-8
 AREA: language
 MONTHS: all

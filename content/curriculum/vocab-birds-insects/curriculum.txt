@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: vocab-birds-insects
 TITLE-EN: Birds and insects
-TITLE-TE: పక్షులు, పురుగులు
-TITLE-HI: पक्षी और कीड़े
 AGES: 3-6
 AREA: language
 MONTHS: jun

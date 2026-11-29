@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-karthika-deepam
 TITLE-EN: Karthika Deepam, the month of lamps
-TITLE-TE: కార్తీక దీపం, దీపాల మాసం
-TITLE-HI: कार्तिक दीपम, दीयों का महीना
 AGES: 3-8
 AREA: festivals
 MONTHS: nov dec

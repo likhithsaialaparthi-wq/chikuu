@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: position-and-opposites
 TITLE-EN: Where is it? Positions and opposites
-TITLE-TE: ఎక్కడ ఉంది? వ్యతిరేక పదాలు
-TITLE-HI: कहाँ है? और उल्टे शब्द
 AGES: 4-6
 AREA: language
 MONTHS: all

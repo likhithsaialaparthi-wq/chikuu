@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: english-alphabet
 TITLE-EN: English alphabet A to Z
-TITLE-TE: ఇంగ్లీష్ అక్షరాలు A నుండి Z వరకు
-TITLE-HI: अंग्रेज़ी वर्णमाला A से Z तक
 AGES: 4-6
 AREA: literacy
 MONTHS: jun jul aug sep oct nov
