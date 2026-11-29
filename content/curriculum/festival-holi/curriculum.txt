@@ -22,17 +22,17 @@ TEACHER NOTES:
 
 == LESSON 00: Holi is coming ==
 SAY intro
-  en: Red, yellow, green and pink! Holi, the festival of colours, is coming. Let's learn about it!
-  te: ఎరుపు, పసుపు, ఆకుపచ్చ, గులాబీ! రంగుల పండుగ హోలీ వస్తోంది. దాని గురించి తెలుసుకుందాం!
-  hi: लाल, पीला, हरा और गुलाबी! रंगों का त्योहार होली आ रहा है। चलो, इसके बारे में जानें!
+  en: Red, yellow, green and pink. Holi, the festival of colours, is coming. Which colour shall we pick first?
+  te: ఎరుపు, పసుపు, ఆకుపచ్చ, గులాబీ. రంగుల పండుగ హోలీ వస్తోంది. ముందు ఏ రంగు తీసుకుందాం?
+  hi: लाल, पीला, हरा और गुलाबी। रंगों का त्योहार होली आ रहा है। सबसे पहले कौन-सा रंग उठाएँ?
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: You remembered that. Your answer is as bright as gulal.
+  te: నువ్వు గుర్తుపెట్టుకున్నావు. నీ జవాబు గులాల్ లాగా మెరిసింది.
+  hi: तुम्हें याद रहा। तुम्हारा जवाब गुलाल जैसा चमका।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Almost there. Look at the colours in the picture. What do you see?
+  te: దాదాపు వచ్చేసింది. బొమ్మలో రంగులు చూడు. ఏం కనిపిస్తోంది?
+  hi: बस पास ही हो। तस्वीर के रंग देखो। क्या दिख रहा है?
 
 == LESSON 01: What is Holi? ==
 SAY l1-what
@@ -114,9 +114,9 @@ ASK l1-name [name-it]
   hi: यह क्या है? इसमें रंग वाला पानी भरते हैं।
   answer: pichkari
 ASK l1-which [which-one]
-  en: Which one is a sweet we eat on Holi? Show me!
-  te: హోలీకి మనం తినే తీపి ఏది? చూపించు!
-  hi: होली पर खाने वाली मिठाई कौन-सी है? दिखाओ!
+  en: Crispy outside, sweet inside. Which one is the Holi sweet? Show me.
+  te: బయట కరకరలాడుతూ, లోపల తియ్యగా. హోలీ తీపి ఏది? చూపించు.
+  hi: बाहर से कुरकुरी, अंदर से मीठी। होली की मिठाई कौन-सी है? दिखाओ।
   answer: gujiya
   options: gulal, gujiya, pichkari
 ASK l1-tos [true-or-silly]
@@ -151,14 +151,14 @@ SAY l2-songs
   te: హోలీ పాటలు పాడుతూ, డోలు మోతకి డాన్స్ చేస్తారు. తర్వాత అందరూ బాగా స్నానం చేస్తారు!
   hi: लोग होली के गीत गाते हैं और ढोल पर नाचते हैं। फिर सब खूब देर तक नहाते हैं!
 ASK l2-talk [talk-time]
-  en: What colour do you like most for Holi? Tell me!
-  te: హోలీకి నీకు ఏ రంగు అంటే ఎక్కువ ఇష్టం? చెప్పు!
-  hi: होली के लिए तुम्हें कौन-सा रंग सबसे अच्छा लगता है? बताओ!
+  en: Which colour do you like most for Holi? What does it remind you of: a flower, a mango, the sky?
+  te: హోలీకి నీకు ఏ రంగు ఎక్కువ ఇష్టం? అది నీకు దేన్ని గుర్తు చేస్తుంది: పువ్వు, మామిడి, ఆకాశం?
+  hi: होली के लिए तुम्हें कौन-सा रंग सबसे अच्छा लगता है? वह तुम्हें किसकी याद दिलाता है: फूल, आम या आसमान?
   ideas: red, pink, yellow, green, blue, orange, all colours; any colour is a good answer; ask what it reminds them of (flowers, mango, sky)
 ASK l2-plan [plan-it]
-  en: Getting ready for Holi! Old clothes, playing with colours, a bath. What comes first?
-  te: హోలీకి తయారవుదాం! పాత బట్టలు, రంగులతో ఆట, స్నానం. ముందు ఏది?
-  hi: होली की तैयारी! पुराने कपड़े, रंगों से खेलना, नहाना। सबसे पहले क्या?
+  en: Getting ready for Holi. Old clothes, playing with colours, a bath. What comes first?
+  te: హోలీకి తయారవుదాం. పాత బట్టలు, రంగులతో ఆట, స్నానం. ముందు ఏది?
+  hi: होली की तैयारी। पुराने कपड़े, रंगों से खेलना, नहाना। सबसे पहले क्या?
   answer: old clothes
   options: old clothes, play with colours, bath
   ideas: old clothes first, then play with colours, then a bath at the end
@@ -282,7 +282,7 @@ ASK r-tos [true-or-silly]
   hi: होली पर दोस्त की आँखों में रंग डालते हैं। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
-  en: Who would you like to play Holi with? Tell me!
-  te: నువ్వు ఎవరితో హోలీ ఆడాలనుకుంటున్నావు? చెప్పు!
-  hi: तुम्हें किसके साथ होली खेलना अच्छा लगेगा? बताओ!
+  en: Who would you like to play Holi with? And what will you ask before putting colour on them?
+  te: నువ్వు ఎవరితో హోలీ ఆడాలనుకుంటున్నావు? వాళ్ళకి రంగు పూసే ముందు ఏమని అడుగుతావు?
+  hi: तुम्हें किसके साथ होली खेलना अच्छा लगेगा? रंग लगाने से पहले उनसे क्या पूछें?
   ideas: Amma, Nanna, brother, sister, friends, cousins, grandparents, neighbours; remind gently to ask first before putting colour

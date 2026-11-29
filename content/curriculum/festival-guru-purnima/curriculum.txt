@@ -23,17 +23,17 @@ TEACHER NOTES:
 
 == LESSON 00: Guru Purnima is coming ==
 SAY intro
-  en: A special full moon day is coming! On Guru Purnima, we say thank you to our teachers. Let's learn about it!
-  te: ఒక ప్రత్యేకమైన పున్నమి రోజు వస్తోంది! గురు పౌర్ణమి రోజు మన గురువులకి కృతజ్ఞతలు చెబుతాం. దాని గురించి తెలుసుకుందాం!
-  hi: एक खास पूनम का दिन आने वाला है! गुरु पूर्णिमा पर हम अपने गुरुओं को धन्यवाद कहते हैं। चलो, इसके बारे में जानें!
+  en: A special full moon day is coming. On Guru Purnima, we say thank you to our teachers. Think of someone you would like to thank.
+  te: ఒక ప్రత్యేకమైన పున్నమి రోజు వస్తోంది. గురు పౌర్ణమి రోజు మన గురువులకి కృతజ్ఞతలు చెబుతాం. ఎవరికి థాంక్యూ చెప్పాలో ఆలోచించు.
+  hi: एक खास पूनम का दिन आने वाला है। गुरु पूर्णिमा पर हम अपने गुरुओं को धन्यवाद कहते हैं। सोचो, किसे धन्यवाद कहना है?
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: You remembered it. Even the moon looks a little brighter.
+  te: నువ్వు గుర్తుపెట్టుకున్నావు. చందమామ కూడా కొంచెం ఎక్కువ మెరుస్తోంది.
+  hi: तुम्हें याद रहा। चाँद भी थोड़ा और चमक उठा।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Almost there. Look at the picture once more. What is it showing?
+  te: దాదాపు వచ్చేసింది. బొమ్మ ఇంకోసారి చూడు. ఇందులో ఏముంది?
+  hi: बस पास ही हो। तस्वीर एक बार और देखो। इसमें क्या है?
 
 == LESSON 01: What is Guru Purnima? ==
 SAY l1-what
@@ -107,17 +107,17 @@ ASK l1-name [name-it]
   hi: यह क्या है? जिस रात यह गोल और चमकीला होता है, उसी दिन गुरु पूर्णिमा आती है।
   answer: moon
 ASK l1-which [which-one]
-  en: Which one is Sage Vyasa, the great guru? Show me!
-  te: గొప్ప గురువు వ్యాస మహర్షి ఏది? చూపించు!
-  hi: महान गुरु महर्षि व्यास कौन-से हैं? दिखाओ!
+  en: Look for the old guru with a long white beard. Which one is Sage Vyasa? Show me.
+  te: పొడవాటి తెల్ల గడ్డం ఉన్న పెద్ద గురువు కోసం చూడు. వ్యాస మహర్షి ఏది? చూపించు.
+  hi: लंबी सफ़ेद दाढ़ी वाले बूढ़े गुरु को ढूँढो। महर्षि व्यास कौन-से हैं? दिखाओ।
   answer: vyasa
   options: flower, vyasa, sarnath-stupa
 
 == LESSON 02: What we do ==
 SAY l2-thank
-  en: On Guru Purnima, children say thank you to their teachers. Some bring a flower, some make a card, some just say it with a big smile.
-  te: గురు పౌర్ణమి రోజు పిల్లలు తమ టీచర్లకి థాంక్యూ చెబుతారు. కొందరు పువ్వు తెస్తారు, కొందరు కార్డు చేస్తారు, కొందరు పెద్ద నవ్వుతో చెబుతారు.
-  hi: गुरु पूर्णिमा पर बच्चे अपने शिक्षकों को धन्यवाद कहते हैं। कुछ फूल लाते हैं, कुछ कार्ड बनाते हैं, कुछ बस बड़ी मुस्कान के साथ कहते हैं।
+  en: On Guru Purnima, children say thank you to their teachers. Some bring a flower, some make a card, some just say it with a big smile. Any of these is enough.
+  te: గురు పౌర్ణమి రోజు పిల్లలు తమ టీచర్లకి థాంక్యూ చెబుతారు. కొందరు పువ్వు తెస్తారు, కొందరు కార్డు చేస్తారు, కొందరు పెద్ద నవ్వుతో చెబుతారు. ఏదైనా సరిపోతుంది.
+  hi: गुरु पूर्णिमा पर बच्चे अपने शिक्षकों को धन्यवाद कहते हैं। कुछ फूल लाते हैं, कुछ कार्ड बनाते हैं, कुछ बस बड़ी मुस्कान के साथ कहते हैं। इनमें से कुछ भी काफ़ी है।
 SAY l2-elders
   en: At home, many children fold their hands and say namaste to amma, nanna and grandparents, and the elders bless them.
   te: ఇంట్లో చాలా మంది పిల్లలు అమ్మ, నాన్న, తాతయ్య, అమ్మమ్మలకి చేతులు జోడించి నమస్కారం చెబుతారు. పెద్దవాళ్ళు వాళ్ళని దీవిస్తారు.
@@ -127,9 +127,9 @@ SAY l2-music
   te: సంగీతం, నాట్యం నేర్చుకునే పిల్లలు తమ గురువుల దగ్గరికి వెళ్ళి, పాడి, కృతజ్ఞతలు చెబుతారు. కొందరు గుడికో, విహారానికో వెళ్ళి ప్రార్థన చేస్తారు.
   hi: संगीत और नृत्य सीखने वाले बच्चे अपने गुरुओं के पास जाते हैं, उनके लिए गाते हैं और धन्यवाद कहते हैं। कुछ लोग मंदिर या विहार जाकर प्रार्थना करते हैं।
 ASK l2-talk [talk-time]
-  en: Who is a guru for you? What did they teach you? Tell me!
-  te: నీకు గురువు ఎవరు? వాళ్ళు నీకు ఏం నేర్పించారు? చెప్పు!
-  hi: तुम्हारे गुरु कौन हैं? उन्होंने तुम्हें क्या सिखाया? बताओ!
+  en: Who is a guru for you? Think of one thing they taught you. Tell me.
+  te: నీకు గురువు ఎవరు? వాళ్ళు నేర్పించిన ఒక విషయం ఆలోచించు. నాకు చెప్పు.
+  hi: तुम्हारे गुरु कौन हैं? उन्होंने जो एक बात सिखाई, उसे सोचो। मुझे बताओ।
   ideas: a teacher, amma, nanna, grandparents, an older brother or sister, a music or dance teacher, a friend; ask how they could say thank you; every answer is a good answer
 ASK l2-tos [true-or-silly]
   en: On Guru Purnima, we thank our teachers and elders. True, or silly?

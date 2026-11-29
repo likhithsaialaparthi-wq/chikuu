@@ -22,17 +22,17 @@ TEACHER NOTES:
 
 == LESSON 00: Guru Nanak Jayanti is coming ==
 SAY intro
-  en: Early in the morning, people walk and sing, and the gurdwara shines with lights! Guru Nanak Jayanti is coming. Let's learn about it!
-  te: పొద్దున్నే జనాలు పాటలు పాడుతూ నడుస్తున్నారు, గురుద్వారా దీపాలతో మెరుస్తోంది! గురునానక్ జయంతి వస్తోంది. దాని గురించి తెలుసుకుందాం!
-  hi: सुबह-सुबह लोग गाते हुए चल रहे हैं, और गुरुद्वारा रोशनी से चमक रहा है! गुरु नानक जयंती आ रही है। चलो, इसके बारे में जानें!
+  en: Early in the morning, people walk and sing, and the gurdwara shines with lights. Guru Nanak Jayanti is coming. Can you hear the singing?
+  te: పొద్దున్నే జనాలు పాటలు పాడుతూ నడుస్తున్నారు, గురుద్వారా దీపాలతో మెరుస్తోంది. గురునానక్ జయంతి వస్తోంది. పాటలు వినిపిస్తున్నాయా?
+  hi: सुबह-सुबह लोग गाते हुए चल रहे हैं, और गुरुद्वारा रोशनी से चमक रहा है। गुरु नानक जयंती आ रही है। गाने की आवाज़ सुनाई दे रही है क्या?
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: You listened closely and remembered.
+  te: నువ్వు జాగ్రత్తగా విని గుర్తుపెట్టుకున్నావు.
+  hi: तुमने ध्यान से सुना और याद रखा।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Almost there. Look at the picture once more. What do you notice first?
+  te: దాదాపు వచ్చేసింది. బొమ్మ ఇంకోసారి చూడు. ముందు ఏం కనిపిస్తోంది?
+  hi: बस पास ही हो। तस्वीर एक बार और देखो। सबसे पहले क्या दिख रहा है?
 
 == LESSON 01: What is Guru Nanak Jayanti? ==
 SAY l1-what
@@ -114,9 +114,9 @@ ASK l1-name [name-it]
   hi: यह क्या है? यहाँ सब साथ बैठकर एक जैसा खाना खाते हैं।
   answer: langar
 ASK l1-which [which-one]
-  en: Which one is a gurdwara? Show me!
-  te: గురుద్వారా ఏది? చూపించు!
-  hi: गुरुद्वारा कौन-सा है? दिखाओ!
+  en: Listen for the gurdwara, where Sikh families pray. Which one is it? Show me.
+  te: గురుద్వారా కోసం చూడు, సిక్కు కుటుంబాలు ప్రార్థన చేసే చోటు. ఏది అది? చూపించు.
+  hi: गुरुद्वारे को ढूँढो, जहाँ सिख परिवार प्रार्थना करते हैं। कौन-सा है? दिखाओ।
   answer: gurdwara
   options: diya, gurdwara, gurpurab-kirtan
 ASK l1-tos [true-or-silly]
@@ -151,14 +151,14 @@ SAY l2-three
   te: గురునానక్ దేవ్ జీ మూడు చిన్న బోధనలు ఇచ్చారు: దేవుణ్ణి తలచుకో (నామ్ జపో), నిజాయితీగా పని చెయ్యి (కిరత్ కరో), ఉన్నది పంచుకో (వండ్ ఛకో).
   hi: गुरु नानक देव जी ने तीन सरल सीखें दीं: भगवान का नाम याद करो (नाम जपो), ईमानदारी से मेहनत करो (किरत करो), और जो है उसे बाँटो (वंड छको)।
 ASK l2-talk [talk-time]
-  en: Seva means helping with a happy heart. How would you like to help someone at home or at school? Tell me!
-  te: సేవ అంటే సంతోషంగా సాయం చేయడం. ఇంట్లో గానీ బడిలో గానీ ఎవరికి, ఎలా సాయం చేయాలని నీకు అనిపిస్తుంది? చెప్పు!
-  hi: सेवा का मतलब है खुशी से मदद करना। घर में या स्कूल में तुम्हारा मन किसकी, कैसे मदद करने का है? बताओ!
+  en: Seva means helping with a happy heart. Who could you help at home or at school today? Tell me.
+  te: సేవ అంటే సంతోషంగా సాయం చేయడం. ఈ రోజు ఇంట్లో గానీ బడిలో గానీ ఎవరికి సాయం చేయగలవు? చెప్పు.
+  hi: सेवा का मतलब है खुशी से मदद करना। आज घर में या स्कूल में किसकी मदद हो सकती है? बताओ।
   ideas: set the plates, give water to grandparents, share toys, help clean up, carry a bag, help a friend who fell, water the plants; any small help is seva; ask how it would make the other person feel
 ASK l2-plan [plan-it]
-  en: Gurpurab day! Prabhat pheri, kirtan at the gurdwara, langar together. What comes first?
-  te: గురుపురబ్ రోజు! ప్రభాత్ ఫేరీ, గురుద్వారాలో కీర్తన, అందరితో లంగర్. ముందు ఏది?
-  hi: गुरपुरब का दिन! प्रभात फेरी, गुरुद्वारे में कीर्तन, सबके साथ लंगर। सबसे पहले क्या?
+  en: Gurpurab day. Prabhat pheri, kirtan at the gurdwara, langar together. Which one comes first?
+  te: గురుపురబ్ రోజు. ప్రభాత్ ఫేరీ, గురుద్వారాలో కీర్తన, అందరితో లంగర్. ముందు ఏది?
+  hi: गुरपुरब का दिन। प्रभात फेरी, गुरुद्वारे में कीर्तन, सबके साथ लंगर। सबसे पहले कौन-सा?
   answer: prabhat pheri
   options: prabhat pheri, kirtan, langar
   ideas: prabhat pheri very early in the morning, then kirtan at the gurdwara, then langar together
@@ -270,7 +270,7 @@ ASK r-tos [true-or-silly]
   hi: गुरु नानक देव जी ने सिखाया कि सब कुछ अपने पास ही रखो। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
-  en: Who would you like to say "Happy Gurpurab" to? Tell me!
-  te: ఎవరికి "హ్యాపీ గురుపురబ్" చెప్పాలని నీకు అనిపిస్తుంది? చెప్పు!
-  hi: तुम्हारा मन किसे "गुरपुरब की बधाई" कहने का है? बताओ!
+  en: Who would you like to say "Happy Gurpurab" to? Think of a friend or a neighbour.
+  te: "హ్యాపీ గురుపురబ్" ఎవరికి చెప్పాలని నీకు అనిపిస్తుంది? ఒక స్నేహితుడు లేదా పక్కింటి వాళ్ళని ఆలోచించు.
+  hi: तुम्हारा मन किसे "गुरपुरब की बधाई" कहने का है? कोई दोस्त या पड़ोसी सोचो।
   ideas: Sikh friends, classmates, neighbours, teachers, family, grandparents; wishing friends on their festival is a kind thing to do

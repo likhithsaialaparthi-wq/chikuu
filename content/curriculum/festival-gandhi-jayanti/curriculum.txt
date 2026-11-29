@@ -21,17 +21,17 @@ TEACHER NOTES:
 
 == LESSON 00: Gandhi Jayanti is coming ==
 SAY intro
-  en: Look, here is a kind man with round glasses and a big smile. It is his birthday soon. Let's learn about Gandhi Jayanti together!
-  te: చూడు, గుండ్రటి కళ్ళజోడు, పెద్ద నవ్వు ఉన్న ఒక మంచి తాతగారు. త్వరలో ఆయన పుట్టినరోజు. గాంధీ జయంతి గురించి కలిసి తెలుసుకుందాం!
-  hi: देखो, गोल चश्मे और प्यारी मुस्कान वाले एक भले इंसान। जल्दी ही उनका जन्मदिन है। चलो, साथ में गांधी जयंती के बारे में जानें!
+  en: Look at this kind man with round glasses and a big smile. His birthday is coming soon. Gandhi Jayanti is almost here.
+  te: చూడు, గుండ్రటి కళ్ళజోడు, పెద్ద నవ్వు ఉన్న ఒక మంచి తాతగారు. త్వరలో ఆయన పుట్టినరోజు. గాంధీ జయంతి వచ్చేస్తోంది.
+  hi: देखो, गोल चश्मे और प्यारी मुस्कान वाले एक भले इंसान। जल्दी ही उनका जन्मदिन है। गांधी जयंती आने वाली है।
 KIND cheer
-  en: Wonderful! You remembered it so well!
-  te: అద్భుతం! నువ్వు చాలా బాగా గుర్తుపెట్టుకున్నావు!
-  hi: वाह! तुम्हें तो सब बहुत अच्छे से याद है!
+  en: You remembered that. Bapu would have smiled.
+  te: నువ్వు గుర్తుపెట్టుకున్నావు. బాపూజీ నవ్వేవారు.
+  hi: तुम्हें याद रहा। बापू मुस्कुरा देते।
 KIND retry
-  en: Good try! Let's look at the picture once more, together.
-  te: మంచి ప్రయత్నం! కలిసి ఇంకోసారి బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर एक बार और देखें।
+  en: Almost there. Look at the picture once more. What do you see first?
+  te: దాదాపు వచ్చేసింది. బొమ్మ ఇంకోసారి చూడు. ముందు ఏం కనిపిస్తోంది?
+  hi: बस पास ही हो। तस्वीर एक बार और देखो। सबसे पहले क्या दिख रहा है?
 
 == LESSON 01: What is Gandhi Jayanti? ==
 SAY l1-what
@@ -47,9 +47,9 @@ SAY l1-world
   te: బాపూజీ శాంతి ఆలోచన ప్రపంచమంతా ఇష్టపడతారు. అందుకే అక్టోబర్ 2 అంతర్జాతీయ అహింసా దినోత్సవం కూడా.
   hi: बापू की शांति की बात पूरी दुनिया को पसंद है। इसलिए 2 अक्टूबर अंतरराष्ट्रीय अहिंसा दिवस भी है।
 SAY l1-clean
-  en: Bapu also loved clean homes and clean streets. So on his birthday, many people clean up together.
-  te: బాపూజీకి శుభ్రమైన ఇళ్ళు, శుభ్రమైన వీధులు అంటే చాలా ఇష్టం. అందుకే ఆయన పుట్టినరోజున చాలా మంది కలిసి శుభ్రం చేస్తారు.
-  hi: बापू को साफ़ घर और साफ़ गलियाँ बहुत पसंद थीं। इसलिए उनके जन्मदिन पर बहुत से लोग मिलकर सफ़ाई करते हैं।
+  en: Bapu also loved clean homes and clean streets. So on his birthday, many people clean up together. Even small hands can help.
+  te: బాపూజీకి శుభ్రమైన ఇళ్ళు, శుభ్రమైన వీధులు అంటే చాలా ఇష్టం. అందుకే ఆయన పుట్టినరోజున చాలా మంది కలిసి శుభ్రం చేస్తారు. చిన్న చేతులు కూడా సాయం చేయగలవు.
+  hi: बापू को साफ़ घर और साफ़ गलियाँ बहुत पसंद थीं। इसलिए उनके जन्मदिन पर बहुत से लोग मिलकर सफ़ाई करते हैं। छोटे हाथ भी मदद कर सकते हैं।
 ITEM gandhi
   image: gandhi-portrait
   en: This is Mahatma Gandhi, our Bapu. He wore simple clothes and had a kind smile.
@@ -120,9 +120,9 @@ ASK l1-name [name-it]
   hi: यह क्या है?
   answer: charkha
 ASK l1-which [which-one]
-  en: Where is the broom? Show me!
-  te: చీపురు ఏది? చూపించు!
-  hi: झाड़ू कहाँ है? दिखाओ!
+  en: Listen for the broom. Which one is it? Show me.
+  te: చీపురు కోసం చూడు. ఏది అది? చూపించు.
+  hi: झाड़ू को ढूँढो। कौन-सी है? दिखाओ।
   answer: broom
   options: broom, khadi, dove-peace
 ASK l1-tos [true-or-silly]
@@ -153,14 +153,14 @@ SAY l2-peace
   te: అన్నిటికంటే ముఖ్యంగా బాపూజీ పాఠం గుర్తు చేసుకుంటాం: నిజం చెప్పాలి, గొడవ వస్తే కొట్టకుండా మంచి మాటలతో పరిష్కరించుకోవాలి.
   hi: सबसे ज़रूरी, हम बापू की सीख याद करते हैं: सच बोलो, और झगड़ा हो तो मारना नहीं, प्यार भरे शब्दों से सुलझाओ।
 ASK l2-talk [talk-time]
-  en: What would you like to do on Gandhi Jayanti: clean up, sing, spin the charkha or dress up like Bapu? Tell me!
-  te: గాంధీ జయంతి రోజు నీకు ఏం చేయాలని ఉంది: శుభ్రం చేయడం, పాడటం, చరఖా తిప్పడం, లేక బాపూజీలా వేషం వేయడం? నాకు చెప్పు!
-  hi: गांधी जयंती पर तुम्हारा क्या करने का मन है: सफ़ाई, गाना, चरखा चलाना, या बापू की तरह तैयार होना? मुझे बताओ!
+  en: Which would you like on Gandhi Jayanti: cleaning up, singing, spinning the charkha, or dressing up as Bapu? Tell me.
+  te: గాంధీ జయంతి రోజు నీకు ఏది ఇష్టం: శుభ్రం చేయడం, పాడటం, చరఖా తిప్పడం, లేక బాపూజీలా వేషం వేయడం? నాకు చెప్పు.
+  hi: गांधी जयंती पर तुम्हें क्या अच्छा लगेगा: सफ़ाई, गाना, चरखा चलाना, या बापू की तरह तैयार होना? मुझे बताओ।
   ideas: sweeping the school yard, picking up papers, putting wrappers in the dustbin, singing Raghupati Raghava Raja Ram, sitting quietly at a prayer meeting, seeing a charkha spin, wearing khadi, dressing up as Bapu with round glasses, telling the truth, making up after a fight with kind words; any answer is welcome, and "I have not seen it yet" is fine too
 ASK l2-find [show-and-find]
-  en: Bapu loved keeping things clean. Find something at home that helps us clean, and show me!
-  te: బాపూజీకి శుభ్రత అంటే ఇష్టం. ఇంట్లో శుభ్రం చేయడానికి పనికొచ్చే ఏదైనా వస్తువు వెతికి చూపించు!
-  hi: बापू को सफ़ाई बहुत पसंद थी। घर में सफ़ाई करने वाली कोई चीज़ ढूँढो और मुझे दिखाओ!
+  en: Bapu loved keeping things clean. Find something at home that cleans, and show me. Is it a broom or a cloth?
+  te: బాపూజీకి శుభ్రత అంటే ఇష్టం. ఇంట్లో శుభ్రం చేయడానికి పనికొచ్చే వస్తువు వెతికి చూపించు. చీపురా, గుడ్డా?
+  hi: बापू को सफ़ाई बहुत पसंद थी। घर में सफ़ाई वाली कोई चीज़ ढूँढो और दिखाओ। झाड़ू है या कपड़ा?
   ideas: a broom, a duster, a cloth, a mop, a dustbin, soap, a bucket, a small brush; anything that helps to clean is a good answer
 
 == STORY: fest-gandhi-jayanti-kettle ==

@@ -21,17 +21,17 @@ TEACHER NOTES:
 
 == LESSON 00: Hindi Diwas is coming ==
 SAY intro
-  en: A special day for a language is coming! Hindi Diwas is the day we enjoy Hindi words, poems and stories. Let's learn about it!
-  te: ఒక భాష కోసం ప్రత్యేకమైన రోజు వస్తోంది! హిందీ దివస్ రోజు హిందీ మాటలు, పద్యాలు, కథలు ఆనందిస్తాం. దాని గురించి తెలుసుకుందాం!
-  hi: एक भाषा का खास दिन आने वाला है! हिंदी दिवस पर हम हिंदी के शब्दों, कविताओं और कहानियों का आनंद लेते हैं। चलो, इसके बारे में जानें!
+  en: A special day for a language is coming. On Hindi Diwas we enjoy Hindi words, poems and stories. Do you know any Hindi words?
+  te: ఒక భాష కోసం ప్రత్యేకమైన రోజు వస్తోంది. హిందీ దివస్ రోజు హిందీ మాటలు, పద్యాలు, కథలు ఆనందిస్తాం. నీకు ఏవైనా హిందీ మాటలు తెలుసా?
+  hi: एक भाषा का खास दिन आने वाला है। हिंदी दिवस पर हम हिंदी के शब्दों, कविताओं और कहानियों का आनंद लेते हैं। तुम्हें कोई हिंदी शब्द आता है?
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: You remembered that, and said it clearly.
+  te: నువ్వు గుర్తుపెట్టుకుని, స్పష్టంగా చెప్పావు.
+  hi: तुमने याद रखा, और साफ़ बोला।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Almost there. Look at the picture once more. What is on it?
+  te: దాదాపు వచ్చేసింది. బొమ్మ ఇంకోసారి చూడు. దీని మీద ఏముంది?
+  hi: बस पास ही हो। तस्वीर एक बार और देखो। इस पर क्या है?
 
 == LESSON 01: What is Hindi Diwas? ==
 SAY l1-what
@@ -93,9 +93,9 @@ ASK l1-name [name-it]
   hi: ये क्या हैं? हर एक के ऊपर एक लकीर है।
   answer: hindi-letters
 ASK l1-which [which-one]
-  en: Which one shows Telugu letters? Show me!
-  te: తెలుగు అక్షరాలు ఉన్న బొమ్మ ఏది? చూపించు!
-  hi: किस तस्वीर में तेलुगु अक्षर हैं? दिखाओ!
+  en: Look for the round, curly letters. Which picture shows Telugu letters? Show me.
+  te: గుండ్రటి అక్షరాల కోసం చూడు. తెలుగు అక్షరాలు ఉన్న బొమ్మ ఏది? చూపించు.
+  hi: गोल-गोल अक्षर ढूँढो। किस तस्वीर में तेलुगु अक्षर हैं? दिखाओ।
   answer: telugu-letters
   options: hindi-letters, telugu-letters, book
 
@@ -105,17 +105,17 @@ SAY l2-poems
   te: హిందీ దివస్ రోజు బడుల్లో హిందీ పద్యాలు, పాటలు, కథలు ఉంటాయి. పిల్లలు లేచి నిలబడి చిన్న పద్యం చెబుతారు, అందరూ చప్పట్లు కొడతారు.
   hi: हिंदी दिवस पर स्कूलों में हिंदी कविताएँ, गीत और कहानियाँ होती हैं। बच्चे खड़े होकर छोटी-सी कविता सुनाते हैं, और सब ताली बजाते हैं।
 SAY l2-words
-  en: Let's say some Hindi words: paani means water, phool means flower, and dost means friend!
-  te: కొన్ని హిందీ మాటలు చెబుదాం: పానీ అంటే నీళ్ళు, ఫూల్ అంటే పువ్వు, దోస్త్ అంటే స్నేహితుడు!
-  hi: चलो, कुछ हिंदी शब्द बोलें: पानी, फूल, और दोस्त! हम पानी पीते हैं, फूल सूँघते हैं, और दोस्त के साथ खेलते हैं।
+  en: Three Hindi words: paani means water, phool means flower, and dost means friend. Say them with me.
+  te: మూడు హిందీ మాటలు: పానీ అంటే నీళ్ళు, ఫూల్ అంటే పువ్వు, దోస్త్ అంటే స్నేహితుడు. నాతో కలిసి చెప్పు.
+  hi: तीन हिंदी शब्द: पानी, फूल और दोस्त। हम पानी पीते हैं, फूल सूँघते हैं, और दोस्त के साथ खेलते हैं। मेरे साथ बोलो।
 SAY l2-every
   en: Many children speak two or three languages. Each language is a gift. Today we enjoy Hindi, and we love Telugu, Kannada and every language just as much.
   te: చాలా మంది పిల్లలు రెండు మూడు భాషలు మాట్లాడతారు. ప్రతి భాష ఒక బహుమతి. ఈ రోజు హిందీని ఆనందిస్తాం, తెలుగు, కన్నడ, ఇంకా అన్ని భాషలనీ అంతే ప్రేమిస్తాం.
   hi: बहुत-से बच्चे दो-तीन भाषाएँ बोलते हैं। हर भाषा एक तोहफ़ा है। आज हम हिंदी का आनंद लेते हैं, और तेलुगु, कन्नड़ और हर भाषा से उतना ही प्यार करते हैं।
 ASK l2-talk [talk-time]
-  en: Which languages do you know? Say one word in each! Tell me!
-  te: నీకు ఏ ఏ భాషలు వచ్చు? ఒక్కో భాషలో ఒక మాట చెప్పు!
-  hi: तुम्हें कौन-कौन-सी भाषाएँ आती हैं? हर भाषा में एक शब्द बोलो! बताओ!
+  en: Which languages do you know? Say one word in each, like water or hello.
+  te: నీకు ఏ ఏ భాషలు వచ్చు? ఒక్కో భాషలో ఒక మాట చెప్పు, నీళ్ళు లేదా హలో లాగా.
+  hi: तुम्हें कौन-कौन-सी भाषाएँ आती हैं? हर भाषा में एक शब्द बोलो, जैसे पानी या हैलो।
   ideas: Telugu, Hindi, English, Kannada, Tamil, Urdu or any home language; words like amma, water, hello, thank you; a child who knows one language is just as welcome; every answer is a good answer
 ASK l2-tos [true-or-silly]
   en: Hindi Diwas is on 14 September. True, or silly?

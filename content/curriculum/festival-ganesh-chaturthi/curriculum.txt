@@ -25,17 +25,17 @@ TEACHER NOTES:
 
 == LESSON 00: Ganesh Chaturthi is coming ==
 SAY intro
-  en: Ganesha's birthday is coming! It is called Ganesh Chaturthi, or Vinayaka Chavithi. Let's learn about it!
-  te: గణపతి పుట్టినరోజు వస్తోంది! దాన్ని వినాయక చవితి అంటారు. దాని గురించి తెలుసుకుందాం!
-  hi: गणपति बप्पा का जन्मदिन आने वाला है! इसे गणेश चतुर्थी कहते हैं। चलो, इसके बारे में जानें!
+  en: Ganesha's birthday is coming. Families call it Ganesh Chaturthi, or Vinayaka Chavithi. Can you smell the modaks already?
+  te: గణపతి పుట్టినరోజు వస్తోంది. దీన్ని వినాయక చవితి అంటారు. అప్పుడే ఉండ్రాళ్ళ వాసన వస్తోందా?
+  hi: गणपति बप्पा का जन्मदिन आने वाला है। इसे गणेश चतुर्थी कहते हैं। मोदक की खुशबू अभी से आ रही है क्या?
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: बहुत बढ़िया! तुमने बहुत अच्छा बताया!
+  en: You remembered that. Ganesha is smiling, big ears and all.
+  te: నువ్వు గుర్తుపెట్టుకున్నావు. గణపతి పెద్ద చెవులతో నవ్వుతున్నాడు.
+  hi: तुम्हें याद रहा। गणपति बप्पा बड़े-बड़े कानों के साथ मुस्कुरा रहे हैं।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Almost there. Look at the picture once more. What do you notice first?
+  te: దాదాపు వచ్చేసింది. బొమ్మ ఇంకోసారి చూడు. ముందు ఏం కనిపిస్తోంది?
+  hi: बस पास ही हो। तस्वीर एक बार और देखो। सबसे पहले क्या दिख रहा है?
 
 == LESSON 01: What is Ganesh Chaturthi? ==
 SAY l1-what
@@ -112,9 +112,9 @@ ITEM ganesh-visarjan
   accept-hi: विसर्जन, पानी, visarjan
 ASK l1-name [name-it]
   image: modak
-  en: What is this sweet? Ganesha loves it!
-  te: ఈ తీపి వంటకం ఏమిటి? గణపతికి ఇది చాలా ఇష్టం!
-  hi: यह मिठाई क्या है? गणपति बप्पा को यह बहुत पसंद है!
+  en: Round and sweet, with coconut and jaggery inside. What is it called?
+  te: గుండ్రంగా, తియ్యగా, లోపల కొబ్బరి బెల్లం ఉంటుంది. దీని పేరేంటి?
+  hi: गोल और मीठा, अंदर नारियल और गुड़ भरा होता है। इसका नाम क्या है?
   answer: modak
 ASK l1-which [which-one]
   en: Which one is the clay Ganesha that keeps lakes clean? Show me!
@@ -138,9 +138,9 @@ SAY l2-patri
   te: పూజలో ఇరవై ఒక్క రకాల పత్రి, పూలు, గరిక సమర్పించి, గణపతి పాటలు పాడతాం.
   hi: पूजा में हम 21 तरह की पत्तियाँ, फूल और हरी दूब चढ़ाते हैं और गणपति के गीत गाते हैं।
 SAY l2-food
-  en: Families steam modaks, undrallu and kudumulu, offer them to Ganesha and then share them with everyone.
-  te: కుటుంబాలు మోదకాలు, ఉండ్రాళ్ళు, కుడుములు ఆవిరిలో చేసి, గణపతికి నైవేద్యం పెట్టి, అందరితో పంచుకుంటారు.
-  hi: परिवार मोदक, उंड्राल्लु और कुडुमुलु भाप में बनाते हैं, गणपति को भोग लगाते हैं और फिर सबके साथ बाँटते हैं।
+  en: Families steam modaks, undrallu and kudumulu, offer them to Ganesha and then share them with everyone. Hot and soft!
+  te: కుటుంబాలు మోదకాలు, ఉండ్రాళ్ళు, కుడుములు ఆవిరిలో చేసి, గణపతికి నైవేద్యం పెట్టి, అందరితో పంచుకుంటారు. వేడిగా, మెత్తగా!
+  hi: परिवार मोदक, उंड्राल्लु और कुडुमुलु भाप में बनाते हैं, गणपति को भोग लगाते हैं और फिर सबके साथ बाँटते हैं। गरमागरम और नरम!
 SAY l2-pandal
   en: In many streets, neighbours set up a big pandal. For some days there are songs, lights and prayers together.
   te: చాలా వీధుల్లో ఇరుగుపొరుగు వాళ్ళు పెద్ద మండపం వేస్తారు. కొన్ని రోజులు పాటలు, దీపాలు, పూజలు కలిసి చేస్తారు.
@@ -154,9 +154,9 @@ SAY l2-lake
   te: కొన్ని కుటుంబాలు ఇంట్లోనే బకెట్ నీళ్ళలో నిమజ్జనం చేస్తారు. ఆ మట్టి నీళ్ళు మొక్కలకి పోస్తారు. చెరువు శుభ్రంగా ఉంటుంది!
   hi: कुछ परिवार घर पर ही बाल्टी के पानी में विसर्जन करते हैं। फिर वह मिट्टी वाला पानी पौधों में डाल देते हैं। झील साफ़ रहती है!
 ASK l2-talk [talk-time]
-  en: If you made a little Ganesha of clay, how would he look? Tell me!
-  te: నువ్వు మట్టితో చిన్న గణపతిని చేస్తే, అతను ఎలా ఉంటాడు? చెప్పు!
-  hi: अगर तुम मिट्टी से छोटे गणपति बनाओ, तो वे कैसे दिखेंगे? बताओ!
+  en: If you made a little Ganesha of clay, how would he look? Would he hold a modak?
+  te: నువ్వు మట్టితో చిన్న గణపతిని చేస్తే ఎలా ఉంటాడు? ఆయన చేతిలో మోదకం ఉంటుందా?
+  hi: अगर तुम मिट्टी से छोटे गणपति बनाओ, तो वे कैसे दिखेंगे? क्या उनके हाथ में मोदक होगा?
   ideas: big ears, a long trunk, a round tummy, a modak in his hand, a little mouse beside him, a smile, a crown; any idea is a good answer; ask what colour leaves or flowers they would put around him
 ASK l2-tos [true-or-silly]
   en: Children go deep into the lake for the visarjan. True, or silly?
@@ -233,7 +233,7 @@ CHILD-ASKS gh-q-hurt
   q-hi: क्या गणपति को चोट लगी?
   a-en: Ganesha is fine! His head was changed, and he woke up with a new elephant head, smiling. Then everyone was happy again.
   a-te: గణపతి బాగున్నాడు! ఆయన తల మారింది, కొత్త ఏనుగు తలతో నవ్వుతూ లేచాడు. తర్వాత అందరూ మళ్ళీ సంతోషంగా ఉన్నారు.
-  a-hi: गणपति बिल्कुल ठीक हैं! उनका सिर बदल गया, और वे हाथी के नए सिर के साथ मुस्कुराते हुए उठे। फिर सब फिर से खुश हो गए।
+  a-hi: गणपति बिल्कुल ठीक हैं! उनका सिर बदल गया, और वे हाथी के नए सिर के साथ मुस्कुराते हुए उठे। फिर सब खुश हो गए।
 CHILD-ASKS gh-q-angry
   q-en: Why was Shiva angry?
   q-te: శివుడికి కోపం ఎందుకు వచ్చింది?
@@ -333,9 +333,9 @@ CHILD-ASKS gr-q-share
   q-en: Did Ganesha share the fruit?
   q-te: గణపతి పండు పంచుకున్నాడా?
   q-hi: क्या गणपति ने फल बाँटा?
-  a-en: Families tell this story in different ways. In our story, the family hugged and was happy together. What would you do with a sweet fruit? You could share it with your brother or sister!
-  a-te: ఈ కథని కుటుంబాలు రకరకాలుగా చెబుతాయి. మన కథలో కుటుంబమంతా హత్తుకుని సంతోషంగా ఉంది. నీ దగ్గర తియ్యటి పండు ఉంటే ఏం చేస్తావో చెప్పు! అక్కకో, అన్నకో, తమ్ముడికో, చెల్లికో పంచొచ్చు!
-  a-hi: परिवार यह कहानी अलग-अलग तरह से सुनाते हैं। हमारी कहानी में पूरा परिवार गले मिला और साथ में खुश था। मीठा फल मिले तो उसका क्या करना अच्छा रहेगा? बताओ! भाई या बहन के साथ बाँटना भी अच्छा है!
+  a-en: Families tell this story in different ways. In our story, the family hugged and was happy together. Next time you get something sweet, share a little with someone at home.
+  a-te: ఈ కథని కుటుంబాలు రకరకాలుగా చెబుతాయి. మన కథలో కుటుంబమంతా హత్తుకుని సంతోషంగా ఉంది. ఈసారి నీకు ఏదైనా తీపి దొరికితే, ఇంట్లో ఎవరికైనా కొంచెం పంచు.
+  a-hi: परिवार यह कहानी अलग-अलग तरह से सुनाते हैं। हमारी कहानी में पूरा परिवार गले मिला और साथ में खुश था। अगली बार कुछ मीठा मिले, तो घर में किसी के साथ थोड़ा बाँटना।
 CONTEXT:
 Ganesha and his brother Kartikeya (Subrahmanya, Murugan) are the sons of Shiva and Parvati. Kartikeya rides a fast peacock and Ganesha rides a little mouse. Their parents show them a special sweet fruit and say that whoever goes around the whole world and comes back first will get it. Kartikeya flies off on his peacock over mountains, rivers and seas. Ganesha thinks, then folds his hands and walks around his mother and father, saying "You are my whole world." The parents are delighted and give him the fruit. Kartikeya returns tired, hears what Ganesha said, smiles, and the family hugs. The value is loving and honouring our parents and thinking cleverly. Words to use: brother, peacock, mouse, fruit, race, around, whole world, clever. Topics to avoid: Kartikeya being angry, sulking or leaving home; any brother being called a loser; teasing the slower one.
 changed: in many tellings the fruit is a mango or the fruit of wisdom (jnana pazham), the race is three times around the world, and Kartikeya, upset, leaves for Palani hill; here it is simply a sweet fruit, one trip around the world, and the brothers stay happy together.
@@ -359,7 +359,7 @@ ASK r-tos [true-or-silly]
   hi: मिट्टी के गणपति हमारी झीलों को साफ़ रखने में मदद करते हैं। सच है या सिल्ली बात?
   answer: true
 ASK r-talk [talk-time]
-  en: What do you like most about Ganesh Chaturthi? Tell me!
-  te: వినాయక చవితిలో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు!
-  hi: गणेश चतुर्थी की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ!
+  en: Which part of Ganesh Chaturthi do you like most: the sweets, the songs or the clay Ganesha? Tell me.
+  te: వినాయక చవితిలో నీకు ఏది ఎక్కువ ఇష్టం: తీపి వంటకాలు, పాటలు, లేక మట్టి వినాయకుడు? చెప్పు.
+  hi: गणेश चतुर्थी की कौन-सी बात तुम्हें सबसे अच्छी लगती है: मिठाइयाँ, गीत या मिट्टी के गणपति? बताओ।
   ideas: the clay Ganesha, modaks, undrallu, kudumulu, the patri leaves, the pandal, the songs, the stories, waving goodbye at the visarjan; any answer is a good answer
