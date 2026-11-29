@@ -45,6 +45,7 @@ dependencies:
   drift_flutter: ^0.3.1
   path_provider: ^2.1.6
   crypto: ^3.0.8
+  webview_flutter: ^4.14.1
 
 dev_dependencies:
   flutter_test:
@@ -70,6 +71,7 @@ flutter:
   assets:
     - assets/surya.png
     - assets/splash.webp
+    - assets/friends3d/
     - assets/content/
     - assets/library/
 

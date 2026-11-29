@@ -5,6 +5,7 @@ import '../app/controller.dart';
 import '../app/theme.dart';
 import '../config.dart';
 import '../link/tv_link.dart';
+import 'friends_3d_screen.dart';
 import 'library_screen.dart';
 import 'progress_screen.dart';
 import 'vocabulary_screen.dart';
@@ -292,6 +293,9 @@ class _HomeScreenState extends State<HomeScreen> {
           const SizedBox(height: 12),
           _navCard(Icons.auto_stories_outlined, 'Lesson library', 'Topics, festivals and stories',
               () => Navigator.push(context, MaterialPageRoute(builder: (_) => LibraryScreen(app: app)))),
+          const SizedBox(height: 12),
+          _navCard(Icons.view_in_ar_outlined, '3D friends', 'Turn and play with the friends in 3D',
+              () => Navigator.push(context, MaterialPageRoute(builder: (_) => Friends3dScreen(app: app)))),
           const SizedBox(height: 20),
           // controls
           Container(
