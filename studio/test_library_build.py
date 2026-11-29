@@ -171,9 +171,15 @@ class LibraryBuild(unittest.TestCase):
         self.assertEqual(e["text"]["te"], "{surya} సూర్య భగవానుడికి చేయి ఊపాడు.")
         self.assertEqual(f.en("Surya laughs."), "{surya} laughs.")
 
-    def test_chhath_pack_has_no_friend_token(self):
-        entry = next(t for t in self.manifest["topics"] if t["id"] == "festival-chhath")
-        self.assertNotIn("{surya}", (self.out / entry["url"]).read_text(encoding="utf-8"))
+    def test_chhath_sun_god_is_plain_but_friend_is_token(self):
+        pack = self.pack(next(t for t in self.manifest["topics"] if t["id"] == "festival-chhath"))
+        entries = {e["id"]: e for b in pack["blocks"] for e in b["entries"]}
+        for lg in ("en", "te", "hi"):  # "the Sun God, Surya" / సూర్య భగవానుడికి stays plain text
+            self.assertNotIn("{surya}", entries["l1-what"]["text"][lg])
+        self.assertTrue(entries["l1-what"]["text"]["en"].count("Surya") == 1)
+        # the playful friend in the review question is a token, in every language
+        for lg in ("en", "te", "hi"):
+            self.assertIn("{surya}", entries["r-tos"]["text"][lg])
 
     def test_tokens_render_back_to_source_text(self):
         f = lb.load_friends()
