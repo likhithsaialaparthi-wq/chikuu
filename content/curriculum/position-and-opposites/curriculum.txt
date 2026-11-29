@@ -20,25 +20,25 @@ TEACHER NOTES:
 
 == LESSON 00: Hello ==
 SAY intro
-  en: Today we learn where things are, and opposite words!
-  te: వస్తువులు ఎక్కడ ఉన్నాయో, వ్యతిరేక పదాలు నేర్చుకుందాం!
-  hi: आज सीखेंगे चीज़ें कहाँ हैं, और उल्टे शब्द!
+  en: Where is the ball? Under, on, behind. Then we find opposites.
+  te: బంతి ఎక్కడ ఉంది? కింద, మీద, వెనక. తర్వాత వ్యతిరేక పదాలు కూడా.
+  hi: गेंद कहाँ है? नीचे, ऊपर, पीछे। फिर उलटे शब्द भी खोजेंगे।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: That fits. You really looked carefully.
+  te: సరిగ్గా సరిపోయింది. నువ్వు బాగా చూశావు.
+  hi: बिल्कुल सही बैठा। तुमने ध्यान से देखा।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Surya is checking under the table, just in case. Vennela already knew you were right.
+  te: సూర్య టేబుల్ కింద కూడా చూస్తున్నాడు. నువ్వు చెప్పింది సరైనదని వెన్నెలకి ముందే తెలుసు.
+  hi: सूर्या मेज़ के नीचे भी देख रहा है। वेन्नेला को पहले से पता था कि तुम सही हो।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost. Look closely at the picture. What stands out first?
+  te: దాదాపు వచ్చింది. బొమ్మని బాగా చూడు. ముందు ఏం కనిపిస్తోంది?
+  hi: लगभग हो गया। तस्वीर ध्यान से देखो। सबसे पहले क्या दिखता है?
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: Let us say the two words slowly. Which one fits the picture?
+  te: రెండు మాటలు మెల్లగా చెబుదాం. బొమ్మకి ఏది సరిపోతుంది?
+  hi: दोनों शब्द धीरे से बोलते हैं। तस्वीर से कौन सा मेल खाता है?
 
 == LESSON 01: In and on ==
 SAY l1-intro
@@ -164,9 +164,9 @@ ASK l2-find [show-and-find]
 
 == LESSON 03: In front and next to ==
 SAY l3-intro
-  en: In front means before it. Next to means right beside it.
-  te: ముందు అంటే ఎదురుగా. పక్కన అంటే దాని ప్రక్కనే.
-  hi: सामने यानी आगे। बगल में यानी बिल्कुल पास।
+  en: In front means facing us. Next to means side by side.
+  te: ముందు అంటే మన వైపు. పక్కన అంటే పక్క పక్కనే.
+  hi: सामने मतलब हमारी तरफ़। बगल में मतलब साथ-साथ।
 ITEM position-in-front-box
   image: position-in-front-box
   en: The ball is in front of the box. In front!
@@ -280,9 +280,9 @@ ASK l4-find [show-and-find]
 
 == LESSON 05: Big and small, hot and cold ==
 SAY l5-intro
-  en: Opposites are very different. Big and small! Hot and cold!
-  te: వ్యతిరేక పదాలు పూర్తిగా వేరు. పెద్ద, చిన్న! వేడి, చల్లగా!
-  hi: उल्टे शब्द बिल्कुल अलग होते हैं। बड़ा, छोटा! गरम, ठंडा!
+  en: Big and small, hot and cold. Opposites come in pairs.
+  te: పెద్దది-చిన్నది, వేడి-చల్లని. వ్యతిరేకాలు జంటలుగా ఉంటాయి.
+  hi: बड़ा-छोटा, गरम-ठंडा। उलटे शब्द जोड़ी में होते हैं।
 ITEM opposite-big
   image: opposite-big
   en: This watermelon is big. Big!
@@ -333,16 +333,16 @@ ASK l5-tos [true-or-silly]
   hi: आइसक्रीम गरम होती है! सच है या सिल्ली बात?
   answer: silly
 ASK l5-find [show-and-find]
-  en: Find something small at home. Tell me what it is!
-  te: ఇంట్లో ఏదైనా చిన్న వస్తువు వెతుకు. అది ఏమిటో చెప్పు!
-  hi: घर में कोई छोटी चीज़ ढूँढो। बताओ वह क्या है!
+  en: Find something small at home. A button? A seed? Tell me!
+  te: ఇంట్లో చిన్నది ఏదైనా వెతుకు. బటన్? గింజ? చెప్పు!
+  hi: घर में कोई छोटी चीज़ ढूँढो। बटन? बीज? बताओ!
   ideas: a button, a spoon, a coin, a toy car, a bead
 
 == LESSON 06: Open and closed, full and empty ==
 SAY l6-intro
-  en: Open and closed. Full and empty. Let's look!
-  te: తెరిచి, మూసి. నిండుగా, ఖాళీ. చూద్దాం!
-  hi: खुला और बंद। भरा और खाली। चलो देखें!
+  en: Look at the door and the glass. Open and closed, full and empty.
+  te: తలుపు, గ్లాసు చూడు. తెరిచి-మూసి, నిండు-ఖాళీ.
+  hi: दरवाज़ा और गिलास देखो। खुला-बंद, भरा-खाली।
 ITEM opposite-open
   image: opposite-open
   en: The door is open. Open!
@@ -376,15 +376,15 @@ ITEM opposite-empty
   accept-te: ఖాళీ, ఖాళీగా, khaali, empty
   accept-hi: खाली, khaali, empty
 ASK l6-opp [opposite]
-  en: Full! What is the opposite of full?
-  te: 'నిండుగా' కి వ్యతిరేకం ఏమిటి?
-  hi: 'भरा' का उल्टा क्या है?
+  en: The glass is full. What is the opposite of full?
+  te: గ్లాసు నిండుగా ఉంది. నిండుకి వ్యతిరేకం ఏమిటి?
+  hi: गिलास भरा है। भरे का उलटा क्या है?
   answer: opposite-empty
   options: opposite-full, opposite-empty
 ASK l6-opp2 [opposite]
-  en: Open! What is the opposite of open?
-  te: 'తెరిచి' కి వ్యతిరేకం ఏమిటి?
-  hi: 'खुला' का उल्टा क्या है?
+  en: The door is open. What is the opposite of open?
+  te: తలుపు తెరిచి ఉంది. తెరిచి ఉండటానికి వ్యతిరేకం ఏమిటి?
+  hi: दरवाज़ा खुला है। खुले का उलटा क्या है?
   answer: opposite-closed
   options: opposite-open, opposite-closed
 ASK l6-which [which-one]
@@ -402,9 +402,9 @@ ASK l6-tos [true-or-silly]
 
 == LESSON 07: Day and night, tall and short ==
 SAY l7-intro
-  en: Day and night. Tall and short. Let's learn!
-  te: పగలు, రాత్రి. పొడుగు, పొట్టి. నేర్చుకుందాం!
-  hi: दिन और रात। लंबा और छोटा। चलो सीखें!
+  en: Sun by day, moon by night. Tall trees, short trees.
+  te: పగలు సూర్యుడు, రాత్రి చంద్రుడు. ఎత్తైన చెట్లు, పొట్టి చెట్లు.
+  hi: दिन में सूरज, रात में चाँद। ऊँचे पेड़, छोटे पेड़।
 ITEM opposite-day
   image: opposite-day
   en: It is day. The sun is shining! Day!
@@ -438,9 +438,9 @@ ITEM opposite-short-height
   accept-te: పొట్టి, పొట్టిగా, potti, short
   accept-hi: छोटा, नाटा, chhota, nata, short
 ASK l7-opp [opposite]
-  en: Day! What is the opposite of day?
-  te: 'పగలు' కి వ్యతిరేకం ఏమిటి?
-  hi: 'दिन' का उल्टा क्या है?
+  en: The sun is out, so it is day. What is the opposite of day?
+  te: సూర్యుడు వచ్చాడు, ఇది పగలు. పగలుకి వ్యతిరేకం ఏమిటి?
+  hi: सूरज निकला है, यह दिन है। दिन का उलटा क्या है?
   answer: opposite-night
   options: opposite-day, opposite-night
 ASK l7-which [which-one]
@@ -457,9 +457,9 @@ ASK l7-tos [true-or-silly]
 
 == LESSON 08: Fast and slow, wet and dry ==
 SAY l8-intro
-  en: Fast and slow. Wet and dry. Let's learn!
-  te: వేగంగా, నెమ్మదిగా. తడి, పొడి. నేర్చుకుందాం!
-  hi: तेज़ और धीमा। गीला और सूखा। चलो सीखें!
+  en: Who zooms and who creeps? Fast and slow, wet and dry.
+  te: ఎవరు వేగంగా పరిగెడతారు, ఎవరు మెల్లగా నడుస్తారు? వేగం-నెమ్మది, తడి-పొడి.
+  hi: कौन तेज़ दौड़ता है, कौन धीरे चलता है? तेज़-धीमा, गीला-सूखा।
 ITEM opposite-fast
   image: opposite-fast
   en: The rabbit runs fast. Fast!
@@ -493,15 +493,15 @@ ITEM opposite-dry
   accept-te: పొడి, పొడిగా, podi, dry
   accept-hi: सूखा, sookha, sukha, dry
 ASK l8-opp [opposite]
-  en: Fast! What is the opposite of fast?
-  te: 'వేగంగా' కి వ్యతిరేకం ఏమిటి?
-  hi: 'तेज़' का उल्टा क्या है?
+  en: Fast like a rabbit. What is the opposite of fast?
+  te: కుందేలులా వేగంగా. వేగానికి వ్యతిరేకం ఏమిటి?
+  hi: खरगोश जैसा तेज़। तेज़ का उलटा क्या है?
   answer: opposite-slow
   options: opposite-fast, opposite-slow
 ASK l8-opp2 [opposite]
-  en: Wet! What is the opposite of wet?
-  te: 'తడి' కి వ్యతిరేకం ఏమిటి?
-  hi: 'गीला' का उल्टा क्या है?
+  en: The puppy is wet. What is the opposite of wet?
+  te: కుక్కపిల్ల తడిగా ఉంది. తడికి వ్యతిరేకం ఏమిటి?
+  hi: पिल्ला गीला है। गीले का उलटा क्या है?
   answer: opposite-dry
   options: opposite-wet, opposite-dry
 ASK l8-which [which-one]
@@ -554,9 +554,9 @@ ITEM opposite-dirty
   accept-te: మురికి, మురికిగా, మట్టి, muriki, dirty
   accept-hi: गंदा, गंदे, मैला, ganda, gande, dirty
 ASK l9-opp [opposite]
-  en: Happy! What is the opposite of happy?
-  te: 'సంతోషం' కి వ్యతిరేకం ఏమిటి?
-  hi: 'खुश' का उल्टा क्या है?
+  en: This face is happy. What is the opposite of happy?
+  te: ఈ ముఖం సంతోషంగా ఉంది. సంతోషానికి వ్యతిరేకం ఏమిటి?
+  hi: यह चेहरा ख़ुश है। ख़ुश का उलटा क्या है?
   answer: opposite-sad
   options: opposite-happy, opposite-sad
 ASK l9-which [which-one]
@@ -573,9 +573,9 @@ ASK l9-tos [true-or-silly]
 
 == LESSON 10: Loud and quiet, heavy and light ==
 SAY l10-intro
-  en: Loud and quiet. Heavy and light. Let's learn!
-  te: గట్టిగా, నిశ్శబ్దంగా. బరువు, తేలిక. నేర్చుకుందాం!
-  hi: ज़ोर से और शांत। भारी और हल्का। चलो सीखें!
+  en: Listen: dhum, dhum, then shh. Loud and quiet, heavy and light.
+  te: విను: ధుం ధుం, తర్వాత ష్. పెద్ద శబ్దం-నిశ్శబ్దం, బరువు-తేలిక.
+  hi: सुनो: धूम-धूम, फिर श्श। तेज़ आवाज़-शांत, भारी-हल्का।
 ITEM opposite-loud
   image: opposite-loud
   en: The drum is loud. Dhum, dhum! Loud!
@@ -609,9 +609,9 @@ ITEM opposite-light
   accept-te: తేలిక, తేలికగా, telika, light
   accept-hi: हल्का, हल्की, halka, light
 ASK l10-opp [opposite]
-  en: Loud! What is the opposite of loud?
-  te: 'గట్టిగా' కి వ్యతిరేకం ఏమిటి?
-  hi: 'ज़ोर से' का उल्टा क्या है?
+  en: The drum goes dhum, dhum. What is the opposite of loud?
+  te: డప్పు ధుం ధుం అంటోంది. పెద్ద శబ్దానికి వ్యతిరేకం ఏమిటి?
+  hi: ढोल धूम-धूम बज रहा है। तेज़ आवाज़ का उलटा क्या है?
   answer: opposite-quiet
   options: opposite-loud, opposite-quiet
 ASK l10-which [which-one]
@@ -626,16 +626,16 @@ ASK l10-tos [true-or-silly]
   hi: पंख बहुत भारी होता है! सच है या सिल्ली बात?
   answer: silly
 ASK l10-find [show-and-find]
-  en: Find something light at home. Tell me what it is!
-  te: ఇంట్లో ఏదైనా తేలికైన వస్తువు వెతుకు. అది ఏమిటో చెప్పు!
-  hi: घर में कोई हल्की चीज़ ढूँढो। बताओ वह क्या है!
+  en: Find something light at home. A spoon or a paper? Tell me.
+  te: ఇంట్లో తేలికైనది ఒకటి వెతుకు. చెంచానా, కాగితమా? చెప్పు.
+  hi: घर में कोई हल्की चीज़ ढूँढो। चम्मच या काग़ज़? बताओ।
   ideas: paper, a leaf, a feather, a balloon, a cloth
 
 == LESSON 11: Long and short, old and new ==
 SAY l11-intro
-  en: Long and short. Old and new. Let's learn!
-  te: పొడవు, పొట్టి. పాత, కొత్త. నేర్చుకుందాం!
-  hi: लंबा और छोटा। पुराना और नया। चलो सीखें!
+  en: A long stick, a short stick. An old shoe, a new shoe.
+  te: పొడవైన కర్ర, పొట్టి కర్ర. పాత షూ, కొత్త షూ.
+  hi: लंबी छड़ी, छोटी छड़ी। पुराना जूता, नया जूता।
 ITEM opposite-long
   image: opposite-long
   en: This stick is long. Long!
@@ -669,9 +669,9 @@ ITEM opposite-new
   accept-te: కొత్త, కొత్తది, kotta, new
   accept-hi: नया, naya, new
 ASK l11-opp [opposite]
-  en: Long! What is the opposite of long?
-  te: 'పొడవు' కి వ్యతిరేకం ఏమిటి?
-  hi: 'लंबा' का उल्टा क्या है?
+  en: This stick is long. What is the opposite of long?
+  te: ఈ కర్ర పొడవుగా ఉంది. పొడవుకి వ్యతిరేకం ఏమిటి?
+  hi: यह छड़ी लंबी है। लंबी का उलटा क्या है?
   answer: opposite-short-length
   options: opposite-long, opposite-short-length
 ASK l11-which [which-one]
@@ -686,16 +686,16 @@ ASK l11-tos [true-or-silly]
   hi: नया जूता चमकदार दिखता है। सच है या सिल्ली बात?
   answer: true
 ASK l11-find [show-and-find]
-  en: Find something long at home. Tell me what it is!
-  te: ఇంట్లో ఏదైనా పొడవైన వస్తువు వెతుకు. అది ఏమిటో చెప్పు!
-  hi: घर में कोई लंबी चीज़ ढूँढो। बताओ वह क्या है!
+  en: Find something long at home. A rope or a dupatta? Tell me!
+  te: ఇంట్లో పొడవైనది ఒకటి వెతుకు. తాడా, చున్నీనా? చెప్పు!
+  hi: घर में कोई लंबी चीज़ ढूँढो। रस्सी या दुपट्टा? बताओ!
   ideas: a broom, a rope, a stick, a ruler, a dupatta
 
 == REVIEW: Where is it? Opposites! ==
 SAY review-intro
-  en: Let's play with all our words! Ready?
-  te: మన పదాలన్నీ కలిసి ఆడదాం! రెడీనా?
-  hi: चलो सारे शब्दों से खेलें! तैयार?
+  en: Where is it, and what is the opposite? Show me what you know.
+  te: అది ఎక్కడ ఉంది, వ్యతిరేకం ఏమిటి? నీకు తెలిసింది చూపించు.
+  hi: वो कहाँ है, और उसका उलटा क्या है? जो आता है, दिखाओ।
 ASK r-which [which-one]
   en: Show me: the ball is under the table!
   te: చూపించు: బంతి టేబుల్ కింద ఉంది!
@@ -733,7 +733,7 @@ ASK r-which2 [which-one]
   answer: opposite-big
   options: opposite-big, opposite-small
 ASK r-tos2 [true-or-silly]
-  en: We sleep at night. True, or silly?
-  te: మనం రాత్రి నిద్రపోతాం. నిజమా, లేక సిల్లీనా?
-  hi: हम रात को सोते हैं। सच है या सिल्ली बात?
+  en: Surya says we sleep at night. True, or silly?
+  te: రాత్రి నిద్రపోతామని సూర్య అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि हम रात को सोते हैं। सच है या सिल्ली बात?
   answer: true
