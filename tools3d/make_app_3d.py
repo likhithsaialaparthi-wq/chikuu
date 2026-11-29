@@ -20,6 +20,8 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "apps" / "phone" / "assets" / "friends3d"
+# The TV shows the same friends (same pages, copied after each build).
+COPIES = [ROOT / "apps" / "tv" / "assets" / "friends3d"]
 # In the app only the 360 view shows: no title, text or buttons, full screen on the stage's light
 # background. The friend faces front and turns only when dragged; pinch to zoom.
 APP_CSS = """<style id="app-360">
@@ -182,3 +184,8 @@ if __name__ == "__main__":
     for pid, (glb, name) in GLB_MODELS.items():
         if glb.exists():
             build_glb(pid, glb, name, imap)
+    for dest in COPIES:
+        dest.mkdir(parents=True, exist_ok=True)
+        for f in OUT.glob("*.html"):
+            (dest / f.name).write_bytes(f.read_bytes())
+        print(f"copied to {dest.relative_to(ROOT)}")
