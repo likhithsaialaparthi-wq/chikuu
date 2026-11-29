@@ -69,7 +69,7 @@ class TabPage extends StatelessWidget {
           child: GridView.builder(
             padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
             gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                crossAxisCount: 2, mainAxisSpacing: 12, crossAxisSpacing: 12, mainAxisExtent: 112),
+                crossAxisCount: 2, mainAxisSpacing: 12, crossAxisSpacing: 12, mainAxisExtent: 124),
             itemCount: tiles.length,
             itemBuilder: (context, i) => _Tile(tiles[i]),
           ),
