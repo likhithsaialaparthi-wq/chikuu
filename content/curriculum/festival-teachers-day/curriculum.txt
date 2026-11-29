@@ -22,35 +22,35 @@ TEACHER NOTES:
 
 == LESSON 00: Teachers' Day is coming ==
 SAY intro
-  en: A special thank-you day is coming! Teachers' Day is the day we say thank you to our teachers. Let's learn about it!
-  te: ఒక ప్రత్యేకమైన థాంక్యూ రోజు వస్తోంది! ఉపాధ్యాయ దినోత్సవం రోజు మన గురువులకి కృతజ్ఞతలు చెబుతాం. దాని గురించి తెలుసుకుందాం!
-  hi: धन्यवाद कहने का एक खास दिन आने वाला है! शिक्षक दिवस पर हम अपने शिक्षकों को धन्यवाद कहते हैं। चलो, इसके बारे में जानें!
+  en: Someone taught you to say your name and to sing your first song. Teachers' Day is near, a day to thank people like that.
+  te: నీ పేరు చెప్పడం, నీ మొదటి పాట పాడటం ఎవరో నేర్పారు కదా. అలాంటి వాళ్ళకి థాంక్యూ చెప్పే ఉపాధ్యాయ దినోత్సవం దగ్గరలో ఉంది.
+  hi: तुम्हें अपना नाम बोलना और पहला गीत गाना किसी ने सिखाया है न। ऐसे सब लोगों को धन्यवाद कहने वाला शिक्षक दिवस पास है।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: A star for that answer, drawn in chalk.
+  te: ఆ జవాబుకి సుద్దముక్కతో ఒక నక్షత్రం గీశాను.
+  hi: उस जवाब पर चॉक से एक सितारा बना दिया।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Almost. Think of the classroom: what is in there? Look at the picture again.
+  te: దాదాపు వచ్చింది. తరగతి గదిలో ఏమేం ఉంటాయో ఆలోచించి, బొమ్మను మళ్ళీ చూడు.
+  hi: लगभग। कक्षा में क्या-क्या होता है, यह सोचकर तस्वीर फिर देखो।
 
 == LESSON 01: What is Teachers' Day? ==
 SAY l1-what
-  en: Teachers' Day is a day to thank our teachers for all the nice things they teach us.
-  te: ఉపాధ్యాయ దినోత్సవం మనకి మంచి విషయాలు నేర్పించే గురువులకి కృతజ్ఞతలు చెప్పే రోజు.
-  hi: शिक्षक दिवस अपने शिक्षकों को उन सब अच्छी बातों के लिए धन्यवाद कहने का दिन है जो वे हमें सिखाते हैं।
+  en: Teachers' Day is when we thank our teachers for the letters, songs and kind ways they teach us.
+  te: ఉపాధ్యాయ దినోత్సవం అంటే టీచర్లు నేర్పిన అక్షరాలకు, పాటలకు, మంచి అలవాట్లకు కృతజ్ఞతలు చెప్పే రోజు.
+  hi: शिक्षक दिवस वह दिन है जब हम अपने शिक्षकों के सिखाए अक्षरों, गीतों और अच्छी आदतों के लिए धन्यवाद कहते हैं।
 SAY l1-when
-  en: In India, Teachers' Day is on 5 September, every single year.
-  te: మన దేశంలో ఉపాధ్యాయ దినోత్సవం ప్రతి ఏడాది సెప్టెంబర్ 5న జరుపుకుంటాం.
-  hi: भारत में शिक्षक दिवस हर साल 5 सितंबर को मनाया जाता है।
+  en: Teachers' Day falls on 5 September, the same date every year.
+  te: ఉపాధ్యాయ దినోత్సవం ప్రతి ఏడాది అదే తేదీన, సెప్టెంబర్ 5న వస్తుంది.
+  hi: शिक्षक दिवस हर साल एक ही तारीख़ को, 5 सितंबर को आता है।
 SAY l1-who
   en: 5 September is the birthday of Dr Sarvepalli Radhakrishnan. He was a great teacher, and later he became the President of India.
   te: సెప్టెంబర్ 5 డాక్టర్ సర్వేపల్లి రాధాకృష్ణన్ గారి పుట్టినరోజు. ఆయన గొప్ప ఉపాధ్యాయుడు, తర్వాత మన దేశానికి రాష్ట్రపతి అయ్యారు.
   hi: 5 सितंबर डॉ. सर्वपल्ली राधाकृष्णन का जन्मदिन है। वे एक महान शिक्षक थे, और बाद में भारत के राष्ट्रपति बने।
 SAY l1-all
-  en: Everyone can celebrate Teachers' Day, in every school and every home, because everyone has someone who teaches them.
-  te: ప్రతి బడిలో, ప్రతి ఇంట్లో అందరూ ఉపాధ్యాయ దినోత్సవం చేసుకోవచ్చు, ఎందుకంటే అందరికీ నేర్పించే వాళ్ళు ఎవరో ఒకరు ఉంటారు.
-  hi: शिक्षक दिवस हर स्कूल और हर घर में सब मना सकते हैं, क्योंकि हर किसी को कोई न कोई सिखाने वाला होता है।
+  en: In school or at home, everyone has someone who teaches them, so everyone can celebrate Teachers' Day.
+  te: బడిలో అయినా, ఇంట్లో అయినా అందరికీ నేర్పించే వాళ్ళు ఎవరో ఒకరు ఉంటారు, కాబట్టి అందరూ ఉపాధ్యాయ దినోత్సవం చేసుకోవచ్చు.
+  hi: स्कूल में हो या घर में, हर किसी को कोई सिखाने वाला होता है, इसलिए सब शिक्षक दिवस मना सकते हैं।
 ITEM teacher
   image: teacher
   en: This is a teacher. She teaches us letters, numbers, songs and how to be kind.
@@ -93,9 +93,9 @@ ITEM student-teacher
   accept-hi: एक दिन की टीचर, छात्रा, टीचर, पढ़ा रही है, teacher
 ITEM classroom
   image: classroom
-  en: This is a classroom, where children sit and learn together with their teacher.
-  te: ఇది తరగతి గది. ఇక్కడ పిల్లలు టీచర్‌తో కలిసి కూర్చుని నేర్చుకుంటారు.
-  hi: यह कक्षा है, जहाँ बच्चे अपने शिक्षक के साथ बैठकर सीखते हैं।
+  en: This is a classroom, where children sit on benches and learn together with their teacher.
+  te: ఇది తరగతి గది. ఇక్కడ పిల్లలు బెంచీల మీద కూర్చుని టీచర్‌తో కలిసి నేర్చుకుంటారు.
+  hi: यह कक्षा है, जहाँ बच्चे बेंच पर बैठकर अपने शिक्षक के साथ सीखते हैं।
   accept-en: classroom, class, school, room, class room
   accept-te: తరగతి గది, క్లాసు, బడి, స్కూలు, class
   accept-hi: कक्षा, क्लास, स्कूल, विद्यालय, class
@@ -114,9 +114,9 @@ ASK l1-name [name-it]
   hi: यह क्या है? इसे हम अपने शिक्षक को धन्यवाद कहने के लिए बनाते हैं।
   answer: thank-you-card
 ASK l1-which [which-one]
-  en: Which one is Dr Radhakrishnan, whose birthday is Teachers' Day? Show me!
-  te: పుట్టినరోజు ఉపాధ్యాయ దినోత్సవంగా జరుపుకునే రాధాకృష్ణన్ గారు ఏది? చూపించు!
-  hi: जिनका जन्मदिन शिक्षक दिवस है, वे डॉ. राधाकृष्णन कौन-से हैं? दिखाओ!
+  en: Whose birthday is Teachers' Day? Show me Dr Radhakrishnan.
+  te: ఉపాధ్యాయ దినోత్సవం ఎవరి పుట్టినరోజు? రాధాకృష్ణన్ గారిని చూపించు.
+  hi: शिक्षक दिवस किनका जन्मदिन है? डॉ. राधाकृष्णन को दिखाओ।
   answer: radhakrishnan
   options: blackboard, radhakrishnan, flower
 ASK l1-tos [true-or-silly]
@@ -127,34 +127,34 @@ ASK l1-tos [true-or-silly]
 
 == LESSON 02: What we do ==
 SAY l2-cards
-  en: Children make thank-you cards and drawings for their teachers. A card made by your own hands is the best gift!
-  te: పిల్లలు టీచర్ల కోసం థాంక్యూ కార్డులు, బొమ్మలు తయారు చేస్తారు. నీ చేతులతో చేసిన కార్డే అన్నిటికంటే మంచి బహుమతి!
-  hi: बच्चे अपने शिक्षकों के लिए धन्यवाद कार्ड और चित्र बनाते हैं। अपने हाथों से बना कार्ड सबसे अच्छा तोहफ़ा है!
+  en: Children make thank-you cards and drawings for their teachers. A card made by your own hands, with crayons and a little glue, is the best gift.
+  te: పిల్లలు టీచర్ల కోసం థాంక్యూ కార్డులు, బొమ్మలు తయారు చేస్తారు. నీ చేతులతో, క్రేయాన్స్‌తో, కొంచెం జిగురుతో చేసిన కార్డే అన్నిటికంటే మంచి బహుమతి.
+  hi: बच्चे अपने शिक्षकों के लिए धन्यवाद कार्ड और चित्र बनाते हैं। अपने हाथों से, क्रेयॉन और थोड़े गोंद से बना कार्ड सबसे अच्छा तोहफ़ा है।
 SAY l2-flowers
   en: Some children bring a flower and say, "Thank you, Teacher!" with a big smile.
   te: కొందరు పిల్లలు ఒక పువ్వు తెచ్చి, పెద్ద నవ్వుతో "థాంక్యూ టీచర్!" అంటారు.
   hi: कुछ बच्चे एक फूल लेकर जाते हैं और बड़ी मुस्कान के साथ कहते हैं, "धन्यवाद, टीचर!"
 SAY l2-teach
-  en: In many schools, older students become teachers for one day. They find out how much work teachers do!
-  te: చాలా బడుల్లో పెద్ద తరగతి పిల్లలు ఒక్క రోజు టీచర్లు అవుతారు. టీచర్లు ఎంత కష్టపడతారో వాళ్ళకి అప్పుడు తెలుస్తుంది!
-  hi: बहुत-से स्कूलों में बड़ी कक्षा के बच्चे एक दिन के लिए शिक्षक बनते हैं। तब उन्हें पता चलता है कि शिक्षक कितनी मेहनत करते हैं!
+  en: In many schools, older students become teachers for one day. They find out how much work teachers do, and how noisy a class can get.
+  te: చాలా బడుల్లో పెద్ద తరగతి పిల్లలు ఒక్క రోజు టీచర్లు అవుతారు. టీచర్లు ఎంత కష్టపడతారో, క్లాసు ఎంత గోలగా ఉంటుందో వాళ్ళకి అప్పుడు తెలుస్తుంది.
+  hi: बहुत-से स्कूलों में बड़ी कक्षा के बच्चे एक दिन के लिए शिक्षक बनते हैं। तब उन्हें पता चलता है कि शिक्षक कितनी मेहनत करते हैं, और कक्षा में कितना शोर हो सकता है।
 SAY l2-program
-  en: Schools have songs, dances and short speeches to thank the teachers. Teachers smile and feel very happy.
-  te: బడుల్లో టీచర్లకి కృతజ్ఞతగా పాటలు, నాట్యాలు, చిన్న ప్రసంగాలు ఉంటాయి. టీచర్లు నవ్వుతూ చాలా సంతోషపడతారు.
-  hi: स्कूलों में शिक्षकों को धन्यवाद देने के लिए गीत, नृत्य और छोटे भाषण होते हैं। शिक्षक मुस्कुराते हैं और बहुत खुश होते हैं।
+  en: Schools have songs, dances and short speeches to thank the teachers. The teachers sit in front and clap along.
+  te: బడుల్లో టీచర్లకి కృతజ్ఞతగా పాటలు, నాట్యాలు, చిన్న ప్రసంగాలు ఉంటాయి. టీచర్లు ముందు కూర్చుని చప్పట్లు కొడతారు.
+  hi: स्कूलों में शिक्षकों को धन्यवाद देने के लिए गीत, नृत्य और छोटे भाषण होते हैं। शिक्षक आगे बैठकर तालियाँ बजाते हैं।
 SAY l2-home
   en: At home, we can thank our first teachers too: amma, nanna and grandparents, who taught us to walk and talk.
   te: ఇంట్లో మన మొదటి గురువులకి కూడా థాంక్యూ చెబుదాం: నడవడం, మాట్లాడటం నేర్పించిన అమ్మ, నాన్న, తాతయ్య, అమ్మమ్మ, నానమ్మ.
   hi: घर पर हम अपने पहले शिक्षकों को भी धन्यवाद कहें: माँ, पापा, दादा-दादी, नाना-नानी, जिन्होंने हमें चलना और बोलना सिखाया।
 ASK l2-talk [talk-time]
-  en: Who teaches you nice things? Tell me!
-  te: నీకు మంచి విషయాలు ఎవరు నేర్పిస్తారు? చెప్పు!
-  hi: तुम्हें अच्छी-अच्छी बातें कौन सिखाता है? बताओ!
+  en: Who taught you something nice, maybe how to wear your slippers or sing a song? Tell me.
+  te: నీకు ఏదైనా మంచిది నేర్పింది ఎవరు, చెప్పులు వేసుకోవడమో, పాట పాడటమో? చెప్పు.
+  hi: तुम्हें कोई अच्छी बात किसने सिखाई, चप्पल पहनना या कोई गीत? बताओ।
   ideas: teachers, amma, nanna, grandparents, an older brother or sister, friends, a neighbour, even Chikuu; ask what they learned from that person and how they could say thank you; every answer is a good answer
 ASK l2-tos [true-or-silly]
-  en: On Teachers' Day, we say thank you to our teachers. True, or silly?
-  te: ఉపాధ్యాయ దినోత్సవం రోజు మన టీచర్లకి థాంక్యూ చెబుతాం. నిజమా, లేక సిల్లీనా?
-  hi: शिक्षक दिवस पर हम अपने शिक्षकों को धन्यवाद कहते हैं। सच है या सिल्ली बात?
+  en: On Teachers' Day, we say thank you to the people who teach us. True, or silly?
+  te: ఉపాధ్యాయ దినోత్సవం రోజు మనకి నేర్పించే వాళ్ళకి థాంక్యూ చెబుతాం. నిజమా, లేక సిల్లీనా?
+  hi: शिक्षक दिवस पर हम सिखाने वालों को धन्यवाद कहते हैं। सच है या सिल्ली बात?
   answer: true
 
 == STORY: fest-teachers-radhakrishnan ==
@@ -248,9 +248,9 @@ changed: nothing invented; details such as his studies on scholarships, his work
 == REVIEW: Teachers' Day ==
 ASK r-name [name-it]
   image: blackboard
-  en: What is this? Teachers write on it with chalk.
-  te: ఇది ఏమిటి? టీచర్లు దీని మీద సుద్దముక్కతో రాస్తారు.
-  hi: यह क्या है? शिक्षक इस पर चॉक से लिखते हैं।
+  en: What is this? It hangs in the classroom, and teachers write on it with chalk.
+  te: ఇది ఏమిటి? తరగతి గదిలో ఉంటుంది, టీచర్లు దీని మీద సుద్దముక్కతో రాస్తారు.
+  hi: यह क्या है? यह कक्षा में लगा होता है, और शिक्षक इस पर चॉक से लिखते हैं।
   answer: blackboard
 ASK r-which [which-one]
   en: Which one shows a big student being the teacher for a day? Show me!
@@ -264,7 +264,7 @@ ASK r-tos [true-or-silly]
   hi: शिक्षक दिवस डॉ. राधाकृष्णन का जन्मदिन है। सच है या सिल्ली बात?
   answer: true
 ASK r-talk [talk-time]
-  en: What nice thing would you like to make for your teacher? Tell me!
-  te: నీ టీచర్ కోసం ఏ మంచి బహుమతి తయారు చేయాలని ఉంది? చెప్పు!
-  hi: अपने टीचर के लिए तुम्हें क्या अच्छी चीज़ बनाना पसंद होगा? बताओ!
+  en: If you made something for your teacher, what would it be: a card, a drawing, a paper flower?
+  te: నీ టీచర్ కోసం ఏదైనా తయారు చేయాలంటే ఏం చేద్దాం: కార్డా, బొమ్మా, కాగితం పువ్వా?
+  hi: अपने टीचर के लिए कुछ बनाना हो, तो क्या बनाएँ: कार्ड, चित्र या कागज़ का फूल?
   ideas: a card, a drawing, a paper flower, a song, a thank-you note, a hug; something for amma, nanna or grandparents too; any answer is a good answer

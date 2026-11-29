@@ -20,31 +20,31 @@ TEACHER NOTES:
 
 == LESSON 00: Telugu Language Day is coming ==
 SAY intro
-  en: A special day for our Telugu language is coming! It is called Telugu Language Day. Let's learn about it!
-  te: మన తెలుగు భాషకి ఒక ప్రత్యేకమైన రోజు వస్తోంది! దాని పేరు తెలుగు భాషా దినోత్సవం. దాని గురించి తెలుసుకుందాం!
-  hi: हमारी तेलुगु भाषा का एक खास दिन आ रहा है! इसे तेलुगु भाषा दिवस कहते हैं। चलो, इसके बारे में जानें!
+  en: Think of a word you say at home, maybe అమ్మ or నీళ్ళు. A whole day for the Telugu language is coming.
+  te: ఇంట్లో రోజూ అనే ఒక మాట ఆలోచించు, అమ్మ లేదా నీళ్ళు లాంటిది. తెలుగు భాషకే ఒక రోజు రాబోతోంది.
+  hi: घर में रोज़ बोला जाने वाला कोई शब्द सोचो, जैसे अम्मा या अन्नम। तेलुगु भाषा के लिए एक पूरा दिन आने वाला है।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: That was a word worth writing on a slate.
+  te: అది పలక మీద రాయదగిన మాట.
+  hi: यह तो स्लेट पर लिखने लायक बात थी।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Almost. Look closely at the picture, then think where you have seen it.
+  te: దాదాపు వచ్చింది. బొమ్మని దగ్గరగా చూసి, ఇది ఎక్కడ చూశావో గుర్తు చేసుకో.
+  hi: लगभग। तस्वीर को ध्यान से देखो और सोचो, यह तुमने कहाँ देखा है।
 
 == LESSON 01: What is Telugu Language Day? ==
 SAY l1-what
-  en: Telugu Language Day is a happy day to celebrate the Telugu language, with poems, stories and songs.
-  te: తెలుగు భాషా దినోత్సవం మన తెలుగు భాషని పద్యాలు, కథలు, పాటలతో సంతోషంగా జరుపుకునే రోజు.
-  hi: तेलुगु भाषा दिवस तेलुगु भाषा को कविताओं, कहानियों और गीतों के साथ खुशी से मनाने का दिन है।
+  en: Telugu Language Day is a happy day for our language, full of poems, stories and songs.
+  te: తెలుగు భాషా దినోత్సవం మన భాష కోసం సంతోషంగా జరుపుకునే రోజు, పద్యాలు, కథలు, పాటలతో.
+  hi: तेलुगु भाषा दिवस हमारी भाषा का खुशी भरा दिन है, कविताओं, कहानियों और गीतों से भरा।
 SAY l1-when
   en: It comes every year on 29 August. That is the birthday of Gidugu Ramamurthy, who loved Telugu very much.
   te: ఇది ప్రతి ఏడాది ఆగస్టు 29న వస్తుంది. ఆ రోజు తెలుగుని ఎంతో ప్రేమించిన గిడుగు రామమూర్తి గారి పుట్టినరోజు.
   hi: यह हर साल 29 अगस्त को आता है। उस दिन गिडुगु राममूर्ति जी का जन्मदिन है, जिन्हें तेलुगु से बहुत प्यार था।
 SAY l1-who
-  en: Schools and families in Telangana and Andhra Pradesh celebrate it, and Telugu people all over the world too.
-  te: తెలంగాణ, ఆంధ్రప్రదేశ్‌లో బడులు, కుటుంబాలు ఈ రోజు జరుపుకుంటాయి. ప్రపంచమంతా ఉన్న తెలుగు వాళ్ళు కూడా జరుపుకుంటారు.
-  hi: तेलंगाना और आंध्र प्रदेश के स्कूल और परिवार इसे मनाते हैं, और दुनिया भर के तेलुगु लोग भी।
+  en: Schools in Telangana and Andhra Pradesh celebrate it with poems, and Telugu families far away do too.
+  te: తెలంగాణ, ఆంధ్రప్రదేశ్ బడుల్లో పద్యాలతో జరుపుకుంటారు. దూరంగా ఉన్న తెలుగు కుటుంబాలు కూడా జరుపుకుంటాయి.
+  hi: तेलंगाना और आंध्र प्रदेश के स्कूल कविताओं के साथ इसे मनाते हैं, और दूर बसे तेलुगु परिवार भी।
 SAY l1-why
   en: Every language is precious. Telugu, Hindi and English are all friends, and today we say thank you to Telugu.
   te: ప్రతి భాషా విలువైనదే. తెలుగు, హిందీ, ఇంగ్లీషు అన్నీ స్నేహితులే. ఈ రోజు మనం తెలుగుకి ధన్యవాదాలు చెబుతాం.
@@ -67,9 +67,9 @@ ITEM gidugu-ramamurthy
   accept-hi: गिडुगु राममूर्ति, गिडुगु, राममूर्ति, शिक्षक, दादाजी, gidugu
 ITEM book
   image: book
-  en: This is a book. We read Telugu stories and poems in books.
-  te: ఇది పుస్తకం. పుస్తకాల్లో తెలుగు కథలు, పద్యాలు చదువుతాం.
-  hi: यह किताब है। किताबों में हम तेलुगु कहानियाँ और कविताएँ पढ़ते हैं।
+  en: This is a book. Open it, and Telugu stories and poems are waiting inside.
+  te: ఇది పుస్తకం. తెరిస్తే తెలుగు కథలు, పద్యాలు లోపల ఎదురు చూస్తుంటాయి.
+  hi: यह किताब है। खोलो तो अंदर तेलुगु कहानियाँ और कविताएँ इंतज़ार कर रही हैं।
   accept-en: book, books, story book, pustakam, kitab
   accept-te: పుస్తకం, పుస్తకాలు, బుక్కు, pustakam
   accept-hi: किताब, पुस्तक, कहानी की किताब, kitab, pustak
@@ -118,9 +118,9 @@ ASK l1-which [which-one]
   answer: telugu-letters
   options: mango, telugu-letters, school
 ASK l1-tos [true-or-silly]
-  en: Telugu Language Day comes on 29 August. True, or silly?
-  te: తెలుగు భాషా దినోత్సవం ఆగస్టు 29న వస్తుంది. నిజమా, లేక సిల్లీనా?
-  hi: तेलुगु भाषा दिवस 29 अगस्त को आता है। सच है या सिल्ली बात?
+  en: Telugu Language Day is Gidugu Ramamurthy's birthday, on 29 August. True, or silly?
+  te: తెలుగు భాషా దినోత్సవం గిడుగు రామమూర్తి గారి పుట్టినరోజు, ఆగస్టు 29న వస్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: तेलुगु भाषा दिवस गिडुगु राममूर्ति जी का जन्मदिन है, 29 अगस्त को आता है। सच है या सिल्ली बात?
   answer: true
 
 == LESSON 02: What we do on Telugu Language Day ==
@@ -137,23 +137,23 @@ SAY l2-words
   te: మనం రోజూ తెలుగు పదాలు వాడతాం: అమ్మ, నాన్న, నీళ్ళు, అన్నం, ఇల్లు.
   hi: हम हर दिन तेलुगु शब्द बोलते हैं: माँ को अम्मा, पानी को नीळ्ळु, चावल को अन्नम।
 SAY l2-stories
-  en: At home, grandparents tell Telugu stories, rhymes and sayings. Listening to them is a way to celebrate too.
-  te: ఇంట్లో తాతయ్య, నాయనమ్మ తెలుగు కథలు, పాటలు, సామెతలు చెబుతారు. వాటిని వినడం కూడా పండుగే.
-  hi: घर पर दादा-दादी तेलुगु कहानियाँ, कविताएँ और कहावतें सुनाते हैं। उन्हें सुनना भी इस दिन को मनाना है।
+  en: At home, grandparents tell Telugu stories, rhymes and sayings. Tonight, ask for one, and that is your celebration.
+  te: ఇంట్లో తాతయ్య, నాయనమ్మ తెలుగు కథలు, పాటలు, సామెతలు చెబుతారు. ఈ రాత్రి ఒకటి అడిగి విను, అదే నీ పండుగ.
+  hi: घर पर दादा-दादी तेलुगु कहानियाँ, कविताएँ और कहावतें सुनाते हैं। आज रात उनसे एक सुनाने को कहो, यही तुम्हारा उत्सव है।
 SAY l2-friends
   en: We are proud of Telugu, and we are proud of every language. Hindi, English and all languages are friends.
   te: మనకి తెలుగు అంటే గర్వం, ప్రతి భాష అంటే కూడా గౌరవం. హిందీ, ఇంగ్లీషు, అన్ని భాషలూ స్నేహితులే.
   hi: हमें तेलुगु पर गर्व है, और हर भाषा पर भी। हिंदी, अंग्रेज़ी और सारी भाषाएँ दोस्त हैं।
 ASK l2-talk [talk-time]
-  en: What is your favourite Telugu word? Tell me!
-  te: నీకు బాగా ఇష్టమైన తెలుగు పదం ఏది? చెప్పు!
-  hi: तुम्हारा सबसे प्यारा तेलुगु शब्द कौन-सा है? बताओ!
+  en: Which Telugu word makes you smile? A sweet one, a funny one, or the name of a food, any will do.
+  te: ఏ తెలుగు మాట వింటే నీకు నవ్వు వస్తుంది? తియ్యటిదైనా, సరదాదైనా, తిండి పేరైనా సరే.
+  hi: कौन-सा तेलुगु शब्द सुनकर तुम्हें हँसी आती है? मीठा, मज़ेदार या खाने का नाम, कोई भी चलेगा।
   ideas: అమ్మ, నాన్న, తాతయ్య, బుజ్జి, చందమామ, పువ్వు, మామిడి పండు, ఆట, బొమ్మ; any word is a good answer, and a word from another language the child loves is welcome too; ask what the word means and why they like it
 ASK l2-repeat [listen-repeat]
   image: mango
-  en: Listen and say it with me: మామిడి పండు, mamidi pandu.
-  te: విని నాతో కలిసి చెప్పు: మామిడి పండు.
-  hi: सुनो और मेरे साथ बोलो: मामिडि पंडु।
+  en: A juicy word. Listen and say it with me: మామిడి పండు, mamidi pandu.
+  te: రసమైన మాట. విని నాతో కలిసి చెప్పు: మామిడి పండు.
+  hi: रसीला शब्द। सुनो और मेरे साथ बोलो: मामिडि पंडु।
   answer: mamidi pandu
   accept-en: mamidi pandu, mamidi, mamidipandu
   accept-te: మామిడి పండు, మామిడి, మామిడిపండు, mamidi pandu
@@ -250,14 +250,14 @@ changed: the long public debate between the spoken-language movement and the cla
 == REVIEW: Telugu Language Day ==
 ASK r-name [name-it]
   image: book
-  en: What is this? We read Telugu stories in it.
-  te: ఇది ఏమిటి? దీంట్లో తెలుగు కథలు చదువుతాం.
-  hi: यह क्या है? इसमें हम तेलुगु कहानियाँ पढ़ते हैं।
+  en: What is this? Open it, and stories are inside.
+  te: ఇది ఏమిటి? తెరిస్తే లోపల కథలు ఉంటాయి.
+  hi: यह क्या है? खोलो तो अंदर कहानियाँ मिलती हैं।
   answer: book
 ASK r-which [which-one]
-  en: Which one is Gidugu Ramamurthy? Show me!
-  te: గిడుగు రామమూర్తి గారు ఏ బొమ్మలో ఉన్నారు? చూపించు!
-  hi: गिडुगु राममूर्ति जी कौन-से हैं? दिखाओ!
+  en: Which one is Gidugu Ramamurthy, the teacher who wanted easy books? Show me.
+  te: సులభమైన పుస్తకాలు కావాలన్న ఉపాధ్యాయుడు గిడుగు రామమూర్తి గారు ఏ బొమ్మలో ఉన్నారు? చూపించు.
+  hi: आसान किताबें चाहने वाले शिक्षक गिडुगु राममूर्ति जी कौन-से हैं? दिखाओ।
   answer: gidugu-ramamurthy
   options: telugu-storytime, gidugu-ramamurthy, slate
 ASK r-tos [true-or-silly]
@@ -266,7 +266,7 @@ ASK r-tos [true-or-silly]
   hi: गिडुगु राममूर्ति जी चाहते थे कि किताबें ऐसी कठिन भाषा में हों जो कोई नहीं बोलता। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
-  en: What do you like most about Telugu? Tell me!
-  te: తెలుగులో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు!
-  hi: तेलुगु की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ!
+  en: Today, tell someone at home your favourite Telugu word, or a word from your own language. Then tell me which one you picked.
+  te: ఈ రోజు ఇంట్లో ఎవరికైనా నీకిష్టమైన తెలుగు మాట, లేదా నీ సొంత భాషలో మాట చెప్పు. ఏది చెప్పావో నాకు చెప్పు.
+  hi: आज घर में किसी को अपना पसंदीदा तेलुगु शब्द, या अपनी भाषा का कोई शब्द बताओ। फिर मुझे बताओ कि कौन-सा चुना।
   ideas: the stories, the poems, the songs, the letters, talking with Amma or grandparents, a favourite word, chandamama rhymes; any answer is a good answer, and a child may also share a word from their own home language

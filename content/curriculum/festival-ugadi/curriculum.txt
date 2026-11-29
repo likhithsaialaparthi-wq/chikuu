@@ -22,17 +22,17 @@ TEACHER NOTES:
 
 == LESSON 00: Ugadi is coming ==
 SAY intro
-  en: Green mango leaves at the door, and a new year is here! Ugadi is coming. Let's learn about it!
-  te: గుమ్మానికి పచ్చటి మామిడి ఆకులు, కొత్త సంవత్సరం వచ్చేసింది! ఉగాది వస్తోంది. దాని గురించి తెలుసుకుందాం!
-  hi: दरवाज़े पर हरे आम के पत्ते, और नया साल शुरू! उगादि आ रहा है। चलो, इसके बारे में जानें!
+  en: Fresh mango leaves are going up over the door. A new year is near, and it is called Ugadi.
+  te: గుమ్మానికి పచ్చటి మామిడి ఆకులు కడుతున్నారు. కొత్త సంవత్సరం దగ్గరలో ఉంది, దాని పేరు ఉగాది.
+  hi: दरवाज़े पर हरे आम के पत्ते बँध रहे हैं। नया साल पास है, उसका नाम उगादि है।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: Sweet, sour or bitter, that answer had a good taste. Vennela is smiling.
+  te: తీపైనా పులుపైనా, ఆ జవాబు రుచిగా ఉంది. వెన్నెల నవ్వుతోంది.
+  hi: मीठा हो या खट्टा, यह जवाब स्वाद वाला था। वेन्नेला मुस्कुरा रही है।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Almost. Imagine the taste on your tongue, then look at the picture again.
+  te: దాదాపు వచ్చింది. నాలుక మీద రుచి ఊహించుకుని, బొమ్మను మళ్ళీ చూడు.
+  hi: लगभग। ज़ुबान पर स्वाद सोचकर तस्वीर दोबारा देखो।
 
 == LESSON 01: What is Ugadi? ==
 SAY l1-what
@@ -125,9 +125,9 @@ ASK l1-name [name-it]
   accept-te: వేప, వేప చెట్టు, vepa, vepa chettu
   accept-hi: नीम, नीम का पेड़, neem
 ASK l1-which [which-one]
-  en: Which one makes the pachadi sweet? Show me!
-  te: పచ్చడికి తీపి ఇచ్చేది ఏది? చూపించు!
-  hi: पचड़ी को मीठा कौन बनाता है? दिखाओ!
+  en: Golden brown and sticky: which one makes the pachadi sweet? Show me.
+  te: బంగారు గోధుమ రంగులో ఉండి, పచ్చడికి తీపి ఇచ్చేది ఏది? చూపించు.
+  hi: सुनहरा भूरा, जो पचड़ी को मीठा बनाए, वह कौन-सा है? दिखाओ।
   answer: jaggery
   options: tamarind, jaggery, chilli
 ASK l1-taste [name-it]
@@ -163,9 +163,9 @@ SAY l2-panchangam
   hi: शाम को परिवार पंचांग श्रवण सुनते हैं। कोई बुज़ुर्ग नए साल का पंचांग पढ़कर आने वाले साल के बारे में बताते हैं।
 ASK l2-talk [talk-time]
   image: taste-sweet
-  en: Sweet, sour, bitter, salty, spicy or tangy. Which taste do you like most? Tell me!
-  te: తీపి, పులుపు, చేదు, ఉప్పు, కారం, వగరు. నీకు ఏ రుచి అంటే ఎక్కువ ఇష్టం? చెప్పు!
-  hi: मीठा, खट्टा, कड़वा, नमकीन, तीखा या कसैला। तुम्हें कौन-सा स्वाद सबसे अच्छा लगता है? बताओ!
+  en: Sweet, sour, bitter, salty, spicy, tangy. Surya says he likes them all. Which taste is your favourite?
+  te: తీపి, పులుపు, చేదు, ఉప్పు, కారం, వగరు. సూర్య అన్నీ ఇష్టమంటున్నాడు. నీకు ఏ రుచి ఎక్కువ ఇష్టం?
+  hi: मीठा, खट्टा, कड़वा, नमकीन, तीखा, कसैला। सूर्य कहता है उसे सब पसंद हैं। तुम्हें कौन-सा स्वाद सबसे अच्छा लगता है?
   ideas: sweet like jaggery or laddu, sour like tamarind or lemon, salty like chips, spicy like chilli; any taste is a good answer; ask what food has that taste
 ASK l2-which [which-one]
   image: mango
@@ -290,7 +290,7 @@ ASK r-taste [name-it]
   accept-hi: नमकीन, नमक, namkeen, namak
 ASK r-talk [talk-time]
   image: taste-spicy
-  en: Ugadi pachadi has a spicy taste too. What spicy food have you tasted? Tell me!
-  te: ఉగాది పచ్చడిలో కారం రుచి కూడా ఉంది. నువ్వు రుచి చూసిన కారం వంట ఏది? చెప్పు!
-  hi: उगादि पचड़ी में तीखा स्वाद भी है। कोई तीखी चीज़ जो तुमने चखी हो, उसका नाम बताओ!
+  en: A spicy bite in the pachadi too. What spicy food have you tasted at home?
+  te: పచ్చడిలో కారం ఘాటు కూడా ఉంది. ఇంట్లో నువ్వు రుచి చూసిన కారం వంట ఏది?
+  hi: पचड़ी में तीखा स्वाद भी है। घर में तुमने कौन-सी तीखी चीज़ चखी है?
   ideas: chilli, pickle, mirchi bajji, chutney, curry, pepper rasam; it is fine to say "I do not like spicy"; ask how their face looked

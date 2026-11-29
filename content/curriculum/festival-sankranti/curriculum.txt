@@ -21,17 +21,17 @@ TEACHER NOTES:
 
 == LESSON 00: Sankranti is coming ==
 SAY intro
-  en: Look at the colourful muggulu! The big festival, Sankranti, is here. Let's learn about it together!
-  te: రంగురంగుల ముగ్గులు చూడు! పెద్ద పండుగ సంక్రాంతి వచ్చేసింది. కలిసి తెలుసుకుందాం!
-  hi: देखो, कितनी रंग-बिरंगी रंगोली! बड़ा त्योहार संक्रांति आ गया। चलो, साथ में इसके बारे में जानें!
+  en: Colourful muggulu at every doorstep. The big festival, Sankranti, is near.
+  te: ప్రతి గుమ్మం ముందు రంగురంగుల ముగ్గులు. పెద్ద పండుగ సంక్రాంతి దగ్గరలోనే ఉంది.
+  hi: हर दरवाज़े के आगे रंग-बिरंगी रंगोली। बड़ा त्योहार संक्रांति पास ही है।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: Sweet as pongali, that answer. Ammamma is smiling.
+  te: పొంగలి లాగా తియ్యటి జవాబు. అమ్మమ్మ నవ్వుతోంది.
+  hi: पोंगल जैसा मीठा जवाब। नानी मुस्कुरा रही हैं।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Almost. What is the first thing you notice in the picture? Say that.
+  te: దాదాపు వచ్చింది. బొమ్మలో ముందు ఏం కనిపిస్తోంది? అది చెప్పు.
+  hi: लगभग। तस्वीर में सबसे पहले क्या दिखता है? वही बताओ।
 
 == LESSON 01: What is Sankranti? ==
 SAY l1-what
@@ -100,29 +100,29 @@ ITEM haridasu
   accept-hi: हरिदासु, हरिदास, गायक, haridasu, haridas
 ITEM pongali
   image: pongali
-  en: This is sweet pongali, made with new rice, jaggery and ghee. Yum!
-  te: ఇది చక్కెర పొంగలి. కొత్త బియ్యం, బెల్లం, నెయ్యితో చేస్తారు. ఆహా!
-  hi: यह मीठा पोंगल है, नए चावल, गुड़ और घी से बना। वाह!
+  en: This is sweet pongali, made with new rice, jaggery and ghee. Smell that ghee!
+  te: ఇది చక్కెర పొంగలి. కొత్త బియ్యం, బెల్లం, నెయ్యితో చేస్తారు. నెయ్యి ఎంత ఘుమఘుమ!
+  hi: यह मीठा पोंगल है, नए चावल, गुड़ और घी से बना। घी की कितनी खुशबू!
   accept-en: pongali, pongal, sweet pongal, sweet rice, rice
   accept-te: పొంగలి, చక్కెర పొంగలి, పొంగల్, pongali, chakkara pongali, pongal
   accept-hi: पोंगल, मीठा पोंगल, मीठे चावल, pongal, meethe chawal
 ITEM sugarcane
   image: sugarcane
-  en: This is sugarcane. It is sweet and crunchy. Chew it slowly!
-  te: ఇది చెరకు గడ. తియ్యగా, కరకరలాడుతూ ఉంటుంది. మెల్లగా నమలు!
-  hi: यह गन्ना है। मीठा और कुरकुरा। धीरे-धीरे चबाओ!
+  en: This is sugarcane. Chew it and sweet juice comes out, with a crunch.
+  te: ఇది చెరకు గడ. నమిలితే తియ్యటి రసం వస్తుంది, కరకరమంటూ.
+  hi: यह गन्ना है। चबाओ तो मीठा रस निकलता है, कुरकुर की आवाज़ के साथ।
   accept-en: sugarcane, sugar cane, cane
   accept-te: చెరకు, చెరకు గడ, చెరుకు, cheraku, cheruku
   accept-hi: गन्ना, गन्ने, ganna, sugarcane
 ASK l1-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: It flies high on a string. What is it?
+  te: దారంతో ఎత్తుగా ఎగురుతుంది. ఇదేమిటి?
+  hi: यह डोर के सहारे ऊँची उड़ती है। यह क्या है?
   answer: kite
 ASK l1-which [which-one]
-  en: Where is the gangireddu, the decorated bull? Show me!
-  te: గంగిరెద్దు ఏది? చూపించు!
-  hi: सजा हुआ बैल, गंगिरेद्दु, कहाँ है? दिखाओ!
+  en: Which one wears colourful cloth and bells? Show me the gangireddu.
+  te: రంగుల బట్టలు, గంటలతో ఉన్నది ఏది? గంగిరెద్దును చూపించు.
+  hi: रंगीन कपड़ों और घंटियों वाला कौन है? गंगिरेद्दु को दिखाओ।
   answer: gangireddu
   options: gangireddu, kite, rangoli
 ASK l1-tos [true-or-silly]
@@ -137,9 +137,9 @@ SAY l2-bhogi
   te: భోగి రోజు తెల్లవారుజామున పెద్దవాళ్ళు మంట వేస్తారు. పాతకి వీడ్కోలు, కొత్త రోజులకి స్వాగతం.
   hi: भोगी की सुबह बड़े लोग आग जलाते हैं। पुरानी चीज़ों को अलविदा, नए दिनों का स्वागत।
 SAY l2-safety
-  en: Only grown-ups light the fire. Children stand far away and watch. Fire is hot!
-  te: మంట వెలిగించేది పెద్దవాళ్ళే. పిల్లలు దూరంగా నిలబడి చూస్తారు. మంట చాలా వేడి!
-  hi: आग सिर्फ़ बड़े लोग जलाते हैं। बच्चे दूर खड़े होकर देखते हैं। आग बहुत गरम होती है!
+  en: Only grown-ups light the fire. Children watch from far away, because fire is very hot.
+  te: మంట వెలిగించేది పెద్దవాళ్ళే. మంట చాలా వేడి, అందుకే పిల్లలు దూరంగా నిలబడి చూస్తారు.
+  hi: आग सिर्फ़ बड़े लोग जलाते हैं। आग बहुत गरम होती है, इसलिए बच्चे दूर खड़े होकर देखते हैं।
 SAY l2-sankranti
   en: On Sankranti we wear new clothes. Amma draws muggulu and puts little gobbemmalu on them.
   te: సంక్రాంతి రోజు కొత్త బట్టలు వేసుకుంటాం. అమ్మ ముగ్గులు వేసి, వాటి మీద గొబ్బెమ్మలు పెడుతుంది.
@@ -149,22 +149,22 @@ SAY l2-food
   te: చక్కెర పొంగలి, అరిసెలు, నువ్వుల ఉండలు తింటాం. సూర్యుడికి దండం పెట్టి, అందరితో పంచుకుంటాం.
   hi: हम मीठा पोंगल, अरिसेलु और तिल के लड्डू खाते हैं। सूरज को प्रणाम करते हैं और सबके साथ बाँटते हैं।
 SAY l2-family
-  en: Many families go to their village. Grandparents, cousins, everyone together. So much fun!
-  te: చాలా మంది సొంత ఊరికి వెళ్తారు. అమ్మమ్మ, తాతయ్య, అక్కలు, అన్నలు అందరూ కలిసి. ఎంత సరదానో!
-  hi: बहुत से परिवार अपने गाँव जाते हैं। दादा-दादी, नाना-नानी, भाई-बहन, सब साथ। कितना मज़ा!
+  en: Many families go to their village. Grandparents, aunts, uncles, cousins, everyone under one roof.
+  te: చాలా మంది సొంత ఊరికి వెళ్తారు. అమ్మమ్మ, తాతయ్య, అత్తలు, మామలు, అక్కలు, అన్నలు, అందరూ ఒకే ఇంట్లో.
+  hi: बहुत से परिवार अपने गाँव जाते हैं। दादा-दादी, नाना-नानी, चाचा-चाची, भाई-बहन, सब एक ही घर में।
 SAY l2-kanuma
   en: On Kanuma we thank the cows and bulls. We wash them, paint their horns and give them good food.
   te: కనుమ రోజు ఆవులకి, ఎద్దులకి థ్యాంక్యూ చెప్తాం. వాటికి స్నానం చేయించి, కొమ్ములకి రంగులు వేసి, మంచి మేత పెడతాం.
   hi: कनुमा के दिन हम गायों और बैलों को धन्यवाद कहते हैं। उन्हें नहलाते हैं, सींग रंगते हैं और अच्छा चारा देते हैं।
 ASK l2-talk [talk-time]
-  en: What do you do at home for Sankranti? Tell me!
-  te: సంక్రాంతికి మీ ఇంట్లో ఏం చేస్తారు? నాకు చెప్పు!
-  hi: संक्रांति पर तुम्हारे घर में क्या-क्या होता है? मुझे बताओ!
+  en: Which Sankranti thing do you like best at home: kites, sweets, muggulu or something else?
+  te: సంక్రాంతికి మీ ఇంట్లో నీకు ఏది బాగా ఇష్టం: గాలిపటాలా, పిండివంటలా, ముగ్గులా, ఇంకేమైనానా?
+  hi: संक्रांति पर घर में तुम्हें सबसे अच्छा क्या लगता है: पतंग, पकवान, रंगोली या कुछ और?
   ideas: muggulu or rangoli, new clothes, kites, pongali, ariselu, sesame laddus, going to the village, grandparents, Bhogi fire (watching from far), bhogi pallu, gangireddu or haridasu coming, cows on Kanuma; any family way is welcome, and "we do not celebrate it" is a fine answer too
 ASK l2-find [show-and-find]
-  en: Find one Sankranti thing at home: a kite, rice, jaggery or rangoli powder. Tell me what you found!
-  te: ఇంట్లో ఒక సంక్రాంతి వస్తువు వెతుకు: గాలిపటం, బియ్యం, బెల్లం, లేదా ముగ్గు పిండి. ఏం దొరికిందో చెప్పు!
-  hi: घर में संक्रांति की एक चीज़ ढूँढो: पतंग, चावल, गुड़ या रंगोली का पाउडर। बताओ, क्या मिला!
+  en: Look in the kitchen and around the house for one Sankranti thing: a kite, rice, jaggery or rangoli powder. Then tell me.
+  te: వంటింట్లో, ఇంట్లో ఒక సంక్రాంతి వస్తువు వెతుకు: గాలిపటం, బియ్యం, బెల్లం, లేదా ముగ్గు పిండి. తర్వాత నాకు చెప్పు.
+  hi: रसोई और घर में संक्रांति की एक चीज़ ढूँढो: पतंग, चावल, गुड़ या रंगोली का पाउडर। फिर मुझे बताओ।
   ideas: kite, rice, jaggery, sesame, rangoli powder, sugarcane, new clothes, a picture of a cow; any festival thing the child names
 
 == STORY: fest-sankranti-three-thank-yous ==
@@ -176,9 +176,9 @@ VALUE: gratitude; everyone's work matters
 SOURCE: folk explanation: why Sankranti thanks the sun, the farmers and the cattle, as grandparents tell it in many Telugu homes; our own telling, not a scripture story
 PAGE 01
   image: fest-sankranti-three-thank-yous-p01
-  en: It was Sankranti morning. Chinni ran outside. There were big, bright muggulu everywhere!
-  te: సంక్రాంతి పొద్దున్నే చిన్ని బయటికి పరిగెత్తింది. ఎటు చూసినా పెద్ద పెద్ద రంగుల ముగ్గులే!
-  hi: संक्रांति की सुबह थी। चिन्नी बाहर दौड़ी। हर तरफ़ बड़ी-बड़ी रंग-बिरंगी रंगोली थी!
+  en: It was Sankranti morning, and the air smelled of ghee. Chinni ran outside. Big, bright muggulu lay at every door.
+  te: సంక్రాంతి పొద్దున్నే గాలిలో నెయ్యి ఘుమఘుమ. చిన్ని బయటికి పరిగెత్తింది. ప్రతి గుమ్మం ముందు పెద్ద పెద్ద రంగుల ముగ్గులు.
+  hi: संक्रांति की सुबह थी, हवा में घी की खुशबू थी। चिन्नी बाहर दौड़ी। हर दरवाज़े पर बड़ी-बड़ी रंग-बिरंगी रंगोली थी।
 PAGE 02
   image: fest-sankranti-three-thank-yous-p02
   en: Ammamma was cooking sweet pongali in the sunshine. "Ammamma, why is Sankranti a thank-you festival?" asked Chinni.
@@ -210,9 +210,9 @@ PAGE 07
   te: చిన్ని సూర్యుడికి దండం పెట్టింది. పక్కింటి రైతు రామయ్య తాతకి పొంగలి తీసుకెళ్ళింది. కనుమ రోజు ఆవులకి పచ్చ గడ్డి పెట్టింది. "థ్యాంక్యూ, థ్యాంక్యూ, థ్యాంక్యూ!"
   hi: चिन्नी ने सूरज को प्रणाम किया। पड़ोस के किसान रामय्या दादा को पोंगल दे आई। कनुमा के दिन उसने गायों को ताज़ी हरी घास खिलाई। "धन्यवाद, धन्यवाद, धन्यवाद!"
 ASK s-sun [story-ask]
-  en: What does the sun give to the rice plants?
-  te: సూర్యుడు వరి మొక్కలకి ఏం ఇస్తాడు?
-  hi: सूरज धान के पौधों को क्या देता है?
+  en: Ammamma said rice plants drink something from the sun. What is it?
+  te: అమ్మమ్మ చెప్పింది, వరి మొక్కలు సూర్యుడి నుండి ఏదో తాగుతాయి. ఏమిటది?
+  hi: नानी ने बताया, धान के पौधे सूरज से कुछ पीते हैं। वह क्या है?
   answer: light
   accept-en: light, sunshine, sunlight, warmth, heat, sun
   accept-te: వెలుగు, ఎండ, వెచ్చదనం, వేడి, velugu, enda
@@ -256,9 +256,9 @@ Chinni, a little girl in a Telugu village, wakes on Sankranti morning to big mug
 
 == REVIEW: Sankranti fun ==
 ASK r-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: New rice, jaggery and ghee, all cooked together. What is it?
+  te: కొత్త బియ్యం, బెల్లం, నెయ్యి కలిపి వండారు. ఇదేమిటి?
+  hi: नए चावल, गुड़ और घी, सब मिलाकर पकाया। यह क्या है?
   answer: pongali
 ASK r-which [which-one]
   en: Where is the Haridasu, the morning singer? Show me!
