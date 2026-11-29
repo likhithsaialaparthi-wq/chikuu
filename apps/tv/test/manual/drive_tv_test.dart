@@ -1,6 +1,7 @@
 // Manual tool: plays "the phone" against a running TV app so its lesson scenes
 // can be looked at without the real phone flow. Skipped unless CHIKUU_TV_HOST is set.
 //
+//   CHIKUU_TV_URL=ws://127.0.0.1:8799/relay?role=phone&code=1234 (web TV via the relay), or
 //   CHIKUU_TV_HOST=192.168.68.103 CHIKUU_TV_CODE=1234 CHIKUU_TV_STEP=card \
 //     flutter test test/manual/drive_tv_test.dart
 //
@@ -16,8 +17,10 @@ import 'package:flutter_test/flutter_test.dart';
 void main() {
   final env = Platform.environment;
   final host = env['CHIKUU_TV_HOST'];
+  // or a full WebSocket URL, e.g. a relay join: ws://127.0.0.1:8799/relay?role=phone&code=1234
+  final url = env['CHIKUU_TV_URL'];
   test('drive the TV through a scene', () async {
-    final ws = await WebSocket.connect('ws://$host:${env['CHIKUU_TV_PORT'] ?? 47800}/ws');
+    final ws = await WebSocket.connect(url ?? 'ws://$host:${env['CHIKUU_TV_PORT'] ?? 47800}/ws');
     final codec = Codec();
     final rx = StreamController<Packet>.broadcast();
     ws.listen((f) {
@@ -76,5 +79,5 @@ void main() {
     await Future<void>.delayed(Duration(seconds: int.tryParse(env['CHIKUU_TV_HOLD'] ?? '') ?? 30));
     beat.cancel();
     await ws.close();
-  }, skip: host == null ? 'set CHIKUU_TV_HOST to drive a running TV app' : false, timeout: const Timeout(Duration(minutes: 3)));
+  }, skip: host == null && url == null ? 'set CHIKUU_TV_HOST or CHIKUU_TV_URL to drive a running TV app' : false, timeout: const Timeout(Duration(minutes: 3)));
 }
