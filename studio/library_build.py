@@ -181,31 +181,55 @@ class Friends:
 
     A te/hi/kn line is touched only when its English twin (text.en, q.en or a.en) names the friend, so
     'వెన్నెల' (moonlight) or 'సూర్య భగవానుడు' (the Sun god) stay as they are. A match must be a whole word,
-    optionally followed by one listed case suffix ('సూర్యకి' -> '{surya}కి'), and not inside a notName phrase.
+    optionally followed by one listed case suffix ('సూర్యకి' -> '{surya}కి'). It is left as plain text when
+    it sits inside a not_friend_phrases phrase, or is next to a deity word (deity_adjacent: 'Sun God, Surya',
+    'Lord Surya', 'Surya Dev', 'సూర్య భగవాన...'): that is the Sun, not the friend.
     """
 
     def __init__(self, registry: dict):
         self.registry = registry
         self.ids = [f["id"] for f in registry["friends"]]
         self.rx: dict[tuple[str, str], re.Pattern] = {}
-        suffixes, not_name = registry.get("suffixes", {}), registry.get("notName", {})
+        self.phrases = registry.get("not_friend_phrases", {})
+        self.before: dict[str, re.Pattern] = {}
+        self.after: dict[str, re.Pattern] = {}
+        for lg, adj in registry.get("deity_adjacent", {}).items():
+            letters = LETTERS[lg]
+            bound_l = f"(?<![{letters}])" if lg == "en" else ""
+            bound_r = f"(?![{letters}])" if lg == "en" else ""
+            alt = lambda ws: "|".join(re.escape(w) for w in sorted(ws, key=len, reverse=True))
+            if adj.get("before"):
+                self.before[lg] = re.compile(rf"{bound_l}(?:{alt(adj['before'])})[\s,]*$")
+            if adj.get("after"):
+                self.after[lg] = re.compile(rf"^[\s,]*(?:{alt(adj['after'])}){bound_r}")
+        suffixes = registry.get("suffixes", {})
         for f in registry["friends"]:
             for lg, name in f["names"].items():
                 letters = LETTERS[lg]
                 suf = "|".join(re.escape(x) for x in sorted(suffixes.get(lg, []), key=len, reverse=True))
-                guard = "".join(f"(?!{re.escape(ph[len(name):])})" for ph in not_name.get(lg, [])
-                                if ph.startswith(name))
                 self.rx[(f["id"], lg)] = re.compile(
-                    f"(?<![{letters}]){re.escape(name)}{guard}(?=(?:{suf})?(?![{letters}]))" if suf else
-                    f"(?<![{letters}]){re.escape(name)}{guard}(?![{letters}])")
+                    f"(?<![{letters}]){re.escape(name)}(?=(?:{suf})?(?![{letters}]))" if suf else
+                    f"(?<![{letters}]){re.escape(name)}(?![{letters}])")
+
+    def is_deity(self, text: str, m: re.Match, lg: str) -> bool:
+        for ph in self.phrases.get(lg, []):
+            i = text.find(ph)
+            while i >= 0:
+                if i <= m.start() and m.end() <= i + len(ph):
+                    return True
+                i = text.find(ph, i + 1)
+        b, a = self.before.get(lg), self.after.get(lg)
+        return bool(b and b.search(text[:m.start()])) or bool(a and a.search(text[m.end():]))
 
     def names_in(self, en: str) -> list[str]:
-        return [i for i in self.ids if self.rx[(i, "en")].search(en or "")]
+        return [i for i in self.ids
+                if any(not self.is_deity(en, m, "en") for m in self.rx[(i, "en")].finditer(en or ""))]
 
     def sub(self, text: str, lg: str, ids: list[str]) -> str:
         for i in ids:
             if (i, lg) in self.rx:
-                text = self.rx[(i, lg)].sub("{" + i + "}", text)
+                text = self.rx[(i, lg)].sub(
+                    lambda m, i=i: m.group(0) if self.is_deity(text, m, lg) else "{" + i + "}", text)
         return text
 
     def lang_map(self, m: dict) -> dict:

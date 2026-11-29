@@ -1,6 +1,6 @@
 {
  "format": 1,
- "note": "The friends. Pack text says {surya} / {vennela}; the app shows names[lang]. Renaming or redrawing a friend = edit this file (+ art files) and rebuild the library; no curriculum edits. A new friend in a slot must keep that slot's gender, or the te/hi text needs a native review (verb and adjective agreement). Rules: content/LIBRARY-API.md section 6.",
+ "note": "The friends. Pack text says {surya} / {vennela}; the app shows names[lang]. Renaming or redrawing a friend = edit this file (+ art files) and rebuild the library; no curriculum edits. A new friend in a slot must keep that slot's gender, or the te/hi text needs a native review (verb and adjective agreement). Rules: content/LIBRARY-API.md section 6. not_friend_phrases and deity_adjacent keep a god or sun use of a name as plain text; a new friend adds its own.",
  "friends": [
   {
    "id": "surya",
@@ -41,7 +41,14 @@
   "kn": ["ಗೆ", "ನ", "ನನ್ನು", "ಜೊತೆ"],
   "en": ["'s"]
  },
- "notName": {
-  "en": ["Surya Namaskar", "Surya Dev", "Surya Dev's"]
+ "not_friend_phrases": {
+  "en": ["Surya Namaskar", "Surya Dev", "Surya Devta", "Surya Bhagwan", "Sun God, Surya", "Sun God Surya", "Lord Surya"],
+  "te": ["సూర్య భగవాన", "సూర్య దేవ", "సూర్య నమస్కార"],
+  "hi": ["सूर्य देव", "सूर्य भगवान", "सूर्य नमस्कार"]
+ },
+ "deity_adjacent": {
+  "en": {"before": ["Sun God", "Lord"], "after": ["God", "Dev", "Devta", "Bhagwan", "Namaskar"]},
+  "te": {"before": [], "after": ["భగవాన", "దేవ", "నమస్కార"]},
+  "hi": {"before": [], "after": ["देव", "भगवान", "नमस्कार"]}
  }
 }

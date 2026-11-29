@@ -159,6 +159,21 @@ class LibraryBuild(unittest.TestCase):
         self.assertEqual(f.en("He did Surya Namaskar with Surya."), "He did Surya Namaskar with {surya}.")
         self.assertEqual(f.render("{surya}కి", "te"), "సూర్యకి")
 
+    def test_sun_god_is_not_the_friend(self):
+        f = lb.load_friends()
+        for en in ("thank the Sun God, Surya, and Chhathi Maiya", "Surya Dev rises", "Lord Surya shines",
+                   "He did Surya Namaskar"):
+            self.assertEqual(f.en(en), en)
+        e = f.entry({"text": {"en": "Thank the Sun God, Surya.", "te": "సూర్య భగవానుడికి కృతజ్ఞతలు."}})
+        self.assertNotIn("{surya}", str(e))
+        e = f.entry({"text": {"en": "Surya waves at Sun God Surya.", "te": "సూర్య సూర్య భగవానుడికి చేయి ఊపాడు."}})
+        self.assertEqual(e["text"]["te"], "{surya} సూర్య భగవానుడికి చేయి ఊపాడు.")
+        self.assertEqual(f.en("Surya laughs."), "{surya} laughs.")
+
+    def test_chhath_pack_has_no_friend_token(self):
+        entry = next(t for t in self.manifest["topics"] if t["id"] == "festival-chhath")
+        self.assertNotIn("{surya}", (self.out / entry["url"]).read_text(encoding="utf-8"))
+
     def test_tokens_render_back_to_source_text(self):
         f = lb.load_friends()
         acts = cc.activity_ids()
