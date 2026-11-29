@@ -5,6 +5,7 @@ import '../app/controller.dart';
 import '../app/theme.dart';
 import '../config.dart';
 import '../link/tv_link.dart';
+import 'library_screen.dart';
 import 'progress_screen.dart';
 import 'vocabulary_screen.dart';
 
@@ -274,7 +275,7 @@ class _HomeScreenState extends State<HomeScreen> {
             },
           ),
           const SizedBox(height: 10),
-          Text('Surya will appear on screen and play in ${langNames[p.lang] ?? p.lang}.',
+          Text('${app.content.registry.friends.map((f) => f.name(p.lang)).join(' & ')} will appear on screen and play in ${langNames[p.lang] ?? p.lang}.',
               textAlign: TextAlign.center, style: bodyStyle(size: 14, color: C.pMute)),
           const SizedBox(height: 20),
           Row(children: [
@@ -288,6 +289,9 @@ class _HomeScreenState extends State<HomeScreen> {
                   () => Navigator.push(context, MaterialPageRoute(builder: (_) => ProgressScreen(app: app)))),
             ),
           ]),
+          const SizedBox(height: 12),
+          _navCard(Icons.auto_stories_outlined, 'Lesson library', 'Topics, festivals and stories',
+              () => Navigator.push(context, MaterialPageRoute(builder: (_) => LibraryScreen(app: app)))),
           const SizedBox(height: 20),
           // controls
           Container(

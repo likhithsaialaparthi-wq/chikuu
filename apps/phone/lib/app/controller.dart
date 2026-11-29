@@ -11,11 +11,14 @@ import '../link/tv_link.dart';
 import '../speech/sarvam.dart';
 import '../speech/voice_out.dart';
 import '../store/prefs.dart';
+import '../library/library_sync.dart';
+import '../library/models.dart';
+import '../library/parent_filter.dart';
 import 'content.dart';
 
 class AppController extends ChangeNotifier implements SessionPorts {
   final Prefs prefs;
-  final Content content;
+  Content content;
   late final TvLink link;
   late final VoiceOut voice;
   late final SessionMachine machine;
@@ -27,8 +30,19 @@ class AppController extends ChangeNotifier implements SessionPorts {
 
   String sessionLang = 'te';
 
-  AppController(this.prefs, this.content) {
+  /// Background library update (null when no library URL is set).
+  final LibrarySync? sync;
+
+  /// The parent's topic filter (phone only).
+  ParentFilter filter;
+
+  /// Last sync outcome, for the parent screen.
+  SyncResult? lastSync;
+  bool syncing = false;
+
+  AppController(this.prefs, this.content, {this.sync}) : filter = _initialFilter(prefs) {
     link = TvLink(prefs);
+    link.registry = () => content.registry;
     voice = VoiceOut(sendTv: link.send, tvNowMs: () => link.tvNowMs);
     childSpeech = AppConfig.hasBackend
         ? SarvamProvider(wsBase: AppConfig.backendWs, token: AppConfig.backendToken)
@@ -49,6 +63,53 @@ class AppController extends ChangeNotifier implements SessionPorts {
     link.onTap = machine.tapChoice;
     link.addListener(notifyListeners);
     if (prefs.tvHost != null) unawaited(link.resume());
+  }
+
+  // ---- library -------------------------------------------------------------
+
+  /// Fills friend tokens for the session language. Use on every text shown or spoken.
+  String renderText(String text, [String? lang]) => content.render(text, lang ?? sessionLang);
+
+  /// Updates the library from the server; on change, reloads content.
+  Future<SyncResult?> syncLibrary() async {
+    final s = sync;
+    final store = content.store;
+    if (s == null || store == null || syncing) return lastSync;
+    syncing = true;
+    notifyListeners();
+    final r = await s.sync();
+    lastSync = r;
+    if (r == SyncResult.updated) {
+      store.clearCache();
+      content = await Content.load(store);
+      link.sendFriends();
+    }
+    syncing = false;
+    notifyListeners();
+    return r;
+  }
+
+  /// Saved filter, else the child's age band from the profile.
+  static ParentFilter _initialFilter(Prefs p) {
+    if (p.libraryFilter != null) return ParentFilter.decode(p.libraryFilter);
+    final a = p.ageBand.split('-').map(int.tryParse).toList();
+    return a.length == 2 && a[0] != null && a[1] != null ? ParentFilter(ageMin: a[0]!, ageMax: a[1]!) : const ParentFilter();
+  }
+
+  Map<String, String> get imageUrls => content.imageUrls;
+
+  /// The lead friend's name for parent-screen labels (English UI).
+  String get leadName => content.registry.lead?.name('en') ?? 'your friend';
+
+  Future<List<TopicTags>> allTopics() async => await content.store?.topics() ?? const [];
+
+  /// Topics the parent's filter allows in [lang], this month's first.
+  Future<List<TopicTags>> suggestedTopics(String lang) async => filter.apply(await allTopics(), lang, DateTime.now().month);
+
+  Future<void> setFilter(ParentFilter f) async {
+    filter = f;
+    await prefs.setLibraryFilter(f.encode());
+    notifyListeners();
   }
 
   Word? word(String? id) => id == null ? null : content.word(id);
@@ -84,7 +145,7 @@ class AppController extends ChangeNotifier implements SessionPorts {
         LineKind.prompt || LineKind.promptShort || LineKind.cheer || LineKind.sayBack || LineKind.choiceShow => l.wordId,
         _ => null,
       };
-      await voice.play(text, actor: l.actor, card: card, pose: pose);
+      await voice.play(text, actor: _actorFor(l), card: card, pose: pose);
       if (gen != _voiceGen) break; // stopped
     }
   }
@@ -108,15 +169,24 @@ class AppController extends ChangeNotifier implements SessionPorts {
     await prefs.setNeedsPractice(sessionLang, r.needsPractice);
   }
 
-  String _lineText(LineReq l) {
-    final table = lineTexts[sessionLang] ?? lineTexts['en']!;
-    var t = table[l.kind] ?? '';
+  /// The friend who says [l]: the library line's speaker, else the machine's
+  /// actor when it is a known friend, else the lead friend.
+  String _actorFor(LineReq l) {
+    final lib = content.line(l.kind, sessionLang).actor;
+    if (lib != null) return lib;
+    return content.registry.byId(l.actor) != null ? l.actor : content.leadId;
+  }
+
+  String _lineText(LineReq l) => content.render(_lineTemplate(l), sessionLang);
+
+  String _lineTemplate(LineReq l) {
+    var t = content.line(l.kind, sessionLang).text;
     if (l.wordId != null) t = t.replaceAll('{w}', wordName(l.wordId!));
     if (l.kind == LineKind.summary) {
       final r = machine.view.report;
       final learned = r?.learned.map(wordName).join('… ') ?? '';
       final practice = r?.needsPractice.map(wordName).join('… ') ?? '';
-      if (learned.isEmpty && practice.isEmpty) return table[LineKind.goodTry]!.replaceAll('{w}', '');
+      if (learned.isEmpty && practice.isEmpty) return content.line(LineKind.goodTry, sessionLang).text.replaceAll('{w}', '');
       t = t.replaceAll('{learned}', learned.isEmpty ? '…' : learned).replaceAll('{practice}', practice.isEmpty ? '…' : practice);
     }
     return t;

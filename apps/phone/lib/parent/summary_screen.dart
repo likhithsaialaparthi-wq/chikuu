@@ -25,7 +25,7 @@ class SummaryScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: C.pBg,
       appBar: AppBar(
-        title: Text('Today with Surya', style: headStyle(size: 20)),
+        title: Text('Today with ${app.leadName}', style: headStyle(size: 20)),
         automaticallyImplyLeading: false,
       ),
       body: r == null
@@ -64,7 +64,7 @@ class SummaryScreen extends StatelessWidget {
                   },
                 ),
               ] else
-                Center(child: Text('Surya is saying goodnight…', style: bodyStyle(color: C.pMute))),
+                Center(child: Text('${app.leadName} is saying goodnight…', style: bodyStyle(color: C.pMute))),
             ]),
     );
   }

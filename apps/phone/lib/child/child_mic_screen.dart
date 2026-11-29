@@ -195,7 +195,7 @@ class _ChildMicScreenState extends State<ChildMicScreen> with SingleTickerProvid
           WordCard(word: w, lang: lang, size: 190, hidden: !reveal), // hidden until said (03-screens)
           const SizedBox(height: 12),
           if (v.state == SState.listening)
-            Text(v.gateOpen ? 'Now you say it!' : 'Listen to Surya…',
+            Text(v.gateOpen ? 'Now you say it!' : 'Listen to ${widget.app.leadName}…',
                 style: headStyle(size: 22, color: Colors.white)),
         ]);
     }
@@ -227,7 +227,7 @@ class _ChildMicScreenState extends State<ChildMicScreen> with SingleTickerProvid
           const Icon(Icons.mic_none, color: Colors.white70, size: 20),
           const SizedBox(width: 8),
           Text(
-            pressing ? 'I am listening…' : (open ? 'Hold and say it' : 'Wait for Surya to finish'),
+            pressing ? 'I am listening…' : (open ? 'Hold and say it' : 'Wait for ${widget.app.leadName} to finish'),
             style: bodyStyle(size: 16, weight: FontWeight.w600, color: Colors.white),
           ),
         ]),

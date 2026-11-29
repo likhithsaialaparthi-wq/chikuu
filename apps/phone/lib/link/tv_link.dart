@@ -26,6 +26,9 @@ class TvLink extends ChangeNotifier {
   void Function(bool linked)? onLinked;
   void Function(String wordId)? onTap;
 
+  /// The friend registry sent to the TV after `welcome`.
+  FriendRegistry Function()? registry;
+
   WebSocket? _ws;
   Codec _codec = Codec();
   Timer? _beat, _retry, _clockRefresh;
@@ -104,6 +107,7 @@ class TvLink extends ChangeNotifier {
         if (p.bootId != _bootId) sync.clear(); // TV clock restarted
         _bootId = p.bootId;
         _clockBurst();
+        sendFriends();
         _send(const PacksNeed([]));
       case PairRequired():
         status = LinkStatus.needsCode;
@@ -141,6 +145,12 @@ class TvLink extends ChangeNotifier {
   }
 
   void pair(String code) => _send(Pair(code));
+
+  /// Tells the TV which friends to draw (after welcome, and after a library update).
+  void sendFriends() {
+    final r = registry?.call();
+    if (r != null && !r.isEmpty) _send(Friends(r));
+  }
 
   /// Sends a packet when the link is up; dropped otherwise (the snapshot on
   /// reconnect brings the TV back to the right place).

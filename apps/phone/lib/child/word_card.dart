@@ -1,10 +1,11 @@
-// A picture card. Word images (content/images/*.webp) are not in the APK yet,
-// so the card shows a soft tile with an emoji and the word in script
+// A picture card. The word's library picture when it exists (downloaded on
+// first show), else a soft tile with an emoji and the word in script
 // (Stitch "child_play_screen_studio_refined").
 import 'package:chikuu_core/chikuu_core.dart';
 import 'package:flutter/material.dart';
 
 import '../app/theme.dart';
+import '../library/library_image.dart';
 
 const Map<String, String> wordEmoji = {
   'mango': '🥭', 'banana': '🍌', 'apple': '🍎', 'grapes': '🍇', 'guava': '🍐',
@@ -53,8 +54,14 @@ class WordCard extends StatelessWidget {
               borderRadius: BorderRadius.circular(size * 0.16),
               border: Border.all(color: C.pLine),
             ),
-            child: Text(hidden ? '?' : (wordEmoji[word.id] ?? '⭐'),
-                style: TextStyle(fontSize: size * 0.4, color: C.orange, fontWeight: FontWeight.w800)),
+            child: hidden
+                ? Text('?', style: TextStyle(fontSize: size * 0.4, color: C.orange, fontWeight: FontWeight.w800))
+                : LibraryImage(
+                    path: word.image, // core pack path as given (LIBRARY-API section 4)
+                    size: size * 0.95,
+                    placeholder: Text(wordEmoji[word.id] ?? '⭐',
+                        style: TextStyle(fontSize: size * 0.4, color: C.orange, fontWeight: FontWeight.w800)),
+                  ),
           ),
           if (showText && !hidden) ...[
             SizedBox(height: size * 0.08),

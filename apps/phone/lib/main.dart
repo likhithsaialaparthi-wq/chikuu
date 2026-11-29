@@ -1,11 +1,19 @@
+import 'dart:async';
+
 import 'package:chikuu_core/chikuu_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:http/http.dart' as http;
 
 import 'app/content.dart';
 import 'app/controller.dart';
 import 'app/theme.dart';
 import 'child/child_mic_screen.dart';
+import 'config.dart';
+import 'library/library_db.dart';
+import 'library/library_image.dart';
+import 'library/library_store.dart';
+import 'library/library_sync.dart';
 import 'parent/consent_screen.dart';
 import 'parent/home_screen.dart';
 import 'parent/pairing_screen.dart';
@@ -17,8 +25,19 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await SystemChrome.setPreferredOrientations([DeviceOrientation.portraitUp]);
   final prefs = await Prefs.open();
-  final content = await Content.load();
-  runApp(ChikuuPhone(controller: AppController(prefs, content)));
+  LibraryDb? db;
+  try {
+    db = LibraryDb.open();
+  } catch (_) {} // no DB: bundled core only
+  final store = LibraryStore(db, () => rootBundle.loadString('assets/library/core.json'),
+      bundledCharacters: () => rootBundle.loadString('assets/library/characters.json'));
+  final content = await Content.load(store);
+  final sync = db == null || AppConfig.libraryUrl.isEmpty ? null : LibrarySync(db, http.Client(), AppConfig.libraryUrl);
+  LibraryImages.instance = LibraryImages(db: db, baseUrl: AppConfig.libraryUrl);
+  final controller = AppController(prefs, content, sync: sync);
+  runApp(ChikuuPhone(controller: controller));
+  // Never block start-up on the network: update after the first frame.
+  WidgetsBinding.instance.addPostFrameCallback((_) => unawaited(controller.syncLibrary()));
 }
 
 class ChikuuPhone extends StatelessWidget {

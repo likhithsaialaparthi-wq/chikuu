@@ -45,18 +45,21 @@ class LibraryStore {
     }
   }
 
-  Future<List<String>> languages() async {
-    final s = await db?.meta('languages');
-    return s == null ? const [] : strList(jsonDecode(s));
+  Future<String?> _meta(String key) async {
+    try {
+      return await db?.meta(key);
+    } catch (_) {
+      return null;
+    }
   }
 
   Future<Map<String, String>> imageUrls() async {
-    final s = await db?.meta('images');
+    final s = await _meta('images');
     return s == null ? const {} : strMap(jsonDecode(s));
   }
 
   Future<DateTime?> fetchedAt() async {
-    final s = await db?.meta('fetchedAt');
+    final s = await _meta('fetchedAt');
     return s == null ? null : DateTime.tryParse(s);
   }
 
