@@ -23,17 +23,17 @@ TEACHER NOTES:
 
 == LESSON 00: Sri Rama Navami is coming ==
 SAY intro
-  en: A baby's birthday is coming! Sri Rama Navami is Rama's birthday. Let's learn about it!
-  te: ఒక బాబు పుట్టినరోజు వస్తోంది! శ్రీరామనవమి రాముడి పుట్టినరోజు. దాని గురించి తెలుసుకుందాం!
-  hi: एक नन्हे बच्चे का जन्मदिन आ रहा है! राम नवमी राम जी का जन्मदिन है। चलो, इसके बारे में जानें!
+  en: Someone has a birthday soon. A baby, in a cradle, with flowers. Sri Rama Navami is Rama's birthday.
+  te: త్వరలో ఒక బాబు పుట్టినరోజు. ఉయ్యాలలో, పూలతో. శ్రీరామనవమి రాముడి పుట్టినరోజు.
+  hi: जल्दी ही एक नन्हे बच्चे का जन्मदिन है। पालने में, फूलों के साथ। राम नवमी राम जी का जन्मदिन है।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: You told it just like a story. Baby Rama would smile.
+  te: కథ చెప్పినట్టే చెప్పావు. బాల రాముడు నవ్వుతాడు.
+  hi: तुमने कहानी की तरह सुनाया। नन्हे राम जी मुस्कुराएँगे।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, look at the picture again. What do you see first?
+  te: ఊ, బొమ్మని మళ్ళీ చూడు. మొదట నీకు ఏం కనిపిస్తోంది?
+  hi: हम्म, तस्वीर फिर से देखो। सबसे पहले तुम्हें क्या दिखता है?
 
 == LESSON 01: What is Sri Rama Navami? ==
 SAY l1-what
@@ -132,13 +132,13 @@ SAY l2-temple
   te: పొద్దున్నే స్నానం చేసి, శుభ్రమైన బట్టలు వేసుకుని, కుటుంబమంతా రాముడి గుడికి వెళ్తారు.
   hi: सुबह परिवार नहाकर, साफ़ कपड़े पहनकर राम जी के मंदिर जाते हैं।
 SAY l2-cradle
-  en: Baby Rama is placed in a cradle decorated with flowers. We rock it gently and sing lullabies.
-  te: పూలతో అలంకరించిన ఉయ్యాలలో బాల రాముడిని పెడతారు. మెల్లగా ఊపుతూ జోల పాటలు పాడతాం.
-  hi: फूलों से सजे पालने में नन्हे राम जी को रखा जाता है। हम धीरे से पालना झुलाते हैं और लोरी गाते हैं।
+  en: A cradle decorated with flowers holds baby Rama. We rock it slowly and sing a lullaby.
+  te: పూల ఉయ్యాలలో బాల రాముడు ఉంటాడు. మెల్లగా ఊపుతూ జోల పాడతాం.
+  hi: फूलों से सजे पालने में नन्हे राम जी हैं। हम धीरे-धीरे झुलाते हैं और लोरी गाते हैं।
 SAY l2-food
-  en: In Telugu homes, there is cool panakam and vadapappu. We share them with everyone who comes by.
-  te: తెలుగు ఇళ్ళలో చల్లటి పానకం, వడపప్పు చేస్తారు. వచ్చిన వాళ్ళందరికీ పంచుతాం.
-  hi: तेलुगु घरों में ठंडा पानकम और वडपप्पु बनता है। जो भी घर पर मिलने आए, सबके साथ बाँटते हैं।
+  en: In Telugu homes, cool panakam and vadapappu are made. Whoever comes by gets a share.
+  te: తెలుగు ఇళ్ళలో చల్లటి పానకం, వడపప్పు చేస్తారు. ఇంటికి వచ్చిన ప్రతి ఒక్కరికీ పంచుతాం.
+  hi: तेलुगु घरों में ठंडा पानकम और वडपप्पु बनता है। घर आने वाले हर किसी को थोड़ा-थोड़ा मिलता है।
 SAY l2-kalyanam
   en: At Bhadrachalam in Telangana, the wedding of Sita and Rama is held with music and flowers. Many families watch it on TV.
   te: తెలంగాణలోని భద్రాచలంలో సీతారామ కల్యాణం పాటలు, పూలతో ఘనంగా జరుగుతుంది. చాలా కుటుంబాలు టీవీలో చూస్తాయి.
@@ -192,9 +192,9 @@ PAGE 05
   hi: रानी कैकेयी को भरत नाम का बेटा हुआ। रानी सुमित्रा को जुड़वाँ बेटे हुए, लक्ष्मण और शत्रुघ्न। चार नन्हे राजकुमार!
 PAGE 06
   image: fest-ramnavami-birth-p06
-  en: The whole city celebrated! Drums played, people sang and danced, houses were full of flowers and lamps, and everyone shared sweets.
-  te: నగరమంతా పండుగ చేసుకుంది! డప్పులు మోగాయి, అందరూ పాడారు, ఆడారు, ఇళ్ళన్నీ పూలు, దీపాలతో నిండిపోయాయి, అందరూ మిఠాయిలు పంచుకున్నారు.
-  hi: पूरी नगरी में उत्सव हुआ! ढोल बजे, लोग गाने और नाचने लगे, घर फूलों और दीयों से सज गए, और सबने मिठाई बाँटी।
+  en: The whole city celebrated! Drums boomed, people sang and danced, doors glowed with flowers and lamps, and everyone shared sweets.
+  te: నగరమంతా పండుగ చేసుకుంది! డప్పులు మోగాయి, అందరూ పాడారు, ఆడారు, ఇళ్ళ గుమ్మాలు పూలు, దీపాలతో మెరిశాయి, అందరూ మిఠాయిలు పంచుకున్నారు.
+  hi: पूरी नगरी में उत्सव हुआ! ढोल गूँजे, लोग गाने और नाचने लगे, दरवाज़े फूलों और दीयों से जगमगा उठे, और सबने मिठाई बाँटी।
 PAGE 07
   image: fest-ramnavami-birth-p07
   en: The king rocked the four babies in their cradles and smiled. So every year on Sri Rama Navami, we put baby Rama in a cradle and sing for his birthday.
@@ -265,7 +265,7 @@ ASK r-tos [true-or-silly]
   hi: पानकम नमक और मिर्ची से बनता है। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
-  en: What do you like most about Sri Rama Navami? Tell me!
-  te: శ్రీరామనవమిలో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు!
-  hi: राम नवमी की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ!
+  en: Which part of Sri Rama Navami would you do in your own house? Tell me!
+  te: శ్రీరామనవమిలో మీ ఇంట్లో నువ్వు ఏది చేయాలనుకుంటున్నావు? చెప్పు!
+  hi: अपने घर में राम नवमी पर तुम्हें क्या करना अच्छा लगेगा? बताओ!
   ideas: rocking the cradle, panakam, vadapappu, going to the temple, the bhajans, watching the Kalyanam, the flowers; any answer is a good answer

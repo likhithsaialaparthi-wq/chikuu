@@ -22,25 +22,25 @@ TEACHER NOTES:
 
 == LESSON 00: Measuring ==
 SAY intro
-  en: Hello, friend! Today we measure things. Is it long? Is it heavy? Let us see!
-  te: హలో! ఈరోజు వస్తువులను కొలుస్తాం. పొడవా? బరువా? చూద్దాం!
-  hi: नमस्ते! आज हम चीज़ें नापेंगे। लंबी है? भारी है? चलो देखें!
+  en: Ropes, pencils, a heavy stone, a jug of water. Today we measure them all.
+  te: తాళ్ళు, పెన్సిళ్ళు, బరువైన రాయి, నీళ్ళ జగ్గు. ఈ రోజు అన్నీ కొలుద్దాం.
+  hi: रस्सियाँ, पेंसिलें, भारी पत्थर, पानी का जग। आज हम सब नापेंगे।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: You looked carefully. That is how measuring starts.
+  te: జాగ్రత్తగా చూశావు. కొలత ఇలాగే మొదలవుతుంది.
+  hi: तुमने ध्यान से देखा। नापना ऐसे ही शुरू होता है।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Vennela nods. Surya is already looking for something else to measure.
+  te: వెన్నెల తల ఊపింది. సూర్య ఇప్పుడే కొలవడానికి ఇంకేదో వెతుకుతున్నాడు.
+  hi: वेन्नेला ने सिर हिलाया। सूर्या अब नापने के लिए कुछ और ढूँढ रहा है।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost. Look at both things side by side, then tell me again.
+  te: దాదాపు వచ్చింది. రెండింటినీ పక్కపక్కన చూసి, మళ్ళీ చెప్పు.
+  hi: लगभग। दोनों चीज़ों को साथ-साथ देखो, फिर से बताओ।
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: Hmm, let us slow down. Look at one thing first, then the other.
+  te: హ్మ్, నెమ్మదిగా చూద్దాం. మొదట ఒకటి చూడు, తర్వాత ఇంకొకటి.
+  hi: हम्म, धीरे-धीरे देखें। पहले एक चीज़ देखो, फिर दूसरी।
 
 == LESSON 01: Long and short ==
 SAY l1-intro
@@ -313,9 +313,9 @@ ASK l4-find [show-and-find]
 
 == LESSON 05: Full, empty, more and less water ==
 SAY l5-intro
-  en: Vennela has glasses and jugs of water. Some are full. Some are empty.
-  te: వెన్నెల దగ్గర గ్లాసులు, జగ్గులు ఉన్నాయి. కొన్ని నిండుగా ఉన్నాయి. కొన్ని ఖాళీగా ఉన్నాయి.
-  hi: वेन्नेला के पास पानी के गिलास और जग हैं। कुछ भरे हैं। कुछ खाली हैं।
+  en: Vennela has lined up glasses and jugs of water in the kitchen. Some are full, some empty.
+  te: వెన్నెల వంటగదిలో గ్లాసులు, నీళ్ళ జగ్గులు వరసగా పెట్టింది. కొన్ని నిండుగా, కొన్ని ఖాళీగా ఉన్నాయి.
+  hi: वेन्नेला ने रसोई में गिलास और पानी के जग कतार में रखे हैं। कुछ भरे हैं, कुछ खाली।
 ITEM full-glass
   image: measure-full-glass
   en: A full glass. The water is up to the top.
@@ -453,9 +453,9 @@ ASK l6-most [order-it]
 
 == LESSON 07: Centimetre, kilogram, litre ==
 SAY l7-intro
-  en: Grown-ups use special units to measure. Surya will show us three!
-  te: పెద్దవాళ్ళు కొలవడానికి ప్రత్యేక కొలతలు వాడతారు. సూర్య మనకు మూడు చూపిస్తాడు!
-  hi: बड़े लोग नापने के लिए ख़ास इकाइयाँ इस्तेमाल करते हैं। सूर्या हमें तीन दिखाएगा!
+  en: Grown-ups use special units at the shop and at school. Surya will show us three.
+  te: పెద్దవాళ్ళు అంగడిలో, బడిలో ప్రత్యేక కొలతలు వాడతారు. సూర్య మూడు చూపిస్తాడు.
+  hi: बड़े लोग दुकान और स्कूल में खास माप इस्तेमाल करते हैं। सूर्या हमें तीन दिखाएगा।
 ITEM centimetre
   image: ruler
   en: Centimetre! We measure small things with a ruler.
@@ -514,9 +514,9 @@ ASK l7-pencil [which-one]
 
 == REVIEW: Measuring ==
 SAY r-intro
-  en: Let us measure and compare everything we know!
-  te: మనకు తెలిసినవన్నీ కొలుద్దాం, పోలుద్దాం!
-  hi: चलो जो कुछ हमें आता है, सब नापें और मिलाएँ!
+  en: Last round. Ropes, pencils, stones, glasses. Show me what you know.
+  te: ఆఖరి రౌండ్. తాళ్ళు, పెన్సిళ్ళు, రాళ్ళు, గ్లాసులు. నీకు తెలిసింది చూపించు.
+  hi: आख़िरी दौर। रस्सियाँ, पेंसिलें, पत्थर, गिलास। जो आता है, दिखाओ।
 ASK r-rope [which-one]
   en: Which rope is short?
   te: ఏ తాడు పొట్టిగా ఉంది?
@@ -542,7 +542,7 @@ ASK r-water [measure-it]
   answer: full-glass
   options: full-glass, empty-glass
 ASK r-find [show-and-find]
-  en: Find something shorter than your hand. Tell me what it is!
-  te: నీ చేతి కంటే పొట్టిదైనది ఒకటి వెతుకు. అదేంటో చెప్పు!
-  hi: अपने हाथ से छोटी कोई चीज़ ढूँढो। बताओ वह क्या है!
+  en: Look around at home for something shorter than your hand. What did you find?
+  te: ఇంట్లో నీ చేతికన్నా పొట్టి వస్తువు వెతుకు. ఏం దొరికింది?
+  hi: घर में अपने हाथ से छोटी कोई चीज़ ढूँढो। क्या मिला?
   ideas: a pencil stub, an eraser, a coin, a button, a spoon, a key; any thing clearly shorter than a child's hand

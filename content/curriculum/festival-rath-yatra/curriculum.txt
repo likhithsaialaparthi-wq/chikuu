@@ -23,17 +23,17 @@ TEACHER NOTES:
 
 == LESSON 00: Rath Yatra is coming ==
 SAY intro
-  en: Giant chariots are coming! The festival is called Rath Yatra. Let's learn about it!
-  te: పెద్ద పెద్ద రథాలు వస్తున్నాయి! ఈ పండుగ పేరు రథయాత్ర. దాని గురించి తెలుసుకుందాం!
-  hi: बड़े-बड़े रथ आ रहे हैं! इस त्योहार का नाम है रथ यात्रा। चलो, इसके बारे में जानें!
+  en: Look, three giant chariots, very tall! This is Rath Yatra.
+  te: చూడు, మూడు పెద్ద రథాలు, చాలా ఎత్తుగా! ఇదే రథయాత్ర.
+  hi: देखो, तीन विशाल रथ, बहुत ऊँचे! यह रथ यात्रा है।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: You named it as if the rope were in your own hands.
+  te: తాడు నీ చేతుల్లోనే ఉన్నట్టు చెప్పావు.
+  hi: तुमने ऐसे बताया जैसे रस्सी तुम्हारे ही हाथों में हो।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, look again. Find the big wheels and the long ropes.
+  te: ఊ, మళ్ళీ చూడు. పెద్ద చక్రాలు, పొడవాటి తాళ్ళు కనిపిస్తున్నాయా?
+  hi: हम्म, फिर से देखो। बड़े पहिए और लंबी रस्सियाँ दिखती हैं?
 
 == LESSON 01: What is Rath Yatra? ==
 SAY l1-what
@@ -136,9 +136,9 @@ SAY l2-safe
   te: జనం చాలా ఎక్కువగా ఉంటారు. చిన్న పిల్లలు పెద్దవాళ్ళ చెయ్యి పట్టుకుని చూస్తారు, లేదా ఇంట్లో అందరితో కలిసి టీవీలో చూస్తారు.
   hi: भीड़ बहुत बड़ी होती है। छोटे बच्चे किसी बड़े का हाथ पकड़कर देखते हैं, या परिवार के साथ टीवी पर देखते हैं।
 ASK l2-talk [talk-time]
-  en: Pulling a giant chariot needs many hands. What do you like doing together with others? Tell me!
-  te: పెద్ద రథం లాగడానికి ఎన్నో చేతులు కావాలి. అందరితో కలిసి చేయడానికి నీకు ఏది ఇష్టం? చెప్పు!
-  hi: बड़ा रथ खींचने के लिए बहुत सारे हाथ चाहिए। दूसरों के साथ मिलकर कौन-सा काम करना तुम्हें अच्छा लगता है? बताओ!
+  en: Pulling a chariot takes many hands. What do you like doing together with everyone at home? Tell me!
+  te: రథం లాగాలంటే చాలా చేతులు కావాలి. ఇంట్లో అందరితో కలిసి ఏం చేయడం నీకు ఇష్టం? చెప్పు!
+  hi: रथ खींचने में बहुत हाथ लगते हैं। घर में सबके साथ मिलकर क्या करना तुम्हें अच्छा लगता है? बताओ!
   ideas: cleaning up toys, cooking with family, playing a team game, carrying shopping bags, decorating for a festival, singing together, watering plants; any answer is a good answer; ask how it feels to work together
 ASK l2-tos [true-or-silly]
   en: The king of Puri sweeps the chariots before they move. True, or silly?
@@ -227,9 +227,9 @@ CHILD-ASKS gb-q-new
   q-en: Are the chariots the same every year?
   q-te: ప్రతి సంవత్సరం అవే రథాలా?
   q-hi: क्या हर साल वही रथ होते हैं?
-  a-en: No! Carpenters build brand-new chariots from wood every year, and painters make them bright and colourful. It takes many weeks and many hands.
-  a-te: కాదు! ప్రతి సంవత్సరం వడ్రంగులు చెక్కతో కొత్త రథాలు తయారుచేస్తారు, చిత్రకారులు రంగులు వేస్తారు. దానికి ఎన్నో వారాలు, ఎన్నో చేతులు కావాలి.
-  a-hi: नहीं! हर साल बढ़ई लकड़ी से बिल्कुल नए रथ बनाते हैं, और चित्रकार उन्हें रंग-बिरंगा सजाते हैं। इसमें कई हफ़्ते और बहुत सारे हाथ लगते हैं।
+  a-en: Not quite the same. Carpenters build brand-new chariots from wood every year, and painters make them bright. It takes many weeks and many hands.
+  a-te: ఒకేలా ఉండవు. ప్రతి ఏడాది వడ్రంగులు కొత్త రథాలని చెక్కతో చేస్తారు, చిత్రకారులు రంగురంగులుగా అలంకరిస్తారు. చాలా వారాలు, చాలా చేతులు పడతాయి.
+  a-hi: बिल्कुल एक जैसे नहीं। हर साल बढ़ई लकड़ी से नए रथ बनाते हैं और चित्रकार उन्हें रंग-बिरंगा सजाते हैं। इसमें कई हफ़्ते और बहुत से हाथ लगते हैं।
 CONTEXT:
 Lipsa watches Rath Yatra on TV with her grandparents, Aja and Aai. Three giant wooden chariots stand in Puri for Lord Jagannath, his elder brother Balabhadra and his sister Subhadra. Before the chariots move, a man in white sweeps the chariot floor with a golden-handled broom and sprinkles sandal water; Aai says he is the king of Puri, and Aja explains that before God a king and a sweeper are the same and no work is too small. Drums and conches sound, thousands pull the ropes and the wheels roll while Lipsa sings "Jai Jagannath!". Afterwards Lipsa sweeps near the puja shelf with her little broom, proud to help like the king. The value is that everyone is equal and every kind of work is honourable. Words to use: chariot, rope, wheel, king, broom, sweep, equal, Puri, Jagannath. Topics to avoid: crowd accidents or anyone getting hurt; children going into crowds alone; anyone being told they cannot pull; teasing people who sweep.
 changed: this is a Chikuu family story; the customs (three chariots, chhera pahanra by the Gajapati king with a golden-handled broom and sandal water, the pulling of ropes, the Gundicha temple) follow the Puri festival, simplified for young children.
@@ -253,7 +253,7 @@ ASK r-tos [true-or-silly]
   hi: रथ यात्रा में सब रथ खींचने में मदद कर सकते हैं। सच है या सिल्ली बात?
   answer: true
 ASK r-talk [talk-time]
-  en: What do you like most about Rath Yatra? Tell me!
-  te: రథయాత్రలో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు!
-  hi: रथ यात्रा की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ!
+  en: Rath Yatra is on TV. Which part do you like best? Tell me!
+  te: టీవీలో రథయాత్ర వస్తోంది. నీకు ఏ భాగం ఎక్కువ ఇష్టం? చెప్పు!
+  hi: टीवी पर रथ यात्रा आ रही है। तुम्हें कौन-सा हिस्सा सबसे अच्छा लगता है? बताओ!
   ideas: the giant chariots, the big wheels, pulling the ropes, the king sweeping, Jagannath's big eyes, the drums and singing, watching with grandparents; any answer is a good answer

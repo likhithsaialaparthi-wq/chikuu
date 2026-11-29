@@ -21,31 +21,31 @@ TEACHER NOTES:
 
 == LESSON 00: Money and the shop ==
 SAY intro
-  en: Hello, friend! Vennela is opening a little shop today. Let us learn about money!
-  te: హలో! ఈరోజు వెన్నెల చిన్న కొట్టు తెరుస్తోంది. డబ్బుల గురించి నేర్చుకుందాం!
-  hi: नमस्ते! आज वेन्नेला अपनी छोटी दुकान खोल रही है। चलो पैसों के बारे में सीखें!
+  en: Vennela has opened a little shop. A jar of toffees, a pile of bananas. Come, let us see the money.
+  te: వెన్నెల చిన్న దుకాణం తెరిచింది. టాఫీల జాడీ, అరటిపండ్ల కుప్ప. డబ్బులు చూద్దాం.
+  hi: वेन्नेला ने छोटी-सी दुकान खोली है। टॉफ़ियों का डिब्बा, केलों का ढेर। चलो, पैसे देखें।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: Your answer rang like a coin dropping into a piggy bank.
+  te: నీ జవాబు డబ్బాలో నాణెం పడ్డట్టు ఖంగుమంది.
+  hi: तुम्हारा जवाब गुल्लक में सिक्का गिरने जैसा खनका।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Surya counts on his fingers to check. Vennela says your answer works.
+  te: సూర్య వేళ్ళతో లెక్క చూసుకుంటున్నాడు. నీ జవాబు సరిపోయిందని వెన్నెల అంది.
+  hi: सूर्या उँगलियों पर गिनकर देख रहा है। वेन्नेला कहती है, तुम्हारा जवाब ठीक बैठा।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost. Go slowly, one coin at a time, and tell me again.
+  te: దాదాపు వచ్చింది. నెమ్మదిగా, ఒక్కో నాణెం చూసి మళ్ళీ చెప్పు.
+  hi: लगभग। धीरे-धीरे, एक-एक सिक्का देखकर फिर बताओ।
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: Hmm, let us go step by step. Look at the picture first.
+  te: హ్మ్, ఒక్కొక్కటిగా చూద్దాం. మొదట బొమ్మ చూడు.
+  hi: हम्म, एक-एक करके देखें। पहले तस्वीर देखो।
 
 == LESSON 01: Coins ==
 SAY l1-intro
-  en: Money is for buying things. Let us meet the coins!
-  te: డబ్బుతో వస్తువులు కొంటాం. నాణేలను కలుద్దాం!
-  hi: पैसों से हम चीज़ें ख़रीदते हैं। चलो सिक्कों से मिलें!
+  en: Money buys things: a toffee, a pencil, an auto ride. Let us meet the coins.
+  te: డబ్బుతో వస్తువులు కొంటాం: టాఫీ, పెన్సిల్, ఆటో ప్రయాణం. నాణేలని చూద్దాం.
+  hi: पैसों से चीज़ें खरीदते हैं: टॉफ़ी, पेंसिल, ऑटो की सवारी। चलो, सिक्कों को देखें।
 ITEM coin1
   image: coin-1
   en: A one rupee coin. One rupee!
@@ -107,9 +107,9 @@ ASK l1-twenty [which-one]
 
 == LESSON 02: Notes ==
 SAY l2-intro
-  en: Bigger money comes as paper notes. Look at the notes!
-  te: పెద్ద డబ్బు కాగితం నోట్లుగా వస్తుంది. నోట్లను చూడు!
-  hi: बड़े पैसे काग़ज़ के नोट होते हैं। नोट देखो!
+  en: Bigger money comes as paper notes. Folded, they fit in a pocket.
+  te: పెద్ద డబ్బు కాగితం నోట్లుగా వస్తుంది. మడిచి జేబులో పెట్టుకోవచ్చు.
+  hi: बड़ा पैसा कागज़ के नोट के रूप में आता है। इन्हें मोड़कर जेब में रख सकते हैं।
 ITEM note10
   image: note-10
   en: A ten rupee note. Ten rupees!
@@ -169,9 +169,9 @@ ASK l2-more [which-one]
 
 == LESSON 03: Counting coins ==
 SAY l3-intro
-  en: Tammudu has some coins. Let us count them, one by one!
-  te: తమ్ముడి దగ్గర కొన్ని నాణేలు ఉన్నాయి. ఒక్కొక్కటి లెక్కపెడదాం!
-  hi: तम्मुडु के पास कुछ सिक्के हैं। चलो एक-एक करके गिनें!
+  en: Surya has some coins in his hand. Count them with him, one by one.
+  te: సూర్య చేతిలో కొన్ని నాణేలు ఉన్నాయి. అతనితో కలిసి ఒక్కొక్కటి లెక్కపెడదాం.
+  hi: सूर्या के हाथ में कुछ सिक्के हैं। उसके साथ एक-एक करके गिनें।
 ITEM n3
   en: Three! Say it with me: three!
   te: మూడు! నాతో చెప్పు: మూడు!
@@ -315,7 +315,7 @@ ASK l5-pencil [shop]
   answer: n8
 ASK l5-apple [shop]
   image: shop-apple-10
-  en: A apple costs ten rupees. You have twenty rupees. How much is left?
+  en: An apple costs ten rupees. You have twenty rupees. How much is left?
   te: ఒక ఆపిల్ ధర పది రూపాయలు. నీ దగ్గర ఇరవై రూపాయలు ఉన్నాయి. ఎంత మిగిలింది?
   hi: एक सेब दस रुपये का है। तुम्हारे पास बीस रुपये हैं। कितने बचे?
   answer: n10
@@ -346,7 +346,7 @@ ASK l6-pr [shop]
   answer: n4
 ASK l6-ab [shop]
   image: shop-apple-banana
-  en: A apple costs ten rupees. A banana costs five rupees. How much for both?
+  en: An apple costs ten rupees. A banana costs five rupees. How much for both?
   te: ఒక ఆపిల్ ధర పది రూపాయలు. ఒక అరటిపండు ధర ఐదు రూపాయలు. రెండూ కలిపి ఎంత?
   hi: एक सेब दस रुपये का है। एक केला पाँच रुपये का है। दोनों मिलाकर कितने?
   answer: n15
@@ -359,9 +359,9 @@ ASK l6-left [shop]
 
 == LESSON 07: The piggy bank ==
 SAY l7-intro
-  en: Tammudu has a piggy bank. He drops coins in to save them.
-  te: తమ్ముడి దగ్గర పిగ్గీ బ్యాంక్ ఉంది. నాణేలు దాచుకోవడానికి అందులో వేస్తాడు.
-  hi: तम्मुडु के पास गुल्लक है। वह सिक्के बचाने के लिए उसमें डालता है।
+  en: Surya has a piggy bank. Clink, clink, he drops coins in to save them.
+  te: సూర్యకి ఒక పిగ్గీ బ్యాంక్ ఉంది. ఖణ్ ఖణ్ మని నాణేలు వేసి దాచుకుంటాడు.
+  hi: सूर्या के पास गुल्लक है। खन-खन करके वह सिक्के डालकर बचाता है।
 ITEM piggy
   image: piggy-bank
   en: A piggy bank! We keep coins in it for later.
@@ -457,15 +457,15 @@ ASK l8-ball [sort-it]
   answer: want
   options: need, want
 SAY l8-end
-  en: Wants are nice too! We can save coins and buy a kite one day.
-  te: కోరికలు కూడా బాగుంటాయి! నాణేలు దాచుకుని ఒకరోజు గాలిపటం కొనుక్కుందాం.
-  hi: चाहतें भी अच्छी होती हैं! सिक्के बचाकर एक दिन पतंग ख़रीद लेंगे।
+  en: Wants are nice too. Save a few coins, and one day that kite can be yours.
+  te: కోరికలు కూడా మంచివే. కొన్ని నాణేలు దాచుకుంటే, ఒక రోజు ఆ గాలిపటం నీదే.
+  hi: चाहतें भी अच्छी होती हैं। कुछ सिक्के बचाओ, तो एक दिन वह पतंग तुम्हारी हो सकती है।
 
 == REVIEW: Money and the shop ==
 SAY r-intro
-  en: Let us play with all our money games!
-  te: మన డబ్బు ఆటలన్నీ ఆడుకుందాం!
-  hi: चलो पैसों के सारे खेल खेलें!
+  en: Last turn at the shop. Coins, notes, change, all of it.
+  te: దుకాణంలో చివరి వంతు. నాణేలు, నోట్లు, మిగిలిన డబ్బు, అన్నీ.
+  hi: दुकान में आख़िरी बारी। सिक्के, नोट, बचे हुए पैसे, सब।
 ASK r-note [which-one]
   en: Which one is the fifty rupee note?
   te: యాభై రూపాయల నోటు ఏది?

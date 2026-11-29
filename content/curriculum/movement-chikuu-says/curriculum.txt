@@ -21,9 +21,9 @@ TEACHER NOTES:
 
 == LESSON 00: Hello, let us move ==
 SAY intro
-  en: Let us play Chikuu says! Stand up and get ready to move!
-  te: "చిక్కు చెబుతోంది" ఆట ఆడుకుందాం! లేచి నిలబడు, కదలడానికి సిద్ధంగా ఉండు!
-  hi: चलो "चिक्कू कहता है" खेलें! खड़े हो जाओ, हिलने-डुलने को तैयार!
+  en: Shake out your arms and legs. We are going to play Chikuu says!
+  te: చేతులు, కాళ్ళు ఒకసారి విదిలించు. చిక్కు చెబుతోంది ఆట ఆడదాం!
+  hi: हाथ-पैर थोड़े झटक लो। चलो, "चिक्कू कहता है" खेलें!
 SAY rules
   en: The rule: move only when you hear "Chikuu says". If I do not say it, keep still! If you move anyway, no problem. We laugh together and play on.
   te: నియమం: "చిక్కు చెబుతోంది" అని వింటేనే కదులు. నేను అలా అనకపోతే, కదలకుండా ఉండు! కదిలినా పర్వాలేదు. కలిసి నవ్వుకుని ఆట కొనసాగిద్దాం.
@@ -33,13 +33,13 @@ SAY safety
   te: ముందు కొంచెం చోటు చేసుకుందాం. బల్లలకు, మొనదేలిన మూలలకు దూరంగా జరుగు. సామాన్ల దగ్గర మెల్లగా కదులు.
   hi: पहले थोड़ी जगह बना लें। मेज़ और नुकीले कोनों से दूर हटो। फ़र्नीचर के पास धीरे-धीरे हिलो।
 KIND cheer
-  en: Wow, great moving!
-  te: వావ్, భలే కదిలావు!
-  hi: वाह, बहुत बढ़िया!
+  en: Your ears listened closely, and your body followed.
+  te: నీ చెవులు జాగ్రత్తగా విన్నాయి, శరీరం అనుసరించింది.
+  hi: तुम्हारे कान ध्यान से सुन रहे थे और शरीर ने साथ दिया।
 KIND retry
-  en: Oops, Chikuu did not say it! Ha ha, let us laugh and play again!
-  te: అయ్యో, చిక్కు చెప్పలేదు కదా! హహ్హ, నవ్వుకుని మళ్ళీ ఆడదాం!
-  hi: अरे, चिक्कू ने तो कहा ही नहीं! हा हा, चलो हँसें और फिर खेलें!
+  en: Ha ha, that one was a trick. Wait for the words Chikuu says, then move.
+  te: హహ్హ, ఇది ఉపాయం. చిక్కు చెబుతోంది అనే మాట కోసం ఆగి, అప్పుడు కదులు.
+  hi: हा हा, यह चालाकी थी। "चिक्कू कहता है" सुनो, तब हिलो।
 
 == LESSON 01: Touch your nose ==
 SAY l1-intro
@@ -241,9 +241,9 @@ ASK l5-fd5 [freeze-dance]
   te: డాన్స్ చేస్తూ నవ్వొచ్చే ముఖం పెట్టు... అదే ముఖంతో ఫ్రీజ్!
   hi: नाचते हुए मज़ेदार चेहरा बनाओ... उसी चेहरे के साथ फ़्रीज़!
 SAY l5-done
-  en: What wonderful statues! Big claps for you!
-  te: ఎంత అందమైన బొమ్మలు! నీకు పెద్ద చప్పట్లు!
-  hi: क्या शानदार मूर्ति! तुम्हारे लिए ज़ोरदार तालियाँ!
+  en: You froze like a statue at a temple gate. Big claps.
+  te: గుడి గుమ్మం దగ్గర బొమ్మలా ఆగిపోయావు. పెద్ద చప్పట్లు.
+  hi: मंदिर के द्वार की मूर्ति की तरह एकदम स्थिर। ज़ोरदार तालियाँ।
 
 == LESSON 06: Kid yoga ==
 SAY l6-intro
@@ -315,9 +315,9 @@ SAY l7-quiet
 
 == REVIEW: Chikuu says ==
 SAY review-intro
-  en: One more round of Chikuu says! Listen carefully!
-  te: ఇంకో రౌండ్ చిక్కు చెబుతోంది ఆట! జాగ్రత్తగా విను!
-  hi: "चिक्कू कहता है" का एक और दौर! ध्यान से सुनो!
+  en: One more round. Listen for the magic words.
+  te: ఇంకో రౌండ్. మాయ మాటల కోసం బాగా విను.
+  hi: एक और दौर। जादुई शब्दों पर ध्यान रखो।
 ASK r-nose [chikuu-says]
   image: nose
   en: Chikuu says: touch your nose, then your toes!
@@ -353,6 +353,6 @@ ASK r-child [chikuu-says]
   te: చిక్కు చెబుతోంది: బాలాసనం, విశ్రాంతి తీసుకో. గాలి పీల్చు... వదులు.
   hi: चिक्कू कहता है: बालासन, और आराम करो। साँस लो... छोड़ो।
 SAY review-bye
-  en: Thank you for playing Chikuu says! You moved like a star.
-  te: చిక్కు చెబుతోంది ఆట ఆడినందుకు థాంక్యూ! నక్షత్రంలా మెరిసేలా కదిలావు.
-  hi: "चिक्कू कहता है" खेलने के लिए धन्यवाद! तुमने बहुत बढ़िया खेल खेला!
+  en: Before you go: tomorrow morning, stretch tall like a giraffe and try one yoga pose. See you next time.
+  te: వెళ్ళే ముందు: రేపు పొద్దున్నే జిరాఫీలా ఎత్తుగా సాగి, ఒక యోగా భంగిమ వేయి. మళ్ళీ కలుద్దాం.
+  hi: जाने से पहले: कल सुबह जिराफ़ की तरह ऊँचे खिंचो और एक योगासन करो। फिर मिलेंगे।
