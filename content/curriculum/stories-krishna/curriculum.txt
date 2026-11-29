@@ -20,17 +20,17 @@ TEACHER NOTES:
 
 == LESSON 00: Story time ==
 SAY intro
-  en: Come, sit close! Today Akka will tell you a story of Krishna, the playful little boy everyone in Gokul loved.
-  te: రా, దగ్గరగా కూర్చో! ఈ రోజు అక్క నీకు కృష్ణుడి కథ చెప్తుంది. గోకులంలో అందరూ ముద్దుగా చూసుకునే అల్లరి కన్నయ్య కథ.
-  hi: आओ, पास बैठो! आज दीदी तुम्हें कान्हा की कहानी सुनाएगी, गोकुल के उस नटखट बालक की, जिसे सब बहुत प्यार करते थे।
+  en: Come, sit close. Vennela has a story about Krishna, the playful little boy everyone in Gokul loved.
+  te: రా, దగ్గరగా కూర్చో. వెన్నెల దగ్గర కృష్ణుడి కథ ఉంది. గోకులంలో అందరూ ముద్దుగా చూసుకునే అల్లరి కన్నయ్య కథ.
+  hi: आओ, पास बैठो। वेन्नेला के पास कान्हा की कहानी है, गोकुल के उस नटखट बालक की, जिसे सब बहुत प्यार करते थे।
 KIND cheer
-  en: Wonderful! You thought about it so well!
-  te: అద్భుతం! చాలా బాగా ఆలోచించి చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा सोचकर बताया!
+  en: That is how a good friend of Krishna thinks. Surya is nodding along.
+  te: కృష్ణుడి మంచి స్నేహితుడు ఇలాగే ఆలోచిస్తాడు. సూర్య కూడా తల ఊపుతున్నాడు.
+  hi: कान्हा का सच्चा दोस्त ऐसे ही सोचता है। सूर्या भी सिर हिला रहा है।
 KIND retry
-  en: Good try! Let's look at the picture again and think together.
-  te: మంచి ప్రయత్నం! మళ్ళీ బొమ్మ చూసి, కలిసి ఆలోచిద్దాం.
-  hi: अच्छी कोशिश! चलो, तस्वीर फिर से देखें और साथ में सोचें।
+  en: Hmm, let us walk back into Gokul. Look at the picture. What do you see?
+  te: హ్మ్, మళ్ళీ గోకులంలోకి నడిచి వెళ్దాం. బొమ్మ చూడు. ఏం కనిపిస్తోంది?
+  hi: हम्म, चलो फिर से गोकुल में चलते हैं। तस्वीर देखो। तुम्हें क्या दिखता है?
 
 == STORY: krishna-butter-pot ==
 TITLE-EN: Little Krishna and the butter pot
@@ -46,9 +46,9 @@ PAGE 01
   hi: गोकुल गाँव में नन्हा कान्हा रहता था। उसे दो चीज़ें सबसे प्यारी थीं: अपनी बाँसुरी और ताज़ा सफ़ेद माखन!
 PAGE 02
   image: krishna-butter-pot-p02
-  en: Every morning, Yashoda Maa churned butter. She put it in a pot and hung it high up near the roof. "Now little hands can't reach it," she smiled.
-  te: యశోదమ్మ రోజూ పొద్దున్నే పెరుగు చిలికి వెన్న తీసేది. దాన్ని ఒక కుండలో పెట్టి, పైకప్పు దగ్గర ఎత్తుగా ఉట్టికి వేలాడదీసేది. "ఇప్పుడు చిన్ని చేతులకు అందదు," అని నవ్వుకునేది.
-  hi: यशोदा मैया रोज़ सुबह दही बिलोकर माखन निकालती थीं। फिर उसे मटकी में रखकर छत के पास ऊँचे छींके पर टाँग देतीं। "अब नन्हे हाथ वहाँ तक नहीं पहुँचेंगे," वे मुस्कुरातीं।
+  en: Every morning, Yashoda Maa churned the curd, round and round, until butter came up. She put it in a pot and hung it high up near the roof. "Now little hands can't reach it," she smiled.
+  te: యశోదమ్మ రోజూ పొద్దున్నే గిర్రు గిర్రున పెరుగు చిలికి వెన్న తీసేది. దాన్ని ఒక కుండలో పెట్టి, పైకప్పు దగ్గర ఎత్తుగా ఉట్టికి వేలాడదీసేది. "ఇప్పుడు చిన్ని చేతులకు అందదు," అని నవ్వుకునేది.
+  hi: यशोदा मैया रोज़ सुबह घर्र-घर्र दही बिलोकर माखन निकालती थीं। फिर उसे मटकी में रखकर छत के पास ऊँचे छींके पर टाँग देतीं। "अब नन्हे हाथ वहाँ तक नहीं पहुँचेंगे," वे मुस्कुरातीं।
 PAGE 03
   image: krishna-butter-pot-p03
   en: But Krishna had an idea. He called his friends. One friend bent down, another climbed on his back, and Krishna climbed right to the top!
@@ -142,9 +142,9 @@ VALUE: wonder at the world
 SOURCE: Bhagavata Purana, Book 10 (Yashoda sees the universe in Krishna's mouth)
 PAGE 01
   image: yashoda-sees-the-world-p01
-  en: One day little Krishna was playing in the yard with his big brother Balarama and their friends. They ran, they jumped, and they rolled in the soft mud.
-  te: ఒక రోజు చిన్ని కృష్ణుడు అన్నయ్య బలరాముడితో, స్నేహితులతో కలిసి వాకిట్లో ఆడుకుంటున్నాడు. పరిగెత్తారు, ఎగిరారు, మెత్తటి మట్టిలో దొర్లారు.
-  hi: एक दिन नन्हा कान्हा अपने बड़े भैया बलराम और दोस्तों के साथ आँगन में खेल रहा था। सब दौड़े, कूदे और नरम मिट्टी में लोट-पोट हुए।
+  en: One day little Krishna was playing in the yard with his big brother Balarama and their friends. They ran, they jumped, and squelch, squelch, they rolled in the soft mud.
+  te: ఒక రోజు చిన్ని కృష్ణుడు అన్నయ్య బలరాముడితో, స్నేహితులతో కలిసి వాకిట్లో ఆడుకుంటున్నాడు. పరిగెత్తారు, ఎగిరారు, చప్ చప్ మంటూ మెత్తటి మట్టిలో దొర్లారు.
+  hi: एक दिन नन्हा कान्हा अपने बड़े भैया बलराम और दोस्तों के साथ आँगन में खेल रहा था। सब दौड़े, कूदे और छप-छप करते नरम मिट्टी में लोट-पोट हुए।
 PAGE 02
   image: yashoda-sees-the-world-p02
   en: Then the friends ran to Yashoda Maa. "Maa! Maa! Krishna ate mud!"
@@ -273,9 +273,9 @@ PAGE 06
   hi: कान्हा के दोस्त बोले, "हम भी मदद करेंगे!" उन्होंने अपनी लंबी लाठियाँ पर्वत से टिका दीं। सबने मिलकर पर्वत थामा, और कान्हा मुस्कुरा दिया।
 PAGE 07
   image: govardhan-hill-p07
-  en: For seven days and seven nights it rained. At last the clouds went away and the sun came out. Krishna put the hill back gently, and everyone danced and sang.
-  te: ఏడు రోజులు, ఏడు రాత్రులు వాన కురిసింది. చివరికి మేఘాలు వెళ్ళిపోయి సూర్యుడు బయటికి వచ్చాడు. కృష్ణుడు కొండని మెల్లగా మళ్ళీ కింద పెట్టాడు. అందరూ ఆడి పాడారు.
-  hi: सात दिन और सात रात बारिश होती रही। आख़िर में बादल चले गए और सूरज निकल आया। कान्हा ने पर्वत को धीरे से वापस रख दिया, और सब नाचने-गाने लगे।
+  en: For seven days and seven nights it rained. At last the clouds went away and the sun came out, and the air smelled of wet earth. Krishna put the hill back gently, and everyone danced and sang.
+  te: ఏడు రోజులు, ఏడు రాత్రులు వాన కురిసింది. చివరికి మేఘాలు వెళ్ళిపోయి సూర్యుడు బయటికి వచ్చాడు, గాలిలో తడి మట్టి వాసన నిండింది. కృష్ణుడు కొండని మెల్లగా మళ్ళీ కింద పెట్టాడు. అందరూ ఆడి పాడారు.
+  hi: सात दिन और सात रात बारिश होती रही। आख़िर में बादल चले गए और सूरज निकल आया, और हवा में गीली मिट्टी की महक थी। कान्हा ने पर्वत को धीरे से वापस रख दिया, और सब नाचने-गाने लगे।
 ASK gh-finger [story-ask]
   en: Which finger did Krishna use to lift the hill?
   te: కృష్ణుడు కొండని ఏ వేలితో ఎత్తాడు?

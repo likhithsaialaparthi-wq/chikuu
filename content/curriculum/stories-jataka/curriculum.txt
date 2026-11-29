@@ -19,17 +19,17 @@ TEACHER NOTES:
 
 == LESSON 00: Story time ==
 SAY intro
-  en: Come, sit close! Today Akka will tell you a Jataka story. These are very old stories from India about kind, brave and wise animals.
-  te: రా, దగ్గరగా కూర్చో! ఈ రోజు అక్క నీకు ఒక జాతక కథ చెప్తుంది. ఇవి మన దేశంలో చాలా పాత కథలు. మంచి మనసున్న, ధైర్యమున్న, తెలివైన జంతువుల కథలు.
-  hi: आओ, पास बैठो! आज दीदी तुम्हें एक जातक कथा सुनाएगी। ये भारत की बहुत पुरानी कहानियाँ हैं, दयालु, बहादुर और समझदार जानवरों की।
+  en: Come, sit close. Vennela has a very old story for you, a Jataka tale. The animals in these stories are kind, brave and wise.
+  te: రా, దగ్గరగా కూర్చో. వెన్నెల దగ్గర నీ కోసం ఒక చాలా పాత కథ ఉంది, జాతక కథ. ఈ కథల్లో జంతువులు మంచి మనసుతో, ధైర్యంగా, తెలివిగా ఉంటాయి.
+  hi: आओ, पास बैठो। वेन्नेला के पास तुम्हारे लिए एक बहुत पुरानी कहानी है, जातक कथा। इन कहानियों के जानवर दयालु, बहादुर और समझदार होते हैं।
 KIND cheer
-  en: Wonderful! You thought about it so well!
-  te: అద్భుతం! చాలా బాగా ఆలోచించి చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा सोचकर बताया!
+  en: You thought about how the animal felt. That is how Jataka heroes think.
+  te: ఆ జంతువు మనసులో ఏముందో ఆలోచించావు. జాతక కథల హీరోలు అలాగే ఆలోచిస్తారు.
+  hi: तुमने सोचा कि उस जानवर को कैसा लगा होगा। जातक कथा के हीरो ऐसे ही सोचते हैं।
 KIND retry
-  en: Good try! Let's look at the picture again and think together.
-  te: మంచి ప్రయత్నం! మళ్ళీ బొమ్మ చూసి, కలిసి ఆలోచిద్దాం.
-  hi: अच्छी कोशिश! चलो, तस्वीर फिर से देखें और साथ में सोचें।
+  en: Think back to the story. Look at the picture again. What do you see?
+  te: కథని గుర్తు చేసుకో. బొమ్మని మళ్ళీ చూడు. ఏం కనిపిస్తోంది?
+  hi: कहानी याद करो। तस्वीर फिर देखो। तुम्हें क्या दिखता है?
 
 == STORY: monkey-king-bridge ==
 TITLE-EN: The Monkey King's Bridge
@@ -40,9 +40,9 @@ VALUE: a good leader takes care of everyone; courage and caring for others
 SOURCE: Jataka 407 (Mahakapi Jataka, The Great Monkey King)
 PAGE 01
   image: monkey-king-bridge-p01
-  en: Long ago, a huge mango tree grew by the river Ganga. A wise monkey king lived in it with his big monkey family.
-  te: చాలా కాలం క్రితం, గంగా నది ఒడ్డున ఒక పెద్ద మామిడి చెట్టు ఉండేది. ఆ చెట్టు మీద ఒక తెలివైన కోతుల రాజు, తన పెద్ద కోతుల కుటుంబంతో ఉండేవాడు.
-  hi: बहुत समय पहले, गंगा नदी के किनारे आम का एक बहुत बड़ा पेड़ था। उस पर एक समझदार बंदरों का राजा अपने बड़े बंदर परिवार के साथ रहता था।
+  en: Long ago, a huge mango tree grew by the river Ganga. When the wind blew, its leaves went swish, swish. A wise monkey king lived in it with his big monkey family.
+  te: చాలా కాలం క్రితం, గంగా నది ఒడ్డున ఒక పెద్ద మామిడి చెట్టు ఉండేది. గాలి వీస్తే దాని ఆకులు సర్సర్ మని ఊగేవి. ఆ చెట్టు మీద ఒక తెలివైన కోతుల రాజు, తన పెద్ద కోతుల కుటుంబంతో ఉండేవాడు.
+  hi: बहुत समय पहले, गंगा नदी के किनारे आम का एक बहुत बड़ा पेड़ था। हवा चलती तो उसके पत्ते सरसर करते। उस पर एक समझदार बंदरों का राजा अपने बड़े बंदर परिवार के साथ रहता था।
 PAGE 02
   image: monkey-king-bridge-p02
   en: The monkey king said, "Never let a mango fall into the river, or people will come for our tree." But one ripe mango hid behind the leaves, and one day, plop! It fell into the water.
@@ -75,9 +75,9 @@ PAGE 06
   hi: तब उसने पैरों से बेल पकड़ी और हाथों से आम की डाल। अपने शरीर को तानकर बीच की खाली जगह जोड़ दी। वह खुद पुल बन गया!
 PAGE 07
   image: monkey-king-bridge-p07
-  en: "Walk across my back, quickly and gently!" One by one, every monkey crossed the river, big ones, small ones and baby monkeys holding on to their mothers.
-  te: "నా వీపు మీదుగా నెమ్మదిగా, త్వరగా దాటండి!" ఒక్కొక్కటిగా కోతులన్నీ నది దాటాయి. పెద్ద కోతులు, చిన్న కోతులు, అమ్మని పట్టుకున్న బుజ్జి కోతి పిల్లలు కూడా.
-  hi: "मेरी पीठ पर से जल्दी और धीरे-धीरे पार करो!" एक-एक करके सारे बंदर नदी पार कर गए, बड़े बंदर, छोटे बंदर, और माँ से चिपके नन्हे बच्चे भी।
+  en: "Walk across my back, quickly and gently!" Pit-pat, pit-pat, one by one, every monkey crossed the river, big ones, small ones and baby monkeys holding on to their mothers.
+  te: "నా వీపు మీదుగా నెమ్మదిగా, త్వరగా దాటండి!" టప్ టప్, ఒక్కొక్కటిగా కోతులన్నీ నది దాటాయి. పెద్ద కోతులు, చిన్న కోతులు, అమ్మని పట్టుకున్న బుజ్జి కోతి పిల్లలు కూడా.
+  hi: "मेरी पीठ पर से जल्दी और धीरे-धीरे पार करो!" पट-पट, एक-एक करके सारे बंदर नदी पार कर गए, बड़े बंदर, छोटे बंदर, और माँ से चिपके नन्हे बच्चे भी।
 PAGE 08
   image: monkey-king-bridge-p08
   en: Now the monkey king was so tired. His arms ached and he could not hold on any more. The human king had seen everything. "Catch him gently!" His men held out a soft cloth and brought him safely down.
@@ -155,9 +155,9 @@ VALUE: generosity; giving what you can from the heart
 SOURCE: Jataka 316 (Sasa Jataka, The Hare)
 PAGE 01
   image: hare-in-the-moon-p01
-  en: At the edge of a forest lived four good friends: a little hare, a monkey, a jackal and an otter. They played together every day.
-  te: ఒక అడవి అంచున నలుగురు మంచి స్నేహితులు ఉండేవారు: ఒక చిన్న కుందేలు, ఒక కోతి, ఒక నక్క, ఒక నీటికుక్క. రోజూ కలిసి ఆడుకునేవారు.
-  hi: एक जंगल के किनारे चार अच्छे दोस्त रहते थे: एक छोटा खरगोश, एक बंदर, एक सियार और एक ऊदबिलाव। वे रोज़ साथ में खेलते थे।
+  en: At the edge of a forest lived four good friends: a little hare, a monkey, a jackal and an otter. Every day they played together until the sun went down.
+  te: ఒక అడవి అంచున నలుగురు మంచి స్నేహితులు ఉండేవారు: ఒక చిన్న కుందేలు, ఒక కోతి, ఒక నక్క, ఒక నీటికుక్క. రోజూ సూర్యుడు అస్తమించే వరకు కలిసి ఆడుకునేవారు.
+  hi: एक जंगल के किनारे चार अच्छे दोस्त रहते थे: एक छोटा खरगोश, एक बंदर, एक सियार और एक ऊदबिलाव। वे रोज़ सूरज डूबने तक साथ में खेलते थे।
 PAGE 02
   image: hare-in-the-moon-p02
   en: The wise little hare said, "Tomorrow is a special day. If anyone hungry comes to us, let us each give them food."
@@ -165,9 +165,9 @@ PAGE 02
   hi: समझदार छोटे खरगोश ने कहा, "कल एक खास दिन है। अगर कोई भूखा हमारे पास आए, तो हम सब उसे कुछ खाने को देंगे।"
 PAGE 03
   image: hare-in-the-moon-p03
-  en: Next day, an old man came walking slowly with a stick. "I am so hungry," he said softly.
-  te: మర్నాడు ఒక ముసలి తాత కర్ర పట్టుకుని నెమ్మదిగా నడుచుకుంటూ వచ్చాడు. "నాకు చాలా ఆకలిగా ఉంది," అని మెల్లగా అన్నాడు.
-  hi: अगले दिन एक बूढ़े बाबा लाठी लेकर धीरे-धीरे चलते हुए आए। "मुझे बहुत भूख लगी है," उन्होंने धीरे से कहा।
+  en: Next day, an old man came slowly, tap, tap, tap, with his stick. "I am so hungry," he said softly.
+  te: మర్నాడు ఒక ముసలి తాత కర్ర పట్టుకుని టక్ టక్ మంటూ నెమ్మదిగా వచ్చాడు. "నాకు చాలా ఆకలిగా ఉంది," అని మెల్లగా అన్నాడు.
+  hi: अगले दिन एक बूढ़े बाबा लाठी टेकते, ठक-ठक करते धीरे-धीरे आए। "मुझे बहुत भूख लगी है," उन्होंने धीरे से कहा।
 PAGE 04
   image: hare-in-the-moon-p04
   en: The otter brought lotus seeds from the river. The monkey brought ripe mangoes. The jackal brought a pot of curd.
@@ -315,9 +315,9 @@ PAGE 08
   hi: राजा की आँखें भर आईं। "तुम एक हिरण हो, फिर भी मुझसे ज़्यादा दयालु हो। आज से कोई हिरण मेरे महल नहीं आएगा। तुम सब आज़ाद और सुरक्षित हो।"
 PAGE 09
   image: banyan-deer-p09
-  en: "And the other animals too?" asked the deer king. "Yes! Every animal and bird in my land will be safe," said the king. And the forest was full of happy animals.
-  te: "మరి మిగతా జంతువులు కూడా?" అని జింకల రాజు అడిగింది. "అవును! నా దేశంలో ప్రతి జంతువూ, ప్రతి పక్షీ భద్రంగా ఉంటాయి," అన్నాడు రాజు. అడవంతా సంతోషంగా ఉన్న జంతువులతో నిండిపోయింది.
-  hi: "और बाकी जानवर भी?" हिरणों के राजा ने पूछा। "हाँ! मेरे देश का हर जानवर और हर पंछी सुरक्षित रहेगा," राजा ने कहा। और जंगल खुश जानवरों से भर गया।
+  en: "And the other animals too?" asked the deer king. "Yes! Every animal and bird in my land will be safe," said the king. And the forest filled with happy animals, and birds sang in every tree.
+  te: "మరి మిగతా జంతువులు కూడా?" అని జింకల రాజు అడిగింది. "అవును! నా దేశంలో ప్రతి జంతువూ, ప్రతి పక్షీ భద్రంగా ఉంటాయి," అన్నాడు రాజు. అడవంతా సంతోషంగా ఉన్న జంతువులతో నిండిపోయింది, ప్రతి చెట్టు మీద పక్షులు పాడాయి.
+  hi: "और बाकी जानवर भी?" हिरणों के राजा ने पूछा। "हाँ! मेरे देश का हर जानवर और हर पंछी सुरक्षित रहेगा," राजा ने कहा। और जंगल खुश जानवरों से भर गया, हर पेड़ पर पंछी गाने लगे।
 ASK bd-who [story-ask]
   en: Who did the deer king go in place of?
   te: జింకల రాజు ఎవరి బదులు వెళ్ళింది?
@@ -385,9 +385,9 @@ VALUE: friendship; noticing how others feel
 SOURCE: Jataka 27 (Abhinha Jataka, The Elephant and the Dog)
 PAGE 01
   image: elephant-and-dog-p01
-  en: In a king's palace lived a big royal elephant. Every day his keeper, the mahout, gave him a big pile of rice and sweet sugarcane.
-  te: ఒక రాజుగారి భవనంలో ఒక పెద్ద రాజ ఏనుగు ఉండేది. రోజూ దాని మావటివాడు దానికి బోలెడు అన్నం, తియ్యటి చెరకు పెట్టేవాడు.
-  hi: एक राजा के महल में एक बड़ा शाही हाथी रहता था। उसका महावत हर दिन उसे ढेर सारा चावल और मीठा गन्ना खिलाता था।
+  en: In a king's palace lived a big royal elephant. Every day his keeper, the mahout, brought him a big pile of rice and sweet sugarcane. Crunch, crunch.
+  te: ఒక రాజుగారి భవనంలో ఒక పెద్ద రాజ ఏనుగు ఉండేది. రోజూ దాని మావటివాడు దానికి బోలెడు అన్నం, తియ్యటి చెరకు తెచ్చి పెట్టేవాడు. కరకర, కరకర.
+  hi: एक राजा के महल में एक बड़ा शाही हाथी रहता था। उसका महावत हर दिन उसके लिए ढेर सारा चावल और मीठा गन्ना लाता था। कुरकुर, कुरकुर।
 PAGE 02
   image: elephant-and-dog-p02
   en: A thin, hungry little dog came by and ate the grains of rice that fell near the elephant's feet. The elephant did not mind at all.
@@ -503,9 +503,9 @@ PAGE 03
   hi: हंस उड़कर उनकी झोंपड़ी पर आया। "मैं तुम्हें एक सुनहरा पंख देता हूँ। इसे बेचकर जो चाहिए वह खरीद लो।" परिवार हैरान रह गया!
 PAGE 04
   image: golden-swan-p04
-  en: They sold the feather and bought rice, new clothes and a new roof. The swan came again and again, giving one feather each time.
-  te: వాళ్ళు ఆ ఈకని అమ్మి బియ్యం, కొత్త బట్టలు, కొత్త పైకప్పు కొనుక్కున్నారు. హంస మళ్ళీ మళ్ళీ వచ్చి, ప్రతిసారీ ఒక్క ఈక ఇచ్చేది.
-  hi: उन्होंने पंख बेचकर चावल, नए कपड़े और नई छत खरीदी। हंस बार-बार आता और हर बार एक पंख दे जाता।
+  en: They sold the feather and bought rice, new clothes and a new roof. Now the monsoon rain stayed outside. The swan came again and again, giving one feather each time.
+  te: వాళ్ళు ఆ ఈకని అమ్మి బియ్యం, కొత్త బట్టలు, కొత్త పైకప్పు కొనుక్కున్నారు. ఇప్పుడు వర్షం లోపలికి రాలేదు. హంస మళ్ళీ మళ్ళీ వచ్చి, ప్రతిసారీ ఒక్క ఈక ఇచ్చేది.
+  hi: उन्होंने पंख बेचकर चावल, नए कपड़े और नई छत खरीदी। अब बारिश का पानी अंदर नहीं आता था। हंस बार-बार आता और हर बार एक पंख दे जाता।
 PAGE 05
   image: golden-swan-p05
   en: But the mother began to think, "Why only one feather? If I take ALL the feathers, we will be rich today!" The girls said, "Amma, please don't, the swan is our friend!"
