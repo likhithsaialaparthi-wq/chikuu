@@ -4,6 +4,7 @@ import 'package:chikuu_core/chikuu_core.dart';
 import 'package:chikuu_phone/app/content.dart';
 import 'package:chikuu_phone/library/library_image.dart';
 import 'package:chikuu_phone/library/library_store.dart';
+import 'package:chikuu_phone/library/models.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -62,5 +63,17 @@ void main() {
     await t.pump();
     expect(find.text('river at sunset'), findsOneWidget);
     expect(find.byType(Image), findsNothing);
+  });
+
+  test('a drawing that also wants a real photo falls back to the photo path', () {
+    const both = ImageRef('apple', graphic: true, real: true);
+    const drawnOnly = ImageRef('letter-a', graphic: true);
+    const photoOnly = ImageRef('ghat', graphic: false, real: true);
+    final urls = {'graphic': 'images/graphic/{id}.webp', 'real': 'images/real/{id}.webp'};
+    expect(LibraryImages.packImagePath(both, urls), 'images/graphic/apple.webp');
+    expect(LibraryImages.packImageFallback(both, urls), 'images/real/apple.webp');
+    expect(LibraryImages.packImageFallback(drawnOnly, urls), isNull);
+    expect(LibraryImages.packImagePath(photoOnly, urls), 'images/real/ghat.webp');
+    expect(LibraryImages.packImageFallback(photoOnly, urls), isNull);
   });
 }

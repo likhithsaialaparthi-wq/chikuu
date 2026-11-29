@@ -27,8 +27,15 @@ class LibraryImages {
   static const retryAfter = Duration(days: 1);
 
   /// Relative library path of a pack image (LIBRARY-API section 4).
-  static String packImagePath(ImageRef ref, Map<String, String> urls) =>
-      (urls[ref.folder] ?? 'images/${ref.folder}/{id}.webp').replaceAll('{id}', ref.id);
+  static String packImagePath(ImageRef ref, Map<String, String> urls) => _path(ref.folder, ref.id, urls);
+
+  /// The real photo when the preferred file is the drawing and a photo is also wanted.
+  /// Used while the drawing does not exist yet.
+  static String? packImageFallback(ImageRef ref, Map<String, String> urls) =>
+      ref.folder == 'graphic' && ref.real ? _path('real', ref.id, urls) : null;
+
+  static String _path(String folder, String id, Map<String, String> urls) =>
+      (urls[folder] ?? 'images/$folder/{id}.webp').replaceAll('{id}', id);
 
   /// The local file for [rel] (e.g. `images/graphic/x.webp`), downloading it
   /// when needed. Null = show the placeholder.
@@ -65,9 +72,12 @@ class LibraryImages {
 class LibraryImage extends StatefulWidget {
   /// Relative library path; null = placeholder only.
   final String? path;
+
+  /// Tried when [path] has no file (e.g. the real photo while the drawing is not made yet).
+  final String? fallbackPath;
   final Widget placeholder;
   final double? size;
-  const LibraryImage({super.key, required this.path, required this.placeholder, this.size});
+  const LibraryImage({super.key, required this.path, required this.placeholder, this.size, this.fallbackPath});
 
   @override
   State<LibraryImage> createState() => _LibraryImageState();
@@ -85,13 +95,14 @@ class _LibraryImageState extends State<LibraryImage> {
   @override
   void didUpdateWidget(LibraryImage old) {
     super.didUpdateWidget(old);
-    if (old.path != widget.path) _load();
+    if (old.path != widget.path || old.fallbackPath != widget.fallbackPath) _load();
   }
 
   void _load() {
     final p = widget.path;
     final src = LibraryImages.instance;
-    _file = p == null || src == null ? null : src.file(p);
+    final fb = widget.fallbackPath;
+    _file = p == null || src == null ? null : src.file(p).then((f) => f != null || fb == null ? f : src.file(fb));
   }
 
   @override
