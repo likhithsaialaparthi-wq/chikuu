@@ -1,4 +1,5 @@
 // Builds the HTTP + WebSocket server. Kept free of process-level side effects so tests can start it on any port.
+import { EventEmitter } from 'node:events';
 import http from 'node:http';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -10,6 +11,8 @@ import { devChat } from './chat.mjs';
 import { attachSttProxy } from './stt_proxy.mjs';
 import { isStaticPath, serveStatic, staticRoots } from './static.mjs';
 import { serveLibrary } from './library.mjs';
+import { createRelay } from './relay.mjs';
+import { isTvPath, serveTvWeb } from './tv_web.mjs';
 import { log } from './log.mjs';
 
 export const VERSION = '0.1.0';
@@ -55,6 +58,11 @@ export function createApp({ config, anthropic = null }) {
         await serveLibrary(req, res, url, config.libraryDir);
         return;
       }
+      // The TV app's web build, opened in the TV browser: public, like the library.
+      if ((req.method === 'GET' || req.method === 'HEAD') && isTvPath(url.pathname)) {
+        await serveTvWeb(req, res, url, config.tvWebDir);
+        return;
+      }
       // Chikuu Lab (dev only): static files for loopback clients, no token (see static.mjs).
       if (config.devRoutes && req.method === 'GET' && isStaticPath(url.pathname)) {
         await serveStatic(req, res, url, { config, roots });
@@ -72,6 +80,15 @@ export function createApp({ config, anthropic = null }) {
     }
   });
 
-  attachSttProxy(server, { config, limiter });
+  // One upgrade listener routes /relay to the relay; everything else goes to the stt-proxy's own listener
+  // (which answers 404 for paths it does not know).
+  const relay = createRelay();
+  const sttUpgrades = new EventEmitter();
+  attachSttProxy(sttUpgrades, { config, limiter });
+  server.on('upgrade', (req, socket, head) => {
+    if (new URL(req.url, 'http://local').pathname === '/relay') relay.handleUpgrade(req, socket, head);
+    else sttUpgrades.emit('upgrade', req, socket, head);
+  });
+  server.on('close', () => relay.close());
   return server;
 }

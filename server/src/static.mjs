@@ -47,6 +47,23 @@ export function isStaticPath(pathname) {
 }
 
 /**
+ * Joins a still URL-encoded relative path onto dir (absolute), or returns null when it is unsafe: traversal (also
+ * encoded), empty segments, dot-files, drive letters / stream names (":"), NUL.
+ */
+export function safeJoin(dir, encodedRel) {
+  let rel;
+  try {
+    rel = decodeURIComponent(encodedRel);
+  } catch {
+    return null;
+  }
+  const parts = rel.split(/[\\/]+/);
+  if (rel.includes('\0') || parts.some((s) => s === '' || s.startsWith('.') || s.includes(':'))) return null;
+  const file = path.resolve(dir, ...parts);
+  return file.startsWith(dir + path.sep) ? file : null;
+}
+
+/**
  * Resolves a URL path to a file inside one of the roots, or throws 404. Rejects traversal (also encoded),
  * dot-files, drive letters / stream names (":") and unknown file types.
  */
@@ -55,16 +72,8 @@ export function resolveStatic(pathname, roots) {
   const p = pathname === '/lab' || pathname === '/lab/' ? '/lab/index.html' : pathname;
   const root = roots.find((r) => p.startsWith(r.prefix));
   if (!root) throw notFound();
-  let rel;
-  try {
-    rel = decodeURIComponent(p.slice(root.prefix.length));
-  } catch {
-    throw notFound();
-  }
-  const parts = rel.split(/[\\/]+/);
-  if (rel.includes('\0') || parts.some((s) => s === '' || s.startsWith('.') || s.includes(':'))) throw notFound();
-  const file = path.resolve(root.dir, ...parts);
-  if (!file.startsWith(root.dir + path.sep)) throw notFound();
+  const file = safeJoin(root.dir, p.slice(root.prefix.length));
+  if (!file) throw notFound();
   const type = CONTENT_TYPES[path.extname(file).toLowerCase()];
   if (!type) throw notFound();
   return { file, type };

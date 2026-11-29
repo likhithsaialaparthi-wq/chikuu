@@ -39,6 +39,31 @@ All calls send `Authorization: Bearer <CHIKUU_DEV_TOKEN from .env>`.
 | `POST /voice-token` | Wispr Flow: returns 501 until Wispr access is approved. |
 | `POST /dev/tts`, `/dev/stt`, `/dev/translit` | Test and content-studio helpers only. Turn off with `CHIKUU_DEV_ROUTES=0`. |
 
+## Relay and web TV
+The Samsung TV runs the TV app as a web page and cannot listen for a socket, so the phone and the TV both dial in
+to the server and it passes messages between them. No token: the phone gets in with the 4-digit code the TV shows.
+
+**Relay protocol v1** — WebSocket `/relay` (code in `src/relay.mjs`). Control frames are JSON with a `"relay"` key;
+every other text frame (a Chikuu packet `{"v":1,"t","id","body"}`) is passed on unchanged, at most 16 KB.
+
+| Who | Connects / gets |
+|---|---|
+| TV | `GET /relay?role=tv&id=<tvId>` (tvId: 8–32 of `A–Z a–z 0–9 _ -`) → `{"relay":"code","code":"1234"}`. The code is unique among connected TVs and lasts as long as this socket. A new socket with the same id replaces the old one (old gets `{"relay":"replaced"}`, close 4409) and keeps the code. |
+| Phone | `GET /relay?role=phone&code=1234` (first time) or `?role=phone&id=<tvId>` (reconnect) → `{"relay":"joined","id","code"}`; the TV gets `{"relay":"phone-joined"}`. Failure: `{"relay":"error","reason":"no-tv"\|"bad-request"\|"slow-down"}`, then close 4404 / 4400 / 4429. |
+| One phone per TV | A new phone replaces the old one: old gets `{"relay":"replaced"}`, close 4409. |
+| Leaving | Phone closes → TV gets `{"relay":"phone-left"}`. TV closes (or is replaced) → phone gets `{"relay":"tv-left"}`, then close 1000. |
+| Limits | Frames before the other side is there are dropped. Binary frame → close 1003; frame over 16 KB → close 1009. Per client IP (first `X-Forwarded-For` hop, else the socket address): 10 failed phone joins per 10 minutes, 20 TV connections per minute, then `slow-down`. WebSocket ping every 20 s; dead sockets are dropped. |
+
+Logs show one line per connect / join / leave with the role and a short hash of the TV id: never the code or
+message contents.
+
+**Web TV** — `GET /tv/` serves the TV app's Flutter web build (no token), from `TV_WEB_DIR` (default
+`apps/tv/build/web` in this repo). Build it with `--base-href /tv/`. If the folder is missing, `/tv/` answers 404.
+Files are sent with `Cache-Control: no-cache` and an ETag, so a new build shows up on the next load.
+
+**Deploying:** the reverse proxy must pass WebSocket upgrades on `/relay` (exactly as for `/stt-proxy`) and should
+set `X-Forwarded-For`; without a proxy in front, a client can fake that header and dodge the per-IP limits.
+
 ## Privacy
 The server never logs transcripts, audio, keys or names: only timings, counts and error codes. Audio passes through in memory and is never saved.
 

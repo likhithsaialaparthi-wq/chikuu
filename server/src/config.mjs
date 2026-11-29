@@ -56,5 +56,7 @@ export function loadConfig(env = process.env) {
     maxTurnSec: int(env.CHIKUU_MAX_TURN_SEC, 60),
     // Folder written by studio/library_build.py, served at /library/* (content/LIBRARY-API.md).
     libraryDir: env.CHIKUU_LIBRARY_DIR || fileURLToPath(new URL('../../library', import.meta.url)),
+    // The TV app's Flutter web build, served at /tv/ (README "Relay and web TV").
+    tvWebDir: env.TV_WEB_DIR || fileURLToPath(new URL('../../apps/tv/build/web', import.meta.url)),
   };
 }
