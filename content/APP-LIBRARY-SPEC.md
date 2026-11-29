@@ -93,7 +93,7 @@ Inputs, stored in `shared_preferences` on the phone only (never sent): child age
 traditions (multi-select, from the values present in the manifest `tradition` lists, always including "all");
 place / region (multi-select, same way); languages (from `manifest.languages`); topic or area on/off switches; "update library now" button with last-sync time.
 `ParentFilter.matches(TopicTags, lang)`: age ranges overlap AND (tradition has "all" or intersects choices) AND (region has "all" or intersects choices)
-AND lang in `languages` AND not switched off. Month: sort key only (current month first), never a filter. Pure function; unit-test it.
+AND (lang in `languages`, or the topic has `lang` and the parent has that language on; it then plays in `lang`) AND not switched off. Month: sort key only (current month first), never a filter. Pure function; unit-test it.
 
 ## 8. Token substitution at render time
 

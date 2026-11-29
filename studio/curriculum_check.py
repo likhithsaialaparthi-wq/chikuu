@@ -1,7 +1,8 @@
 """Check every curriculum folder in content/curriculum and write INDEX.txt and IMAGES-ALL.txt.
 
 Format: content/curriculum/README.txt. Fails (exit 1) on:
-  missing files or header fields, an entry without en/te/hi, Telugu text without Telugu letters or Hindi
+  missing files or header fields, an entry without en/te/hi (or, in a LANG folder, without that one language,
+  or with another language), Telugu text without Telugu letters or Hindi
   without Devanagari, unknown activity ids, an image used but not listed in assets.txt, a story id used in
   two places, or a banned feedback word (studio/keys_and_collisions.py rules) in what a friend says.
 
@@ -29,6 +30,8 @@ TRADITIONS = {"all", "hindu", "muslim", "christian", "sikh", "buddhist", "jain"}
 REGIONS = {"all", "telangana", "andhra", "north"}
 TRILINGUAL = {"SAY", "ITEM", "ASK", "KIND", "PAGE"}
 CHILD_ASKS = ["q-en", "q-te", "q-hi", "a-en", "a-te", "a-hi"]
+ONE_LANGS = ["en", "te", "hi", "kn"]  # LANG header: a language-specific topic (its own rhymes, letters, riddles)
+LANG_FIELD = re.compile(r"^(?:(?:q|a|accept)-)?(en|te|hi|kn)$")
 TE = re.compile(r"[ఀ-౿]")
 HI = re.compile(r"[ऀ-ॿ]")
 KN = re.compile(r"[ಀ-೿]")  # Kannada is optional: checked only where a kn line exists
@@ -131,6 +134,10 @@ def parse_curriculum(path: Path, acts: set[str], errs: list[str]):
     for v in header.get("ACTIVITIES", "").split():
         if v not in acts:
             errs.append(f"{path}: activity '{v}' is not in ACTIVITIES.txt")
+    one = header.get("LANG", "")
+    if one and one not in ONE_LANGS:
+        errs.append(f"{path}: LANG '{one}' not one of {ONE_LANGS}")
+        one = ""
     seen = set()
     for e in entries:
         where = f"{path}:{e['line']}: {e['kind']} {e['id']}"
@@ -138,7 +145,13 @@ def parse_curriculum(path: Path, acts: set[str], errs: list[str]):
         if key in seen and e["kind"] != "PAGE":
             errs.append(f"{where}: id used twice in this file")
         seen.add(key)
-        langs = CHILD_ASKS if e["kind"] == "CHILD-ASKS" else ["en", "te", "hi"]
+        if one:  # LANG folder: only that language, nothing else
+            langs = [f"q-{one}", f"a-{one}"] if e["kind"] == "CHILD-ASKS" else [one]
+            other = [k for k in e["f"] if LANG_FIELD.match(k) and LANG_FIELD.match(k).group(1) != one]
+            if other:
+                errs.append(f"{where}: LANG is {one}, so drop {', '.join(other)}")
+        else:
+            langs = CHILD_ASKS if e["kind"] == "CHILD-ASKS" else ["en", "te", "hi"]
         for lg in langs:
             if not e["f"].get(lg):
                 errs.append(f"{where}: no {lg}")

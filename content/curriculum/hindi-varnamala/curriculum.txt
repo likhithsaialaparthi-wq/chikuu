@@ -10,12 +10,13 @@ DAY: thu
 TRADITION: all
 REGION: all
 HOST: vennela
+LANG: hi
 GOAL: The child knows the Hindi swar and vyanjan from क to ज्ञ with a friend word each, the matras on क, and can read a few simple words.
 ACTIVITIES: listen-repeat which-one sound-hunt trace-it letter-picture first-sound read-aloud
 TEACHER NOTES:
   - Order: swar (अ to अः), then vyanjan in the usual order (क to ज्ञ), then matras with क as the model, then simple words.
   - One letter per lesson for swar and the first vyanjan; later vyanjan come in small groups of 2-3. A review follows each group.
-  - Each letter has a friend word with a picture (अ - अनार, आ - आम, क - कबूतर). The en line explains in English and the te line in Telugu, so a child from a Telugu home can follow.
+  - Each letter has a friend word with a picture (अ - अनार, आ - आम, क - कबूतर). LANG: hi, so the whole topic is in Hindi only.
   - अः, ङ and ञ have no everyday starting word; they are said alone. ण and क्ष are heard inside बाण and कक्षा.
   - क्ष uses कक्षा (classroom) instead of the older book word, which is a caste name.
   - Ages 4-5: letter, friend word and listen-repeat. Ages 5-7: add trace-it, sound-hunt, first-sound and read-aloud.
@@ -23,2786 +24,1570 @@ TEACHER NOTES:
 
 == LESSON 00: Hello letters ==
 SAY intro
-  en: Hindi letter day. Every letter has a friend word waiting for it.
-  te: ఈ రోజు హిందీ అక్షరాల రోజు. ప్రతి అక్షరానికి ఒక స్నేహిత పదం ఎదురు చూస్తోంది.
   hi: आज वर्णमाला का दिन। हर अक्षर का एक दोस्त शब्द इंतज़ार कर रहा है।
 SAY vowels
-  en: First come the swar: a, aa, i, ee. One new letter each week.
-  te: ముందు అచ్చులు: అ, ఆ, ఇ, ఈ... ప్రతి వారం ఒక కొత్త అక్షరం.
   hi: पहले स्वर: अ, आ, इ, ई... हर हफ़्ते एक नया अक्षर।
 KIND cheer-00
-  en: You found it. That letter is yours now.
-  te: నువ్వు కనుక్కున్నావు. ఆ అక్షరం ఇప్పుడు నీది.
   hi: तुमने ढूँढ लिया। यह अक्षर अब तुम्हारा है।
 KIND retry-00
-  en: Hmm, listen to how the sound starts. Say it slowly with me.
-  te: హ్మ్, శబ్దం ఎలా మొదలవుతుందో విను. నాతో మెల్లగా చెప్పు.
   hi: हम्म, आवाज़ कैसे शुरू होती है, सुनो। मेरे साथ धीरे बोलो।
 
 == LESSON 01: अ ==
 SAY start-01
-  en: A new letter is on the TV: 'a'.
-  te: టీవీలో ఒక కొత్త అక్షరం వచ్చింది: 'అ'.
   hi: टीवी पर नया अक्षर आया है: 'अ'।
 ITEM letter-a
   image: hi-letter-a
-  en: Meet 'a', the first sound of anaar. Say it: 'a'.
-  te: 'అ' ని కలుద్దాం. అనార్ మొదట్లో ఇదే ఉంటుంది. చెప్పు: అ.
   hi: लो, 'अ' से मिलो। बोलो: अ।
-  accept-en: a
-  accept-te: అ, a
   accept-hi: अ, a
 ITEM pomegranate
   image: pomegranate
-  en: A for anaar. Anaar means pomegranate!
-  te: అ - అనార్. అనార్ అంటే దానిమ్మ పండు!
   hi: अ से अनार। अ, अ, अनार!
-  accept-en: anaar, pomegranate
-  accept-te: అనార్, anaar, దానిమ్మ పండు
   accept-hi: अनार, anaar
 ASK a-say [listen-repeat]
-  en: Say 'a' with me, nice and slow.
-  te: నాతో 'అ' మెల్లగా చెప్పు.
   hi: मेरे साथ 'अ' धीरे से बोलो।
   answer: letter-a
 ASK a-which [which-one]
-  en: Here are some letters. Which one is 'a'?
-  te: ఇవిగో కొన్ని అక్షరాలు. వీటిలో 'అ' ఏది?
   hi: ये रहे कुछ अक्षर। इनमें 'अ' कौन सा है?
   answer: hi-letter-a
   options: hi-letter-a, hi-letter-aa, hi-letter-i
 ASK a-hunt [sound-hunt]
-  en: Listen for 'a'. Which picture begins with it?
-  te: 'అ' శబ్దం విను. ఏ బొమ్మ దానితో మొదలవుతుంది?
   hi: 'अ' की आवाज़ सुनो। कौन सी तस्वीर इससे शुरू होती है?
   answer: pomegranate
   options: pomegranate, heel, rabbit
 ASK a-trace [trace-it]
-  en: Draw 'a' on the phone with one finger. Go slowly.
-  te: ఫోన్ మీద ఒక వేలితో అ రాయి. మెల్లగా.
   hi: फ़ोन पर एक उँगली से अ बनाओ। धीरे-धीरे।
 KIND cheer-01
-  en: Vennela is tracing that letter in the air.
-  te: వెన్నెల ఆ అక్షరాన్ని గాలిలో రాస్తోంది.
   hi: वेन्नेला उस अक्षर को हवा में बना रही है।
 KIND retry-01
-  en: Look at the picture again. What is its first sound?
-  te: బొమ్మ మళ్ళీ చూడు. దాని మొదటి శబ్దం ఏమిటి?
   hi: तस्वीर फिर से देखो। उसकी पहली आवाज़ क्या है?
 
 == LESSON 02: आ ==
 SAY start-02
-  en: Look at the TV. Here is 'aa'.
-  te: టీవీ చూడు. ఇదిగో 'ఆ'.
   hi: टीवी देखो। यह रहा 'आ'।
 ITEM letter-aa
   image: hi-letter-aa
-  en: This letter is 'aa'. You hear it at the start of aam. Say it: 'aa'.
-  te: ఈ అక్షరం 'ఆ'. ఆమ్ మొదట్లో ఈ శబ్దం వినిపిస్తుంది. చెప్పు: ఆ.
   hi: देखो, यह 'आ' है। एक बार बोलो: आ।
-  accept-en: aa
-  accept-te: ఆ, aa
   accept-hi: आ, aa
 ITEM mango
   image: mango
-  en: Aa for aam. Aam means mango!
-  te: ఆ - ఆమ్. ఆమ్ అంటే మామిడి పండు!
   hi: आ से आम। आ, आ, आम!
-  accept-en: aam, mango
-  accept-te: ఆమ్, aam, మామిడి పండు
   accept-hi: आम, aam
 ASK aa-say [listen-repeat]
-  en: Let us say it two times: 'aa', 'aa'.
-  te: రెండు సార్లు చెప్దాం: 'ఆ', 'ఆ'.
   hi: दो बार बोलते हैं: 'आ', 'आ'।
   answer: letter-aa
 ASK aa-which [which-one]
-  en: Find 'aa' on the TV. Which one is it?
-  te: టీవీలో 'ఆ' కనుక్కో. ఏది అది?
   hi: टीवी पर 'आ' ढूँढो। कौन सा है?
   answer: hi-letter-aa
   options: hi-letter-aa, hi-letter-a, hi-letter-i
 ASK aa-hunt [sound-hunt]
-  en: Look at the pictures. Which name starts with 'aa'?
-  te: బొమ్మలు చూడు. ఏ పేరు 'ఆ' తో మొదలవుతుంది?
   hi: तस्वीरें देखो। किसका नाम 'आ' से शुरू होता है?
   answer: mango
   options: spectacles, cow, mango
 ASK aa-trace [trace-it]
-  en: Phone time. Write 'aa' with your finger, like chalk on a slate.
-  te: ఫోన్ మీద వేలితో ఆ రాయి, పలక మీద సుద్దతో రాసినట్టు.
   hi: फ़ोन पर उँगली से आ लिखो, जैसे पट्टी पर चॉक से।
 KIND cheer-02
-  en: Surya keeps saying that sound again and again.
-  te: సూర్య ఆ శబ్దాన్ని మళ్ళీ మళ్ళీ చెప్తున్నాడు.
   hi: सूर्या वह आवाज़ बार-बार बोल रहा है।
 KIND retry-02
-  en: Follow the letter with your eyes, from the top. Then try again.
-  te: అక్షరాన్ని పై నుండి కళ్ళతో అనుసరించు. తర్వాత మళ్ళీ ప్రయత్నించు.
   hi: अक्षर को ऊपर से आँखों से देखते चलो। फिर से कोशिश करो।
 
 == LESSON 03: इ ==
 SAY start-03
-  en: Meet a new letter, 'i'. Look at its shape.
-  te: కొత్త అక్షరం 'ఇ' ని కలుద్దాం. దాని ఆకారం చూడు.
   hi: नए अक्षर 'इ' से मिलो। उसका आकार देखो।
 ITEM letter-i
   image: hi-letter-i
-  en: Here is 'i', the sound that begins imli. Say it: 'i'.
-  te: ఇదిగో 'ఇ'. ఇమ్లీ ఈ శబ్దంతో మొదలవుతుంది. చెప్పు: ఇ.
   hi: यही है 'इ'। सुनो और बोलो: इ।
-  accept-en: i
-  accept-te: ఇ, i
   accept-hi: इ, i
 ITEM tamarind
   image: tamarind
-  en: I for imli. Imli means tamarind!
-  te: ఇ - ఇమ్లీ. ఇమ్లీ అంటే చింతపండు!
   hi: इ से इमली। इ, इ, इमली!
-  accept-en: imli, tamarind
-  accept-te: ఇమ్లీ, imli, చింతపండు
   accept-hi: इमली, imli
 ASK i-say [listen-repeat]
-  en: Your turn. Say 'i' after me.
-  te: నా తర్వాత నువ్వు చెప్పు: 'ఇ'.
   hi: मेरे बाद तुम बोलो: 'इ'।
   answer: letter-i
 ASK i-which [which-one]
-  en: Surya hid 'i' among these. Which one is it?
-  te: సూర్య వీటి మధ్య 'ఇ' ని దాచాడు. ఏది అది?
   hi: सूर्या ने इनमें 'इ' छिपा दिया। कौन सा है?
   answer: hi-letter-i
   options: hi-letter-i, hi-letter-aa, hi-letter-ii
 ASK i-hunt [sound-hunt]
-  en: One of these pictures begins with 'i'. Which?
-  te: ఈ బొమ్మల్లో ఒకటి 'ఇ' తో మొదలవుతుంది. ఏది?
   hi: इनमें से एक तस्वीर 'इ' से शुरू होती है। कौन सी?
   answer: tamarind
   options: watch, tamarind, mortar
 ASK i-trace [trace-it]
-  en: Your finger is the pencil. Draw 'i' on the phone.
-  te: నీ వేలే పెన్సిల్. ఫోన్ మీద ఇ రాయి.
   hi: तुम्हारी उँगली ही पेंसिल है। फ़ोन पर इ बनाओ।
 KIND cheer-03
-  en: Your voice made that sound just right. Clap clap.
-  te: నీ గొంతులో ఆ శబ్దం సరిగ్గా వచ్చింది. చప్పట్లు.
   hi: तुम्हारी आवाज़ में वह ध्वनि बिल्कुल सही निकली। ताली बजाओ।
 KIND retry-03
-  en: Listen once more. Surya will say it slowly.
-  te: ఇంకోసారి విను. సూర్య మెల్లగా చెప్తాడు.
   hi: एक बार और सुनो। सूर्या धीरे से बोलेगा।
 
 == LESSON 04: ई ==
 SAY start-04
-  en: Today's letter is 'ee'. Shall we look?
-  te: ఈ రోజు అక్షరం 'ఈ'. చూద్దామా?
   hi: आज का अक्षर है 'ई'। देखें?
 ITEM letter-ii
   image: hi-letter-ii
-  en: Meet 'ee', the first sound of eekh. Say it: 'ee'.
-  te: 'ఈ' ని కలుద్దాం. ఈఖ్ మొదట్లో ఇదే ఉంటుంది. చెప్పు: ఈ.
   hi: लो, 'ई' से मिलो। बोलो: ई।
-  accept-en: ee, ii
-  accept-te: ఈ, ii, ee
   accept-hi: ई, ii, ee
 ITEM sugarcane
   image: sugarcane
-  en: Ee for eekh. Eekh means sugarcane!
-  te: ఈ - ఈఖ్. ఈఖ్ అంటే చెరకు!
   hi: ई से ईख। ई, ई, ईख!
-  accept-en: eekh, sugarcane
-  accept-te: ఈఖ్, eekh, చెరకు
   accept-hi: ईख, eekh
 ASK ii-say [listen-repeat]
-  en: Say 'ee' with me, nice and slow.
-  te: నాతో 'ఈ' మెల్లగా చెప్పు.
   hi: मेरे साथ 'ई' धीरे से बोलो।
   answer: letter-ii
 ASK ii-which [which-one]
-  en: Here are some letters. Which one is 'ee'?
-  te: ఇవిగో కొన్ని అక్షరాలు. వీటిలో 'ఈ' ఏది?
   hi: ये रहे कुछ अक्षर। इनमें 'ई' कौन सा है?
   answer: hi-letter-ii
   options: hi-letter-ii, hi-letter-i, hi-letter-u
 ASK ii-hunt [sound-hunt]
-  en: Listen for 'ee'. Which picture begins with it?
-  te: 'ఈ' శబ్దం విను. ఏ బొమ్మ దానితో మొదలవుతుంది?
   hi: 'ई' की आवाज़ सुनो। कौन सी तस्वीर इससे शुरू होती है?
   answer: sugarcane
   options: sugarcane, woman, spoon
 ASK ii-trace [trace-it]
-  en: Draw 'ee' on the phone with one finger. Go slowly.
-  te: ఫోన్ మీద ఒక వేలితో ఈ రాయి. మెల్లగా.
   hi: फ़ोन पर एक उँगली से ई बनाओ। धीरे-धीरे।
 KIND cheer-04
-  en: Look at that. The letter and its picture are friends now.
-  te: చూడు, అక్షరం, దాని బొమ్మ ఇప్పుడు స్నేహితులు.
   hi: देखो, अक्षर और उसकी तस्वीर अब दोस्त बन गए।
 KIND retry-04
-  en: Whisper it first, then say it louder.
-  te: ముందు గుసగుసగా చెప్పు, తర్వాత గట్టిగా.
   hi: पहले फुसफुसाकर बोलो, फिर ज़ोर से।
 
 == REVIEW: अ to ई ==
 SAY review-intro-r1
-  en: Four letters so far. I say one, you give me its friend word.
-  te: ఇప్పటికి నాలుగు అక్షరాలు. నేను ఒకటి చెప్తా, నువ్వు దాని స్నేహిత పదం చెప్పు.
   hi: अब तक चार अक्षर। मैं एक बताऊँ, तुम उसका दोस्त शब्द बताओ।
 ASK review-a [letter-picture]
-  en: Friend word for 'A'? Say it.
-  te: అ కి స్నేహిత పదం ఏమిటి? చెప్పు.
   hi: अ का दोस्त शब्द बताओ।
   answer: pomegranate
 ASK review-aa [letter-picture]
-  en: 'Aa' for...?
-  te: హిందీలో ఆ - ...? చెప్పు!
   hi: आ से...?
   answer: mango
 ASK review-i [letter-picture]
-  en: Which word starts with 'I'? Tell me.
-  te: ఇ తో మొదలయ్యే పదం ఏది? చెప్పు.
   hi: इ से कौन सा शब्द शुरू होता है? बताओ।
   answer: tamarind
 ASK review-ii [letter-picture]
-  en: 'Ee' for... Finish it for me.
-  te: ఈ - ...? నాకు పూర్తి చేసి చెప్పు.
   hi: ई से... पूरा करके बताओ।
   answer: sugarcane
 KIND cheer-r1
-  en: One more letter goes into your school bag.
-  te: నీ స్కూల్ బ్యాగ్‌లో ఇంకో అక్షరం చేరింది.
   hi: तुम्हारे स्कूल बैग में एक और अक्षर आ गया।
 KIND retry-r1
-  en: Let us listen together, one sound at a time.
-  te: మనం కలిసి ఒక్కో శబ్దం వింటూ చెప్దాం.
   hi: चलो, एक-एक आवाज़ साथ में सुनें।
 
 == LESSON 05: उ ==
 SAY start-05
-  en: A new letter is on the TV: 'u'.
-  te: టీవీలో ఒక కొత్త అక్షరం వచ్చింది: 'ఉ'.
   hi: टीवी पर नया अक्षर आया है: 'उ'।
 ITEM letter-u
   image: hi-letter-u
-  en: This letter is 'u'. You hear it at the start of ulloo. Say it: 'u'.
-  te: ఈ అక్షరం 'ఉ'. ఉల్లూ మొదట్లో ఈ శబ్దం వినిపిస్తుంది. చెప్పు: ఉ.
   hi: देखो, यह 'उ' है। एक बार बोलो: उ।
-  accept-en: u
-  accept-te: ఉ, u
   accept-hi: उ, u
 ITEM owl
   image: owl
-  en: U for ulloo. Ulloo means owl!
-  te: ఉ - ఉల్లూ. ఉల్లూ అంటే గుడ్లగూబ!
   hi: उ से उल्लू। उ, उ, उल्लू!
-  accept-en: ulloo, owl
-  accept-te: ఉల్లూ, ulloo, గుడ్లగూబ
   accept-hi: उल्लू, ulloo
 ASK u-say [listen-repeat]
-  en: Let us say it two times: 'u', 'u'.
-  te: రెండు సార్లు చెప్దాం: 'ఉ', 'ఉ'.
   hi: दो बार बोलते हैं: 'उ', 'उ'।
   answer: letter-u
 ASK u-which [which-one]
-  en: Find 'u' on the TV. Which one is it?
-  te: టీవీలో 'ఉ' కనుక్కో. ఏది అది?
   hi: टीवी पर 'उ' ढूँढो। कौन सा है?
   answer: hi-letter-u
   options: hi-letter-ii, hi-letter-uu, hi-letter-u
 ASK u-hunt [sound-hunt]
-  en: Look at the pictures. Which name starts with 'u'?
-  te: బొమ్మలు చూడు. ఏ పేరు 'ఉ' తో మొదలవుతుంది?
   hi: तस्वीरें देखो। किसका नाम 'उ' से शुरू होता है?
   answer: owl
   options: grapes, umbrella, owl
 ASK u-trace [trace-it]
-  en: Phone time. Write 'u' with your finger, like chalk on a slate.
-  te: ఫోన్ మీద వేలితో ఉ రాయి, పలక మీద సుద్దతో రాసినట్టు.
   hi: फ़ोन पर उँगली से उ लिखो, जैसे पट्टी पर चॉक से।
 KIND cheer-05
-  en: Vennela nods. She heard that sound clearly.
-  te: వెన్నెల తల ఊపింది. ఆ శబ్దం ఆమెకి స్పష్టంగా వినిపించింది.
   hi: वेन्नेला ने सिर हिलाया। उसे वह आवाज़ साफ़ सुनाई दी।
 KIND retry-05
-  en: Think of the friend word. Which sound does it start with?
-  te: స్నేహిత పదం గుర్తు తెచ్చుకో. అది ఏ శబ్దంతో మొదలవుతుంది?
   hi: दोस्त शब्द याद करो। वह किस आवाज़ से शुरू होता है?
 
 == LESSON 06: ऊ ==
 SAY start-06
-  en: Look at the TV. Here is 'oo'.
-  te: టీవీ చూడు. ఇదిగో 'ఊ'.
   hi: टीवी देखो। यह रहा 'ऊ'।
 ITEM letter-uu
   image: hi-letter-uu
-  en: Here is 'oo', the sound that begins oon. Say it: 'oo'.
-  te: ఇదిగో 'ఊ'. ఊన్ ఈ శబ్దంతో మొదలవుతుంది. చెప్పు: ఊ.
   hi: यही है 'ऊ'। सुनो और बोलो: ऊ।
-  accept-en: oo, uu
-  accept-te: ఊ, uu, oo
   accept-hi: ऊ, uu, oo
 ITEM wool
   image: wool
-  en: Oo for oon. Oon means wool!
-  te: ఊ - ఊన్. ఊన్ అంటే ఉన్ని!
   hi: ऊ से ऊन। ऊ, ऊ, ऊन!
-  accept-en: oon, wool
-  accept-te: ఊన్, oon, ఉన్ని
   accept-hi: ऊन, oon
 ASK uu-say [listen-repeat]
-  en: Your turn. Say 'oo' after me.
-  te: నా తర్వాత నువ్వు చెప్పు: 'ఊ'.
   hi: मेरे बाद तुम बोलो: 'ऊ'।
   answer: letter-uu
 ASK uu-which [which-one]
-  en: Surya hid 'oo' among these. Which one is it?
-  te: సూర్య వీటి మధ్య 'ఊ' ని దాచాడు. ఏది అది?
   hi: सूर्या ने इनमें 'ऊ' छिपा दिया। कौन सा है?
   answer: hi-letter-uu
   options: hi-letter-u, hi-letter-ri, hi-letter-uu
 ASK uu-hunt [sound-hunt]
-  en: One of these pictures begins with 'oo'. Which?
-  te: ఈ బొమ్మల్లో ఒకటి 'ఊ' తో మొదలవుతుంది. ఏది?
   hi: इनमें से एक तस्वीर 'ऊ' से शुरू होती है। कौन सी?
   answer: wool
   options: ship, wool, pigeon
 ASK uu-trace [trace-it]
-  en: Your finger is the pencil. Draw 'oo' on the phone.
-  te: నీ వేలే పెన్సిల్. ఫోన్ మీద ఊ రాయి.
   hi: तुम्हारी उँगली ही पेंसिल है। फ़ोन पर ऊ बनाओ।
 KIND cheer-06
-  en: Surya wants to know how you remembered that.
-  te: నువ్వు అది ఎలా గుర్తుపెట్టుకున్నావో సూర్య తెలుసుకోవాలనుకుంటున్నాడు.
   hi: सूर्या जानना चाहता है कि तुमने यह कैसे याद रखा।
 KIND retry-06
-  en: Take a slow breath. Listen, then say it with me.
-  te: నెమ్మదిగా ఊపిరి తీసుకో. విను, తర్వాత నాతో చెప్పు.
   hi: एक गहरी साँस लो। सुनो, फिर मेरे साथ बोलो।
 
 == LESSON 07: ऋ ==
 SAY start-07
-  en: Meet a new letter, 'ri'. Look at its shape.
-  te: కొత్త అక్షరం 'ఋ' ని కలుద్దాం. దాని ఆకారం చూడు.
   hi: नए अक्षर 'ऋ' से मिलो। उसका आकार देखो।
 ITEM letter-ri
   image: hi-letter-ri
-  en: Meet 'ri', the first sound of rishi. Say it: 'ri'.
-  te: 'ఋ' ని కలుద్దాం. ఋషి మొదట్లో ఇదే ఉంటుంది. చెప్పు: ఋ.
   hi: लो, 'ऋ' से मिलो। बोलो: ऋ।
-  accept-en: ri
-  accept-te: ఋ, ri
   accept-hi: ऋ, ri
 ITEM sage
   image: sage
-  en: Ri for rishi. Rishi means sage!
-  te: ఋ - ఋషి. ఋషి అంటే ఋషి!
   hi: ऋ से ऋषि। ऋ, ऋ, ऋषि!
-  accept-en: rishi, sage
-  accept-te: ఋషి, rishi
   accept-hi: ऋषि, rishi
 ASK ri-say [listen-repeat]
-  en: Say 'ri' with me, nice and slow.
-  te: నాతో 'ఋ' మెల్లగా చెప్పు.
   hi: मेरे साथ 'ऋ' धीरे से बोलो।
   answer: letter-ri
 ASK ri-which [which-one]
-  en: Here are some letters. Which one is 'ri'?
-  te: ఇవిగో కొన్ని అక్షరాలు. వీటిలో 'ఋ' ఏది?
   hi: ये रहे कुछ अक्षर। इनमें 'ऋ' कौन सा है?
   answer: hi-letter-ri
   options: hi-letter-uu, hi-letter-e, hi-letter-ri
 ASK ri-hunt [sound-hunt]
-  en: Listen for 'ri'. Which picture begins with it?
-  te: 'ఋ' శబ్దం విను. ఏ బొమ్మ దానితో మొదలవుతుంది?
   hi: 'ऋ' की आवाज़ सुनो। कौन सी तस्वीर इससे शुरू होती है?
   answer: sage
   options: sage, rabbit, flag
 ASK ri-trace [trace-it]
-  en: Draw 'ri' on the phone with one finger. Go slowly.
-  te: ఫోన్ మీద ఒక వేలితో ఋ రాయి. మెల్లగా.
   hi: फ़ोन पर एक उँगली से ऋ बनाओ। धीरे-धीरे।
 KIND cheer-07
-  en: You found it. That letter is yours now.
-  te: నువ్వు కనుక్కున్నావు. ఆ అక్షరం ఇప్పుడు నీది.
   hi: तुमने ढूँढ लिया। यह अक्षर अब तुम्हारा है।
 KIND retry-07
-  en: Hmm, listen to how the sound starts. Say it slowly with me.
-  te: హ్మ్, శబ్దం ఎలా మొదలవుతుందో విను. నాతో మెల్లగా చెప్పు.
   hi: हम्म, आवाज़ कैसे शुरू होती है, सुनो। मेरे साथ धीरे बोलो।
 
 == LESSON 08: ए ==
 SAY start-08
-  en: Today's letter is 'e'. Shall we look?
-  te: ఈ రోజు అక్షరం 'ఏ'. చూద్దామా?
   hi: आज का अक्षर है 'ए'। देखें?
 ITEM letter-e
   image: hi-letter-e
-  en: This letter is 'e'. You hear it at the start of edi. Say it: 'e'.
-  te: ఈ అక్షరం 'ఏ'. ఏడీ మొదట్లో ఈ శబ్దం వినిపిస్తుంది. చెప్పు: ఏ.
   hi: देखो, यह 'ए' है। एक बार बोलो: ए।
-  accept-en: e
-  accept-te: ఏ, e
   accept-hi: ए, e
 ITEM heel
   image: heel
-  en: E for edi. Edi means heel!
-  te: ఏ - ఏడీ. ఏడీ అంటే మడమ!
   hi: ए से एड़ी। ए, ए, एड़ी!
-  accept-en: edi, heel
-  accept-te: ఏడీ, edi, మడమ
   accept-hi: एड़ी, edi
 ASK e-say [listen-repeat]
-  en: Let us say it two times: 'e', 'e'.
-  te: రెండు సార్లు చెప్దాం: 'ఏ', 'ఏ'.
   hi: दो बार बोलते हैं: 'ए', 'ए'।
   answer: letter-e
 ASK e-which [which-one]
-  en: Find 'e' on the TV. Which one is it?
-  te: టీవీలో 'ఏ' కనుక్కో. ఏది అది?
   hi: टीवी पर 'ए' ढूँढो। कौन सा है?
   answer: hi-letter-e
   options: hi-letter-ri, hi-letter-ai, hi-letter-e
 ASK e-hunt [sound-hunt]
-  en: Look at the pictures. Which name starts with 'e'?
-  te: బొమ్మలు చూడు. ఏ పేరు 'ఏ' తో మొదలవుతుంది?
   hi: तस्वीरें देखो। किसका नाम 'ए' से शुरू होता है?
   answer: heel
   options: cow, tomato, heel
 ASK e-trace [trace-it]
-  en: Phone time. Write 'e' with your finger, like chalk on a slate.
-  te: ఫోన్ మీద వేలితో ఏ రాయి, పలక మీద సుద్దతో రాసినట్టు.
   hi: फ़ोन पर उँगली से ए लिखो, जैसे पट्टी पर चॉक से।
 KIND cheer-08
-  en: Vennela is tracing that letter in the air.
-  te: వెన్నెల ఆ అక్షరాన్ని గాలిలో రాస్తోంది.
   hi: वेन्नेला उस अक्षर को हवा में बना रही है।
 KIND retry-08
-  en: Look at the picture again. What is its first sound?
-  te: బొమ్మ మళ్ళీ చూడు. దాని మొదటి శబ్దం ఏమిటి?
   hi: तस्वीर फिर से देखो। उसकी पहली आवाज़ क्या है?
 
 == REVIEW: उ to ए ==
 SAY review-intro-r2
-  en: Surya wants a quick game. I say a letter, you say its friend word.
-  te: సూర్య ఒక చిన్న ఆట ఆడాలనుకుంటున్నాడు. నేను అక్షరం చెప్తా, నువ్వు దాని స్నేహిత పదం చెప్పు.
   hi: सूर्या एक छोटा खेल खेलना चाहता है। मैं अक्षर बताऊँ, तुम उसका दोस्त शब्द बताओ।
 ASK review-u [letter-picture]
-  en: Friend word for 'U'? Say it.
-  te: ఉ కి స్నేహిత పదం ఏమిటి? చెప్పు.
   hi: उ का दोस्त शब्द बताओ।
   answer: owl
 ASK review-uu [letter-picture]
-  en: 'Oo' for...?
-  te: హిందీలో ఊ - ...? చెప్పు!
   hi: ऊ से...?
   answer: wool
 ASK review-ri [letter-picture]
-  en: Which word starts with 'Ri'? Tell me.
-  te: ఋ తో మొదలయ్యే పదం ఏది? చెప్పు.
   hi: ऋ से कौन सा शब्द शुरू होता है? बताओ।
   answer: sage
 ASK review-e [letter-picture]
-  en: 'E' for... Finish it for me.
-  te: ఏ - ...? నాకు పూర్తి చేసి చెప్పు.
   hi: ए से... पूरा करके बताओ।
   answer: heel
 KIND cheer-r2
-  en: Surya keeps saying that sound again and again.
-  te: సూర్య ఆ శబ్దాన్ని మళ్ళీ మళ్ళీ చెప్తున్నాడు.
   hi: सूर्या वह आवाज़ बार-बार बोल रहा है।
 KIND retry-r2
-  en: Follow the letter with your eyes, from the top. Then try again.
-  te: అక్షరాన్ని పై నుండి కళ్ళతో అనుసరించు. తర్వాత మళ్ళీ ప్రయత్నించు.
   hi: अक्षर को ऊपर से आँखों से देखते चलो। फिर से कोशिश करो।
 
 == LESSON 09: ऐ ==
 SAY start-09
-  en: A new letter is on the TV: 'ai'.
-  te: టీవీలో ఒక కొత్త అక్షరం వచ్చింది: 'ఐ'.
   hi: टीवी पर नया अक्षर आया है: 'ऐ'।
 ITEM letter-ai
   image: hi-letter-ai
-  en: Here is 'ai', the sound that begins ainak. Say it: 'ai'.
-  te: ఇదిగో 'ఐ'. ఐనక్ ఈ శబ్దంతో మొదలవుతుంది. చెప్పు: ఐ.
   hi: यही है 'ऐ'। सुनो और बोलो: ऐ।
-  accept-en: ai
-  accept-te: ఐ, ai
   accept-hi: ऐ, ai
 ITEM spectacles
   image: spectacles
-  en: Ai for ainak. Ainak means spectacles!
-  te: ఐ - ఐనక్. ఐనక్ అంటే కళ్ళజోడు!
   hi: ऐ से ऐनक। ऐ, ऐ, ऐनक!
-  accept-en: ainak, spectacles
-  accept-te: ఐనక్, ainak, కళ్ళజోడు
   accept-hi: ऐनक, ainak
 ASK ai-say [listen-repeat]
-  en: Your turn. Say 'ai' after me.
-  te: నా తర్వాత నువ్వు చెప్పు: 'ఐ'.
   hi: मेरे बाद तुम बोलो: 'ऐ'।
   answer: letter-ai
 ASK ai-which [which-one]
-  en: Surya hid 'ai' among these. Which one is it?
-  te: సూర్య వీటి మధ్య 'ఐ' ని దాచాడు. ఏది అది?
   hi: सूर्या ने इनमें 'ऐ' छिपा दिया। कौन सा है?
   answer: hi-letter-ai
   options: hi-letter-o, hi-letter-ai, hi-letter-e
 ASK ai-hunt [sound-hunt]
-  en: One of these pictures begins with 'ai'. Which?
-  te: ఈ బొమ్మల్లో ఒకటి 'ఐ' తో మొదలవుతుంది. ఏది?
   hi: इनमें से एक तस्वीर 'ऐ' से शुरू होती है। कौन सी?
   answer: spectacles
   options: handcart, spectacles, watch
 ASK ai-trace [trace-it]
-  en: Your finger is the pencil. Draw 'ai' on the phone.
-  te: నీ వేలే పెన్సిల్. ఫోన్ మీద ఐ రాయి.
   hi: तुम्हारी उँगली ही पेंसिल है। फ़ोन पर ऐ बनाओ।
 KIND cheer-09
-  en: Your voice made that sound just right. Clap clap.
-  te: నీ గొంతులో ఆ శబ్దం సరిగ్గా వచ్చింది. చప్పట్లు.
   hi: तुम्हारी आवाज़ में वह ध्वनि बिल्कुल सही निकली। ताली बजाओ।
 KIND retry-09
-  en: Listen once more. Surya will say it slowly.
-  te: ఇంకోసారి విను. సూర్య మెల్లగా చెప్తాడు.
   hi: एक बार और सुनो। सूर्या धीरे से बोलेगा।
 
 == LESSON 10: ओ ==
 SAY start-10
-  en: Look at the TV. Here is 'o'.
-  te: టీవీ చూడు. ఇదిగో 'ఓ'.
   hi: टीवी देखो। यह रहा 'ओ'।
 ITEM letter-o
   image: hi-letter-o
-  en: Meet 'o', the first sound of okhli. Say it: 'o'.
-  te: 'ఓ' ని కలుద్దాం. ఓఖలీ మొదట్లో ఇదే ఉంటుంది. చెప్పు: ఓ.
   hi: लो, 'ओ' से मिलो। बोलो: ओ।
-  accept-en: o
-  accept-te: ఓ, o
   accept-hi: ओ, o
 ITEM mortar
   image: mortar
-  en: O for okhli. Okhli means mortar!
-  te: ఓ - ఓఖలీ. ఓఖలీ అంటే రోలు!
   hi: ओ से ओखली। ओ, ओ, ओखली!
-  accept-en: okhli, mortar
-  accept-te: ఓఖలీ, okhli, రోలు
   accept-hi: ओखली, okhli
 ASK o-say [listen-repeat]
-  en: Say 'o' with me, nice and slow.
-  te: నాతో 'ఓ' మెల్లగా చెప్పు.
   hi: मेरे साथ 'ओ' धीरे से बोलो।
   answer: letter-o
 ASK o-which [which-one]
-  en: Here are some letters. Which one is 'o'?
-  te: ఇవిగో కొన్ని అక్షరాలు. వీటిలో 'ఓ' ఏది?
   hi: ये रहे कुछ अक्षर। इनमें 'ओ' कौन सा है?
   answer: hi-letter-o
   options: hi-letter-au, hi-letter-o, hi-letter-ai
 ASK o-hunt [sound-hunt]
-  en: Listen for 'o'. Which picture begins with it?
-  te: 'ఓ' శబ్దం విను. ఏ బొమ్మ దానితో మొదలవుతుంది?
   hi: 'ओ' की आवाज़ सुनो। कौन सी तस्वीर इससे शुरू होती है?
   answer: mortar
   options: mortar, spoon, damaru
 ASK o-trace [trace-it]
-  en: Draw 'o' on the phone with one finger. Go slowly.
-  te: ఫోన్ మీద ఒక వేలితో ఓ రాయి. మెల్లగా.
   hi: फ़ोन पर एक उँगली से ओ बनाओ। धीरे-धीरे।
 KIND cheer-10
-  en: Look at that. The letter and its picture are friends now.
-  te: చూడు, అక్షరం, దాని బొమ్మ ఇప్పుడు స్నేహితులు.
   hi: देखो, अक्षर और उसकी तस्वीर अब दोस्त बन गए।
 KIND retry-10
-  en: Whisper it first, then say it louder.
-  te: ముందు గుసగుసగా చెప్పు, తర్వాత గట్టిగా.
   hi: पहले फुसफुसाकर बोलो, फिर ज़ोर से।
 
 == LESSON 11: औ ==
 SAY start-11
-  en: Meet a new letter, 'au'. Look at its shape.
-  te: కొత్త అక్షరం 'ఔ' ని కలుద్దాం. దాని ఆకారం చూడు.
   hi: नए अक्षर 'औ' से मिलो। उसका आकार देखो।
 ITEM letter-au
   image: hi-letter-au
-  en: This letter is 'au'. You hear it at the start of aurat. Say it: 'au'.
-  te: ఈ అక్షరం 'ఔ'. ఔరత్ మొదట్లో ఈ శబ్దం వినిపిస్తుంది. చెప్పు: ఔ.
   hi: देखो, यह 'औ' है। एक बार बोलो: औ।
-  accept-en: au
-  accept-te: ఔ, au
   accept-hi: औ, au
 ITEM woman
   image: woman
-  en: Au for aurat. Aurat means woman!
-  te: ఔ - ఔరత్. ఔరత్ అంటే ఆడవాళ్ళు!
   hi: औ से औरत। औ, औ, औरत!
-  accept-en: aurat, woman
-  accept-te: ఔరత్, aurat, ఆడవాళ్ళు
   accept-hi: औरत, aurat
 ASK au-say [listen-repeat]
-  en: Let us say it two times: 'au', 'au'.
-  te: రెండు సార్లు చెప్దాం: 'ఔ', 'ఔ'.
   hi: दो बार बोलते हैं: 'औ', 'औ'।
   answer: letter-au
 ASK au-which [which-one]
-  en: Find 'au' on the TV. Which one is it?
-  te: టీవీలో 'ఔ' కనుక్కో. ఏది అది?
   hi: टीवी पर 'औ' ढूँढो। कौन सा है?
   answer: hi-letter-au
   options: hi-letter-am, hi-letter-au, hi-letter-o
 ASK au-hunt [sound-hunt]
-  en: Look at the pictures. Which name starts with 'au'?
-  te: బొమ్మలు చూడు. ఏ పేరు 'ఔ' తో మొదలవుతుంది?
   hi: तस्वीरें देखो। किसका नाम 'औ' से शुरू होता है?
   answer: woman
   options: umbrella, dhol, woman
 ASK au-trace [trace-it]
-  en: Phone time. Write 'au' with your finger, like chalk on a slate.
-  te: ఫోన్ మీద వేలితో ఔ రాయి, పలక మీద సుద్దతో రాసినట్టు.
   hi: फ़ोन पर उँगली से औ लिखो, जैसे पट्टी पर चॉक से।
 KIND cheer-11
-  en: One more letter goes into your school bag.
-  te: నీ స్కూల్ బ్యాగ్‌లో ఇంకో అక్షరం చేరింది.
   hi: तुम्हारे स्कूल बैग में एक और अक्षर आ गया।
 KIND retry-11
-  en: Let us listen together, one sound at a time.
-  te: మనం కలిసి ఒక్కో శబ్దం వింటూ చెప్దాం.
   hi: चलो, एक-एक आवाज़ साथ में सुनें।
 
 == LESSON 12: अं अः ==
 SAY start-12
-  en: Two new letters today: 'am', 'ah'. Look at both.
-  te: ఈ రోజు రెండు కొత్త అక్షరాలు: అం, అః. రెండూ చూడు.
   hi: आज दो नए अक्षर हैं: अं, अः। दोनों देखो।
 ITEM letter-am
   image: hi-letter-am
-  en: Here is 'am', the sound that begins angoor. Say it: 'am'.
-  te: ఇదిగో 'అం'. అంగూర్ ఈ శబ్దంతో మొదలవుతుంది. చెప్పు: అం.
   hi: यही है 'अं'। सुनो और बोलो: अं।
-  accept-en: am
-  accept-te: అం, am
   accept-hi: अं, am
 ITEM grapes
   image: grapes
-  en: Am for angoor. Angoor means grapes!
-  te: అం - అంగూర్. అంగూర్ అంటే ద్రాక్ష పండ్లు!
   hi: अं से अंगूर। अं, अं, अंगूर!
-  accept-en: angoor, grapes
-  accept-te: అంగూర్, angoor, ద్రాక్ష పండ్లు
   accept-hi: अंगूर, angoor
 ITEM letter-ah
   image: hi-letter-ah
-  en: This is the Hindi letter 'ah'. No word starts with it. Say it with a little breath: 'ah'!
-  te: ఇది హిందీ అక్షరం 'అః'. దీనితో మొదలయ్యే పదం లేదు. చిన్న ఊపిరితో చెప్పు: అః!
   hi: यह है 'अः'। इससे कोई शब्द शुरू नहीं होता। हल्की साँस से बोलो: अः!
-  accept-en: ah
-  accept-te: అః, ah
   accept-hi: अः, ah
 ASK am-say [listen-repeat]
-  en: Your turn. Say 'am' after me.
-  te: నా తర్వాత నువ్వు చెప్పు: 'అం'.
   hi: मेरे बाद तुम बोलो: 'अं'।
   answer: letter-am
 ASK ah-which [which-one]
-  en: Surya hid 'ah' among these. Which one is it?
-  te: సూర్య వీటి మధ్య 'అః' ని దాచాడు. ఏది అది?
   hi: सूर्या ने इनमें 'अः' छिपा दिया। कौन सा है?
   answer: hi-letter-ah
   options: hi-letter-ah, hi-letter-ka, hi-letter-am
 ASK am-hunt [sound-hunt]
-  en: One of these pictures begins with 'am'. Which?
-  te: ఈ బొమ్మల్లో ఒకటి 'అం' తో మొదలవుతుంది. ఏది?
   hi: इनमें से एक तस्वीर 'अं' से शुरू होती है। कौन सी?
   answer: grapes
   options: butterfly, grapes, ship
 ASK am-trace [trace-it]
-  en: Your finger is the pencil. Draw 'am' on the phone.
-  te: నీ వేలే పెన్సిల్. ఫోన్ మీద అం రాయి.
   hi: तुम्हारी उँगली ही पेंसिल है। फ़ोन पर अं बनाओ।
 KIND cheer-12
-  en: Vennela nods. She heard that sound clearly.
-  te: వెన్నెల తల ఊపింది. ఆ శబ్దం ఆమెకి స్పష్టంగా వినిపించింది.
   hi: वेन्नेला ने सिर हिलाया। उसे वह आवाज़ साफ़ सुनाई दी।
 KIND retry-12
-  en: Think of the friend word. Which sound does it start with?
-  te: స్నేహిత పదం గుర్తు తెచ్చుకో. అది ఏ శబ్దంతో మొదలవుతుంది?
   hi: दोस्त शब्द याद करो। वह किस आवाज़ से शुरू होता है?
 
 == REVIEW: ऐ to अः ==
 SAY review-intro-r3
-  en: Vennela has a game for the last swar. Tell me each friend word.
-  te: చివరి అచ్చుల కోసం వెన్నెల దగ్గర ఒక ఆట ఉంది. ప్రతి స్నేహిత పదం చెప్పు.
   hi: आख़िरी स्वरों के लिए वेन्नेला के पास एक खेल है। हर दोस्त शब्द बताओ।
 ASK review-ai [letter-picture]
-  en: Friend word for 'Ai'? Say it.
-  te: ఐ కి స్నేహిత పదం ఏమిటి? చెప్పు.
   hi: ऐ का दोस्त शब्द बताओ।
   answer: spectacles
 ASK review-o [letter-picture]
-  en: 'O' for...?
-  te: హిందీలో ఓ - ...? చెప్పు!
   hi: ओ से...?
   answer: mortar
 ASK review-au [letter-picture]
-  en: Which word starts with 'Au'? Tell me.
-  te: ఔ తో మొదలయ్యే పదం ఏది? చెప్పు.
   hi: औ से कौन सा शब्द शुरू होता है? बताओ।
   answer: woman
 ASK review-am [letter-picture]
-  en: 'Am' for... Finish it for me.
-  te: అం - ...? నాకు పూర్తి చేసి చెప్పు.
   hi: अं से... पूरा करके बताओ।
   answer: grapes
 ASK review-ah [which-one]
-  en: Look at the letters. Which one is 'ah'?
-  te: ఈ అక్షరాలు చూడు. వీటిలో 'అః' ఏది?
   hi: ये अक्षर देखो। इनमें 'अः' कौन सा है?
   answer: hi-letter-ah
   options: hi-letter-ah, hi-letter-am, hi-letter-ka
 KIND cheer-r3
-  en: Surya wants to know how you remembered that.
-  te: నువ్వు అది ఎలా గుర్తుపెట్టుకున్నావో సూర్య తెలుసుకోవాలనుకుంటున్నాడు.
   hi: सूर्या जानना चाहता है कि तुमने यह कैसे याद रखा।
 KIND retry-r3
-  en: Take a slow breath. Listen, then say it with me.
-  te: నెమ్మదిగా ఊపిరి తీసుకో. విను, తర్వాత నాతో చెప్పు.
   hi: एक गहरी साँस लो। सुनो, फिर मेरे साथ बोलो।
 
 == LESSON 13: क ==
 SAY start-13-section
-  en: Now come the consonants, vyanjan! The first one is ka.
-  te: ఇప్పుడు హిందీ హల్లులు! మొదటిది 'క'.
   hi: अब व्यंजन आते हैं! पहला है 'क'।
 SAY start-13
-  en: Today's letter is 'ka'. Shall we look?
-  te: ఈ రోజు అక్షరం 'క'. చూద్దామా?
   hi: आज का अक्षर है 'क'। देखें?
 ITEM letter-ka
   image: hi-letter-ka
-  en: Meet 'ka', the first sound of kabootar. Say it: 'ka'.
-  te: 'క' ని కలుద్దాం. కబూతర్ మొదట్లో ఇదే ఉంటుంది. చెప్పు: క.
   hi: लो, 'क' से मिलो। बोलो: क।
-  accept-en: ka
-  accept-te: క, ka
   accept-hi: क, ka
 ITEM pigeon
   image: pigeon
-  en: Ka for kabootar. Kabootar means pigeon!
-  te: క - కబూతర్. కబూతర్ అంటే పావురం!
   hi: क से कबूतर। क, क, कबूतर!
-  accept-en: kabootar, pigeon
-  accept-te: కబూతర్, kabootar, పావురం
   accept-hi: कबूतर, kabootar
 ASK ka-say [listen-repeat]
-  en: Say 'ka' with me, nice and slow.
-  te: నాతో 'క' మెల్లగా చెప్పు.
   hi: मेरे साथ 'क' धीरे से बोलो।
   answer: letter-ka
 ASK ka-which [which-one]
-  en: Here are some letters. Which one is 'ka'?
-  te: ఇవిగో కొన్ని అక్షరాలు. వీటిలో 'క' ఏది?
   hi: ये रहे कुछ अक्षर। इनमें 'क' कौन सा है?
   answer: hi-letter-ka
   options: hi-letter-ka, hi-letter-ah, hi-letter-kha
 ASK ka-hunt [sound-hunt]
-  en: Listen for 'ka'. Which picture begins with it?
-  te: 'క' శబ్దం విను. ఏ బొమ్మ దానితో మొదలవుతుంది?
   hi: 'क' की आवाज़ सुनो। कौन सी तस्वीर इससे शुरू होती है?
   answer: pigeon
   options: pigeon, flag, thali
 ASK ka-trace [trace-it]
-  en: Draw 'ka' on the phone with one finger. Go slowly.
-  te: ఫోన్ మీద ఒక వేలితో క రాయి. మెల్లగా.
   hi: फ़ोन पर एक उँगली से क बनाओ। धीरे-धीरे।
 KIND cheer-13
-  en: You found it. That letter is yours now.
-  te: నువ్వు కనుక్కున్నావు. ఆ అక్షరం ఇప్పుడు నీది.
   hi: तुमने ढूँढ लिया। यह अक्षर अब तुम्हारा है।
 KIND retry-13
-  en: Hmm, listen to how the sound starts. Say it slowly with me.
-  te: హ్మ్, శబ్దం ఎలా మొదలవుతుందో విను. నాతో మెల్లగా చెప్పు.
   hi: हम्म, आवाज़ कैसे शुरू होती है, सुनो। मेरे साथ धीरे बोलो।
 
 == LESSON 14: ख ==
 SAY start-14
-  en: A new letter is on the TV: 'kha'.
-  te: టీవీలో ఒక కొత్త అక్షరం వచ్చింది: 'ఖ'.
   hi: टीवी पर नया अक्षर आया है: 'ख'।
 ITEM letter-kha
   image: hi-letter-kha
-  en: This letter is 'kha'. You hear it at the start of khargosh. Say it: 'kha'.
-  te: ఈ అక్షరం 'ఖ'. ఖర్గోష్ మొదట్లో ఈ శబ్దం వినిపిస్తుంది. చెప్పు: ఖ.
   hi: देखो, यह 'ख' है। एक बार बोलो: ख।
-  accept-en: kha
-  accept-te: ఖ, kha
   accept-hi: ख, kha
 ITEM rabbit
   image: rabbit
-  en: Kha for khargosh. Khargosh means rabbit!
-  te: ఖ - ఖర్గోష్. ఖర్గోష్ అంటే కుందేలు!
   hi: ख से खरगोश। ख, ख, खरगोश!
-  accept-en: khargosh, rabbit
-  accept-te: ఖర్గోష్, khargosh, కుందేలు
   accept-hi: खरगोश, khargosh
 ASK kha-say [listen-repeat]
-  en: Let us say it two times: 'kha', 'kha'.
-  te: రెండు సార్లు చెప్దాం: 'ఖ', 'ఖ'.
   hi: दो बार बोलते हैं: 'ख', 'ख'।
   answer: letter-kha
 ASK kha-which [which-one]
-  en: Find 'kha' on the TV. Which one is it?
-  te: టీవీలో 'ఖ' కనుక్కో. ఏది అది?
   hi: टीवी पर 'ख' ढूँढो। कौन सा है?
   answer: hi-letter-kha
   options: hi-letter-kha, hi-letter-ka, hi-letter-ga
 ASK kha-hunt [sound-hunt]
-  en: Look at the pictures. Which name starts with 'kha'?
-  te: బొమ్మలు చూడు. ఏ పేరు 'ఖ' తో మొదలవుతుంది?
   hi: तस्वीरें देखो। किसका नाम 'ख' से शुरू होता है?
   answer: rabbit
   options: tomato, door, rabbit
 ASK kha-trace [trace-it]
-  en: Phone time. Write 'kha' with your finger, like chalk on a slate.
-  te: ఫోన్ మీద వేలితో ఖ రాయి, పలక మీద సుద్దతో రాసినట్టు.
   hi: फ़ोन पर उँगली से ख लिखो, जैसे पट्टी पर चॉक से।
 KIND cheer-14
-  en: Vennela is tracing that letter in the air.
-  te: వెన్నెల ఆ అక్షరాన్ని గాలిలో రాస్తోంది.
   hi: वेन्नेला उस अक्षर को हवा में बना रही है।
 KIND retry-14
-  en: Look at the picture again. What is its first sound?
-  te: బొమ్మ మళ్ళీ చూడు. దాని మొదటి శబ్దం ఏమిటి?
   hi: तस्वीर फिर से देखो। उसकी पहली आवाज़ क्या है?
 
 == LESSON 15: ग ==
 SAY start-15
-  en: Look at the TV. Here is 'ga'.
-  te: టీవీ చూడు. ఇదిగో 'గ'.
   hi: टीवी देखो। यह रहा 'ग'।
 ITEM letter-ga
   image: hi-letter-ga
-  en: Here is 'ga', the sound that begins gaay. Say it: 'ga'.
-  te: ఇదిగో 'గ'. గాయ్ ఈ శబ్దంతో మొదలవుతుంది. చెప్పు: గ.
   hi: यही है 'ग'। सुनो और बोलो: ग।
-  accept-en: ga
-  accept-te: గ, ga
   accept-hi: ग, ga
 ITEM cow
   image: cow
-  en: Ga for gaay. Gaay means cow!
-  te: గ - గాయ్. గాయ్ అంటే ఆవు!
   hi: ग से गाय। ग, ग, गाय!
-  accept-en: gaay, cow
-  accept-te: గాయ్, gaay, ఆవు
   accept-hi: गाय, gaay
 ASK ga-say [listen-repeat]
-  en: Your turn. Say 'ga' after me.
-  te: నా తర్వాత నువ్వు చెప్పు: 'గ'.
   hi: मेरे बाद तुम बोलो: 'ग'।
   answer: letter-ga
 ASK ga-which [which-one]
-  en: Surya hid 'ga' among these. Which one is it?
-  te: సూర్య వీటి మధ్య 'గ' ని దాచాడు. ఏది అది?
   hi: सूर्या ने इनमें 'ग' छिपा दिया। कौन सा है?
   answer: hi-letter-ga
   options: hi-letter-ga, hi-letter-kha, hi-letter-gha
 ASK ga-hunt [sound-hunt]
-  en: One of these pictures begins with 'ga'. Which?
-  te: ఈ బొమ్మల్లో ఒకటి 'గ' తో మొదలవుతుంది. ఏది?
   hi: इनमें से एक तस्वीर 'ग' से शुरू होती है। कौन सी?
   answer: cow
   options: archery-bow, cow, handcart
 ASK ga-trace [trace-it]
-  en: Your finger is the pencil. Draw 'ga' on the phone.
-  te: నీ వేలే పెన్సిల్. ఫోన్ మీద గ రాయి.
   hi: तुम्हारी उँगली ही पेंसिल है। फ़ोन पर ग बनाओ।
 KIND cheer-15
-  en: Surya keeps saying that sound again and again.
-  te: సూర్య ఆ శబ్దాన్ని మళ్ళీ మళ్ళీ చెప్తున్నాడు.
   hi: सूर्या वह आवाज़ बार-बार बोल रहा है।
 KIND retry-15
-  en: Follow the letter with your eyes, from the top. Then try again.
-  te: అక్షరాన్ని పై నుండి కళ్ళతో అనుసరించు. తర్వాత మళ్ళీ ప్రయత్నించు.
   hi: अक्षर को ऊपर से आँखों से देखते चलो। फिर से कोशिश करो।
 
 == LESSON 16: घ ङ ==
 SAY start-16
-  en: Two letters are waiting: 'gha', 'nga'. Look closely.
-  te: రెండు అక్షరాలు ఎదురు చూస్తున్నాయి: ఘ, ఙ. బాగా చూడు.
   hi: दो अक्षर इंतज़ार कर रहे हैं: घ, ङ। ध्यान से देखो।
 ITEM letter-gha
   image: hi-letter-gha
-  en: Meet 'gha', the first sound of ghadi. Say it: 'gha'.
-  te: 'ఘ' ని కలుద్దాం. ఘడీ మొదట్లో ఇదే ఉంటుంది. చెప్పు: ఘ.
   hi: लो, 'घ' से मिलो। बोलो: घ।
-  accept-en: gha
-  accept-te: ఘ, gha
   accept-hi: घ, gha
 ITEM watch
   image: watch
-  en: Gha for ghadi. Ghadi means watch!
-  te: ఘ - ఘడీ. ఘడీ అంటే గడియారం!
   hi: घ से घड़ी। घ, घ, घड़ी!
-  accept-en: ghadi, watch
-  accept-te: ఘడీ, ghadi, గడియారం
   accept-hi: घड़ी, ghadi
 ITEM letter-nga
   image: hi-letter-nga
-  en: This is the Hindi letter 'nga'. It is a soft sound from the nose. Say it: 'nga'!
-  te: ఇది హిందీ అక్షరం 'ఙ'. ఇది ముక్కు నుండి వచ్చే మెత్తని శబ్దం. చెప్పు: ఙ!
   hi: यह है 'ङ'। यह नाक से निकलने वाली धीमी आवाज़ है। बोलो: ङ!
-  accept-en: nga
-  accept-te: ఙ, nga
   accept-hi: ङ, nga
 ASK gha-say [listen-repeat]
-  en: Say 'gha' with me, nice and slow.
-  te: నాతో 'ఘ' మెల్లగా చెప్పు.
   hi: मेरे साथ 'घ' धीरे से बोलो।
   answer: letter-gha
 ASK nga-which [which-one]
-  en: Here are some letters. Which one is 'nga'?
-  te: ఇవిగో కొన్ని అక్షరాలు. వీటిలో 'ఙ' ఏది?
   hi: ये रहे कुछ अक्षर। इनमें 'ङ' कौन सा है?
   answer: hi-letter-nga
   options: hi-letter-cha, hi-letter-gha, hi-letter-nga
 ASK gha-hunt [sound-hunt]
-  en: Listen for 'gha'. Which picture begins with it?
-  te: 'ఘ' శబ్దం విను. ఏ బొమ్మ దానితో మొదలవుతుంది?
   hi: 'घ' की आवाज़ सुनो। कौन सी तस्वीर इससे शुरू होती है?
   answer: watch
   options: watch, damaru, tap
 ASK gha-trace [trace-it]
-  en: Draw 'gha' on the phone with one finger. Go slowly.
-  te: ఫోన్ మీద ఒక వేలితో ఘ రాయి. మెల్లగా.
   hi: फ़ोन पर एक उँगली से घ बनाओ। धीरे-धीरे।
 KIND cheer-16
-  en: Your voice made that sound just right. Clap clap.
-  te: నీ గొంతులో ఆ శబ్దం సరిగ్గా వచ్చింది. చప్పట్లు.
   hi: तुम्हारी आवाज़ में वह ध्वनि बिल्कुल सही निकली। ताली बजाओ।
 KIND retry-16
-  en: Listen once more. Surya will say it slowly.
-  te: ఇంకోసారి విను. సూర్య మెల్లగా చెప్తాడు.
   hi: एक बार और सुनो। सूर्या धीरे से बोलेगा।
 
 == REVIEW: क to ङ ==
 SAY review-intro-r4
-  en: Now the first vyanjan. Which friend word goes with each letter?
-  te: ఇప్పుడు మొదటి హల్లులు. ప్రతి అక్షరానికి ఏ స్నేహిత పదం?
   hi: अब पहले व्यंजन। हर अक्षर के साथ कौन सा दोस्त शब्द आता है?
 ASK review-ka [letter-picture]
-  en: Friend word for 'Ka'? Say it.
-  te: క కి స్నేహిత పదం ఏమిటి? చెప్పు.
   hi: क का दोस्त शब्द बताओ।
   answer: pigeon
 ASK review-kha [letter-picture]
-  en: 'Kha' for...?
-  te: హిందీలో ఖ - ...? చెప్పు!
   hi: ख से...?
   answer: rabbit
 ASK review-ga [letter-picture]
-  en: Which word starts with 'Ga'? Tell me.
-  te: గ తో మొదలయ్యే పదం ఏది? చెప్పు.
   hi: ग से कौन सा शब्द शुरू होता है? बताओ।
   answer: cow
 ASK review-gha [letter-picture]
-  en: 'Gha' for... Finish it for me.
-  te: ఘ - ...? నాకు పూర్తి చేసి చెప్పు.
   hi: घ से... पूरा करके बताओ।
   answer: watch
 ASK review-nga [which-one]
-  en: Look at the letters. Which one is 'nga'?
-  te: ఈ అక్షరాలు చూడు. వీటిలో 'ఙ' ఏది?
   hi: ये अक्षर देखो। इनमें 'ङ' कौन सा है?
   answer: hi-letter-nga
   options: hi-letter-gha, hi-letter-cha, hi-letter-nga
 KIND cheer-r4
-  en: Look at that. The letter and its picture are friends now.
-  te: చూడు, అక్షరం, దాని బొమ్మ ఇప్పుడు స్నేహితులు.
   hi: देखो, अक्षर और उसकी तस्वीर अब दोस्त बन गए।
 KIND retry-r4
-  en: Whisper it first, then say it louder.
-  te: ముందు గుసగుసగా చెప్పు, తర్వాత గట్టిగా.
   hi: पहले फुसफुसाकर बोलो, फिर ज़ोर से।
 
 == LESSON 17: च छ ==
 SAY start-17
-  en: Two new letters today: 'cha', 'chha'. Look at both.
-  te: ఈ రోజు రెండు కొత్త అక్షరాలు: చ, ఛ. రెండూ చూడు.
   hi: आज दो नए अक्षर हैं: च, छ। दोनों देखो।
 ITEM letter-cha
   image: hi-letter-cha
-  en: This letter is 'cha'. You hear it at the start of chammach. Say it: 'cha'.
-  te: ఈ అక్షరం 'చ'. చమ్మచ్ మొదట్లో ఈ శబ్దం వినిపిస్తుంది. చెప్పు: చ.
   hi: देखो, यह 'च' है। एक बार बोलो: च।
-  accept-en: cha
-  accept-te: చ, cha
   accept-hi: च, cha
 ITEM spoon
   image: spoon
-  en: Cha for chammach. Chammach means spoon!
-  te: చ - చమ్మచ్. చమ్మచ్ అంటే చెంచా!
   hi: च से चम्मच। च, च, चम्मच!
-  accept-en: chammach, spoon
-  accept-te: చమ్మచ్, chammach, చెంచా
   accept-hi: चम्मच, chammach
 ITEM letter-chha
   image: hi-letter-chha
-  en: Here is 'chha', the sound that begins chhatri. Say it: 'chha'.
-  te: ఇదిగో 'ఛ'. ఛత్రీ ఈ శబ్దంతో మొదలవుతుంది. చెప్పు: ఛ.
   hi: यही है 'छ'। सुनो और बोलो: छ।
-  accept-en: chha
-  accept-te: ఛ, chha
   accept-hi: छ, chha
 ITEM umbrella
   image: umbrella
-  en: Chha for chhatri. Chhatri means umbrella!
-  te: ఛ - ఛత్రీ. ఛత్రీ అంటే గొడుగు!
   hi: छ से छतरी। छ, छ, छतरी!
-  accept-en: chhatri, umbrella
-  accept-te: ఛత్రీ, chhatri, గొడుగు
   accept-hi: छतरी, chhatri
 ASK cha-say [listen-repeat]
-  en: Let us say it two times: 'cha', 'cha'.
-  te: రెండు సార్లు చెప్దాం: 'చ', 'చ'.
   hi: दो बार बोलते हैं: 'च', 'च'।
   answer: letter-cha
 ASK chha-which [which-one]
-  en: Find 'chha' on the TV. Which one is it?
-  te: టీవీలో 'ఛ' కనుక్కో. ఏది అది?
   hi: टीवी पर 'छ' ढूँढो। कौन सा है?
   answer: hi-letter-chha
   options: hi-letter-chha, hi-letter-ja, hi-letter-cha
 ASK chha-hunt [sound-hunt]
-  en: Look at the pictures. Which name starts with 'chha'?
-  te: బొమ్మలు చూడు. ఏ పేరు 'ఛ' తో మొదలవుతుంది?
   hi: तस्वीरें देखो। किसका नाम 'छ' से शुरू होता है?
   answer: umbrella
   options: fruit-basket, umbrella, butterfly
 ASK cha-trace [trace-it]
-  en: Phone time. Write 'cha' with your finger, like chalk on a slate.
-  te: ఫోన్ మీద వేలితో చ రాయి, పలక మీద సుద్దతో రాసినట్టు.
   hi: फ़ोन पर उँगली से च लिखो, जैसे पट्टी पर चॉक से।
 KIND cheer-17
-  en: One more letter goes into your school bag.
-  te: నీ స్కూల్ బ్యాగ్‌లో ఇంకో అక్షరం చేరింది.
   hi: तुम्हारे स्कूल बैग में एक और अक्षर आ गया।
 KIND retry-17
-  en: Let us listen together, one sound at a time.
-  te: మనం కలిసి ఒక్కో శబ్దం వింటూ చెప్దాం.
   hi: चलो, एक-एक आवाज़ साथ में सुनें।
 
 == LESSON 18: ज झ ञ ==
 SAY start-18
-  en: Three letters are waiting: 'ja', 'jha', 'nya'. Look closely.
-  te: మూడు అక్షరాలు ఎదురు చూస్తున్నాయి: జ, ఝ, ఞ. బాగా చూడు.
   hi: तीन अक्षर इंतज़ार कर रहे हैं: ज, झ, ञ। ध्यान से देखो।
 ITEM letter-ja
   image: hi-letter-ja
-  en: Meet 'ja', the first sound of jahaaz. Say it: 'ja'.
-  te: 'జ' ని కలుద్దాం. జహాజ్ మొదట్లో ఇదే ఉంటుంది. చెప్పు: జ.
   hi: लो, 'ज' से मिलो। बोलो: ज।
-  accept-en: ja
-  accept-te: జ, ja
   accept-hi: ज, ja
 ITEM ship
   image: ship
-  en: Ja for jahaaz. Jahaaz means ship!
-  te: జ - జహాజ్. జహాజ్ అంటే ఓడ!
   hi: ज से जहाज़। ज, ज, जहाज़!
-  accept-en: jahaaz, ship
-  accept-te: జహాజ్, jahaaz, ఓడ
   accept-hi: जहाज़, jahaaz
 ITEM letter-jha
   image: hi-letter-jha
-  en: This letter is 'jha'. You hear it at the start of jhanda. Say it: 'jha'.
-  te: ఈ అక్షరం 'ఝ'. ఝండా మొదట్లో ఈ శబ్దం వినిపిస్తుంది. చెప్పు: ఝ.
   hi: देखो, यह 'झ' है। एक बार बोलो: झ।
-  accept-en: jha
-  accept-te: ఝ, jha
   accept-hi: झ, jha
 ITEM flag
   image: flag
-  en: Jha for jhanda. Jhanda means flag!
-  te: ఝ - ఝండా. ఝండా అంటే జెండా!
   hi: झ से झंडा। झ, झ, झंडा!
-  accept-en: jhanda, flag
-  accept-te: ఝండా, jhanda, జెండా
   accept-hi: झंडा, jhanda
 ITEM letter-nya
   image: hi-letter-nya
-  en: This is the Hindi letter 'nya'. It is another soft sound from the nose. Say it: 'nya'!
-  te: ఇది హిందీ అక్షరం 'ఞ'. ఇది కూడా ముక్కు నుండి వచ్చే మెత్తని శబ్దం. చెప్పు: ఞ!
   hi: यह है 'ञ'। यह भी नाक से निकलने वाली धीमी आवाज़ है। बोलो: ञ!
-  accept-en: nya
-  accept-te: ఞ, nya
   accept-hi: ञ, nya
 ASK ja-say [listen-repeat]
-  en: Your turn. Say 'ja' after me.
-  te: నా తర్వాత నువ్వు చెప్పు: 'జ'.
   hi: मेरे बाद तुम बोलो: 'ज'।
   answer: letter-ja
 ASK nya-which [which-one]
-  en: Surya hid 'nya' among these. Which one is it?
-  te: సూర్య వీటి మధ్య 'ఞ' ని దాచాడు. ఏది అది?
   hi: सूर्या ने इनमें 'ञ' छिपा दिया। कौन सा है?
   answer: hi-letter-nya
   options: hi-letter-jha, hi-letter-nya, hi-letter-ja
 ASK jha-hunt [sound-hunt]
-  en: One of these pictures begins with 'jha'. Which?
-  te: ఈ బొమ్మల్లో ఒకటి 'ఝ' తో మొదలవుతుంది. ఏది?
   hi: इनमें से एक तस्वीर 'झ' से शुरू होती है। कौन सी?
   answer: flag
   options: door, bear, flag
 ASK ja-trace [trace-it]
-  en: Your finger is the pencil. Draw 'ja' on the phone.
-  te: నీ వేలే పెన్సిల్. ఫోన్ మీద జ రాయి.
   hi: तुम्हारी उँगली ही पेंसिल है। फ़ोन पर ज बनाओ।
 KIND cheer-18
-  en: Vennela nods. She heard that sound clearly.
-  te: వెన్నెల తల ఊపింది. ఆ శబ్దం ఆమెకి స్పష్టంగా వినిపించింది.
   hi: वेन्नेला ने सिर हिलाया। उसे वह आवाज़ साफ़ सुनाई दी।
 KIND retry-18
-  en: Think of the friend word. Which sound does it start with?
-  te: స్నేహిత పదం గుర్తు తెచ్చుకో. అది ఏ శబ్దంతో మొదలవుతుంది?
   hi: दोस्त शब्द याद करो। वह किस आवाज़ से शुरू होता है?
 
 == LESSON 19: ट ठ ==
 SAY start-19
-  en: Two new letters today: 'ta', 'tha'. Look at both.
-  te: ఈ రోజు రెండు కొత్త అక్షరాలు: ట, ఠ. రెండూ చూడు.
   hi: आज दो नए अक्षर हैं: ट, ठ। दोनों देखो।
 ITEM letter-tta
   image: hi-letter-tta
-  en: This is the Hindi letter 'ta', the hard one, as in tamaatar. Say it: 'ta'!
-  te: ఇది హిందీ అక్షరం 'ట'. 'టమాటర్' మొదట్లో ఇదే ఉంటుంది. చెప్పు: ట!
   hi: यह है 'ट'। मेरे साथ बोलो: ट!
-  accept-en: ta, tta
-  accept-te: ట, tta, ta
   accept-hi: ट, tta, ta
 ITEM tomato
   image: tomato
-  en: Ta for tamaatar. Tamaatar means tomato!
-  te: ట - టమాటర్. టమాటర్ అంటే టమాట!
   hi: ट से टमाटर। ट, ट, टमाटर!
-  accept-en: tamaatar, tomato
-  accept-te: టమాటర్, tamaatar, టమాట
   accept-hi: टमाटर, tamaatar
 ITEM letter-ttha
   image: hi-letter-ttha
-  en: This is the Hindi letter 'tha', the hard one, as in thela. Say it: 'tha'!
-  te: ఇది హిందీ అక్షరం 'ఠ'. 'ఠేలా' మొదట్లో ఇదే ఉంటుంది. చెప్పు: ఠ!
   hi: यह है 'ठ'। मेरे साथ बोलो: ठ!
-  accept-en: tha, ttha
-  accept-te: ఠ, ttha, tha
   accept-hi: ठ, ttha, tha
 ITEM handcart
   image: handcart
-  en: Tha for thela. Thela means handcart!
-  te: ఠ - ఠేలా. ఠేలా అంటే తోపుడు బండి!
   hi: ठ से ठेला। ठ, ठ, ठेला!
-  accept-en: thela, handcart
-  accept-te: ఠేలా, thela, తోపుడు బండి
   accept-hi: ठेला, thela
 ASK tta-say [listen-repeat]
-  en: Say 'ta' with me, nice and slow.
-  te: నాతో 'ట' మెల్లగా చెప్పు.
   hi: मेरे साथ 'ट' धीरे से बोलो।
   answer: letter-tta
 ASK ttha-which [which-one]
-  en: Here are some letters. Which one is 'tha'?
-  te: ఇవిగో కొన్ని అక్షరాలు. వీటిలో 'ఠ' ఏది?
   hi: ये रहे कुछ अक्षर। इनमें 'ठ' कौन सा है?
   answer: hi-letter-ttha
   options: hi-letter-dda, hi-letter-tta, hi-letter-ttha
 ASK ttha-hunt [sound-hunt]
-  en: Listen for 'tha'. Which picture begins with it?
-  te: 'ఠ' శబ్దం విను. ఏ బొమ్మ దానితో మొదలవుతుంది?
   hi: 'ठ' की आवाज़ सुनो। कौन सी तस्वीर इससे शुरू होती है?
   answer: handcart
   options: handcart, tap, yoga-pose
 ASK tta-trace [trace-it]
-  en: Draw 'ta' on the phone with one finger. Go slowly.
-  te: ఫోన్ మీద ఒక వేలితో ట రాయి. మెల్లగా.
   hi: फ़ोन पर एक उँगली से ट बनाओ। धीरे-धीरे।
 KIND cheer-19
-  en: Surya wants to know how you remembered that.
-  te: నువ్వు అది ఎలా గుర్తుపెట్టుకున్నావో సూర్య తెలుసుకోవాలనుకుంటున్నాడు.
   hi: सूर्या जानना चाहता है कि तुमने यह कैसे याद रखा।
 KIND retry-19
-  en: Take a slow breath. Listen, then say it with me.
-  te: నెమ్మదిగా ఊపిరి తీసుకో. విను, తర్వాత నాతో చెప్పు.
   hi: एक गहरी साँस लो। सुनो, फिर मेरे साथ बोलो।
 
 == LESSON 20: ड ढ ण ==
 SAY start-20
-  en: Three letters are waiting: 'da', 'dha', 'na'. Look closely.
-  te: మూడు అక్షరాలు ఎదురు చూస్తున్నాయి: డ, ఢ, ణ. బాగా చూడు.
   hi: तीन अक्षर इंतज़ार कर रहे हैं: ड, ढ, ण। ध्यान से देखो।
 ITEM letter-dda
   image: hi-letter-dda
-  en: This is the Hindi letter 'da', the hard one, as in damroo. Say it: 'da'!
-  te: ఇది హిందీ అక్షరం 'డ'. 'డమ్రూ' మొదట్లో ఇదే ఉంటుంది. చెప్పు: డ!
   hi: यह है 'ड'। मेरे साथ बोलो: ड!
-  accept-en: da, dda
-  accept-te: డ, dda, da
   accept-hi: ड, dda, da
 ITEM damaru
   image: damaru
-  en: Da for damroo. Damroo means damaru!
-  te: డ - డమ్రూ. డమ్రూ అంటే ఢమరుకం!
   hi: ड से डमरू। ड, ड, डमरू!
-  accept-en: damroo, damaru
-  accept-te: డమ్రూ, damroo, ఢమరుకం
   accept-hi: डमरू, damroo
 ITEM letter-ddha
   image: hi-letter-ddha
-  en: This is the Hindi letter 'dha', the hard one, as in dhol. Say it: 'dha'!
-  te: ఇది హిందీ అక్షరం 'ఢ'. 'ఢోల్' మొదట్లో ఇదే ఉంటుంది. చెప్పు: ఢ!
   hi: यह है 'ढ'। मेरे साथ बोलो: ढ!
-  accept-en: dha, ddha
-  accept-te: ఢ, ddha, dha
   accept-hi: ढ, ddha, dha
 ITEM dhol
   image: dhol
-  en: Dha for dhol. Dhol means dhol!
-  te: ఢ - ఢోల్. ఢోల్ అంటే డోలు!
   hi: ढ से ढोल। ढ, ढ, ढोल!
-  accept-en: dhol
-  accept-te: ఢోల్, dhol, డోలు
   accept-hi: ढोल, dhol
 ITEM letter-nna
   image: hi-letter-nna
-  en: This is the Hindi letter 'na', the hard one. We hear it inside baan. Say it: 'na'!
-  te: ఇది హిందీ అక్షరం 'ణ'. ఇది 'బాణ్' మధ్యలో వస్తుంది. చెప్పు: ణ!
   hi: यह है 'ण'। मेरे साथ बोलो: ण!
-  accept-en: na, nna
-  accept-te: ణ, nna, na
   accept-hi: ण, nna, na
 ITEM arrow
   image: arrow
-  en: Listen: baan. The 'na' sound is inside it. Baan means arrow!
-  te: విను: బాణ్. దీని లోపల ణ ఉంది. బాణ్ అంటే బాణం!
   hi: बाण - इस शब्द के अंदर ण है। सुनो: बाण!
-  accept-en: baan, arrow
-  accept-te: బాణ్, baan, బాణం
   accept-hi: बाण, baan
 ASK dda-say [listen-repeat]
-  en: Let us say it two times: 'da', 'da'.
-  te: రెండు సార్లు చెప్దాం: 'డ', 'డ'.
   hi: दो बार बोलते हैं: 'ड', 'ड'।
   answer: letter-dda
 ASK nna-which [which-one]
-  en: Find 'na' on the TV. Which one is it?
-  te: టీవీలో 'ణ' కనుక్కో. ఏది అది?
   hi: टीवी पर 'ण' ढूँढो। कौन सा है?
   answer: hi-letter-nna
   options: hi-letter-ddha, hi-letter-nna, hi-letter-dda
 ASK ddha-hunt [sound-hunt]
-  en: Look at the pictures. Which name starts with 'dha'?
-  te: బొమ్మలు చూడు. ఏ పేరు 'ఢ' తో మొదలవుతుంది?
   hi: तस्वीरें देखो। किसका नाम 'ढ' से शुरू होता है?
   answer: dhol
   options: spinning-top, dhol, fruit-basket
 ASK dda-trace [trace-it]
-  en: Phone time. Write 'da' with your finger, like chalk on a slate.
-  te: ఫోన్ మీద వేలితో డ రాయి, పలక మీద సుద్దతో రాసినట్టు.
   hi: फ़ोन पर उँगली से ड लिखो, जैसे पट्टी पर चॉक से।
 KIND cheer-20
-  en: You found it. That letter is yours now.
-  te: నువ్వు కనుక్కున్నావు. ఆ అక్షరం ఇప్పుడు నీది.
   hi: तुमने ढूँढ लिया। यह अक्षर अब तुम्हारा है।
 KIND retry-20
-  en: Hmm, listen to how the sound starts. Say it slowly with me.
-  te: హ్మ్, శబ్దం ఎలా మొదలవుతుందో విను. నాతో మెల్లగా చెప్పు.
   hi: हम्म, आवाज़ कैसे शुरू होती है, सुनो। मेरे साथ धीरे बोलो।
 
 == REVIEW: च to ण ==
 SAY review-intro-r5
-  en: The letter basket is getting full. I say one, you find its word.
-  te: అక్షరాల బుట్ట నిండుతోంది. నేను ఒకటి చెప్తా, నువ్వు దాని పదం చెప్పు.
   hi: अक्षरों की टोकरी भर रही है। मैं एक बताऊँ, तुम उसका शब्द बताओ।
 ASK review-cha [letter-picture]
-  en: Friend word for 'Cha'? Say it.
-  te: చ కి స్నేహిత పదం ఏమిటి? చెప్పు.
   hi: च का दोस्त शब्द बताओ।
   answer: spoon
 ASK review-chha [letter-picture]
-  en: 'Chha' for...?
-  te: హిందీలో ఛ - ...? చెప్పు!
   hi: छ से...?
   answer: umbrella
 ASK review-ja [letter-picture]
-  en: Which word starts with 'Ja'? Tell me.
-  te: జ తో మొదలయ్యే పదం ఏది? చెప్పు.
   hi: ज से कौन सा शब्द शुरू होता है? बताओ।
   answer: ship
 ASK review-jha [letter-picture]
-  en: 'Jha' for... Finish it for me.
-  te: ఝ - ...? నాకు పూర్తి చేసి చెప్పు.
   hi: झ से... पूरा करके बताओ।
   answer: flag
 ASK review-nya [which-one]
-  en: Look at the letters. Which one is 'nya'?
-  te: ఈ అక్షరాలు చూడు. వీటిలో 'ఞ' ఏది?
   hi: ये अक्षर देखो। इनमें 'ञ' कौन सा है?
   answer: hi-letter-nya
   options: hi-letter-nya, hi-letter-jha, hi-letter-tta
 ASK review-tta [letter-picture]
-  en: Friend word for 'Ta'? Say it.
-  te: ట కి స్నేహిత పదం ఏమిటి? చెప్పు.
   hi: ट का दोस्त शब्द बताओ।
   answer: tomato
 ASK review-ttha [letter-picture]
-  en: 'Tha' for...?
-  te: హిందీలో ఠ - ...? చెప్పు!
   hi: ठ से...?
   answer: handcart
 ASK review-dda [letter-picture]
-  en: Which word starts with 'Da'? Tell me.
-  te: డ తో మొదలయ్యే పదం ఏది? చెప్పు.
   hi: ड से कौन सा शब्द शुरू होता है? बताओ।
   answer: damaru
 ASK review-ddha [letter-picture]
-  en: 'Dha' for... Finish it for me.
-  te: ఢ - ...? నాకు పూర్తి చేసి చెప్పు.
   hi: ढ से... पूरा करके बताओ।
   answer: dhol
 ASK review-nna [which-one]
-  en: Look at the letters. Which one is 'na'?
-  te: ఈ అక్షరాలు చూడు. వీటిలో 'ణ' ఏది?
   hi: ये अक्षर देखो। इनमें 'ण' कौन सा है?
   answer: hi-letter-nna
   options: hi-letter-ta, hi-letter-nna, hi-letter-ddha
 KIND cheer-r5
-  en: Vennela is tracing that letter in the air.
-  te: వెన్నెల ఆ అక్షరాన్ని గాలిలో రాస్తోంది.
   hi: वेन्नेला उस अक्षर को हवा में बना रही है।
 KIND retry-r5
-  en: Look at the picture again. What is its first sound?
-  te: బొమ్మ మళ్ళీ చూడు. దాని మొదటి శబ్దం ఏమిటి?
   hi: तस्वीर फिर से देखो। उसकी पहली आवाज़ क्या है?
 
 == LESSON 21: त थ ==
 SAY start-21
-  en: Two new letters today: 'ta', 'tha'. Look at both.
-  te: ఈ రోజు రెండు కొత్త అక్షరాలు: త, థ. రెండూ చూడు.
   hi: आज दो नए अक्षर हैं: त, थ। दोनों देखो।
 ITEM letter-ta
   image: hi-letter-ta
-  en: Here is 'ta', the sound that begins titli. Say it: 'ta'.
-  te: ఇదిగో 'త'. తిత్లీ ఈ శబ్దంతో మొదలవుతుంది. చెప్పు: త.
   hi: यही है 'त'। सुनो और बोलो: त।
-  accept-en: ta
-  accept-te: త, ta
   accept-hi: त, ta
 ITEM butterfly
   image: butterfly
-  en: Ta for titli. Titli means butterfly!
-  te: త - తిత్లీ. తిత్లీ అంటే సీతాకోకచిలుక!
   hi: त से तितली। त, त, तितली!
-  accept-en: titli, butterfly
-  accept-te: తిత్లీ, titli, సీతాకోకచిలుక
   accept-hi: तितली, titli
 ITEM letter-tha
   image: hi-letter-tha
-  en: Meet 'tha', the first sound of thaali. Say it: 'tha'.
-  te: 'థ' ని కలుద్దాం. థాలీ మొదట్లో ఇదే ఉంటుంది. చెప్పు: థ.
   hi: लो, 'थ' से मिलो। बोलो: थ।
-  accept-en: tha
-  accept-te: థ, tha
   accept-hi: थ, tha
 ITEM thali
   image: thali
-  en: Tha for thaali. Thaali means plate!
-  te: థ - థాలీ. థాలీ అంటే పళ్ళెం!
   hi: थ से थाली। थ, थ, थाली!
-  accept-en: thaali, plate
-  accept-te: థాలీ, thaali, పళ్ళెం
   accept-hi: थाली, thaali
 ASK ta-say [listen-repeat]
-  en: Your turn. Say 'ta' after me.
-  te: నా తర్వాత నువ్వు చెప్పు: 'త'.
   hi: मेरे बाद तुम बोलो: 'त'।
   answer: letter-ta
 ASK tha-which [which-one]
-  en: Surya hid 'tha' among these. Which one is it?
-  te: సూర్య వీటి మధ్య 'థ' ని దాచాడు. ఏది అది?
   hi: सूर्या ने इनमें 'थ' छिपा दिया। कौन सा है?
   answer: hi-letter-tha
   options: hi-letter-da, hi-letter-ta, hi-letter-tha
 ASK tha-hunt [sound-hunt]
-  en: One of these pictures begins with 'tha'. Which?
-  te: ఈ బొమ్మల్లో ఒకటి 'థ' తో మొదలవుతుంది. ఏది?
   hi: इनमें से एक तस्वीर 'थ' से शुरू होती है। कौन सी?
   answer: thali
   options: bear, lion, thali
 ASK ta-trace [trace-it]
-  en: Your finger is the pencil. Draw 'ta' on the phone.
-  te: నీ వేలే పెన్సిల్. ఫోన్ మీద త రాయి.
   hi: तुम्हारी उँगली ही पेंसिल है। फ़ोन पर त बनाओ।
 KIND cheer-21
-  en: Surya keeps saying that sound again and again.
-  te: సూర్య ఆ శబ్దాన్ని మళ్ళీ మళ్ళీ చెప్తున్నాడు.
   hi: सूर्या वह आवाज़ बार-बार बोल रहा है।
 KIND retry-21
-  en: Follow the letter with your eyes, from the top. Then try again.
-  te: అక్షరాన్ని పై నుండి కళ్ళతో అనుసరించు. తర్వాత మళ్ళీ ప్రయత్నించు.
   hi: अक्षर को ऊपर से आँखों से देखते चलो। फिर से कोशिश करो।
 
 == LESSON 22: द ध न ==
 SAY start-22
-  en: Three letters are waiting: 'da', 'dha', 'na'. Look closely.
-  te: మూడు అక్షరాలు ఎదురు చూస్తున్నాయి: ద, ధ, న. బాగా చూడు.
   hi: तीन अक्षर इंतज़ार कर रहे हैं: द, ध, न। ध्यान से देखो।
 ITEM letter-da
   image: hi-letter-da
-  en: This letter is 'da'. You hear it at the start of darwaaza. Say it: 'da'.
-  te: ఈ అక్షరం 'ద'. దర్వాజా మొదట్లో ఈ శబ్దం వినిపిస్తుంది. చెప్పు: ద.
   hi: देखो, यह 'द' है। एक बार बोलो: द।
-  accept-en: da
-  accept-te: ద, da
   accept-hi: द, da
 ITEM door
   image: door
-  en: Da for darwaaza. Darwaaza means door!
-  te: ద - దర్వాజా. దర్వాజా అంటే తలుపు!
   hi: द से दरवाज़ा। द, द, दरवाज़ा!
-  accept-en: darwaaza, door
-  accept-te: దర్వాజా, darwaaza, తలుపు
   accept-hi: दरवाज़ा, darwaaza
 ITEM letter-dha
   image: hi-letter-dha
-  en: Here is 'dha', the sound that begins dhanush. Say it: 'dha'.
-  te: ఇదిగో 'ధ'. ధనుష్ ఈ శబ్దంతో మొదలవుతుంది. చెప్పు: ధ.
   hi: यही है 'ध'। सुनो और बोलो: ध।
-  accept-en: dha
-  accept-te: ధ, dha
   accept-hi: ध, dha
 ITEM archery-bow
   image: archery-bow
-  en: Dha for dhanush. Dhanush means bow!
-  te: ధ - ధనుష్. ధనుష్ అంటే విల్లు!
   hi: ध से धनुष। ध, ध, धनुष!
-  accept-en: dhanush, bow
-  accept-te: ధనుష్, dhanush, విల్లు
   accept-hi: धनुष, dhanush
 ITEM letter-na
   image: hi-letter-na
-  en: Meet 'na', the first sound of nal. Say it: 'na'.
-  te: 'న' ని కలుద్దాం. నల్ మొదట్లో ఇదే ఉంటుంది. చెప్పు: న.
   hi: लो, 'न' से मिलो। बोलो: न।
-  accept-en: na
-  accept-te: న, na
   accept-hi: न, na
 ITEM tap
   image: tap
-  en: Na for nal. Nal means tap!
-  te: న - నల్. నల్ అంటే కుళాయి!
   hi: न से नल। न, न, नल!
-  accept-en: nal, tap
-  accept-te: నల్, nal, కుళాయి
   accept-hi: नल, nal
 ASK da-say [listen-repeat]
-  en: Say 'da' with me, nice and slow.
-  te: నాతో 'ద' మెల్లగా చెప్పు.
   hi: मेरे साथ 'द' धीरे से बोलो।
   answer: letter-da
 ASK na-which [which-one]
-  en: Here are some letters. Which one is 'na'?
-  te: ఇవిగో కొన్ని అక్షరాలు. వీటిలో 'న' ఏది?
   hi: ये रहे कुछ अक्षर। इनमें 'न' कौन सा है?
   answer: hi-letter-na
   options: hi-letter-dha, hi-letter-na, hi-letter-da
 ASK dha-hunt [sound-hunt]
-  en: Listen for 'dha'. Which picture begins with it?
-  te: 'ధ' శబ్దం విను. ఏ బొమ్మ దానితో మొదలవుతుంది?
   hi: 'ध' की आवाज़ सुनो। कौन सी तस्वीर इससे शुरू होती है?
   answer: archery-bow
   options: archery-bow, yoga-pose, apple
 ASK da-trace [trace-it]
-  en: Draw 'da' on the phone with one finger. Go slowly.
-  te: ఫోన్ మీద ఒక వేలితో ద రాయి. మెల్లగా.
   hi: फ़ोन पर एक उँगली से द बनाओ। धीरे-धीरे।
 KIND cheer-22
-  en: Your voice made that sound just right. Clap clap.
-  te: నీ గొంతులో ఆ శబ్దం సరిగ్గా వచ్చింది. చప్పట్లు.
   hi: तुम्हारी आवाज़ में वह ध्वनि बिल्कुल सही निकली। ताली बजाओ।
 KIND retry-22
-  en: Listen once more. Surya will say it slowly.
-  te: ఇంకోసారి విను. సూర్య మెల్లగా చెప్తాడు.
   hi: एक बार और सुनो। सूर्या धीरे से बोलेगा।
 
 == LESSON 23: प फ ==
 SAY start-23
-  en: Two new letters today: 'pa', 'pha'. Look at both.
-  te: ఈ రోజు రెండు కొత్త అక్షరాలు: ప, ఫ. రెండూ చూడు.
   hi: आज दो नए अक्षर हैं: प, फ। दोनों देखो।
 ITEM letter-pa
   image: hi-letter-pa
-  en: This letter is 'pa'. You hear it at the start of patang. Say it: 'pa'.
-  te: ఈ అక్షరం 'ప'. పతంగ్ మొదట్లో ఈ శబ్దం వినిపిస్తుంది. చెప్పు: ప.
   hi: देखो, यह 'प' है। एक बार बोलो: प।
-  accept-en: pa
-  accept-te: ప, pa
   accept-hi: प, pa
 ITEM kite
   image: kite
-  en: Pa for patang. Patang means kite!
-  te: ప - పతంగ్. పతంగ్ అంటే గాలిపటం!
   hi: प से पतंग। प, प, पतंग!
-  accept-en: patang, kite
-  accept-te: పతంగ్, patang, గాలిపటం
   accept-hi: पतंग, patang
 ITEM letter-pha
   image: hi-letter-pha
-  en: Here is 'pha', the sound that begins phal. Say it: 'pha'.
-  te: ఇదిగో 'ఫ'. ఫల్ ఈ శబ్దంతో మొదలవుతుంది. చెప్పు: ఫ.
   hi: यही है 'फ'। सुनो और बोलो: फ।
-  accept-en: pha
-  accept-te: ఫ, pha
   accept-hi: फ, pha
 ITEM fruit-basket
   image: fruit-basket
-  en: Pha for phal. Phal means fruit!
-  te: ఫ - ఫల్. ఫల్ అంటే పండ్లు!
   hi: फ से फल। फ, फ, फल!
-  accept-en: phal, fruit
-  accept-te: ఫల్, phal, పండ్లు
   accept-hi: फल, phal
 ASK pa-say [listen-repeat]
-  en: Let us say it two times: 'pa', 'pa'.
-  te: రెండు సార్లు చెప్దాం: 'ప', 'ప'.
   hi: दो बार बोलते हैं: 'प', 'प'।
   answer: letter-pa
 ASK pha-which [which-one]
-  en: Find 'pha' on the TV. Which one is it?
-  te: టీవీలో 'ఫ' కనుక్కో. ఏది అది?
   hi: टीवी पर 'फ' ढूँढो। कौन सा है?
   answer: hi-letter-pha
   options: hi-letter-ba, hi-letter-pa, hi-letter-pha
 ASK pha-hunt [sound-hunt]
-  en: Look at the pictures. Which name starts with 'pha'?
-  te: బొమ్మలు చూడు. ఏ పేరు 'ఫ' తో మొదలవుతుంది?
   hi: तस्वीरें देखो। किसका नाम 'फ' से शुरू होता है?
   answer: fruit-basket
   options: fruit-basket, forest, scholar
 ASK pa-trace [trace-it]
-  en: Phone time. Write 'pa' with your finger, like chalk on a slate.
-  te: ఫోన్ మీద వేలితో ప రాయి, పలక మీద సుద్దతో రాసినట్టు.
   hi: फ़ोन पर उँगली से प लिखो, जैसे पट्टी पर चॉक से।
 KIND cheer-23
-  en: Look at that. The letter and its picture are friends now.
-  te: చూడు, అక్షరం, దాని బొమ్మ ఇప్పుడు స్నేహితులు.
   hi: देखो, अक्षर और उसकी तस्वीर अब दोस्त बन गए।
 KIND retry-23
-  en: Whisper it first, then say it louder.
-  te: ముందు గుసగుసగా చెప్పు, తర్వాత గట్టిగా.
   hi: पहले फुसफुसाकर बोलो, फिर ज़ोर से।
 
 == LESSON 24: ब भ म ==
 SAY start-24
-  en: Three letters are waiting: 'ba', 'bha', 'ma'. Look closely.
-  te: మూడు అక్షరాలు ఎదురు చూస్తున్నాయి: బ, భ, మ. బాగా చూడు.
   hi: तीन अक्षर इंतज़ार कर रहे हैं: ब, भ, म। ध्यान से देखो।
 ITEM letter-ba
   image: hi-letter-ba
-  en: Meet 'ba', the first sound of bakri. Say it: 'ba'.
-  te: 'బ' ని కలుద్దాం. బక్రీ మొదట్లో ఇదే ఉంటుంది. చెప్పు: బ.
   hi: लो, 'ब' से मिलो। बोलो: ब।
-  accept-en: ba
-  accept-te: బ, ba
   accept-hi: ब, ba
 ITEM goat
   image: goat
-  en: Ba for bakri. Bakri means goat!
-  te: బ - బక్రీ. బక్రీ అంటే మేక!
   hi: ब से बकरी। ब, ब, बकरी!
-  accept-en: bakri, goat
-  accept-te: బక్రీ, bakri, మేక
   accept-hi: बकरी, bakri
 ITEM letter-bha
   image: hi-letter-bha
-  en: This letter is 'bha'. You hear it at the start of bhaaloo. Say it: 'bha'.
-  te: ఈ అక్షరం 'భ'. భాలూ మొదట్లో ఈ శబ్దం వినిపిస్తుంది. చెప్పు: భ.
   hi: देखो, यह 'भ' है। एक बार बोलो: भ।
-  accept-en: bha
-  accept-te: భ, bha
   accept-hi: भ, bha
 ITEM bear
   image: bear
-  en: Bha for bhaaloo. Bhaaloo means bear!
-  te: భ - భాలూ. భాలూ అంటే ఎలుగుబంటి!
   hi: भ से भालू। भ, भ, भालू!
-  accept-en: bhaaloo, bear
-  accept-te: భాలూ, bhaaloo, ఎలుగుబంటి
   accept-hi: भालू, bhaaloo
 ITEM letter-ma
   image: hi-letter-ma
-  en: Here is 'ma', the sound that begins machhli. Say it: 'ma'.
-  te: ఇదిగో 'మ'. మఛ్లీ ఈ శబ్దంతో మొదలవుతుంది. చెప్పు: మ.
   hi: यही है 'म'। सुनो और बोलो: म।
-  accept-en: ma
-  accept-te: మ, ma
   accept-hi: म, ma
 ITEM fish
   image: fish
-  en: Ma for machhli. Machhli means fish!
-  te: మ - మఛ్లీ. మఛ్లీ అంటే చేప!
   hi: म से मछली। म, म, मछली!
-  accept-en: machhli, fish
-  accept-te: మఛ్లీ, machhli, చేప
   accept-hi: मछली, machhli
 ASK ba-say [listen-repeat]
-  en: Your turn. Say 'ba' after me.
-  te: నా తర్వాత నువ్వు చెప్పు: 'బ'.
   hi: मेरे बाद तुम बोलो: 'ब'।
   answer: letter-ba
 ASK ma-which [which-one]
-  en: Surya hid 'ma' among these. Which one is it?
-  te: సూర్య వీటి మధ్య 'మ' ని దాచాడు. ఏది అది?
   hi: सूर्या ने इनमें 'म' छिपा दिया। कौन सा है?
   answer: hi-letter-ma
   options: hi-letter-bha, hi-letter-ma, hi-letter-ba
 ASK bha-hunt [sound-hunt]
-  en: One of these pictures begins with 'bha'. Which?
-  te: ఈ బొమ్మల్లో ఒకటి 'భ' తో మొదలవుతుంది. ఏది?
   hi: इनमें से एक तस्वीर 'भ' से शुरू होती है। कौन सी?
   answer: bear
   options: mango, bear, hexagon
 ASK ba-trace [trace-it]
-  en: Your finger is the pencil. Draw 'ba' on the phone.
-  te: నీ వేలే పెన్సిల్. ఫోన్ మీద బ రాయి.
   hi: तुम्हारी उँगली ही पेंसिल है। फ़ोन पर ब बनाओ।
 KIND cheer-24
-  en: One more letter goes into your school bag.
-  te: నీ స్కూల్ బ్యాగ్‌లో ఇంకో అక్షరం చేరింది.
   hi: तुम्हारे स्कूल बैग में एक और अक्षर आ गया।
 KIND retry-24
-  en: Let us listen together, one sound at a time.
-  te: మనం కలిసి ఒక్కో శబ్దం వింటూ చెప్దాం.
   hi: चलो, एक-एक आवाज़ साथ में सुनें।
 
 == REVIEW: त to म ==
 SAY review-intro-r6
-  en: A quick round, ta to ma. Say each letter's friend word.
-  te: త నుండి మ వరకు ఒక చిన్న రౌండ్. ప్రతి అక్షరం స్నేహిత పదం చెప్పు.
   hi: त से म तक एक छोटा राउंड। हर अक्षर का दोस्त शब्द बताओ।
 ASK review-ta [letter-picture]
-  en: Friend word for 'Ta'? Say it.
-  te: త కి స్నేహిత పదం ఏమిటి? చెప్పు.
   hi: त का दोस्त शब्द बताओ।
   answer: butterfly
 ASK review-tha [letter-picture]
-  en: 'Tha' for...?
-  te: హిందీలో థ - ...? చెప్పు!
   hi: थ से...?
   answer: thali
 ASK review-da [letter-picture]
-  en: Which word starts with 'Da'? Tell me.
-  te: ద తో మొదలయ్యే పదం ఏది? చెప్పు.
   hi: द से कौन सा शब्द शुरू होता है? बताओ।
   answer: door
 ASK review-dha [letter-picture]
-  en: 'Dha' for... Finish it for me.
-  te: ధ - ...? నాకు పూర్తి చేసి చెప్పు.
   hi: ध से... पूरा करके बताओ।
   answer: archery-bow
 ASK review-na [letter-picture]
-  en: Friend word for 'Na'? Say it.
-  te: న కి స్నేహిత పదం ఏమిటి? చెప్పు.
   hi: न का दोस्त शब्द बताओ।
   answer: tap
 ASK review-pa [letter-picture]
-  en: 'Pa' for...?
-  te: హిందీలో ప - ...? చెప్పు!
   hi: प से...?
   answer: kite
 ASK review-pha [letter-picture]
-  en: Which word starts with 'Pha'? Tell me.
-  te: ఫ తో మొదలయ్యే పదం ఏది? చెప్పు.
   hi: फ से कौन सा शब्द शुरू होता है? बताओ।
   answer: fruit-basket
 ASK review-ba [letter-picture]
-  en: 'Ba' for... Finish it for me.
-  te: బ - ...? నాకు పూర్తి చేసి చెప్పు.
   hi: ब से... पूरा करके बताओ।
   answer: goat
 ASK review-bha [letter-picture]
-  en: Friend word for 'Bha'? Say it.
-  te: భ కి స్నేహిత పదం ఏమిటి? చెప్పు.
   hi: भ का दोस्त शब्द बताओ।
   answer: bear
 ASK review-ma [letter-picture]
-  en: 'Ma' for...?
-  te: హిందీలో మ - ...? చెప్పు!
   hi: म से...?
   answer: fish
 KIND cheer-r6
-  en: Vennela nods. She heard that sound clearly.
-  te: వెన్నెల తల ఊపింది. ఆ శబ్దం ఆమెకి స్పష్టంగా వినిపించింది.
   hi: वेन्नेला ने सिर हिलाया। उसे वह आवाज़ साफ़ सुनाई दी।
 KIND retry-r6
-  en: Think of the friend word. Which sound does it start with?
-  te: స్నేహిత పదం గుర్తు తెచ్చుకో. అది ఏ శబ్దంతో మొదలవుతుంది?
   hi: दोस्त शब्द याद करो। वह किस आवाज़ से शुरू होता है?
 
 == LESSON 25: य र ==
 SAY start-25
-  en: Two new letters today: 'ya', 'ra'. Look at both.
-  te: ఈ రోజు రెండు కొత్త అక్షరాలు: య, ర. రెండూ చూడు.
   hi: आज दो नए अक्षर हैं: य, र। दोनों देखो।
 ITEM letter-ya
   image: hi-letter-ya
-  en: Meet 'ya', the first sound of yog. Say it: 'ya'.
-  te: 'య' ని కలుద్దాం. యోగ్ మొదట్లో ఇదే ఉంటుంది. చెప్పు: య.
   hi: लो, 'य' से मिलो। बोलो: य।
-  accept-en: ya
-  accept-te: య, ya
   accept-hi: य, ya
 ITEM yoga-pose
   image: yoga-pose
-  en: Ya for yog. Yog means yoga!
-  te: య - యోగ్. యోగ్ అంటే యోగా!
   hi: य से योग। य, य, योग!
-  accept-en: yog, yoga
-  accept-te: యోగ్, yog, యోగా
   accept-hi: योग, yog
 ITEM letter-ra
   image: hi-letter-ra
-  en: This letter is 'ra'. You hear it at the start of rath. Say it: 'ra'.
-  te: ఈ అక్షరం 'ర'. రథ్ మొదట్లో ఈ శబ్దం వినిపిస్తుంది. చెప్పు: ర.
   hi: देखो, यह 'र' है। एक बार बोलो: र।
-  accept-en: ra
-  accept-te: ర, ra
   accept-hi: र, ra
 ITEM chariot
   image: chariot
-  en: Ra for rath. Rath means chariot!
-  te: ర - రథ్. రథ్ అంటే రథం!
   hi: र से रथ। र, र, रथ!
-  accept-en: rath, chariot
-  accept-te: రథ్, rath, రథం
   accept-hi: रथ, rath
 ASK ya-say [listen-repeat]
-  en: Say 'ya' with me, nice and slow.
-  te: నాతో 'య' మెల్లగా చెప్పు.
   hi: मेरे साथ 'य' धीरे से बोलो।
   answer: letter-ya
 ASK ra-which [which-one]
-  en: Here are some letters. Which one is 'ra'?
-  te: ఇవిగో కొన్ని అక్షరాలు. వీటిలో 'ర' ఏది?
   hi: ये रहे कुछ अक्षर। इनमें 'र' कौन सा है?
   answer: hi-letter-ra
   options: hi-letter-ya, hi-letter-ra, hi-letter-la
 ASK ra-hunt [sound-hunt]
-  en: Listen for 'ra'. Which picture begins with it?
-  te: 'ర' శబ్దం విను. ఏ బొమ్మ దానితో మొదలవుతుంది?
   hi: 'र' की आवाज़ सुनो। कौन सी तस्वीर इससे शुरू होती है?
   answer: chariot
   options: owl, chariot, triangle
 ASK ya-trace [trace-it]
-  en: Draw 'ya' on the phone with one finger. Go slowly.
-  te: ఫోన్ మీద ఒక వేలితో య రాయి. మెల్లగా.
   hi: फ़ोन पर एक उँगली से य बनाओ। धीरे-धीरे।
 KIND cheer-25
-  en: Surya wants to know how you remembered that.
-  te: నువ్వు అది ఎలా గుర్తుపెట్టుకున్నావో సూర్య తెలుసుకోవాలనుకుంటున్నాడు.
   hi: सूर्या जानना चाहता है कि तुमने यह कैसे याद रखा।
 KIND retry-25
-  en: Take a slow breath. Listen, then say it with me.
-  te: నెమ్మదిగా ఊపిరి తీసుకో. విను, తర్వాత నాతో చెప్పు.
   hi: एक गहरी साँस लो। सुनो, फिर मेरे साथ बोलो।
 
 == LESSON 26: ल व ==
 SAY start-26
-  en: Two letters are waiting: 'la', 'va'. Look closely.
-  te: రెండు అక్షరాలు ఎదురు చూస్తున్నాయి: ల, వ. బాగా చూడు.
   hi: दो अक्षर इंतज़ार कर रहे हैं: ल, व। ध्यान से देखो।
 ITEM letter-la
   image: hi-letter-la
-  en: Here is 'la', the sound that begins lattoo. Say it: 'la'.
-  te: ఇదిగో 'ల'. లట్టూ ఈ శబ్దంతో మొదలవుతుంది. చెప్పు: ల.
   hi: यही है 'ल'। सुनो और बोलो: ल।
-  accept-en: la
-  accept-te: ల, la
   accept-hi: ल, la
 ITEM spinning-top
   image: spinning-top
-  en: La for lattoo. Lattoo means spinning top!
-  te: ల - లట్టూ. లట్టూ అంటే బొంగరం!
   hi: ल से लट्टू। ल, ल, लट्टू!
-  accept-en: lattoo, spinning top
-  accept-te: లట్టూ, lattoo, బొంగరం
   accept-hi: लट्टू, lattoo
 ITEM letter-va
   image: hi-letter-va
-  en: Meet 'va', the first sound of van. Say it: 'va'.
-  te: 'వ' ని కలుద్దాం. వన్ మొదట్లో ఇదే ఉంటుంది. చెప్పు: వ.
   hi: लो, 'व' से मिलो। बोलो: व।
-  accept-en: va
-  accept-te: వ, va
   accept-hi: व, va
 ITEM forest
   image: forest
-  en: Va for van. Van means forest!
-  te: వ - వన్. వన్ అంటే అడవి!
   hi: व से वन। व, व, वन!
-  accept-en: van, forest
-  accept-te: వన్, van, అడవి
   accept-hi: वन, van
 ASK la-say [listen-repeat]
-  en: Let us say it two times: 'la', 'la'.
-  te: రెండు సార్లు చెప్దాం: 'ల', 'ల'.
   hi: दो बार बोलते हैं: 'ल', 'ल'।
   answer: letter-la
 ASK va-which [which-one]
-  en: Find 'va' on the TV. Which one is it?
-  te: టీవీలో 'వ' కనుక్కో. ఏది అది?
   hi: टीवी पर 'व' ढूँढो। कौन सा है?
   answer: hi-letter-va
   options: hi-letter-va, hi-letter-sha, hi-letter-la
 ASK va-hunt [sound-hunt]
-  en: Look at the pictures. Which name starts with 'va'?
-  te: బొమ్మలు చూడు. ఏ పేరు 'వ' తో మొదలవుతుంది?
   hi: तस्वीरें देखो। किसका नाम 'व' से शुरू होता है?
   answer: forest
   options: pomegranate, sage, forest
 ASK la-trace [trace-it]
-  en: Phone time. Write 'la' with your finger, like chalk on a slate.
-  te: ఫోన్ మీద వేలితో ల రాయి, పలక మీద సుద్దతో రాసినట్టు.
   hi: फ़ोन पर उँगली से ल लिखो, जैसे पट्टी पर चॉक से।
 KIND cheer-26
-  en: You found it. That letter is yours now.
-  te: నువ్వు కనుక్కున్నావు. ఆ అక్షరం ఇప్పుడు నీది.
   hi: तुमने ढूँढ लिया। यह अक्षर अब तुम्हारा है।
 KIND retry-26
-  en: Hmm, listen to how the sound starts. Say it slowly with me.
-  te: హ్మ్, శబ్దం ఎలా మొదలవుతుందో విను. నాతో మెల్లగా చెప్పు.
   hi: हम्म, आवाज़ कैसे शुरू होती है, सुनो। मेरे साथ धीरे बोलो।
 
 == LESSON 27: श ष स ==
 SAY start-27
-  en: Three new letters today: 'sha', 'sha', 'sa'. Look at all three.
-  te: ఈ రోజు మూడు కొత్త అక్షరాలు: శ, ష, స. మూడూ చూడు.
   hi: आज तीन नए अक्षर हैं: श, ष, स। तीनों देखो।
 ITEM letter-sha
   image: hi-letter-sha
-  en: This letter is 'sha'. You hear it at the start of sher. Say it: 'sha'.
-  te: ఈ అక్షరం 'శ'. శేర్ మొదట్లో ఈ శబ్దం వినిపిస్తుంది. చెప్పు: శ.
   hi: देखो, यह 'श' है। एक बार बोलो: श।
-  accept-en: sha
-  accept-te: శ, sha
   accept-hi: श, sha
 ITEM lion
   image: lion
-  en: Sha for sher. Sher means lion!
-  te: శ - శేర్. శేర్ అంటే సింహం!
   hi: श से शेर। श, श, शेर!
-  accept-en: sher, lion
-  accept-te: శేర్, sher, సింహం
   accept-hi: शेर, sher
 ITEM letter-ssha
   image: hi-letter-ssha
-  en: This is the Hindi letter 'sha', the hard one, as in shatkon. Say it: 'sha'!
-  te: ఇది హిందీ అక్షరం 'ష'. 'షట్కోణ్' మొదట్లో ఇదే ఉంటుంది. చెప్పు: ష!
   hi: यह है 'ष'। मेरे साथ बोलो: ष!
-  accept-en: sha, ssha
-  accept-te: ష, ssha, sha
   accept-hi: ष, ssha, sha
 ITEM hexagon
   image: hexagon
-  en: Sha for shatkon. Shatkon means hexagon!
-  te: ష - షట్కోణ్. షట్కోణ్ అంటే ఆరు మూలల ఆకారం!
   hi: ष से षट्कोण। ष, ष, षट्कोण!
-  accept-en: shatkon, hexagon
-  accept-te: షట్కోణ్, shatkon, ఆరు మూలల ఆకారం
   accept-hi: षट्कोण, shatkon
 ITEM letter-sa
   image: hi-letter-sa
-  en: Here is 'sa', the sound that begins seb. Say it: 'sa'.
-  te: ఇదిగో 'స'. సేబ్ ఈ శబ్దంతో మొదలవుతుంది. చెప్పు: స.
   hi: यही है 'स'। सुनो और बोलो: स।
-  accept-en: sa
-  accept-te: స, sa
   accept-hi: स, sa
 ITEM apple
   image: apple
-  en: Sa for seb. Seb means apple!
-  te: స - సేబ్. సేబ్ అంటే ఆపిల్!
   hi: स से सेब। स, स, सेब!
-  accept-en: seb, apple
-  accept-te: సేబ్, seb, ఆపిల్
   accept-hi: सेब, seb
 ASK sha-say [listen-repeat]
-  en: Your turn. Say 'sha' after me.
-  te: నా తర్వాత నువ్వు చెప్పు: 'శ'.
   hi: मेरे बाद तुम बोलो: 'श'।
   answer: letter-sha
 ASK sa-which [which-one]
-  en: Surya hid 'sa' among these. Which one is it?
-  te: సూర్య వీటి మధ్య 'స' ని దాచాడు. ఏది అది?
   hi: सूर्या ने इनमें 'स' छिपा दिया। कौन सा है?
   answer: hi-letter-sa
   options: hi-letter-sha, hi-letter-ssha, hi-letter-sa
 ASK ssha-hunt [sound-hunt]
-  en: One of these pictures begins with 'sha'. Which?
-  te: ఈ బొమ్మల్లో ఒకటి 'ష' తో మొదలవుతుంది. ఏది?
   hi: इनमें से एक तस्वीर 'ष' से शुरू होती है। कौन सी?
   answer: hexagon
   options: hexagon, tamarind, spectacles
 ASK sha-trace [trace-it]
-  en: Your finger is the pencil. Draw 'sha' on the phone.
-  te: నీ వేలే పెన్సిల్. ఫోన్ మీద శ రాయి.
   hi: तुम्हारी उँगली ही पेंसिल है। फ़ोन पर श बनाओ।
 KIND cheer-27
-  en: Vennela is tracing that letter in the air.
-  te: వెన్నెల ఆ అక్షరాన్ని గాలిలో రాస్తోంది.
   hi: वेन्नेला उस अक्षर को हवा में बना रही है।
 KIND retry-27
-  en: Look at the picture again. What is its first sound?
-  te: బొమ్మ మళ్ళీ చూడు. దాని మొదటి శబ్దం ఏమిటి?
   hi: तस्वीर फिर से देखो। उसकी पहली आवाज़ क्या है?
 
 == LESSON 28: ह क्ष ==
 SAY start-28
-  en: Two letters are waiting: 'ha', 'ksha'. Look closely.
-  te: రెండు అక్షరాలు ఎదురు చూస్తున్నాయి: హ, క్ష. బాగా చూడు.
   hi: दो अक्षर इंतज़ार कर रहे हैं: ह, क्ष। ध्यान से देखो।
 ITEM letter-ha
   image: hi-letter-ha
-  en: Meet 'ha', the first sound of haathi. Say it: 'ha'.
-  te: 'హ' ని కలుద్దాం. హాథీ మొదట్లో ఇదే ఉంటుంది. చెప్పు: హ.
   hi: लो, 'ह' से मिलो। बोलो: ह।
-  accept-en: ha
-  accept-te: హ, ha
   accept-hi: ह, ha
 ITEM elephant
   image: elephant
-  en: Ha for haathi. Haathi means elephant!
-  te: హ - హాథీ. హాథీ అంటే ఏనుగు!
   hi: ह से हाथी। ह, ह, हाथी!
-  accept-en: haathi, elephant
-  accept-te: హాథీ, haathi, ఏనుగు
   accept-hi: हाथी, haathi
 ITEM letter-ksha
   image: hi-letter-ksha
-  en: This is the Hindi letter 'ksha'. We hear it inside kaksha. Say it: 'ksha'!
-  te: ఇది హిందీ అక్షరం 'క్ష'. ఇది 'కక్షా' మధ్యలో వస్తుంది. చెప్పు: క్ష!
   hi: यह है 'क्ष'। मेरे साथ बोलो: क्ष!
-  accept-en: ksha
-  accept-te: క్ష, ksha
   accept-hi: क्ष, ksha
 ITEM classroom
   image: classroom
-  en: Listen: kaksha. The 'ksha' sound is inside it. Kaksha means classroom!
-  te: విను: కక్షా. దీని లోపల క్ష ఉంది. కక్షా అంటే తరగతి గది!
   hi: कक्षा - इस शब्द के अंदर क्ष है। सुनो: कक्षा!
-  accept-en: kaksha, classroom
-  accept-te: కక్షా, kaksha, తరగతి గది
   accept-hi: कक्षा, kaksha
 ASK ha-say [listen-repeat]
-  en: Say 'ha' with me, nice and slow.
-  te: నాతో 'హ' మెల్లగా చెప్పు.
   hi: मेरे साथ 'ह' धीरे से बोलो।
   answer: letter-ha
 ASK ksha-which [which-one]
-  en: Here are some letters. Which one is 'ksha'?
-  te: ఇవిగో కొన్ని అక్షరాలు. వీటిలో 'క్ష' ఏది?
   hi: ये रहे कुछ अक्षर। इनमें 'क्ष' कौन सा है?
   answer: hi-letter-ksha
   options: hi-letter-ksha, hi-letter-tra, hi-letter-ha
 ASK ha-hunt [sound-hunt]
-  en: Listen for 'ha'. Which picture begins with it?
-  te: 'హ' శబ్దం విను. ఏ బొమ్మ దానితో మొదలవుతుంది?
   hi: 'ह' की आवाज़ सुनो। कौन सी तस्वीर इससे शुरू होती है?
   answer: elephant
   options: woman, elephant, owl
 ASK ha-trace [trace-it]
-  en: Draw 'ha' on the phone with one finger. Go slowly.
-  te: ఫోన్ మీద ఒక వేలితో హ రాయి. మెల్లగా.
   hi: फ़ोन पर एक उँगली से ह बनाओ। धीरे-धीरे।
 KIND cheer-28
-  en: Surya keeps saying that sound again and again.
-  te: సూర్య ఆ శబ్దాన్ని మళ్ళీ మళ్ళీ చెప్తున్నాడు.
   hi: सूर्या वह आवाज़ बार-बार बोल रहा है।
 KIND retry-28
-  en: Follow the letter with your eyes, from the top. Then try again.
-  te: అక్షరాన్ని పై నుండి కళ్ళతో అనుసరించు. తర్వాత మళ్ళీ ప్రయత్నించు.
   hi: अक्षर को ऊपर से आँखों से देखते चलो। फिर से कोशिश करो।
 
 == LESSON 29: त्र ज्ञ ==
 SAY start-29
-  en: Two new letters today: 'tra', 'gya'. Look at both.
-  te: ఈ రోజు రెండు కొత్త అక్షరాలు: త్ర, జ్ఞ. రెండూ చూడు.
   hi: आज दो नए अक्षर हैं: त्र, ज्ञ। दोनों देखो।
 ITEM letter-tra
   image: hi-letter-tra
-  en: This letter is 'tra'. You hear it at the start of tribhuj. Say it: 'tra'.
-  te: ఈ అక్షరం 'త్ర'. త్రిభుజ్ మొదట్లో ఈ శబ్దం వినిపిస్తుంది. చెప్పు: త్ర.
   hi: देखो, यह 'त्र' है। एक बार बोलो: त्र।
-  accept-en: tra
-  accept-te: త్ర, tra
   accept-hi: त्र, tra
 ITEM triangle
   image: triangle
-  en: Tra for tribhuj. Tribhuj means triangle!
-  te: త్ర - త్రిభుజ్. త్రిభుజ్ అంటే త్రిభుజం!
   hi: त्र से त्रिभुज। त्र, त्र, त्रिभुज!
-  accept-en: tribhuj, triangle
-  accept-te: త్రిభుజ్, tribhuj, త్రిభుజం
   accept-hi: त्रिभुज, tribhuj
 ITEM letter-gya
   image: hi-letter-gya
-  en: Here is 'gya', the sound that begins gyaani. Say it: 'gya'.
-  te: ఇదిగో 'జ్ఞ'. జ్ఞానీ ఈ శబ్దంతో మొదలవుతుంది. చెప్పు: జ్ఞ.
   hi: यही है 'ज्ञ'। सुनो और बोलो: ज्ञ।
-  accept-en: gya
-  accept-te: జ్ఞ, gya
   accept-hi: ज्ञ, gya
 ITEM scholar
   image: scholar
-  en: Gya for gyaani. Gyaani means wise person!
-  te: జ్ఞ - జ్ఞానీ. జ్ఞానీ అంటే జ్ఞాని!
   hi: ज्ञ से ज्ञानी। ज्ञ, ज्ञ, ज्ञानी!
-  accept-en: gyaani, wise person
-  accept-te: జ్ఞానీ, gyaani, జ్ఞాని
   accept-hi: ज्ञानी, gyaani
 ASK tra-say [listen-repeat]
-  en: Let us say it two times: 'tra', 'tra'.
-  te: రెండు సార్లు చెప్దాం: 'త్ర', 'త్ర'.
   hi: दो बार बोलते हैं: 'त्र', 'त्र'।
   answer: letter-tra
 ASK gya-which [which-one]
-  en: Find 'gya' on the TV. Which one is it?
-  te: టీవీలో 'జ్ఞ' కనుక్కో. ఏది అది?
   hi: टीवी पर 'ज्ञ' ढूँढो। कौन सा है?
   answer: hi-letter-gya
   options: hi-letter-ksha, hi-letter-tra, hi-letter-gya
 ASK gya-hunt [sound-hunt]
-  en: Look at the pictures. Which name starts with 'gya'?
-  te: బొమ్మలు చూడు. ఏ పేరు 'జ్ఞ' తో మొదలవుతుంది?
   hi: तस्वीरें देखो। किसका नाम 'ज्ञ' से शुरू होता है?
   answer: scholar
   options: sage, pigeon, scholar
 ASK tra-trace [trace-it]
-  en: Phone time. Write 'tra' with your finger, like chalk on a slate.
-  te: ఫోన్ మీద వేలితో త్ర రాయి, పలక మీద సుద్దతో రాసినట్టు.
   hi: फ़ोन पर उँगली से त्र लिखो, जैसे पट्टी पर चॉक से।
 KIND cheer-29
-  en: Your voice made that sound just right. Clap clap.
-  te: నీ గొంతులో ఆ శబ్దం సరిగ్గా వచ్చింది. చప్పట్లు.
   hi: तुम्हारी आवाज़ में वह ध्वनि बिल्कुल सही निकली। ताली बजाओ।
 KIND retry-29
-  en: Listen once more. Surya will say it slowly.
-  te: ఇంకోసారి విను. సూర్య మెల్లగా చెప్తాడు.
   hi: एक बार और सुनो। सूर्या धीरे से बोलेगा।
 
 == REVIEW: य to ज्ञ ==
 SAY review-intro-r7
-  en: Last group of letters. I say one, you say the friend word.
-  te: చివరి అక్షరాల గుంపు. నేను ఒకటి చెప్తా, నువ్వు స్నేహిత పదం చెప్పు.
   hi: अक्षरों का आख़िरी समूह। मैं एक बताऊँ, तुम दोस्त शब्द बताओ।
 ASK review-ya [letter-picture]
-  en: Which word starts with 'Ya'? Tell me.
-  te: య తో మొదలయ్యే పదం ఏది? చెప్పు.
   hi: य से कौन सा शब्द शुरू होता है? बताओ।
   answer: yoga-pose
 ASK review-ra [letter-picture]
-  en: 'Ra' for... Finish it for me.
-  te: ర - ...? నాకు పూర్తి చేసి చెప్పు.
   hi: र से... पूरा करके बताओ।
   answer: chariot
 ASK review-la [letter-picture]
-  en: Friend word for 'La'? Say it.
-  te: ల కి స్నేహిత పదం ఏమిటి? చెప్పు.
   hi: ल का दोस्त शब्द बताओ।
   answer: spinning-top
 ASK review-va [letter-picture]
-  en: 'Va' for...?
-  te: హిందీలో వ - ...? చెప్పు!
   hi: व से...?
   answer: forest
 ASK review-sha [letter-picture]
-  en: Which word starts with 'Sha'? Tell me.
-  te: శ తో మొదలయ్యే పదం ఏది? చెప్పు.
   hi: श से कौन सा शब्द शुरू होता है? बताओ।
   answer: lion
 ASK review-ssha [letter-picture]
-  en: 'Sha' for... Finish it for me.
-  te: ష - ...? నాకు పూర్తి చేసి చెప్పు.
   hi: ष से... पूरा करके बताओ।
   answer: hexagon
 ASK review-sa [letter-picture]
-  en: Friend word for 'Sa'? Say it.
-  te: స కి స్నేహిత పదం ఏమిటి? చెప్పు.
   hi: स का दोस्त शब्द बताओ।
   answer: apple
 ASK review-ha [letter-picture]
-  en: 'Ha' for...?
-  te: హిందీలో హ - ...? చెప్పు!
   hi: ह से...?
   answer: elephant
 ASK review-ksha [which-one]
-  en: Look at the letters. Which one is 'ksha'?
-  te: ఈ అక్షరాలు చూడు. వీటిలో 'క్ష' ఏది?
   hi: ये अक्षर देखो। इनमें 'क्ष' कौन सा है?
   answer: hi-letter-ksha
   options: hi-letter-ksha, hi-letter-ha, hi-letter-tra
 ASK review-tra [letter-picture]
-  en: Which word starts with 'Tra'? Tell me.
-  te: త్ర తో మొదలయ్యే పదం ఏది? చెప్పు.
   hi: त्र से कौन सा शब्द शुरू होता है? बताओ।
   answer: triangle
 ASK review-gya [letter-picture]
-  en: 'Gya' for... Finish it for me.
-  te: జ్ఞ - ...? నాకు పూర్తి చేసి చెప్పు.
   hi: ज्ञ से... पूरा करके बताओ।
   answer: scholar
 KIND cheer-r7
-  en: Look at that. The letter and its picture are friends now.
-  te: చూడు, అక్షరం, దాని బొమ్మ ఇప్పుడు స్నేహితులు.
   hi: देखो, अक्षर और उसकी तस्वीर अब दोस्त बन गए।
 KIND retry-r7
-  en: Whisper it first, then say it louder.
-  te: ముందు గుసగుసగా చెప్పు, తర్వాత గట్టిగా.
   hi: पहले फुसफुसाकर बोलो, फिर ज़ोर से।
 
 == LESSON 30: क का कि की ==
 SAY start-30
-  en: Now letters wear little signs called matras! A sign on ka changes its sound.
-  te: ఇప్పుడు హిందీ మాత్రలు! 'క' కి చిన్న గుర్తు పెడితే, దాని శబ్దం మారుతుంది.
   hi: अब मात्राएँ! 'क' पर छोटा सा निशान लगाओ, तो आवाज़ बदल जाती है।
 ITEM sign-kaa
   image: hi-letter-kaa
-  en: Ka with the 'aa' sign makes 'kaa'. Say it: 'kaa'!
-  te: 'క' కి 'ఆ' గుర్తు పెడితే 'కా' అవుతుంది. చెప్పు: కా!
   hi: क में 'आ' की मात्रा लगाओ, तो बनता है 'का'। बोलो: का!
-  accept-en: kaa
-  accept-te: కా, kaa
   accept-hi: का, kaa
 ITEM car
   image: car
-  en: Kaa for kaar. Kaar means car!
-  te: కా - కార్. కార్ అంటే కారు!
   hi: का से कार। का, का, कार!
-  accept-en: kaar, car
-  accept-te: కార్, kaar, కారు
   accept-hi: कार, kaar
 ITEM sign-ki
   image: hi-letter-ki
-  en: Ka with the 'i' sign makes 'ki'. Say it: 'ki'!
-  te: 'క' కి 'ఇ' గుర్తు పెడితే 'కి' అవుతుంది. చెప్పు: కి!
   hi: क में छोटी 'इ' की मात्रा लगाओ, तो बनता है 'कि'। बोलो: कि!
-  accept-en: ki
-  accept-te: కి, ki
   accept-hi: कि, ki
 ITEM book
   image: book
-  en: Ki for kitaab. Kitaab means book!
-  te: కి - కితాబ్. కితాబ్ అంటే పుస్తకం!
   hi: कि से किताब। कि, कि, किताब!
-  accept-en: kitaab, book
-  accept-te: కితాబ్, kitaab, పుస్తకం
   accept-hi: किताब, kitaab
 ITEM sign-kii
   image: hi-letter-kii
-  en: Ka with the 'ee' sign makes 'kee'. Say it: 'kee'!
-  te: 'క' కి 'ఈ' గుర్తు పెడితే 'కీ' అవుతుంది. చెప్పు: కీ!
   hi: क में बड़ी 'ई' की मात्रा लगाओ, तो बनता है 'की'। बोलो: की!
-  accept-en: kee, kii
-  accept-te: కీ, kii
   accept-hi: की, kii
 ASK kaa-say [listen-repeat]
-  en: Say with me: ka, kaa, ki, kee!
-  te: నాతో చెప్పు: క, కా, కి, కీ!
   hi: मेरे साथ बोलो: क, का, कि, की!
   answer: sign-kaa
 ASK ki-which [which-one]
-  en: Which one is 'ki'?
-  te: వీటిలో 'కి' ఏది?
   hi: इनमें 'कि' कौन सा है?
   answer: hi-letter-ki
   options: hi-letter-kaa, hi-letter-ki, hi-letter-kii
 ASK kaar-first [first-sound]
-  en: What sound does kaar start with?
-  te: 'కార్' ఏ శబ్దంతో మొదలవుతుంది?
   hi: कार किस आवाज़ से शुरू होता है?
   answer: sign-kaa
 ASK kaa-trace [trace-it]
-  en: Your finger is the pencil. Draw 'kaa' on the phone.
-  te: నీ వేలే పెన్సిల్. ఫోన్ మీద కా రాయి.
   hi: तुम्हारी उँगली ही पेंसिल है। फ़ोन पर का बनाओ।
 KIND cheer-30
-  en: One more letter goes into your school bag.
-  te: నీ స్కూల్ బ్యాగ్‌లో ఇంకో అక్షరం చేరింది.
   hi: तुम्हारे स्कूल बैग में एक और अक्षर आ गया।
 KIND retry-30
-  en: Let us listen together, one sound at a time.
-  te: మనం కలిసి ఒక్కో శబ్దం వింటూ చెప్దాం.
   hi: चलो, एक-एक आवाज़ साथ में सुनें।
 
 == LESSON 31: क कु कू कृ ==
 SAY start-31
-  en: Say with me: ka, ku, koo, kri!
-  te: నాతో చెప్పు: క, కు, కూ, కృ!
   hi: मेरे साथ बोलो: क, कु, कू, कृ!
 ITEM sign-ku
   image: hi-letter-ku
-  en: Ka with the 'u' sign makes 'ku'. Say it: 'ku'!
-  te: 'క' కి 'ఉ' గుర్తు పెడితే 'కు' అవుతుంది. చెప్పు: కు!
   hi: क में छोटे 'उ' की मात्रा लगाओ, तो बनता है 'कु'। बोलो: कु!
-  accept-en: ku
-  accept-te: కు, ku
   accept-hi: कु, ku
 ITEM dog
   image: dog
-  en: Ku for kutta. Kutta means dog!
-  te: కు - కుత్తా. కుత్తా అంటే కుక్క!
   hi: कु से कुत्ता। कु, कु, कुत्ता!
-  accept-en: kutta, dog
-  accept-te: కుత్తా, kutta, కుక్క
   accept-hi: कुत्ता, kutta
 ITEM sign-kuu
   image: hi-letter-kuu
-  en: Ka with the 'oo' sign makes 'koo'. Say it: 'koo'!
-  te: 'క' కి 'ఊ' గుర్తు పెడితే 'కూ' అవుతుంది. చెప్పు: కూ!
   hi: क में बड़े 'ऊ' की मात्रा लगाओ, तो बनता है 'कू'। बोलो: कू!
-  accept-en: koo, kuu
-  accept-te: కూ, kuu
   accept-hi: कू, kuu
 ITEM sign-kri
   image: hi-letter-kri
-  en: Ka with the 'ri' sign makes 'kri'. Say it: 'kri'!
-  te: 'క' కి 'ఋ' గుర్తు పెడితే 'కృ' అవుతుంది. చెప్పు: కృ!
   hi: क में 'ऋ' की मात्रा लगाओ, तो बनता है 'कृ'। बोलो: कृ!
-  accept-en: kri
-  accept-te: కృ, kri
   accept-hi: कृ, kri
 ASK ku-say [listen-repeat]
-  en: Say with me: ka, ku, koo, kri!
-  te: నాతో చెప్పు: క, కు, కూ, కృ!
   hi: मेरे साथ बोलो: क, कु, कू, कृ!
   answer: sign-ku
 ASK kuu-which [which-one]
-  en: Find 'koo' here. Which one?
-  te: 'కూ' ని కనుక్కో. ఏది?
   hi: 'कू' ढूँढो। कौन सा है?
   answer: hi-letter-kuu
   options: hi-letter-ku, hi-letter-kuu, hi-letter-kri
 ASK kutta-first [first-sound]
-  en: What sound does kutta start with?
-  te: 'కుత్తా' ఏ శబ్దంతో మొదలవుతుంది?
   hi: कुत्ता किस आवाज़ से शुरू होता है?
   answer: sign-ku
 ASK ku-trace [trace-it]
-  en: Draw 'ku' on the phone with one finger. Go slowly.
-  te: ఫోన్ మీద ఒక వేలితో కు రాయి. మెల్లగా.
   hi: फ़ोन पर एक उँगली से कु बनाओ। धीरे-धीरे।
 KIND cheer-31
-  en: Vennela nods. She heard that sound clearly.
-  te: వెన్నెల తల ఊపింది. ఆ శబ్దం ఆమెకి స్పష్టంగా వినిపించింది.
   hi: वेन्नेला ने सिर हिलाया। उसे वह आवाज़ साफ़ सुनाई दी।
 KIND retry-31
-  en: Think of the friend word. Which sound does it start with?
-  te: స్నేహిత పదం గుర్తు తెచ్చుకో. అది ఏ శబ్దంతో మొదలవుతుంది?
   hi: दोस्त शब्द याद करो। वह किस आवाज़ से शुरू होता है?
 
 == LESSON 32: क के कै ==
 SAY start-32
-  en: Say with me: ka, ke, kai!
-  te: నాతో చెప్పు: క, కే, కై!
   hi: मेरे साथ बोलो: क, के, कै!
 ITEM sign-ke
   image: hi-letter-ke
-  en: Ka with the 'e' sign makes 'ke'. Say it: 'ke'!
-  te: 'క' కి 'ఏ' గుర్తు పెడితే 'కే' అవుతుంది. చెప్పు: కే!
   hi: क में 'ए' की मात्रा लगाओ, तो बनता है 'के'। बोलो: के!
-  accept-en: ke
-  accept-te: కే, ke
   accept-hi: के, ke
 ITEM banana
   image: banana
-  en: Ke for kela. Kela means banana!
-  te: కే - కేలా. కేలా అంటే అరటి పండు!
   hi: के से केला। के, के, केला!
-  accept-en: kela, banana
-  accept-te: కేలా, kela, అరటి పండు
   accept-hi: केला, kela
 ITEM sign-kai
   image: hi-letter-kai
-  en: Ka with the 'ai' sign makes 'kai'. Say it: 'kai'!
-  te: 'క' కి 'ఐ' గుర్తు పెడితే 'కై' అవుతుంది. చెప్పు: కై!
   hi: क में 'ऐ' की मात्रा लगाओ, तो बनता है 'कै'। बोलो: कै!
-  accept-en: kai
-  accept-te: కై, kai
   accept-hi: कै, kai
 ITEM scissors
   image: scissors
-  en: Kai for kainchi. Kainchi means scissors!
-  te: కై - కైంచీ. కైంచీ అంటే కత్తెర!
   hi: कै से कैंची। कै, कै, कैंची!
-  accept-en: kainchi, scissors
-  accept-te: కైంచీ, kainchi, కత్తెర
   accept-hi: कैंची, kainchi
 ASK ke-say [listen-repeat]
-  en: Say with me: ka, ke, kai!
-  te: నాతో చెప్పు: క, కే, కై!
   hi: मेरे साथ बोलो: क, के, कै!
   answer: sign-ke
 ASK kai-which [which-one]
-  en: Look closely. Which one is 'kai'?
-  te: బాగా చూడు. 'కై' ఏది?
   hi: ध्यान से देखो। 'कै' कौन सा है?
   answer: hi-letter-kai
   options: hi-letter-ke, hi-letter-kai, hi-letter-kaa
 ASK kela-first [first-sound]
-  en: What sound does kela start with?
-  te: 'కేలా' ఏ శబ్దంతో మొదలవుతుంది?
   hi: केला किस आवाज़ से शुरू होता है?
   answer: sign-ke
 ASK ke-trace [trace-it]
-  en: Phone time. Write 'ke' with your finger, like chalk on a slate.
-  te: ఫోన్ మీద వేలితో కే రాయి, పలక మీద సుద్దతో రాసినట్టు.
   hi: फ़ोन पर उँगली से के लिखो, जैसे पट्टी पर चॉक से।
 KIND cheer-32
-  en: Surya wants to know how you remembered that.
-  te: నువ్వు అది ఎలా గుర్తుపెట్టుకున్నావో సూర్య తెలుసుకోవాలనుకుంటున్నాడు.
   hi: सूर्या जानना चाहता है कि तुमने यह कैसे याद रखा।
 KIND retry-32
-  en: Take a slow breath. Listen, then say it with me.
-  te: నెమ్మదిగా ఊపిరి తీసుకో. విను, తర్వాత నాతో చెప్పు.
   hi: एक गहरी साँस लो। सुनो, फिर मेरे साथ बोलो।
 
 == LESSON 33: क को कौ ==
 SAY start-33
-  en: Say with me: ka, ko, kau!
-  te: నాతో చెప్పు: క, కో, కౌ!
   hi: मेरे साथ बोलो: क, को, कौ!
 ITEM sign-ko
   image: hi-letter-ko
-  en: Ka with the 'o' sign makes 'ko'. Say it: 'ko'!
-  te: 'క' కి 'ఓ' గుర్తు పెడితే 'కో' అవుతుంది. చెప్పు: కో!
   hi: क में 'ओ' की मात्रा लगाओ, तो बनता है 'को'। बोलो: को!
-  accept-en: ko
-  accept-te: కో, ko
   accept-hi: को, ko
 ITEM cuckoo
   image: cuckoo
-  en: Ko for koyal. Koyal means cuckoo!
-  te: కో - కోయల్. కోయల్ అంటే కోకిల!
   hi: को से कोयल। को, को, कोयल!
-  accept-en: koyal, cuckoo
-  accept-te: కోయల్, koyal, కోకిల
   accept-hi: कोयल, koyal
 ITEM sign-kau
   image: hi-letter-kau
-  en: Ka with the 'au' sign makes 'kau'. Say it: 'kau'!
-  te: 'క' కి 'ఔ' గుర్తు పెడితే 'కౌ' అవుతుంది. చెప్పు: కౌ!
   hi: क में 'औ' की मात्रा लगाओ, तो बनता है 'कौ'। बोलो: कौ!
-  accept-en: kau
-  accept-te: కౌ, kau
   accept-hi: कौ, kau
 ITEM crow
   image: crow
-  en: Kau for kauaa. Kauaa means crow!
-  te: కౌ - కౌవా. కౌవా అంటే కాకి!
   hi: कौ से कौआ। कौ, कौ, कौआ!
-  accept-en: kauaa, crow
-  accept-te: కౌవా, kauaa, కాకి
   accept-hi: कौआ, kauaa
 ASK ko-say [listen-repeat]
-  en: Say with me: ka, ko, kau!
-  te: నాతో చెప్పు: క, కో, కౌ!
   hi: मेरे साथ बोलो: क, को, कौ!
   answer: sign-ko
 ASK kau-which [which-one]
-  en: Which one is 'kau'?
-  te: వీటిలో 'కౌ' ఏది?
   hi: इनमें 'कौ' कौन सा है?
   answer: hi-letter-kau
   options: hi-letter-ko, hi-letter-kau, hi-letter-kaa
 ASK koyal-first [first-sound]
-  en: What sound does koyal start with?
-  te: 'కోయల్' ఏ శబ్దంతో మొదలవుతుంది?
   hi: कोयल किस आवाज़ से शुरू होता है?
   answer: sign-ko
 ASK ko-trace [trace-it]
-  en: Your finger is the pencil. Draw 'ko' on the phone.
-  te: నీ వేలే పెన్సిల్. ఫోన్ మీద కో రాయి.
   hi: तुम्हारी उँगली ही पेंसिल है। फ़ोन पर को बनाओ।
 KIND cheer-33
-  en: You found it. That letter is yours now.
-  te: నువ్వు కనుక్కున్నావు. ఆ అక్షరం ఇప్పుడు నీది.
   hi: तुमने ढूँढ लिया। यह अक्षर अब तुम्हारा है।
 KIND retry-33
-  en: Hmm, listen to how the sound starts. Say it slowly with me.
-  te: హ్మ్, శబ్దం ఎలా మొదలవుతుందో విను. నాతో మెల్లగా చెప్పు.
   hi: हम्म, आवाज़ कैसे शुरू होती है, सुनो। मेरे साथ धीरे बोलो।
 
 == LESSON 34: क कं कः ==
 SAY start-34
-  en: Say with me: ka, kam, kah!
-  te: నాతో చెప్పు: క, కం, కః!
   hi: मेरे साथ बोलो: क, कं, कः!
 ITEM sign-kam
   image: hi-letter-kam
-  en: Ka with the 'am' sign makes 'kam'. Say it: 'kam'!
-  te: 'క' కి సున్నా పెడితే 'కం' అవుతుంది. చెప్పు: కం!
   hi: क में बिंदी (अनुस्वार) लगाओ, तो बनता है 'कं'। बोलो: कं!
-  accept-en: kam
-  accept-te: కం, kam
   accept-hi: कं, kam
 ITEM sign-kah
   image: hi-letter-kah
-  en: Ka with the 'ah' sign makes 'kah'. Say it: 'kah'!
-  te: 'క' కి విసర్గ పెడితే 'కః' అవుతుంది. చెప్పు: కః!
   hi: क में विसर्ग (दो बिंदु) लगाओ, तो बनता है 'कः'। बोलो: कः!
-  accept-en: kah
-  accept-te: కః, kah
   accept-hi: कः, kah
 ASK kam-say [listen-repeat]
-  en: Say with me: ka, kam, kah!
-  te: నాతో చెప్పు: క, కం, కః!
   hi: मेरे साथ बोलो: क, कं, कः!
   answer: sign-kam
 ASK kah-which [which-one]
-  en: Find 'kah' here. Which one?
-  te: 'కః' ని కనుక్కో. ఏది?
   hi: 'कः' ढूँढो। कौन सा है?
   answer: hi-letter-kah
   options: hi-letter-kaa, hi-letter-kam, hi-letter-kah
 ASK kam-trace [trace-it]
-  en: Draw 'kam' on the phone with one finger. Go slowly.
-  te: ఫోన్ మీద ఒక వేలితో కం రాయి. మెల్లగా.
   hi: फ़ोन पर एक उँगली से कं बनाओ। धीरे-धीरे।
 KIND cheer-34
-  en: Vennela is tracing that letter in the air.
-  te: వెన్నెల ఆ అక్షరాన్ని గాలిలో రాస్తోంది.
   hi: वेन्नेला उस अक्षर को हवा में बना रही है।
 KIND retry-34
-  en: Look at the picture again. What is its first sound?
-  te: బొమ్మ మళ్ళీ చూడు. దాని మొదటి శబ్దం ఏమిటి?
   hi: तस्वीर फिर से देखो। उसकी पहली आवाज़ क्या है?
 
 == REVIEW: Matras ==
 SAY review-intro-r8
-  en: Let's play with ka and its matras! Look and tell me.
-  te: క మాత్రలతో ఆడుకుందాం! చూసి చెప్పు.
   hi: चलो, 'क' की मात्राओं से खेलते हैं! देखो और बताओ।
 ASK review-kaa [which-one]
-  en: Which one is 'kaa'?
-  te: వీటిలో 'కా' ఏది?
   hi: इनमें 'का' कौन सा है?
   answer: hi-letter-kaa
   options: hi-letter-kaa, hi-letter-ki, hi-letter-kii
 ASK review-ki [which-one]
-  en: Which one is 'ki'?
-  te: వీటిలో 'కి' ఏది?
   hi: इनमें 'कि' कौन सा है?
   answer: hi-letter-ki
   options: hi-letter-kaa, hi-letter-kii, hi-letter-ki
 ASK review-kii [which-one]
-  en: Which one is 'kee'?
-  te: వీటిలో 'కీ' ఏది?
   hi: इनमें 'की' कौन सा है?
   answer: hi-letter-kii
   options: hi-letter-ku, hi-letter-kii, hi-letter-ki
 ASK review-ku [which-one]
-  en: Which one is 'ku'?
-  te: వీటిలో 'కు' ఏది?
   hi: इनमें 'कु' कौन सा है?
   answer: hi-letter-ku
   options: hi-letter-ku, hi-letter-kii, hi-letter-kuu
 ASK review-ke [which-one]
-  en: Which one is 'ke'?
-  te: వీటిలో 'కే' ఏది?
   hi: इनमें 'के' कौन सा है?
   answer: hi-letter-ke
   options: hi-letter-kri, hi-letter-kai, hi-letter-ke
 ASK review-kai [which-one]
-  en: Which one is 'kai'?
-  te: వీటిలో 'కై' ఏది?
   hi: इनमें 'कै' कौन सा है?
   answer: hi-letter-kai
   options: hi-letter-ko, hi-letter-kai, hi-letter-ke
 ASK review-ko [which-one]
-  en: Which one is 'ko'?
-  te: వీటిలో 'కో' ఏది?
   hi: इनमें 'को' कौन सा है?
   answer: hi-letter-ko
   options: hi-letter-ko, hi-letter-kai, hi-letter-kau
 ASK review-kau [which-one]
-  en: Which one is 'kau'?
-  te: వీటిలో 'కౌ' ఏది?
   hi: इनमें 'कौ' कौन सा है?
   answer: hi-letter-kau
   options: hi-letter-ko, hi-letter-kam, hi-letter-kau
 KIND cheer-r8
-  en: Surya keeps saying that sound again and again.
-  te: సూర్య ఆ శబ్దాన్ని మళ్ళీ మళ్ళీ చెప్తున్నాడు.
   hi: सूर्या वह आवाज़ बार-बार बोल रहा है।
 KIND retry-r8
-  en: Follow the letter with your eyes, from the top. Then try again.
-  te: అక్షరాన్ని పై నుండి కళ్ళతో అనుసరించు. తర్వాత మళ్ళీ ప్రయత్నించు.
   hi: अक्षर को ऊपर से आँखों से देखते चलो। फिर से कोशिश करो।
 
 == LESSON 35: Words without matras 1 ==
 SAY start-35
-  en: Letters can hold hands and make a word. Read with me.
-  te: అక్షరాలు చేతులు పట్టుకుంటే పదం అవుతుంది. నాతో కలిసి చదువు.
   hi: अक्षर हाथ पकड़ लें तो शब्द बन जाता है। मेरे साथ पढ़ो।
 ITEM word-ghar
   image: house
-  en: This word says ghar. Ghar means house!
-  te: ఈ పదం 'ఘర్'. ఘర్ అంటే ఇల్లు!
   hi: यह शब्द है: घ - र। घर!
-  accept-en: ghar, house
-  accept-te: ఘర్, ghar, ఇల్లు
   accept-hi: घर, ghar
 ITEM word-kamal
   image: lotus
-  en: This word says kamal. Kamal means lotus!
-  te: ఈ పదం 'కమల్'. కమల్ అంటే తామర పువ్వు!
   hi: यह शब्द है: क - म - ल। कमल!
-  accept-en: kamal, lotus
-  accept-te: కమల్, kamal, తామర పువ్వు
   accept-hi: कमल, kamal
 ITEM word-kalam
   image: pen
-  en: This word says kalam. Kalam means pen!
-  te: ఈ పదం 'కలమ్'. కలమ్ అంటే పెన్ను!
   hi: यह शब्द है: क - ल - म। कलम!
-  accept-en: kalam, pen
-  accept-te: కలమ్, kalam, పెన్ను
   accept-hi: कलम, kalam
 ASK word-ghar-say [listen-repeat]
-  en: Say it with me: ghar, ghar!
-  te: నాతో చెప్పు: ఘర్, ఘర్!
   hi: मेरे साथ बोलो: घर, घर!
   answer: word-ghar
 ASK word-kamal-which [which-one]
-  en: Which picture is kamal?
-  te: 'కమల్' బొమ్మ ఏది?
   hi: कमल वाली तस्वीर कौन सी है?
   answer: lotus
   options: house, lotus, pen
 ASK word-kalam-read [read-aloud]
-  en: A word is on the TV. Read it to me.
-  te: టీవీ మీద ఒక పదం ఉంది. నాకు చదివి వినిపించు.
   hi: टीवी पर एक शब्द है। मुझे पढ़कर सुनाओ।
   answer: word-kalam
 ASK word-ghar-first [first-sound]
-  en: What sound does ghar start with?
-  te: 'ఘర్' ఏ శబ్దంతో మొదలవుతుంది?
   hi: घर किस आवाज़ से शुरू होता है?
   answer: letter-gha
 KIND cheer-35
-  en: Your voice made that sound just right. Clap clap.
-  te: నీ గొంతులో ఆ శబ్దం సరిగ్గా వచ్చింది. చప్పట్లు.
   hi: तुम्हारी आवाज़ में वह ध्वनि बिल्कुल सही निकली। ताली बजाओ।
 KIND retry-35
-  en: Listen once more. Surya will say it slowly.
-  te: ఇంకోసారి విను. సూర్య మెల్లగా చెప్తాడు.
   hi: एक बार और सुनो। सूर्या धीरे से बोलेगा।
 
 == LESSON 36: Words without matras 2 ==
 ITEM word-bas
   image: bus
-  en: This word says bas. Bas means bus!
-  te: ఈ పదం 'బస్'. బస్ అంటే బస్సు!
   hi: यह शब्द है: ब - स। बस!
-  accept-en: bas, bus
-  accept-te: బస్, bas, బస్సు
   accept-hi: बस, bas
 ITEM word-batakh
   image: duck
-  en: This word says batakh. Batakh means duck!
-  te: ఈ పదం 'బతఖ్'. బతఖ్ అంటే బాతు!
   hi: यह शब्द है: ब - त - ख। बतख!
-  accept-en: batakh, duck
-  accept-te: బతఖ్, batakh, బాతు
   accept-hi: बतख, batakh
 ITEM word-matar
   image: peas
-  en: This word says matar. Matar means peas!
-  te: ఈ పదం 'మటర్'. మటర్ అంటే బఠాణీలు!
   hi: यह शब्द है: म - ट - र। मटर!
-  accept-en: matar, peas
-  accept-te: మటర్, matar, బఠాణీలు
   accept-hi: मटर, matar
 ASK word-bas-say [listen-repeat]
-  en: Say it with me: bas, bas!
-  te: నాతో చెప్పు: బస్, బస్!
   hi: मेरे साथ बोलो: बस, बस!
   answer: word-bas
 ASK word-batakh-which [which-one]
-  en: Which picture is batakh?
-  te: 'బతఖ్' బొమ్మ ఏది?
   hi: बतख वाली तस्वीर कौन सी है?
   answer: duck
   options: duck, peas, bus
 ASK word-matar-read [read-aloud]
-  en: Read this word, one letter after another.
-  te: ఈ పదాన్ని ఒక్కో అక్షరంగా చదువు.
   hi: इस शब्द को एक-एक अक्षर जोड़कर पढ़ो।
   answer: word-matar
 ASK word-bas-first [first-sound]
-  en: What sound does bas start with?
-  te: 'బస్' ఏ శబ్దంతో మొదలవుతుంది?
   hi: बस किस आवाज़ से शुरू होता है?
   answer: letter-ba
 KIND cheer-36
-  en: Look at that. The letter and its picture are friends now.
-  te: చూడు, అక్షరం, దాని బొమ్మ ఇప్పుడు స్నేహితులు.
   hi: देखो, अक्षर और उसकी तस्वीर अब दोस्त बन गए।
 KIND retry-36
-  en: Whisper it first, then say it louder.
-  te: ముందు గుసగుసగా చెప్పు, తర్వాత గట్టిగా.
   hi: पहले फुसफुसाकर बोलो, फिर ज़ोर से।
 
 == LESSON 37: Words with matras 1 ==
 ITEM word-maa
   image: mother
-  en: This word says maa. Maa means mother!
-  te: ఈ పదం 'మా'. మా అంటే అమ్మ!
   hi: यह शब्द है: माँ। माँ!
-  accept-en: maa, mother
-  accept-te: మా, maa, అమ్మ
   accept-hi: माँ, maa
 ITEM word-naak
   image: nose
-  en: This word says naak. Naak means nose!
-  te: ఈ పదం 'నాక్'. నాక్ అంటే ముక్కు!
   hi: यह शब्द है: ना - क। नाक!
-  accept-en: naak, nose
-  accept-te: నాక్, naak, ముక్కు
   accept-hi: नाक, naak
 ITEM word-gaay
   image: cow
-  en: This word says gaay. Gaay means cow!
-  te: ఈ పదం 'గాయ్'. గాయ్ అంటే ఆవు!
   hi: यह शब्द है: गा - य। गाय!
-  accept-en: gaay, cow
-  accept-te: గాయ్, gaay, ఆవు
   accept-hi: गाय, gaay
 ASK word-maa-say [listen-repeat]
-  en: Say it with me: maa, maa!
-  te: నాతో చెప్పు: మా, మా!
   hi: मेरे साथ बोलो: माँ, माँ!
   answer: word-maa
 ASK word-naak-which [which-one]
-  en: Which picture is naak?
-  te: 'నాక్' బొమ్మ ఏది?
   hi: नाक वाली तस्वीर कौन सी है?
   answer: nose
   options: cow, mother, nose
 ASK word-gaay-read [read-aloud]
-  en: Read the word on the TV, loud and clear.
-  te: టీవీ మీద పదాన్ని గట్టిగా, స్పష్టంగా చదువు.
   hi: टीवी पर शब्द को ज़ोर से और साफ़ पढ़ो।
   answer: word-gaay
 KIND cheer-37
-  en: One more letter goes into your school bag.
-  te: నీ స్కూల్ బ్యాగ్‌లో ఇంకో అక్షరం చేరింది.
   hi: तुम्हारे स्कूल बैग में एक और अक्षर आ गया।
 KIND retry-37
-  en: Let us listen together, one sound at a time.
-  te: మనం కలిసి ఒక్కో శబ్దం వింటూ చెప్దాం.
   hi: चलो, एक-एक आवाज़ साथ में सुनें।
 
 == LESSON 38: Words with matras 2 ==
 ITEM word-mor
   image: peacock
-  en: This word says mor. Mor means peacock!
-  te: ఈ పదం 'మోర్'. మోర్ అంటే నెమలి!
   hi: यह शब्द है: मो - र। मोर!
-  accept-en: mor, peacock
-  accept-te: మోర్, mor, నెమలి
   accept-hi: मोर, mor
 ITEM word-doodh
   image: milk
-  en: This word says doodh. Doodh means milk!
-  te: ఈ పదం 'దూధ్'. దూధ్ అంటే పాలు!
   hi: यह शब्द है: दू - ध। दूध!
-  accept-en: doodh, milk
-  accept-te: దూధ్, doodh, పాలు
   accept-hi: दूध, doodh
 ITEM word-paani
   image: water
-  en: This word says paani. Paani means water!
-  te: ఈ పదం 'పానీ'. పానీ అంటే నీళ్ళు!
   hi: यह शब्द है: पा - नी। पानी!
-  accept-en: paani, water
-  accept-te: పానీ, paani, నీళ్ళు
   accept-hi: पानी, paani
 ASK word-mor-say [listen-repeat]
-  en: Say it with me: mor, mor!
-  te: నాతో చెప్పు: మోర్, మోర్!
   hi: मेरे साथ बोलो: मोर, मोर!
   answer: word-mor
 ASK word-doodh-which [which-one]
-  en: Which picture is doodh?
-  te: 'దూధ్' బొమ్మ ఏది?
   hi: दूध वाली तस्वीर कौन सी है?
   answer: milk
   options: milk, water, peacock
 ASK word-paani-read [read-aloud]
-  en: A word is on the TV. Read it to me.
-  te: టీవీ మీద ఒక పదం ఉంది. నాకు చదివి వినిపించు.
   hi: टीवी पर एक शब्द है। मुझे पढ़कर सुनाओ।
   answer: word-paani
 KIND cheer-38
-  en: Vennela nods. She heard that sound clearly.
-  te: వెన్నెల తల ఊపింది. ఆ శబ్దం ఆమెకి స్పష్టంగా వినిపించింది.
   hi: वेन्नेला ने सिर हिलाया। उसे वह आवाज़ साफ़ सुनाई दी।
 KIND retry-38
-  en: Think of the friend word. Which sound does it start with?
-  te: స్నేహిత పదం గుర్తు తెచ్చుకో. అది ఏ శబ్దంతో మొదలవుతుంది?
   hi: दोस्त शब्द याद करो। वह किस आवाज़ से शुरू होता है?
 
 == REVIEW: All our words ==
 SAY review-intro-r9
-  en: Let's read all our words! Look at each word and read it.
-  te: మనం నేర్చుకున్న హిందీ పదాలన్నీ చదువుదాం! ఒక్కో పదం చూసి చదువు.
   hi: चलो, सारे शब्द पढ़ते हैं! हर शब्द देखो और पढ़ो।
 ASK review-word-ghar [read-aloud]
-  en: Read this word, one letter after another.
-  te: ఈ పదాన్ని ఒక్కో అక్షరంగా చదువు.
   hi: इस शब्द को एक-एक अक्षर जोड़कर पढ़ो।
   answer: word-ghar
 ASK review-word-kalam [read-aloud]
-  en: Read the word on the TV, loud and clear.
-  te: టీవీ మీద పదాన్ని గట్టిగా, స్పష్టంగా చదువు.
   hi: टीवी पर शब्द को ज़ोर से और साफ़ पढ़ो।
   answer: word-kalam
 ASK review-word-batakh [read-aloud]
-  en: A word is on the TV. Read it to me.
-  te: టీవీ మీద ఒక పదం ఉంది. నాకు చదివి వినిపించు.
   hi: टीवी पर एक शब्द है। मुझे पढ़कर सुनाओ।
   answer: word-batakh
 ASK review-word-maa [read-aloud]
-  en: Read this word, one letter after another.
-  te: ఈ పదాన్ని ఒక్కో అక్షరంగా చదువు.
   hi: इस शब्द को एक-एक अक्षर जोड़कर पढ़ो।
   answer: word-maa
 ASK review-word-gaay [read-aloud]
-  en: Read the word on the TV, loud and clear.
-  te: టీవీ మీద పదాన్ని గట్టిగా, స్పష్టంగా చదువు.
   hi: टीवी पर शब्द को ज़ोर से और साफ़ पढ़ो।
   answer: word-gaay
 ASK review-word-doodh [read-aloud]
-  en: A word is on the TV. Read it to me.
-  te: టీవీ మీద ఒక పదం ఉంది. నాకు చదివి వినిపించు.
   hi: टीवी पर एक शब्द है। मुझे पढ़कर सुनाओ।
   answer: word-doodh
 KIND cheer-r9
-  en: Surya wants to know how you remembered that.
-  te: నువ్వు అది ఎలా గుర్తుపెట్టుకున్నావో సూర్య తెలుసుకోవాలనుకుంటున్నాడు.
   hi: सूर्या जानना चाहता है कि तुमने यह कैसे याद रखा।
 KIND retry-r9
-  en: Take a slow breath. Listen, then say it with me.
-  te: నెమ్మదిగా ఊపిరి తీసుకో. విను, తర్వాత నాతో చెప్పు.
   hi: एक गहरी साँस लो। सुनो, फिर मेरे साथ बोलो।
 SAY goodbye
-  en: That is the whole varnamala. Vennela and Surya are proud of you. Find a Hindi word at home and read it.
-  te: వర్ణమాల అంతా అయిపోయింది. వెన్నెల, సూర్య నిన్ను చూసి గర్వపడుతున్నారు. ఇంట్లో ఒక హిందీ పదం కనుక్కుని చదువు.
   hi: पूरी वर्णमाला हो गई। वेन्नेला और सूर्या को तुम पर गर्व है। घर में कोई हिंदी शब्द ढूँढकर पढ़ो।

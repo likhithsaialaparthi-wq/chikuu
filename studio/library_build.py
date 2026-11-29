@@ -221,9 +221,9 @@ class Friends:
         b, a = self.before.get(lg), self.after.get(lg)
         return bool(b and b.search(text[:m.start()])) or bool(a and a.search(text[m.end():]))
 
-    def names_in(self, en: str) -> list[str]:
-        return [i for i in self.ids
-                if any(not self.is_deity(en, m, "en") for m in self.rx[(i, "en")].finditer(en or ""))]
+    def names_in(self, text: str, lg: str = "en") -> list[str]:
+        return [i for i in self.ids if (i, lg) in self.rx
+                and any(not self.is_deity(text, m, lg) for m in self.rx[(i, lg)].finditer(text or ""))]
 
     def sub(self, text: str, lg: str, ids: list[str]) -> str:
         for i in ids:
@@ -233,8 +233,9 @@ class Friends:
         return text
 
     def lang_map(self, m: dict) -> dict:
-        """A {lang: text} map gated by its English text."""
-        ids = self.names_in(m.get("en", ""))
+        """A {lang: text} map gated by its English text (a one-language map, from a LANG topic, by its own text)."""
+        src = "en" if "en" in m or len(m) != 1 else next(iter(m))
+        ids = self.names_in(m.get(src, ""), src)
         return {lg: self.sub(t, lg, ids) for lg, t in m.items()} if ids else m
 
     def entry(self, e: dict) -> dict:
@@ -305,6 +306,11 @@ def topic_pack(folder: Path, acts: set[str], friends: Friends) -> tuple[dict, di
         if host not in friends.ids:
             raise BuildError(f"{folder.name}: HOST '{host}' is not a friend id in characters.json")
         tags["host"] = host
+    one = header.get("LANG", "").strip()
+    if one:  # optional: a one-language topic (its own rhymes, letters, riddles), played only in that language
+        if one not in LANGS:
+            raise BuildError(f"{folder.name}: LANG '{one}' is not one of {LANGS}")
+        tags["lang"] = one
     pack = {
         "format": FORMAT,
         **tags,

@@ -40,6 +40,12 @@ Header (top of the file, one per line):
                                           who voices the whole topic, praise and retries included.
                                           Prefer the friend the lines do NOT name, so the host never
                                           says their own name.
+  LANG: te                                optional: en | te | hi | kn. A topic that belongs to one
+                                          language (its rhymes, riddles, alphabet) is written in that
+                                          language ONLY: every entry has just that field (te:, q-te:,
+                                          a-te:, accept-te:) and no other language. Topics without LANG
+                                          need en, te and hi. The app offers a LANG topic when the
+                                          parent has that language on, and plays it in that language.
   GOAL: One plain sentence: what the child can do after this curriculum.
   ACTIVITIES: listen-repeat name-it which-one first-sound      ids from ACTIVITIES.txt
   TEACHER NOTES:
