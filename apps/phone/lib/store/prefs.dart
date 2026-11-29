@@ -51,6 +51,10 @@ class Prefs {
   String? get libraryFilter => _p.getString('library_filter');
   Future<void> setLibraryFilter(String v) => _p.setString('library_filter', v);
 
+  // the parent's friend renames and voices (FriendOverrides json; phone only, never sent)
+  String? get friendOverrides => _p.getString('friend_overrides');
+  Future<void> setFriendOverrides(String v) => _p.setString('friend_overrides', v);
+
   // TV
   String? get tvHost => _p.getString('tv_host');
   int? get tvPort => _p.getInt('tv_port');

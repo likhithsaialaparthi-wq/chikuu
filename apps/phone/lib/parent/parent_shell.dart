@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 
 import '../app/controller.dart';
 import '../app/theme.dart';
+import 'friend_settings_screen.dart';
 import 'friends_3d_screen.dart';
 import 'home_screen.dart';
 import 'library_filter_screen.dart';
@@ -110,7 +111,7 @@ class ParentShell extends StatelessWidget {
         tiles: [
           TileSpec('Models type', Icons.face_outlined, () => _push(context, FriendsListScreen(app: app))),
           _soon(context, 'Usage', Icons.timer_outlined, 'See how long the friends talked and played each day.'),
-          _soon(context, 'Customize Voice', Icons.graphic_eq, 'Choose how the friends sound: speed and pitch.'),
+          TileSpec('Friends', Icons.record_voice_over_outlined, () => _push(context, FriendSettingsListScreen(app: app))),
           _soon(context, 'Help', Icons.help_outline, 'Answers to common questions about the friends.'),
         ],
         action: PrefSwitch(

@@ -2,6 +2,7 @@
 
 import 'package:chikuu_core/chikuu_core.dart';
 
+import '../library/friend_settings.dart';
 import '../library/library_store.dart';
 import '../library/models.dart';
 
@@ -30,8 +31,18 @@ class Content {
   final List<Word> words;
   final List<Category> categories;
 
-  /// The friends. Names come only from here ({id} tokens in text).
+  /// The friends with the parent's renames and voices merged in. Names and
+  /// voices come only from here ({id} tokens in text).
   final FriendRegistry registry;
+
+  /// The core pack's friends, before the parent's overrides.
+  final FriendRegistry libraryRegistry;
+
+  /// The parent's friend settings (phone only), merged into [registry].
+  final FriendOverrides overrides;
+
+  /// The voices a parent can pick for a friend.
+  final VoiceCatalog voices;
 
   /// Friend lines from the library core pack, per language.
   final Map<String, List<LineDef>> lines;
@@ -42,8 +53,20 @@ class Content {
   /// Image url templates from the manifest (`graphic`, `real`).
   final Map<String, String> imageUrls;
 
-  const Content(this.words, this.categories,
-      {this.registry = const FriendRegistry([]), this.lines = const {}, this.store, this.imageUrls = const {}});
+  /// [registry] is the core pack's; [overrides] are merged over it.
+  Content(this.words, this.categories,
+      {FriendRegistry registry = const FriendRegistry([]),
+      this.overrides = FriendOverrides.none,
+      this.voices = VoiceCatalog.empty,
+      this.lines = const {},
+      this.store,
+      this.imageUrls = const {}})
+      : libraryRegistry = registry,
+        registry = overrides.applyTo(registry);
+
+  /// The same content with other parent overrides.
+  Content withOverrides(FriendOverrides o) => Content(words, categories,
+      registry: libraryRegistry, overrides: o, voices: voices, lines: lines, store: store, imageUrls: imageUrls);
 
   /// The core pack from the phone's library (DB), else the bundled copy.
   static Future<Content> load(LibraryStore store) async {
@@ -52,6 +75,7 @@ class Content {
       core.words,
       core.categories.map(Category.fromJson).toList(),
       registry: core.characters,
+      voices: core.voices,
       lines: core.lines,
       store: store,
       imageUrls: await store.imageUrls(),

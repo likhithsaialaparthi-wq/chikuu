@@ -207,7 +207,7 @@ void main() {
       'Performance Report',
       ['Thinking', 'Language', 'Stories', 'Maths', 'Games', 'Creativity', 'Culture', 'Habits', 'Overall Report']
     ),
-    'tab-models': ('Model Settings', ['Models type', 'Usage', 'Customize Voice', 'Help', 'AI friend voice: off']),
+    'tab-models': ('Model Settings', ['Models type', 'Usage', 'Friends', 'Help', 'AI friend voice: off']),
     'tab-devices': ('Devices connected', ['TVs', 'Bluetooth', 'Camera', 'Help', 'Use the TV: on']),
     'tab-settings': (
       'Settings',
@@ -233,7 +233,7 @@ void main() {
   });
 
   const comingSoon = {
-    'tab-models': ['Usage', 'Customize Voice', 'Help'],
+    'tab-models': ['Usage', 'Help'],
     'tab-devices': ['Bluetooth', 'Camera', 'Help'],
     'tab-settings': ['Billing', 'Usage', 'Community', 'Report Bug', 'Request New features'],
   };
@@ -308,7 +308,7 @@ void main() {
   });
 
   test('new parent files never hardcode a friend name', () {
-    for (final f in ['parent_entry.dart', 'parent_shell.dart', 'parent_pages.dart', 'parent_areas.dart']) {
+    for (final f in ['parent_entry.dart', 'parent_shell.dart', 'parent_pages.dart', 'parent_areas.dart', 'friend_settings_screen.dart']) {
       final src = File('lib/parent/$f').readAsStringSync().toLowerCase();
       for (final name in ['surya', 'vennela', 'akka']) {
         expect(src.contains(name), isFalse, reason: '$name in $f');

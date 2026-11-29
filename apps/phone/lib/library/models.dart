@@ -3,6 +3,8 @@
 // the app does not know are ignored.
 import 'package:chikuu_core/chikuu_core.dart';
 
+import 'friend_settings.dart';
+
 /// The library format this app reads. Compared with `format` and `minApp`.
 const int kLibraryReader = 1;
 
@@ -239,7 +241,10 @@ class CorePack {
   final List<Map<String, Object?>> categories; // parsed to Category by Content
   final Map<String, List<LineDef>> lines; // lang -> lines
   final FriendRegistry characters;
-  const CorePack(this.words, this.categories, this.lines, this.characters);
+
+  /// The voices a parent can pick for a friend (core pack `voices`).
+  final VoiceCatalog voices;
+  const CorePack(this.words, this.categories, this.lines, this.characters, {this.voices = VoiceCatalog.empty});
 
   factory CorePack.fromJson(Map<String, Object?> j) {
     final cats = j['categories'];
@@ -259,6 +264,7 @@ class CorePack {
             ]
       },
       FriendRegistry.fromJson(j['characters']),
+      voices: VoiceCatalog.fromJson(j['voices']),
     );
   }
 }

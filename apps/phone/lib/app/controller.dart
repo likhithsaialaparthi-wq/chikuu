@@ -12,6 +12,7 @@ import '../link/tv_link.dart';
 import '../speech/sarvam.dart';
 import '../speech/voice_out.dart';
 import '../store/prefs.dart';
+import '../library/friend_settings.dart';
 import '../library/library_sync.dart';
 import '../library/models.dart';
 import '../library/parent_filter.dart';
@@ -41,10 +42,15 @@ class AppController extends ChangeNotifier implements SessionPorts {
   SyncResult? lastSync;
   bool syncing = false;
 
-  AppController(this.prefs, this.content, {this.sync, TvFinder? finder, String? relayUrl}) : filter = _initialFilter(prefs) {
+  AppController(this.prefs, Content loaded, {this.sync, TvFinder? finder, String? relayUrl})
+      : content = loaded.withOverrides(FriendOverrides.decode(prefs.friendOverrides)),
+        filter = _initialFilter(prefs) {
     link = TvLink(prefs, finder: finder, relayUrl: relayUrl);
     link.registry = () => content.registry;
-    voice = VoiceOut(sendTv: link.send, tvNowMs: () => link.tvNowMs);
+    voice = VoiceOut(
+        sendTv: link.send,
+        tvNowMs: () => link.tvNowMs,
+        voiceFor: (actor) => content.registry.byId(actor)?.voice ?? FriendVoice.standard);
     childSpeech = AppConfig.hasBackend
         ? SarvamProvider(wsBase: AppConfig.backendWs, token: AppConfig.backendToken)
         : FakeSpeechProvider(id: 'practice');
@@ -83,7 +89,7 @@ class AppController extends ChangeNotifier implements SessionPorts {
       lastSync = r;
       if (r == SyncResult.updated) {
         store.clearCache();
-        content = await Content.load(store);
+        content = (await Content.load(store)).withOverrides(content.overrides);
         link.sendFriends();
       }
     } catch (_) {
@@ -94,6 +100,22 @@ class AppController extends ChangeNotifier implements SessionPorts {
     }
     return lastSync;
   }
+
+  // ---- the parent's friend settings (rename and voice; phone only) ----------
+
+  /// Replaces [id]'s rename/voice override; null (Reset) removes it. Applies at
+  /// once: every screen re-renders and a linked TV gets the friends again.
+  Future<void> setFriendOverride(String id, FriendOverride? o) async {
+    final next = content.overrides.withFriend(id, o);
+    content = content.withOverrides(next);
+    await prefs.setFriendOverrides(next.encode());
+    link.sendFriends();
+    notifyListeners();
+  }
+
+  /// Says the voice sample (`voices.sample[lang]` with [name]) with [v] on the phone.
+  Future<void> playFriendSample(String name, String lang, FriendVoice v) =>
+      voice.sample(content.voices.sampleFor(lang, name), lang, v);
 
   /// Saved filter, else the child's age band from the profile.
   static ParentFilter _initialFilter(Prefs p) {
@@ -214,6 +236,7 @@ class AppController extends ChangeNotifier implements SessionPorts {
   Future<void> deleteEverything() async {
     await link.forget();
     await prefs.deleteEverything();
+    content = content.withOverrides(FriendOverrides.none);
     machine.hasConsent = false;
     notifyListeners();
   }
