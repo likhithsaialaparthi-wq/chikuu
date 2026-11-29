@@ -14,10 +14,18 @@ const Map<String, String> kFriend3dPages = {
   'surya': 'assets/friends3d/surya.html',
   'vennela': 'assets/friends3d/vennela.html',
   'akka': 'assets/friends3d/akka.html',
+  'elder_brother': 'assets/friends3d/elder_brother.html',
+  'younger_brother': 'assets/friends3d/younger_brother.html',
+  'younger_sister': 'assets/friends3d/younger_sister.html',
 };
 
 /// 3D friends that are not in the friend registry.
-const Map<String, String> kPrototype3dNames = {'akka': 'Elder sister'};
+const Map<String, String> kPrototype3dNames = {
+  'akka': 'Elder sister',
+  'elder_brother': 'Elder brother',
+  'younger_brother': 'Younger brother',
+  'younger_sister': 'Younger sister',
+};
 
 /// The 3D mood for a stage react ([ReactKind]); null when it has none.
 String? moodForReact(String kind) => switch (kind) {
