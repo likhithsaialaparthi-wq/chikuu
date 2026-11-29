@@ -23,17 +23,17 @@ TEACHER NOTES:
 
 == LESSON 00: Buddha Purnima is coming ==
 SAY intro
-  en: Look at the big round moon! On this full moon, we remember the Buddha. It is Buddha Purnima! Let's learn about it.
-  te: చూడు, గుండ్రటి పెద్ద చందమామ! ఈ పౌర్ణమి రోజు మనం బుద్ధుడిని గుర్తు చేసుకుంటాం. ఇది బుద్ధ పూర్ణిమ! దాని గురించి తెలుసుకుందాం.
-  hi: देखो, बड़ा गोल चाँद! इस पूर्णिमा पर हम बुद्ध को याद करते हैं। यह बुद्ध पूर्णिमा है! चलो, इसके बारे में जानें।
+  en: Look at the big round moon. On a full moon like this, we remember the Buddha. This is Buddha Purnima.
+  te: చూడు, గుండ్రటి పెద్ద చందమామ. ఇలాంటి పౌర్ణమి రోజు మనం బుద్ధుడిని గుర్తు చేసుకుంటాం. ఇది బుద్ధ పూర్ణిమ.
+  hi: देखो, बड़ा गोल चाँद। ऐसी पूर्णिमा पर हम बुद्ध को याद करते हैं। यह बुद्ध पूर्णिमा है।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: You listened carefully. Now the room feels a little calmer.
+  te: నువ్వు జాగ్రత్తగా విన్నావు. ఇప్పుడు ఇక్కడ అంతా కొంచెం ప్రశాంతంగా ఉంది.
+  hi: तुमने ध्यान से सुना। अब यहाँ सब थोड़ा शांत लगता है।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, let us look again, slowly. What is the first thing you notice?
+  te: హ్మ్, మళ్ళీ నెమ్మదిగా చూద్దాం. మొదట నీకు ఏం కనిపిస్తోంది?
+  hi: हम्म, फिर से धीरे-धीरे देखते हैं। सबसे पहले तुम्हें क्या दिखता है?
 
 == LESSON 01: What is Buddha Purnima? ==
 SAY l1-what
@@ -123,9 +123,9 @@ ASK l1-name [name-it]
   hi: इस पेड़ को क्या कहते हैं? बुद्ध इसके नीचे बैठे थे।
   answer: bodhi tree
 ASK l1-which [which-one]
-  en: Which one is the Buddha, sitting calm and still? Show me!
-  te: ప్రశాంతంగా, కదలకుండా కూర్చున్న బుద్ధుడు ఏది? చూపించు!
-  hi: शांत और स्थिर बैठे बुद्ध कौन-से हैं? दिखाओ!
+  en: Which one is the Buddha, sitting calm and still? Show me.
+  te: ప్రశాంతంగా, కదలకుండా కూర్చున్న బుద్ధుడు ఏది? చూపించు.
+  hi: शांत और स्थिर बैठे बुद्ध कौन-से हैं? दिखाओ।
   answer: buddha-statue
   options: lotus, buddha-statue, kheer
 ASK l1-tos [true-or-silly]
@@ -156,14 +156,14 @@ SAY l2-breathe
   te: బుద్ధుడిలా మనం కూడా ప్రశాంతంగా కూర్చుంటాం. కదలకుండా కూర్చుని, కళ్ళు మూసుకుని, మూడు సార్లు నెమ్మదిగా గాలి పీల్చి వదులుదాం: లోపలికి... బయటికి.
   hi: हम भी बुद्ध की तरह शांति से बैठते हैं। स्थिर बैठो, आँखें बंद करो, और तीन धीमी साँसें लो: अंदर... और बाहर।
 ASK l2-talk [talk-time]
-  en: Tell me one way to be kind to an animal or a bird!
-  te: ఒక జంతువు లేదా పక్షి పట్ల దయగా ఉండే ఒక మార్గం చెప్పు!
-  hi: किसी जानवर या पक्षी के साथ दया दिखाने का एक तरीका बताओ!
+  en: How can you be kind to a bird or an animal today? Tell me one way.
+  te: ఈ రోజు పక్షికి లేదా జంతువుకి నువ్వు ఎలా దయ చూపించగలవు? ఒక్క మార్గం చెప్పు.
+  hi: आज तुम किसी पक्षी या जानवर के साथ कैसे दया दिखा सकते हो? एक तरीका बताओ।
   ideas: put out water for birds; feed a street dog with a grown-up; stroke a pet gently; never throw stones; let ants walk by; speak softly to animals; tell a grown-up about a hurt animal; every kind idea is a good answer
 ASK l2-plan [plan-it]
-  en: Quiet sitting time! Three slow breaths, sitting still, closing our eyes. What comes first?
-  te: ప్రశాంతంగా కూర్చునే సమయం! మూడు నెమ్మది శ్వాసలు, కదలకుండా కూర్చోవడం, కళ్ళు మూసుకోవడం. ముందు ఏది?
-  hi: शांति से बैठने का समय! तीन धीमी साँसें, स्थिर बैठना, आँखें बंद करना। सबसे पहले क्या?
+  en: Time to sit quietly, like the Buddha. We sit still, close our eyes and take three slow breaths. What comes first?
+  te: బుద్ధుడిలా ప్రశాంతంగా కూర్చునే సమయం. కదలకుండా కూర్చుంటాం, కళ్ళు మూసుకుంటాం, మూడు నెమ్మది శ్వాసలు తీసుకుంటాం. ముందు ఏది?
+  hi: बुद्ध की तरह शांत बैठने का समय। हम स्थिर बैठते हैं, आँखें बंद करते हैं, तीन धीमी साँसें लेते हैं। सबसे पहले क्या?
   answer: sit still
   options: sit still, close eyes, three slow breaths
   ideas: first sit still, then close your eyes, then take three slow breaths in and out
@@ -235,9 +235,9 @@ CHILD-ASKS bs-q-better
   q-en: Did the swan get better?
   q-te: హంస బాగయిందా?
   q-hi: क्या हंस ठीक हो गया?
-  a-en: Yes! Siddhartha looked after it every day. Its wing healed, and it flew happily back into the sky.
-  a-te: అవును! సిద్ధార్థుడు రోజూ దాన్ని చూసుకున్నాడు. రెక్క బాగయింది, హంస సంతోషంగా మళ్ళీ ఆకాశంలోకి ఎగిరిపోయింది.
-  a-hi: हाँ! सिद्धार्थ ने हर दिन उसकी देखभाल की। उसका पंख ठीक हो गया, और वह खुशी से फिर आसमान में उड़ गया।
+  a-en: Yes. Siddhartha looked after it every day. Its wing healed, and it flew happily back into the sky.
+  a-te: అవును. సిద్ధార్థుడు రోజూ దాన్ని చూసుకున్నాడు. రెక్క నయమైంది, అది సంతోషంగా ఆకాశంలోకి ఎగిరిపోయింది.
+  a-hi: हाँ। सिद्धार्थ रोज़ उसकी देखभाल करता था। उसका पंख ठीक हो गया और वह खुशी से आसमान में उड़ गया।
 CHILD-ASKS bs-q-devadatta
   q-en: Why did Devadatta shoot the swan?
   q-te: దేవదత్తుడు హంస మీద బాణం ఎందుకు వేశాడు?
@@ -267,18 +267,18 @@ ASK r-name [name-it]
   accept-te: హంస, పక్షి, hamsa, swan
   accept-hi: हंस, पक्षी, hans, swan
 ASK r-which [which-one]
-  en: Which one is the Bodhi tree? Show me!
-  te: బోధి వృక్షం ఏది? చూపించు!
-  hi: बोधि वृक्ष कौन-सा है? दिखाओ!
+  en: Which one is the Bodhi tree? Show me.
+  te: బోధి చెట్టు ఏది? చూపించు.
+  hi: बोधि वृक्ष कौन-सा है? दिखाओ।
   answer: bodhi-tree
   options: diya, bodhi-tree, lotus
 ASK r-tos [true-or-silly]
-  en: On Buddha Purnima, we are rough with animals. True, or silly?
-  te: బుద్ధ పూర్ణిమ రోజు జంతువులతో కఠినంగా ఉంటాం. నిజమా, లేక సిల్లీనా?
-  hi: बुद्ध पूर्णिमा पर हम जानवरों से रूखा बर्ताव करते हैं। सच है या सिल्ली बात?
+  en: Tammudu says that on Buddha Purnima we are rough with animals. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, బుద్ధ పూర్ణిమ రోజు జంతువులతో మొరటుగా ఉంటామని. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि बुद्ध पूर्णिमा पर हम जानवरों से रूखेपन से पेश आते हैं। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
-  en: Let's take three slow breaths together: in... and out. How do you feel now? Tell me!
-  te: కలిసి మూడు సార్లు నెమ్మదిగా శ్వాస తీసుకుందాం: లోపలికి... బయటికి. ఇప్పుడు నీకు ఎలా అనిపిస్తోంది? చెప్పు!
-  hi: चलो, साथ में तीन धीमी साँसें लें: अंदर... और बाहर। अब तुम्हें कैसा लग रहा है? बताओ!
+  en: Let us take three slow breaths together: in... and out. How do you feel now? Tell me. Try it again at bedtime.
+  te: కలిసి మూడు సార్లు నెమ్మదిగా శ్వాస తీసుకుందాం: లోపలికి... బయటికి. ఇప్పుడు నీకు ఎలా అనిపిస్తోంది? చెప్పు. రాత్రి పడుకునే ముందు మళ్ళీ చేసి చూడు.
+  hi: चलो, साथ में तीन धीमी साँसें लें: अंदर... और बाहर। अब तुम्हें कैसा लग रहा है? बताओ। सोने से पहले फिर करके देखना।
   ideas: calm, happy, quiet, sleepy, relaxed, light, still wiggly; every feeling is a good answer; praise them for trying

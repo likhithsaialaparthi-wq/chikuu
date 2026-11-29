@@ -21,17 +21,17 @@ TEACHER NOTES:
 
 == LESSON 00: Bonalu is coming ==
 SAY intro
-  en: Dum, dum, the dappu is playing! Bonalu is here. Let's learn about it together!
-  te: ఢం ఢం, డప్పు మోగుతోంది! బోనాల పండుగ వచ్చేసింది. కలిసి తెలుసుకుందాం!
-  hi: ढम, ढम, डप्पु बज रहा है! बोनालु का त्योहार आ गया। चलो, साथ में इसके बारे में जानें!
+  en: Dum, dum, the dappu is playing. Bonalu is here. Shall we follow the drum?
+  te: ఢం ఢం, డప్పు మోగుతోంది. బోనాల పండుగ వచ్చేసింది. డప్పు వెనకే వెళ్దామా?
+  hi: ढम, ढम, डप्पु बज रहा है। बोनालु का त्योहार आ गया। चलो, ढोल के पीछे चलें?
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: You remembered that all by yourself.
+  te: అదంతా నువ్వే గుర్తు పెట్టుకున్నావు.
+  hi: यह सब तुम्हें खुद याद रहा।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Almost there. Look at the picture once more. What do you see first?
+  te: దాదాపు వచ్చేసింది. బొమ్మని ఇంకోసారి చూడు. మొదట ఏం కనిపిస్తోంది?
+  hi: लगभग हो गया। तस्वीर एक बार और देखो। सबसे पहले क्या दिखता है?
 
 == LESSON 01: What is Bonalu? ==
 SAY l1-what
@@ -112,9 +112,9 @@ ASK l1-name [name-it]
   hi: यह क्या है?
   answer: bonam
 ASK l1-which [which-one]
-  en: Where is the dappu, the drum? Show me!
-  te: డప్పు ఏది? చూపించు!
-  hi: डप्पु, यानी ढोल, कहाँ है? दिखाओ!
+  en: Dum, dum, dum. Which one is the dappu, the drum? Show me.
+  te: ఢం ఢం ఢం. డప్పు ఏది? చూపించు.
+  hi: ढम, ढम, ढम। डप्पु, यानी ढोल, कौन-सा है? दिखाओ।
   answer: dappu
   options: dappu, neem-leaves, pothuraju
 ASK l1-tos [true-or-silly]
@@ -141,9 +141,9 @@ SAY l2-offer
   te: గుడిలో మహంకాళి అమ్మవారికి బోనం సమర్పిస్తారు. "అమ్మా, థ్యాంక్యూ. అందరినీ ఆరోగ్యంగా చూడు" అని దండం పెడతారు.
   hi: मंदिर में वे महांकाली माता को बोनम चढ़ाते हैं और प्रार्थना करते हैं: "धन्यवाद, माँ। सबको स्वस्थ रखना।"
 SAY l2-places
-  en: Bonalu starts at the temple in Golconda fort. Then come Ujjaini Mahankali in Secunderabad and Lal Darwaza in the old city. The whole month feels like a festival!
-  te: బోనాలు గోల్కొండ కోటలోని గుడిలో మొదలవుతాయి. తర్వాత సికింద్రాబాద్ ఉజ్జయిని మహంకాళి, పాతబస్తీలో లాల్ దర్వాజా బోనాలు. నెల అంతా పండుగ సందడే!
-  hi: बोनालु गोलकोंडा किले के मंदिर से शुरू होता है। फिर सिकंदराबाद में उज्जैनी महांकाली और पुराने शहर में लाल दरवाज़ा के बोनालु। पूरा महीना त्योहार जैसा लगता है!
+  en: Bonalu starts at the temple in Golconda fort. Then come Ujjaini Mahankali in Secunderabad and Lal Darwaza in the old city. The whole month feels like a festival.
+  te: బోనాలు గోల్కొండ కోటలోని గుడిలో మొదలవుతాయి. తర్వాత సికింద్రాబాద్ ఉజ్జయిని మహంకాళి, పాతబస్తీలో లాల్ దర్వాజా బోనాలు. నెల అంతా పండుగ సందడే.
+  hi: बोनालु गोलकोंडा किले के मंदिर से शुरू होता है। फिर सिकंदराबाद में उज्जैनी महांकाली और पुराने शहर में लाल दरवाज़ा के बोनालु। पूरा महीना त्योहार जैसा लगता है।
 SAY l2-safety
   en: The roads are very crowded. Children always hold a grown-up's hand.
   te: రోడ్ల మీద చాలా రద్దీ ఉంటుంది. పిల్లలు ఎప్పుడూ పెద్దవాళ్ళ చేయి పట్టుకొని ఉంటారు.
@@ -154,9 +154,9 @@ ASK l2-talk [talk-time]
   hi: तुम्हारे घर में बोनालु या माता का कोई त्योहार कैसे मनाते हैं? मुझे बताओ!
   ideas: cleaning the house, neem and mango leaves at the door, cooking rice with jaggery, decorating the bonam, new clothes, going to the temple, dappu drums, seeing Pothuraju dance, sharing food with neighbours, a small lamp; any family way is welcome, and "we do not celebrate it" is a fine answer too
 ASK l2-find [show-and-find]
-  en: Find one Bonalu thing at home: neem leaves, turmeric, kumkum, a small pot or a lamp. Tell me what you found!
-  te: ఇంట్లో ఒక బోనాల వస్తువు వెతుకు: వేప ఆకులు, పసుపు, కుంకుమ, చిన్న కుండ, లేదా దీపం. ఏం దొరికిందో చెప్పు!
-  hi: घर में बोनालु की एक चीज़ ढूँढो: नीम की पत्तियाँ, हल्दी, कुमकुम, छोटा घड़ा या दीया। बताओ, क्या मिला!
+  en: Find one Bonalu thing at home: neem leaves, turmeric, kumkum, a small pot or a lamp. Smell it, then tell me what you found.
+  te: ఇంట్లో ఒక బోనాల వస్తువు వెతుకు: వేప ఆకులు, పసుపు, కుంకుమ, చిన్న కుండ, లేదా దీపం. వాసన చూసి, ఏం దొరికిందో చెప్పు.
+  hi: घर में बोनालु की एक चीज़ ढूँढो: नीम की पत्तियाँ, हल्दी, कुमकुम, छोटा घड़ा या दीया। सूँघकर देखो, फिर बताओ क्या मिला।
   ideas: neem leaves, mango leaves, turmeric, kumkum, a small pot, a lamp, rice, jaggery, curd, a new dress; any festival thing the child names
 
 == STORY: fest-bonalu-little-bonam ==
@@ -178,9 +178,9 @@ PAGE 02
   hi: दादी मुस्कुराईं और उसे एक छोटा मिट्टी का घड़ा दिया। दोनों ने मिलकर उसमें चावल, गुड़ और दही भरा।
 PAGE 03
   image: fest-bonalu-little-bonam-p03
-  en: Charan tied fresh neem leaves around the pot. Nanamma helped him put little dots of turmeric and kumkum on it. "So pretty!" said Charan.
-  te: చరణ్ కుండ చుట్టూ పచ్చని వేప ఆకులు కట్టాడు. నానమ్మ సాయంతో పసుపు, కుంకుమ బొట్లు పెట్టాడు. "ఎంత బాగుందో!" అన్నాడు చరణ్.
-  hi: चरण ने घड़े के चारों ओर ताज़ी नीम की पत्तियाँ बाँधीं। दादी की मदद से उसने हल्दी और कुमकुम के छोटे-छोटे टीके लगाए। "कितना सुंदर!" चरण बोला।
+  en: Charan tied fresh neem leaves around the pot. Nanamma helped him put little dots of turmeric and kumkum on it. "So pretty," said Charan.
+  te: చరణ్ కుండ చుట్టూ పచ్చని వేప ఆకులు కట్టాడు. నానమ్మ సాయంతో పసుపు, కుంకుమ బొట్లు పెట్టాడు. "ఎంత బాగుందో," అన్నాడు చరణ్.
+  hi: चरण ने घड़े के चारों ओर ताज़ी नीम की पत्तियाँ बाँधीं। दादी की मदद से उसने हल्दी और कुमकुम के छोटे-छोटे टीके लगाए। "कितना सुंदर," चरण बोला।
 PAGE 04
   image: fest-bonalu-little-bonam-p04
   en: In the morning they walked to the temple. Charan held the little bonam on his head with one hand, and Nanamma's hand with the other. Dum, dum, went the dappu!
@@ -264,7 +264,7 @@ ASK r-tos [true-or-silly]
   hi: सबको स्वस्थ रखने के लिए माता को धन्यवाद कहना ही बोनालु है। सच है या सिल्ली बात?
   answer: yes
 ASK r-tos2 [true-or-silly]
-  en: The bonam pot is filled with ice cream. True, or silly?
-  te: బోనంలో ఐస్ క్రీమ్ నింపుతారు. నిజమా, లేక సిల్లీనా?
-  hi: बोनम में आइसक्रीम भरते हैं। सच है या सिल्ली बात?
+  en: Tammudu says the bonam pot is filled with ice cream. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, బోనంలో ఐస్ క్రీమ్ నింపుతారని. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि बोनम में आइसक्रीम भरते हैं। सच है या सिल्ली बात?
   answer: silly

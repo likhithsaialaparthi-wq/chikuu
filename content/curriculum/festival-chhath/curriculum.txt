@@ -23,17 +23,17 @@ TEACHER NOTES:
 
 == LESSON 00: Chhath Puja is coming ==
 SAY intro
-  en: A festival to say thank you to the Sun is coming! It is called Chhath Puja. Let's learn about it!
-  te: సూర్యుడికి కృతజ్ఞతలు చెప్పే పండుగ వస్తోంది! దాని పేరు ఛఠ్ పూజ. దాని గురించి తెలుసుకుందాం!
-  hi: सूरज देव को धन्यवाद कहने का त्योहार आ रहा है! इसका नाम है छठ पूजा। चलो, इसके बारे में जानें!
+  en: Early morning, cold river, and the whole family walks to the ghat. A thank-you festival for the Sun is coming. It is called Chhath Puja.
+  te: తెల్లవారుజామున, చల్లని నది, కుటుంబమంతా ఘాట్‌కి నడుస్తోంది. సూర్యుడికి కృతజ్ఞతలు చెప్పే పండుగ వస్తోంది. దాని పేరు ఛఠ్ పూజ.
+  hi: सुबह-सुबह ठंडी नदी, और पूरा परिवार घाट की ओर चल रहा है। सूरज देव को धन्यवाद कहने का त्योहार आ रहा है। इसका नाम है छठ पूजा।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: You remembered the little details. That is how stories stay with us.
+  te: చిన్న చిన్న విషయాలు కూడా గుర్తు పెట్టుకున్నావు. అలాగే కథలు మనతో ఉండిపోతాయి.
+  hi: तुम्हें छोटी-छोटी बातें भी याद रहीं। ऐसे ही कहानियाँ हमारे साथ रहती हैं।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, let us look again. Is it something to eat, something to carry or something to light?
+  te: హ్మ్, మళ్ళీ చూద్దాం. ఇది తినేదా, మోసేదా, లేక వెలిగించేదా?
+  hi: हम्म, फिर से देखते हैं। यह खाने की चीज़ है, उठाने की या जलाने की?
 
 == LESSON 01: What is Chhath Puja? ==
 SAY l1-what
@@ -66,9 +66,9 @@ ITEM chhath-soop
   accept-hi: सूप, टोकरी, डलिया, दउरा, बाँस की टोकरी, soop
 ITEM thekua
   image: thekua
-  en: This is thekua, a crunchy sweet made with wheat flour, jaggery and ghee. Yum!
-  te: ఇది ఠేకువా, గోధుమ పిండి, బెల్లం, నెయ్యితో చేసే కరకరలాడే తీపి వంటకం. రుచిగా ఉంటుంది!
-  hi: यह ठेकुआ है, आटे, गुड़ और घी से बनी कुरकुरी मिठाई। वाह, कितना स्वादिष्ट!
+  en: This is thekua, a crunchy sweet made with wheat flour, jaggery and ghee. It smells of ghee and tastes of jaggery.
+  te: ఇది ఠేకువా, గోధుమ పిండి, బెల్లం, నెయ్యితో చేసే కరకరలాడే తీపి వంటకం. నెయ్యి వాసన, బెల్లం రుచి.
+  hi: यह ठेकुआ है, गेहूँ के आटे, गुड़ और घी से बनी कुरकुरी मिठाई। इसमें घी की खुशबू और गुड़ का स्वाद होता है।
   accept-en: thekua, thekuwa, sweet, cookie, biscuit
   accept-te: ఠేకువా, తీపి, స్వీటు, thekua
   accept-hi: ठेकुआ, मिठाई, खजूरिया, thekua
@@ -144,9 +144,9 @@ SAY l2-songs
   te: అందరూ కలిసి పాత ఛఠ్ పాటలు పాడతారు. పొద్దున్నటి పూజ తర్వాత ఠేకువా, పండ్లు అందరికీ పంచుతారు.
   hi: सब मिलकर छठ के पुराने गीत गाते हैं। सुबह के अर्घ्य के बाद ठेकुआ और फल सबमें बाँटे जाते हैं।
 ASK l2-talk [talk-time]
-  en: How can we keep our river or pond clean? Tell me!
-  te: మన నదిని, చెరువుని శుభ్రంగా ఎలా ఉంచాలి? చెప్పు!
-  hi: हम अपनी नदी या तालाब को साफ़ कैसे रखें? बताओ!
+  en: Our river and our pond need friends. How can we keep them clean? Tell me.
+  te: మన నది, చెరువుకి స్నేహితులు కావాలి. వాటిని శుభ్రంగా ఎలా ఉంచాలి? చెప్పు.
+  hi: हमारी नदी और तालाब को दोस्त चाहिए। उन्हें साफ़ कैसे रखें? बताओ।
   ideas: do not throw plastic or rubbish in the water, put waste in the dustbin, help sweep the steps with a grown-up, use clay lamps and leaf plates, tell others kindly; any caring idea is a good answer
 ASK l2-tos [true-or-silly]
   en: Children go into the river alone at Chhath. True, or silly?
@@ -176,9 +176,9 @@ SAY l3-safe
   te: గుర్తుంచుకో, మనం సూర్యుడిని ఎప్పుడూ నేరుగా చూడం. మన కళ్ళకి అది చాలా ప్రకాశవంతం.
   hi: याद रखना, हम सूरज को कभी सीधे नहीं देखते। हमारी आँखों के लिए वह बहुत तेज़ है।
 ASK l3-talk [talk-time]
-  en: What does the sun give us? Tell me one thing!
-  te: సూర్యుడు మనకి ఏమి ఇస్తాడు? ఒక్కటి చెప్పు!
-  hi: सूरज हमें क्या देता है? एक चीज़ बताओ!
+  en: Think of your morning. What does the sun give you? Tell me one thing.
+  te: ఈ ఉదయాన్ని గుర్తు చేసుకో. సూర్యుడు నీకు ఏం ఇస్తాడు? ఒకటి చెప్పు.
+  hi: अपनी सुबह को याद करो। सूरज तुम्हें क्या देता है? एक बात बताओ।
   ideas: light, warmth, food, fruits, rice, dry clothes, day time, playing outside, flowers grow; any answer is a good answer
 ASK l3-tos [true-or-silly]
   en: Plants need sunlight to grow. True, or silly?
@@ -200,12 +200,12 @@ ASK r-which [which-one]
   answer: chhath-ghat
   options: thekua, chhath-ghat, sunrise
 ASK r-tos [true-or-silly]
-  en: At Chhath, families thank the moon at midnight. True, or silly?
-  te: ఛఠ్ పూజలో అర్ధరాత్రి చంద్రుడికి కృతజ్ఞతలు చెబుతారు. నిజమా, లేక సిల్లీనా?
-  hi: छठ पर परिवार आधी रात को चाँद को धन्यवाद कहते हैं। सच है या सिल्ली बात?
+  en: Tammudu says that at Chhath, families thank the moon at midnight. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, ఛఠ్ పూజలో అర్ధరాత్రి చంద్రుడికి కృతజ్ఞతలు చెప్తారని. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि छठ पर आधी रात को चाँद को धन्यवाद कहते हैं। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
-  en: What do you like most about Chhath Puja? Tell me!
-  te: ఛఠ్ పూజలో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు!
-  hi: छठ पूजा की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ!
+  en: What do you like most about Chhath Puja? Tell me. Next time you see the sun, say a small thank you.
+  te: ఛఠ్ పూజలో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు. ఈసారి సూర్యుడిని చూసినప్పుడు, చిన్న థ్యాంక్యూ చెప్పు.
+  hi: छठ पूजा की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ। अगली बार सूरज को देखो तो छोटा-सा धन्यवाद कहना।
   ideas: the thekua, the lamps on the water, the songs, the sunrise, the fruits, cleaning the ghat, being with family; any answer is a good answer

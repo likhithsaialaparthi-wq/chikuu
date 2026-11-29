@@ -22,17 +22,17 @@ TEACHER NOTES:
 
 == LESSON 00: Baisakhi is coming ==
 SAY intro
-  en: Golden wheat, dhol beats and happy dancing! Baisakhi is coming. Let's learn about it!
-  te: బంగారు రంగు గోధుమలు, డోలు మోతలు, సంతోషంగా డాన్సులు! బైసాఖీ వస్తోంది. దాని గురించి తెలుసుకుందాం!
-  hi: सुनहरा गेहूँ, ढोल की थाप और खुशी का नाच! बैसाखी आ रही है। चलो, इसके बारे में जानें!
+  en: Can you hear a dhol far away? Golden wheat, happy dancing. Baisakhi is coming.
+  te: దూరంగా డోలు మోత వినిపిస్తోందా? బంగారు గోధుమలు, సంతోషంగా డాన్సులు. బైసాఖీ వస్తోంది.
+  hi: दूर कहीं ढोल की थाप सुनाई दे रही है? सुनहरा गेहूँ, ख़ुशी का नाच। बैसाखी आ रही है।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: You got it. Now you can tell your friends about Baisakhi.
+  te: నువ్వు కనిపెట్టావు. ఇప్పుడు నీ స్నేహితులకి బైసాఖీ గురించి చెప్పొచ్చు.
+  hi: तुमने पहचान लिया। अब दोस्तों को बैसाखी के बारे में बताओ।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, look again. Where have you seen this? At a field, a fair or a gurdwara?
+  te: ఊ, మళ్ళీ చూడు. ఇది ఎక్కడ చూశావు? పొలంలోనా, జాతరలోనా, గురుద్వారాలోనా?
+  hi: हम्म, फिर से देखो। यह कहाँ देखा है? खेत में, मेले में या गुरुद्वारे में?
 
 == LESSON 01: What is Baisakhi? ==
 SAY l1-what
@@ -48,14 +48,14 @@ SAY l1-when
   te: బైసాఖీ ఏప్రిల్ నెలలో, వసంత కాలంలో వస్తుంది. చాలా కుటుంబాలకి ఇది కొత్త సంవత్సరం మొదలు.
   hi: बैसाखी अप्रैल में, बसंत में आती है। बहुत से परिवारों के लिए यह नए साल की शुरुआत है।
 SAY l1-others
-  en: At the same time, Assam has Bohag Bihu, Bengal has Pohela Boishakh, Kerala has Vishu and Tamil Nadu has Puthandu. So many happy new years!
-  te: అదే సమయంలో అస్సాంలో బోహాగ్ బిహు, బెంగాల్‌లో పొయిలా బొయిశాఖ్, కేరళలో విషు, తమిళనాడులో పుత్తాండు జరుపుకుంటారు. ఎన్ని కొత్త సంవత్సరాలో!
-  hi: इसी समय असम में बोहाग बिहू, बंगाल में पोइला बोइशाख, केरल में विषु और तमिलनाडु में पुथांडु मनाते हैं। कितने सारे नए साल!
+  en: At the same time, Assam has Bohag Bihu, Bengal has Pohela Boishakh, Kerala has Vishu and Tamil Nadu has Puthandu. So many new years in one month.
+  te: అదే సమయంలో అస్సాంలో బోహాగ్ బిహు, బెంగాల్‌లో పొయిలా బొయిశాఖ్, కేరళలో విషు, తమిళనాడులో పుత్తాండు జరుపుకుంటారు. ఒకే నెలలో ఎన్ని కొత్త సంవత్సరాలో.
+  hi: इसी समय असम में बोहाग बिहू, बंगाल में पोइला बोइशाख, केरल में विषु और तमिलनाडु में पुथांडु मनाते हैं। एक ही महीने में कितने सारे नए साल।
 ITEM wheat-harvest
   image: wheat-harvest
-  en: This is a field of golden wheat, ready to cut. Wheat gives us flour for our rotis!
-  te: ఇది బంగారు రంగు గోధుమ పొలం, కోతకి సిద్ధంగా ఉంది. గోధుమలతో మనం తినే రొట్టెల పిండి వస్తుంది!
-  hi: यह सुनहरे गेहूँ का खेत है, कटाई के लिए तैयार। गेहूँ की फ़सल से हमारी रोटी का आटा बनता है!
+  en: This is a field of golden wheat, ready to cut. Wheat gives us the flour for our rotis.
+  te: ఇది బంగారు రంగు గోధుమ పొలం, కోతకి సిద్ధంగా ఉంది. గోధుమలతో మనం తినే రొట్టెల పిండి వస్తుంది.
+  hi: यह सुनहरे गेहूँ का खेत है, कटाई के लिए तैयार। गेहूँ की फ़सल से हमारी रोटी का आटा बनता है।
   accept-en: wheat, wheat field, field, harvest, crop, gehun
   accept-te: గోధుమలు, గోధుమ, గోధుమ పొలం, పొలం, పంట, godhumalu, panta
   accept-hi: गेहूँ, गेहूं, खेत, फ़सल, फसल, गेहूँ की फ़सल, gehun, fasal
@@ -77,9 +77,9 @@ ITEM langar
   accept-hi: लंगर, खाना, भोजन, langar, khana
 ITEM bhangra
   image: bhangra
-  en: This is bhangra, a happy Punjabi dance. Arms go up and feet jump to the dhol!
-  te: ఇది భాంగ్రా, సంతోషంగా ఆడే పంజాబీ డాన్స్. డోలు మోతకి చేతులు పైకి, కాళ్ళు గెంతులు!
-  hi: यह भांगड़ा है, पंजाब का खुशियों भरा नाच। ढोल पर हाथ ऊपर और पैर उछलते हैं!
+  en: This is bhangra, a happy Punjabi dance. Arms go up, feet jump, all to the beat of the dhol.
+  te: ఇది భాంగ్రా, సంతోషంగా ఆడే పంజాబీ డాన్స్. చేతులు పైకి, కాళ్ళు గెంతులు, అంతా డోలు మోతకి తగ్గట్టు.
+  hi: यह भांगड़ा है, पंजाब का खुशियों भरा नाच। हाथ ऊपर, पैर उछलते हैं, सब ढोल की थाप पर।
   accept-en: bhangra, dance, dancing, punjabi dance
   accept-te: భాంగ్రా, డాన్స్, నాట్యం, bhangra, dance
   accept-hi: भांगड़ा, भंगड़ा, नाच, नृत्य, bhangra, naach
@@ -93,17 +93,17 @@ ITEM gidda
   accept-hi: गिद्धा, गिद्दा, नाच, नृत्य, gidda, giddha
 ITEM dhol
   image: dhol
-  en: This is a dhol, a big drum. Dhum, dhum, dhum! It makes everyone want to dance.
-  te: ఇది డోలు, పెద్ద డప్పు. ఢం ఢం ఢం! దాని మోత వింటే అందరికీ డాన్స్ చేయాలనిపిస్తుంది.
-  hi: यह ढोल है, एक बड़ा ड्रम। ढम, ढम, ढम! इसे सुनकर सबका नाचने का मन करता है।
+  en: This is a dhol, a big drum. Dhum, dhum, dhum. Even Dadi's feet start tapping.
+  te: ఇది డోలు, పెద్ద డప్పు. ఢం ఢం ఢం. నాన్నమ్మ కాళ్ళు కూడా తాళం వేస్తాయి.
+  hi: यह ढोल है, एक बड़ा ड्रम। ढम, ढम, ढम। दादी के पैर भी थिरकने लगते हैं।
   accept-en: dhol, drum, drums, dholak
   accept-te: డోలు, డోల్, డప్పు, dolu, dhol
   accept-hi: ढोल, ढोलक, ड्रम, dhol
 ITEM baisakhi-mela
   image: baisakhi-mela
-  en: This is a Baisakhi fair, a mela. There are swings, toys, bangles and yummy snacks!
-  te: ఇది బైసాఖీ జాతర, మేళా. ఉయ్యాలలు, బొమ్మలు, గాజులు, రుచికరమైన తినుబండారాలు!
-  hi: यह बैसाखी का मेला है। झूले, खिलौने, चूड़ियाँ और स्वादिष्ट चीज़ें!
+  en: This is a Baisakhi fair, a mela. There are swings, toys, shiny bangles and hot snacks. Which would you try first?
+  te: ఇది బైసాఖీ జాతర, మేళా. ఉయ్యాలలు, బొమ్మలు, మెరిసే గాజులు, వేడి వేడి తినుబండారాలు. ముందు ఏది చూస్తావు?
+  hi: यह बैसाखी का मेला है। झूले, खिलौने, चमकती चूड़ियाँ और गरमागरम चीज़ें। पहले क्या देखना चाहोगे?
   accept-en: fair, mela, swings, carnival, festival fair
   accept-te: జాతర, మేళా, తిరునాళ్ళు, ఉయ్యాలలు, jatara, mela
   accept-hi: मेला, झूले, मेले, mela
@@ -114,9 +114,9 @@ ASK l1-name [name-it]
   hi: यह सुनहरी फ़सल क्या है? इसके आटे से हमारी रोटी बनती है।
   answer: wheat-harvest
 ASK l1-which [which-one]
-  en: Which one is the gurdwara? Show me!
-  te: గురుద్వారా ఏది? చూపించు!
-  hi: गुरुद्वारा कौन-सा है? दिखाओ!
+  en: Which one is the gurdwara? Look for the building.
+  te: గురుద్వారా ఏది? భవనం చూసి చెప్పు.
+  hi: गुरुद्वारा कौन-सा है? इमारत देखकर बताओ।
   answer: gurdwara
   options: dhol, gurdwara, baisakhi-mela
 ASK l1-tos [true-or-silly]
@@ -143,18 +143,18 @@ SAY l2-seva
   te: చాలా మంది వంట చేయడంలో, వడ్డించడంలో, పళ్ళాలు కడగడంలో సాయం చేస్తారు. ప్రేమతో చేసే ఈ సాయాన్ని సేవ అంటారు.
   hi: बहुत से लोग खाना बनाने, परोसने और थालियाँ धोने में मदद करते हैं। प्यार से की गई इस मदद को सेवा कहते हैं।
 SAY l2-dance
-  en: Later there are fairs. People dance bhangra and gidda to the dhol and say "Happy Baisakhi!"
+  en: Later there are fairs. People dance bhangra and gidda to the dhol, and wish each other "Happy Baisakhi!"
   te: తర్వాత జాతరలు జరుగుతాయి. డోలు మోతకి భాంగ్రా, గిద్దా ఆడుతూ "హ్యాపీ బైసాఖీ!" అంటారు.
   hi: बाद में मेले लगते हैं। लोग ढोल पर भांगड़ा और गिद्धा करते हैं और कहते हैं, "बैसाखी की बधाई!"
 ASK l2-talk [talk-time]
-  en: At the langar, there are many jobs to help with. Which jobs? Tell me!
-  te: లంగర్‌లో సాయం చేయడానికి చాలా పనులు ఉంటాయి. ఏయే పనులు? చెప్పు!
-  hi: लंगर में मदद के लिए बहुत से काम होते हैं। कौन-कौन से काम? बताओ!
+  en: At the langar there are many small jobs. Which one could you do?
+  te: లంగర్‌లో చాలా చిన్న చిన్న పనులు ఉంటాయి. నువ్వు ఏ పని చేయగలవు?
+  hi: लंगर में बहुत से छोटे-छोटे काम होते हैं। तुम्हें कौन-सा काम करना अच्छा लगेगा?
   ideas: serving water, giving rotis, carrying plates, washing plates, sweeping, folding mats, smiling and saying thank you; every kind of help is seva
 ASK l2-plan [plan-it]
-  en: Going to the gurdwara! Take off shoes, go inside and listen, eat at the langar. What comes first?
-  te: గురుద్వారాకి వెళ్తున్నాం! చెప్పులు విడవడం, లోపలికి వెళ్ళి వినడం, లంగర్‌లో తినడం. ముందు ఏది?
-  hi: गुरुद्वारे चलें! जूते उतारना, अंदर जाकर सुनना, लंगर में खाना। सबसे पहले क्या?
+  en: Today we go to the gurdwara. Take off shoes, go inside and listen, eat at the langar. What comes first?
+  te: ఈరోజు గురుద్వారాకి వెళ్తున్నాం. చెప్పులు విడవడం, లోపలికి వెళ్ళి వినడం, లంగర్‌లో తినడం. ముందు ఏది?
+  hi: आज गुरुद्वारे चल रहे हैं। जूते उतारना, अंदर जाकर सुनना, लंगर में खाना। सबसे पहले क्या?
   answer: take off shoes
   options: take off shoes, go inside and listen, eat at the langar
   ideas: take off shoes first (and cover the head, wash hands), then go inside and listen, then eat at the langar
@@ -168,7 +168,7 @@ VALUE: everyone is equal; sharing; helping with love (seva)
 SOURCE: Chikuu story about Baisakhi customs
 PAGE 01
   image: fest-baisakhi-langar-p01
-  en: On Baisakhi morning, Meher woke up early. Outside, the wheat fields shone like gold. "Happy Baisakhi!" said Dadi with a hug.
+  en: On Baisakhi morning, Meher woke up early. Outside, the wheat fields shone like gold in the soft morning light. "Happy Baisakhi!" said Dadi with a hug.
   te: బైసాఖీ రోజు పొద్దున్నే మెహర్ నిద్ర లేచింది. బయట గోధుమ పొలాలు బంగారంలా మెరుస్తున్నాయి. "హ్యాపీ బైసాఖీ!" అని నాన్నమ్మ హత్తుకుంది.
   hi: बैसाखी की सुबह मेहर जल्दी उठी। बाहर गेहूँ के खेत सोने जैसे चमक रहे थे। "बैसाखी की बधाई!" दादी ने गले लगाकर कहा।
 PAGE 02
@@ -198,9 +198,9 @@ PAGE 06
   hi: मेहर एक अनजान लड़की के पास बैठी। दोनों मुस्कुराईं और साथ में खाना खाया। "यहाँ हम सब एक परिवार हैं," दादी ने धीरे से कहा।
 PAGE 07
   image: fest-baisakhi-langar-p07
-  en: After eating, Meher helped pour water for others. Walking home past the golden fields, she said, "Next Baisakhi, I want to help even more!"
-  te: తిన్న తర్వాత మెహర్ అందరికీ నీళ్ళు పోయడంలో సాయం చేసింది. బంగారు పొలాల పక్క నుండి ఇంటికి నడుస్తూ, "వచ్చే బైసాఖీకి ఇంకా ఎక్కువ సాయం చేస్తా!" అంది.
-  hi: खाने के बाद मेहर ने सबको पानी देने में मदद की। सुनहरे खेतों के पास से घर लौटते हुए उसने कहा, "अगली बैसाखी पर मैं और भी ज़्यादा मदद करूँगी!"
+  en: After eating, Meher helped pour water for others. Walking home past the golden fields, she said, "Next Baisakhi, I want to help even more."
+  te: తిన్న తర్వాత మెహర్ అందరికీ నీళ్ళు పోయడంలో సాయం చేసింది. బంగారు పొలాల పక్క నుండి ఇంటికి నడుస్తూ, "వచ్చే బైసాఖీకి ఇంకా ఎక్కువ సాయం చేస్తా" అంది.
+  hi: खाने के बाद मेहर ने सबको पानी देने में मदद की। सुनहरे खेतों के पास से घर लौटते हुए उसने कहा, "अगली बैसाखी पर मैं और भी ज़्यादा मदद करूँगी।"
 ASK bl-floor [story-ask]
   en: Where did everyone sit to eat at the langar?
   te: లంగర్‌లో అందరూ ఎక్కడ కూర్చుని తిన్నారు?
@@ -226,9 +226,9 @@ CHILD-ASKS bl-q-pay
   q-en: Do people pay for the food at the langar?
   q-te: లంగర్‌లో భోజనానికి డబ్బులు ఇవ్వాలా?
   q-hi: क्या लंगर में खाने के पैसे देने पड़ते हैं?
-  a-en: No! Langar is free for everyone, from any home, any place, any faith. People give food, money or their time to help, so that no one goes hungry.
-  a-te: అవసరం లేదు! లంగర్ అందరికీ ఉచితం, ఏ ఇంటి వాళ్ళైనా, ఏ ఊరి వాళ్ళైనా, ఏ మతం వాళ్ళైనా. ఎవరూ ఆకలితో ఉండకూడదని చాలా మంది సరుకులు, డబ్బులు, సమయం ఇచ్చి సాయం చేస్తారు.
-  a-hi: नहीं! लंगर सबके लिए मुफ़्त है, किसी भी घर, किसी भी जगह, किसी भी धर्म के लोग हों। कोई भूखा न रहे, इसलिए लोग राशन, पैसे या अपना समय देकर मदद करते हैं।
+  a-en: No, nobody pays. Langar is free for everyone, from any home, any place, any faith. People give food, money or their time to help, so that no one goes hungry.
+  a-te: అవసరం లేదు, ఎవరూ ఇవ్వక్కర్లేదు. లంగర్ అందరికీ ఉచితం, ఏ ఇంటి వాళ్ళైనా, ఏ ఊరి వాళ్ళైనా, ఏ మతం వాళ్ళైనా. ఎవరూ ఆకలితో ఉండకూడదని చాలా మంది సరుకులు, డబ్బులు, సమయం ఇచ్చి సాయం చేస్తారు.
+  a-hi: नहीं, कोई पैसे नहीं देता। लंगर सबके लिए मुफ़्त है, किसी भी घर, किसी भी जगह, किसी भी धर्म के लोग हों। कोई भूखा न रहे, इसलिए लोग राशन, पैसे या अपना समय देकर मदद करते हैं।
 CHILD-ASKS bl-q-head
   q-en: Why do we cover our heads at the gurdwara?
   q-te: గురుద్వారాలో తల మీద బట్ట ఎందుకు కప్పుకుంటాం?
@@ -250,14 +250,14 @@ changed: none; an original story built from common gurdwara and langar customs (
 == REVIEW: Baisakhi ==
 ASK r-name [name-it]
   image: langar
-  en: What is this free meal for everyone called?
-  te: అందరికీ ఉచితంగా పెట్టే ఈ భోజనాన్ని ఏమంటారు?
-  hi: सबके लिए इस मुफ़्त भोजन को क्या कहते हैं?
+  en: Rows of people eating together on the floor. What is this free meal for everyone called?
+  te: నేల మీద వరుసగా కలిసి తింటున్నారు. అందరికీ ఉచితంగా పెట్టే ఈ భోజనాన్ని ఏమంటారు?
+  hi: ज़मीन पर कतार में साथ बैठकर खा रहे हैं। सबके लिए इस मुफ़्त भोजन को क्या कहते हैं?
   answer: langar
 ASK r-which [which-one]
-  en: Which one is the golden wheat? Show me!
-  te: బంగారు రంగు గోధుమ పొలం ఏది? చూపించు!
-  hi: सुनहरा गेहूँ कौन-सा है? दिखाओ!
+  en: Which one makes our rotis? The golden wheat. Point to it.
+  te: మన రొట్టెలకి పిండి ఇచ్చేది ఏది? బంగారు రంగు గోధుమ. దాన్ని చూపించు.
+  hi: हमारी रोटी का आटा किससे बनता है? सुनहरे गेहूँ से। उसे दिखाओ।
   answer: wheat-harvest
   options: gidda, wheat-harvest, dhol
 ASK r-tos [true-or-silly]
@@ -266,7 +266,7 @@ ASK r-tos [true-or-silly]
   hi: लंगर में सिर्फ़ कुछ लोगों को खाना मिलता है। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
-  en: Which Baisakhi dance do you like more, bhangra or gidda? Show me a step and tell me!
-  te: బైసాఖీ డాన్సుల్లో నీకు ఏది ఎక్కువ ఇష్టం, భాంగ్రానా, గిద్దానా? ఒక స్టెప్ చూపించి చెప్పు!
-  hi: बैसाखी का कौन-सा नाच तुम्हें ज़्यादा अच्छा लगता है, भांगड़ा या गिद्धा? एक स्टेप दिखाओ और बताओ!
+  en: Bhangra or gidda, which one makes your feet itch? Try one step, then tell me.
+  te: భాంగ్రానా, గిద్దానా, ఏది వింటే నీ కాళ్ళు ఆగవు? ఒక స్టెప్ వేసి చెప్పు.
+  hi: भांगड़ा या गिद्धा, किसे सुनकर तुम्हारे पैर रुकते नहीं? एक स्टेप करो और बताओ।
   ideas: bhangra, gidda, both; arms up and shoulders bouncing for bhangra; clapping in a circle for gidda; any answer is a good answer

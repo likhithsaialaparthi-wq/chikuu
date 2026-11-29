@@ -21,17 +21,17 @@ TEACHER NOTES:
 
 == LESSON 00: Children's Day is coming ==
 SAY intro
-  en: Guess what? There is a special day just for children, for you! It is called Children's Day. Let's learn about it together!
-  te: తెలుసా? పిల్లల కోసమే ఒక ప్రత్యేకమైన రోజు ఉంది, నీ కోసం! దాన్ని బాలల దినోత్సవం అంటారు. కలిసి తెలుసుకుందాం!
-  hi: पता है? एक खास दिन सिर्फ़ बच्चों के लिए है, तुम्हारे लिए! उसे बाल दिवस कहते हैं। चलो, साथ में इसके बारे में जानें!
+  en: Today is a day made just for children. Yes, you. It is called Children's Day. Shall we find out why?
+  te: ఈ రోజు పిల్లల కోసమే చేసిన రోజు. అవును, నీ కోసమే. దాన్ని బాలల దినోత్సవం అంటారు. ఎందుకో తెలుసుకుందామా?
+  hi: आज का दिन सिर्फ़ बच्चों के लिए बना है। हाँ, तुम्हारे लिए। इसे बाल दिवस कहते हैं। चलो, जानें क्यों?
 KIND cheer
-  en: Yay! You know it so well!
-  te: హుర్రే! నీకు చాలా బాగా తెలుసు!
-  hi: वाह! तुम्हें तो सब पता है!
+  en: You remembered even the small things. Akka is smiling.
+  te: చిన్న విషయాలు కూడా గుర్తు పెట్టుకున్నావు. అక్క నవ్వుతోంది.
+  hi: तुम्हें छोटी बातें भी याद रहीं। अक्का मुस्कुरा रही है।
 KIND retry
-  en: Nice try! Let's look at the picture once more, together.
-  te: మంచి ప్రయత్నం! కలిసి ఇంకోసారి బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर एक बार और देखें।
+  en: Almost there. Look at the picture again. What is the first thing you see?
+  te: దాదాపు వచ్చేసింది. బొమ్మని మళ్ళీ చూడు. మొదట ఏం కనిపిస్తోంది?
+  hi: लगभग हो गया। तस्वीर फिर से देखो। सबसे पहले क्या दिखता है?
 
 == LESSON 01: What is Children's Day? ==
 SAY l1-what
@@ -68,9 +68,9 @@ ITEM rose
   accept-hi: गुलाब, लाल गुलाब, फूल, gulab, rose
 ITEM teachers-perform
   image: childrens-day-teachers-perform
-  en: On Children's Day, in many schools, the teachers sing and dance on the stage, and the children clap and cheer!
-  te: బాలల దినోత్సవం రోజు చాలా బడుల్లో టీచర్లే స్టేజి మీద పాడతారు, ఆడతారు, పిల్లలు చప్పట్లు కొట్టి సంబరపడతారు!
-  hi: बाल दिवस पर बहुत से स्कूलों में टीचर मंच पर गाते और नाचते हैं, और बच्चे तालियाँ बजाकर खुश होते हैं!
+  en: On Children's Day, in many schools, the teachers sing and dance on the stage. The children clap and cheer.
+  te: బాలల దినోత్సవం రోజు చాలా బడుల్లో టీచర్లే స్టేజి మీద పాడతారు, ఆడతారు. పిల్లలు చప్పట్లు కొట్టి సంబరపడతారు.
+  hi: बाल दिवस पर बहुत से स्कूलों में टीचर मंच पर गाते और नाचते हैं। बच्चे तालियाँ बजाकर खुश होते हैं।
   accept-en: teachers dancing, teachers singing, teachers, stage, programme, show, dance
   accept-te: టీచర్లు, టీచర్ల డాన్స్, స్టేజి, కార్యక్రమం, డాన్స్, పాట, teacher, dance
   accept-hi: टीचर, शिक्षक, मंच, कार्यक्रम, नाच, डांस, गाना, teacher, dance
@@ -115,14 +115,14 @@ ITEM balloon
   accept-te: బెలూన్, బెలూన్లు, బుడగ, balloon
   accept-hi: गुब्बारा, गुब्बारे, ballon, gubbara, balloon
 ASK l1-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: Soft, red and sweet-smelling. What is this?
+  te: మెత్తగా, ఎర్రగా, తియ్యటి వాసనతో ఉంది. ఇది ఏమిటి?
+  hi: मुलायम, लाल और खुशबूदार। यह क्या है?
   answer: rose
 ASK l1-which [which-one]
-  en: Where is the balloon? Show me!
-  te: బెలూన్ ఏది? చూపించు!
-  hi: गुब्बारा कहाँ है? दिखाओ!
+  en: Pop, pop, up in the air. Where is the balloon? Show me.
+  te: టప్‌టప్, గాల్లో ఎగురుతుంది. బెలూన్ ఏది? చూపించు.
+  hi: गुब्बारा हवा में उड़ता है। गुब्बारा कहाँ है? दिखाओ।
   answer: balloon
   options: balloon, book, playground
 ASK l1-tos [true-or-silly]
@@ -133,13 +133,13 @@ ASK l1-tos [true-or-silly]
 
 == LESSON 02: What we do on Children's Day ==
 SAY l2-school
-  en: On Children's Day, school feels like a party! In some schools, children come in colourful clothes instead of uniform.
-  te: బాలల దినోత్సవం రోజు బడి ఒక పార్టీలా ఉంటుంది! కొన్ని బడుల్లో పిల్లలు యూనిఫాం బదులు రంగురంగుల బట్టలు వేసుకుని వస్తారు.
-  hi: बाल दिवस पर स्कूल किसी पार्टी जैसा लगता है! कुछ स्कूलों में बच्चे यूनिफ़ॉर्म की जगह रंग-बिरंगे कपड़े पहनकर आते हैं।
+  en: On Children's Day, school feels like a party. In some schools, children come in colourful clothes instead of uniform.
+  te: బాలల దినోత్సవం రోజు బడి ఒక పార్టీలా ఉంటుంది. కొన్ని బడుల్లో పిల్లలు యూనిఫాం బదులు రంగురంగుల బట్టలు వేసుకుని వస్తారు.
+  hi: बाल दिवस पर स्कूल किसी पार्टी जैसा लगता है। कुछ स्कूलों में बच्चे यूनिफ़ॉर्म की जगह रंग-बिरंगे कपड़े पहनकर आते हैं।
 SAY l2-teachers
-  en: The teachers make a special show for the children. They sing, dance, and even act in funny plays!
-  te: టీచర్లు పిల్లల కోసం ప్రత్యేక కార్యక్రమం చేస్తారు. పాడతారు, డాన్స్ చేస్తారు, సరదా నాటకాలు కూడా వేస్తారు!
-  hi: टीचर बच्चों के लिए खास कार्यक्रम करते हैं। वे गाते हैं, नाचते हैं, और मज़ेदार नाटक भी करते हैं!
+  en: The teachers make a special show for the children. They sing, dance, and even act in funny plays.
+  te: టీచర్లు పిల్లల కోసం ప్రత్యేక కార్యక్రమం చేస్తారు. పాడతారు, డాన్స్ చేస్తారు, సరదా నాటకాలు కూడా వేస్తారు.
+  hi: टीचर बच्चों के लिए खास कार्यक्रम करते हैं। वे गाते हैं, नाचते हैं, और मज़ेदार नाटक भी करते हैं।
 SAY l2-games
   en: There are games and races, drawing and storytelling. Everyone plays together and cheers for each other.
   te: ఆటలు, పరుగు పందేలు, బొమ్మలు గీయడం, కథలు చెప్పడం ఉంటాయి. అందరూ కలిసి ఆడతారు, ఒకరినొకరు ఉత్సాహపరుస్తారు.
@@ -153,14 +153,14 @@ SAY l2-safe
   te: ప్రతి బిడ్డనూ భద్రంగా, సంతోషంగా చూసుకోవాలని బాలల దినోత్సవం పెద్దలకు గుర్తు చేస్తుంది. ఎప్పుడైనా భయంగా అనిపిస్తే, నువ్వు నమ్మే పెద్దవాళ్ళకు చెప్పు.
   hi: बाल दिवस बड़ों को याद दिलाता है कि हर बच्चे को सुरक्षित और खुश रखना है। अगर कभी डर लगे, तो किसी भरोसेमंद बड़े को बताओ।
 ASK l2-talk [talk-time]
-  en: What is the most fun thing on Children's Day: the games, the teachers' show, the balloons or the sweets? Tell me!
-  te: బాలల దినోత్సవం రోజు అన్నిటికంటే సరదా ఏది: ఆటలా, టీచర్ల కార్యక్రమమా, బెలూన్లా, లేక మిఠాయిలా? నాకు చెప్పు!
-  hi: बाल दिवस पर सबसे मज़ेदार क्या है: खेल, टीचरों का कार्यक्रम, गुब्बारे या मिठाई? मुझे बताओ!
+  en: Which part would you like best on Children's Day: the games, the teachers' show, the balloons or the sweets? Tell me.
+  te: బాలల దినోత్సవం రోజు నీకు ఏది బాగా నచ్చుతుంది: ఆటలా, టీచర్ల కార్యక్రమమా, బెలూన్లా, లేక మిఠాయిలా? చెప్పు.
+  hi: बाल दिवस पर तुम्हें क्या सबसे अच्छा लगेगा: खेल, टीचरों का कार्यक्रम, गुब्बारे या मिठाई? बताओ।
   ideas: the sack race, the lemon-and-spoon race, teachers dancing on stage, a funny play, colourful clothes, balloons, sweets and treats, drawing, a story, a rose for Chacha Nehru, playing with friends; any answer is welcome, and "I have not seen it yet" is fine too
 ASK l2-find [show-and-find]
-  en: Every child has the right to play. Find your favourite toy or book at home, and show me!
-  te: ప్రతి బిడ్డకూ ఆడుకునే హక్కు ఉంది. ఇంట్లో నీకు బాగా ఇష్టమైన బొమ్మ గానీ, పుస్తకం గానీ వెతికి చూపించు!
-  hi: हर बच्चे को खेलने का हक़ है। घर में अपना सबसे प्यारा खिलौना या किताब ढूँढो और मुझे दिखाओ!
+  en: Every child has the right to play. Find your favourite toy or book at home, and show me. Then play with it for a while.
+  te: ప్రతి బిడ్డకూ ఆడుకునే హక్కు ఉంది. ఇంట్లో నీకు బాగా ఇష్టమైన బొమ్మ గానీ, పుస్తకం గానీ వెతికి చూపించు. తర్వాత కాసేపు దానితో ఆడుకో.
+  hi: हर बच्चे को खेलने का हक़ है। घर में अपना सबसे प्यारा खिलौना या किताब ढूँढो और मुझे दिखाओ। फिर थोड़ी देर उससे खेलो।
   ideas: a teddy, a ball, a doll, a toy car, building blocks, a picture book, a colouring book, a kite, a puzzle; any favourite thing is a good answer
 
 == STORY: fest-childrens-day-rose ==
@@ -252,9 +252,9 @@ Jawaharlal Nehru was born on 14 November 1889 in Allahabad (now Prayagraj). He s
 
 == REVIEW: Children's Day fun ==
 ASK r-name [name-it]
-  en: Who is this?
-  te: ఈయన ఎవరు?
-  hi: ये कौन हैं?
+  en: He wore a fresh rose on his coat. Who is this?
+  te: ఈయన కోటు మీద తాజా గులాబీ ఉంది. ఈయన ఎవరు?
+  hi: इनके कोट पर ताज़ा गुलाब है। ये कौन हैं?
   answer: nehru-portrait
 ASK r-which [which-one]
   en: Where is the playground? Show me!
@@ -263,9 +263,9 @@ ASK r-which [which-one]
   answer: playground
   options: playground, rose, school
 ASK r-tos [true-or-silly]
-  en: Only grown-ups have the right to play. True, or silly?
-  te: ఆడుకునే హక్కు పెద్దవాళ్ళకు మాత్రమే ఉంది. నిజమా, లేక సిల్లీనా?
-  hi: खेलने का हक़ सिर्फ़ बड़ों को है। सच है या सिल्ली बात?
+  en: Tammudu says only grown-ups have the right to play. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, ఆడుకునే హక్కు పెద్దవాళ్ళకు మాత్రమే ఉందని. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि खेलने का हक़ सिर्फ़ बड़ों को है। सच है या सिल्ली बात?
   answer: silly
 ASK r-tos2 [true-or-silly]
   en: Chacha Nehru loved children and roses. True, or silly?

@@ -21,31 +21,31 @@ TEACHER NOTES:
 
 == LESSON 00: How do we feel? ==
 SAY intro
-  en: Hello! Today we talk about feelings. Every feeling is okay!
-  te: హలో! ఈరోజు మన భావాల గురించి మాట్లాడుకుందాం. ఏ భావమైనా పర్వాలేదు!
-  hi: नमस्ते! आज हम भावनाओं की बात करेंगे। हर भावना ठीक है!
+  en: Hello. Today we talk about feelings. Happy, sad, angry, all of them are okay.
+  te: హలో. ఈరోజు మన భావాల గురించి మాట్లాడుకుందాం. సంతోషం, బాధ, కోపం, అన్నీ పర్వాలేదు.
+  hi: नमस्ते। आज हम भावनाओं की बात करेंगे। ख़ुश, उदास, ग़ुस्सा, सब ठीक हैं।
 KIND cheer
-  en: Super! You know feelings so well!
-  te: సూపర్! నీకు భావాలు బాగా తెలుసు!
-  hi: शाबाश! तुम्हें भावनाएँ बहुत अच्छी तरह पता हैं!
+  en: You looked at the face and found the feeling. That is a kind way to look.
+  te: నువ్వు ముఖం చూసి భావాన్ని కనిపెట్టావు. ఇది చాలా మంచి అలవాటు.
+  hi: तुमने चेहरा देखकर भावना पहचान ली। यह बहुत अच्छी आदत है।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Vennela is smiling. Surya wants to know how you spotted that.
+  te: వెన్నెల నవ్వుతోంది. నువ్వు అది ఎలా కనిపెట్టావో సూర్య తెలుసుకోవాలనుకుంటున్నాడు.
+  hi: वेन्नेला मुस्कुरा रही है। सूर्या जानना चाहता है कि तुमने यह कैसे पहचाना।
 KIND retry
-  en: Nice try! Look at the face once more.
-  te: మంచి ప్రయత్నం! ముఖం మళ్ళీ ఒకసారి చూడు.
-  hi: अच्छी कोशिश! चेहरा एक बार फिर देखो।
+  en: Almost there. Look at the eyes and the mouth. What are they doing?
+  te: దాదాపు వచ్చింది. కళ్ళు, నోరు చూడు. అవి ఏం చేస్తున్నాయి?
+  hi: बस थोड़ा और। आँखें और मुँह देखो। वे क्या कर रहे हैं?
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: Hmm, let us do it together. I will make the face too.
+  te: సరే, కలిసి చేద్దాం. నేను కూడా ఆ ముఖం పెడతాను.
+  hi: चलो, साथ में करते हैं। हम भी वैसा चेहरा बनाते हैं।
 
 == LESSON 01: Happy, sad, angry ==
 SAY l1-intro
-  en: Every feeling is okay. We all have them!
-  te: ఏ భావం వచ్చినా పర్వాలేదు. అందరికీ వస్తాయి!
-  hi: हर भावना ठीक है। सबको ऐसा लगता है!
+  en: Every feeling is okay. Even Akka has them, and so does Thatha.
+  te: ఏ భావం వచ్చినా పర్వాలేదు. అక్కకి, తాతయ్యకి కూడా వస్తాయి.
+  hi: हर भावना ठीक है। अक्का को भी आती हैं, दादाजी को भी।
 ITEM feeling-happy
   image: feeling-happy
   en: Surya is happy. See his big smile!
@@ -93,9 +93,9 @@ ASK l1-if [what-would-you-do]
 
 == LESSON 02: Scared, surprised, excited ==
 SAY l2-intro
-  en: Three new feelings today. Look at the faces!
-  te: ఈరోజు మూడు కొత్త భావాలు. ముఖాలు చూడు!
-  hi: आज तीन नई भावनाएँ। चेहरे देखो!
+  en: Three new feelings today. Look closely at each face. What do you notice?
+  te: ఈరోజు మూడు కొత్త భావాలు. ఒక్కో ముఖం జాగ్రత్తగా చూడు. ఏం కనిపిస్తోంది?
+  hi: आज तीन नई भावनाएँ। हर चेहरा ध्यान से देखो। क्या दिखा?
 ITEM feeling-scared
   image: feeling-scared
   en: Tammudu is scared. The thunder went boom!
@@ -150,9 +150,9 @@ ASK l2-if [what-would-you-do]
 
 == LESSON 03: Shy, proud, worried, calm ==
 SAY l3-intro
-  en: Some feelings are quiet ones. Let us look.
-  te: కొన్ని భావాలు నెమ్మదిగా ఉంటాయి. చూద్దాం.
-  hi: कुछ भावनाएँ धीमी होती हैं। चलो देखें।
+  en: Some feelings are quiet. They sit inside, like a bunny in the grass.
+  te: కొన్ని భావాలు నిశ్శబ్దంగా ఉంటాయి. గడ్డిలో కుందేలులా లోపల కూర్చుంటాయి.
+  hi: कुछ भावनाएँ चुपचाप होती हैं। घास में खरगोश की तरह अंदर बैठी रहती हैं।
 ITEM feeling-shy
   image: feeling-shy
   en: Vennela feels shy. She hides behind her hands.
@@ -208,9 +208,9 @@ ASK l3-if [what-would-you-do]
 
 == LESSON 04: When we feel angry ==
 SAY l4-intro
-  en: Feeling angry is okay. We do not hit. We calm down.
-  te: కోపం రావడం పర్వాలేదు. మనం కొట్టం. మెల్లగా శాంతిస్తాం.
-  hi: ग़ुस्सा आना ठीक है। हम मारते नहीं। हम शांत होते हैं।
+  en: Feeling angry is okay. Hands stay gentle. First, we calm down.
+  te: కోపం రావడం పర్వాలేదు. చేతులు మెల్లగా ఉంచుతాం. ముందు శాంతిస్తాం.
+  hi: ग़ुस्सा आना ठीक है। हाथ प्यार से रखते हैं। पहले हम शांत होते हैं।
 ITEM help-breath
   image: feelings-help-breath
   en: Take a deep breath. Blow slowly, like a candle.
@@ -236,9 +236,9 @@ ITEM help-water
   accept-te: నీళ్ళు, తాగు, neellu
   accept-hi: पानी, पियो, paani
 ASK l4-breathe [chikuu-says]
-  en: Chikuu says: smell the flower, then blow out the candle!
-  te: చికూ చెబుతోంది: పువ్వు వాసన చూడు, తర్వాత కొవ్వొత్తి ఊదు!
-  hi: चिकू कहता है: फूल सूँघो, फिर मोमबत्ती फूँको!
+  en: Chikuu says: smell the flower, then blow out the candle. Slow and soft.
+  te: చికూ చెబుతోంది: పువ్వు వాసన చూడు, తర్వాత కొవ్వొత్తి ఊదు. మెల్లగా, నెమ్మదిగా.
+  hi: चिकू कहता है: फूल सूँघो, फिर मोमबत्ती फूँको। धीरे-धीरे।
 ASK l4-crayon [what-would-you-do]
   image: feelings-scene-crayon
   en: Your friend took your crayon. You feel angry. What can help?
@@ -253,9 +253,9 @@ ASK l4-talk [talk-time]
 
 == LESSON 05: When we feel sad ==
 SAY l5-intro
-  en: Feeling sad is okay. Crying is okay too.
-  te: బాధ రావడం పర్వాలేదు. ఏడవడం కూడా పర్వాలేదు.
-  hi: उदास होना ठीक है। रोना भी ठीक है।
+  en: Feeling sad is okay. Crying is okay too. Tears help the sadness move out.
+  te: బాధ రావడం పర్వాలేదు. ఏడవడం కూడా పర్వాలేదు. కన్నీళ్ళు బాధను బయటకు పంపుతాయి.
+  hi: उदास होना ठीक है। रोना भी ठीक है। आँसू उदासी को बाहर निकालते हैं।
 ITEM help-talk
   image: feelings-help-talk
   en: Talk to Amma or Nanna. Tell them how you feel.
@@ -266,9 +266,9 @@ ITEM help-talk
   accept-hi: बात, बताओ, माँ, पापा, baat
 ITEM help-hug
   image: feelings-help-hug
-  en: A big hug helps. Ask for one!
-  te: గట్టి కౌగిలింత బాగుంటుంది. అడుగు!
-  hi: एक बड़ी झप्पी मदद करती है। माँग लो!
+  en: A big hug helps. Ask Amma or Ammamma for one today.
+  te: గట్టి కౌగిలింత బాగుంటుంది. ఈరోజు అమ్మని లేదా అమ్మమ్మని అడుగు.
+  hi: एक बड़ी झप्पी मदद करती है। आज माँ या नानी से माँग लो।
   accept-en: hug, a hug
   accept-te: కౌగిలింత, హత్తుకో, hug
   accept-hi: झप्पी, गले लगना, jhappi, hug
@@ -296,9 +296,9 @@ ASK l5-balloon [what-would-you-do]
 
 == LESSON 06: Being kind when a friend is sad ==
 SAY l6-intro
-  en: When a friend is sad, we can be kind.
-  te: స్నేహితులు బాధగా ఉంటే, మనం దయగా ఉండాలి.
-  hi: जब दोस्त उदास हो, हम प्यार से मदद करें।
+  en: A friend at school is sad, and nobody is talking to them. What now?
+  te: బడిలో ఒక స్నేహితుడు బాధగా ఉన్నాడు, ఎవరూ మాట్లాడట్లేదు. ఇప్పుడు ఏం చేద్దాం?
+  hi: स्कूल में एक दोस्त उदास है, कोई बात नहीं कर रहा। अब क्या करें?
 ITEM kind-ask
   image: feelings-kind-ask
   en: Ask, 'Are you okay?'
@@ -336,16 +336,16 @@ ASK l6-new [what-would-you-do]
   hi: पहले दिन एक नया बच्चा शर्मा रहा है। तब क्या करें?
   ideas: say hello; tell your name; ask them to play; sit with them; share crayons
 ASK l6-talk [talk-time]
-  en: What made you happy today?
-  te: ఈరోజు నిన్ను ఏది సంతోషపెట్టింది?
-  hi: आज तुम्हें किस बात से ख़ुशी मिली?
+  en: What made you smile today?
+  te: ఈరోజు నిన్ను ఏది నవ్వించింది?
+  hi: आज किस बात पर तुम्हें हँसी आई?
   ideas: playing, a friend, food, a story, Amma or Nanna, school; the friend shares one happy thing too
 
 == REVIEW: All our feelings ==
 SAY r-intro
-  en: Let us look at all our feelings again!
-  te: మన భావాలన్నీ మళ్ళీ చూద్దాం!
-  hi: चलो, सारी भावनाएँ फिर से देखते हैं!
+  en: Faces, faces, faces. Let us look at all our feelings once more.
+  te: ముఖాలే ముఖాలు. మన భావాలన్నీ ఇంకోసారి చూద్దాం.
+  hi: चेहरे ही चेहरे। चलो, सारी भावनाएँ एक बार और देखते हैं।
 ASK r-face1 [feelings-face]
   image: feeling-happy
   en: How does Surya feel?
@@ -374,11 +374,11 @@ ASK r-if [what-would-you-do]
   hi: पार्क में तुम्हारा खिलौना खो गया। तुम्हें कैसा लगेगा?
   ideas: sad, worried, upset; any feeling word is fine; then: tell Amma or Nanna
 ASK r-breathe [chikuu-says]
-  en: Chikuu says: take a big breath, and count to five!
-  te: చికూ చెబుతోంది: గట్టిగా ఊపిరి పీల్చు, ఐదు వరకు లెక్కపెట్టు!
-  hi: चिकू कहता है: गहरी साँस लो, और पाँच तक गिनो!
+  en: Chikuu says: take a big breath, and count to five. Do it again at home when you feel cross.
+  te: చికూ చెబుతోంది: గట్టిగా ఊపిరి పీల్చు, ఐదు వరకు లెక్కపెట్టు. కోపం వస్తే ఇంట్లో కూడా ఇలా చెయ్యి.
+  hi: चिकू कहता है: गहरी साँस लो, और पाँच तक गिनो। ग़ुस्सा आए तो घर पर भी करना।
 ASK r-talk [talk-time]
-  en: What made you happy today?
-  te: ఈరోజు నిన్ను ఏది సంతోషపెట్టింది?
-  hi: आज तुम्हें किस बात से ख़ुशी मिली?
+  en: Last one. Tell me one happy thing from today.
+  te: చివరిది. ఈరోజు జరిగిన ఒక సంతోషమైన విషయం చెప్పు.
+  hi: आख़िरी सवाल। आज की एक ख़ुशी की बात बताओ।
   ideas: any happy moment; the friend listens, repeats it warmly and shares one of its own

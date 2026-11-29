@@ -19,21 +19,21 @@ TEACHER NOTES:
 
 == LESSON 00: Hello letters ==
 SAY intro
-  en: Today we start a new game: letters! Each letter has a name and a friend word.
-  te: ఈ రోజు కొత్త ఆట మొదలు పెడదాం: అక్షరాలు! ప్రతి అక్షరానికి ఒక పేరు, ఒక స్నేహిత పదం ఉంటాయి.
-  hi: आज हम नया खेल शुरू करते हैं: अक्षर! हर अक्षर का एक नाम है और एक दोस्त शब्द।
+  en: Today we start a letter game. Every letter has a name, and a friend word to go with it.
+  te: ఈ రోజు అక్షరాల ఆట మొదలు పెడదాం. ప్రతి అక్షరానికి ఒక పేరు, దానికి తోడుగా ఒక స్నేహిత పదం ఉంటాయి.
+  hi: आज हम अक्षरों का खेल शुरू करते हैं। हर अक्षर का एक नाम है, और उसके साथ एक दोस्त शब्द।
 SAY abc-chant
-  en: A, B, C, D, E, F, G... let's say them slowly together, one each week!
-  te: ఏ, బీ, సీ, డీ, ఈ, ఎఫ్, జీ... ప్రతి వారం ఒక్కటి, మెల్లగా కలిసి చెప్దాం!
-  hi: ए, बी, सी, डी, ई, एफ़, जी... हर हफ़्ते एक, धीरे-धीरे साथ में बोलेंगे!
+  en: A, B, C, D, E, F, G... we will say them slowly, one new letter each week. Tell Amma at home!
+  te: ఏ, బీ, సీ, డీ, ఈ, ఎఫ్, జీ... ప్రతి వారం ఒక కొత్త అక్షరం, మెల్లగా చెప్దాం. ఇంట్లో అమ్మకి చెప్పు!
+  hi: ए, बी, सी, डी, ई, एफ़, जी... हर हफ़्ते एक नया अक्षर, धीरे-धीरे बोलेंगे। घर पर माँ को बताना!
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! बहुत अच्छा बोला!
+  en: You said every sound, nice and clear.
+  te: ప్రతి శబ్దం స్పష్టంగా చెప్పావు.
+  hi: तुमने हर आवाज़ साफ़ बोली।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost there. Listen to the first sound, then say it with me.
+  te: దాదాపు వచ్చింది. మొదటి శబ్దం విను, తర్వాత నాతో చెప్పు.
+  hi: बस थोड़ा और। पहली आवाज़ सुनो, फिर मेरे साथ बोलो।
 
 == LESSON 01: A a ==
 ITEM letter-a
@@ -53,15 +53,15 @@ ITEM apple
   accept-te: ఆపిల్, ఆపిల్ పండు, apple, apil
   accept-hi: एप्पल, सेब, apple, seb
 ASK a-which [which-one]
-  en: Which one starts with A?
-  te: 'ఏ' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: ए से कौन शुरू होता है?
+  en: Look at the pictures. Which one starts with A?
+  te: బొమ్మలు చూడు. 'ఏ' అక్షరంతో మొదలయ్యేది ఏది?
+  hi: तस्वीरें देखो। ए से कौन शुरू होता है?
   answer: apple
   options: apple, hat, parrot
 ASK a-trace [trace-it]
-  en: Now draw A with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో ఏ రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से ए बनाओ!
+  en: First draw A in the air. Then draw it on the phone.
+  te: ముందు గాల్లో ఏ రాయి. తర్వాత ఫోన్ మీద రాయి.
+  hi: पहले हवा में ए बनाओ। फिर फ़ोन पर बनाओ।
 
 == LESSON 02: B b ==
 ITEM letter-b
@@ -81,15 +81,15 @@ ITEM ball
   accept-te: బాల్, బంతి, ball, banti
   accept-hi: बॉल, गेंद, ball, gend
 ASK b-which [which-one]
-  en: Which one starts with B?
-  te: 'బీ' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: बी से कौन शुरू होता है?
+  en: Surya found three things. Which one starts with B?
+  te: సూర్యకి మూడు వస్తువులు దొరికాయి. 'బీ' తో మొదలయ్యేది ఏది?
+  hi: सूर्या को तीन चीज़ें मिलीं। बी से कौन शुरू होता है?
   answer: ball
   options: ball, ice-cream, queen
 ASK b-trace [trace-it]
-  en: Now draw B with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో బీ రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से बी बनाओ!
+  en: Draw B on the phone, slow like writing in sand.
+  te: ఇసుకలో రాసినట్టు, మెల్లగా ఫోన్ మీద బీ రాయి.
+  hi: रेत पर लिखने की तरह, धीरे से फ़ोन पर बी बनाओ।
 
 == LESSON 03: C c ==
 ITEM letter-c
@@ -109,15 +109,15 @@ ITEM cat
   accept-te: క్యాట్, పిల్లి, cat, pilli
   accept-hi: कैट, बिल्ली, cat, billi
 ASK c-which [which-one]
-  en: Which one starts with C?
-  te: 'సీ' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: सी से कौन शुरू होता है?
+  en: Say the three names slowly. Which one starts with C?
+  te: మూడు పేర్లూ మెల్లగా చెప్పు. 'సీ' తో మొదలయ్యేది ఏది?
+  hi: तीनों नाम धीरे-धीरे बोलो। सी से कौन शुरू होता है?
   answer: cat
   options: cat, jackfruit, rabbit
 ASK c-trace [trace-it]
-  en: Now draw C with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో సీ రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से सी बनाओ!
+  en: Your turn. Draw C with your finger on the phone.
+  te: నీ వంతు. ఫోన్ మీద వేలితో సీ రాయి.
+  hi: तुम्हारी बारी। फ़ोन पर उँगली से सी बनाओ।
 
 == LESSON 04: D d ==
 ITEM letter-d
@@ -165,15 +165,15 @@ ITEM egg
   accept-te: ఎగ్, గుడ్డు, egg, guddu
   accept-hi: एग, अंडा, egg, anda
 ASK e-which [which-one]
-  en: Which one starts with E?
-  te: 'ఈ' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: ई से कौन शुरू होता है?
+  en: Look at the pictures. Which one starts with E?
+  te: బొమ్మలు చూడు. 'ఈ' అక్షరంతో మొదలయ్యేది ఏది?
+  hi: तस्वीरें देखो। ई से कौन शुरू होता है?
   answer: egg
   options: egg, lion, tiger
 ASK e-trace [trace-it]
-  en: Now draw E with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో ఈ రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से ई बनाओ!
+  en: First draw E in the air. Then draw it on the phone.
+  te: ముందు గాల్లో ఈ రాయి. తర్వాత ఫోన్ మీద రాయి.
+  hi: पहले हवा में ई बनाओ। फिर फ़ोन पर बनाओ।
 
 == LESSON 06: F f ==
 ITEM letter-f
@@ -193,21 +193,21 @@ ITEM fish
   accept-te: ఫిష్, చేప, fish, chepa
   accept-hi: फ़िश, मछली, fish, machhli
 ASK f-which [which-one]
-  en: Which one starts with F?
-  te: 'ఎఫ్' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: एफ़ से कौन शुरू होता है?
+  en: Surya found three things. Which one starts with F?
+  te: సూర్యకి మూడు వస్తువులు దొరికాయి. 'ఎఫ్' తో మొదలయ్యేది ఏది?
+  hi: सूर्या को तीन चीज़ें मिलीं। एफ़ से कौन शुरू होता है?
   answer: fish
   options: fish, mango, umbrella
 ASK f-trace [trace-it]
-  en: Now draw F with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో ఎఫ్ రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से एफ़ बनाओ!
+  en: Draw F on the phone, slow like writing in sand.
+  te: ఇసుకలో రాసినట్టు, మెల్లగా ఫోన్ మీద ఎఫ్ రాయి.
+  hi: रेत पर लिखने की तरह, धीरे से फ़ोन पर एफ़ बनाओ।
 
 == REVIEW: A to F ==
 SAY review-intro-f
-  en: Let's play with the letters we know! I say a letter, you tell me its friend word.
-  te: మనకు తెలిసిన అక్షరాలతో ఆడుకుందాం! నేను అక్షరం చెప్తా, నువ్వు దాని స్నేహిత పదం చెప్పు.
-  hi: जो अक्षर हमें आते हैं, उनसे खेलते हैं! मैं अक्षर बोलूँगा, तुम उसका दोस्त शब्द बताओ।
+  en: Let us play with the letters we know. I say a letter, you tell me its friend word.
+  te: మనకు తెలిసిన అక్షరాలతో ఆడుకుందాం. నేను అక్షరం చెప్తా, నువ్వు దాని స్నేహిత పదం చెప్పు.
+  hi: जो अक्षर हमें आते हैं, उनसे खेलते हैं। मैं अक्षर बोलूँगा, तुम उसका दोस्त शब्द बताओ।
 ASK review-a [letter-picture]
   en: A for...?
   te: ఏ ఫర్...?
@@ -257,15 +257,15 @@ ITEM grapes
   accept-te: గ్రేప్స్, ద్రాక్ష, grapes, draksha
   accept-hi: ग्रेप्स, अंगूर, grapes, angoor
 ASK g-which [which-one]
-  en: Which one starts with G?
-  te: 'జీ' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: जी से कौन शुरू होता है?
+  en: Say the three names slowly. Which one starts with G?
+  te: మూడు పేర్లూ మెల్లగా చెప్పు. 'జీ' తో మొదలయ్యేది ఏది?
+  hi: तीनों नाम धीरे-धीरे बोलो। जी से कौन शुरू होता है?
   answer: grapes
   options: grapes, nest, van
 ASK g-trace [trace-it]
-  en: Now draw G with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో జీ రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से जी बनाओ!
+  en: Your turn. Draw G with your finger on the phone.
+  te: నీ వంతు. ఫోన్ మీద వేలితో జీ రాయి.
+  hi: तुम्हारी बारी। फ़ोन पर उँगली से जी बनाओ।
 
 == LESSON 08: H h ==
 ITEM letter-h
@@ -313,15 +313,15 @@ ITEM ice-cream
   accept-te: ఐస్ క్రీమ్, ice cream
   accept-hi: आइसक्रीम, ice cream
 ASK i-which [which-one]
-  en: Which one starts with I?
-  te: 'ఐ' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: आई से कौन शुरू होता है?
+  en: Look at the pictures. Which one starts with I?
+  te: బొమ్మలు చూడు. 'ఐ' అక్షరంతో మొదలయ్యేది ఏది?
+  hi: तस्वीरें देखो। आई से कौन शुरू होता है?
   answer: ice-cream
   options: ice-cream, parrot, box
 ASK i-trace [trace-it]
-  en: Now draw I with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో ఐ రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से आई बनाओ!
+  en: First draw I in the air. Then draw it on the phone.
+  te: ముందు గాల్లో ఐ రాయి. తర్వాత ఫోన్ మీద రాయి.
+  hi: पहले हवा में आई बनाओ। फिर फ़ोन पर बनाओ।
 
 == LESSON 10: J j ==
 ITEM letter-j
@@ -341,15 +341,15 @@ ITEM jackfruit
   accept-te: జాక్‌ఫ్రూట్, పనస పండు, jackfruit, panasa pandu
   accept-hi: जैकफ़्रूट, कटहल, jackfruit, kathal
 ASK j-which [which-one]
-  en: Which one starts with J?
-  te: 'జే' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: जे से कौन शुरू होता है?
+  en: Surya found three things. Which one starts with J?
+  te: సూర్యకి మూడు వస్తువులు దొరికాయి. 'జే' తో మొదలయ్యేది ఏది?
+  hi: सूर्या को तीन चीज़ें मिलीं। जे से कौन शुरू होता है?
   answer: jackfruit
   options: jackfruit, queen, yo-yo
 ASK j-trace [trace-it]
-  en: Now draw J with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో జే రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से जे बनाओ!
+  en: Draw J on the phone, slow like writing in sand.
+  te: ఇసుకలో రాసినట్టు, మెల్లగా ఫోన్ మీద జే రాయి.
+  hi: रेत पर लिखने की तरह, धीरे से फ़ोन पर जे बनाओ।
 
 == LESSON 11: K k ==
 ITEM letter-k
@@ -369,15 +369,15 @@ ITEM kite
   accept-te: కైట్, గాలిపటం, kite, galipatam
   accept-hi: काइट, पतंग, kite, patang
 ASK k-which [which-one]
-  en: Which one starts with K?
-  te: 'కే' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: के से कौन शुरू होता है?
+  en: Say the three names slowly. Which one starts with K?
+  te: మూడు పేర్లూ మెల్లగా చెప్పు. 'కే' తో మొదలయ్యేది ఏది?
+  hi: तीनों नाम धीरे-धीरे बोलो। के से कौन शुरू होता है?
   answer: kite
   options: kite, rabbit, zebra
 ASK k-trace [trace-it]
-  en: Now draw K with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో కే రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से के बनाओ!
+  en: Your turn. Draw K with your finger on the phone.
+  te: నీ వంతు. ఫోన్ మీద వేలితో కే రాయి.
+  hi: तुम्हारी बारी। फ़ोन पर उँगली से के बनाओ।
 
 == LESSON 12: L l ==
 ITEM letter-l
@@ -409,9 +409,9 @@ ASK l-trace [trace-it]
 
 == REVIEW: G to L ==
 SAY review-intro-l
-  en: Let's play with the letters we know! I say a letter, you tell me its friend word.
-  te: మనకు తెలిసిన అక్షరాలతో ఆడుకుందాం! నేను అక్షరం చెప్తా, నువ్వు దాని స్నేహిత పదం చెప్పు.
-  hi: जो अक्षर हमें आते हैं, उनसे खेलते हैं! मैं अक्षर बोलूँगा, तुम उसका दोस्त शब्द बताओ।
+  en: Letter game time. I say a letter, and you find its friend word.
+  te: అక్షరాల ఆట టైమ్. నేను అక్షరం చెప్తా, నువ్వు దాని స్నేహిత పదం కనిపెట్టు.
+  hi: अक्षरों का खेल। मैं अक्षर बोलूँगा, तुम उसका दोस्त शब्द ढूँढो।
 ASK review-g [letter-picture]
   en: G for...?
   te: జీ ఫర్...?
@@ -461,15 +461,15 @@ ITEM mango
   accept-te: మ్యాంగో, మామిడి పండు, mango, mamidi pandu
   accept-hi: मैंगो, आम, mango, aam
 ASK m-which [which-one]
-  en: Which one starts with M?
-  te: 'ఎమ్' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: एम से कौन शुरू होता है?
+  en: Look at the pictures. Which one starts with M?
+  te: బొమ్మలు చూడు. 'ఎమ్' అక్షరంతో మొదలయ్యేది ఏది?
+  hi: तस्वीरें देखो। एम से कौन शुरू होता है?
   answer: mango
   options: mango, tiger, ball
 ASK m-trace [trace-it]
-  en: Now draw M with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో ఎమ్ రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से एम बनाओ!
+  en: First draw M in the air. Then draw it on the phone.
+  te: ముందు గాల్లో ఎమ్ రాయి. తర్వాత ఫోన్ మీద రాయి.
+  hi: पहले हवा में एम बनाओ। फिर फ़ोन पर बनाओ।
 
 == LESSON 14: N n ==
 ITEM letter-n
@@ -489,15 +489,15 @@ ITEM nest
   accept-te: నెస్ట్, గూడు, nest, goodu
   accept-hi: नेस्ट, घोंसला, nest, ghonsla
 ASK n-which [which-one]
-  en: Which one starts with N?
-  te: 'ఎన్' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: एन से कौन शुरू होता है?
+  en: Surya found three things. Which one starts with N?
+  te: సూర్యకి మూడు వస్తువులు దొరికాయి. 'ఎన్' తో మొదలయ్యేది ఏది?
+  hi: सूर्या को तीन चीज़ें मिलीं। एन से कौन शुरू होता है?
   answer: nest
   options: nest, umbrella, cat
 ASK n-trace [trace-it]
-  en: Now draw N with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో ఎన్ రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से एन बनाओ!
+  en: Draw N on the phone, slow like writing in sand.
+  te: ఇసుకలో రాసినట్టు, మెల్లగా ఫోన్ మీద ఎన్ రాయి.
+  hi: रेत पर लिखने की तरह, धीरे से फ़ोन पर एन बनाओ।
 
 == LESSON 15: O o ==
 ITEM letter-o
@@ -517,15 +517,15 @@ ITEM orange
   accept-te: ఆరెంజ్, కమలా పండు, orange, kamala pandu
   accept-hi: ऑरेंज, संतरा, orange, santra
 ASK o-which [which-one]
-  en: Which one starts with O?
-  te: 'ఓ' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: ओ से कौन शुरू होता है?
+  en: Say the three names slowly. Which one starts with O?
+  te: మూడు పేర్లూ మెల్లగా చెప్పు. 'ఓ' తో మొదలయ్యేది ఏది?
+  hi: तीनों नाम धीरे-धीरे बोलो। ओ से कौन शुरू होता है?
   answer: orange
   options: orange, van, dog
 ASK o-trace [trace-it]
-  en: Now draw O with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో ఓ రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से ओ बनाओ!
+  en: Your turn. Draw O with your finger on the phone.
+  te: నీ వంతు. ఫోన్ మీద వేలితో ఓ రాయి.
+  hi: तुम्हारी बारी। फ़ोन पर उँगली से ओ बनाओ।
 
 == LESSON 16: P p ==
 ITEM letter-p
@@ -573,15 +573,15 @@ ITEM queen
   accept-te: క్వీన్, రాణి, queen, rani
   accept-hi: क्वीन, रानी, queen, rani
 ASK q-which [which-one]
-  en: Which one starts with Q?
-  te: 'క్యూ' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: क्यू से कौन शुरू होता है?
+  en: Look at the pictures. Which one starts with Q?
+  te: బొమ్మలు చూడు. 'క్యూ' అక్షరంతో మొదలయ్యేది ఏది?
+  hi: तस्वीरें देखो। क्यू से कौन शुरू होता है?
   answer: queen
   options: queen, box, fish
 ASK q-trace [trace-it]
-  en: Now draw Q with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో క్యూ రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से क्यू बनाओ!
+  en: First draw Q in the air. Then draw it on the phone.
+  te: ముందు గాల్లో క్యూ రాయి. తర్వాత ఫోన్ మీద రాయి.
+  hi: पहले हवा में क्यू बनाओ। फिर फ़ोन पर बनाओ।
 
 == LESSON 18: R r ==
 ITEM letter-r
@@ -601,21 +601,21 @@ ITEM rabbit
   accept-te: ర్యాబిట్, కుందేలు, rabbit, kundelu
   accept-hi: रैबिट, खरगोश, rabbit, khargosh
 ASK r-which [which-one]
-  en: Which one starts with R?
-  te: 'ఆర్' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: आर से कौन शुरू होता है?
+  en: Surya found three things. Which one starts with R?
+  te: సూర్యకి మూడు వస్తువులు దొరికాయి. 'ఆర్' తో మొదలయ్యేది ఏది?
+  hi: सूर्या को तीन चीज़ें मिलीं। आर से कौन शुरू होता है?
   answer: rabbit
   options: rabbit, yo-yo, grapes
 ASK r-trace [trace-it]
-  en: Now draw R with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో ఆర్ రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से आर बनाओ!
+  en: Draw R on the phone, slow like writing in sand.
+  te: ఇసుకలో రాసినట్టు, మెల్లగా ఫోన్ మీద ఆర్ రాయి.
+  hi: रेत पर लिखने की तरह, धीरे से फ़ोन पर आर बनाओ।
 
 == REVIEW: M to R ==
 SAY review-intro-r
-  en: Let's play with the letters we know! I say a letter, you tell me its friend word.
-  te: మనకు తెలిసిన అక్షరాలతో ఆడుకుందాం! నేను అక్షరం చెప్తా, నువ్వు దాని స్నేహిత పదం చెప్పు.
-  hi: जो अक्षर हमें आते हैं, उनसे खेलते हैं! मैं अक्षर बोलूँगा, तुम उसका दोस्त शब्द बताओ।
+  en: Surya and Vennela have hidden the words. Say a letter's friend word and they come out.
+  te: సూర్య, వెన్నెల పదాలను దాచేశారు. అక్షరం స్నేహిత పదం చెప్తే అవి బయటికి వస్తాయి.
+  hi: सूर्या और वेन्नेला ने शब्द छिपा दिए हैं। अक्षर का दोस्त शब्द बोलो, तो वे बाहर आ जाते हैं।
 ASK review-m [letter-picture]
   en: M for...?
   te: ఎమ్ ఫర్...?
@@ -665,15 +665,15 @@ ITEM sun
   accept-te: సన్, సూర్యుడు, sun, suryudu
   accept-hi: सन, सूरज, sun, suraj
 ASK s-which [which-one]
-  en: Which one starts with S?
-  te: 'ఎస్' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: एस से कौन शुरू होता है?
+  en: Say the three names slowly. Which one starts with S?
+  te: మూడు పేర్లూ మెల్లగా చెప్పు. 'ఎస్' తో మొదలయ్యేది ఏది?
+  hi: तीनों नाम धीरे-धीरे बोलो। एस से कौन शुरू होता है?
   answer: sun
   options: sun, zebra, hat
 ASK s-trace [trace-it]
-  en: Now draw S with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో ఎస్ రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से एस बनाओ!
+  en: Your turn. Draw S with your finger on the phone.
+  te: నీ వంతు. ఫోన్ మీద వేలితో ఎస్ రాయి.
+  hi: तुम्हारी बारी। फ़ोन पर उँगली से एस बनाओ।
 
 == LESSON 20: T t ==
 ITEM letter-t
@@ -721,15 +721,15 @@ ITEM umbrella
   accept-te: అంబ్రెల్లా, గొడుగు, umbrella, godugu
   accept-hi: अम्ब्रेला, छाता, umbrella, chhata
 ASK u-which [which-one]
-  en: Which one starts with U?
-  te: 'యూ' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: यू से कौन शुरू होता है?
+  en: Look at the pictures. Which one starts with U?
+  te: బొమ్మలు చూడు. 'యూ' అక్షరంతో మొదలయ్యేది ఏది?
+  hi: तस्वीरें देखो। यू से कौन शुरू होता है?
   answer: umbrella
   options: umbrella, ball, jackfruit
 ASK u-trace [trace-it]
-  en: Now draw U with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో యూ రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से यू बनाओ!
+  en: First draw U in the air. Then draw it on the phone.
+  te: ముందు గాల్లో యూ రాయి. తర్వాత ఫోన్ మీద రాయి.
+  hi: पहले हवा में यू बनाओ। फिर फ़ोन पर बनाओ।
 
 == LESSON 22: V v ==
 ITEM letter-v
@@ -749,15 +749,15 @@ ITEM van
   accept-te: వ్యాన్, van
   accept-hi: वैन, van
 ASK v-which [which-one]
-  en: Which one starts with V?
-  te: 'వీ' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: वी से कौन शुरू होता है?
+  en: Surya found three things. Which one starts with V?
+  te: సూర్యకి మూడు వస్తువులు దొరికాయి. 'వీ' తో మొదలయ్యేది ఏది?
+  hi: सूर्या को तीन चीज़ें मिलीं। वी से कौन शुरू होता है?
   answer: van
   options: van, cat, kite
 ASK v-trace [trace-it]
-  en: Now draw V with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో వీ రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से वी बनाओ!
+  en: Draw V on the phone, slow like writing in sand.
+  te: ఇసుకలో రాసినట్టు, మెల్లగా ఫోన్ మీద వీ రాయి.
+  hi: रेत पर लिखने की तरह, धीरे से फ़ोन पर वी बनाओ।
 
 == LESSON 23: W w ==
 ITEM letter-w
@@ -777,15 +777,15 @@ ITEM watch
   accept-te: వాచ్, గడియారం, watch, gadiyaram
   accept-hi: वॉच, घड़ी, watch, ghadi
 ASK w-which [which-one]
-  en: Which one starts with W?
-  te: 'డబ్ల్యూ' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: डब्ल्यू से कौन शुरू होता है?
+  en: Say the three names slowly. Which one starts with W?
+  te: మూడు పేర్లూ మెల్లగా చెప్పు. 'డబ్ల్యూ' తో మొదలయ్యేది ఏది?
+  hi: तीनों नाम धीरे-धीरे बोलो। डब्ल्यू से कौन शुरू होता है?
   answer: watch
   options: watch, dog, lion
 ASK w-trace [trace-it]
-  en: Now draw W with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో డబ్ల్యూ రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से डब्ल्यू बनाओ!
+  en: Your turn. Draw W with your finger on the phone.
+  te: నీ వంతు. ఫోన్ మీద వేలితో డబ్ల్యూ రాయి.
+  hi: तुम्हारी बारी। फ़ोन पर उँगली से डब्ल्यू बनाओ।
 
 == LESSON 24: X x ==
 ITEM letter-x
@@ -839,9 +839,9 @@ ASK y-which [which-one]
   answer: yo-yo
   options: yo-yo, fish, nest
 ASK y-trace [trace-it]
-  en: Now draw Y with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో వై రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से वाई बनाओ!
+  en: First draw Y in the air. Then draw it on the phone.
+  te: ముందు గాల్లో వై రాయి. తర్వాత ఫోన్ మీద రాయి.
+  hi: पहले हवा में वाई बनाओ। फिर फ़ोन पर बनाओ।
 
 == LESSON 26: Z z ==
 ITEM letter-z
@@ -861,21 +861,21 @@ ITEM zebra
   accept-te: జీబ్రా, zebra
   accept-hi: ज़ेबरा, zebra
 ASK z-which [which-one]
-  en: Which one starts with Z?
-  te: 'జెడ్' అక్షరంతో మొదలయ్యే పదం ఏది?
-  hi: ज़ेड से कौन शुरू होता है?
+  en: Look at the pictures. Which one starts with Z?
+  te: బొమ్మలు చూడు. 'జెడ్' అక్షరంతో మొదలయ్యేది ఏది?
+  hi: तस्वीरें देखो। ज़ेड से कौन शुरू होता है?
   answer: zebra
   options: zebra, grapes, orange
 ASK z-trace [trace-it]
-  en: Now draw Z with your finger on the phone!
-  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో జెడ్ రాయి!
-  hi: अब फ़ोन पर अपनी उँगली से ज़ेड बनाओ!
+  en: Draw Z on the phone, slow like writing in sand.
+  te: ఇసుకలో రాసినట్టు, మెల్లగా ఫోన్ మీద జెడ్ రాయి.
+  hi: रेत पर लिखने की तरह, धीरे से फ़ोन पर ज़ेड बनाओ।
 
 == REVIEW: S to Z ==
 SAY review-intro-z
-  en: Let's play with the letters we know! I say a letter, you tell me its friend word.
-  te: మనకు తెలిసిన అక్షరాలతో ఆడుకుందాం! నేను అక్షరం చెప్తా, నువ్వు దాని స్నేహిత పదం చెప్పు.
-  hi: जो अक्षर हमें आते हैं, उनसे खेलते हैं! मैं अक्षर बोलूँगा, तुम उसका दोस्त शब्द बताओ।
+  en: Last round of letters. Say each friend word as loud as a dhol.
+  te: అక్షరాల చివరి రౌండ్. ప్రతి స్నేహిత పదాన్ని డోలులా గట్టిగా చెప్పు.
+  hi: अक्षरों का आख़िरी दौर। हर दोस्त शब्द ढोल की तरह ज़ोर से बोलो।
 ASK review-s [letter-picture]
   en: S for...?
   te: ఎస్ ఫర్...?

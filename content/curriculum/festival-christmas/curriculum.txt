@@ -20,17 +20,17 @@ TEACHER NOTES:
 
 == LESSON 00: Christmas is coming ==
 SAY intro
-  en: Stars are shining outside homes and trees are full of lights! Christmas is coming. Let's learn about it!
-  te: ఇళ్ళ బయట నక్షత్రాలు మెరుస్తున్నాయి, చెట్లు దీపాలతో నిండిపోయాయి! క్రిస్మస్ వస్తోంది. దాని గురించి తెలుసుకుందాం!
-  hi: घरों के बाहर तारे चमक रहे हैं और पेड़ रोशनी से भरे हैं! क्रिसमस आ रहा है। चलो, इसके बारे में जानें!
+  en: Stars are shining outside the houses and the trees are full of lights. Christmas is coming. Shall we see what it is about?
+  te: ఇళ్ళ బయట నక్షత్రాలు మెరుస్తున్నాయి, చెట్లు దీపాలతో నిండిపోయాయి. క్రిస్మస్ వస్తోంది. ఏంటో చూద్దామా?
+  hi: घरों के बाहर तारे चमक रहे हैं और पेड़ रोशनी से भरे हैं। क्रिसमस आ रहा है। चलो, देखें यह क्या है?
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: You remembered that so well. Even the little star on the tree is shining for you.
+  te: నువ్వు చాలా బాగా గుర్తు పెట్టుకున్నావు. చెట్టు మీద చిన్న నక్షత్రం కూడా నీ కోసమే మెరుస్తోంది.
+  hi: तुम्हें यह बहुत अच्छी तरह याद रहा। पेड़ का छोटा तारा भी तुम्हारे लिए चमक रहा है।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, let us look again. What colour is it, and what shape?
+  te: హ్మ్, మళ్ళీ చూద్దాం. ఇది ఏ రంగు, ఏ ఆకారం?
+  hi: हम्म, फिर से देखते हैं। यह किस रंग का है और किस आकार का?
 
 == LESSON 01: What is Christmas? ==
 SAY l1-what
@@ -108,9 +108,9 @@ ASK l1-name [name-it]
   hi: यह क्या है? यह रोशनी से सजा है और इसके ऊपर एक तारा है।
   answer: christmas tree
 ASK l1-which [which-one]
-  en: Which one is the crib? Show me!
-  te: క్రిస్మస్ పశువుల పాక ఏది? చూపించు!
-  hi: क्रिब कौन-सा है? दिखाओ!
+  en: Which one is the crib, with Mary, Joseph and the animals? Show me.
+  te: మరియ, యోసేపు, జంతువులతో ఉన్న క్రిస్మస్ పశువుల పాక ఏది? చూపించు.
+  hi: मरियम, यूसुफ़ और जानवरों वाला क्रिब कौन-सा है? दिखाओ।
   answer: christmas-crib
   options: gift-box, christmas-crib, christmas-cake
 ASK l1-tos [true-or-silly]
@@ -129,9 +129,9 @@ SAY l2-church
   te: క్రిస్మస్ ముందు రాత్రి గానీ క్రిస్మస్ పొద్దున్న గానీ కుటుంబాలు కొత్త బట్టలు వేసుకుని చర్చికి వెళ్ళి ప్రార్థన చేసి పాటలు పాడతారు.
   hi: क्रिसमस से पहले की रात या क्रिसमस की सुबह परिवार नए कपड़े पहनकर चर्च जाते हैं, प्रार्थना करते हैं और गीत गाते हैं।
 SAY l2-carols
-  en: Carol singers go from house to house, singing happy songs about baby Jesus. Sometimes Santa Claus walks with them!
-  te: క్యారల్ పాటలు పాడేవాళ్ళు ఇంటింటికీ వెళ్ళి బాల యేసు గురించి సంతోషంగా పాటలు పాడతారు. ఒక్కోసారి శాంటా క్లాజ్ కూడా వాళ్ళతో వస్తారు!
-  hi: कैरल गाने वाले घर-घर जाकर बाल यीशु के बारे में खुशी के गीत गाते हैं। कभी-कभी सांता क्लॉज़ भी उनके साथ चलते हैं!
+  en: Carol singers go from house to house, singing happy songs about baby Jesus. Sometimes Santa Claus walks with them.
+  te: క్యారల్ పాటలు పాడేవాళ్ళు ఇంటింటికీ వెళ్ళి బాల యేసు గురించి సంతోషంగా పాటలు పాడతారు. ఒక్కోసారి శాంటా క్లాజ్ కూడా వాళ్ళతో వస్తారు.
+  hi: कैरल गाने वाले घर-घर जाकर बाल यीशु के बारे में खुशी के गीत गाते हैं। कभी-कभी सांता क्लॉज़ भी उनके साथ चलते हैं।
 SAY l2-sweets
   en: In Kerala, families bake rich plum cake. In Goa, they make kulkuls and other sweets. They send plates of sweets to neighbours.
   te: కేరళలో కుటుంబాలు ప్లమ్ కేకు చేస్తారు. గోవాలో కుల్‌కుల్, ఇంకా ఎన్నో తీపులు చేస్తారు. ఇరుగుపొరుగు వాళ్ళకి స్వీట్ల పళ్ళాలు పంపుతారు.
@@ -141,14 +141,14 @@ SAY l2-give
   te: క్రిస్మస్ ఇచ్చే సమయం. బహుమతులు ఇస్తారు, పేదవాళ్ళకి, జబ్బుపడినవాళ్ళకి, ఒంటరిగా ఉన్నవాళ్ళకి సాయం చేస్తారు.
   hi: क्रिसमस देने का समय है। लोग तोहफ़े देते हैं, और गरीब, बीमार या अकेले लोगों की मदद करते हैं।
 ASK l2-talk [talk-time]
-  en: Let's imagine we are decorating a Christmas tree. What would you like to put on it? Tell me!
-  te: మనం క్రిస్మస్ చెట్టును అలంకరిస్తున్నామని ఊహించుకుందాం. దాని మీద ఏమేమి పెట్టాలని నీకు అనిపిస్తుంది? చెప్పు!
-  hi: चलो सोचें, हम क्रिसमस ट्री सजा रहे हैं। तुम्हारा मन उस पर क्या-क्या लगाने का है? बताओ!
+  en: Imagine a Christmas tree, still bare. What would you hang on it? Tell me.
+  te: ఇంకా ఖాళీగా ఉన్న క్రిస్మస్ చెట్టుని ఊహించుకో. దాని మీద నువ్వు ఏం వేలాడదీస్తావు? చెప్పు.
+  hi: सोचो, एक क्रिसमस ट्री अभी खाली है। उस पर तुम क्या टाँगना चाहोगे? बताओ।
   ideas: a star on top, coloured balls, bells, little lights, paper chains, small angels, candy sticks, cotton for snow, a paper heart; any idea is a good answer; ask what colour the star will be
 ASK l2-plan [plan-it]
-  en: Christmas morning! Getting dressed, going to church, sharing cake with neighbours. What comes first?
-  te: క్రిస్మస్ పొద్దున్న! తయారవడం, చర్చికి వెళ్ళడం, ఇరుగుపొరుగుతో కేకు పంచుకోవడం. ముందు ఏది?
-  hi: क्रिसमस की सुबह! तैयार होना, चर्च जाना, पड़ोसियों के साथ केक बाँटना। सबसे पहले क्या?
+  en: It is Christmas morning. Getting dressed, going to church, sharing cake with neighbours. What comes first?
+  te: క్రిస్మస్ పొద్దున్న. తయారవడం, చర్చికి వెళ్ళడం, ఇరుగుపొరుగుతో కేకు పంచుకోవడం. ముందు ఏది?
+  hi: क्रिसमस की सुबह है। तैयार होना, चर्च जाना, पड़ोसियों के साथ केक बाँटना। सबसे पहले क्या?
   answer: get dressed
   options: get dressed, go to church, share cake
   ideas: get dressed first, then go to church, then share cake with neighbours
@@ -234,9 +234,9 @@ CHILD-ASKS cb-q-birthday
   q-en: Is Christmas Jesus's birthday?
   q-te: క్రిస్మస్ యేసు ప్రభువు పుట్టినరోజా?
   q-hi: क्या क्रिसमस यीशु का जन्मदिन है?
-  a-en: Yes! At Christmas, Christians celebrate the birth of Jesus with joy, like a big birthday party, with songs, cake and gifts.
-  a-te: అవును! క్రిస్మస్ రోజు క్రైస్తవులు యేసు ప్రభువు పుట్టుకను పెద్ద పుట్టినరోజు పండుగలా, పాటలు, కేకు, బహుమతులతో ఆనందంగా జరుపుకుంటారు.
-  a-hi: हाँ! क्रिसमस पर ईसाई लोग यीशु का जन्म बड़े जन्मदिन की तरह, गीतों, केक और तोहफ़ों के साथ खुशी से मनाते हैं।
+  a-en: Yes. At Christmas, Christians celebrate the birth of Jesus with joy, like a big birthday party, with songs, cake and gifts.
+  a-te: అవును. క్రిస్మస్‌కి క్రైస్తవులు యేసు ప్రభువు పుట్టుకను సంతోషంగా జరుపుకుంటారు, పాటలు, కేకు, బహుమతులతో పెద్ద పుట్టినరోజు పార్టీలా.
+  a-hi: हाँ। क्रिसमस पर ईसाई लोग यीशु का जन्म खुशी से मनाते हैं, गीतों, केक और तोहफ़ों के साथ, जैसे बड़ी जन्मदिन की पार्टी।
 CONTEXT:
 The Christmas story from the Bible, retold gently for young children. Mary and Joseph travel to the small town of Bethlehem, where Mary is soon to have a baby. The town is crowded and there is no room for them where travellers stay, so they rest in a simple stable with the animals. That night baby Jesus is born; Mary wraps him in cloth and lays him in a manger, the box that holds the animals' hay. Nearby, shepherds watching their sheep hear the good news from an angel and hurry to see the baby. Far away, wise men see a bright new star and follow it, bringing gifts of gold, frankincense and myrrh. Christians remember this each Christmas with the star and the crib. The value is love, welcome, joy at a new baby and giving. Words to use: Mary, Joseph, Bethlehem, stable, manger, baby Jesus, shepherds, angel, star, wise men, gifts. Topics to avoid: King Herod and the danger to babies; arguing about beliefs; comparing religions; saying whether Santa Claus is real. Speak of Jesus with respect: in Telugu "యేసు ప్రభువు" or "బాల యేసు", in Hindi "यीशु" or "बाल यीशु". Community check needed: a Christian community member should review the wording, especially the Telugu and Hindi names (మరియ, యోసేపు, బేత్లెహేము; मरियम, यूसुफ़, बेथलेहेम) and the gift names.
 changed: the accounts of Luke (the journey, no room, the manger, the shepherds and the angel) and Matthew (the star, the wise men and their gifts) are joined into one short story; Matthew says the wise men came later, to a house, and this retelling only says "the star led them to the child Jesus"; the census, King Herod and the escape to Egypt are left out; the animals in the stable come from Christian tradition, not from the Gospel words.
@@ -255,12 +255,12 @@ ASK r-which [which-one]
   answer: christmas-cake
   options: santa-claus, christmas-cake, church
 ASK r-tos [true-or-silly]
-  en: Christmas comes in the hot summer, in May. True, or silly?
-  te: క్రిస్మస్ మే నెలలో, ఎండాకాలంలో వస్తుంది. నిజమా, లేక సిల్లీనా?
-  hi: क्रिसमस मई में, गरम गर्मियों में आता है। सच है या सिल्ली बात?
+  en: Tammudu says Christmas comes in the hot summer, in May. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, క్రిస్మస్ మే నెలలో, ఎండాకాలంలో వస్తుందని. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि क्रिसमस मई में, गरम गर्मियों में आता है। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
-  en: Who would you like to say "Merry Christmas" to? Tell me!
-  te: ఎవరికి "మెర్రీ క్రిస్మస్" చెప్పాలని నీకు అనిపిస్తుంది? చెప్పు!
-  hi: तुम्हारा मन किसे "मेरी क्रिसमस" कहने का है? बताओ!
+  en: Who would you like to say "Merry Christmas" to? Tell me. You could say it to a neighbour tomorrow.
+  te: ఎవరికి "మెర్రీ క్రిస్మస్" చెప్పాలని నీకు అనిపిస్తుంది? చెప్పు. రేపు పక్కింటి వాళ్ళకి చెప్పొచ్చు.
+  hi: तुम्हारा मन किसे "मेरी क्रिसमस" कहने का है? बताओ। कल किसी पड़ोसी से कह सकते हो।
   ideas: Christian friends, classmates, neighbours, teachers, family, grandparents; wishing friends on their festival is a kind thing to do

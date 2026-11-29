@@ -22,17 +22,17 @@ TEACHER NOTES:
 
 == LESSON 00: Bathukamma is coming ==
 SAY intro
-  en: Look at all these flowers! Bathukamma, the flower festival, is here. Let's learn about it together!
-  te: ఎన్ని పూలో చూడు! పూల పండుగ బతుకమ్మ వచ్చేసింది. కలిసి తెలుసుకుందాం!
-  hi: देखो, कितने सारे फूल! फूलों का त्योहार बतुकम्मा आ गया। चलो, साथ में इसके बारे में जानें!
+  en: Flowers, flowers everywhere. Bathukamma, the flower festival, has come. Shall we go and see?
+  te: ఎటు చూసినా పూలే. పూల పండుగ బతుకమ్మ వచ్చేసింది. వెళ్ళి చూద్దామా?
+  hi: हर तरफ़ फूल ही फूल। फूलों का त्योहार बतुकम्मा आ गया। चलो, देखने चलें?
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: You looked closely. Every flower has its own colour.
+  te: బాగా చూశావు. ప్రతి పువ్వుకీ తన సొంత రంగు ఉంటుంది.
+  hi: तुमने ध्यान से देखा। हर फूल का अपना रंग होता है।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, let us look again. Look at the shape and the colour.
+  te: హ్మ్, మళ్ళీ చూద్దాం. ఆకారం, రంగు చూడు.
+  hi: हम्म, फिर से देखते हैं। आकार और रंग देखो।
 
 == LESSON 01: What is Bathukamma? ==
 SAY l1-what
@@ -77,9 +77,9 @@ ITEM gunuka
   accept-hi: गुनुगु, गुनुका, फूल, gunugu, gunuka
 ITEM marigold
   image: marigold
-  en: This is a banti, a marigold. Bright orange and yellow!
-  te: ఇది బంతి పువ్వు. నారింజ, పసుపు రంగుల్లో మెరుస్తుంది!
-  hi: यह गेंदा है, जिसे तेलुगु में बंति कहते हैं। चमकीला नारंगी और पीला!
+  en: This is a banti, a marigold. Bright orange and yellow, like a little sun.
+  te: ఇది బంతి పువ్వు. నారింజ, పసుపు రంగుల్లో చిన్న సూర్యుడిలా మెరుస్తుంది.
+  hi: यह गेंदा है, जिसे तेलुगु में बंति कहते हैं। चमकीला नारंगी और पीला, जैसे छोटा सूरज।
   accept-en: marigold, banti, banti flower, flower
   accept-te: బంతి, బంతి పువ్వు, బంతి పూలు, banti, banti puvvu
   accept-hi: गेंदा, गेंदे का फूल, फूल, genda
@@ -101,29 +101,29 @@ ITEM lotus
   accept-hi: कमल, कमल का फूल, kamal
 ITEM bathukamma-circle
   image: bathukamma-circle
-  en: Look! Women and girls clap and sing in a big circle around the bathukammas.
-  te: చూడు! బతుకమ్మల చుట్టూ ఆడవాళ్ళు, ఆడపిల్లలు గుండ్రంగా తిరుగుతూ చప్పట్లు కొడుతూ పాడుతున్నారు.
-  hi: देखो! महिलाएँ और लड़कियाँ बतुकम्मा के चारों ओर बड़े घेरे में ताली बजाकर गा रही हैं।
+  en: See the big circle. Women and girls clap and sing around the bathukammas.
+  te: పెద్ద వృత్తం చూడు. బతుకమ్మల చుట్టూ ఆడవాళ్ళు, ఆడపిల్లలు గుండ్రంగా తిరుగుతూ చప్పట్లు కొడుతూ పాడుతున్నారు.
+  hi: बड़ा घेरा देखो। महिलाएँ और लड़कियाँ बतुकम्मा के चारों ओर ताली बजाकर गा रही हैं।
   accept-en: circle, singing, clapping, dancing, bathukamma
   accept-te: బతుకమ్మ ఆట, ఆట, పాట, చప్పట్లు, aata, paata, chappatlu
   accept-hi: घेरा, गाना, ताली, नाच, ghera, taali, gaana
 ITEM bathukamma-float
   image: bathukamma-float
-  en: On the last day, the bathukamma floats gently on the lake. Goodbye, see you next year!
+  en: On the last day, the bathukamma floats gently on the lake. Goodbye, bathukamma. See you next year.
   te: చివరి రోజు బతుకమ్మ చెరువులో మెల్లగా తేలుతూ వెళ్తుంది. పోయిరా బతుకమ్మా, మళ్ళీ రా!
-  hi: आख़िरी दिन बतुकम्मा झील पर धीरे-धीरे तैरती है। विदा, अगले साल फिर मिलेंगे!
+  hi: आख़िरी दिन बतुकम्मा झील पर धीरे-धीरे तैरती है। विदा बतुकम्मा, अगले साल फिर मिलेंगे।
   accept-en: lake, pond, water, floating, bathukamma in water
   accept-te: చెరువు, నీళ్ళు, కొలను, cheruvu, neellu
   accept-hi: झील, तालाब, पानी, jheel, talaab, paani
 ASK l1-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: Yellow like the sun, growing at the edge of a field. What is this?
+  te: సూర్యుడిలా పసుపు, పొలం గట్టు మీద పెరుగుతాయి. ఇది ఏమిటి?
+  hi: सूरज जैसा पीला, खेत के किनारे उगता है। यह क्या है?
   answer: tangedu
 ASK l1-which [which-one]
-  en: Where is the bathukamma, the stack of flowers? Show me!
-  te: బతుకమ్మ ఏది? చూపించు!
-  hi: फूलों का ढेर, बतुकम्मा, कहाँ है? दिखाओ!
+  en: Which one is the bathukamma, the stack of flowers? Show me.
+  te: బతుకమ్మ ఏది? చూపించు.
+  hi: फूलों का ढेर, बतुकम्मा, कौन-सा है? दिखाओ।
   answer: bathukamma
   options: bathukamma, lotus, marigold
 ASK l1-tos [true-or-silly]
@@ -158,14 +158,14 @@ SAY l2-safety
   te: నీళ్ళ దగ్గర పిల్లలు పెద్దవాళ్ళ చేయి పట్టుకొని దగ్గరగా ఉంటారు.
   hi: पानी के पास बच्चे किसी बड़े का हाथ पकड़कर पास रहते हैं।
 ASK l2-talk [talk-time]
-  en: What flowers would you put on your bathukamma? Tell me!
-  te: నీ బతుకమ్మలో ఏ ఏ పూలు పెడతావు? నాకు చెప్పు!
-  hi: तुम्हारी बतुकम्मा में कौन-कौन से फूल हों? मुझे बताओ!
+  en: Your bathukamma needs flowers. Which ones will you pick?
+  te: నీ బతుకమ్మకి పూలు కావాలి. ఏవి కోస్తావు?
+  hi: तुम्हारी बतुकम्मा में कौन-कौन से फूल लगाएँ? बताओ।
   ideas: tangedu, gunuka, marigold, chamanti, lotus, roses, any garden flower, many colours, a turmeric Gauramma on top; singing and clapping, going to the lake, sharing saddulu; any family way is welcome, and "we do not celebrate it" is a fine answer too
 ASK l2-find [show-and-find]
-  en: Find one Bathukamma thing at home: a flower, a leaf, a wide plate or some turmeric. Tell me what you found!
-  te: ఇంట్లో ఒక బతుకమ్మ వస్తువు వెతుకు: ఒక పువ్వు, ఆకు, వెడల్పాటి పళ్ళెం, లేదా పసుపు. ఏం దొరికిందో చెప్పు!
-  hi: घर में बतुकम्मा की एक चीज़ ढूँढो: एक फूल, एक पत्ता, चौड़ी थाली या थोड़ी हल्दी। बताओ, क्या मिला!
+  en: Find one Bathukamma thing at home: a flower, a leaf, a wide plate or some turmeric. Then tell me what you found.
+  te: ఇంట్లో ఒక బతుకమ్మ వస్తువు వెతుకు: ఒక పువ్వు, ఆకు, వెడల్పాటి పళ్ళెం, లేదా పసుపు. తర్వాత ఏం దొరికిందో చెప్పు.
+  hi: घर में बतुकम्मा की एक चीज़ ढूँढो: एक फूल, एक पत्ता, चौड़ी थाली या थोड़ी हल्दी। फिर बताओ, क्या मिला।
   ideas: a flower, a leaf, a plate, turmeric, a picture of flowers, a pot plant, a new dress; any festival thing the child names
 
 == STORY: fest-bathukamma-come-alive ==
@@ -257,9 +257,9 @@ Harika, a little girl in Telangana, helps her mother (Amma) stack flowers for Sa
 
 == REVIEW: Bathukamma fun ==
 ASK r-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: Orange and yellow, and Amma makes garlands with it. What is this?
+  te: నారింజ, పసుపు రంగుల్లో ఉంటుంది, అమ్మ మాలలు కడుతుంది. ఇది ఏమిటి?
+  hi: नारंगी-पीला, माँ इससे माला बनाती है। यह क्या है?
   answer: marigold
 ASK r-which [which-one]
   en: Where are the soft, fluffy gunuka flowers? Show me!
@@ -273,7 +273,7 @@ ASK r-tos [true-or-silly]
   hi: सद्दुला बतुकम्मा के दिन फूल झील पर तैरते हैं। सच है या सिल्ली बात?
   answer: yes
 ASK r-tos2 [true-or-silly]
-  en: We make a bathukamma out of stones. True, or silly?
-  te: బతుకమ్మని రాళ్ళతో పేరుస్తాం. నిజమా, లేక సిల్లీనా?
-  hi: बतुकम्मा पत्थरों से बनाते हैं। सच है या सिल्ली बात?
+  en: Tammudu says we make a bathukamma out of stones. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, బతుకమ్మని రాళ్ళతో పేరుస్తాం అని. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि बतुकम्मा पत्थरों से बनाते हैं। सच है या सिल्ली बात?
   answer: silly

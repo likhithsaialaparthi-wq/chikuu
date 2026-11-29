@@ -21,17 +21,17 @@ TEACHER NOTES:
 
 == LESSON 00: Ambedkar Jayanti is coming ==
 SAY intro
-  en: Today we remember a great man who loved books. It is Ambedkar Jayanti! Let's learn about it.
-  te: ఈ రోజు పుస్తకాలను ఎంతో ప్రేమించిన ఒక గొప్ప మనిషిని గుర్తు చేసుకుందాం. ఇది అంబేద్కర్ జయంతి! దాని గురించి తెలుసుకుందాం.
-  hi: आज हम किताबों से बहुत प्यार करने वाले एक महान व्यक्ति को याद करते हैं। यह अंबेडकर जयंती है! चलो, इसके बारे में जानें।
+  en: Today we remember a great man who loved books. It is Ambedkar Jayanti. Come, sit close.
+  te: ఈ రోజు పుస్తకాలను ఎంతో ప్రేమించిన ఒక గొప్ప మనిషిని గుర్తు చేసుకుందాం. ఇది అంబేద్కర్ జయంతి. రా, దగ్గరగా కూర్చో.
+  hi: आज हम किताबों से बहुत प्यार करने वाले एक महान व्यक्ति को याद करते हैं। यह अंबेडकर जयंती है। आओ, पास बैठो।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: You remembered that. Babasaheb would be happy to hear it.
+  te: నువ్వు గుర్తుపెట్టుకున్నావు. ఇది వింటే బాబాసాహెబ్ సంతోషిస్తారు.
+  hi: तुम्हें याद रहा। यह सुनकर बाबासाहेब ख़ुश होते।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Almost there. Look at the picture again. What can you see in it?
+  te: దాదాపు వచ్చింది. బొమ్మ మళ్ళీ చూడు. అందులో ఏం కనిపిస్తోంది?
+  hi: बस थोड़ा और। तस्वीर फिर से देखो। उसमें क्या दिख रहा है?
 
 == LESSON 01: What is Ambedkar Jayanti? ==
 SAY l1-what
@@ -60,9 +60,9 @@ ITEM ambedkar-portrait
   accept-hi: बाबासाहेब, बाबा साहेब, अंबेडकर, आंबेडकर, भीमराव, babasaheb, ambedkar
 ITEM book
   image: book
-  en: This is a book. Babasaheb loved books. He read every day!
-  te: ఇది పుస్తకం. బాబాసాహెబ్‌కి పుస్తకాలంటే చాలా ఇష్టం. రోజూ చదివేవారు!
-  hi: यह किताब है। बाबासाहेब को किताबें बहुत पसंद थीं। वे हर दिन पढ़ते थे!
+  en: This is a book. Babasaheb loved books. He read one every single day.
+  te: ఇది పుస్తకం. బాబాసాహెబ్‌కి పుస్తకాలంటే చాలా ఇష్టం. ఏ రోజూ చదవకుండా ఉండేవారు కాదు.
+  hi: यह किताब है। बाबासाहेब को किताबें बहुत पसंद थीं। वे कोई दिन बिना पढ़े नहीं रहते थे।
   accept-en: book, books, story book
   accept-te: పుస్తకం, పుస్తకాలు, బుక్, pustakam, book
   accept-hi: किताब, किताबें, पुस्तक, kitab, book
@@ -113,9 +113,9 @@ ASK l1-name [name-it]
   hi: यह क्या है? बाबासाहेब इसे हर दिन पढ़ना पसंद करते थे।
   answer: book
 ASK l1-which [which-one]
-  en: Which one is the big book of rules for India? Show me!
-  te: మన దేశ నియమాల పెద్ద పుస్తకం ఏది? చూపించు!
-  hi: भारत के नियमों की बड़ी किताब कौन-सी है? दिखाओ!
+  en: Which one is the big book of rules for India? Point to it.
+  te: మన దేశ నియమాల పెద్ద పుస్తకం ఏది? దాన్ని చూపించు.
+  hi: भारत के नियमों की बड़ी किताब कौन-सी है? उसे दिखाओ।
   answer: constitution-book
   options: school-class, constitution-book, ambedkar-jayanti-rally
 ASK l1-tos [true-or-silly]
@@ -130,25 +130,25 @@ SAY l2-garland
   te: అంబేద్కర్ జయంతి రోజు బాబాసాహెబ్ విగ్రహానికి పూలమాలలు వేసి, కృతజ్ఞతలు చెబుతారు.
   hi: अंबेडकर जयंती पर लोग बाबासाहेब की मूर्ति पर फूलों की माला चढ़ाते हैं और धन्यवाद कहते हैं।
 SAY l2-read
-  en: Many people read a book that day, or read a page from our Constitution. Babasaheb would love that!
-  te: ఆ రోజు చాలా మంది ఒక పుస్తకం చదువుతారు, లేదా మన రాజ్యాంగంలో ఒక పేజీ చదువుతారు. బాబాసాహెబ్‌కి అది చాలా ఇష్టం!
+  en: Many people read a book that day, or a page from our Constitution. Babasaheb would love that.
+  te: ఆ రోజు చాలా మంది ఒక పుస్తకం చదువుతారు, లేదా మన రాజ్యాంగంలో ఒక పేజీ చదువుతారు. బాబాసాహెబ్‌కి అది చాలా ఇష్టం.
   hi: उस दिन बहुत लोग कोई किताब पढ़ते हैं, या हमारे संविधान का एक पन्ना पढ़ते हैं। बाबासाहेब को यह बहुत अच्छा लगता!
 SAY l2-rally
   en: In towns and villages, people walk in rallies with blue flags, music and big smiles.
   te: ఊళ్ళలో, పట్టణాల్లో నీలి జెండాలు, పాటలు, పెద్ద నవ్వులతో ర్యాలీగా నడుస్తారు.
   hi: शहरों और गाँवों में लोग नीले झंडों, गानों और बड़ी मुस्कान के साथ रैली में चलते हैं।
 SAY l2-equal
-  en: It is a day for equality. We play fair, we share, and we let everyone join in.
-  te: ఇది సమానత్వం రోజు. న్యాయంగా ఆడుకుంటాం, పంచుకుంటాం, అందరినీ ఆటలో కలుపుకుంటాం.
-  hi: यह समानता का दिन है। हम ईमानदारी से खेलते हैं, बाँटते हैं, और सबको साथ में खेलने देते हैं।
+  en: It is a day for equality. At play, we take turns, we share, and we let everyone join in.
+  te: ఇది సమానత్వం రోజు. ఆటలో మనం వంతులు వేసుకుంటాం, పంచుకుంటాం, అందరినీ కలుపుకుంటాం.
+  hi: यह समानता का दिन है। खेल में हम बारी-बारी से खेलते हैं, बाँटते हैं, और सबको साथ खेलने देते हैं।
 SAY l2-learn
   en: Children remember Babasaheb by learning something new: a word, a story, a sum.
   te: పిల్లలు ఏదైనా కొత్తది నేర్చుకుని బాబాసాహెబ్‌ని గుర్తు చేసుకుంటారు: ఒక మాట, ఒక కథ, ఒక లెక్క.
   hi: बच्चे कुछ नया सीखकर बाबासाहेब को याद करते हैं: एक शब्द, एक कहानी, एक सवाल।
 ASK l2-talk [talk-time]
-  en: What do you love to learn about most? Tell me!
-  te: నీకు దేని గురించి నేర్చుకోవడం ఎక్కువ ఇష్టం? చెప్పు!
-  hi: तुम्हें किस चीज़ के बारे में सीखना सबसे अच्छा लगता है? बताओ!
+  en: Think of something you love to learn about. What is it?
+  te: నీకు ఇష్టమైన ఏదైనా ఒకటి ఆలోచించు. దాని గురించి నేర్చుకోవడం ఎందుకు ఇష్టం?
+  hi: कोई एक चीज़ सोचो जिसके बारे में सीखना तुम्हें पसंद है। वह क्या है?
   ideas: animals, stars, numbers, stories, letters, drawing, plants; any answer is a good answer; ask what new thing they learned this week
 ASK l2-tos [true-or-silly]
   en: When friends play, we let everyone join in. True, or silly?
@@ -170,7 +170,7 @@ PAGE 01
   hi: बहुत पहले, 14 अप्रैल 1891 को एक बच्चे का जन्म हुआ। उसका नाम भीमराव था, और घर में सब उसे भीम बुलाते थे।
 PAGE 02
   image: fest-ambedkar-bhim-p02
-  en: Little Bhim loved to ask questions. "Why is the sky blue? How do numbers work?" He wanted to learn everything.
+  en: Little Bhim was full of questions. "Why is the sky blue? How do numbers work?" He wanted to learn everything.
   te: చిన్నారి భీమ్‌కి ప్రశ్నలు అడగడం చాలా ఇష్టం. "ఆకాశం నీలంగా ఎందుకుంది? అంకెలు ఎలా పని చేస్తాయి?" అన్నీ నేర్చుకోవాలనుకున్నాడు.
   hi: नन्हे भीम को सवाल पूछना बहुत पसंद था। "आसमान नीला क्यों है? गिनती कैसे होती है?" वह सब कुछ सीखना चाहता था।
 PAGE 03
@@ -180,14 +180,14 @@ PAGE 03
   hi: उन दिनों कुछ लोगों के साथ नाइंसाफ़ी होती थी। स्कूल में कुछ बच्चे भीम को अपने साथ बैठने नहीं देते थे। वह घर से लाई एक छोटी चटाई पर अकेला बैठता था।
 PAGE 04
   image: fest-ambedkar-bhim-p04
-  en: Bhim felt sad. But he said to himself, "I will keep learning." He listened carefully and wrote neatly on his slate.
-  te: భీమ్‌కి బాధ కలిగింది. కానీ "నేను నేర్చుకుంటూనే ఉంటాను" అని తనకు తానే చెప్పుకున్నాడు. శ్రద్ధగా విన్నాడు, పలక మీద చక్కగా రాశాడు.
-  hi: भीम उदास हुआ। पर उसने खुद से कहा, "मैं सीखता रहूँगा।" उसने ध्यान से सुना और अपनी स्लेट पर साफ़-साफ़ लिखा।
+  en: Bhim felt sad inside. But he said to himself, "I will keep learning." He listened carefully and wrote neatly on his slate, letter by letter.
+  te: భీమ్‌కి లోపల బాధ కలిగింది. కానీ "నేను నేర్చుకుంటూనే ఉంటాను" అని తనకు తానే చెప్పుకున్నాడు. శ్రద్ధగా విన్నాడు, పలక మీద అక్షరం అక్షరం చక్కగా రాశాడు.
+  hi: भीम को अंदर से उदासी हुई। पर उसने खुद से कहा, "मैं सीखता रहूँगा।" उसने ध्यान से सुना और अपनी स्लेट पर अक्षर-अक्षर साफ़ लिखा।
 PAGE 05
   image: fest-ambedkar-bhim-p05
-  en: A kind teacher saw how hard Bhim worked, and cheered him on. Bhim read books every day, even late at night. Books became his best friends.
-  te: భీమ్ ఎంత కష్టపడుతున్నాడో ఒక మంచి మాస్టారు చూసి, ప్రోత్సహించారు. భీమ్ రోజూ, రాత్రి పొద్దుపోయే దాకా కూడా పుస్తకాలు చదివేవాడు. పుస్తకాలే అతనికి మంచి స్నేహితులు అయ్యాయి.
-  hi: एक दयालु गुरुजी ने देखा कि भीम कितनी मेहनत करता है, और उसका हौसला बढ़ाया। भीम हर दिन, देर रात तक भी, किताबें पढ़ता। किताबें उसकी सबसे अच्छी दोस्त बन गईं।
+  en: One day a kind teacher saw how hard Bhim worked, and cheered him on. Bhim read books every day, even late at night. Books became his best friends.
+  te: ఒక రోజు భీమ్ ఎంత కష్టపడుతున్నాడో ఒక మంచి మాస్టారు చూసి, ప్రోత్సహించారు. భీమ్ రోజూ, రాత్రి పొద్దుపోయే దాకా కూడా పుస్తకాలు చదివేవాడు. పుస్తకాలే అతనికి మంచి స్నేహితులు అయ్యాయి.
+  hi: एक दिन एक दयालु गुरुजी ने देखा कि भीम कितनी मेहनत करता है, और उसका हौसला बढ़ाया। भीम हर दिन, देर रात तक भी, किताबें पढ़ता। किताबें उसकी सबसे अच्छी दोस्त बन गईं।
 PAGE 06
   image: fest-ambedkar-bhim-p06
   en: Bhim grew up and studied at big colleges far away, in America and England. He became a great lawyer. People called him Babasaheb.
@@ -247,14 +247,14 @@ changed: the real childhood hardships were more painful (separate seating on a g
 == REVIEW: Ambedkar Jayanti ==
 ASK r-name [name-it]
   image: ambedkar-portrait
-  en: Who is this? People lovingly call him by a special name.
-  te: ఈయన ఎవరు? అందరూ ఆయనను ప్రేమగా ఒక ప్రత్యేక పేరుతో పిలుస్తారు.
-  hi: ये कौन हैं? लोग इन्हें प्यार से एक खास नाम से बुलाते हैं।
+  en: Look at the round glasses. Who is this? People lovingly call him by a special name.
+  te: గుండ్రటి కళ్ళద్దాలు చూడు. ఈయన ఎవరు? అందరూ ఆయనను ప్రేమగా ఒక ప్రత్యేక పేరుతో పిలుస్తారు.
+  hi: गोल चश्मा देखो। ये कौन हैं? लोग इन्हें प्यार से एक खास नाम से बुलाते हैं।
   answer: babasaheb
 ASK r-which [which-one]
-  en: Which one is the statue with a flower garland? Show me!
-  te: పూలమాల వేసిన విగ్రహం ఏది? చూపించు!
-  hi: फूलों की माला वाली मूर्ति कौन-सी है? दिखाओ!
+  en: Which one is the statue with a flower garland? Point to it.
+  te: పూలమాల వేసిన విగ్రహం ఏది? దాన్ని చూపించు.
+  hi: फूलों की माला वाली मूर्ति कौन-सी है? उसे दिखाओ।
   answer: ambedkar-statue-garland
   options: book, ambedkar-statue-garland, school-class
 ASK r-tos [true-or-silly]
@@ -263,7 +263,7 @@ ASK r-tos [true-or-silly]
   hi: बाबासाहेब को किताबें पसंद थीं और उन्होंने बहुत मेहनत से पढ़ाई की। सच है या सिल्ली बात?
   answer: true
 ASK r-talk [talk-time]
-  en: What book would you like to read on Ambedkar Jayanti? Tell me!
-  te: అంబేద్కర్ జయంతి రోజు నువ్వు ఏ పుస్తకం చదవాలనుకుంటున్నావు? చెప్పు!
-  hi: अंबेडकर जयंती पर तुम्हें कौन-सी किताब पढ़ना अच्छा लगेगा? बताओ!
+  en: Pick one book to read on Ambedkar Jayanti. Which one will it be?
+  te: అంబేద్కర్ జయంతి రోజు చదవడానికి ఒక పుస్తకం ఎంచుకో. అది ఏది?
+  hi: अंबेडकर जयंती पर पढ़ने के लिए एक किताब चुनो। वह कौन-सी होगी?
   ideas: a story book, a picture book, a book about animals, stars or great people, a page of the Constitution with a grown-up; any book is a good answer; ask why they chose it
