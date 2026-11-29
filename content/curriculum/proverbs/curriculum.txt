@@ -23,23 +23,23 @@ TEACHER NOTES:
 
 == LESSON 00: Hello wise sayings ==
 SAY intro
-  en: Grandmas and grandpas have short, wise sayings. Let us learn sixteen of them, in Telugu and Hindi!
-  te: అమ్మమ్మలు, తాతయ్యలు చెప్పే చిన్న చిన్న తెలివైన మాటలే సామెతలు. తెలుగు, హిందీలో పదహారు సామెతలు నేర్చుకుందాం!
-  hi: दादी-नानी की छोटी-छोटी समझदारी भरी बातें कहावतें कहलाती हैं। चलो तेलुगु और हिंदी की सोलह कहावतें सीखें!
+  en: Thatha and Ammamma know short sayings that say a lot. We will collect sixteen, in Telugu and Hindi.
+  te: తాతయ్య, అమ్మమ్మకి చిన్న చిన్న సామెతలు చాలా తెలుసు. తెలుగు, హిందీలో పదహారు సామెతలు కలిసి నేర్చుకుందాం.
+  hi: दादाजी और नानी को छोटी-छोटी कहावतें बहुत आती हैं। हम तेलुगु और हिंदी की सोलह कहावतें सीखेंगे।
 KIND cheer
-  en: Yes! You know the saying!
-  te: అవును! సామెత నీకు గుర్తుంది!
-  hi: हाँ! यह कहावत तुम्हें याद है!
+  en: You had the ending ready. Vennela is smiling.
+  te: చివరి మాట నీకు తెలుసు. వెన్నెల నవ్వుతోంది.
+  hi: अंत तुम्हें पहले से याद था। वेन्नेला मुस्कुरा रही है।
 KIND retry
-  en: Listen once more and try again!
-  te: ఇంకోసారి విను, మళ్ళీ ప్రయత్నించు!
-  hi: एक बार और सुनो, फिर से कोशिश करो!
+  en: Almost. Think about what the saying is telling us, then say the ending again.
+  te: దాదాపు వచ్చింది. సామెత ఏం చెప్తోందో ఆలోచించి, చివరి మాట మళ్ళీ చెప్పు.
+  hi: लगभग आ गया। सोचो कहावत क्या कह रही है, फिर आख़िरी शब्द दोबारा बोलो।
 
 == LESSON 01: Together we are strong ==
 SAY l1-intro
-  en: Two sayings about staying together and helping each other.
-  te: కలిసి ఉండడం, ఒకరికొకరు సాయం చేసుకోవడం గురించి రెండు సామెతలు.
-  hi: साथ रहने और एक-दूसरे की मदद करने की दो कहावतें।
+  en: Staying together makes work lighter. Here are two sayings that say so.
+  te: కలిసి ఉంటే పని తేలికవుతుంది. అదే చెప్పే రెండు సామెతలు ఇవి.
+  hi: साथ रहने से काम हल्का हो जाता है। यही बताती दो कहावतें सुनो।
 SAY kalisi-say
   en: A Telugu saying: Kalisi unte kaladu sukham. It means: when we stay together, we are happy.
   te: కలిసి ఉంటే కలదు సుఖం.
@@ -53,9 +53,9 @@ SAY kalisi-st2
   te: సీత బుట్ట పట్టుకుంది, రవి పొడవాటి కర్రతో కొమ్మను మెల్లగా కిందికి వంచాడు.
   hi: सीता ने टोकरी पकड़ी और रवि ने लंबी डंडी से डाल धीरे से नीचे झुकाई।
 SAY kalisi-st3
-  en: Soon the basket was full, and they shared the guavas with everyone. Together, they were happy!
-  te: కాసేపట్లో బుట్ట నిండిపోయింది, అందరికీ జామకాయలు పంచారు. కలిసి ఉంటే కలదు సుఖం!
-  hi: जल्दी ही टोकरी भर गई और उन्होंने सबको अमरूद बाँटे। साथ रहें तो सुख मिलता है!
+  en: Soon the basket was full. They shared the guavas with everyone, with salt and chilli. Together, they were happy!
+  te: కాసేపట్లో బుట్ట నిండింది. ఉప్పు కారంతో అందరికీ జామకాయలు పంచారు. కలిసి ఉంటే కలదు సుఖం!
+  hi: जल्दी ही टोकरी भर गई। नमक-मिर्च के साथ उन्होंने सबको अमरूद बाँटे। साथ रहें तो सुख मिलता है!
 ITEM prov-guava-basket
   image: prov-guava-basket
   en: A basket full of guavas, picked together.
@@ -65,9 +65,9 @@ ITEM prov-guava-basket
   accept-te: జామకాయ, జామకాయలు, జామ, బుట్ట, jamakaya, butta, guava
   accept-hi: अमरूद, टोकरी, amrood, amrud, tokri, guava
 ASK kalisi-talk [talk-time]
-  en: Kalisi unte kaladu sukham. When can we use this saying?
-  te: "కలిసి ఉంటే కలదు సుఖం" అని ఎప్పుడు చెప్పొచ్చు?
-  hi: "कलिसि उंटे कलदु सुखम्" यह कहावत कब बोलें?
+  en: Kalisi unte kaladu sukham. Where could you say this, at home or at school?
+  te: "కలిసి ఉంటే కలదు సుఖం" అని ఇంట్లో, బడిలో ఎక్కడ చెప్పొచ్చు?
+  hi: "कलिसि उंटे कलदु सुखम्" यह कहावत घर या स्कूल में कहाँ बोलें?
   ideas: the family cleans the house together; friends play a team game; everyone cooks a festival meal together; ఇల్లంతా కలిసి సర్దడం; స్నేహితులతో జట్టుగా ఆడడం; मिलकर घर साफ़ करना; दोस्तों के साथ टीम में खेलना
 ASK kalisi-fin [finish-it]
   en: Finish the Telugu saying: Kalisi unte kaladu...?
@@ -102,9 +102,9 @@ ITEM prov-bundle-sticks
   accept-te: కర్రలు, మోపు, కట్టెలు, కర్ర, karralu, mopu, sticks
   accept-hi: डंडियाँ, गट्ठर, लकड़ियाँ, डंडी, dandiyan, gatthar, sticks
 ASK ekta-talk [talk-time]
-  en: Ekta mein bal hai. When can we use this saying?
-  te: "ఏకతా మే బల్ హై" అని ఎప్పుడు చెప్పొచ్చు?
-  hi: "एकता में बल है" यह कहावत कब बोलें?
+  en: Ekta mein bal hai. Has this ever happened to you? Tell me when.
+  te: "ఏకతా మే బల్ హై" అని ఇలా ఎప్పుడైనా జరిగిందా? ఎప్పుడో చెప్పు.
+  hi: "एकता में बल है" क्या कभी ऐसा हुआ? कब हुआ, बताओ।
   ideas: lifting a heavy box together; a tug of war team; the whole class cleaning the school ground; బరువు కలిసి ఎత్తడం; తాడు లాగే ఆట; मिलकर भारी डिब्बा उठाना; रस्साकशी की टीम
 ASK ekta-fin [finish-it]
   en: Finish the Hindi saying: Ekta mein...?
@@ -117,9 +117,9 @@ ASK ekta-fin [finish-it]
 
 == LESSON 02: Hard work ==
 SAY l2-intro
-  en: Two sayings about working hard, little by little, every day.
-  te: రోజూ కొంచెం కొంచెం కష్టపడడం గురించి రెండు సామెతలు.
-  hi: रोज़ थोड़ी-थोड़ी मेहनत करने की दो कहावतें।
+  en: A little work each day adds up. Two sayings about that.
+  te: రోజూ కొంచెం కొంచెం పని చేస్తే అది పెద్దదవుతుంది. దాని గురించి రెండు సామెతలు.
+  hi: रोज़ थोड़ी-थोड़ी मेहनत जुड़कर बड़ी बन जाती है। इसी पर दो कहावतें।
 SAY krushi-say
   en: A Telugu saying: Krushito nasti durbhiksham. It means: where people work hard, nobody goes hungry.
   te: కృషితో నాస్తి దుర్భిక్షం.
@@ -182,9 +182,9 @@ ITEM prov-cycle-ride
   accept-te: సైకిల్, cycle
   accept-hi: साइकिल, cycle
 ASK mehnat-talk [talk-time]
-  en: Mehnat ka phal meetha hota hai. When can we use this saying?
-  te: "మెహనత్ కా ఫల్ మీఠా హోతా హై" అని ఎప్పుడు చెప్పొచ్చు?
-  hi: "मेहनत का फल मीठा होता है" यह कहावत कब बोलें?
+  en: Mehnat ka phal meetha hota hai. Where could you say this, at home or at school?
+  te: "మెహనత్ కా ఫల్ మీఠా హోతా హై" అని ఇంట్లో, బడిలో ఎక్కడ చెప్పొచ్చు?
+  hi: "मेहनत का फल मीठा होता है" यह कहावत घर या स्कूल में कहाँ बोलें?
   ideas: after learning to swim or ride a cycle; when practice for a dance show works out; when a drawing comes out well after many tries; సైకిల్ నేర్చుకున్నాక; డాన్స్ సాధన తర్వాత; साइकिल सीखने के बाद; नाच के अभ्यास के बाद
 ASK mehnat-fin [finish-it]
   en: Finish the Hindi saying: Mehnat ka phal...?
@@ -197,9 +197,9 @@ ASK mehnat-fin [finish-it]
 
 == LESSON 03: Slow and careful ==
 SAY l3-intro
-  en: Two sayings about doing things calmly, without rushing.
-  te: తొందర పడకుండా, నెమ్మదిగా పని చేయడం గురించి రెండు సామెతలు.
-  hi: बिना हड़बड़ी के, आराम से काम करने की दो कहावतें।
+  en: Carrying a full glass, we walk slowly. Two sayings about not rushing.
+  te: నిండు గ్లాసు పట్టుకుంటే మెల్లగా నడుస్తాం కదా. తొందరపడకపోవడం గురించి రెండు సామెతలు.
+  hi: भरा गिलास हाथ में हो तो हम धीरे चलते हैं। हड़बड़ी न करने पर दो कहावतें।
 SAY nidanam-say
   en: A Telugu saying: Nidaname pradhanam. It means: being calm and careful is most important.
   te: నిదానమే ప్రధానం.
@@ -225,9 +225,9 @@ ITEM prov-buttermilk-tray
   accept-te: మజ్జిగ, గ్లాసులు, గ్లాసు, పళ్ళెం, majjiga
   accept-hi: छाछ, लस्सी, गिलास, ट्रे, chhachh, lassi
 ASK nidanam-talk [talk-time]
-  en: Nidaname pradhanam. When can we use this saying?
-  te: "నిదానమే ప్రధానం" అని ఎప్పుడు చెప్పొచ్చు?
-  hi: "निदानमे प्रधानम्" यह कहावत कब बोलें?
+  en: Nidaname pradhanam. Has this ever happened to you? Tell me when.
+  te: "నిదానమే ప్రధానం" అని ఇలా ఎప్పుడైనా జరిగిందా? ఎప్పుడో చెప్పు.
+  hi: "निदानमे प्रधानम्" क्या कभी ऐसा हुआ? कब हुआ, बताओ।
   ideas: carrying hot tea or a full glass; crossing the road; pouring water into a bottle; colouring inside the lines; వేడి టీ తీసుకెళ్ళేటప్పుడు; రోడ్డు దాటేటప్పుడు; गरम चाय ले जाते समय; सड़क पार करते समय
 ASK nidanam-fin [finish-it]
   en: Finish the Telugu saying: Nidaname...?
@@ -277,9 +277,9 @@ ASK jaldi-fin [finish-it]
 
 == LESSON 04: On time ==
 SAY l4-intro
-  en: Two sayings about doing things at the right time.
-  te: పనిని సరైన సమయానికి చేయడం గురించి రెండు సామెతలు.
-  hi: काम सही समय पर करने की दो कहावतें।
+  en: The school bus will not wait for anyone. Two sayings about doing things on time.
+  te: స్కూల్ బస్సు ఎవరి కోసం ఆగదు కదా. సమయానికి పని చేయడం గురించి రెండు సామెతలు.
+  hi: स्कूल की बस किसी का इंतज़ार नहीं करती। समय पर काम करने की दो कहावतें।
 SAY aalasyam-say
   en: A Telugu saying: Aalasyam amrutam visham. It means: a good thing done too late loses its sweetness, so do it on time.
   te: ఆలస్యం అమృతం విషం.
@@ -305,9 +305,9 @@ ITEM prov-clothes-line
   accept-te: బట్టలు, మబ్బులు, వాన, battalu
   accept-hi: कपड़े, बादल, बारिश, kapde
 ASK aalasyam-talk [talk-time]
-  en: Aalasyam amrutam visham. When can we use this saying?
-  te: "ఆలస్యం అమృతం విషం" అని ఎప్పుడు చెప్పొచ్చు?
-  hi: "आलस्यम् अमृतम् विषम्" यह कहावत कब बोलें?
+  en: Aalasyam amrutam visham. Where could you say this, at home or at school?
+  te: "ఆలస్యం అమృతం విషం" అని ఇంట్లో, బడిలో ఎక్కడ చెప్పొచ్చు?
+  hi: "आलस्यम् अमृतम् विषम्" यह कहावत घर या स्कूल में कहाँ बोलें?
   ideas: getting ready for the school bus; watering a thirsty plant; finishing homework before bedtime; స్కూల్ బస్సుకు సమయానికి సిద్ధం కావడం; మొక్కకు నీళ్ళు పోయడం; स्कूल बस के लिए समय पर तैयार होना; पौधे को पानी देना
 ASK aalasyam-fin [finish-it]
   en: Finish the Telugu saying: Aalasyam amrutam...?
@@ -342,9 +342,9 @@ ITEM prov-birds-wheat
   accept-te: పిట్టలు, పిట్ట, పిచ్చుకలు, గోధుమలు, గింజలు, pittalu
   accept-hi: चिड़िया, चिड़ियाँ, गेहूँ, दाना, chidiya
 ASK chidiya-talk [talk-time]
-  en: Ab pachhtaye hot kya, jab chidiya chug gayi khet. When can we use this saying?
-  te: "అబ్ పఛ్‌తాయే హోత్ క్యా, జబ్ చిడియా చుగ్ గయీ ఖేత్" అని ఎప్పుడు చెప్పొచ్చు?
-  hi: "अब पछताए होत क्या, जब चिड़िया चुग गई खेत" यह कहावत कब बोलें?
+  en: Ab pachhtaye hot kya, jab chidiya chug gayi khet. Has this ever happened to you? Tell me when.
+  te: "అబ్ పఛ్‌తాయే హోత్ క్యా, జబ్ చిడియా చుగ్ గయీ ఖేత్" అని ఇలా ఎప్పుడైనా జరిగిందా? ఎప్పుడో చెప్పు.
+  hi: "अब पछताए होत क्या, जब चिड़िया चुग गई खेत" क्या कभी ऐसा हुआ? कब हुआ, बताओ।
   ideas: not studying and then feeling sad on test day; forgetting to cover the food and the ants came; not saving the drawing before the paper got wet; పరీక్ష ముందు చదవకపోవడం; ఆహారం మూయకపోతే చీమలు రావడం; परीक्षा से पहले न पढ़ना; खाना न ढकने पर चींटियाँ लगना
 ASK chidiya-fin [finish-it]
   en: Finish the Hindi saying: Ab pachhtaye hot kya, jab chidiya chug gayi...?
@@ -357,9 +357,9 @@ ASK chidiya-fin [finish-it]
 
 == LESSON 05: Small things grow big ==
 SAY l5-intro
-  en: Two sayings about how small things can make a big difference.
-  te: చిన్న విషయాలు పెద్ద మార్పు తెస్తాయి అని చెప్పే రెండు సామెతలు.
-  hi: छोटी चीज़ें बड़ा कमाल करती हैं, यह बताती दो कहावतें।
+  en: A small lamp, a small coin. Small things can do big work. Two sayings.
+  te: చిన్న దీపం, చిన్న నాణెం. చిన్నవే కానీ పెద్ద పని చేస్తాయి. రెండు సామెతలు.
+  hi: छोटा दीया, छोटा सिक्का। छोटी चीज़ें भी बड़ा काम करती हैं। दो कहावतें।
 SAY deepam-say
   en: A Telugu saying: Gorantha deepam kondantha velugu. It means: a lamp as small as a fingernail gives light as big as a mountain. A small good thing helps a lot.
   te: గోరంత దీపం కొండంత వెలుగు.
@@ -422,9 +422,9 @@ ITEM prov-gullak
   accept-te: హుండీ, నాణేలు, నాణెం, hundi
   accept-hi: गुल्लक, सिक्के, सिक्का, gullak
 ASK boond-talk [talk-time]
-  en: Boond-boond se ghada bharta hai. When can we use this saying?
-  te: "బూంద్ బూంద్ సే ఘడా భర్తా హై" అని ఎప్పుడు చెప్పొచ్చు?
-  hi: "बूँद-बूँद से घड़ा भरता है" यह कहावत कब बोलें?
+  en: Boond-boond se ghada bharta hai. Where could you say this, at home or at school?
+  te: "బూంద్ బూంద్ సే ఘడా భర్తా హై" అని ఇంట్లో, బడిలో ఎక్కడ చెప్పొచ్చు?
+  hi: "बूँद-बूँद से घड़ा भरता है" यह कहावत घर या स्कूल में कहाँ बोलें?
   ideas: saving coins; learning two new words every day; collecting rain water; turning off the tap to save water; నాణేలు దాచుకోవడం; రోజూ రెండు కొత్త పదాలు నేర్చుకోవడం; सिक्के बचाना; रोज़ दो नए शब्द सीखना
 ASK boond-fin [finish-it]
   en: Finish the Hindi saying: Boond-boond se...?
@@ -437,9 +437,9 @@ ASK boond-fin [finish-it]
 
 == LESSON 06: Kind words, kind deeds ==
 SAY l6-intro
-  en: Two sayings about speaking kindly and doing good.
-  te: మంచిగా మాట్లాడడం, మంచి చేయడం గురించి రెండు సామెతలు.
-  hi: मीठा बोलने और भला करने की दो कहावतें।
+  en: A kind word costs nothing. Two sayings about kind words and good deeds.
+  te: మంచి మాటకు డబ్బు అక్కర్లేదు. మంచి మాట, మంచి పని గురించి రెండు సామెతలు.
+  hi: मीठी बात के लिए पैसे नहीं लगते। मीठे बोल और भले काम पर दो कहावतें।
 SAY noru-say
   en: A Telugu saying: Noru manchidaithe ooru manchidi. It means: if our words are kind, the whole village is kind to us.
   te: నోరు మంచిదైతే ఊరు మంచిది.
@@ -465,9 +465,9 @@ ITEM prov-share-crayons
   accept-te: స్నేహితులు, క్రేయాన్లు, snehitulu, friends
   accept-hi: दोस्त, सहेलियाँ, क्रेयॉन, dost, friends
 ASK noru-talk [talk-time]
-  en: Noru manchidaithe ooru manchidi. When can we use this saying?
-  te: "నోరు మంచిదైతే ఊరు మంచిది" అని ఎప్పుడు చెప్పొచ్చు?
-  hi: "नोरु मंचिदैते ऊरु मंचिदि" यह कहावत कब बोलें?
+  en: Noru manchidaithe ooru manchidi. Has this ever happened to you? Tell me when.
+  te: "నోరు మంచిదైతే ఊరు మంచిది" అని ఇలా ఎప్పుడైనా జరిగిందా? ఎప్పుడో చెప్పు.
+  hi: "नोरु मंचिदैते ऊरु मंचिदि" क्या कभी ऐसा हुआ? कब हुआ, बताओ।
   ideas: saying please and thank you at a shop; welcoming a new child at school; speaking softly to a neighbour; దుకాణంలో దయచేసి, థాంక్యూ చెప్పడం; కొత్త పిల్లలను పలకరించడం; दुकान पर कृपया और धन्यवाद कहना; नए बच्चे का स्वागत करना
 ASK noru-fin [finish-it]
   en: Finish the Telugu saying: Noru manchidaithe...?
@@ -517,9 +517,9 @@ ASK jaisi-fin [finish-it]
 
 == LESSON 07: Healthy and happy ==
 SAY l7-intro
-  en: Two sayings that tell us a healthy body is a big treasure.
-  te: ఆరోగ్యమే పెద్ద సంపద అని చెప్పే రెండు సామెతలు.
-  hi: सेहत सबसे बड़ा ख़ज़ाना है, यह बताती दो कहावतें।
+  en: Two sayings that call good health a bigger treasure than toys or sweets.
+  te: బొమ్మల కన్నా, మిఠాయిల కన్నా ఆరోగ్యమే పెద్ద సంపద అని చెప్పే రెండు సామెతలు.
+  hi: सेहत खिलौनों और मिठाइयों से भी बड़ा ख़ज़ाना है, यह बताती दो कहावतें।
 SAY arogyam-say
   en: A Telugu saying: Aarogyame mahabhagyam. It means: good health is the greatest treasure.
   te: ఆరోగ్యమే మహాభాగ్యం.
@@ -545,9 +545,9 @@ ITEM prov-fruit-plate
   accept-te: పళ్ళు, పండ్లు, పండు, అరటి, జామ, pallu, pandlu
   accept-hi: फल, केला, अमरूद, पपीता, अंगूर, phal
 ASK arogyam-talk [talk-time]
-  en: Aarogyame mahabhagyam. When can we use this saying?
-  te: "ఆరోగ్యమే మహాభాగ్యం" అని ఎప్పుడు చెప్పొచ్చు?
-  hi: "आरोग्यमे महाभाग्यम्" यह कहावत कब बोलें?
+  en: Aarogyame mahabhagyam. Where could you say this, at home or at school?
+  te: "ఆరోగ్యమే మహాభాగ్యం" అని ఇంట్లో, బడిలో ఎక్కడ చెప్పొచ్చు?
+  hi: "आरोग्यमे महाभाग्यम्" यह कहावत घर या स्कूल में कहाँ बोलें?
   ideas: choosing fruit instead of too many sweets; playing outside every day; sleeping on time; drinking enough water; స్వీట్లకు బదులు పండు తినడం; సమయానికి నిద్రపోవడం; मिठाई की जगह फल खाना; समय पर सोना
 ASK arogyam-fin [finish-it]
   en: Finish the Telugu saying: Aarogyame...?
@@ -582,9 +582,9 @@ ITEM prov-morning-walk
   accept-te: నడక, పార్కు, తాతయ్య, nadaka, walk
   accept-hi: सैर, पार्क, दादाजी, sair, walk
 ASK kaya-talk [talk-time]
-  en: Pehla sukh nirogi kaya. When can we use this saying?
-  te: "పెహలా సుఖ్ నిరోగీ కాయా" అని ఎప్పుడు చెప్పొచ్చు?
-  hi: "पहला सुख निरोगी काया" यह कहावत कब बोलें?
+  en: Pehla sukh nirogi kaya. Has this ever happened to you? Tell me when.
+  te: "పెహలా సుఖ్ నిరోగీ కాయా" అని ఇలా ఎప్పుడైనా జరిగిందా? ఎప్పుడో చెప్పు.
+  hi: "पहला सुख निरोगी काया" क्या कभी ऐसा हुआ? कब हुआ, बताओ।
   ideas: going for a walk with family; washing hands before eating; doing yoga in the morning; కుటుంబంతో నడకకు వెళ్ళడం; తినే ముందు చేతులు కడుక్కోవడం; परिवार के साथ सैर; खाने से पहले हाथ धोना
 ASK kaya-fin [finish-it]
   en: Finish the Hindi saying: Pehla sukh...?
@@ -597,9 +597,9 @@ ASK kaya-fin [finish-it]
 
 == LESSON 08: Keep trying ==
 SAY l8-intro
-  en: Two sayings about practising and never giving up.
-  te: సాధన చేయడం, పట్టు వదలకపోవడం గురించి రెండు సామెతలు.
-  hi: अभ्यास करने और हार न मानने की दो कहावतें।
+  en: The first muggu wobbles, the tenth one is lovely. Two sayings about practising and never giving up.
+  te: మొదటి ముగ్గు వంకరగా వస్తుంది, పదో ముగ్గు ముచ్చటగా ఉంటుంది. సాధన, పట్టు వదలకపోవడం గురించి రెండు సామెతలు.
+  hi: पहली रंगोली टेढ़ी बनती है, दसवीं बहुत सुंदर। अभ्यास और हार न मानने पर दो कहावतें।
 SAY sadhana-say
   en: A Telugu saying: Sadhanamuna panulu samakuru dharalona. It means: with practice, any work gets done in this world.
   te: సాధనమున పనులు సమకూరు ధరలోన.
@@ -662,9 +662,9 @@ ITEM prov-coconut-bat
   accept-te: బ్యాట్, క్రికెట్, కొబ్బరి మట్ట, bat
   accept-hi: बल्ला, बैट, क्रिकेट, balla, bat
 ASK chah-talk [talk-time]
-  en: Jahan chah vahan raah. When can we use this saying?
-  te: "జహా చాహ్ వహా రాహ్" అని ఎప్పుడు చెప్పొచ్చు?
-  hi: "जहाँ चाह वहाँ राह" यह कहावत कब बोलें?
+  en: Jahan chah vahan raah. Where could you say this, at home or at school?
+  te: "జహా చాహ్ వహా రాహ్" అని ఇంట్లో, బడిలో ఎక్కడ చెప్పొచ్చు?
+  hi: "जहाँ चाह वहाँ राह" यह कहावत घर या स्कूल में कहाँ बोलें?
   ideas: making a toy from a cardboard box; finding a new way to reach a high shelf with a grown-up's help; learning something hard step by step; అట్టపెట్టెతో బొమ్మ చేయడం; కష్టమైనది మెల్లగా నేర్చుకోవడం; गत्ते के डिब्बे से खिलौना बनाना; मुश्किल चीज़ धीरे-धीरे सीखना
 ASK chah-fin [finish-it]
   en: Finish the Hindi saying: Jahan chah...?
@@ -677,9 +677,9 @@ ASK chah-fin [finish-it]
 
 == REVIEW: Wise sayings ==
 SAY review-intro
-  en: Let us see how many sayings you remember! I start, you finish.
-  te: ఎన్ని సామెతలు గుర్తున్నాయో చూద్దాం! నేను మొదలుపెడతా, నువ్వు పూర్తి చెయ్యి.
-  hi: चलो देखें कितनी कहावतें याद हैं! मैं शुरू करूँ, तुम पूरी करो।
+  en: First half from me, second half from you. Let us see which sayings stayed with you.
+  te: మొదటి సగం నేను చెప్తా, రెండో సగం నువ్వు చెప్పు. ఏ సామెతలు గుర్తున్నాయో చూద్దాం.
+  hi: पहला हिस्सा सुनो, आख़िरी हिस्सा तुम बोलो। देखें कौन-सी कहावतें याद हैं।
 ASK r-kalisi [finish-it]
   en: Kalisi unte kaladu...?
   te: కలిసి ఉంటే కలదు...?
@@ -713,6 +713,6 @@ ASK r-jaisi [finish-it]
   accept-te: వైసీ భర్నీ, vaisi bharni
   accept-hi: वैसी भरनी, vaisi bharni
 SAY review-bye
-  en: Wonderful! Use one saying at home this week and tell your family what it means.
-  te: అద్భుతం! ఈ వారం ఇంట్లో ఒక సామెత వాడి, దాని అర్థం ఇంట్లో వాళ్ళకు చెప్పు.
-  hi: बहुत बढ़िया! इस हफ़्ते घर पर एक कहावत बोलो और घरवालों को उसका मतलब बताओ।
+  en: You finished four sayings on your own. Say one at home this week and explain it to Thatha or Ammamma.
+  te: నాలుగు సామెతలు నువ్వే పూర్తి చేశావు. ఈ వారం ఇంట్లో ఒకటి వాడి, తాతయ్యకో అమ్మమ్మకో అర్థం చెప్పు.
+  hi: चार कहावतें तुमने पूरी कीं। इस हफ़्ते घर पर एक बोलो और दादाजी या नानी को मतलब समझाओ।

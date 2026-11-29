@@ -19,17 +19,17 @@ TEACHER NOTES:
 
 == LESSON 00: Hello riddles ==
 SAY intro
-  en: Let us play English riddles! Listen to the clue and tell me what it is.
-  te: ఇంగ్లీష్ పొడుపు కథలు ఆడుకుందాం! ఆధారం విను, అది ఏంటో చెప్పు.
-  hi: चलो अंग्रेज़ी पहेलियाँ खेलें! सुराग सुनो और बताओ वह क्या है।
+  en: Riddle time. Listen to the clues and find what I am hiding.
+  te: పొడుపు కథల సమయం. ఆధారాలు విని నేను దాచింది కనిపెట్టు.
+  hi: पहेलियों का समय। सुराग सुनो और ढूँढो मैंने क्या छिपाया है।
 KIND cheer
-  en: You guessed it! Well done!
-  te: కనిపెట్టేశావు! భలే!
-  hi: तुमने पहचान लिया! शाबाश!
+  en: Got it. You listened to every clue.
+  te: కనిపెట్టేశావు. ప్రతి ఆధారం బాగా విన్నావు.
+  hi: पहचान लिया। तुमने हर सुराग ध्यान से सुना।
 KIND retry
-  en: Here is another clue. Think once more!
-  te: ఇదిగో ఇంకో ఆధారం. ఇంకోసారి ఆలోచించు!
-  hi: यह लो एक और सुराग। एक बार और सोचो!
+  en: Here is one more clue. Look around you and think once more.
+  te: ఇదిగో ఇంకో ఆధారం. చుట్టూ చూసి ఇంకోసారి ఆలోచించు.
+  hi: यह लो एक और सुराग। आसपास देखो और एक बार और सोचो।
 KIND tell
   en: Shall I tell you? It is...
   te: నేను చెప్పనా? అది...
@@ -37,9 +37,9 @@ KIND tell
 
 == LESSON 01: Easy riddles ==
 SAY l1-intro
-  en: Five easy riddles to start. Ready?
-  te: మొదట ఐదు సులువైన పొడుపు కథలు. సిద్ధమా?
-  hi: शुरू में पाँच आसान पहेलियाँ। तैयार?
+  en: Five easy riddles, as easy as peeling a banana. Ready?
+  te: అరటిపండు తొక్క తీసినంత సులువైన ఐదు పొడుపు కథలు. సిద్ధమా?
+  hi: केला छीलने जितनी आसान पाँच पहेलियाँ। तैयार?
 ASK en-banana [riddle]
   en: I wear a yellow coat. Monkeys love me. Peel off my coat and eat me! What am I?
   te: నేను పసుపు చొక్కా వేసుకుంటాను. కోతులకు నేనంటే చాలా ఇష్టం. చొక్కా తీసి నన్ను తింటారు! నేనేంటో చెప్పు.
@@ -60,9 +60,9 @@ ASK en-egg [riddle]
   answer: egg
 ITEM egg
   image: egg
-  en: An egg! We crack it open to cook it.
-  te: గుడ్డు! వండటానికి దాన్ని పగలగొడతాం.
-  hi: अंडा! पकाने के लिए इसे फोड़ते हैं।
+  en: An egg! Crack it, and out comes breakfast.
+  te: గుడ్డు! పగలగొడితే టిఫిన్ రెడీ.
+  hi: अंडा! फोड़ो तो नाश्ता तैयार।
   accept-en: egg
   accept-te: గుడ్డు, కోడి గుడ్డు, guddu, kodi guddu, egg
   accept-hi: अंडा, anda, egg
@@ -73,9 +73,9 @@ ASK en-umbrella [riddle]
   answer: umbrella
 ITEM umbrella
   image: umbrella
-  en: An umbrella! We hold it up when it rains.
-  te: గొడుగు! వాన పడినప్పుడు పైకి పట్టుకుంటాం.
-  hi: छाता! बारिश में हम इसे ऊपर उठाते हैं।
+  en: An umbrella! Its dome keeps the monsoon off your head.
+  te: గొడుగు! వానలో తల తడవకుండా కాపాడుతుంది.
+  hi: छाता! बरसात में सिर को भीगने से बचाता है।
   accept-en: umbrella
   accept-te: గొడుగు, godugu, umbrella
   accept-hi: छाता, छतरी, chhata, chata, chhatri, umbrella
@@ -108,9 +108,9 @@ ITEM star
 
 == LESSON 02: Riddles about us and our home ==
 SAY l2-intro
-  en: Now riddles about our body and things in our home. Listen well!
-  te: ఇప్పుడు మన శరీరం, మన ఇంట్లో వస్తువుల గురించి పొడుపు కథలు. బాగా విను!
-  hi: अब हमारे शरीर और घर की चीज़ों की पहेलियाँ। ध्यान से सुनो!
+  en: Now riddles from our body and our home. Look around as you listen.
+  te: ఇప్పుడు మన శరీరం, మన ఇంట్లో పొడుపు కథలు. వింటూ చుట్టూ చూడు.
+  hi: अब हमारे शरीर और घर की पहेलियाँ। सुनते हुए आसपास देखो।
 ASK en-clock [riddle]
   en: What has hands but cannot clap?
   te: చేతులు ఉన్నాయి కానీ చప్పట్లు కొట్టలేదు. ఏంటది? చెప్పు.
@@ -131,9 +131,9 @@ ASK en-comb [riddle]
   answer: comb
 ITEM comb
   image: comb
-  en: A comb! Its teeth help us comb our hair.
-  te: దువ్వెన! దాని పళ్ళతో జుట్టు దువ్వుకుంటాం.
-  hi: कंघी! इसके दाँतों से हम बाल सँवारते हैं।
+  en: A comb! Every morning it tidies your hair, tooth by tooth.
+  te: దువ్వెన! రోజూ పొద్దున పళ్ళతో జుట్టు సరి చేస్తుంది.
+  hi: कंघी! हर सुबह अपने दाँतों से बाल सँवारती है।
   accept-en: comb
   accept-te: దువ్వెన, duvvena, comb
   accept-hi: कंघी, kanghi, comb
@@ -144,9 +144,9 @@ ASK en-onion [riddle]
   answer: onion
 ITEM onion
   image: onion
-  en: An onion! Cutting it makes our eyes water.
-  te: ఉల్లిపాయ! కోసేటప్పుడు కళ్ళలో నీళ్ళు వస్తాయి.
-  hi: प्याज़! इसे काटते समय आँखों में पानी आता है।
+  en: An onion! Amma cuts it and everyone's eyes water.
+  te: ఉల్లిపాయ! అమ్మ కోస్తుంటే అందరి కళ్ళలో నీళ్ళు.
+  hi: प्याज़! माँ काटती हैं तो सबकी आँखों में पानी आ जाता है।
   accept-en: onion
   accept-te: ఉల్లిపాయ, ఉల్లి, ullipaya, ulli, onion
   accept-hi: प्याज़, प्याज, pyaz, pyaaz, onion
@@ -157,9 +157,9 @@ ASK en-fan [riddle]
   answer: fan
 ITEM fan
   image: fan
-  en: A fan! Its wings are called blades.
-  te: ఫ్యాన్! దాని రెక్కలు తిరిగి గాలి ఇస్తాయి.
-  hi: पंखा! इसके पंख घूमकर हवा देते हैं।
+  en: A fan! Its blades spin and the hot afternoon feels cooler.
+  te: ఫ్యాన్! రెక్కలు తిరిగితే మధ్యాహ్నం ఎండలో చల్లగా ఉంటుంది.
+  hi: पंखा! इसके पंख घूमते हैं तो गर्म दोपहर में ठंडक मिलती है।
   accept-en: fan, ceiling fan
   accept-te: ఫ్యాన్, పంకా, fan, panka
   accept-hi: पंखा, pankha, fan
@@ -179,9 +179,9 @@ ITEM eye
 
 == LESSON 03: Thinking riddles ==
 SAY l3-intro
-  en: These riddles need a little more thinking. Take your time!
-  te: ఈ పొడుపు కథలకు కొంచెం ఎక్కువ ఆలోచించాలి. నెమ్మదిగా ఆలోచించు!
-  hi: इन पहेलियों के लिए थोड़ा और सोचना है। आराम से सोचो!
+  en: These ones need a slower think. Take your time.
+  te: వీటికి నెమ్మదిగా ఆలోచించాలి. తొందర లేదు.
+  hi: इनके लिए आराम से सोचना होगा। जल्दी नहीं है।
 ASK en-needle [riddle]
   en: What has one eye but cannot see?
   te: ఒక్క కన్ను ఉంది కానీ చూడలేదు. ఏంటది? చెప్పు.
@@ -250,9 +250,9 @@ ITEM diya
 
 == REVIEW: Riddles again ==
 SAY rev-intro
-  en: Do you remember these riddles? Let us try them again!
-  te: ఈ పొడుపు కథలు గుర్తున్నాయా? మళ్ళీ ఆడుకుందాం!
-  hi: ये पहेलियाँ याद हैं? चलो फिर से खेलें!
+  en: Back to our riddles. See how many you still know.
+  te: మన పొడుపు కథల దగ్గరకి మళ్ళీ. ఎన్ని గుర్తున్నాయో చూద్దాం.
+  hi: फिर पहेलियों की ओर। देखें कितनी याद हैं।
 ASK rev-umbrella [riddle]
   en: What goes up when the rain comes down?
   te: వాన కిందికి పడితే పైకి లేచేది ఏంటి? చెప్పు.

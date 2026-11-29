@@ -23,17 +23,17 @@ TEACHER NOTES:
 
 == LESSON 00: Hello Hindi rhymes ==
 SAY intro
-  en: Let us sing Hindi rhymes! Listen, sing with me, and say the last word.
-  te: హిందీ పాటలు పాడుకుందాం! విను, నాతో పాడు, చివరి మాట చెప్పు.
-  hi: चलो हिंदी कविताएँ गाएँ! सुनो, मेरे साथ गाओ, और आख़िरी शब्द बोलो।
+  en: Rhyme time. Listen first, then sing with me, and catch the last word.
+  te: పాటల సమయం. ముందు విను, తర్వాత నాతో పాడు, చివరి మాట పట్టుకో.
+  hi: कविता का समय। पहले सुनो, फिर मेरे साथ गाओ, और आख़िरी शब्द पकड़ लो।
 KIND cheer
-  en: Lovely singing! Akka and Tammudu are clapping for you!
-  te: చాలా బాగా పాడావు! అక్క, తమ్ముడు నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: बहुत सुंदर गाया! अक्का और तम्मुडु तुम्हारे लिए ताली बजा रहे हैं!
+  en: Vennela is clapping in time with your song. Surya is swaying along.
+  te: నీ పాటకి తగ్గట్టు వెన్నెల చప్పట్లు కొడుతోంది. సూర్య ఊగుతున్నాడు.
+  hi: वेन्नेला तुम्हारे गाने पर ताली बजा रही है। सूर्या साथ में झूम रहा है।
 KIND retry
-  en: Nice try! Let us sing that line once more, together.
-  te: మంచి ప్రయత్నం! ఆ లైన్ మళ్ళీ కలిసి పాడదాం.
-  hi: अच्छी कोशिश! चलो वह पंक्ति एक बार और साथ में गाएँ।
+  en: Almost. Listen to how the line ends, then sing it with me.
+  te: దాదాపు వచ్చింది. ఆ లైన్ ఎలా ముగుస్తుందో విను, నాతో పాడు.
+  hi: बस थोड़ा सा। सुनो पंक्ति कैसे ख़त्म होती है, फिर मेरे साथ गाओ।
 
 == LESSON 01: Aalu Kachaalu ==
 SAY aalu-1
@@ -54,9 +54,9 @@ SAY aalu-4
   te: అమ్మ ముద్దు చేసింది, ఇప్పుడు నవ్వుతున్నాను!
   hi: मम्मी ने प्यार किया, हँस रहे थे।
 SAY aalu-meaning
-  en: Silly little Potato slept in the brinjal basket! A cuddle from Mummy made him smile again.
-  te: బంగాళాదుంప వంకాయల బుట్టలో నిద్రపోయింది! అమ్మ ముద్దుతో మళ్ళీ నవ్వింది.
-  hi: नटखट आलू बैंगन की टोकरी में सो गया! मम्मी के प्यार से फिर मुस्कुराया।
+  en: Silly little Potato slept in the brinjal basket. One cuddle from Mummy, and he was smiling again.
+  te: అల్లరి బంగాళాదుంప వంకాయల బుట్టలో నిద్రపోయింది. అమ్మ ఒక్క ముద్దుతో మళ్ళీ నవ్వింది.
+  hi: नटखट आलू बैंगन की टोकरी में सो गया। मम्मी की एक झप्पी से वह फिर मुस्कुराया।
 ITEM potato
   image: potato
   en: Potato! A potato grows under the ground.
@@ -98,9 +98,9 @@ SAY akkad-4
   te: ఆటలో దొంగ పరుగెత్తి పారిపోయాడు!
   hi: चोर निकल के भागा।
 SAY akkad-meaning
-  en: This is a counting game. Point to one friend on each word. The friend on the last word runs to the middle!
-  te: ఇది లెక్కపెట్టే ఆట. ప్రతి మాటకి ఒక స్నేహితుడిని చూపించు. చివరి మాట ఎవరి మీద పడితే వాళ్ళు మధ్యలోకి పరుగెత్తుతారు!
-  hi: यह गिनती का खेल है। हर शब्द पर एक दोस्त की तरफ़ इशारा करो। आख़िरी शब्द वाला दोस्त बीच में दौड़ता है!
+  en: A counting game. Sit in a circle and point at one friend on each word. Whoever gets the last word runs to the middle.
+  te: ఇది లెక్కపెట్టే ఆట. గుండ్రంగా కూర్చుని ప్రతి మాటకి ఒక స్నేహితుడిని చూపించు. చివరి మాట ఎవరికి వస్తే వాళ్ళు మధ్యలోకి పరుగెత్తాలి.
+  hi: यह गिनती का खेल है। गोल घेरे में बैठो और हर शब्द पर एक दोस्त की तरफ़ इशारा करो। आख़िरी शब्द जिस पर आए, वह बीच में दौड़े।
 ITEM number-100
   image: number-100
   en: One hundred! Ten tens make one hundred.
@@ -131,9 +131,9 @@ SAY ramji-2
   te: తినండి పిట్టలూ, కడుపు నిండా తినండి!
   hi: खा लो चिड़िया, भर भर पेट!
 SAY ramji-meaning
-  en: The farmer smiles and lets the birds eat from his field. There is enough for everyone, so we share!
-  te: రైతు నవ్వుతూ పిట్టలను పొలంలో తిననిస్తాడు. అందరికీ సరిపడా ఉంది, అందుకే పంచుకుంటాం!
-  hi: किसान मुस्कुराकर चिड़ियों को खेत से दाना खाने देता है। सबके लिए काफ़ी है, इसलिए हम बाँटते हैं!
+  en: The farmer smiles and lets the birds eat grain from his field. There is enough for everyone, so we share. Share something today.
+  te: రైతు నవ్వుతూ పిట్టలను తన పొలంలో గింజలు తిననిస్తాడు. అందరికీ సరిపడా ఉంది, అందుకే పంచుకుంటాం. ఈ రోజు నువ్వూ ఎవరితోనైనా ఏదైనా పంచుకో.
+  hi: किसान मुस्कुराकर चिड़ियों को अपने खेत का दाना खाने देता है। सबके लिए काफ़ी है, इसलिए हम बाँटते हैं। आज तुम भी किसी के साथ कुछ बाँटो।
 ITEM sparrow
   image: sparrow
   en: Sparrow! A small brown bird that eats grain.
@@ -176,9 +176,9 @@ SAY machhli-4
   hi: पूँछ हिलाकर हमें बुलाए!
 ITEM fish
   image: fish
-  en: Fish! A fish swims in water.
-  te: చేప! చేప నీళ్ళలో ఈదుతుంది.
-  hi: मछली! मछली पानी में तैरती है।
+  en: Fish! Flick, flick, a fish swims with its tail.
+  te: చేప! తోక ఊపుతూ చేప నీళ్ళలో ఈదుతుంది.
+  hi: मछली! पूँछ हिलाकर मछली पानी में तैरती है।
   accept-en: fish
   accept-te: చేప, ఫిష్, chepa, fish
   accept-hi: मछली, फ़िश, फिश, machhli, fish
@@ -213,9 +213,9 @@ SAY haathi-4
   hi: बच्चे हँसकर उनको देखें!
 ITEM elephant
   image: elephant
-  en: Elephant! An elephant has a long trunk.
-  te: ఏనుగు! ఏనుగుకి పొడవైన తొండం ఉంటుంది.
-  hi: हाथी! हाथी की लंबी सूँड होती है।
+  en: Elephant! Its trunk is nose, hand and shower, all in one.
+  te: ఏనుగు! తొండం దానికి ముక్కు, చెయ్యి, షవర్, అన్నీ ఒకటే.
+  hi: हाथी! सूँड उसकी नाक भी है, हाथ भी, और फ़व्वारा भी।
   accept-en: elephant
   accept-te: ఏనుగు, ఎలిఫెంట్, enugu, elephant
   accept-hi: हाथी, एलिफेंट, haathi, elephant
@@ -253,9 +253,9 @@ SAY gauraiya-4
   hi: सुबह सुबह सबको जगाती!
 ITEM nest
   image: nest
-  en: Nest! A bird's home made of straw.
-  te: గూడు! గడ్డితో కట్టిన పిట్ట ఇల్లు.
-  hi: घोंसला! तिनकों से बना चिड़िया का घर।
+  en: Nest! Straw by straw, a sparrow builds it.
+  te: గూడు! గడ్డిపోచ గడ్డిపోచ కలిపి పిచ్చుక కడుతుంది.
+  hi: घोंसला! तिनका तिनका जोड़कर गौरैया इसे बनाती है।
   accept-en: nest
   accept-te: గూడు, నెస్ట్, goodu, nest
   accept-hi: घोंसला, नेस्ट, ghonsla, nest
@@ -293,9 +293,9 @@ SAY chaand-4
   hi: मीठी नींद सबको लाए।
 ITEM moon
   image: moon
-  en: Moon! The moon shines at night.
-  te: చందమామ! రాత్రి చందమామ వెలుగుతుంది.
-  hi: चाँद! रात को चाँद चमकता है।
+  en: Moon! Look out of the window tonight and find it.
+  te: చందమామ! ఈ రాత్రి కిటికీలోంచి చందమామని వెతుకు.
+  hi: चाँद! आज रात खिड़की से चाँद को ढूँढना।
   accept-en: moon
   accept-te: చందమామ, జాబిల్లి, చంద్రుడు, మూన్, chandamama, moon
   accept-hi: चाँद, चंदा, चंद्रमा, मून, chaand, moon
@@ -309,9 +309,9 @@ ASK chaand-finish [finish-it]
   accept-te: రాత్, raat
   accept-hi: रात, raat
 ASK chaand-circle [chikuu-says]
-  en: Chikuu says: make a big round moon with your arms!
-  te: చికూ చెప్తోంది: చేతులతో పెద్ద గుండ్రని చందమామ చెయ్యి!
-  hi: चिकू कहता है: बाँहों से एक बड़ा गोल चाँद बनाओ!
+  en: Chikuu says: draw a big round moon in the air with both arms.
+  te: చికూ చెప్తోంది: రెండు చేతులతో గాలిలో పెద్ద గుండ్రని చందమామ గీయి.
+  hi: चिकू कहता है: दोनों बाँहों से हवा में एक बड़ा गोल चाँद बनाओ।
 
 == LESSON 08: Train Chali (Chikuu original) ==
 SAY train-1
@@ -333,9 +333,9 @@ SAY train-4
   hi: नानी के घर हमें ले जाएँ!
 ITEM train
   image: train
-  en: Train! A train has many coaches.
-  te: రైలు! రైలుకి చాలా పెట్టెలు ఉంటాయి.
-  hi: ट्रेन! ट्रेन में बहुत सारे डिब्बे होते हैं।
+  en: Train! Coach after coach, all the way to Nani's village.
+  te: రైలు! పెట్టె వెనక పెట్టె, అమ్మమ్మ ఊరి దాకా.
+  hi: ट्रेन! डिब्बे पर डिब्बे, नानी के गाँव तक।
   accept-en: train
   accept-te: రైలు, రైలు బండి, ట్రైన్, railu, train
   accept-hi: ट्रेन, रेल, train, rail

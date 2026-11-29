@@ -22,20 +22,20 @@ TEACHER NOTES:
 
 == LESSON 00: Hello Kannada rhymes ==
 SAY intro
-  en: Let us sing Kannada rhymes! Listen, sing with me, and say the last word.
+  en: Rhyme time, in Kannada. Listen, sing with me, then say the last word.
   kn: ಕನ್ನಡ ಹಾಡು ಹಾಡೋಣ! ಕೇಳು, ನನ್ನ ಜೊತೆ ಹಾಡು, ಕೊನೆಯ ಪದ ಹೇಳು.
-  te: కన్నడ పాటలు పాడుకుందాం! విను, నాతో పాడు, చివరి మాట చెప్పు.
-  hi: चलो कन्नड़ कविताएँ गाएँ! सुनो, मेरे साथ गाओ, और आख़िरी शब्द बोलो।
+  te: కన్నడ పాటల సమయం. విను, నాతో పాడు, తర్వాత చివరి మాట చెప్పు.
+  hi: कन्नड़ कविताओं का समय। सुनो, मेरे साथ गाओ, फिर आख़िरी शब्द बोलो।
 KIND cheer
-  en: Lovely singing! I am clapping for you!
+  en: Lovely singing. I am clapping just for you.
   kn: ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹಾಡಿದೆ! ನಿನಗಾಗಿ ಚಪ್ಪಾಳೆ!
-  te: చాలా బాగా పాడావు! నీ కోసం చప్పట్లు!
-  hi: बहुत सुंदर गाया! तुम्हारे लिए तालियाँ!
+  te: చాలా బాగా పాడావు. నీ కోసమే నా చప్పట్లు.
+  hi: बहुत सुंदर गाया। मेरी तालियाँ बस तुम्हारे लिए।
 KIND retry
-  en: Nice try! Let us sing that line once more, together.
+  en: Good try. Listen once more, then sing that line with me.
   kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಆ ಸಾಲು ಇನ್ನೊಂದು ಸಲ ಒಟ್ಟಿಗೆ ಹಾಡೋಣ.
-  te: మంచి ప్రయత్నం! ఆ లైన్ మళ్ళీ కలిసి పాడదాం.
-  hi: अच्छी कोशिश! चलो वह पंक्ति एक बार और साथ में गाएँ।
+  te: మంచి ప్రయత్నం. ఇంకోసారి విను, ఆ లైన్ నాతో పాడు.
+  hi: अच्छी कोशिश। एक बार और सुनो, फिर वह पंक्ति मेरे साथ गाओ।
 
 == LESSON 01: Belli Chandra (Chikuu original) ==
 SAY chandra-1
@@ -516,10 +516,10 @@ ASK jojo-repeat [listen-repeat]
 
 == LESSON 09: Rhyme review ==
 SAY review-intro
-  en: Let us sing a little bit of every rhyme! You say the last word.
+  en: A little bit of every rhyme now. You catch the last word.
   kn: ಎಲ್ಲಾ ಹಾಡುಗಳನ್ನು ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಹಾಡೋಣ! ಕೊನೆಯ ಪದ ನೀನು ಹೇಳು.
-  te: ప్రతి పాట కొంచెం కొంచెం పాడదాం! చివరి మాట నువ్వు చెప్పు.
-  hi: चलो हर कविता थोड़ी-थोड़ी गाएँ! आख़िरी शब्द तुम बोलो।
+  te: ఇప్పుడు ప్రతి పాటలో కొంచెం కొంచెం. చివరి మాట నువ్వు పట్టుకో.
+  hi: अब हर कविता में से थोड़ा-थोड़ा। आख़िरी शब्द तुम पकड़ो।
 ASK chandra-rev [finish-it]
   image: moon
   en: Sing it in Kannada: Chandra chandra belli...?

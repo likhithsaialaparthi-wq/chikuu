@@ -23,17 +23,17 @@ TEACHER NOTES:
 
 == LESSON 00: Hello Telugu rhymes ==
 SAY intro
-  en: Let us sing Telugu rhymes! Listen, sing with me, and say the last word.
-  te: తెలుగు పాటలు పాడుకుందాం! విను, నాతో పాడు, చివరి మాట చెప్పు.
-  hi: चलो तेलुगु कविताएँ गाएँ! सुनो, मेरे साथ गाओ, और आख़िरी शब्द बोलो।
+  en: Rhyme time, in Telugu. Listen first, then sing with me, and catch the last word.
+  te: తెలుగు పాటల సమయం. ముందు విను, తర్వాత నాతో పాడు, చివరి మాట పట్టుకో.
+  hi: तेलुगु कविताओं का समय। पहले सुनो, फिर मेरे साथ गाओ, और आख़िरी शब्द पकड़ लो।
 KIND cheer
-  en: Lovely singing! Akka and Tammudu are clapping for you!
-  te: చాలా బాగా పాడావు! అక్క, తమ్ముడు నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: बहुत सुंदर गाया! अक्का और तम्मुडु तुम्हारे लिए ताली बजा रहे हैं!
+  en: Vennela likes your singing. Surya is humming your tune.
+  te: నీ పాట వెన్నెలకి నచ్చింది. సూర్య నీ రాగాన్ని హమ్ చేస్తున్నాడు.
+  hi: वेन्नेला को तुम्हारा गाना पसंद आया। सूर्या तुम्हारी धुन गुनगुना रहा है।
 KIND retry
-  en: Nice try! Let us sing that line once more, together.
-  te: మంచి ప్రయత్నం! ఆ లైన్ మళ్ళీ కలిసి పాడదాం.
-  hi: अच्छी कोशिश! चलो वह पंक्ति एक बार और साथ में गाएँ।
+  en: Nearly there. Listen to where the line starts, then sing along.
+  te: దాదాపు వచ్చింది. ఆ లైన్ ఎక్కడ మొదలవుతుందో విను, కలిసి పాడు.
+  hi: लगभग हो गया। सुनो पंक्ति कहाँ से शुरू होती है, फिर साथ में गाओ।
 
 == LESSON 01: Chandamama Raave ==
 SAY chanda-1
@@ -58,14 +58,14 @@ SAY chanda-5
   te: పల్లకిలో రావే, పాలు పెరుగు తేవే.
   hi: पालकी में आओ, दूध और दही लाओ।
 SAY chanda-meaning
-  en: Amma sings this while feeding the baby. She calls the moon to come and play!
-  te: అమ్మ బిడ్డకు ముద్దలు పెడుతూ ఈ పాట పాడుతుంది. చందమామని ఆడుకోవడానికి రమ్మని పిలుస్తుంది!
-  hi: अम्मा बच्चे को खाना खिलाते हुए यह गीत गाती है। वह चाँद को खेलने बुलाती है!
+  en: Amma sings this while feeding the baby, one spoonful at a time. She calls the moon to come and play.
+  te: అమ్మ బిడ్డకు ముద్ద ముద్దగా తినిపిస్తూ ఈ పాట పాడుతుంది. చందమామని ఆడుకోవడానికి రమ్మని పిలుస్తుంది.
+  hi: अम्मा बच्चे को एक-एक कौर खिलाते हुए यह गीत गाती है। वह चाँद को खेलने के लिए बुलाती है।
 ITEM moon
   image: moon
-  en: Moon! The moon shines at night.
-  te: చందమామ! రాత్రి చందమామ వెలుగుతుంది.
-  hi: चाँद! रात को चाँद चमकता है।
+  en: Moon! Amma shows it to babies at dinner time.
+  te: చందమామ! భోజనం టైమ్‌లో అమ్మ బిడ్డలకి చూపిస్తుంది.
+  hi: चाँद! खाने के समय अम्मा बच्चों को दिखाती है।
   accept-en: moon, chandamama
   accept-te: చందమామ, జాబిల్లి, చంద్రుడు, మూన్, chandamama, moon
   accept-hi: चाँद, चंदा, चंदामामा, मून, chaand, moon
@@ -110,14 +110,14 @@ SAY chilaka-6
   te: గుటుక్కున మింగావా?
   hi: क्या गप से खा लिया?
 SAY chilaka-meaning
-  en: We ask the little parrot lots of questions. In the end, gulp, the fruit is gone! So funny!
-  te: చిలకమ్మని ఎన్నో ప్రశ్నలు అడుగుతాం. చివరికి గుటుక్కున పండు మింగేసింది! భలే సరదా!
-  hi: हम छोटे तोते से बहुत सारे सवाल पूछते हैं। आख़िर में, गप, फल ख़त्म! कितना मज़ेदार!
+  en: We ask the little parrot question after question. At the end, gulp, the fruit is gone. Funny little parrot.
+  te: చిలకమ్మని ప్రశ్న మీద ప్రశ్న అడుగుతాం. చివరికి గుటుక్కున పండు మాయం. అల్లరి చిలకమ్మ.
+  hi: हम छोटे तोते से सवाल पर सवाल पूछते हैं। आख़िर में गप, फल ग़ायब। शरारती तोता।
 ITEM parrot
   image: parrot
-  en: Parrot! A green parrot loves fruit.
-  te: చిలుక! పచ్చని చిలుకకి పండ్లు అంటే ఇష్టం.
-  hi: तोता! हरे तोते को फल बहुत पसंद हैं।
+  en: Parrot! Green feathers, red beak, and a love for fruit.
+  te: చిలుక! పచ్చని రెక్కలు, ఎర్రని ముక్కు, పండ్లంటే ఇష్టం.
+  hi: तोता! हरे पंख, लाल चोंच, और फल बहुत पसंद।
   accept-en: parrot
   accept-te: చిలుక, చిలకమ్మ, చిలక, పారట్, chiluka, parrot
   accept-hi: तोता, पैरट, tota, parrot
@@ -131,9 +131,9 @@ ASK chilaka-finish [finish-it]
   accept-te: చిలకమ్మా, చిలకమ్మ, chilakamma
   accept-hi: चिलकम्मा, chilakamma
 ASK chilaka-gulp [chikuu-says]
-  en: Chikuu says: pretend to eat a fruit and say gulp!
-  te: చికూ చెప్తోంది: పండు తిన్నట్టు చేసి గుటుక్కున అను!
-  hi: चिकू कहता है: फल खाने का नाटक करो और बोलो गप!
+  en: Chikuu says: pretend to eat a juicy fruit and say gulp.
+  te: చికూ చెప్తోంది: జ్యూసీ పండు తిన్నట్టు చేసి గుటుక్కున అను.
+  hi: चिकू कहता है: रसीला फल खाने का नाटक करो और बोलो गप।
 
 == LESSON 03: Vaana Vaana Vallappa ==
 SAY vaana-1
@@ -154,14 +154,14 @@ SAY vaana-4
   te: తిరగలేను నరసప్పా!
   hi: अब और नहीं घूम पाता, नरसप्पा!
 SAY vaana-meaning
-  en: Children hold hands and spin round and round in the rain, until they are dizzy and sit down laughing!
-  te: పిల్లలు చేతులు పట్టుకుని వానలో గిర గిరా తిరుగుతారు, కళ్ళు తిరిగి నవ్వుతూ కూర్చుంటారు!
-  hi: बच्चे हाथ पकड़कर बारिश में गोल गोल घूमते हैं, चक्कर आने पर हँसते हुए बैठ जाते हैं!
+  en: Children hold hands and spin in the rain until they are dizzy. Then they sit down laughing.
+  te: పిల్లలు చేతులు పట్టుకుని వానలో గిరగిరా తిరుగుతారు, కళ్ళు తిరిగే దాకా. తర్వాత నవ్వుతూ కూర్చుంటారు.
+  hi: बच्चे हाथ पकड़कर बारिश में गोल गोल घूमते हैं, चक्कर आने तक। फिर हँसते हुए बैठ जाते हैं।
 ITEM rain
   image: rain
-  en: Rain! Rain falls from the clouds.
-  te: వాన! మబ్బుల నుంచి వాన పడుతుంది.
-  hi: बारिश! बादलों से बारिश गिरती है।
+  en: Rain! Listen, it goes tap, tap on the roof.
+  te: వాన! విను, ఇంటి పైకప్పు మీద టప టప అంటుంది.
+  hi: बारिश! सुनो, छत पर टप टप बजती है।
   accept-en: rain
   accept-te: వాన, వర్షం, రెయిన్, vaana, rain
   accept-hi: बारिश, बरसात, रेन, baarish, rain
@@ -175,9 +175,9 @@ ASK vaana-finish [finish-it]
   accept-te: వల్లప్పా, వల్లప్ప, vallappa
   accept-hi: वल्लप्पा, vallappa
 ASK vaana-spin [chikuu-says]
-  en: Chikuu says: stand up and spin around slowly, one time!
-  te: చికూ చెప్తోంది: లేచి నిలబడి మెల్లగా ఒక్కసారి గిర్రున తిరుగు!
-  hi: चिकू कहता है: खड़े होकर धीरे से एक बार गोल घूमो!
+  en: Chikuu says: stand up and spin around slowly, just once. Stop before you get dizzy.
+  te: చికూ చెప్తోంది: లేచి నిలబడి మెల్లగా ఒక్కసారి గిర్రున తిరుగు. కళ్ళు తిరగకముందే ఆగు.
+  hi: चिकू कहता है: खड़े होकर धीरे से बस एक बार घूमो। चक्कर आने से पहले रुक जाओ।
 
 == LESSON 04: Chemmachekka ==
 SAY chemma-1
@@ -206,14 +206,14 @@ SAY chemma-6
   te: పందిట్లో మా బావ పెళ్ళి చెయ్యంగ!
   hi: और मंडप में ख़ुशी की शादी!
 SAY chemma-meaning
-  en: This is a clapping game. Sit with a friend and clap your hands together on every word!
-  te: ఇది చప్పట్ల ఆట. స్నేహితుడి ఎదురుగా కూర్చుని ప్రతి మాటకి చప్పట్లు కొట్టు!
-  hi: यह ताली का खेल है। दोस्त के सामने बैठो और हर शब्द पर ताली बजाओ!
+  en: A clapping game for two. Sit facing a friend and clap hands together on every word.
+  te: ఇద్దరు ఆడే చప్పట్ల ఆట. స్నేహితుడికి ఎదురుగా కూర్చుని ప్రతి మాటకి చేతులు కలిపి చప్పట్లు కొట్టు.
+  hi: दो लोगों का ताली वाला खेल। दोस्त के सामने बैठो और हर शब्द पर हाथ मिलाकर ताली बजाओ।
 ITEM hand
   image: hand
-  en: Hand! We clap with our hands.
-  te: చేయి! మనం చేతులతో చప్పట్లు కొడతాం.
-  hi: हाथ! हम हाथों से ताली बजाते हैं।
+  en: Hand! Five fingers, ready to clap.
+  te: చేయి! ఐదు వేళ్ళు, చప్పట్లకి సిద్ధం.
+  hi: हाथ! पाँच उँगलियाँ, ताली के लिए तैयार।
   accept-en: hand, hands
   accept-te: చేయి, చెయ్యి, చేతులు, హ్యాండ్, cheyi, hand
   accept-hi: हाथ, हैंड, haath, hand
@@ -251,9 +251,9 @@ SAY enugu-4
   hi: धम धम क़दमों से खेलने आया!
 ITEM elephant
   image: elephant
-  en: Elephant! An elephant has a long trunk.
-  te: ఏనుగు! ఏనుగుకి పొడవైన తొండం ఉంటుంది.
-  hi: हाथी! हाथी की लंबी सूँड होती है।
+  en: Elephant! It flaps big ears to stay cool.
+  te: ఏనుగు! పెద్ద చెవులు ఊపి చల్లబడుతుంది.
+  hi: हाथी! बड़े कान हिलाकर ठंडक पाता है।
   accept-en: elephant
   accept-te: ఏనుగు, ఎలిఫెంట్, enugu, elephant
   accept-hi: हाथी, एलिफेंट, haathi, elephant
@@ -291,9 +291,9 @@ SAY meka-4
   hi: फिर माँ के पास जाकर आराम से सो जाता है।
 ITEM goat
   image: goat
-  en: Goat! A goat says meh, meh.
-  te: మేక! మేక మే మే అంటుంది.
-  hi: बकरी! बकरी में में करती है।
+  en: Goat! A goat nibbles leaves and says meh, meh.
+  te: మేక! ఆకులు తింటూ మే మే అంటుంది.
+  hi: बकरी! पत्तियाँ खाती है और में में करती है।
   accept-en: goat, baby goat
   accept-te: మేక, మేక పిల్ల, గోట్, meka, goat
   accept-hi: बकरी, बकरा, गोट, bakri, goat
@@ -330,14 +330,14 @@ SAY kaaki-4
   te: చుట్టాలందరితో పంచుకుంది!
   hi: और सब दोस्तों के साथ बाँटा!
 SAY kaaki-meaning
-  en: The crow calls its friends when it finds food. Sharing makes everyone happy!
-  te: కాకి తిండి దొరికితే స్నేహితులను పిలుస్తుంది. పంచుకుంటే అందరికీ సంతోషం!
-  hi: कौआ खाना मिलने पर दोस्तों को बुलाता है। बाँटने से सब ख़ुश होते हैं!
+  en: When the crow finds food, it calls its friends. Sharing makes everyone happy. Share a biscuit today.
+  te: కాకి తిండి దొరికితే స్నేహితులను పిలుస్తుంది. పంచుకుంటే అందరికీ సంతోషం. ఈ రోజు ఒక బిస్కెట్ పంచుకో.
+  hi: कौआ खाना मिलने पर दोस्तों को बुलाता है। बाँटने से सब ख़ुश होते हैं। आज एक बिस्कुट बाँटकर देखो।
 ITEM crow
   image: crow
-  en: Crow! A black crow says caw, caw.
-  te: కాకి! నల్లని కాకి కావ్ కావ్ అంటుంది.
-  hi: कौआ! काला कौआ काँव काँव करता है।
+  en: Crow! It sits on the wall and watches everyone.
+  te: కాకి! గోడ మీద కూర్చుని అందరినీ చూస్తుంది.
+  hi: कौआ! दीवार पर बैठकर सबको देखता है।
   accept-en: crow
   accept-te: కాకి, కాకమ్మ, క్రో, kaaki, crow
   accept-hi: कौआ, कौवा, क्रो, kauwa, crow
@@ -375,9 +375,9 @@ SAY ooyala-4
   hi: धीरे से रुका, हँसी खिल उठी!
 ITEM swing
   image: swing
-  en: Swing! A swing goes forward and back.
-  te: ఊయల! ఊయల ముందుకు, వెనక్కి ఊగుతుంది.
-  hi: झूला! झूला आगे पीछे झूलता है।
+  en: Swing! Hold the ropes tight and go up, up.
+  te: ఊయల! తాళ్ళు గట్టిగా పట్టుకో, పైకి పైకి.
+  hi: झूला! रस्सियाँ कसकर पकड़ो और ऊपर ऊपर।
   accept-en: swing
   accept-te: ఊయల, ఉయ్యాల, స్వింగ్, ooyala, uyyala, swing
   accept-hi: झूला, स्विंग, jhoola, swing
