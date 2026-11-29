@@ -151,7 +151,8 @@ class TopicScreen extends StatelessWidget {
             borderRadius: BorderRadius.circular(18),
             child: LibraryImage(
               path: LibraryImages.packImagePath(img, urls),
-              placeholder: ScenePlaceholder(shows: img.shows.isEmpty ? img.id : img.shows, text: text),
+              // The entry text is shown once, below the picture.
+              placeholder: ScenePlaceholder(shows: img.shows.isEmpty ? img.id : img.shows, height: 110),
             ),
           ),
         if (text.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 6), child: Text(text, style: bodyStyle(size: 15))),
