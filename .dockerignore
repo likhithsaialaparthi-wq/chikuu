@@ -1,0 +1,15 @@
+# Send only what the image needs (keeps keys and build output out of the image).
+*
+!content/
+!studio/
+!server/
+!apps/tv/assets/friends3d/
+**/.env
+**/node_modules/
+**/__pycache__/
+**/*.wav
+**/*.mp3
+**/*.m4a
+server/compare-out/
+server/*-result.json
+server/test/fixtures/

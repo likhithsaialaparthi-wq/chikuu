@@ -1,0 +1,14 @@
+# One command: docker compose up --build   then open http://localhost:3000
+# No keys or .env file are needed. To turn on voice and AI, copy .env.example to .env and fill in the keys.
+services:
+  chikuu:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: "3000"
+      CHIKUU_DEV_ROUTES: "0"
+      CHIKUU_DEV_TOKEN: ${CHIKUU_DEV_TOKEN:-}
+      SARVAM_API_KEY: ${SARVAM_API_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    restart: unless-stopped

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chikuu</title>
+<meta name="description" content="Chikuu: a voice-first friend for children aged 3-8, in Telugu, Hindi and Kannada.">
+<link rel="icon" href="/site/img/surya.webp">
+<link rel="stylesheet" href="/site/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <img src="/site/img/surya.webp" alt="" width="44" height="44">
+    <span>Chikuu</span>
+  </div>
+  <nav>
+    <a href="#friends">Friends</a>
+    <a href="#library">Library</a>
+    <a href="#talk">Talk</a>
+    <a href="#how">How it works</a>
+  </nav>
+  <label class="lang">
+    <span>Language</span>
+    <select id="lang">
+      <option value="te">తెలుగు</option>
+      <option value="hi">हिन्दी</option>
+      <option value="kn">ಕನ್ನಡ</option>
+      <option value="en">English</option>
+    </select>
+  </label>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <p class="bubble" id="hello"></p>
+      <h1>A friend who talks with your child in your own language</h1>
+      <p class="sub">Chikuu is a voice-first friend for children aged 3 to 8. Two soft friends, Surya and Vennela,
+        talk, ask, tell stories and play in Telugu, Hindi and Kannada. The phone is the brain; the TV is the stage.
+        This page lets you look inside: meet the friends and browse every lesson in the library.</p>
+      <div class="facts" id="facts">
+        <div><b id="f-topics">…</b><span>topics</span></div>
+        <div><b id="f-areas">…</b><span>learning areas</span></div>
+        <div><b>3</b><span>Indian languages</span></div>
+        <div><b>3–8</b><span>years old</span></div>
+      </div>
+      <div class="status" id="status" aria-live="polite">Checking the server…</div>
+    </div>
+    <img class="hero-pic" src="/site/img/family.webp" alt="Surya and Vennela with children in a festive courtyard">
+  </section>
+
+  <section id="friends">
+    <h2>Meet the friends</h2>
+    <p class="sub">Drag to turn them. Tap Hello or Cheer. On the TV they move and talk while the phone listens.</p>
+    <div class="friend-tabs" role="tablist">
+      <button class="on" data-friend="surya" role="tab" aria-selected="true">
+        <img src="/site/img/surya.webp" alt="" width="40" height="40"> Surya</button>
+      <button data-friend="vennela" role="tab" aria-selected="false">
+        <img src="/site/img/vennela.webp" alt="" width="40" height="40"> Vennela</button>
+    </div>
+    <div class="friend-stage">
+      <iframe id="friend-frame" title="3D friend" loading="lazy" src="/friends/surya.html"></iframe>
+      <p class="friend-note" id="friend-note">Surya is a cream bunny with a red scarf. He loves numbers and silly questions.</p>
+    </div>
+  </section>
+
+  <section id="library">
+    <h2>The library</h2>
+    <p class="sub">Every topic Chikuu can teach, built from our own lesson files. Pick an area, then a topic.
+      Text is shown in the language you picked at the top (English if a topic is not in that language yet).</p>
+    <div class="chips" id="areas"></div>
+    <div class="filters">
+      <label>Age <select id="age">
+        <option value="">All ages</option>
+        <option value="3">3</option><option value="4">4</option><option value="5">5</option>
+        <option value="6">6</option><option value="7">7</option><option value="8">8</option>
+      </select></label>
+      <input id="search" type="search" placeholder="Search topics" aria-label="Search topics">
+    </div>
+    <div class="grid" id="topics"><p class="sub">Loading the library…</p></div>
+  </section>
+
+  <section id="topic" hidden>
+    <button class="back" id="back">← All topics</button>
+    <div id="topic-body"></div>
+  </section>
+
+  <section id="talk">
+    <h2>Talk with a friend</h2>
+    <p class="sub">The child holds the button, speaks, and the friend answers in the same language.
+      Speech goes through Sarvam (listening and speaking) and Claude Haiku (what to say).</p>
+    <div class="talk-card">
+      <img src="/site/img/vennela.webp" alt="" width="96" height="96">
+      <div>
+        <button id="talk-btn" class="big">🎤 Hold to talk</button>
+        <p id="talk-msg" class="sub"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <ol class="how">
+      <li><b>Phone app (the brain).</b> Picks the lesson, listens to the child, decides what the friend says next.
+        Parent screens are in English.</li>
+      <li><b>TV app (the stage).</b> Shows the friend and the pictures, big and bright. It pairs with the phone by
+        a short code, over Wi-Fi or through this server's relay.</li>
+      <li><b>This server.</b> Serves the content library and this page, relays phone and TV, and passes voice to
+        Sarvam and words to Claude Haiku. Keys stay on the server, never on the phone.</li>
+      <li><b>Content studio.</b> Our Python tools check every lesson, then build the library packs this page reads.</li>
+    </ol>
+    <p class="sub" id="tv-link"></p>
+  </section>
+</main>
+
+<footer>
+  <p>Chikuu · made for children, with care. Real photos are from Wikimedia Commons under free licences:
+    <a href="/library/images/real/CREDITS.json">photo credits</a>.</p>
+</footer>
+<script src="/site/app.js"></script>
+</body>
+</html>

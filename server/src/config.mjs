@@ -57,6 +57,9 @@ export function loadConfig(env = process.env) {
     // Folder written by studio/library_build.py, served at /library/* (content/LIBRARY-API.md).
     libraryDir: env.CHIKUU_LIBRARY_DIR || fileURLToPath(new URL('../../library', import.meta.url)),
     // The TV app's Flutter web build, served at /tv/ (README "Relay and web TV").
+    // The public web demo page served at / (server/site) and the 3D friend pages it embeds.
+    siteDir: env.SITE_DIR || fileURLToPath(new URL('../site', import.meta.url)),
+    friendsDir: env.FRIENDS_DIR || fileURLToPath(new URL('../../apps/tv/assets/friends3d', import.meta.url)),
     tvWebDir: env.TV_WEB_DIR || fileURLToPath(new URL('../../apps/tv/build/web', import.meta.url)),
   };
 }

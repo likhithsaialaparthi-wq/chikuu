@@ -13,6 +13,7 @@ import { isStaticPath, serveStatic, staticRoots } from './static.mjs';
 import { serveLibrary } from './library.mjs';
 import { createRelay } from './relay.mjs';
 import { isTvPath, serveTvWeb } from './tv_web.mjs';
+import { isSitePath, serveSite } from './site.mjs';
 import { log } from './log.mjs';
 
 export const VERSION = '0.1.0';
@@ -61,6 +62,11 @@ export function createApp({ config, anthropic = null }) {
       // The TV app's web build, opened in the TV browser: public, like the library.
       if ((req.method === 'GET' || req.method === 'HEAD') && isTvPath(url.pathname)) {
         await serveTvWeb(req, res, url, config.tvWebDir);
+        return;
+      }
+      // The public web demo page at / and the 3D friend pages it shows.
+      if ((req.method === 'GET' || req.method === 'HEAD') && isSitePath(url.pathname)) {
+        await serveSite(req, res, url, { siteDir: config.siteDir, friendsDir: config.friendsDir });
         return;
       }
       // Chikuu Lab (dev only): static files for loopback clients, no token (see static.mjs).

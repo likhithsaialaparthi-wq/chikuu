@@ -11,3 +11,6 @@ compare-out/
 /library/
 content/images/real/.last-request
 content/images/real/.preview/
+
+# Local scratch (build tests)
+.scratch/
