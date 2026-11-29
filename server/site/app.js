@@ -111,8 +111,8 @@ function renderTalk() {
   btn.onclick = () => {
     if (!h) msg.textContent = 'The server is not answering, so talking is off.';
     else if (!h.sarvam || !h.claude) {
-      const missing = [!h.sarvam && 'SARVAM_API_KEY', !h.claude && 'ANTHROPIC_API_KEY'].filter(Boolean).join(' and ');
-      msg.textContent = `Key not set: ${missing} is empty on this server, so voice talk is off here. `
+      const keys = [!h.sarvam && 'SARVAM_API_KEY', !h.claude && 'ANTHROPIC_API_KEY'].filter(Boolean);
+      msg.textContent = `Key not set: ${keys.join(' and ')} ${keys.length > 1 ? 'are' : 'is'} empty on this server, so voice talk is off here. `
         + 'Add the keys to .env (see .env.example) and restart. Everything else on this page works without keys.';
     } else {
       msg.textContent = 'Keys are set on this server. Voice talk runs in the Chikuu phone app, which pairs with this server.';
