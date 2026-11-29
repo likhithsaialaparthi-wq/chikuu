@@ -63,12 +63,26 @@ class Prefs {
     await _p.setString('tv_host', host);
     await _p.setInt('tv_port', port);
     if (id != null) await _p.setString('tv_id', id);
+    await _p.remove('tv_relay'); // a TV is either on the Wi-Fi or behind the relay
+  }
+
+  /// True when the saved TV is reached through the server relay (by its id).
+  bool get tvRelay => (_p.getBool('tv_relay') ?? false) && tvId != null;
+
+  /// Saves a TV reached through the relay: its id, no address. A different
+  /// TV than the saved one drops the old token (it belongs to that TV).
+  Future<void> saveRelayTv(String id) async {
+    if (tvId != id) await _p.remove('tv_token');
+    await _p.remove('tv_host');
+    await _p.remove('tv_port');
+    await _p.setString('tv_id', id);
+    await _p.setBool('tv_relay', true);
   }
 
   Future<void> setTvToken(String? t) => t == null ? _p.remove('tv_token') : _p.setString('tv_token', t);
   Future<void> setTvName(String n) => _p.setString('tv_name', n);
   Future<void> forgetTv() async {
-    for (final k in ['tv_host', 'tv_port', 'tv_token', 'tv_name', 'tv_id']) {
+    for (final k in ['tv_host', 'tv_port', 'tv_token', 'tv_name', 'tv_id', 'tv_relay']) {
       await _p.remove(k);
     }
   }

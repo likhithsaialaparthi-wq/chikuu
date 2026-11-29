@@ -326,7 +326,8 @@ class TvScreen extends StatelessWidget {
             final link = app.link;
             final p = app.prefs;
             final name = link.tvName ?? p.tvName;
-            final paired = p.tvHost != null || name != null;
+            final relay = link.viaRelay || p.tvRelay;
+            final paired = p.tvHost != null || relay || name != null;
             return ListView(padding: const EdgeInsets.all(16), children: [
               Container(
                 padding: const EdgeInsets.all(16),
@@ -339,13 +340,15 @@ class TvScreen extends StatelessWidget {
                       Text(paired ? (name ?? 'Paired TV') : 'No TV paired yet', style: headStyle(size: 18)),
                       Text(
                         switch (link.status) {
-                          LinkStatus.ready => 'Connected',
+                          LinkStatus.ready => relay ? 'Connected over the internet' : 'Connected',
                           LinkStatus.connecting => 'Connecting…',
                           LinkStatus.needsCode => 'The TV is asking for its code',
                           LinkStatus.off => paired ? 'Not connected now' : 'Not connected',
                         },
                         style: bodyStyle(size: 14, color: C.pMute),
                       ),
+                      if (relay && link.status != LinkStatus.ready)
+                        Text('Joined with a TV code (over the internet)', style: bodyStyle(size: 13, color: C.pMute)),
                     ]),
                   ),
                   if (link.status == LinkStatus.ready) const StatusPill('Ready'),

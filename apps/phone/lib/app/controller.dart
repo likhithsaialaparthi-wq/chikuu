@@ -41,8 +41,8 @@ class AppController extends ChangeNotifier implements SessionPorts {
   SyncResult? lastSync;
   bool syncing = false;
 
-  AppController(this.prefs, this.content, {this.sync, TvFinder? finder}) : filter = _initialFilter(prefs) {
-    link = TvLink(prefs, finder: finder);
+  AppController(this.prefs, this.content, {this.sync, TvFinder? finder, String? relayUrl}) : filter = _initialFilter(prefs) {
+    link = TvLink(prefs, finder: finder, relayUrl: relayUrl);
     link.registry = () => content.registry;
     voice = VoiceOut(sendTv: link.send, tvNowMs: () => link.tvNowMs);
     childSpeech = AppConfig.hasBackend
@@ -63,7 +63,7 @@ class AppController extends ChangeNotifier implements SessionPorts {
     };
     link.onTap = machine.tapChoice;
     link.addListener(notifyListeners);
-    if (prefs.tvHost != null) unawaited(link.resume());
+    if (prefs.tvHost != null || prefs.tvRelay) unawaited(link.resume()); // Wi-Fi TV, or a TV behind the relay (by id)
   }
 
   // ---- library -------------------------------------------------------------
