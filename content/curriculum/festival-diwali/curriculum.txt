@@ -9,6 +9,7 @@ MONTHS: oct nov
 DAY: fri
 TRADITION: hindu
 REGION: all
+HOST: surya
 GOAL: The child can name Diwali things (diyas, rangoli, sweets, Lakshmi puja, the early oil bath, new clothes), tell the gentle story of Satyabhama and Narakasura, say how families celebrate, and say how to stay safe and be kind to animals.
 ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
 TEACHER NOTES:

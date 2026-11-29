@@ -9,6 +9,7 @@ MONTHS: jun
 DAY: mon
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child names 20 everyday things at home and the three rooms kitchen, bedroom and bathroom in English, Telugu or Hindi, and says which room a thing belongs in.
 ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out finish-it show-and-find talk-time
 TEACHER NOTES:

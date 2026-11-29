@@ -9,6 +9,7 @@ MONTHS: may
 DAY: any
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child can say that Mother's Day comes on the second Sunday of May, that it is a day to thank amma and anyone who looks after them like a mother, and can name simple ways to say thank you: a card, help at home, a hug.
 ACTIVITIES: name-it which-one true-or-silly talk-time
 TEACHER NOTES:

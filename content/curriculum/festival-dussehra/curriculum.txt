@@ -9,6 +9,7 @@ MONTHS: sep oct
 DAY: fri
 TRADITION: hindu
 REGION: all
+HOST: vennela
 GOAL: The child can name Navaratri and Dussehra things (Durga Maa on her lion, garba and dandiya, Bommala Koluvu, Ayudha puja, jammi leaves, the Palapitta bird), tell the gentle story of Durga Maa and Mahishasura, and say how families celebrate.
 ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
 TEACHER NOTES:

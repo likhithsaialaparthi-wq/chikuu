@@ -9,6 +9,7 @@ MONTHS: aug
 DAY: fri
 TRADITION: hindu
 REGION: telangana andhra
+HOST: vennela
 GOAL: The child can name Varalakshmi Vratam things (the kalasham dressed as the goddess, the yellow thoram, rangoli, flowers, payasam, pulihora, tamboolam, turmeric and kumkum), tell the gentle story of Charumathi's dream, and say how families celebrate and share with neighbours.
 ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
 TEACHER NOTES:

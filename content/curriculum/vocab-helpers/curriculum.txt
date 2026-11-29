@@ -9,6 +9,7 @@ MONTHS: jul
 DAY: mon
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child names 20 community helpers in English, Telugu or Hindi, says what each one does and which tool goes with some of them, and says thank you to helpers.
 ACTIVITIES: listen-repeat name-it which-one true-or-silly odd-one-out finish-it match-it manners-say show-and-find talk-time
 TEACHER NOTES:

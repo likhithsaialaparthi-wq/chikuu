@@ -9,6 +9,7 @@ MONTHS: dec
 DAY: mon
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child names 16 everyday clothes in English, Telugu or Hindi and knows what people wear on rainy days, cold days, festivals and school days.
 ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out finish-it show-and-find talk-time
 TEACHER NOTES:

@@ -10,6 +10,7 @@ MONTHS: all
 DAY: sun
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child sings eight short new Kannada rhymes, knows what each one is about, and finishes the last word of a line.
 ACTIVITIES: sing-along finish-it listen-repeat chikuu-says
 TEACHER NOTES:

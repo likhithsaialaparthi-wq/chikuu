@@ -9,6 +9,7 @@ MONTHS: jan jun dec
 DAY: tue
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child names the parts of the day, the days and the months, says before and after, today, yesterday and tomorrow, knows the seasons and reads the clock to the hour and half hour.
 ACTIVITIES: clock-time order-it what-next true-or-silly plan-it
 TEACHER NOTES:

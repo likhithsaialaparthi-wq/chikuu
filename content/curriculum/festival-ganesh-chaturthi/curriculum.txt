@@ -9,6 +9,7 @@ MONTHS: aug sep
 DAY: fri
 TRADITION: hindu
 REGION: all
+HOST: surya
 GOAL: The child can name Ganesh Chaturthi things (the clay Ganesha, modak, undrallu, kudumulu, the patri leaves, the pandal, the visarjan), tell the gentle stories of how Ganesha got his elephant head and how he went around his parents, and say why we choose clay idols to keep lakes clean.
 ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
 TEACHER NOTES:

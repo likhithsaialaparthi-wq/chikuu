@@ -9,6 +9,7 @@ MONTHS: sep
 DAY: fri
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child can say that Hindi Diwas is on 14 September, recognise a few Hindi letters, enjoy a Hindi word or poem, and say that every Indian language, Telugu, Kannada, Hindi and all the others, is equally ours.
 ACTIVITIES: name-it which-one true-or-silly talk-time
 TEACHER NOTES:

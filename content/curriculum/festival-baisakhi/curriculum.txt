@@ -9,6 +9,7 @@ MONTHS: apr
 DAY: fri
 TRADITION: sikh hindu
 REGION: north
+HOST: surya
 GOAL: The child can name Baisakhi things (golden wheat, bhangra and gidda, the gurdwara, langar), say that on Baisakhi Sikhs remember becoming one family, the Khalsa, and tell the story of a first visit to the langar.
 ACTIVITIES: name-it which-one true-or-silly talk-time plan-it story-listen story-ask story-why story-talk
 TEACHER NOTES:

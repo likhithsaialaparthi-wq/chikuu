@@ -9,6 +9,7 @@ MONTHS: all
 DAY: tue
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child says what comes next in colour, fruit, shape, sound and number patterns, and spots patterns in rangoli, sarees and bangles.
 ACTIVITIES: what-next which-one chant show-and-find
 TEACHER NOTES:

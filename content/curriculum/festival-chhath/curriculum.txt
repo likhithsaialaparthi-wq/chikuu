@@ -9,6 +9,7 @@ MONTHS: oct nov
 DAY: fri
 TRADITION: hindu
 REGION: north
+HOST: vennela
 GOAL: The child can name Chhath Puja things (the soop basket, thekua, the offering at the river at sunset and sunrise, the clean ghat), say that families thank the Sun and Chhathi Maiya, and tell why we thank the sun.
 ACTIVITIES: name-it which-one true-or-silly talk-time
 TEACHER NOTES:

@@ -9,6 +9,7 @@ MONTHS: feb
 DAY: mon
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child names 20 parts of the body in English, Telugu or Hindi, and touches and moves them when asked.
 ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out finish-it chikuu-says talk-time
 TEACHER NOTES:

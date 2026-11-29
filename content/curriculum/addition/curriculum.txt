@@ -9,6 +9,7 @@ MONTHS: all
 DAY: tue
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child adds two small groups with objects, says the total in a story sum, knows adding zero, doubles and the pairs that make ten; ages 6-7 also add tens and two-digit numbers without carrying.
 ACTIVITIES: story-sum count-it which-one what-next
 TEACHER NOTES:

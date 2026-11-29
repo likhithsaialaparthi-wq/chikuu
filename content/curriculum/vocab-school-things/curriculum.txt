@@ -9,6 +9,7 @@ MONTHS: jun
 DAY: mon
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child names 20 school things in English, Telugu or Hindi, tells the school day (prayer, class, lunch, play) and says which things go in the school bag.
 ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out finish-it show-and-find talk-time
 TEACHER NOTES:

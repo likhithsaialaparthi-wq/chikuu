@@ -9,6 +9,7 @@ MONTHS: aug
 DAY: fri
 TRADITION: hindu
 REGION: all
+HOST: vennela
 GOAL: The child knows five gentle Krishna stories and can say in their own words what each one teaches: honesty and saying sorry, wonder, helping together, courage and true friendship.
 ACTIVITIES: story-listen story-ask story-why story-choice story-talk
 TEACHER NOTES:

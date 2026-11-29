@@ -37,6 +37,14 @@ ENTRY = re.compile(r"^(SAY|ITEM|ASK|KIND|PAGE|CHILD-ASKS)\s+(\S+)(?:\s+\[([a-z0-
 FIELD = re.compile(r"^\s+([a-z][a-z0-9-]*):\s?(.*)$")
 
 
+def friend_ids() -> set[str]:
+    p = ROOT / "content" / "characters.json"
+    if not p.exists():
+        return set()
+    import json
+    return {f["id"] for f in json.loads(p.read_text(encoding="utf-8")).get("friends", [])}
+
+
 def activity_ids() -> set[str]:
     ids = set()
     for line in (CUR / "ACTIVITIES.txt").read_text(encoding="utf-8").splitlines():
@@ -114,6 +122,9 @@ def parse_curriculum(path: Path, acts: set[str], errs: list[str]):
         for v in header.get(key, "").split():
             if v not in allowed:
                 errs.append(f"{path}: {key} '{v}' not one of {sorted(allowed)}")
+    host = header.get("HOST", "")
+    if host and host not in friend_ids():
+        errs.append(f"{path}: HOST '{host}' is not a friend id in content/characters.json")
     for v in header.get("MONTHS", "").split():
         if v not in MONTHS:
             errs.append(f"{path}: MONTHS '{v}' unknown")

@@ -9,6 +9,7 @@ MONTHS: aug sep
 DAY: fri
 TRADITION: hindu
 REGION: all
+HOST: vennela
 GOAL: The child can name Janmashtami things (little footprints, the cradle with baby Krishna, butter, curd, atukulu, laddus, uttiyadi), tell the gentle story of the night Krishna was carried across the Yamuna to Gokul, and say how families celebrate.
 ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
 TEACHER NOTES:

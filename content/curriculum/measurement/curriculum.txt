@@ -9,6 +9,7 @@ MONTHS: all
 DAY: tue
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child compares length, height, weight and amount of water, orders three things, measures with hand spans and footsteps, and knows centimetre, kilogram and litre.
 ACTIVITIES: measure-it order-it which-one show-and-find
 TEACHER NOTES:

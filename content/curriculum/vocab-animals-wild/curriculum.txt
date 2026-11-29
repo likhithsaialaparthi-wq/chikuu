@@ -9,6 +9,7 @@ MONTHS: apr
 DAY: mon
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child names 18 wild animals in English, Telugu or Hindi and says one thing about some of them.
 ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out show-and-find talk-time
 TEACHER NOTES:

@@ -9,6 +9,7 @@ MONTHS: all
 DAY: tue
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child names circle, square, triangle, rectangle, oval, star, heart and diamond, finds them in real things, and (ages 5-6) names ball, box, can and cone shapes.
 ACTIVITIES: listen-repeat which-one shape-spot show-and-find
 TEACHER NOTES:

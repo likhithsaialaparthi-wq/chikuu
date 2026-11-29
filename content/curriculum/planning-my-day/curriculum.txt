@@ -9,6 +9,7 @@ MONTHS: all
 DAY: wed
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child puts the steps of daily tasks in order (first, next, last), makes a simple 3-step plan and checks the plan at the end.
 ACTIVITIES: plan-it true-or-silly what-would-you-do
 TEACHER NOTES:

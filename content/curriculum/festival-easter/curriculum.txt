@@ -9,6 +9,7 @@ MONTHS: mar apr
 DAY: fri
 TRADITION: christian
 REGION: all
+HOST: surya
 GOAL: The child can say that on Easter Christians remember Jesus rising to new life, name Easter things (the church, Easter eggs, spring flowers, the Easter candle, the family meal), and tell the gentle story of Sara, her grandmother and the seed.
 ACTIVITIES: name-it which-one true-or-silly talk-time plan-it story-listen story-ask story-why story-talk
 TEACHER NOTES:

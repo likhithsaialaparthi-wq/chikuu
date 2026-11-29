@@ -9,6 +9,7 @@ MONTHS: jul
 DAY: wed
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child names the places near home and what we do there, finds the way with left, right, near and far, knows their city and a grown-up's phone number, and helps keep the street clean.
 ACTIVITIES: name-it which-one match-it sort-it order-it true-or-silly show-and-find talk-time
 TEACHER NOTES:

@@ -9,6 +9,7 @@ MONTHS: mar apr
 DAY: fri
 TRADITION: hindu
 REGION: all
+HOST: surya
 GOAL: The child can name Sri Rama Navami things (the cradle with baby Rama, panakam, vadapappu, the Sita-Rama Kalyanam), tell the gentle story of Rama's birth in Ayodhya, and say how families celebrate.
 ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
 TEACHER NOTES:

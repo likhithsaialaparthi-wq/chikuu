@@ -9,6 +9,7 @@ MONTHS: jul aug
 DAY: fri
 TRADITION: hindu
 REGION: telangana
+HOST: vennela
 GOAL: The child can say what a bonam is, name the things on it (neem leaves, turmeric, kumkum), and say that Bonalu is a thank-you to the mother goddess for keeping everyone healthy after the rains.
 ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
 TEACHER NOTES:

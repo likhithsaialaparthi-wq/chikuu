@@ -9,6 +9,7 @@ MONTHS: may
 DAY: fri
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child listens to five Jataka stories about kind and brave animals, answers questions about them and talks about why the animals chose to help others.
 ACTIVITIES: story-listen story-ask story-why story-choice story-talk
 TEACHER NOTES:

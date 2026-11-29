@@ -9,6 +9,7 @@ MONTHS: nov dec
 DAY: fri
 TRADITION: hindu
 REGION: telangana andhra
+HOST: vennela
 GOAL: The child can name Karthika Deepam things (rows of diyas, floating lamps, the full moon of Karthika Pournami, the hill lamp at Tiruvannamalai), tell the gentle story of the pillar of light, and say how families celebrate.
 ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
 TEACHER NOTES:

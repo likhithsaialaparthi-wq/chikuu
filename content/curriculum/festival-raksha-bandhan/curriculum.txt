@@ -9,6 +9,7 @@ MONTHS: aug
 DAY: fri
 TRADITION: hindu
 REGION: all
+HOST: surya
 GOAL: The child can say that on Raksha Bandhan a rakhi is tied on the wrist and siblings promise to care for each other, and name the rakhi, the thali, the tilak, sweets and gifts.
 ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
 TEACHER NOTES:

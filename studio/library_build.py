@@ -300,6 +300,11 @@ def topic_pack(folder: Path, acts: set[str], friends: Friends) -> tuple[dict, di
         "region": header["REGION"].split(),
         "languages": _languages(title, entries),
     }
+    host = header.get("HOST", "").strip()
+    if host:  # optional: the one friend who voices this whole topic (a friend id from characters.json)
+        if host not in friends.ids:
+            raise BuildError(f"{folder.name}: HOST '{host}' is not a friend id in characters.json")
+        tags["host"] = host
     pack = {
         "format": FORMAT,
         **tags,

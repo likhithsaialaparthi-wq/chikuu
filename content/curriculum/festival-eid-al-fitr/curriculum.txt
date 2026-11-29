@@ -9,6 +9,7 @@ MONTHS: feb mar apr
 DAY: fri
 TRADITION: muslim
 REGION: all
+HOST: vennela
 GOAL: The child can name Eid things (the new moon, dates, the mosque, sheer khurma, Eidi), say what families do in Ramzan and on Eid, and tell the Chikuu story about sharing.
 ACTIVITIES: name-it which-one true-or-silly talk-time plan-it story-listen story-ask story-why story-talk
 TEACHER NOTES:

@@ -1,7 +1,7 @@
 [
 {
 "id": "te.greet.akka",
-"role": "akka",
+"role": "vennela",
 "text": "హాయ్ నేస్తమా! నేను అక్కని. మనం కలిసి ఆడుకుందామా?",
 "durMs": 4935,
 "audio": false,
@@ -9,7 +9,7 @@
 },
 {
 "id": "te.greet.tammudu",
-"role": "tammudu",
+"role": "surya",
 "text": "హలో నేస్తమా! నేను తమ్ముడిని. రా, ఆడుకుందాం!",
 "durMs": 4500,
 "audio": false,
@@ -33,7 +33,7 @@
 },
 {
 "id": "te.rar.intro",
-"role": "tammudu",
+"role": "surya",
 "text": "ఇప్పుడు ఒక ఆట! నేను చెప్తాను, నువ్వు నా తర్వాత చెప్పు.",
 "durMs": 5375,
 "audio": false,
@@ -41,7 +41,7 @@
 },
 {
 "id": "te.rar.prompt.mango",
-"role": "tammudu",
+"role": "surya",
 "text": "మామిడి పండు… మామిడి పండు… ఇప్పుడు నువ్వు చెప్పు!",
 "durMs": 4595,
 "audio": false,
@@ -50,7 +50,7 @@
 },
 {
 "id": "te.rar.prompt.banana",
-"role": "tammudu",
+"role": "surya",
 "text": "అరటి పండు… అరటి పండు… ఇప్పుడు నువ్వు చెప్పు!",
 "durMs": 4595,
 "audio": false,
@@ -59,7 +59,7 @@
 },
 {
 "id": "te.rar.prompt.apple",
-"role": "tammudu",
+"role": "surya",
 "text": "ఆపిల్… ఆపిల్… ఇప్పుడు నువ్వు చెప్పు!",
 "durMs": 3485,
 "audio": false,
@@ -68,7 +68,7 @@
 },
 {
 "id": "te.rar.prompt.grapes",
-"role": "tammudu",
+"role": "surya",
 "text": "ద్రాక్ష… ద్రాక్ష… ఇప్పుడు నువ్వు చెప్పు!",
 "durMs": 3675,
 "audio": false,
@@ -77,7 +77,7 @@
 },
 {
 "id": "te.rar.prompt.guava",
-"role": "tammudu",
+"role": "surya",
 "text": "జామ పండు… జామ పండు… ఇప్పుడు నువ్వు చెప్పు!",
 "durMs": 4255,
 "audio": false,
@@ -86,7 +86,7 @@
 },
 {
 "id": "te.rar.prompt.elephant",
-"role": "tammudu",
+"role": "surya",
 "text": "ఏనుగు… ఏనుగు… ఇప్పుడు నువ్వు చెప్పు!",
 "durMs": 3635,
 "audio": false,
@@ -95,7 +95,7 @@
 },
 {
 "id": "te.rar.prompt.cat",
-"role": "tammudu",
+"role": "surya",
 "text": "పిల్లి… పిల్లి… ఇప్పుడు నువ్వు చెప్పు!",
 "durMs": 3485,
 "audio": false,
@@ -104,7 +104,7 @@
 },
 {
 "id": "te.rar.prompt.dog",
-"role": "tammudu",
+"role": "surya",
 "text": "కుక్క… కుక్క… ఇప్పుడు నువ్వు చెప్పు!",
 "durMs": 3485,
 "audio": false,
@@ -113,7 +113,7 @@
 },
 {
 "id": "te.rar.prompt.cow",
-"role": "tammudu",
+"role": "surya",
 "text": "ఆవు… ఆవు… ఇప్పుడు నువ్వు చెప్పు!",
 "durMs": 3295,
 "audio": false,
@@ -122,7 +122,7 @@
 },
 {
 "id": "te.rar.prompt.bird",
-"role": "tammudu",
+"role": "surya",
 "text": "పక్షి… పక్షి… ఇప్పుడు నువ్వు చెప్పు!",
 "durMs": 3485,
 "audio": false,
@@ -131,7 +131,7 @@
 },
 {
 "id": "te.rar.prompt.fish",
-"role": "tammudu",
+"role": "surya",
 "text": "చేప… చేప… ఇప్పుడు నువ్వు చెప్పు!",
 "durMs": 3295,
 "audio": false,
@@ -140,7 +140,7 @@
 },
 {
 "id": "te.rar.prompt.monkey",
-"role": "tammudu",
+"role": "surya",
 "text": "కోతి… కోతి… ఇప్పుడు నువ్వు చెప్పు!",
 "durMs": 3295,
 "audio": false,
@@ -149,7 +149,7 @@
 },
 {
 "id": "te.rar.short.mango",
-"role": "tammudu",
+"role": "surya",
 "text": "మామిడి పండు… నువ్వు చెప్పు!",
 "durMs": 2560,
 "audio": false,
@@ -158,7 +158,7 @@
 },
 {
 "id": "te.rar.short.banana",
-"role": "tammudu",
+"role": "surya",
 "text": "అరటి పండు… నువ్వు చెప్పు!",
 "durMs": 2560,
 "audio": false,
@@ -167,7 +167,7 @@
 },
 {
 "id": "te.rar.short.apple",
-"role": "tammudu",
+"role": "surya",
 "text": "ఆపిల్… నువ్వు చెప్పు!",
 "durMs": 2005,
 "audio": false,
@@ -176,7 +176,7 @@
 },
 {
 "id": "te.rar.short.grapes",
-"role": "tammudu",
+"role": "surya",
 "text": "ద్రాక్ష… నువ్వు చెప్పు!",
 "durMs": 2100,
 "audio": false,
@@ -185,7 +185,7 @@
 },
 {
 "id": "te.rar.short.guava",
-"role": "tammudu",
+"role": "surya",
 "text": "జామ పండు… నువ్వు చెప్పు!",
 "durMs": 2390,
 "audio": false,
@@ -194,7 +194,7 @@
 },
 {
 "id": "te.rar.short.elephant",
-"role": "tammudu",
+"role": "surya",
 "text": "ఏనుగు… నువ్వు చెప్పు!",
 "durMs": 2080,
 "audio": false,
@@ -203,7 +203,7 @@
 },
 {
 "id": "te.rar.short.cat",
-"role": "tammudu",
+"role": "surya",
 "text": "పిల్లి… నువ్వు చెప్పు!",
 "durMs": 2005,
 "audio": false,
@@ -212,7 +212,7 @@
 },
 {
 "id": "te.rar.short.dog",
-"role": "tammudu",
+"role": "surya",
 "text": "కుక్క… నువ్వు చెప్పు!",
 "durMs": 2005,
 "audio": false,
@@ -221,7 +221,7 @@
 },
 {
 "id": "te.rar.short.cow",
-"role": "tammudu",
+"role": "surya",
 "text": "ఆవు… నువ్వు చెప్పు!",
 "durMs": 1910,
 "audio": false,
@@ -230,7 +230,7 @@
 },
 {
 "id": "te.rar.short.bird",
-"role": "tammudu",
+"role": "surya",
 "text": "పక్షి… నువ్వు చెప్పు!",
 "durMs": 2005,
 "audio": false,
@@ -239,7 +239,7 @@
 },
 {
 "id": "te.rar.short.fish",
-"role": "tammudu",
+"role": "surya",
 "text": "చేప… నువ్వు చెప్పు!",
 "durMs": 1910,
 "audio": false,
@@ -248,7 +248,7 @@
 },
 {
 "id": "te.rar.short.monkey",
-"role": "tammudu",
+"role": "surya",
 "text": "కోతి… నువ్వు చెప్పు!",
 "durMs": 1910,
 "audio": false,
@@ -473,7 +473,7 @@
 },
 {
 "id": "te.rar.confirm.mango",
-"role": "tammudu",
+"role": "surya",
 "text": "నువ్వు మామిడి పండు అన్నావా?",
 "durMs": 2470,
 "audio": false,
@@ -482,7 +482,7 @@
 },
 {
 "id": "te.rar.confirm.banana",
-"role": "tammudu",
+"role": "surya",
 "text": "నువ్వు అరటి పండు అన్నావా?",
 "durMs": 2470,
 "audio": false,
@@ -491,7 +491,7 @@
 },
 {
 "id": "te.rar.confirm.apple",
-"role": "tammudu",
+"role": "surya",
 "text": "నువ్వు ఆపిల్ అన్నావా?",
 "durMs": 1915,
 "audio": false,
@@ -500,7 +500,7 @@
 },
 {
 "id": "te.rar.confirm.grapes",
-"role": "tammudu",
+"role": "surya",
 "text": "నువ్వు ద్రాక్ష అన్నావా?",
 "durMs": 2010,
 "audio": false,
@@ -509,7 +509,7 @@
 },
 {
 "id": "te.rar.confirm.guava",
-"role": "tammudu",
+"role": "surya",
 "text": "నువ్వు జామ పండు అన్నావా?",
 "durMs": 2300,
 "audio": false,
@@ -518,7 +518,7 @@
 },
 {
 "id": "te.rar.confirm.elephant",
-"role": "tammudu",
+"role": "surya",
 "text": "నువ్వు ఏనుగు అన్నావా?",
 "durMs": 1990,
 "audio": false,
@@ -527,7 +527,7 @@
 },
 {
 "id": "te.rar.confirm.cat",
-"role": "tammudu",
+"role": "surya",
 "text": "నువ్వు పిల్లి అన్నావా?",
 "durMs": 1915,
 "audio": false,
@@ -536,7 +536,7 @@
 },
 {
 "id": "te.rar.confirm.dog",
-"role": "tammudu",
+"role": "surya",
 "text": "నువ్వు కుక్క అన్నావా?",
 "durMs": 1915,
 "audio": false,
@@ -545,7 +545,7 @@
 },
 {
 "id": "te.rar.confirm.cow",
-"role": "tammudu",
+"role": "surya",
 "text": "నువ్వు ఆవు అన్నావా?",
 "durMs": 1820,
 "audio": false,
@@ -554,7 +554,7 @@
 },
 {
 "id": "te.rar.confirm.bird",
-"role": "tammudu",
+"role": "surya",
 "text": "నువ్వు పక్షి అన్నావా?",
 "durMs": 1915,
 "audio": false,
@@ -563,7 +563,7 @@
 },
 {
 "id": "te.rar.confirm.fish",
-"role": "tammudu",
+"role": "surya",
 "text": "నువ్వు చేప అన్నావా?",
 "durMs": 1820,
 "audio": false,
@@ -572,7 +572,7 @@
 },
 {
 "id": "te.rar.confirm.monkey",
-"role": "tammudu",
+"role": "surya",
 "text": "నువ్వు కోతి అన్నావా?",
 "durMs": 1820,
 "audio": false,
@@ -581,7 +581,7 @@
 },
 {
 "id": "te.rar.choice.mango",
-"role": "tammudu",
+"role": "surya",
 "text": "మామిడి పండు ఏది? దాన్ని తాకు!",
 "durMs": 2895,
 "audio": false,
@@ -590,7 +590,7 @@
 },
 {
 "id": "te.rar.choice.banana",
-"role": "tammudu",
+"role": "surya",
 "text": "అరటి పండు ఏది? దాన్ని తాకు!",
 "durMs": 2895,
 "audio": false,
@@ -599,7 +599,7 @@
 },
 {
 "id": "te.rar.choice.apple",
-"role": "tammudu",
+"role": "surya",
 "text": "ఆపిల్ ఏది? దాన్ని తాకు!",
 "durMs": 2340,
 "audio": false,
@@ -608,7 +608,7 @@
 },
 {
 "id": "te.rar.choice.grapes",
-"role": "tammudu",
+"role": "surya",
 "text": "ద్రాక్ష ఏది? దాన్ని తాకు!",
 "durMs": 2435,
 "audio": false,
@@ -617,7 +617,7 @@
 },
 {
 "id": "te.rar.choice.guava",
-"role": "tammudu",
+"role": "surya",
 "text": "జామ పండు ఏది? దాన్ని తాకు!",
 "durMs": 2725,
 "audio": false,
@@ -626,7 +626,7 @@
 },
 {
 "id": "te.rar.choice.elephant",
-"role": "tammudu",
+"role": "surya",
 "text": "ఏనుగు ఏది? దాన్ని తాకు!",
 "durMs": 2415,
 "audio": false,
@@ -635,7 +635,7 @@
 },
 {
 "id": "te.rar.choice.cat",
-"role": "tammudu",
+"role": "surya",
 "text": "పిల్లి ఏది? దాన్ని తాకు!",
 "durMs": 2340,
 "audio": false,
@@ -644,7 +644,7 @@
 },
 {
 "id": "te.rar.choice.dog",
-"role": "tammudu",
+"role": "surya",
 "text": "కుక్క ఏది? దాన్ని తాకు!",
 "durMs": 2340,
 "audio": false,
@@ -653,7 +653,7 @@
 },
 {
 "id": "te.rar.choice.cow",
-"role": "tammudu",
+"role": "surya",
 "text": "ఆవు ఏది? దాన్ని తాకు!",
 "durMs": 2245,
 "audio": false,
@@ -662,7 +662,7 @@
 },
 {
 "id": "te.rar.choice.bird",
-"role": "tammudu",
+"role": "surya",
 "text": "పక్షి ఏది? దాన్ని తాకు!",
 "durMs": 2340,
 "audio": false,
@@ -671,7 +671,7 @@
 },
 {
 "id": "te.rar.choice.fish",
-"role": "tammudu",
+"role": "surya",
 "text": "చేప ఏది? దాన్ని తాకు!",
 "durMs": 2245,
 "audio": false,
@@ -680,7 +680,7 @@
 },
 {
 "id": "te.rar.choice.monkey",
-"role": "tammudu",
+"role": "surya",
 "text": "కోతి ఏది? దాన్ని తాకు!",
 "durMs": 2245,
 "audio": false,
@@ -689,7 +689,7 @@
 },
 {
 "id": "te.word.mango",
-"role": "akka",
+"role": "vennela",
 "text": "మామిడి పండు",
 "durMs": 990,
 "audio": false,
@@ -698,7 +698,7 @@
 },
 {
 "id": "te.word.banana",
-"role": "akka",
+"role": "vennela",
 "text": "అరటి పండు",
 "durMs": 990,
 "audio": false,
@@ -707,7 +707,7 @@
 },
 {
 "id": "te.word.apple",
-"role": "akka",
+"role": "vennela",
 "text": "ఆపిల్",
 "durMs": 435,
 "audio": false,
@@ -716,7 +716,7 @@
 },
 {
 "id": "te.word.grapes",
-"role": "akka",
+"role": "vennela",
 "text": "ద్రాక్ష",
 "durMs": 530,
 "audio": false,
@@ -725,7 +725,7 @@
 },
 {
 "id": "te.word.guava",
-"role": "akka",
+"role": "vennela",
 "text": "జామ పండు",
 "durMs": 820,
 "audio": false,
@@ -734,7 +734,7 @@
 },
 {
 "id": "te.word.elephant",
-"role": "akka",
+"role": "vennela",
 "text": "ఏనుగు",
 "durMs": 510,
 "audio": false,
@@ -743,7 +743,7 @@
 },
 {
 "id": "te.word.cat",
-"role": "akka",
+"role": "vennela",
 "text": "పిల్లి",
 "durMs": 435,
 "audio": false,
@@ -752,7 +752,7 @@
 },
 {
 "id": "te.word.dog",
-"role": "akka",
+"role": "vennela",
 "text": "కుక్క",
 "durMs": 435,
 "audio": false,
@@ -761,7 +761,7 @@
 },
 {
 "id": "te.word.cow",
-"role": "akka",
+"role": "vennela",
 "text": "ఆవు",
 "durMs": 340,
 "audio": false,
@@ -770,7 +770,7 @@
 },
 {
 "id": "te.word.bird",
-"role": "akka",
+"role": "vennela",
 "text": "పక్షి",
 "durMs": 435,
 "audio": false,
@@ -779,7 +779,7 @@
 },
 {
 "id": "te.word.fish",
-"role": "akka",
+"role": "vennela",
 "text": "చేప",
 "durMs": 340,
 "audio": false,
@@ -788,7 +788,7 @@
 },
 {
 "id": "te.word.monkey",
-"role": "akka",
+"role": "vennela",
 "text": "కోతి",
 "durMs": 340,
 "audio": false,
@@ -821,7 +821,7 @@
 },
 {
 "id": "te.cheer.4",
-"role": "tammudu",
+"role": "surya",
 "text": "అదిరింది నేస్తమా!",
 "durMs": 1685,
 "audio": false,
@@ -829,7 +829,7 @@
 },
 {
 "id": "te.nohear",
-"role": "tammudu",
+"role": "surya",
 "text": "నాకు వినిపించలేదు. ఇంకోసారి చెప్తావా?",
 "durMs": 3535,
 "audio": false,
@@ -845,7 +845,7 @@
 },
 {
 "id": "te.skip.offer",
-"role": "tammudu",
+"role": "surya",
 "text": "కావాలంటే తర్వాతి దానికి వెళ్దామా?",
 "durMs": 2980,
 "audio": false,
@@ -861,7 +861,7 @@
 },
 {
 "id": "te.sum.learned",
-"role": "akka",
+"role": "vennela",
 "text": "ఈరోజు నువ్వు నేర్చుకున్న మాటలు…",
 "durMs": 2855,
 "audio": false,
@@ -869,7 +869,7 @@
 },
 {
 "id": "te.sum.learned_none",
-"role": "akka",
+"role": "vennela",
 "text": "ఈరోజు మనం చాలా బాగా ఆడుకున్నాం!",
 "durMs": 3025,
 "audio": false,
@@ -877,7 +877,7 @@
 },
 {
 "id": "te.sum.practise",
-"role": "akka",
+"role": "vennela",
 "text": "ఇవి కలిసి మళ్ళీ చెప్దాం…",
 "durMs": 2300,
 "audio": false,
@@ -885,7 +885,7 @@
 },
 {
 "id": "te.sum.practise_none",
-"role": "akka",
+"role": "vennela",
 "text": "అన్ని మాటలు చాలా బాగా చెప్పావు!",
 "durMs": 2850,
 "audio": false,
@@ -893,7 +893,7 @@
 },
 {
 "id": "te.sum.together",
-"role": "akka",
+"role": "vennela",
 "text": "ఇంట్లో అందరితో కలిసి!",
 "durMs": 2165,
 "audio": false,
@@ -901,7 +901,7 @@
 },
 {
 "id": "te.sum.end",
-"role": "akka",
+"role": "vennela",
 "text": "రేపు మళ్ళీ ఆడుకుందాం!",
 "durMs": 1995,
 "audio": false,

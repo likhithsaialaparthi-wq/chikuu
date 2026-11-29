@@ -9,6 +9,7 @@ MONTHS: aug
 DAY: sat
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child names 13 family members in Telugu, Hindi or English and says who is who in simple words.
 ACTIVITIES: listen-repeat name-it which-one finish-it true-or-silly match-it talk-time
 TEACHER NOTES:

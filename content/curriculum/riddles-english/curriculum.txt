@@ -9,6 +9,7 @@ MONTHS: all
 DAY: wed
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child listens to fifteen simple English riddles about everyday Indian things and guesses the answer from the clues.
 ACTIVITIES: riddle
 TEACHER NOTES:

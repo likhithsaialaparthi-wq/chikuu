@@ -9,6 +9,7 @@ MONTHS: sep
 DAY: mon
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child names everyday Indian foods and kitchen things, the four tastes and three healthy eating habits in English, Telugu or Hindi.
 ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out finish-it show-and-find talk-time
 TEACHER NOTES:

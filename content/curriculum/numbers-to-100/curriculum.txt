@@ -9,6 +9,7 @@ MONTHS: all
 DAY: tue
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child counts by tens, twos and fives to 100, knows tens and ones, finds the number before, after and between, reads numbers aloud and says which is bigger.
 ACTIVITIES: count-it what-next story-sum shop more-or-less which-one read-aloud show-and-find chikuu-says
 TEACHER NOTES:
