@@ -49,30 +49,38 @@ class KidGreetingScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: C.pBg,
       body: SafeArea(
-        child: Column(children: [
-          Align(
-            alignment: Alignment.centerLeft,
-            child: IconButton(
-                tooltip: 'Back', icon: const Icon(Icons.arrow_back), onPressed: () => Navigator.maybePop(context)),
-          ),
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 20),
-            child: Text(name.isEmpty ? 'Hello!' : 'Hello, $name!',
-                key: const Key('kid-hello'), textAlign: TextAlign.center, style: headStyle(size: 34)),
-          ),
-          const SizedBox(height: 12),
-          Expanded(child: lead == null ? const SizedBox.shrink() : Friend3dView(friendId: lead)),
-          Padding(
-            padding: const EdgeInsets.fromLTRB(24, 12, 24, 24),
-            child: BigButton(
-              key: const Key('kid-start'),
-              label: 'Start',
-              icon: Icons.play_arrow_rounded,
-              onPressed: () =>
-                  Navigator.push(context, MaterialPageRoute(builder: (_) => KidMenuScreen(app: app))),
+        child: Column(
+          children: [
+            Align(
+              alignment: Alignment.centerLeft,
+              child: IconButton(
+                tooltip: 'Back',
+                icon: const Icon(Icons.arrow_back),
+                onPressed: () => Navigator.maybePop(context),
+              ),
             ),
-          ),
-        ]),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 20),
+              child: Text(
+                name.isEmpty ? 'Hello!' : 'Hello, $name!',
+                key: const Key('kid-hello'),
+                textAlign: TextAlign.center,
+                style: headStyle(size: 34),
+              ),
+            ),
+            const SizedBox(height: 12),
+            Expanded(child: lead == null ? const SizedBox.shrink() : Friend3dView(friendId: lead)),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(24, 12, 24, 24),
+              child: BigButton(
+                key: const Key('kid-start'),
+                label: 'Start',
+                icon: Icons.play_arrow_rounded,
+                onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => KidMenuScreen(app: app))),
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -83,48 +91,60 @@ class KidMenuScreen extends StatelessWidget {
   const KidMenuScreen({super.key, required this.app});
 
   Widget _tile(BuildContext context, KidActivity a) => Material(
-        color: Colors.transparent,
-        child: InkWell(
-          key: Key('kid-activity-${a.name}'),
-          borderRadius: BorderRadius.circular(26),
-          onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => activityScreen(app, a))),
-          child: Container(
-            // No fixed height: a two-line label makes the tile taller instead of clipping.
-            padding: const EdgeInsets.fromLTRB(10, 18, 10, 16),
-            decoration: cardBox(radius: 26),
-            child: Column(mainAxisSize: MainAxisSize.min, children: [
-              Container(
-                width: 84,
-                height: 84,
-                decoration: BoxDecoration(color: a.color, shape: BoxShape.circle),
-                child: Icon(a.icon, size: 46, color: Colors.white),
-              ),
-              const SizedBox(height: 10),
-              Text(a.title, textAlign: TextAlign.center, maxLines: 2, style: headStyle(size: 19)),
-            ]),
-          ),
+    color: Colors.transparent,
+    child: InkWell(
+      key: Key('kid-activity-${a.name}'),
+      borderRadius: BorderRadius.circular(26),
+      onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => activityScreen(app, a))),
+      child: Container(
+        // No fixed height: a two-line label makes the tile taller instead of clipping.
+        padding: const EdgeInsets.fromLTRB(10, 18, 10, 16),
+        decoration: cardBox(radius: 26),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Container(
+              width: 84,
+              height: 84,
+              decoration: BoxDecoration(color: a.color, shape: BoxShape.circle),
+              child: Icon(a.icon, size: 46, color: Colors.white),
+            ),
+            const SizedBox(height: 10),
+            Text(a.title, textAlign: TextAlign.center, maxLines: 2, style: headStyle(size: 19)),
+          ],
         ),
-      );
+      ),
+    ),
+  );
 
   @override
   Widget build(BuildContext context) {
     final all = KidActivity.values;
     return Scaffold(
       backgroundColor: C.pBg,
-      appBar: AppBar(backgroundColor: C.pBg, title: Text('What shall we do?', style: headStyle(size: 22))),
-      body: ListView(padding: const EdgeInsets.fromLTRB(16, 4, 16, 24), children: [
-        for (var i = 0; i < all.length; i += 2)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 14),
-            child: IntrinsicHeight(
-              child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                Expanded(child: _tile(context, all[i])),
-                const SizedBox(width: 14),
-                Expanded(child: i + 1 < all.length ? _tile(context, all[i + 1]) : const SizedBox.shrink()),
-              ]),
+      appBar: AppBar(
+        backgroundColor: C.pBg,
+        title: Text('What shall we do?', style: headStyle(size: 22)),
+      ),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(16, 4, 16, 24),
+        children: [
+          for (var i = 0; i < all.length; i += 2)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 14),
+              child: IntrinsicHeight(
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Expanded(child: _tile(context, all[i])),
+                    const SizedBox(width: 14),
+                    Expanded(child: i + 1 < all.length ? _tile(context, all[i + 1]) : const SizedBox.shrink()),
+                  ],
+                ),
+              ),
             ),
-          ),
-      ]),
+        ],
+      ),
     );
   }
 }
@@ -148,10 +168,23 @@ class KidActivityFrame extends StatelessWidget {
   final KidActivity activity;
   final FriendMoods moods;
   final Widget child;
+
   /// Share of the screen height for the 3D friend (big: the friend is the star of the screen).
   final double friendShare;
-  const KidActivityFrame(
-      {super.key, required this.app, required this.activity, required this.moods, required this.child, this.friendShare = 0.36});
+
+  /// What the friend says, in a speech bubble beside them (the question, the story page, ...).
+  final String? say;
+  final Key? sayKey;
+  const KidActivityFrame({
+    super.key,
+    required this.app,
+    required this.activity,
+    required this.moods,
+    required this.child,
+    this.friendShare = 0.36,
+    this.say,
+    this.sayKey,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -159,36 +192,120 @@ class KidActivityFrame extends StatelessWidget {
     final name = friendDisplayName(app, friend, app.prefs.lang);
     return Scaffold(
       backgroundColor: C.pBg,
-      body: Column(children: [
-        ClipPath(
-          clipper: _WaveClipper(),
-          child: Container(
-            color: activity.color,
-            padding: EdgeInsets.fromLTRB(4, MediaQuery.paddingOf(context).top + 4, 16, 30),
-            child: Row(children: [
-              IconButton(
-                tooltip: 'Back',
-                icon: const Icon(Icons.arrow_back, color: Colors.white),
-                onPressed: () => Navigator.maybePop(context),
+      body: Column(
+        children: [
+          ClipPath(
+            clipper: _WaveClipper(),
+            child: Container(
+              color: activity.color,
+              padding: EdgeInsets.fromLTRB(4, MediaQuery.paddingOf(context).top + 4, 16, 30),
+              child: Row(
+                children: [
+                  IconButton(
+                    tooltip: 'Back',
+                    icon: const Icon(Icons.arrow_back, color: Colors.white),
+                    onPressed: () => Navigator.maybePop(context),
+                  ),
+                  Expanded(
+                    child: Text(activity.title, maxLines: 2, style: headStyle(size: 26, color: Colors.white)),
+                  ),
+                ],
               ),
-              Expanded(child: Text(activity.title, maxLines: 2, style: headStyle(size: 26, color: Colors.white))),
-            ]),
+            ),
           ),
-        ),
-        // the friend on top, big; the question or activity below it
-        SizedBox(
-          height: MediaQuery.sizeOf(context).height * friendShare,
-          child: Stack(children: [
-            Positioned.fill(child: Friend3dView(friendId: friend, moods: moods)),
-            if (name.isNotEmpty)
-              Positioned(left: 12, bottom: 8, child: StatusPill(name, fg: C.pInk, bg: C.biscuit)),
-          ]),
-        ),
-        const SizedBox(height: 12),
-        Expanded(child: child),
-      ]),
+          // the friend on top, big; the question or activity below it
+          SizedBox(
+            height: MediaQuery.sizeOf(context).height * friendShare,
+            child: LayoutBuilder(
+              builder: (context, box) {
+                final talking = say != null && say!.trim().isNotEmpty;
+                // talking: the friend steps left and the bubble takes the right side
+                final friendW = talking ? box.maxWidth * 0.46 : box.maxWidth;
+                return Stack(
+                  children: [
+                    Positioned(
+                      left: 0,
+                      top: 0,
+                      bottom: 0,
+                      width: friendW,
+                      child: Friend3dView(friendId: friend, moods: moods),
+                    ),
+                    if (talking)
+                      Positioned(
+                        left: friendW - 6,
+                        right: 10,
+                        top: 10,
+                        bottom: 10,
+                        child: Align(
+                          alignment: Alignment.centerLeft,
+                          child: SpeechBubble(say!, key: sayKey),
+                        ),
+                      ),
+                    if (name.isNotEmpty)
+                      Positioned(
+                        left: 12,
+                        bottom: 8,
+                        child: StatusPill(name, fg: C.pInk, bg: C.biscuit),
+                      ),
+                  ],
+                );
+              },
+            ),
+          ),
+          const SizedBox(height: 12),
+          Expanded(child: child),
+        ],
+      ),
     );
   }
+}
+
+/// A white speech bubble with a small tail on its left, pointing at the friend.
+/// Long text (a story page) gets smaller type and scrolls inside the bubble.
+class SpeechBubble extends StatelessWidget {
+  final String text;
+  const SpeechBubble(this.text, {super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final n = text.length;
+    final size = n <= 40 ? 22.0 : (n <= 90 ? 19.0 : 16.0);
+    return CustomPaint(
+      painter: _BubblePainter(),
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(26, 14, 16, 14),
+        child: SingleChildScrollView(
+          child: Text(text, style: headStyle(size: size)),
+        ),
+      ),
+    );
+  }
+}
+
+class _BubblePainter extends CustomPainter {
+  @override
+  void paint(Canvas canvas, Size size) {
+    const tail = 12.0, r = 22.0;
+    final body = RRect.fromLTRBR(tail, 0, size.width, size.height, const Radius.circular(r));
+    final mid = size.height * 0.55;
+    final path = Path()
+      ..addRRect(body)
+      ..moveTo(tail + 1, mid - 10)
+      ..lineTo(0, mid + 6)
+      ..lineTo(tail + 1, mid + 6)
+      ..close();
+    canvas.drawPath(path, Paint()..color = C.pCard);
+    canvas.drawRRect(
+      body,
+      Paint()
+        ..color = C.pLine
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 2,
+    );
+  }
+
+  @override
+  bool shouldRepaint(_BubblePainter old) => false;
 }
 
 /// A big rounded white card holding a library picture (or a soft placeholder).
@@ -212,9 +329,7 @@ class KidPictureCard extends StatelessWidget {
       width: double.infinity,
       decoration: cardBox(radius: 28),
       clipBehavior: Clip.antiAlias,
-      child: p == null
-          ? placeholder
-          : LibraryImage(path: p.path, fallbackPath: p.fallback, placeholder: placeholder),
+      child: p == null ? placeholder : LibraryImage(path: p.path, fallbackPath: p.fallback, placeholder: placeholder),
     );
   }
 }
@@ -228,13 +343,18 @@ class KidNote extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Container(
-        width: double.infinity,
-        padding: const EdgeInsets.all(14),
-        decoration: BoxDecoration(color: good ? C.greenSoft : C.pAmberSoft, borderRadius: BorderRadius.circular(20)),
-        child: Column(children: [
-          Text(title, textAlign: TextAlign.center, style: headStyle(size: 22, color: good ? C.green : C.pAmber)),
-          if (text != null && text!.isNotEmpty)
-            Text(text!, textAlign: TextAlign.center, style: bodyStyle(size: 16)),
-        ]),
-      );
+    width: double.infinity,
+    padding: const EdgeInsets.all(14),
+    decoration: BoxDecoration(color: good ? C.greenSoft : C.pAmberSoft, borderRadius: BorderRadius.circular(20)),
+    child: Column(
+      children: [
+        Text(
+          title,
+          textAlign: TextAlign.center,
+          style: headStyle(size: 22, color: good ? C.green : C.pAmber),
+        ),
+        if (text != null && text!.isNotEmpty) Text(text!, textAlign: TextAlign.center, style: bodyStyle(size: 16)),
+      ],
+    ),
+  );
 }

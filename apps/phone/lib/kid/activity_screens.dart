@@ -13,13 +13,13 @@ import 'kid_home.dart';
 import 'kid_library.dart';
 
 Widget activityScreen(AppController app, KidActivity a) => switch (a) {
-      KidActivity.dailyQuestions => QuizScreen(app: app, activity: a, areas: kDailyQuestionAreas),
-      KidActivity.maths => QuizScreen(app: app, activity: a, areas: const {'numbers'}),
-      KidActivity.stories => StoryScreen(app: app),
-      KidActivity.wordTraining => ItemsScreen(app: app, activity: a, areas: const {'language'}),
-      KidActivity.language => ItemsScreen(app: app, activity: a, areas: const {'literacy'}, letters: true),
-      KidActivity.creativity => DrawScreen(app: app),
-    };
+  KidActivity.dailyQuestions => QuizScreen(app: app, activity: a, areas: kDailyQuestionAreas),
+  KidActivity.maths => QuizScreen(app: app, activity: a, areas: const {'numbers'}),
+  KidActivity.stories => StoryScreen(app: app),
+  KidActivity.wordTraining => ItemsScreen(app: app, activity: a, areas: const {'language'}),
+  KidActivity.language => ItemsScreen(app: app, activity: a, areas: const {'literacy'}, letters: true),
+  KidActivity.creativity => DrawScreen(app: app),
+};
 
 double _cardHeight(BuildContext context) {
   final s = MediaQuery.sizeOf(context);
@@ -27,26 +27,34 @@ double _cardHeight(BuildContext context) {
 }
 
 Widget _loading(AsyncSnapshot<Object?> snap) => Center(
-      child: snap.connectionState == ConnectionState.done
-          ? Padding(
-              padding: const EdgeInsets.all(24),
-              child: Text('Nothing here yet.', textAlign: TextAlign.center, style: headStyle(size: 20, color: C.pMute)),
-            )
-          : const CircularProgressIndicator(),
-    );
+  child: snap.connectionState == ConnectionState.done
+      ? Padding(
+          padding: const EdgeInsets.all(24),
+          child: Text(
+            'Nothing here yet.',
+            textAlign: TextAlign.center,
+            style: headStyle(size: 20, color: C.pMute),
+          ),
+        )
+      : const CircularProgressIndicator(),
+);
 
-Widget _navRow({VoidCallback? onBack, VoidCallback? onNext, String nextLabel = 'Next'}) => Row(children: [
-      Expanded(
-        child: OutlinedButton.icon(
-          key: const Key('kid-back'),
-          onPressed: onBack,
-          icon: const Icon(Icons.arrow_back),
-          label: const Text('Back'),
-        ),
+Widget _navRow({VoidCallback? onBack, VoidCallback? onNext, String nextLabel = 'Next'}) => Row(
+  children: [
+    Expanded(
+      child: OutlinedButton.icon(
+        key: const Key('kid-back'),
+        onPressed: onBack,
+        icon: const Icon(Icons.arrow_back),
+        label: const Text('Back'),
       ),
-      const SizedBox(width: 12),
-      Expanded(child: BigButton(key: const Key('kid-next'), label: nextLabel, icon: Icons.arrow_forward, onPressed: onNext)),
-    ]);
+    ),
+    const SizedBox(width: 12),
+    Expanded(
+      child: BigButton(key: const Key('kid-next'), label: nextLabel, icon: Icons.arrow_forward, onPressed: onNext),
+    ),
+  ],
+);
 
 // ---- questions --------------------------------------------------------------
 
@@ -75,11 +83,14 @@ class _QuizScreenState extends State<QuizScreen> {
 
   /// Bring "Well done! / Try again!" and Next into view (they sit under the options).
   void _showNote() => WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (_scroll.hasClients) {
-          _scroll.animateTo(_scroll.position.maxScrollExtent,
-              duration: const Duration(milliseconds: 300), curve: Curves.easeOut);
-        }
-      });
+    if (_scroll.hasClients) {
+      _scroll.animateTo(
+        _scroll.position.maxScrollExtent,
+        duration: const Duration(milliseconds: 300),
+        curve: Curves.easeOut,
+      );
+    }
+  });
 
   void _tap(KidQuestion q, KidOption o) {
     _tries++;
@@ -105,72 +116,93 @@ class _QuizScreenState extends State<QuizScreen> {
   String? _line(List<String> lines) => lines.isEmpty ? null : lines[(_i + _tries) % lines.length];
 
   @override
-  Widget build(BuildContext context) => KidActivityFrame(
+  Widget build(BuildContext context) => FutureBuilder<List<KidQuestion>>(
+    future: _questions,
+    builder: (context, snap) {
+      final all = snap.data ?? const [];
+      final asking = all.isNotEmpty && _i < all.length ? all[_i] : null;
+      return KidActivityFrame(
         app: widget.app,
         activity: widget.activity,
         moods: _moods,
-        child: FutureBuilder<List<KidQuestion>>(
-          future: _questions,
-          builder: (context, snap) {
-            final all = snap.data ?? const [];
+        // the friend asks the question in the speech bubble
+        say: asking?.text,
+        sayKey: const Key('quiz-question'),
+        child: Builder(
+          builder: (context) {
             if (all.isEmpty) return _loading(snap);
             if (_i >= all.length) {
               return Center(
                 child: Padding(
                   padding: const EdgeInsets.all(24),
-                  child: Column(mainAxisSize: MainAxisSize.min, children: [
-                    Text('All done!', style: headStyle(size: 30)),
-                    const SizedBox(height: 16),
-                    BigButton(key: const Key('kid-again'), label: 'Again', icon: Icons.replay, onPressed: () => setState(() => _i = 0)),
-                  ]),
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Text('All done!', style: headStyle(size: 30)),
+                      const SizedBox(height: 16),
+                      BigButton(
+                        key: const Key('kid-again'),
+                        label: 'Again',
+                        icon: Icons.replay,
+                        onPressed: () => setState(() => _i = 0),
+                      ),
+                    ],
+                  ),
                 ),
               );
             }
             final q = all[_i];
-            return ListView(controller: _scroll, padding: const EdgeInsets.fromLTRB(16, 4, 16, 16), children: [
-              // no picture for this question: no empty card, so the options and Next fit on screen
-              if (q.picture != null) ...[
-                KidPictureCard(picture: q.picture, icon: widget.activity.icon, height: _cardHeight(context)),
-                const SizedBox(height: 12),
-              ] else
-                const SizedBox(height: 8),
-              Text(q.text, key: const Key('quiz-question'), textAlign: TextAlign.center, style: headStyle(size: 22)),
-              const SizedBox(height: 12),
-              for (var r = 0; r < q.options.length; r += 2)
-                Padding(
-                  padding: const EdgeInsets.only(bottom: 10),
-                  child: IntrinsicHeight(
-                    child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                      for (var c = r; c < r + 2; c++) ...[
-                        if (c > r) const SizedBox(width: 10),
-                        Expanded(
-                          child: c < q.options.length
-                              ? KidChoiceButton(
-                                  key: Key('quiz-option-${q.options[c].id}'),
-                                  option: q.options[c],
-                                  state: _right && q.options[c].id == q.answer
-                                      ? ChoiceState.right
-                                      : _wrong.contains(q.options[c].id)
+            return ListView(
+              controller: _scroll,
+              padding: const EdgeInsets.fromLTRB(16, 4, 16, 16),
+              children: [
+                // no picture for this question: no empty card, so the options and Next fit on screen
+                if (q.picture != null) ...[
+                  KidPictureCard(picture: q.picture, icon: widget.activity.icon, height: _cardHeight(context)),
+                  const SizedBox(height: 12),
+                ] else
+                  const SizedBox(height: 8),
+                for (var r = 0; r < q.options.length; r += 2)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 10),
+                    child: IntrinsicHeight(
+                      child: Row(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          for (var c = r; c < r + 2; c++) ...[
+                            if (c > r) const SizedBox(width: 10),
+                            Expanded(
+                              child: c < q.options.length
+                                  ? KidChoiceButton(
+                                      key: Key('quiz-option-${q.options[c].id}'),
+                                      option: q.options[c],
+                                      state: _right && q.options[c].id == q.answer
+                                          ? ChoiceState.right
+                                          : _wrong.contains(q.options[c].id)
                                           ? ChoiceState.wrong
                                           : ChoiceState.open,
-                                  onTap: _right ? null : () => _tap(q, q.options[c]),
-                                )
-                              : const SizedBox.shrink(),
-                        ),
-                      ],
-                    ]),
+                                      onTap: _right ? null : () => _tap(q, q.options[c]),
+                                    )
+                                  : const SizedBox.shrink(),
+                            ),
+                          ],
+                        ],
+                      ),
+                    ),
                   ),
-                ),
-              if (_right) ...[
-                KidNote(title: 'Well done!', text: _line(q.cheers), good: true),
-                const SizedBox(height: 10),
-                BigButton(key: const Key('kid-next'), label: 'Next', icon: Icons.arrow_forward, onPressed: _next),
-              ] else if (_wrong.isNotEmpty)
-                KidNote(title: 'Try again!', text: _line(q.retries), good: false),
-            ]);
+                if (_right) ...[
+                  KidNote(title: 'Well done!', text: _line(q.cheers), good: true),
+                  const SizedBox(height: 10),
+                  BigButton(key: const Key('kid-next'), label: 'Next', icon: Icons.arrow_forward, onPressed: _next),
+                ] else if (_wrong.isNotEmpty)
+                  KidNote(title: 'Try again!', text: _line(q.retries), good: false),
+              ],
+            );
           },
         ),
       );
+    },
+  );
 }
 
 enum ChoiceState { open, wrong, right }
@@ -205,17 +237,25 @@ class KidChoiceButton extends StatelessWidget {
             borderRadius: BorderRadius.circular(22),
             border: Border.all(color: line, width: 2),
           ),
-          child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
-            if (p != null)
-              Opacity(
-                opacity: state == ChoiceState.wrong ? 0.4 : 1,
-                child: SizedBox(
-                  height: 76,
-                  child: LibraryImage(path: p.path, fallbackPath: p.fallback, placeholder: const SizedBox.shrink()),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              if (p != null)
+                Opacity(
+                  opacity: state == ChoiceState.wrong ? 0.4 : 1,
+                  child: SizedBox(
+                    height: 76,
+                    child: LibraryImage(path: p.path, fallbackPath: p.fallback, placeholder: const SizedBox.shrink()),
+                  ),
                 ),
+              Text(
+                option.label,
+                textAlign: TextAlign.center,
+                maxLines: 2,
+                style: headStyle(size: 20, color: ink),
               ),
-            Text(option.label, textAlign: TextAlign.center, maxLines: 2, style: headStyle(size: 20, color: ink)),
-          ]),
+            ],
+          ),
         ),
       ),
     );
@@ -237,46 +277,60 @@ class _StoryScreenState extends State<StoryScreen> {
   int _story = 0, _page = 0;
 
   @override
-  Widget build(BuildContext context) => KidActivityFrame(
+  Widget build(BuildContext context) => FutureBuilder<List<KidStory>>(
+    future: _stories,
+    builder: (context, snap) {
+      final all = snap.data ?? const [];
+      final reading = all.isEmpty ? null : all[_story % all.length].pages[_page];
+      return KidActivityFrame(
         app: widget.app,
         activity: KidActivity.stories,
         moods: _moods,
-        child: FutureBuilder<List<KidStory>>(
-          future: _stories,
-          builder: (context, snap) {
-            final all = snap.data ?? const [];
+        // the friend tells the page in the speech bubble
+        say: reading?.text,
+        sayKey: const Key('story-text'),
+        child: Builder(
+          builder: (context) {
             if (all.isEmpty) return _loading(snap);
             final s = all[_story % all.length];
             final page = s.pages[_page];
             final last = _page == s.pages.length - 1;
-            return ListView(padding: const EdgeInsets.fromLTRB(16, 4, 16, 16), children: [
-              Text(s.title, textAlign: TextAlign.center, style: headStyle(size: 20, color: C.pMute)),
-              const SizedBox(height: 8),
-              KidPictureCard(picture: page.picture, icon: KidActivity.stories.icon, height: _cardHeight(context)),
-              const SizedBox(height: 12),
-              Text(page.text, key: const Key('story-text'), textAlign: TextAlign.center, style: bodyStyle(size: 19)),
-              const SizedBox(height: 14),
-              _navRow(
-                onBack: _page == 0 ? null : () => setState(() => _page--),
-                onNext: last ? null : () => setState(() => _page++),
-              ),
-              if (last || all.length > 1)
-                TextButton.icon(
-                  key: const Key('story-another'),
-                  onPressed: () {
-                    if (last) _moods.play('cheer');
-                    setState(() {
-                      _story++;
-                      _page = 0;
-                    });
-                  },
-                  icon: const Icon(Icons.shuffle),
-                  label: const Text('Another story'),
+            return ListView(
+              padding: const EdgeInsets.fromLTRB(16, 4, 16, 16),
+              children: [
+                Text(
+                  s.title,
+                  textAlign: TextAlign.center,
+                  style: headStyle(size: 20, color: C.pMute),
                 ),
-            ]);
+                const SizedBox(height: 8),
+                KidPictureCard(picture: page.picture, icon: KidActivity.stories.icon, height: _cardHeight(context)),
+                const SizedBox(height: 12),
+                const SizedBox(height: 2),
+                _navRow(
+                  onBack: _page == 0 ? null : () => setState(() => _page--),
+                  onNext: last ? null : () => setState(() => _page++),
+                ),
+                if (last || all.length > 1)
+                  TextButton.icon(
+                    key: const Key('story-another'),
+                    onPressed: () {
+                      if (last) _moods.play('cheer');
+                      setState(() {
+                        _story++;
+                        _page = 0;
+                      });
+                    },
+                    icon: const Icon(Icons.shuffle),
+                    label: const Text('Another story'),
+                  ),
+              ],
+            );
           },
         ),
       );
+    },
+  );
 }
 
 // ---- picture words and letters ----------------------------------------------
@@ -299,42 +353,58 @@ class _ItemsScreenState extends State<ItemsScreen> {
   int _i = 0;
 
   /// A single Latin letter is shown as capital and small ("A a").
-  String _big(String w) => w.length == 1 && RegExp('[a-zA-Z]').hasMatch(w) ? '${w.toUpperCase()} ${w.toLowerCase()}' : w;
+  String _big(String w) =>
+      w.length == 1 && RegExp('[a-zA-Z]').hasMatch(w) ? '${w.toUpperCase()} ${w.toLowerCase()}' : w;
 
   @override
-  Widget build(BuildContext context) => KidActivityFrame(
+  Widget build(BuildContext context) => FutureBuilder<List<KidItem>>(
+    future: _items,
+    builder: (context, snap) {
+      final all = snap.data ?? const [];
+      final showing = all.isEmpty ? null : all[_i % all.length];
+      return KidActivityFrame(
         app: widget.app,
         activity: widget.activity,
         moods: _moods,
-        child: FutureBuilder<List<KidItem>>(
-          future: _items,
-          builder: (context, snap) {
-            final all = snap.data ?? const [];
+        // the friend says the sentence ("Papa is eating. Say it with me!"), else the word
+        say: showing == null ? null : (showing.text.isNotEmpty ? showing.text : showing.word),
+        child: Builder(
+          builder: (context) {
             if (all.isEmpty) return _loading(snap);
             final it = all[_i % all.length];
-            return ListView(padding: const EdgeInsets.fromLTRB(16, 4, 16, 16), children: [
-              if (widget.letters)
-                Text(_big(it.word), key: const Key('item-word'), textAlign: TextAlign.center, style: headStyle(size: 72)),
-              KidPictureCard(
+            return ListView(
+              padding: const EdgeInsets.fromLTRB(16, 4, 16, 16),
+              children: [
+                if (widget.letters)
+                  Text(
+                    _big(it.word),
+                    key: const Key('item-word'),
+                    textAlign: TextAlign.center,
+                    style: headStyle(size: 72),
+                  ),
+                KidPictureCard(
                   picture: it.picture,
                   icon: widget.activity.icon,
-                  height: widget.letters ? _cardHeight(context) * 0.7 : _cardHeight(context)),
-              const SizedBox(height: 12),
-              if (!widget.letters)
-                Text(it.word, key: const Key('item-word'), textAlign: TextAlign.center, style: headStyle(size: 40)),
-              if (it.text.isNotEmpty) Text(it.text, textAlign: TextAlign.center, style: bodyStyle(size: 17, color: C.pMute)),
-              const SizedBox(height: 14),
-              _navRow(
-                onBack: _i == 0 ? null : () => setState(() => _i--),
-                onNext: () {
-                  _moods.play('hello');
-                  setState(() => _i++);
-                },
-              ),
-            ]);
+                  height: widget.letters ? _cardHeight(context) * 0.7 : _cardHeight(context),
+                ),
+                const SizedBox(height: 12),
+                if (!widget.letters)
+                  Text(it.word, key: const Key('item-word'), textAlign: TextAlign.center, style: headStyle(size: 40)),
+                const SizedBox(height: 14),
+                _navRow(
+                  onBack: _i == 0 ? null : () => setState(() => _i--),
+                  onNext: () {
+                    _moods.play('hello');
+                    setState(() => _i++);
+                  },
+                ),
+              ],
+            );
           },
         ),
       );
+    },
+  );
 }
 
 // ---- drawing ----------------------------------------------------------------
@@ -404,20 +474,20 @@ class _DrawScreenState extends State<DrawScreen> {
   bool _eraser = false;
 
   void _start(Offset p) => setState(() {
-        _strokes.add(Stroke(_eraser ? C.pCard : _color, _eraser ? 28 : 9, [p]));
-        _version++;
-      });
+    _strokes.add(Stroke(_eraser ? C.pCard : _color, _eraser ? 28 : 9, [p]));
+    _version++;
+  });
 
   void _move(Offset p) => setState(() {
-        if (_strokes.isEmpty) return;
-        _strokes.last.points.add(p);
-        _version++;
-      });
+    if (_strokes.isEmpty) return;
+    _strokes.last.points.add(p);
+    _version++;
+  });
 
   void _clear() => setState(() {
-        _strokes.clear();
-        _version++;
-      });
+    _strokes.clear();
+    _version++;
+  });
 
   Widget _crayon(Color c, int n) {
     final on = !_eraser && _color == c;
@@ -440,70 +510,89 @@ class _DrawScreenState extends State<DrawScreen> {
   }
 
   @override
-  Widget build(BuildContext context) => KidActivityFrame(
+  Widget build(BuildContext context) => FutureBuilder<List<KidItem>>(
+    future: _items,
+    builder: (context, snap) {
+      final all = snap.data ?? const [];
+      final drawing = all.isEmpty ? null : all[_i % all.length];
+      return KidActivityFrame(
         app: widget.app,
         activity: KidActivity.creativity,
         moods: _moods,
         friendShare: 0.26,
+        // the friend asks for the drawing in the speech bubble
+        say: drawing == null ? null : 'Draw the ${drawing.word}!',
+        sayKey: const Key('draw-prompt'),
         child: Padding(
           padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
-          child: Column(children: [
-            FutureBuilder<List<KidItem>>(
-              future: _items,
-              builder: (context, snap) {
-                final all = snap.data ?? const [];
-                if (all.isEmpty) return const SizedBox.shrink();
-                final it = all[_i % all.length];
-                return Row(children: [
-                  SizedBox(
-                    width: 110,
-                    child: KidPictureCard(picture: it.picture, icon: KidActivity.creativity.icon, height: 90),
-                  ),
-                  const SizedBox(width: 12),
-                  Expanded(child: Text('Draw the ${it.word}!', key: const Key('draw-prompt'), style: headStyle(size: 22))),
-                  IconButton(
-                    key: const Key('draw-another'),
-                    tooltip: 'Another picture',
-                    icon: const Icon(Icons.refresh),
-                    onPressed: () => setState(() => _i++),
-                  ),
-                ]);
-              },
-            ),
-            const SizedBox(height: 8),
-            Expanded(
-              child: Container(
-                decoration: cardBox(radius: 24),
-                clipBehavior: Clip.antiAlias,
-                child: GestureDetector(
-                  onPanStart: (d) => _start(d.localPosition),
-                  onPanUpdate: (d) => _move(d.localPosition),
-                  child: CustomPaint(
-                    key: const Key('draw-pad'),
-                    painter: DrawPainter(_strokes, _version),
-                    size: Size.infinite,
+          child: Column(
+            children: [
+              FutureBuilder<List<KidItem>>(
+                future: _items,
+                builder: (context, snap) {
+                  final all = snap.data ?? const [];
+                  if (all.isEmpty) return const SizedBox.shrink();
+                  final it = all[_i % all.length];
+                  return Row(
+                    children: [
+                      SizedBox(
+                        width: 110,
+                        child: KidPictureCard(picture: it.picture, icon: KidActivity.creativity.icon, height: 90),
+                      ),
+                      const SizedBox(width: 12),
+                      Expanded(child: Text(it.word, style: headStyle(size: 22))),
+                      IconButton(
+                        key: const Key('draw-another'),
+                        tooltip: 'Another picture',
+                        icon: const Icon(Icons.refresh),
+                        onPressed: () => setState(() => _i++),
+                      ),
+                    ],
+                  );
+                },
+              ),
+              const SizedBox(height: 8),
+              Expanded(
+                child: Container(
+                  decoration: cardBox(radius: 24),
+                  clipBehavior: Clip.antiAlias,
+                  child: GestureDetector(
+                    onPanStart: (d) => _start(d.localPosition),
+                    onPanUpdate: (d) => _move(d.localPosition),
+                    child: CustomPaint(
+                      key: const Key('draw-pad'),
+                      painter: DrawPainter(_strokes, _version),
+                      size: Size.infinite,
+                    ),
                   ),
                 ),
               ),
-            ),
-            const SizedBox(height: 8),
-            Wrap(spacing: 8, runSpacing: 8, crossAxisAlignment: WrapCrossAlignment.center, children: [
-              for (var n = 0; n < kCrayons.length; n++) _crayon(kCrayons[n], n),
-              IconButton.outlined(
-                key: const Key('draw-eraser'),
-                tooltip: 'Eraser',
-                isSelected: _eraser,
-                onPressed: () => setState(() => _eraser = true),
-                icon: const Icon(Icons.cleaning_services_outlined),
+              const SizedBox(height: 8),
+              Wrap(
+                spacing: 8,
+                runSpacing: 8,
+                crossAxisAlignment: WrapCrossAlignment.center,
+                children: [
+                  for (var n = 0; n < kCrayons.length; n++) _crayon(kCrayons[n], n),
+                  IconButton.outlined(
+                    key: const Key('draw-eraser'),
+                    tooltip: 'Eraser',
+                    isSelected: _eraser,
+                    onPressed: () => setState(() => _eraser = true),
+                    icon: const Icon(Icons.cleaning_services_outlined),
+                  ),
+                  TextButton.icon(
+                    key: const Key('draw-clear'),
+                    onPressed: _clear,
+                    icon: const Icon(Icons.delete_outline),
+                    label: const Text('Clear'),
+                  ),
+                ],
               ),
-              TextButton.icon(
-                key: const Key('draw-clear'),
-                onPressed: _clear,
-                icon: const Icon(Icons.delete_outline),
-                label: const Text('Clear'),
-              ),
-            ]),
-          ]),
+            ],
+          ),
         ),
       );
+    },
+  );
 }

@@ -143,7 +143,8 @@ Future<void> _openActivity(WidgetTester t, KidActivity a) async {
   await t.pumpAndSettle();
 }
 
-String _question(WidgetTester t) => t.widget<Text>(find.byKey(const Key('quiz-question'))).data!;
+// the friend asks the question in the speech bubble
+String _question(WidgetTester t) => t.widget<SpeechBubble>(find.byKey(const Key('quiz-question'))).text;
 
 KidChoiceButton _choice(WidgetTester t, String id) => t.widget<KidChoiceButton>(find.byKey(Key('quiz-option-$id')));
 
