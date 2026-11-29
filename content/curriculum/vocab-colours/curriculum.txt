@@ -21,35 +21,35 @@ TEACHER NOTES:
 
 == LESSON 00: Hello friends ==
 SAY intro
-  en: Today we play with colours! Red, yellow, blue and so many more!
-  te: ఈ రోజు రంగులతో ఆడుకుందాం! ఎరుపు, పసుపు, నీలం ఇంకా ఎన్నో!
-  hi: आज हम रंगों के साथ खेलेंगे! लाल, पीला, नीला और बहुत सारे!
+  en: Paint pots are open on the table. Red, yellow, blue and more. Ready?
+  te: బల్ల మీద రంగుల డబ్బాలు తెరిచి ఉన్నాయి. ఎరుపు, పసుపు, నీలం ఇంకా ఎన్నో. సిద్ధమా?
+  hi: मेज़ पर रंगों के डिब्बे खुले हैं। लाल, पीला, नीला और भी बहुत। तैयार हो?
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: You named that colour as if you had painted it yourself.
+  te: ఆ రంగు పేరు నువ్వే వేసినట్టు చెప్పావు.
+  hi: तुमने उस रंग का नाम ऐसे बताया जैसे खुद भरा हो।
 KIND cheer2
-  en: Yay! You know so many words!
-  te: హుర్రే! నీకు ఎన్ని పదాలు తెలుసో!
-  hi: वाह! तुम्हें कितने सारे शब्द आते हैं!
+  en: One more splash of colour on your page.
+  te: నీ కాగితం మీద ఇంకో రంగు చుక్క పడింది.
+  hi: तुम्हारे पन्ने पर एक और रंग का छींटा पड़ गया।
 KIND cheer3
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Surya is looking at your colour. Vennela says it is her favourite too.
+  te: సూర్య నీ రంగునే చూస్తున్నాడు. అది తనకి కూడా ఇష్టమని వెన్నెల చెప్తోంది.
+  hi: सूर्या तुम्हारा रंग देख रहा है। वेन्नेला कहती है, यह उसे भी पसंद है।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost. Say the colour slowly, one sound at a time, after me.
+  te: దాదాపు వచ్చేసింది. రంగు పేరు మెల్లగా, ఒక్కో అక్షరం నా వెనకాలే చెప్పు.
+  hi: बस थोड़ा सा बाकी। रंग का नाम धीरे-धीरे, एक-एक आवाज़ मेरे बाद बोलो।
 KIND retry2
-  en: That is okay! Let us look at the picture together.
-  te: పర్వాలేదు! కలిసి బొమ్మ చూద్దాం.
-  hi: कोई बात नहीं! चलो साथ में तस्वीर देखते हैं।
+  en: Hmm, look at the splash again. Think of something that has this colour.
+  te: హ్మ్, ఆ రంగు చుక్కని మళ్ళీ చూడు. ఈ రంగులో ఉండే వస్తువు ఏదో ఆలోచించు.
+  hi: हम्म, रंग के छींटे को फिर देखो। सोचो, यह रंग किस चीज़ का होता है?
 
 == LESSON 01: Red, yellow, green, blue ==
 SAY l1-intro
-  en: Today's colours: red, yellow, green and blue.
-  te: ఈ రోజు రంగులు: ఎరుపు, పసుపు, ఆకుపచ్చ, నీలం.
-  hi: आज के रंग: लाल, पीला, हरा, नीला।
+  en: First box of paints: red, yellow, green and blue.
+  te: మొదటి రంగుల డబ్బా: ఎరుపు, పసుపు, ఆకుపచ్చ, నీలం.
+  hi: रंगों का पहला डिब्बा: लाल, पीला, हरा, नीला।
 ITEM colour-red
   image: colour-red
   en: This is red, like a ripe tomato. Say: red!
@@ -83,13 +83,13 @@ ITEM colour-blue
   accept-te: నీలం, నీలి, నీలి రంగు, బ్లూ, neelam, nilam, blue
   accept-hi: नीला, नीली, ब्लू, neela, nila, blue
 SAY l1-fact1
-  en: Blue and yellow mixed together make green!
-  te: నీలం, పసుపు కలిపితే ఆకుపచ్చ వస్తుంది!
-  hi: नीला और पीला मिलाओ तो हरा बन जाता है!
+  en: Mix blue and yellow on your paper. Green appears.
+  te: కాగితం మీద నీలం, పసుపు కలుపు. ఆకుపచ్చ వస్తుంది.
+  hi: कागज़ पर नीला और पीला मिलाओ। हरा बन जाता है।
 SAY l1-fact2
-  en: Ripe tomatoes are red. Raw ones are green!
-  te: పండిన టమాటాలు ఎరుపు. పచ్చి టమాటాలు ఆకుపచ్చ!
-  hi: पके टमाटर लाल होते हैं। कच्चे टमाटर हरे!
+  en: Ripe tomatoes are red. Raw ones are still green.
+  te: పండిన టమాటాలు ఎరుపు. పచ్చివి ఇంకా ఆకుపచ్చ.
+  hi: पके टमाटर लाल होते हैं। कच्चे अभी हरे होते हैं।
 ASK l1-lr [listen-repeat]
   en: Say it slowly: red!
   te: మెల్లగా చెప్పు: ఎరుపు!
@@ -99,9 +99,9 @@ ASK l1-lr [listen-repeat]
   accept-te: ఎరుపు, ఎర్ర, ఎర్రని, రెడ్, erupu, red
   accept-hi: लाल, रेड, laal, lal, red
 ASK l1-which [which-one]
-  en: Which one is green? Show me!
-  te: ఆకుపచ్చ ఏది? చూపించు!
-  hi: हरा कौन सा है? दिखाओ!
+  en: Surya spots a leaf. Which one is green?
+  te: సూర్య ఒక ఆకుని చూశాడు. ఆకుపచ్చ ఏది?
+  hi: सूर्या को एक पत्ता दिखा। हरा कौन सा है?
   answer: colour-green
   options: colour-green, colour-red, colour-blue
   accept-en: green
@@ -109,24 +109,24 @@ ASK l1-which [which-one]
   accept-hi: हरा, हरी, ग्रीन, hara, hari, green
 ASK l1-banana [finish-it]
   image: banana
-  en: What colour is a banana?
-  te: అరటిపండు ఏ రంగులో ఉంటుంది?
-  hi: केला किस रंग का होता है?
+  en: Peel it and eat it. What colour is a banana?
+  te: తొక్క తీసి తినేస్తాం. అరటిపండు ఏ రంగులో ఉంటుంది?
+  hi: छिलका उतारो और खा लो। केला किस रंग का होता है?
   answer: colour-yellow
   accept-en: yellow
   accept-te: పసుపు, పసుపు రంగు, పసుపచ్చ, ఎల్లో, pasupu, yellow
   accept-hi: पीला, पीली, येलो, peela, pila, yellow
 ASK l1-find [show-and-find]
-  en: Find something red at home and tell me what it is!
-  te: ఇంట్లో ఎరుపు రంగు వస్తువు ఒకటి వెతికి, అది ఏమిటో చెప్పు!
-  hi: घर में कोई लाल चीज़ ढूँढो और बताओ कि वह क्या है!
+  en: Look around the kitchen or your room. Find something red and tell me what it is.
+  te: వంటింట్లో లేదా నీ గదిలో చూడు. ఎరుపు రంగు వస్తువు వెతికి, అది ఏమిటో చెప్పు.
+  hi: रसोई या अपने कमरे में देखो। कोई लाल चीज़ ढूँढो और बताओ कि वह क्या है।
   ideas: a tomato, apple, red bag, toy, chilli, flower, book, shirt; any real red thing; friend says what a lovely red find
 
 == LESSON 02: Orange, pink, purple, brown ==
 SAY l2-intro
-  en: Today's colours: orange, pink, purple and brown.
-  te: ఈ రోజు రంగులు: నారింజ, గులాబీ, ఊదా, గోధుమ.
-  hi: आज के रंग: नारंगी, गुलाबी, बैंगनी, भूरा।
+  en: Second box: orange, pink, purple and brown.
+  te: రెండో డబ్బా: నారింజ, గులాబీ, ఊదా, గోధుమ.
+  hi: दूसरा डिब्बा: नारंगी, गुलाबी, बैंगनी, भूरा।
 ITEM colour-orange
   image: colour-orange
   en: This is orange, like an orange and a carrot. Say: orange!
@@ -137,9 +137,9 @@ ITEM colour-orange
   accept-hi: नारंगी, ऑरेंज, narangi, orange
 ITEM colour-pink
   image: colour-pink
-  en: This is pink, like a pretty rose. Say: pink!
-  te: ఇది గులాబీ రంగు. అందమైన గులాబీ పువ్వు ఇలాగే ఉంటుంది. చెప్పు: గులాబీ!
-  hi: यह गुलाबी रंग है। सुंदर गुलाब का फूल गुलाबी होता है। बोलो: गुलाबी!
+  en: This is pink, like a rose in the garden. Say: pink!
+  te: ఇది గులాబీ రంగు. తోటలో గులాబీ పువ్వు ఇలాగే ఉంటుంది. చెప్పు: గులాబీ!
+  hi: यह गुलाबी रंग है। बगीचे का गुलाब गुलाबी होता है। बोलो: गुलाबी!
   accept-en: pink
   accept-te: గులాబీ, గులాబీ రంగు, పింక్, gulabi, pink
   accept-hi: गुलाबी, पिंक, gulabi, pink
@@ -160,49 +160,49 @@ ITEM colour-brown
   accept-te: గోధుమ, గోధుమ రంగు, బ్రౌన్, godhuma, brown
   accept-hi: भूरा, भूरी, ब्राउन, bhura, brown
 SAY l2-fact1
-  en: Red and yellow mixed together make orange!
-  te: ఎరుపు, పసుపు కలిపితే నారింజ రంగు వస్తుంది!
-  hi: लाल और पीला मिलाओ तो नारंगी बन जाता है!
+  en: Red and yellow mixed together make orange. Try it with crayons.
+  te: ఎరుపు, పసుపు కలిపితే నారింజ రంగు వస్తుంది. క్రేయాన్లతో చేసి చూడు.
+  hi: लाल और पीला मिलाओ तो नारंगी बनता है। क्रेयॉन से करके देखो।
 SAY l2-fact2
-  en: Red and white make pink. Red and blue make purple!
-  te: ఎరుపు, తెలుపు కలిపితే గులాబీ. ఎరుపు, నీలం కలిపితే ఊదా!
-  hi: लाल और सफ़ेद से गुलाबी बनता है। लाल और नीले से बैंगनी!
+  en: Red and white make pink. Red and blue make purple.
+  te: ఎరుపు, తెలుపు కలిపితే గులాబీ. ఎరుపు, నీలం కలిపితే ఊదా.
+  hi: लाल और सफ़ेद से गुलाबी बनता है। लाल और नीले से बैंगनी।
 ASK l2-name [name-it]
-  en: What colour is this?
-  te: ఇది ఏ రంగు?
-  hi: यह कौन सा रंग है?
+  en: A pink splash on the page. What colour is this?
+  te: కాగితం మీద గులాబీ రంగు చుక్క. ఇది ఏ రంగు?
+  hi: पन्ने पर एक छींटा पड़ा है। यह कौन सा रंग है?
   answer: colour-pink
   accept-en: pink
   accept-te: గులాబీ, గులాబీ రంగు, పింక్, gulabi, pink
   accept-hi: गुलाबी, पिंक, gulabi, pink
 ASK l2-which [which-one]
-  en: Which one is purple? Show me!
-  te: ఊదా ఏది? చూపించు!
-  hi: बैंगनी कौन सा है? दिखाओ!
+  en: Surya says the brinjal is this one. Which one is purple?
+  te: వంకాయ ఈ రంగులో ఉంటుందని సూర్య అంటున్నాడు. ఊదా ఏది?
+  hi: सूर्या कहता है, बैंगन इस रंग का है। बैंगनी कौन सा है?
   answer: colour-purple
   options: colour-purple, colour-orange, colour-brown
   accept-en: purple
   accept-te: ఊదా, ఊదా రంగు, పర్పుల్, ooda, purple
   accept-hi: बैंगनी, जामुनी, पर्पल, baingani, jamuni, purple
 ASK l2-mix [finish-it]
-  en: Red and yellow mixed together make...?
-  te: ఎరుపు, పసుపు కలిపితే ఏ రంగు వస్తుంది?
-  hi: लाल और पीला मिलाओ तो कौन सा रंग बनता है?
+  en: Think of the paints. Red and yellow mixed together make...?
+  te: రంగులు గుర్తు తెచ్చుకో. ఎరుపు, పసుపు కలిపితే ఏ రంగు వస్తుంది?
+  hi: रंगों को याद करो। लाल और पीला मिलाओ तो कौन सा रंग बनता है?
   answer: colour-orange
   accept-en: orange
   accept-te: నారింజ, నారింజ రంగు, ఆరెంజ్, naranja, orange
   accept-hi: नारंगी, ऑरेंज, narangi, orange
 ASK l2-find [show-and-find]
-  en: Find something brown at home and tell me what it is!
-  te: ఇంట్లో గోధుమ రంగు వస్తువు ఒకటి వెతికి, అది ఏమిటో చెప్పు!
-  hi: घर में कोई भूरी चीज़ ढूँढो और बताओ कि वह क्या है!
+  en: Look at the door, the table, the coconut. Find something brown and tell me what it is.
+  te: తలుపు, బల్ల, కొబ్బరికాయ చూడు. గోధుమ రంగు వస్తువు వెతికి, అది ఏమిటో చెప్పు.
+  hi: दरवाज़ा, मेज़, नारियल देखो। कोई भूरी चीज़ ढूँढो और बताओ कि वह क्या है।
   ideas: chocolate, a wooden door, table, chair, coconut, jaggery, a bag, a teddy bear; any real brown thing; friend says what a lovely brown find
 
 == LESSON 03: Black, white, grey, rainbow ==
 SAY l3-intro
-  en: Today's colours: black, white, grey and the rainbow.
-  te: ఈ రోజు రంగులు: నలుపు, తెలుపు, బూడిద రంగు, ఇంద్రధనుస్సు.
-  hi: आज के रंग: काला, सफ़ेद, स्लेटी और इंद्रधनुष।
+  en: Last box: black, white, grey, and a rainbow after rain.
+  te: చివరి డబ్బా: నలుపు, తెలుపు, బూడిద రంగు, వాన తర్వాత ఇంద్రధనుస్సు.
+  hi: आख़िरी डिब्बा: काला, सफ़ेद, स्लेटी, और बारिश के बाद इंद्रधनुष।
 ITEM colour-black
   image: colour-black
   en: This is black, like the night sky. Say: black!
@@ -229,20 +229,20 @@ ITEM colour-grey
   accept-hi: स्लेटी, ग्रे, सलेटी, slati, grey, gray
 ITEM colour-rainbow
   image: colour-rainbow
-  en: This is a rainbow! It has many colours. Say: rainbow!
-  te: ఇది ఇంద్రధనుస్సు! ఇందులో ఎన్నో రంగులు ఉంటాయి. చెప్పు: ఇంద్రధనుస్సు!
-  hi: यह इंद्रधनुष है! इसमें बहुत सारे रंग होते हैं। बोलो: इंद्रधनुष!
+  en: This is a rainbow. It shows up after the rain. Say: rainbow!
+  te: ఇది ఇంద్రధనుస్సు. వాన తర్వాత కనిపిస్తుంది. చెప్పు: ఇంద్రధనుస్సు!
+  hi: यह इंद्रधनुष है। बारिश के बाद दिखता है। बोलो: इंद्रधनुष!
   accept-en: rainbow
   accept-te: ఇంద్రధనుస్సు, హరివిల్లు, రెయిన్బో, indradhanussu, harivillu, rainbow
   accept-hi: इंद्रधनुष, इन्द्रधनुष, रेनबो, indradhanush, rainbow
 SAY l3-fact1
-  en: Black and white mixed together make grey!
-  te: నలుపు, తెలుపు కలిపితే బూడిద రంగు వస్తుంది!
-  hi: काला और सफ़ेद मिलाओ तो स्लेटी बन जाता है!
+  en: Black and white mixed together make grey. Like a rain cloud.
+  te: నలుపు, తెలుపు కలిపితే బూడిద రంగు వస్తుంది. వాన మేఘంలా.
+  hi: काला और सफ़ेद मिलाओ तो स्लेटी बनता है। बारिश के बादल जैसा।
 SAY l3-fact2
-  en: A rainbow has seven colours. It comes with rain and sun!
-  te: ఇంద్రధనుస్సులో ఏడు రంగులు ఉంటాయి. వాన, ఎండ కలిసినప్పుడు అది వస్తుంది!
-  hi: इंद्रधनुष में सात रंग होते हैं। वह बारिश और धूप साथ होने पर दिखता है!
+  en: A rainbow has seven colours. It comes when rain and sun meet.
+  te: ఇంద్రధనుస్సులో ఏడు రంగులు ఉంటాయి. వాన, ఎండ కలిసినప్పుడు అది వస్తుంది.
+  hi: इंद्रधनुष में सात रंग होते हैं। बारिश और धूप मिलने पर वह दिखता है।
 ASK l3-lr [listen-repeat]
   en: Say it slowly: black!
   te: మెల్లగా చెప్పు: నలుపు!
@@ -252,54 +252,54 @@ ASK l3-lr [listen-repeat]
   accept-te: నలుపు, నల్ల, నల్లని, బ్లాక్, nalupu, black
   accept-hi: काला, काली, ब्लैक, kala, kali, black
 ASK l3-which [which-one]
-  en: Which one is grey? Show me!
-  te: బూడిద రంగు ఏది? చూపించు!
-  hi: स्लेटी कौन सा है? दिखाओ!
+  en: Surya sees an elephant. Which one is grey?
+  te: సూర్యకి ఏనుగు కనిపించింది. బూడిద రంగు ఏది?
+  hi: सूर्या को हाथी दिखा। स्लेटी कौन सा है?
   answer: colour-grey
   options: colour-grey, colour-black, colour-rainbow
   accept-en: grey, gray
   accept-te: బూడిద రంగు, బూడిద, గ్రే, boodida, grey, gray
   accept-hi: स्लेटी, ग्रे, सलेटी, slati, grey, gray
 ASK l3-mix [finish-it]
-  en: Black and white mixed together make...?
-  te: నలుపు, తెలుపు కలిపితే ఏ రంగు వస్తుంది?
-  hi: काला और सफ़ेद मिलाओ तो कौन सा रंग बनता है?
+  en: Think of a rain cloud. Black and white mixed together make...?
+  te: వాన మేఘాన్ని గుర్తు తెచ్చుకో. నలుపు, తెలుపు కలిపితే ఏ రంగు వస్తుంది?
+  hi: बारिश के बादल को याद करो। काला और सफ़ेद मिलाओ तो कौन सा रंग बनता है?
   answer: colour-grey
   accept-en: grey, gray
   accept-te: బూడిద రంగు, బూడిద, గ్రే, boodida, grey, gray
   accept-hi: स्लेटी, ग्रे, सलेटी, slati, grey, gray
 ASK l3-find [show-and-find]
-  en: Find something white at home and tell me what it is!
-  te: ఇంట్లో తెలుపు రంగు వస్తువు ఒకటి వెతికి, అది ఏమిటో చెప్పు!
-  hi: घर में कोई सफ़ेद चीज़ ढूँढो और बताओ कि वह क्या है!
+  en: Think of milk, rice, curd. Find something white and tell me what it is.
+  te: పాలు, అన్నం, పెరుగు గుర్తు తెచ్చుకో. తెలుపు రంగు వస్తువు వెతికి, అది ఏమిటో చెప్పు.
+  hi: दूध, चावल, दही याद करो। कोई सफ़ेद चीज़ ढूँढो और बताओ कि वह क्या है।
   ideas: milk, rice, curd, salt, sugar, paper, a cup, a shirt, an egg, a towel; any real white thing; friend says what a lovely white find
 
 == REVIEW: Let's play with all our words ==
 SAY review-intro
-  en: Let us play with all our colours!
-  te: మనకు తెలిసిన రంగులన్నిటితో ఆడుకుందాం!
-  hi: चलो अपने जाने हुए सभी रंगों के साथ खेलते हैं!
+  en: All the paint pots are open again. Let us play with every colour.
+  te: రంగుల డబ్బాలన్నీ మళ్ళీ తెరిచాం. తెలిసిన రంగులన్నిటితో ఆడుకుందాం.
+  hi: रंगों के सारे डिब्बे फिर खुल गए। जितने रंग आते हैं, सबसे खेलते हैं।
 ASK r-which [which-one]
-  en: Which one is orange? Show me!
-  te: నారింజ ఏది? చూపించు!
-  hi: नारंगी कौन सा है? दिखाओ!
+  en: Surya picked up the carrot. Which one is orange?
+  te: సూర్య క్యారెట్ తీసుకున్నాడు. నారింజ ఏది?
+  hi: सूर्या ने गाजर उठा ली। नारंगी कौन सा है?
   answer: colour-orange
   options: colour-orange, colour-red, colour-black
   accept-en: orange
   accept-te: నారింజ, నారింజ రంగు, ఆరెంజ్, naranja, orange
   accept-hi: नारंगी, ऑरेंज, narangi, orange
 ASK r-name [name-it]
-  en: What colour is this?
-  te: ఇది ఏ రంగు?
-  hi: यह कौन सा रंग है?
+  en: Look at the splash on the page. What colour is this?
+  te: కాగితం మీద రంగు చుక్కని చూడు. ఇది ఏ రంగు?
+  hi: पन्ने पर रंग का छींटा देखो। यह कौन सा रंग है?
   answer: colour-pink
   accept-en: pink
   accept-te: గులాబీ, గులాబీ రంగు, పింక్, gulabi, pink
   accept-hi: गुलाबी, पिंक, gulabi, pink
 ASK r-sort [sort-it]
-  en: Is a banana yellow or blue?
-  te: అరటిపండు పసుపు రంగా, నీలం రంగా?
-  hi: केला पीला है या नीला?
+  en: Peel a banana in your mind. Is it yellow or blue?
+  te: మనసులో అరటిపండు తొక్క తీయి. అది పసుపు రంగా, నీలం రంగా?
+  hi: मन में केले का छिलका उतारो। वह पीला है या नीला?
   answer: colour-yellow
   options: colour-yellow, colour-blue
 ASK r-odd [odd-one-out]
@@ -310,24 +310,24 @@ ASK r-odd [odd-one-out]
   answer: banana
   options: apple, tomato, strawberry, banana
 ASK r-tos [true-or-silly]
-  en: Milk is black! True, or silly?
-  te: పాలు నల్లగా ఉంటాయి! నిజమా, లేక సిల్లీనా?
-  hi: दूध काला होता है! सच है या सिल्ली बात?
+  en: Surya says milk is black. True, or silly?
+  te: పాలు నల్లగా ఉంటాయని సూర్య అంటున్నాడు. నిజమా, సిల్లీనా?
+  hi: सूर्या कहता है, दूध काला होता है। सच है या सिल्ली बात?
   answer: silly
 ASK r-apple [finish-it]
   image: apple
-  en: What colour is this apple?
-  te: ఈ ఆపిల్ ఏ రంగులో ఉంది?
-  hi: यह सेब किस रंग का है?
+  en: Shiny and crunchy. What colour is this apple?
+  te: నిగనిగలాడుతోంది, కరకరలాడుతుంది. ఈ ఆపిల్ ఏ రంగులో ఉంది?
+  hi: चमकदार और कुरकुरा। यह सेब किस रंग का है?
   answer: colour-red
   accept-en: red
   accept-te: ఎరుపు, ఎర్ర, ఎర్రని, రెడ్, erupu, red
   accept-hi: लाल, रेड, laal, lal, red
 ASK r-sky [finish-it]
   image: sky
-  en: What colour is the sky on a sunny day?
-  te: ఎండ రోజున ఆకాశం ఏ రంగులో ఉంటుంది?
-  hi: धूप वाले दिन आसमान किस रंग का होता है?
+  en: Look up on a sunny day. What colour is the sky?
+  te: ఎండ రోజున పైకి చూడు. ఆకాశం ఏ రంగులో ఉంటుంది?
+  hi: धूप वाले दिन ऊपर देखो। आसमान किस रंग का होता है?
   answer: colour-blue
   accept-en: blue
   accept-te: నీలం, నీలి, నీలి రంగు, బ్లూ, neelam, nilam, blue
@@ -341,16 +341,16 @@ ASK r-mix [finish-it]
   accept-te: ఆకుపచ్చ, పచ్చ, పచ్చని, గ్రీన్, aakupacha, pacha, green
   accept-hi: हरा, हरी, ग्रीन, hara, hari, green
 ASK r-find [show-and-find]
-  en: Find something blue at home and tell me what it is!
-  te: ఇంట్లో నీలం రంగు వస్తువు ఒకటి వెతికి, అది ఏమిటో చెప్పు!
-  hi: घर में कोई नीली चीज़ ढूँढो और बताओ कि वह क्या है!
+  en: Look around. Find something blue and tell me what it is.
+  te: చుట్టూ చూడు. నీలం రంగు వస్తువు వెతికి, అది ఏమిటో చెప్పు.
+  hi: चारों तरफ़ देखो। कोई नीली चीज़ ढूँढो और बताओ कि वह क्या है।
   ideas: a blue pen, bag, bucket, shirt, toy, book, cup, curtain, bottle, pillow; any real blue thing; friend says what a lovely blue find
 ASK r-talk [talk-time]
-  en: Which colour do you like best? Tell me!
-  te: నీకు ఏ రంగు ఎక్కువ ఇష్టం? చెప్పు!
-  hi: तुम्हें कौन सा रंग सबसे ज़्यादा पसंद है? बताओ!
+  en: If you could paint the whole wall, which colour would you pick?
+  te: గోడంతా రంగు వేసే అవకాశం వస్తే, ఏ రంగు ఎంచుకుంటావు?
+  hi: अगर पूरी दीवार रंगने को मिले, तो कौन सा रंग चुनें? बताओ।
   ideas: any colour; friend says it likes that colour too and asks what thing the child has in that colour
 SAY review-outro
-  en: What a colourful friend you are! Look around and find a rainbow of things.
-  te: నువ్వు ఎంత రంగుల స్నేహితుడివో! చుట్టూ చూడు, ఇంద్రధనుస్సులా రంగులు వెతుకు.
-  hi: तुम कितने रंगीन दोस्त हो! चारों तरफ़ देखो और इंद्रधनुष जैसे रंग ढूँढो।
+  en: Your paint box is full now. Tonight, spot one rainbow colour in every room.
+  te: నీ రంగుల డబ్బా నిండిపోయింది. ఈ రాత్రి ప్రతి గదిలో ఒక్కో రంగు వెతుకు.
+  hi: तुम्हारा रंगों का डिब्बा भर गया। आज रात हर कमरे में एक-एक रंग ढूँढो।

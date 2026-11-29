@@ -21,35 +21,35 @@ TEACHER NOTES:
 
 == LESSON 00: Hello friends ==
 SAY intro
-  en: Today we talk about clothes! Shirt, kurta, saree, sweater and more!
-  te: ఈ రోజు బట్టల గురించి మాట్లాడుకుందాం! చొక్కా, కుర్తా, చీర, స్వెటర్ ఇంకా ఎన్నో!
-  hi: आज हम कपड़ों की बातें करेंगे! कमीज़, कुर्ता, साड़ी, स्वेटर और बहुत कुछ!
+  en: Open the cupboard. Shirt, kurta, saree, sweater. So many clothes to name.
+  te: బీరువా తెరిచాం. చొక్కా, కుర్తా, చీర, స్వెటర్. పేర్లు చెప్పడానికి ఎన్ని బట్టలో.
+  hi: अलमारी खुल गई। कमीज़, कुर्ता, साड़ी, स्वेटर। नाम बताने के लिए कितने सारे कपड़े।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: Every word came out clear, like a bell.
+  te: ప్రతి మాటా గంటలా స్పష్టంగా వచ్చింది.
+  hi: हर शब्द घंटी की तरह साफ़ निकला।
 KIND cheer2
-  en: Yay! You know so many words!
-  te: హుర్రే! నీకు ఎన్ని పదాలు తెలుసో!
-  hi: वाह! तुम्हें कितने सारे शब्द आते हैं!
+  en: Another clothes word folded into your cupboard.
+  te: నీ బీరువాలో ఇంకో బట్ట పేరు చేరింది.
+  hi: अलमारी में एक और कपड़े का नाम तह हो गया।
 KIND cheer3
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Vennela nods. Surya wants to know how you remembered that.
+  te: వెన్నెల తల ఊపింది. అది ఎలా గుర్తుపెట్టుకున్నావని సూర్య అడుగుతున్నాడు.
+  hi: वेन्नेला ने सिर हिलाया। सूर्या पूछ रहा है, यह कैसे याद रखा?
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost there. Listen to the end of the word, then say it with me.
+  te: దాదాపు వచ్చేసింది. మాట చివరి వరకు విను, తర్వాత నాతో చెప్పు.
+  hi: बस थोड़ा सा बाकी। शब्द का आख़िरी हिस्सा सुनो, फिर मेरे साथ बोलो।
 KIND retry2
-  en: That is okay! Let us look at the picture together.
-  te: పర్వాలేదు! కలిసి బొమ్మ చూద్దాం.
-  hi: कोई बात नहीं! चलो साथ में तस्वीर देखते हैं।
+  en: Hmm, let us look at the picture again. Where do we wear it?
+  te: హ్మ్, బొమ్మ మళ్ళీ చూద్దాం. దీన్ని ఎక్కడ వేసుకుంటాం?
+  hi: हम्म, तस्वीर फिर से देखते हैं। इसे कहाँ पहनते हैं?
 
 == LESSON 01: Shirt, t-shirt, shorts, pant ==
 SAY l1-intro
-  en: Today's words: shirt, t-shirt, shorts, pants.
-  te: ఈ రోజు పదాలు: చొక్కా, టీ-షర్ట్, నిక్కరు, పాంటు.
-  hi: आज के शब्द: कमीज़, टी-शर्ट, शॉर्ट्स, पैंट।
+  en: Clothes for the day: shirt, t-shirt, shorts, pants.
+  te: ఈ రోజు బట్టలు: చొక్కా, టీ-షర్ట్, నిక్కరు, పాంటు.
+  hi: आज के कपड़े: कमीज़, टी-शर्ट, शॉर्ट्स, पैंट।
 ITEM shirt
   image: shirt
   en: This is a shirt. Say it with me: shirt!
@@ -83,9 +83,9 @@ ITEM pant
   accept-te: పాంటు, ప్యాంటు, పాంట్, pantu, pant, pants
   accept-hi: पैंट, पैन्ट, पेंट, pant, pants
 SAY l1-fact1
-  en: A shirt usually has buttons. A t-shirt does not!
-  te: చొక్కాకు సాధారణంగా గుండీలు ఉంటాయి. టీ-షర్ట్‌కు ఉండవు!
-  hi: कमीज़ में आमतौर पर बटन होते हैं। टी-शर्ट में नहीं होते!
+  en: A shirt usually has buttons. Count them on yours at home.
+  te: చొక్కాకు సాధారణంగా గుండీలు ఉంటాయి. ఇంట్లో నీ చొక్కా గుండీలు లెక్కపెట్టు.
+  hi: कमीज़ में आमतौर पर बटन होते हैं। घर पर अपनी कमीज़ के बटन गिनो।
 ASK l1-lr [listen-repeat]
   en: Say it slowly: shirt!
   te: మెల్లగా చెప్పు: చొక్కా!
@@ -95,33 +95,33 @@ ASK l1-lr [listen-repeat]
   accept-te: చొక్కా, చొక్కాలు, షర్ట్, chokka, shirt
   accept-hi: कमीज़, कमीज, शर्ट, kameez, shirt
 ASK l1-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: Folded neat in the cupboard. What is this?
+  te: బీరువాలో చక్కగా మడిచి ఉంది. ఇది ఏమిటి?
+  hi: अलमारी में तह करके रखा है। यह क्या है?
   answer: t-shirt
   accept-en: t-shirt, tshirt, t shirt
   accept-te: టీ-షర్ట్, టీ షర్ట్, టీషర్టు, t-shirt, tshirt
   accept-hi: टी-शर्ट, टी शर्ट, टीशर्ट, t-shirt, tshirt
 ASK l1-which [which-one]
-  en: Which ones are the shorts? Show me!
-  te: నిక్కరు ఏవి? చూపించు!
-  hi: शॉर्ट्स कौन से हैं? दिखाओ!
+  en: Surya wants to run in the sun. Which ones are the shorts?
+  te: సూర్యకి ఎండలో పరుగెత్తాలని ఉంది. నిక్కరు ఏవి?
+  hi: सूर्या को धूप में दौड़ना है। शॉर्ट्स कौन से हैं?
   answer: shorts
   options: shorts, shirt, pant
   accept-en: shorts, short pants
   accept-te: నిక్కరు, నిక్కర్, షార్ట్స్, nikkaru, shorts
   accept-hi: शॉर्ट्स, हाफ़ पैंट, हाफ पैंट, निक्कर, shorts
 ASK l1-tos [true-or-silly]
-  en: We wear a shirt on our feet! True, or silly?
-  te: మనం చొక్కాను కాళ్ళకు వేసుకుంటాం! నిజమా, లేక సిల్లీనా?
-  hi: हम कमीज़ को पैरों में पहनते हैं! सच है या सिल्ली बात?
+  en: Surya says we wear a shirt on our feet. True, or silly?
+  te: చొక్కాను కాళ్ళకు వేసుకుంటామని సూర్య అంటున్నాడు. నిజమా, సిల్లీనా?
+  hi: सूर्या कहता है, कमीज़ पैरों में पहनते हैं। सच है या सिल्ली बात?
   answer: silly
 
 == LESSON 02: Frock, skirt, saree, kurta ==
 SAY l2-intro
-  en: Today's words: frock, skirt, saree, kurta.
-  te: ఈ రోజు పదాలు: ఫ్రాక్, లంగా, చీర, కుర్తా.
-  hi: आज के शब्द: फ़्रॉक, स्कर्ट, साड़ी, कुर्ता।
+  en: Next, clothes for fancy days: frock, skirt, saree, kurta.
+  te: ఇప్పుడు ముస్తాబు బట్టలు: ఫ్రాక్, లంగా, చీర, కుర్తా.
+  hi: अब सजने-धजने के कपड़े: फ़्रॉक, स्कर्ट, साड़ी, कुर्ता।
 ITEM frock
   image: frock
   en: This is a frock. Say it with me: frock!
@@ -140,9 +140,9 @@ ITEM skirt
   accept-hi: स्कर्ट, घाघरा, लहंगा, skirt, ghagra
 ITEM saree
   image: saree
-  en: This is a saree. It is a long, beautiful cloth. Say: saree!
-  te: ఇది చీర. పొడవైన, అందమైన బట్ట. చెప్పు: చీర!
-  hi: यह साड़ी है। यह लंबा, सुंदर कपड़ा है। बोलो: साड़ी!
+  en: This is a saree. Ammamma wears one, long and beautiful. Say: saree!
+  te: ఇది చీర. అమ్మమ్మ కట్టుకుంటుంది, పొడవైన అందమైన బట్ట. చెప్పు: చీర!
+  hi: यह साड़ी है। नानी पहनती हैं, लंबा सुंदर कपड़ा। बोलो: साड़ी!
   accept-en: saree, sari
   accept-te: చీర, చీరలు, సారీ, cheera, chira, saree
   accept-hi: साड़ी, साडी, सारी, saree, sari
@@ -155,13 +155,13 @@ ITEM kurta
   accept-te: కుర్తా, kurta
   accept-hi: कुर्ता, कुरता, kurta
 SAY l2-fact1
-  en: A saree is one long cloth, about six metres long!
-  te: చీర ఒకే పొడవైన బట్ట, దాదాపు ఆరు మీటర్ల పొడవు ఉంటుంది!
-  hi: साड़ी एक ही लंबा कपड़ा होती है, करीब छह मीटर लंबी!
+  en: A saree is one long cloth, about six metres. Wrapped round and round.
+  te: చీర ఒకే పొడవైన బట్ట, దాదాపు ఆరు మీటర్లు. చుట్టూ చుట్టి కడతారు.
+  hi: साड़ी एक ही लंबा कपड़ा है, करीब छह मीटर। गोल-गोल लपेटकर पहनते हैं।
 SAY l2-fact2
-  en: Many people wear new clothes on a festival.
-  te: చాలామంది పండుగకు కొత్త బట్టలు వేసుకుంటారు.
-  hi: बहुत से लोग त्योहार पर नए कपड़े पहनते हैं।
+  en: On festival morning, many people put on new clothes. Crisp and fresh.
+  te: పండుగ ఉదయం చాలామంది కొత్త బట్టలు వేసుకుంటారు. కొత్త వాసనతో.
+  hi: त्योहार की सुबह बहुत से लोग नए कपड़े पहनते हैं। नए-नकोर।
 ASK l2-lr [listen-repeat]
   en: Say it slowly: frock!
   te: మెల్లగా చెప్పు: ఫ్రాక్!
@@ -171,9 +171,9 @@ ASK l2-lr [listen-repeat]
   accept-te: ఫ్రాక్, గౌను, frock
   accept-hi: फ़्रॉक, फ्रॉक, ड्रेस, frock, dress
 ASK l2-which [which-one]
-  en: Which one is the saree? Show me!
-  te: చీర ఏది? చూపించు!
-  hi: साड़ी कौन सी है? दिखाओ!
+  en: Vennela is going to a wedding. Which one is the saree?
+  te: వెన్నెల పెళ్ళికి వెళ్తోంది. చీర ఏది?
+  hi: वेन्नेला शादी में जा रही है। साड़ी कौन सी है?
   answer: saree
   options: saree, frock, kurta
   accept-en: saree, sari
@@ -186,16 +186,16 @@ ASK l2-sort [sort-it]
   answer: wear
   options: wear, eat
 ASK l2-find [show-and-find]
-  en: Find a shirt, a kurta or a frock in your cupboard and tell me which you found!
-  te: నీ బీరువాలో చొక్కా, కుర్తా లేదా ఫ్రాక్ వెతికి, ఏది దొరికిందో చెప్పు!
-  hi: अपनी अलमारी में कमीज़, कुर्ता या फ़्रॉक ढूँढो और बताओ कि कौन सा मिला!
+  en: Open your cupboard. Find a shirt, a kurta or a frock and tell me which.
+  te: నీ బీరువా తెరువు. చొక్కా, కుర్తా లేదా ఫ్రాక్ వెతికి, ఏది దొరికిందో చెప్పు.
+  hi: अपनी अलमारी खोलो। कमीज़, कुर्ता या फ़्रॉक ढूँढो और बताओ कौन सा मिला।
   ideas: shirt, kurta, frock, t-shirt, shorts, any clothes; friend says what a nice find
 
 == LESSON 03: Sweater, cap, socks, shoes ==
 SAY l3-intro
-  en: Today's words: sweater, cap, socks, shoes.
-  te: ఈ రోజు పదాలు: స్వెటర్, టోపీ, సాక్స్, బూట్లు.
-  hi: आज के शब्द: स्वेटर, टोपी, मोज़े, जूते।
+  en: Cold feet and cold ears need these: sweater, cap, socks, shoes.
+  te: చల్లని కాళ్ళకు, చెవులకు ఇవి కావాలి: స్వెటర్, టోపీ, సాక్స్, బూట్లు.
+  hi: ठंडे पैरों और कानों को ये चाहिए: स्वेटर, टोपी, मोज़े, जूते।
 ITEM sweater
   image: sweater
   en: This is a sweater. Say it with me: sweater!
@@ -229,25 +229,25 @@ ITEM shoes
   accept-te: బూట్లు, షూస్, bootlu, shoes
   accept-hi: जूते, जूता, शूज़, joote, shoes
 SAY l3-fact1
-  en: A sweater is warm. It is made of soft wool!
-  te: స్వెటర్ వెచ్చగా ఉంటుంది. మెత్తని ఉన్నితో చేస్తారు!
-  hi: स्वेटर गरम होता है। यह नरम ऊन से बनता है!
+  en: A sweater is warm, made of soft wool. Hold one and feel it.
+  te: స్వెటర్ వెచ్చగా ఉంటుంది, మెత్తని ఉన్నితో చేస్తారు. పట్టుకుని తడిమి చూడు.
+  hi: स्वेटर गरम होता है, नरम ऊन से बनता है। हाथ में लेकर छूकर देखो।
 SAY l3-fact2
   en: We wear socks on our feet, inside our shoes.
   te: సాక్స్ కాళ్ళకు వేసుకుంటాం, బూట్ల లోపల.
   hi: मोज़े हम पैरों में पहनते हैं, जूतों के अंदर।
 ASK l3-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: Surya is pointing at something warm for the head. What is this?
+  te: తలకి వెచ్చగా ఉండే దాన్ని సూర్య చూపిస్తున్నాడు. ఇది ఏమిటి?
+  hi: सूर्या सिर के लिए गरम चीज़ दिखा रहा है। यह क्या है?
   answer: cap
   accept-en: cap, hat
   accept-te: టోపీ, క్యాప్, topi, cap
   accept-hi: टोपी, कैप, topi, cap
 ASK l3-which [which-one]
-  en: Which ones are the socks? Show me!
-  te: సాక్స్ ఏవి? చూపించు!
-  hi: मोज़े कौन से हैं? दिखाओ!
+  en: Toes are cold. Which ones are the socks?
+  te: కాలి వేళ్ళు చల్లగా ఉన్నాయి. సాక్స్ ఏవి?
+  hi: पैर की उँगलियाँ ठंडी हैं। मोज़े कौन से हैं?
   answer: socks
   options: socks, sweater, shoes
   accept-en: socks, sock
@@ -261,9 +261,9 @@ ASK l3-sort [sort-it]
   options: wear, eat
 ASK l3-head [finish-it]
   image: cap
-  en: We wear a cap on our...?
-  te: టోపీని మనం ఎక్కడ పెట్టుకుంటాం?
-  hi: टोपी हम कहाँ पहनते हैं?
+  en: Cold morning. We wear a cap on our...?
+  te: చల్లని ఉదయం. టోపీని మనం ఎక్కడ పెట్టుకుంటాం?
+  hi: ठंडी सुबह है। टोपी हम कहाँ पहनते हैं?
   answer: head
   accept-en: head
   accept-te: తల, తల మీద, tala, head
@@ -271,22 +271,22 @@ ASK l3-head [finish-it]
 
 == LESSON 04: Lungi, chappal, raincoat, school uniform ==
 SAY l4-intro
-  en: Today's words: lungi, chappal, raincoat, school uniform.
-  te: ఈ రోజు పదాలు: లుంగీ, చెప్పులు, రెయిన్‌కోట్, స్కూల్ యూనిఫాం.
-  hi: आज के शब्द: लुंगी, चप्पल, रेनकोट, स्कूल यूनिफ़ॉर्म।
+  en: More words: lungi, chappal, raincoat, school uniform.
+  te: ఇంకొన్ని పదాలు: లుంగీ, చెప్పులు, రెయిన్‌కోట్, స్కూల్ యూనిఫాం.
+  hi: कुछ और शब्द: लुंगी, चप्पल, रेनकोट, स्कूल यूनिफ़ॉर्म।
 ITEM lungi
   image: lungi
-  en: This is a lungi, or a dhoti. Many people wear it at home and on festivals. Say: lungi!
-  te: ఇది లుంగీ. పంచె అని కూడా అంటారు. చాలామంది ఇంట్లో, పండుగలకు కట్టుకుంటారు. చెప్పు: లుంగీ!
-  hi: यह लुंगी है। इसे धोती भी कहते हैं। कई लोग घर में और त्योहारों में पहनते हैं। बोलो: लुंगी!
+  en: This is a lungi, or a dhoti. Thatha wears one at home. Say: lungi!
+  te: ఇది లుంగీ. పంచె అని కూడా అంటారు. తాతయ్య ఇంట్లో కట్టుకుంటారు. చెప్పు: లుంగీ!
+  hi: यह लुंगी है। इसे धोती भी कहते हैं। दादाजी घर में पहनते हैं। बोलो: लुंगी!
   accept-en: lungi, dhoti, lunghi
   accept-te: లుంగీ, పంచె, ధోతీ, lungi, panche, dhoti
   accept-hi: लुंगी, धोती, lungi, dhoti
 ITEM chappal
   image: chappal
-  en: These are chappals. We wear them on our feet. Say: chappal!
-  te: ఇవి చెప్పులు. మనం వీటిని కాళ్ళకు వేసుకుంటాం. చెప్పు: చెప్పులు!
-  hi: ये चप्पल हैं। हम इन्हें पैरों में पहनते हैं। बोलो: चप्पल!
+  en: These are chappals. Slip them on at the door. Say: chappal!
+  te: ఇవి చెప్పులు. గుమ్మం దగ్గర వేసుకుంటాం. చెప్పు: చెప్పులు!
+  hi: ये चप्पल हैं। दरवाज़े पर पहन लेते हैं। बोलो: चप्पल!
   accept-en: chappal, chappals, slippers, sandals
   accept-te: చెప్పులు, చెప్పు, చప్పల్, cheppulu, chappal
   accept-hi: चप्पल, चप्पलें, chappal, slippers
@@ -300,16 +300,16 @@ ITEM raincoat
   accept-hi: रेनकोट, रेन कोट, raincoat
 ITEM school-uniform
   image: school-uniform
-  en: This is a school uniform. Children in a school wear the same clothes. Say: school uniform!
+  en: This is a school uniform. All the children in a school wear the same one. Say: school uniform!
   te: ఇది స్కూల్ యూనిఫాం. స్కూల్‌లో పిల్లలు ఒకే రకం బట్టలు వేసుకుంటారు. చెప్పు: స్కూల్ యూనిఫాం!
   hi: यह स्कूल यूनिफ़ॉर्म है। स्कूल में बच्चे एक जैसे कपड़े पहनते हैं। बोलो: स्कूल यूनिफ़ॉर्म!
   accept-en: school uniform, uniform
   accept-te: స్కూల్ యూనిఫాం, యూనిఫాం, school uniform, uniform
   accept-hi: स्कूल यूनिफ़ॉर्म, स्कूल ड्रेस, यूनिफ़ॉर्म, school uniform, uniform
 SAY l4-fact1
-  en: A raincoat keeps us dry when it rains.
-  te: వాన పడినప్పుడు రెయిన్‌కోట్ మనల్ని తడవకుండా ఉంచుతుంది.
-  hi: बारिश में रेनकोट हमें भीगने से बचाता है।
+  en: Rain goes drip, drip. A raincoat keeps us dry.
+  te: వాన టపటప పడుతుంది. రెయిన్‌కోట్ మనల్ని తడవకుండా ఉంచుతుంది.
+  hi: बारिश टप-टप गिरती है। रेनकोट हमें भीगने से बचाता है।
 ASK l4-lr [listen-repeat]
   en: Say it slowly: lungi!
   te: మెల్లగా చెప్పు: లుంగీ!
@@ -319,33 +319,33 @@ ASK l4-lr [listen-repeat]
   accept-te: లుంగీ, పంచె, ధోతీ, lungi, panche, dhoti
   accept-hi: लुंगी, धोती, lungi, dhoti
 ASK l4-which [which-one]
-  en: Which one is the raincoat? Show me!
-  te: రెయిన్‌కోట్ ఏది? చూపించు!
-  hi: रेनकोट कौन सा है? दिखाओ!
+  en: Splash! Rain outside. Which one is the raincoat?
+  te: బయట వాన కురుస్తోంది. రెయిన్‌కోట్ ఏది?
+  hi: बाहर बारिश हो रही है। रेनकोट कौन सा है?
   answer: raincoat
   options: raincoat, lungi, school-uniform
   accept-en: raincoat, rain coat
   accept-te: రెయిన్‌కోట్, రెయిన్ కోట్, raincoat
   accept-hi: रेनकोट, रेन कोट, raincoat
 ASK l4-rain [finish-it]
-  en: On a rainy day we wear a...?
-  te: వానలో మనం ఏది వేసుకుంటాం?
-  hi: बारिश में हम क्या पहनते हैं?
+  en: Dark clouds, wet road. On a rainy day we wear a...?
+  te: నల్లని మబ్బులు, తడి రోడ్డు. వానలో మనం ఏది వేసుకుంటాం?
+  hi: काले बादल, गीली सड़क। बारिश में हम क्या पहनते हैं?
   answer: raincoat
   accept-en: raincoat, rain coat
   accept-te: రెయిన్‌కోట్, రెయిన్ కోట్, raincoat
   accept-hi: रेनकोट, रेन कोट, raincoat
 ASK l4-tos [true-or-silly]
-  en: We wear chappals on our hands! True, or silly?
-  te: మనం చెప్పులను చేతులకు వేసుకుంటాం! నిజమా, లేక సిల్లీనా?
-  hi: हम चप्पल को हाथों में पहनते हैं! सच है या सिल्ली बात?
+  en: Surya says we wear chappals on our hands. True, or silly?
+  te: చెప్పులను చేతులకు వేసుకుంటామని సూర్య అంటున్నాడు. నిజమా, సిల్లీనా?
+  hi: सूर्या कहता है, चप्पल हाथों में पहनते हैं। सच है या सिल्ली बात?
   answer: silly
 
 == LESSON 05: Rain, winter, festival, school ==
 SAY l5-intro
-  en: Today we learn what to wear when: rain, winter, festival and school.
-  te: ఈ రోజు ఎప్పుడు ఏమి వేసుకోవాలో నేర్చుకుందాం: వాన, చలికాలం, పండుగ, స్కూలు.
-  hi: आज हम सीखेंगे कि कब क्या पहनते हैं: बारिश, सर्दी, त्योहार और स्कूल।
+  en: What do we wear when? Rain, winter, festival, school.
+  te: ఎప్పుడు ఏమి వేసుకుంటాం? వాన, చలికాలం, పండుగ, స్కూలు.
+  hi: कब क्या पहनते हैं? बारिश, सर्दी, त्योहार, स्कूल।
 ITEM rain
   image: rain
   en: This is a rainy day. Water falls from the sky. Say: rain!
@@ -379,13 +379,13 @@ ITEM school
   accept-te: స్కూలు, స్కూల్, బడి, skoolu, school
   accept-hi: स्कूल, पाठशाला, school
 SAY l5-fact1
-  en: In summer it is hot, so we wear light cotton clothes.
-  te: ఎండాకాలంలో వేడిగా ఉంటుంది, అందుకే తేలికైన కాటన్ బట్టలు వేసుకుంటాం.
-  hi: गर्मी में बहुत गरमी होती है, इसलिए हम हल्के सूती कपड़े पहनते हैं।
+  en: Summer is hot and sticky, so we wear light cotton clothes.
+  te: ఎండాకాలం వేడిగా, చెమటగా ఉంటుంది, అందుకే తేలికైన కాటన్ బట్టలు వేసుకుంటాం.
+  hi: गर्मी में पसीना आता है, इसलिए हम हल्के सूती कपड़े पहनते हैं।
 SAY l5-fact2
-  en: In winter we wear a sweater and a cap to stay warm.
-  te: చలికాలంలో వెచ్చగా ఉండటానికి స్వెటర్, టోపీ వేసుకుంటాం.
-  hi: सर्दी में गरम रहने के लिए हम स्वेटर और टोपी पहनते हैं।
+  en: On a chilly morning we wear a sweater and a cap.
+  te: కొంచెం చలిగా ఉన్న ఉదయం స్వెటర్, టోపీ వేసుకుంటాం.
+  hi: थोड़ी ठंडी सुबह में हम स्वेटर और टोपी पहनते हैं।
 ASK l5-lr [listen-repeat]
   en: Say it slowly: rainy day!
   te: మెల్లగా చెప్పు: వాన!
@@ -395,9 +395,9 @@ ASK l5-lr [listen-repeat]
   accept-te: వాన, వర్షం, వానాకాలం, vaana, rain
   accept-hi: बारिश, बरसात, रेन, baarish, rain
 ASK l5-which [which-one]
-  en: Which one is the festival? Show me!
-  te: పండుగ ఏది? చూపించు!
-  hi: त्योहार कौन सा है? दिखाओ!
+  en: Diyas, sweets, family. Which one is the festival?
+  te: దీపాలు, స్వీట్లు, కుటుంబం. పండుగ ఏది?
+  hi: दीये, मिठाई, परिवार। त्योहार कौन सा है?
   answer: festival
   options: festival, rain, school
   accept-en: festival, festival day
@@ -405,46 +405,46 @@ ASK l5-which [which-one]
   accept-hi: त्योहार, तिहार, फेस्टिवल, tyohar, festival
 ASK l5-cold [finish-it]
   image: winter
-  en: When it is cold we wear a...?
-  te: చలిగా ఉంటే మనం ఏది వేసుకుంటాం?
-  hi: ठंड लगे तो हम क्या पहनते हैं?
+  en: A little cold today. We wear a...?
+  te: ఈ రోజు కొంచెం చలి. మనం ఏది వేసుకుంటాం?
+  hi: आज थोड़ी ठंड है। हम क्या पहनते हैं?
   answer: sweater
   accept-en: sweater, jersey
   accept-te: స్వెటర్, స్వెట్టర్, sweater
   accept-hi: स्वेटर, sweater
 ASK l5-school [finish-it]
   image: school
-  en: On a school day we wear a school...?
-  te: స్కూలు రోజు మనం ఏ యూనిఫాం వేసుకుంటాం?
-  hi: स्कूल के दिन हम कौन सी पोशाक पहनते हैं?
+  en: School bag on, shoes on. On a school day we wear a school...?
+  te: స్కూల్ బ్యాగ్ వేసుకున్నాం, బూట్లు వేసుకున్నాం. స్కూలు రోజు ఏ యూనిఫాం వేసుకుంటాం?
+  hi: स्कूल बैग टाँग लिया, जूते पहन लिए। स्कूल के दिन कौन सी पोशाक पहनते हैं?
   answer: school-uniform
   accept-en: school uniform, uniform
   accept-te: స్కూల్ యూనిఫాం, యూనిఫాం, school uniform, uniform
   accept-hi: स्कूल यूनिफ़ॉर्म, स्कूल ड्रेस, यूनिफ़ॉर्म, school uniform, uniform
 ASK l5-tos [true-or-silly]
-  en: On a festival day, many people wear new clothes! True, or silly?
-  te: పండుగ రోజు చాలామంది కొత్త బట్టలు వేసుకుంటారు! నిజమా, లేక సిల్లీనా?
-  hi: त्योहार के दिन बहुत से लोग नए कपड़े पहनते हैं! सच है या सिल्ली बात?
+  en: Many people wear new clothes on a festival day. True, or silly?
+  te: పండుగ రోజు చాలామంది కొత్త బట్టలు వేసుకుంటారు. నిజమా, సిల్లీనా?
+  hi: त्योहार के दिन बहुत से लोग नए कपड़े पहनते हैं। सच है या सिल्ली बात?
   answer: true
 
 == REVIEW: Let's play with all our words ==
 SAY review-intro
-  en: Let us play with all our clothes words!
-  te: మనకు తెలిసిన బట్టల పేర్లతో ఆడుకుందాం!
-  hi: चलो अपने जाने हुए कपड़ों के शब्दों के साथ खेलते हैं!
+  en: Cupboard check. Let us play with every clothes word.
+  te: బీరువా చూద్దాం. తెలిసిన బట్టల పేర్లతో ఆడుకుందాం.
+  hi: अलमारी देखते हैं। जितने कपड़ों के नाम आते हैं, उनसे खेलते हैं।
 ASK r-which [which-one]
-  en: Which one is the frock? Show me!
-  te: ఫ్రాక్ ఏది? చూపించు!
-  hi: फ़्रॉक कौन सा है? दिखाओ!
+  en: Surya has mixed up the pile. Which one is the frock?
+  te: సూర్య బట్టల కుప్పను కలిపేశాడు. ఫ్రాక్ ఏది?
+  hi: सूर्या ने कपड़ों का ढेर मिला दिया। फ़्रॉक कौन सा है?
   answer: frock
   options: frock, shirt, rain
   accept-en: frock, dress
   accept-te: ఫ్రాక్, గౌను, frock
   accept-hi: फ़्रॉक, फ्रॉक, ड्रेस, frock, dress
 ASK r-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: Long and beautiful, six metres. What is this?
+  te: పొడవైన, అందమైన, ఆరు మీటర్లు. ఇది ఏమిటి?
+  hi: लंबी और सुंदर, छह मीटर की। यह क्या है?
   answer: saree
   accept-en: saree, sari
   accept-te: చీర, చీరలు, సారీ, cheera, chira, saree
@@ -463,15 +463,15 @@ ASK r-odd [odd-one-out]
   answer: apple
   options: sweater, cap, socks, apple
 ASK r-tos [true-or-silly]
-  en: We wear a sweater when it is cold! True, or silly?
-  te: చలిగా ఉంటే మనం స్వెటర్ వేసుకుంటాం! నిజమా, లేక సిల్లీనా?
-  hi: ठंड लगे तो हम स्वेटर पहनते हैं! सच है या सिल्ली बात?
+  en: Surya says we wear a sweater when it is cold. True, or silly?
+  te: చలిగా ఉంటే స్వెటర్ వేసుకుంటామని సూర్య అంటున్నాడు. నిజమా, సిల్లీనా?
+  hi: सूर्या कहता है, ठंड लगे तो स्वेटर पहनते हैं। सच है या सिल्ली बात?
   answer: true
 ASK r-rain [finish-it]
   image: rain
-  en: On a rainy day we wear a...?
-  te: వానలో మనం ఏది వేసుకుంటాం?
-  hi: बारिश में हम क्या पहनते हैं?
+  en: Drip, drip outside. On a rainy day we wear a...?
+  te: బయట టపటప వాన. వానలో మనం ఏది వేసుకుంటాం?
+  hi: बाहर टप-टप बारिश है। बारिश में हम क्या पहनते हैं?
   answer: raincoat
   accept-en: raincoat, rain coat
   accept-te: రెయిన్‌కోట్, రెయిన్ కోట్, raincoat
@@ -486,16 +486,16 @@ ASK r-cold [finish-it]
   accept-te: స్వెటర్, స్వెట్టర్, sweater
   accept-hi: स्वेटर, sweater
 ASK r-find [show-and-find]
-  en: Find a shirt, a kurta or a frock in your cupboard and tell me which you found!
-  te: నీ బీరువాలో చొక్కా, కుర్తా లేదా ఫ్రాక్ వెతికి, ఏది దొరికిందో చెప్పు!
-  hi: अपनी अलमारी में कमीज़, कुर्ता या फ़्रॉक ढूँढो और बताओ कि कौन सा मिला!
+  en: Open your cupboard. Find a shirt, a kurta or a frock and tell me which.
+  te: నీ బీరువా తెరువు. చొక్కా, కుర్తా లేదా ఫ్రాక్ వెతికి, ఏది దొరికిందో చెప్పు.
+  hi: अपनी अलमारी खोलो। कमीज़, कुर्ता या फ़्रॉक ढूँढो और बताओ कौन सा मिला।
   ideas: shirt, kurta, frock, t-shirt, shorts, any clothes; friend says what a nice find and asks when the child wears it
 ASK r-talk [talk-time]
-  en: What did you wear on your last festival? Tell me!
-  te: చివరి పండుగకు నువ్వు ఏమి వేసుకున్నావు? చెప్పు!
-  hi: पिछले त्योहार पर तुमने क्या पहना था? बताओ!
+  en: Think of your last festival. What did you wear?
+  te: చివరి పండుగ గుర్తు తెచ్చుకో. నువ్వు ఏమి వేసుకున్నావు?
+  hi: पिछला त्योहार याद करो। तुमने क्या पहना था?
   ideas: any clothes: new clothes, kurta, frock, saree, shirt, lungi; friend says it sounds lovely and asks who was there
 SAY review-outro
-  en: You know so many clothes! Look in your cupboard and name them all.
-  te: నీకు ఎన్ని బట్టలు తెలుసో! నీ బీరువాలో చూసి అన్నిటి పేర్లు చెప్పు.
-  hi: तुम्हें कितने सारे कपड़े आते हैं! अपनी अलमारी में देखो और सबके नाम बताओ।
+  en: Tonight, open your cupboard and name every piece you can see.
+  te: ఈ రాత్రి బీరువా తెరిచి, కనిపించే ప్రతి బట్ట పేరు చెప్పు.
+  hi: आज रात अलमारी खोलो और जो-जो कपड़े दिखें, सबके नाम बताओ।
