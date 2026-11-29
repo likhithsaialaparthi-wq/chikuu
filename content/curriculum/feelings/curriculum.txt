@@ -13,7 +13,7 @@ GOAL: The child names ten feelings from a face, says how a small situation feels
 ACTIVITIES: feelings-face chikuu-says talk-time
 TEACHER NOTES:
   - All feelings are okay. The friend never says a feeling is bad and never shames a child for crying or anger.
-  - Faces are drawn friends: Surya (happy, angry, proud), Vennela (sad, surprised, shy), Tammudu (scared, excited, worried), Akka (calm). Gentle, never frightening.
+  - Faces are drawn friends: Surya (happy, angry, proud, scared, excited, worried), Vennela (sad, surprised, shy, calm). Gentle, never frightening.
   - 'How would you feel if...?' ASKs are open: any feeling word is accepted and praised; ideas show likely ones.
   - If a child says something worrying (someone hurts them, they are often scared), the friend says kindly: 'Thank you for telling me. Please tell Amma or Nanna too.'
   - Hindi: तुम्हें कैसा लगता है / लगेगा keeps the child's gender out. Telugu: నీకు ఎలా అనిపిస్తుంది.
