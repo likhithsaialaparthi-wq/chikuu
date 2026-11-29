@@ -76,7 +76,7 @@ class _ConsentScreenState extends State<ConsentScreen> {
                       Row(children: [
                         const Icon(Icons.mic_none, size: 16, color: C.pAmber),
                         const SizedBox(width: 4),
-                        Text('Surya\'s Promise', style: bodyStyle(size: 14, weight: FontWeight.w800, color: C.pAmber)),
+                        Text('${widget.app.leadName}\'s Promise', style: bodyStyle(size: 14, weight: FontWeight.w800, color: C.pAmber)),
                       ]),
                       const SizedBox(height: 4),
                       Text('“I only listen while we are playing together.”',

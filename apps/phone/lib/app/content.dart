@@ -1,8 +1,9 @@
 // Words, categories and the friend's lines.
-import 'dart:convert';
 
 import 'package:chikuu_core/chikuu_core.dart';
-import 'package:flutter/services.dart';
+
+import '../library/library_store.dart';
+import '../library/models.dart';
 
 class Category {
   final String id;
@@ -28,16 +29,32 @@ class Category {
 class Content {
   final List<Word> words;
   final List<Category> categories;
-  const Content(this.words, this.categories);
 
-  static Future<Content> load() async {
-    final w = jsonDecode(await rootBundle.loadString('assets/content/words.json')) as List;
-    final c = jsonDecode(await rootBundle.loadString('assets/content/categories.json')) as Map;
+  /// The friends. Names come only from here ({id} tokens in text).
+  final FriendRegistry registry;
+
+  /// Friend lines from the library core pack, per language.
+  final Map<String, List<LineDef>> lines;
+
+  /// Where topics and topic packs come from (null in tests).
+  final LibraryStore? store;
+
+  /// Image url templates from the manifest (`graphic`, `real`).
+  final Map<String, String> imageUrls;
+
+  const Content(this.words, this.categories,
+      {this.registry = const FriendRegistry([]), this.lines = const {}, this.store, this.imageUrls = const {}});
+
+  /// The core pack from the phone's library (DB), else the bundled copy.
+  static Future<Content> load(LibraryStore store) async {
+    final core = await store.core();
     return Content(
-      Word.listFromJson(w),
-      ((c['categories'] as List?) ?? const [])
-          .map((e) => Category.fromJson((e as Map).cast<String, Object?>()))
-          .toList(),
+      core.words,
+      core.categories.map(Category.fromJson).toList(),
+      registry: core.characters,
+      lines: core.lines,
+      store: store,
+      imageUrls: await store.imageUrls(),
     );
   }
 
@@ -49,14 +66,65 @@ class Content {
   }
 
   List<Word> wordsIn(String categoryId) => words.where((w) => w.categories.contains(categoryId)).toList();
+
+  /// Fills {friend} tokens. Call last, right before text is shown or spoken.
+  String render(String text, String lang) => registry.render(text, lang);
+
+  String get leadId => registry.lead?.id ?? 'friend';
+
+  /// The line template for [kind] in [lang] and the friend who says it.
+  /// Library line when one maps to [kind], else the built-in table. The text
+  /// keeps {w}/{learned}/{practice} and {friend} tokens.
+  ({String text, String? actor}) line(LineKind kind, String lang) {
+    final lib = _libraryLine(kind, lang);
+    if (lib != null) {
+      return (text: lib.text.replaceAll('{word}', '{w}'), actor: registry.byId(lib.role) != null ? lib.role : null);
+    }
+    final table = lineTexts[lang] ?? lineTexts['en']!;
+    return (text: (table[kind] ?? '').replaceAll('{lead}', '{$leadId}'), actor: null);
+  }
+
+  LineDef? _libraryLine(LineKind kind, String lang) {
+    final list = lines[lang];
+    if (list == null || list.isEmpty) return null;
+    LineDef? byId(String suffix) {
+      for (final l in list) {
+        if (l.id == '$lang.$suffix') return l;
+      }
+      return null;
+    }
+
+    LineDef? byTagLead(String tag) {
+      for (final l in list) {
+        if (l.tags.contains(tag) && l.role == leadId) return l;
+      }
+      return null;
+    }
+
+    return switch (kind) {
+      LineKind.greeting => byTagLead('greeting'),
+      LineKind.goodnight => byTagLead('goodnight'),
+      LineKind.prompt => byId('rar.prompt'),
+      LineKind.emptyRetry => byId('nohear'),
+      LineKind.takeYourTime => byId('wait'),
+      LineKind.tryAnother => byId('skip.offer'),
+      LineKind.sayBack => byId('rar.echo'),
+      LineKind.confirmAsk => byId('rar.confirm'),
+      LineKind.choiceAsk => byId('rar.choice'),
+      LineKind.goodTry => byId('goodtry'),
+      _ => null,
+    };
+  }
 }
 
-/// The friend's lines until recorded packs (LLD 15.3) exist. Played with the
+/// Built-in friend lines: the fallback when the library has no line for a
+/// kind (and for English, which the library has no lines for yet).
+/// {lead} = the registry's first friend. Lines until recorded packs (LLD 15.3) exist. Played with the
 /// phone's TTS. Telugu and Hindi texts need a native speaker's check.
 /// Never says "wrong".
 const Map<String, Map<LineKind, String>> lineTexts = {
   'te': {
-    LineKind.greeting: 'నమస్తే నేస్తమా! నేను సూర్య. ఆడుకుందామా?',
+    LineKind.greeting: 'నమస్తే నేస్తమా! నేను {lead}. ఆడుకుందామా?',
     LineKind.prompt: '{w}… {w}… ఇప్పుడు నువ్వు చెప్పు!',
     LineKind.promptShort: '{w}',
     LineKind.emptyRetry: 'నాకు వినిపించలేదు, మళ్ళీ చెప్పు!',
@@ -76,7 +144,7 @@ const Map<String, Map<LineKind, String>> lineTexts = {
     LineKind.goodnight: 'శుభరాత్రి నేస్తమా!',
   },
   'hi': {
-    LineKind.greeting: 'नमस्ते दोस्त! मैं सूर्या हूँ। खेलें?',
+    LineKind.greeting: 'नमस्ते दोस्त! मैं {lead} हूँ। खेलें?',
     LineKind.prompt: '{w}… {w}… अब तुम बोलो!',
     LineKind.promptShort: '{w}',
     LineKind.emptyRetry: 'मुझे सुनाई नहीं दिया, फिर से बोलो!',
@@ -96,7 +164,7 @@ const Map<String, Map<LineKind, String>> lineTexts = {
     LineKind.goodnight: 'शुभ रात्रि दोस्त!',
   },
   'en': {
-    LineKind.greeting: 'Hello my friend! I am Surya. Shall we play?',
+    LineKind.greeting: 'Hello my friend! I am {lead}. Shall we play?',
     LineKind.prompt: '{w}… {w}… now you say it!',
     LineKind.promptShort: '{w}',
     LineKind.emptyRetry: "I couldn't hear you, say it again!",

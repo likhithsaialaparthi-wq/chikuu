@@ -6,10 +6,18 @@
 //
 // With no BACKEND_URL the app runs in practice mode: the child's words are
 // typed on the phone (fake speech provider) so a session can be rehearsed.
+//
+// LIBRARY_URL (optional) points at the content library; default BACKEND_URL/library/.
 abstract final class AppConfig {
   static const backendUrl = String.fromEnvironment('BACKEND_URL');
   static const backendToken = String.fromEnvironment('BACKEND_TOKEN');
   static const defaultTvPort = 47800;
+
+  /// Content library root (LIBRARY-API.md). Same value later for S3/CDN.
+  /// Default: the backend's /library/. Empty = bundled core only.
+  static const _libraryUrl = String.fromEnvironment('LIBRARY_URL');
+  static String get libraryUrl =>
+      _libraryUrl.isNotEmpty ? _libraryUrl : (backendUrl.isEmpty ? '' : '${backendUrl.replaceFirst(RegExp(r'/+$'), '')}/library/');
 
   static bool get hasBackend => backendUrl.isNotEmpty;
 

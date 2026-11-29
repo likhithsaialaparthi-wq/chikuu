@@ -1,0 +1,4259 @@
+{
+ "audio": null,
+ "core": {
+  "sha256": "1b116b6b380003a5e3320d1ffaf3ba6872deee8db8cc2d6e9ed76ea7b1ac6aa6",
+  "size": 28121,
+  "url": "packs/core-1b116b6b3800.json"
+ },
+ "format": 1,
+ "images": {
+  "graphic": "images/graphic/{id}.webp",
+  "real": "images/real/{id}.webp"
+ },
+ "languages": [
+  "en",
+  "te",
+  "hi",
+  "kn"
+ ],
+ "library": "43ae66556e55fb5e",
+ "minApp": 1,
+ "topics": [
+  {
+   "ages": [
+    3,
+    6
+   ],
+   "area": "language",
+   "counts": {
+    "entries": 65,
+    "images": 25,
+    "lessons": 7,
+    "stories": 0
+   },
+   "day": "mon",
+   "id": "action-words",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "3a04216745313d145b496ff7e5d2b886313fee189f9b617a216498ccc2d4a76a",
+   "size": 42091,
+   "title": {
+    "en": "Action words",
+    "hi": "काम वाले शब्द",
+    "te": "చేసే పనుల పదాలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/action-words-3a0421674531.json"
+  },
+  {
+   "ages": [
+    5,
+    7
+   ],
+   "area": "numbers",
+   "counts": {
+    "entries": 87,
+    "images": 49,
+    "lessons": 9,
+    "stories": 0
+   },
+   "day": "tue",
+   "id": "addition",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "0c9252c7be841a22a30754360d39e8dbec23799cbc7f685aaf5bdcc9f9333769",
+   "size": 50498,
+   "title": {
+    "en": "Adding numbers",
+    "hi": "जोड़: संख्याएँ मिलाना",
+    "te": "కూడిక: సంఖ్యలు కలపడం"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/addition-0c9252c7be84.json"
+  },
+  {
+   "ages": [
+    4,
+    7
+   ],
+   "area": "world",
+   "counts": {
+    "entries": 74,
+    "images": 34,
+    "lessons": 7,
+    "stories": 0
+   },
+   "day": "wed",
+   "id": "animal-homes-and-food",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "apr",
+    "jul"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "0c271b7ae09f79816459ec672e9a1bfead0d28fe76f7b5c6b5ed87a6dc743b21",
+   "size": 44626,
+   "title": {
+    "en": "Animal homes and food",
+    "hi": "जानवरों के घर और खाना",
+    "te": "జంతువుల ఇళ్ళు, ఆహారం"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/animal-homes-and-food-0c271b7ae09f.json"
+  },
+  {
+   "ages": [
+    3,
+    5
+   ],
+   "area": "numbers",
+   "counts": {
+    "entries": 74,
+    "images": 29,
+    "lessons": 9,
+    "stories": 0
+   },
+   "day": "tue",
+   "id": "compare-and-sort",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "5a3764c9c7102fefc0f144c3dece48cc83f14868efe10ede6c4b86fc75895ad0",
+   "size": 35779,
+   "title": {
+    "en": "Compare and sort",
+    "hi": "तुलना करें और छाँटें",
+    "te": "పోల్చి చూద్దాం, వేరు చేద్దాం"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/compare-and-sort-5a3764c9c710.json"
+  },
+  {
+   "ages": [
+    4,
+    6
+   ],
+   "area": "literacy",
+   "counts": {
+    "entries": 138,
+    "images": 52,
+    "lessons": 27,
+    "stories": 0
+   },
+   "day": "thu",
+   "id": "english-alphabet",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jun",
+    "jul",
+    "aug",
+    "sep",
+    "oct",
+    "nov"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "1d32822e68cbb1867efe86ad13b7439505a310fa154816b75db9046673b5a1b2",
+   "size": 55067,
+   "title": {
+    "en": "English alphabet A to Z",
+    "hi": "अंग्रेज़ी वर्णमाला A से Z तक",
+    "te": "ఇంగ్లీష్ అక్షరాలు A నుండి Z వరకు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/english-alphabet-1d32822e68cb.json"
+  },
+  {
+   "ages": [
+    3,
+    7
+   ],
+   "area": "feelings",
+   "counts": {
+    "entries": 55,
+    "images": 26,
+    "lessons": 7,
+    "stories": 0
+   },
+   "day": "sat",
+   "id": "feelings",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "a0dbe22864b7578474f62deb8045c6210a72037cad7402f7c926fd7917e5f296",
+   "size": 32860,
+   "title": {
+    "en": "Feelings",
+    "hi": "हमारी भावनाएँ",
+    "te": "మన భావాలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/feelings-a0dbe22864b7.json"
+  },
+  {
+   "ages": [
+    5,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 41,
+    "images": 14,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-ambedkar-jayanti",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "apr"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "2642452edef4649c4bd12068e465a2a7c26e395a5344d325b8a6b34e982fdda3",
+   "size": 37248,
+   "title": {
+    "en": "Ambedkar Jayanti, Babasaheb's birthday",
+    "hi": "अंबेडकर जयंती, बाबासाहेब का जन्मदिन",
+    "te": "అంబేద్కర్ జయంతి, బాబాసాహెబ్ పుట్టినరోజు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/festival-ambedkar-jayanti-2642452edef4.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 41,
+    "images": 14,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-baisakhi",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "apr"
+   ],
+   "region": [
+    "north"
+   ],
+   "sha256": "9dfcf6bc28a05f2f8a11024a1381bbc7f8438b3a68f62278743e2788c28d3257",
+   "size": 37371,
+   "title": {
+    "en": "Baisakhi, the harvest festival",
+    "hi": "बैसाखी, फ़सल का त्योहार",
+    "te": "బైసాఖీ, పంట పండుగ"
+   },
+   "tradition": [
+    "sikh",
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-baisakhi-9dfcf6bc28a0.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 43,
+    "images": 15,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-bathukamma",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "sep",
+    "oct"
+   ],
+   "region": [
+    "telangana"
+   ],
+   "sha256": "ac59d8826282edcdf34a6d5a215fcfbb01ecbf3a7b367eaf4830b2bf18edf826",
+   "size": 37459,
+   "title": {
+    "en": "Bathukamma: the flower festival",
+    "hi": "बतुकम्मा: फूलों का त्योहार",
+    "te": "బతుకమ్మ: పూల పండుగ"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-bathukamma-ac59d8826282.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 42,
+    "images": 14,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-bonalu",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jul",
+    "aug"
+   ],
+   "region": [
+    "telangana"
+   ],
+   "sha256": "3349f578a64f1391c116155a023877b18a9c602907b747cb4aeb698074568270",
+   "size": 36403,
+   "title": {
+    "en": "Bonalu: a thank-you to the mother goddess",
+    "hi": "बोनालु: माता को धन्यवाद",
+    "te": "బోనాలు: అమ్మవారికి థ్యాంక్యూ"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-bonalu-3349f578a64f.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 42,
+    "images": 16,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-buddha-purnima",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "apr",
+    "may"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "662915975f8d56b8fd4e9ab246f56593bf567a17b8aaf5544df9602cf7c3699f",
+   "size": 37916,
+   "title": {
+    "en": "Buddha Purnima, the Buddha's full-moon day",
+    "hi": "बुद्ध पूर्णिमा, बुद्ध की पूर्णिमा",
+    "te": "బుద్ధ పూర్ణిమ, బుద్ధుడి పౌర్ణమి"
+   },
+   "tradition": [
+    "buddhist"
+   ],
+   "updated": "",
+   "url": "packs/festival-buddha-purnima-662915975f8d.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 34,
+    "images": 7,
+    "lessons": 4,
+    "stories": 0
+   },
+   "day": "fri",
+   "id": "festival-chhath",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "oct",
+    "nov"
+   ],
+   "region": [
+    "north"
+   ],
+   "sha256": "b0f8537f0da218d7b206a90dfce2ca1346013320e8335d105b19f0455faa76a6",
+   "size": 25758,
+   "title": {
+    "en": "Chhath Puja, thank you to the Sun",
+    "hi": "छठ पूजा, सूरज देव को धन्यवाद",
+    "te": "ఛఠ్ పూజ, సూర్య భగవానుడికి కృతజ్ఞతలు"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-chhath-b0f8537f0da2.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 42,
+    "images": 15,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-childrens-day",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "nov"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "7b00f07ceeb1ae8c35f06285b77e7a4c6d7f326a5cfbf03181432dcf20f77164",
+   "size": 39986,
+   "title": {
+    "en": "Children's Day: 14 November",
+    "hi": "बाल दिवस: 14 नवंबर",
+    "te": "బాలల దినోత్సవం: నవంబర్ 14"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/festival-childrens-day-7b00f07ceeb1.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 40,
+    "images": 14,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-christmas",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "dec"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "ab47a546d7c5e5e503720c061463b61cefcee3657ca41e32b7d893807569305e",
+   "size": 39491,
+   "title": {
+    "en": "Christmas, the birthday of baby Jesus",
+    "hi": "क्रिसमस, बाल यीशु के जन्म का त्योहार",
+    "te": "క్రిస్మస్, బాల యేసు పుట్టినరోజు పండుగ"
+   },
+   "tradition": [
+    "christian"
+   ],
+   "updated": "",
+   "url": "packs/festival-christmas-ab47a546d7c5.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 42,
+    "images": 14,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-diwali",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "oct",
+    "nov"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "f5f77014a2b3ee075deffe4df62339aabce04d4df0d08ddda452638d79ff647c",
+   "size": 41662,
+   "title": {
+    "en": "Diwali, the festival of lights",
+    "hi": "दीवाली, रोशनी का त्योहार",
+    "te": "దీపావళి, దీపాల పండుగ"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-diwali-f5f77014a2b3.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 43,
+    "images": 15,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-dussehra",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "sep",
+    "oct"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "64d4b38757404a29b0c120cd0238bde835eba94895e9021717d49e0b75e009a2",
+   "size": 45151,
+   "title": {
+    "en": "Navaratri and Dussehra, nine nights and the day good wins",
+    "hi": "नवरात्रि और दशहरा, नौ रातें और अच्छाई की जीत",
+    "te": "దసరా నవరాత్రులు, మంచి గెలిచిన పండుగ"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-dussehra-64d4b3875740.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 40,
+    "images": 13,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-easter",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "mar",
+    "apr"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "e0bfa625f6b59e1ad20fe6d912a27894c956a2e53191d71803a35d27f81194d7",
+   "size": 35930,
+   "title": {
+    "en": "Easter, the festival of new life",
+    "hi": "ईस्टर, नए जीवन का त्योहार",
+    "te": "ఈస్టర్, కొత్త జీవపు పండుగ"
+   },
+   "tradition": [
+    "christian"
+   ],
+   "updated": "",
+   "url": "packs/festival-easter-e0bfa625f6b5.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 41,
+    "images": 14,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-eid-al-adha",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "may",
+    "jun"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "064a8871acbfdeae0ee1c95ae22321987407a534d775a71707428dfd54b34f41",
+   "size": 40082,
+   "title": {
+    "en": "Eid al-Adha, the Eid of sharing (Bakrid)",
+    "hi": "बक़रीद, ईद-उल-अज़हा, बाँटने वाली ईद",
+    "te": "బక్రీద్, ఈద్ ఉల్ అదా పండుగ"
+   },
+   "tradition": [
+    "muslim"
+   ],
+   "updated": "",
+   "url": "packs/festival-eid-al-adha-064a8871acbf.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 41,
+    "images": 13,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-eid-al-fitr",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "feb",
+    "mar",
+    "apr"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "310e4fed03cbbf54e73d9ecdb0f021ff31087f385172011a8d56654af2bf7e0b",
+   "size": 37981,
+   "title": {
+    "en": "Eid al-Fitr, the sweet Eid after Ramzan",
+    "hi": "ईद-उल-फ़ित्र, रमज़ान के बाद की मीठी ईद",
+    "te": "రంజాన్, ఈద్ ఉల్ ఫితర్ పండుగ"
+   },
+   "tradition": [
+    "muslim"
+   ],
+   "updated": "",
+   "url": "packs/festival-eid-al-fitr-310e4fed03cb.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 35,
+    "images": 12,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-environment-day",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jun"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "84de09d205239ca16e330b9137afc5f603dcfff647c81e6c7e1eed806f93cff0",
+   "size": 33555,
+   "title": {
+    "en": "World Environment Day, a day to care for our Earth",
+    "hi": "पर्यावरण दिवस, अपनी धरती की देखभाल का दिन",
+    "te": "పర్యావరణ దినోత్సవం, మన భూమిని కాపాడుకునే రోజు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/festival-environment-day-84de09d20523.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 21,
+    "images": 5,
+    "lessons": 3,
+    "stories": 0
+   },
+   "day": "any",
+   "id": "festival-fathers-day",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jun"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "4e809e26c1d54a88df9316b13a94fc3c3b3ced1cc51aed1da9fd455ce5d6776c",
+   "size": 17872,
+   "title": {
+    "en": "Father's Day, a thank-you day for nanna and everyone who cares for us",
+    "hi": "फ़ादर्स डे / पिता का दिन, पापा और देखभाल करने वाले सबको धन्यवाद कहने का दिन",
+    "te": "నాన్నల దినోత్సవం, నాన్నకి, మనల్ని చూసుకునే అందరికీ థాంక్యూ చెప్పే రోజు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/festival-fathers-day-4e809e26c1d5.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 42,
+    "images": 15,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-gandhi-jayanti",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "oct"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "4d0bbc429be90d5804622aa7d15ac5e8e58990847b7c1f2deae5eb8bec05011e",
+   "size": 41896,
+   "title": {
+    "en": "Gandhi Jayanti: 2 October",
+    "hi": "गांधी जयंती: 2 अक्टूबर",
+    "te": "గాంధీ జయంతి: అక్టోబర్ 2"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/festival-gandhi-jayanti-4d0bbc429be9.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 55,
+    "images": 21,
+    "lessons": 3,
+    "stories": 2
+   },
+   "day": "fri",
+   "id": "festival-ganesh-chaturthi",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "aug",
+    "sep"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "b10e24d0658dd361554f2bddf9b7c4550bee26191edcef298d2facdffa8c8314",
+   "size": 51342,
+   "title": {
+    "en": "Ganesh Chaturthi, Ganesha's birthday",
+    "hi": "गणेश चतुर्थी, गणपति बप्पा का जन्मदिन",
+    "te": "వినాయక చవితి, గణపతి పుట్టినరోజు"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-ganesh-chaturthi-b10e24d0658d.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 42,
+    "images": 14,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-guru-nanak-jayanti",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "nov"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "05bb05015e31df6cc9e6ff9f273888ce13c40129a7a7a6c439087775010c206e",
+   "size": 40014,
+   "title": {
+    "en": "Guru Nanak Jayanti, the birthday of the first Sikh Guru",
+    "hi": "गुरु नानक जयंती, पहले सिख गुरु का जन्मदिन",
+    "te": "గురునానక్ జయంతి, మొదటి సిక్కు గురువు పుట్టినరోజు"
+   },
+   "tradition": [
+    "sikh"
+   ],
+   "updated": "",
+   "url": "packs/festival-guru-nanak-jayanti-05bb05015e31.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 36,
+    "images": 13,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-guru-purnima",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jun",
+    "jul"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "a2dec0570457522acaffca4f58ed3fc9dc1121431981a22a07b2bc5ead9536a3",
+   "size": 34741,
+   "title": {
+    "en": "Guru Purnima, the full moon day to thank our teachers",
+    "hi": "गुरु पूर्णिमा, अपने गुरुओं को धन्यवाद कहने वाली पूनम",
+    "te": "గురు పౌర్ణమి, గురువులకి కృతజ్ఞతలు చెప్పే పున్నమి రోజు"
+   },
+   "tradition": [
+    "hindu",
+    "buddhist",
+    "jain"
+   ],
+   "updated": "",
+   "url": "packs/festival-guru-purnima-a2dec0570457.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 21,
+    "images": 5,
+    "lessons": 3,
+    "stories": 0
+   },
+   "day": "fri",
+   "id": "festival-hindi-diwas",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "sep"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "1d98cf4cda84efb67b3bc462d9c9d35fb024d9c15b2f604552fc287750fccc80",
+   "size": 17064,
+   "title": {
+    "en": "Hindi Diwas, a day to enjoy Hindi",
+    "hi": "हिंदी दिवस, हिंदी भाषा का आनंद लेने का दिन",
+    "te": "హిందీ దివస్, హిందీ భాషని ఆనందించే రోజు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/festival-hindi-diwas-1d98cf4cda84.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 44,
+    "images": 15,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-holi",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "mar"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "ee56aaf83a5677fc45ffc82ebc71d2f486fecc18dd2c06ac946a56d075ec8556",
+   "size": 36673,
+   "title": {
+    "en": "Holi, the festival of colours",
+    "hi": "होली, रंगों का त्योहार",
+    "te": "హోలీ, రంగుల పండుగ"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-holi-ee56aaf83a56.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 42,
+    "images": 14,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-independence-day",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "aug"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "0b8413c6eba25dce9536c9ec67b861242f746afad19056aaf09a21b47b9b9114",
+   "size": 40275,
+   "title": {
+    "en": "Independence Day: 15 August",
+    "hi": "स्वतंत्रता दिवस: 15 अगस्त",
+    "te": "స్వాతంత్ర్య దినోత్సవం: ఆగస్టు 15"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/festival-independence-day-0b8413c6eba2.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 42,
+    "images": 15,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-janmashtami",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "aug",
+    "sep"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "f44f67115eb39a1b7a0938464b61adc5da0f908078475f1fe4ab19bfc74414e5",
+   "size": 41119,
+   "title": {
+    "en": "Krishna Janmashtami, little Krishna's birthday",
+    "hi": "जन्माष्टमी, नन्हे कान्हा का जन्मदिन",
+    "te": "కృష్ణాష్టమి, చిన్ని కృష్ణుడి పుట్టినరోజు"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-janmashtami-f44f67115eb3.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 40,
+    "images": 13,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-karthika-deepam",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "nov",
+    "dec"
+   ],
+   "region": [
+    "telangana",
+    "andhra"
+   ],
+   "sha256": "d94e1285e6e361b37b023b9f0494d0e6606b92e888a5a2e3913fa6bd136e6cc9",
+   "size": 37855,
+   "title": {
+    "en": "Karthika Deepam, the month of lamps",
+    "hi": "कार्तिक दीपम, दीयों का महीना",
+    "te": "కార్తీక దీపం, దీపాల మాసం"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-karthika-deepam-d94e1285e6e3.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 43,
+    "images": 15,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-lohri",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jan"
+   ],
+   "region": [
+    "north"
+   ],
+   "sha256": "498d4c5f1953aae19b249d312ee3795910f25c1f45663a362bc2e4c2df6a3e87",
+   "size": 40326,
+   "title": {
+    "en": "Lohri: the winter bonfire festival",
+    "hi": "लोहड़ी: सर्दियों में अलाव का त्योहार",
+    "te": "లోహ్రి: చలికాలపు మంటల పండుగ"
+   },
+   "tradition": [
+    "sikh",
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-lohri-498d4c5f1953.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 42,
+    "images": 15,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-maha-shivaratri",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "feb",
+    "mar"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "7f9282c79583ab03fa773d28d1c2108ecf52c74f9f63eace465659546454592d",
+   "size": 40775,
+   "title": {
+    "en": "Maha Shivaratri: the night of Shiva",
+    "hi": "महाशिवरात्रि: भगवान शिव की रात",
+    "te": "మహాశివరాత్రి: శివుడి రాత్రి"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-maha-shivaratri-7f9282c79583.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 40,
+    "images": 13,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-mahavir-jayanti",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "mar",
+    "apr"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "3646c1ae66a7ca47db7b3dda86c80bfc5b9835a48d0d2c7f97318f18c11cfd99",
+   "size": 36167,
+   "title": {
+    "en": "Mahavir Jayanti, the birthday of Bhagwan Mahavira",
+    "hi": "महावीर जयंती, भगवान महावीर का जन्मदिन",
+    "te": "మహావీర్ జయంతి, భగవాన్ మహావీరుడి పుట్టినరోజు"
+   },
+   "tradition": [
+    "jain"
+   ],
+   "updated": "",
+   "url": "packs/festival-mahavir-jayanti-3646c1ae66a7.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 39,
+    "images": 14,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-milad-un-nabi",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "aug",
+    "sep",
+    "oct"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "f82e7ef8bf703109adef11f0f4e4398cd259efb118500c4c4964b90647e3c0f3",
+   "size": 37489,
+   "title": {
+    "en": "Milad-un-Nabi, a day to remember kindness",
+    "hi": "मिलाद-उन-नबी, नेकी को याद करने का दिन",
+    "te": "మిలాద్ ఉన్ నబీ పండుగ"
+   },
+   "tradition": [
+    "muslim"
+   ],
+   "updated": "",
+   "url": "packs/festival-milad-un-nabi-f82e7ef8bf70.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 21,
+    "images": 5,
+    "lessons": 3,
+    "stories": 0
+   },
+   "day": "any",
+   "id": "festival-mothers-day",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "may"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "4b1989d1d21e9a49b7ed5fe1928c08828d0d3be7976d7e8809a1f84be743ce93",
+   "size": 17309,
+   "title": {
+    "en": "Mother's Day, a thank-you day for amma and everyone who cares for us",
+    "hi": "मदर्स डे / माँ का दिन, माँ और देखभाल करने वाले सबको धन्यवाद कहने का दिन",
+    "te": "అమ్మల దినోత్సవం, అమ్మకి, మనల్ని చూసుకునే అందరికీ థాంక్యూ చెప్పే రోజు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/festival-mothers-day-4b1989d1d21e.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 21,
+    "images": 5,
+    "lessons": 3,
+    "stories": 0
+   },
+   "day": "fri",
+   "id": "festival-muharram",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jun",
+    "jul",
+    "aug"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "5c5855d2be83bbb958fc804814ba876002e69d58a21a906a4ba9722ffccb64a4",
+   "size": 18555,
+   "title": {
+    "en": "Muharram, the first month of the Islamic year",
+    "hi": "मुहर्रम, इस्लामी साल का पहला महीना",
+    "te": "మొహర్రం, ఇస్లామిక్ సంవత్సరంలో మొదటి నెల"
+   },
+   "tradition": [
+    "muslim"
+   ],
+   "updated": "",
+   "url": "packs/festival-muharram-5c5855d2be83.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 23,
+    "images": 5,
+    "lessons": 3,
+    "stories": 0
+   },
+   "day": "fri",
+   "id": "festival-new-year",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "dec",
+    "jan"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "04da3d11c01b9b148fc16fc9ea62a978ef13e373dbb862d11863e07c9ca1d124",
+   "size": 16066,
+   "title": {
+    "en": "New Year, a fresh start",
+    "hi": "नया साल, एक नई शुरुआत",
+    "te": "కొత్త సంవత్సరం, కొత్త మొదలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/festival-new-year-04da3d11c01b.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 41,
+    "images": 14,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-onam",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "aug",
+    "sep"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "9e4661e5d78f2b14dfd191779bdc462d832b2ffc11fa7bc07a5e1c5399d50fb2",
+   "size": 38178,
+   "title": {
+    "en": "Onam, Kerala's harvest festival",
+    "hi": "ओणम, केरल का फ़सल त्योहार",
+    "te": "ఓణం, కేరళ పంటల పండుగ"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-onam-9e4661e5d78f.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 41,
+    "images": 14,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-raksha-bandhan",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "aug"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "5a0a52901a1652bcb2a3af59c1f31dea44c3e8542692520eb52d2a81498f8176",
+   "size": 35400,
+   "title": {
+    "en": "Raksha Bandhan: the festival of rakhi",
+    "hi": "रक्षाबंधन: राखी का त्योहार",
+    "te": "రాఖీ పండుగ: రక్షా బంధన్"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-raksha-bandhan-5a0a52901a16.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 41,
+    "images": 14,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-ram-navami",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "mar",
+    "apr"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "8b659309d540941f09e33d1d38e1bbcbd5136eaec44262e735f850d26bf5f25c",
+   "size": 34488,
+   "title": {
+    "en": "Sri Rama Navami, Rama's birthday",
+    "hi": "राम नवमी, राम जी का जन्मदिन",
+    "te": "శ్రీరామనవమి, రాముడి పుట్టినరోజు"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-ram-navami-8b659309d540.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 39,
+    "images": 13,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-rath-yatra",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jun",
+    "jul"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "a219c9f69a33d59f78f14b6db656d286be0465521c00293355599e837e8fc32c",
+   "size": 36732,
+   "title": {
+    "en": "Rath Yatra, the festival of chariots",
+    "hi": "रथ यात्रा, भगवान जगन्नाथ के रथों का त्योहार",
+    "te": "రథయాత్ర, జగన్నాథుడి రథాల పండుగ"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-rath-yatra-a219c9f69a33.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 42,
+    "images": 15,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-republic-day",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jan"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "566368b55f26c552a2c639a4ddfd950b6689c9e90adcdce923cb81ebc803c6d6",
+   "size": 40336,
+   "title": {
+    "en": "Republic Day: 26 January",
+    "hi": "गणतंत्र दिवस: 26 जनवरी",
+    "te": "గణతంత్ర దినోత్సవం: జనవరి 26"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/festival-republic-day-566368b55f26.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 43,
+    "images": 15,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-sankranti",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jan"
+   ],
+   "region": [
+    "telangana",
+    "andhra"
+   ],
+   "sha256": "7495b1465fa922af064e51cdc43f962946b9caccaff12c8e46b07c5556667605",
+   "size": 35373,
+   "title": {
+    "en": "Sankranti: Bhogi, Sankranti and Kanuma",
+    "hi": "संक्रांति: भोगी, संक्रांति और कनुमा",
+    "te": "సంక్రాంతి: భోగి, సంక్రాంతి, కనుమ"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-sankranti-7495b1465fa9.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 41,
+    "images": 14,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-teachers-day",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "sep"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "cca727dec92de95e92563ac8e9685fc496e3945a6f3c4fb3fe4d2a34a174ea28",
+   "size": 38211,
+   "title": {
+    "en": "Teachers' Day, a thank-you day for teachers",
+    "hi": "शिक्षक दिवस, शिक्षकों को धन्यवाद कहने का दिन",
+    "te": "ఉపాధ్యాయ దినోత్సవం, గురువులకి కృతజ్ఞతలు చెప్పే రోజు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/festival-teachers-day-cca727dec92d.json"
+  },
+  {
+   "ages": [
+    4,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 41,
+    "images": 14,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-telugu-language-day",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "aug"
+   ],
+   "region": [
+    "telangana",
+    "andhra"
+   ],
+   "sha256": "e769007856267e4f550c5e2a66c199ffec343f6df1a5338b22c83e021b406129",
+   "size": 39253,
+   "title": {
+    "en": "Telugu Language Day",
+    "hi": "तेलुगु भाषा दिवस",
+    "te": "తెలుగు భాషా దినోత్సవం"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/festival-telugu-language-day-e76900785626.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 42,
+    "images": 22,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-ugadi",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "mar",
+    "apr"
+   ],
+   "region": [
+    "telangana",
+    "andhra"
+   ],
+   "sha256": "9340782a422e88ada7df72b9760c745f890a5c064560f396f24146d8c95b1eea",
+   "size": 37210,
+   "title": {
+    "en": "Ugadi, the Telugu new year",
+    "hi": "उगादि, तेलुगु नया साल",
+    "te": "ఉగాది, తెలుగు కొత్త సంవత్సరం"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-ugadi-9340782a422e.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 42,
+    "images": 15,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-varalakshmi-vratam",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "aug"
+   ],
+   "region": [
+    "telangana",
+    "andhra"
+   ],
+   "sha256": "89b2f6d3713f6dfa379d5d483b44b12c49dc5032b361496ae6fb7b107258258f",
+   "size": 38159,
+   "title": {
+    "en": "Varalakshmi Vratam, a prayer to Goddess Lakshmi",
+    "hi": "वरलक्ष्मी व्रत, लक्ष्मी माता की पूजा",
+    "te": "వరలక్ష్మీ వ్రతం, లక్ష్మీదేవి పూజ"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-varalakshmi-vratam-89b2f6d3713f.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 42,
+    "images": 15,
+    "lessons": 3,
+    "stories": 1
+   },
+   "day": "fri",
+   "id": "festival-vasant-panchami",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jan",
+    "feb"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "5220687253618cd697382534719324134208ee5355df5f86413ceab85b4fc520",
+   "size": 37661,
+   "title": {
+    "en": "Vasant Panchami: spring and Saraswati",
+    "hi": "बसंत पंचमी: बसंत और माँ सरस्वती",
+    "te": "వసంత పంచమి: వసంతం, సరస్వతీ దేవి"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/festival-vasant-panchami-522068725361.json"
+  },
+  {
+   "ages": [
+    3,
+    8
+   ],
+   "area": "festivals",
+   "counts": {
+    "entries": 22,
+    "images": 6,
+    "lessons": 3,
+    "stories": 0
+   },
+   "day": "fri",
+   "id": "festival-yoga-day",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jun"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "8a343ad2a5745385372b94431342ebc6621f7eec63600f86f635841cbdecf65b",
+   "size": 18394,
+   "title": {
+    "en": "International Day of Yoga, a day to stretch and breathe together",
+    "hi": "योग दिवस, साथ मिलकर खिंचाव और साँस लेने का दिन",
+    "te": "యోగా దినోత్సవం, అందరం కలిసి సాగదీసి, ఊపిరి పీల్చే రోజు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/festival-yoga-day-8a343ad2a574.json"
+  },
+  {
+   "ages": [
+    4,
+    7
+   ],
+   "area": "literacy",
+   "counts": {
+    "entries": 482,
+    "images": 125,
+    "lessons": 39,
+    "stories": 0
+   },
+   "day": "thu",
+   "id": "hindi-varnamala",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "9f85e1e3c399f1c9ecf6c7220f96dffe0ed760ff2df8a62f72b633d01798252b",
+   "size": 186735,
+   "title": {
+    "en": "Hindi letters: swar, vyanjan and matras",
+    "hi": "हिंदी वर्णमाला: स्वर, व्यंजन और मात्राएँ",
+    "te": "హిందీ అక్షరాలు: అచ్చులు, హల్లులు, మాత్రలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/hindi-varnamala-9f85e1e3c399.json"
+  },
+  {
+   "ages": [
+    6,
+    8
+   ],
+   "area": "world",
+   "counts": {
+    "entries": 82,
+    "images": 28,
+    "lessons": 8,
+    "stories": 0
+   },
+   "day": "fri",
+   "id": "india-my-country",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jan",
+    "aug"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "63dfb01eee431635e16d4e2d51c37f957c88713e89c86fc15f26f3d02a6085b0",
+   "size": 48095,
+   "title": {
+    "en": "India, my country",
+    "hi": "भारत, मेरा देश",
+    "te": "భారతదేశం, మా దేశం"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/india-my-country-63dfb01eee43.json"
+  },
+  {
+   "ages": [
+    4,
+    7
+   ],
+   "area": "literacy",
+   "counts": {
+    "entries": 556,
+    "images": 126,
+    "lessons": 38,
+    "stories": 0
+   },
+   "day": "thu",
+   "id": "kannada-aksharagalu",
+   "languages": [
+    "en",
+    "te",
+    "hi",
+    "kn"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "49fcc5a82df33154b20f37bf396e5ed124f04d9245bc39f72d9178c6f631a102",
+   "size": 272084,
+   "title": {
+    "en": "Kannada letters: swaragalu, vyanjanagalu and gunitaakshara",
+    "hi": "कन्नड़ वर्णमाला: स्वर, व्यंजन और मात्राएँ",
+    "kn": "ಕನ್ನಡ ಅಕ್ಷರಗಳು: ಸ್ವರಗಳು, ವ್ಯಂಜನಗಳು, ಗುಣಿತಾಕ್ಷರ",
+    "te": "కన్నడ అక్షరాలు: అచ్చులు, హల్లులు, గుణింతాలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/kannada-aksharagalu-49fcc5a82df3.json"
+  },
+  {
+   "ages": [
+    3,
+    6
+   ],
+   "area": "feelings",
+   "counts": {
+    "entries": 99,
+    "images": 29,
+    "lessons": 11,
+    "stories": 0
+   },
+   "day": "sat",
+   "id": "manners-and-habits",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "bbd41950a1eb10bd738bfd0364efcaab70eb96e104401638bfd5f495456fe2d0",
+   "size": 55347,
+   "title": {
+    "en": "Good manners, good habits",
+    "hi": "अच्छे संस्कार, अच्छी आदतें",
+    "te": "మంచి మర్యాద, మంచి అలవాట్లు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/manners-and-habits-bbd41950a1eb.json"
+  },
+  {
+   "ages": [
+    5,
+    8
+   ],
+   "area": "numbers",
+   "counts": {
+    "entries": 79,
+    "images": 33,
+    "lessons": 8,
+    "stories": 0
+   },
+   "day": "tue",
+   "id": "measurement",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "b96b68101a383ee769367f4ca839a4f1d5c880259afdb78e144b455c8ceba33a",
+   "size": 42615,
+   "title": {
+    "en": "Measuring: long, heavy, full",
+    "hi": "नापना: लंबा, भारी, भरा",
+    "te": "కొలతలు: పొడవు, బరువు, నిండు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/measurement-b96b68101a38.json"
+  },
+  {
+   "ages": [
+    5,
+    8
+   ],
+   "area": "numbers",
+   "counts": {
+    "entries": 76,
+    "images": 33,
+    "lessons": 9,
+    "stories": 0
+   },
+   "day": "tue",
+   "id": "money-and-shop",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "may",
+    "nov"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "00514c4301d2b7cbf0a970310f21e2f85cd20625db4fe09ea792151f0a4b30b2",
+   "size": 41437,
+   "title": {
+    "en": "Money and the shop",
+    "hi": "पैसे और दुकान",
+    "te": "డబ్బులు మరియు కొట్టు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/money-and-shop-00514c4301d2.json"
+  },
+  {
+   "ages": [
+    3,
+    6
+   ],
+   "area": "body",
+   "counts": {
+    "entries": 70,
+    "images": 30,
+    "lessons": 8,
+    "stories": 0
+   },
+   "day": "any",
+   "id": "movement-chikuu-says",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "344ce5679a00b9d0c8b23d88b2e34593bd2e993cc75068f92b2518e483abb69a",
+   "size": 43225,
+   "title": {
+    "en": "Chikuu says: move and play",
+    "hi": "चिक्कू कहता है: चलो हिलें-डुलें",
+    "te": "చిక్కు చెబుతోంది: కదులుదాం, ఆడుకుందాం"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/movement-chikuu-says-344ce5679a00.json"
+  },
+  {
+   "ages": [
+    7,
+    8
+   ],
+   "area": "numbers",
+   "counts": {
+    "entries": 90,
+    "images": 44,
+    "lessons": 9,
+    "stories": 0
+   },
+   "day": "tue",
+   "id": "multiplication-intro",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "50440cf9145fde7face12a4ca1002e06224b2c161f283f84113c8a3014ea8dd2",
+   "size": 53720,
+   "title": {
+    "en": "Multiplication: first steps",
+    "hi": "गुणा: पहले कदम",
+    "te": "గుణకారం: మొదటి అడుగులు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/multiplication-intro-50440cf9145f.json"
+  },
+  {
+   "ages": [
+    4,
+    7
+   ],
+   "area": "world",
+   "counts": {
+    "entries": 72,
+    "images": 26,
+    "lessons": 8,
+    "stories": 0
+   },
+   "day": "wed",
+   "id": "my-neighbourhood",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jul"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "3022d143c4b845cf9a0aa9ccaa67490b6860ff183d15c69489078ceb6382634d",
+   "size": 42196,
+   "title": {
+    "en": "My neighbourhood",
+    "hi": "मेरा मोहल्ला",
+    "te": "మన చుట్టుపక్కల ప్రదేశాలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/my-neighbourhood-3022d143c4b8.json"
+  },
+  {
+   "ages": [
+    3,
+    5
+   ],
+   "area": "numbers",
+   "counts": {
+    "entries": 78,
+    "images": 26,
+    "lessons": 11,
+    "stories": 0
+   },
+   "day": "tue",
+   "id": "numbers-1-to-10",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "03dfc08d46ff1985a40cea46f8f1110acc2d6a36bb7c596a32404333c58b1550",
+   "size": 36664,
+   "title": {
+    "en": "Numbers 1 to 10",
+    "hi": "संख्याएँ 1 से 10",
+    "te": "సంఖ్యలు 1 నుండి 10"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/numbers-1-to-10-03dfc08d46ff.json"
+  },
+  {
+   "ages": [
+    5,
+    6
+   ],
+   "area": "numbers",
+   "counts": {
+    "entries": 66,
+    "images": 21,
+    "lessons": 8,
+    "stories": 0
+   },
+   "day": "tue",
+   "id": "numbers-11-to-20",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "6f6566486fdeb98eb0326e82a9c499e124367c9503762c6cb3eb1e1591bdf282",
+   "size": 34978,
+   "title": {
+    "en": "Numbers 11 to 20",
+    "hi": "संख्याएँ 11 से 20",
+    "te": "సంఖ్యలు 11 నుండి 20"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/numbers-11-to-20-6f6566486fde.json"
+  },
+  {
+   "ages": [
+    6,
+    7
+   ],
+   "area": "numbers",
+   "counts": {
+    "entries": 79,
+    "images": 16,
+    "lessons": 9,
+    "stories": 0
+   },
+   "day": "tue",
+   "id": "numbers-to-100",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "e4971dddfaccf3bd04e198c37adaaa14cc1abd33a75dcada82761fd3f0ad3211",
+   "size": 39522,
+   "title": {
+    "en": "Numbers to 100",
+    "hi": "सौ तक की संख्याएँ",
+    "te": "వంద వరకు సంఖ్యలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/numbers-to-100-e4971dddfacc.json"
+  },
+  {
+   "ages": [
+    4,
+    7
+   ],
+   "area": "thinking",
+   "counts": {
+    "entries": 65,
+    "images": 28,
+    "lessons": 7,
+    "stories": 0
+   },
+   "day": "wed",
+   "id": "odd-one-out",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "4e40a29d9b788477a7bcf4ec76fb2b7307c7a5514c4cac2bccd2c8a2d2def9dc",
+   "size": 32510,
+   "title": {
+    "en": "Odd one out",
+    "hi": "कौन अलग है?",
+    "te": "ఏది వేరు?"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/odd-one-out-4e40a29d9b78.json"
+  },
+  {
+   "ages": [
+    4,
+    6
+   ],
+   "area": "numbers",
+   "counts": {
+    "entries": 66,
+    "images": 23,
+    "lessons": 8,
+    "stories": 0
+   },
+   "day": "tue",
+   "id": "patterns",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "4416a8dc99b6663f7760dc3babc59c6524fc32b486a27713f6ef521808d1ee4a",
+   "size": 32855,
+   "title": {
+    "en": "Patterns: what comes next?",
+    "hi": "पैटर्न: आगे क्या आएगा?",
+    "te": "ప్యాటర్న్‌లు: తర్వాత ఏది?"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/patterns-4416a8dc99b6.json"
+  },
+  {
+   "ages": [
+    4,
+    7
+   ],
+   "area": "thinking",
+   "counts": {
+    "entries": 90,
+    "images": 34,
+    "lessons": 10,
+    "stories": 0
+   },
+   "day": "wed",
+   "id": "planning-my-day",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "555be59b302bc8232d61a7f43987cb9f9eba383fdafbf64b65b9c6469d46516b",
+   "size": 47560,
+   "title": {
+    "en": "Planning my day",
+    "hi": "मेरे दिन का प्लान",
+    "te": "నా రోజు ప్లాన్"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/planning-my-day-555be59b302b.json"
+  },
+  {
+   "ages": [
+    4,
+    8
+   ],
+   "area": "world",
+   "counts": {
+    "entries": 87,
+    "images": 30,
+    "lessons": 8,
+    "stories": 0
+   },
+   "day": "wed",
+   "id": "plants-and-trees",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jun",
+    "jul"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "afa743a1f2f32d747a797a5460e62e9ef57485a9ed4d6dc9c5792e522ac2e4dc",
+   "size": 51782,
+   "title": {
+    "en": "Plants and trees",
+    "hi": "पौधे और पेड़",
+    "te": "మొక్కలు, చెట్లు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/plants-and-trees-afa743a1f2f3.json"
+  },
+  {
+   "ages": [
+    4,
+    6
+   ],
+   "area": "language",
+   "counts": {
+    "entries": 109,
+    "images": 44,
+    "lessons": 12,
+    "stories": 0
+   },
+   "day": "mon",
+   "id": "position-and-opposites",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "9a041dcc7a9387aa4367daec083b56f2908843b0d43b38d6d687ec4d576100b6",
+   "size": 53097,
+   "title": {
+    "en": "Where is it? Positions and opposites",
+    "hi": "कहाँ है? और उल्टे शब्द",
+    "te": "ఎక్కడ ఉంది? వ్యతిరేక పదాలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/position-and-opposites-9a041dcc7a93.json"
+  },
+  {
+   "ages": [
+    7,
+    8
+   ],
+   "area": "language",
+   "counts": {
+    "entries": 129,
+    "images": 16,
+    "lessons": 9,
+    "stories": 0
+   },
+   "day": "sat",
+   "id": "proverbs",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "35b7029e972c98416d229cd5ea1d63fe92d592247618b41a2335470c9e403571",
+   "size": 76312,
+   "title": {
+    "en": "Wise sayings",
+    "hi": "कहावतें",
+    "te": "సామెతలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/proverbs-35b7029e972c.json"
+  },
+  {
+   "ages": [
+    6,
+    8
+   ],
+   "area": "literacy",
+   "counts": {
+    "entries": 91,
+    "images": 15,
+    "lessons": 9,
+    "stories": 0
+   },
+   "day": "thu",
+   "id": "reading-first-words",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "4f4cbacf5b64277ad5c015c625dfa12de42d478d452edd03e5d5439ac18603ea",
+   "size": 37639,
+   "title": {
+    "en": "Reading first words",
+    "hi": "पहले शब्द पढ़ें",
+    "te": "మొదటి పదాలు చదువుదాం"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/reading-first-words-4f4cbacf5b64.json"
+  },
+  {
+   "ages": [
+    3,
+    6
+   ],
+   "area": "music",
+   "counts": {
+    "entries": 72,
+    "images": 20,
+    "lessons": 11,
+    "stories": 0
+   },
+   "day": "sun",
+   "id": "rhymes-english",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "7c7cbd4ab13aad9fd9b5cab55223bd043235b5e150b5d9732cf94a2ba760950e",
+   "size": 29091,
+   "title": {
+    "en": "English nursery rhymes",
+    "hi": "अंग्रेज़ी बाल कविताएँ",
+    "te": "ఇంగ్లీష్ రైమ్స్"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/rhymes-english-7c7cbd4ab13a.json"
+  },
+  {
+   "ages": [
+    3,
+    6
+   ],
+   "area": "music",
+   "counts": {
+    "entries": 64,
+    "images": 16,
+    "lessons": 9,
+    "stories": 0
+   },
+   "day": "sun",
+   "id": "rhymes-hindi",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "8f672b9fa576ab6f84abc509daf4fc8e5833203868a7be983c1ac4a064c79da2",
+   "size": 29217,
+   "title": {
+    "en": "Hindi rhymes",
+    "hi": "हिंदी बाल कविताएँ",
+    "te": "హిందీ పాటలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/rhymes-hindi-8f672b9fa576.json"
+  },
+  {
+   "ages": [
+    3,
+    6
+   ],
+   "area": "music",
+   "counts": {
+    "entries": 85,
+    "images": 16,
+    "lessons": 10,
+    "stories": 0
+   },
+   "day": "sun",
+   "id": "rhymes-kannada",
+   "languages": [
+    "en",
+    "te",
+    "hi",
+    "kn"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "9d90b2b2a107cd74e387cd6a9e4448766e539d652d9ee12404cd747fbdf4cd09",
+   "size": 42301,
+   "title": {
+    "en": "Kannada rhymes",
+    "hi": "कन्नड़ बाल कविताएँ",
+    "kn": "ಕನ್ನಡ ಶಿಶುಗೀತೆಗಳು",
+    "te": "కన్నడ పాటలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/rhymes-kannada-9d90b2b2a107.json"
+  },
+  {
+   "ages": [
+    3,
+    6
+   ],
+   "area": "music",
+   "counts": {
+    "entries": 73,
+    "images": 16,
+    "lessons": 9,
+    "stories": 0
+   },
+   "day": "sun",
+   "id": "rhymes-telugu",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "d347c3c0f23f2d8f8f959307918286211faa3f1fbe026f558e80ccbd657d8358",
+   "size": 31648,
+   "title": {
+    "en": "Telugu rhymes",
+    "hi": "तेलुगु बाल कविताएँ",
+    "te": "తెలుగు పాటలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/rhymes-telugu-d347c3c0f23f.json"
+  },
+  {
+   "ages": [
+    4,
+    8
+   ],
+   "area": "thinking",
+   "counts": {
+    "entries": 42,
+    "images": 15,
+    "lessons": 4,
+    "stories": 0
+   },
+   "day": "wed",
+   "id": "riddles-english",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "f7c404d344f85482a35068ddedc695e2c2a2dafa6fac442a09cb60dafbbc5d07",
+   "size": 23839,
+   "title": {
+    "en": "English riddles",
+    "hi": "अंग्रेज़ी पहेलियाँ",
+    "te": "ఇంగ్లీష్ పొడుపు కథలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/riddles-english-f7c404d344f8.json"
+  },
+  {
+   "ages": [
+    4,
+    8
+   ],
+   "area": "thinking",
+   "counts": {
+    "entries": 53,
+    "images": 20,
+    "lessons": 5,
+    "stories": 0
+   },
+   "day": "wed",
+   "id": "riddles-hindi",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "d669a21cc9c32485c648dabeb3bb7c56a9b3907f429a115f26db1bdcd55a94f8",
+   "size": 31270,
+   "title": {
+    "en": "Hindi riddles",
+    "hi": "पहेलियाँ",
+    "te": "హిందీ పొడుపు కథలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/riddles-hindi-d669a21cc9c3.json"
+  },
+  {
+   "ages": [
+    4,
+    8
+   ],
+   "area": "thinking",
+   "counts": {
+    "entries": 53,
+    "images": 20,
+    "lessons": 5,
+    "stories": 0
+   },
+   "day": "wed",
+   "id": "riddles-telugu",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "9818eb2496a0819b551107d19383aecb84bf7a6c708e3c24f14f4c1f03184552",
+   "size": 30969,
+   "title": {
+    "en": "Telugu riddles",
+    "hi": "तेलुगु पहेलियाँ",
+    "te": "పొడుపు కథలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/riddles-telugu-9818eb2496a0.json"
+  },
+  {
+   "ages": [
+    4,
+    8
+   ],
+   "area": "world",
+   "counts": {
+    "entries": 99,
+    "images": 26,
+    "lessons": 9,
+    "stories": 0
+   },
+   "day": "sat",
+   "id": "safety",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "9aa6f667889c43fc06c4b750793b4618d558812b78ce3f5e252911f6a74d7c5a",
+   "size": 54702,
+   "title": {
+    "en": "Staying safe",
+    "hi": "सुरक्षित रहें",
+    "te": "జాగ్రత్తగా ఉందాం"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/safety-9aa6f667889c.json"
+  },
+  {
+   "ages": [
+    4,
+    7
+   ],
+   "area": "thinking",
+   "counts": {
+    "entries": 74,
+    "images": 34,
+    "lessons": 9,
+    "stories": 0
+   },
+   "day": "wed",
+   "id": "sequencing-and-memory",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "0f8360a3e920a41b7602d6330d0295d6eee89834637c45fc9f13b323ffd29f28",
+   "size": 37241,
+   "title": {
+    "en": "First, next, last",
+    "hi": "पहले क्या, फिर क्या?",
+    "te": "ముందు ఏది, తర్వాత ఏది?"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/sequencing-and-memory-0f8360a3e920.json"
+  },
+  {
+   "ages": [
+    3,
+    6
+   ],
+   "area": "numbers",
+   "counts": {
+    "entries": 67,
+    "images": 24,
+    "lessons": 8,
+    "stories": 0
+   },
+   "day": "tue",
+   "id": "shapes",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "b22f4d5461f6a5f8368764aa12636ee8d269aa2af921a29ebacf16e25ab82e96",
+   "size": 31335,
+   "title": {
+    "en": "Shapes all around us",
+    "hi": "हमारे चारों ओर आकार",
+    "te": "మన చుట్టూ ఆకారాలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/shapes-b22f4d5461f6.json"
+  },
+  {
+   "ages": [
+    5,
+    8
+   ],
+   "area": "world",
+   "counts": {
+    "entries": 85,
+    "images": 28,
+    "lessons": 8,
+    "stories": 0
+   },
+   "day": "wed",
+   "id": "sky-and-space",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "dec",
+    "jan"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "82a9843adf78fced9ea667fdb1fb98c3c37548046a1e22593ce4e451ef94a7f7",
+   "size": 50732,
+   "title": {
+    "en": "The sky and space",
+    "hi": "आसमान और अंतरिक्ष",
+    "te": "ఆకాశం మరియు అంతరిక్షం"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/sky-and-space-82a9843adf78.json"
+  },
+  {
+   "ages": [
+    4,
+    6
+   ],
+   "area": "literacy",
+   "counts": {
+    "entries": 61,
+    "images": 16,
+    "lessons": 7,
+    "stories": 0
+   },
+   "day": "thu",
+   "id": "sounds-and-rhymes",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "11be1540d4117acddb5bf5efeb70873dd610174de6509aeeb4d009f512761e63",
+   "size": 29155,
+   "title": {
+    "en": "Sounds, rhymes and claps",
+    "hi": "आवाज़ें, तुक और तालियाँ",
+    "te": "శబ్దాలు, ప్రాసలు, చప్పట్లు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/sounds-and-rhymes-11be1540d411.json"
+  },
+  {
+   "ages": [
+    4,
+    7
+   ],
+   "area": "stories",
+   "counts": {
+    "entries": 109,
+    "images": 50,
+    "lessons": 1,
+    "stories": 7
+   },
+   "day": "fri",
+   "id": "stories-aesop",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "30a845c0387f14f3e5909f518e6ad6aaf49c706fb17a62dea87d437be85f6717",
+   "size": 114156,
+   "title": {
+    "en": "World fables in an Indian village",
+    "hi": "दुनिया की नीति कथाएँ",
+    "te": "ప్రపంచ నీతి కథలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/stories-aesop-30a845c0387f.json"
+  },
+  {
+   "ages": [
+    6,
+    8
+   ],
+   "area": "stories",
+   "counts": {
+    "entries": 93,
+    "images": 42,
+    "lessons": 1,
+    "stories": 6
+   },
+   "day": "fri",
+   "id": "stories-akbar-birbal",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "baa76f458fe6742d2877467bd2ae19c14d18bc5db406acd7aa147b97aa8e61cb",
+   "size": 100831,
+   "title": {
+    "en": "Akbar and Birbal stories",
+    "hi": "अकबर-बीरबल की कहानियाँ",
+    "te": "అక్బర్, బీర్బల్ కథలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/stories-akbar-birbal-baa76f458fe6.json"
+  },
+  {
+   "ages": [
+    6,
+    8
+   ],
+   "area": "stories",
+   "counts": {
+    "entries": 99,
+    "images": 48,
+    "lessons": 1,
+    "stories": 8
+   },
+   "day": "fri",
+   "id": "stories-great-indians",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "aug",
+    "nov"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "bb0dc397cd881a84a4e0cf0bfb02ec4bf2eaf4535c658726bc6b3dd5d363ffb0",
+   "size": 125841,
+   "title": {
+    "en": "Great Indians as children",
+    "hi": "महान भारतीयों के बचपन की कहानियाँ",
+    "te": "గొప్ప భారతీయుల చిన్ననాటి కథలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/stories-great-indians-bb0dc397cd88.json"
+  },
+  {
+   "ages": [
+    4,
+    7
+   ],
+   "area": "stories",
+   "counts": {
+    "entries": 94,
+    "images": 43,
+    "lessons": 1,
+    "stories": 6
+   },
+   "day": "fri",
+   "id": "stories-indian-folk",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "0450cdb5ffacc2050e3bee567ed234d61ca3dcbe388fb1c5aac756938502d87b",
+   "size": 108415,
+   "title": {
+    "en": "Folk tales from grandma's lap",
+    "hi": "दादी-नानी की कहानियाँ",
+    "te": "అవ్వ చెప్పిన కథలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/stories-indian-folk-0450cdb5ffac.json"
+  },
+  {
+   "ages": [
+    5,
+    8
+   ],
+   "area": "stories",
+   "counts": {
+    "entries": 91,
+    "images": 44,
+    "lessons": 1,
+    "stories": 5
+   },
+   "day": "fri",
+   "id": "stories-jataka",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "may"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "c5650fb09476e005ab456f95a89bf176c878bd3a2c1feed80a6f38d12cce4cec",
+   "size": 109556,
+   "title": {
+    "en": "Jataka stories",
+    "hi": "जातक कथाएँ",
+    "te": "జాతక కథలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/stories-jataka-c5650fb09476.json"
+  },
+  {
+   "ages": [
+    4,
+    7
+   ],
+   "area": "stories",
+   "counts": {
+    "entries": 79,
+    "images": 36,
+    "lessons": 1,
+    "stories": 5
+   },
+   "day": "fri",
+   "id": "stories-krishna",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "aug"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "46ab7163a532474087555278a903a705d3a244b7b8943c7cd77e7a1c88585ea4",
+   "size": 93467,
+   "title": {
+    "en": "Stories of little Krishna",
+    "hi": "बाल कृष्ण की कहानियाँ",
+    "te": "చిన్ని కృష్ణుడి కథలు"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/stories-krishna-46ab7163a532.json"
+  },
+  {
+   "ages": [
+    6,
+    8
+   ],
+   "area": "stories",
+   "counts": {
+    "entries": 70,
+    "images": 31,
+    "lessons": 1,
+    "stories": 4
+   },
+   "day": "fri",
+   "id": "stories-mahabharata",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jul"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "694cbfa23cf35292584aa74c1da7f276fe3d2511d81ed1f580fa8a7ddbc601d4",
+   "size": 86128,
+   "title": {
+    "en": "Stories from the Mahabharata",
+    "hi": "महाभारत की कहानियाँ",
+    "te": "మహాభారతం కథలు"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/stories-mahabharata-694cbfa23cf3.json"
+  },
+  {
+   "ages": [
+    4,
+    7
+   ],
+   "area": "stories",
+   "counts": {
+    "entries": 136,
+    "images": 68,
+    "lessons": 0,
+    "stories": 8
+   },
+   "day": "fri",
+   "id": "stories-panchatantra",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "68e65b2f298e3932310b4711f2c3fead8c071ad6c3056ff29041e308b9811af4",
+   "size": 143300,
+   "title": {
+    "en": "Panchatantra stories",
+    "hi": "पंचतंत्र की कहानियाँ",
+    "te": "పంచతంత్రం కథలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/stories-panchatantra-68e65b2f298e.json"
+  },
+  {
+   "ages": [
+    5,
+    8
+   ],
+   "area": "stories",
+   "counts": {
+    "entries": 115,
+    "images": 52,
+    "lessons": 1,
+    "stories": 7
+   },
+   "day": "fri",
+   "id": "stories-ramayana",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "apr",
+    "oct"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "8964b2dc5b2930cb3668bec124464fb789ef3b13913a1d0e51b743f1a875871b",
+   "size": 127416,
+   "title": {
+    "en": "Stories from the Ramayana",
+    "hi": "रामायण की कहानियाँ",
+    "te": "రామాయణం కథలు"
+   },
+   "tradition": [
+    "hindu"
+   ],
+   "updated": "",
+   "url": "packs/stories-ramayana-8964b2dc5b29.json"
+  },
+  {
+   "ages": [
+    6,
+    8
+   ],
+   "area": "stories",
+   "counts": {
+    "entries": 90,
+    "images": 39,
+    "lessons": 1,
+    "stories": 6
+   },
+   "day": "fri",
+   "id": "stories-tenali-rama",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "f972ba917a348af63c3e9263c64b150cbf51feae19a5296c0f285b11b35d016b",
+   "size": 110505,
+   "title": {
+    "en": "Tenali Rama stories",
+    "hi": "तेनालीराम की कहानियाँ",
+    "te": "తెనాలి రామకృష్ణుడి కథలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/stories-tenali-rama-f972ba917a34.json"
+  },
+  {
+   "ages": [
+    7,
+    8
+   ],
+   "area": "stories",
+   "counts": {
+    "entries": 79,
+    "images": 37,
+    "lessons": 1,
+    "stories": 5
+   },
+   "day": "fri",
+   "id": "stories-vikram-betal",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "oct",
+    "nov",
+    "dec"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "420155a545ff0b2cd85c5c32639e0d8cfc7b5f24b41c919f4e9e9b1e93b60fed",
+   "size": 101209,
+   "title": {
+    "en": "Vikram and Betal stories",
+    "hi": "राजा विक्रम और बेताल की कहानियाँ",
+    "te": "విక్రమార్కుడు, బేతాళుడు కథలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/stories-vikram-betal-420155a545ff.json"
+  },
+  {
+   "ages": [
+    5,
+    7
+   ],
+   "area": "numbers",
+   "counts": {
+    "entries": 65,
+    "images": 48,
+    "lessons": 8,
+    "stories": 0
+   },
+   "day": "tue",
+   "id": "subtraction",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "bab6497617f07d09f28cc5cc345de0f0527c891c00f3fae58bc1d74627ea5670",
+   "size": 43615,
+   "title": {
+    "en": "Taking away numbers",
+    "hi": "घटाना: संख्याएँ घटाना",
+    "te": "తీసివేత: సంఖ్యలు తీసేయడం"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/subtraction-bab6497617f0.json"
+  },
+  {
+   "ages": [
+    4,
+    7
+   ],
+   "area": "literacy",
+   "counts": {
+    "entries": 478,
+    "images": 118,
+    "lessons": 39,
+    "stories": 0
+   },
+   "day": "thu",
+   "id": "telugu-aksharalu",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "all"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "19984b3000f60298b2772093b09060e510fec19f99e97858f2a7d0a4161037e4",
+   "size": 194191,
+   "title": {
+    "en": "Telugu letters: achulu, hallulu and guninthalu",
+    "hi": "तेलुगु वर्णमाला: स्वर, व्यंजन और मात्राएँ",
+    "te": "తెలుగు అక్షరాలు: అచ్చులు, హల్లులు, గుణింతాలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/telugu-aksharalu-19984b3000f6.json"
+  },
+  {
+   "ages": [
+    5,
+    8
+   ],
+   "area": "numbers",
+   "counts": {
+    "entries": 119,
+    "images": 39,
+    "lessons": 9,
+    "stories": 0
+   },
+   "day": "tue",
+   "id": "time-and-calendar",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jan",
+    "jun",
+    "dec"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "7cab82ba153edea5b2a0d1f499c0c8025048999e530b757aca33c6e2d2e4b454",
+   "size": 61837,
+   "title": {
+    "en": "Time and the calendar",
+    "hi": "समय और कैलेंडर",
+    "te": "సమయం మరియు క్యాలెండర్"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/time-and-calendar-7cab82ba153e.json"
+  },
+  {
+   "ages": [
+    3,
+    5
+   ],
+   "area": "language",
+   "counts": {
+    "entries": 85,
+    "images": 23,
+    "lessons": 6,
+    "stories": 0
+   },
+   "day": "mon",
+   "id": "vocab-animals-home",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jan"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "caa19b4dd60a09b017dbfc0c5f8e58999de16f9c801dad3d8ddce8eafac3057c",
+   "size": 37294,
+   "title": {
+    "en": "Pets and farm animals",
+    "hi": "पालतू और खेत के जानवर",
+    "te": "పెంపుడు, పొలం జంతువులు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/vocab-animals-home-caa19b4dd60a.json"
+  },
+  {
+   "ages": [
+    3,
+    6
+   ],
+   "area": "language",
+   "counts": {
+    "entries": 61,
+    "images": 20,
+    "lessons": 5,
+    "stories": 0
+   },
+   "day": "mon",
+   "id": "vocab-animals-wild",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "apr"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "52e02f23d54f0ef99580041ffc3a3859f8b7f8196e3d1c2147d94e92c897e611",
+   "size": 28592,
+   "title": {
+    "en": "Wild animals",
+    "hi": "जंगली जानवर",
+    "te": "అడవి జంతువులు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/vocab-animals-wild-52e02f23d54f.json"
+  },
+  {
+   "ages": [
+    3,
+    6
+   ],
+   "area": "language",
+   "counts": {
+    "entries": 63,
+    "images": 22,
+    "lessons": 5,
+    "stories": 0
+   },
+   "day": "mon",
+   "id": "vocab-birds-insects",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jun"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "483dc48c16d5c5fd12ce3e480ea6a64d5b42d56aea4c58a63909451ba75c4b75",
+   "size": 31372,
+   "title": {
+    "en": "Birds and insects",
+    "hi": "पक्षी और कीड़े",
+    "te": "పక్షులు, పురుగులు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/vocab-birds-insects-483dc48c16d5.json"
+  },
+  {
+   "ages": [
+    3,
+    5
+   ],
+   "area": "body",
+   "counts": {
+    "entries": 64,
+    "images": 21,
+    "lessons": 5,
+    "stories": 0
+   },
+   "day": "mon",
+   "id": "vocab-body",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "feb"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "a6e392065b3ac71e77aaf3861384d7c6c2d750dbf38f79004da0cb6d8c57d890",
+   "size": 31682,
+   "title": {
+    "en": "Our body",
+    "hi": "हमारा शरीर",
+    "te": "మన శరీరం"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/vocab-body-a6e392065b3a.json"
+  },
+  {
+   "ages": [
+    3,
+    5
+   ],
+   "area": "language",
+   "counts": {
+    "entries": 71,
+    "images": 21,
+    "lessons": 6,
+    "stories": 0
+   },
+   "day": "mon",
+   "id": "vocab-clothes",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "dec"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "dd454bc5215ecc2860d2ffbf0b202fd2ee0c8e97ed2d238f24a3b1837226ba89",
+   "size": 40357,
+   "title": {
+    "en": "Clothes",
+    "hi": "कपड़े",
+    "te": "బట్టలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/vocab-clothes-dd454bc5215e.json"
+  },
+  {
+   "ages": [
+    3,
+    5
+   ],
+   "area": "language",
+   "counts": {
+    "entries": 51,
+    "images": 16,
+    "lessons": 4,
+    "stories": 0
+   },
+   "day": "mon",
+   "id": "vocab-colours",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "mar"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "f758e66e7f07b12f7831ffa994804c1ff520291c4c3e34151db13fbed5f45f82",
+   "size": 31758,
+   "title": {
+    "en": "Colours",
+    "hi": "रंग",
+    "te": "రంగులు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/vocab-colours-f758e66e7f07.json"
+  },
+  {
+   "ages": [
+    3,
+    6
+   ],
+   "area": "language",
+   "counts": {
+    "entries": 48,
+    "images": 13,
+    "lessons": 4,
+    "stories": 0
+   },
+   "day": "sat",
+   "id": "vocab-family",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "aug"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "0a39bb6415e20ee680d3c52d12311718920471f04128e69cf3b57dc8bf9b6bff",
+   "size": 27954,
+   "title": {
+    "en": "My family",
+    "hi": "मेरा परिवार",
+    "te": "నా కుటుంబం"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/vocab-family-0a39bb6415e2.json"
+  },
+  {
+   "ages": [
+    3,
+    6
+   ],
+   "area": "language",
+   "counts": {
+    "entries": 97,
+    "images": 35,
+    "lessons": 8,
+    "stories": 0
+   },
+   "day": "mon",
+   "id": "vocab-food",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "sep"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "87b7bce6ae49998b7dfd3b6c993ddbd6f159c23f1b5ddcc8cf135d34a6d7779f",
+   "size": 54899,
+   "title": {
+    "en": "Food and the kitchen",
+    "hi": "खाना और रसोई",
+    "te": "ఆహారం, వంటగది"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/vocab-food-87b7bce6ae49.json"
+  },
+  {
+   "ages": [
+    3,
+    6
+   ],
+   "area": "language",
+   "counts": {
+    "entries": 63,
+    "images": 22,
+    "lessons": 5,
+    "stories": 0
+   },
+   "day": "mon",
+   "id": "vocab-fruits",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "may"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "00e5a91a4257faad2bad5498b840daf599bfad0240fe2e545c3cc9851dc4301a",
+   "size": 32593,
+   "title": {
+    "en": "Fruits we eat",
+    "hi": "हम जो फल खाते हैं",
+    "te": "మనం తినే పండ్లు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/vocab-fruits-00e5a91a4257.json"
+  },
+  {
+   "ages": [
+    4,
+    6
+   ],
+   "area": "world",
+   "counts": {
+    "entries": 66,
+    "images": 26,
+    "lessons": 5,
+    "stories": 0
+   },
+   "day": "mon",
+   "id": "vocab-helpers",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jul"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "7f45ed077a27baedc4866a740621ac6a9fab6833ccbdc504428b0ec71509986b",
+   "size": 39332,
+   "title": {
+    "en": "People who help us",
+    "hi": "हमारी मदद करने वाले लोग",
+    "te": "మనకు సహాయం చేసేవారు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/vocab-helpers-7f45ed077a27.json"
+  },
+  {
+   "ages": [
+    3,
+    5
+   ],
+   "area": "language",
+   "counts": {
+    "entries": 75,
+    "images": 26,
+    "lessons": 6,
+    "stories": 0
+   },
+   "day": "mon",
+   "id": "vocab-home-things",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jun"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "ef351626bac0e5e3dbc336c01ec49aeab7e8b893471cfb447fc68c207872a6c8",
+   "size": 41511,
+   "title": {
+    "en": "Things at home",
+    "hi": "घर की चीज़ें",
+    "te": "ఇంట్లో వస్తువులు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/vocab-home-things-ef351626bac0.json"
+  },
+  {
+   "ages": [
+    3,
+    6
+   ],
+   "area": "language",
+   "counts": {
+    "entries": 86,
+    "images": 31,
+    "lessons": 7,
+    "stories": 0
+   },
+   "day": "mon",
+   "id": "vocab-nature-weather",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jun"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "f417f7544108e1bea949fcd0a92c7f4ed372933084c3eb6843cf872196823aa7",
+   "size": 49313,
+   "title": {
+    "en": "Nature and weather",
+    "hi": "प्रकृति और मौसम",
+    "te": "ప్రకృతి, వాతావరణం"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/vocab-nature-weather-f417f7544108.json"
+  },
+  {
+   "ages": [
+    4,
+    6
+   ],
+   "area": "language",
+   "counts": {
+    "entries": 75,
+    "images": 27,
+    "lessons": 6,
+    "stories": 0
+   },
+   "day": "mon",
+   "id": "vocab-school-things",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "jun"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "ecc4cc66c02bdaea01c1c15362a0fe90f8eead90af7603a87ab16510630eb499",
+   "size": 43857,
+   "title": {
+    "en": "School things",
+    "hi": "स्कूल की चीज़ें",
+    "te": "బడి వస్తువులు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/vocab-school-things-ecc4cc66c02b.json"
+  },
+  {
+   "ages": [
+    3,
+    6
+   ],
+   "area": "language",
+   "counts": {
+    "entries": 63,
+    "images": 22,
+    "lessons": 5,
+    "stories": 0
+   },
+   "day": "mon",
+   "id": "vocab-vegetables",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "feb"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "2bf7aa9f7d1c96a80d0955cb42e9fd9204c5a8cadacfeb288d5c368e92ddb9ab",
+   "size": 31029,
+   "title": {
+    "en": "Vegetables from the market",
+    "hi": "बाज़ार की सब्ज़ियाँ",
+    "te": "మార్కెట్‌లోని కూరగాయలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/vocab-vegetables-2bf7aa9f7d1c.json"
+  },
+  {
+   "ages": [
+    3,
+    6
+   ],
+   "area": "language",
+   "counts": {
+    "entries": 88,
+    "images": 22,
+    "lessons": 6,
+    "stories": 0
+   },
+   "day": "mon",
+   "id": "vocab-vehicles",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "may"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "1568f2d7ace9d25f85b518915f9a09c23ce78e6f3869e6774d1adeff5c444fb2",
+   "size": 41029,
+   "title": {
+    "en": "Vehicles",
+    "hi": "गाड़ियाँ",
+    "te": "వాహనాలు"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/vocab-vehicles-1568f2d7ace9.json"
+  },
+  {
+   "ages": [
+    5,
+    8
+   ],
+   "area": "world",
+   "counts": {
+    "entries": 85,
+    "images": 30,
+    "lessons": 8,
+    "stories": 0
+   },
+   "day": "wed",
+   "id": "water-and-air",
+   "languages": [
+    "en",
+    "te",
+    "hi"
+   ],
+   "months": [
+    "mar",
+    "jun"
+   ],
+   "region": [
+    "all"
+   ],
+   "sha256": "1a51afecb6dc3464a7a2a5de0cd9ead2ed3aad2cea0041a16dcf7fdc8ddf9419",
+   "size": 48723,
+   "title": {
+    "en": "Water and air",
+    "hi": "पानी और हवा",
+    "te": "నీళ్ళు, గాలి"
+   },
+   "tradition": [
+    "all"
+   ],
+   "updated": "",
+   "url": "packs/water-and-air-1a51afecb6dc.json"
+  }
+ ]
+}

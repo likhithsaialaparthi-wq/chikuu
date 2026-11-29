@@ -39,6 +39,10 @@ class Prefs {
   String get lang => _p.getString('lang') ?? 'te';
   set lang(String v) => _p.setString('lang', v);
 
+  // library filter (ParentFilter json; phone only, never sent)
+  String? get libraryFilter => _p.getString('library_filter');
+  Future<void> setLibraryFilter(String v) => _p.setString('library_filter', v);
+
   // TV
   String? get tvHost => _p.getString('tv_host');
   int? get tvPort => _p.getInt('tv_port');

@@ -2,6 +2,7 @@
 /// session state machine and turn logic (LLD sections 2, 3, 6-9, 11).
 library;
 
+export 'content/friends.dart';
 export 'content/word.dart';
 export 'link/pairing.dart';
 export 'match/match.dart';

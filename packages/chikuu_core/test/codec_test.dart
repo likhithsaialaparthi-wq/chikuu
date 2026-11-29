@@ -45,6 +45,10 @@ final samples = <Packet>[
   const End('timeUp'),
   const Beat(),
   const ErrorPacket('version', 'Please update'),
+  const Friends(FriendRegistry([
+    Friend(id: 'surya', gender: 'm', names: {'en': 'Surya', 'te': 'సూర్య'}, art: {'neutral': 'friend-surya-neutral'}),
+    Friend(id: 'vennela', gender: 'f', names: {'en': 'Vennela'}),
+  ])),
 ];
 
 void main() {

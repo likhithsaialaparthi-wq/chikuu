@@ -77,7 +77,7 @@ class _VocabularyScreenState extends State<VocabularyScreen> {
                 Expanded(child: Text('Needs a little love', style: headStyle(size: 20))),
               ]),
               const SizedBox(height: 6),
-              Text('Surya will gently bring these back in the next story.',
+              Text('${app.leadName} will gently bring these back in the next story.',
                   style: bodyStyle(size: 14, color: C.pMute)),
               const SizedBox(height: 12),
               for (final w in love)

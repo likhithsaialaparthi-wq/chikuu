@@ -10,6 +10,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'link_server.dart';
 import 'pairing_view.dart';
+import 'stage/friend_registry_renderer.dart';
 import 'stage/stage.dart';
 import 'stage/stage_model.dart';
 import 'stage/surya_2d.dart';
@@ -26,19 +27,31 @@ Future<void> main() async {
       words[w.id] = w;
     }
   } catch (_) {}
-  final stage = StageModel();
+  // Bundled friends until the phone sends its own (`friends` packet).
+  var registry = const FriendRegistry([]);
+  try {
+    registry = FriendRegistry.fromJson(jsonDecode(await rootBundle.loadString('assets/library/characters.json')));
+  } catch (_) {}
+  var art = <String>{};
+  try {
+    final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
+    art = {for (final a in manifest.listAssets()) if (a.startsWith('assets/friends/')) a};
+  } catch (_) {}
+  final friend = FriendRegistryRenderer(artAssets: art, builtIn: const {Surya2D.id: Surya2D()});
+  final stage = StageModel(registry: registry);
   final link = LinkServer(stage, prefs);
   await link.start();
   if (link.pairing.hasTokens) stage.setScene(SceneName.waiting);
   Watchdog(link, stage).start();
-  runApp(ChikuuTv(link: link, stage: stage, words: words));
+  runApp(ChikuuTv(link: link, stage: stage, words: words, friend: friend));
 }
 
 class ChikuuTv extends StatelessWidget {
   final LinkServer link;
   final StageModel stage;
   final Map<String, Word> words;
-  const ChikuuTv({super.key, required this.link, required this.stage, required this.words});
+  final FriendRenderer friend;
+  const ChikuuTv({super.key, required this.link, required this.stage, required this.words, required this.friend});
 
   @override
   Widget build(BuildContext context) {
@@ -46,7 +59,7 @@ class ChikuuTv extends StatelessWidget {
       title: 'Chikuu TV',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(useMaterial3: true, colorSchemeSeed: const Color(0xFFFF8A1F)),
-      home: _TvHome(link: link, stage: stage, words: words),
+      home: _TvHome(link: link, stage: stage, words: words, friend: friend),
     );
   }
 }
@@ -55,16 +68,16 @@ class _TvHome extends StatefulWidget {
   final LinkServer link;
   final StageModel stage;
   final Map<String, Word> words;
-  const _TvHome({required this.link, required this.stage, required this.words});
+
+  /// Swap this for a 3D renderer later (see stage/stage.dart).
+  final FriendRenderer friend;
+  const _TvHome({required this.link, required this.stage, required this.words, required this.friend});
   @override
   State<_TvHome> createState() => _TvHomeState();
 }
 
 class _TvHomeState extends State<_TvHome> {
   final _focus = FocusNode();
-
-  /// Swap this for a 3D renderer later (see stage/stage.dart).
-  static const FriendRenderer friend = Surya2D();
 
   bool _onKey(KeyEvent e) {
     if (e is! KeyDownEvent) return false;
@@ -116,7 +129,7 @@ class _TvHomeState extends State<_TvHome> {
           builder: (context, _) {
             final showPairing = widget.stage.scene == SceneName.pairing || (widget.link.showCode && !widget.link.hasPhone);
             if (showPairing) return PairingView(link: widget.link);
-            return Stage(model: widget.stage, friend: friend, words: widget.words, onTap: widget.link.sendTap);
+            return Stage(model: widget.stage, friend: widget.friend, words: widget.words, onTap: widget.link.sendTap);
           },
         ),
       ),

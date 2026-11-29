@@ -79,6 +79,51 @@ class WordCardTv extends StatelessWidget {
 
 String? _langOf(StageModel m) => m.caption?.lang;
 
+/// Every friend on stage ([StageModel.actors]) side by side in fixed slots;
+/// the speaker is drawn last (in front) and full size, the others a little
+/// smaller beside it.
+class FriendGroup extends StatelessWidget {
+  final StageModel model;
+  final FriendRenderer friend;
+  const FriendGroup({super.key, required this.model, required this.friend});
+
+  @override
+  Widget build(BuildContext context) {
+    final ids = model.actors;
+    if (ids.isEmpty) return const SizedBox.shrink();
+    if (ids.length == 1) return friend.build(context, model, ids.first);
+    final speaker = model.speaker;
+    final order = [for (final id in ids) if (id != speaker) id, ?speaker];
+    return LayoutBuilder(builder: (context, c) {
+      // slots overlap by a quarter so the friends stand close together
+      final slot = c.maxWidth / (ids.length * 0.75 + 0.25);
+      return Stack(children: [
+        for (final id in order)
+          Positioned(
+            key: ValueKey(id),
+            left: ids.indexOf(id) * slot * 0.75,
+            width: slot,
+            top: 0,
+            bottom: 0,
+            child: AnimatedScale(
+              scale: id == speaker ? 1 : 0.82,
+              alignment: Alignment.bottomCenter,
+              duration: const Duration(milliseconds: 250),
+              child: friend.build(context, model, id),
+            ),
+          ),
+      ]);
+    });
+  }
+}
+
+/// "A", "A and B", "A, B and C" (for English text).
+String _names(StageModel m) {
+  final n = [for (final id in m.actors) m.registry.byId(id)?.name('en') ?? id];
+  if (n.length < 2) return n.join();
+  return '${n.sublist(0, n.length - 1).join(', ')} and ${n.last}';
+}
+
 class _Caption extends StatelessWidget {
   final StageModel model;
   const _Caption({required this.model});
@@ -93,7 +138,7 @@ class _Caption extends StatelessWidget {
         margin: const EdgeInsets.only(bottom: 36),
         padding: const EdgeInsets.symmetric(horizontal: 36, vertical: 14),
         decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.88), borderRadius: BorderRadius.circular(40)),
-        child: Text(c?.text ?? '', style: const TextStyle(fontSize: 40, fontWeight: FontWeight.w700, color: _ink)),
+        child: Text(c == null ? '' : model.registry.render(c.text, c.lang), style: const TextStyle(fontSize: 40, fontWeight: FontWeight.w700, color: _ink)),
       ),
     );
   }
@@ -116,7 +161,7 @@ class RoomScene extends StatelessWidget {
           width: card == null ? null : MediaQuery.of(context).size.width * 0.5,
           top: 40,
           bottom: 60,
-          child: friend.build(context, model, model.cast.isEmpty ? 'surya' : model.cast.first),
+          child: FriendGroup(model: model, friend: friend),
         ),
         if (card != null)
           Positioned(
@@ -187,7 +232,7 @@ class TwoChoiceScene extends StatelessWidget {
     return _Room(
       child: Stack(children: [
         Positioned(left: 0, top: 120, bottom: 60, width: MediaQuery.of(context).size.width * 0.3,
-            child: friend.build(context, model, 'surya')),
+            child: FriendGroup(model: model, friend: friend)),
         Positioned.fill(
           left: MediaQuery.of(context).size.width * 0.28,
           child: Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [
@@ -211,10 +256,14 @@ class WaitingScene extends StatelessWidget {
   @override
   Widget build(BuildContext context) => _Room(
         child: Column(children: [
-          Expanded(child: Padding(padding: const EdgeInsets.only(top: 40), child: friend.build(context, model, 'surya'))),
-          const Padding(
-            padding: EdgeInsets.only(bottom: 50),
-            child: Text('Surya is waiting for the phone…', style: TextStyle(fontSize: 44, fontWeight: FontWeight.w700, color: _ink)),
+          Expanded(child: Padding(padding: const EdgeInsets.only(top: 40), child: FriendGroup(model: model, friend: friend))),
+          Padding(
+            padding: const EdgeInsets.only(bottom: 50),
+            child: Text(
+                model.actors.isEmpty
+                    ? 'Waiting for the phone…'
+                    : '${_names(model)} ${model.actors.length > 1 ? 'are' : 'is'} waiting for the phone…',
+                style: const TextStyle(fontSize: 44, fontWeight: FontWeight.w700, color: _ink)),
           ),
         ]),
       );
@@ -228,7 +277,7 @@ class SummaryScene extends StatelessWidget {
   @override
   Widget build(BuildContext context) => _Room(
         child: Row(children: [
-          Expanded(flex: 2, child: Padding(padding: const EdgeInsets.all(40), child: friend.build(context, model, 'surya'))),
+          Expanded(flex: 2, child: Padding(padding: const EdgeInsets.all(40), child: FriendGroup(model: model, friend: friend))),
           Expanded(
             flex: 3,
             child: Center(
@@ -270,7 +319,7 @@ class GoodnightScene extends StatelessWidget {
             ),
           Positioned.fill(
             top: 80,
-            child: Opacity(opacity: 0.85, child: friend.build(context, model, 'surya')),
+            child: Opacity(opacity: 0.85, child: FriendGroup(model: model, friend: friend)),
           ),
           const Align(
             alignment: Alignment.bottomCenter,
