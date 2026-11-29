@@ -9,6 +9,7 @@ MONTHS: jun
 DAY: any
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child can say that Father's Day comes on the third Sunday of June, that it is a day to thank nanna and anyone who looks after them like a father, and can name simple ways to say thank you: a card, playing together, help at home, a hug.
 ACTIVITIES: name-it which-one true-or-silly talk-time
 TEACHER NOTES:

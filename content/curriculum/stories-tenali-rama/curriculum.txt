@@ -9,6 +9,7 @@ MONTHS: all
 DAY: fri
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child listens to six Tenali Rama stories, says how Tenali solved each problem and thinks of other clever ways to solve it.
 ACTIVITIES: story-listen story-ask story-why story-choice story-talk
 TEACHER NOTES:

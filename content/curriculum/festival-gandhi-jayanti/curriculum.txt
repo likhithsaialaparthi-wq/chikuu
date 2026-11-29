@@ -9,6 +9,7 @@ MONTHS: oct
 DAY: fri
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child can say that Gandhi Jayanti is on 2 October, the birthday of Mahatma Gandhi (Bapu), who helped India become free with peace and truth, and name the charkha, khadi, his round glasses, the dove of peace and the cleaning we do on the day.
 ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
 TEACHER NOTES:

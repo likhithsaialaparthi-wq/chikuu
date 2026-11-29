@@ -9,6 +9,7 @@ MONTHS: all
 DAY: thu
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child knows the Hindi swar and vyanjan from क to ज्ञ with a friend word each, the matras on क, and can read a few simple words.
 ACTIVITIES: listen-repeat which-one sound-hunt trace-it letter-picture first-sound read-aloud
 TEACHER NOTES:

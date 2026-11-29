@@ -9,6 +9,7 @@ MONTHS: nov
 DAY: fri
 TRADITION: sikh
 REGION: all
+HOST: surya
 GOAL: The child can say that Guru Nanak Jayanti (Gurpurab) is the birthday of Guru Nanak Dev Ji, the first Sikh Guru, name Gurpurab things (the gurdwara, prabhat pheri, kirtan, langar, karah prashad, lights, seva), say his three teachings simply (remember God, work honestly, share), and tell the story of the true bargain, Sacha Sauda.
 ACTIVITIES: name-it which-one true-or-silly talk-time plan-it story-listen story-ask story-why story-talk
 TEACHER NOTES:

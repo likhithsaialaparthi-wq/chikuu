@@ -9,6 +9,7 @@ MONTHS: all
 DAY: fri
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child listens to eight Panchatantra stories, answers simple questions about them and talks about why the animals chose what they did.
 ACTIVITIES: story-listen story-ask story-why story-choice story-talk
 TEACHER NOTES:

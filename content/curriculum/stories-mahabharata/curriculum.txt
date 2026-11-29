@@ -9,6 +9,7 @@ MONTHS: jul
 DAY: fri
 TRADITION: hindu
 REGION: all
+HOST: surya
 GOAL: The child knows four gentle Mahabharata stories and can say in their own words what each one teaches: focus, humility, clear thinking and fairness, and gratitude and sharing.
 ACTIVITIES: story-listen story-ask story-why story-choice story-talk
 TEACHER NOTES:

@@ -9,6 +9,7 @@ MONTHS: feb mar
 DAY: fri
 TRADITION: hindu
 REGION: all
+HOST: vennela
 GOAL: The child can say that Maha Shivaratri is Shiva's night, name bilva leaves, the Shiva linga, abhishekam and staying awake, and tell the story of the kind hunter in the bilva tree.
 ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
 TEACHER NOTES:

@@ -9,6 +9,7 @@ MONTHS: may nov
 DAY: tue
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child knows Indian coins and notes, counts coins, makes an amount, plays the shop game (how much is left?), adds savings and tells a need from a want.
 ACTIVITIES: shop count-it story-sum which-one sort-it
 TEACHER NOTES:

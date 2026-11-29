@@ -9,6 +9,7 @@ MONTHS: all
 DAY: any
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child plays the Chikuu says listening game with body parts, big moves and animal moves, plays freeze-dance, tries six gentle kid yoga poses with slow breathing, and ends with a calm cool-down.
 ACTIVITIES: chikuu-says freeze-dance true-or-silly
 TEACHER NOTES:

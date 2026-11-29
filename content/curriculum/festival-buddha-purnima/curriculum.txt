@@ -9,6 +9,7 @@ MONTHS: apr may
 DAY: fri
 TRADITION: buddhist
 REGION: all
+HOST: vennela
 GOAL: The child can name Buddha Purnima things (the Buddha, the Bodhi tree, the full moon, lamps, lotus, kheer), tell the gentle story of Siddhartha and the swan, and sit quietly for three slow breaths.
 ACTIVITIES: name-it which-one true-or-silly talk-time plan-it story-listen story-ask story-why story-talk
 TEACHER NOTES:

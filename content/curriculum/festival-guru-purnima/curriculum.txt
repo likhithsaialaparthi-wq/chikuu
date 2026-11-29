@@ -9,6 +9,7 @@ MONTHS: jun jul
 DAY: fri
 TRADITION: hindu buddhist jain
 REGION: all
+HOST: surya
 GOAL: The child can say that Guru Purnima is a full moon day to thank teachers and gurus, name Vyasa as the great guru whose day it is, tell that the Buddha gave his first teaching on this full moon, and think of ways to thank teachers, parents and elders.
 ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
 TEACHER NOTES:

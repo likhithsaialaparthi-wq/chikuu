@@ -9,6 +9,7 @@ MONTHS: jun jul aug
 DAY: fri
 TRADITION: muslim
 REGION: all
+HOST: surya
 GOAL: The child can say that Muharram is the first month of the Islamic new year, that many Muslims keep it as a calm time of remembering Imam Hussain, who stood up for what is right, and that people share water and sherbet with everyone.
 ACTIVITIES: name-it which-one true-or-silly talk-time
 TEACHER NOTES:

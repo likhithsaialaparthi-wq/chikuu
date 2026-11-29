@@ -9,6 +9,7 @@ MONTHS: jun jul
 DAY: wed
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child names the parts of a plant, says what plants need, puts seed to plant in order, names seven trees we know, tells what plants give us and how to care for them.
 ACTIVITIES: name-it which-one match-it sort-it order-it true-or-silly show-and-find talk-time
 TEACHER NOTES:

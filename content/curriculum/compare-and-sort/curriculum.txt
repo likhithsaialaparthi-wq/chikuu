@@ -9,6 +9,7 @@ MONTHS: all
 DAY: tue
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child compares big and small, more and less, long and short, heavy and light, says first, middle and last, and sorts things by colour, size and kind.
 ACTIVITIES: more-or-less sort-it which-one order-it measure-it show-and-find
 TEACHER NOTES:

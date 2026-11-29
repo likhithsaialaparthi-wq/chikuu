@@ -9,6 +9,7 @@ MONTHS: all
 DAY: thu
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child hears the first sound of a word, knows when two words rhyme, and claps the parts of a word.
 ACTIVITIES: first-sound sound-hunt rhyme-pair clap-syllables listen-repeat
 TEACHER NOTES:

@@ -9,6 +9,7 @@ MONTHS: all
 DAY: tue
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child says the numbers 1 to 10, counts up to 10 things, shows that many fingers and says what comes next.
 ACTIVITIES: count-it which-one chikuu-says more-or-less what-next show-and-find
 TEACHER NOTES:

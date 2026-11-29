@@ -9,6 +9,7 @@ MONTHS: all
 DAY: sat
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child uses please, thank you, sorry and excuse me, greets elders, shares and waits, and keeps simple daily habits of cleanliness, health, tidiness and kindness.
 ACTIVITIES: manners-say what-would-you-do true-or-silly order-it chikuu-says
 TEACHER NOTES:

@@ -9,6 +9,7 @@ MONTHS: apr oct
 DAY: fri
 TRADITION: hindu
 REGION: all
+HOST: surya
 GOAL: The child knows seven gentle Ramayana stories and can say in their own words what each one teaches: respect, love, courage, believing in yourself and that every help matters.
 ACTIVITIES: story-listen story-ask story-why story-choice story-talk
 TEACHER NOTES:

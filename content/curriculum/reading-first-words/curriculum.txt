@@ -9,6 +9,7 @@ MONTHS: all
 DAY: thu
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child reads aloud short words, then short sentences and a tiny four-sentence story, in English and in the home language.
 ACTIVITIES: read-aloud which-one true-or-silly
 TEACHER NOTES:

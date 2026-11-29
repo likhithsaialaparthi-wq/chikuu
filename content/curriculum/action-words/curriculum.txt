@@ -9,6 +9,7 @@ MONTHS: all
 DAY: mon
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child names 25 everyday actions from pictures and does them when Chikuu asks.
 ACTIVITIES: name-it which-one chikuu-says true-or-silly
 TEACHER NOTES:

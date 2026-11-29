@@ -9,6 +9,7 @@ MONTHS: aug
 DAY: fri
 TRADITION: all
 REGION: telangana andhra
+HOST: surya
 GOAL: The child can say what Telugu Language Day is and when it comes (29 August), name things we use to learn Telugu (the letters, books, the slate, school, stories), say a few everyday Telugu words, tell simply how Gidugu Ramamurthy worked for the Telugu people really speak, and feel proud of every language.
 ACTIVITIES: name-it which-one true-or-silly talk-time listen-repeat story-listen story-ask story-why story-talk
 TEACHER NOTES:

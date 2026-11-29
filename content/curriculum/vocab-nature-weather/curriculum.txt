@@ -9,6 +9,7 @@ MONTHS: jun
 DAY: mon
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child names 20 things in nature and 6 weather words in English, Telugu or Hindi, says where they are (sky or ground), and tells what the weather is today.
 ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out finish-it show-and-find talk-time
 TEACHER NOTES:

@@ -9,6 +9,7 @@ MONTHS: all
 DAY: fri
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child listens to seven well-known fables told in an Indian village setting, answers simple questions about them and talks about thinking, patience, honesty, planning and gentleness.
 ACTIVITIES: story-listen story-ask story-why story-choice story-talk
 TEACHER NOTES:

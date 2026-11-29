@@ -9,6 +9,7 @@ MONTHS: all
 DAY: sat
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child names ten feelings from a face, says how a small situation feels, knows ways to calm down, and thinks of kind things to do for a sad friend.
 ACTIVITIES: feelings-face chikuu-says talk-time
 TEACHER NOTES:

@@ -9,6 +9,7 @@ MONTHS: jun jul aug sep oct nov
 DAY: thu
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child knows the 26 English letters by name and shape and one word for each.
 ACTIVITIES: listen-repeat which-one letter-picture trace-it sound-hunt chant
 TEACHER NOTES:

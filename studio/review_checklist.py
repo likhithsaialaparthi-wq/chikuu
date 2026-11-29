@@ -47,7 +47,7 @@ def main() -> int:
            "- Words a child at home would really say (e.g. ఆపిల్ vs యాపిల్, जानवर vs पशु, ಹಕ್ಕಿ vs ಪಕ್ಷಿ).",
            "- Gender: friends speak to the child without assuming boy or girl where the language allows.",
            "- The `aliases` are what a child, or speech recognition, might produce for the word.",
-           "- Hindi lines use role ids akka/tammudu but say दीदी / no name; confirm that works.",
+           "- Core lines use the friend ids vennela/surya (the old akka/tammudu roles were renamed 29 Nov); check the voices match.",
            "- Kannada lines call the child ಪುಟಾಣಿ (little one); Akka is ಅಕ್ಕ, Tammudu is ತಮ್ಮ.",
            ""]
     for lang in ("te", "hi", "kn"):

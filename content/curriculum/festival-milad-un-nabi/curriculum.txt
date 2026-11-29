@@ -9,6 +9,7 @@ MONTHS: aug sep oct
 DAY: fri
 TRADITION: muslim
 REGION: all
+HOST: surya
 GOAL: The child can name Milad-un-Nabi things (the mosque, green flags, lights, a gathering, sweets for sharing), say what families do on this day, and tell the Chikuu story about kindness to a thirsty cat and an elderly neighbour.
 ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
 TEACHER NOTES:

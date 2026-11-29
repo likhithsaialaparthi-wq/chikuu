@@ -9,6 +9,7 @@ MONTHS: all
 DAY: wed
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child finds the one picture that does not belong in a group of four and, from age 5, says why.
 ACTIVITIES: odd-one-out talk-time
 TEACHER NOTES:

@@ -94,10 +94,12 @@ class LibraryBuild(unittest.TestCase):
             self.assertEqual(t["months"], h["MONTHS"].split())
             self.assertEqual(t["tradition"], h["TRADITION"].split())
             self.assertEqual(t["region"], h["REGION"].split())
+            self.assertEqual(t.get("host"), h.get("HOST"), t["id"])
+            self.assertIn(t["host"], ("surya", "vennela"), t["id"])
             self.assertEqual(t["title"]["en"], h["TITLE-EN"])
             self.assertTrue({"en", "te", "hi"} <= set(t["languages"]), t["id"])
             pack = self.pack(t)
-            for k in ("id", "title", "ages", "area", "months", "day", "tradition", "region", "languages"):
+            for k in ("id", "title", "ages", "area", "months", "day", "tradition", "region", "host", "languages"):
                 self.assertEqual(pack[k], t[k], f"{t['id']} {k}")
         by_id = {t["id"]: t for t in self.manifest["topics"]}
         self.assertIn("kn", by_id["rhymes-kannada"]["languages"])

@@ -9,6 +9,7 @@ MONTHS: may jun
 DAY: fri
 TRADITION: muslim
 REGION: all
+HOST: vennela
 GOAL: The child can name Bakrid things (the mosque, the prayer mat, new clothes, the three plates of sharing, Hajj pilgrims), say what families do on Eid al-Adha, and tell the Chikuu story about sharing food with neighbours.
 ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
 TEACHER NOTES:

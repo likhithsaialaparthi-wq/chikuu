@@ -9,6 +9,7 @@ MONTHS: mar
 DAY: mon
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child names 12 colours in English, Telugu or Hindi, knows what colour common things are, and finds coloured things at home.
 ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out finish-it show-and-find talk-time
 TEACHER NOTES:

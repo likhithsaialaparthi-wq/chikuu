@@ -9,6 +9,7 @@ MONTHS: all
 DAY: tue
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child takes away within 5, 10 and 20 with objects, counts back, finds how many more make 10, compares two groups; ages 6-7 also take away two-digit numbers without borrowing.
 ACTIVITIES: story-sum count-it more-or-less
 TEACHER NOTES:

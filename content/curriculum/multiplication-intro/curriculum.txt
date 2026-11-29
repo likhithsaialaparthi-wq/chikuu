@@ -9,6 +9,7 @@ MONTHS: all
 DAY: tue
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child sees equal groups, adds the same number again and again, skip counts by 2, 5 and 10, chants the tables of 2, 3, 4, 5 and 10, and shares things equally.
 ACTIVITIES: story-sum count-it which-one what-next
 TEACHER NOTES:

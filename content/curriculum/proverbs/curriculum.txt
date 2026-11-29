@@ -9,6 +9,7 @@ MONTHS: all
 DAY: sat
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child learns sixteen well-known kind proverbs, eight Telugu sametalu and eight Hindi kahavaten, hears a tiny story for each, talks about when to use it, and finishes the saying from memory.
 ACTIVITIES: talk-time finish-it
 TEACHER NOTES:

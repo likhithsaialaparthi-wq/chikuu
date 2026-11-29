@@ -9,6 +9,7 @@ MONTHS: all
 DAY: wed
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child puts 3-4 picture steps in order with first, next and last, says which picture went away, and guesses what happens next.
 ACTIVITIES: order-it plan-it memory-game talk-time
 TEACHER NOTES:

@@ -9,6 +9,7 @@ MONTHS: may
 DAY: mon
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child names 20 common fruits in English, Telugu or Hindi and knows a fruit from other things.
 ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out show-and-find talk-time
 TEACHER NOTES:
