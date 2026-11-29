@@ -169,7 +169,9 @@
     if (micStarted || !audio()) return;
     micStarted = true;
     try {
+      console.log('chikuu: mic asking');
       const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+      console.log('chikuu: mic on, audio ' + ctx.state + ' ' + ctx.sampleRate);
       const src = ctx.createMediaStreamSource(stream);
       const proc = ctx.createScriptProcessor(2048, 1, 1);
       src.connect(proc);
@@ -196,6 +198,7 @@
         }
       };
     } catch (err) {
+      console.log('chikuu: mic error ' + err);
       micStarted = false; // no microphone (or not allowed): touch play and sounds still work
       if (talkBtn) talkBtn.classList.add('off');
     }
@@ -225,6 +228,7 @@
       if (playing) return;
       audio(); startMic(); poked();
       holding = true; held = [];
+      console.log('chikuu: talk down, audio ' + (ctx && ctx.state));
       talkBtn.classList.add('on');
       mood(window.chikuuMood ? 'calm' : 'neutral');
     };
@@ -234,6 +238,7 @@
       holding = false;
       talkBtn.classList.remove('on');
       const n = held.reduce((a, c) => a + c.length, 0);
+      console.log('chikuu: talk up, ' + held.length + ' chunks, ' + n + ' samples');
       if (ctx && n > ctx.sampleRate * 0.3) sayBack(held); // said something: say it back
       held = [];
     };

@@ -108,6 +108,8 @@ class _Friend3dViewState extends State<Friend3dView> {
     )
       ..setJavaScriptMode(JavaScriptMode.unrestricted)
       ..setBackgroundColor(C.pBg)
+      // the page's console lines go to the log (debugging talk and touch play)
+      ..setOnConsoleMessage((m) => debugPrint('chikuu3d ${m.level.name}: ${m.message}'))
       ..setNavigationDelegate(NavigationDelegate(onPageFinished: (_) {
         if (widget.talk) _web?.runJavaScript('window.chikuuShowTalk && window.chikuuShowTalk()');
       }));
