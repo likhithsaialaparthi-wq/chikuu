@@ -2,6 +2,7 @@
 // bundled offline (tools3d/make_app_3d.py) and shown in a WebView.
 // Names come from the friend registry; a friend with no 3D page is not listed.
 import 'package:flutter/material.dart';
+import 'package:record/record.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 
 import '../app/controller.dart';
@@ -34,14 +35,28 @@ class _Friends3dScreenState extends State<Friends3dScreen> {
   late String? _shown = _friends.isEmpty ? null : _friends.first.id;
   WebViewController? _web;
 
+  bool _micOk = false;
+
   @override
   void initState() {
     super.initState();
+    // Repeat-after-me needs the microphone: ask Android once (the sound stays on the phone).
+    AudioRecorder().hasPermission().then((ok) => _micOk = ok).catchError((_) => false);
     if (_shown != null) _load(_shown!);
   }
 
   void _load(String id) {
-    final c = _web ??= WebViewController()
+    final c = _web ??= WebViewController(
+      // The page may only use the microphone, and only when Android allowed it.
+      onPermissionRequest: (r) {
+        final onlyMic = r.types.every((t) => t == WebViewPermissionResourceType.microphone);
+        if (onlyMic && _micOk) {
+          r.grant();
+        } else {
+          r.deny();
+        }
+      },
+    )
       ..setJavaScriptMode(JavaScriptMode.unrestricted)
       ..setBackgroundColor(C.pBg);
     c.loadFlutterAsset(kFriend3dPages[id]!);

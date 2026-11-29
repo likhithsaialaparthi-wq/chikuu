@@ -20,8 +20,8 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "apps" / "phone" / "assets" / "friends3d"
-# In the app only the turning 360 view shows: no title, text or buttons, full screen on the
-# stage's light background. Drag to turn, pinch to zoom; it keeps turning by itself.
+# In the app only the 360 view shows: no title, text or buttons, full screen on the stage's light
+# background. The friend faces front and turns only when dragged; pinch to zoom.
 APP_CSS = """<style id="app-360">
   html, body { margin:0 !important; padding:0 !important; height:100% !important; overflow:hidden !important;
                background:#dbdbdb !important; }
@@ -59,12 +59,36 @@ const pmrem = new THREE.PMREMGenerator(renderer);
 scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
 const camera = new THREE.PerspectiveCamera(30, 1, 0.01, 100);
 const controls = new OrbitControls(camera, renderer.domElement);
-controls.enableDamping = true; controls.enablePan = false; controls.autoRotate = true; controls.autoRotateSpeed = 2.0;
+controls.enableDamping = true; controls.enablePan = false; controls.autoRotate = false; // faces front; turns only when dragged
 // soft round shadow under the feet
 const shadow = new THREE.Mesh(new THREE.CircleGeometry(1, 48), new THREE.MeshBasicMaterial({{ color: 0x000000, transparent: true, opacity: 0.12 }}));
 shadow.rotation.x = -Math.PI / 2; scene.add(shadow);
+// The model sits in a holder so touch play can move the whole figure.
+const holder = new THREE.Group(); scene.add(holder);
+let act = null;                       // {{ kind, t0 }}
+let sleepy = false, talkUntil = 0;
+window.chikuuMood = (m) => {{
+  sleepy = m === 'sleepy';
+  if (m === 'calm' || m === 'neutral' || m === 'sleepy') {{ act = null; return; }}
+  act = {{ kind: m, t0: performance.now() / 1000 }};
+}};
+window.chikuuSpin = () => {{ act = {{ kind: 'spin', t0: performance.now() / 1000 }}; }};
+window.chikuuTalk = (sec) => {{ talkUntil = performance.now() / 1000 + sec; }};
+function moves(now) {{
+  let y = 0, rz = 0, ry = 0, rx = sleepy ? 0.18 : 0, sc = 1;
+  if (act) {{
+    const t = now - act.t0;
+    if (act.kind === 'hello') {{ y = 0.05 * Math.abs(Math.sin(t * 9)) * Math.max(0, 1 - t / 1.6); rz = 0.06 * Math.sin(t * 9) * Math.max(0, 1 - t / 1.6); if (t > 1.6) act = null; }}
+    else if (act.kind === 'surprised') {{ y = 0.22 * Math.max(0, Math.sin(Math.min(t / 0.5, 1) * Math.PI)); sc = 1 + 0.05 * Math.max(0, Math.sin(Math.min(t / 0.5, 1) * Math.PI)); if (t > 0.6) act = null; }}
+    else if (act.kind === 'cheer') {{ rz = 0.12 * Math.sin(t * 16) * Math.max(0, 1 - t / 2.2); y = 0.03 * Math.abs(Math.sin(t * 16)); if (t > 2.2) act = null; }}
+    else if (act.kind === 'spin') {{ const k = Math.min(t / 0.9, 1); ry = Math.PI * 2 * (1 - Math.pow(1 - k, 3)); if (t > 0.9) act = null; }}
+  }}
+  if (now < talkUntil) {{ sc *= 1 + 0.015 * Math.sin(now * 22); y += 0.01 * Math.abs(Math.sin(now * 11)); }}
+  if (sleepy) y += 0.01 * Math.sin(now * 1.5);
+  holder.position.y = y * (fitSize ? fitSize.y : 1); holder.rotation.set(rx, ry, rz); holder.scale.setScalar(sc);
+}}
 new GLTFLoader().load('data:model/gltf-binary;base64,{glb}', (gltf) => {{
-  const model = gltf.scene; scene.add(model);
+  const model = gltf.scene; holder.add(model);
   const box = new THREE.Box3().setFromObject(model), size = box.getSize(new THREE.Vector3()), centre = box.getCenter(new THREE.Vector3());
   model.position.sub(centre); model.position.y += size.y / 2;              // stand on the floor
   shadow.scale.setScalar(Math.max(size.x, size.z) * 0.45);
@@ -83,10 +107,7 @@ function fit() {{
 }}
 function size() {{ const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); fit(); }}
 new ResizeObserver(size).observe(stage); size();
-// a touch pauses the turning; it starts again a few seconds later
-let resume; controls.addEventListener('start', () => {{ controls.autoRotate = false; clearTimeout(resume); }});
-controls.addEventListener('end', () => {{ resume = setTimeout(() => controls.autoRotate = true, 4000); }});
-renderer.setAnimationLoop(() => {{ controls.update(); renderer.render(scene, camera); }});
+renderer.setAnimationLoop(() => {{ moves(performance.now() / 1000); controls.update(); renderer.render(scene, camera); }});
 </script>"""
 
 
@@ -97,8 +118,16 @@ def build_glb(pid: str, glb: pathlib.Path, name: str, imap: str) -> None:
             '<!-- Built by tools3d/make_app_3d.py; three.js 0.160.0 (c) three.js authors, MIT licence. -->'
             + imap + '</head><body>\n')
     dest = OUT / f"{pid}.html"
-    dest.write_text(head + page + "\n</body></html>\n", encoding="utf-8", newline="\n")
+    dest.write_text(head + page + "\n" + play_script() + "\n</body></html>\n", encoding="utf-8", newline="\n")
     print(f"{dest.relative_to(ROOT)}: {dest.stat().st_size // 1024} KB")
+
+
+PLAY_JS = (ROOT / "tools3d" / "friend_play.js").read_text(encoding="utf-8")
+
+
+def play_script() -> str:
+    assert "</script>" not in PLAY_JS
+    return "<script>\n" + PLAY_JS + "\n</script>"
 
 
 def data_url(src: str) -> str:
@@ -129,7 +158,7 @@ def build(page: pathlib.Path, out_name: str, imap: str) -> None:
             '</head><body>\n')
     OUT.mkdir(parents=True, exist_ok=True)
     dest = OUT / out_name
-    dest.write_text(head + html + "\n" + APP_CSS + "\n</body></html>\n", encoding="utf-8", newline="\n")
+    dest.write_text(head + html + "\n" + APP_CSS + "\n" + play_script() + "\n</body></html>\n", encoding="utf-8", newline="\n")
     print(f"{dest.relative_to(ROOT)}: {dest.stat().st_size // 1024} KB")
 
 
