@@ -29,10 +29,61 @@ SIZES = {"card": (1024, 1024), "letter": (1024, 1024)}  # anything else: 1920x10
 OK_LICENCE = re.compile(r"^(CC0|Public domain|PD\b|PDM|CC BY(-SA)? \d(\.\d)?( \w+)?$)", re.I)
 
 
+GAP = 1.5  # seconds between requests, shared by every helper process (several agents run at once)
+_STAMP = OUT / ".last-request"
+
+
+def _throttle() -> None:
+    """Cross-process rate limit: one request per GAP seconds in total."""
+    import msvcrt
+    import time
+    OUT.mkdir(parents=True, exist_ok=True)
+    with open(_STAMP, "a+") as f:
+        while True:
+            try:
+                f.seek(0)
+                msvcrt.locking(f.fileno(), msvcrt.LK_NBLCK, 1)
+                break
+            except OSError:
+                time.sleep(0.2)
+        try:
+            f.seek(0)
+            try:
+                last = float(f.read().strip() or 0)
+            except ValueError:
+                last = 0.0
+            wait = last + GAP - time.time()
+            if wait > 0:
+                time.sleep(wait)
+            f.seek(0)
+            f.truncate()
+            f.write(f"{time.time():.3f}")
+            f.flush()
+        finally:
+            f.seek(0)
+            msvcrt.locking(f.fileno(), msvcrt.LK_UNLCK, 1)
+
+
 def _get(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read()
+    """GET with the shared rate limit; waits and retries on 429/503 (honours Retry-After)."""
+    import time
+    import urllib.error
+    delay = 10.0
+    for attempt in range(5):
+        _throttle()
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or attempt == 4:
+                raise
+            ra = e.headers.get("Retry-After")
+            wait = float(ra) if ra and ra.isdigit() else delay
+            print(f"(Commons busy: HTTP {e.code}, waiting {wait:.0f}s)", file=sys.stderr)
+            time.sleep(min(wait, 120))
+            delay *= 2
+    raise RuntimeError("unreachable")
 
 
 def _text(v: str) -> str:
