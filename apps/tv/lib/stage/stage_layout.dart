@@ -26,9 +26,9 @@ class StageLayout {
   Rect get friend => switch (scene) {
         SceneName.waiting => Rect.fromLTRB(w * 0.25, band, w * 0.75, h - 150 * s),
         SceneName.goodnight => Rect.fromCenter(center: Offset(w / 2, h * 0.45), width: h * 0.62, height: h * 0.62),
-        _ => Rect.fromLTRB(pad, band, w * 0.40, h - pad),
+        _ => Rect.fromLTRB(pad / 2, band, w * 0.44, h - pad),
       };
 
   /// The right side: speech bubble, word card, choices, summary board.
-  Rect get right => Rect.fromLTRB(w * 0.40 + pad / 2, band, w - pad, h - pad);
+  Rect get right => Rect.fromLTRB(w * 0.44 + pad / 2, band, w - pad, h - pad);
 }

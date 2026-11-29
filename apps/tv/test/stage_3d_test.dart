@@ -92,6 +92,15 @@ void main() {
     expect(t.getCenter(find.byType(SpeechBubble)).dx, greaterThan(1920 * 0.4));
   });
 
+  testWidgets('the title band shows the lesson title from the phone, else Chikuu', (t) async {
+    final m = await pumpStage(t);
+    expect(find.text('Chikuu'), findsOneWidget);
+    m.apply(const Scene(SceneName.card, title: 'Animals · Fruits'));
+    await t.pump(const Duration(milliseconds: 500));
+    expect(find.text('Animals · Fruits'), findsOneWidget);
+    expect(find.text('Chikuu'), findsNothing);
+  });
+
   testWidgets('two-choice shows both choices; tapping one sends it', (t) async {
     final m = await pumpStage(t);
     m.apply(const Card(mode: 'two', choices: ['mango', 'banana']));

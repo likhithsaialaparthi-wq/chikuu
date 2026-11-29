@@ -56,22 +56,22 @@ void main() {
 
     switch (env['CHIKUU_TV_STEP'] ?? 'card') {
       case 'card':
-        send(const Scene(SceneName.card, cast: ['surya', 'vennela']));
+        send(Scene(SceneName.card, cast: const ['surya', 'vennela'], title: env['CHIKUU_TV_TITLE']));
         send(const Card(show: 'mango'));
         say('surya', 'Look! A mango. Say it with me: mango!', card: 'mango');
       case 'two':
-        send(const Scene(SceneName.twoChoice, cast: ['surya', 'vennela']));
+        send(Scene(SceneName.twoChoice, cast: const ['surya', 'vennela'], title: env['CHIKUU_TV_TITLE']));
         send(const Card(mode: 'two', choices: ['mango', 'banana']));
         say('vennela', 'Which one is the banana?');
       case 'cheer':
-        send(const Scene(SceneName.card, cast: ['surya', 'vennela']));
+        send(Scene(SceneName.card, cast: const ['surya', 'vennela'], title: env['CHIKUU_TV_TITLE']));
         send(const Card(show: 'banana'));
         say('surya', 'Yes! That is the banana. Well done!', card: 'banana');
         send(const React(ReactKind.cheer, actor: 'surya'));
       case 'summary':
-        send(const Scene(SceneName.summary, cast: ['surya', 'vennela']));
+        send(Scene(SceneName.summary, cast: const ['surya', 'vennela'], title: env['CHIKUU_TV_TITLE']));
       case 'goodnight':
-        send(const Scene(SceneName.goodnight, cast: ['surya', 'vennela']));
+        send(Scene(SceneName.goodnight, cast: const ['surya', 'vennela'], title: env['CHIKUU_TV_TITLE']));
     }
     await Future<void>.delayed(Duration(seconds: int.tryParse(env['CHIKUU_TV_HOLD'] ?? '') ?? 30));
     beat.cancel();

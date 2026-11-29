@@ -37,6 +37,9 @@ class StageModel extends ChangeNotifier {
   /// The cast as the phone sent it. What the stage draws is [actors].
   List<String> cast = const [];
   String? look;
+
+  /// The lesson's title from the phone, shown in the title band.
+  String? title;
   String? cardShow;
   String cardMode = 'one';
   List<String>? choices;
@@ -56,6 +59,7 @@ class StageModel extends ChangeNotifier {
         scene = p.scene;
         cast = p.cast;
         look = p.look;
+        title = p.title;
         if (p.scene == SceneName.tvRoom || p.scene == SceneName.card) choices = null;
       case Cue():
         cue = ActiveCue(p.cueId, p.actor, p.at, p.durMs, p.pose, p.caption);
@@ -89,6 +93,7 @@ class StageModel extends ChangeNotifier {
         scene = p.scene;
         cast = p.cast;
         look = p.look;
+        title = p.title;
         paused = p.paused;
         caption = p.caption;
         final c = p.card;

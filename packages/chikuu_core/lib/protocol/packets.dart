@@ -271,16 +271,19 @@ class Scene extends Packet {
   final String scene;
   final List<Actor> cast;
   final String? look;
-  const Scene(this.scene, {this.cast = const ['surya'], this.look});
+
+  /// What the lesson is about (e.g. "Animals · Fruits"), shown in the TV's title band.
+  final String? title;
+  const Scene(this.scene, {this.cast = const ['surya'], this.look, this.title});
   @override
   String get type => t;
   @override
-  Map<String, Object?> toBody() => _clean({'scene': scene, 'cast': cast, 'look': look});
+  Map<String, Object?> toBody() => _clean({'scene': scene, 'cast': cast, 'look': look, 'title': title});
   static Scene fromBody(Map<String, Object?> b) {
     final s = _req<String>(b, 'scene');
     if (!SceneName.all.contains(s)) throw FormatException('unknown scene $s');
     return Scene(s,
-        cast: (_req<List>(b, 'cast')).cast<String>(), look: _opt<String>(b, 'look'));
+        cast: (_req<List>(b, 'cast')).cast<String>(), look: _opt<String>(b, 'look'), title: _opt<String>(b, 'title'));
   }
 }
 
@@ -458,10 +461,12 @@ class Snapshot extends Packet {
   final Caption? caption;
   final bool paused;
   final Cue? cue;
+  final String? title;
   const Snapshot(
       {required this.scene,
       this.cast = const ['surya'],
       this.look,
+      this.title,
       this.card,
       this.caption,
       this.paused = false,
@@ -473,6 +478,7 @@ class Snapshot extends Packet {
         'scene': scene,
         'cast': cast,
         'look': look,
+        'title': title,
         'card': card?.toBody(),
         'caption': caption?.toJson(),
         'paused': paused,
@@ -482,6 +488,7 @@ class Snapshot extends Packet {
       scene: _req<String>(b, 'scene'),
       cast: (_req<List>(b, 'cast')).cast<String>(),
       look: _opt<String>(b, 'look'),
+      title: _opt<String>(b, 'title'),
       card: b['card'] == null ? null : Card.fromBody((b['card'] as Map).cast()),
       caption: Caption.fromJson(b['caption']),
       paused: _req<bool>(b, 'paused'),

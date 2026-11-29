@@ -489,6 +489,21 @@ void main() {
     });
   });
 
+  test('the lesson title goes to the TV with each scene and in the snapshot', () {
+    fakeAsync((fa) {
+      final r = Rig(fa);
+      r.m.startTapped();
+      r.m.planConfirmed(SessionPlan(words: fiveFruits, minutes: 15, lang: 'te-IN', age: AgeBand.a6to8, title: 'Fruits'));
+      r.m.tvReady();
+      r.t(1000);
+      final scenes = r.ports.tvOf<Scene>();
+      expect(scenes, isNotEmpty);
+      expect(scenes.every((s) => s.title == 'Fruits'), isTrue);
+      expect(r.m.snapshot().title, 'Fruits');
+      r.done();
+    });
+  });
+
   test('pause during playback: voice stops, a stale linesDone does not advance; resume', () {
     fakeAsync((fa) {
       final r = Rig(fa);

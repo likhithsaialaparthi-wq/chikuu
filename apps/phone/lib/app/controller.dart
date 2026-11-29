@@ -120,6 +120,15 @@ class AppController extends ChangeNotifier implements SessionPorts {
   Word? word(String? id) => id == null ? null : content.word(id);
   String wordName(String id) => content.word(id)?.displayFor(sessionLang) ?? id;
 
+  String? _lessonTitle(List<String> ids) {
+    final names = [
+      for (final id in ids)
+        for (final c in content.categories)
+          if (c.id == id) c.labelFor(sessionLang),
+    ];
+    return names.isEmpty ? null : names.take(3).join(' · ');
+  }
+
   Future<void> startPlan({required List<Word> words, required int minutes, required List<String> categoryIds}) async {
     await voice.setLang(sessionLang);
     machine.planConfirmed(SessionPlan(
@@ -128,6 +137,8 @@ class AppController extends ChangeNotifier implements SessionPorts {
       lang: langTags[sessionLang]!,
       age: AgeBand.parse(prefs.ageBand),
       categoryIds: categoryIds,
+      // the TV's title band: the chosen categories in the play language ("Animals · Fruits")
+      title: _lessonTitle(categoryIds),
     ));
     if (link.isReady) machine.tvReady();
   }

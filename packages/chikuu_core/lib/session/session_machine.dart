@@ -63,12 +63,16 @@ class SessionPlan {
   final String lang; // 'te-IN' | 'hi-IN' | 'en-IN'
   final AgeBand age;
   final List<String> categoryIds;
+
+  /// What the lesson is about, for the TV's title band (null: the TV shows "Chikuu").
+  final String? title;
   const SessionPlan({
     required this.words,
     required this.minutes,
     required this.lang,
     required this.age,
     this.categoryIds = const [],
+    this.title,
   });
 }
 
@@ -402,6 +406,7 @@ class SessionMachine {
   Snapshot snapshot() => Snapshot(
         scene: _scene,
         cast: [actor],
+        title: _plan?.title,
         card: _card,
         paused: _state == SState.paused,
       );
@@ -833,7 +838,7 @@ class SessionMachine {
 
   void _sendScene(String s) {
     _scene = s;
-    ports.sendTv(Scene(s, cast: [actor]));
+    ports.sendTv(Scene(s, cast: [actor], title: _plan?.title));
   }
 
   void _row(String event, SState to) {

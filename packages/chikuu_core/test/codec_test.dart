@@ -18,6 +18,7 @@ final samples = <Packet>[
   const PacksNeed([PackRef('te-core', 3), PackRef('cast', 1)]),
   const PacksReady([PackRef('te-core', 3)], missing: [PackRef('cast', 1)]),
   const Scene(SceneName.tvRoom, cast: ['surya', 'vennela'], look: 'everyday'),
+  const Scene(SceneName.card, title: 'Animals · Fruits'),
   const Cue(
       cueId: 'c1',
       actor: 'surya',

@@ -41,7 +41,10 @@ class _Cream extends StatelessWidget {
   final StageLayout layout;
   final Widget child;
   final List<Widget> trailing;
-  const _Cream({required this.layout, required this.child, this.trailing = const []});
+
+  /// The lesson title (null: "Chikuu").
+  final String? title;
+  const _Cream({required this.layout, required this.child, this.trailing = const [], this.title});
   @override
   Widget build(BuildContext context) {
     final l = layout;
@@ -59,8 +62,8 @@ class _Cream extends StatelessWidget {
               color: C.orange,
               padding: EdgeInsets.fromLTRB(l.pad, 0, l.pad, l.band * 0.16),
               child: Row(children: [
-                // No lesson title reaches the TV (no such packet), so the band names the app.
-                Expanded(child: Text('Chikuu', maxLines: 1, style: headStyle(size: 64, scale: l.s, color: C.pCard))),
+                // the lesson title from the phone (Scene.title), else the app name
+                Expanded(child: Text(title ?? 'Chikuu', maxLines: 1, overflow: TextOverflow.ellipsis, style: headStyle(size: 64, scale: l.s, color: C.pCard))),
                 ...trailing,
               ]),
             ),
@@ -216,10 +219,11 @@ class _LessonRight extends StatelessWidget {
       Positioned.fromRect(
         rect: r,
         child: Column(children: [
+          // the bubble's lower edge sits about level with the friend's face
           SizedBox(
-            height: r.height * 0.32,
+            height: r.height * 0.40,
             child: Align(
-              alignment: Alignment.centerLeft,
+              alignment: Alignment.bottomLeft,
               child: AnimatedOpacity(
                 opacity: say.isEmpty ? 0 : 1,
                 duration: const Duration(milliseconds: 200),
@@ -246,6 +250,7 @@ class RoomScene extends StatelessWidget {
     final card = model.cardShow;
     final s = layout.s;
     return _Cream(
+      title: model.title,
       layout: layout,
       trailing: [
         if (model.listening) _ListeningBadge(level: model.level, scale: s),
@@ -315,6 +320,7 @@ class TwoChoiceScene extends StatelessWidget {
   Widget build(BuildContext context) {
     final ch = model.choices ?? const [];
     return _Cream(
+      title: model.title,
       layout: layout,
       child: _LessonRight(
         model: model,
@@ -353,6 +359,7 @@ class WaitingScene extends StatelessWidget {
   const WaitingScene({super.key, required this.model, required this.layout});
   @override
   Widget build(BuildContext context) => _Cream(
+        title: model.title,
         layout: layout,
         child: Align(
           alignment: Alignment.bottomCenter,
@@ -380,6 +387,7 @@ class SummaryScene extends StatelessWidget {
     final r = layout.right;
     final s = layout.s;
     return _Cream(
+      title: model.title,
       layout: layout,
       child: Stack(children: [
         Positioned.fromRect(
