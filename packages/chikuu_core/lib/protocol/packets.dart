@@ -3,6 +3,8 @@
 // Every packet is a plain value object with a JSON body. The envelope
 // ({v, t, id, body}) is added by codec.dart.
 
+import '../content/friends.dart';
+
 /// Who a packet is about on stage.
 typedef Actor = String;
 
@@ -49,6 +51,7 @@ sealed class Packet {
     End.t: End.fromBody,
     Beat.t: (_) => const Beat(),
     ErrorPacket.t: ErrorPacket.fromBody,
+    Friends.t: Friends.fromBody,
   };
 
   /// All known packet type names.
@@ -537,4 +540,21 @@ class ErrorPacket extends Packet {
   Map<String, Object?> toBody() => {'code': code, 'msg': msg};
   static ErrorPacket fromBody(Map<String, Object?> b) =>
       ErrorPacket(_req<String>(b, 'code'), _req<String>(b, 'msg'));
+}
+
+/// Phone -> TV after `welcome`: the friend registry (ids, names, art keys),
+/// so the TV draws whichever friends the phone's library names. A TV that
+/// never gets one uses its bundled copy of characters.json.
+class Friends extends Packet {
+  static const t = 'friends';
+  final FriendRegistry registry;
+  const Friends(this.registry);
+  @override
+  String get type => t;
+  @override
+  Map<String, Object?> toBody() => {'friends': registry.toLinkJson()};
+  static Friends fromBody(Map<String, Object?> b) {
+    if (b['friends'] is! List) throw const FormatException('field "friends" missing or not List');
+    return Friends(FriendRegistry.fromJson(b['friends']));
+  }
 }
