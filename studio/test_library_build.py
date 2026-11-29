@@ -191,6 +191,26 @@ class LibraryBuild(unittest.TestCase):
         self.assertIsNone(tts_build.voice_for(v, "vennela", "en"))  # not listed: backend default
         self.assertEqual(tts_build.prosody_for(v, "vennela"), {"pitch": 0.2, "pace": 0.85, "loudness": 1.1})
 
+    def test_core_pack_carries_voice_list(self):
+        voices = self.pack(self.manifest["core"])["voices"]
+        self.assertEqual({lg: len(v) for lg, v in voices["speakers"].items()}, {"te": 4, "kn": 4, "hi": 116, "en": 62})
+        te = {s["id"]: s for s in voices["speakers"]["te"]}
+        self.assertEqual(te["pooja_te_conversation"]["label"], "Pooja (conversation)")
+        self.assertTrue(all(s["suggested"] for s in voices["speakers"]["te"]))
+        for lg in ("te", "hi", "kn", "en"):
+            self.assertIn("{name}", voices["sample"][lg])
+
+    def test_friend_voice_must_be_in_voice_list(self):
+        reg = json.loads((lb.CONTENT / "characters.json").read_text(encoding="utf-8"))
+        reg["friends"][0]["voice"]["speakers"]["te"] = "nobody_te_conversation"
+        real = Path.read_text
+
+        def fake(self, *a, **k):
+            return json.dumps(reg) if self.name == "characters.json" else real(self, *a, **k)
+        with mock.patch.object(Path, "read_text", fake):
+            with self.assertRaisesRegex(lb.BuildError, "not in content/voices.json"):
+                lb.load_friends()
+
     def test_tts_sends_friend_prosody_and_rerenders_on_change(self):
         import tts_build
         sent = []

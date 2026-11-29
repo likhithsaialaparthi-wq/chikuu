@@ -268,7 +268,26 @@ def load_friends() -> Friends:
         if f.get("gender") not in ("m", "f") or not all(f["names"].get(lg) for lg in ("en", "te", "hi")):
             raise BuildError(f"characters.json: friend '{f['id']}' needs gender m/f and names en, te, hi")
         check_voice(f)
+    known = {s["id"] for lst in load_voice_catalog()["speakers"].values() for s in lst}
+    for f in reg["friends"]:
+        for lg, spk in f["voice"]["speakers"].items():
+            if spk not in known:
+                raise BuildError(f"characters.json: friend '{f['id']}' voice speakers.{lg} '{spk}' is not in content/voices.json")
     return Friends(reg)
+
+
+def load_voice_catalog() -> dict:
+    """content/voices.json: the Sarvam speakers a parent can pick for a friend (LIBRARY-API.md section 10)."""
+    cat = json.loads((CONTENT / "voices.json").read_text(encoding="utf-8"))
+    for lg, lst in cat["speakers"].items():
+        if lg not in LANGS or not lst:
+            raise BuildError(f"voices.json: speakers.{lg}: unknown language or empty list")
+        for s in lst:
+            if not re.fullmatch(r"[a-z0-9_]+", s.get("id", "")) or not s.get("label") or not isinstance(s.get("suggested"), bool):
+                raise BuildError(f"voices.json: speakers.{lg}: bad entry {s!r} (needs id, label, suggested)")
+    if set(cat.get("sample", {})) < set(cat["speakers"]) or any("{name}" not in x for x in cat["sample"].values()):
+        raise BuildError("voices.json: sample needs a sentence with {name} for every language")
+    return cat
 
 
 # Sarvam bulbul limits (docs.sarvam.ai, checked 29 Nov) for the voice settings in characters.json (LIBRARY-API.md section 9).
@@ -363,6 +382,7 @@ def core_pack(friends: Friends) -> dict:
         "categories": json.loads((CONTENT / "categories.json").read_text(encoding="utf-8")),
         "lines": lines,
         "characters": friends.registry,
+        "voices": load_voice_catalog(),
     }
 
 
