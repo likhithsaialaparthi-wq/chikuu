@@ -1,0 +1,505 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: money-and-shop
+TITLE-EN: Money and the shop
+TITLE-TE: డబ్బులు మరియు కొట్టు
+TITLE-HI: पैसे और दुकान
+AGES: 5-8
+AREA: numbers
+MONTHS: may nov
+DAY: tue
+TRADITION: all
+REGION: all
+GOAL: The child knows Indian coins and notes, counts coins, makes an amount, plays the shop game (how much is left?), adds savings and tells a need from a want.
+ACTIVITIES: shop count-it story-sum which-one sort-it
+TEACHER NOTES:
+  - Lessons 01-02: the coins (1, 2, 5, 10, 20 rupees) and the notes (10, 20, 50, 100). Lessons 03-04: count coins and make an amount.
+  - Lessons 05-06: the shop game, one thing and then two things. Lesson 07: the piggy bank. Lesson 08: needs and wants, said gently.
+  - All coin and note pictures are drawn in our own simple style. They are not photos or copies of real money.
+  - In the shop scenes the price tag is on the picture; the money the child has is only spoken.
+  - Numbers in Telugu and Hindi are always spoken as words. Number ITEMs (n3, n5...) come from the numbers curricula.
+  - Needs and wants: wants are never bad. The lesson ends by saying we can save for a want.
+
+== LESSON 00: Money and the shop ==
+SAY intro
+  en: Vennela has opened a little shop. A jar of toffees, a pile of bananas. Come, let us see the money.
+  te: వెన్నెల చిన్న దుకాణం తెరిచింది. టాఫీల జాడీ, అరటిపండ్ల కుప్ప. డబ్బులు చూద్దాం.
+  hi: वेन्नेला ने छोटी-सी दुकान खोली है। टॉफ़ियों का डिब्बा, केलों का ढेर। चलो, पैसे देखें।
+KIND cheer
+  en: Your answer rang like a coin dropping into a piggy bank.
+  te: నీ జవాబు డబ్బాలో నాణెం పడ్డట్టు ఖంగుమంది.
+  hi: तुम्हारा जवाब गुल्लक में सिक्का गिरने जैसा खनका।
+KIND cheer2
+  en: Surya counts on his fingers to check. Vennela says your answer works.
+  te: సూర్య వేళ్ళతో లెక్క చూసుకుంటున్నాడు. నీ జవాబు సరిపోయిందని వెన్నెల అంది.
+  hi: सूर्या उँगलियों पर गिनकर देख रहा है। वेन्नेला कहती है, तुम्हारा जवाब ठीक बैठा।
+KIND retry
+  en: Almost. Go slowly, one coin at a time, and tell me again.
+  te: దాదాపు వచ్చింది. నెమ్మదిగా, ఒక్కో నాణెం చూసి మళ్ళీ చెప్పు.
+  hi: लगभग। धीरे-धीरे, एक-एक सिक्का देखकर फिर बताओ।
+KIND retry2
+  en: Hmm, let us go step by step. Look at the picture first.
+  te: హ్మ్, ఒక్కొక్కటిగా చూద్దాం. మొదట బొమ్మ చూడు.
+  hi: हम्म, एक-एक करके देखें। पहले तस्वीर देखो।
+
+== LESSON 01: Coins ==
+SAY l1-intro
+  en: Money buys things: a toffee, a pencil, an auto ride. Let us meet the coins.
+  te: డబ్బుతో వస్తువులు కొంటాం: టాఫీ, పెన్సిల్, ఆటో ప్రయాణం. నాణేలని చూద్దాం.
+  hi: पैसों से चीज़ें खरीदते हैं: टॉफ़ी, पेंसिल, ऑटो की सवारी। चलो, सिक्कों को देखें।
+ITEM coin1
+  image: coin-1
+  en: A one rupee coin. One rupee!
+  te: ఒక రూపాయి నాణెం. ఒక రూపాయి!
+  hi: एक रुपये का सिक्का। एक रुपया!
+  accept-en: 1 rupee coin, one rupee coin, 1 rupees, one rupees, 1, one
+  accept-te: 1, ఒక రూపాయి, ఒకటి, okati, 1 rupees
+  accept-hi: 1, एक रुपया, एक, ek, 1 rupees
+ITEM coin2
+  image: coin-2
+  en: A two rupee coin. Two rupees!
+  te: రెండు రూపాయల నాణెం. రెండు రూపాయలు!
+  hi: दो रुपये का सिक्का। दो रुपये!
+  accept-en: 2 rupee coin, two rupee coin, 2 rupees, two rupees, 2, two
+  accept-te: 2, రెండు రూపాయలు, రెండు, rendu, 2 rupees
+  accept-hi: 2, दो रुपये, दो, do, 2 rupees
+ITEM coin5
+  image: coin-5
+  en: A five rupee coin. Five rupees!
+  te: ఐదు రూపాయల నాణెం. ఐదు రూపాయలు!
+  hi: पाँच रुपये का सिक्का। पाँच रुपये!
+  accept-en: 5 rupee coin, five rupee coin, 5 rupees, five rupees, 5, five
+  accept-te: 5, ఐదు రూపాయలు, ఐదు, aidu, 5 rupees
+  accept-hi: 5, पाँच रुपये, पाँच, paanch, 5 rupees
+ITEM coin10
+  image: coin-10
+  en: A ten rupee coin. Ten rupees!
+  te: పది రూపాయల నాణెం. పది రూపాయలు!
+  hi: दस रुपये का सिक्का। दस रुपये!
+  accept-en: 10 rupee coin, ten rupee coin, 10 rupees, ten rupees, 10, ten
+  accept-te: 10, పది రూపాయలు, పది, padi, 10 rupees
+  accept-hi: 10, दस रुपये, दस, das, 10 rupees
+ITEM coin20
+  image: coin-20
+  en: A twenty rupee coin. Twenty rupees!
+  te: ఇరవై రూపాయల నాణెం. ఇరవై రూపాయలు!
+  hi: बीस रुपये का सिक्का। बीस रुपये!
+  accept-en: 20 rupee coin, twenty rupee coin, 20 rupees, twenty rupees, 20, twenty
+  accept-te: 20, ఇరవై రూపాయలు, ఇరవై, iravai, 20 rupees
+  accept-hi: 20, बीस रुपये, बीस, bees, 20 rupees
+ASK l1-five [which-one]
+  en: Which one is the five rupee coin?
+  te: ఐదు రూపాయల నాణెం ఏది?
+  hi: पाँच रुपये का सिक्का कौन सा है?
+  answer: coin5
+  options: coin2, coin5, coin10
+ASK l1-two [which-one]
+  en: Which one is the two rupee coin?
+  te: రెండు రూపాయల నాణెం ఏది?
+  hi: दो रुपये का सिक्का कौन सा है?
+  answer: coin2
+  options: coin1, coin2, coin20
+ASK l1-twenty [which-one]
+  en: Which one is the twenty rupee coin?
+  te: ఇరవై రూపాయల నాణెం ఏది?
+  hi: बीस रुपये का सिक्का कौन सा है?
+  answer: coin20
+  options: coin5, coin10, coin20
+
+== LESSON 02: Notes ==
+SAY l2-intro
+  en: Bigger money comes as paper notes. Folded, they fit in a pocket.
+  te: పెద్ద డబ్బు కాగితం నోట్లుగా వస్తుంది. మడిచి జేబులో పెట్టుకోవచ్చు.
+  hi: बड़ा पैसा कागज़ के नोट के रूप में आता है। इन्हें मोड़कर जेब में रख सकते हैं।
+ITEM note10
+  image: note-10
+  en: A ten rupee note. Ten rupees!
+  te: పది రూపాయల నోటు. పది రూపాయలు!
+  hi: दस रुपये का नोट। दस रुपये!
+  accept-en: 10 rupee note, ten rupee note, 10 rupees note, 10, ten
+  accept-te: 10, పది రూపాయలు, పది, padi, 10 rupees note, నోటు
+  accept-hi: 10, दस रुपये, दस, das, 10 rupees note, नोट
+ITEM note20
+  image: note-20
+  en: A twenty rupee note. Twenty rupees!
+  te: ఇరవై రూపాయల నోటు. ఇరవై రూపాయలు!
+  hi: बीस रुपये का नोट। बीस रुपये!
+  accept-en: 20 rupee note, twenty rupee note, 20 rupees note, 20, twenty
+  accept-te: 20, ఇరవై రూపాయలు, ఇరవై, iravai, 20 rupees note, నోటు
+  accept-hi: 20, बीस रुपये, बीस, bees, 20 rupees note, नोट
+ITEM note50
+  image: note-50
+  en: A fifty rupee note. Fifty rupees!
+  te: యాభై రూపాయల నోటు. యాభై రూపాయలు!
+  hi: पचास रुपये का नोट। पचास रुपये!
+  accept-en: 50 rupee note, fifty rupee note, 50 rupees note, 50, fifty
+  accept-te: 50, యాభై రూపాయలు, యాభై, yaabhai, 50 rupees note, నోటు
+  accept-hi: 50, पचास रुपये, पचास, pachaas, 50 rupees note, नोट
+ITEM note100
+  image: note-100
+  en: A one hundred rupee note. One hundred rupees!
+  te: వంద రూపాయల నోటు. వంద రూపాయలు!
+  hi: सौ रुपये का नोट। सौ रुपये!
+  accept-en: 100 rupee note, one hundred rupee note, 100 rupees note, 100, one hundred
+  accept-te: 100, వంద రూపాయలు, వంద, vanda, 100 rupees note, నోటు
+  accept-hi: 100, सौ रुपये, सौ, sau, 100 rupees note, नोट
+ASK l2-fifty [which-one]
+  en: Which one is the fifty rupee note?
+  te: యాభై రూపాయల నోటు ఏది?
+  hi: पचास रुपये का नोट कौन सा है?
+  answer: note50
+  options: note20, note50, note100
+ASK l2-twenty [which-one]
+  en: Which one is the twenty rupee note?
+  te: ఇరవై రూపాయల నోటు ఏది?
+  hi: बीस रुपये का नोट कौन सा है?
+  answer: note20
+  options: note10, note20, note50
+ASK l2-hundred [which-one]
+  en: Which one is the one hundred rupee note?
+  te: వంద రూపాయల నోటు ఏది?
+  hi: सौ रुपये का नोट कौन सा है?
+  answer: note100
+  options: note10, note50, note100
+ASK l2-more [which-one]
+  en: Which note is worth more, hundred or fifty?
+  te: ఏ నోటు విలువ ఎక్కువ, వందా, యాభైయా?
+  hi: किस नोट की कीमत ज़्यादा है, सौ की या पचास की?
+  answer: note100
+  options: note100, note50
+
+== LESSON 03: Counting coins ==
+SAY l3-intro
+  en: Surya has some coins in his hand. Count them with him, one by one.
+  te: సూర్య చేతిలో కొన్ని నాణేలు ఉన్నాయి. అతనితో కలిసి ఒక్కొక్కటి లెక్కపెడదాం.
+  hi: सूर्या के हाथ में कुछ सिक्के हैं। उसके साथ एक-एक करके गिनें।
+ITEM n3
+  en: Three! Say it with me: three!
+  te: మూడు! నాతో చెప్పు: మూడు!
+  hi: तीन! मेरे साथ बोलो: तीन!
+  accept-en: 3, three
+  accept-te: 3, మూడు, moodu, three
+  accept-hi: 3, तीन, teen, three
+ITEM n4
+  en: Four! Say it with me: four!
+  te: నాలుగు! నాతో చెప్పు: నాలుగు!
+  hi: चार! मेरे साथ बोलो: चार!
+  accept-en: 4, four
+  accept-te: 4, నాలుగు, naalugu, four
+  accept-hi: 4, चार, chaar, four
+ITEM n5
+  en: Five! Say it with me: five!
+  te: ఐదు! నాతో చెప్పు: ఐదు!
+  hi: पाँच! मेरे साथ बोलो: पाँच!
+  accept-en: 5, five
+  accept-te: 5, ఐదు, aidu, five
+  accept-hi: 5, पाँच, paanch, five
+ITEM n6
+  en: Six! Say it with me: six!
+  te: ఆరు! నాతో చెప్పు: ఆరు!
+  hi: छह! मेरे साथ बोलो: छह!
+  accept-en: 6, six
+  accept-te: 6, ఆరు, aaru, six
+  accept-hi: 6, छह, chhah, six
+ASK l3-coins3 [count-it]
+  image: coins-count-3
+  en: How many coins are there? Count them.
+  te: ఇక్కడ ఎన్ని నాణేలు ఉన్నాయి? లెక్కపెట్టు.
+  hi: यहाँ कितने सिक्के हैं? गिनो।
+  answer: n3
+ASK l3-coins4 [count-it]
+  image: coins-count-4
+  en: How many coins are there? Count them.
+  te: ఇక్కడ ఎన్ని నాణేలు ఉన్నాయి? లెక్కపెట్టు.
+  hi: यहाँ कितने सिक्के हैं? गिनो।
+  answer: n4
+ASK l3-coins5 [count-it]
+  image: coins-count-5
+  en: How many coins are there? Count them.
+  te: ఇక్కడ ఎన్ని నాణేలు ఉన్నాయి? లెక్కపెట్టు.
+  hi: यहाँ कितने सिक्के हैं? गिनो।
+  answer: n5
+ASK l3-coins6 [count-it]
+  image: coins-count-6
+  en: How many coins are there? Count them.
+  te: ఇక్కడ ఎన్ని నాణేలు ఉన్నాయి? లెక్కపెట్టు.
+  hi: यहाँ कितने सिक्के हैं? गिनो।
+  answer: n6
+
+== LESSON 04: Making an amount ==
+SAY l4-intro
+  en: Small coins can make a bigger amount. Two and two and one make five!
+  te: చిన్న నాణేలతో పెద్ద మొత్తం అవుతుంది. రెండు, రెండు, ఒకటి కలిపితే ఐదు!
+  hi: छोटे सिक्कों से बड़ी रकम बनती है। दो, दो और एक मिलकर पाँच!
+ITEM n8
+  en: Eight! Say it with me: eight!
+  te: ఎనిమిది! నాతో చెప్పు: ఎనిమిది!
+  hi: आठ! मेरे साथ बोलो: आठ!
+  accept-en: 8, eight
+  accept-te: 8, ఎనిమిది, enimidi, eight
+  accept-hi: 8, आठ, aath, eight
+ITEM n10
+  en: Ten! Say it with me: ten!
+  te: పది! నాతో చెప్పు: పది!
+  hi: दस! मेरे साथ बोलो: दस!
+  accept-en: 10, ten
+  accept-te: 10, పది, padi, ten
+  accept-hi: 10, दस, das, ten
+ITEM n20
+  en: Twenty! Say it with me: twenty!
+  te: ఇరవై! నాతో చెప్పు: ఇరవై!
+  hi: बीस! मेरे साथ बोलो: बीस!
+  accept-en: 20, twenty
+  accept-te: 20, ఇరవై, iravai, twenty
+  accept-hi: 20, बीस, bees, twenty
+ASK l4-five [story-sum]
+  image: coins-2-2-1
+  en: Two rupees, two rupees and one rupee. How many rupees in all?
+  te: రెండు రూపాయలు, రెండు రూపాయలు, ఒక రూపాయి. అన్నీ కలిపి ఎన్ని రూపాయలు?
+  hi: दो रुपये, दो रुपये और एक रुपया। सब मिलाकर कितने रुपये?
+  answer: n5
+ASK l4-eight [story-sum]
+  image: coins-5-2-1
+  en: Five rupees, two rupees and one rupee. How many rupees in all?
+  te: ఐదు రూపాయలు, రెండు రూపాయలు, ఒక రూపాయి. అన్నీ కలిపి ఎన్ని రూపాయలు?
+  hi: पाँच रुपये, दो रुपये और एक रुपया। सब मिलाकर कितने रुपये?
+  answer: n8
+ASK l4-ten [story-sum]
+  image: coins-5-5
+  en: Five rupees and five rupees. How many rupees in all?
+  te: ఐదు రూపాయలు, ఐదు రూపాయలు. అన్నీ కలిపి ఎన్ని రూపాయలు?
+  hi: पाँच रुपये और पाँच रुपये। सब मिलाकर कितने रुपये?
+  answer: n10
+ASK l4-twenty [story-sum]
+  image: coins-10-5-5
+  en: Ten rupees, five rupees and five rupees. How many rupees in all?
+  te: పది రూపాయలు, ఐదు రూపాయలు, ఐదు రూపాయలు. అన్నీ కలిపి ఎన్ని రూపాయలు?
+  hi: दस रुपये, पाँच रुपये और पाँच रुपये। सब मिलाकर कितने रुपये?
+  answer: n20
+
+== LESSON 05: The shop game ==
+SAY l5-intro
+  en: Vennela is the shopkeeper. You are the buyer. Let us play shop!
+  te: వెన్నెల కొట్టు వాళ్ళు. నువ్వు కొనేవాళ్ళు. కొట్టు ఆట ఆడుదాం!
+  hi: वेन्नेला दुकानदार है। तुम ख़रीदार हो। चलो दुकान-दुकान खेलें!
+ITEM price
+  en: Price! The price tells us how many rupees to pay.
+  te: ధర! ఎన్ని రూపాయలు ఇవ్వాలో ధర చెబుతుంది.
+  hi: दाम! दाम बताता है कि कितने रुपये देने हैं।
+  accept-en: price, cost, the price
+  accept-te: ధర, రేటు, dhara, price
+  accept-hi: दाम, कीमत, daam, keemat, price
+ITEM left
+  en: Left! What is left stays with you after you pay.
+  te: మిగిలింది! డబ్బులు ఇచ్చాక నీ దగ్గర ఉండేది మిగిలింది.
+  hi: बचे हुए! पैसे देने के बाद तुम्हारे पास जो रहे, वही बचा है।
+  accept-en: left, what is left, change
+  accept-te: మిగిలింది, మిగిలినవి, migilindi, left
+  accept-hi: बचे, बचा हुआ, bache, left
+ASK l5-banana [shop]
+  image: shop-banana-5
+  en: A banana costs five rupees. You have ten rupees. How much is left?
+  te: ఒక అరటిపండు ధర ఐదు రూపాయలు. నీ దగ్గర పది రూపాయలు ఉన్నాయి. ఎంత మిగిలింది?
+  hi: एक केला पाँच रुपये का है। तुम्हारे पास दस रुपये हैं। कितने बचे?
+  answer: n5
+ASK l5-toffee [shop]
+  image: shop-toffee-1
+  en: A toffee costs one rupee. You have five rupees. How much is left?
+  te: ఒక టాఫీ ధర ఒక రూపాయి. నీ దగ్గర ఐదు రూపాయలు ఉన్నాయి. ఎంత మిగిలింది?
+  hi: एक टॉफ़ी एक रुपया की है। तुम्हारे पास पाँच रुपये हैं। कितने बचे?
+  answer: n4
+ASK l5-pencil [shop]
+  image: shop-pencil-2
+  en: A pencil costs two rupees. You have ten rupees. How much is left?
+  te: ఒక పెన్సిల్ ధర రెండు రూపాయలు. నీ దగ్గర పది రూపాయలు ఉన్నాయి. ఎంత మిగిలింది?
+  hi: एक पेंसिल दो रुपये की है। तुम्हारे पास दस रुपये हैं। कितने बचे?
+  answer: n8
+ASK l5-apple [shop]
+  image: shop-apple-10
+  en: An apple costs ten rupees. You have twenty rupees. How much is left?
+  te: ఒక ఆపిల్ ధర పది రూపాయలు. నీ దగ్గర ఇరవై రూపాయలు ఉన్నాయి. ఎంత మిగిలింది?
+  hi: एक सेब दस रुपये का है। तुम्हारे पास बीस रुपये हैं। कितने बचे?
+  answer: n10
+
+== LESSON 06: Buying two things ==
+SAY l6-intro
+  en: Today you buy two things. First add the prices, then see what is left.
+  te: ఈరోజు రెండు వస్తువులు కొంటావు. ముందు ధరలు కలుపు, తర్వాత ఎంత మిగిలిందో చూడు.
+  hi: आज तुम दो चीज़ें ख़रीदते हो। पहले दाम जोड़ो, फिर देखो कितने बचे।
+ITEM n15
+  en: Fifteen! Say it with me: fifteen!
+  te: పదిహేను! నాతో చెప్పు: పదిహేను!
+  hi: पंद्रह! मेरे साथ बोलो: पंद्रह!
+  accept-en: 15, fifteen
+  accept-te: 15, పదిహేను, padihenu, fifteen
+  accept-hi: 15, पंद्रह, pndrah, fifteen
+ASK l6-bt [shop]
+  image: shop-banana-toffee
+  en: A banana costs five rupees. A toffee costs one rupee. How much for both?
+  te: ఒక అరటిపండు ధర ఐదు రూపాయలు. ఒక టాఫీ ధర ఒక రూపాయి. రెండూ కలిపి ఎంత?
+  hi: एक केला पाँच रुपये का है। एक टॉफ़ी एक रुपया की है। दोनों मिलाकर कितने?
+  answer: n6
+ASK l6-pr [shop]
+  image: shop-pencil-rubber
+  en: A pencil costs two rupees. A rubber costs two rupees. How much for both?
+  te: ఒక పెన్సిల్ ధర రెండు రూపాయలు. ఒక రబ్బరు ధర రెండు రూపాయలు. రెండూ కలిపి ఎంత?
+  hi: एक पेंसिल दो रुपये की है। एक रबर दो रुपये का है। दोनों मिलाकर कितने?
+  answer: n4
+ASK l6-ab [shop]
+  image: shop-apple-banana
+  en: An apple costs ten rupees. A banana costs five rupees. How much for both?
+  te: ఒక ఆపిల్ ధర పది రూపాయలు. ఒక అరటిపండు ధర ఐదు రూపాయలు. రెండూ కలిపి ఎంత?
+  hi: एक सेब दस रुपये का है। एक केला पाँच रुपये का है। दोनों मिलाकर कितने?
+  answer: n15
+ASK l6-left [shop]
+  image: shop-banana-toffee
+  en: You have ten rupees. You buy a banana and a toffee. How much is left?
+  te: నీ దగ్గర పది రూపాయలు ఉన్నాయి. నువ్వు అరటిపండు, టాఫీ కొంటావు. ఎంత మిగులుతుంది?
+  hi: तुम्हारे पास दस रुपये हैं। तुम केला और टॉफ़ी ख़रीदते हो। कितने बचेंगे?
+  answer: n4
+
+== LESSON 07: The piggy bank ==
+SAY l7-intro
+  en: Surya has a piggy bank. Clink, clink, he drops coins in to save them.
+  te: సూర్యకి ఒక పిగ్గీ బ్యాంక్ ఉంది. ఖణ్ ఖణ్ మని నాణేలు వేసి దాచుకుంటాడు.
+  hi: सूर्या के पास गुल्लक है। खन-खन करके वह सिक्के डालकर बचाता है।
+ITEM piggy
+  image: piggy-bank
+  en: A piggy bank! We keep coins in it for later.
+  te: పిగ్గీ బ్యాంక్! తర్వాత కోసం నాణేలను అందులో దాచుకుంటాం.
+  hi: गुल्लक! हम बाद के लिए उसमें सिक्के रखते हैं।
+  accept-en: piggy bank, piggy, money box
+  accept-te: పిగ్గీ బ్యాంక్, హుండీ, piggy bank, hundi
+  accept-hi: गुल्लक, gullak, piggy bank
+ITEM save
+  en: Save! We keep some money for later.
+  te: దాచుకోవడం! కొంత డబ్బును తర్వాత కోసం ఉంచుతాం.
+  hi: बचाना! हम कुछ पैसे बाद के लिए रखते हैं।
+  accept-en: save, saving, to save
+  accept-te: దాచుకోవడం, దాచు, daachu, save
+  accept-hi: बचाना, बचत, bachana, bachat, save
+ITEM n7
+  en: Seven! Say it with me: seven!
+  te: ఏడు! నాతో చెప్పు: ఏడు!
+  hi: सात! मेरे साथ बोलो: सात!
+  accept-en: 7, seven
+  accept-te: 7, ఏడు, edu, seven
+  accept-hi: 7, सात, saat, seven
+ASK l7-a [story-sum]
+  image: piggy-5-plus-2
+  en: Your piggy bank has five rupees. You put in two rupees more. How many now?
+  te: నీ పిగ్గీ బ్యాంక్‌లో ఐదు రూపాయలు ఉన్నాయి. ఇంకో రెండు రూపాయలు వేస్తావు. ఇప్పుడు ఎన్ని?
+  hi: तुम्हारी गुल्लक में पाँच रुपये हैं। तुम दो रुपये और डालते हो। अब कितने हैं?
+  answer: n7
+ASK l7-b [story-sum]
+  image: piggy-10-plus-10
+  en: Your piggy bank has ten rupees. You put in ten rupees more. How many now?
+  te: నీ పిగ్గీ బ్యాంక్‌లో పది రూపాయలు ఉన్నాయి. ఇంకో పది రూపాయలు వేస్తావు. ఇప్పుడు ఎన్ని?
+  hi: तुम्हारी गुल्लक में दस रुपये हैं। तुम दस रुपये और डालते हो। अब कितने हैं?
+  answer: n20
+ASK l7-c [story-sum]
+  image: piggy-10-plus-5
+  en: Your piggy bank has ten rupees. You put in five rupees more. How many now?
+  te: నీ పిగ్గీ బ్యాంక్‌లో పది రూపాయలు ఉన్నాయి. ఇంకో ఐదు రూపాయలు వేస్తావు. ఇప్పుడు ఎన్ని?
+  hi: तुम्हारी गुल्लक में दस रुपये हैं। तुम पाँच रुपये और डालते हो। अब कितने हैं?
+  answer: n15
+ASK l7-d [story-sum]
+  image: piggy-20-take-10
+  en: Your piggy bank has twenty rupees. You take out ten for a book. How many are left?
+  te: నీ పిగ్గీ బ్యాంక్‌లో ఇరవై రూపాయలు ఉన్నాయి. పుస్తకం కోసం పది తీస్తావు. ఎన్ని మిగిలాయి?
+  hi: तुम्हारी गुल्लक में बीस रुपये हैं। किताब के लिए तुम दस निकालते हो। कितने बचे?
+  answer: n10
+
+== LESSON 08: Needs and wants ==
+SAY l8-intro
+  en: Some things we need every day. Some things are just fun to have.
+  te: కొన్ని వస్తువులు మనకు రోజూ కావాలి. కొన్ని ఉంటే సరదాగా ఉంటుంది.
+  hi: कुछ चीज़ें हमें रोज़ चाहिए। कुछ चीज़ें बस मज़े के लिए होती हैं।
+ITEM need
+  en: A need! We need these every day: food, water, books.
+  te: అవసరం! ఇవి మనకు రోజూ కావాలి: తిండి, నీళ్ళు, పుస్తకాలు.
+  hi: ज़रूरत! ये हमें रोज़ चाहिए: खाना, पानी, किताबें।
+  accept-en: need, a need, needs
+  accept-te: అవసరం, avasaram, need
+  accept-hi: ज़रूरत, zaroorat, jarurat, need
+ITEM want
+  en: A want! It is nice to have, like a kite or a ball.
+  te: కోరిక! ఉంటే సంతోషం, గాలిపటం లేదా బంతి లాంటివి.
+  hi: चाहत! मिल जाए तो मज़ा आए, जैसे पतंग या गेंद।
+  accept-en: want, a want, wants
+  accept-te: కోరిక, korika, want
+  accept-hi: चाहत, chaahat, want
+ASK l8-rice [sort-it]
+  image: rice
+  en: Is rice a need or a want?
+  te: అన్నం అవసరమా, కోరికా?
+  hi: चावल ज़रूरत है या चाहत?
+  answer: need
+  options: need, want
+ASK l8-kite [sort-it]
+  image: kite
+  en: Is a kite a need or a want?
+  te: గాలిపటం అవసరమా, కోరికా?
+  hi: पतंग ज़रूरत है या चाहत?
+  answer: want
+  options: need, want
+ASK l8-book [sort-it]
+  image: book
+  en: Is a book a need or a want?
+  te: పుస్తకం అవసరమా, కోరికా?
+  hi: किताब ज़रूरत है या चाहत?
+  answer: need
+  options: need, want
+ASK l8-ball [sort-it]
+  image: ball
+  en: Is a ball a need or a want?
+  te: బంతి అవసరమా, కోరికా?
+  hi: गेंद ज़रूरत है या चाहत?
+  answer: want
+  options: need, want
+SAY l8-end
+  en: Wants are nice too. Save a few coins, and one day that kite can be yours.
+  te: కోరికలు కూడా మంచివే. కొన్ని నాణేలు దాచుకుంటే, ఒక రోజు ఆ గాలిపటం నీదే.
+  hi: चाहतें भी अच्छी होती हैं। कुछ सिक्के बचाओ, तो एक दिन वह पतंग तुम्हारी हो सकती है।
+
+== REVIEW: Money and the shop ==
+SAY r-intro
+  en: Last turn at the shop. Coins, notes, change, all of it.
+  te: దుకాణంలో చివరి వంతు. నాణేలు, నోట్లు, మిగిలిన డబ్బు, అన్నీ.
+  hi: दुकान में आख़िरी बारी। सिक्के, नोट, बचे हुए पैसे, सब।
+ASK r-note [which-one]
+  en: Which one is the fifty rupee note?
+  te: యాభై రూపాయల నోటు ఏది?
+  hi: पचास रुपये का नोट कौन सा है?
+  answer: note50
+  options: note20, note50, note100
+ASK r-count [count-it]
+  image: coins-count-5
+  en: How many coins are there? Count them.
+  te: ఇక్కడ ఎన్ని నాణేలు ఉన్నాయి? లెక్కపెట్టు.
+  hi: यहाँ कितने सिक्के हैं? गिनो।
+  answer: n5
+ASK r-sum [story-sum]
+  image: coins-5-2-1
+  en: Five rupees, two rupees and one rupee. How many rupees in all?
+  te: ఐదు రూపాయలు, రెండు రూపాయలు, ఒక రూపాయి. అన్నీ కలిపి ఎన్ని రూపాయలు?
+  hi: पाँच रुपये, दो रुपये और एक रुपया। सब मिलाकर कितने रुपये?
+  answer: n8
+ITEM n2
+  en: Two! Say it with me: two!
+  te: రెండు! నాతో చెప్పు: రెండు!
+  hi: दो! मेरे साथ बोलो: दो!
+  accept-en: 2, two
+  accept-te: 2, రెండు, rendu, two
+  accept-hi: 2, दो, do, two
+ASK r-shop [shop]
+  image: shop-banana-5
+  en: A banana costs five rupees. You have seven rupees. How much is left?
+  te: ఒక అరటిపండు ధర ఐదు రూపాయలు. నీ దగ్గర ఏడు రూపాయలు ఉన్నాయి. ఎంత మిగిలింది?
+  hi: एक केला पाँच रुपये का है। तुम्हारे पास सात रुपये हैं। कितने बचे?
+  answer: n2
+ASK r-sort [sort-it]
+  en: Is water a need or a want?
+  te: నీళ్ళు అవసరమా, కోరికా?
+  hi: पानी ज़रूरत है या चाहत?
+  answer: need
+  options: need, want

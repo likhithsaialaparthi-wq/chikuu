@@ -1,0 +1,552 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: animal-homes-and-food
+TITLE-EN: Animal homes and food
+TITLE-TE: జంతువుల ఇళ్ళు, ఆహారం
+TITLE-HI: जानवरों के घर और खाना
+AGES: 4-7
+AREA: world
+MONTHS: apr jul
+DAY: wed
+TRADITION: all
+REGION: all
+GOAL: The child says where ten animals live, what plant eaters and meat eaters eat, which animals help us, and how to be kind to animals.
+ACTIVITIES: name-it which-one match-it sort-it true-or-silly show-and-find talk-time
+TEACHER NOTES:
+  - Six lessons on Wednesdays from April to July: five homes, five more homes, who eats what, favourite foods, animals that help us, being kind.
+  - Food words are gentle: plant eaters, meat eaters, and both. Nothing about hunting; the lion picture is calm.
+  - Kindness lesson fits summer: a bowl of water for street animals and a pot of water for birds. Children never touch strange animals.
+  - Check with a native speaker: Telugu గుర్రపుశాల, కొట్టం, బొరియ; Hindi बाँबी (anthill), अस्तबल, गौशाला, फूलों का रस (nectar).
+
+== LESSON 00: Hello friends ==
+SAY intro
+  en: Animals are waking up. Where do they live? What do they eat?
+  te: జంతువులు లేస్తున్నాయి. అవి ఎక్కడ ఉంటాయి? ఏం తింటాయి?
+  hi: जानवर जाग रहे हैं। वे कहाँ रहते हैं? क्या खाते हैं?
+KIND cheer
+  en: You said that word nice and clear.
+  te: ఆ మాట చక్కగా, స్పష్టంగా చెప్పావు.
+  hi: तुमने वो शब्द साफ़-साफ़ बोला।
+KIND cheer2
+  en: Vennela nods slowly. Surya whispers, how did you know?
+  te: వెన్నెల మెల్లగా తల ఊపింది. ఎలా తెలుసు అని సూర్య చెవిలో అడుగుతున్నాడు.
+  hi: वेन्नेला ने धीरे से सिर हिलाया। सूर्या कान में पूछ रहा है, तुम्हें कैसे पता?
+KIND retry
+  en: Almost there. Look at the picture, then say it with me.
+  te: దాదాపు వచ్చేసింది. బొమ్మ చూసి, నాతో చెప్పు.
+  hi: लगभग हो गया। तस्वीर देखो, फिर मेरे साथ बोलो।
+KIND retry2
+  en: Hmm, let us look at the picture again. What can you see?
+  te: హుమ్, బొమ్మ మళ్ళీ చూద్దాం. ఏం కనిపిస్తోంది?
+  hi: हम्म, तस्वीर फिर देखते हैं। क्या दिख रहा है?
+
+== LESSON 01: Who lives where ==
+SAY l1-intro
+  en: Birds, dogs, lions, bees, rabbits. Every one has a home.
+  te: పక్షులు, కుక్కలు, సింహాలు, తేనెటీగలు, కుందేళ్ళు. అన్నిటికీ ఇళ్ళు ఉన్నాయి.
+  hi: चिड़िया, कुत्ता, शेर, मधुमक्खी, खरगोश। सबका अपना घर है।
+ITEM home-nest
+  image: nest
+  en: A bird builds a nest in the neem tree. Say: nest!
+  te: పక్షి వేప చెట్టులో గూడు కడుతుంది. చెప్పు: గూడు!
+  hi: चिड़िया नीम के पेड़ पर घोंसला बनाती है। बोलो: घोंसला!
+  accept-en: nest, bird nest
+  accept-te: గూడు, పక్షి గూడు, goodu, nest
+  accept-hi: घोंसला, घोसला, ghonsla, nest
+ITEM home-kennel
+  image: dog-kennel
+  en: A dog can sleep in a kennel, a little house. Say: kennel!
+  te: కుక్క చిన్న ఇంట్లో నిద్రపోతుంది. అది కుక్క ఇల్లు. చెప్పు: కుక్క ఇల్లు!
+  hi: कुत्ता अपने छोटे घर में सोता है। बोलो: कुत्ते का घर!
+  accept-en: kennel, dog house, doghouse
+  accept-te: కుక్క ఇల్లు, కెన్నెల్, kukka illu, kennel
+  accept-hi: कुत्ते का घर, केनल, kutte ka ghar, kennel
+ITEM home-den
+  image: lion-den
+  en: A lion lives in a den, a big cave. Say: den!
+  te: సింహం గుహలో ఉంటుంది. చెప్పు: గుహ!
+  hi: शेर गुफ़ा में रहता है। बोलो: गुफ़ा!
+  accept-en: den, cave, lion den
+  accept-te: గుహ, సింహం గుహ, guha, den
+  accept-hi: गुफ़ा, गुफा, gufa, den
+ITEM home-hive
+  image: bee-hive
+  en: Bees live in a hive, buzz buzz. Say: hive!
+  te: తేనెటీగలు తేనెతుట్టెలో ఉంటాయి, జుమ్ జుమ్. చెప్పు: తేనెతుట్టె!
+  hi: मधुमक्खियाँ छत्ते में रहती हैं, भन-भन। बोलो: छत्ता!
+  accept-en: hive, bee hive, beehive
+  accept-te: తేనెతుట్టె, తుట్టె, thenetutte, hive
+  accept-hi: छत्ता, मधुमक्खी का छत्ता, chhatta, hive
+ITEM home-burrow
+  image: rabbit-burrow
+  en: A rabbit lives in a burrow, a hole in the ground. Say: burrow!
+  te: కుందేలు నేలలో బొరియలో ఉంటుంది. చెప్పు: బొరియ!
+  hi: खरगोश ज़मीन के बिल में रहता है। बोलो: बिल!
+  accept-en: burrow, hole, rabbit hole
+  accept-te: బొరియ, బొరియలు, boriya, burrow
+  accept-hi: बिल, खरगोश का बिल, bil, burrow
+SAY l1-fact
+  en: Every animal has a home. A home keeps it safe and warm.
+  te: ప్రతి జంతువుకు ఒక ఇల్లు ఉంటుంది. ఇల్లు దాన్ని సురక్షితంగా, వెచ్చగా ఉంచుతుంది.
+  hi: हर जानवर का एक घर होता है। घर उसे सुरक्षित और गरम रखता है।
+ASK l1-name [name-it]
+  image: nest
+  en: What is this home called?
+  te: ఈ ఇంటిని ఏమంటారు?
+  hi: इस घर को क्या कहते हैं?
+  accept-en: nest, bird nest
+  accept-te: గూడు, పక్షి గూడు, goodu, nest
+  accept-hi: घोंसला, घोसला, ghonsla, nest
+  answer: home-nest
+ASK l1-match [match-it]
+  image: bee
+  en: Where does the bee live?
+  te: తేనెటీగ ఎక్కడ ఉంటుంది?
+  hi: मधुमक्खी कहाँ रहती है?
+  accept-en: hive, bee hive, beehive
+  accept-te: తేనెతుట్టె, తుట్టె, thenetutte, hive
+  accept-hi: छत्ता, मधुमक्खी का छत्ता, chhatta, hive
+  answer: home-hive
+  options: home-hive, home-nest, home-den
+ASK l1-match2 [match-it]
+  image: rabbit
+  en: Where does the rabbit live?
+  te: కుందేలు ఎక్కడ ఉంటుంది?
+  hi: खरगोश कहाँ रहता है?
+  accept-en: burrow, hole, rabbit hole
+  accept-te: బొరియ, బొరియలు, boriya, burrow
+  accept-hi: बिल, खरगोश का बिल, bil, burrow
+  answer: home-burrow
+  options: home-burrow, home-kennel, home-hive
+ASK l1-tos [true-or-silly]
+  en: Surya says a lion lives in a nest. True, or silly?
+  te: సింహం గూడులో ఉంటుంది అని సూర్య అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि शेर घोंसले में रहता है। सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 02: Who lives where, more homes ==
+SAY l2-intro
+  en: Five more homes. Some are very small.
+  te: ఇంకో ఐదు ఇళ్ళు. కొన్ని చాలా చిన్నవి.
+  hi: और पाँच घर। कुछ बहुत छोटे हैं।
+ITEM home-web
+  image: spider-web
+  en: A spider lives in its web. It makes the web itself. Say: web!
+  te: సాలెపురుగు తన సాలెగూడులో ఉంటుంది. ఆ గూడును అదే అల్లుతుంది. చెప్పు: సాలెగూడు!
+  hi: मकड़ी अपने जाले में रहती है। जाला वह खुद बुनती है। बोलो: जाला!
+  accept-en: web, spider web, cobweb
+  accept-te: సాలెగూడు, సాలీడు గూడు, saalegoodu, web
+  accept-hi: जाला, मकड़ी का जाला, jaala, web
+ITEM home-pond
+  image: fish-pond
+  en: A fish lives in water, in a pond or a river. Say: pond!
+  te: చేప నీళ్ళలో ఉంటుంది, చెరువులో లేదా నదిలో. చెప్పు: చెరువు!
+  hi: मछली पानी में रहती है, तालाब या नदी में। बोलो: तालाब!
+  accept-en: pond, water, lake
+  accept-te: చెరువు, నీళ్ళు, cheruvu, pond
+  accept-hi: तालाब, पानी, talab, pond
+ITEM home-stable
+  image: horse-stable
+  en: A horse lives in a stable. Say: stable!
+  te: గుర్రం గుర్రపుశాలలో ఉంటుంది. చెప్పు: గుర్రపుశాల!
+  hi: घोड़ा अस्तबल में रहता है। बोलो: अस्तबल!
+  accept-en: stable, horse stable
+  accept-te: గుర్రపుశాల, gurrapusala, stable
+  accept-hi: अस्तबल, घुड़साल, astabal, stable
+ITEM home-shed
+  image: cow-shed
+  en: Thatha's cow lives in a cow shed. Say: cow shed!
+  te: తాతయ్య ఆవు కొట్టంలో ఉంటుంది. చెప్పు: కొట్టం!
+  hi: दादाजी की गाय गौशाला में रहती है। बोलो: गौशाला!
+  accept-en: cow shed, shed
+  accept-te: కొట్టం, ఆవుల కొట్టం, kottam, shed
+  accept-hi: गौशाला, गोशाला, goshala, shed
+ITEM home-anthill
+  image: anthill
+  en: Ants live in an anthill. Say: anthill!
+  te: చీమలు చీమల పుట్టలో ఉంటాయి. చెప్పు: చీమల పుట్ట!
+  hi: चींटियाँ अपनी बाँबी में रहती हैं। बोलो: बाँबी!
+  accept-en: anthill, ant hill
+  accept-te: చీమల పుట్ట, పుట్ట, putta, anthill
+  accept-hi: बाँबी, चींटी का घर, bambi, anthill
+SAY l2-fact
+  en: Some animals build their own homes. We build ours with bricks and cement.
+  te: కొన్ని జంతువులు తమ ఇళ్ళు తామే కట్టుకుంటాయి. మనం ఇటుకలతో, సిమెంటుతో కట్టుకుంటాం.
+  hi: कुछ जानवर अपना घर खुद बनाते हैं। हम ईंट और सीमेंट से बनाते हैं।
+ASK l2-name [name-it]
+  image: spider-web
+  en: What is this home called?
+  te: ఈ ఇంటిని ఏమంటారు?
+  hi: इस घर को क्या कहते हैं?
+  accept-en: web, spider web, cobweb
+  accept-te: సాలెగూడు, సాలీడు గూడు, saalegoodu, web
+  accept-hi: जाला, मकड़ी का जाला, jaala, web
+  answer: home-web
+ASK l2-match [match-it]
+  image: fish
+  en: Where does the fish live?
+  te: చేప ఎక్కడ ఉంటుంది?
+  hi: मछली कहाँ रहती है?
+  accept-en: pond, water, lake
+  accept-te: చెరువు, నీళ్ళు, cheruvu, pond
+  accept-hi: तालाब, पानी, talab, pond
+  answer: home-pond
+  options: home-pond, home-web, home-stable
+ASK l2-match2 [match-it]
+  image: cow
+  en: Where does the cow live?
+  te: ఆవు ఎక్కడ ఉంటుంది?
+  hi: गाय कहाँ रहती है?
+  accept-en: cow shed, shed
+  accept-te: కొట్టం, ఆవుల కొట్టం, kottam, shed
+  accept-hi: गौशाला, गोशाला, goshala, shed
+  answer: home-shed
+  options: home-shed, home-anthill, home-pond
+ASK l2-tos [true-or-silly]
+  en: A horse lives in a spider web! True, or silly?
+  te: గుర్రం సాలెగూడులో ఉంటుంది! నిజమా, లేక సిల్లీనా?
+  hi: घोड़ा मकड़ी के जाले में रहता है! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 03: What animals eat ==
+SAY l3-intro
+  en: Some animals eat plants. Some eat meat. Some eat both.
+  te: కొన్ని జంతువులు మొక్కలు తింటాయి. కొన్ని మాంసం తింటాయి. కొన్ని రెండూ తింటాయి.
+  hi: कुछ जानवर पौधे खाते हैं। कुछ माँस खाते हैं। कुछ दोनों खाते हैं।
+ITEM eat-plants
+  image: plant-eaters
+  en: A cow eats grass. Cows, goats and rabbits are plant eaters. Say: plant eaters!
+  te: ఆవు గడ్డి తింటుంది. ఆవులు, మేకలు, కుందేళ్ళు మొక్కలు తినేవి. చెప్పు: మొక్కలు తినేవి!
+  hi: गाय घास खाती है। गाय, बकरी और खरगोश पौधे खाने वाले हैं। बोलो: पौधे खाने वाले!
+  accept-en: plant eaters, grass eaters
+  accept-te: మొక్కలు తినేవి, గడ్డి తినేవి, mokkalu tinevi
+  accept-hi: पौधे खाने वाले, शाकाहारी, paudhe khane wale
+ITEM eat-meat
+  image: meat-eaters
+  en: A lion eats meat. Lions and tigers are meat eaters. Say: meat eaters!
+  te: సింహం మాంసం తింటుంది. సింహాలు, పులులు మాంసం తినేవి. చెప్పు: మాంసం తినేవి!
+  hi: शेर माँस खाता है। शेर और बाघ माँस खाने वाले हैं। बोलो: माँस खाने वाले!
+  accept-en: meat eaters, meat eater
+  accept-te: మాంసం తినేవి, mamsam tinevi
+  accept-hi: माँस खाने वाले, मांसाहारी, mans khane wale
+ITEM eat-both
+  image: both-eaters
+  en: Dogs and crows eat plants and meat. They eat both. Say: both!
+  te: కుక్కలు, కాకులు మొక్కలూ, మాంసమూ తింటాయి. అవి రెండూ తింటాయి. చెప్పు: రెండూ!
+  hi: कुत्ते और कौए पौधे भी खाते हैं और माँस भी। वे दोनों खाते हैं। बोलो: दोनों!
+  accept-en: both, plants and meat
+  accept-te: రెండూ, రెండు, rendu
+  accept-hi: दोनों, दोनो, dono
+SAY l3-fact
+  en: Our dinner is not their dinner. Each animal eats what suits it.
+  te: మన భోజనం వాటి భోజనం కాదు. ప్రతి జంతువు తనకు సరిపడేది తింటుంది.
+  hi: हमारा खाना उनका खाना नहीं है। हर जानवर अपने लायक खाता है।
+ASK l3-sort [sort-it]
+  image: cow
+  en: Does a cow eat plants, meat, or both?
+  te: ఆవు మొక్కలు తింటుందా, మాంసం తింటుందా, రెండూనా?
+  hi: गाय पौधे खाती है, माँस खाती है, या दोनों?
+  accept-en: plant eaters, grass eaters
+  accept-te: మొక్కలు తినేవి, గడ్డి తినేవి, mokkalu tinevi
+  accept-hi: पौधे खाने वाले, शाकाहारी, paudhe khane wale
+  answer: eat-plants
+  options: eat-plants, eat-meat, eat-both
+ASK l3-sort2 [sort-it]
+  image: lion
+  en: Does a lion eat plants, meat, or both?
+  te: సింహం మొక్కలు తింటుందా, మాంసం తింటుందా, రెండూనా?
+  hi: शेर पौधे खाता है, माँस खाता है, या दोनों?
+  accept-en: meat eaters, meat eater
+  accept-te: మాంసం తినేవి, mamsam tinevi
+  accept-hi: माँस खाने वाले, मांसाहारी, mans khane wale
+  answer: eat-meat
+  options: eat-plants, eat-meat, eat-both
+ASK l3-sort3 [sort-it]
+  image: dog
+  en: Does a dog eat plants, meat, or both?
+  te: కుక్క మొక్కలు తింటుందా, మాంసం తింటుందా, రెండూనా?
+  hi: कुत्ता पौधे खाता है, माँस खाता है, या दोनों?
+  accept-en: both, plants and meat
+  accept-te: రెండూ, రెండు, rendu
+  accept-hi: दोनों, दोनो, dono
+  answer: eat-both
+  options: eat-plants, eat-meat, eat-both
+ASK l3-tos [true-or-silly]
+  en: Surya says a rabbit eats meat. True, or silly?
+  te: కుందేలు మాంసం తింటుంది అని సూర్య అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि खरगोश माँस खाता है। सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 04: Favourite foods ==
+SAY l4-intro
+  en: Now, favourite foods. Goat, hen, bee, monkey.
+  te: ఇప్పుడు ఇష్టమైన తిండి. మేక, కోడి, తేనెటీగ, కోతి.
+  hi: अब पसंदीदा खाना। बकरी, मुर्गी, मधुमक्खी, बंदर।
+ITEM food-grass
+  image: grass
+  en: A goat eats grass and leaves. Say: grass!
+  te: మేక గడ్డి, ఆకులు తింటుంది. చెప్పు: గడ్డి!
+  hi: बकरी घास और पत्ते खाती है। बोलो: घास!
+  accept-en: grass, leaves
+  accept-te: గడ్డి, ఆకులు, gaddi, grass
+  accept-hi: घास, पत्ते, ghaas, grass
+ITEM food-grain
+  image: hen-grains
+  en: A hen eats grains. Peck, peck, peck! Say: grains!
+  te: కోడి గింజలు తింటుంది. టక్ టక్ టక్! చెప్పు: గింజలు!
+  hi: मुर्गी दाने खाती है। टक-टक-टक! बोलो: दाने!
+  accept-en: grains, grain, rice
+  accept-te: గింజలు, గింజ, ginjalu, grain
+  accept-hi: दाने, दाना, अनाज, daane, grain
+ITEM food-nectar
+  image: bee-flower
+  en: A bee drinks sweet nectar from flowers. Say: nectar!
+  te: తేనెటీగ పువ్వుల నుంచి తీపి తేనె తాగుతుంది. చెప్పు: పువ్వుల తేనె!
+  hi: मधुमक्खी फूलों से मीठा रस पीती है। बोलो: फूलों का रस!
+  accept-en: nectar, flower juice, honey
+  accept-te: పువ్వుల తేనె, తేనె, thene, nectar
+  accept-hi: फूलों का रस, रस, phoolon ka ras, nectar
+ITEM food-fruit
+  image: monkey-banana
+  en: A monkey eats fruits, like bananas. Say: fruits!
+  te: కోతి పండ్లు తింటుంది, అరటిపండ్లలాంటివి. చెప్పు: పండ్లు!
+  hi: बंदर फल खाता है, जैसे केले। बोलो: फल!
+  accept-en: fruits, fruit, banana
+  accept-te: పండ్లు, పండు, అరటిపండు, pandlu, fruits
+  accept-hi: फल, फलों, केला, phal, fruits
+SAY l4-fact
+  en: Our sweets and spicy snacks do not suit animals. We do not share them.
+  te: మన స్వీట్లు, కారం ఉన్న తిండి జంతువులకు సరిపడవు. వాటికి పెట్టం.
+  hi: हमारी मिठाई और मसालेदार चीज़ें जानवरों के लिए ठीक नहीं होतीं। हम उन्हें नहीं देते।
+ASK l4-name [name-it]
+  image: hen-grains
+  en: What does the hen eat?
+  te: కోడి ఏం తింటుంది?
+  hi: मुर्गी क्या खाती है?
+  accept-en: grains, grain, rice
+  accept-te: గింజలు, గింజ, ginjalu, grain
+  accept-hi: दाने, दाना, अनाज, daane, grain
+  answer: food-grain
+ASK l4-which [which-one]
+  image: bee
+  en: What does a bee drink?
+  te: తేనెటీగ ఏం తాగుతుంది?
+  hi: मधुमक्खी क्या पीती है?
+  accept-en: nectar, flower juice, honey
+  accept-te: పువ్వుల తేనె, తేనె, thene, nectar
+  accept-hi: फूलों का रस, रस, phoolon ka ras, nectar
+  answer: food-nectar
+  options: food-nectar, food-grass, food-grain
+ASK l4-match [match-it]
+  image: monkey
+  en: What does a monkey like to eat?
+  te: కోతికి ఏం తినడం ఇష్టం?
+  hi: बंदर को क्या खाना पसंद है?
+  accept-en: fruits, fruit, banana
+  accept-te: పండ్లు, పండు, అరటిపండు, pandlu, fruits
+  accept-hi: फल, फलों, केला, phal, fruits
+  answer: food-fruit
+  options: food-fruit, food-grass, food-nectar
+ASK l4-tos [true-or-silly]
+  en: A goat eats stones for lunch! True, or silly?
+  te: మేక మధ్యాహ్నం రాళ్ళు తింటుంది! నిజమా, లేక సిల్లీనా?
+  hi: बकरी दोपहर में पत्थर खाती है! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 05: Animals that help us ==
+SAY l5-intro
+  en: Milk in the morning, an egg at lunch. Some animals give us these.
+  te: ఉదయం పాలు, మధ్యాహ్నం గుడ్డు. కొన్ని జంతువులు మనకు ఇవి ఇస్తాయి.
+  hi: सुबह दूध, दोपहर में अंडा। कुछ जानवर हमें ये देते हैं।
+ITEM help-milk
+  image: milk
+  en: The cow gives us milk. Say: milk!
+  te: ఆవు మనకు పాలు ఇస్తుంది. చెప్పు: పాలు!
+  hi: गाय हमें दूध देती है। बोलो: दूध!
+  accept-en: milk
+  accept-te: పాలు, paalu, milk
+  accept-hi: दूध, doodh, milk
+ITEM help-eggs
+  image: egg
+  en: The hen gives us eggs. Say: eggs!
+  te: కోడి మనకు గుడ్లు ఇస్తుంది. చెప్పు: గుడ్లు!
+  hi: मुर्गी हमें अंडे देती है। बोलो: अंडे!
+  accept-en: egg, eggs
+  accept-te: గుడ్డు, గుడ్లు, guddu, egg
+  accept-hi: अंडा, अंडे, anda, egg
+ITEM help-honey
+  image: honey
+  en: Bees make honey for us. It is sweet! Say: honey!
+  te: తేనెటీగలు మనకు తేనె ఇస్తాయి. అది తీపిగా ఉంటుంది! చెప్పు: తేనె!
+  hi: मधुमक्खियाँ हमें शहद देती हैं। वह मीठा होता है! बोलो: शहद!
+  accept-en: honey
+  accept-te: తేనె, thene, honey
+  accept-hi: शहद, shahad, honey
+ITEM help-wool
+  image: wool
+  en: The sheep gives us wool for warm sweaters. Say: wool!
+  te: గొర్రె మనకు ఉన్ని ఇస్తుంది. ఉన్నితో వెచ్చని స్వెటర్లు చేస్తారు. చెప్పు: ఉన్ని!
+  hi: भेड़ हमें ऊन देती है। ऊन से गरम स्वेटर बनते हैं। बोलो: ऊन!
+  accept-en: wool
+  accept-te: ఉన్ని, unni, wool
+  accept-hi: ऊन, oon, wool
+SAY l5-fact
+  en: Next time you drink milk, say thank you to the cow.
+  te: ఈసారి పాలు తాగినప్పుడు ఆవుకు ధన్యవాదాలు చెప్పు.
+  hi: अगली बार दूध पियो तो गाय को धन्यवाद कहना।
+ASK l5-match [match-it]
+  image: hen
+  en: What does the hen give us?
+  te: కోడి మనకు ఏం ఇస్తుంది?
+  hi: मुर्गी हमें क्या देती है?
+  accept-en: egg, eggs
+  accept-te: గుడ్డు, గుడ్లు, guddu, egg
+  accept-hi: अंडा, अंडे, anda, egg
+  answer: help-eggs
+  options: help-eggs, help-milk, help-wool
+ASK l5-match2 [match-it]
+  image: sheep
+  en: What does the sheep give us?
+  te: గొర్రె మనకు ఏం ఇస్తుంది?
+  hi: भेड़ हमें क्या देती है?
+  accept-en: wool
+  accept-te: ఉన్ని, unni, wool
+  accept-hi: ऊन, oon, wool
+  answer: help-wool
+  options: help-wool, help-honey, help-milk
+ASK l5-which [which-one]
+  image: bee
+  en: What do bees give us?
+  te: తేనెటీగలు మనకు ఏం ఇస్తాయి?
+  hi: मधुमक्खियाँ हमें क्या देती हैं?
+  accept-en: honey
+  accept-te: తేనె, thene, honey
+  accept-hi: शहद, shahad, honey
+  answer: help-honey
+  options: help-honey, help-eggs, help-wool
+ASK l5-tos [true-or-silly]
+  en: Surya says a cow gives us eggs. True, or silly?
+  te: ఆవు మనకు గుడ్లు ఇస్తుంది అని సూర్య అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि गाय हमें अंडे देती है। सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 06: Being kind to animals ==
+SAY l6-intro
+  en: Now, being kind. A hot day, a thirsty bird, a street dog.
+  te: ఇప్పుడు దయగా ఉండటం. ఎండ రోజు, దాహంతో పక్షి, వీధి కుక్క.
+  hi: अब दया की बात। गरम दिन, प्यासी चिड़िया, गली का कुत्ता।
+ITEM kind-water
+  image: water-bowl
+  en: In summer, put a bowl of water out for street animals. Say: water bowl!
+  te: వేసవిలో వీధి జంతువుల కోసం గిన్నెలో నీళ్ళు పెడదాం. చెప్పు: నీళ్ళ గిన్నె!
+  hi: गरमी में गली के जानवरों के लिए कटोरे में पानी रखते हैं। बोलो: पानी का कटोरा!
+  accept-en: water bowl, bowl, water
+  accept-te: నీళ్ళ గిన్నె, గిన్నె, నీళ్ళు, neella ginne, water bowl
+  accept-hi: पानी का कटोरा, कटोरा, पानी, paani ka katora, bowl
+ITEM kind-birds
+  image: bird-water
+  en: Keep a pot of water for the birds. Birds get thirsty too. Say: water for birds!
+  te: పక్షుల కోసం ఒక కుండలో నీళ్ళు పెడదాం. పక్షులకూ దాహం వేస్తుంది. చెప్పు: పక్షులకు నీళ్ళు!
+  hi: चिड़ियों के लिए बर्तन में पानी रखते हैं। चिड़ियों को भी प्यास लगती है। बोलो: चिड़ियों के लिए पानी!
+  accept-en: water for birds, bird water, birds
+  accept-te: పక్షులకు నీళ్ళు, పక్షులు, pakshulu
+  accept-hi: चिड़ियों के लिए पानी, चिड़िया, chidiya
+ITEM kind-gentle
+  image: gentle-pat
+  en: Be gentle. We never pull a tail or throw a stone. Say: be gentle!
+  te: మెల్లగా ఉందాం. తోక లాగం, రాళ్ళు విసరం. చెప్పు: మెల్లగా!
+  hi: प्यार से रहते हैं। पूँछ नहीं खींचते, पत्थर नहीं फेंकते। बोलो: प्यार से!
+  accept-en: gentle, be gentle, kind
+  accept-te: మెల్లగా, ప్రేమగా, mellaga
+  accept-hi: प्यार से, धीरे से, pyaar se
+ITEM kind-adult
+  image: adult-and-child-animal
+  en: With a strange animal, stay with a grown-up. Do not touch it. Say: grown-up!
+  te: తెలియని జంతువు దగ్గర పెద్దవాళ్ళతో ఉందాం. దాన్ని ముట్టుకోం. చెప్పు: పెద్దవాళ్ళు!
+  hi: अनजान जानवर के पास बड़ों के साथ रहते हैं। उसे छूते नहीं। बोलो: बड़े!
+  accept-en: grown-up, grownup, elders
+  accept-te: పెద్దవాళ్ళు, పెద్దలు, peddavallu
+  accept-hi: बड़े, बड़ों, bade
+SAY l6-fact
+  en: Animals get thirsty and hungry, just like us. A little water helps.
+  te: జంతువులకు కూడా మనలాగే దాహం, ఆకలి వేస్తాయి. కొంచెం నీళ్ళు చాలు.
+  hi: जानवरों को भी हमारी तरह प्यास और भूख लगती है। थोड़ा पानी बहुत है।
+ASK l6-which [which-one]
+  en: What do we put out for birds in summer?
+  te: వేసవిలో పక్షుల కోసం ఏం పెడతాం?
+  hi: गरमी में चिड़ियों के लिए हम क्या रखते हैं?
+  accept-en: water for birds, bird water, birds
+  accept-te: పక్షులకు నీళ్ళు, పక్షులు, pakshulu
+  accept-hi: चिड़ियों के लिए पानी, चिड़िया, chidiya
+  answer: kind-birds
+  options: kind-birds, kind-gentle, kind-adult
+ASK l6-tos [true-or-silly]
+  en: Birds never get thirsty! True, or silly?
+  te: పక్షులకు ఎప్పుడూ దాహం వేయదు! నిజమా, లేక సిల్లీనా?
+  hi: चिड़ियों को कभी प्यास नहीं लगती! सच है या सिल्ली बात?
+  answer: silly
+ASK l6-talk [talk-time]
+  en: It is a hot afternoon. A thirsty dog sits near our gate. What can we do?
+  te: మధ్యాహ్నం ఎండగా ఉంది. మన గేటు దగ్గర దాహంతో కుక్క కూర్చుంది. మనం ఏం చేయగలం?
+  hi: दोपहर की गरमी है। हमारे गेट के पास एक प्यासा कुत्ता बैठा है। हम क्या कर सकते हैं?
+  ideas: put a bowl of water; ask a grown-up; do not scare it; నీళ్ళు పెడదాం; పెద్దవాళ్ళకు చెబుదాం; पानी रखें; बड़ों को बताएँ
+
+== REVIEW: Animal homes and food ==
+SAY review-intro
+  en: Last round: homes and food. Listen carefully.
+  te: ఆఖరి రౌండ్: ఇళ్ళు, ఆహారం. బాగా విను.
+  hi: आख़िरी दौर: घर और खाना। ध्यान से सुनो।
+ASK r-match [match-it]
+  en: Where does the bee live?
+  te: తేనెటీగ ఎక్కడ ఉంటుంది?
+  hi: मधुमक्खी कहाँ रहती है?
+  accept-en: hive, bee hive, beehive
+  accept-te: తేనెతుట్టె, తుట్టె, thenetutte, hive
+  accept-hi: छत्ता, मधुमक्खी का छत्ता, chhatta, hive
+  answer: home-hive
+  options: home-hive, home-pond, home-shed
+ASK r-match2 [match-it]
+  en: Where does the fish live?
+  te: చేప ఎక్కడ ఉంటుంది?
+  hi: मछली कहाँ रहती है?
+  accept-en: pond, water, lake
+  accept-te: చెరువు, నీళ్ళు, cheruvu, pond
+  accept-hi: तालाब, पानी, talab, pond
+  answer: home-pond
+  options: home-pond, home-nest, home-den
+ASK r-sort [sort-it]
+  en: Does a goat eat plants, meat, or both?
+  te: మేక మొక్కలు తింటుందా, మాంసం తింటుందా, రెండూనా?
+  hi: बकरी पौधे खाती है, माँस खाती है, या दोनों?
+  accept-en: plant eaters, grass eaters
+  accept-te: మొక్కలు తినేవి, గడ్డి తినేవి, mokkalu tinevi
+  accept-hi: पौधे खाने वाले, शाकाहारी, paudhe khane wale
+  answer: eat-plants
+  options: eat-plants, eat-meat, eat-both
+ASK r-which [which-one]
+  en: What does the sheep give us?
+  te: గొర్రె మనకు ఏం ఇస్తుంది?
+  hi: भेड़ हमें क्या देती है?
+  accept-en: wool
+  accept-te: ఉన్ని, unni, wool
+  accept-hi: ऊन, oon, wool
+  answer: help-wool
+  options: help-wool, help-milk, help-eggs
+ASK r-tos [true-or-silly]
+  en: Hens give us eggs. True, or silly?
+  te: కోళ్ళు మనకు గుడ్లు ఇస్తాయి. నిజమా, లేక సిల్లీనా?
+  hi: मुर्गियाँ हमें अंडे देती हैं। सच है या सिल्ली बात?
+  answer: true
+ASK r-find [show-and-find]
+  en: Find a bowl at home that can hold water for birds. Tell me!
+  te: పక్షులకు నీళ్ళు పెట్టడానికి ఇంట్లో ఒక గిన్నె వెతుకు. చెప్పు!
+  hi: पक्षियों के पानी के लिए घर में एक कटोरा ढूँढो। बताओ!
+  ideas: steel bowl, plastic bowl, clay pot, old plate, tub; గిన్నె, కుండ, ప్లేటు; कटोरा, मिट्टी का बर्तन, थाली
+ASK r-talk [talk-time]
+  en: Which animal home do you like most? Tell me!
+  te: నీకు ఏ జంతువు ఇల్లు ఎక్కువ ఇష్టం? చెప్పు!
+  hi: तुम्हें किस जानवर का घर सबसे अच्छा लगता है? बताओ!
+  ideas: any home: nest, hive, burrow, den, web, anthill; friend says one nice thing about it
+SAY review-outro
+  en: Put out water for the birds today. Next time, tell me who came to drink.
+  te: ఈ రోజు పక్షులకు నీళ్ళు పెట్టు. ఇంకోసారి ఎవరు తాగడానికి వచ్చారో చెప్పు.
+  hi: आज चिड़ियों के लिए पानी रखो। अगली बार बताना कि कौन पीने आया।

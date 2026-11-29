@@ -1,0 +1,288 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-holi
+TITLE-EN: Holi, the festival of colours
+TITLE-TE: హోలీ, రంగుల పండుగ
+TITLE-HI: होली, रंगों का त्योहार
+AGES: 3-8
+AREA: festivals
+MONTHS: mar
+DAY: fri
+TRADITION: hindu
+REGION: all
+GOAL: The child can name Holi things (gulal, pichkari, gujiya, the Holika fire), tell the gentle story of Prahlad, and say how to play Holi safely and kindly.
+ACTIVITIES: name-it which-one true-or-silly talk-time plan-it story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Holi comes on the full-moon day of the month Phalguna, so the date moves every year. Check the calendar and never say a date.
+  - Holika Dahan, the bonfire, is the night before Holi. Only grown-ups light and tend the fire. Children watch from far away. Say this every time the fire comes up.
+  - Safe play: dry natural colours (from flowers, turmeric, beetroot), keep colour away from eyes and mouth, and always ask before putting colour on someone. A child who does not want colour is respected.
+  - Thandai is a grown-up drink. We only name it; we never suggest a child drink it.
+  - The story is told gently. The king is "cross", never cruel; there is no burning described. We only say "the fire could not touch Prahlad". If a child asks about Holika, say her unkind plan did not work and the story remembers Prahlad's faith.
+  - People in many parts of India celebrate Holi; in Telangana and Andhra it is also called కాముని పున్నమి in some places. Talk about "families who celebrate Holi", never as better than another festival.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Holi is coming ==
+SAY intro
+  en: Red, yellow, green and pink. Holi, the festival of colours, is coming. Which colour shall we pick first?
+  te: ఎరుపు, పసుపు, ఆకుపచ్చ, గులాబీ. రంగుల పండుగ హోలీ వస్తోంది. ముందు ఏ రంగు తీసుకుందాం?
+  hi: लाल, पीला, हरा और गुलाबी। रंगों का त्योहार होली आ रहा है। सबसे पहले कौन-सा रंग उठाएँ?
+KIND cheer
+  en: You remembered that. Your answer is as bright as gulal.
+  te: నువ్వు గుర్తుపెట్టుకున్నావు. నీ జవాబు గులాల్ లాగా మెరిసింది.
+  hi: तुम्हें याद रहा। तुम्हारा जवाब गुलाल जैसा चमका।
+KIND retry
+  en: Almost there. Look at the colours in the picture. What do you see?
+  te: దాదాపు వచ్చేసింది. బొమ్మలో రంగులు చూడు. ఏం కనిపిస్తోంది?
+  hi: बस पास ही हो। तस्वीर के रंग देखो। क्या दिख रहा है?
+
+== LESSON 01: What is Holi? ==
+SAY l1-what
+  en: Holi is a happy festival of colours. Friends throw soft colour powder and laugh together.
+  te: హోలీ రంగుల సంతోషాల పండుగ. స్నేహితులు మెత్తటి రంగుల పొడి చల్లుకుని కలిసి నవ్వుకుంటారు.
+  hi: होली रंगों का खुशियों भरा त्योहार है। दोस्त एक-दूसरे पर रंग लगाते हैं और साथ में हँसते हैं।
+SAY l1-when
+  en: Holi comes in spring, on a full-moon day. The night before, there is a big fire called Holika.
+  te: హోలీ వసంత కాలంలో, పౌర్ణమి రోజు వస్తుంది. ముందు రాత్రి హోలిక అనే పెద్ద మంట వేస్తారు.
+  hi: होली बसंत में, पूर्णिमा के दिन आती है। उससे पहली रात होलिका की बड़ी आग जलाई जाती है।
+SAY l1-why
+  en: Holi says: goodness wins, and spring is here. It is also a day to be friends again.
+  te: మంచే గెలుస్తుంది, వసంతం వచ్చింది అని హోలీ చెబుతుంది. అందరం మళ్ళీ స్నేహంగా కలిసే రోజు కూడా.
+  hi: होली कहती है: अच्छाई जीतती है, और बसंत आ गया है। यह फिर से दोस्त बनने का दिन भी है।
+SAY l1-who
+  en: Families who celebrate Holi play it all over India, in towns and villages. Friends from every home often join in.
+  te: హోలీ జరుపుకునే కుటుంబాలు దేశమంతా, ఊళ్ళలో, పట్టణాల్లో ఆడుకుంటారు. చుట్టుపక్కల స్నేహితులు కూడా కలుస్తారు.
+  hi: होली मनाने वाले परिवार पूरे भारत में, शहरों और गाँवों में होली खेलते हैं। आस-पड़ोस के दोस्त भी साथ आ जाते हैं।
+ITEM gulal
+  image: gulal
+  en: This is gulal, soft dry colour powder. Pink, green, yellow, so pretty!
+  te: ఇది గులాల్, మెత్తటి పొడి రంగు. గులాబీ, ఆకుపచ్చ, పసుపు, ఎంత అందంగా ఉందో!
+  hi: यह गुलाल है, नरम सूखा रंग। गुलाबी, हरा, पीला, कितना सुंदर!
+  accept-en: gulal, colour, colours, color, colors, colour powder, powder, rang
+  accept-te: గులాల్, రంగు, రంగులు, రంగుల పొడి, పొడి, gulal, rangu, rangulu
+  accept-hi: गुलाल, रंग, रंगों, अबीर, gulal, rang, abeer
+ITEM pichkari
+  image: pichkari
+  en: This is a pichkari, a water squirter. Squeeze it and whoosh, coloured water comes out!
+  te: ఇది పిచ్కారీ. నొక్కితే చాలు, రంగు నీళ్ళు బుస్సున వస్తాయి!
+  hi: यह पिचकारी है। दबाओ, और फुर्र से रंग वाला पानी निकलता है!
+  accept-en: pichkari, water gun, squirter, water squirter, spray
+  accept-te: పిచ్కారీ, పిచ్కారి, పిచికారి, pichkari, water gun
+  accept-hi: पिचकारी, पिचकारियाँ, pichkari, water gun
+ITEM gujiya
+  image: gujiya
+  en: This is a gujiya, a sweet made for Holi. It is crispy outside, with a sweet filling inside.
+  te: ఇది గుజియా, హోలీకి చేసే తీపి. బయట కరకరలాడుతుంది, లోపల తియ్యటి పూర్ణం ఉంటుంది.
+  hi: यह गुझिया है, होली की मिठाई। बाहर से कुरकुरी, अंदर मीठा भरावन।
+  accept-en: gujiya, gujia, sweet, karanji, kajjikayalu
+  accept-te: గుజియా, కజ్జికాయ, కజ్జికాయలు, స్వీట్, తీపి, gujiya, kajjikaya
+  accept-hi: गुझिया, गुजिया, मिठाई, gujiya, gujia, mithai
+ITEM holika-bonfire
+  image: holika-bonfire
+  en: This is the Holika fire, the night before Holi. Grown-ups light it. We watch from far away.
+  te: ఇది హోలిక మంట, హోలీ ముందు రాత్రి. పెద్దవాళ్ళు వెలిగిస్తారు. మనం దూరం నుండి చూస్తాం.
+  hi: यह होलिका की आग है, होली से पहली रात। बड़े लोग इसे जलाते हैं। हम दूर से देखते हैं।
+  accept-en: fire, bonfire, holika, holika fire, holika dahan
+  accept-te: మంట, హోలిక, హోలిక మంట, కాముని మంట, manta, holika
+  accept-hi: आग, होलिका, होलिका दहन, होली की आग, aag, holika
+ITEM natural-colours
+  image: natural-colours
+  en: These colours are made from flowers, turmeric and beetroot. They are gentle on our skin.
+  te: ఈ రంగులు పూలు, పసుపు, బీట్‌రూట్‌తో చేసినవి. మన చర్మానికి మెత్తగా ఉంటాయి.
+  hi: ये रंग फूलों, हल्दी और चुकंदर से बने हैं। ये हमारी त्वचा के लिए अच्छे हैं।
+  accept-en: natural colours, colours, flower colours, colour, turmeric, haldi
+  accept-te: రంగులు, పూల రంగులు, సహజ రంగులు, పసుపు, rangulu, pasupu
+  accept-hi: रंग, फूलों के रंग, प्राकृतिक रंग, हल्दी, rang, haldi
+ITEM flower
+  image: flower
+  en: This is a flower. Long ago, people made Holi colours from orange flowers.
+  te: ఇది పువ్వు. ఎప్పుడో పూర్వం, నారింజ రంగు పూలతో హోలీ రంగులు చేసేవాళ్ళు.
+  hi: यह फूल है। बहुत पहले लोग नारंगी फूलों से होली के रंग बनाते थे।
+  accept-en: flower, flowers, marigold
+  accept-te: పువ్వు, పూలు, పువ్వులు, బంతి పువ్వు, puvvu, poolu
+  accept-hi: फूल, फूलों, गेंदा, phool
+ITEM holi-play
+  image: holi-play
+  en: Look, children playing Holi! Colourful faces and big smiles everywhere.
+  te: చూడు, పిల్లలు హోలీ ఆడుతున్నారు! అంతా రంగుల ముఖాలు, పెద్ద పెద్ద నవ్వులు.
+  hi: देखो, बच्चे होली खेल रहे हैं! हर तरफ़ रंग-बिरंगे चेहरे और बड़ी-बड़ी मुस्कान।
+  accept-en: holi, playing holi, children, kids, colours, playing
+  accept-te: హోలీ, హోలీ ఆట, పిల్లలు, రంగులు, holi, pillalu
+  accept-hi: होली, होली खेलना, बच्चे, रंग, holi, bachche
+ASK l1-name [name-it]
+  image: pichkari
+  en: What is this? We fill it with coloured water.
+  te: ఇది ఏమిటి? దీంట్లో రంగు నీళ్ళు నింపుతాం.
+  hi: यह क्या है? इसमें रंग वाला पानी भरते हैं।
+  answer: pichkari
+ASK l1-which [which-one]
+  en: Crispy outside, sweet inside. Which one is the Holi sweet? Show me.
+  te: బయట కరకరలాడుతూ, లోపల తియ్యగా. హోలీ తీపి ఏది? చూపించు.
+  hi: बाहर से कुरकुरी, अंदर से मीठी। होली की मिठाई कौन-सी है? दिखाओ।
+  answer: gujiya
+  options: gulal, gujiya, pichkari
+ASK l1-tos [true-or-silly]
+  en: On Holi, we ask a friend before putting colour on them. True, or silly?
+  te: హోలీలో స్నేహితుడికి రంగు పూసే ముందు అడుగుతాం. నిజమా, లేక సిల్లీనా?
+  hi: होली पर किसी दोस्त को रंग लगाने से पहले पूछते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What we do at home ==
+SAY l2-food
+  en: At home there are gujiyas and other sweets. Grown-ups drink cool thandai, a milky drink with nuts.
+  te: ఇంట్లో గుజియాలు, ఇంకా ఎన్నో తీపి వంటలు. పెద్దవాళ్ళు చల్లటి ఠండాయి తాగుతారు, అది పాలు, గింజలతో చేసే పానీయం.
+  hi: घर में गुझिया और दूसरी मिठाइयाँ बनती हैं। बड़े लोग ठंडी ठंडाई पीते हैं, दूध और मेवे वाला पेय।
+SAY l2-clothes
+  en: For Holi we wear old clothes, often white. By evening, they look like a rainbow!
+  te: హోలీకి పాత బట్టలు, చాలా సార్లు తెల్లవి వేసుకుంటాం. సాయంత్రానికి అవి ఇంద్రధనుస్సులా అయిపోతాయి!
+  hi: होली पर हम पुराने कपड़े पहनते हैं, अक्सर सफ़ेद। शाम तक वे इंद्रधनुष जैसे हो जाते हैं!
+SAY l2-safe
+  en: We play with dry, natural colours. We keep colour away from eyes and mouth.
+  te: పొడి, సహజ రంగులతో ఆడుకుంటాం. రంగు కళ్ళలోకి, నోట్లోకి పోకుండా చూసుకుంటాం.
+  hi: हम सूखे, प्राकृतिक रंगों से खेलते हैं। रंग को आँखों और मुँह से दूर रखते हैं।
+SAY l2-ask
+  en: Before we put colour on someone, we ask, "Can I?" If they say no, that is okay.
+  te: ఎవరికైనా రంగు పూసే ముందు "పూయనా?" అని అడుగుతాం. వద్దంటే, పర్వాలేదు.
+  hi: किसी को रंग लगाने से पहले पूछते हैं, "लगा दूँ?" अगर वे मना करें, तो कोई बात नहीं।
+SAY l2-visit
+  en: We visit friends and neighbours, put a little colour on cheeks and say "Happy Holi!"
+  te: స్నేహితుల ఇంటికి, పక్కింటి వాళ్ళ దగ్గరికి వెళ్తాం. బుగ్గలకి కొంచెం రంగు పూసి "హ్యాపీ హోలీ!" అంటాం.
+  hi: हम दोस्तों और पड़ोसियों के घर जाते हैं, गालों पर थोड़ा रंग लगाते हैं और कहते हैं, "होली मुबारक!"
+SAY l2-songs
+  en: People sing Holi songs and dance to the dhol. Then everyone has a long bath!
+  te: హోలీ పాటలు పాడుతూ, డోలు మోతకి డాన్స్ చేస్తారు. తర్వాత అందరూ బాగా స్నానం చేస్తారు!
+  hi: लोग होली के गीत गाते हैं और ढोल पर नाचते हैं। फिर सब खूब देर तक नहाते हैं!
+ASK l2-talk [talk-time]
+  en: Which colour do you like most for Holi? What does it remind you of: a flower, a mango, the sky?
+  te: హోలీకి నీకు ఏ రంగు ఎక్కువ ఇష్టం? అది నీకు దేన్ని గుర్తు చేస్తుంది: పువ్వు, మామిడి, ఆకాశం?
+  hi: होली के लिए तुम्हें कौन-सा रंग सबसे अच्छा लगता है? वह तुम्हें किसकी याद दिलाता है: फूल, आम या आसमान?
+  ideas: red, pink, yellow, green, blue, orange, all colours; any colour is a good answer; ask what it reminds them of (flowers, mango, sky)
+ASK l2-plan [plan-it]
+  en: Getting ready for Holi. Old clothes, playing with colours, a bath. What comes first?
+  te: హోలీకి తయారవుదాం. పాత బట్టలు, రంగులతో ఆట, స్నానం. ముందు ఏది?
+  hi: होली की तैयारी। पुराने कपड़े, रंगों से खेलना, नहाना। सबसे पहले क्या?
+  answer: old clothes
+  options: old clothes, play with colours, bath
+  ideas: old clothes first, then play with colours, then a bath at the end
+
+== STORY: fest-holi-prahlad ==
+TITLE-EN: Prahlad and the magic shawl
+TITLE-TE: ప్రహ్లాదుడు, మాయ శాలువా
+TITLE-HI: प्रह्लाद और जादुई चादर
+AGES: 4-8
+VALUE: faith; goodness wins; being gentle and brave
+SOURCE: Vishnu Purana and Bhagavata Purana (Prahlad and Hiranyakashipu); the Holika episode as told in popular Holi tradition, retold gently
+PAGE 01
+  image: fest-holi-prahlad-p01
+  en: Long ago there was a proud king called Hiranyakashipu. He wanted everyone to pray only to him.
+  te: చాలా కాలం క్రితం హిరణ్యకశిపుడు అనే గర్వం ఉన్న రాజు ఉండేవాడు. అందరూ తననే పూజించాలని అనుకునేవాడు.
+  hi: बहुत पहले हिरण्यकशिपु नाम का एक घमंडी राजा था। वह चाहता था कि सब सिर्फ़ उसी की पूजा करें।
+PAGE 02
+  image: fest-holi-prahlad-p02
+  en: The king had a little son named Prahlad. Prahlad was kind and gentle. Every day he said, "Narayana, Narayana."
+  te: రాజుకి ప్రహ్లాదుడు అనే చిన్న కొడుకు ఉండేవాడు. ప్రహ్లాదుడు చాలా మంచివాడు, సౌమ్యుడు. రోజూ "నారాయణ, నారాయణ" అనేవాడు.
+  hi: राजा का एक छोटा बेटा था, प्रह्लाद। प्रह्लाद दयालु और शांत था। वह हर दिन कहता, "नारायण, नारायण।"
+PAGE 03
+  image: fest-holi-prahlad-p03
+  en: The king was cross. "Stop saying that name!" Prahlad folded his hands. "Father, I love Narayana. He is in my heart."
+  te: రాజుకి కోపం వచ్చింది. "ఆ పేరు అనకు!" ప్రహ్లాదుడు చేతులు జోడించాడు. "నాన్నా, నాకు నారాయణుడంటే ప్రేమ. ఆయన నా మనసులో ఉన్నాడు."
+  hi: राजा नाराज़ हो गया। "वह नाम मत लो!" प्रह्लाद ने हाथ जोड़े। "पिताजी, मुझे नारायण से प्यार है। वे मेरे मन में हैं।"
+PAGE 04
+  image: fest-holi-prahlad-p04
+  en: The king's sister, Holika, had a magic shawl. Fire could not touch the one who wore it.
+  te: రాజు చెల్లెలు హోలికకి ఒక మాయ శాలువా ఉండేది. అది కప్పుకున్న వాళ్ళని మంట తాకలేదు.
+  hi: राजा की बहन होलिका के पास एक जादुई चादर थी। जो उसे ओढ़ता, आग उसे छू नहीं पाती।
+PAGE 05
+  image: fest-holi-prahlad-p05
+  en: Holika wrapped the shawl around herself. She sat with Prahlad near a big fire. Prahlad was not afraid. He closed his eyes and said, "Narayana."
+  te: హోలిక శాలువా కప్పుకుని, ప్రహ్లాదుడిని తీసుకుని పెద్ద మంట దగ్గర కూర్చుంది. ప్రహ్లాదుడు భయపడలేదు. కళ్ళు మూసుకుని "నారాయణ" అన్నాడు.
+  hi: होलिका ने चादर ओढ़ ली और प्रह्लाद को लेकर बड़ी आग के पास बैठ गई। प्रह्लाद डरा नहीं। उसने आँखें बंद कीं और कहा, "नारायण।"
+PAGE 06
+  image: fest-holi-prahlad-p06
+  en: Whoosh! A wind blew. The magic shawl flew off Holika and wrapped around Prahlad. The fire could not touch Prahlad.
+  te: వూష్! ఒక గాలి వీచింది. మాయ శాలువా హోలిక మీద నుండి ఎగిరి ప్రహ్లాదుడిని కప్పేసింది. మంట ప్రహ్లాదుడిని తాకలేకపోయింది.
+  hi: फुर्र! हवा चली। जादुई चादर होलिका से उड़कर प्रह्लाद पर लिपट गई। आग प्रह्लाद को छू भी नहीं पाई।
+PAGE 07
+  image: fest-holi-prahlad-p07
+  en: Prahlad walked out safe and smiling. Holika's unkind plan did not work. Goodness won!
+  te: ప్రహ్లాదుడు క్షేమంగా, నవ్వుతూ బయటికి వచ్చాడు. హోలిక చెడ్డ ఆలోచన పని చేయలేదు. మంచే గెలిచింది!
+  hi: प्रह्लाद सुरक्षित और मुस्कुराता हुआ बाहर आ गया। होलिका की बुरी चाल काम नहीं आई। अच्छाई जीत गई!
+PAGE 08
+  image: fest-holi-prahlad-p08
+  en: So every year, the night before Holi, people light the Holika fire. They remember: goodness wins. Next morning, the colours come out!
+  te: అందుకే ప్రతి ఏడాది హోలీ ముందు రాత్రి హోలిక మంట వేస్తారు. మంచే గెలుస్తుందని గుర్తు చేసుకుంటారు. మర్నాడు పొద్దున్న రంగులే రంగులు!
+  hi: इसीलिए हर साल होली से पहली रात लोग होलिका जलाते हैं। वे याद करते हैं: अच्छाई जीतती है। अगली सुबह, रंग ही रंग!
+ASK hp-name [story-ask]
+  en: What name did Prahlad say every day?
+  te: ప్రహ్లాదుడు రోజూ ఏ పేరు చెప్పేవాడు?
+  hi: प्रह्लाद हर दिन कौन-सा नाम लेता था?
+  answer: Narayana
+  accept-en: narayana, narayan, vishnu, god, hari
+  accept-te: నారాయణ, నారాయణుడు, విష్ణువు, దేవుడు, హరి, narayana, vishnu
+  accept-hi: नारायण, विष्णु, भगवान, हरि, narayan, vishnu
+ASK hp-shawl [story-ask]
+  en: What flew off Holika and wrapped around Prahlad?
+  te: హోలిక మీద నుండి ఎగిరి ప్రహ్లాదుడిని కప్పింది ఏమిటి?
+  hi: होलिका से उड़कर प्रह्लाद पर क्या लिपट गया?
+  answer: shawl
+  accept-en: shawl, the shawl, magic shawl, cloth, blanket, chadar
+  accept-te: శాలువా, శాలువ, మాయ శాలువా, బట్ట, దుప్పటి, shaluva, shawl
+  accept-hi: चादर, जादुई चादर, शॉल, दुपट्टा, chadar, shawl
+ASK hp-why [story-why]
+  en: Prahlad was not afraid near the fire. Why do you think he felt brave?
+  te: మంట దగ్గర ప్రహ్లాదుడు భయపడలేదు. వాడికి అంత ధైర్యం ఎందుకు వచ్చింది అని నువ్వు అనుకుంటున్నావు?
+  hi: आग के पास प्रह्लाद डरा नहीं। तुम्हें क्या लगता है, उसे इतनी हिम्मत क्यों थी?
+  ideas: he trusted Narayana; God was in his heart; he believed goodness keeps us safe; he prayed; he knew he was doing nothing bad; love makes us brave
+CHILD-ASKS hp-q-holika
+  q-en: What happened to Holika?
+  q-te: హోలికకి ఏమైంది?
+  q-hi: होलिका का क्या हुआ?
+  a-en: Her magic shawl flew away, and her unkind plan did not work. The story does not talk much about her. It remembers Prahlad, who stayed kind and brave.
+  a-te: ఆమె మాయ శాలువా ఎగిరిపోయింది, ఆమె చెడ్డ ఆలోచన పని చేయలేదు. కథ ఆమె గురించి ఎక్కువ చెప్పదు. మంచిగా, ధైర్యంగా ఉన్న ప్రహ్లాదుడినే గుర్తు చేసుకుంటుంది.
+  a-hi: उसकी जादुई चादर उड़ गई, और उसकी बुरी चाल काम नहीं आई। कहानी उसके बारे में ज़्यादा नहीं बताती। वह प्रह्लाद को याद करती है, जो दयालु और बहादुर बना रहा।
+CHILD-ASKS hp-q-fire
+  q-en: Can I go near the Holika fire?
+  q-te: నేను హోలిక మంట దగ్గరికి వెళ్ళొచ్చా?
+  q-hi: क्या होलिका की आग के पास जाना ठीक है?
+  a-en: We watch it from far away, holding a grown-up's hand. Fire is hot, so only grown-ups go close. Watching the sparks from far is lovely too!
+  a-te: పెద్దవాళ్ళ చేయి పట్టుకుని దూరం నుండే చూద్దాం. మంట చాలా వేడి, అందుకే పెద్దవాళ్ళే దగ్గరికి వెళ్తారు. దూరం నుండి నిప్పురవ్వలు చూడటం కూడా బాగుంటుంది!
+  a-hi: हम किसी बड़े का हाथ पकड़कर दूर से ही देखते हैं। आग बहुत गरम होती है, इसलिए सिर्फ़ बड़े लोग पास जाते हैं। दूर से चिंगारियाँ देखना भी बहुत अच्छा लगता है!
+CHILD-ASKS hp-q-king
+  q-en: Why was the king so cross?
+  q-te: రాజుకి అంత కోపం ఎందుకు?
+  q-hi: राजा को इतना गुस्सा क्यों था?
+  a-en: He was very proud. He wanted everyone to think he was the greatest. But Prahlad knew that love and goodness are bigger than being proud.
+  a-te: అతనికి చాలా గర్వం. తనే అందరికంటే గొప్పవాడినని అందరూ అనుకోవాలనుకున్నాడు. కానీ గర్వం కంటే ప్రేమ, మంచితనమే గొప్పవని ప్రహ్లాదుడికి తెలుసు.
+  a-hi: वह बहुत घमंडी था। वह चाहता था कि सब उसे ही सबसे बड़ा मानें। पर प्रह्लाद जानता था कि घमंड से बड़ा प्यार और अच्छाई है।
+CHILD-ASKS hp-q-colours
+  q-en: Why do we play with colours the next day?
+  q-te: మర్నాడు రంగులతో ఎందుకు ఆడుకుంటాం?
+  q-hi: अगले दिन रंगों से क्यों खेलते हैं?
+  a-en: Because we are happy that goodness won, and spring has come with flowers of every colour. Colours make everyone smile together.
+  a-te: మంచి గెలిచిందని సంతోషంతో, రంగురంగుల పూలతో వసంతం వచ్చిందని. రంగులు అందరినీ కలిపి నవ్విస్తాయి.
+  a-hi: क्योंकि हम खुश हैं कि अच्छाई जीती, और हर रंग के फूलों के साथ बसंत आया है। रंग सबको साथ में हँसाते हैं।
+CONTEXT:
+Hiranyakashipu is a proud king who wants everyone to worship only him. His little son Prahlad is gentle and prays to Narayana (Vishnu) every day. The king is cross and tells him to stop; Prahlad politely says Narayana is in his heart. The king's sister Holika has a magic shawl that keeps fire away from whoever wears it. She wraps it around herself and sits with Prahlad near a big fire. Prahlad is calm and says Narayana's name; a wind blows the shawl off Holika and onto Prahlad, and the fire cannot touch him. He walks out safe; Holika's unkind plan does not work. That is why the Holika fire is lit the night before Holi, and colours follow the next morning. The value is faith, gentleness and that goodness wins. Words to use: proud, cross, kind, brave, shawl, Narayana, goodness. Topics to avoid: any burning, pain or death; the king's other attempts to hurt Prahlad; Narasimha and the king's end; calling any real person a demon; anything that makes fire seem like a toy. Always add that only grown-ups go near fire.
+changed: in the Puranas the king tries many ways to harm Prahlad and Holika perishes in the fire; here only the shawl episode is told, the king is only "cross", and Holika's end is not described.
+
+== REVIEW: Holi ==
+ASK r-name [name-it]
+  image: gulal
+  en: What is this soft colour powder called?
+  te: ఈ మెత్తటి రంగుల పొడిని ఏమంటారు?
+  hi: इस नरम रंग वाले पाउडर को क्या कहते हैं?
+  answer: gulal
+ASK r-which [which-one]
+  en: Which one is the Holika fire? Show me!
+  te: హోలిక మంట ఏది? చూపించు!
+  hi: होलिका की आग कौन-सी है? दिखाओ!
+  answer: holika-bonfire
+  options: gujiya, holika-bonfire, pichkari
+ASK r-tos [true-or-silly]
+  en: On Holi, we put colour in a friend's eyes. True, or silly?
+  te: హోలీలో స్నేహితుడి కళ్ళలో రంగు వేస్తాం. నిజమా, లేక సిల్లీనా?
+  hi: होली पर दोस्त की आँखों में रंग डालते हैं। सच है या सिल्ली बात?
+  answer: silly
+ASK r-talk [talk-time]
+  en: Who would you like to play Holi with? And what will you ask before putting colour on them?
+  te: నువ్వు ఎవరితో హోలీ ఆడాలనుకుంటున్నావు? వాళ్ళకి రంగు పూసే ముందు ఏమని అడుగుతావు?
+  hi: तुम्हें किसके साथ होली खेलना अच्छा लगेगा? रंग लगाने से पहले उनसे क्या पूछें?
+  ideas: Amma, Nanna, brother, sister, friends, cousins, grandparents, neighbours; remind gently to ask first before putting colour

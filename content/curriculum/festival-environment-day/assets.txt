@@ -1,0 +1,73 @@
+# Assets for festival-environment-day. Format: ../README.txt
+
+IMAGE tree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one green leafy tree with a brown trunk, plain light background (real photo: own photo or a free-licence site such as Pexels or Unsplash; note the source)
+
+IMAGE sapling
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small Indian child kneeling and pressing soil around a little green sapling in a fresh hole, a small watering can beside it, plain light background (real photo: free-licence site with clear consent, note the source)
+
+IMAGE cloth-bag
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a simple cotton or jute cloth shopping bag with two handles, a few vegetables peeping out of the top, plain light background (real photo: own photo or a free-licence site such as Pexels or Unsplash; note the source)
+
+IMAGE tap
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a water tap with a drop of water
+
+IMAGE park
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a green Indian park with a slide, swings, trees and children playing, drawn in the Chikuu style, plain light background
+
+IMAGE bird-water-bowl
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a shallow clay bowl of water on a wall in the sun, two sparrows drinking and splashing at its edge, plain light background (real photo: own photo or a free-licence site such as Pexels or Unsplash; note the source)
+
+IMAGE fest-environment-thimmakka-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a small village in Karnataka with tiled houses and coconut palms, a kind village woman in a simple saree and her husband in a white dhoti and turban walking to work together in the morning, gentle bright storybook style
+
+IMAGE fest-environment-thimmakka-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a long dusty road under a hot sun with no trees at all, the couple standing at its side, the woman pointing along the road with a hopeful smile, gentle bright storybook style
+
+IMAGE fest-environment-thimmakka-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the couple planting a row of little banyan saplings along the roadside, each sapling ringed with thorny branches, a curious goat watching from a distance, gentle bright storybook style
+
+IMAGE fest-environment-thimmakka-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the woman carrying a clay water pot on her head and the man carrying two pots, walking along the road to water a row of small saplings, gentle bright storybook style
+
+IMAGE fest-environment-thimmakka-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: a long road lined on both sides with huge green banyan trees with hanging roots, travellers resting in the cool shade, birds in the branches, an older Thimmakka smiling among them, gentle bright storybook style
+
+IMAGE fest-environment-thimmakka-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: a very old, smiling Thimmakka in a simple saree with a green shawl, standing proudly under a great banyan tree, children around her watering little new saplings, gentle bright storybook style

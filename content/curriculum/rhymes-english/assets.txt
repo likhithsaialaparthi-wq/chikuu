@@ -1,0 +1,151 @@
+# Assets for rhymes-english. Format: ../README.txt
+
+IMAGE rhyme-en-twinkle
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a child at a window at night looking up at one big twinkling star high in a dark blue sky
+
+IMAGE rhyme-en-baa-baa
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a friendly black sheep beside three full bags of soft wool on a green field
+
+IMAGE rhyme-en-humpty
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a smiling egg-shaped Humpty Dumpty sitting on a low brick wall, friendly people and horses nearby, gentle and cheerful, nothing broken
+
+IMAGE rhyme-en-rain
+  kind: scene
+  graphic: yes
+  real: no
+  shows: two children at a doorway watching rain fall, toys ready to play outside, a small sun peeping from the clouds
+
+IMAGE rhyme-en-johny
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a small boy laughing with his father in a kitchen, a sugar bowl on the table, warm and playful
+
+IMAGE rhyme-en-hickory
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a tall old clock with a small grey mouse running up its side
+
+IMAGE rhyme-en-row-boat
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a child rowing a small wooden boat down a calm stream, trees and birds on the banks
+
+IMAGE rhyme-en-macdonald
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a cheerful old farmer on a farm with a cow, a hen, a goat and a red barn
+
+IMAGE rhyme-en-head-toes
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a child touching head, shoulders, knees and toes in four small pictures, one after another
+
+IMAGE rhyme-en-hot-buns
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a friendly baker with a tray of round hot buns with a cross on top, steam rising
+
+IMAGE star
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one bright yellow star with five points, twinkling on a dark blue night sky
+
+IMAGE sheep
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly sheep, whole body, side view, plain light background
+
+IMAGE egg
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one white egg
+
+IMAGE rain
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian street on a rainy day, grey clouds, falling rain and puddles, a child in a raincoat splashing, cheerful
+
+IMAGE sugar
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small bowl of white sugar with a spoon, plain light background
+
+IMAGE clock
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round wall clock with big clear numbers and two hands, plain light background
+
+IMAGE boat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small wooden boat on a river
+
+IMAGE cow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white Indian cow standing in a village
+
+IMAGE head
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child, head and shoulders, a small star marking the head, plain light background
+
+IMAGE hot-cross-bun
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one round brown bun with a white cross on top, plain light background
+
+RECORD sing-twinkle
+  what: sung recording of Twinkle, Twinkle, Little Star, traditional tune
+
+RECORD sing-baa-baa
+  what: sung recording of Baa, Baa, Black Sheep, traditional tune
+
+RECORD sing-humpty
+  what: sung recording of Humpty Dumpty, traditional tune
+
+RECORD sing-rain
+  what: sung recording of Rain, Rain, Go Away, traditional tune
+
+RECORD sing-johny
+  what: sung recording of Johny, Johny, Yes Papa, traditional tune
+
+RECORD sing-hickory
+  what: sung recording of Hickory Dickory Dock, traditional tune
+
+RECORD sing-row-boat
+  what: sung recording of Row, Row, Row Your Boat, traditional tune
+
+RECORD sing-macdonald
+  what: sung recording of Old MacDonald Had a Farm (cow verse), traditional tune
+
+RECORD sing-head-toes
+  what: sung recording of Head, Shoulders, Knees and Toes, traditional tune, slow then fast
+
+RECORD sing-hot-buns
+  what: sung recording of Hot Cross Buns, traditional tune

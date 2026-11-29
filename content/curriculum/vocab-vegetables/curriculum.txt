@@ -1,0 +1,395 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: vocab-vegetables
+TITLE-EN: Vegetables from the market
+TITLE-TE: మార్కెట్‌లోని కూరగాయలు
+TITLE-HI: बाज़ार की सब्ज़ियाँ
+AGES: 3-6
+AREA: language
+MONTHS: feb
+DAY: mon
+TRADITION: all
+REGION: all
+GOAL: The child names 20 common Indian vegetables in English, Telugu or Hindi.
+ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out show-and-find talk-time
+TEACHER NOTES:
+  - Four lessons of five vegetables each, one a week on Mondays in February, then a review.
+  - Telugu and Hindi names are everyday home names; accept English words too (carrot, beans, capsicum).
+  - Show-and-find: a real vegetable from the kitchen or a bag from the market is best.
+
+== LESSON 00: Hello friends ==
+SAY intro
+  en: Off to the vegetable market. Bring a big bag!
+  te: కూరగాయల మార్కెట్‌కి వెళ్దాం. పెద్ద సంచి తీసుకో!
+  hi: सब्ज़ी बाज़ार चलें। बड़ा झोला साथ ले लो!
+KIND cheer
+  en: That name came out fresh and crisp.
+  te: ఆ పేరు తాజాగా, స్పష్టంగా వచ్చింది.
+  hi: यह नाम एकदम ताज़ा और साफ़ निकला।
+KIND cheer2
+  en: Another vegetable in the bag. The seller is smiling.
+  te: సంచిలో ఇంకో కూరగాయ పడింది. కూరగాయలవాడు నవ్వుతున్నాడు.
+  hi: झोले में एक और सब्ज़ी आ गई। सब्ज़ी वाले भैया मुस्कुरा रहे हैं।
+KIND cheer3
+  en: Surya counts the vegetables in the bag. Vennela says you know them well.
+  te: సూర్య సంచిలో కూరగాయలు లెక్కపెడుతున్నాడు. నీకు అవన్నీ బాగా తెలుసని వెన్నెల అంటోంది.
+  hi: सूर्या झोले की सब्ज़ियाँ गिन रहा है। वेन्नेला कहती है, तुम्हें ये अच्छी तरह आती हैं।
+KIND retry
+  en: So close. Say the first sound slowly, then the whole name.
+  te: దాదాపు వచ్చింది. మొదటి శబ్దం మెల్లగా చెప్పు, తర్వాత పూర్తి పేరు.
+  hi: बस, थोड़ा सा बाकी। पहली आवाज़ धीरे बोलो, फिर पूरा नाम।
+KIND retry2
+  en: Hmm, look at the colour and shape. Have you seen it in your kitchen?
+  te: హ్మ్, రంగు, ఆకారం చూడు. నీ వంటగదిలో చూశావా?
+  hi: हम्म, रंग और आकार देखो। रसोई में कभी दिखी है?
+
+== LESSON 01: Tomato, potato, onion, brinjal, ladies finger ==
+SAY l1-intro
+  en: Today's words: tomato, potato, onion, brinjal, ladies finger.
+  te: ఈ రోజు పదాలు: టమాటా, బంగాళదుంప, ఉల్లిపాయ, వంకాయ, బెండకాయ.
+  hi: आज के शब्द: टमाटर, आलू, प्याज़, बैंगन, भिंडी।
+ITEM tomato
+  image: tomato
+  en: Red, round and juicy. This is a tomato. Say it with me: tomato!
+  te: ఎర్రగా, గుండ్రంగా, రసంగా. ఇది టమాటా. నాతో కలిసి చెప్పు: టమాటా!
+  hi: लाल, गोल और रसीला। यह टमाटर है। मेरे साथ बोलो: टमाटर!
+  accept-en: tomato, tomatoes
+  accept-te: టమాటా, టొమాటో, tamata, tomato
+  accept-hi: टमाटर, टोमेटो, tamatar, tomato
+ITEM potato
+  image: potato
+  en: This is a potato. Say it with me: potato!
+  te: ఇది బంగాళదుంప. నాతో కలిసి చెప్పు: బంగాళదుంప!
+  hi: यह आलू है। मेरे साथ बोलो: आलू!
+  accept-en: potato, potatoes
+  accept-te: బంగాళదుంప, ఆలుగడ్డ, పొటాటో, bangaladumpa, alugadda, potato
+  accept-hi: आलू, पोटैटो, aloo, potato
+ITEM onion
+  image: onion
+  en: This is an onion. Say it with me: onion!
+  te: ఇది ఉల్లిపాయ. నాతో కలిసి చెప్పు: ఉల్లిపాయ!
+  hi: यह प्याज़ है। मेरे साथ बोलो: प्याज़!
+  accept-en: onion, onions
+  accept-te: ఉల్లిపాయ, ఉల్లి, ఆనియన్, ullipaya, onion
+  accept-hi: प्याज़, प्याज, ऑनियन, pyaz, onion
+ITEM brinjal
+  image: brinjal
+  en: This is a brinjal. Say it with me: brinjal!
+  te: ఇది వంకాయ. నాతో కలిసి చెప్పు: వంకాయ!
+  hi: यह बैंगन है। मेरे साथ बोलो: बैंगन!
+  accept-en: brinjal, eggplant, aubergine
+  accept-te: వంకాయ, బ్రింజాల్, vankaya, brinjal
+  accept-hi: बैंगन, brinjal, baingan
+ITEM ladies-finger
+  image: ladies-finger
+  en: This is a ladies finger. Long and green. Say: ladies finger!
+  te: ఇది బెండకాయ. పొడవుగా, ఆకుపచ్చగా ఉంటుంది. చెప్పు: బెండకాయ!
+  hi: यह भिंडी है। लंबी और हरी। बोलो: भिंडी!
+  accept-en: ladies finger, lady finger, okra, ladyfinger
+  accept-te: బెండకాయ, బెండ, ఓక్రా, bendakaya, ladies finger
+  accept-hi: भिंडी, ओकरा, bhindi, ladies finger
+SAY l1-fact1
+  en: A tomato is red and juicy. We put it in curry.
+  te: టమాటా ఎర్రగా, రసంగా ఉంటుంది. మనం దాన్ని కూరలో వేస్తాం.
+  hi: टमाटर लाल और रसीला होता है। हम इसे सब्ज़ी में डालते हैं।
+SAY l1-fact2
+  en: A potato grows under the ground!
+  te: బంగాళదుంప నేల లోపల పెరుగుతుంది!
+  hi: आलू ज़मीन के अंदर उगता है!
+ASK l1-lr [listen-repeat]
+  en: Say it slowly: tomato!
+  te: మెల్లగా చెప్పు: టమాటా!
+  hi: धीरे-धीरे बोलो: टमाटर!
+  answer: tomato
+ASK l1-which [which-one]
+  en: Where is the onion? Show me!
+  te: ఉల్లిపాయ ఏది? చూపించు!
+  hi: प्याज़ कहाँ है? दिखाओ!
+  answer: onion
+  options: onion, tomato, ladies-finger
+ASK l1-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: potato
+ASK l1-tos [true-or-silly]
+  en: A ladies finger is blue and flies in the sky! True, or silly?
+  te: బెండకాయ నీలం రంగులో ఉంటుంది, ఆకాశంలో ఎగురుతుంది! నిజమా, లేక సిల్లీనా?
+  hi: भिंडी नीली होती है और आसमान में उड़ती है! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 02: Carrot, cabbage, cauliflower, beans, peas ==
+SAY l2-intro
+  en: Today's words: carrot, cabbage, cauliflower, beans, peas.
+  te: ఈ రోజు పదాలు: క్యారెట్, క్యాబేజీ, కాలీఫ్లవర్, బీన్స్, బఠాణీ.
+  hi: आज के शब्द: गाजर, पत्ता गोभी, फूल गोभी, बीन्स, मटर।
+ITEM carrot
+  image: carrot
+  en: This is a carrot. Say it with me: carrot!
+  te: ఇది క్యారెట్. నాతో కలిసి చెప్పు: క్యారెట్!
+  hi: यह गाजर है। मेरे साथ बोलो: गाजर!
+  accept-en: carrot, carrots
+  accept-te: క్యారెట్, carrot
+  accept-hi: गाजर, कैरेट, gajar, carrot
+ITEM cabbage
+  image: cabbage
+  en: This is a cabbage. Say it with me: cabbage!
+  te: ఇది క్యాబేజీ. నాతో కలిసి చెప్పు: క్యాబేజీ!
+  hi: यह पत्ता गोभी है। मेरे साथ बोलो: पत्ता गोभी!
+  accept-en: cabbage, cabbages
+  accept-te: క్యాబేజీ, కాబేజి, cabbage
+  accept-hi: पत्ता गोभी, पत्तागोभी, बंदगोभी, cabbage, patta gobhi
+ITEM cauliflower
+  image: cauliflower
+  en: This is a cauliflower. It looks like a white flower. Say: cauliflower!
+  te: ఇది కాలీఫ్లవర్. తెల్లని పువ్వులా ఉంటుంది. చెప్పు: కాలీఫ్లవర్!
+  hi: यह फूल गोभी है। सफ़ेद फूल जैसी लगती है। बोलो: फूल गोभी!
+  accept-en: cauliflower
+  accept-te: కాలీఫ్లవర్, కాలిఫ్లవర్, cauliflower
+  accept-hi: फूल गोभी, फूलगोभी, फ्लॉवर, phool gobhi, cauliflower
+ITEM beans
+  image: beans
+  en: These are beans. Say it with me: beans!
+  te: ఇది బీన్స్. నాతో కలిసి చెప్పు: బీన్స్!
+  hi: ये बीन्स हैं। मेरे साथ बोलो: बीन्स!
+  accept-en: beans, bean, french beans
+  accept-te: బీన్స్, చిక్కుడు కాయలు, చిక్కుడు, beans
+  accept-hi: बीन्स, सेम, फलियाँ, beans, phali
+ITEM peas
+  image: peas
+  en: These are peas. Say it with me: peas!
+  te: ఇది బఠాణీ. నాతో కలిసి చెప్పు: బఠాణీ!
+  hi: ये मटर हैं। मेरे साथ बोलो: मटर!
+  accept-en: peas, pea, green peas
+  accept-te: బఠాణీ, బఠాణీలు, పచ్చి బఠాణీ, batani, peas
+  accept-hi: मटर, मटर के दाने, matar, peas
+SAY l2-fact1
+  en: A carrot is orange and crunchy. Crunch, crunch!
+  te: క్యారెట్ నారింజ రంగులో, కరకరలాడుతుంది. కరకర!
+  hi: गाजर नारंगी और कुरकुरी होती है। कुरकुर!
+SAY l2-fact2
+  en: Peas are tiny and green. They hide inside a pod.
+  te: బఠాణీలు చిన్నగా, ఆకుపచ్చగా ఉంటాయి. అవి కాయ లోపల దాక్కుంటాయి.
+  hi: मटर के दाने छोटे और हरे होते हैं। वे फली के अंदर छिपे होते हैं।
+ASK l2-lr [listen-repeat]
+  en: Say it slowly: carrot!
+  te: మెల్లగా చెప్పు: క్యారెట్!
+  hi: धीरे-धीरे बोलो: गाजर!
+  answer: carrot
+ASK l2-which [which-one]
+  en: Where is the cauliflower? Show me!
+  te: కాలీఫ్లవర్ ఏది? చూపించు!
+  hi: फूल गोभी कहाँ है? दिखाओ!
+  answer: cauliflower
+  options: cauliflower, carrot, peas
+ASK l2-sort [sort-it]
+  en: Is a carrot a vegetable or an animal?
+  te: క్యారెట్ కూరగాయా, జంతువా?
+  hi: गाजर सब्ज़ी है या जानवर?
+  answer: vegetable
+  options: vegetable, animal
+ASK l2-tos [true-or-silly]
+  en: A cauliflower is white. True, or silly?
+  te: కాలీఫ్లవర్ తెల్లగా ఉంటుంది. నిజమా, లేక సిల్లీనా?
+  hi: फूलगोभी सफ़ेद होती है। सच है या सिल्ली बात?
+  answer: yes
+
+== LESSON 03: Cucumber, pumpkin, bitter gourd, drumstick, spinach ==
+SAY l3-intro
+  en: Today's words: cucumber, pumpkin, bitter gourd, drumstick, spinach.
+  te: ఈ రోజు పదాలు: దోసకాయ, గుమ్మడికాయ, కాకరకాయ, మునగకాయ, పాలకూర.
+  hi: आज के शब्द: खीरा, कद्दू, करेला, सहजन, पालक।
+ITEM cucumber
+  image: cucumber
+  en: This is a cucumber. Say it with me: cucumber!
+  te: ఇది దోసకాయ. నాతో కలిసి చెప్పు: దోసకాయ!
+  hi: यह खीरा है। मेरे साथ बोलो: खीरा!
+  accept-en: cucumber, cucumbers
+  accept-te: దోసకాయ, దోస, కీరా, dosakaya, cucumber
+  accept-hi: खीरा, ककड़ी, kheera, cucumber
+ITEM pumpkin
+  image: pumpkin
+  en: This is a pumpkin. Say it with me: pumpkin!
+  te: ఇది గుమ్మడికాయ. నాతో కలిసి చెప్పు: గుమ్మడికాయ!
+  hi: यह कद्दू है। मेरे साथ बोलो: कद्दू!
+  accept-en: pumpkin, pumpkins
+  accept-te: గుమ్మడికాయ, గుమ్మడి, ummadikaya, pumpkin
+  accept-hi: कद्दू, कद्दु, kaddu, pumpkin
+ITEM bitter-gourd
+  image: bitter-gourd
+  en: This is a bitter gourd. It tastes bitter. Say: bitter gourd!
+  te: ఇది కాకరకాయ. చేదుగా ఉంటుంది. చెప్పు: కాకరకాయ!
+  hi: यह करेला है। यह कड़वा होता है। बोलो: करेला!
+  accept-en: bitter gourd, bitter melon, bittergourd
+  accept-te: కాకరకాయ, కాకర, kakarakaya, bitter gourd
+  accept-hi: करेला, karela, bitter gourd
+ITEM drumstick
+  image: drumstick
+  en: This is a drumstick. Amma puts it in sambar. Say: drumstick!
+  te: ఇది మునగకాయ. అమ్మ దీన్ని సాంబారులో వేస్తుంది. చెప్పు: మునగకాయ!
+  hi: यह सहजन है। माँ इसे सांभर में डालती हैं। बोलो: सहजन!
+  accept-en: drumstick, drumsticks, moringa
+  accept-te: మునగకాయ, మునక్కాయ, మునగ, munakkaya, drumstick
+  accept-hi: सहजन, सहजन की फली, sahjan, drumstick
+ITEM spinach
+  image: spinach
+  en: This is spinach. Say it with me: spinach!
+  te: ఇది పాలకూర. నాతో కలిసి చెప్పు: పాలకూర!
+  hi: यह पालक है। मेरे साथ बोलो: पालक!
+  accept-en: spinach
+  accept-te: పాలకూర, పాలక్, స్పినాచ్, palakura, spinach
+  accept-hi: पालक, पालक साग, palak, spinach
+SAY l3-fact1
+  en: A cucumber is cool and full of water.
+  te: దోసకాయ చల్లగా ఉంటుంది, అందులో నీళ్ళు ఎక్కువ.
+  hi: खीरा ठंडा होता है और उसमें बहुत पानी होता है।
+SAY l3-fact2
+  en: Spinach is a green leaf. It helps us grow strong!
+  te: పాలకూర ఆకుపచ్చని ఆకు. అది మనం బలంగా పెరగడానికి సాయం చేస్తుంది!
+  hi: पालक हरी पत्तेदार सब्ज़ी है। यह हमें ताकतवर बनाती है!
+ASK l3-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: pumpkin
+ASK l3-which [which-one]
+  en: Where is the bitter gourd? Show me!
+  te: కాకరకాయ ఏది? చూపించు!
+  hi: करेला कहाँ है? दिखाओ!
+  answer: bitter-gourd
+  options: bitter-gourd, cucumber, spinach
+ASK l3-odd [odd-one-out]
+  image: vegetables-odd-3
+  en: Which one does not belong with the rest?
+  te: ఏది మిగతావాటితో చేరదు?
+  hi: कौन बाकी के साथ नहीं जमता?
+  answer: dog
+  options: cucumber, pumpkin, bitter-gourd, dog
+ASK l3-tos [true-or-silly]
+  en: A pumpkin is tiny, as small as a pea! True, or silly?
+  te: గుమ్మడికాయ బఠాణీ గింజంత చిన్నది! నిజమా, లేక సిల్లీనా?
+  hi: कद्दू मटर के दाने जितना छोटा होता है! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 04: Chilli, capsicum, radish, beetroot, corn ==
+SAY l4-intro
+  en: Today's words: chilli, capsicum, radish, beetroot, corn.
+  te: ఈ రోజు పదాలు: మిరపకాయ, క్యాప్సికమ్, ముల్లంగి, బీట్‌రూట్, మొక్కజొన్న.
+  hi: आज के शब्द: मिर्च, शिमला मिर्च, मूली, चुकंदर, मक्का।
+ITEM chilli
+  image: chilli
+  en: This is a chilli. Say it with me: chilli!
+  te: ఇది మిరపకాయ. నాతో కలిసి చెప్పు: మిరపకాయ!
+  hi: यह मिर्च है। मेरे साथ बोलो: मिर्च!
+  accept-en: chilli, chili, chillies, green chilli
+  accept-te: మిరపకాయ, మిరప, పచ్చి మిర్చి, మిర్చి, mirapakaya, chilli
+  accept-hi: मिर्च, हरी मिर्च, मिरची, mirch, chilli
+ITEM capsicum
+  image: capsicum
+  en: This is a capsicum. Say it with me: capsicum!
+  te: ఇది క్యాప్సికమ్. నాతో కలిసి చెప్పు: క్యాప్సికమ్!
+  hi: यह शिमला मिर्च है। मेरे साथ बोलो: शिमला मिर्च!
+  accept-en: capsicum, bell pepper
+  accept-te: క్యాప్సికమ్, క్యాప్సికం, బెంజి మిర్చి, capsicum
+  accept-hi: शिमला मिर्च, शिमला, कैप्सिकम, shimla mirch, capsicum
+ITEM radish
+  image: radish
+  en: This is a radish. Say it with me: radish!
+  te: ఇది ముల్లంగి. నాతో కలిసి చెప్పు: ముల్లంగి!
+  hi: यह मूली है। मेरे साथ बोलो: मूली!
+  accept-en: radish, radishes
+  accept-te: ముల్లంగి, రాడిష్, mullangi, radish
+  accept-hi: मूली, रैडिश, mooli, radish
+ITEM beetroot
+  image: beetroot
+  en: This is a beetroot. Say it with me: beetroot!
+  te: ఇది బీట్‌రూట్. నాతో కలిసి చెప్పు: బీట్‌రూట్!
+  hi: यह चुकंदर है। मेरे साथ बोलो: चुकंदर!
+  accept-en: beetroot, beet, beets
+  accept-te: బీట్‌రూట్, బీట్రూట్, beetroot
+  accept-hi: चुकंदर, बीटरूट, chukandar, beetroot
+ITEM corn
+  image: corn
+  en: This is corn. Roasted in the rain, it smells so good. Say: corn!
+  te: ఇది మొక్కజొన్న. వానలో కాల్చిన కంకి ఎంత రుచి! చెప్పు: మొక్కజొన్న!
+  hi: यह मक्का है। बारिश में भुना भुट्टा कितना स्वादिष्ट! बोलो: मक्का!
+  accept-en: corn, sweet corn, maize
+  accept-te: మొక్కజొన్న, మొక్కజొన్న కంకి, కార్న్, mokkajonna, corn
+  accept-hi: मक्का, भुट्टा, कॉर्न, makka, bhutta, corn
+SAY l4-fact1
+  en: A chilli is small but spicy. Hot, hot!
+  te: మిరపకాయ చిన్నది, కానీ కారంగా ఉంటుంది. కారం, కారం!
+  hi: मिर्च छोटी होती है, पर तीखी होती है। तीखी-तीखी!
+SAY l4-fact2
+  en: A beetroot is deep red. It turns the water red too.
+  te: బీట్‌రూట్ ముదురు ఎరుపు రంగులో ఉంటుంది. అది నీళ్ళను కూడా ఎర్రగా చేస్తుంది.
+  hi: चुकंदर गहरे लाल रंग का होता है। यह पानी को भी लाल कर देता है।
+ASK l4-lr [listen-repeat]
+  en: Say it slowly: chilli!
+  te: మెల్లగా చెప్పు: మిరపకాయ!
+  hi: धीरे-धीरे बोलो: मिर्च!
+  answer: chilli
+ASK l4-which [which-one]
+  en: Where is the radish? Show me!
+  te: ముల్లంగి ఏది? చూపించు!
+  hi: मूली कहाँ है? दिखाओ!
+  answer: radish
+  options: radish, chilli, corn
+ASK l4-find [show-and-find]
+  en: Walk to the kitchen. Pick one vegetable and tell me its name.
+  te: వంటగదికి వెళ్ళు. ఒక కూరగాయ తీసుకుని దాని పేరు చెప్పు.
+  hi: रसोई में जाओ। एक सब्ज़ी उठाओ और उसका नाम बताओ।
+  ideas: any vegetable name in English, Telugu or Hindi, such as onion, potato, tomato
+ASK l4-tos [true-or-silly]
+  en: Corn has many yellow seeds on a cob. True, or silly?
+  te: మొక్కజొన్న కంకి మీద చాలా పసుపు రంగు గింజలు ఉంటాయి. నిజమా, లేక సిల్లీనా?
+  hi: भुट्टे पर बहुत सारे पीले दाने होते हैं। सच है या सिल्ली बात?
+  answer: yes
+
+== REVIEW: Let's play with all our words ==
+SAY review-intro
+  en: The market bag is full again. Let us play with every vegetable.
+  te: మార్కెట్ సంచి మళ్ళీ నిండింది. ప్రతి కూరగాయతో ఆడుకుందాం.
+  hi: बाज़ार का झोला फिर भर गया। हर सब्ज़ी के साथ खेलें।
+ASK r-which [which-one]
+  en: Where is the carrot? Show me!
+  te: క్యారెట్ ఏది? చూపించు!
+  hi: गाजर कहाँ है? दिखाओ!
+  answer: carrot
+  options: carrot, tomato, chilli
+ASK r-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: corn
+ASK r-sort [sort-it]
+  en: Is a pumpkin a vegetable or an animal?
+  te: గుమ్మడికాయ కూరగాయా, జంతువా?
+  hi: कद्दू सब्ज़ी है या जानवर?
+  answer: vegetable
+  options: vegetable, animal
+ASK r-odd [odd-one-out]
+  image: vegetables-odd-review
+  en: Check each one. Which is the odd one?
+  te: ఒక్కొక్కటీ చూడు. ఏది వేరుగా ఉంది?
+  hi: एक-एक करके देखो। कौन अलग है?
+  answer: dog
+  options: carrot, onion, radish, dog
+ASK r-tos [true-or-silly]
+  en: Carrots and onions grow in a shop under the roof! True, or silly?
+  te: క్యారెట్, ఉల్లిపాయలు కొట్టు పైకప్పు కింద పెరుగుతాయి! నిజమా, లేక సిల్లీనా?
+  hi: गाजर और प्याज़ दुकान की छत के नीचे उगते हैं! सच है या सिल्ली बात?
+  answer: silly
+ASK r-find [show-and-find]
+  en: Peek into the fridge or the vegetable basket. Which vegetable did you find?
+  te: ఫ్రిజ్‌లో లేదా కూరగాయల బుట్టలో చూడు. ఏ కూరగాయ దొరికింది?
+  hi: फ्रिज या सब्ज़ी की टोकरी में देखो। कौन सी सब्ज़ी मिली?
+  ideas: any vegetable name in English, Telugu or Hindi, such as onion, potato, tomato
+ASK r-talk [talk-time]
+  en: What vegetable do you like to eat? Tell me!
+  te: నీకు ఏ కూరగాయ తినడం ఇష్టం? చెప్పు!
+  hi: तुम्हें कौन सी सब्ज़ी खाना पसंद है? बताओ!
+  ideas: any vegetable; friend says that vegetable is yummy and asks how amma cooks it
+SAY review-outro
+  en: At dinner, name every vegetable on your plate. Then eat up.
+  te: రాత్రి భోజనంలో నీ కంచంలో ఉన్న ప్రతి కూరగాయ పేరు చెప్పు.
+  hi: खाने के समय थाली की हर सब्ज़ी का नाम बताओ।

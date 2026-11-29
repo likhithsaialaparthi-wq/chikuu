@@ -1,0 +1,624 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: plants-and-trees
+TITLE-EN: Plants and trees
+TITLE-TE: మొక్కలు, చెట్లు
+TITLE-HI: पौधे और पेड़
+AGES: 4-8
+AREA: world
+MONTHS: jun jul
+DAY: wed
+TRADITION: all
+REGION: all
+GOAL: The child names the parts of a plant, says what plants need, puts seed to plant in order, names seven trees we know, tells what plants give us and how to care for them.
+ACTIVITIES: name-it which-one match-it sort-it order-it true-or-silly show-and-find talk-time
+TEACHER NOTES:
+  - Seven lessons on Wednesdays in June and July, the rains: parts of a plant, what plants need, seed to plant, three village trees, four fruit trees, what plants give us, caring and planting a seed.
+  - Answers point to ITEM ids. Telugu/Hindi accept lists carry both script and roman spellings.
+  - The home seed activity (lesson 07) needs a cup, soil and a few moong or bean seeds; a grown-up helps.
+  - Check with a native speaker: Telugu ఊడలు (banyan hanging roots), మొలక (sprout), కొట్టం; Hindi जटाएँ, अंकुर.
+
+== LESSON 00: Hello friends ==
+SAY intro
+  en: Step into the garden. Roots below, leaves above, flowers somewhere in between.
+  te: తోటలోకి వెళ్దాం. కింద వేర్లు, పైన ఆకులు, మధ్యలో ఎక్కడో పువ్వులు.
+  hi: चलो बगीचे में चलें। नीचे जड़, ऊपर पत्तियाँ, और बीच में कहीं फूल।
+KIND cheer
+  en: You named that plant part clearly. Good eyes.
+  te: ఆ భాగం పేరు స్పష్టంగా చెప్పావు. చూపు బాగుంది.
+  hi: तुमने उस हिस्से का नाम साफ़ बताया। नज़र तेज़ है।
+KIND cheer2
+  en: Surya wants to plant a garden now. Vennela says you can teach him.
+  te: సూర్యకి ఇప్పుడు తోట వేయాలని ఉంది. నువ్వే నేర్పగలవని వెన్నెల అంటోంది.
+  hi: सूर्या अब बगीचा लगाना चाहता है। वेन्नेला कहती है, तुम उसे सिखा दो।
+KIND retry
+  en: Almost there. Picture it in the garden, then say the name.
+  te: దాదాపు వచ్చింది. తోటలో చూసినట్టు ఊహించుకుని, పేరు చెప్పు.
+  hi: लगभग हो गया। सोचो बगीचे में कैसा दिखता है, फिर नाम बताओ।
+KIND retry2
+  en: Look at the picture again. Shape, colour, size. Then try.
+  te: బొమ్మ మళ్ళీ చూడు. ఆకారం, రంగు, సైజు. తర్వాత చెప్పు.
+  hi: तस्वीर फिर देखो। आकार, रंग, साइज़। फिर बताओ।
+
+== LESSON 01: Parts of a plant ==
+SAY l1-intro
+  en: Five parts of a plant: root, stem, leaf, flower and fruit.
+  te: మొక్కకి అయిదు భాగాలు: వేరు, కాండం, ఆకు, పువ్వు, పండు.
+  hi: पौधे के पाँच हिस्से: जड़, तना, पत्ती, फूल और फल।
+ITEM root
+  image: plant-root
+  en: This is the root. It stays under the soil. Say: root!
+  te: ఇది వేరు. ఇది మట్టి లోపల ఉంటుంది. చెప్పు: వేరు!
+  hi: यह जड़ है। यह मिट्टी के अंदर रहती है। बोलो: जड़!
+  accept-en: root, roots
+  accept-te: వేరు, వేర్లు, veru, root
+  accept-hi: जड़, जड़ें, जड, jad, root
+ITEM stem
+  image: plant-stem
+  en: This is the stem. It holds the plant up. Say: stem!
+  te: ఇది కాండం. ఇది మొక్కను నిలబెడుతుంది. చెప్పు: కాండం!
+  hi: यह तना है। यह पौधे को सीधा खड़ा रखता है। बोलो: तना!
+  accept-en: stem, stalk
+  accept-te: కాండం, కాడ, kandam, stem
+  accept-hi: तना, डंठल, tana, stem
+ITEM leaf
+  image: leaf
+  en: This is a leaf. Leaves are green. Say: leaf!
+  te: ఇది ఆకు. ఆకులు పచ్చగా ఉంటాయి. చెప్పు: ఆకు!
+  hi: यह पत्ती है। पत्तियाँ हरी होती हैं। बोलो: पत्ती!
+  accept-en: leaf, leaves
+  accept-te: ఆకు, ఆకులు, aaku, leaf
+  accept-hi: पत्ती, पत्ते, पत्तियाँ, patti, patta, leaf
+ITEM flower
+  image: flower
+  en: This is a flower. It looks pretty and smells nice. Say: flower!
+  te: ఇది పువ్వు. ఇది అందంగా ఉంటుంది, మంచి వాసన వస్తుంది. చెప్పు: పువ్వు!
+  hi: यह फूल है। यह सुंदर है और अच्छी खुशबू देता है। बोलो: फूल!
+  accept-en: flower, flowers
+  accept-te: పువ్వు, పువ్వులు, puvvu, flower
+  accept-hi: फूल, फूलों, phool, flower
+ITEM fruit
+  image: fruit-basket
+  en: This is a fruit. A fruit has seeds inside. Say: fruit!
+  te: ఇది పండు. పండులో విత్తనాలు ఉంటాయి. చెప్పు: పండు!
+  hi: यह फल है। फल के अंदर बीज होते हैं। बोलो: फल!
+  accept-en: fruit, fruits
+  accept-te: పండు, పండ్లు, pandu, fruit
+  accept-hi: फल, फलों, phal, fruit
+SAY l1-fact
+  en: The root drinks water. The stem carries it up to the leaves.
+  te: వేరు నీళ్ళు తాగుతుంది. కాండం వాటిని ఆకుల దాకా తీసుకెళ్తుంది.
+  hi: जड़ पानी पीती है। तना उसे पत्तियों तक पहुँचाता है।
+ASK l1-name [name-it]
+  image: leaf
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  accept-en: leaf, leaves
+  accept-te: ఆకు, ఆకులు, aaku, leaf
+  accept-hi: पत्ती, पत्ते, पत्तियाँ, patti, patta, leaf
+  answer: leaf
+ASK l1-match [match-it]
+  en: Which part drinks water from the soil?
+  te: మట్టిలోని నీళ్ళను తాగే భాగం ఏది?
+  hi: मिट्टी का पानी पीने वाला भाग कौन सा है?
+  accept-en: root, roots
+  accept-te: వేరు, వేర్లు, veru, root
+  accept-hi: जड़, जड़ें, जड, jad, root
+  answer: root
+  options: root, leaf, flower
+ASK l1-which [which-one]
+  en: Which one smells nice? Show me the flower.
+  te: ఏది మంచి వాసన వస్తుంది? పువ్వు చూపించు.
+  hi: किससे अच्छी खुशबू आती है? फूल दिखाओ।
+  accept-en: flower, flowers
+  accept-te: పువ్వు, పువ్వులు, puvvu, flower
+  accept-hi: फूल, फूलों, phool, flower
+  answer: flower
+  options: flower, leaf, fruit
+ASK l1-tos [true-or-silly]
+  en: The root grows under the soil. True, or silly?
+  te: వేరు మట్టి లోపల పెరుగుతుంది. నిజమా, లేక సిల్లీనా?
+  hi: जड़ मिट्टी के अंदर बढ़ती है। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What plants need ==
+SAY l2-intro
+  en: A plant cannot walk and fetch its own food. So what does it need?
+  te: మొక్క నడిచి వెళ్ళి తన తిండి తెచ్చుకోలేదు. మరి దానికి ఏం కావాలి?
+  hi: पौधा चलकर अपना खाना नहीं ला सकता। तो उसे क्या चाहिए?
+ITEM need-water
+  image: water
+  en: Plants need water. They drink water like us. Say: water!
+  te: మొక్కలకు నీళ్ళు కావాలి. మనలాగే అవి నీళ్ళు తాగుతాయి. చెప్పు: నీళ్ళు!
+  hi: पौधों को पानी चाहिए। हमारी तरह वे भी पानी पीते हैं। बोलो: पानी!
+  accept-en: water
+  accept-te: నీళ్ళు, నీరు, వాటర్, neellu, water
+  accept-hi: पानी, जल, वाटर, paani, water
+ITEM need-sun
+  image: sun
+  en: Plants need sunlight. Sunlight helps leaves make food. Say: sunlight!
+  te: మొక్కలకు ఎండ కావాలి. ఎండతో ఆకులు ఆహారం చేసుకుంటాయి. చెప్పు: ఎండ!
+  hi: पौधों को धूप चाहिए। धूप से पत्तियाँ खाना बनाती हैं। बोलो: धूप!
+  accept-en: sunlight, sun, sunshine
+  accept-te: ఎండ, సూర్యకాంతి, సూర్యుడు, enda, sun
+  accept-hi: धूप, सूरज, रोशनी, dhoop, sun
+ITEM need-air
+  image: wind
+  en: Plants need air. Air is all around us. Say: air!
+  te: మొక్కలకు గాలి కావాలి. గాలి మన చుట్టూ ఉంటుంది. చెప్పు: గాలి!
+  hi: पौधों को हवा चाहिए। हवा हमारे चारों ओर होती है। बोलो: हवा!
+  accept-en: air, wind
+  accept-te: గాలి, gaali, air
+  accept-hi: हवा, वायु, hawa, air
+ITEM need-soil
+  image: soil
+  en: Plants need soil. Roots hold the soil tight. Say: soil!
+  te: మొక్కలకు మట్టి కావాలి. వేర్లు మట్టిని గట్టిగా పట్టుకుంటాయి. చెప్పు: మట్టి!
+  hi: पौधों को मिट्टी चाहिए। जड़ें मिट्टी को कसकर पकड़ती हैं। बोलो: मिट्टी!
+  accept-en: soil, mud, earth
+  accept-te: మట్టి, మన్ను, matti, soil
+  accept-hi: मिट्टी, mitti, soil
+SAY l2-fact
+  en: Water, sunlight, air and soil. That is a plant's whole meal.
+  te: నీళ్ళు, ఎండ, గాలి, మట్టి. మొక్కకి అదే పూర్తి భోజనం.
+  hi: पानी, धूप, हवा और मिट्टी। पौधे का पूरा खाना यही है।
+ASK l2-name [name-it]
+  image: sun
+  en: What is this? Plants need it.
+  te: ఇది ఏమిటి? మొక్కలకు ఇది కావాలి.
+  hi: यह क्या है? पौधों को यह चाहिए।
+  accept-en: sunlight, sun, sunshine
+  accept-te: ఎండ, సూర్యకాంతి, సూర్యుడు, enda, sun
+  accept-hi: धूप, सूरज, रोशनी, dhoop, sun
+  answer: need-sun
+ASK l2-which [which-one]
+  en: The plant is thirsty. What does it drink?
+  te: మొక్కకి దాహం వేస్తోంది. అది ఏం తాగుతుంది?
+  hi: पौधे को प्यास लगी है। वह क्या पीता है?
+  accept-en: water
+  accept-te: నీళ్ళు, నీరు, వాటర్, neellu, water
+  accept-hi: पानी, जल, वाटर, paani, water
+  answer: need-water
+  options: need-water, need-soil, need-air
+ASK l2-match [match-it]
+  en: Roots hold on tight to what?
+  te: వేర్లు దేన్ని గట్టిగా పట్టుకుంటాయి?
+  hi: जड़ें किसे कसकर पकड़ती हैं?
+  accept-en: soil, mud, earth
+  accept-te: మట్టి, మన్ను, matti, soil
+  accept-hi: मिट्टी, mitti, soil
+  answer: need-soil
+  options: need-soil, need-sun, need-water
+ASK l2-tos [true-or-silly]
+  en: A plant grows well with no water at all! True, or silly?
+  te: మొక్క అసలు నీళ్ళు లేకుండానే బాగా పెరుగుతుంది! నిజమా, లేక సిల్లీనా?
+  hi: पौधा बिना पानी के भी खूब बढ़ता है! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 03: Seed to plant ==
+SAY l3-intro
+  en: Every big mango tree started as one small seed.
+  te: ప్రతి పెద్ద మామిడి చెట్టు ఒక చిన్న విత్తనంతోనే మొదలైంది.
+  hi: हर बड़ा आम का पेड़ एक छोटे से बीज से शुरू हुआ।
+ITEM step-seed
+  image: seed
+  en: First, a seed. A tiny plant sleeps inside. Say: seed!
+  te: మొదట విత్తనం. లోపల ఒక చిన్న మొక్క నిద్రపోతూ ఉంటుంది. చెప్పు: విత్తనం!
+  hi: पहले बीज। अंदर एक नन्हा पौधा सोया रहता है। बोलो: बीज!
+  accept-en: seed, seeds
+  accept-te: విత్తనం, విత్తనాలు, గింజ, vittanam, seed
+  accept-hi: बीज, दाना, beej, seed
+ITEM step-sprout
+  image: sprout
+  en: Next, a sprout. A tiny green shoot comes out. Say: sprout!
+  te: తర్వాత మొలక. చిన్న పచ్చని మొలక బయటకు వస్తుంది. చెప్పు: మొలక!
+  hi: फिर अंकुर। एक नन्हा हरा अंकुर बाहर आता है। बोलो: अंकुर!
+  accept-en: sprout, shoot
+  accept-te: మొలక, మొలకలు, molaka, sprout
+  accept-hi: अंकुर, कोंपल, ankur, sprout
+ITEM step-small
+  image: plant-small
+  en: Then a small plant with a few leaves. Say: small plant!
+  te: తర్వాత కొన్ని ఆకులతో చిన్న మొక్క. చెప్పు: చిన్న మొక్క!
+  hi: फिर कुछ पत्तियों वाला छोटा पौधा। बोलो: छोटा पौधा!
+  accept-en: small plant, plant
+  accept-te: చిన్న మొక్క, మొక్క, chinna mokka
+  accept-hi: छोटा पौधा, पौधा, paudha
+ITEM step-big
+  image: plant-big
+  en: At last, a big plant with flowers and fruits. Say: big plant!
+  te: చివరికి పూలు, పండ్లతో పెద్ద మొక్క. చెప్పు: పెద్ద మొక్క!
+  hi: आखिर में फूल और फल वाला बड़ा पौधा। बोलो: बड़ा पौधा!
+  accept-en: big plant, grown plant
+  accept-te: పెద్ద మొక్క, pedda mokka
+  accept-hi: बड़ा पौधा, bada paudha
+SAY l3-fact
+  en: Be patient: a seed needs soil, water and a few days. Peek every morning.
+  te: ఓపిక పట్టు: విత్తనానికి మట్టి, నీళ్ళు, కొన్ని రోజులు కావాలి. రోజూ పొద్దున్న చూడు.
+  hi: धीरज रखो: बीज को मिट्टी, पानी और कुछ दिन चाहिए। रोज़ सुबह देखो।
+ASK l3-first [order-it]
+  en: Which comes first?
+  te: ముందు ఏది వస్తుంది?
+  hi: सबसे पहले क्या आता है?
+  accept-en: seed, seeds
+  accept-te: విత్తనం, విత్తనాలు, గింజ, vittanam, seed
+  accept-hi: बीज, दाना, beej, seed
+  answer: step-seed
+  options: step-seed, step-sprout, step-big
+ASK l3-next [order-it]
+  en: After the seed, what comes next?
+  te: విత్తనం తర్వాత ఏది వస్తుంది?
+  hi: बीज के बाद क्या आता है?
+  accept-en: sprout, shoot
+  accept-te: మొలక, మొలకలు, molaka, sprout
+  accept-hi: अंकुर, कोंपल, ankur, sprout
+  answer: step-sprout
+  options: step-sprout, step-small, step-big
+ASK l3-last [order-it]
+  en: Which comes last?
+  te: చివరగా ఏది వస్తుంది?
+  hi: आखिर में क्या आता है?
+  accept-en: big plant, grown plant
+  accept-te: పెద్ద మొక్క, pedda mokka
+  accept-hi: बड़ा पौधा, bada paudha
+  answer: step-big
+  options: step-seed, step-sprout, step-big
+ASK l3-tos [true-or-silly]
+  en: A sprout comes out of a seed. True, or silly?
+  te: విత్తనం నుంచి మొలక వస్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: बीज से अंकुर निकलता है। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 04: Trees we know: neem, banyan, peepal ==
+SAY l4-intro
+  en: Walk to the edge of the village. Three big trees are waiting.
+  te: ఊరి చివరకి నడుద్దాం. మూడు పెద్ద చెట్లు ఎదురుచూస్తున్నాయి.
+  hi: गाँव के किनारे चलते हैं। तीन बड़े पेड़ इंतज़ार कर रहे हैं।
+ITEM neem
+  image: neem-tree
+  en: This is the neem tree. Its leaves taste bitter. Say: neem!
+  te: ఇది వేప చెట్టు. దీని ఆకులు చేదుగా ఉంటాయి. చెప్పు: వేప!
+  hi: यह नीम का पेड़ है। इसकी पत्तियाँ कड़वी होती हैं। बोलो: नीम!
+  accept-en: neem, neem tree
+  accept-te: వేప, వేప చెట్టు, vepa, neem
+  accept-hi: नीम, नीम का पेड़, neem
+ITEM banyan
+  image: banyan-tree
+  en: This is the banyan tree. It is huge, with hanging roots. Say: banyan!
+  te: ఇది మర్రి చెట్టు. ఇది చాలా పెద్దది, ఊడలు వేలాడుతూ ఉంటాయి. చెప్పు: మర్రి!
+  hi: यह बरगद का पेड़ है। यह बहुत बड़ा है, इसकी जटाएँ लटकती हैं। बोलो: बरगद!
+  accept-en: banyan, banyan tree
+  accept-te: మర్రి, మర్రి చెట్టు, marri, banyan
+  accept-hi: बरगद, बड़, bargad, banyan
+ITEM peepal
+  image: peepal-tree
+  en: This is the peepal tree. Its leaves are shaped like hearts. Say: peepal!
+  te: ఇది రావి చెట్టు. దీని ఆకులు గుండె ఆకారంలో ఉంటాయి. చెప్పు: రావి!
+  hi: यह पीपल का पेड़ है। इसकी पत्तियाँ दिल के आकार की होती हैं। बोलो: पीपल!
+  accept-en: peepal, pipal, peepul
+  accept-te: రావి, రావి చెట్టు, ravi, peepal
+  accept-hi: पीपल, पिपल, peepal, pipal
+SAY l4-fact1
+  en: Many birds make nests in big trees like these.
+  te: ఇలాంటి పెద్ద చెట్లలో చాలా పక్షులు గూళ్ళు కట్టుకుంటాయి.
+  hi: ऐसे बड़े पेड़ों पर बहुत से पक्षी घोंसले बनाते हैं।
+SAY l4-fact2
+  en: We sit in the cool shade of the banyan or neem.
+  te: మర్రి, వేప చెట్ల చల్లని నీడలో కూర్చుంటాం.
+  hi: बरगद या नीम की ठंडी छाँव में हम बैठते हैं।
+ASK l4-name [name-it]
+  image: peepal-tree
+  en: Which tree is this?
+  te: ఇది ఏ చెట్టు?
+  hi: यह कौन सा पेड़ है?
+  accept-en: peepal, pipal, peepul
+  accept-te: రావి, రావి చెట్టు, ravi, peepal
+  accept-hi: पीपल, पिपल, peepal, pipal
+  answer: peepal
+ASK l4-which [which-one]
+  en: Where is the neem tree? Show me!
+  te: వేప చెట్టు ఏది? చూపించు!
+  hi: नीम का पेड़ कहाँ है? दिखाओ!
+  accept-en: neem, neem tree
+  accept-te: వేప, వేప చెట్టు, vepa, neem
+  accept-hi: नीम, नीम का पेड़, neem
+  answer: neem
+  options: neem, banyan, peepal
+ASK l4-match [match-it]
+  en: Which tree has roots that hang down?
+  te: ఊడలు వేలాడే చెట్టు ఏది?
+  hi: किस पेड़ की जटाएँ लटकती हैं?
+  accept-en: banyan, banyan tree
+  accept-te: మర్రి, మర్రి చెట్టు, marri, banyan
+  accept-hi: बरगद, बड़, bargad, banyan
+  answer: banyan
+  options: banyan, neem, peepal
+ASK l4-tos [true-or-silly]
+  en: A banyan is a very tiny plant! True, or silly?
+  te: మర్రి ఒక చాలా చిన్న మొక్క! నిజమా, లేక సిల్లీనా?
+  hi: बरगद एक बहुत छोटा पौधा है! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 05: Trees we know: mango, coconut, tamarind, banana ==
+SAY l5-intro
+  en: Mango season, coconut water, sour tamarind. Trees feed us.
+  te: మామిడి కాలం, కొబ్బరి నీళ్ళు, పుల్లని చింతపండు. చెట్లు మనకి తిండి పెడతాయి.
+  hi: आम का मौसम, नारियल पानी, खट्टी इमली। पेड़ हमें खाना देते हैं।
+ITEM mango-tree
+  image: mango-tree
+  en: This is the mango tree. It gives sweet mangoes in summer. Say: mango tree!
+  te: ఇది మామిడి చెట్టు. వేసవిలో తీపి మామిడి పండ్లు ఇస్తుంది. చెప్పు: మామిడి చెట్టు!
+  hi: यह आम का पेड़ है। गरमी में यह मीठे आम देता है। बोलो: आम का पेड़!
+  accept-en: mango tree, mango
+  accept-te: మామిడి చెట్టు, మామిడి, mamidi, mango
+  accept-hi: आम का पेड़, आम, aam, mango
+ITEM coconut-tree
+  image: coconut-tree
+  en: This is the coconut tree. It is tall and gives coconuts. Say: coconut tree!
+  te: ఇది కొబ్బరి చెట్టు. ఇది ఎత్తుగా ఉంటుంది, కొబ్బరికాయలు ఇస్తుంది. చెప్పు: కొబ్బరి చెట్టు!
+  hi: यह नारियल का पेड़ है। यह ऊँचा है और नारियल देता है। बोलो: नारियल का पेड़!
+  accept-en: coconut tree, coconut
+  accept-te: కొబ్బరి చెట్టు, కొబ్బరి, kobbari, coconut
+  accept-hi: नारियल का पेड़, नारियल, nariyal, coconut
+ITEM tamarind-tree
+  image: tamarind-tree
+  en: This is the tamarind tree. Its pods taste sour. Say: tamarind tree!
+  te: ఇది చింత చెట్టు. దీని కాయలు పుల్లగా ఉంటాయి. చెప్పు: చింత చెట్టు!
+  hi: यह इमली का पेड़ है। इसकी फलियाँ खट्टी होती हैं। बोलो: इमली का पेड़!
+  accept-en: tamarind tree, tamarind
+  accept-te: చింత చెట్టు, చింత, chinta, tamarind
+  accept-hi: इमली का पेड़, इमली, imli, tamarind
+ITEM banana-plant
+  image: banana-plant
+  en: This is the banana plant. It has big leaves and bunches of bananas. Say: banana plant!
+  te: ఇది అరటి మొక్క. పెద్ద ఆకులు, అరటి గెలలు ఉంటాయి. చెప్పు: అరటి మొక్క!
+  hi: यह केले का पौधा है। इसके बड़े पत्ते और केलों के गुच्छे होते हैं। बोलो: केले का पौधा!
+  accept-en: banana plant, banana tree, banana
+  accept-te: అరటి మొక్క, అరటి చెట్టు, అరటి, arati, banana
+  accept-hi: केले का पौधा, केले का पेड़, केला, kela, banana
+SAY l5-fact
+  en: Festival lunch on a banana leaf. Hot rice, dal, and no plate to wash.
+  te: పండుగ భోజనం అరటి ఆకులో. వేడి అన్నం, పప్పు, కడగడానికి ప్లేటు కూడా లేదు.
+  hi: त्योहार का खाना केले के पत्ते पर। गरम चावल, दाल, और धोने को थाली भी नहीं।
+ASK l5-name [name-it]
+  image: coconut-tree
+  en: Which tree is this?
+  te: ఇది ఏ చెట్టు?
+  hi: यह कौन सा पेड़ है?
+  accept-en: coconut tree, coconut
+  accept-te: కొబ్బరి చెట్టు, కొబ్బరి, kobbari, coconut
+  accept-hi: नारियल का पेड़, नारियल, nariyal, coconut
+  answer: coconut-tree
+ASK l5-which [which-one]
+  en: Which tree gives sweet mangoes?
+  te: తీపి మామిడి పండ్లు ఇచ్చే చెట్టు ఏది?
+  hi: मीठे आम कौन सा पेड़ देता है?
+  accept-en: mango tree, mango
+  accept-te: మామిడి చెట్టు, మామిడి, mamidi, mango
+  accept-hi: आम का पेड़, आम, aam, mango
+  answer: mango-tree
+  options: mango-tree, coconut-tree, tamarind-tree
+ASK l5-match [match-it]
+  en: Which plant gives a big leaf to eat on?
+  te: తినడానికి పెద్ద ఆకు ఇచ్చే మొక్క ఏది?
+  hi: खाने के लिए बड़ा पत्ता कौन सा पौधा देता है?
+  accept-en: banana plant, banana tree, banana
+  accept-te: అరటి మొక్క, అరటి చెట్టు, అరటి, arati, banana
+  accept-hi: केले का पौधा, केले का पेड़, केला, kela, banana
+  answer: banana-plant
+  options: banana-plant, mango-tree, coconut-tree
+ASK l5-tos [true-or-silly]
+  en: Mangoes grow on a coconut tree! True, or silly?
+  te: కొబ్బరి చెట్టుకు మామిడి పండ్లు కాస్తాయి! నిజమా, లేక సిల్లీనా?
+  hi: नारियल के पेड़ पर आम उगते हैं! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 06: What we get from plants ==
+SAY l6-intro
+  en: Count what plants gave us today: breakfast, a chair, a cool seat.
+  te: ఈరోజు మొక్కలు ఇచ్చినవి లెక్కపెడదాం: టిఫిన్, కుర్చీ, చల్లని నీడ.
+  hi: आज पौधों ने जो दिया, गिनते हैं: नाश्ता, कुर्सी, ठंडी छाँव।
+ITEM get-food
+  image: vegetable-basket
+  en: Plants give us food. Fruits, vegetables and rice come from plants. Say: food!
+  te: మొక్కలు మనకు తిండి ఇస్తాయి. పండ్లు, కూరగాయలు, బియ్యం మొక్కల నుంచే వస్తాయి. చెప్పు: తిండి!
+  hi: पौधे हमें खाना देते हैं। फल, सब्ज़ियाँ और चावल पौधों से आते हैं। बोलो: खाना!
+  accept-en: food
+  accept-te: తిండి, ఆహారం, భోజనం, tindi, food
+  accept-hi: खाना, भोजन, khana, food
+ITEM get-shade
+  image: tree-shade
+  en: Trees give us cool shade. We rest under them. Say: shade!
+  te: చెట్లు చల్లని నీడ ఇస్తాయి. వాటి కింద విశ్రాంతి తీసుకుంటాం. చెప్పు: నీడ!
+  hi: पेड़ हमें ठंडी छाँव देते हैं। हम उनके नीचे आराम करते हैं। बोलो: छाँव!
+  accept-en: shade
+  accept-te: నీడ, needa, shade
+  accept-hi: छाँव, छाया, chhaon, shade
+ITEM get-wood
+  image: wood-logs
+  en: Trees give us wood. Tables, chairs and doors are made of wood. Say: wood!
+  te: చెట్లు కలప ఇస్తాయి. బల్లలు, కుర్చీలు, తలుపులు కలపతో చేస్తారు. చెప్పు: కలప!
+  hi: पेड़ हमें लकड़ी देते हैं। मेज़, कुर्सी और दरवाज़े लकड़ी से बनते हैं। बोलो: लकड़ी!
+  accept-en: wood
+  accept-te: కలప, చెక్క, kalapa, wood
+  accept-hi: लकड़ी, lakdi, wood
+ITEM get-flowers
+  image: flower
+  en: Plants give us flowers. They look pretty and smell sweet. Say: flowers!
+  te: మొక్కలు పువ్వులు ఇస్తాయి. అవి అందంగా ఉంటాయి, మంచి వాసన వస్తుంది. చెప్పు: పువ్వులు!
+  hi: पौधे हमें फूल देते हैं। वे सुंदर लगते हैं और खुशबू देते हैं। बोलो: फूल!
+  accept-en: flowers, flower
+  accept-te: పువ్వులు, పువ్వు, puvvulu
+  accept-hi: फूल, फूलों, phool
+ITEM get-air
+  image: tree-breathe
+  en: Plants give us fresh air to breathe. Take a deep breath! Say: air!
+  te: మొక్కలు మనకు పీల్చడానికి మంచి గాలి ఇస్తాయి. గట్టిగా ఊపిరి పీల్చు! చెప్పు: గాలి!
+  hi: पौधे हमें साँस लेने के लिए ताज़ी हवा देते हैं। गहरी साँस लो! बोलो: हवा!
+  accept-en: air, fresh air
+  accept-te: గాలి, ఊపిరి, gaali
+  accept-hi: हवा, साँस, hawa
+SAY l6-fact
+  en: Food, shade, wood, flowers, fresh air. Plants give and give.
+  te: తిండి, నీడ, కర్ర, పువ్వులు, మంచి గాలి. మొక్కలు ఇస్తూనే ఉంటాయి.
+  hi: खाना, छाँव, लकड़ी, फूल, ताज़ी हवा। पौधे देते ही रहते हैं।
+ASK l6-name [name-it]
+  image: wood-logs
+  en: What do we get from trees? This is it!
+  te: చెట్ల నుంచి మనకు ఇది వస్తుంది. ఇది ఏమిటి?
+  hi: पेड़ों से हमें यह मिलता है। यह क्या है?
+  accept-en: wood
+  accept-te: కలప, చెక్క, kalapa, wood
+  accept-hi: लकड़ी, lakdi, wood
+  answer: get-wood
+ASK l6-which [which-one]
+  en: What do we sit under on a hot day?
+  te: ఎండగా ఉన్న రోజు మనం దేని కింద కూర్చుంటాం?
+  hi: गरमी के दिन हम किसके नीचे बैठते हैं?
+  accept-en: shade
+  accept-te: నీడ, needa, shade
+  accept-hi: छाँव, छाया, chhaon, shade
+  answer: get-shade
+  options: get-shade, get-wood, get-food
+ASK l6-sort [sort-it]
+  image: rice
+  en: Surya says rice comes from an animal. Plant or animal?
+  te: బియ్యం జంతువు నుంచి వస్తాయని సూర్య అంటున్నాడు. మొక్కా, జంతువా?
+  hi: सूर्या कहता है कि चावल जानवर से आता है। पौधा या जानवर?
+  answer: plant
+  options: plant, animal
+ASK l6-tos [true-or-silly]
+  en: Plants give us nothing at all! True, or silly?
+  te: మొక్కలు మనకు అసలు ఏమీ ఇవ్వవు! నిజమా, లేక సిల్లీనా?
+  hi: पौधे हमें कुछ भी नहीं देते! सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 07: Caring for plants ==
+SAY l7-intro
+  en: Plants cannot ask for water. We have to notice. Let us learn how.
+  te: మొక్కలు నీళ్ళు అడగలేవు. మనమే గమనించాలి. ఎలాగో నేర్చుకుందాం.
+  hi: पौधे पानी माँग नहीं सकते। हमें ही ध्यान देना है। चलो सीखें।
+ITEM care-water
+  image: watering-plant
+  en: Let us give the plant water every day. Not too much. Say: water!
+  te: మొక్కకు రోజూ నీళ్ళు పోద్దాం. మరీ ఎక్కువ వద్దు. చెప్పు: నీళ్ళు!
+  hi: पौधे को रोज़ पानी देते हैं। बहुत ज़्यादा नहीं। बोलो: पानी!
+  accept-en: water, water the plant
+  accept-te: నీళ్ళు, నీళ్ళు పోయడం, neellu, water
+  accept-hi: पानी, पानी देना, paani, water
+ITEM care-sun
+  image: plant-in-sun
+  en: Keep the plant where the sun comes in. Say: sunshine!
+  te: ఎండ వచ్చే చోట మొక్కను ఉంచుదాం. చెప్పు: ఎండ!
+  hi: पौधे को वहाँ रखते हैं जहाँ धूप आती है। बोलो: धूप!
+  accept-en: sunshine, sun, sunlight
+  accept-te: ఎండ, enda, sun
+  accept-hi: धूप, dhoop, sun
+ITEM care-gentle
+  image: gentle-leaf
+  en: Touch gently. Do not pull leaves and flowers for fun. Say: gently!
+  te: మెల్లగా ముట్టుకుందాం. సరదాకు ఆకులు, పువ్వులు తెంపవద్దు. చెప్పు: మెల్లగా!
+  hi: धीरे से छूते हैं। मज़े के लिए पत्ते और फूल नहीं तोड़ते। बोलो: धीरे से!
+  accept-en: gently, gentle, be gentle
+  accept-te: మెల్లగా, mellaga
+  accept-hi: धीरे से, धीरे, dheere
+ITEM care-step
+  image: careful-walk
+  en: Walk carefully. Do not step on small plants. Say: carefully!
+  te: జాగ్రత్తగా నడుద్దాం. చిన్న మొక్కలను తొక్కవద్దు. చెప్పు: జాగ్రత్తగా!
+  hi: ध्यान से चलते हैं। छोटे पौधों पर पैर नहीं रखते। बोलो: ध्यान से!
+  accept-en: carefully, careful
+  accept-te: జాగ్రత్తగా, jagrattaga
+  accept-hi: ध्यान से, सावधानी से, dhyan se
+SAY l7-plant1
+  en: Time to plant. Ask a grown-up for a cup, some soil and a few moong seeds.
+  te: నాటే సమయం. పెద్దవాళ్ళను ఒక కప్పు, కొంచెం మట్టి, కొన్ని పెసలు అడుగు.
+  hi: बीज बोने का समय। बड़ों से एक कप, थोड़ी मिट्टी और कुछ मूँग के दाने माँगो।
+SAY l7-plant2
+  en: Put the seed in the soil. Cover it. Add a little water. Keep it in the sun.
+  te: విత్తనాన్ని మట్టిలో పెడదాం. పైన మట్టి కప్పుదాం. కొంచెం నీళ్ళు పోద్దాం. ఎండలో ఉంచుదాం.
+  hi: बीज को मिट्टी में रखते हैं। ऊपर से मिट्टी ढकते हैं। थोड़ा पानी डालते हैं। धूप में रखते हैं।
+ASK l7-which [which-one]
+  en: Which one is giving water?
+  te: నీళ్ళు పోయడం ఏది?
+  hi: पानी देना कौन सा है?
+  accept-en: water, water the plant
+  accept-te: నీళ్ళు, నీళ్ళు పోయడం, neellu, water
+  accept-hi: पानी, पानी देना, paani, water
+  answer: care-water
+  options: care-water, care-sun, care-step
+ASK l7-tos [true-or-silly]
+  en: We can step on small plants! True, or silly?
+  te: చిన్న మొక్కలను తొక్కవచ్చు! నిజమా, లేక సిల్లీనా?
+  hi: छोटे पौधों पर पैर रख सकते हैं! सच है या सिल्ली बात?
+  answer: silly
+ASK l7-find [show-and-find]
+  image: seed
+  en: Find a seed at home. A bean, a moong or a lemon seed. Tell me!
+  te: ఇంట్లో ఒక విత్తనం వెతుకు. చిక్కుడు, పెసలు లేదా నిమ్మ గింజ. నాకు చెప్పు!
+  hi: घर में एक बीज ढूँढो। सेम, मूँग या नींबू का बीज। मुझे बताओ!
+  ideas: a bean, moong, rajma, chana, mango seed, tamarind seed, lemon seed, pumpkin seed; చిక్కుడు, పెసలు, చింత గింజ, నిమ్మ గింజ, మామిడి టెంక; सेम, मूँग, राजमा, इमली का बीज, आम की गुठली
+ASK l7-talk [talk-time]
+  en: How will you look after your plant? Tell me!
+  te: నీ మొక్కను ఎలా చూసుకుంటావు? చెప్పు!
+  hi: अपने पौधे का ध्यान हम कैसे रखेंगे? बताओ!
+  ideas: water every day, keep in sun, touch gently, do not step on it; రోజూ నీళ్ళు పోస్తాను, ఎండలో పెడతాను; रोज़ पानी, धूप में रखना, धीरे से छूना
+
+== REVIEW: Plants and trees ==
+SAY review-intro
+  en: Garden quiz. Roots, seeds, trees: let me see what you remember.
+  te: తోట క్విజ్. వేర్లు, విత్తనాలు, చెట్లు: నీకు ఏం గుర్తుందో చూద్దాం.
+  hi: बगीचे का क्विज़। जड़, बीज, पेड़: देखें तुम्हें क्या याद है।
+ASK r-which [which-one]
+  en: Where is the root? Show me!
+  te: వేరు ఏది? చూపించు!
+  hi: जड़ कहाँ है? दिखाओ!
+  accept-en: root, roots
+  accept-te: వేరు, వేర్లు, veru, root
+  accept-hi: जड़, जड़ें, जड, jad, root
+  answer: root
+  options: root, stem, leaf
+ASK r-order [order-it]
+  en: Which comes first, a seed or a big plant?
+  te: ముందు ఏది వస్తుంది, విత్తనమా, పెద్ద మొక్కా?
+  hi: पहले क्या आता है, बीज या बड़ा पौधा?
+  accept-en: seed, seeds
+  accept-te: విత్తనం, విత్తనాలు, గింజ, vittanam, seed
+  accept-hi: बीज, दाना, beej, seed
+  answer: step-seed
+  options: step-seed, step-big
+ASK r-match [match-it]
+  en: Which tree gives us sweet mangoes?
+  te: తీపి మామిడి పండ్లు ఇచ్చే చెట్టు ఏది?
+  hi: मीठे आम कौन सा पेड़ देता है?
+  accept-en: mango tree, mango
+  accept-te: మామిడి చెట్టు, మామిడి, mamidi, mango
+  accept-hi: आम का पेड़, आम, aam, mango
+  answer: mango-tree
+  options: mango-tree, neem, banyan
+ASK r-sort [sort-it]
+  image: mango
+  en: Does a mango come from a plant or an animal?
+  te: మామిడి పండు మొక్క నుంచి వస్తుందా, జంతువు నుంచా?
+  hi: आम पौधे से आता है या जानवर से?
+  answer: plant
+  options: plant, animal
+ASK r-tos [true-or-silly]
+  en: Plants need water and sunlight. True, or silly?
+  te: మొక్కలకు నీళ్ళు, ఎండ కావాలి. నిజమా, లేక సిల్లీనా?
+  hi: पौधों को पानी और धूप चाहिए। सच है या सिल्ली बात?
+  answer: true
+ASK r-find [show-and-find]
+  en: Find a leaf outside. Tell me its colour!
+  te: బయట ఒక ఆకు వెతుకు. దాని రంగు చెప్పు!
+  hi: बाहर एक पत्ती ढूँढो। उसका रंग बताओ!
+  ideas: green, yellow, brown, dark green, light green; పచ్చ, పసుపు, గోధుమ; हरा, पीला, भूरा
+ASK r-talk [talk-time]
+  en: Which tree do you like best? Tell me!
+  te: నీకు ఏ చెట్టు ఎక్కువ ఇష్టం? చెప్పు!
+  hi: तुम्हें कौन सा पेड़ सबसे अच्छा लगता है? बताओ!
+  ideas: any tree: mango, neem, banyan, coconut; friend says one nice thing about that tree
+SAY review-outro
+  en: Pour a little water on a plant at home today. Look for a new leaf tomorrow.
+  te: ఈ రోజు ఇంట్లో ఒక మొక్కకు కొంచెం నీళ్ళు పోయి. రేపు కొత్త ఆకు కోసం చూడు.
+  hi: आज घर के एक पौधे को थोड़ा पानी दो। कल नई पत्ती ढूँढना।

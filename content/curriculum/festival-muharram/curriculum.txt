@@ -1,0 +1,144 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-muharram
+TITLE-EN: Muharram, the first month of the Islamic year
+TITLE-TE: మొహర్రం, ఇస్లామిక్ సంవత్సరంలో మొదటి నెల
+TITLE-HI: मुहर्रम, इस्लामी साल का पहला महीना
+AGES: 3-8
+AREA: festivals
+MONTHS: jun jul aug
+DAY: fri
+TRADITION: muslim
+REGION: all
+GOAL: The child can say that Muharram is the first month of the Islamic new year, that many Muslims keep it as a calm time of remembering Imam Hussain, who stood up for what is right, and that people share water and sherbet with everyone.
+ACTIVITIES: name-it which-one true-or-silly talk-time
+TEACHER NOTES:
+  - When: Muharram is the first month of the Islamic (Hijri) calendar, which follows the moon. It starts when the new moon is seen, so the date moves about 11 days earlier each year (around June-July in 2026-2028). Ashura is the 10th day of Muharram. Check the local date every year.
+  - For many Shia Muslims, Muharram is a time of quiet remembrance (majlis gatherings, stories, processions) for Imam Hussain, the grandson of the Prophet Muhammad, who stood up for what is right. Many Sunni Muslims fast on Ashura (often also on the 9th or 11th day). Customs differ from family to family and place to place.
+  - Tone: calm and respectful. This is not a party festival, and we do not say "Happy Muharram" in these lessons. Do not describe the battle of Karbala, and do not describe or show any self-harm in processions. No pictures of the Prophet, Imam Hussain or other holy figures; no holy writing in close-up.
+  - Sabeel: people set up stalls and give free water and sherbet to everyone who passes, remembering that Imam Hussain and his family were kept from water. Tell it to children simply as kindness: sharing water with anyone who is thirsty.
+  - Some families do not let small children join processions. Never press a child to share family practice; every family's way is respected.
+  - Community check needed: please have a Shia and a Sunni community member read this folder before it is used, especially the lines about Imam Hussain, processions and fasting.
+  - Ages 3-4: Lesson 01 items and the talk-time. Ages 5-8: everything.
+
+== LESSON 00: Muharram is coming ==
+SAY intro
+  en: The first month of the Islamic year is coming, Muharram. We will talk about it slowly and kindly.
+  te: ఇస్లామిక్ సంవత్సరంలో మొదటి నెల, మొహర్రం, వస్తోంది. దాని గురించి నెమ్మదిగా, ప్రేమగా మాట్లాడుకుందాం.
+  hi: इस्लामी साल का पहला महीना, मुहर्रम, आने वाला है। इसके बारे में धीरे-धीरे और प्यार से बात करें।
+KIND cheer
+  en: Yes, that is right. Thank you for saying it so thoughtfully.
+  te: అవును, సరైనదే. ఆలోచించి చెప్పావు, థాంక్యూ.
+  hi: हाँ, ठीक है। सोचकर बताया, शुक्रिया।
+KIND retry
+  en: Let us look again, slowly. Take your time. What do you see?
+  te: మళ్ళీ చూద్దాం, నెమ్మదిగా. తొందర లేదు. ఏం కనిపిస్తోంది?
+  hi: फिर देखें, धीरे-धीरे। जल्दी नहीं है। क्या दिख रहा है?
+
+== LESSON 01: What is Muharram? ==
+SAY l1-what
+  en: The Islamic calendar follows the moon. When a thin new moon is seen, the month of Muharram begins, and a new Islamic year starts.
+  te: ఇస్లామిక్ క్యాలెండర్ చంద్రుడిని బట్టి నడుస్తుంది. సన్నని కొత్త చంద్రుడు కనిపించగానే మొహర్రం నెల మొదలవుతుంది, కొత్త ఇస్లామిక్ సంవత్సరం వస్తుంది.
+  hi: इस्लामी कैलेंडर चाँद के हिसाब से चलता है। जब पतला नया चाँद दिखता है, तब मुहर्रम का महीना शुरू होता है, और नया इस्लामी साल आता है।
+SAY l1-hussain
+  en: For many Muslims, Muharram is a quiet time to remember Imam Hussain. Long ago, he stood up for what is right, even when it was very hard.
+  te: చాలా మంది ముస్లింలకి మొహర్రం ఇమామ్ హుస్సేన్‌ని గుర్తు చేసుకునే ప్రశాంతమైన సమయం. చాలా కాలం క్రితం, ఎంత కష్టమైనా ఆయన న్యాయం కోసం నిలబడ్డారు.
+  hi: बहुत-से मुसलमानों के लिए मुहर्रम इमाम हुसैन को याद करने का शांत समय है। बहुत पहले, बहुत मुश्किल होने पर भी, वे सच और सही बात के लिए खड़े रहे।
+SAY l1-moves
+  en: Muharram does not come on the same date every year. Because it follows the moon, it comes a little earlier each year.
+  te: మొహర్రం ప్రతి ఏడాది ఒకే తేదీన రాదు. చంద్రుడిని బట్టి వస్తుంది కాబట్టి, ప్రతి ఏడాది కొంచెం ముందుగా వస్తుంది.
+  hi: मुहर्रम हर साल एक ही तारीख़ को नहीं आता। चाँद के हिसाब से चलने के कारण यह हर साल थोड़ा पहले आता है।
+ITEM crescent-moon
+  image: crescent-moon
+  en: This is a thin new moon. When it is seen, the month of Muharram begins.
+  te: ఇది సన్నని కొత్త చంద్రుడు. ఇది కనిపించగానే మొహర్రం నెల మొదలవుతుంది.
+  hi: यह पतला नया चाँद है। इसके दिखने पर मुहर्रम का महीना शुरू होता है।
+  accept-en: moon, new moon, crescent, crescent moon, chand
+  accept-te: చంద్రుడు, నెలవంక, కొత్త చంద్రుడు, చందమామ, moon
+  accept-hi: चाँद, नया चाँद, हिलाल, चंदा, moon
+ITEM sabeel-stall
+  image: sabeel-stall
+  en: This is a sabeel. People give free water and sherbet to everyone who passes by, to anyone who is thirsty.
+  te: ఇది సబీల్. దారిన వెళ్ళే అందరికీ, దాహంగా ఉన్న ఎవరికైనా ఉచితంగా నీళ్ళు, షర్బత్ ఇస్తారు.
+  hi: यह सबील है। यहाँ से गुज़रने वाले हर किसी को, जिसे भी प्यास लगी हो, मुफ़्त पानी और शरबत दिया जाता है।
+  accept-en: sabeel, water stall, sherbet stall, stall, giving water
+  accept-te: సబీల్, నీళ్ళ దుకాణం, షర్బత్, చలివేంద్రం, sabeel
+  accept-hi: सबील, पानी की छबील, शरबत, प्याऊ, sabeel
+ITEM sherbet-glass
+  image: sherbet-glass
+  en: This is a glass of cool, sweet sherbet. It is shared with friends and strangers alike.
+  te: ఇది చల్లని, తియ్యని షర్బత్ గ్లాసు. స్నేహితులకీ, తెలియని వాళ్ళకీ అందరికీ పంచుతారు.
+  hi: यह ठंडे, मीठे शरबत का गिलास है। इसे दोस्तों और अनजान लोगों, सबके साथ बाँटा जाता है।
+  accept-en: sherbet, sharbat, juice, drink, glass, rose milk
+  accept-te: షర్బత్, జ్యూస్, గ్లాసు, పానీయం, sharbat
+  accept-hi: शरबत, जूस, गिलास, ठंडा, sharbat
+ITEM water
+  image: water
+  en: This is a glass of water. Giving water to someone who is thirsty is a very kind thing to do.
+  te: ఇది ఒక గ్లాసు నీళ్ళు. దాహంగా ఉన్నవాళ్ళకి నీళ్ళు ఇవ్వడం చాలా మంచి పని.
+  hi: यह पानी का गिलास है। प्यासे को पानी पिलाना बहुत अच्छा काम है।
+  accept-en: water, glass of water, glass, drinking water
+  accept-te: నీళ్ళు, నీరు, గ్లాసు, మంచినీళ్ళు, neellu
+  accept-hi: पानी, गिलास, पीने का पानी, जल, paani
+ITEM mosque
+  image: mosque
+  en: This is a mosque. In Muharram, many people gather in a mosque or a hall to pray and listen to stories.
+  te: ఇది మసీదు. మొహర్రంలో చాలా మంది మసీదులో గానీ, ఒక హాలులో గానీ కలిసి ప్రార్థన చేసి, కథలు వింటారు.
+  hi: यह मस्जिद है। मुहर्रम में बहुत-से लोग मस्जिद या किसी हॉल में इकट्ठा होकर दुआ करते हैं और कहानियाँ सुनते हैं।
+  accept-en: mosque, masjid
+  accept-te: మసీదు, మస్జిద్, masjid
+  accept-hi: मस्जिद, masjid
+ASK l1-name [name-it]
+  image: crescent-moon
+  en: What is this? When people see it, the month of Muharram begins.
+  te: ఇది ఏమిటి? ఇది చూడగానే మొహర్రం నెల మొదలవుతుంది.
+  hi: यह क्या है? इसे देखकर मुहर्रम का महीना शुरू होता है।
+  answer: crescent-moon
+ASK l1-which [which-one]
+  en: Where do people share water with everyone? Point to that picture.
+  te: అందరికీ నీళ్ళు పంచే చోటు ఏ బొమ్మలో ఉంది? చూపించు.
+  hi: जहाँ सबको पानी पिलाया जाता है, वह जगह किस तस्वीर में है? दिखाओ।
+  answer: sabeel-stall
+  options: mosque, sabeel-stall, crescent-moon
+
+== LESSON 02: What we do ==
+SAY l2-share
+  en: In Muharram, many people set up a sabeel. They give water and sherbet to everyone, rich or poor, known or unknown. At home, a glass of water for a guest is a small kindness too.
+  te: మొహర్రంలో చాలా మంది సబీల్ పెడతారు. ధనవంతులైనా, పేదవాళ్ళైనా, తెలిసినవాళ్ళైనా, తెలియనివాళ్ళైనా, అందరికీ నీళ్ళు, షర్బత్ ఇస్తారు. ఇంటికి వచ్చిన అతిథికి ఒక గ్లాసు నీళ్ళు ఇవ్వడం కూడా చిన్న దయ.
+  hi: मुहर्रम में बहुत-से लोग सबील लगाते हैं। वे अमीर-गरीब, जाने-अनजाने, सबको पानी और शरबत देते हैं। घर आए मेहमान को एक गिलास पानी देना भी एक छोटी-सी नेकी है।
+SAY l2-remember
+  en: Families gather quietly to listen to stories about Imam Hussain and his kindness and courage. Some people take part in calm processions.
+  te: కుటుంబాలు ప్రశాంతంగా కలిసి కూర్చుని ఇమామ్ హుస్సేన్ మంచితనం, ధైర్యం గురించిన కథలు వింటాయి. కొందరు ఊరేగింపులో పాల్గొంటారు.
+  hi: परिवार शांति से इकट्ठा होकर इमाम हुसैन की अच्छाई और हिम्मत की कहानियाँ सुनते हैं। कुछ लोग जुलूस में शामिल होते हैं।
+SAY l2-fast
+  en: On the tenth day, called Ashura, many Muslims fast and pray. Every family remembers in its own way.
+  te: పదో రోజుని ఆషూరా అంటారు. ఆ రోజు చాలా మంది ముస్లింలు ఉపవాసం ఉండి ప్రార్థన చేస్తారు. ప్రతి కుటుంబం తనదైన పద్ధతిలో గుర్తు చేసుకుంటుంది.
+  hi: दसवें दिन को आशूरा कहते हैं। उस दिन बहुत-से मुसलमान रोज़ा रखते हैं और दुआ करते हैं। हर परिवार अपने तरीके से याद करता है।
+ASK l2-talk [talk-time]
+  en: Someone near you is thirsty or tired. What could you do to help? Tell me.
+  te: నీ దగ్గర ఎవరో దాహంగా, అలసటగా ఉన్నారు. నువ్వు ఎలా సాయం చేస్తావు? చెప్పు.
+  hi: पास में कोई प्यासा या थका हुआ है। उसकी मदद कैसे करें? बताओ।
+  ideas: give a glass of water, share a drink or a snack, offer a seat, carry a bag, fill a bowl of water for birds and animals; standing up for a friend is kind too; every answer is a good answer
+ASK l2-tos [true-or-silly]
+  en: In Muharram, people share water and sherbet with everyone. True, or silly?
+  te: మొహర్రంలో అందరికీ నీళ్ళు, షర్బత్ పంచుతారు. నిజమా, లేక సిల్లీనా?
+  hi: मुहर्रम में लोग सबके साथ पानी और शरबत बाँटते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== REVIEW: Muharram ==
+ASK r-name [name-it]
+  image: sherbet-glass
+  en: A cool, sweet drink, shared at the sabeel. What is it called?
+  te: చల్లని, తియ్యని పానీయం, సబీల్‌లో అందరికీ పంచుతారు. దీని పేరేమిటి?
+  hi: ठंडा, मीठा पेय, जो सबील पर सबको बाँटा जाता है। इसका नाम क्या है?
+  answer: sherbet-glass
+ASK r-which [which-one]
+  en: Find the mosque, where people gather to pray and listen to stories.
+  te: ప్రార్థన చేయడానికి, కథలు వినడానికి కలిసే మసీదు ఏది? చూపించు.
+  hi: जहाँ लोग दुआ करने और कहानियाँ सुनने इकट्ठा होते हैं, वह मस्जिद कौन-सी है? दिखाओ।
+  answer: mosque
+  options: water, mosque, sherbet-glass
+ASK r-tos [true-or-silly]
+  en: Muharram is the first month of the Islamic year. True, or silly?
+  te: మొహర్రం ఇస్లామిక్ సంవత్సరంలో మొదటి నెల. నిజమా, లేక సిల్లీనా?
+  hi: मुहर्रम इस्लामी साल का पहला महीना है। सच है या सिल्ली बात?
+  answer: true

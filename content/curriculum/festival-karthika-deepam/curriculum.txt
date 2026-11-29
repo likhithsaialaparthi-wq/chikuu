@@ -1,0 +1,262 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-karthika-deepam
+TITLE-EN: Karthika Deepam, the month of lamps
+TITLE-TE: కార్తీక దీపం, దీపాల మాసం
+TITLE-HI: कार्तिक दीपम, दीयों का महीना
+AGES: 3-8
+AREA: festivals
+MONTHS: nov dec
+DAY: fri
+TRADITION: hindu
+REGION: telangana andhra
+GOAL: The child can name Karthika Deepam things (rows of diyas, floating lamps, the full moon of Karthika Pournami, the hill lamp at Tiruvannamalai), tell the gentle story of the pillar of light, and say how families celebrate.
+ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Karthika masam is the lunar month after Deepavali, so it moves every year, around November and into December. Karthika Pournami is its full-moon day. In Tamil Nadu, Karthigai Deepam falls in the Tamil month Karthigai (November-December), on the day of the Krittika star, often on or near the full moon. Check the calendar and never say a date.
+  - In Telangana and Andhra, families light lamps every evening of the month at the door and at the tulasi plant, go to the temple on Karthika Mondays, and on Karthika Pournami light a lamp with 365 wicks and float small lamps on leaves in rivers and ponds.
+  - At Tiruvannamalai (Tamil Nadu), a huge flame, the Maha Deepam, is lit on top of Arunachala hill on Karthigai Deepam and can be seen from far away.
+  - Fire safety: only grown-ups light lamps. Children may help arrange unlit lamps and watch from a safe distance. Floating lamps are set on the water only with grown-ups, from the step, never by going into the water.
+  - Some grown-ups fast on Karthika Mondays or Pournami. Children eat their meals as usual. Never suggest a child should fast.
+  - Talk about "families who celebrate Karthika Deepam", never as better than another festival.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Karthika Deepam is coming ==
+SAY intro
+  en: Evenings are getting cool, and little lamps glow at every door. This is the month of Karthika.
+  te: సాయంత్రాలు చల్లగా ఉన్నాయి, ప్రతి గుమ్మం దగ్గర చిన్న దీపాలు మెరుస్తున్నాయి. ఇది కార్తీక మాసం.
+  hi: शामें ठंडी हो रही हैं, और हर दरवाज़े पर छोटे दीये जगमगा रहे हैं। यह कार्तिक का महीना है।
+KIND cheer
+  en: That is right. The little diya seems to glow brighter.
+  te: అవును, సరిగ్గా చెప్పావు. చిన్న దీపం ఇంకా ప్రకాశంగా వెలుగుతోంది.
+  hi: हाँ, ठीक बताया। छोटा दीया और चमकने लगा।
+KIND retry
+  en: Hmm, let us look at the picture again. Is there a flame, water or the sky?
+  te: హ్మ్, బొమ్మని మళ్ళీ చూద్దాం. అందులో మంట ఉందా, నీళ్ళు ఉన్నాయా, ఆకాశం ఉందా?
+  hi: हम्म, तस्वीर फिर से देखते हैं। उसमें लौ है, पानी है या आसमान?
+
+== LESSON 01: What is Karthika Deepam? ==
+SAY l1-what
+  en: Karthika Deepam means the lamps of Karthika. All through this month, families light lamps every evening.
+  te: కార్తీక దీపం అంటే కార్తీక మాసంలో వెలిగించే దీపాలు. ఈ నెలంతా ప్రతి సాయంత్రం కుటుంబాలు దీపాలు వెలిగిస్తాయి.
+  hi: कार्तिक दीपम यानी कार्तिक महीने के दीये। इस पूरे महीने परिवार हर शाम दीये जलाते हैं।
+SAY l1-when
+  en: The Karthika month comes after Deepavali, when the evenings get cool. Its full-moon day is called Karthika Pournami.
+  te: కార్తీక మాసం దీపావళి తర్వాత, సాయంత్రాలు చల్లగా ఉండే రోజుల్లో వస్తుంది. ఈ నెలలో పౌర్ణమిని కార్తీక పౌర్ణమి అంటారు.
+  hi: कार्तिक महीना दीपावली के बाद आता है, जब शामें ठंडी होने लगती हैं। इसकी पूर्णिमा को कार्तिक पूर्णिमा कहते हैं।
+SAY l1-who
+  en: Families in Telangana, Andhra and Tamil Nadu celebrate it. In Tamil Nadu it is called Karthigai Deepam.
+  te: తెలంగాణ, ఆంధ్ర, తమిళనాడులో కుటుంబాలు ఈ పండుగ చేసుకుంటాయి. తమిళనాడులో దీన్ని కార్తిగై దీపం అంటారు.
+  hi: तेलंगाना, आंध्र और तमिलनाडु के परिवार यह त्योहार मनाते हैं। तमिलनाडु में इसे कार्तिगै दीपम कहते हैं।
+SAY l1-why
+  en: A lamp chases away the dark. When we light a lamp, we wish for light, goodness and happiness for everyone.
+  te: దీపం చీకటిని పోగొడుతుంది. దీపం వెలిగించినప్పుడు అందరికీ వెలుగు, మంచి, సంతోషం కలగాలని కోరుకుంటాం.
+  hi: दीया अँधेरा दूर करता है। जब हम दीया जलाते हैं, तो सबके लिए रोशनी, भलाई और खुशी की कामना करते हैं।
+ITEM karthika-diya-rows
+  image: karthika-diya-rows
+  en: These are rows of diyas at the door of a home. They glow all evening.
+  te: ఇవి ఇంటి గుమ్మం దగ్గర వరుసగా పెట్టిన దీపాలు. సాయంత్రమంతా మెరుస్తూ ఉంటాయి.
+  hi: ये घर के दरवाज़े पर कतार में रखे दीये हैं। ये पूरी शाम जगमगाते हैं।
+  accept-en: diyas, lamps, rows of lamps, lights, deepalu, diya, lamp
+  accept-te: దీపాలు, దీపం, ప్రమిదలు, వరుస దీపాలు, deepalu
+  accept-hi: दीये, दीया, दीपक, दीयों की कतार, diye, diya
+ITEM diya
+  image: diya
+  en: This is one diya, a small clay lamp with oil and a cotton wick.
+  te: ఇది ఒక ప్రమిద, నూనె, వత్తి వేసిన చిన్న మట్టి దీపం.
+  hi: यह एक दीया है, तेल और रुई की बाती वाला मिट्टी का छोटा दीपक।
+  accept-en: diya, lamp, deepam, pramida, oil lamp, light
+  accept-te: దీపం, ప్రమిద, మట్టి దీపం, deepam, pramida
+  accept-hi: दीया, दीपक, दिया, diya
+ITEM karthika-floating-lamp
+  image: karthika-floating-lamp
+  en: This is a floating lamp. A little lamp sits on a leaf and floats on the water, like a tiny boat of light.
+  te: ఇది నీటిపై తేలే దీపం. ఆకు మీద చిన్న దీపం పెట్టి నీళ్ళలో వదులుతారు. వెలుగుల చిన్న పడవలా ఉంటుంది.
+  hi: यह पानी पर तैरता दीया है। पत्ते पर रखा छोटा दीया पानी पर तैरता है, जैसे रोशनी की नन्ही नाव।
+  accept-en: floating lamp, lamp on water, lamp on leaf, boat lamp, diya, deepam
+  accept-te: తేలే దీపం, నీటిలో దీపం, ఆకు దీపం, దీపం, deepam
+  accept-hi: तैरता दीया, पानी में दीया, पत्ते पर दीया, दीया, diya
+ITEM moon
+  image: moon
+  en: This is the full moon. On Karthika Pournami the moon is round and bright, and lamps shine everywhere.
+  te: ఇది పౌర్ణమి చంద్రుడు. కార్తీక పౌర్ణమి రోజు చంద్రుడు గుండ్రంగా, కాంతిగా ఉంటాడు, ఎక్కడ చూసినా దీపాలే.
+  hi: यह पूरा चाँद है। कार्तिक पूर्णिमा पर चाँद गोल और चमकीला होता है, और हर तरफ़ दीये जगमगाते हैं।
+  accept-en: moon, full moon, pournami, purnima, chandamama
+  accept-te: చంద్రుడు, చందమామ, పౌర్ణమి, పున్నమి, chandamama
+  accept-hi: चाँद, चंदा, पूरा चाँद, पूर्णिमा, chaand
+ITEM temple
+  image: temple
+  en: This is a temple. In Karthika, families light lamps at the temple, especially on Mondays.
+  te: ఇది గుడి. కార్తీక మాసంలో, ముఖ్యంగా సోమవారాలు, కుటుంబాలు గుడిలో దీపాలు వెలిగిస్తాయి.
+  hi: यह मंदिर है। कार्तिक महीने में, खासकर सोमवार को, परिवार मंदिर में दीये जलाते हैं।
+  accept-en: temple, gudi, mandir, kovil
+  accept-te: గుడి, దేవాలయం, ఆలయం, gudi
+  accept-hi: मंदिर, देवालय, mandir
+ITEM arunachala-deepam
+  image: arunachala-deepam
+  en: This is the big lamp on Arunachala hill at Tiruvannamalai. It is so bright that people see it from far away!
+  te: ఇది తిరువణ్ణామలైలో అరుణాచలం కొండ మీద వెలిగించే పెద్ద దీపం. చాలా దూరం నుంచి కూడా కనిపిస్తుంది!
+  hi: यह तिरुवन्नामलै में अरुणाचल पहाड़ी पर जलने वाला बड़ा दीपक है। यह इतना तेज़ है कि दूर-दूर से दिखता है!
+  accept-en: hill lamp, big lamp, arunachala, arunachalam, tiruvannamalai, maha deepam, mountain lamp, fire on the hill
+  accept-te: కొండ దీపం, పెద్ద దీపం, అరుణాచలం, తిరువణ్ణామలై, మహా దీపం, arunachalam
+  accept-hi: पहाड़ी का दीपक, बड़ा दीया, अरुणाचल, महा दीपम, तिरुवन्नामलै, arunachal
+ASK l1-name [name-it]
+  image: karthika-floating-lamp
+  en: What is this little lamp on a leaf, floating on the water?
+  te: ఆకు మీద పెట్టి నీళ్ళలో తేలుతున్న ఈ చిన్న దీపం ఏమిటి?
+  hi: पत्ते पर रखा, पानी पर तैरता यह छोटा दीया क्या है?
+  answer: karthika-floating-lamp
+ASK l1-which [which-one]
+  en: Look up at the night sky. Which one is the full moon? Show me!
+  te: రాత్రి ఆకాశం వైపు చూడు. పౌర్ణమి చంద్రుడు ఏది? చూపించు!
+  hi: रात के आसमान की ओर देखो। पूरा चाँद कौन-सा है? दिखाओ!
+  answer: moon
+  options: temple, moon, karthika-diya-rows
+ASK l1-tos [true-or-silly]
+  en: Surya says that in the Karthika month, families light lamps every evening. True, or silly?
+  te: సూర్య అంటున్నాడు, కార్తీక మాసంలో కుటుంబాలు ప్రతి సాయంత్రం దీపాలు వెలిగిస్తాయి. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि कार्तिक महीने में परिवार हर शाम दीये जलाते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What we do at home ==
+SAY l2-clean
+  en: Families clean the house, draw muggulu at the door and set out little clay lamps.
+  te: కుటుంబాలు ఇల్లు శుభ్రం చేసి, గుమ్మం ముందు ముగ్గులు వేసి, చిన్న మట్టి ప్రమిదలు పెడతాయి.
+  hi: परिवार घर साफ़ करते हैं, दरवाज़े पर रंगोली बनाते हैं और मिट्टी के छोटे दीये सजाते हैं।
+SAY l2-evening
+  en: Every evening a grown-up lights a lamp at the door and near the tulasi plant. Children can help put the lamps in a row before they are lit.
+  te: ప్రతి సాయంత్రం పెద్దవాళ్ళు గుమ్మం దగ్గర, తులసి కోట దగ్గర దీపం వెలిగిస్తారు. వెలిగించే ముందు ప్రమిదలు వరుసగా పెట్టడంలో పిల్లలు సాయం చేస్తారు.
+  hi: हर शाम कोई बड़ा दरवाज़े पर और तुलसी के पास दीया जलाता है। जलाने से पहले बच्चे दीयों को कतार में रखने में मदद करते हैं।
+SAY l2-pournami
+  en: On Karthika Pournami, families go to the temple and light a lamp with 365 wicks, one for every day of the year.
+  te: కార్తీక పౌర్ణమి రోజు కుటుంబాలు గుడికి వెళ్ళి 365 వత్తులతో దీపం వెలిగిస్తాయి, సంవత్సరంలో ప్రతి రోజుకీ ఒక వత్తి.
+  hi: कार्तिक पूर्णिमा पर परिवार मंदिर जाते हैं और 365 बातियों वाला दीया जलाते हैं, साल के हर दिन के लिए एक बाती।
+SAY l2-float
+  en: At a river or pond, grown-ups gently set little lamps on leaves to float on the water. Children watch from the step, holding a grown-up's hand.
+  te: నది దగ్గరో, చెరువు దగ్గరో పెద్దవాళ్ళు ఆకుల మీద చిన్న దీపాలు పెట్టి మెల్లగా నీళ్ళలో వదులుతారు. పిల్లలు పెద్దవాళ్ళ చెయ్యి పట్టుకుని మెట్టు మీద నుంచి చూస్తారు.
+  hi: नदी या तालाब पर बड़े लोग पत्तों पर छोटे दीये रखकर धीरे से पानी में तैराते हैं। बच्चे किसी बड़े का हाथ पकड़कर सीढ़ी से देखते हैं।
+SAY l2-hill
+  en: In Tamil Nadu, homes glow with rows of lamps, and at Tiruvannamalai a giant lamp is lit on top of the hill.
+  te: తమిళనాడులో ఇళ్ళన్నీ వరుస దీపాలతో మెరుస్తాయి. తిరువణ్ణామలైలో కొండ మీద చాలా పెద్ద దీపం వెలిగిస్తారు.
+  hi: तमिलनाडु में घर दीयों की कतारों से जगमगाते हैं, और तिरुवन्नामलै में पहाड़ी की चोटी पर एक बहुत बड़ा दीपक जलाया जाता है।
+ASK l2-talk [talk-time]
+  en: If you could place lamps anywhere in your home, where would you put them? Tell me!
+  te: ఇంట్లో దీపాలు ఎక్కడెక్కడ పెట్టాలని నీకు అనిపిస్తుంది? చెప్పు!
+  hi: अपने घर में तुम्हें दीये कहाँ-कहाँ रखना अच्छा लगेगा? बताओ!
+  ideas: at the door, on the steps, near the tulasi plant, by the window, around the muggu, in the puja corner; any answer is a good answer; remind that a grown-up lights them
+ASK l2-tos [true-or-silly]
+  en: Only grown-ups light the lamps. Children help put them in a row. True, or silly?
+  te: దీపాలు పెద్దవాళ్ళే వెలిగిస్తారు. పిల్లలు ప్రమిదలు వరుసగా పెట్టడంలో సాయం చేస్తారు. నిజమా, లేక సిల్లీనా?
+  hi: दीये सिर्फ़ बड़े जलाते हैं। बच्चे उन्हें कतार में रखने में मदद करते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== STORY: fest-karthika-light-pillar ==
+TITLE-EN: The pillar of light
+TITLE-TE: వెలుగు స్తంభం
+TITLE-HI: रोशनी का खंभा
+AGES: 3-8
+VALUE: being humble; nobody needs to be the greatest
+SOURCE: Shiva Purana, retold
+PAGE 01
+  image: fest-karthika-light-pillar-p01
+  en: Long, long ago, Brahma, who makes the world, and Vishnu, who looks after it, began to argue. "I am the greatest!" said one. "No, I am!" said the other.
+  te: చాలా చాలా కాలం క్రితం, లోకాన్ని సృష్టించే బ్రహ్మదేవుడు, లోకాన్ని కాపాడే విష్ణుమూర్తి వాదించుకోవడం మొదలుపెట్టారు. "నేనే గొప్ప!" అన్నాడు ఒకరు. "కాదు, నేనే!" అన్నాడు ఇంకొకరు.
+  hi: बहुत-बहुत पहले, दुनिया बनाने वाले ब्रह्मा जी और दुनिया की देखभाल करने वाले विष्णु जी आपस में बहस करने लगे। "मैं सबसे बड़ा हूँ!" एक ने कहा। "नहीं, मैं हूँ!" दूसरे ने कहा।
+PAGE 02
+  image: fest-karthika-light-pillar-p02
+  en: Suddenly, between them, a huge pillar of light appeared. It glowed brighter than a thousand lamps. It went up past the sky and down below the earth.
+  te: అంతలో వాళ్ళిద్దరి మధ్య ఒక పెద్ద వెలుగు స్తంభం కనిపించింది. వెయ్యి దీపాల కంటే ఎక్కువ వెలుగుతో మెరుస్తోంది. అది ఆకాశం దాటి పైకి, భూమి దాటి కిందకి వెళ్ళింది.
+  hi: अचानक उन दोनों के बीच रोशनी का एक बहुत बड़ा खंभा प्रकट हुआ। वह हज़ार दीयों से भी ज़्यादा चमक रहा था। वह आसमान के पार ऊपर तक और धरती के नीचे तक जाता था।
+PAGE 03
+  image: fest-karthika-light-pillar-p03
+  en: "Let us find where it ends," they said. Brahma became a white swan and flew up, up, up to find the top.
+  te: "దీని చివర ఎక్కడుందో కనుక్కుందాం" అనుకున్నారు. బ్రహ్మదేవుడు తెల్లటి హంసగా మారి పైభాగం కోసం పైకి, పైకి, పైకి ఎగిరాడు.
+  hi: "चलो, देखें यह कहाँ खत्म होता है," उन्होंने कहा। ब्रह्मा जी सफ़ेद हंस बनकर इसका ऊपरी सिरा ढूँढने ऊपर, ऊपर, और ऊपर उड़े।
+PAGE 04
+  image: fest-karthika-light-pillar-p04
+  en: Vishnu became a strong boar and dug down, down, down to find the bottom.
+  te: విష్ణుమూర్తి బలమైన వరాహంగా మారి కింది భాగం కోసం కిందకి, కిందకి, కిందకి తవ్వుకుంటూ వెళ్ళాడు.
+  hi: विष्णु जी एक ताकतवर वराह बनकर इसका निचला सिरा ढूँढने नीचे, नीचे, और नीचे खोदते गए।
+PAGE 05
+  image: fest-karthika-light-pillar-p05
+  en: They went on for a very, very long time. But the light had no top and no bottom. At last both came back, tired and quiet.
+  te: చాలా చాలా సేపు వెళ్తూనే ఉన్నారు. కానీ ఆ వెలుగుకి పైన చివరా లేదు, కింద చివరా లేదు. చివరికి ఇద్దరూ అలసిపోయి, మౌనంగా తిరిగి వచ్చారు.
+  hi: वे बहुत-बहुत देर तक चलते रहे। पर उस रोशनी का न कोई ऊपरी सिरा था, न निचला। आखिर में दोनों थककर चुपचाप लौट आए।
+PAGE 06
+  image: fest-karthika-light-pillar-p06
+  en: Then Shiva appeared gently in the light and smiled. "This light has no beginning and no end," he said. Brahma and Vishnu folded their hands. They stopped arguing and learned to be humble.
+  te: అప్పుడు ఆ వెలుగులోంచి శివుడు ప్రశాంతంగా ప్రత్యక్షమై చిరునవ్వు నవ్వాడు. "ఈ వెలుగుకి మొదలూ లేదు, చివరా లేదు" అన్నాడు. బ్రహ్మ, విష్ణువు చేతులు జోడించారు. వాదన ఆపి, వినయంగా ఉండడం నేర్చుకున్నారు.
+  hi: तब उस रोशनी में शिव जी शांति से प्रकट हुए और मुस्कुराए। "इस रोशनी का न कोई आरंभ है, न कोई अंत," उन्होंने कहा। ब्रह्मा जी और विष्णु जी ने हाथ जोड़े। उन्होंने बहस छोड़ दी और विनम्र रहना सीखा।
+PAGE 07
+  image: fest-karthika-light-pillar-p07
+  en: So in the Karthika month, we light lamps to remember Shiva's endless light. And at Tiruvannamalai, a giant lamp glows on the hill like that pillar of light.
+  te: అందుకే కార్తీక మాసంలో శివుడి అంతులేని వెలుగుని గుర్తు చేసుకుంటూ దీపాలు వెలిగిస్తాం. తిరువణ్ణామలైలో కొండ మీద పెద్ద దీపం ఆ వెలుగు స్తంభంలా మెరుస్తుంది.
+  hi: इसीलिए कार्तिक महीने में हम शिव जी की अनंत रोशनी को याद करके दीये जलाते हैं। और तिरुवन्नामलै में पहाड़ी पर एक बहुत बड़ा दीपक उस रोशनी के खंभे की तरह चमकता है।
+ASK lp-pillar [story-ask]
+  en: What appeared between Brahma and Vishnu?
+  te: బ్రహ్మ, విష్ణువుల మధ్య ఏమి కనిపించింది?
+  hi: ब्रह्मा जी और विष्णु जी के बीच क्या प्रकट हुआ?
+  answer: a pillar of light
+  accept-en: pillar of light, pillar, light, column of light, big light, fire
+  accept-te: వెలుగు స్తంభం, స్తంభం, వెలుగు, జ్యోతి, velugu
+  accept-hi: रोशनी का खंभा, खंभा, रोशनी, ज्योति, prakash
+ASK lp-swan [story-ask]
+  en: What did Brahma become, to fly up to the top?
+  te: పైకి ఎగరడానికి బ్రహ్మదేవుడు ఏమిగా మారాడు?
+  hi: ऊपर उड़ने के लिए ब्रह्मा जी क्या बने?
+  answer: a swan
+  accept-en: swan, a swan, white swan, bird, hamsa
+  accept-te: హంస, తెల్లటి హంస, పక్షి, hamsa
+  accept-hi: हंस, सफ़ेद हंस, पक्षी, चिड़िया, hans
+ASK lp-why [story-why]
+  en: Brahma and Vishnu stopped arguing and folded their hands. Why do you think they did that?
+  te: బ్రహ్మ, విష్ణువు వాదన ఆపి చేతులు జోడించారు. ఎందుకు అలా చేశారని నువ్వు అనుకుంటున్నావు?
+  hi: ब्रह्मा जी और विष्णु जी ने बहस छोड़कर हाथ जोड़ लिए। तुम्हें क्या लगता है, उन्होंने ऐसा क्यों किया?
+  ideas: they saw something much bigger than both of them; nobody could find the end; they understood that being "the greatest" did not matter; it is better to be humble and friendly; arguing made them tired; they felt peaceful in the light
+CHILD-ASKS lp-q-end
+  q-en: Did they ever find the end of the light?
+  q-te: ఆ వెలుగు చివర ఎప్పుడైనా దొరికిందా?
+  q-hi: क्या उन्हें कभी रोशनी का अंत मिला?
+  a-en: No. The story says the light had no beginning and no end. That is why it reminds us that some things are bigger than all of us, and that is a good reason to be humble.
+  a-te: లేదు. ఆ వెలుగుకి మొదలూ లేదు, చివరా లేదు అని కథ చెబుతుంది. మనందరికంటే పెద్దవి కొన్ని ఉంటాయని, అందుకే వినయంగా ఉండాలని అది గుర్తు చేస్తుంది.
+  a-hi: नहीं। कहानी कहती है कि उस रोशनी का न आरंभ था, न अंत। यह हमें याद दिलाती है कि कुछ चीज़ें हम सबसे बड़ी होती हैं, इसलिए विनम्र रहना अच्छा है।
+CHILD-ASKS lp-q-hill
+  q-en: Is the big lamp on the hill real?
+  q-te: కొండ మీద పెద్ద దీపం నిజంగా ఉంటుందా?
+  q-hi: क्या पहाड़ी पर बड़ा दीपक सच में जलता है?
+  a-en: Yes! At Tiruvannamalai in Tamil Nadu, on Karthigai Deepam, grown-ups carry ghee and a giant wick up the hill and light a huge flame. People far away can see it shining.
+  a-te: అవును! తమిళనాడులోని తిరువణ్ణామలైలో కార్తిగై దీపం రోజు పెద్దవాళ్ళు నెయ్యి, పెద్ద వత్తి కొండ పైకి తీసుకెళ్ళి పెద్ద జ్యోతి వెలిగిస్తారు. చాలా దూరం నుంచి కూడా అది కనిపిస్తుంది.
+  a-hi: हाँ! तमिलनाडु के तिरुवन्नामलै में कार्तिगै दीपम के दिन बड़े लोग घी और बहुत बड़ी बाती पहाड़ी पर ले जाकर एक विशाल ज्योति जलाते हैं। दूर-दूर तक लोग उसे चमकते देखते हैं।
+CHILD-ASKS lp-q-lamps
+  q-en: Who lights the lamps at home?
+  q-te: ఇంట్లో దీపాలు ఎవరు వెలిగిస్తారు?
+  q-hi: घर में दीये कौन जलाता है?
+  a-en: A grown-up lights them, because fire is hot. Children help by putting the lamps in a neat row, and then we enjoy the glow together from a safe place.
+  a-te: పెద్దవాళ్ళే వెలిగిస్తారు, ఎందుకంటే మంట వేడిగా ఉంటుంది. పిల్లలు ప్రమిదలు చక్కగా వరుసగా పెట్టి సాయం చేస్తారు. తర్వాత దూరంగా ఉండి అందరం కలిసి వెలుగు చూసి ఆనందిస్తాం.
+  a-hi: दीये कोई बड़ा जलाता है, क्योंकि आग गरम होती है। बच्चे दीयों को अच्छी कतार में रखकर मदद करते हैं, और फिर हम सब सुरक्षित जगह से मिलकर रोशनी का आनंद लेते हैं।
+CONTEXT:
+Brahma, who makes the world, and Vishnu, who looks after it, argue about who is greater. A huge pillar of light appears between them, reaching past the sky and below the earth. They agree to look for its end: Brahma becomes a white swan and flies up; Vishnu becomes a boar and digs down. After a very long time neither finds an end, and both come back tired. Shiva appears gently in the light and says it has no beginning and no end; Brahma and Vishnu fold their hands, stop arguing and learn to be humble. That is why lamps are lit in the Karthika month, and why a giant lamp is lit on Arunachala hill at Tiruvannamalai. The value is being humble. Words to use: light, pillar, swan, boar, humble, lamp, Karthika, Tiruvannamalai. Topics to avoid: anyone being punished or cursed; anger; the ketaki flower; any god shown as foolish or bad; fire as a toy. Keep all three gods respectful and gentle.
+changed: in the Shiva Purana Brahma claims falsely to have seen the top, with the ketaki flower as a false witness, and Shiva rebukes him; here both simply come back without finding an end and learn humility together. The link to Karthika lamps and the Arunachala hill lamp follows the temple tradition of Tiruvannamalai.
+
+== REVIEW: Karthika Deepam ==
+ASK r-name [name-it]
+  image: arunachala-deepam
+  en: What is this big lamp on top of the hill?
+  te: కొండ పైన ఉన్న ఈ పెద్ద దీపం ఏమిటి?
+  hi: पहाड़ी की चोटी पर यह बड़ा दीपक क्या है?
+  answer: arunachala-deepam
+ASK r-which [which-one]
+  en: Surya is looking for the door with rows of diyas. Which picture is it?
+  te: సూర్య దీపాల వరుస ఉన్న గుమ్మం కోసం వెతుకుతున్నాడు. అది ఏ బొమ్మ?
+  hi: सूर्या दीयों की कतार वाला दरवाज़ा ढूँढ रहा है। वह कौन-सी तस्वीर है?
+  answer: karthika-diya-rows
+  options: moon, karthika-diya-rows, karthika-floating-lamp
+ASK r-tos [true-or-silly]
+  en: Surya says Brahma and Vishnu found the end of the pillar of light. True, or silly?
+  te: సూర్య అంటున్నాడు, బ్రహ్మ, విష్ణువు వెలుగు స్తంభం చివర కనుక్కున్నారని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि ब्रह्मा जी और विष्णु जी को रोशनी के खंभे का अंत मिल गया। सच है या सिल्ली बात?
+  answer: silly
+ASK r-talk [talk-time]
+  en: Tell me what you like most about Karthika Deepam. This evening, watch a diya glow from a safe place.
+  te: కార్తీక దీపంలో నీకు ఏది ఎక్కువ ఇష్టమో చెప్పు. ఈ సాయంత్రం దూరంగా ఉండి ఒక దీపం మెరవడం చూడు.
+  hi: कार्तिक दीपम की कौन-सी बात तुम्हें सबसे अच्छी लगती है, बताओ। आज शाम सुरक्षित जगह से एक दीये की रोशनी देखो।
+  ideas: the rows of lamps, the floating lamps, the full moon, the muggulu, going to the temple, the story of the light, the hill lamp; any answer is a good answer

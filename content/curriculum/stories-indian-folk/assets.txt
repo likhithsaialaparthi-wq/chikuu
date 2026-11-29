@@ -1,0 +1,259 @@
+# Assets for stories-indian-folk. Format: ../README.txt
+
+IMAGE folk-sparrow-and-dal-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a little brown house sparrow on a wooden log outside a village hut, a single yellow grain of dal slipping into a crack in the log, the sparrow looking surprised; Indian village setting, gentle storybook style
+
+IMAGE folk-sparrow-and-dal-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the sparrow fluttering in front of a village carpenter at work with a saw and planks; the carpenter waves her away, busy, not angry; Indian village setting, gentle storybook style
+
+IMAGE folk-sparrow-and-dal-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the sparrow in a palace hall speaking to a sleepy king on a throne who is yawning, a fan-bearer behind; Indian village setting, gentle storybook style
+
+IMAGE folk-sparrow-and-dal-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the sparrow in front of a big grey elephant who flaps his large ears and turns his head away, trees around; Indian village setting, gentle storybook style
+
+IMAGE folk-sparrow-and-dal-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: a tiny cheerful grey mouse standing up near the elephant's trunk, wiggling his paws as if to tickle; the sparrow beside him; the elephant giggling; Indian village setting, gentle storybook style
+
+IMAGE folk-sparrow-and-dal-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: a chain scene: the elephant hurrying into the palace, the king standing up and pointing, the carpenter running with his axe toward the log; Indian village setting, gentle storybook style
+
+IMAGE folk-sparrow-and-dal-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the log split cleanly in two, the grain of dal rolling out, the happy sparrow with the grain in her beak and the mouse waving; Indian village setting, gentle storybook style
+
+IMAGE folk-crow-and-sparrow-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a black crow proudly patting a quick, lumpy white house made of salt crystals, next to a tree; a sparrow watching from her branch; Indian village setting, gentle storybook style
+
+IMAGE folk-crow-and-sparrow-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a little sparrow carefully building a cosy round house of twigs with brown clay between them, carrying a twig in her beak; Indian village setting, gentle storybook style
+
+IMAGE folk-crow-and-sparrow-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the crow laughing with wings on hips beside his salt house while dark rain clouds roll in overhead; Indian village setting, gentle storybook style
+
+IMAGE folk-crow-and-sparrow-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: heavy rain; the salt house melting into a puddle and a wet, shivering crow sitting beside it; the sparrow's twig house dry with warm light inside; Indian village setting, gentle storybook style
+
+IMAGE folk-crow-and-sparrow-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the wet crow knocking at the round door of the sparrow's twig house; through a window the sparrow is bathing and feeding two baby sparrows; Indian village setting, gentle storybook style
+
+IMAGE folk-crow-and-sparrow-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: inside the sparrow's warm house: the crow sitting near a small clay stove with a bowl of warm rice, the sparrow smiling and her babies peeping; Indian village setting, gentle storybook style
+
+IMAGE folk-crow-and-sparrow-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: sunshine after rain; the crow and the sparrow building a strong new twig-and-clay house together, a rainbow in the sky; Indian village setting, gentle storybook style
+
+IMAGE folk-farmer-and-bear-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a farmer with a turban and a plough beside a freshly dug field at the edge of a forest; a big black Indian sloth bear standing up, pointing at the field; Indian village setting, gentle storybook style
+
+IMAGE folk-farmer-and-bear-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the farmer thinking with a finger on his chin, the bear pointing upward eagerly, a field between them; a small split picture showing 'top' and 'bottom' of a plant; Indian village setting, gentle storybook style
+
+IMAGE folk-farmer-and-bear-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: harvest: the bear holding a big pile of green potato leaves looking puzzled, the farmer happily digging up a basket of potatoes; Indian village setting, gentle storybook style
+
+IMAGE folk-farmer-and-bear-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the bear grumbling with arms crossed, the farmer smiling politely, the empty field behind them; Indian village setting, gentle storybook style
+
+IMAGE folk-farmer-and-bear-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: a golden wheat field; the farmer carrying sheaves of golden grain, the bear holding a bundle of roots and stalks; Indian village setting, gentle storybook style
+
+IMAGE folk-farmer-and-bear-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: a tall maize field; the bear holding roots in one paw and the feathery tassels in the other, the farmer holding an armful of corn cobs from the middle of the plants; Indian village setting, gentle storybook style
+
+IMAGE folk-farmer-and-bear-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the farmer and the bear working side by side in the maize field and sharing roasted corn cobs, both smiling; Indian village setting, gentle storybook style
+
+IMAGE folk-seven-vadiyalu-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: seven small princes in simple crowns beside a woven mat in a sunny palace courtyard, seven round vadiyalu drying on the mat; six look crisp and pale, one looks soft and wet; Indian village setting, gentle storybook style
+
+IMAGE folk-seven-vadiyalu-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a prince asking the wet vadiyam; next to the mat a big bundle of cut grass casting a shadow on it; a cow in the background; Indian village setting, gentle storybook style
+
+IMAGE folk-seven-vadiyalu-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a prince asking a brown cow tied near the grass bundle; a sleepy hungry cowherd boy sitting under a tree; Indian village setting, gentle storybook style
+
+IMAGE folk-seven-vadiyalu-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: inside a village home: a mother holding a crying baby; the prince asking; a small line of red ants on the floor near a little anthill; Indian village setting, gentle storybook style
+
+IMAGE folk-seven-vadiyalu-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: close-up of a tiny smiling red ant standing proudly on top of a small golden-brown anthill, the baby's finger near it; Indian village setting, gentle storybook style
+
+IMAGE folk-seven-vadiyalu-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: everyone laughing together: the princes, the mother, the cowherd, the cow, and the baby waving sorry to the ant; Indian village setting, gentle storybook style
+
+IMAGE folk-seven-vadiyalu-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: a happy chain: the mother feeding the cowherd, the cowherd leading the cow to the grass, the sun shining brightly on the last vadiyam, now crisp; Indian village setting, gentle storybook style
+
+IMAGE folk-pumpkin-granny-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a cheerful thin old granny in a cotton sari with a walking stick and a cloth bag, starting down a forest path from her small hut; Indian village setting, gentle storybook style
+
+IMAGE folk-pumpkin-granny-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a red fox stepping onto the forest path in front of the granny, holding out a paw; the granny showing her empty bag; Indian village setting, gentle storybook style
+
+IMAGE folk-pumpkin-granny-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: on the forest path a black bear and a big striped tiger stand politely asking the granny, who points ahead and walks on quickly; Indian village setting, gentle storybook style
+
+IMAGE folk-pumpkin-granny-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the granny in her daughter's cosy home with a plate of laddoos, looking worried with a thought bubble showing the fox, bear and tiger; Indian village setting, gentle storybook style
+
+IMAGE folk-pumpkin-granny-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the daughter helping the granny climb into a giant hollowed orange pumpkin with a small door, a box of laddoos in her hands; Indian village setting, gentle storybook style
+
+IMAGE folk-pumpkin-granny-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the giant pumpkin rolling down the forest path with music notes coming out of it, the tiger and bear looking puzzled as it rolls past; Indian village setting, gentle storybook style
+
+IMAGE folk-pumpkin-granny-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the fox standing in front of the stopped pumpkin; the granny peeping out of the pumpkin's door, laughing; Indian village setting, gentle storybook style
+
+IMAGE folk-pumpkin-granny-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: the granny sharing pieces of laddoo with the fox, bear and tiger, then all of them walking her home along the path at sunset; Indian village setting, gentle storybook style
+
+IMAGE folk-cap-seller-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a cap seller walking along a village road with a big basket of colourful caps balanced on his head, calling out; Indian village setting, gentle storybook style
+
+IMAGE folk-cap-seller-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the cap seller asleep under a big banyan tree with one cap on his head and the basket beside him; monkeys peeping from the branches; Indian village setting, gentle storybook style
+
+IMAGE folk-cap-seller-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: several monkeys quietly climbing down, each taking a colourful cap from the basket and putting it on; Indian village setting, gentle storybook style
+
+IMAGE folk-cap-seller-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the cap seller awake, looking up at monkeys in the tree all wearing his caps and copying him as he scratches his head; Indian village setting, gentle storybook style
+
+IMAGE folk-cap-seller-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the cap seller with a big 'aha' smile, throwing his own cap down onto the ground; Indian village setting, gentle storybook style
+
+IMAGE folk-cap-seller-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: all the monkeys throwing their caps down from the tree, colourful caps falling like rain; Indian village setting, gentle storybook style
+
+IMAGE folk-cap-seller-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the cap seller walking away with his full basket on his head, waving goodbye to the monkeys who wave back; Indian village setting, gentle storybook style

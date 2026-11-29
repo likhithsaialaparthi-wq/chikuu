@@ -1,0 +1,276 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-guru-nanak-jayanti
+TITLE-EN: Guru Nanak Jayanti, the birthday of the first Sikh Guru
+TITLE-TE: గురునానక్ జయంతి, మొదటి సిక్కు గురువు పుట్టినరోజు
+TITLE-HI: गुरु नानक जयंती, पहले सिख गुरु का जन्मदिन
+AGES: 3-8
+AREA: festivals
+MONTHS: nov
+DAY: fri
+TRADITION: sikh
+REGION: all
+GOAL: The child can say that Guru Nanak Jayanti (Gurpurab) is the birthday of Guru Nanak Dev Ji, the first Sikh Guru, name Gurpurab things (the gurdwara, prabhat pheri, kirtan, langar, karah prashad, lights, seva), say his three teachings simply (remember God, work honestly, share), and tell the story of the true bargain, Sacha Sauda.
+ACTIVITIES: name-it which-one true-or-silly talk-time plan-it story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Guru Nanak Jayanti (Gurpurab, Prakash Purab) falls on the full moon of the month of Kartik, so it comes in October or November and the date moves every year. Check the calendar and never say a date.
+  - Always speak of the Guru with respect: "Guru Nanak Dev Ji"; in Telugu "గురునానక్ దేవ్ జీ" with respectful verbs; in Hindi "गुरु नानक देव जी" with respectful plural verbs. In the story, young Nanak is also spoken of with respect.
+  - Pictures: Guru Nanak Dev Ji appears only in the story pages, in the traditional respectful way in soft light, or seen from behind. Some Sikh families prefer no pictures of the Gurus at all; if a family asks, tell the story with the pictures hidden.
+  - In a gurdwara everyone covers the head and takes off shoes. Children never touch the Guru Granth Sahib.
+  - Langar and seva are taught in more detail in the Baisakhi folder; here they are told only briefly.
+  - Sikh families in every part of India celebrate Gurpurab, and people of all faiths are welcome at the gurdwara and the langar. Talk about "Sikh families", never as better than another festival. Community check needed before this goes to children.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Guru Nanak Jayanti is coming ==
+SAY intro
+  en: Early in the morning, people walk and sing, and the gurdwara shines with lights. Guru Nanak Jayanti is coming. Can you hear the singing?
+  te: పొద్దున్నే జనాలు పాటలు పాడుతూ నడుస్తున్నారు, గురుద్వారా దీపాలతో మెరుస్తోంది. గురునానక్ జయంతి వస్తోంది. పాటలు వినిపిస్తున్నాయా?
+  hi: सुबह-सुबह लोग गाते हुए चल रहे हैं, और गुरुद्वारा रोशनी से चमक रहा है। गुरु नानक जयंती आ रही है। गाने की आवाज़ सुनाई दे रही है क्या?
+KIND cheer
+  en: You listened closely and remembered.
+  te: నువ్వు జాగ్రత్తగా విని గుర్తుపెట్టుకున్నావు.
+  hi: तुमने ध्यान से सुना और याद रखा।
+KIND retry
+  en: Almost there. Look at the picture once more. What do you notice first?
+  te: దాదాపు వచ్చేసింది. బొమ్మ ఇంకోసారి చూడు. ముందు ఏం కనిపిస్తోంది?
+  hi: बस पास ही हो। तस्वीर एक बार और देखो। सबसे पहले क्या दिख रहा है?
+
+== LESSON 01: What is Guru Nanak Jayanti? ==
+SAY l1-what
+  en: Guru Nanak Jayanti is a happy Sikh festival. It is the birthday of Guru Nanak Dev Ji, the first Sikh Guru.
+  te: గురునానక్ జయంతి సిక్కుల సంతోషాల పండుగ. ఇది మొదటి సిక్కు గురువు, గురునానక్ దేవ్ జీ పుట్టినరోజు.
+  hi: गुरु नानक जयंती सिखों का खुशियों भरा त्योहार है। यह पहले सिख गुरु, गुरु नानक देव जी का जन्मदिन है।
+SAY l1-name
+  en: It is also called Gurpurab. People greet each other and say, "Happy Gurpurab!"
+  te: దీన్ని గురుపురబ్ అని కూడా అంటారు. అందరూ ఒకరికొకరు "హ్యాపీ గురుపురబ్!" అని శుభాకాంక్షలు చెబుతారు.
+  hi: इसे गुरपुरब भी कहते हैं। लोग एक-दूसरे को बधाई देकर कहते हैं, "गुरपुरब की लख-लख बधाइयाँ!"
+SAY l1-when
+  en: It comes on the full moon day of the month of Kartik, in October or November. The date moves every year.
+  te: ఇది కార్తీక పౌర్ణమి రోజు, అక్టోబర్ లేదా నవంబర్‌లో వస్తుంది. ప్రతి ఏడాది తేదీ మారుతుంది.
+  hi: यह कार्तिक महीने की पूर्णिमा को, अक्टूबर या नवंबर में आती है। इसकी तारीख हर साल बदलती है।
+SAY l1-teach
+  en: Guru Nanak Dev Ji taught that there is one God for all, that we should work honestly, and that we should share with others.
+  te: దేవుడు అందరికీ ఒక్కడే, నిజాయితీగా పని చేయాలి, ఇతరులతో పంచుకోవాలి అని గురునానక్ దేవ్ జీ నేర్పించారు.
+  hi: गुरु नानक देव जी ने सिखाया कि सबका भगवान एक है, हमें ईमानदारी से काम करना चाहिए, और दूसरों के साथ बाँटना चाहिए।
+ITEM gurdwara
+  image: gurdwara
+  en: This is a gurdwara, where Sikhs pray. On Gurpurab it is full of people, music and lights.
+  te: ఇది గురుద్వారా, సిక్కులు ప్రార్థన చేసే చోటు. గురుపురబ్ రోజు ఇది జనాలతో, సంగీతంతో, దీపాలతో నిండిపోతుంది.
+  hi: यह गुरुद्वारा है, जहाँ सिख प्रार्थना करते हैं। गुरपुरब पर यह लोगों, संगीत और रोशनी से भर जाता है।
+  accept-en: gurdwara, gurudwara, gurdwara sahib, temple
+  accept-te: గురుద్వారా, గురుద్వారం, గుడి, gurudwara, gurdwara
+  accept-hi: गुरुद्वारा, गुरुद्वारे, गुरद्वारा, gurudwara, gurdwara
+ITEM gurpurab-prabhat-pheri
+  image: gurpurab-prabhat-pheri
+  en: This is a prabhat pheri. Very early in the morning, people walk through the streets singing holy songs.
+  te: ఇది ప్రభాత్ ఫేరీ. తెల్లవారుజామునే జనాలు భక్తి పాటలు పాడుతూ వీధుల్లో నడుస్తారు.
+  hi: यह प्रभात फेरी है। सुबह-सुबह लोग शबद गाते हुए सड़कों पर चलते हैं।
+  accept-en: prabhat pheri, pheri, morning walk, singing walk, procession, walk
+  accept-te: ప్రభాత్ ఫేరీ, ఫేరీ, ఊరేగింపు, పొద్దున్న నడక, prabhat pheri, ooregimpu
+  accept-hi: प्रभात फेरी, फेरी, जुलूस, सुबह की फेरी, prabhat pheri
+ITEM gurpurab-kirtan
+  image: gurpurab-kirtan
+  en: This is kirtan. People sit together in the gurdwara and sing holy songs with the harmonium and tabla.
+  te: ఇది కీర్తన. గురుద్వారాలో అందరూ కలిసి కూర్చుని హార్మోనియం, తబలాతో భక్తి పాటలు పాడతారు.
+  hi: यह कीर्तन है। गुरुद्वारे में सब साथ बैठकर हारमोनियम और तबले के साथ पवित्र शबद गाते हैं।
+  accept-en: kirtan, singing, songs, hymns, music, shabad
+  accept-te: కీర్తన, కీర్తనలు, పాటలు, భజన, సంగీతం, keertana, patalu
+  accept-hi: कीर्तन, शबद, भजन, गाना, संगीत, kirtan
+ITEM langar
+  image: langar
+  en: This is langar, a free meal for everyone. All people sit together and eat the same food.
+  te: ఇది లంగర్, అందరికీ ఉచిత భోజనం. అందరూ కలిసి కూర్చుని ఒకే భోజనం తింటారు.
+  hi: यह लंगर है, सबके लिए मुफ़्त भोजन। सब लोग साथ बैठकर एक जैसा खाना खाते हैं।
+  accept-en: langar, meal, food, free meal, lunch
+  accept-te: లంగర్, భోజనం, అన్నం, langar, bhojanam
+  accept-hi: लंगर, भोजन, खाना, langar, khana
+ITEM gurpurab-karah-prashad
+  image: gurpurab-karah-prashad
+  en: This is karah prashad, a soft sweet. At the gurdwara, everyone gets some in their cupped hands.
+  te: ఇది కడా ప్రసాద్, మెత్తని తీపి ప్రసాదం. గురుద్వారాలో అందరికీ దోసిలిలో ఇస్తారు.
+  hi: यह कड़ाह प्रसाद है, एक नरम मीठा प्रसाद। गुरुद्वारे में सबको यह दोनों हाथों में मिलता है।
+  accept-en: prashad, prasad, karah prashad, halwa, sweet
+  accept-te: ప్రసాదం, ప్రసాద్, కడా ప్రసాద్, హల్వా, తీపి, prasadam, halwa
+  accept-hi: प्रसाद, कड़ाह प्रसाद, हलवा, मिठाई, prasad, halwa
+ITEM diya
+  image: diya
+  en: This is a diya, a little lamp. On Gurpurab night, homes and gurdwaras glow with lamps and lights.
+  te: ఇది దీపం, చిన్న ప్రమిద. గురుపురబ్ రాత్రి ఇళ్ళు, గురుద్వారాలు దీపాలతో, వెలుగులతో మెరుస్తాయి.
+  hi: यह दीया है, एक छोटा-सा दीपक। गुरपुरब की रात घर और गुरुद्वारे दीयों और रोशनी से जगमगाते हैं।
+  accept-en: diya, lamp, light, lights, candle, oil lamp
+  accept-te: దీపం, ప్రమిద, దీపాలు, వెలుగు, deepam, diya
+  accept-hi: दीया, दीपक, दिया, रोशनी, diya, deepak
+ITEM gurpurab-seva
+  image: gurpurab-seva
+  en: This is seva, helping others with a happy heart. Children help to serve water, wash plates and keep things clean.
+  te: ఇది సేవ, సంతోషంగా ఇతరులకి సాయం చేయడం. పిల్లలు నీళ్ళు అందిస్తారు, పళ్ళాలు కడుగుతారు, శుభ్రం చేస్తారు.
+  hi: यह सेवा है, खुशी से दूसरों की मदद करना। बच्चे पानी पिलाते हैं, थालियाँ धोते हैं और सफ़ाई करते हैं।
+  accept-en: seva, helping, help, service, serving, washing plates
+  accept-te: సేవ, సాయం, సహాయం, seva, sayam
+  accept-hi: सेवा, मदद, सहायता, seva, madad
+ASK l1-name [name-it]
+  image: langar
+  en: What is this? Everyone sits together and eats the same food here.
+  te: ఇది ఏమిటి? ఇక్కడ అందరూ కలిసి కూర్చుని ఒకే భోజనం తింటారు.
+  hi: यह क्या है? यहाँ सब साथ बैठकर एक जैसा खाना खाते हैं।
+  answer: langar
+ASK l1-which [which-one]
+  en: Listen for the gurdwara, where Sikh families pray. Which one is it? Show me.
+  te: గురుద్వారా కోసం చూడు, సిక్కు కుటుంబాలు ప్రార్థన చేసే చోటు. ఏది అది? చూపించు.
+  hi: गुरुद्वारे को ढूँढो, जहाँ सिख परिवार प्रार्थना करते हैं। कौन-सा है? दिखाओ।
+  answer: gurdwara
+  options: diya, gurdwara, gurpurab-kirtan
+ASK l1-tos [true-or-silly]
+  en: Guru Nanak Jayanti is the birthday of Guru Nanak Dev Ji. True, or silly?
+  te: గురునానక్ జయంతి గురునానక్ దేవ్ జీ పుట్టినరోజు. నిజమా, లేక సిల్లీనా?
+  hi: गुरु नानक जयंती गुरु नानक देव जी का जन्मदिन है। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What we do on Gurpurab ==
+SAY l2-pheri
+  en: For some days before Gurpurab, people go on prabhat pheri. They walk and sing early in the morning, and neighbours give them tea and sweets.
+  te: గురుపురబ్‌కి కొన్ని రోజుల ముందు నుండి ప్రభాత్ ఫేరీ జరుగుతుంది. పొద్దున్నే పాటలు పాడుతూ నడుస్తారు, ఇరుగుపొరుగు వాళ్ళు టీ, స్వీట్లు ఇస్తారు.
+  hi: गुरपुरब से कुछ दिन पहले से प्रभात फेरी होती है। लोग सुबह-सुबह गाते हुए चलते हैं, और पड़ोसी उन्हें चाय और मिठाई देते हैं।
+SAY l2-path
+  en: In the gurdwara, the holy book, the Guru Granth Sahib, is read from start to end without stopping, for two days. This is called Akhand Path.
+  te: గురుద్వారాలో పవిత్ర గ్రంథం గురు గ్రంథ్ సాహిబ్‌ను రెండు రోజుల పాటు ఆగకుండా మొదటి నుండి చివరి వరకు చదువుతారు. దీన్ని అఖండ పాఠ్ అంటారు.
+  hi: गुरुद्वारे में पवित्र ग्रंथ, गुरु ग्रंथ साहिब, को दो दिन तक बिना रुके शुरू से अंत तक पढ़ा जाता है। इसे अखंड पाठ कहते हैं।
+SAY l2-kirtan
+  en: On the big day, families cover their heads, go to the gurdwara, listen to kirtan and pray.
+  te: పండుగ రోజు కుటుంబాలు తలకి గుడ్డ కప్పుకుని గురుద్వారాకి వెళ్తారు, కీర్తన వింటారు, ప్రార్థన చేస్తారు.
+  hi: बड़े दिन पर परिवार सिर ढककर गुरुद्वारे जाते हैं, कीर्तन सुनते हैं और प्रार्थना करते हैं।
+SAY l2-langar
+  en: Then everyone eats langar, sitting side by side. Many people do seva: they cook, serve and wash up.
+  te: తర్వాత అందరూ పక్కపక్కనే కూర్చుని లంగర్ తింటారు. చాలా మంది సేవ చేస్తారు: వంట చేస్తారు, వడ్డిస్తారు, కడుగుతారు.
+  hi: फिर सब पास-पास बैठकर लंगर खाते हैं। बहुत लोग सेवा करते हैं: खाना बनाते हैं, परोसते हैं और बर्तन धोते हैं।
+SAY l2-lights
+  en: At night, gurdwaras and homes glow with lamps and colourful lights.
+  te: రాత్రి గురుద్వారాలు, ఇళ్ళు దీపాలతో, రంగురంగుల వెలుగులతో మెరుస్తాయి.
+  hi: रात को गुरुद्वारे और घर दीयों और रंग-बिरंगी रोशनी से जगमगाते हैं।
+SAY l2-three
+  en: Guru Nanak Dev Ji gave three simple teachings: remember God (naam japo), work honestly (kirat karo), and share what you have (vand chhako).
+  te: గురునానక్ దేవ్ జీ మూడు చిన్న బోధనలు ఇచ్చారు: దేవుణ్ణి తలచుకో (నామ్ జపో), నిజాయితీగా పని చెయ్యి (కిరత్ కరో), ఉన్నది పంచుకో (వండ్ ఛకో).
+  hi: गुरु नानक देव जी ने तीन सरल सीखें दीं: भगवान का नाम याद करो (नाम जपो), ईमानदारी से मेहनत करो (किरत करो), और जो है उसे बाँटो (वंड छको)।
+ASK l2-talk [talk-time]
+  en: Seva means helping with a happy heart. Who could you help at home or at school today? Tell me.
+  te: సేవ అంటే సంతోషంగా సాయం చేయడం. ఈ రోజు ఇంట్లో గానీ బడిలో గానీ ఎవరికి సాయం చేయగలవు? చెప్పు.
+  hi: सेवा का मतलब है खुशी से मदद करना। आज घर में या स्कूल में किसकी मदद हो सकती है? बताओ।
+  ideas: set the plates, give water to grandparents, share toys, help clean up, carry a bag, help a friend who fell, water the plants; any small help is seva; ask how it would make the other person feel
+ASK l2-plan [plan-it]
+  en: Gurpurab day. Prabhat pheri, kirtan at the gurdwara, langar together. Which one comes first?
+  te: గురుపురబ్ రోజు. ప్రభాత్ ఫేరీ, గురుద్వారాలో కీర్తన, అందరితో లంగర్. ముందు ఏది?
+  hi: गुरपुरब का दिन। प्रभात फेरी, गुरुद्वारे में कीर्तन, सबके साथ लंगर। सबसे पहले कौन-सा?
+  answer: prabhat pheri
+  options: prabhat pheri, kirtan, langar
+  ideas: prabhat pheri very early in the morning, then kirtan at the gurdwara, then langar together
+
+== STORY: fest-gurunanak-sacha-sauda ==
+TITLE-EN: The true bargain (Sacha Sauda)
+TITLE-TE: నిజమైన బేరం (సచ్చా సౌదా)
+TITLE-HI: सच्चा सौदा
+AGES: 3-8
+VALUE: sharing; kindness to the hungry; honest, caring work
+SOURCE: Sikh tradition (the Janamsakhi stories of Guru Nanak), retold
+PAGE 01
+  image: fest-gurunanak-sacha-sauda-p01
+  en: Long ago, in a village called Talwandi, there lived a boy named Nanak. He was gentle and kind, and he loved to think about God.
+  te: చాలా కాలం క్రితం తల్వండి అనే ఊరిలో బాలుడు నానక్ ఉండేవారు. ఆయన చాలా మృదువుగా, దయగా ఉండేవారు. దేవుని గురించి ఆలోచించడం ఆయనకి చాలా ఇష్టం.
+  hi: बहुत समय पहले, तलवंडी नाम के गाँव में बालक नानक रहते थे। वे बहुत कोमल और दयालु थे, और उन्हें भगवान के बारे में सोचना अच्छा लगता था।
+PAGE 02
+  image: fest-gurunanak-sacha-sauda-p02
+  en: One day his father, Mehta Kalu, gave him twenty rupees. "Go to the market, son, and make a good bargain. Buy something, and sell it for a profit."
+  te: ఒక రోజు ఆయన నాన్నగారు మెహతా కాలు ఆయనకి ఇరవై రూపాయలు ఇచ్చారు. "బజారుకి వెళ్ళు బాబూ, మంచి బేరం చెయ్యి. ఏదైనా కొని, లాభానికి అమ్ము."
+  hi: एक दिन उनके पिता, मेहता कालू, ने उन्हें बीस रुपये दिए। "बेटा, बाज़ार जाओ और अच्छा सौदा करो। कुछ खरीदो, और उसे मुनाफ़े पर बेचो।"
+PAGE 03
+  image: fest-gurunanak-sacha-sauda-p03
+  en: On the way, Nanak saw a group of holy men sitting under a tree. They had not eaten for many days. They were very hungry and tired.
+  te: దారిలో నానక్ ఒక చెట్టు కింద కూర్చున్న సాధువుల గుంపును చూశారు. వాళ్ళు చాలా రోజులుగా ఏమీ తినలేదు. చాలా ఆకలితో, అలసటతో ఉన్నారు.
+  hi: रास्ते में नानक ने एक पेड़ के नीचे बैठे साधुओं का एक समूह देखा। उन्होंने कई दिनों से कुछ नहीं खाया था। वे बहुत भूखे और थके हुए थे।
+PAGE 04
+  image: fest-gurunanak-sacha-sauda-p04
+  en: Nanak thought, "What better bargain can there be than feeding the hungry?" With all the money he bought flour, dal and ghee, and a good meal was cooked for them.
+  te: నానక్ ఆలోచించారు, "ఆకలితో ఉన్నవాళ్ళకి అన్నం పెట్టడం కంటే మంచి బేరం ఏముంటుంది?" ఆ డబ్బంతటితో పిండి, పప్పు, నెయ్యి కొన్నారు, వాళ్ళ కోసం మంచి భోజనం వండించారు.
+  hi: नानक ने सोचा, "भूखों को खाना खिलाने से अच्छा सौदा और क्या होगा?" उन्होंने सारे पैसों से आटा, दाल और घी खरीदा, और उनके लिए अच्छा खाना बनवाया।
+PAGE 05
+  image: fest-gurunanak-sacha-sauda-p05
+  en: The holy men ate happily and blessed him. Nanak walked home with empty hands, but with a full and happy heart.
+  te: సాధువులు సంతోషంగా తిని ఆయనని దీవించారు. నానక్ ఖాళీ చేతులతో, కానీ సంతోషంతో నిండిన మనసుతో ఇంటికి నడిచారు.
+  hi: साधुओं ने खुशी से खाना खाया और उन्हें आशीर्वाद दिया। नानक खाली हाथ, पर खुशी से भरे मन के साथ घर लौटे।
+PAGE 06
+  image: fest-gurunanak-sacha-sauda-p06
+  en: His father was not pleased. "Where is the profit, Nanak?" Nanak said softly, "Father, I fed the hungry. That is the truest bargain, a sacha sauda."
+  te: నాన్నగారికి సంతోషం కలగలేదు. "లాభం ఎక్కడ, నానక్?" నానక్ మెల్లగా అన్నారు, "నాన్నగారూ, ఆకలితో ఉన్నవాళ్ళకి అన్నం పెట్టాను. అదే నిజమైన బేరం, సచ్చా సౌదా."
+  hi: पिता जी खुश नहीं हुए। "मुनाफ़ा कहाँ है, नानक?" नानक ने धीरे से कहा, "पिता जी, मैंने भूखों को खाना खिलाया। यही सबसे सच्चा सौदा है।"
+PAGE 07
+  image: fest-gurunanak-sacha-sauda-p07
+  en: Today a gurdwara called Sacha Sauda stands at that place. And in every gurdwara, langar still feeds everyone who comes, just as young Nanak did.
+  te: ఈ రోజు ఆ చోట సచ్చా సౌదా అనే గురుద్వారా ఉంది. ప్రతి గురుద్వారాలో లంగర్ ఇప్పటికీ వచ్చిన అందరికీ అన్నం పెడుతుంది, బాలుడు నానక్ చేసినట్టే.
+  hi: आज उस जगह पर सच्चा सौदा नाम का गुरुद्वारा है। और हर गुरुद्वारे में लंगर आज भी हर किसी को खाना खिलाता है, ठीक वैसे ही जैसे बालक नानक ने किया था।
+ASK gs-money [story-ask]
+  en: What did Nanak's father give him?
+  te: నానక్‌కి వాళ్ళ నాన్నగారు ఏమి ఇచ్చారు?
+  hi: नानक के पिता जी ने उन्हें क्या दिया?
+  answer: money
+  accept-en: money, twenty rupees, rupees, coins, 20 rupees
+  accept-te: డబ్బు, డబ్బులు, ఇరవై రూపాయలు, రూపాయలు, dabbu, money
+  accept-hi: पैसे, पैसा, बीस रुपये, रुपये, paise, money
+ASK gs-feed [story-ask]
+  en: Who did Nanak feed with the money?
+  te: ఆ డబ్బుతో నానక్ ఎవరికి అన్నం పెట్టారు?
+  hi: उन पैसों से नानक ने किसे खाना खिलाया?
+  answer: holy men
+  accept-en: holy men, sadhus, hungry men, hungry people, saints, the hungry
+  accept-te: సాధువులు, సాధువులకి, ఆకలితో ఉన్నవాళ్ళు, ఆకలితో ఉన్నవాళ్ళకి, sadhuvulu
+  accept-hi: साधु, साधुओं, साधुओं को, भूखे लोग, भूखों को, sadhu
+ASK gs-why [story-why]
+  en: Nanak came home with no profit, but he called it the truest bargain. Why do you think so?
+  te: నానక్ లాభం లేకుండా ఇంటికి వచ్చారు, కానీ అదే నిజమైన బేరం అన్నారు. ఎందుకు అని నువ్వు అనుకుంటున్నావు?
+  hi: नानक बिना मुनाफ़े के घर लौटे, पर उन्होंने इसे सबसे सच्चा सौदा कहा। तुम्हें क्या लगता है, क्यों?
+  ideas: feeding hungry people is worth more than money; the holy men became happy and strong again; kindness is the best gain; sharing makes everyone happy; helping others is a way of loving God
+CHILD-ASKS gs-q-guru
+  q-en: Who was Guru Nanak?
+  q-te: గురునానక్ ఎవరు?
+  q-hi: गुरु नानक कौन थे?
+  a-en: Guru Nanak Dev Ji was the first Sikh Guru, a great teacher. He taught that there is one God for all, and that we should work honestly and share with others.
+  a-te: గురునానక్ దేవ్ జీ మొదటి సిక్కు గురువు, గొప్ప బోధకులు. దేవుడు అందరికీ ఒక్కడే అని, నిజాయితీగా పని చేయాలని, ఇతరులతో పంచుకోవాలని ఆయన నేర్పించారు.
+  a-hi: गुरु नानक देव जी पहले सिख गुरु थे, एक महान शिक्षक। उन्होंने सिखाया कि सबका भगवान एक है, और हमें ईमानदारी से मेहनत करनी चाहिए और दूसरों के साथ बाँटना चाहिए।
+CHILD-ASKS gs-q-head
+  q-en: Why do people cover their heads in the gurdwara?
+  q-te: గురుద్వారాలో తలకి ఎందుకు గుడ్డ కప్పుకుంటారు?
+  q-hi: गुरुद्वारे में लोग सिर क्यों ढकते हैं?
+  a-en: It is a way of showing respect. Everyone who goes there, children too, covers the head with a scarf or cloth and leaves their shoes outside.
+  a-te: అది గౌరవం చూపించే పద్ధతి. అక్కడికి వెళ్ళే అందరూ, పిల్లలు కూడా, స్కార్ఫ్ లేదా గుడ్డతో తల కప్పుకుంటారు, చెప్పులు బయట విడుస్తారు.
+  a-hi: यह सम्मान दिखाने का तरीका है। वहाँ जाने वाले सब लोग, बच्चे भी, दुपट्टे या कपड़े से सिर ढकते हैं और जूते बाहर उतारते हैं।
+CHILD-ASKS gs-q-langar
+  q-en: Can anyone eat langar?
+  q-te: లంగర్ ఎవరైనా తినొచ్చా?
+  q-hi: क्या कोई भी लंगर खा सकता है?
+  a-en: Yes! Langar is for everyone, rich or poor, from any religion. Everyone sits together and eats the same food.
+  a-te: అవును! లంగర్ అందరి కోసం, ధనవంతులైనా, పేదవాళ్ళైనా, ఏ మతం వాళ్ళైనా. అందరూ కలిసి కూర్చుని ఒకే భోజనం తింటారు.
+  a-hi: हाँ! लंगर सबके लिए है, अमीर हो या गरीब, किसी भी धर्म का हो। सब साथ बैठकर एक जैसा खाना खाते हैं।
+CONTEXT:
+A traditional Sikh story about young Guru Nanak Dev Ji, told for Gurpurab. In the village of Talwandi (today Nankana Sahib), young Nanak's father, Mehta Kalu, gives him twenty rupees and sends him to the market to make a good, profitable bargain. On the way Nanak meets a group of holy men (sadhus) who have not eaten for days. He spends all the money on flour, dal and ghee so that they can be fed. He comes home with empty hands, and when his father asks for the profit, Nanak says that feeding the hungry is the truest bargain, "sacha sauda". A gurdwara named Sacha Sauda now stands at that place, and the langar in every gurdwara carries on the same sharing. The value is sharing, kindness to the hungry and honest, caring work. Words to use: Guru Nanak Dev Ji, young Nanak, father, market, bargain, holy men, hungry, share, langar, sacha sauda. Topics to avoid: the father punishing Nanak (some tellings say he was angry or slapped him; keep it to "not pleased"); money as bad; any comparison of religions; jokes about the Guru. Always speak of the Guru with respect, in all three languages. Pictures: in the story pages Guru Nanak appears only in the traditional respectful way, in soft light, or is seen from behind; some Sikh families prefer no pictures of the Gurus, so a teacher may tell the story with the pictures hidden. Community check needed: a Sikh community member should review the wording, the pictures and the Telugu and Hindi lines about the Guru.
+changed: the story is shortened and gentled for young children; the market town (Chuharkana) and the sister Bebe Nanaki are left out, and the father's anger is softened to "not pleased"; some tellings say a companion went with Nanak, and this one does not mention him.
+
+== REVIEW: Guru Nanak Jayanti ==
+ASK r-name [name-it]
+  image: gurdwara
+  en: Where do Sikh families go to pray and hear kirtan on Gurpurab?
+  te: గురుపురబ్ రోజు సిక్కు కుటుంబాలు ప్రార్థన చేయడానికి, కీర్తన వినడానికి ఎక్కడికి వెళ్తారు?
+  hi: गुरपुरब पर सिख परिवार प्रार्थना करने और कीर्तन सुनने कहाँ जाते हैं?
+  answer: gurdwara
+ASK r-which [which-one]
+  en: Which one is langar, the meal for everyone? Show me!
+  te: అందరి కోసం భోజనం, లంగర్ ఏది? చూపించు!
+  hi: सबके लिए भोजन, लंगर, कौन-सा है? दिखाओ!
+  answer: langar
+  options: gurpurab-karah-prashad, langar, diya
+ASK r-tos [true-or-silly]
+  en: Guru Nanak Dev Ji taught us to keep everything for ourselves. True, or silly?
+  te: అన్నీ మనమే దాచుకోవాలని గురునానక్ దేవ్ జీ నేర్పించారు. నిజమా, లేక సిల్లీనా?
+  hi: गुरु नानक देव जी ने सिखाया कि सब कुछ अपने पास ही रखो। सच है या सिल्ली बात?
+  answer: silly
+ASK r-talk [talk-time]
+  en: Who would you like to say "Happy Gurpurab" to? Think of a friend or a neighbour.
+  te: "హ్యాపీ గురుపురబ్" ఎవరికి చెప్పాలని నీకు అనిపిస్తుంది? ఒక స్నేహితుడు లేదా పక్కింటి వాళ్ళని ఆలోచించు.
+  hi: तुम्हारा मन किसे "गुरपुरब की बधाई" कहने का है? कोई दोस्त या पड़ोसी सोचो।
+  ideas: Sikh friends, classmates, neighbours, teachers, family, grandparents; wishing friends on their festival is a kind thing to do

@@ -1,0 +1,265 @@
+# Assets for stories-jataka. Format: ../README.txt
+
+IMAGE monkey-king-bridge-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a huge mango tree on the bank of the wide river Ganga, full of ripe mangoes, a wise older monkey king with a calm face sitting on a branch with many monkeys of all sizes around him; Indian setting, gentle storybook style
+
+IMAGE monkey-king-bridge-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the monkey king pointing to the mangoes as if warning the troop; one ripe mango hidden behind leaves falling with a small splash into the river; Indian setting, gentle storybook style
+
+IMAGE monkey-king-bridge-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a king in a simple Indian royal outfit on the steps of a riverside palace in Varanasi tasting a mango with delight, his attendants beside him, a boat ready on the river; Indian setting, gentle storybook style
+
+IMAGE monkey-king-bridge-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: night by the mango tree, the king's men below holding torches and drums (no weapons), worried monkeys huddled together in the branches, the dark wide river beside them; Indian setting, gentle storybook style
+
+IMAGE monkey-king-bridge-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the monkey king in a mighty leap over the river, a long green creeper tied to one foot, its other end tied to a tree on the far bank; Indian setting, gentle storybook style
+
+IMAGE monkey-king-bridge-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the monkey king stretched out between the mango branch (held by his hands) and the creeper (held by his feet), making a living bridge across the gap over the river, determined but calm face; Indian setting, gentle storybook style
+
+IMAGE monkey-king-bridge-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: monkeys walking carefully one by one across the monkey king's back to the far bank, a baby monkey clinging to its mother, the moon shining softly; Indian setting, gentle storybook style
+
+IMAGE monkey-king-bridge-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: the tired monkey king gently being lowered on a big soft cloth held out by the king's men under the tree, the human king watching with a worried kind face; Indian setting, gentle storybook style
+
+IMAGE monkey-king-bridge-p09
+  kind: page
+  graphic: yes
+  real: no
+  shows: the monkey king resting on a soft mat, the human king offering him a bowl of water and soft fruit; the monkey troop safe and happy across the river in the background; Indian setting, gentle storybook style
+
+IMAGE hare-in-the-moon-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: the edge of an Indian forest by a river, four friends playing together: a small light-brown hare, a monkey, a jackal and an otter, all smiling; Indian setting, gentle storybook style
+
+IMAGE hare-in-the-moon-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the little hare talking to its three friends under a tree, the others listening, a gentle afternoon light; Indian setting, gentle storybook style
+
+IMAGE hare-in-the-moon-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a thin old man with a white beard and a walking stick walking slowly into the clearing, the four friends looking at him with concern; Indian setting, gentle storybook style
+
+IMAGE hare-in-the-moon-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the otter holding a lotus pod with lotus seeds, the monkey with an armful of ripe mangoes, the jackal carrying a small clay pot of curd, all offering them to the seated old man; Indian setting, gentle storybook style
+
+IMAGE hare-in-the-moon-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the little hare sitting alone in the grass, a thought bubble above it with a question mark, looking thoughtful (not sad); Indian setting, gentle storybook style
+
+IMAGE hare-in-the-moon-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the hare hopping close to the old man and looking up at him with an open, giving face; no fire anywhere; Indian setting, gentle storybook style
+
+IMAGE hare-in-the-moon-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the old man gently holding the hare in both hands; a soft golden glow around him showing he is really Sakka, king of the gods, in simple shining clothes and crown; Indian setting, gentle storybook style
+
+IMAGE hare-in-the-moon-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: Sakka reaching up toward a big bright full moon and drawing the outline of a hare on it with a glowing finger, the hare and friends watching in wonder; Indian setting, gentle storybook style
+
+IMAGE hare-in-the-moon-p09
+  kind: page
+  graphic: yes
+  real: no
+  shows: night: the four friends sitting together on a hilltop looking at the full moon, where the soft shape of a hare can be seen; Indian setting, gentle storybook style
+
+IMAGE banyan-deer-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a green Indian forest with big banyan trees and hanging roots, a herd of spotted deer, and their king, a beautiful golden deer with antlers, standing proud and kind; Indian setting, gentle storybook style
+
+IMAGE banyan-deer-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the king's men on horseback riding through the forest and the deer running away tired and frightened (no bows, no weapons, no injured animals); Indian setting, gentle storybook style
+
+IMAGE banyan-deer-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the golden deer king standing calmly before the human king at the edge of the forest, the king nodding in agreement; Indian setting, gentle storybook style
+
+IMAGE banyan-deer-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: a mother deer lying with her tiny spotted fawn curled up beside her, tears in her eyes, other deer looking sad; Indian setting, gentle storybook style
+
+IMAGE banyan-deer-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the golden deer king gently touching noses with the mother deer, the fawn between them, the deer king looking calm and brave; Indian setting, gentle storybook style
+
+IMAGE banyan-deer-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the golden deer standing quietly alone in a palace courtyard, the king's men running in surprise to fetch the king; Indian setting, gentle storybook style
+
+IMAGE banyan-deer-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the human king coming down the palace steps and talking face to face with the golden deer, both calm; Indian setting, gentle storybook style
+
+IMAGE banyan-deer-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: the human king with tears in his eyes kneeling near the golden deer, his hand raised as if making a promise; Indian setting, gentle storybook style
+
+IMAGE banyan-deer-p09
+  kind: page
+  graphic: yes
+  real: no
+  shows: a happy forest full of deer, birds, rabbits and peacocks, the golden deer king in the middle, the human king smiling at the forest edge; Indian setting, gentle storybook style
+
+IMAGE elephant-and-dog-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big gentle royal elephant with a decorated head cloth in a palace courtyard, a kind mahout giving him a pile of rice and sugarcane; Indian setting, gentle storybook style
+
+IMAGE elephant-and-dog-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a thin little brown street dog eating fallen rice grains near the elephant's big feet, the elephant looking down at it kindly; Indian setting, gentle storybook style
+
+IMAGE elephant-and-dog-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the little dog swinging happily on the elephant's curled trunk, both looking joyful; Indian setting, gentle storybook style
+
+IMAGE elephant-and-dog-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: a man from a village in simple clothes handing coins to the mahout and walking away holding the little dog in his arms, the elephant watching; Indian setting, gentle storybook style
+
+IMAGE elephant-and-dog-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the elephant standing alone with drooping ears and trunk, his food and water untouched, the mahout looking worried; Indian setting, gentle storybook style
+
+IMAGE elephant-and-dog-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: a wise old minister in a turban looking carefully at the elephant, with a gentle understanding expression; Indian setting, gentle storybook style
+
+IMAGE elephant-and-dog-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: in a far village, the man opening his gate and letting the little dog run free, the dog's tail wagging; Indian setting, gentle storybook style
+
+IMAGE elephant-and-dog-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: the elephant lifting the little dog with his trunk and trumpeting happily, then both splashing together in a river; Indian setting, gentle storybook style
+
+IMAGE golden-swan-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a small old mud hut in an Indian village, a poor mother and her two young daughters sitting outside with a nearly empty pot of rice; Indian setting, gentle storybook style
+
+IMAGE golden-swan-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a calm blue lake with lotus flowers, a beautiful swan with shining golden feathers floating on it; Indian setting, gentle storybook style
+
+IMAGE golden-swan-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the golden swan landing near the hut and holding out one golden feather in its beak, the mother and daughters amazed; Indian setting, gentle storybook style
+
+IMAGE golden-swan-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the family happy: a new roof on the hut, new clothes, a full sack of rice, the golden swan flying in again; Indian setting, gentle storybook style
+
+IMAGE golden-swan-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the mother looking thoughtful and greedy at the golden swan, the two daughters holding her arm and shaking their heads; Indian setting, gentle storybook style
+
+IMAGE golden-swan-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the mother reaching out and grabbing the startled swan, its wings flapping (a frightened swan, not hurt, no blood); Indian setting, gentle storybook style
+
+IMAGE golden-swan-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the mother looking at a few plain white feathers in her open hand with surprise; Indian setting, gentle storybook style
+
+IMAGE golden-swan-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: the swan flying far away over the village toward its lake, its feathers now white; Indian setting, gentle storybook style
+
+IMAGE golden-swan-p09
+  kind: page
+  graphic: yes
+  real: no
+  shows: the mother sitting quietly with her two daughters holding her hands, the family later working together in a small vegetable garden; Indian setting, gentle storybook style

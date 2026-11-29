@@ -24,6 +24,15 @@
      "fruit",
      "फ्रूट्स"
     ],
+    "kn": [
+     "ಹಣ್ಣುಗಳು",
+     "ಹಣ್ಣು",
+     "hannugalu",
+     "hannu",
+     "fruits",
+     "fruit",
+     "ಫ್ರೂಟ್ಸ್"
+    ],
     "en": [
      "fruits",
      "fruit"
@@ -32,6 +41,7 @@
    "label": {
     "te": "పండ్లు",
     "hi": "फल",
+    "kn": "ಹಣ್ಣುಗಳು",
     "en": "Fruits"
    },
    "keys": {
@@ -49,6 +59,13 @@
      "fruit",
      "fruits",
      "fruts"
+    ],
+    "kn": [
+     "fruit",
+     "fruits",
+     "fruts",
+     "hanu",
+     "hanugalu"
     ],
     "en": [
      "fruit",
@@ -82,6 +99,17 @@
      "animal",
      "एनिमल्स"
     ],
+    "kn": [
+     "ಪ್ರಾಣಿಗಳು",
+     "ಪ್ರಾಣಿ",
+     "praanigalu",
+     "pranigalu",
+     "praani",
+     "prani",
+     "animals",
+     "animal",
+     "ಅನಿಮಲ್ಸ್"
+    ],
     "en": [
      "animals",
      "animal"
@@ -90,6 +118,7 @@
    "label": {
     "te": "జంతువులు",
     "hi": "जानवर",
+    "kn": "ಪ್ರಾಣಿಗಳು",
     "en": "Animals"
    },
    "keys": {
@@ -109,6 +138,12 @@
      "janvar",
      "janvaron",
      "pasu"
+    ],
+    "kn": [
+     "animal",
+     "animals",
+     "prani",
+     "pranigalu"
     ],
     "en": [
      "animal",
@@ -139,6 +174,16 @@
    "min",
    "mins",
    "minutes"
+  ],
+  "kn": [
+   "ನಿಮಿಷ",
+   "ನಿಮಿಷಗಳು",
+   "nimisha",
+   "nimishagalu",
+   "min",
+   "mins",
+   "minutes",
+   "minute"
   ],
   "en": [
    "min",
@@ -175,6 +220,20 @@
    "ओके",
    "sahi"
   ],
+  "kn": [
+   "haudu",
+   "houdu",
+   "ಹೌದು",
+   "sari",
+   "ಸರಿ",
+   "ha",
+   "haa",
+   "ಹಾ",
+   "yes",
+   "ok",
+   "okay",
+   "ಓಕೆ"
+  ],
   "en": [
    "yes",
    "yeah",
@@ -199,6 +258,15 @@
    "नहीं",
    "na",
    "ना",
+   "no"
+  ],
+  "kn": [
+   "illa",
+   "ಇಲ್ಲ",
+   "beda",
+   "ಬೇಡ",
+   "alla",
+   "ಅಲ್ಲ",
    "no"
   ],
   "en": [
@@ -226,6 +294,14 @@
     "minut",
     "minute",
     "minutes"
+   ],
+   "kn": [
+    "min",
+    "mins",
+    "minute",
+    "minutes",
+    "nimis",
+    "nimisagalu"
    ],
    "en": [
     "min",
@@ -255,6 +331,17 @@
     "tekhai",
     "tikhe"
    ],
+   "kn": [
+    "es",
+    "ha",
+    "haudu",
+    "hodu",
+    "houdu",
+    "ok",
+    "oka",
+    "oke",
+    "sari"
+   ],
    "en": [
     "eah",
     "ep",
@@ -274,6 +361,12 @@
     "na",
     "nahi",
     "nahin",
+    "no"
+   ],
+   "kn": [
+    "ala",
+    "bed",
+    "ila",
     "no"
    ],
    "en": [

@@ -1,0 +1,269 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-onam
+TITLE-EN: Onam, Kerala's harvest festival
+TITLE-TE: ఓణం, కేరళ పంటల పండుగ
+TITLE-HI: ओणम, केरल का फ़सल त्योहार
+AGES: 3-8
+AREA: festivals
+MONTHS: aug sep
+DAY: fri
+TRADITION: hindu
+REGION: all
+GOAL: The child can name Onam things (the pookalam flower carpet, the Onam sadya on a banana leaf, payasam, the snake-boat race, the Thiruvathira dance, the swing, kasavu clothes), tell the gentle story of King Mahabali and Vamana, and say how families in Kerala celebrate.
+ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Onam falls in the Malayalam month of Chingam, on the day of the Thiruvonam star, so the date moves every year, in August or September. Check the calendar and never say a date. The celebration runs for about ten days, from Atham to Thiruvonam.
+  - Onam is Kerala's harvest festival. People of all faiths in Kerala celebrate it together; talk about "families who celebrate Onam", never as better than another festival.
+  - The Onam sadya is a vegetarian meal served on a banana leaf and eaten with the right hand. If a child's family eats differently, every way of eating is fine.
+  - Snake-boat races (vallam kali) are rowed by grown-ups. If water comes up, remind: children watch from a safe place with a grown-up and never go near deep water alone.
+  - The story is told gently: Mahabali is not pushed or harmed. He keeps his promise, is blessed, and goes to rule a beautiful world below, and he comes back to visit his people every year at Onam. If a child worries, say "Mahabali is happy, and he visits every year."
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Onam is coming ==
+SAY intro
+  en: Flowers on the floor, a feast on a banana leaf. Onam is coming, the harvest festival of Kerala.
+  te: నేల మీద పూలు, అరటి ఆకు మీద విందు. కేరళ పంటల పండుగ ఓణం వస్తోంది.
+  hi: ज़मीन पर फूल, केले के पत्ते पर दावत। केरल का फ़सल त्योहार ओणम आ रहा है।
+KIND cheer
+  en: Another ring of petals for our pookalam. You got it.
+  te: మన పూక్కళానికి ఇంకో వరుస పూలు. సరిగ్గా చెప్పావు.
+  hi: हमारे पूकलम में फूलों का एक और घेरा जुड़ गया। सही बताया।
+KIND retry
+  en: Hmm, look at the colours in the picture. Where do we see these at Onam?
+  te: హుమ్, బొమ్మలోని రంగులు చూడు. ఓణంలో ఇవి ఎక్కడ కనిపిస్తాయి?
+  hi: हम्म, तस्वीर के रंग देखो। ओणम में ये कहाँ दिखते हैं?
+
+== LESSON 01: What is Onam? ==
+SAY l1-what
+  en: Onam is the harvest festival of Kerala. The rice is ready, the flowers are blooming, and everyone is happy.
+  te: ఓణం కేరళ పంటల పండుగ. వడ్లు పండాయి, పూలు పూశాయి, అందరూ సంతోషంగా ఉన్నారు.
+  hi: ओणम केरल का फ़सल त्योहार है। धान पक गया है, फूल खिल गए हैं, और सब खुश हैं।
+SAY l1-when
+  en: It comes after the rainy season, in August or September. The fun goes on for ten days!
+  te: ఇది వానాకాలం తర్వాత, ఆగస్టు లేదా సెప్టెంబరులో వస్తుంది. పది రోజుల పాటు సరదాగా జరుగుతుంది!
+  hi: यह बारिश के मौसम के बाद, अगस्त या सितंबर में आता है। दस दिन तक मज़ा चलता है!
+SAY l1-who
+  en: In Kerala, people of all faiths celebrate Onam together, as friends and neighbours.
+  te: కేరళలో అన్ని మతాల వాళ్ళు కలిసి, స్నేహితుల్లా, ఇరుగుపొరుగుల్లా ఓణం జరుపుకుంటారు.
+  hi: केरल में सभी धर्मों के लोग दोस्तों और पड़ोसियों की तरह मिलकर ओणम मनाते हैं।
+SAY l1-why
+  en: People say the kind King Mahabali visits his people at Onam. Everyone makes the land beautiful to welcome him.
+  te: ఓణం రోజున మంచి రాజు మహాబలి తన ప్రజలను చూడడానికి వస్తాడని చెబుతారు. ఆయనకి స్వాగతం చెప్పడానికి అందరూ ఊరిని అందంగా అలంకరిస్తారు.
+  hi: कहते हैं कि ओणम पर दयालु राजा महाबली अपनी प्रजा से मिलने आते हैं। उनके स्वागत के लिए सब अपनी धरती को सुंदर सजाते हैं।
+ITEM pookalam
+  image: pookalam
+  en: This is a pookalam, a round flower carpet made on the floor with many colourful flower petals.
+  te: ఇది పూక్కళం, రంగురంగుల పూల రేకులతో నేల మీద వేసే గుండ్రటి పూల ముగ్గు.
+  hi: यह पूकलम है, ज़मीन पर रंग-बिरंगी फूलों की पंखुड़ियों से बना गोल फूलों का कालीन।
+  accept-en: pookalam, pookkalam, athapookalam, flower carpet, flower rangoli, rangoli, flowers, flower design
+  accept-te: పూక్కళం, పూకళం, పూల ముగ్గు, ముగ్గు, పూలు, pookalam, muggu
+  accept-hi: पूकलम, फूलों का कालीन, फूलों की रंगोली, रंगोली, फूल, pookalam, rangoli
+ITEM onam-sadya
+  image: onam-sadya
+  en: This is the Onam sadya, a big feast served on a banana leaf, with rice and many tasty dishes.
+  te: ఇది ఓణం సద్య, అరటి ఆకు మీద వడ్డించే పెద్ద విందు. అన్నం, ఎన్నో రుచికరమైన వంటకాలు ఉంటాయి.
+  hi: यह ओणम सद्या है, केले के पत्ते पर परोसी गई बड़ी दावत, चावल और बहुत सारे स्वादिष्ट व्यंजनों के साथ।
+  accept-en: sadya, onam sadya, sadhya, feast, banana leaf, meal, food, lunch
+  accept-te: సద్య, ఓణం సద్య, విందు, భోజనం, అరటి ఆకు, sadya, bhojanam
+  accept-hi: सद्या, ओणम सद्या, दावत, भोजन, खाना, केले का पत्ता, sadya, khana
+ITEM payasam
+  image: payasam
+  en: This is payasam, a sweet pudding made with rice or lentils, jaggery and coconut milk. It comes at the end of the sadya.
+  te: ఇది పాయసం, బియ్యం లేదా పప్పు, బెల్లం, కొబ్బరి పాలతో చేసే తీపి వంటకం. సద్య చివర్లో వస్తుంది.
+  hi: यह पायसम है, चावल या दाल, गुड़ और नारियल के दूध से बनी मीठी खीर। यह सद्या के आख़िर में आती है।
+  accept-en: payasam, payasa, kheer, pradhaman, sweet, pudding
+  accept-te: పాయసం, తీపి, పరమాన్నం, payasam
+  accept-hi: पायसम, खीर, मीठा, payasam, kheer
+ITEM vallam-kali
+  image: vallam-kali
+  en: This is a snake-boat race, called vallam kali. Long boats with many rowers race on the water, singing together.
+  te: ఇది పాము పడవల పోటీ, వల్లం కళి. పొడవైన పడవల్లో చాలా మంది కలిసి పాడుతూ తెడ్లు వేస్తూ పోటీ పడతారు.
+  hi: यह साँप-नाव की दौड़ है, जिसे वल्लम कळि कहते हैं। लंबी नावों में बहुत से लोग साथ गाते हुए चप्पू चलाते हैं।
+  accept-en: vallam kali, snake boat, snake boat race, boat race, boat, boats, race
+  accept-te: వల్లం కళి, పాము పడవ, పడవ పోటీ, పడవ, పడవలు, vallam kali, padava
+  accept-hi: वल्लम कळि, साँप नाव, नाव दौड़, नाव, नावें, vallam kali, naav
+ITEM thiruvathira
+  image: thiruvathira
+  en: This is the Thiruvathira dance. Women in white and gold saris dance in a circle, clapping and singing.
+  te: ఇది తిరువాతిర నృత్యం. తెలుపు, బంగారు రంగు చీరల్లో ఆడవాళ్ళు గుండ్రంగా చప్పట్లు కొడుతూ, పాడుతూ ఆడతారు.
+  hi: यह तिरुवातिरा नृत्य है। सफ़ेद और सुनहरी साड़ियों में महिलाएँ गोल घेरे में ताली बजाते और गाते हुए नाचती हैं।
+  accept-en: thiruvathira, thiruvathirakali, dance, dancing, circle dance, kaikottikali
+  accept-te: తిరువాతిర, నృత్యం, నాట్యం, డాన్స్, ఆట, thiruvathira, dance
+  accept-hi: तिरुवातिरा, नृत्य, नाच, डांस, thiruvathira, naach
+ITEM swing
+  image: swing
+  en: This is a swing on a tree. At Onam, children and grown-ups take turns on swings tied to big trees.
+  te: ఇది చెట్టుకి కట్టిన ఉయ్యాల. ఓణం సమయంలో పిల్లలు, పెద్దలు వంతులు వేసుకుని ఉయ్యాల ఊగుతారు.
+  hi: यह पेड़ पर बँधा झूला है। ओणम पर बच्चे और बड़े बारी-बारी से बड़े पेड़ों पर बँधे झूले झूलते हैं।
+  accept-en: swing, jhula, jhoola, uyyala, oonjal, tree swing
+  accept-te: ఉయ్యాల, ఊయల, ఊయ్యాల, uyyala, swing
+  accept-hi: झूला, झूले, jhula, jhoola, swing
+ITEM kasavu
+  image: kasavu
+  en: These are kasavu clothes, cream-white cloth with a shining golden border. Families wear new clothes for Onam.
+  te: ఇవి కసవు బట్టలు, బంగారు అంచు ఉన్న తెల్లటి బట్టలు. ఓణంకి కుటుంబాలు కొత్త బట్టలు వేసుకుంటాయి.
+  hi: ये कसवु कपड़े हैं, सुनहरी किनारी वाले सफ़ेद कपड़े। ओणम पर परिवार नए कपड़े पहनते हैं।
+  accept-en: kasavu, kasavu saree, kasavu sari, mundu, new clothes, clothes, saree, sari, dress
+  accept-te: కసవు, కసవు చీర, కొత్త బట్టలు, బట్టలు, చీర, kasavu, battalu
+  accept-hi: कसवु, कसवु साड़ी, नए कपड़े, कपड़े, साड़ी, kasavu, kapde
+ASK l1-name [name-it]
+  image: pookalam
+  en: What is this? It is a round carpet made of flower petals.
+  te: ఇది ఏమిటి? పూల రేకులతో వేసిన గుండ్రటి ముగ్గు.
+  hi: यह क्या है? यह फूलों की पंखुड़ियों से बना गोल कालीन है।
+  answer: pookalam
+ASK l1-which [which-one]
+  en: Long boats, many rowers, all singing. Point to the snake-boat race.
+  te: పొడవైన పడవలు, చాలా మంది తెడ్లు వేస్తూ పాడుతున్నారు. పాము పడవల పోటీని చూపించు.
+  hi: लंबी नावें, बहुत सारे लोग चप्पू चलाते और गाते हुए। साँप-नाव की दौड़ दिखाओ।
+  answer: vallam-kali
+  options: onam-sadya, vallam-kali, swing
+ASK l1-tos [true-or-silly]
+  en: Onam is the harvest festival of Kerala. True, or silly?
+  te: ఓణం కేరళ పంటల పండుగ. నిజమా, లేక సిల్లీనా?
+  hi: ओणम केरल का फ़सल त्योहार है। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What we do at Onam ==
+SAY l2-pookalam
+  en: Every morning for ten days, families make a pookalam at the door. Each day it gets a little bigger, with one more ring of flowers.
+  te: పది రోజుల పాటు ప్రతి పొద్దున్నే ఇంటి ముందు పూక్కళం వేస్తారు. రోజూ ఇంకో వరుస పూలతో అది కొంచెం పెద్దదవుతుంది.
+  hi: दस दिन तक हर सुबह परिवार दरवाज़े पर पूकलम बनाते हैं। हर दिन फूलों का एक और घेरा जुड़ता है और वह थोड़ा बड़ा हो जाता है।
+SAY l2-clothes
+  en: On the big day, everyone wears new clothes. Many wear kasavu, white with a golden border.
+  te: పండుగ రోజు అందరూ కొత్త బట్టలు వేసుకుంటారు. చాలా మంది బంగారు అంచు ఉన్న తెల్లటి కసవు బట్టలు వేసుకుంటారు.
+  hi: बड़े दिन सब नए कपड़े पहनते हैं। बहुत से लोग सुनहरी किनारी वाले सफ़ेद कसवु कपड़े पहनते हैं।
+SAY l2-sadya
+  en: For lunch, the whole family sits together for the Onam sadya. Many dishes are served on one banana leaf, and sweet payasam comes last.
+  te: మధ్యాహ్నం కుటుంబమంతా కలిసి కూర్చుని ఓణం సద్య తింటారు. ఒకే అరటి ఆకు మీద ఎన్నో వంటకాలు వడ్డిస్తారు, చివర్లో తియ్యటి పాయసం.
+  hi: दोपहर में पूरा परिवार साथ बैठकर ओणम सद्या खाता है। एक केले के पत्ते पर बहुत सारे व्यंजन परोसे जाते हैं, और आख़िर में मीठा पायसम।
+SAY l2-boats
+  en: On the rivers, long snake boats race. The rowers sing boat songs and row together, all at the same time.
+  te: నదుల్లో పొడవైన పాము పడవలు పోటీ పడతాయి. తెడ్లు వేసే వాళ్ళు పడవ పాటలు పాడుతూ, అందరూ ఒకేసారి తెడ్డు వేస్తారు.
+  hi: नदियों में लंबी साँप-नावों की दौड़ होती है। नाव वाले नाव के गीत गाते हैं और सब एक साथ चप्पू चलाते हैं।
+SAY l2-play
+  en: Women dance the Thiruvathira in a circle, children play on swings, and friends share food and games.
+  te: ఆడవాళ్ళు గుండ్రంగా తిరువాతిర ఆడతారు, పిల్లలు ఉయ్యాల ఊగుతారు, స్నేహితులు భోజనం, ఆటలు పంచుకుంటారు.
+  hi: महिलाएँ गोल घेरे में तिरुवातिरा नाचती हैं, बच्चे झूला झूलते हैं, और दोस्त खाना और खेल बाँटते हैं।
+ASK l2-talk [talk-time]
+  en: Imagine your own pookalam at the door. Which flowers go in the middle, and which on the edge? Tell me.
+  te: ఇంటి ముందు నీ సొంత పూక్కళం ఊహించు. మధ్యలో ఏ పూలు, చివర్లో ఏ పూలు? చెప్పు.
+  hi: दरवाज़े पर अपना पूकलम सोचो। बीच में कौन-से फूल, और किनारे पर कौन-से? बताओ।
+  ideas: yellow, orange, red, white, pink, purple; marigold, jasmine, rose, hibiscus, leaves for green; a star or a circle shape; any colour is a good answer; ask why they like that colour
+ASK l2-tos [true-or-silly]
+  en: The Onam sadya is served on a banana leaf. True, or silly?
+  te: ఓణం సద్య అరటి ఆకు మీద వడ్డిస్తారు. నిజమా, లేక సిల్లీనా?
+  hi: ओणम सद्या केले के पत्ते पर परोसी जाती है। सच है या सिल्ली बात?
+  answer: true
+
+== STORY: fest-onam-mahabali ==
+TITLE-EN: King Mahabali and the three steps
+TITLE-TE: మహాబలి, మూడు అడుగులు
+TITLE-HI: राजा महाबली और तीन कदम
+AGES: 3-8
+VALUE: keeping a promise; kindness and sharing
+SOURCE: The Vamana story (Bhagavata Purana, Book 8) and the Onam tradition of Kerala, retold gently
+PAGE 01
+  image: fest-onam-mahabali-p01
+  en: Long ago, the land of Kerala had a kind king called Mahabali. In his kingdom, nobody was hungry, nobody told lies, and everyone was happy.
+  te: చాలా కాలం క్రితం, కేరళ దేశాన్ని మహాబలి అనే మంచి రాజు పాలించేవాడు. ఆయన రాజ్యంలో ఎవరూ ఆకలితో ఉండేవాళ్ళు కాదు, ఎవరూ అబద్ధం చెప్పేవాళ్ళు కాదు, అందరూ సంతోషంగా ఉండేవాళ్ళు.
+  hi: बहुत पहले केरल की धरती पर महाबली नाम के एक दयालु राजा थे। उनके राज्य में कोई भूखा नहीं था, कोई झूठ नहीं बोलता था, और सब खुश थे।
+PAGE 02
+  image: fest-onam-mahabali-p02
+  en: King Mahabali loved to give. Whoever came to him and asked for something went home happy. His people loved him very much.
+  te: మహాబలికి దానం చేయడం అంటే చాలా ఇష్టం. ఆయన దగ్గరికి వచ్చి ఏది అడిగినా సంతోషంగా ఇంటికి వెళ్ళేవాళ్ళు. ప్రజలు ఆయన్ని చాలా ప్రేమించేవాళ్ళు.
+  hi: राजा महाबली को देना बहुत अच्छा लगता था। जो भी उनके पास कुछ माँगने आता, खुश होकर घर लौटता। उनकी प्रजा उनसे बहुत प्यार करती थी।
+PAGE 03
+  image: fest-onam-mahabali-p03
+  en: One day, a small boy with a little umbrella came to the king. His name was Vamana. The king smiled and said, "What would you like?" Vamana said, "Only three steps of land."
+  te: ఒకరోజు చిన్న గొడుగు పట్టుకుని ఒక చిన్న పిల్లవాడు రాజు దగ్గరికి వచ్చాడు. అతని పేరు వామనుడు. రాజు నవ్వుతూ "నీకు ఏం కావాలి?" అని అడిగాడు. వామనుడు "మూడు అడుగుల నేల చాలు" అన్నాడు.
+  hi: एक दिन एक छोटा-सा बालक, हाथ में छोटा छाता लिए, राजा के पास आया। उसका नाम था वामन। राजा ने मुस्कुराकर पूछा, "तुम्हें क्या चाहिए?" वामन बोला, "बस तीन कदम ज़मीन।"
+PAGE 04
+  image: fest-onam-mahabali-p04
+  en: "Of course!" said the king, and he made a promise. Then Vamana grew taller and taller, as tall as the sky! He was really Lord Vishnu. With one step he covered the earth, and with the second step, the sky.
+  te: "సరే, ఇస్తాను!" అని రాజు మాట ఇచ్చాడు. అప్పుడు వామనుడు పెరిగి పెరిగి ఆకాశమంత ఎత్తు అయ్యాడు! అతను నిజానికి విష్ణుమూర్తి. ఒక అడుగుతో భూమిని, రెండో అడుగుతో ఆకాశాన్ని కొలిచాడు.
+  hi: "ज़रूर!" राजा ने कहा, और वचन दे दिया। तब वामन बड़े होते गए, होते गए, आसमान जितने ऊँचे! वे असल में भगवान विष्णु थे। एक कदम में उन्होंने धरती नाप ली, और दूसरे कदम में आसमान।
+PAGE 05
+  image: fest-onam-mahabali-p05
+  en: "Where can I put my third step?" asked Vamana. King Mahabali kept his promise. He bowed his head with folded hands and said, "Put it here, on my head. A promise is a promise."
+  te: "మూడో అడుగు ఎక్కడ పెట్టాలి?" అని వామనుడు అడిగాడు. మహాబలి ఇచ్చిన మాట నిలబెట్టుకున్నాడు. చేతులు జోడించి తల వంచి "ఇక్కడ, నా తల మీద పెట్టండి. ఇచ్చిన మాట ఇచ్చిన మాటే" అన్నాడు.
+  hi: "मैं तीसरा कदम कहाँ रखूँ?" वामन ने पूछा। राजा महाबली ने अपना वचन निभाया। उन्होंने हाथ जोड़कर सिर झुकाया और कहा, "यहाँ, मेरे सिर पर रखिए। वचन तो वचन है।"
+PAGE 06
+  image: fest-onam-mahabali-p06
+  en: Vamana was very happy with the good king. He blessed him gently and gave him a beautiful world below to be king of. Mahabali asked, "May I visit my people once every year?" "Yes, you may," said Vamana.
+  te: మంచి రాజుని చూసి వామనుడు చాలా సంతోషించాడు. మెల్లగా ఆశీర్వదించి, కింద ఉన్న ఒక అందమైన లోకానికి రాజుని చేశాడు. "ప్రతి ఏడాది ఒకసారి నా ప్రజలను చూడడానికి రావచ్చా?" అని మహాబలి అడిగాడు. "అలాగే, రావచ్చు" అన్నాడు వామనుడు.
+  hi: वामन अच्छे राजा से बहुत खुश हुए। उन्होंने प्यार से उन्हें आशीर्वाद दिया और नीचे की एक सुंदर दुनिया का राजा बना दिया। महाबली ने पूछा, "क्या मैं हर साल एक बार अपनी प्रजा से मिलने आऊँ?" वामन बोले, "हाँ, ज़रूर।"
+PAGE 07
+  image: fest-onam-mahabali-p07
+  en: So every year at Onam, King Mahabali comes to visit. His people make flower carpets, wear new clothes and cook a big feast, to show him that they are still happy.
+  te: అందుకే ప్రతి ఏడాది ఓణంకి మహాబలి తన ప్రజలను చూడడానికి వస్తాడు. ప్రజలు పూక్కళాలు వేసి, కొత్త బట్టలు వేసుకుని, పెద్ద విందు వండి, తాము ఇంకా సంతోషంగా ఉన్నామని ఆయనకి చూపిస్తారు.
+  hi: इसीलिए हर साल ओणम पर राजा महाबली मिलने आते हैं। उनकी प्रजा फूलों के कालीन बनाती है, नए कपड़े पहनती है और बड़ी दावत बनाती है, ताकि वे देखें कि सब अब भी खुश हैं।
+ASK om-king [story-ask]
+  en: What was the name of the kind king?
+  te: ఆ మంచి రాజు పేరు ఏమిటి?
+  hi: उस दयालु राजा का नाम क्या था?
+  answer: Mahabali
+  accept-en: mahabali, maveli, king mahabali, bali, mahabali king
+  accept-te: మహాబలి, బలి, మావేలి, బలి చక్రవర్తి, mahabali
+  accept-hi: महाबली, राजा महाबली, बलि, मावेली, mahabali
+ASK om-steps [story-ask]
+  en: How many steps of land did Vamana ask for?
+  te: వామనుడు ఎన్ని అడుగుల నేల అడిగాడు?
+  hi: वामन ने कितने कदम ज़मीन माँगी?
+  answer: three
+  accept-en: three, 3, three steps, three steps of land
+  accept-te: మూడు, మూడు అడుగులు, 3, moodu
+  accept-hi: तीन, तीन कदम, 3, teen
+ASK om-why [story-why]
+  en: King Mahabali kept his promise, even when it was hard. Why do you think keeping a promise is important?
+  te: కష్టమైనా మహాబలి ఇచ్చిన మాట నిలబెట్టుకున్నాడు. ఇచ్చిన మాట నిలబెట్టుకోవడం ఎందుకు ముఖ్యం అని నువ్వు అనుకుంటున్నావు?
+  hi: राजा महाबली ने अपना वचन निभाया, मुश्किल होने पर भी। तुम्हें क्या लगता है, वचन निभाना क्यों ज़रूरी है?
+  ideas: so people can trust us; a promise is like a gift of our word; it makes friends happy; a good king is honest; it is the truthful thing to do; Vamana was happy with him because he was honest
+CHILD-ASKS om-q-hurt
+  q-en: Did Mahabali get hurt?
+  q-te: మహాబలికి దెబ్బ తగిలిందా?
+  q-hi: क्या महाबली को चोट लगी?
+  a-en: No. Vamana was happy with him and blessed him. Mahabali became the king of a beautiful world below, and he is happy there.
+  a-te: లేదు. వామనుడు సంతోషించి ఆయన్ని ఆశీర్వదించాడు. మహాబలి కింద ఉన్న అందమైన లోకానికి రాజు అయ్యాడు, అక్కడ సంతోషంగా ఉన్నాడు.
+  a-hi: नहीं। वामन उनसे खुश हुए और आशीर्वाद दिया। महाबली नीचे की एक सुंदर दुनिया के राजा बने, और वहाँ खुश हैं।
+CHILD-ASKS om-q-vamana
+  q-en: Who was Vamana?
+  q-te: వామనుడు ఎవరు?
+  q-hi: वामन कौन थे?
+  a-en: Vamana was Lord Vishnu, who came as a small boy. He wanted to see how good and honest King Mahabali was.
+  a-te: వామనుడు చిన్న పిల్లవాడిలా వచ్చిన విష్ణుమూర్తి. మహాబలి ఎంత మంచివాడో, ఎంత నిజాయితీపరుడో చూడాలనుకున్నాడు.
+  a-hi: वामन भगवान विष्णु थे, जो एक छोटे बालक बनकर आए थे। वे देखना चाहते थे कि राजा महाबली कितने अच्छे और सच्चे हैं।
+CHILD-ASKS om-q-visit
+  q-en: Does Mahabali really come every year?
+  q-te: మహాబలి నిజంగా ప్రతి ఏడాది వస్తాడా?
+  q-hi: क्या महाबली सच में हर साल आते हैं?
+  a-en: Families in Kerala say he does! So they make the home beautiful with flowers and share a big feast, to welcome him with love.
+  a-te: కేరళలో కుటుంబాలు అలాగే చెబుతాయి! అందుకే ఇంటిని పూలతో అలంకరించి, పెద్ద విందు పంచుకుని, ప్రేమతో ఆయనకి స్వాగతం చెబుతారు.
+  a-hi: केरल के परिवार कहते हैं कि हाँ! इसीलिए वे घर को फूलों से सजाते हैं और बड़ी दावत बाँटते हैं, ताकि प्यार से उनका स्वागत करें।
+CONTEXT:
+Mahabali is a kind and generous king of Kerala; in his kingdom no one is hungry, no one lies and everyone is happy, and he gives to anyone who asks. One day a small boy, Vamana, with a little umbrella, asks him for only three steps of land. The king promises. Vamana grows as tall as the sky; he is Lord Vishnu. With one step he covers the earth and with the second the sky. Mahabali keeps his promise and bows his head with folded hands, offering it for the third step. Vamana is pleased with the honest king, blesses him and makes him king of a beautiful world below. Mahabali asks to visit his people once a year, and Vamana agrees. That is why at Onam people make pookalams, wear new clothes and cook the sadya, to show Mahabali that his people are still happy. The value is keeping a promise, kindness and sharing. Words to use: kind, king, promise, steps, umbrella, tall, sky, bless, visit, flowers, feast. Topics to avoid: Mahabali being pushed, pressed down or harmed; the asura-deva rivalry or any battle; Shukracharya's warning and losing an eye; any idea that Mahabali was bad or punished. Keep the third step as a blessing.
+changed: in the Bhagavata Purana, Vamana places his third step on Mahabali's head and Mahabali is sent to the underworld (Sutala), after the gods were worried about his power; here Mahabali simply bows and offers his head, Vamana blesses him and makes him king of a beautiful world below, and the yearly visit (a Kerala tradition) is the gift he asks for.
+
+== REVIEW: Onam ==
+ASK r-name [name-it]
+  image: payasam
+  en: The last sweet taste of the sadya. What is it called?
+  te: సద్యలో చివరి తీపి రుచి. దీని పేరేమిటి?
+  hi: सद्या का आख़िरी मीठा स्वाद। इसका नाम क्या है?
+  answer: payasam
+ASK r-which [which-one]
+  en: Round and round, clapping and singing. Which picture is the Thiruvathira dance?
+  te: గుండ్రంగా తిరుగుతూ, చప్పట్లు కొడుతూ, పాడుతూ. తిరువాతిర నృత్యం ఏ బొమ్మలో ఉంది?
+  hi: गोल-गोल घूमते, ताली बजाते, गाते हुए। तिरुवातिरा नृत्य किस तस्वीर में है?
+  answer: thiruvathira
+  options: kasavu, thiruvathira, pookalam
+ASK r-tos [true-or-silly]
+  en: A pookalam is made with bricks and stones. True, or silly?
+  te: పూక్కళం ఇటుకలు, రాళ్ళతో వేస్తారు. నిజమా, లేక సిల్లీనా?
+  hi: पूकलम ईंटों और पत्थरों से बनता है। सच है या सिल्ली बात?
+  answer: silly
+ASK r-talk [talk-time]
+  en: Which part of Onam would you most like to see: the flowers, the feast, the boats or the dance? Tell me.
+  te: ఓణంలో నీకు ఏది చూడాలని ఎక్కువ ఉంది: పూలు, విందు, పడవలు, లేక నృత్యం? చెప్పు.
+  hi: ओणम में तुम्हें सबसे ज़्यादा क्या देखना अच्छा लगेगा: फूल, दावत, नावें या नृत्य? बताओ।
+  ideas: the pookalam, the sadya, payasam, the boat races, the swings, the dance, new clothes, King Mahabali's visit; any answer is a good answer

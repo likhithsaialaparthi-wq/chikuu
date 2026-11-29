@@ -1,0 +1,85 @@
+# Assets for festival-ambedkar-jayanti. Format: ../README.txt
+
+IMAGE ambedkar-portrait
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a respectful portrait of Dr B. R. Ambedkar: round glasses, dark suit and tie, calm kind face, plain light background (real photo: public domain photograph, note the source)
+
+IMAGE book
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open picture book
+
+IMAGE ambedkar-books
+  kind: card
+  graphic: yes
+  real: yes
+  shows: tall wooden shelves full of old books in a quiet study room, a reading table with an open book and a pair of round glasses on it, warm light; no person shown (real photo: free-licence site, note the source)
+
+IMAGE school-class
+  kind: card
+  graphic: yes
+  real: no
+  shows: children sitting on benches in an Indian classroom listening to a teacher at the blackboard, cheerful
+
+IMAGE constitution-book
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the Constitution of India as a big book, open at a beautifully hand-written page with a painted decorated border, plain light background (real photo: public domain image of the original copy, note the source)
+
+IMAGE ambedkar-statue-garland
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a statue of Dr B. R. Ambedkar in a suit, holding a book under one arm, with a fresh marigold garland around its neck, a few people with folded hands nearby, sunny day (real photo: free-licence site, note the source)
+
+IMAGE ambedkar-jayanti-rally
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a cheerful Ambedkar Jayanti procession in an Indian street: people of all ages walking together with blue flags and a garlanded portrait of Dr Ambedkar, children holding a grown-up's hand, smiling faces (real photo: free-licence site with clear consent, note the source)
+
+IMAGE fest-ambedkar-bhim-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a happy family in a simple Indian home long ago, a mother holding a newborn baby boy, the father smiling beside her, soft morning light, gentle bright storybook style
+
+IMAGE fest-ambedkar-bhim-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: little Bhim, a curious small boy in a simple shirt and a small cap, pointing up at the blue sky with wide wondering eyes, a few numbers floating playfully around him, gentle bright storybook style
+
+IMAGE fest-ambedkar-bhim-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a village school classroom long ago; little Bhim sitting by himself on a small mat near the door holding his slate, looking a little sad, other children further away; nobody hitting or shouting, gentle bright storybook style
+
+IMAGE fest-ambedkar-bhim-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: little Bhim sitting up straight on his mat, listening carefully and writing on his slate with a determined small smile, gentle bright storybook style
+
+IMAGE fest-ambedkar-bhim-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: split picture: on the left a kind teacher in a simple dhoti and cap smiling and patting little Bhim's shoulder; on the right Bhim at home at night reading a book by a small oil lamp, happy and focused, gentle bright storybook style
+
+IMAGE fest-ambedkar-bhim-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: grown-up Bhimrao with round glasses and a dark suit, carrying a tall stack of books past a grand old college building, smiling, respectful portrait, gentle bright storybook style
+
+IMAGE fest-ambedkar-bhim-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Babasaheb with round glasses and a suit, smiling and holding a big book, while children of many kinds walk happily together into a school, respectful portrait, gentle bright storybook style

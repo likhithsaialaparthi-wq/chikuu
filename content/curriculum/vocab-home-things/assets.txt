@@ -1,0 +1,157 @@
+# Assets for vocab-home-things. Format: ../README.txt
+
+IMAGE door
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a closed wooden door of an Indian house, with a handle, plain light background
+
+IMAGE window
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open window with iron bars and a curtain, Indian house, a little sky visible
+
+IMAGE fan
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white ceiling fan with three blades, seen from below, plain light background
+
+IMAGE light
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a glowing light bulb hanging from a ceiling, plain light background
+
+IMAGE clock
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round wall clock with big clear numbers and two hands, plain light background
+
+IMAGE bed
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a simple bed with a bedsheet and one pillow, Indian bedroom, plain light background
+
+IMAGE pillow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one soft plump pillow with a printed pillow cover, plain light background
+
+IMAGE chair
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one plain wooden chair seen from the side, plain light background
+
+IMAGE table
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one simple wooden table with four legs, plain light background
+
+IMAGE cupboard
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tall steel or wooden cupboard (almirah) with two closed doors, plain light background
+
+IMAGE mirror
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round mirror with a frame hanging on a wall, plain light background
+
+IMAGE comb
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one plastic comb, plain light background
+
+IMAGE toothbrush
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one toothbrush with a little toothpaste on it, plain light background
+
+IMAGE soap
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bar of soap with a few bubbles, plain light background
+
+IMAGE towel
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one folded soft towel, plain light background
+
+IMAGE tv
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a television showing a cartoon, in an Indian living room, plain light background
+
+IMAGE phone
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a mobile phone with a clear screen, plain light background
+
+IMAGE broom
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a traditional Indian broom (jhadu) made of thin sticks, plain light background
+
+IMAGE bucket
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a plastic bucket with a handle, plain light background
+
+IMAGE mat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a woven mat (chaapa) spread on a floor, seen from above, plain light background
+
+IMAGE kitchen
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian kitchen with a stove, steel pots and plates on a shelf, no flame, Indian home setting
+
+IMAGE bedroom
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian bedroom with a bed, pillows and a cupboard, soft light, Indian home setting
+
+IMAGE bathroom
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian bathroom with a bucket, a mug, a tap and a towel on a hook, Indian home setting
+
+IMAGE home-things-odd-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: bed, pillow, chair and an apple; clear, equal size, plain light background
+
+IMAGE home-things-odd-review
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: soap, towel, comb and a small red car; clear, equal size, plain light background
+
+IMAGE plate
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one round steel plate, empty and shining

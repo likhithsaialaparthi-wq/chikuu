@@ -1,0 +1,93 @@
+CHIKUU ACTIVITIES
+=================
+
+Every game a curriculum can use. The id (first word) is what curriculum.txt lists in ACTIVITIES
+and in ASK lines. "Judge" says who decides the child's answer: code (instant), haiku (short
+language judgement), sonnet (live conversation). "Shows" is what is on the TV.
+
+The child always answers by voice; a parent or child can also tap the phone. A child who does not
+answer gets a kind repeat, then a hint, then the friend answers together with the child. Nobody
+ever hears "wrong".
+
+
+LISTENING AND TALKING
+---------------------
+listen-repeat     Friend says a word slowly twice; child says it.            Judge: code   Shows: picture
+name-it           A picture appears; "What is this?"; child names it.        Judge: code   Shows: picture
+which-one         2-4 pictures; "Which one is the cow?"; child says or taps. Judge: code   Shows: 2-4 pictures
+true-or-silly     Friend says "A cow says meow!"; child says yes or silly.   Judge: code   Shows: picture
+opposite          Friend says "big"; child says "small".                     Judge: code   Shows: two pictures
+finish-it         Friend says a sentence with the last word missing.         Judge: code   Shows: picture
+talk-time         Short free chat on the lesson's topic ("What fruit do       Judge: sonnet Shows: friend
+                  you like?"). Friend answers live using the context sheet.
+show-and-find     "Find something red at home and tell me what it is!"       Judge: haiku  Shows: colour/shape
+                  Real-world hunt; child comes back and says the thing.
+
+SOUNDS, LETTERS AND READING
+---------------------------
+first-sound       "What sound does apple start with?" ("a" / "అ" / "अ").     Judge: code   Shows: picture
+sound-hunt        "Which one starts with b?" with 3 pictures.                 Judge: code   Shows: 3 pictures
+rhyme-pair        "Do cat and hat sound the same at the end?" yes/no.        Judge: code   Shows: 2 pictures
+clap-syllables    Clap the parts of a word: "ba-na-na" = 3 claps; child says  Judge: code   Shows: picture + dots
+                  the number.
+trace-it          On the phone, child traces a letter or number with a        Judge: code   Shows: big letter
+                  finger while the friend says it. TV shows the letter big.             (phone touch)
+read-aloud        Child reads a word or short sentence on the TV aloud.      Judge: code   Shows: text
+                  Ages 6-8.                                                   (haiku if unsure)
+letter-picture    "A is for…?" child says a word that starts with the letter. Judge: haiku  Shows: letter
+
+NUMBERS AND SHAPES
+------------------
+count-it          "How many mangoes?" child counts and says the number.      Judge: code   Shows: scene
+more-or-less      "Which has more?" two groups.                             Judge: code   Shows: 2 groups
+what-next         Pattern or number sequence: "red, blue, red, blue, …?"     Judge: code   Shows: pattern
+shape-spot        "Which one is a circle?" or "What shape is this roti?"     Judge: code   Shows: pictures
+story-sum         Tiny maths story: "3 birds, 2 more came. How many now?"     Judge: code   Shows: scene
+shop              Buy things with coins: "A banana costs 5 rupees. You have   Judge: code   Shows: shop + coins
+                  10. How much is left?"
+clock-time        "The short hand is on 7. What time is it?"                 Judge: code   Shows: clock
+measure-it        "Which is longer / heavier?"                              Judge: code   Shows: 2 pictures
+
+THINKING
+--------
+odd-one-out       4 pictures, one does not belong; child says which and       Judge: code (which)
+                  (ages 5+) why.                                              + haiku (why)  Shows: 4 pictures
+sort-it           "Is a mango a fruit or an animal?"                          Judge: code   Shows: picture + groups
+order-it          3-4 pictures of steps or story parts; child says what       Judge: code   Shows: pictures
+                  comes first, next, last.
+memory-game       3-5 pictures show, then one hides; "Which one went away?"   Judge: code   Shows: pictures
+match-it          Match pairs: real photo to drawing, mother to baby animal,  Judge: code   Shows: 2 rows
+                  animal to home, object to shadow.
+what-would-you-do  A small situation: "Your friend fell down. What will you   Judge: haiku  Shows: scene
+                  do?" Open answer; friend replies with a prepared kind line.
+riddle            Friend gives clues; child guesses.                         Judge: code   Shows: clue picture
+                                                                              (answer word)
+plan-it           Put the day or a task in order: wake up, brush, bath,       Judge: code   Shows: pictures
+                  breakfast, school; or pack the picnic bag.
+
+STORIES
+-------
+story-listen      Friend tells the story page by page with pictures.         Judge: none   Shows: story page
+story-ask         Short question after a page: "Who helped?"                 Judge: code   Shows: page
+story-why         Open question: "Why did the squirrel help?"                Judge: haiku  Shows: page
+story-choice      "What should the crow do now?" two choices; then the        Judge: code   Shows: 2 pictures
+                  real ending.
+story-retell      Child tells the story back in their own words; friend      Judge: sonnet Shows: pages
+                  helps with page pictures (ages 6-8).
+story-talk        Child asks the friend anything about the story; prepared   Judge: sonnet Shows: page
+                  CHILD-ASKS answers first, live reply otherwise.
+
+FEELINGS AND HABITS
+-------------------
+feelings-face     "How does Surya feel?" happy, sad, angry, scared,           Judge: code   Shows: face
+                  surprised.
+manners-say       "Someone gave you a sweet. What do you say?"               Judge: code   Shows: scene
+                  (thank you / dhanyavaadaalu / dhanyavaad)
+
+BODY, MUSIC AND MOVEMENT
+------------------------
+chikuu-says       Movement game: "Chikuu says touch your nose!" Child does    Judge: none   Shows: friend acting
+                  the action; no answer needed (parent can tap done).
+sing-along        A recorded song or rhyme with words on the TV (karaoke).   Judge: none   Shows: words + picture
+chant             A rhyme the friend says rhythmically; child joins in.      Judge: none   Shows: words + picture
+freeze-dance      Music plays, friend says "Freeze!", child stops.           Judge: none   Shows: friends dancing

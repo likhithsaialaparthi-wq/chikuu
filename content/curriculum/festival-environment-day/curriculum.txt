@@ -1,0 +1,237 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-environment-day
+TITLE-EN: World Environment Day, a day to care for our Earth
+TITLE-TE: పర్యావరణ దినోత్సవం, మన భూమిని కాపాడుకునే రోజు
+TITLE-HI: पर्यावरण दिवस, अपनी धरती की देखभाल का दिन
+AGES: 3-8
+AREA: festivals
+MONTHS: jun
+DAY: fri
+TRADITION: all
+REGION: all
+GOAL: The child can say that World Environment Day is on 5 June, name simple ways to care for the Earth (planting and watering trees, saving water and electricity, cloth bags instead of plastic bags, keeping parks clean, water for birds), and retell how Saalumarada Thimmakka planted and cared for a row of banyan trees.
+ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: World Environment Day is on 5 June every year. The United Nations began it, and it has been kept all over the world since 1974.
+  - Keep it hopeful. Small children need simple things they can do, not worries about the whole planet: turn off a tap, switch off a fan, carry a cloth bag, water a plant, put rubbish in the dustbin.
+  - Saalumarada Thimmakka of Karnataka, with her husband Bikkala Chikkaiah, planted and cared for 385 banyan trees along about 4.5 km of the road between Hulikal and Kudur (Ramanagara district). "Saalu mara" is Kannada for "a row of trees". She received the Padma Shri in 2019. She died in Bengaluru in November 2025, aged about 114 by most reports; the story does not mention it.
+  - The couple had no children and are often said to have cared for the trees as their children. The story says this gently; do not dwell on it.
+  - Ages 3-4: Lesson 01 items, the talk-time and the story pages. Ages 5-8: everything, and plant a seed or water a plant together after the story.
+
+== LESSON 00: Environment Day is coming ==
+SAY intro
+  en: Hot afternoon, and the cool spot is under a tree. World Environment Day is about caring for trees, water, birds and animals.
+  te: ఎండాకాలం మధ్యాహ్నం, చల్లని చోటు చెట్టు కింద. ప్రపంచ పర్యావరణ దినోత్సవం అంటే చెట్లను, నీళ్ళను, పక్షులను, జంతువులను కాపాడుకోవడం.
+  hi: दोपहर की तेज़ धूप में ठंडी जगह पेड़ के नीचे होती है। विश्व पर्यावरण दिवस पेड़ों, पानी, चिड़ियों और जानवरों का ध्यान रखने का दिन है।
+KIND cheer
+  en: The leaves seem to be clapping. That was a thoughtful answer.
+  te: ఆకులు చప్పట్లు కొడుతున్నట్టు ఉన్నాయి. మంచి ఆలోచనతో చెప్పావు.
+  hi: पत्ते ताली बजाते लग रहे हैं। तुमने सोचकर बताया।
+KIND retry
+  en: Hmm, let us look again. Is it about water, trees or birds?
+  te: హ్మ్, మళ్ళీ చూద్దాం. ఇది నీళ్ళ గురించా, చెట్ల గురించా, పక్షుల గురించా?
+  hi: हम्म, फिर से देखते हैं। यह पानी की बात है, पेड़ों की या चिड़ियों की?
+
+== LESSON 01: What is Environment Day? ==
+SAY l1-what
+  en: Our environment is everything around us: the air, the water, the soil, the trees, the birds and the animals. On Environment Day, we take extra care of them all.
+  te: మన చుట్టూ ఉన్న గాలి, నీళ్ళు, మట్టి, చెట్లు, పక్షులు, జంతువులు అన్నీ కలిపి మన పర్యావరణం. పర్యావరణ దినోత్సవం రోజు వాటన్నిటినీ ఇంకా జాగ్రత్తగా చూసుకుంటాం.
+  hi: हमारे आस-पास की हवा, पानी, मिट्टी, पेड़, चिड़ियाँ और जानवर, यही सब हमारा पर्यावरण है। पर्यावरण दिवस पर हम इन सबकी और भी अच्छी देखभाल करते हैं।
+SAY l1-when
+  en: World Environment Day is on 5 June, every year, all over the world.
+  te: పర్యావరణ దినోత్సవం ప్రతి ఏడాది జూన్ 5న, ప్రపంచమంతటా జరుపుకుంటారు.
+  hi: पर्यावरण दिवस हर साल 5 जून को पूरी दुनिया में मनाया जाता है।
+SAY l1-why
+  en: The Earth is our home. When we care for it, it gives us clean air, fresh water, sweet fruit and cool shade.
+  te: భూమి మన ఇల్లు. మనం దాన్ని జాగ్రత్తగా చూసుకుంటే, అది మనకి మంచి గాలి, మంచి నీళ్ళు, తియ్యటి పండ్లు, చల్లని నీడ ఇస్తుంది.
+  hi: धरती हमारा घर है। जब हम इसकी देखभाल करते हैं, तो यह हमें साफ़ हवा, ताज़ा पानी, मीठे फल और ठंडी छाँव देती है।
+ITEM tree
+  image: tree
+  en: This is a tree. Trees give us shade, fruit and clean air, and birds build their nests in them.
+  te: ఇది చెట్టు. చెట్లు మనకి నీడ, పండ్లు, మంచి గాలి ఇస్తాయి. పక్షులు వాటిలో గూళ్ళు కట్టుకుంటాయి.
+  hi: यह पेड़ है। पेड़ हमें छाँव, फल और साफ़ हवा देते हैं, और चिड़ियाँ इन पर घोंसले बनाती हैं।
+  accept-en: tree, big tree, green tree
+  accept-te: చెట్టు, చెట్లు, మర్రి చెట్టు, tree
+  accept-hi: पेड़, वृक्ष, हरा पेड़, ped
+ITEM sapling
+  image: sapling
+  en: This is a sapling, a baby tree. A child is planting it in the soil. With water and care, it will grow big!
+  te: ఇది మొక్క, చిన్ని చెట్టు. ఒక చిన్నారి దాన్ని మట్టిలో నాటుతోంది. నీళ్ళు పోసి చూసుకుంటే పెద్దగా పెరుగుతుంది!
+  hi: यह पौधा है, एक नन्हा पेड़। एक बच्चा इसे मिट्टी में लगा रहा है। पानी और देखभाल से यह बड़ा हो जाएगा!
+  accept-en: sapling, plant, baby tree, small plant, planting
+  accept-te: మొక్క, చిన్న మొక్క, మొక్క నాటడం, plant
+  accept-hi: पौधा, छोटा पौधा, पौधा लगाना, paudha
+ITEM cloth-bag
+  image: cloth-bag
+  en: This is a cloth bag. We take it to the shop again and again, so we do not need plastic bags.
+  te: ఇది గుడ్డ సంచి. దీన్ని మళ్ళీ మళ్ళీ అంగడికి తీసుకెళ్తాం, అప్పుడు ప్లాస్టిక్ సంచులు అక్కర్లేదు.
+  hi: यह कपड़े का थैला है। इसे हम बार-बार दुकान ले जाते हैं, तो प्लास्टिक की थैलियों की ज़रूरत नहीं पड़ती।
+  accept-en: cloth bag, bag, jute bag, shopping bag, thaila
+  accept-te: గుడ్డ సంచి, సంచి, బట్ట సంచి, bag
+  accept-hi: कपड़े का थैला, थैला, झोला, bag
+ITEM tap
+  image: tap
+  en: This is a tap. We turn it off tight when we are done, so not one drop of water is lost.
+  te: ఇది కుళాయి. పని అయిపోగానే గట్టిగా కట్టేస్తాం, ఒక్క చుక్క నీళ్ళు కూడా వృథా కాకుండా.
+  hi: यह नल है। काम होते ही हम इसे कसकर बंद करते हैं, ताकि पानी की एक बूँद भी बेकार न जाए।
+  accept-en: tap, water tap, faucet, water
+  accept-te: కుళాయి, నల్లా, పంపు, tap
+  accept-hi: नल, पानी का नल, टोंटी, nal
+ITEM park
+  image: park
+  en: This is a park. We keep it clean and green, and put our rubbish in the dustbin.
+  te: ఇది పార్కు. దాన్ని శుభ్రంగా, పచ్చగా ఉంచుతాం, చెత్తని డస్ట్‌బిన్‌లో వేస్తాం.
+  hi: यह पार्क है। हम इसे साफ़ और हरा-भरा रखते हैं, और कूड़ा कूड़ेदान में डालते हैं।
+  accept-en: park, garden, playground
+  accept-te: పార్కు, తోట, ఆటస్థలం, park
+  accept-hi: पार्क, बगीचा, उद्यान, park
+ITEM bird-water-bowl
+  image: bird-water-bowl
+  en: This is a bowl of water for the birds. On hot days, birds come to drink and splash.
+  te: ఇది పక్షుల కోసం పెట్టిన నీళ్ళ గిన్నె. ఎండాకాలంలో పక్షులు వచ్చి నీళ్ళు తాగి, ఆడుకుంటాయి.
+  hi: यह चिड़ियों के लिए पानी का कटोरा है। गर्मी में चिड़ियाँ आकर पानी पीती हैं और छपछप नहाती हैं।
+  accept-en: bird bowl, water bowl, water for birds, bowl, bird bath
+  accept-te: పక్షుల నీళ్ళ గిన్నె, నీళ్ళ గిన్నె, గిన్నె, పక్షులు, bowl
+  accept-hi: चिड़ियों का पानी, पानी का कटोरा, कटोरा, सकोरा, bowl
+ASK l1-name [name-it]
+  image: cloth-bag
+  en: What is this? Thatha takes it to the market instead of a plastic bag.
+  te: ఇది ఏమిటి? తాతయ్య ప్లాస్టిక్ సంచి బదులు దీన్ని సంతకు తీసుకెళ్తాడు.
+  hi: यह क्या है? दादाजी प्लास्टिक की थैली की जगह इसे बाज़ार ले जाते हैं।
+  answer: cloth-bag
+ASK l1-which [which-one]
+  en: Which one shows a baby tree being planted? Show me!
+  te: చిన్ని మొక్క నాటుతున్న బొమ్మ ఏది? చూపించు!
+  hi: किस तस्वीर में नन्हा पौधा लगाया जा रहा है? दिखाओ!
+  answer: sapling
+  options: tap, sapling, park
+
+== LESSON 02: What we do ==
+SAY l2-plant
+  en: We plant trees and water them, so they can grow big and strong.
+  te: చెట్లు నాటి, నీళ్ళు పోస్తాం, అవి పెద్దగా, బలంగా పెరగాలని.
+  hi: हम पेड़ लगाते हैं और उन्हें पानी देते हैं, ताकि वे बड़े और मज़बूत बनें।
+SAY l2-save
+  en: We turn off the tap when we are not using water, and switch off the fan and lights when we leave a room.
+  te: నీళ్ళు వాడనప్పుడు కుళాయి కట్టేస్తాం. గది నుంచి బయటికి వెళ్ళేటప్పుడు ఫ్యాను, లైట్లు ఆపేస్తాం.
+  hi: जब पानी काम में न हो, तो हम नल बंद कर देते हैं, और कमरे से बाहर जाते समय पंखा और बत्ती बंद कर देते हैं।
+SAY l2-bags
+  en: We carry cloth bags instead of plastic bags, and we put rubbish in the dustbin to keep our parks and streets clean.
+  te: ప్లాస్టిక్ సంచులకి బదులు గుడ్డ సంచులు తీసుకెళ్తాం. మన పార్కులు, వీధులు శుభ్రంగా ఉండాలని చెత్తని డస్ట్‌బిన్‌లో వేస్తాం.
+  hi: हम प्लास्टिक की थैलियों की जगह कपड़े के थैले ले जाते हैं, और पार्क और गलियाँ साफ़ रखने के लिए कूड़ा कूड़ेदान में डालते हैं।
+SAY l2-birds
+  en: In the hot summer, we keep a bowl of water outside for the birds and animals. Try it at home today.
+  te: ఎండాకాలంలో పక్షుల కోసం, జంతువుల కోసం బయట నీళ్ళ గిన్నె పెడతాం. ఈ రోజే ఇంట్లో పెట్టి చూడు.
+  hi: गर्मियों में हम पक्षियों और जानवरों के लिए बाहर पानी का कटोरा रखते हैं। आज घर पर रखकर देखो।
+ASK l2-talk [talk-time]
+  en: What is one small thing we can do tomorrow to help our Earth? Tell me!
+  te: రేపు భూమికి సాయం చేయడానికి మనం చేయగలిగే ఒక చిన్న పని ఏమిటి? చెప్పు!
+  hi: कल धरती की मदद के लिए हम कौन-सा एक छोटा काम कर सकते हैं? बताओ!
+  ideas: plant a seed or a tree, water plants, turn off the tap, switch off fans and lights, carry a cloth bag, put rubbish in the dustbin, keep water for birds, be gentle with animals, walk or cycle; every answer is a good answer
+ASK l2-tos [true-or-silly]
+  en: Surya says we should leave the tap running all day. True, or silly?
+  te: సూర్య అంటున్నాడు, కొళాయి రోజంతా తెరిచే ఉంచాలట. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है, नल को पूरे दिन खुला छोड़ना चाहिए। सच है या सिल्ली बात?
+  answer: silly
+
+== STORY: fest-environment-thimmakka ==
+TITLE-EN: Thimmakka and the row of trees
+TITLE-TE: సాలుమరద తిమ్మక్క, చెట్ల వరుస
+TITLE-HI: सालुमरदा तिम्मक्का और पेड़ों की कतार
+AGES: 3-8
+VALUE: caring for nature with patience; doing good for others
+SOURCE: the life of Saalumarada Thimmakka of Karnataka, who with her husband Bikkala Chikkaiah planted and cared for 385 banyan trees along the Hulikal-Kudur road; Padma Shri 2019; true history, told simply
+PAGE 01
+  image: fest-environment-thimmakka-p01
+  en: Long ago, in a village in Karnataka, lived a kind woman named Thimmakka and her husband Chikkaiah. They worked hard every day.
+  te: చాలా కాలం క్రితం, కర్ణాటకలోని ఒక ఊళ్ళో తిమ్మక్క అనే మంచి మనిషి, ఆమె భర్త చిక్కయ్య ఉండేవారు. వాళ్ళు రోజూ కష్టపడి పని చేసేవారు.
+  hi: बहुत पहले, कर्नाटक के एक गाँव में तिम्मक्का नाम की एक भली महिला और उनके पति चिक्कय्या रहते थे। वे हर दिन मेहनत से काम करते थे।
+PAGE 02
+  image: fest-environment-thimmakka-p02
+  en: Near their village was a long, hot road with no shade at all. "Let's plant trees here," they said, "so everyone who walks this way can rest in the cool."
+  te: వాళ్ళ ఊరి దగ్గర ఒక పొడవైన, ఎండగా ఉండే రోడ్డు ఉండేది. అక్కడ అసలు నీడే లేదు. "ఇక్కడ చెట్లు నాటుదాం, ఇటు నడిచే అందరూ చల్లగా సేదతీరొచ్చు," అనుకున్నారు.
+  hi: उनके गाँव के पास एक लंबी, धूप भरी सड़क थी, जहाँ बिल्कुल छाँव नहीं थी। उन्होंने कहा, "चलो, यहाँ पेड़ लगाएँ, ताकि इस रास्ते से जाने वाले सब लोग ठंडी छाँव में आराम करें।"
+PAGE 03
+  image: fest-environment-thimmakka-p03
+  en: They planted little banyan saplings, one by one, all along the road. They put thorny branches around each one, so goats and cows would not eat them.
+  te: రోడ్డు పొడవునా ఒక్కొక్కటిగా చిన్న మర్రి మొక్కలు నాటారు. మేకలు, ఆవులు తినకుండా ప్రతి మొక్క చుట్టూ ముళ్ళ కొమ్మలు పెట్టారు.
+  hi: उन्होंने सड़क के किनारे-किनारे, एक-एक करके, बरगद के छोटे पौधे लगाए। हर पौधे के चारों ओर काँटेदार टहनियाँ लगाईं, ताकि बकरियाँ और गायें उन्हें न खाएँ।
+PAGE 04
+  image: fest-environment-thimmakka-p04
+  en: There was no tap nearby, so every day they carried pots of water a long way to give the little trees a drink. They cared for them like their own children.
+  te: దగ్గరలో కుళాయి లేదు. అందుకే రోజూ కుండలతో నీళ్ళు చాలా దూరం మోసుకెళ్ళి చిన్న మొక్కలకి పోసేవారు. వాటిని సొంత పిల్లల్లా చూసుకున్నారు.
+  hi: पास में कोई नल नहीं था, इसलिए वे हर दिन घड़ों में पानी भरकर दूर तक ले जाते और नन्हे पेड़ों को पानी पिलाते। वे उनकी अपने बच्चों की तरह देखभाल करते थे।
+PAGE 05
+  image: fest-environment-thimmakka-p05
+  en: Year after year, the little plants grew into 385 huge banyan trees. Travellers rest in their cool shade, and birds sing in their branches. People lovingly called her "Saalumarada Thimmakka", Thimmakka of the row of trees.
+  te: ఏళ్ళు గడిచేకొద్దీ ఆ చిన్న మొక్కలు 385 పెద్ద పెద్ద మర్రి చెట్లుగా పెరిగాయి. దారిన వెళ్ళేవాళ్ళు వాటి చల్లని నీడలో సేదతీరుతారు, కొమ్మల్లో పక్షులు పాడుతాయి. అందరూ ఆమెని ప్రేమగా "సాలుమరద తిమ్మక్క", అంటే చెట్ల వరుస తిమ్మక్క, అని పిలిచారు.
+  hi: साल-दर-साल वे छोटे पौधे बरगद के 385 विशाल पेड़ बन गए। राही उनकी ठंडी छाँव में आराम करते हैं और डालियों पर चिड़ियाँ गाती हैं। लोग प्यार से उन्हें "सालुमरदा तिम्मक्का" कहने लगे, यानी पेड़ों की कतार वाली तिम्मक्का।
+PAGE 06
+  image: fest-environment-thimmakka-p06
+  en: In 2019, India gave Thimmakka a big honour, the Padma Shri. Her trees still stand tall, and they seem to say: plant a tree, give it water, and the whole Earth smiles.
+  te: 2019లో మన దేశం తిమ్మక్కకి పద్మశ్రీ అనే గొప్ప గౌరవం ఇచ్చింది. ఆమె చెట్లు ఇప్పటికీ ఎత్తుగా నిలబడి ఇలా చెబుతున్నట్టు ఉంటాయి: ఒక చెట్టు నాటి, నీళ్ళు పోస్తే, భూమి అంతా నవ్వుతుంది.
+  hi: 2019 में भारत ने तिम्मक्का को पद्म श्री नाम का बड़ा सम्मान दिया। उनके पेड़ आज भी ऊँचे खड़े हैं, मानो कह रहे हों: एक पेड़ लगाओ, उसे पानी दो, तो पूरी धरती मुस्कुराती है।
+ASK th-tree [story-ask]
+  en: Which trees did Thimmakka and her husband plant along the road?
+  te: తిమ్మక్క, ఆమె భర్త రోడ్డు పక్కన ఏ చెట్లు నాటారు?
+  hi: तिम्मक्का और उनके पति ने सड़क के किनारे कौन-से पेड़ लगाए?
+  answer: banyan trees
+  accept-en: banyan, banyan trees, banyan tree, banyans
+  accept-te: మర్రి, మర్రి చెట్లు, మర్రిచెట్టు, మర్రి మొక్కలు, banyan
+  accept-hi: बरगद, बरगद के पेड़, बड़, बड़ के पेड़, banyan
+ASK th-water [story-ask]
+  en: There was no tap nearby. How did they give water to the little trees?
+  te: దగ్గరలో కుళాయి లేదు. చిన్న మొక్కలకి వాళ్ళు నీళ్ళు ఎలా పోశారు?
+  hi: पास में नल नहीं था। उन्होंने नन्हे पेड़ों को पानी कैसे दिया?
+  answer: they carried water in pots
+  accept-en: carried water, in pots, pots, carried it, buckets, they carried water in pots
+  accept-te: కుండలతో, బిందెలతో, నీళ్ళు మోసుకెళ్ళారు, మోసుకెళ్ళి, pots
+  accept-hi: घड़ों में, मटकों में, पानी ढोकर, बाल्टी में, घड़े
+ASK th-why [story-why]
+  en: Thimmakka and her husband planted trees along a hot road. Why do you think they did that?
+  te: తిమ్మక్క, ఆమె భర్త ఎండగా ఉండే రోడ్డు పక్కన చెట్లు నాటారు. ఎందుకు అలా చేశారని నువ్వు అనుకుంటున్నావు?
+  hi: तिम्मक्का और उनके पति ने धूप भरी सड़क के किनारे पेड़ लगाए। तुम्हें क्या लगता है, उन्होंने ऐसा क्यों किया?
+  ideas: shade for people walking; a home for birds; they loved trees; trees give clean air; to make the hot road cool; to help others; any kind answer is a good answer
+CHILD-ASKS th-q-banyan
+  q-en: What is a banyan tree?
+  q-te: మర్రి చెట్టు అంటే ఏమిటి?
+  q-hi: बरगद का पेड़ क्या होता है?
+  a-en: A banyan is a very big tree with wide branches and roots that hang down like ropes. It gives lots of cool shade. It is India's national tree!
+  a-te: మర్రి చెట్టు చాలా పెద్ద చెట్టు. దానికి వెడల్పాటి కొమ్మలు, తాళ్ళలా కిందకి వేలాడే ఊడలు ఉంటాయి. చాలా చల్లని నీడ ఇస్తుంది. అది మన దేశ జాతీయ వృక్షం!
+  a-hi: बरगद बहुत बड़ा पेड़ होता है, जिसकी चौड़ी डालियाँ होती हैं और रस्सियों जैसी जड़ें नीचे लटकती हैं। यह खूब ठंडी छाँव देता है। यह भारत का राष्ट्रीय वृक्ष है!
+CHILD-ASKS th-q-name
+  q-en: What does "Saalumarada" mean?
+  q-te: "సాలుమరద" అంటే ఏమిటి?
+  q-hi: "सालुमरदा" का क्या मतलब है?
+  a-en: In Kannada, "saalu mara" means a row of trees. So her name means "Thimmakka of the row of trees".
+  a-te: కన్నడలో "సాలు మర" అంటే చెట్ల వరుస. అంటే ఆమె పేరుకి అర్థం "చెట్ల వరుస తిమ్మక్క".
+  a-hi: कन्नड़ में "सालु मरा" का मतलब है पेड़ों की कतार। तो उनके नाम का मतलब है "पेड़ों की कतार वाली तिम्मक्का"।
+CHILD-ASKS th-q-plant
+  q-en: How do I plant a tree?
+  q-te: చెట్టు ఎలా నాటాలి?
+  q-hi: पेड़ कैसे लगाएँ?
+  a-en: Ask a grown-up to help. Dig a small hole, put in a little plant, cover the roots with soil and give it water. Then water it every day, just like Thimmakka!
+  a-te: ఒక పెద్దవాళ్ళని సాయం అడుగు. చిన్న గుంట తవ్వి, ఒక చిన్న మొక్క పెట్టి, వేళ్ళని మట్టితో కప్పి, నీళ్ళు పొయ్యి. తర్వాత తిమ్మక్కలాగే రోజూ నీళ్ళు పొయ్యి!
+  a-hi: किसी बड़े से मदद माँगो। एक छोटा गड्ढा खोदो, उसमें छोटा पौधा रखो, जड़ों को मिट्टी से ढको और पानी दो। फिर तिम्मक्का की तरह रोज़ उसे पानी दो!
+CONTEXT:
+Thimmakka and her husband Chikkaiah live in a village in Karnataka and work hard every day. Near the village is a long, hot road with no shade, so they decide to plant trees there for everyone who walks that way. One by one they plant little banyan saplings along the road and protect each with thorny branches from goats and cows. With no tap nearby, they carry pots of water a long way every day and care for the trees like their own children. Over the years the saplings grow into 385 huge banyan trees; travellers rest in the shade and birds sing in the branches, and people call her Saalumarada Thimmakka, Thimmakka of the row of trees. In 2019 India honours her with the Padma Shri, and her trees still stand tall. The value is caring for nature with patience and doing good for others. Words to use: tree, banyan, sapling, water, shade, birds, road, Padma Shri. Topics to avoid: her poverty and hardships in detail; sadness about having no children; her husband's death and her own death; any blame or fear about the planet.
+changed: nothing invented; her quarry work, the exact villages (Hulikal and Kudur), the length of the road (about 4.5 km) and the thousands of other trees she planted later are left out to keep it short; the couple's words on page 02 are told in simple form, not as a quotation from a source.
+
+== REVIEW: Environment Day ==
+ASK r-name [name-it]
+  image: tap
+  en: Drip, drip, drip. We turn it off tight to save water. What is this?
+  te: టప్ టప్ టప్. నీళ్ళు ఆదా చేయడానికి దీన్ని గట్టిగా కట్టేస్తాం. ఇది ఏమిటి?
+  hi: टप, टप, टप। पानी बचाने के लिए इसे कसकर बंद करते हैं। यह क्या है?
+  answer: tap
+ASK r-which [which-one]
+  en: Hot day, thirsty birds. Which one shows a bowl of water for them? Show me!
+  te: ఎండ రోజు, దాహంతో పక్షులు. వాటి కోసం నీళ్ళ గిన్నె ఏది? చూపించు!
+  hi: तेज़ गर्मी, प्यासी चिड़ियाँ। उनके लिए पानी का कटोरा कौन-सा है? दिखाओ!
+  answer: bird-water-bowl
+  options: tree, bird-water-bowl, cloth-bag
+ASK r-tos [true-or-silly]
+  en: World Environment Day is on 5 June. True, or silly?
+  te: పర్యావరణ దినోత్సవం జూన్ 5న వస్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: पर्यावरण दिवस 5 जून को होता है। सच है या सिल्ली बात?
+  answer: true

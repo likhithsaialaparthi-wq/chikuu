@@ -1,0 +1,91 @@
+# Assets for festival-dussehra. Format: ../README.txt
+
+IMAGE durga-maa
+  kind: card
+  graphic: yes
+  real: yes
+  shows: Durga Maa, calm and smiling, in a red saree, seated on a friendly golden lion, one hand raised in blessing and one holding a lotus; anything else in her hands small and not in focus; soft warm colours, nothing fierce (real photo: a decorated Durga idol at a home or pandal, calm face, free-licence site, note the source)
+
+IMAGE garba-dandiya
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: people in bright clothes (chaniya choli, kurtas) dancing garba and dandiya in a big circle at night, holding small decorated sticks, lamps and strings of lights around, happy faces (real photo: free-licence site with clear consent, note the source)
+
+IMAGE bommala-koluvu
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a Bommala Koluvu in a home: an odd number of cloth-covered steps (five or seven) filled with clay and wooden dolls (gods, a wedding set, animals, a village, a little train), a small lamp and flowers in front (real photo: own photo or free-licence site, note the source)
+
+IMAGE ayudha-puja
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: Ayudha puja at home: a clean scooter with a marigold garland and a kumkum mark, a few tools and school books neatly arranged with flowers, a small lamp, a family with folded hands; no sharp tool in a child's hand (real photo: own photo or free-licence site, note the source)
+
+IMAGE saraswati
+  kind: card
+  graphic: yes
+  real: yes
+  shows: Saraswati Devi, calm and kind, in a white saree, seated on a white lotus, playing a veena, a book beside her and a white swan at her feet, soft gentle colours (real photo: a Saraswati idol decorated with yellow flowers at a home or school puja, free-licence site, note the source)
+
+IMAGE ravana-paper
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a big colourful Ravana made of paper and bamboo standing in an open ground, seen from far away in daylight, small people watching from a distance; a funny painted face with a big moustache, not frightening; no fire (real photo: free-licence site, note the source)
+
+IMAGE jammi-leaves
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small bunch of jammi (shami) leaves, tiny feathery green leaflets on a twig, held in open hands or on a plate with a little turmeric and kumkum, plain light background (real photo: own photo or free-licence site, note the source)
+
+IMAGE palapitta
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a Palapitta (Indian roller) bird sitting on a wire or branch, its bright turquoise and deep blue wings showing, plain soft sky background (real photo: free-licence site, note the source)
+
+IMAGE fest-dussehra-durga-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big, puffed-up cartoon buffalo-demon Mahishasura with a silly grumpy face and a huge moustache, stomping about and shooing small worried villagers and gods in light clothes out of their homes; comic, not scary, gentle bright storybook style
+
+IMAGE fest-dussehra-durga-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the gods (Brahma, Vishnu, Shiva and others) standing together on soft clouds, looking worried, then holding hands in a circle, gentle bright storybook style
+
+IMAGE fest-dussehra-durga-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: soft rays of light coming from each god and joining into one big golden glow, and from it Goddess Durga appearing, smiling and kind, with many gentle arms, gentle bright storybook style
+
+IMAGE fest-dussehra-durga-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Durga Maa riding a big friendly golden lion over green hills, one hand raised as if saying "stop", the puffed-up cartoon Mahishasura in the distance looking surprised; nothing in her hands pointed at anyone, gentle bright storybook style
+
+IMAGE fest-dussehra-durga-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the silly puffed-up demon changing shapes in a row (a buffalo, a fat elephant, a lion with a big moustache), looking clumsy and comic, while calm Durga Maa on her lion stands in front of a group of safe villagers, a sky moving from day to starry night, gentle bright storybook style
+
+IMAGE fest-dussehra-durga-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: a bright tenth-day sunrise, the demon gone from the picture, villagers and gods coming out of their homes smiling and safe, Durga Maa on her lion smiling kindly, gentle bright storybook style
+
+IMAGE fest-dussehra-durga-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: on the left the gods and people cheering and singing for Durga Maa with flowers; on the right a present-day family lighting lamps before a small Durga picture, children dancing with dandiya sticks, a Bommala Koluvu behind, gentle bright storybook style

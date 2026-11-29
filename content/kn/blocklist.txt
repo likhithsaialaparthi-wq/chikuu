@@ -1,0 +1,20 @@
+# STARTER list, needs a native-speaker review. Words never echoed back, shown, or stored in a summary.
+# Checked by key (LLD §7.4), exact single-word match. Must not collide with any word in words.json.
+# English
+fuck
+shit
+bitch
+bastard
+idiot
+stupid
+# Kannada (roman and script)
+soole
+ಸೂಳೆ
+soolemaga
+ಸೂಳೆಮಗ
+bolimaga
+ಬೋಳಿಮಗ
+tunne
+ತುಣ್ಣೆ
+tullu
+ತುಲ್ಲು

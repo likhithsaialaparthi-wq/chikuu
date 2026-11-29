@@ -1,0 +1,610 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: rhymes-kannada
+TITLE-EN: Kannada rhymes
+TITLE-TE: కన్నడ పాటలు
+TITLE-HI: कन्नड़ बाल कविताएँ
+TITLE-KN: ಕನ್ನಡ ಶಿಶುಗೀತೆಗಳು
+AGES: 3-6
+AREA: music
+MONTHS: all
+DAY: sun
+TRADITION: all
+REGION: all
+GOAL: The child sings eight short new Kannada rhymes, knows what each one is about, and finishes the last word of a line.
+ACTIVITIES: sing-along finish-it listen-repeat chikuu-says
+TEACHER NOTES:
+  - KN: needs native Kannada review
+  - ORIGINAL: yes, all eight. Lessons 01 to 08 (Belli Chandra, Tapa Tapa Male, Hasiru Gili, Namma Hasu, Putta Alilu, Dugu Dugu Auto, Maavina Hannu, Jo Jo Putta Kanda) are new rhymes written for Chikuu, with new simple tunes. They are not copies of any older rhyme.
+  - No traditional rhyme is included: we could not confirm that any candidate is a true folk rhyme with no known author, so we wrote our own.
+  - Excluded on purpose: Bannada Tagadina Tutturi and Naayi Mari Naayi Mari (both by G. P. Rajaratnam, died 1979, still under copyright); Aane Bantondaane (authorship could not be confirmed); Chandamama folk lullabies (many printed versions have authors and the folk wording could not be confirmed); Ondu Eradu Baalele Haradu (authorship could not be confirmed); any Kannada film song (authored, under copyright). We did not copy or imitate their words.
+  - The kn line holds the real rhyme words; en, te and hi hold a short meaning a friend says to explain the line. The TV shows the Kannada words (karaoke) while the recorded song (RECORD sing-...) plays.
+  - Ages 3-4: sing and do the actions. Ages 5-6: finish-it and talk about what the rhyme means.
+
+== LESSON 00: Hello Kannada rhymes ==
+SAY intro
+  en: Rhyme time, in Kannada. Listen, sing with me, then say the last word.
+  kn: ಕನ್ನಡ ಹಾಡು ಹಾಡೋಣ! ಕೇಳು, ನನ್ನ ಜೊತೆ ಹಾಡು, ಕೊನೆಯ ಪದ ಹೇಳು.
+  te: కన్నడ పాటల సమయం. విను, నాతో పాడు, తర్వాత చివరి మాట చెప్పు.
+  hi: कन्नड़ कविताओं का समय। सुनो, मेरे साथ गाओ, फिर आख़िरी शब्द बोलो।
+KIND cheer
+  en: Lovely singing. I am clapping just for you.
+  kn: ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹಾಡಿದೆ! ನಿನಗಾಗಿ ಚಪ್ಪಾಳೆ!
+  te: చాలా బాగా పాడావు. నీ కోసమే నా చప్పట్లు.
+  hi: बहुत सुंदर गाया। मेरी तालियाँ बस तुम्हारे लिए।
+KIND retry
+  en: Good try. Listen once more, then sing that line with me.
+  kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಆ ಸಾಲು ಇನ್ನೊಂದು ಸಲ ಒಟ್ಟಿಗೆ ಹಾಡೋಣ.
+  te: మంచి ప్రయత్నం. ఇంకోసారి విను, ఆ లైన్ నాతో పాడు.
+  hi: अच्छी कोशिश। एक बार और सुनो, फिर वह पंक्ति मेरे साथ गाओ।
+
+== LESSON 01: Belli Chandra (Chikuu original) ==
+SAY chandra-1
+  image: rhyme-kn-moon
+  en: Moon, moon, silver moon,
+  kn: ಚಂದ್ರ ಚಂದ್ರ ಬೆಳ್ಳಿ ಚಂದ್ರ,
+  te: చంద్రుడా, వెండి చంద్రుడా,
+  hi: चाँद, चाँद, चाँदी जैसा चाँद,
+SAY chandra-2
+  en: Round moon up in the sky,
+  kn: ಆಕಾಶದಲ್ಲಿ ದುಂಡು ಚಂದ್ರ,
+  te: ఆకాశంలో గుండ్రని చంద్రుడు,
+  hi: आसमान में गोल-गोल चाँद,
+SAY chandra-3
+  en: Play with the little stars,
+  kn: ಚುಕ್ಕಿಗಳ ಜೊತೆ ಆಟ ಆಡು,
+  te: చుక్కలతో ఆడుకో,
+  hi: तारों के साथ खेलो,
+SAY chandra-4
+  en: And shine on my window too!
+  kn: ನನ್ನ ಕಿಟಕಿಗೂ ಬೆಳಕು ನೀಡು!
+  te: నా కిటికీకి కూడా వెలుగు ఇవ్వు!
+  hi: मेरी खिड़की पर भी रोशनी दो!
+SAY chandra-meaning
+  en: The child talks to the round silver moon and asks it to shine on the window.
+  kn: ಮಗು ದುಂಡು ಬೆಳ್ಳಿ ಚಂದ್ರನ ಜೊತೆ ಮಾತಾಡುತ್ತೆ, ಕಿಟಕಿಗೆ ಬೆಳಕು ಕೊಡು ಅನ್ನುತ್ತೆ!
+  te: పాప గుండ్రని వెండి చంద్రుడితో మాట్లాడుతుంది, కిటికీకి వెలుగు ఇవ్వమంటుంది!
+  hi: बच्चा गोल चाँद से बात करता है और कहता है, मेरी खिड़की पर भी चमको!
+ITEM moon
+  image: moon
+  en: Moon! The moon shines at night.
+  kn: ಚಂದ್ರ! ರಾತ್ರಿ ಚಂದ್ರ ಹೊಳೆಯುತ್ತೆ.
+  te: చంద్రుడు! కన్నడలో చంద్ర. రాత్రి చంద్రుడు వెలుగుతాడు.
+  hi: चाँद! कन्नड़ में चंद्र। रात को चाँद चमकता है।
+  accept-en: moon, chandra
+  accept-kn: ಚಂದ್ರ, ಚಂದಿರ, chandra, moon
+  accept-te: చంద్ర, చంద్రుడు, chandra, moon
+  accept-hi: चंद्र, चाँद, chandra, moon
+ASK chandra-sing [sing-along]
+  en: Now sing the whole rhyme with me: Belli Chandra!
+  kn: ಈಗ ಪೂರ್ತಿ ಹಾಡನ್ನು ನನ್ನ ಜೊತೆ ಹಾಡು!
+  te: ఇప్పుడు పాట మొత్తం నాతో కలిసి పాడు!
+  hi: अब पूरी कविता मेरे साथ गाओ!
+ASK chandra-finish [finish-it]
+  image: moon
+  en: Sing it in Kannada: Chandra chandra belli...?
+  kn: ಚಂದ್ರ ಚಂದ್ರ ಬೆಳ್ಳಿ... ಏನು? ಹಾಡು!
+  te: కన్నడలో పాడు: చంద్ర చంద్ర బెళ్ళి... ఏంటి?
+  hi: कन्नड़ में गाओ: चंद्र चंद्र बेळ्ळि... क्या?
+  answer: ಚಂದ್ರ
+  accept-en: chandra
+  accept-kn: ಚಂದ್ರ, chandra
+  accept-te: చంద్ర, chandra
+  accept-hi: चंद्र, chandra
+ASK chandra-repeat [listen-repeat]
+  en: Listen and sing after me: Moon, moon, silver moon!
+  kn: ಕೇಳಿ ನನ್ನ ನಂತರ ಹಾಡು: ಚಂದ್ರ ಚಂದ್ರ ಬೆಳ್ಳಿ ಚಂದ್ರ!
+  te: విని నా తర్వాత పాడు: చంద్ర చంద్ర బెళ్ళి చంద్ర!
+  hi: सुनो और मेरे बाद गाओ: चंद्र चंद्र बेळ्ळि चंद्र!
+
+== LESSON 02: Tapa Tapa Male (Chikuu original) ==
+SAY male-1
+  image: rhyme-kn-rain
+  en: Tap, tap, tap, the rain has come,
+  kn: ಟಪ ಟಪ ಟಪ ಮಳೆ ಬಂತು,
+  te: టప టప టప వాన వచ్చింది,
+  hi: टप टप टप, बारिश हुई,
+SAY male-2
+  en: Water fills the courtyard,
+  kn: ಅಂಗಳದಲ್ಲಿ ನೀರು ನಿಂತು,
+  te: వాకిట్లో నీళ్ళు నిలిచాయి,
+  hi: आँगन में पानी भर गया,
+SAY male-3
+  en: The paper boat floated away,
+  kn: ಕಾಗದದ ದೋಣಿ ತೇಲಿ ಹೋಯ್ತು,
+  te: కాగితం పడవ తేలుతూ వెళ్ళింది,
+  hi: काग़ज़ की नाव तैरती चली,
+SAY male-4
+  en: The frog sang, croak, croak!
+  kn: ಕಪ್ಪೆ ವಟ ವಟ ಹಾಡು ಹಾಡ್ತು!
+  te: కప్ప బెక బెక పాట పాడింది!
+  hi: मेंढक ने गाया, टर्र टर्र!
+SAY male-meaning
+  en: It is raining! A paper boat floats in the courtyard and a frog sings.
+  kn: ಮಳೆ ಬಂತು! ಅಂಗಳದಲ್ಲಿ ಕಾಗದದ ದೋಣಿ ತೇಲುತ್ತೆ, ಕಪ್ಪೆ ಹಾಡುತ್ತೆ!
+  te: వాన వచ్చింది! వాకిట్లో కాగితం పడవ తేలుతుంది, కప్ప పాడుతుంది!
+  hi: बारिश हो रही है! आँगन में काग़ज़ की नाव तैरती है और मेंढक गाता है!
+ITEM rain
+  image: rain
+  en: Rain! Male means rain in Kannada.
+  kn: ಮಳೆ! ಟಪ ಟಪ ಮಳೆ!
+  te: వాన! కన్నడలో మళె అంటే వాన.
+  hi: बारिश! कन्नड़ में मळे मतलब बारिश।
+  accept-en: rain, male
+  accept-kn: ಮಳೆ, male, rain
+  accept-te: మళె, వాన, male, rain
+  accept-hi: मळे, बारिश, male, rain
+ASK male-sing [sing-along]
+  en: Now sing the whole rhyme with me: Tapa Tapa Male!
+  kn: ಈಗ ಪೂರ್ತಿ ಹಾಡನ್ನು ನನ್ನ ಜೊತೆ ಹಾಡು!
+  te: ఇప్పుడు పాట మొత్తం నాతో కలిసి పాడు!
+  hi: अब पूरी कविता मेरे साथ गाओ!
+ASK male-finish [finish-it]
+  image: rain
+  en: Sing it in Kannada: Tapa tapa tapa male...?
+  kn: ಟಪ ಟಪ ಟಪ ಮಳೆ... ಏನು? ಹಾಡು!
+  te: కన్నడలో పాడు: టప టప టప మళె... ఏంటి?
+  hi: कन्नड़ में गाओ: टप टप टप मळे... क्या?
+  answer: ಬಂತು
+  accept-en: bantu
+  accept-kn: ಬಂತು, bantu
+  accept-te: బంతు, bantu
+  accept-hi: बंतु, bantu
+ASK male-act [chikuu-says]
+  en: Chikuu says: tap your fingers on your knees like rain, tap tap tap!
+  kn: ಚಿಕೂ ಹೇಳುತ್ತೆ: ಮಳೆ ತರಹ ಮಂಡಿ ಮೇಲೆ ಬೆರಳು ಬಡಿ, ಟಪ ಟಪ ಟಪ!
+  te: చికూ చెప్తోంది: వానలా మోకాళ్ళ మీద వేళ్ళతో తట్టు, టప టప టప!
+  hi: चिकू कहता है: बारिश की तरह घुटनों पर उँगलियाँ बजाओ, टप टप टप!
+
+== LESSON 03: Hasiru Gili (Chikuu original) ==
+SAY gili-1
+  image: rhyme-kn-parrot
+  en: Green parrot, green parrot,
+  kn: ಹಸಿರು ಗಿಳಿ, ಹಸಿರು ಗಿಳಿ,
+  te: పచ్చని చిలుక, పచ్చని చిలుక,
+  hi: हरा तोता, हरा तोता,
+SAY gili-2
+  en: Little parrot with a red beak,
+  kn: ಕೆಂಪು ಕೊಕ್ಕಿನ ಪುಟ್ಟ ಗಿಳಿ,
+  te: ఎర్రని ముక్కు చిట్టి చిలుక,
+  hi: लाल चोंच वाला छोटा तोता,
+SAY gili-3
+  en: Sitting on the mango tree,
+  kn: ಮಾವಿನ ಮರದ ಮೇಲೆ ಕೂತು,
+  te: మామిడి చెట్టు మీద కూర్చుని,
+  hi: आम के पेड़ पर बैठकर,
+SAY gili-4
+  en: It says sweet little words!
+  kn: ಹೇಳುತ್ತೆ ಮುದ್ದು ಮುದ್ದು ಮಾತು!
+  te: ముద్దు ముద్దు మాటలు చెప్తుంది!
+  hi: प्यारी-प्यारी बातें बोलता है!
+SAY gili-meaning
+  en: A little green parrot with a red beak sits on the mango tree and talks sweetly.
+  kn: ಕೆಂಪು ಕೊಕ್ಕಿನ ಹಸಿರು ಗಿಳಿ ಮಾವಿನ ಮರದ ಮೇಲೆ ಕೂತು ಮುದ್ದಾಗಿ ಮಾತಾಡುತ್ತೆ!
+  te: ఎర్ర ముక్కు పచ్చ చిలుక మామిడి చెట్టు మీద కూర్చుని ముద్దుగా మాట్లాడుతుంది!
+  hi: लाल चोंच वाला हरा तोता आम के पेड़ पर बैठकर प्यारी बातें करता है!
+ITEM parrot
+  image: parrot
+  en: Parrot! Gili means parrot in Kannada.
+  kn: ಗಿಳಿ! ಹಸಿರು ಗಿಳಿ!
+  te: చిలుక! కన్నడలో గిళి అంటే చిలుక.
+  hi: तोता! कन्नड़ में गिळि मतलब तोता।
+  accept-en: parrot, gili
+  accept-kn: ಗಿಳಿ, gili, parrot
+  accept-te: గిళి, చిలుక, gili, parrot
+  accept-hi: गिळि, तोता, gili, parrot
+ASK gili-sing [sing-along]
+  en: Now sing the whole rhyme with me: Hasiru Gili!
+  kn: ಈಗ ಪೂರ್ತಿ ಹಾಡನ್ನು ನನ್ನ ಜೊತೆ ಹಾಡು!
+  te: ఇప్పుడు పాట మొత్తం నాతో కలిసి పాడు!
+  hi: अब पूरी कविता मेरे साथ गाओ!
+ASK gili-finish [finish-it]
+  image: parrot
+  en: Sing it in Kannada: Hasiru gili, hasiru...?
+  kn: ಹಸಿರು ಗಿಳಿ, ಹಸಿರು... ಏನು? ಹಾಡು!
+  te: కన్నడలో పాడు: హసిరు గిళి, హసిరు... ఏంటి?
+  hi: कन्नड़ में गाओ: हसिरु गिळि, हसिरु... क्या?
+  answer: ಗಿಳಿ
+  accept-en: gili
+  accept-kn: ಗಿಳಿ, gili
+  accept-te: గిళి, gili
+  accept-hi: गिळि, gili
+ASK gili-repeat [listen-repeat]
+  en: Listen and sing after me: Little parrot with a red beak!
+  kn: ಕೇಳಿ ನನ್ನ ನಂತರ ಹಾಡು: ಕೆಂಪು ಕೊಕ್ಕಿನ ಪುಟ್ಟ ಗಿಳಿ!
+  te: విని నా తర్వాత పాడు: కెంపు కొక్కిన పుట్ట గిళి!
+  hi: सुनो और मेरे बाद गाओ: केंपु कोक्किन पुट्ट गिळि!
+
+== LESSON 04: Namma Hasu (Chikuu original) ==
+SAY hasu-1
+  image: rhyme-kn-cow
+  en: White, white cow, our home's cow,
+  kn: ಬಿಳಿ ಬಿಳಿ ಹಸು, ನಮ್ಮ ಮನೆ ಹಸು,
+  te: తెల్లని ఆవు, మా ఇంటి ఆవు,
+  hi: सफ़ेद-सफ़ेद गाय, हमारे घर की गाय,
+SAY hasu-2
+  en: The cow calls out, ambaa!
+  kn: ಅಂಬಾ ಅಂತ ಕರೆಯುತ್ತೆ ಹಸು,
+  te: అంబా అని పిలుస్తుంది ఆవు,
+  hi: गाय पुकारती है, अंबा!
+SAY hasu-3
+  en: It eats green grass,
+  kn: ಹಸಿರು ಹುಲ್ಲು ತಿನ್ನುತ್ತೆ,
+  te: పచ్చ గడ్డి తింటుంది,
+  hi: हरी घास खाती है,
+SAY hasu-4
+  en: And gives us milk!
+  kn: ನಮಗೆ ಹಾಲು ಕೊಡುತ್ತೆ!
+  te: మనకు పాలు ఇస్తుంది!
+  hi: हमें दूध देती है!
+SAY hasu-meaning
+  en: Our white cow says ambaa, eats green grass and gives us milk.
+  kn: ನಮ್ಮ ಬಿಳಿ ಹಸು ಅಂಬಾ ಅನ್ನುತ್ತೆ, ಹುಲ್ಲು ತಿನ್ನುತ್ತೆ, ಹಾಲು ಕೊಡುತ್ತೆ!
+  te: మా తెల్ల ఆవు అంబా అంటుంది, గడ్డి తింటుంది, పాలు ఇస్తుంది!
+  hi: हमारी सफ़ेद गाय अंबा बोलती है, घास खाती है और दूध देती है!
+ITEM cow
+  image: cow
+  en: Cow! Hasu means cow in Kannada.
+  kn: ಹಸು! ಅಂಬಾ!
+  te: ఆవు! కన్నడలో హసు అంటే ఆవు.
+  hi: गाय! कन्नड़ में हसु मतलब गाय।
+  accept-en: cow, hasu
+  accept-kn: ಹಸು, hasu, cow
+  accept-te: హసు, ఆవు, hasu, cow
+  accept-hi: हसु, गाय, hasu, cow
+ASK hasu-sing [sing-along]
+  en: Now sing the whole rhyme with me: Namma Hasu!
+  kn: ಈಗ ಪೂರ್ತಿ ಹಾಡನ್ನು ನನ್ನ ಜೊತೆ ಹಾಡು!
+  te: ఇప్పుడు పాట మొత్తం నాతో కలిసి పాడు!
+  hi: अब पूरी कविता मेरे साथ गाओ!
+ASK hasu-finish [finish-it]
+  image: cow
+  en: Sing it in Kannada: Bili bili hasu, namma mane...?
+  kn: ಬಿಳಿ ಬಿಳಿ ಹಸು, ನಮ್ಮ ಮನೆ... ಏನು? ಹಾಡು!
+  te: కన్నడలో పాడు: బిళి బిళి హసు, నమ్మ మనె... ఏంటి?
+  hi: कन्नड़ में गाओ: बिळि बिळि हसु, नम्म मने... क्या?
+  answer: ಹಸು
+  accept-en: hasu
+  accept-kn: ಹಸು, hasu
+  accept-te: హసు, hasu
+  accept-hi: हसु, hasu
+ASK hasu-act [chikuu-says]
+  en: Chikuu says: call like a cow, ambaa!
+  kn: ಚಿಕೂ ಹೇಳುತ್ತೆ: ಹಸು ತರಹ ಕರಿ, ಅಂಬಾ!
+  te: చికూ చెప్తోంది: ఆవులా పిలువు, అంబా!
+  hi: चिकू कहता है: गाय की तरह पुकारो, अंबा!
+
+== LESSON 05: Putta Alilu (Chikuu original) ==
+SAY alilu-1
+  image: rhyme-kn-squirrel
+  en: Little squirrel, little squirrel,
+  kn: ಪುಟ್ಟ ಅಳಿಲು, ಪುಟ್ಟ ಅಳಿಲು,
+  te: చిట్టి ఉడుత, చిట్టి ఉడుత,
+  hi: छोटी गिलहरी, छोटी गिलहरी,
+SAY alilu-2
+  en: See three stripes on its back,
+  kn: ಬೆನ್ನ ಮೇಲೆ ಮೂರು ಗೆರೆ ನೋಡು,
+  te: వీపు మీద మూడు గీతలు చూడు,
+  hi: पीठ पर तीन धारियाँ देखो,
+SAY alilu-3
+  en: It runs up the tree,
+  kn: ಮರ ಹತ್ತಿ ಓಡುತ್ತೆ,
+  te: చెట్టు ఎక్కి పరుగెడుతుంది,
+  hi: पेड़ पर चढ़कर दौड़ती है,
+SAY alilu-4
+  en: And eats peanuts!
+  kn: ಕಡಲೆಕಾಯಿ ತಿನ್ನುತ್ತೆ!
+  te: వేరుశెనగ తింటుంది!
+  hi: मूँगफली खाती है!
+SAY alilu-meaning
+  en: A little squirrel with three stripes runs up the tree and eats peanuts.
+  kn: ಮೂರು ಗೆರೆಯ ಪುಟ್ಟ ಅಳಿಲು ಮರ ಹತ್ತುತ್ತೆ, ಕಡಲೆಕಾಯಿ ತಿನ್ನುತ್ತೆ!
+  te: మూడు గీతల చిట్టి ఉడుత చెట్టు ఎక్కుతుంది, వేరుశెనగ తింటుంది!
+  hi: तीन धारियों वाली छोटी गिलहरी पेड़ पर चढ़ती है और मूँगफली खाती है!
+ITEM squirrel
+  image: squirrel
+  en: Squirrel! Alilu means squirrel in Kannada.
+  kn: ಅಳಿಲು! ಪುಟ್ಟ ಅಳಿಲು!
+  te: ఉడుత! కన్నడలో అళిలు అంటే ఉడుత.
+  hi: गिलहरी! कन्नड़ में अळिलु मतलब गिलहरी।
+  accept-en: squirrel, alilu
+  accept-kn: ಅಳಿಲು, alilu, squirrel
+  accept-te: అళిలు, ఉడుత, alilu, squirrel
+  accept-hi: अळिलु, गिलहरी, alilu, squirrel
+ASK alilu-sing [sing-along]
+  en: Now sing the whole rhyme with me: Putta Alilu!
+  kn: ಈಗ ಪೂರ್ತಿ ಹಾಡನ್ನು ನನ್ನ ಜೊತೆ ಹಾಡು!
+  te: ఇప్పుడు పాట మొత్తం నాతో కలిసి పాడు!
+  hi: अब पूरी कविता मेरे साथ गाओ!
+ASK alilu-finish [finish-it]
+  image: squirrel
+  en: Sing it in Kannada: Kadalekaayi...?
+  kn: ಕಡಲೆಕಾಯಿ... ಏನು? ಹಾಡು!
+  te: కన్నడలో పాడు: కడలెకాయి... ఏంటి?
+  hi: कन्नड़ में गाओ: कडलेकायि... क्या?
+  answer: ತಿನ್ನುತ್ತೆ
+  accept-en: tinnutte
+  accept-kn: ತಿನ್ನುತ್ತೆ, tinnutte
+  accept-te: తిన్నుత్తె, tinnutte
+  accept-hi: तिन्नुत्ते, tinnutte
+ASK alilu-act [chikuu-says]
+  en: Chikuu says: climb like a squirrel, up, up, up!
+  kn: ಚಿಕೂ ಹೇಳುತ್ತೆ: ಅಳಿಲು ತರಹ ಮೇಲೆ ಹತ್ತು, ಮೇಲೆ, ಮೇಲೆ!
+  te: చికూ చెప్తోంది: ఉడుతలా పైకి ఎక్కు, పైకి, పైకి!
+  hi: चिकू कहता है: गिलहरी की तरह ऊपर चढ़ो, ऊपर, ऊपर!
+
+== LESSON 06: Dugu Dugu Auto (Chikuu original) ==
+SAY auto-1
+  image: rhyme-kn-auto
+  en: Dugu dugu dugu, the auto came,
+  kn: ಡುಗು ಡುಗು ಡುಗು ಆಟೋ ಬಂತು,
+  te: డుగు డుగు డుగు ఆటో వచ్చింది,
+  hi: डुगु डुगु डुगु, ऑटो चला,
+SAY auto-2
+  en: Our yellow and green auto,
+  kn: ಹಳದಿ ಹಸಿರು ನಮ್ಮ ಆಟೋ,
+  te: పసుపు, పచ్చ రంగు మా ఆటో,
+  hi: पीला-हरा हमारा ऑटो,
+SAY auto-3
+  en: It honks, peem peem,
+  kn: ಪೀಂ ಪೀಂ ಹಾರ್ನ್ ಹೊಡೆಯುತ್ತೆ,
+  te: పీం పీం హారన్ కొడుతుంది,
+  hi: पीं पीं हॉर्न बजाता है,
+SAY auto-4
+  en: And takes us to school!
+  kn: ಶಾಲೆಗೆ ನಮ್ಮನ್ನ ಕರೆದೊಯ್ಯುತ್ತೆ!
+  te: మమ్మల్ని బడికి తీసుకెళ్తుంది!
+  hi: हमें स्कूल ले जाता है!
+SAY auto-meaning
+  en: The yellow and green auto honks peem peem and takes the children to school.
+  kn: ಹಳದಿ ಹಸಿರು ಆಟೋ ಪೀಂ ಪೀಂ ಅಂತ ಮಕ್ಕಳನ್ನ ಶಾಲೆಗೆ ಕರೆದುಕೊಂಡು ಹೋಗುತ್ತೆ!
+  te: పసుపు పచ్చ ఆటో పీం పీం అంటూ పిల్లల్ని బడికి తీసుకెళ్తుంది!
+  hi: पीला-हरा ऑटो पीं पीं करके बच्चों को स्कूल ले जाता है!
+ITEM auto
+  image: auto
+  en: Auto! Children ride the auto to school.
+  kn: ಆಟೋ! ಡುಗು ಡುಗು ಆಟೋ!
+  te: ఆటో! కన్నడలో కూడా ఆటో.
+  hi: ऑटो! कन्नड़ में भी ऑटो।
+  accept-en: auto, auto rickshaw
+  accept-kn: ಆಟೋ, auto
+  accept-te: ఆటో, auto
+  accept-hi: ऑटो, आटो, auto
+ASK auto-sing [sing-along]
+  en: Now sing the whole rhyme with me: Dugu Dugu Auto!
+  kn: ಈಗ ಪೂರ್ತಿ ಹಾಡನ್ನು ನನ್ನ ಜೊತೆ ಹಾಡು!
+  te: ఇప్పుడు పాట మొత్తం నాతో కలిసి పాడు!
+  hi: अब पूरी कविता मेरे साथ गाओ!
+ASK auto-finish [finish-it]
+  image: auto
+  en: Sing it in Kannada: Dugu dugu dugu...?
+  kn: ಡುಗು ಡುಗು ಡುಗು... ಏನು? ಹಾಡು!
+  te: కన్నడలో పాడు: డుగు డుగు డుగు... ఏంటి?
+  hi: कन्नड़ में गाओ: डुगु डुगु डुगु... क्या?
+  answer: ಆಟೋ
+  accept-en: auto
+  accept-kn: ಆಟೋ, auto
+  accept-te: ఆటో, auto
+  accept-hi: आटो, auto
+ASK auto-act [chikuu-says]
+  en: Chikuu says: hold the handle and drive the auto, peem peem!
+  kn: ಚಿಕೂ ಹೇಳುತ್ತೆ: ಹ್ಯಾಂಡಲ್ ಹಿಡಿದು ಆಟೋ ಓಡಿಸು, ಪೀಂ ಪೀಂ!
+  te: చికూ చెప్తోంది: హ్యాండిల్ పట్టుకుని ఆటో నడుపు, పీం పీం!
+  hi: चिकू कहता है: हैंडल पकड़ो और ऑटो चलाओ, पीं पीं!
+
+== LESSON 07: Maavina Hannu (Chikuu original) ==
+SAY maavu-1
+  image: rhyme-kn-mango
+  en: Mango fruit, yellow fruit,
+  kn: ಮಾವಿನ ಹಣ್ಣು, ಹಳದಿ ಹಣ್ಣು,
+  te: మామిడి పండు, పసుపు పండు,
+  hi: आम का फल, पीला फल,
+SAY maavu-2
+  en: Sweet, sweet, juicy fruit,
+  kn: ಸಿಹಿ ಸಿಹಿ ರಸದ ಹಣ್ಣು,
+  te: తీయ తీయని రసం పండు,
+  hi: मीठा-मीठा रस वाला फल,
+SAY maavu-3
+  en: Grandma gave us one fruit,
+  kn: ಅಜ್ಜಿ ಕೊಟ್ಟರು ಒಂದು ಹಣ್ಣು,
+  te: అమ్మమ్మ ఒక పండు ఇచ్చింది,
+  hi: दादी ने दिया एक फल,
+SAY maavu-4
+  en: Share it with everyone and eat!
+  kn: ಎಲ್ಲರ ಜೊತೆ ಹಂಚಿ ತಿನ್ನು!
+  te: అందరితో పంచుకుని తిను!
+  hi: सबके साथ बाँटकर खाओ!
+SAY maavu-meaning
+  en: Grandma gives one sweet mango, and we share it with everyone.
+  kn: ಅಜ್ಜಿ ಒಂದು ಸಿಹಿ ಮಾವಿನ ಹಣ್ಣು ಕೊಟ್ಟರು, ನಾವು ಎಲ್ಲರ ಜೊತೆ ಹಂಚಿ ತಿಂತೀವಿ!
+  te: అమ్మమ్మ ఒక తీయని మామిడి పండు ఇచ్చింది, అందరం పంచుకుని తింటాం!
+  hi: दादी ने एक मीठा आम दिया, हम सब बाँटकर खाते हैं!
+ITEM mango
+  image: mango
+  en: Mango! Maavina hannu means mango fruit.
+  kn: ಮಾವಿನ ಹಣ್ಣು! ಸಿಹಿ ಸಿಹಿ!
+  te: మామిడి పండు! కన్నడలో మావిన హణ్ణు.
+  hi: आम! कन्नड़ में माविन हण्णु।
+  accept-en: mango, maavina hannu
+  accept-kn: ಮಾವಿನ ಹಣ್ಣು, ಮಾವು, maavu, mango
+  accept-te: మావిన హణ్ణు, మామిడి, maavu, mango
+  accept-hi: मावु, आम, maavu, mango
+ASK maavu-sing [sing-along]
+  en: Now sing the whole rhyme with me: Maavina Hannu!
+  kn: ಈಗ ಪೂರ್ತಿ ಹಾಡನ್ನು ನನ್ನ ಜೊತೆ ಹಾಡು!
+  te: ఇప్పుడు పాట మొత్తం నాతో కలిసి పాడు!
+  hi: अब पूरी कविता मेरे साथ गाओ!
+ASK maavu-finish [finish-it]
+  image: mango
+  en: Sing it in Kannada: Maavina hannu, haladi...?
+  kn: ಮಾವಿನ ಹಣ್ಣು, ಹಳದಿ... ಏನು? ಹಾಡು!
+  te: కన్నడలో పాడు: మావిన హణ్ణు, హళది... ఏంటి?
+  hi: कन्नड़ में गाओ: माविन हण्णु, हळदि... क्या?
+  answer: ಹಣ್ಣು
+  accept-en: hannu
+  accept-kn: ಹಣ್ಣು, hannu
+  accept-te: హణ్ణు, hannu
+  accept-hi: हण्णु, hannu
+ASK maavu-repeat [listen-repeat]
+  en: Listen and sing after me: Share it with everyone and eat!
+  kn: ಕೇಳಿ ನನ್ನ ನಂತರ ಹಾಡು: ಎಲ್ಲರ ಜೊತೆ ಹಂಚಿ ತಿನ್ನು!
+  te: విని నా తర్వాత పాడు: ఎల్లర జొతె హంచి తిన్ను!
+  hi: सुनो और मेरे बाद गाओ: एल्लर जोते हंचि तिन्नु!
+
+== LESSON 08: Jo Jo Putta Kanda (Chikuu original) ==
+SAY jojo-1
+  image: rhyme-kn-lullaby
+  en: Jo jo jo jo, little baby,
+  kn: ಜೋ ಜೋ ಜೋ ಜೋ ಪುಟ್ಟ ಕಂದ,
+  te: జో జో జో జో చిట్టి పాపా,
+  hi: जो जो जो जो, नन्हे मुन्ने,
+SAY jojo-2
+  en: Close your eyes, my lovely one,
+  kn: ಕಣ್ಣು ಮುಚ್ಚು ನನ್ನ ಚಂದ,
+  te: కళ్ళు మూసుకో నా బంగారం,
+  hi: आँखें बंद करो, मेरे प्यारे,
+SAY jojo-3
+  en: The stars and moon have come to the sky,
+  kn: ಚುಕ್ಕಿ ಚಂದ್ರ ಬಾನಲ್ಲಿ ಬಂದವು,
+  te: చుక్కలు చంద్రుడు ఆకాశంలోకి వచ్చారు,
+  hi: तारे और चाँद आसमान में निकले,
+SAY jojo-4
+  en: All the birds have gone to their nests,
+  kn: ಹಕ್ಕಿ ಎಲ್ಲಾ ಗೂಡು ಸೇರಿದವು,
+  te: పక్షులన్నీ గూటికి చేరాయి,
+  hi: सारी चिड़ियाँ घोंसले में पहुँचीं,
+SAY jojo-5
+  en: Jo jo jo jo, little baby.
+  kn: ಜೋ ಜೋ ಜೋ ಜೋ ಪುಟ್ಟ ಕಂದ.
+  te: జో జో జో జో చిట్టి పాపా.
+  hi: जो जो जो जो, नन्हे मुन्ने।
+SAY jojo-meaning
+  en: A sleepy song: the moon and stars are out, birds are in their nests, time for baby to sleep.
+  kn: ಜೋಗುಳ: ಚಂದ್ರ ಚುಕ್ಕಿ ಬಂದವು, ಹಕ್ಕಿಗಳು ಗೂಡು ಸೇರಿದವು, ಈಗ ಕಂದ ಮಲಗೋ ಸಮಯ!
+  te: జోల పాట: చంద్రుడు, చుక్కలు వచ్చాయి, పక్షులు గూటికి చేరాయి, ఇప్పుడు పాప పడుకునే సమయం!
+  hi: लोरी: चाँद-तारे निकल आए, चिड़ियाँ घोंसले में हैं, अब मुन्ने के सोने का समय!
+ITEM star
+  image: star
+  en: Star! Chukki means star in Kannada.
+  kn: ಚುಕ್ಕಿ! ಮಿನುಗುವ ಚುಕ್ಕಿ!
+  te: చుక్క! కన్నడలో చుక్కి అంటే చుక్క.
+  hi: तारा! कन्नड़ में चुक्कि मतलब तारा।
+  accept-en: star, chukki
+  accept-kn: ಚುಕ್ಕಿ, ನಕ್ಷತ್ರ, chukki, star
+  accept-te: చుక్కి, చుక్క, chukki, star
+  accept-hi: चुक्कि, तारा, chukki, star
+ASK jojo-sing [sing-along]
+  en: Now sing the whole rhyme with me: Jo Jo Putta Kanda!
+  kn: ಈಗ ಪೂರ್ತಿ ಹಾಡನ್ನು ನನ್ನ ಜೊತೆ ಹಾಡು!
+  te: ఇప్పుడు పాట మొత్తం నాతో కలిసి పాడు!
+  hi: अब पूरी कविता मेरे साथ गाओ!
+ASK jojo-finish [finish-it]
+  image: star
+  en: Sing it in Kannada: Jo jo jo jo putta...?
+  kn: ಜೋ ಜೋ ಜೋ ಜೋ ಪುಟ್ಟ... ಏನು? ಹಾಡು!
+  te: కన్నడలో పాడు: జో జో జో జో పుట్ట... ఏంటి?
+  hi: कन्नड़ में गाओ: जो जो जो जो पुट्ट... क्या?
+  answer: ಕಂದ
+  accept-en: kanda
+  accept-kn: ಕಂದ, kanda
+  accept-te: కంద, kanda
+  accept-hi: कंद, kanda
+ASK jojo-repeat [listen-repeat]
+  en: Listen and sing after me: Close your eyes, my lovely one!
+  kn: ಕೇಳಿ ನನ್ನ ನಂತರ ಹಾಡು: ಕಣ್ಣು ಮುಚ್ಚು ನನ್ನ ಚಂದ!
+  te: విని నా తర్వాత పాడు: కణ్ణు ముచ్చు నన్న చంద!
+  hi: सुनो और मेरे बाद गाओ: कण्णु मुच्चु नन्न चंद!
+
+== LESSON 09: Rhyme review ==
+SAY review-intro
+  en: A little bit of every rhyme now. You catch the last word.
+  kn: ಎಲ್ಲಾ ಹಾಡುಗಳನ್ನು ಸ್ವಲ್ಪ ಸ್ವಲ್ಪ ಹಾಡೋಣ! ಕೊನೆಯ ಪದ ನೀನು ಹೇಳು.
+  te: ఇప్పుడు ప్రతి పాటలో కొంచెం కొంచెం. చివరి మాట నువ్వు పట్టుకో.
+  hi: अब हर कविता में से थोड़ा-थोड़ा। आख़िरी शब्द तुम पकड़ो।
+ASK chandra-rev [finish-it]
+  image: moon
+  en: Sing it in Kannada: Chandra chandra belli...?
+  kn: ಚಂದ್ರ ಚಂದ್ರ ಬೆಳ್ಳಿ... ಏನು? ಹಾಡು!
+  te: కన్నడలో పాడు: చంద్ర చంద్ర బెళ్ళి... ఏంటి?
+  hi: कन्नड़ में गाओ: चंद्र चंद्र बेळ्ळि... क्या?
+  answer: ಚಂದ್ರ
+  accept-en: chandra
+  accept-kn: ಚಂದ್ರ, chandra
+  accept-te: చంద్ర, chandra
+  accept-hi: चंद्र, chandra
+ASK male-rev [finish-it]
+  image: rain
+  en: Sing it in Kannada: Tapa tapa tapa male...?
+  kn: ಟಪ ಟಪ ಟಪ ಮಳೆ... ಏನು? ಹಾಡು!
+  te: కన్నడలో పాడు: టప టప టప మళె... ఏంటి?
+  hi: कन्नड़ में गाओ: टप टप टप मळे... क्या?
+  answer: ಬಂತು
+  accept-en: bantu
+  accept-kn: ಬಂತು, bantu
+  accept-te: బంతు, bantu
+  accept-hi: बंतु, bantu
+ASK gili-rev [finish-it]
+  image: parrot
+  en: Sing it in Kannada: Hasiru gili, hasiru...?
+  kn: ಹಸಿರು ಗಿಳಿ, ಹಸಿರು... ಏನು? ಹಾಡು!
+  te: కన్నడలో పాడు: హసిరు గిళి, హసిరు... ఏంటి?
+  hi: कन्नड़ में गाओ: हसिरु गिळि, हसिरु... क्या?
+  answer: ಗಿಳಿ
+  accept-en: gili
+  accept-kn: ಗಿಳಿ, gili
+  accept-te: గిళి, gili
+  accept-hi: गिळि, gili
+ASK hasu-rev [finish-it]
+  image: cow
+  en: Sing it in Kannada: Bili bili hasu, namma mane...?
+  kn: ಬಿಳಿ ಬಿಳಿ ಹಸು, ನಮ್ಮ ಮನೆ... ಏನು? ಹಾಡು!
+  te: కన్నడలో పాడు: బిళి బిళి హసు, నమ్మ మనె... ఏంటి?
+  hi: कन्नड़ में गाओ: बिळि बिळि हसु, नम्म मने... क्या?
+  answer: ಹಸು
+  accept-en: hasu
+  accept-kn: ಹಸು, hasu
+  accept-te: హసు, hasu
+  accept-hi: हसु, hasu
+ASK alilu-rev [finish-it]
+  image: squirrel
+  en: Sing it in Kannada: Kadalekaayi...?
+  kn: ಕಡಲೆಕಾಯಿ... ಏನು? ಹಾಡು!
+  te: కన్నడలో పాడు: కడలెకాయి... ఏంటి?
+  hi: कन्नड़ में गाओ: कडलेकायि... क्या?
+  answer: ತಿನ್ನುತ್ತೆ
+  accept-en: tinnutte
+  accept-kn: ತಿನ್ನುತ್ತೆ, tinnutte
+  accept-te: తిన్నుత్తె, tinnutte
+  accept-hi: तिन्नुत्ते, tinnutte
+ASK auto-rev [finish-it]
+  image: auto
+  en: Sing it in Kannada: Dugu dugu dugu...?
+  kn: ಡುಗು ಡುಗು ಡುಗು... ಏನು? ಹಾಡು!
+  te: కన్నడలో పాడు: డుగు డుగు డుగు... ఏంటి?
+  hi: कन्नड़ में गाओ: डुगु डुगु डुगु... क्या?
+  answer: ಆಟೋ
+  accept-en: auto
+  accept-kn: ಆಟೋ, auto
+  accept-te: ఆటో, auto
+  accept-hi: आटो, auto
+ASK maavu-rev [finish-it]
+  image: mango
+  en: Sing it in Kannada: Maavina hannu, haladi...?
+  kn: ಮಾವಿನ ಹಣ್ಣು, ಹಳದಿ... ಏನು? ಹಾಡು!
+  te: కన్నడలో పాడు: మావిన హణ్ణు, హళది... ఏంటి?
+  hi: कन्नड़ में गाओ: माविन हण्णु, हळदि... क्या?
+  answer: ಹಣ್ಣು
+  accept-en: hannu
+  accept-kn: ಹಣ್ಣು, hannu
+  accept-te: హణ్ణు, hannu
+  accept-hi: हण्णु, hannu
+ASK jojo-rev [finish-it]
+  image: star
+  en: Sing it in Kannada: Jo jo jo jo putta...?
+  kn: ಜೋ ಜೋ ಜೋ ಜೋ ಪುಟ್ಟ... ಏನು? ಹಾಡು!
+  te: కన్నడలో పాడు: జో జో జో జో పుట్ట... ఏంటి?
+  hi: कन्नड़ में गाओ: जो जो जो जो पुट्ट... क्या?
+  answer: ಕಂದ
+  accept-en: kanda
+  accept-kn: ಕಂದ, kanda
+  accept-te: కంద, kanda
+  accept-hi: कंद, kanda

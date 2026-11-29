@@ -1,0 +1,235 @@
+# Assets for time-and-calendar. Format: ../README.txt
+
+IMAGE time-morning
+  kind: card
+  graphic: yes
+  real: no
+  shows: the morning: a rising sun over a village, a rooster, a child stretching awake, drawn in the Chikuu style, plain light background
+
+IMAGE time-afternoon
+  kind: card
+  graphic: yes
+  real: no
+  shows: the afternoon: a high bright sun, children having lunch under a tree, drawn in the Chikuu style, plain light background
+
+IMAGE time-evening
+  kind: card
+  graphic: yes
+  real: no
+  shows: the evening: a low orange sun, children playing in a lane, birds flying home, drawn in the Chikuu style, plain light background
+
+IMAGE time-night
+  kind: card
+  graphic: yes
+  real: no
+  shows: the night: a dark blue sky with moon and stars, a child sleeping in bed, drawn in the Chikuu style, plain light background
+
+IMAGE routine-wake
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child sitting up in bed, stretching and smiling in the morning light, drawn in the Chikuu style, plain light background
+
+IMAGE action-brush
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, brushing her teeth with a toothbrush, a little foam on her lips, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE routine-bath
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child having a bath with a mug and a bucket, bubbles, happy, drawn in the Chikuu style, plain light background
+
+IMAGE routine-breakfast
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child eating idli and chutney at a table, smiling, drawn in the Chikuu style, plain light background
+
+IMAGE routine-school
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child with a school bag walking to school, smiling, drawn in the Chikuu style, plain light background
+
+IMAGE action-sleep
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, sleeping peacefully on a mat with a pillow, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE calendar-week
+  kind: card
+  graphic: yes
+  real: no
+  shows: a weekly calendar strip with seven boxes, Monday to Sunday, each box a different colour, drawn in the Chikuu style, plain light background
+
+IMAGE calendar-year
+  kind: card
+  graphic: yes
+  real: no
+  shows: a year calendar with twelve month tiles in three rows of four, drawn in the Chikuu style, plain light background
+
+IMAGE sunny-day
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bright sunny day in an Indian street, blue sky, strong sun, a child with a cap walking happily, cheerful
+
+IMAGE rainy-day
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a rainy day in an Indian lane, rain falling from grey clouds, a child with a colourful umbrella and puddles, cheerful
+
+IMAGE winter
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian morning in winter, light mist, a child in a sweater and cap with a warm cup, cheerful
+
+IMAGE clock-1-00
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the short hour hand points to 1, the long minute hand points to 12; it shows 1 o'clock; drawn in the Chikuu style, plain light background
+
+IMAGE clock-1-30
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the long minute hand points to 6 and the short hour hand is halfway between 1 and 2; it shows half past 1; drawn in the Chikuu style, plain light background
+
+IMAGE clock-2-00
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the short hour hand points to 2, the long minute hand points to 12; it shows 2 o'clock; drawn in the Chikuu style, plain light background
+
+IMAGE clock-2-30
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the long minute hand points to 6 and the short hour hand is halfway between 2 and 3; it shows half past 2; drawn in the Chikuu style, plain light background
+
+IMAGE clock-3-00
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the short hour hand points to 3, the long minute hand points to 12; it shows 3 o'clock; drawn in the Chikuu style, plain light background
+
+IMAGE clock-3-30
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the long minute hand points to 6 and the short hour hand is halfway between 3 and 4; it shows half past 3; drawn in the Chikuu style, plain light background
+
+IMAGE clock-4-00
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the short hour hand points to 4, the long minute hand points to 12; it shows 4 o'clock; drawn in the Chikuu style, plain light background
+
+IMAGE clock-4-30
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the long minute hand points to 6 and the short hour hand is halfway between 4 and 5; it shows half past 4; drawn in the Chikuu style, plain light background
+
+IMAGE clock-5-00
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the short hour hand points to 5, the long minute hand points to 12; it shows 5 o'clock; drawn in the Chikuu style, plain light background
+
+IMAGE clock-5-30
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the long minute hand points to 6 and the short hour hand is halfway between 5 and 6; it shows half past 5; drawn in the Chikuu style, plain light background
+
+IMAGE clock-6-00
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the short hour hand points to 6, the long minute hand points to 12; it shows 6 o'clock; drawn in the Chikuu style, plain light background
+
+IMAGE clock-6-30
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the long minute hand points to 6 and the short hour hand is halfway between 6 and 7; it shows half past 6; drawn in the Chikuu style, plain light background
+
+IMAGE clock-7-00
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the short hour hand points to 7, the long minute hand points to 12; it shows 7 o'clock; drawn in the Chikuu style, plain light background
+
+IMAGE clock-7-30
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the long minute hand points to 6 and the short hour hand is halfway between 7 and 8; it shows half past 7; drawn in the Chikuu style, plain light background
+
+IMAGE clock-8-00
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the short hour hand points to 8, the long minute hand points to 12; it shows 8 o'clock; drawn in the Chikuu style, plain light background
+
+IMAGE clock-8-30
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the long minute hand points to 6 and the short hour hand is halfway between 8 and 9; it shows half past 8; drawn in the Chikuu style, plain light background
+
+IMAGE clock-9-00
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the short hour hand points to 9, the long minute hand points to 12; it shows 9 o'clock; drawn in the Chikuu style, plain light background
+
+IMAGE clock-9-30
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the long minute hand points to 6 and the short hour hand is halfway between 9 and 10; it shows half past 9; drawn in the Chikuu style, plain light background
+
+IMAGE clock-10-00
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the short hour hand points to 10, the long minute hand points to 12; it shows 10 o'clock; drawn in the Chikuu style, plain light background
+
+IMAGE clock-10-30
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the long minute hand points to 6 and the short hour hand is halfway between 10 and 11; it shows half past 10; drawn in the Chikuu style, plain light background
+
+IMAGE clock-11-00
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the short hour hand points to 11, the long minute hand points to 12; it shows 11 o'clock; drawn in the Chikuu style, plain light background
+
+IMAGE clock-11-30
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the long minute hand points to 6 and the short hour hand is halfway between 11 and 12; it shows half past 11; drawn in the Chikuu style, plain light background
+
+IMAGE clock-12-00
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the short hour hand points to 12, the long minute hand points to 12; it shows 12 o'clock; drawn in the Chikuu style, plain light background
+
+IMAGE clock-12-30
+  kind: card
+  graphic: yes
+  real: no
+  shows: a round clock face with numbers 1 to 12; the long minute hand points to 6 and the short hour hand is halfway between 12 and 1; it shows half past 12; drawn in the Chikuu style, plain light background

@@ -1,0 +1,157 @@
+# Assets for feelings. Format: ../README.txt
+
+IMAGE feeling-happy
+  kind: card
+  graphic: yes
+  real: no
+  shows: Surya, one of Chikuu's friends, face and shoulders in Chikuu style: a big smile, bright happy eyes; plain light background
+
+IMAGE feeling-sad
+  kind: card
+  graphic: yes
+  real: no
+  shows: Vennela, one of Chikuu's friends, face and shoulders in Chikuu style: a little sad, mouth turned down, one small tear; plain light background
+
+IMAGE feeling-angry
+  kind: card
+  graphic: yes
+  real: no
+  shows: Surya, one of Chikuu's friends, face and shoulders in Chikuu style: cross eyebrows, cheeks a bit red, arms folded; mild, not scary; plain light background
+
+IMAGE feelings-scene-hug
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian mother giving her small child a big warm hug at the door after school, both smiling
+
+IMAGE feeling-scared
+  kind: card
+  graphic: yes
+  real: no
+  shows: Surya, one of Chikuu's friends, face and shoulders in Chikuu style: a little scared, wide eyes, hands near his face; gentle, not frightening; plain light background
+
+IMAGE feeling-surprised
+  kind: card
+  graphic: yes
+  real: no
+  shows: Vennela, one of Chikuu's friends, face and shoulders in Chikuu style: surprised, round open mouth, eyebrows up, holding a gift box; plain light background
+
+IMAGE feeling-excited
+  kind: card
+  graphic: yes
+  real: no
+  shows: Surya, one of Chikuu's friends, face and shoulders in Chikuu style: excited, jumping with both arms up, a huge smile; plain light background
+
+IMAGE feelings-scene-birthday
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a small Indian birthday party at home: a cake with candles, balloons, children in party hats
+
+IMAGE feeling-shy
+  kind: card
+  graphic: yes
+  real: no
+  shows: Vennela, one of Chikuu's friends, face and shoulders in Chikuu style: shy, small smile, looking down, peeping from behind her hands; plain light background
+
+IMAGE feeling-proud
+  kind: card
+  graphic: yes
+  real: no
+  shows: Surya, one of Chikuu's friends, face and shoulders in Chikuu style: proud, chest out, smiling, holding up his drawing of a tree; plain light background
+
+IMAGE feeling-worried
+  kind: card
+  graphic: yes
+  real: no
+  shows: Surya, one of Chikuu's friends, face and shoulders in Chikuu style: worried, eyebrows tilted, biting his lip, looking around for a lost toy; plain light background
+
+IMAGE feeling-calm
+  kind: card
+  graphic: yes
+  real: no
+  shows: Vennela, one of Chikuu's friends, face and shoulders in Chikuu style: calm, eyes softly closed, gentle smile, sitting cross-legged and breathing slowly; plain light background
+
+IMAGE feelings-scene-drawing
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child holding up a finished drawing of a house and sun, a teacher clapping
+
+IMAGE feelings-help-breath
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian child taking a deep breath and blowing gently, as if blowing out a birthday candle; plain light background
+
+IMAGE feelings-help-count
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian child holding up one hand with five fingers spread, counting calmly; plain light background
+
+IMAGE habit-drink-water
+  kind: card
+  graphic: yes
+  real: no
+  shows: a happy Indian child drinking water from a steel glass, a water jug beside, plain light background, Indian setting
+
+IMAGE feelings-scene-crayon
+  kind: scene
+  graphic: yes
+  real: no
+  shows: two Indian children at a small table; one has taken the other's red crayon, the other looks cross
+
+IMAGE feelings-help-talk
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian child sitting close to Nanna on a sofa, talking, Nanna listening kindly; plain light background
+
+IMAGE feelings-help-hug
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian grandmother and a small child in a warm hug, both eyes closed and smiling; plain light background
+
+IMAGE feelings-help-draw
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian child drawing with crayons on paper, looking calmer; plain light background
+
+IMAGE feelings-scene-balloon
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child in a park looking up as a red balloon floats away into the sky
+
+IMAGE feelings-kind-ask
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian child gently touching a sad friend's shoulder and asking 'Are you okay?'; plain light background
+
+IMAGE feelings-kind-share
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian child sharing a toy car with a sad friend, the friend starting to smile; plain light background
+
+IMAGE feelings-kind-play
+  kind: card
+  graphic: yes
+  real: no
+  shows: two Indian children sitting together on a bench, one holding the other's hand; plain light background
+
+IMAGE feelings-scene-friend-sad
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a school playground; one Indian child sits alone on a step, crying softly; other children playing behind
+
+IMAGE feelings-scene-new-child
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a classroom; a new Indian child stands shyly at the door holding a school bag, other children at their desks

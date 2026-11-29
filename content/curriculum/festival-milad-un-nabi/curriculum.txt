@@ -1,0 +1,262 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-milad-un-nabi
+TITLE-EN: Milad-un-Nabi, a day to remember kindness
+TITLE-TE: మిలాద్ ఉన్ నబీ పండుగ
+TITLE-HI: मिलाद-उन-नबी, नेकी को याद करने का दिन
+AGES: 3-8
+AREA: festivals
+MONTHS: aug sep oct
+DAY: fri
+TRADITION: muslim
+REGION: all
+GOAL: The child can name Milad-un-Nabi things (the mosque, green flags, lights, a gathering, sweets for sharing), say what families do on this day, and tell the Chikuu story about kindness to a thirsty cat and an elderly neighbour.
+ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Milad-un-Nabi comes in the Islamic month of Rabi al-Awwal. The Islamic calendar follows the moon, so the day moves earlier every year. Check the calendar and never say a date.
+  - Many Muslim families mark this day, but not all. Some families do not celebrate it. Always say "many families", never "all Muslims", and never say one way is better.
+  - Never show, draw, describe or quote the Prophet Muhammad or any prophet or holy figure. No pictures of them, ever, not even a face or outline. Do not put words in his mouth or tell stories about him. We talk only about what families do: prayers, gatherings, food, sweets, lights and kindness.
+  - Prayers: we only say people pray and gather together. We do not act out or copy the prayer.
+  - The heart of this lesson is kindness, honesty and caring for animals and neighbours. Keep it about what the child can do.
+  - Talk about "families who mark Milad-un-Nabi", never as better than another festival.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Milad-un-Nabi is coming ==
+SAY intro
+  en: Green flags on the street, little lights on every balcony. Milad-un-Nabi is a day of prayers and kindness.
+  te: వీధిలో ఆకుపచ్చ జెండాలు, ప్రతి బాల్కనీలో చిన్న దీపాలు. మిలాద్ ఉన్ నబీ ప్రార్థనలు, మంచితనం రోజు.
+  hi: गली में हरे झंडे, हर बालकनी पर छोटी बत्तियाँ। मिलाद-उन-नबी नमाज़ और नेकी का दिन है।
+KIND cheer
+  en: You named it just right. Kind words for a kind day.
+  te: సరిగ్గా చెప్పావు. మంచి రోజుకి మంచి మాటలు.
+  hi: तुमने ठीक बताया। नेक दिन के लिए नेक बातें।
+KIND retry
+  en: Almost. Look at the picture once more. What do you see first?
+  te: దాదాపు వచ్చింది. బొమ్మని ఇంకోసారి చూడు. ముందు ఏం కనిపిస్తోంది?
+  hi: लगभग। तस्वीर एक बार फिर देखो। सबसे पहले क्या दिखता है?
+
+== LESSON 01: What is Milad-un-Nabi? ==
+SAY l1-what
+  en: On Milad-un-Nabi, many Muslim families remember the birthday of the Prophet Muhammad with prayers and gatherings.
+  te: మిలాద్ ఉన్ నబీ రోజు చాలా ముస్లిం కుటుంబాలు ప్రవక్త ముహమ్మద్ పుట్టినరోజుని ప్రార్థనలతో, సమావేశాలతో గుర్తు చేసుకుంటారు.
+  hi: मिलाद-उन-नबी पर बहुत से मुस्लिम परिवार पैगंबर मुहम्मद साहब के जन्मदिन को नमाज़ और महफ़िलों के साथ याद करते हैं।
+SAY l1-who
+  en: Many families mark this day, and some do not. Every family has its own way, and that is all right.
+  te: చాలా కుటుంబాలు ఈ రోజు జరుపుకుంటారు, కొందరు జరుపుకోరు. ఒక్కో కుటుంబానిది ఒక్కో పద్ధతి, అది మంచిదే.
+  hi: बहुत से परिवार यह दिन मनाते हैं, कुछ नहीं मनाते। हर परिवार का अपना तरीका होता है, और यह ठीक है।
+SAY l1-kind
+  en: At gatherings, people learn about being kind, telling the truth, and caring for animals and neighbours.
+  te: సమావేశాల్లో దయగా ఉండటం, నిజం చెప్పటం, జంతువుల్ని, పొరుగువాళ్ళని చూసుకోవటం గురించి నేర్చుకుంటారు.
+  hi: महफ़िलों में लोग दयालु बनना, सच बोलना, और जानवरों और पड़ोसियों का ख़याल रखना सीखते हैं।
+ITEM mosque
+  image: mosque
+  en: This is a mosque, with round domes and tall towers. On Milad-un-Nabi, many people come here to pray.
+  te: ఇది మసీదు, గుండ్రటి గుమ్మటాలు, ఎత్తైన మినార్లు. మిలాద్ ఉన్ నబీ రోజు చాలామంది ఇక్కడికి వచ్చి నమాజ్ చేస్తారు.
+  hi: यह मस्जिद है, गोल गुंबद और ऊँची मीनारें। मिलाद-उन-नबी पर बहुत से लोग यहाँ नमाज़ पढ़ने आते हैं।
+  accept-en: mosque, masjid, dome
+  accept-te: మసీదు, మస్జిద్, masjid, maseedu, mosque
+  accept-hi: मस्जिद, masjid, mosque
+ITEM milad-green-flags
+  image: milad-green-flags
+  en: These are green flags. In some places, streets and homes are decorated with green flags for Milad-un-Nabi.
+  te: ఇవి ఆకుపచ్చ జెండాలు. కొన్ని చోట్ల మిలాద్ ఉన్ నబీకి వీధుల్ని, ఇళ్ళని ఆకుపచ్చ జెండాలతో అలంకరిస్తారు.
+  hi: ये हरे झंडे हैं। कुछ जगहों पर मिलाद-उन-नबी के लिए गलियाँ और घर हरे झंडों से सजाए जाते हैं।
+  accept-en: flags, green flags, flag, green flag, decorations, buntings
+  accept-te: జెండాలు, ఆకుపచ్చ జెండాలు, జెండా, అలంకరణ, jenda, flag
+  accept-hi: झंडे, हरे झंडे, झंडा, सजावट, jhanda, flag
+ITEM milad-lights
+  image: milad-lights
+  en: Look at the lights! In some places, homes and mosques glow with strings of little lights at night.
+  te: దీపాలు చూడు! కొన్ని చోట్ల రాత్రి ఇళ్ళు, మసీదులు చిన్న చిన్న దీపాల వరుసలతో మెరుస్తాయి.
+  hi: रोशनी देखो! कुछ जगहों पर रात को घर और मस्जिदें छोटी-छोटी बत्तियों की लड़ियों से जगमगाते हैं।
+  accept-en: lights, string lights, fairy lights, decoration, lamps, bulbs
+  accept-te: దీపాలు, లైట్లు, సీరియల్ లైట్లు, అలంకరణ, deepalu, lights
+  accept-hi: रोशनी, लाइटें, बत्तियाँ, झालर, सजावट, roshni, lights
+ITEM milad-gathering
+  image: milad-gathering
+  en: This is a gathering. Families sit together, listen to prayers and poems, and hear stories about being kind and honest.
+  te: ఇది ఒక సమావేశం. కుటుంబాలు కలిసి కూర్చుని, ప్రార్థనలు, పద్యాలు వింటారు. దయ, నిజాయితీ గురించి కథలు వింటారు.
+  hi: यह एक महफ़िल है। परिवार साथ बैठकर दुआएँ और नातें सुनते हैं, और नेकी और ईमानदारी की बातें सुनते हैं।
+  accept-en: gathering, mehfil, meeting, people, family, majlis, jalsa
+  accept-te: సమావేశం, మెహఫిల్, సభ, జల్సా, కుటుంబాలు, mehfil, sabha
+  accept-hi: महफ़िल, महफिल, जलसा, सभा, लोग, mehfil, jalsa
+ITEM milad-sweets
+  image: milad-sweets
+  en: These are sweets for sharing. On this day, families give food and sweets to neighbours and to people who need them.
+  te: ఇవి పంచుకునే తీపి పదార్థాలు. ఈ రోజు కుటుంబాలు పొరుగువాళ్ళకి, అవసరం ఉన్నవాళ్ళకి ఆహారం, తీపి ఇస్తారు.
+  hi: ये बाँटने वाली मिठाइयाँ हैं। इस दिन परिवार पड़ोसियों और ज़रूरतमंद लोगों को खाना और मिठाई देते हैं।
+  accept-en: sweets, sweet, laddoo, mithai, food, treats
+  accept-te: తీపి, మిఠాయి, స్వీట్లు, లడ్డూ, ఆహారం, sweets, laddu
+  accept-hi: मिठाई, मिठाइयाँ, लड्डू, खाना, mithai, laddoo
+ITEM cat-water-bowl
+  image: cat-water-bowl
+  en: A thirsty cat is drinking from a bowl of water, lap, lap, lap. Caring for animals is a kind thing to do.
+  te: దాహంతో ఉన్న పిల్లి గిన్నెలోని నీళ్ళు గబగబా తాగుతోంది. జంతువుల్ని చూసుకోవడం మంచి పని.
+  hi: एक प्यासी बिल्ली कटोरे से चप-चप पानी पी रही है। जानवरों का ख़याल रखना नेकी का काम है।
+  accept-en: cat, water, water bowl, bowl, kitten, thirsty cat
+  accept-te: పిల్లి, నీళ్ళు, నీళ్ళ గిన్నె, గిన్నె, pilli, neellu
+  accept-hi: बिल्ली, पानी, पानी का कटोरा, कटोरा, billi, paani
+ITEM helping-elder
+  image: helping-elder
+  en: A child is helping an old grandpa carry his bag. Helping our neighbours is a kind thing to do.
+  te: ఒక పిల్లవాడు ముసలి తాతయ్యకి సంచి మోయటంలో సాయం చేస్తున్నాడు. పొరుగువాళ్ళకి సాయం చేయడం మంచి పని.
+  hi: एक बच्चा बूढ़े दादाजी का थैला उठाने में मदद कर रहा है। पड़ोसियों की मदद करना नेकी का काम है।
+  accept-en: helping, help, grandpa, old man, neighbour, kindness, carrying
+  accept-te: సాయం, సహాయం, తాతయ్య, తాత, పొరుగువాళ్ళు, sayam, tatayya
+  accept-hi: मदद, दादाजी, दादा, बुज़ुर्ग, पड़ोसी, madad, dadaji
+ASK l1-name [name-it]
+  image: milad-green-flags
+  en: What are these? Some streets are decorated with them for Milad-un-Nabi.
+  te: ఇవి ఏమిటి? మిలాద్ ఉన్ నబీకి కొన్ని వీధుల్ని వీటితో అలంకరిస్తారు.
+  hi: ये क्या हैं? मिलाद-उन-नबी पर कुछ गलियाँ इनसे सजाई जाती हैं।
+  answer: milad-green-flags
+ASK l1-which [which-one]
+  en: Which picture shows someone caring for an animal? Point to it.
+  te: జంతువుని చూసుకుంటున్న బొమ్మ ఏది? చూపించు.
+  hi: जानवर का ख़याल रखते हुए कौन-सी तस्वीर है? दिखाओ।
+  answer: cat-water-bowl
+  options: milad-lights, cat-water-bowl, mosque
+ASK l1-tos [true-or-silly]
+  en: On Milad-un-Nabi, people learn about being kind and telling the truth. True, or silly?
+  te: మిలాద్ ఉన్ నబీ రోజు దయగా ఉండటం, నిజం చెప్పటం గురించి నేర్చుకుంటారు. నిజమా, లేక సిల్లీనా?
+  hi: मिलाद-उन-नबी पर लोग दयालु बनना और सच बोलना सीखते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What we do on Milad-un-Nabi ==
+SAY l2-pray
+  en: On this day, many families pray at home or at the mosque. Some go to a gathering in the evening.
+  te: ఈ రోజు చాలా కుటుంబాలు ఇంట్లో గానీ, మసీదులో గానీ నమాజ్ చేస్తారు. కొందరు సాయంత్రం సమావేశానికి వెళ్తారు.
+  hi: इस दिन बहुत से परिवार घर पर या मस्जिद में नमाज़ पढ़ते हैं। कुछ लोग शाम को महफ़िल में जाते हैं।
+SAY l2-decorate
+  en: In some places, streets are full of green flags and homes shine with little lights. In some towns, people walk together in a procession.
+  te: కొన్ని చోట్ల వీధులన్నీ ఆకుపచ్చ జెండాలతో నిండిపోతాయి, ఇళ్ళు చిన్న దీపాలతో మెరుస్తాయి. కొన్ని ఊళ్ళలో అందరూ కలిసి ఊరేగింపుగా నడుస్తారు.
+  hi: कुछ जगहों पर गलियाँ हरे झंडों से भर जाती हैं और घर छोटी बत्तियों से चमकते हैं। कुछ शहरों में लोग मिलकर जुलूस निकालते हैं।
+SAY l2-share
+  en: Families cook food and share it with neighbours, friends and people who need it. Plates of sweets go from house to house.
+  te: కుటుంబాలు వంట చేసి పొరుగువాళ్ళతో, స్నేహితులతో, అవసరం ఉన్నవాళ్ళతో పంచుకుంటారు. తీపి పళ్ళేలు ఇంటింటికీ వెళ్తాయి.
+  hi: परिवार खाना बनाकर पड़ोसियों, दोस्तों और ज़रूरतमंदों के साथ बाँटते हैं। मिठाई की थालियाँ घर-घर जाती हैं।
+SAY l2-kind
+  en: Most of all, it is a day to try being extra kind: to tell the truth, give water to a thirsty animal, and help a neighbour.
+  te: అన్నిటికంటే ముఖ్యంగా, ఇది ఇంకా దయగా ఉండే రోజు: నిజం చెప్పటం, దాహంతో ఉన్న జంతువుకి నీళ్ళు ఇవ్వటం, పొరుగువాళ్ళకి సాయం చేయటం.
+  hi: सबसे बढ़कर, यह और ज़्यादा नेक बनने का दिन है: सच बोलना, प्यासे जानवर को पानी देना, और पड़ोसी की मदद करना।
+ASK l2-talk [talk-time]
+  en: Think of an animal or a neighbour near your home. What is one kind thing you could do for them?
+  te: మీ ఇంటి దగ్గర ఉండే ఒక జంతువునో, పొరుగువాళ్ళనో ఆలోచించు. వాళ్ళకోసం ఏ ఒక్క మంచి పని చేయగలవు?
+  hi: अपने घर के पास के किसी जानवर या पड़ोसी के बारे में सोचो। उनके लिए एक अच्छा काम क्या होगा? बताओ।
+  ideas: put out water for birds or a cat, feed a street dog with a grown-up, carry a bag for a grandparent, share a sweet, say thank you, tell the truth, smile and say hello; any kind answer is a good answer; ask how it would make the other one feel
+ASK l2-tos [true-or-silly]
+  en: Being kind means only being kind to people, never to animals. True, or silly?
+  te: దయ అంటే మనుషుల మీద మాత్రమే, జంతువుల మీద కాదు. నిజమా, లేక సిల్లీనా?
+  hi: दयालु होने का मतलब सिर्फ़ लोगों से अच्छा बर्ताव, जानवरों से नहीं। सच है या सिल्ली बात?
+  answer: silly
+
+== STORY: fest-milad-kindness ==
+TITLE-EN: Inaya's kind day
+TITLE-TE: ఇనాయా మంచి రోజు
+TITLE-HI: इनाया का नेकी वाला दिन
+AGES: 3-8
+VALUE: kindness to animals; helping neighbours; turning what we hear into what we do
+SOURCE: Chikuu story
+PAGE 01
+  image: fest-milad-kindness-p01
+  en: Green flags fluttered on Inaya's street, and little lights twinkled on every balcony. "It is Milad-un-Nabi today," said Nani.
+  te: ఇనాయా వీధిలో ఆకుపచ్చ జెండాలు రెపరెపలాడుతున్నాయి, ప్రతి బాల్కనీలో చిన్న దీపాలు మెరుస్తున్నాయి. "ఈరోజు మిలాద్ ఉన్ నబీ," అంది నానీ.
+  hi: इनाया की गली में हरे झंडे लहरा रहे थे, और हर बालकनी पर छोटी बत्तियाँ टिमटिमा रही थीं। "आज मिलाद-उन-नबी है," नानी ने कहा।
+PAGE 02
+  image: fest-milad-kindness-p02
+  en: In the evening, Inaya and Nani went to a gathering. Everyone sat together on soft mats and listened quietly.
+  te: సాయంత్రం ఇనాయా, నానీ ఒక సమావేశానికి వెళ్ళారు. అందరూ మెత్తటి చాపల మీద కలిసి కూర్చుని నిశ్శబ్దంగా విన్నారు.
+  hi: शाम को इनाया और नानी एक महफ़िल में गईं। सब नरम चटाइयों पर साथ बैठे और चुपचाप सुनते रहे।
+PAGE 03
+  image: fest-milad-kindness-p03
+  en: An old teacher spoke about kindness. "Be gentle with animals. Care for your neighbours. Always tell the truth." Inaya listened carefully.
+  te: ఒక పెద్ద ఉపాధ్యాయుడు దయ గురించి మాట్లాడారు. "జంతువులతో మృదువుగా ఉండండి. పొరుగువాళ్ళని చూసుకోండి. ఎప్పుడూ నిజమే చెప్పండి." ఇనాయా శ్రద్ధగా వింది.
+  hi: एक बुज़ुर्ग उस्ताद ने नेकी की बातें बताईं। "जानवरों से नरमी से पेश आओ। पड़ोसियों का ख़याल रखो। हमेशा सच बोलो।" इनाया ने ध्यान से सुना।
+PAGE 04
+  image: fest-milad-kindness-p04
+  en: On the way home, Inaya saw a little cat by the gate. It was licking an empty tin. "Nani, the cat is thirsty!"
+  te: ఇంటికి వస్తుంటే ఇనాయా గేటు దగ్గర ఒక చిన్న పిల్లిని చూసింది. అది ఖాళీ డబ్బాని నాకుతోంది. "నానీ, పిల్లికి దాహంగా ఉంది!"
+  hi: घर लौटते हुए इनाया ने गेट के पास एक छोटी बिल्ली देखी। वह एक खाली डिब्बा चाट रही थी। "नानी, बिल्ली को प्यास लगी है!"
+PAGE 05
+  image: fest-milad-kindness-p05
+  en: Inaya filled a bowl with clean water and set it down gently. The cat lapped and lapped, then purred. "Drink up, little cat!"
+  te: ఇనాయా ఒక గిన్నెలో మంచి నీళ్ళు నింపి మెల్లగా కింద పెట్టింది. పిల్లి గబగబా తాగి, గుర్రుమంది. "తాగు, చిట్టి పిల్లీ!"
+  hi: इनाया ने एक कटोरे में साफ़ पानी भरा और धीरे से नीचे रखा। बिल्ली चप-चप करके पीती रही, फिर घुरघुराई। "पियो, छोटी बिल्ली!"
+PAGE 06
+  image: fest-milad-kindness-p06
+  en: Just then, old Mr. Joseph from next door came slowly up the steps with a heavy bag of vegetables. Inaya ran to help him carry it.
+  te: అప్పుడే పక్కింటి జోసెఫ్ తాతయ్య బరువైన కూరగాయల సంచితో మెల్లగా మెట్లు ఎక్కుతున్నారు. ఇనాయా పరుగున వెళ్ళి సంచి మోయటంలో సాయం చేసింది.
+  hi: तभी बगल वाले जोसेफ़ दादाजी सब्ज़ियों का भारी थैला लेकर धीरे-धीरे सीढ़ियाँ चढ़ रहे थे। इनाया दौड़कर उनका थैला उठाने में मदद करने लगी।
+PAGE 07
+  image: fest-milad-kindness-p07
+  en: Mr. Joseph smiled. "Thank you, Inaya!" Nani hugged her. "You heard about kindness tonight, and then you did it. That is the best way to remember."
+  te: జోసెఫ్ తాతయ్య నవ్వారు. "థాంక్యూ, ఇనాయా!" నానీ ఆమెని కౌగిలించుకుంది. "ఈరోజు దయ గురించి విన్నావు, వెంటనే చేసి చూపించావు. గుర్తు చేసుకోవడానికి ఇదే మంచి మార్గం."
+  hi: जोसेफ़ दादाजी मुस्कुराए। "शुक्रिया, इनाया!" नानी ने उसे गले लगाया। "आज नेकी के बारे में सुना, और फिर करके भी दिखाया। याद करने का यही सबसे अच्छा तरीका है।"
+ASK mk-cat [story-ask]
+  en: What did Inaya give the thirsty cat?
+  te: దాహంతో ఉన్న పిల్లికి ఇనాయా ఏం ఇచ్చింది?
+  hi: इनाया ने प्यासी बिल्ली को क्या दिया?
+  answer: water
+  accept-en: water, a bowl of water, clean water, bowl, drink
+  accept-te: నీళ్ళు, నీరు, గిన్నెలో నీళ్ళు, మంచి నీళ్ళు, neellu, water
+  accept-hi: पानी, कटोरे में पानी, साफ़ पानी, कटोरा, paani, water
+ASK mk-who [story-ask]
+  en: Who did Inaya help carry a heavy bag?
+  te: ఇనాయా ఎవరికి బరువైన సంచి మోయటంలో సాయం చేసింది?
+  hi: इनाया ने किसका भारी थैला उठाने में मदद की?
+  answer: Mr. Joseph
+  accept-en: mr joseph, joseph, the neighbour, neighbour, grandpa, old man
+  accept-te: జోసెఫ్ తాతయ్య, జోసెఫ్, పక్కింటి తాతయ్య, తాతయ్య, పొరుగువాళ్ళు, joseph
+  accept-hi: जोसेफ़ दादाजी, जोसेफ, जोसेफ़, दादाजी, पड़ोसी, joseph
+ASK mk-why [story-why]
+  en: Nani said Inaya remembered the day in the best way. Why do you think Nani said that?
+  te: ఇనాయా ఈ రోజుని మంచి మార్గంలో గుర్తు చేసుకుందని నానీ అంది. ఎందుకు అని నువ్వు అనుకుంటున్నావు?
+  hi: नानी ने कहा कि इनाया ने इस दिन को सबसे अच्छे तरीके से याद किया। तुम्हें क्या लगता है, नानी ने ऐसा क्यों कहा?
+  ideas: she did not just listen, she did kind things; she helped the cat; she helped Mr. Joseph; kindness is something we do; she cared for an animal and a neighbour
+CHILD-ASKS mk-q-what
+  q-en: What is Milad-un-Nabi?
+  q-te: మిలాద్ ఉన్ నబీ అంటే ఏమిటి?
+  q-hi: मिलाद-उन-नबी क्या है?
+  a-en: It is a day when many Muslim families remember the birthday of the Prophet Muhammad with prayers, gatherings, sharing food and kind deeds.
+  a-te: చాలా ముస్లిం కుటుంబాలు ప్రవక్త ముహమ్మద్ పుట్టినరోజుని ప్రార్థనలు, సమావేశాలు, ఆహారం పంచుకోవడం, మంచి పనులతో గుర్తు చేసుకునే రోజు.
+  a-hi: यह वह दिन है जब बहुत से मुस्लिम परिवार पैगंबर मुहम्मद साहब के जन्मदिन को नमाज़, महफ़िल, खाना बाँटकर और नेक काम करके याद करते हैं।
+CHILD-ASKS mk-q-all
+  q-en: Does every Muslim family celebrate it?
+  q-te: ప్రతి ముస్లిం కుటుంబం దీన్ని జరుపుకుంటుందా?
+  q-hi: क्या हर मुस्लिम परिवार इसे मनाता है?
+  a-en: Many families do, and some do not. Every family has its own way. Ask the grown-ups at home what your family does.
+  a-te: చాలా కుటుంబాలు జరుపుకుంటాయి, కొన్ని జరుపుకోవు. ఒక్కో కుటుంబానిది ఒక్కో పద్ధతి. మీ ఇంట్లో ఏం చేస్తారో పెద్దవాళ్ళని అడుగు.
+  a-hi: बहुत से परिवार मनाते हैं, कुछ नहीं मनाते। हर परिवार का अपना तरीका है। घर के बड़ों से पूछो कि तुम्हारा परिवार क्या करता है।
+CHILD-ASKS mk-q-picture
+  q-en: Is there a picture of the Prophet?
+  q-te: ప్రవక్త బొమ్మ ఉంటుందా?
+  q-hi: क्या पैगंबर साहब की कोई तस्वीर होती है?
+  a-en: No. Muslims do not make pictures of the Prophet, out of deep respect. Instead, they remember him through kind words and kind deeds.
+  a-te: లేదు. గౌరవంతో ముస్లింలు ప్రవక్త బొమ్మలు గీయరు. దానికి బదులు మంచి మాటలు, మంచి పనులతో ఆయన్ని గుర్తు చేసుకుంటారు.
+  a-hi: नहीं। गहरे अदब की वजह से मुसलमान पैगंबर साहब की तस्वीर नहीं बनाते। इसके बजाय वे अच्छी बातों और नेक कामों से उन्हें याद करते हैं।
+CONTEXT:
+A new gentle Chikuu family story. On Milad-un-Nabi, green flags and little lights decorate Inaya's street, and Nani tells her what day it is. In the evening Inaya and Nani go to a gathering, sit on mats and listen. An old teacher speaks about kindness: be gentle with animals, care for neighbours, always tell the truth (these are the teacher's own words, not a quote of the Prophet). On the way home Inaya sees a thirsty little cat licking an empty tin, fills a bowl with clean water and sets it down; the cat drinks and purrs. Then the elderly neighbour Mr. Joseph comes up the steps with a heavy bag of vegetables, and Inaya runs to help carry it. Mr. Joseph thanks her and Nani hugs her, saying Inaya heard about kindness and then did it, the best way to remember the day. The value is kindness to animals and neighbours, turning what we hear into what we do. Words to use: Milad-un-Nabi, gathering, green flags, lights, kind, truth, thirsty, help, neighbour. Topics to avoid: any picture, drawing, outline, words or quote of the Prophet Muhammad or any prophet or holy figure; stories about his life; acting out the prayer; saying all Muslims celebrate this day or that one way is better; holy writing in pictures. If a child asks about the Prophet, say gently that many families remember him with love through kind words and kind deeds, and suggest asking the family to tell more. Mr. Joseph may be of any faith; kindness to every neighbour is the point. community check needed: a member of the Muslim community should read the Milad-un-Nabi words, the "not all families" lines, the picture answer and the pictures before use.
+changed: none; this is an original Chikuu story built from common Milad-un-Nabi customs (green flags, lights, gatherings, sharing, kind deeds).
+
+== REVIEW: Milad-un-Nabi ==
+ASK r-name [name-it]
+  image: milad-lights
+  en: What are these? They make homes and mosques glow at night.
+  te: ఇవి ఏమిటి? రాత్రి ఇళ్ళని, మసీదుల్ని ఇవి మెరిపిస్తాయి.
+  hi: ये क्या हैं? ये रात को घरों और मस्जिदों को जगमगाती हैं।
+  answer: milad-lights
+ASK r-which [which-one]
+  en: Which picture shows someone helping a neighbour? Point to it.
+  te: పొరుగువాళ్ళకి సాయం చేస్తున్న బొమ్మ ఏది? చూపించు.
+  hi: पड़ोसी की मदद करते हुए कौन-सी तस्वीर है? दिखाओ।
+  answer: helping-elder
+  options: milad-sweets, helping-elder, milad-green-flags
+ASK r-tos [true-or-silly]
+  en: On Milad-un-Nabi, families share food and sweets with neighbours. True, or silly?
+  te: మిలాద్ ఉన్ నబీ రోజు కుటుంబాలు పొరుగువాళ్ళతో ఆహారం, తీపి పంచుకుంటారు. నిజమా, లేక సిల్లీనా?
+  hi: मिलाद-उन-नबी पर परिवार पड़ोसियों के साथ खाना और मिठाई बाँटते हैं। सच है या सिल्ली बात?
+  answer: true
+ASK r-talk [talk-time]
+  en: Inaya filled a bowl for a cat. Is there an animal near your home that needs water or food? Tell me.
+  te: ఇనాయా పిల్లికి గిన్నె నిండా నీళ్ళు పెట్టింది. మీ ఇంటి దగ్గర నీళ్ళో, తిండో కావాల్సిన జంతువు ఉందా? చెప్పు.
+  hi: इनाया ने बिल्ली के लिए कटोरा भरा। तुम्हारे घर के पास कोई जानवर है जिसे पानी या खाना चाहिए? बताओ।
+  ideas: a cat, a street dog, birds, squirrels, a cow, ants; give water in summer, keep a bowl clean, be gentle, ask a grown-up before going near a street animal; any kind answer is a good answer

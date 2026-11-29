@@ -1,0 +1,626 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: stories-indian-folk
+TITLE-EN: Folk tales from grandma's lap
+TITLE-TE: అవ్వ చెప్పిన కథలు
+TITLE-HI: दादी-नानी की कहानियाँ
+AGES: 4-7
+AREA: stories
+MONTHS: all
+DAY: fri
+TRADITION: all
+REGION: all
+GOAL: The child listens to six folk tales told by grandparents in Telugu and Hindi homes, joins in the repeating lines, answers simple questions and talks about clever ideas, never giving up and being kind.
+ACTIVITIES: story-listen story-ask story-why story-choice story-talk
+TEACHER NOTES:
+  - One story each Friday, in this order. Three come from Hindi homes (sparrow and dal, farmer and bear, granny in the pumpkin) and three from Telugu homes (crow and sparrow, seven vadiyalu, cap seller and monkeys).
+  - The chain stories (sparrow and dal, seven vadiyalu) and the repeating songs (crow and sparrow, granny in the pumpkin) are meant to be joined in: pause so the child can say the repeating line along with the friend.
+  - The story-choice question comes at the choice point inside the story; any answer is fine, then the next page shows what really happened.
+  - All stories are gentle versions: no animal is killed or eaten and nobody is hurt. Each CONTEXT says what was changed from the usual telling.
+  - Ages 4-5: pages and the two story-ask questions. Ages 6-7: add story-why and let the child ask questions (story-talk).
+
+== LESSON 00: Story time ==
+SAY intro
+  en: Come, sit close, like at grandma's side. Vennela has a story that grandmothers in Telugu and Hindi homes tell little ones. Listen, and think along with us.
+  te: రా, అవ్వ పక్కన కూర్చున్నట్టు దగ్గరగా కూర్చో. మన ఇళ్ళల్లో అవ్వలు, అమ్మమ్మలు చిన్నపిల్లలకి చెప్పే ఒక కథ వెన్నెల దగ్గర ఉంది. బాగా విను, మాతో కలిసి ఆలోచించు.
+  hi: आओ, पास बैठो, जैसे दादी-नानी के पास बैठते हैं। वेन्नेला के पास एक कहानी है, जो हमारे घरों में दादी-नानी बच्चों को सुनाती हैं। ध्यान से सुनो, और साथ में सोचो।
+KIND cheer
+  en: You followed the whole story and thought about it too. That is how grandma's tales stay with us.
+  te: కథంతా విని, ఆలోచించావు కూడా. అలాగే అవ్వ కథలు మనసులో నిలిచిపోతాయి.
+  hi: तुमने पूरी कहानी सुनी और सोची भी। ऐसे ही दादी की कहानियाँ मन में बस जाती हैं।
+KIND retry
+  en: Hmm, let's look at the picture once more. Who is in it, and what are they doing?
+  te: హ్మ్, బొమ్మని ఇంకోసారి చూద్దాం. అందులో ఎవరున్నారు, ఏం చేస్తున్నారు?
+  hi: हम्म, तस्वीर को एक बार और देखते हैं। इसमें कौन है, और क्या कर रहा है?
+
+== STORY: folk-sparrow-and-dal ==
+TITLE-EN: The Sparrow and the Grain of Dal
+TITLE-TE: పిచ్చుక, పప్పు గింజ
+TITLE-HI: चिड़िया और दाल का दाना
+AGES: 4-7
+VALUE: never give up; small friends can do big things
+SOURCE: Hindi folk tale (Chidiya aur Daal ka Dana), a chain story told across North India
+PAGE 01
+  image: folk-sparrow-and-dal-p01
+  en: A little sparrow found one grain of dal. "Yum, my lunch!" She sat on a wooden log to eat it, but plop! The grain fell into a crack in the log.
+  te: ఒక చిన్న పిచ్చుకకి ఒక పప్పు గింజ దొరికింది. "ఆహా, నా భోజనం!" అని ఒక చెక్క దుంగ మీద కూర్చుని తినబోయింది. కానీ టప్! ఆ గింజ దుంగ పగులులో పడిపోయింది.
+  hi: एक नन्ही चिड़िया को दाल का एक दाना मिला। "वाह, मेरा खाना!" वह लकड़ी के एक खूँटे पर बैठकर खाने लगी, पर टप! दाना खूँटे की दरार में गिर गया।
+PAGE 02
+  image: folk-sparrow-and-dal-p02
+  en: The sparrow flew to the carpenter. "Carpenter, carpenter, please split the log! My grain of dal is stuck inside!" The carpenter said, "For one tiny grain? I have no time."
+  te: పిచ్చుక వడ్రంగి దగ్గరకి ఎగిరింది. "వడ్రంగి అన్నా, వడ్రంగి అన్నా, దుంగని చీల్చవా! నా పప్పు గింజ లోపల ఇరుక్కుపోయింది!" వడ్రంగి అన్నాడు, "ఒక్క చిన్న గింజ కోసమా? నాకు టైం లేదు."
+  hi: चिड़िया बढ़ई के पास उड़कर गई। "बढ़ई भैया, बढ़ई भैया, खूँटा चीर दो! मेरा दाल का दाना अंदर फँस गया है!" बढ़ई बोला, "एक छोटे-से दाने के लिए? मेरे पास समय नहीं है।"
+PAGE 03
+  image: folk-sparrow-and-dal-p03
+  en: She flew to the king. "King, king, please tell the carpenter to split the log!" The king yawned. "I am too busy."
+  te: పిచ్చుక రాజు దగ్గరకి ఎగిరింది. "రాజా, రాజా, దుంగని చీల్చమని వడ్రంగికి చెప్పవా!" రాజు ఆవలించాడు. "నాకు చాలా పని ఉంది."
+  hi: चिड़िया राजा के पास गई। "राजा जी, राजा जी, बढ़ई से कहो, खूँटा चीर दे!" राजा ने जम्हाई ली। "मैं बहुत व्यस्त हूँ।"
+PAGE 04
+  image: folk-sparrow-and-dal-p04
+  en: She flew to the big elephant. "Elephant, elephant, please go and tell the king!" The elephant flapped his ears. "For a tiny grain? Not me!"
+  te: పిచ్చుక పెద్ద ఏనుగు దగ్గరకి ఎగిరింది. "ఏనుగా, ఏనుగా, రాజుకి వెళ్ళి చెప్పవా!" ఏనుగు చెవులు ఊపింది. "చిన్న గింజ కోసమా? నేను రాను!"
+  hi: चिड़िया बड़े हाथी के पास गई। "हाथी दादा, हाथी दादा, जाकर राजा से कहो ना!" हाथी ने कान फड़फड़ाए। "एक छोटे-से दाने के लिए? मैं नहीं जाऊँगा!"
+ASK sd-choice [story-choice]
+  en: Nobody wants to help. What should the little sparrow do now: give up and go home, or ask one more friend?
+  te: ఎవరూ సాయం చేయట్లేదు. ఇప్పుడు పిచ్చుక ఏం చేయాలి? వదిలేసి ఇంటికి వెళ్ళాలా, లేక ఇంకో స్నేహితుణ్ణి అడగాలా?
+  hi: कोई मदद नहीं कर रहा। अब नन्ही चिड़िया क्या करे? हार मानकर घर चली जाए, या एक और दोस्त से पूछे?
+  options: give-up, ask-again
+PAGE 05
+  image: folk-sparrow-and-dal-p05
+  en: She did not give up. She asked a tiny mouse. "I will help you!" squeaked the mouse. He ran to the elephant: "Help the sparrow, or I will tickle-tickle your trunk!"
+  te: పిచ్చుక పట్టు వదల్లేదు. ఒక చిట్టి ఎలుకని అడిగింది. "నేను సాయం చేస్తా!" అంది ఎలుక. అది ఏనుగు దగ్గరకి పరిగెత్తింది: "పిచ్చుకకి సాయం చెయ్యి, లేకపోతే నీ తొండానికి కితకితలు పెడతా!"
+  hi: चिड़िया ने हार नहीं मानी। उसने एक नन्हे चूहे से पूछा। "मैं मदद करूँगा!" चूहा चीं-चीं करके बोला। वह दौड़कर हाथी के पास गया: "चिड़िया की मदद करो, वरना मैं तुम्हारी सूँड़ में गुदगुदी करूँगा!"
+PAGE 06
+  image: folk-sparrow-and-dal-p06
+  en: "Oh, not tickles!" laughed the elephant, and ran to the king. The king jumped up and called the carpenter. "Carpenter, split the log, quick!" "Yes, king!"
+  te: "అమ్మో, కితకితలు వద్దు!" అని నవ్వుతూ ఏనుగు రాజు దగ్గరకి పరిగెత్తింది. రాజు లేచి వడ్రంగిని పిలిచాడు. "వడ్రంగీ, దుంగని వెంటనే చీల్చు!" "చిత్తం, రాజా!"
+  hi: "अरे बाप रे, गुदगुदी नहीं!" हँसते हुए हाथी राजा के पास दौड़ा। राजा उछलकर उठा और बढ़ई को बुलाया। "बढ़ई, जल्दी खूँटा चीरो!" "जी, महाराज!"
+PAGE 07
+  image: folk-sparrow-and-dal-p07
+  en: Chak! The log split open and out rolled the grain of dal. The sparrow ate it happily and sang, "Thank you, little mouse! Small friends can do big things!"
+  te: చక్! దుంగ రెండుగా చీలింది, పప్పు గింజ బయటికి దొర్లింది. పిచ్చుక సంతోషంగా తిని పాడింది, "థాంక్యూ, చిట్టి ఎలుకా! చిన్నవాళ్ళు కూడా పెద్ద పనులు చేయగలరు!"
+  hi: चट! खूँटा चिर गया और दाल का दाना बाहर लुढ़क आया। चिड़िया ने खुश होकर दाना खाया और गाया, "शुक्रिया, नन्हे चूहे! छोटे दोस्त भी बड़े काम कर सकते हैं!"
+ASK sd-stuck [story-ask]
+  en: Where did the sparrow's grain of dal get stuck?
+  te: పిచ్చుక పప్పు గింజ ఎక్కడ ఇరుక్కుపోయింది?
+  hi: चिड़िया का दाल का दाना कहाँ फँस गया?
+  answer: log
+  accept-en: log, in the log, wood, wooden log, crack, tree trunk
+  accept-te: దుంగ, దుంగలో, చెక్క, చెక్కలో, పగులు, dunga, chekka
+  accept-hi: खूँटा, खूँटे में, लकड़ी, लट्ठा, दरार, khoonta, khunta, lakdi
+ASK sd-helper [story-ask]
+  en: Who was the first one to say, "I will help you"?
+  te: "నేను సాయం చేస్తా" అని మొదట ఎవరు అన్నారు?
+  hi: सबसे पहले किसने कहा, "मैं मदद करूँगा"?
+  answer: mouse
+  accept-en: mouse, the mouse, little mouse, tiny mouse, rat
+  accept-te: ఎలుక, చిట్టి ఎలుక, eluka, elaka, mouse
+  accept-hi: चूहा, नन्हा चूहा, chuha, chooha, mouse
+ASK sd-why [story-why]
+  en: Three friends said no, but the sparrow asked once more. What did asking again give her?
+  te: ముగ్గురు వద్దన్నా పిచ్చుక ఇంకోసారి అడిగింది. మళ్ళీ అడగడం వల్ల ఆమెకి ఏం దొరికింది?
+  hi: तीन ने मना किया, फिर भी चिड़िया ने एक बार और पूछा। दोबारा पूछने से उसे क्या मिला?
+  ideas: she did not give up; if she stopped she would not get her dal; one friend said yes in the end; asking nicely again helps; a small friend helped; keep trying
+CHILD-ASKS sd-ca-dal
+  q-en: What is dal?
+  q-te: పప్పు అంటే ఏంటి?
+  q-hi: दाल क्या होती है?
+  a-en: Dal is lentils: small round seeds. We cook them into soft yellow dal and eat it with rice or roti. Each tiny seed is one grain of dal.
+  a-te: పప్పు అంటే కందిపప్పు, పెసరపప్పు లాంటి చిన్న చిన్న గింజలు. వాటిని ఉడికించి పప్పు చేసి, అన్నంతో కలిపి తింటాం. ఒక్కో చిన్న గింజే ఒక పప్పు గింజ.
+  a-hi: दाल छोटे-छोटे गोल दाने होते हैं, जैसे अरहर, मूँग, मसूर। इन्हें पकाकर पीली दाल बनती है, जो हम चावल या रोटी के साथ खाते हैं। हर छोटा दाना एक दाल का दाना है।
+CHILD-ASKS sd-ca-tickle
+  q-en: Was the big elephant scared of a tiny mouse?
+  q-te: అంత పెద్ద ఏనుగు చిన్న ఎలుకకి భయపడిందా?
+  q-hi: क्या इतना बड़ा हाथी नन्हे चूहे से डर गया?
+  a-en: Not scared: the elephant was laughing! A tickle in the trunk makes an elephant giggle and sneeze. The mouse's funny idea got the big elephant moving.
+  a-te: భయం కాదు, ఏనుగు నవ్వుతోంది! తొండంలో కితకితలు పెడితే ఏనుగుకి నవ్వు, తుమ్ము రెండూ వస్తాయి. ఎలుక సరదా ఉపాయంతో పెద్ద ఏనుగు కదిలింది.
+  a-hi: डरा नहीं, हाथी तो हँस रहा था! सूँड़ में गुदगुदी हो तो हाथी को हँसी भी आती है और छींक भी। चूहे के मज़ेदार उपाय से बड़ा हाथी चल पड़ा।
+CHILD-ASKS sd-ca-carpenter
+  q-en: What does a carpenter do?
+  q-te: వడ్రంగి ఏం చేస్తాడు?
+  q-hi: बढ़ई क्या करता है?
+  a-en: A carpenter works with wood. With a saw and a hammer he makes doors, chairs, tables and cots. Look around: maybe a carpenter made your door!
+  a-te: వడ్రంగి చెక్కతో పని చేస్తాడు. రంపం, సుత్తితో తలుపులు, కుర్చీలు, బల్లలు, మంచాలు చేస్తాడు. మీ ఇంటి తలుపుని చూడు, అది కూడా వడ్రంగే చేశాడేమో!
+  a-hi: बढ़ई लकड़ी का काम करता है। आरी और हथौड़ी से दरवाज़े, कुर्सियाँ, मेज़ और पलंग बनाता है। अपने घर का दरवाज़ा देखो, शायद वह भी किसी बढ़ई ने बनाया हो!
+CHILD-ASKS sd-ca-busy
+  q-en: Why did nobody help the sparrow at first?
+  q-te: మొదట్లో ఎవరూ పిచ్చుకకి ఎందుకు సాయం చేయలేదు?
+  q-hi: शुरू में किसी ने चिड़िया की मदद क्यों नहीं की?
+  a-en: They thought one grain was too small to matter. But for a little sparrow, one grain is a whole lunch! Something small for us can be very big for someone else.
+  a-te: ఒక్క గింజ ఏం పెద్ద విషయం అనుకున్నారు. కానీ చిన్న పిచ్చుకకి ఆ ఒక్క గింజే ఒక పూట భోజనం! మనకి చిన్నగా అనిపించేది ఇంకొకరికి చాలా పెద్దది కావచ్చు.
+  a-hi: उन्हें लगा, एक दाना तो बहुत छोटी बात है। पर नन्ही चिड़िया के लिए वही एक दाना पूरा खाना था! जो हमें छोटा लगे, वह किसी और के लिए बहुत बड़ा हो सकता है।
+CONTEXT: A little sparrow's one grain of dal falls into a crack in a wooden log (in Hindi tellings a khoonta, a wooden post). She asks the carpenter to split it, then the king to order the carpenter, then the elephant to go to the king; each one refuses because the grain is "too small". She does not give up: a tiny mouse agrees to help and threatens, playfully, to tickle the elephant's trunk. The chain then runs backwards: the elephant hurries to the king, the king orders the carpenter, the carpenter splits the log, and the sparrow gets her dal. Characters: the sparrow (small, determined, polite), the carpenter, the king, the elephant (all busy and dismissive at first), the mouse (tiny, cheerful, brave). Value: keep trying and ask again politely; small friends can do big things; something small to us can matter a lot to someone else. Words to use: never give up, try again, tiny, help, chain. The repeating calls ("Carpenter, carpenter...") are the fun of the story: say them with a sing-song rhythm and let the child join in. Avoid: calling the king or carpenter bad or lazy; any harm to anyone. changed: the traditional chain is longer (queen, snake, stick, fire, sea, elephant, net, mouse) and each link threatens the one before with harm (the snake will bite, the fire will burn, the mouse will cut the net); it is shortened to carpenter, king, elephant and mouse, and the only "threat" is the mouse's tickle.
+
+== STORY: folk-crow-and-sparrow ==
+TITLE-EN: The Crow and the Sparrow
+TITLE-TE: కాకి, పిచ్చుక
+TITLE-HI: कौआ और चिड़िया
+AGES: 4-7
+VALUE: slow, careful work lasts; open your door to a neighbour in trouble
+SOURCE: Telugu folk tale (Kaaki-Pichuka katha), also told in Hindi homes as Kauwa aur Chidiya
+PAGE 01
+  image: folk-crow-and-sparrow-p01
+  en: A crow and a sparrow lived side by side. "I will build my house quickly," said the crow. He made it out of salt. Pat, pat, pat, done.
+  te: ఒక కాకి, ఒక పిచ్చుక పక్క పక్కనే ఉండేవి. "నేను నా ఇల్లు గబగబా కట్టేస్తా," అంది కాకి. ఉప్పుతో ఇల్లు కట్టింది. టప టప టప, అయిపోయింది.
+  hi: एक कौआ और एक चिड़िया पास-पास रहते थे। "मैं अपना घर झटपट बनाऊँगा," कौए ने कहा। उसने नमक से घर बना लिया। थप-थप-थप, हो गया।
+PAGE 02
+  image: folk-crow-and-sparrow-p02
+  en: The sparrow built her house slowly, twig by twig, with clay in between. "Slow and strong," she sang.
+  te: పిచ్చుక మాత్రం నెమ్మదిగా, ఒక్కో పుల్లా పెట్టి, మధ్యలో మట్టి పూసి ఇల్లు కట్టింది. "నెమ్మదిగా కట్టినా, గట్టిగా ఉంటుంది," అని పాడింది.
+  hi: चिड़िया ने धीरे-धीरे, एक-एक तिनका जोड़कर, बीच में मिट्टी लगाकर घर बनाया। "धीरे-धीरे, पर मज़बूत," वह गाती रही।
+PAGE 03
+  image: folk-crow-and-sparrow-p03
+  en: The crow laughed. "Ha! Mine took one minute!" Then dark clouds came. Thunder! And down came the rain.
+  te: కాకి నవ్వింది. "హహ! నాది ఒక్క నిమిషంలో అయిపోయింది!" అంతలో నల్లని మబ్బులు వచ్చాయి. ఉరుములు! జోరున వాన మొదలైంది.
+  hi: कौआ हँसा। "हा! मेरा तो एक मिनट में बन गया!" तभी काले बादल आए। गड़-गड़! और झमाझम बारिश होने लगी।
+PAGE 04
+  image: folk-crow-and-sparrow-p04
+  en: The salt house melted away in the rain. The crow sat wet and cold. "Kaw... kaw..." But the sparrow's house stayed dry and warm.
+  te: వానలో ఉప్పు ఇల్లు కరిగిపోయింది. కాకి తడిసి ముద్దై, చలికి వణుకుతూ కూర్చుంది. "కావ్... కావ్..." పిచ్చుక ఇల్లు మాత్రం పొడిగా, వెచ్చగా ఉంది.
+  hi: बारिश में नमक का घर घुल गया। कौआ भीगकर ठंड से काँपने लगा। "काँव... काँव..." पर चिड़िया का घर सूखा और गरम रहा।
+ASK cs-choice [story-choice]
+  en: The wet crow comes to the sparrow's door. What should the sparrow do: open the door, or keep it shut?
+  te: తడిసిన కాకి పిచ్చుక ఇంటి తలుపు దగ్గరికి వచ్చింది. పిచ్చుక ఏం చేయాలి? తలుపు తీయాలా, మూసే ఉంచాలా?
+  hi: भीगा हुआ कौआ चिड़िया के दरवाज़े पर आया। चिड़िया क्या करे? दरवाज़ा खोले, या बंद रखे?
+  options: open, shut
+PAGE 05
+  image: folk-crow-and-sparrow-p05
+  en: "Sparrow, sparrow, open the door!" "Wait, I'm bathing my babies!" "Sparrow, sparrow, open the door!" "Wait, I'm feeding my babies!"
+  te: "పిచ్చుకమ్మా, పిచ్చుకమ్మా, తలుపు తియ్యి!" "ఉండు, పిల్లలకి స్నానం చేయిస్తున్నా!" "పిచ్చుకమ్మా, పిచ్చుకమ్మా, తలుపు తియ్యి!" "ఉండు, పిల్లలకి అన్నం పెడుతున్నా!"
+  hi: "चिड़िया रानी, चिड़िया रानी, दरवाज़ा खोलो!" "रुको, बच्चों को नहला रही हूँ!" "चिड़िया रानी, चिड़िया रानी, दरवाज़ा खोलो!" "रुको, बच्चों को खाना खिला रही हूँ!"
+PAGE 06
+  image: folk-crow-and-sparrow-p06
+  en: Then the sparrow opened the door wide. "Come in, crow! Sit by the warm stove." She gave him warm rice, and the crow stopped shivering.
+  te: తర్వాత పిచ్చుక తలుపు బార్లా తీసింది. "రా కాకీ! పొయ్యి దగ్గర వెచ్చగా కూర్చో." వేడి వేడి అన్నం పెట్టింది. కాకి వణుకు ఆగిపోయింది.
+  hi: फिर चिड़िया ने दरवाज़ा पूरा खोल दिया। "आओ कौए भाई! गरम चूल्हे के पास बैठो।" उसने उसे गरम-गरम चावल दिए, और कौए का काँपना रुक गया।
+PAGE 07
+  image: folk-crow-and-sparrow-p07
+  en: When the sun came out, the crow said, "Thank you, friend. Will you teach me to build a strong house?" So they built it together, twig by twig.
+  te: ఎండ రాగానే కాకి అంది, "థాంక్యూ, నేస్తం. గట్టి ఇల్లు కట్టడం నాకు నేర్పిస్తావా?" రెండూ కలిసి, ఒక్కో పుల్లా పెట్టి, కొత్త ఇల్లు కట్టాయి.
+  hi: धूप निकली तो कौए ने कहा, "शुक्रिया, सहेली। मुझे भी मज़बूत घर बनाना सिखा दो ना?" फिर दोनों ने मिलकर, एक-एक तिनका जोड़कर, नया घर बनाया।
+ASK cs-salt [story-ask]
+  en: What did the crow make his house from?
+  te: కాకి తన ఇల్లు దేనితో కట్టింది?
+  hi: कौए ने अपना घर किससे बनाया?
+  answer: salt
+  accept-en: salt, salt house, from salt
+  accept-te: ఉప్పు, ఉప్పుతో, uppu
+  accept-hi: नमक, नमक से, namak
+ASK cs-rain [story-ask]
+  en: What happened to the salt house in the rain?
+  te: వానలో ఉప్పు ఇల్లు ఏమైంది?
+  hi: बारिश में नमक के घर का क्या हुआ?
+  answer: melted
+  accept-en: melted, it melted, washed away, gone, dissolved, fell down
+  accept-te: కరిగిపోయింది, కరిగింది, కొట్టుకుపోయింది, పోయింది, karigipoyindi
+  accept-hi: घुल गया, पिघल गया, बह गया, टूट गया, ghul gaya, pighal gaya
+ASK cs-why [story-why]
+  en: Why did the sparrow's house stay safe in the rain?
+  te: వానలో పిచ్చుక ఇల్లు ఎందుకు భద్రంగా ఉంది?
+  hi: बारिश में चिड़िया का घर सुरक्षित क्यों रहा?
+  ideas: she built slowly and carefully; twigs and clay are strong; salt melts in water; she did not hurry; good work takes time; she chose good things to build with
+CHILD-ASKS cs-ca-salt
+  q-en: Why does salt melt in the rain?
+  q-te: ఉప్పు వానలో ఎందుకు కరిగిపోతుంది?
+  q-hi: नमक बारिश में क्यों घुल जाता है?
+  a-en: Salt loves water! Put a pinch of salt in a glass of water and stir: it disappears. That is called dissolving. So a salt house cannot stand in the rain. Try it with amma!
+  a-te: ఉప్పుకి నీళ్ళంటే ఇష్టం! గ్లాసు నీళ్ళలో చిటికెడు ఉప్పు వేసి కలుపు, అది మాయమైపోతుంది. దాన్నే కరగడం అంటారు. అందుకే ఉప్పు ఇల్లు వానలో నిలవదు. అమ్మతో కలిసి చేసి చూడు!
+  a-hi: नमक को पानी बहुत पसंद है! एक गिलास पानी में चुटकी भर नमक डालकर हिलाओ, वह ग़ायब हो जाता है। इसे घुलना कहते हैं। इसीलिए नमक का घर बारिश में टिक नहीं पाता। माँ के साथ करके देखो!
+CHILD-ASKS cs-ca-wait
+  q-en: Why did the sparrow make the crow wait?
+  q-te: పిచ్చుక కాకిని ఎందుకు ఆగమంది?
+  q-hi: चिड़िया ने कौए को इंतज़ार क्यों करवाया?
+  a-en: She was busy with her babies, just like amma is busy sometimes. As soon as she finished, she opened the door wide and made him warm.
+  a-te: తన పిల్లల పనిలో ఉంది, అమ్మ కూడా అప్పుడప్పుడు పనిలో ఉంటుంది కదా, అలాగ. పని అవ్వగానే తలుపు బార్లా తీసి కాకిని వెచ్చగా కూర్చోబెట్టింది.
+  a-hi: वह अपने बच्चों के काम में लगी थी, जैसे माँ भी कभी-कभी काम में लगी होती है। काम पूरा होते ही उसने दरवाज़ा खोला और कौए को गरमाहट दी।
+CHILD-ASKS cs-ca-nests
+  q-en: Do crows and sparrows really build houses?
+  q-te: కాకులు, పిచ్చుకలు నిజంగా ఇళ్ళు కడతాయా?
+  q-hi: क्या कौए और चिड़िया सच में घर बनाते हैं?
+  a-en: They build nests, but never of salt! Sparrows use straw, twigs and feathers. Crows use sticks, and sometimes even bits of wire. Look up at a tree or under a roof: maybe you will spot one.
+  a-te: అవి గూళ్ళు కడతాయి, కానీ ఉప్పుతో కాదు! పిచ్చుకలు గడ్డిపోచలు, పుల్లలు, ఈకలతో కడతాయి. కాకులు పుల్లలతో, అప్పుడప్పుడు తీగ ముక్కలతో కూడా కడతాయి. చెట్టు మీదో, చూరు కిందో చూడు, ఒక గూడు కనిపిస్తుందేమో.
+  a-hi: वे घोंसले बनाते हैं, पर नमक से कभी नहीं! चिड़िया तिनकों, घास और पंखों से बनाती है। कौए टहनियों से, और कभी-कभी तार के टुकड़ों से भी बनाते हैं। किसी पेड़ पर या छत के नीचे देखो, शायद कोई घोंसला दिख जाए।
+CHILD-ASKS cs-ca-laugh
+  q-en: Was it nice when the crow laughed at the sparrow?
+  q-te: కాకి పిచ్చుకని చూసి నవ్వడం బాగుందా?
+  q-hi: कौए का चिड़िया पर हँसना अच्छा था क्या?
+  a-en: Not very nice. Laughing at someone's slow work can make them sad. But the crow learned, said thank you, and they became good friends.
+  a-te: అంత బాగాలేదు. ఎవరైనా నెమ్మదిగా పని చేస్తుంటే నవ్వితే వాళ్ళకి బాధగా ఉంటుంది. కానీ కాకి నేర్చుకుంది, థాంక్యూ చెప్పింది, రెండూ మంచి స్నేహితులు అయ్యాయి.
+  a-hi: ज़्यादा अच्छा नहीं था। किसी के धीरे काम करने पर हँसो तो उसे बुरा लगता है। पर कौए ने सीख लिया, शुक्रिया कहा, और दोनों अच्छे दोस्त बन गए।
+CONTEXT: A crow and a sparrow are neighbours. The crow hurries and builds his house of salt; the sparrow builds slowly with twigs and clay. The crow laughs at her, then a heavy rain melts the salt house. The wet, cold crow knocks at the sparrow's door with the repeating call "Sparrow, sparrow, open the door!" and she answers "Wait, I'm bathing my babies... feeding my babies...". Then she lets him in, warms him by the stove and feeds him rice. When the sun returns, the crow thanks her and they build a strong house together. Characters: the crow (hasty, boastful, then grateful), the sparrow (patient, careful, kind). Value: careful work lasts; kindness to a neighbour in trouble, even one who laughed at you. Words to use: slow and strong, twig by twig, melt, neighbour, kind. The door call and the sparrow's replies are the fun of the story: say them with rhythm and let the child join. Avoid: mocking the crow for being black or noisy; any punishment of the crow. changed: in many traditional tellings (Telugu, Hindi and Bengali) the sparrow keeps the crow waiting with a longer list of chores and then tricks him into sitting on a hot pan or into a pot, and he is burnt or killed; here the waiting list is short and the sparrow simply lets him in, feeds him, and they become friends. The houses also vary (dung, wax, rice); we use salt for the crow and twigs and clay for the sparrow.
+
+== STORY: folk-farmer-and-bear ==
+TITLE-EN: The Farmer and the Bear
+TITLE-TE: రైతు, ఎలుగుబంటి
+TITLE-HI: किसान और भालू
+AGES: 4-7
+VALUE: think ahead and use your head; then be fair and share kindly
+SOURCE: Hindi folk tale (Kisan aur Bhalu, the "top or bottom" tale), told across North India
+PAGE 01
+  image: folk-farmer-and-bear-p01
+  en: A farmer dug a new field near the forest. A big bear came out. "Grr! This land is near my forest. Half of what grows is mine!"
+  te: ఒక రైతు అడవి దగ్గర కొత్త పొలం దున్నాడు. ఒక పెద్ద ఎలుగుబంటి బయటికి వచ్చింది. "గుర్ర్! ఈ నేల నా అడవి దగ్గర ఉంది. పండిన దాంట్లో సగం నాది!"
+  hi: एक किसान ने जंगल के पास नया खेत जोता। एक बड़ा भालू बाहर आया। "गुर्र! यह ज़मीन मेरे जंगल के पास है। जो उगेगा, उसमें आधा मेरा!"
+PAGE 02
+  image: folk-farmer-and-bear-p02
+  en: The farmer thought for a moment. "All right, bear. Which half do you want: the top or the bottom?" "The top, of course!" said the bear.
+  te: రైతు కాసేపు ఆలోచించాడు. "సరే ఎలుగుబంటీ. నీకు ఏ సగం కావాలి? పైది కావాలా, కిందది కావాలా?" "పైదే కావాలి!" అంది ఎలుగుబంటి.
+  hi: किसान ने थोड़ा सोचा। "ठीक है भालू। तुम्हें कौन-सा आधा चाहिए: ऊपर वाला या नीचे वाला?" "ऊपर वाला, और क्या!" भालू बोला।
+PAGE 03
+  image: folk-farmer-and-bear-p03
+  en: The bear looked at a heap of green leaves. The farmer dug and dug, and out came round brown potatoes from under the ground.
+  te: ఎలుగుబంటికి పచ్చని ఆకుల కుప్ప దొరికింది. రైతు తవ్వుతూనే ఉన్నాడు, నేల కింద నుంచి గుండ్రని గోధుమ రంగు బంగాళాదుంపలు బయటికి వచ్చాయి.
+  hi: भालू के हिस्से हरी पत्तियों का ढेर आया। किसान खोदता गया, खोदता गया, और ज़मीन के नीचे से गोल भूरे आलू निकल आए।
+PAGE 04
+  image: folk-farmer-and-bear-p04
+  en: "Hmph!" said the bear. "Next time, I want the bottom!" "As you wish," smiled the farmer.
+  te: "హుఁ!" అంది ఎలుగుబంటి. "ఈసారి నాకు కిందది కావాలి!" "నీ ఇష్టం," అని రైతు నవ్వాడు.
+  hi: "हुँह!" भालू बोला। "अगली बार मुझे नीचे वाला चाहिए!" "जैसी तुम्हारी मर्ज़ी," किसान मुस्कुराया।
+ASK fb-choice [story-choice]
+  en: Now the bear wants the bottom. What should the farmer plant: potatoes, that grow under the ground, or wheat, that grows on top?
+  te: ఇప్పుడు ఎలుగుబంటికి కిందది కావాలి. రైతు ఏం నాటాలి? నేల కింద పెరిగే బంగాళాదుంపలా, పైన పండే గోధుమలా?
+  hi: अब भालू को नीचे वाला चाहिए। किसान क्या बोए: ज़मीन के नीचे उगने वाले आलू, या ऊपर उगने वाला गेहूँ?
+  options: potatoes, wheat
+PAGE 05
+  image: folk-farmer-and-bear-p05
+  en: The farmer planted wheat. This time the bear got the roots and stalks. The farmer got the golden grain from the top!
+  te: రైతు గోధుమలు నాటాడు. ఈసారి ఎలుగుబంటికి వేర్లు, మొదళ్ళు వచ్చాయి. రైతుకి పైన బంగారు రంగు గోధుమ గింజలు వచ్చాయి!
+  hi: किसान ने गेहूँ बोया। इस बार भालू को जड़ें और डंठल मिले। किसान को ऊपर से सुनहरे दाने मिले!
+PAGE 06
+  image: folk-farmer-and-bear-p06
+  en: "Next time I want the top AND the bottom!" said the bear. So the farmer planted corn. The bear got roots and tassels, and the corn cobs grew right in the middle!
+  te: "ఈసారి నాకు పైదీ, కిందదీ రెండూ కావాలి!" అంది ఎలుగుబంటి. అప్పుడు రైతు మొక్కజొన్న నాటాడు. ఎలుగుబంటికి వేర్లు, పైన కుచ్చులు వచ్చాయి. మొక్కజొన్న కండెలు సరిగ్గా మధ్యలో ఉన్నాయి!
+  hi: "अगली बार मुझे ऊपर वाला भी और नीचे वाला भी चाहिए!" भालू बोला। तो किसान ने मक्का बोया। भालू को जड़ें और ऊपर के फुँदने मिले, और भुट्टे तो ठीक बीच में उगे थे!
+PAGE 07
+  image: folk-farmer-and-bear-p07
+  en: The bear scratched his head. The farmer laughed kindly. "Friend bear, let's not fight over halves. Help me in the field, and we will share the corn." And so they did.
+  te: ఎలుగుబంటి తల గోక్కుంది. రైతు ప్రేమగా నవ్వాడు. "మిత్రమా ఎలుగుబంటీ, సగాల కోసం గొడవ వద్దు. పొలంలో నాకు సాయం చెయ్యి, మొక్కజొన్న ఇద్దరం పంచుకుందాం." అలాగే చేశారు.
+  hi: भालू ने सिर खुजलाया। किसान प्यार से हँसा। "भालू दोस्त, आधे-आधे का झगड़ा छोड़ो। खेत में मेरी मदद करो, भुट्टे हम मिलकर बाँटेंगे।" और ऐसा ही हुआ।
+ASK fb-top [story-ask]
+  en: The first time, what did the bear choose: the top or the bottom?
+  te: మొదటిసారి ఎలుగుబంటి ఏది కోరుకుంది? పైదా, కిందదా?
+  hi: पहली बार भालू ने क्या चुना: ऊपर वाला या नीचे वाला?
+  answer: top
+  accept-en: top, the top, top half, upper, up
+  accept-te: పైది, పైన, పై సగం, పైదే, paidi, paina
+  accept-hi: ऊपर, ऊपर वाला, ऊपर का, upar, upar wala
+ASK fb-potato [story-ask]
+  en: What did the farmer plant the first time?
+  te: రైతు మొదటిసారి ఏం నాటాడు?
+  hi: किसान ने पहली बार क्या बोया?
+  answer: potatoes
+  accept-en: potato, potatoes, aloo
+  accept-te: బంగాళాదుంప, బంగాళాదుంపలు, ఆలుగడ్డ, aloo, potato
+  accept-hi: आलू, aloo, alu, potato
+ASK fb-why [story-why]
+  en: When the bear chose the top, why did the farmer plant potatoes?
+  te: ఎలుగుబంటి పైది కోరుకున్నప్పుడు రైతు బంగాళాదుంపలే ఎందుకు నాటాడు?
+  hi: जब भालू ने ऊपर वाला चुना, तो किसान ने आलू ही क्यों बोए?
+  ideas: potatoes grow under the ground; the good part is at the bottom; the bear only gets leaves on top; the farmer thought ahead; he knew how plants grow
+CHILD-ASKS fb-ca-potato
+  q-en: Do potatoes really grow under the ground?
+  q-te: బంగాళాదుంపలు నిజంగా నేల కింద పెరుగుతాయా?
+  q-hi: क्या आलू सच में ज़मीन के नीचे उगते हैं?
+  a-en: Yes! Potatoes grow hidden under the soil, like treasure. Carrots, onions and groundnuts grow under the ground too. Only their green leaves peep out on top.
+  a-te: అవును! బంగాళాదుంపలు నిధిలాగా మట్టి కింద దాక్కుని పెరుగుతాయి. క్యారెట్, ఉల్లిపాయ, వేరుశనగ కూడా నేల కిందే పెరుగుతాయి. పైన పచ్చని ఆకులు మాత్రమే కనిపిస్తాయి.
+  a-hi: हाँ! आलू मिट्टी के नीचे छिपे ख़ज़ाने की तरह उगते हैं। गाजर, प्याज़ और मूँगफली भी ज़मीन के नीचे उगते हैं। ऊपर बस उनकी हरी पत्तियाँ दिखती हैं।
+CHILD-ASKS fb-ca-fair
+  q-en: Was the farmer tricking the bear?
+  q-te: రైతు ఎలుగుబంటిని మోసం చేశాడా?
+  q-hi: क्या किसान ने भालू को धोखा दिया?
+  a-en: The bear chose each time, and the farmer was clever. The land and the hard work were the farmer's. In the end he was kind too: he asked the bear to help and share. Clever and kind together is best.
+  a-te: ప్రతిసారీ ఎలుగుబంటే కోరుకుంది, రైతు తెలివిగా ఆలోచించాడు. పొలం, కష్టం రెండూ రైతువే. చివరికి రైతు దయగా కూడా ఉన్నాడు: సాయం చెయ్యి, పంచుకుందాం అన్నాడు. తెలివీ, దయా కలిసి ఉంటే అదే మంచిది.
+  a-hi: हर बार भालू ने ख़ुद चुना, और किसान ने चतुराई से सोचा। खेत और मेहनत तो किसान की थी। आख़िर में किसान ने दया भी दिखाई: मदद करो, मिलकर बाँटेंगे। चतुर भी और दयालु भी, यही सबसे अच्छा है।
+CHILD-ASKS fb-ca-corn
+  q-en: What is a corn cob?
+  q-te: మొక్కజొన్న కండె అంటే ఏంటి?
+  q-hi: भुट्टा क्या होता है?
+  a-en: It is the bhutta: a long cob with yellow seeds in neat rows, wrapped in green leaves. In the rainy season people roast it on coals with lemon and salt. Ask for one on the next rainy day.
+  a-te: పొడవాటి కండె, దాని మీద పసుపు రంగు గింజలు వరుసగా ఉంటాయి, చుట్టూ పచ్చని ఆకులు. వానాకాలంలో బొగ్గుల మీద కాల్చి, నిమ్మకాయ, ఉప్పు రాసి తింటారు. వాన పడిన రోజు ఒకటి అడిగి చూడు.
+  a-hi: भुट्टा एक लंबा-सा होता है, जिस पर पीले दाने लाइन से लगे होते हैं, और ऊपर हरे पत्ते लिपटे होते हैं। बारिश में लोग इसे कोयले पर भूनकर, नींबू-नमक लगाकर खाते हैं। अगली बारिश में एक माँगकर देखना।
+CHILD-ASKS fb-ca-bear
+  q-en: Do bears eat corn?
+  q-te: ఎలుగుబంట్లు మొక్కజొన్న తింటాయా?
+  q-hi: क्या भालू भुट्टा खाते हैं?
+  a-en: Yes, bears love sweet food: honey, fruits, termites, and corn too. But a real bear is a wild animal. We see bears only from far away, in a zoo or forest park, with grown-ups.
+  a-te: అవును, ఎలుగుబంట్లకి తీపి అంటే ఇష్టం: తేనె, పండ్లు, మొక్కజొన్న కూడా. కానీ నిజమైన ఎలుగుబంటి అడవి జంతువు. పెద్దవాళ్ళతో కలిసి, జూలో దూరం నుంచే చూడాలి.
+  a-hi: हाँ, भालू को मीठा बहुत पसंद है: शहद, फल, और भुट्टा भी। पर असली भालू जंगली जानवर है। उसे बड़ों के साथ, चिड़ियाघर में दूर से ही देखते हैं।
+CONTEXT: A farmer clears a field near the forest and a big bear claims half of whatever grows. The farmer lets the bear choose top or bottom. The bear picks the top, so the farmer plants potatoes: the bear gets leaves, the farmer gets the potatoes. Next the bear picks the bottom, so the farmer plants wheat: the bear gets roots and stalks, the farmer the grain. Then the bear asks for top and bottom, and the farmer plants corn (maize), whose cobs grow in the middle. The bear is puzzled; the farmer kindly offers to work together and share. Characters: the farmer (calm, clever, fair-minded), the bear (bossy, then puzzled, then a friend). Value: think ahead; knowing how things work helps you solve problems; once you have won, be kind and share. Words to use: top, bottom, middle, under the ground, think ahead, share. This is also a good moment to talk about which foods grow under the ground and which on top. Avoid: calling the bear stupid; any fighting or hurting; real-bear encounters as something fun. changed: in the usual telling (in India and many other countries) the trick simply leaves the bear with nothing and he goes away angry or is chased off; here the farmer ends by inviting the bear to work with him and share the corn.
+
+== STORY: folk-seven-vadiyalu ==
+TITLE-EN: The Seven Vadiyalu
+TITLE-TE: ఏడు వడియాల కథ
+TITLE-HI: सात बड़ियों की कहानी
+AGES: 4-7
+VALUE: ask "why?" and follow the chain to the start; respect even a tiny ant's home
+SOURCE: Telugu folk tale (the Edu Chepala Katha chain story), told in Telugu homes across Andhra and Telangana
+PAGE 01
+  image: folk-seven-vadiyalu-p01
+  en: A king had seven sons. One sunny day the princes put seven vadiyalu on a mat to dry. Six dried crisp and crunchy. But one stayed soft and wet!
+  te: ఒక రాజుకి ఏడుగురు కొడుకులు. ఒక ఎండ రోజు రాకుమారులు ఏడు వడియాలు చాప మీద ఎండబెట్టారు. ఆరు కరకరలాడేలా ఎండాయి. కానీ ఒక్కటి మాత్రం మెత్తగా, తడిగానే ఉంది!
+  hi: एक राजा के सात बेटे थे। एक धूप वाले दिन राजकुमारों ने सात बड़ियाँ चटाई पर सुखाने रखीं। छह बड़ियाँ सूखकर कुरकुरी हो गईं। पर एक बड़ी नरम और गीली ही रही!
+PAGE 02
+  image: folk-seven-vadiyalu-p02
+  en: "Vadiyam, vadiyam, why didn't you dry?" "The grass bundle blocked my sun!" "Grass bundle, grass bundle, why did you block the sun?" "The cow did not eat me!"
+  te: "వడియమా, వడియమా, ఎందుకు ఎండలేదు?" "గడ్డిమోపు అడ్డం వచ్చింది!" "గడ్డిమోపా, గడ్డిమోపా, ఎందుకు అడ్డం వచ్చావు?" "ఆవు నన్ను మేయలేదు!"
+  hi: "बड़ी, बड़ी, तुम क्यों नहीं सूखी?" "घास के गट्ठर ने धूप रोक दी!" "घास के गट्ठर, तुमने धूप क्यों रोकी?" "गाय ने मुझे नहीं खाया!"
+PAGE 03
+  image: folk-seven-vadiyalu-p03
+  en: "Cow, cow, why didn't you eat the grass?" "The cowherd did not take me out!" "Cowherd, cowherd, why didn't you take her out?" "Amma did not give me my food!"
+  te: "ఆవూ, ఆవూ, గడ్డి ఎందుకు మేయలేదు?" "పాలేరు నన్ను మేతకి తోలలేదు!" "పాలేరూ, పాలేరూ, ఎందుకు తోలలేదు?" "అమ్మ నాకు అన్నం పెట్టలేదు!"
+  hi: "गाय, गाय, तुमने घास क्यों नहीं खाई?" "ग्वाला मुझे चराने नहीं ले गया!" "ग्वाले, ग्वाले, तुम उसे क्यों नहीं ले गए?" "माँ ने मुझे खाना नहीं दिया!"
+PAGE 04
+  image: folk-seven-vadiyalu-p04
+  en: "Amma, amma, why didn't you give him food?" "The baby was crying!" "Baby, baby, why were you crying?" "The ant bit me!"
+  te: "అమ్మా, అమ్మా, ఎందుకు అన్నం పెట్టలేదు?" "బుజ్జాయి ఏడుస్తోంది!" "బుజ్జాయీ, బుజ్జాయీ, ఎందుకు ఏడ్చావు?" "చీమ కుట్టింది!"
+  hi: "माँ, माँ, तुमने खाना क्यों नहीं दिया?" "बच्चा रो रहा था!" "बच्चे, बच्चे, तुम क्यों रो रहे थे?" "चींटी ने काट लिया!"
+ASK sv-choice [story-choice]
+  en: Now we ask the ant! Why do you think the ant bit the baby: was the ant just grumpy, or did the baby touch the ant's home?
+  te: ఇప్పుడు చీమని అడుగుదాం! చీమ ఎందుకు కుట్టిందంటావు? చీమకి ఊరికే కోపం వచ్చిందా, లేక బుజ్జాయి చీమ ఇంటిని ముట్టుకుందా?
+  hi: अब चींटी से पूछते हैं! तुम्हें क्या लगता है, चींटी ने क्यों काटा? चींटी बस चिढ़ी हुई थी, या बच्चे ने चींटी का घर छू लिया?
+  options: grumpy, anthill
+PAGE 05
+  image: folk-seven-vadiyalu-p05
+  en: "Ant, ant, why did you bite?" The tiny ant said, "If someone puts a finger in my golden anthill, won't I bite?"
+  te: "చీమా, చీమా, ఎందుకు కుట్టావు?" చిట్టి చీమ అంది, "నా బంగారు పుట్టలో వేలు పెడితే, కుట్టనా?"
+  hi: "चींटी, चींटी, तुमने क्यों काटा?" नन्ही चींटी बोली, "कोई मेरे सोने के बिल में उँगली डाले, तो मैं न काटूँ?"
+PAGE 06
+  image: folk-seven-vadiyalu-p06
+  en: Everyone laughed. "So it all began with one little finger in an ant's home!" The baby said sorry to the ant, and kept fingers away from the anthill.
+  te: అందరూ నవ్వారు. "అయితే ఇదంతా చీమ పుట్టలో ఒక్క చిన్న వేలుతో మొదలైందన్నమాట!" బుజ్జాయి చీమకి సారీ చెప్పింది, ఇంకెప్పుడూ పుట్టలో వేలు పెట్టలేదు.
+  hi: सब हँस पड़े। "तो सब कुछ चींटी के घर में एक छोटी-सी उँगली से शुरू हुआ!" बच्चे ने चींटी को सॉरी कहा, और फिर कभी बिल में उँगली नहीं डाली।
+PAGE 07
+  image: folk-seven-vadiyalu-p07
+  en: Now the baby smiled, amma fed the cowherd, the cowherd took the cow out, the cow ate the grass, and the sun shone on the last vadiyam. Crunch! It dried at last.
+  te: ఇప్పుడు బుజ్జాయి నవ్వింది. అమ్మ పాలేరుకి అన్నం పెట్టింది, పాలేరు ఆవుని మేతకి తోలాడు, ఆవు గడ్డి మేసింది, చివరి వడియం మీద ఎండ పడింది. కరకర! అది కూడా ఎండిపోయింది.
+  hi: अब बच्चा मुस्कुराया, माँ ने ग्वाले को खाना दिया, ग्वाला गाय को चराने ले गया, गाय ने घास खाई, और आख़िरी बड़ी पर धूप पड़ी। कुरकुरी! वह भी सूख गई।
+ASK sv-count [story-ask]
+  en: How many vadiyalu did the princes put out to dry?
+  te: రాకుమారులు ఎన్ని వడియాలు ఎండబెట్టారు?
+  hi: राजकुमारों ने कितनी बड़ियाँ सुखाने रखीं?
+  answer: 7
+  accept-en: seven, 7
+  accept-te: ఏడు, 7, edu, yedu, seven
+  accept-hi: सात, 7, saat, seven
+ASK sv-bit [story-ask]
+  en: Who bit the baby?
+  te: బుజ్జాయిని ఎవరు కుట్టారు?
+  hi: बच्चे को किसने काटा?
+  answer: ant
+  accept-en: ant, the ant, tiny ant, an ant
+  accept-te: చీమ, చిట్టి చీమ, cheema, chima, ant
+  accept-hi: चींटी, cheenti, chinti, ant
+ASK sv-why [story-why]
+  en: Why did the last vadiyam not dry? Can you tell me the chain, step by step?
+  te: చివరి వడియం ఎందుకు ఎండలేదు? ఒక్కొక్కటిగా చెప్పు చూద్దాం.
+  hi: आख़िरी बड़ी क्यों नहीं सूखी? एक-एक करके बताओ।
+  ideas: the grass bundle blocked the sun; the cow did not eat the grass; the cowherd did not take the cow out; amma did not feed the cowherd; the baby was crying; the ant bit the baby; the baby put a finger in the anthill; one small thing led to the next
+CHILD-ASKS sv-ca-vadiyam
+  q-en: What is a vadiyam?
+  q-te: వడియం అంటే ఏంటి?
+  q-hi: बड़ी क्या होती है?
+  a-en: Vadiyalu are little blobs of dal or rice paste, dried in the hot sun on a mat. Later they are fried till crunchy and eaten with rice. In Hindi homes they are called badiyan.
+  a-te: పప్పు పిండి, బియ్యం పిండితో చిన్న చిన్న ముద్దలు పెట్టి, ఎండలో చాప మీద ఎండబెడతారు. అవే వడియాలు. తర్వాత నూనెలో వేయించి, కరకరలాడుతూ అన్నంతో తింటాం. హిందీ ఇళ్ళల్లో వాటిని బడియాఁ అంటారు.
+  a-hi: बड़ियाँ दाल पीसकर बनाए छोटे-छोटे गोले होते हैं, जिन्हें चटाई पर तेज़ धूप में सुखाते हैं। बाद में इन्हें तलकर या सब्ज़ी में डालकर खाते हैं। तेलुगु घरों में इन्हें वडियालु कहते हैं।
+CHILD-ASKS sv-ca-ant
+  q-en: Does an ant bite hurt?
+  q-te: చీమ కుడితే నొప్పిగా ఉంటుందా?
+  q-hi: चींटी काटे तो दर्द होता है?
+  a-en: A little, like a tiny pinch, and then it goes away. Ants only bite when they are worried about their home. So we watch ants from a little far, and never poke their anthill.
+  a-te: కొంచెం, చిన్న గిల్లినట్టు ఉంటుంది, తర్వాత తగ్గిపోతుంది. చీమలు తమ ఇంటికి ఏమైనా అవుతుందేమో అని భయపడినప్పుడే కుడతాయి. అందుకే చీమల్ని కొంచెం దూరం నుంచి చూడాలి, పుట్టని కెలకకూడదు.
+  a-hi: थोड़ा-सा, जैसे कोई हल्की चुटकी काटे, फिर ठीक हो जाता है। चींटियाँ तभी काटती हैं जब उन्हें अपने घर की फ़िक्र होती है। इसलिए चींटियों को थोड़ा दूर से देखो, उनके बिल को मत छेड़ो।
+CHILD-ASKS sv-ca-golden
+  q-en: Is the anthill really made of gold?
+  q-te: చీమ పుట్ట నిజంగా బంగారంతో చేసిందా?
+  q-hi: क्या चींटी का बिल सच में सोने का होता है?
+  a-en: Not really, it is made of soil. But to the ant, its home is precious like gold, just like your home is precious to you.
+  a-te: నిజంగా కాదు, అది మట్టితో చేసిందే. కానీ చీమకి తన ఇల్లు బంగారమంత విలువైనది, నీకు నీ ఇల్లు ఎంత ఇష్టమో అలాగ.
+  a-hi: सच में नहीं, वह तो मिट्टी का होता है। पर चींटी के लिए उसका घर सोने जैसा क़ीमती है, जैसे तुम्हें अपना घर प्यारा है।
+CHILD-ASKS sv-ca-fish
+  q-en: My grandma tells this with seven fish!
+  q-te: మా అవ్వ ఈ కథని ఏడు చేపలతో చెప్తుంది!
+  q-hi: मेरी दादी यह कहानी सात मछलियों वाली सुनाती हैं!
+  a-en: Yes! Many grandmas tell it as the seven fish story. Here we told it with vadiyalu. It is the same fun chain: why, why, why, all the way to the little ant!
+  a-te: అవును! చాలా మంది అవ్వలు దీన్ని ఏడు చేపల కథగా చెప్తారు. మనం ఇక్కడ వడియాలతో చెప్పుకున్నాం. అదే సరదా గొలుసు: ఎందుకు, ఎందుకు, ఎందుకు అంటూ చిట్టి చీమ దాకా!
+  a-hi: हाँ! बहुत-सी दादी-नानी इसे सात मछलियों की कहानी की तरह सुनाती हैं। हमने यहाँ बड़ियों के साथ सुनाई। वही मज़ेदार कड़ी: क्यों, क्यों, क्यों, नन्ही चींटी तक!
+CONTEXT: A king's seven sons put seven vadiyalu (sun-dried dal or rice-paste fritters; badiyan in Hindi) out to dry; one stays wet. They ask it why, and a chain of "why" questions follows: the grass bundle blocked the sun, because the cow did not eat it, because the cowherd did not take the cow out, because amma did not feed him, because the baby was crying, because an ant bit the baby. The ant gives the famous answer: "If you put a finger in my golden anthill, won't I bite?" Everyone laughs, the baby says sorry, and the chain runs forwards again until the last vadiyam dries. Characters: the seven princes, the vadiyam, the grass bundle, the cow, the cowherd, amma, the baby, the ant (tiny but right). Value: ask "why?" and follow each cause back to the start; small things lead to big things; respect even a tiny creature's home. Words to use: why, because, chain, step by step, anthill. The repeating "X, X, why didn't you...?" pattern is the heart of the story: say it in a sing-song and let the child join and even lead the chain. Avoid: making the ant bite sound scary; blaming the mother. changed: in the traditional Telugu tale the princes catch seven fish and dry them to eat; to keep to "no animal killed or eaten" the fish are replaced with vadiyalu, which grandmothers also dry in the sun. The traditional ant line is kept. The baby saying sorry and the chain running forwards to a happy ending are added.
+
+== STORY: folk-pumpkin-granny ==
+TITLE-EN: Granny in the Pumpkin
+TITLE-TE: గుమ్మడికాయలో అవ్వ
+TITLE-HI: बुढ़िया और कद्दू
+AGES: 4-7
+VALUE: stay calm and think of a clever idea; keep your promise and share
+SOURCE: Hindi folk tale (Chal Mere Kaddu Tunak Tunak), told across North India and in Bengal
+PAGE 01
+  image: folk-pumpkin-granny-p01
+  en: An old granny lived at the edge of a forest. One day she set off to visit her daughter. "My daughter will give me laddoos and sweet kheer!"
+  te: అడవి అంచున ఒక అవ్వ ఉండేది. ఒక రోజు కూతురి ఇంటికి బయలుదేరింది. "మా అమ్మాయి నాకు లడ్డూలు, తియ్యటి పాయసం పెడుతుంది!"
+  hi: जंगल के किनारे एक बुढ़िया रहती थी। एक दिन वह अपनी बेटी के घर चली। "मेरी बेटी मुझे लड्डू और मीठी खीर खिलाएगी!"
+PAGE 02
+  image: folk-pumpkin-granny-p02
+  en: On the path, a fox jumped out. "Granny, I'm hungry! Give me something to eat!" Granny said, "My bag is empty now. When I come back, I'll bring laddoos." "Promise?" "Promise!"
+  te: దారిలో ఒక నక్క ఎదురొచ్చింది. "అవ్వా, నాకు ఆకలేస్తోంది! తినడానికి ఏదైనా ఇవ్వు!" అవ్వ అంది, "ఇప్పుడు నా సంచి ఖాళీ. తిరిగి వచ్చేటప్పుడు లడ్డూలు తెస్తా." "మాటేనా?" "మాటే!"
+  hi: रास्ते में एक लोमड़ी कूदकर आई। "अम्मा, मुझे भूख लगी है! कुछ खाने को दो!" बुढ़िया बोली, "अभी मेरा थैला खाली है। लौटते समय लड्डू लाऊँगी।" "पक्का?" "पक्का!"
+PAGE 03
+  image: folk-pumpkin-granny-p03
+  en: Next came a bear, and then a big tiger. "Granny, we're hungry too!" To each one she said, "When I come back!" And she hurried on to her daughter's house.
+  te: తర్వాత ఒక ఎలుగుబంటి, ఆ తర్వాత ఒక పెద్ద పులి వచ్చాయి. "అవ్వా, మాకూ ఆకలేస్తోంది!" ప్రతి ఒక్కరితో అవ్వ, "తిరిగి వచ్చేటప్పుడు!" అని చెప్పి గబగబా కూతురి ఇంటికి వెళ్ళింది.
+  hi: फिर एक भालू आया, और फिर एक बड़ा बाघ। "अम्मा, हमें भी भूख लगी है!" सबसे बुढ़िया ने कहा, "लौटते समय!" और जल्दी-जल्दी बेटी के घर पहुँच गई।
+PAGE 04
+  image: folk-pumpkin-granny-p04
+  en: Granny stayed many happy days with her daughter. Then she began to worry. "Three hungry animals are waiting on the path, and I have only a few laddoos!"
+  te: అవ్వ కూతురి ఇంట్లో చాలా రోజులు హాయిగా ఉంది. తర్వాత దిగులు పడింది. "దారిలో మూడు ఆకలి జంతువులు ఎదురుచూస్తున్నాయి, నా దగ్గర కొన్ని లడ్డూలే ఉన్నాయి!"
+  hi: बुढ़िया कई दिन बेटी के घर मज़े से रही। फिर उसे फ़िक्र होने लगी। "रास्ते में तीन भूखे जानवर इंतज़ार कर रहे हैं, और मेरे पास तो थोड़े-से ही लड्डू हैं!"
+ASK pg-choice [story-choice]
+  en: What should granny do: run home very fast, or think of a clever idea?
+  te: అవ్వ ఏం చేయాలి? చాలా వేగంగా ఇంటికి పరిగెత్తాలా, లేక ఒక తెలివైన ఉపాయం ఆలోచించాలా?
+  hi: बुढ़िया क्या करे? बहुत तेज़ भागकर घर जाए, या कोई चतुर उपाय सोचे?
+  options: run, idea
+PAGE 05
+  image: folk-pumpkin-granny-p05
+  en: Her daughter brought a giant pumpkin and scooped it out. Granny sat inside with her box of laddoos. "Roll, my pumpkin, tunak-tunak!" And off it rolled.
+  te: కూతురు ఒక పెద్ద గుమ్మడికాయ తెచ్చి లోపల గుల్ల చేసింది. అవ్వ లడ్డూల డబ్బాతో దాని లోపల కూర్చుంది. "దొర్లు దొర్లు గుమ్మడీ, టునక్ టునక్!" గుమ్మడికాయ దొర్లుకుంటూ బయలుదేరింది.
+  hi: बेटी एक बहुत बड़ा कद्दू लाई और उसे अंदर से खोखला कर दिया। बुढ़िया लड्डू का डिब्बा लेकर उसमें बैठ गई। "चल मेरे कद्दू, टुनक-टुनक!" और कद्दू लुढ़कता चल पड़ा।
+PAGE 06
+  image: folk-pumpkin-granny-p06
+  en: The tiger asked, "Pumpkin, have you seen granny?" A voice sang, "Which granny, what granny? Roll, my pumpkin, tunak-tunak!" It rolled past the tiger, and past the bear too.
+  te: పులి అడిగింది, "గుమ్మడికాయా, అవ్వని చూశావా?" లోపల నుంచి పాట వినిపించింది, "ఏ అవ్వ, ఎవరవ్వ? దొర్లు దొర్లు గుమ్మడీ, టునక్ టునక్!" అది పులిని దాటి, ఎలుగుబంటిని కూడా దాటి దొర్లిపోయింది.
+  hi: बाघ ने पूछा, "कद्दू, तुमने बुढ़िया को देखा?" अंदर से गाना आया, "कौन बुढ़िया, कैसी बुढ़िया? चल मेरे कद्दू, टुनक-टुनक!" कद्दू बाघ के पास से, फिर भालू के पास से भी लुढ़कता निकल गया।
+PAGE 07
+  image: folk-pumpkin-granny-p07
+  en: But the clever fox stopped it. "Pumpkins don't sing! Granny, come out!" Granny peeped out and laughed. "Clever fox! I made a promise. Call your friends."
+  te: కానీ తెలివైన నక్క దాన్ని ఆపింది. "గుమ్మడికాయలు పాటలు పాడవు! అవ్వా, బయటికి రా!" అవ్వ తొంగి చూసి నవ్వింది. "తెలివైన నక్కా! నేను మాట ఇచ్చాను. నీ స్నేహితుల్ని పిలు."
+  hi: पर चतुर लोमड़ी ने उसे रोक लिया। "कद्दू गाना नहीं गाते! अम्मा, बाहर आओ!" बुढ़िया ने झाँककर देखा और हँस पड़ी। "चतुर लोमड़ी! मैंने वादा किया था। अपने दोस्तों को बुलाओ।"
+PAGE 08
+  image: folk-pumpkin-granny-p08
+  en: Granny broke the laddoos into pieces and shared them: some for the fox, some for the bear, some for the tiger. Happy and full, the three animals walked granny all the way home.
+  te: అవ్వ లడ్డూలని ముక్కలు చేసి పంచింది: కొన్ని నక్కకి, కొన్ని ఎలుగుబంటికి, కొన్ని పులికి. కడుపు నిండిన మూడు జంతువులూ సంతోషంగా అవ్వని ఇంటిదాకా దిగబెట్టాయి.
+  hi: बुढ़िया ने लड्डू तोड़-तोड़कर बाँटे: कुछ लोमड़ी को, कुछ भालू को, कुछ बाघ को। पेट भरकर तीनों जानवर खुशी-खुशी बुढ़िया को घर तक छोड़ आए।
+ASK pg-hide [story-ask]
+  en: What did granny sit inside to go home?
+  te: ఇంటికి వెళ్ళడానికి అవ్వ దేని లోపల కూర్చుంది?
+  hi: घर जाने के लिए बुढ़िया किसके अंदर बैठी?
+  answer: pumpkin
+  accept-en: pumpkin, a pumpkin, in the pumpkin, big pumpkin, kaddu
+  accept-te: గుమ్మడికాయ, గుమ్మడికాయలో, గుమ్మడి, gummadikaya, pumpkin
+  accept-hi: कद्दू, कद्दू में, कद्दू के अंदर, kaddu, pumpkin
+ASK pg-fox [story-ask]
+  en: Who stopped the rolling pumpkin?
+  te: దొర్లుతున్న గుమ్మడికాయని ఎవరు ఆపారు?
+  hi: लुढ़कते कद्दू को किसने रोका?
+  answer: fox
+  accept-en: fox, the fox, clever fox
+  accept-te: నక్క, తెలివైన నక్క, nakka, fox
+  accept-hi: लोमड़ी, चतुर लोमड़ी, lomdi, lomri, fox
+ASK pg-why [story-why]
+  en: At the end, why did granny share her laddoos with the animals?
+  te: చివర్లో అవ్వ తన లడ్డూలని జంతువులతో ఎందుకు పంచుకుంది?
+  hi: आख़िर में बुढ़िया ने अपने लड्डू जानवरों के साथ क्यों बाँटे?
+  ideas: she had promised; we keep our word; the animals were hungry; sharing makes friends; the fox was clever; then they walked her home safely
+CHILD-ASKS pg-ca-fit
+  q-en: Can a granny really fit inside a pumpkin?
+  q-te: అవ్వ నిజంగా గుమ్మడికాయలో పడుతుందా?
+  q-hi: क्या दादी सच में कद्दू के अंदर समा सकती है?
+  a-en: Only in a story! Real pumpkins are big, but not that big. Stories can make things giant, just for fun.
+  a-te: కథలో మాత్రమే! నిజం గుమ్మడికాయలు పెద్దగానే ఉంటాయి, కానీ అంత పెద్దగా ఉండవు. కథల్లో సరదా కోసం దేన్నైనా పెద్దగా చేయొచ్చు.
+  a-hi: सिर्फ़ कहानी में! असली कद्दू बड़े तो होते हैं, पर इतने बड़े नहीं। कहानियों में मज़े के लिए चीज़ें बहुत बड़ी हो जाती हैं।
+CHILD-ASKS pg-ca-scary
+  q-en: Were the animals going to hurt granny?
+  q-te: జంతువులు అవ్వని ఏమైనా చేస్తాయా?
+  q-hi: क्या जानवर दादी को कुछ करने वाले थे?
+  a-en: In our story they were just hungry and wanted a snack. Granny stayed calm, kept her promise, and they all became friends. They even walked her home!
+  a-te: మన కథలో అవి ఆకలితో ఉన్నాయి, తినడానికి ఏదైనా కావాలనుకున్నాయి, అంతే. అవ్వ కంగారు పడకుండా, ఇచ్చిన మాట నిలబెట్టుకుంది. అందరూ స్నేహితులు అయ్యారు. అవ్వని ఇంటిదాకా దిగబెట్టాయి కూడా!
+  a-hi: हमारी कहानी में वे बस भूखे थे और कुछ खाना चाहते थे। दादी घबराई नहीं, उसने अपना वादा निभाया, और सब दोस्त बन गए। उन्होंने तो दादी को घर तक छोड़ा!
+CHILD-ASKS pg-ca-laddoo
+  q-en: What is a laddoo?
+  q-te: లడ్డూ అంటే ఏంటి?
+  q-hi: लड्डू क्या होता है?
+  a-en: A round, sweet ball made of besan or rava with sugar and ghee. Fresh ones smell of warm ghee. We make laddoos for festivals and happy days.
+  a-te: గుండ్రని తియ్యటి ఉండ. శనగపిండి గానీ రవ్వ గానీ, పంచదార, నెయ్యి కలిపి చేస్తారు. తాజా లడ్డూలకి వేడి నెయ్యి వాసన వస్తుంది. పండగలకి, సంతోషమైన రోజులకి లడ్డూలు చేసుకుంటాం.
+  a-hi: गोल, मीठा-सा गोला, जो बेसन या सूजी में चीनी और घी मिलाकर बनता है। ताज़े लड्डू से गरम घी की ख़ुशबू आती है। त्योहारों और ख़ुशी के दिनों में हम लड्डू बनाते हैं।
+CHILD-ASKS pg-ca-tunak
+  q-en: What does tunak-tunak mean?
+  q-te: టునక్ టునక్ అంటే ఏంటి?
+  q-hi: टुनक-टुनक का क्या मतलब है?
+  a-en: It is a bouncy, happy sound, like a pumpkin bumping and rolling along the path. Say it with me: tunak-tunak, tunak-tunak!
+  a-te: అది ఎగిరెగిరి దొర్లే సరదా శబ్దం, గుమ్మడికాయ దారిలో గెంతుకుంటూ దొర్లుతున్నట్టు. నాతో కలిసి అను: టునక్ టునక్, టునక్ టునక్!
+  a-hi: यह एक उछलती, मज़ेदार आवाज़ है, जैसे कद्दू रास्ते पर उछलता-लुढ़कता जा रहा हो। मेरे साथ बोलो: टुनक-टुनक, टुनक-टुनक!
+CONTEXT: An old woman walks through the forest to visit her daughter. A fox, a bear and a tiger each stop her and ask for food; she says her bag is empty and promises to bring laddoos on the way back. After happy days at her daughter's, she worries about the hungry animals. Her daughter hollows a giant pumpkin; granny rides inside it, singing "Chal mere kaddu, tunak-tunak!" (Roll, my pumpkin, tunak-tunak). The pumpkin rolls past the tiger and the bear, but the clever fox notices that pumpkins do not sing. Granny comes out laughing, keeps her promise and shares the laddoos, and the animals walk her home. Characters: granny (calm, quick-witted, keeps her word), her daughter (helpful), the fox (clever), the bear and tiger (hungry, easily fooled). Value: stay calm and think of a clever idea; keep promises; sharing turns strangers into friends. Words to use: promise, clever idea, roll, share, tunak-tunak. The pumpkin's song is the fun of the story: sing it each time and let the child join; in Telugu the refrain is "dorlu dorlu gummadi, tunak tunak". Avoid: any suggestion that the animals wanted to eat granny; jokes about granny's weight or age. changed: traditionally the animals want to eat the old woman and she tells them to wait until she is fatter from her daughter's food; she then escapes in the pumpkin, and in some tellings the animals are tricked or hurt at the end. Here the animals only want food, she promises laddoos, and the ending is a kept promise and sharing.
+
+== STORY: folk-cap-seller ==
+TITLE-EN: The Cap Seller and the Monkeys
+TITLE-TE: టోపీల వ్యాపారి, కోతులు
+TITLE-HI: टोपीवाला और बंदर
+AGES: 4-7
+VALUE: stay calm and watch carefully; a clever idea works better than anger
+SOURCE: Indian folk tale told across India, in Telugu homes and Hindi homes alike
+PAGE 01
+  image: folk-cap-seller-p01
+  en: A cap seller walked from village to village with a big basket of caps on his head. "Caps, caps! Red caps, blue caps, green caps!"
+  te: ఒక టోపీల వ్యాపారి నెత్తి మీద పెద్ద బుట్ట నిండా టోపీలు పెట్టుకుని ఊరూరా తిరిగేవాడు. "టోపీలు, టోపీలు! ఎర్ర టోపీలు, నీలం టోపీలు, ఆకుపచ్చ టోపీలు!"
+  hi: एक टोपीवाला सिर पर टोपियों की बड़ी टोकरी लेकर गाँव-गाँव घूमता था। "टोपी ले लो, टोपी! लाल टोपी, नीली टोपी, हरी टोपी!"
+PAGE 02
+  image: folk-cap-seller-p02
+  en: One hot afternoon he felt tired. He put his basket down under a big tree, kept one cap on his own head, and fell fast asleep. Snore, snore.
+  te: ఒక మధ్యాహ్నం బాగా ఎండగా ఉంది, అతనికి అలసటగా అనిపించింది. ఒక పెద్ద చెట్టు కింద బుట్ట దించి, ఒక టోపీ తన తల మీద పెట్టుకుని, గాఢంగా నిద్రపోయాడు. ఘుర్ర్, ఘుర్ర్.
+  hi: एक गरम दोपहर उसे थकान हुई। उसने एक बड़े पेड़ के नीचे टोकरी रखी, एक टोपी अपने सिर पर पहने रखी, और गहरी नींद सो गया। खर्र-खर्र।
+PAGE 03
+  image: folk-cap-seller-p03
+  en: The tree was full of monkeys. Down they came, very quietly. Each monkey took a cap, put it on, and climbed back up the tree.
+  te: ఆ చెట్టు నిండా కోతులు. అవి చప్పుడు చేయకుండా కిందికి దిగాయి. ఒక్కో కోతి ఒక్కో టోపీ తీసుకుని, పెట్టుకుని, మళ్ళీ చెట్టు ఎక్కేసింది.
+  hi: वह पेड़ बंदरों से भरा था। वे चुपचाप नीचे उतरे। हर बंदर ने एक टोपी उठाई, पहनी, और वापस पेड़ पर चढ़ गया।
+PAGE 04
+  image: folk-cap-seller-p04
+  en: The cap seller woke up. His basket was empty! He looked up. The monkeys wore his caps and grinned. He shook his fist; they shook their fists. He scratched his head; they scratched their heads.
+  te: వ్యాపారి నిద్ర లేచాడు. బుట్ట ఖాళీ! పైకి చూశాడు. కోతులు అతని టోపీలు పెట్టుకుని ఇకిలిస్తున్నాయి. అతను పిడికిలి ఊపాడు, కోతులూ ఊపాయి. తల గోక్కున్నాడు, కోతులూ తల గోక్కున్నాయి.
+  hi: टोपीवाला जागा। टोकरी खाली! उसने ऊपर देखा। बंदर उसकी टोपियाँ पहनकर खीं-खीं कर रहे थे। उसने मुट्ठी हिलाई, बंदरों ने भी मुट्ठी हिलाई। उसने सिर खुजलाया, बंदरों ने भी सिर खुजलाया।
+ASK cp-choice [story-choice]
+  en: What should the cap seller do now: shout at the monkeys, or think of a clever idea?
+  te: ఇప్పుడు వ్యాపారి ఏం చేయాలి? కోతుల మీద అరవాలా, లేక ఒక తెలివైన ఉపాయం ఆలోచించాలా?
+  hi: अब टोपीवाला क्या करे? बंदरों पर चिल्लाए, या कोई चतुर उपाय सोचे?
+  options: shout, idea
+PAGE 05
+  image: folk-cap-seller-p05
+  en: He stopped and thought. "Aha! These monkeys copy everything I do!" He took off his own cap and threw it on the ground.
+  te: అతను ఆగి ఆలోచించాడు. "ఆహా! నేను ఏం చేస్తే ఈ కోతులూ అదే చేస్తున్నాయి!" తన తల మీది టోపీ తీసి నేల మీదకి విసిరాడు.
+  hi: वह रुका और सोचने लगा। "अहा! मैं जो करता हूँ, ये बंदर वही करते हैं!" उसने अपनी टोपी उतारी और ज़मीन पर फेंक दी।
+PAGE 06
+  image: folk-cap-seller-p06
+  en: Every monkey took off its cap and threw it down too. Plop, plop, plop! Caps rained down from the tree.
+  te: ప్రతి కోతీ తన టోపీ తీసి కిందికి విసిరింది. టప్, టప్, టప్! చెట్టు మీంచి టోపీల వాన కురిసింది.
+  hi: हर बंदर ने भी अपनी टोपी उतारकर नीचे फेंक दी। टप, टप, टप! पेड़ से टोपियों की बारिश होने लगी।
+PAGE 07
+  image: folk-cap-seller-p07
+  en: The cap seller gathered every cap into his basket. He waved to the monkeys, "Bye-bye, little copycats!" and walked on, singing, "Caps, caps!"
+  te: వ్యాపారి టోపీలన్నీ ఏరి బుట్టలో పెట్టుకున్నాడు. "టాటా, కాపీ కోతుల్లారా!" అని చెయ్యి ఊపి, "టోపీలు, టోపీలు!" అని పాడుకుంటూ వెళ్ళిపోయాడు.
+  hi: टोपीवाले ने सारी टोपियाँ बटोरकर टोकरी में रख लीं। बंदरों को हाथ हिलाकर बोला, "टाटा, नकलची बंदरों!" और "टोपी ले लो, टोपी!" गाता हुआ चल पड़ा।
+ASK cp-took [story-ask]
+  en: What did the monkeys take from the basket?
+  te: కోతులు బుట్టలోంచి ఏం తీసుకున్నాయి?
+  hi: बंदरों ने टोकरी से क्या उठाया?
+  answer: caps
+  accept-en: caps, cap, hats, hat, the caps
+  accept-te: టోపీలు, టోపీ, topi, topeelu, cap
+  accept-hi: टोपी, टोपियाँ, topi, topiyan, cap
+ASK cp-sleep [story-ask]
+  en: Where did the cap seller sleep?
+  te: టోపీల వ్యాపారి ఎక్కడ నిద్రపోయాడు?
+  hi: टोपीवाला कहाँ सोया?
+  answer: tree
+  accept-en: tree, under the tree, under a tree, big tree
+  accept-te: చెట్టు, చెట్టు కింద, chettu, chettu kinda
+  accept-hi: पेड़, पेड़ के नीचे, ped, ped ke neeche
+ASK cp-why [story-why]
+  en: Why did the cap seller's idea work?
+  te: వ్యాపారి ఉపాయం ఎందుకు పని చేసింది?
+  hi: टोपीवाले का उपाय काम क्यों कर गया?
+  ideas: monkeys copy what they see; he watched them carefully; he stayed calm; when he shook his fist they did the same, so he did something useful for them to copy; he used his head instead of shouting
+CHILD-ASKS cp-ca-copy
+  q-en: Why do monkeys copy people?
+  q-te: కోతులు మనుషుల్ని ఎందుకు అనుకరిస్తాయి?
+  q-hi: बंदर इंसानों की नकल क्यों करते हैं?
+  a-en: Monkeys learn by watching and copying, just like little children learn by watching amma and nanna. Copying is how they learn new tricks.
+  a-te: కోతులు చూసి, అలాగే చేసి నేర్చుకుంటాయి. చిన్నపిల్లలు అమ్మా, నాన్నని చూసి నేర్చుకుంటారు కదా, అలాగ. కొత్త విద్యలు అలాగే నేర్చుకుంటాయి.
+  a-hi: बंदर देखकर और नकल करके सीखते हैं, जैसे छोटे बच्चे माँ-पापा को देखकर सीखते हैं। नई-नई बातें वे ऐसे ही सीखते हैं।
+CHILD-ASKS cp-ca-naughty
+  q-en: Were the monkeys naughty?
+  q-te: కోతులు అల్లరి చేశాయా?
+  q-hi: क्या बंदर शरारती थे?
+  a-en: A little cheeky! They thought the caps were fun toys and did not know they belonged to someone. We always ask before we take something that is not ours.
+  a-te: కొంచెం అల్లరి చేశాయి! టోపీలు ఆట బొమ్మలు అనుకున్నాయి, అవి ఇంకొకరివి అని వాటికి తెలీదు. మనది కాని వస్తువు తీసుకునే ముందు ఎప్పుడూ అడుగుతాం.
+  a-hi: थोड़े नटखट थे! उन्हें लगा टोपियाँ मज़ेदार खिलौने हैं, उन्हें नहीं पता था कि वे किसी और की हैं। जो चीज़ हमारी नहीं, उसे लेने से पहले हम हमेशा पूछते हैं।
+CHILD-ASKS cp-ca-game
+  q-en: Can we play the copy game?
+  q-te: మనం కూడా కాపీ ఆట ఆడదామా?
+  q-hi: क्या हम भी नकल वाला खेल खेलें?
+  a-en: Yes, let's play! I'll do something, and you copy me, like a little monkey. Touch your nose! Now clap two times! Now put your hands on your head!
+  a-te: ఓ, ఆడదాం! నేను ఏదైనా చేస్తా, నువ్వు చిట్టి కోతిలాగా అలాగే చెయ్యి. ముక్కు ముట్టుకో! ఇప్పుడు రెండుసార్లు చప్పట్లు కొట్టు! ఇప్పుడు చేతులు తల మీద పెట్టు!
+  a-hi: हाँ, चलो खेलते हैं! मैं कुछ करूँगी, तुम नन्हे बंदर की तरह मेरी नकल करो। अपनी नाक छुओ! अब दो बार ताली बजाओ! अब हाथ सिर पर रखो!
+CHILD-ASKS cp-ca-angry
+  q-en: Why didn't he just shout at the monkeys?
+  q-te: అతను కోతుల మీద ఎందుకు అరవలేదు?
+  q-hi: उसने बंदरों पर बस चिल्लाया क्यों नहीं?
+  a-en: When he shook his fist, the monkeys only shook their fists back. Shouting would not bring the caps down. Staying calm and thinking did!
+  a-te: అతను పిడికిలి ఊపితే కోతులూ పిడికిలి ఊపాయి, అంతే. అరిస్తే టోపీలు కిందికి రావు. ప్రశాంతంగా ఆలోచిస్తేనే వచ్చాయి!
+  a-hi: जब उसने मुट्ठी हिलाई, तो बंदरों ने भी बस मुट्ठी हिला दी। चिल्लाने से टोपियाँ नीचे नहीं आतीं। शांत रहकर सोचने से आ गईं!
+CONTEXT: A cap seller carries a basket of colourful caps from village to village. On a hot afternoon he naps under a tree, wearing one cap. Monkeys in the tree come down, each takes a cap, puts it on and climbs back up. He wakes to an empty basket and sees the monkeys copying every move he makes: shaking a fist, scratching his head. He realises they copy him, throws his own cap on the ground, and all the monkeys throw theirs down too. He collects the caps and goes on his way, waving goodbye. Characters: the cap seller (tired, then calm and observant), the monkeys (playful copycats). Value: stay calm when something goes amiss; watch carefully; a clever idea works better than anger. Words to use: copy, copycat, calm, watch, idea. This story works well with a copy game afterwards: the friend does an action and the child copies it. Avoid: calling the monkeys thieves or bad; any chasing or hitting of monkeys; showing anger as useful. changed: nothing important; in some tellings the cap seller throws stones or shouts angrily before his idea, which is left out. A later joke version (the grandson whose monkeys have learned the trick) is not told.

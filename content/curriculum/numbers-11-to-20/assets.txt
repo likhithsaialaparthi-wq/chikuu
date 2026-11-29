@@ -1,0 +1,127 @@
+# Assets for numbers-11-to-20. Format: ../README.txt
+
+IMAGE numbers-11-to-20-kites-11
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 11 kites: a top row of ten and a second row of 1, evenly spaced and easy to count, plain bright background
+
+IMAGE number-11
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 11 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE numbers-11-to-20-eggs-12
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 12 eggs in an egg tray: a top row of ten and a second row of 2, evenly spaced and easy to count, plain bright background
+
+IMAGE number-12
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 12 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE numbers-11-to-20-pencils-13
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 13 coloured pencils: a top row of ten and a second row of 3, evenly spaced and easy to count, plain bright background
+
+IMAGE number-13
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 13 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE numbers-11-to-20-marbles-14
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 14 glass marbles: a top row of ten and a second row of 4, evenly spaced and easy to count, plain bright background
+
+IMAGE number-14
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 14 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE numbers-11-to-20-mangoes-15
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 15 ripe mangoes: a top row of ten and a second row of 5, evenly spaced and easy to count, plain bright background
+
+IMAGE number-15
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 15 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE numbers-11-to-20-balloons-16
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 16 balloons of many colours: a top row of ten and a second row of 6, evenly spaced and easy to count, plain bright background
+
+IMAGE number-16
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 16 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE numbers-11-to-20-birds-17
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 17 small birds sitting on a wire: a top row of ten and a second row of 7, evenly spaced and easy to count, plain bright background
+
+IMAGE number-17
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 17 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE numbers-11-to-20-stars-18
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 18 yellow stars: a top row of ten and a second row of 8, evenly spaced and easy to count, plain bright background
+
+IMAGE number-18
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 18 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE numbers-11-to-20-diyas-19
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 19 clay diyas with flames: a top row of ten and a second row of 9, evenly spaced and easy to count, plain bright background
+
+IMAGE number-19
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 19 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE numbers-11-to-20-bangles-20
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 20 colourful glass bangles: two rows of ten, evenly spaced and easy to count, plain bright background
+
+IMAGE number-20
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 20 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE numbers-11-to-20-rocket
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a friendly little rocket on a launch pad with a smiling Indian child's cartoon face in the window, blue sky, no fire

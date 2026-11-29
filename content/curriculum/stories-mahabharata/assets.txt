@@ -1,0 +1,187 @@
+# Assets for stories-mahabharata. Format: ../README.txt
+
+IMAGE arjuna-birds-eye-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: young princes in simple dhotis practising with small bows in a sunny ashram-like training ground in Hastinapura; kind Guru Drona with white beard watching, Indian setting, gentle storybook style
+
+IMAGE arjuna-birds-eye-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Guru Drona pointing to a small painted wooden bird placed on a high branch of a big tree; young princes looking up curiously, Indian setting, gentle storybook style
+
+IMAGE arjuna-birds-eye-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: young Yudhishthira holding a bow, looking around at the tree, leaves and his brothers; Guru Drona gently asking; calm, no tension, Indian setting, gentle storybook style
+
+IMAGE arjuna-birds-eye-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: several young princes taking turns, one looking at clouds, one at branches; Drona with raised palm saying wait, friendly faces, Indian setting, gentle storybook style
+
+IMAGE arjuna-birds-eye-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: young Arjuna standing very still with bow raised, eyes fixed upward; a soft spotlight effect on the wooden bird's eye, Indian setting, gentle storybook style
+
+IMAGE arjuna-birds-eye-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: close view from behind Arjuna: everything blurred except the wooden bird's eye in sharp focus; Drona asking beside him, Indian setting, gentle storybook style
+
+IMAGE arjuna-birds-eye-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the arrow resting in the wooden bird's eye; Guru Drona smiling and hugging Arjuna; brothers clapping happily, Indian setting, gentle storybook style
+
+IMAGE bhima-and-old-monkey-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: forest by tall Himalayan mountains; a golden sweet-smelling flower floating on the wind and landing at Draupadi's feet; Pandavas nearby smiling, Indian setting, gentle storybook style
+
+IMAGE bhima-and-old-monkey-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Draupadi holding the golden Saugandhika flower and asking big strong Bhima; Bhima happily setting off up a mountain path, Indian setting, gentle storybook style
+
+IMAGE bhima-and-old-monkey-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: proud Bhima striding through a banana grove; an old grey monkey lying across the path with a long tail stretched over the way, Indian setting, gentle storybook style
+
+IMAGE bhima-and-old-monkey-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Bhima with hands on hips talking loudly; the old monkey calmly opening one eye; funny not scary, Indian setting, gentle storybook style
+
+IMAGE bhima-and-old-monkey-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Bhima straining with both hands to lift the monkey's tail, sweating, tail not moving; monkey relaxed and smiling, Indian setting, gentle storybook style
+
+IMAGE bhima-and-old-monkey-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Bhima with folded hands; the monkey glowing softly, revealed as Hanuman with a kind face, Indian setting, gentle storybook style
+
+IMAGE bhima-and-old-monkey-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Hanuman hugging Bhima and blessing him, pointing to a distant lake full of golden lotus-like flowers, Indian setting, gentle storybook style
+
+IMAGE bhima-and-old-monkey-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: Bhima giving a bunch of golden flowers to a delighted Draupadi in the forest hermitage, Indian setting, gentle storybook style
+
+IMAGE yaksha-questions-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: five thirsty Pandava brothers resting under trees on a hot day; Nakula up a tall tree pointing at a clear lake, Indian setting, gentle storybook style
+
+IMAGE yaksha-questions-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Nakula kneeling to drink at a calm clear lake; a soft glowing light over the water suggesting a voice; Nakula peacefully lying asleep beside it, Indian setting, gentle storybook style
+
+IMAGE yaksha-questions-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Sahadeva, Arjuna and Bhima peacefully asleep on soft grass by the lake as if napping, calm and not scary, Indian setting, gentle storybook style
+
+IMAGE yaksha-questions-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Yudhishthira standing at the lake with folded hands, his four brothers peacefully sleeping nearby, Indian setting, gentle storybook style
+
+IMAGE yaksha-questions-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big, friendly, shining Yaksha appearing above the lake; small thought bubbles showing a mother and a father; Yudhishthira answering calmly, Indian setting, gentle storybook style
+
+IMAGE yaksha-questions-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the Yaksha asking riddles; thought bubbles showing a breeze, a field of grass, a healthy smiling child, a content family; Yudhishthira thinking, Indian setting, gentle storybook style
+
+IMAGE yaksha-questions-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Yudhishthira pointing to sleeping Nakula; small inset of two mothers, Kunti and Madri, smiling, Indian setting, gentle storybook style
+
+IMAGE yaksha-questions-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: the Yaksha changed into Dharma, a radiant kind god, blessing Yudhishthira; all four brothers waking up and stretching happily, Indian setting, gentle storybook style
+
+IMAGE draupadi-akshaya-patra-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: Pandavas' simple forest hermitage with many sages and guests arriving; Yudhishthira looking worried, Indian setting, gentle storybook style
+
+IMAGE draupadi-akshaya-patra-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Yudhishthira praying at sunrise; the Sun God in a golden glow giving him a shining copper pot, Indian setting, gentle storybook style
+
+IMAGE draupadi-akshaya-patra-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Draupadi serving rice, dal and vegetables from the shining pot to many guests sitting on banana leaves, Indian setting, gentle storybook style
+
+IMAGE draupadi-akshaya-patra-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: sage Durvasa with a long beard and many young students arriving at the hut, walking towards a river; Draupadi holding a washed empty pot, Indian setting, gentle storybook style
+
+IMAGE draupadi-akshaya-patra-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Draupadi with closed eyes and folded hands praying, the empty pot beside her, Indian setting, gentle storybook style
+
+IMAGE draupadi-akshaya-patra-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: smiling Krishna in yellow clothes with a peacock feather, holding out his hand for the pot; Draupadi surprised, Indian setting, gentle storybook style
+
+IMAGE draupadi-akshaya-patra-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: close view of Krishna happily eating a single grain of rice and a tiny bit of leaf from the pot's rim, Indian setting, gentle storybook style
+
+IMAGE draupadi-akshaya-patra-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: sages at the river patting full tummies and smiling, blessing from afar; Draupadi thanking Krishna with folded hands, Indian setting, gentle storybook style

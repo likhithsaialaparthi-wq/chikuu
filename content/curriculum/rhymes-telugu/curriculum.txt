@@ -1,0 +1,434 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: rhymes-telugu
+TITLE-EN: Telugu rhymes
+TITLE-TE: తెలుగు పాటలు
+TITLE-HI: तेलुगु बाल कविताएँ
+AGES: 3-6
+AREA: music
+MONTHS: all
+DAY: sun
+TRADITION: all
+REGION: all
+GOAL: The child sings four old Telugu folk rhymes and four new Chikuu rhymes, knows what each one is about, and finishes the last word of a line.
+ACTIVITIES: sing-along chant finish-it listen-repeat chikuu-says
+TEACHER NOTES:
+  - Traditional (public domain): Chandamama Raave (the lullaby is credited to Annamacharya, 1408-1503; the words here are the common folk form sung at home), Chitti Chilakamma, Vaana Vaana Vallappa, Chemmachekka. All are folk rhymes with no living author.
+  - Vaana Vaana Vallappa: only the old folk words are used here, NOT the 1991 film song that borrows the first line. Do not mix in film lines.
+  - ORIGINAL: yes. Lessons 05 to 08 (Enugu, Meka Pilla, Nalla Kaakamma, Ooyala) are new rhymes written for Chikuu, with new simple tunes. They are not copies of any older rhyme.
+  - Excluded on purpose: Enugamma Enugu, Bujji Meka, Kaaki Kaaki and Uyyala Jampala (their authorship could not be confirmed, so we wrote our own rhymes on the same themes instead and did not copy or imitate their words); any Telugu film song (authored, under copyright).
+  - The te line holds the real rhyme words; en and hi hold a short meaning a friend says to explain the line. The TV shows the Telugu words (karaoke) while the recorded song (RECORD sing-...) plays.
+  - Chitti Chilakamma asks "did Amma scold you?" Keep it playful and cosy; the parrot is fine and goes to the garden to get fruit. Never talk about hitting.
+  - Chemmachekka is a clapping game: two children sit face to face and clap their own hands, then each other's hands, on every beat.
+  - Ages 3-4: sing and do the actions. Ages 5-6: finish-it and talk about what the rhyme means.
+
+== LESSON 00: Hello Telugu rhymes ==
+SAY intro
+  en: Rhyme time, in Telugu. Listen first, then sing with me, and catch the last word.
+  te: తెలుగు పాటల సమయం. ముందు విను, తర్వాత నాతో పాడు, చివరి మాట పట్టుకో.
+  hi: तेलुगु कविताओं का समय। पहले सुनो, फिर मेरे साथ गाओ, और आख़िरी शब्द पकड़ लो।
+KIND cheer
+  en: Vennela likes your singing. Surya is humming your tune.
+  te: నీ పాట వెన్నెలకి నచ్చింది. సూర్య నీ రాగాన్ని హమ్ చేస్తున్నాడు.
+  hi: वेन्नेला को तुम्हारा गाना पसंद आया। सूर्या तुम्हारी धुन गुनगुना रहा है।
+KIND retry
+  en: Nearly there. Listen to where the line starts, then sing along.
+  te: దాదాపు వచ్చింది. ఆ లైన్ ఎక్కడ మొదలవుతుందో విను, కలిసి పాడు.
+  hi: लगभग हो गया। सुनो पंक्ति कहाँ से शुरू होती है, फिर साथ में गाओ।
+
+== LESSON 01: Chandamama Raave ==
+SAY chanda-1
+  image: rhyme-te-chandamama
+  en: Come, dear moon! Come, lovely moon!
+  te: చందమామ రావే, జాబిల్లి రావే,
+  hi: आओ चंदा, आओ प्यारे चाँद!
+SAY chanda-2
+  en: Climb the hill and come, bring gogu flowers.
+  te: కొండెక్కి రావే, గోగుపూలు తేవే,
+  hi: पहाड़ पर चढ़कर आओ, गोगु के फूल लाओ।
+SAY chanda-3
+  en: Ride a cart and come, bring marigold flowers.
+  te: బండెక్కి రావే, బంతిపూలు తేవే,
+  hi: बैलगाड़ी पर आओ, गेंदे के फूल लाओ।
+SAY chanda-4
+  en: Come on a chariot, bring a honeycomb.
+  te: తేరు మీద రావే, తేనెపట్టు తేవే,
+  hi: रथ पर आओ, शहद का छत्ता लाओ।
+SAY chanda-5
+  en: Come in a palanquin, bring milk and curd.
+  te: పల్లకిలో రావే, పాలు పెరుగు తేవే.
+  hi: पालकी में आओ, दूध और दही लाओ।
+SAY chanda-meaning
+  en: Amma sings this while feeding the baby, one spoonful at a time. She calls the moon to come and play.
+  te: అమ్మ బిడ్డకు ముద్ద ముద్దగా తినిపిస్తూ ఈ పాట పాడుతుంది. చందమామని ఆడుకోవడానికి రమ్మని పిలుస్తుంది.
+  hi: अम्मा बच्चे को एक-एक कौर खिलाते हुए यह गीत गाती है। वह चाँद को खेलने के लिए बुलाती है।
+ITEM moon
+  image: moon
+  en: Moon! Amma shows it to babies at dinner time.
+  te: చందమామ! భోజనం టైమ్‌లో అమ్మ బిడ్డలకి చూపిస్తుంది.
+  hi: चाँद! खाने के समय अम्मा बच्चों को दिखाती है।
+  accept-en: moon, chandamama
+  accept-te: చందమామ, జాబిల్లి, చంద్రుడు, మూన్, chandamama, moon
+  accept-hi: चाँद, चंदा, चंदामामा, मून, chaand, moon
+ASK chanda-finish [finish-it]
+  image: moon
+  en: Sing it in Telugu: Chandamama raave, jaabilli...?
+  te: చందమామ రావే, జాబిల్లి... ఏంటి? పాడు!
+  hi: चंदमामा रावे, जाबिल्ली... क्या? गाओ!
+  answer: రావే
+  accept-en: raave, rave
+  accept-te: రావే, raave
+  accept-hi: रावे, raave
+ASK chanda-repeat [listen-repeat]
+  en: Listen and sing after me: Kondekki raave, gogupoolu teve!
+  te: విని నా తర్వాత పాడు: కొండెక్కి రావే, గోగుపూలు తేవే!
+  hi: सुनो और मेरे बाद गाओ: कोंडेक्कि रावे, गोगुपूलु तेवे!
+
+== LESSON 02: Chitti Chilakamma ==
+SAY chilaka-1
+  image: rhyme-te-chilaka
+  en: Little parrot, dear little parrot,
+  te: చిట్టి చిలకమ్మా,
+  hi: छोटी तोता रानी,
+SAY chilaka-2
+  en: Did Amma scold you?
+  te: అమ్మ కొట్టిందా?
+  hi: क्या अम्मा ने डाँटा?
+SAY chilaka-3
+  en: Did you go to the garden?
+  te: తోటకెళ్ళావా?
+  hi: क्या बगीचे में गई थी?
+SAY chilaka-4
+  en: Did you bring a fruit?
+  te: పండు తెచ్చావా?
+  hi: क्या फल लेकर आई?
+SAY chilaka-5
+  en: Did you keep it in your nest?
+  te: గూట్లో పెట్టావా?
+  hi: क्या घोंसले में रखा?
+SAY chilaka-6
+  en: Did you swallow it, gulp!
+  te: గుటుక్కున మింగావా?
+  hi: क्या गप से खा लिया?
+SAY chilaka-meaning
+  en: We ask the little parrot question after question. At the end, gulp, the fruit is gone. Funny little parrot.
+  te: చిలకమ్మని ప్రశ్న మీద ప్రశ్న అడుగుతాం. చివరికి గుటుక్కున పండు మాయం. అల్లరి చిలకమ్మ.
+  hi: हम छोटे तोते से सवाल पर सवाल पूछते हैं। आख़िर में गप, फल ग़ायब। शरारती तोता।
+ITEM parrot
+  image: parrot
+  en: Parrot! Green feathers, red beak, and a love for fruit.
+  te: చిలుక! పచ్చని రెక్కలు, ఎర్రని ముక్కు, పండ్లంటే ఇష్టం.
+  hi: तोता! हरे पंख, लाल चोंच, और फल बहुत पसंद।
+  accept-en: parrot
+  accept-te: చిలుక, చిలకమ్మ, చిలక, పారట్, chiluka, parrot
+  accept-hi: तोता, पैरट, tota, parrot
+ASK chilaka-finish [finish-it]
+  image: parrot
+  en: Sing it in Telugu: Chitti...?
+  te: చిట్టి... ఏంటి? పాడు!
+  hi: चिट्टि... क्या? गाओ!
+  answer: చిలకమ్మా
+  accept-en: chilakamma, parrot
+  accept-te: చిలకమ్మా, చిలకమ్మ, chilakamma
+  accept-hi: चिलकम्मा, chilakamma
+ASK chilaka-gulp [chikuu-says]
+  en: Chikuu says: pretend to eat a juicy fruit and say gulp.
+  te: చికూ చెప్తోంది: జ్యూసీ పండు తిన్నట్టు చేసి గుటుక్కున అను.
+  hi: चिकू कहता है: रसीला फल खाने का नाटक करो और बोलो गप।
+
+== LESSON 03: Vaana Vaana Vallappa ==
+SAY vaana-1
+  image: rhyme-te-vaana
+  en: Rain, rain, Vallappa!
+  te: వానా వానా వల్లప్పా,
+  hi: बारिश, बारिश, वल्लप्पा!
+SAY vaana-2
+  en: Spin around at the door, Chellappa!
+  te: వాకిట తిరుగు చెల్లప్పా,
+  hi: दरवाज़े पर घूमो, चेल्लप्पा!
+SAY vaana-3
+  en: Spin and spin, Thimmappa!
+  te: తిరుగు తిరుగు తిమ్మప్పా,
+  hi: घूमो घूमो, तिम्मप्पा!
+SAY vaana-4
+  en: I cannot spin any more, Narasappa!
+  te: తిరగలేను నరసప్పా!
+  hi: अब और नहीं घूम पाता, नरसप्पा!
+SAY vaana-meaning
+  en: Children hold hands and spin in the rain until they are dizzy. Then they sit down laughing.
+  te: పిల్లలు చేతులు పట్టుకుని వానలో గిరగిరా తిరుగుతారు, కళ్ళు తిరిగే దాకా. తర్వాత నవ్వుతూ కూర్చుంటారు.
+  hi: बच्चे हाथ पकड़कर बारिश में गोल गोल घूमते हैं, चक्कर आने तक। फिर हँसते हुए बैठ जाते हैं।
+ITEM rain
+  image: rain
+  en: Rain! Listen, it goes tap, tap on the roof.
+  te: వాన! విను, ఇంటి పైకప్పు మీద టప టప అంటుంది.
+  hi: बारिश! सुनो, छत पर टप टप बजती है।
+  accept-en: rain
+  accept-te: వాన, వర్షం, రెయిన్, vaana, rain
+  accept-hi: बारिश, बरसात, रेन, baarish, rain
+ASK vaana-finish [finish-it]
+  image: rain
+  en: Sing it in Telugu: Vaana vaana...?
+  te: వానా వానా... ఏంటి? పాడు!
+  hi: वाना वाना... क्या? गाओ!
+  answer: వల్లప్పా
+  accept-en: vallappa
+  accept-te: వల్లప్పా, వల్లప్ప, vallappa
+  accept-hi: वल्लप्पा, vallappa
+ASK vaana-spin [chikuu-says]
+  en: Chikuu says: stand up and spin around slowly, just once. Stop before you get dizzy.
+  te: చికూ చెప్తోంది: లేచి నిలబడి మెల్లగా ఒక్కసారి గిర్రున తిరుగు. కళ్ళు తిరగకముందే ఆగు.
+  hi: चिकू कहता है: खड़े होकर धीरे से बस एक बार घूमो। चक्कर आने से पहले रुक जाओ।
+
+== LESSON 04: Chemmachekka ==
+SAY chemma-1
+  image: rhyme-te-chemmachekka
+  en: Clap, clap! A bud as wide as a palm,
+  te: చెమ్మచెక్క చారడేసి మొగ్గ,
+  hi: ताली ताली! हथेली जितनी बड़ी कली,
+SAY chemma-2
+  en: Making dosas and eating them up,
+  te: అట్లు పొయ్యంగ ఆరగించంగ,
+  hi: डोसे बनाओ और मज़े से खाओ,
+SAY chemma-3
+  en: Pearl clap, drawing rangoli,
+  te: ముత్యాల చెమ్మచెక్క ముగ్గులెయ్యంగ,
+  hi: मोती वाली ताली, रंगोली बनाओ,
+SAY chemma-4
+  en: Jewel clap, filling in colours,
+  te: రత్నాల చెమ్మచెక్క రంగులెయ్యంగ,
+  hi: रत्नों वाली ताली, रंग भरो,
+SAY chemma-5
+  en: Coral clap, putting up a pandal,
+  te: పగడాల చెమ్మచెక్క పందిరెయ్యంగ,
+  hi: मूँगे वाली ताली, मंडप सजाओ,
+SAY chemma-6
+  en: And in the pandal, a happy wedding!
+  te: పందిట్లో మా బావ పెళ్ళి చెయ్యంగ!
+  hi: और मंडप में ख़ुशी की शादी!
+SAY chemma-meaning
+  en: A clapping game for two. Sit facing a friend and clap hands together on every word.
+  te: ఇద్దరు ఆడే చప్పట్ల ఆట. స్నేహితుడికి ఎదురుగా కూర్చుని ప్రతి మాటకి చేతులు కలిపి చప్పట్లు కొట్టు.
+  hi: दो लोगों का ताली वाला खेल। दोस्त के सामने बैठो और हर शब्द पर हाथ मिलाकर ताली बजाओ।
+ITEM hand
+  image: hand
+  en: Hand! Five fingers, ready to clap.
+  te: చేయి! ఐదు వేళ్ళు, చప్పట్లకి సిద్ధం.
+  hi: हाथ! पाँच उँगलियाँ, ताली के लिए तैयार।
+  accept-en: hand, hands
+  accept-te: చేయి, చెయ్యి, చేతులు, హ్యాండ్, cheyi, hand
+  accept-hi: हाथ, हैंड, haath, hand
+ASK chemma-finish [finish-it]
+  image: rhyme-te-chemmachekka
+  en: Sing it in Telugu: Chemmachekka chaaradesi...?
+  te: చెమ్మచెక్క చారడేసి... ఏంటి? పాడు!
+  hi: चेम्माचेक्का चारडेसि... क्या? गाओ!
+  answer: మొగ్గ
+  accept-en: mogga
+  accept-te: మొగ్గ, mogga
+  accept-hi: मोग्गा, mogga
+ASK chemma-clap [chikuu-says]
+  en: Chikuu says: clap your hands, then clap a friend's hands, clap, clap!
+  te: చికూ చెప్తోంది: నీ చేతులతో చప్పట్లు కొట్టు, తర్వాత స్నేహితుడి చేతులతో, చప్పట్, చప్పట్!
+  hi: चिकू कहता है: अपनी ताली बजाओ, फिर दोस्त के हाथों पर ताली, ताली ताली!
+
+== LESSON 05: Enugu (Chikuu original) ==
+SAY enugu-1
+  image: rhyme-te-enugu
+  en: The elephant came, swaying along,
+  te: ఏనుగు వచ్చింది, ఊగుతూ వచ్చింది,
+  hi: हाथी आया, झूमता हुआ आया,
+SAY enugu-2
+  en: Flapping its big, big ears.
+  te: పెద్ద పెద్ద చెవులు ఊపుతూ వచ్చింది.
+  hi: बड़े बड़े कान हिलाता हुआ आया।
+SAY enugu-3
+  en: It lifted its trunk and sprayed water,
+  te: తొండం పైకెత్తి నీళ్ళు చల్లింది,
+  hi: सूँड उठाकर पानी छिड़का,
+SAY enugu-4
+  en: Thump, thump, it came to play!
+  te: ఢం ఢం అడుగులతో ఆటకు వచ్చింది!
+  hi: धम धम क़दमों से खेलने आया!
+ITEM elephant
+  image: elephant
+  en: Elephant! It flaps big ears to stay cool.
+  te: ఏనుగు! పెద్ద చెవులు ఊపి చల్లబడుతుంది.
+  hi: हाथी! बड़े कान हिलाकर ठंडक पाता है।
+  accept-en: elephant
+  accept-te: ఏనుగు, ఎలిఫెంట్, enugu, elephant
+  accept-hi: हाथी, एलिफेंट, haathi, elephant
+ASK enugu-finish [finish-it]
+  image: elephant
+  en: Sing it in Telugu: Tondam paiketti neellu...?
+  te: తొండం పైకెత్తి నీళ్ళు... ఏంటి? పాడు!
+  hi: तोंडम पैकेत्ति नीळ्ळु... क्या? गाओ!
+  answer: చల్లింది
+  accept-en: challindi
+  accept-te: చల్లింది, challindi
+  accept-hi: चल्लिंदि, challindi
+ASK enugu-walk [chikuu-says]
+  en: Chikuu says: swing your arm like a trunk and walk, thump, thump!
+  te: చికూ చెప్తోంది: చేతిని తొండంలా ఊపుతూ నడువు, ఢం ఢం!
+  hi: चिकू कहता है: हाथ को सूँड की तरह हिलाओ और चलो, धम धम!
+
+== LESSON 06: Meka Pilla (Chikuu original) ==
+SAY meka-1
+  image: rhyme-te-meka
+  en: A tiny baby goat, a little white goat,
+  te: చిన్ని మేక పిల్ల, తెల్లని మేక పిల్ల,
+  hi: नन्हा बकरी का बच्चा, सफ़ेद बकरी का बच्चा,
+SAY meka-2
+  en: It comes hopping and says meh, meh.
+  te: గెంతుతూ వస్తుంది, మే మే అంటుంది.
+  hi: उछलता कूदता आता है, में में बोलता है।
+SAY meka-3
+  en: It eats green leaves and runs about,
+  te: పచ్చని ఆకు తిని పరుగులు తీస్తుంది,
+  hi: हरी पत्तियाँ खाकर दौड़ लगाता है,
+SAY meka-4
+  en: Then cuddles by its mother and sleeps.
+  te: అమ్మ పక్కన చేరి హాయిగ నిద్రపోతుంది.
+  hi: फिर माँ के पास जाकर आराम से सो जाता है।
+ITEM goat
+  image: goat
+  en: Goat! A goat nibbles leaves and says meh, meh.
+  te: మేక! ఆకులు తింటూ మే మే అంటుంది.
+  hi: बकरी! पत्तियाँ खाती है और में में करती है।
+  accept-en: goat, baby goat
+  accept-te: మేక, మేక పిల్ల, గోట్, meka, goat
+  accept-hi: बकरी, बकरा, गोट, bakri, goat
+ASK meka-finish [finish-it]
+  image: goat
+  en: Sing it in Telugu: Gentutu vastundi, me me...?
+  te: గెంతుతూ వస్తుంది, మే మే... ఏంటి? పాడు!
+  hi: गेंतुतू वस्तुंदि, मे मे... क्या? गाओ!
+  answer: అంటుంది
+  accept-en: antundi
+  accept-te: అంటుంది, antundi
+  accept-hi: अंटुंदि, antundi
+ASK meka-hop [chikuu-says]
+  en: Chikuu says: hop like a little goat and say meh, meh!
+  te: చికూ చెప్తోంది: మేక పిల్లలా గెంతు, మే మే అను!
+  hi: चिकू कहता है: बकरी के बच्चे की तरह उछलो और बोलो में में!
+
+== LESSON 07: Nalla Kaakamma (Chikuu original) ==
+SAY kaaki-1
+  image: rhyme-te-kaaki
+  en: A black crow sat on the wall,
+  te: నల్లని కాకమ్మ గోడ మీద కూర్చుంది,
+  hi: एक काला कौआ दीवार पर बैठा,
+SAY kaaki-2
+  en: Caw, caw, it called everyone.
+  te: కావ్ కావ్ అంటూ అందరినీ పిలిచింది.
+  hi: काँव काँव करके सबको बुलाया।
+SAY kaaki-3
+  en: It found a ball of rice,
+  te: ఒక ముద్ద అన్నం దొరికింది,
+  hi: उसे चावल का एक कौर मिला,
+SAY kaaki-4
+  en: And shared it with all its friends!
+  te: చుట్టాలందరితో పంచుకుంది!
+  hi: और सब दोस्तों के साथ बाँटा!
+SAY kaaki-meaning
+  en: When the crow finds food, it calls its friends. Sharing makes everyone happy. Share a biscuit today.
+  te: కాకి తిండి దొరికితే స్నేహితులను పిలుస్తుంది. పంచుకుంటే అందరికీ సంతోషం. ఈ రోజు ఒక బిస్కెట్ పంచుకో.
+  hi: कौआ खाना मिलने पर दोस्तों को बुलाता है। बाँटने से सब ख़ुश होते हैं। आज एक बिस्कुट बाँटकर देखो।
+ITEM crow
+  image: crow
+  en: Crow! It sits on the wall and watches everyone.
+  te: కాకి! గోడ మీద కూర్చుని అందరినీ చూస్తుంది.
+  hi: कौआ! दीवार पर बैठकर सबको देखता है।
+  accept-en: crow
+  accept-te: కాకి, కాకమ్మ, క్రో, kaaki, crow
+  accept-hi: कौआ, कौवा, क्रो, kauwa, crow
+ASK kaaki-finish [finish-it]
+  image: crow
+  en: Sing it in Telugu: Kaav kaav antu andarinee...?
+  te: కావ్ కావ్ అంటూ అందరినీ... ఏంటి? పాడు!
+  hi: काव काव अंटू अंदरिनी... क्या? गाओ!
+  answer: పిలిచింది
+  accept-en: pilichindi
+  accept-te: పిలిచింది, pilichindi
+  accept-hi: पिलिचिंदि, pilichindi
+ASK kaaki-call [listen-repeat]
+  en: Listen and call like the crow: caw, caw!
+  te: విని కాకిలా పిలువు: కావ్ కావ్!
+  hi: सुनो और कौए की तरह बुलाओ: काँव काँव!
+
+== LESSON 08: Ooyala (Chikuu original) ==
+SAY ooyala-1
+  image: rhyme-te-ooyala
+  en: The swing swung, it went forward,
+  te: ఊయల ఊగింది, ముందుకు వెళ్ళింది,
+  hi: झूला झूला, आगे गया,
+SAY ooyala-2
+  en: It came back, and the wind blew.
+  te: వెనక్కి వచ్చింది, గాలి వీచింది.
+  hi: पीछे आया, हवा चली।
+SAY ooyala-3
+  en: Up and up, almost touching the clouds,
+  te: పైకి పైకి ఊగి మబ్బును తాకబోయి,
+  hi: ऊपर ऊपर, बादल को छूने चला,
+SAY ooyala-4
+  en: It slowly stopped, full of laughter!
+  te: మెల్లగ ఆగింది, నవ్వులు పూసింది!
+  hi: धीरे से रुका, हँसी खिल उठी!
+ITEM swing
+  image: swing
+  en: Swing! Hold the ropes tight and go up, up.
+  te: ఊయల! తాళ్ళు గట్టిగా పట్టుకో, పైకి పైకి.
+  hi: झूला! रस्सियाँ कसकर पकड़ो और ऊपर ऊपर।
+  accept-en: swing
+  accept-te: ఊయల, ఉయ్యాల, స్వింగ్, ooyala, uyyala, swing
+  accept-hi: झूला, स्विंग, jhoola, swing
+ASK ooyala-finish [finish-it]
+  image: swing
+  en: Sing it in Telugu: Ooyala oogindi, munduku...?
+  te: ఊయల ఊగింది, ముందుకు... ఏంటి? పాడు!
+  hi: ऊयल ऊगिंदि, मुंदुकु... क्या? गाओ!
+  answer: వెళ్ళింది
+  accept-en: vellindi
+  accept-te: వెళ్ళింది, vellindi
+  accept-hi: वेळ्ळिंदि, vellindi
+ASK ooyala-sway [chikuu-says]
+  en: Chikuu says: sway forward and back like a swing!
+  te: చికూ చెప్తోంది: ఊయలలా ముందుకు, వెనక్కి ఊగు!
+  hi: चिकू कहता है: झूले की तरह आगे पीछे झूलो!
+
+== REVIEW: Finish the rhyme ==
+ASK rev-moon [finish-it]
+  image: moon
+  en: Sing it in Telugu: Chandamama raave, jaabilli...?
+  te: చందమామ రావే, జాబిల్లి... ఏంటి? పాడు!
+  hi: चंदमामा रावे, जाबिल्ली... क्या? गाओ!
+  answer: రావే
+  accept-en: raave, rave
+  accept-te: రావే, raave
+  accept-hi: रावे, raave
+ASK rev-rain [finish-it]
+  image: rain
+  en: Sing it in Telugu: Vaana vaana...?
+  te: వానా వానా... ఏంటి? పాడు!
+  hi: वाना वाना... क्या? गाओ!
+  answer: వల్లప్పా
+  accept-en: vallappa
+  accept-te: వల్లప్పా, వల్లప్ప, vallappa
+  accept-hi: वल्लप्पा, vallappa
+ASK rev-parrot [finish-it]
+  image: parrot
+  en: Sing it in Telugu: Chitti chilakamma, Amma...?
+  te: చిట్టి చిలకమ్మా, అమ్మ... ఏంటి? పాడు!
+  hi: चिट्टि चिलकम्मा, अम्मा... क्या? गाओ!
+  answer: కొట్టిందా
+  accept-en: kottinda
+  accept-te: కొట్టిందా, kottinda
+  accept-hi: कोट्टिंदा, kottinda
+ASK rev-goat [finish-it]
+  image: goat
+  en: Sing it in Telugu: Chinni meka pilla, tellani meka...?
+  te: చిన్ని మేక పిల్ల, తెల్లని మేక... ఏంటి? పాడు!
+  hi: चिन्नि मेका पिल्ला, तेल्लनि मेका... क्या? गाओ!
+  answer: పిల్ల
+  accept-en: pilla
+  accept-te: పిల్ల, pilla
+  accept-hi: पिल्ला, pilla

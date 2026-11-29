@@ -1,0 +1,266 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-christmas
+TITLE-EN: Christmas, the birthday of baby Jesus
+TITLE-TE: క్రిస్మస్, బాల యేసు పుట్టినరోజు పండుగ
+TITLE-HI: क्रिसमस, बाल यीशु के जन्म का त्योहार
+AGES: 3-8
+AREA: festivals
+MONTHS: dec
+DAY: fri
+TRADITION: christian
+REGION: all
+GOAL: The child can say that at Christmas, on 25 December, Christians celebrate the birth of Jesus, name Christmas things (the church, the Christmas star, the crib, the Christmas tree, plum cake and kulkuls, gifts, Santa Claus), and tell the gentle story of baby Jesus born in Bethlehem.
+ACTIVITIES: name-it which-one true-or-silly talk-time plan-it story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Christmas is always on 25 December. Many churches hold a midnight service on the night of 24 December (Christmas Eve). A few Orthodox churches keep Christmas on 7 January.
+  - Always speak of Jesus with respect: in Telugu "యేసు ప్రభువు" or "బాల యేసు", in Hindi "यीशु", "ईसा मसीह" or "बाल यीशु".
+  - Santa Claus is a fun custom, not part of the Bible story. Let each family decide what they tell their children about Santa; never tell a child that Santa is or is not real.
+  - In India: Kerala families bake plum cake, Goan families make kulkuls and other sweets (kuswar), homes hang paper stars and build a crib, and carol singers go from house to house. Talk about "Christian families", never as better than another festival. Community check needed before this goes to children.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Christmas is coming ==
+SAY intro
+  en: Stars are shining outside the houses and the trees are full of lights. Christmas is coming. Shall we see what it is about?
+  te: ఇళ్ళ బయట నక్షత్రాలు మెరుస్తున్నాయి, చెట్లు దీపాలతో నిండిపోయాయి. క్రిస్మస్ వస్తోంది. ఏంటో చూద్దామా?
+  hi: घरों के बाहर तारे चमक रहे हैं और पेड़ रोशनी से भरे हैं। क्रिसमस आ रहा है। चलो, देखें यह क्या है?
+KIND cheer
+  en: You remembered that so well. Even the little star on the tree is shining for you.
+  te: నువ్వు చాలా బాగా గుర్తు పెట్టుకున్నావు. చెట్టు మీద చిన్న నక్షత్రం కూడా నీ కోసమే మెరుస్తోంది.
+  hi: तुम्हें यह बहुत अच्छी तरह याद रहा। पेड़ का छोटा तारा भी तुम्हारे लिए चमक रहा है।
+KIND retry
+  en: Hmm, let us look again. What colour is it, and what shape?
+  te: హ్మ్, మళ్ళీ చూద్దాం. ఇది ఏ రంగు, ఏ ఆకారం?
+  hi: हम्म, फिर से देखते हैं। यह किस रंग का है और किस आकार का?
+
+== LESSON 01: What is Christmas? ==
+SAY l1-what
+  en: Christmas is a happy Christian festival. At Christmas, Christians celebrate the birth of Jesus.
+  te: క్రిస్మస్ క్రైస్తవుల సంతోషాల పండుగ. క్రిస్మస్ రోజు క్రైస్తవులు యేసు ప్రభువు పుట్టుకను జరుపుకుంటారు.
+  hi: क्रिसमस ईसाइयों का खुशियों भरा त्योहार है। क्रिसमस पर ईसाई लोग यीशु का जन्म मनाते हैं।
+SAY l1-when
+  en: Christmas comes every year on the 25th of December, in the cool winter. People smile and say, "Merry Christmas!"
+  te: క్రిస్మస్ ప్రతి ఏడాది డిసెంబర్ ఇరవై ఐదున, చలికాలంలో వస్తుంది. అందరూ నవ్వుతూ "మెర్రీ క్రిస్మస్!" అంటారు.
+  hi: क्रिसमस हर साल पच्चीस दिसंबर को, ठंडी सर्दियों में आता है। लोग मुस्कुराकर कहते हैं, "मेरी क्रिसमस!"
+SAY l1-who
+  en: Christian families all over India and the world celebrate Christmas. Friends and neighbours join in the joy.
+  te: భారతదేశమంతా, ప్రపంచమంతా క్రైస్తవ కుటుంబాలు క్రిస్మస్ జరుపుకుంటారు. స్నేహితులు, ఇరుగుపొరుగు వాళ్ళు కూడా ఆ ఆనందంలో పాల్గొంటారు.
+  hi: पूरे भारत और पूरी दुनिया में ईसाई परिवार क्रिसमस मनाते हैं। दोस्त और पड़ोसी भी इस खुशी में शामिल होते हैं।
+ITEM church
+  image: church
+  en: This is a church. At Christmas, families come here to pray and sing carols, happy songs about baby Jesus.
+  te: ఇది చర్చి. క్రిస్మస్‌కి కుటుంబాలు ఇక్కడికి వచ్చి ప్రార్థన చేస్తారు, బాల యేసు గురించి సంతోషంగా క్యారల్ పాటలు పాడతారు.
+  hi: यह चर्च है। क्रिसमस पर परिवार यहाँ प्रार्थना करने और कैरल, यानी बाल यीशु के खुशी भरे गीत, गाने आते हैं।
+  accept-en: church, chapel, cathedral, girija
+  accept-te: చర్చి, చర్చ్, దేవాలయం, గుడి, church, charchi
+  accept-hi: चर्च, गिरजाघर, गिरजा, church, girja
+ITEM christmas-star
+  image: christmas-star
+  en: This is a Christmas star. Families hang big paper stars with a light inside outside their homes.
+  te: ఇది క్రిస్మస్ నక్షత్రం. కుటుంబాలు లోపల దీపం ఉన్న పెద్ద కాగితపు నక్షత్రాలను ఇళ్ళ బయట వేలాడదీస్తారు.
+  hi: यह क्रिसमस का तारा है। परिवार अंदर बत्ती वाले बड़े कागज़ के तारे घरों के बाहर टाँगते हैं।
+  accept-en: star, christmas star, paper star, lantern, star lantern
+  accept-te: నక్షత్రం, చుక్క, క్రిస్మస్ నక్షత్రం, స్టార్, nakshatram, chukka, star
+  accept-hi: तारा, सितारा, क्रिसमस तारा, स्टार, tara, sitara, star
+ITEM christmas-crib
+  image: christmas-crib
+  en: This is a crib, a little model of the stable where baby Jesus was born, with Mary, Joseph and the animals.
+  te: ఇది క్రిస్మస్ పశువుల పాక, అంటే బాల యేసు పుట్టిన పాకకి చిన్న నమూనా. అందులో మరియ, యోసేపు, జంతువులు ఉంటారు.
+  hi: यह क्रिब है, उस पशुशाला का छोटा-सा नमूना जहाँ बाल यीशु का जन्म हुआ था, साथ में मरियम, यूसुफ़ और जानवर।
+  accept-en: crib, nativity, nativity scene, manger, stable, baby jesus
+  accept-te: పశువుల పాక, పాక, క్రిబ్, బాల యేసు, crib, paka
+  accept-hi: क्रिब, चरनी, पशुशाला, बाल यीशु, crib
+ITEM christmas-tree
+  image: christmas-tree
+  en: This is a Christmas tree, decorated with shiny balls, bells, lights and a star on top.
+  te: ఇది క్రిస్మస్ చెట్టు. మెరిసే బంతులు, గంటలు, దీపాలు, పైన నక్షత్రంతో అలంకరించారు.
+  hi: यह क्रिसमस ट्री है, चमकीली गेंदों, घंटियों, रोशनी और ऊपर एक तारे से सजा हुआ।
+  accept-en: christmas tree, tree, xmas tree, decorated tree, pine tree
+  accept-te: క్రిస్మస్ చెట్టు, చెట్టు, క్రిస్మస్ ట్రీ, chettu, tree
+  accept-hi: क्रिसमस ट्री, पेड़, ट्री, सजा हुआ पेड़, ped, tree
+ITEM christmas-cake
+  image: christmas-cake
+  en: This is Christmas plum cake, with kulkuls, little curly sweets from Goa. Families share them with friends and neighbours.
+  te: ఇది క్రిస్మస్ ప్లమ్ కేకు, పక్కన గోవాలో చేసే చిన్న చుట్టల్లాంటి కుల్‌కుల్ తీపులు. కుటుంబాలు వీటిని స్నేహితులతో, ఇరుగుపొరుగుతో పంచుకుంటారు.
+  hi: यह क्रिसमस का प्लम केक है, साथ में गोवा की छोटी घुमावदार मिठाई, कुलकुल। परिवार इन्हें दोस्तों और पड़ोसियों के साथ बाँटते हैं।
+  accept-en: cake, plum cake, christmas cake, sweets, kulkuls, kulkul
+  accept-te: కేకు, కేక్, ప్లమ్ కేకు, స్వీట్లు, తీపి, కుల్‌కుల్, cake, sweets
+  accept-hi: केक, प्लम केक, क्रिसमस केक, मिठाई, कुलकुल, cake
+ITEM gift-box
+  image: gift-box
+  en: This is a gift. At Christmas, people give gifts to family and friends, and help people in need.
+  te: ఇది బహుమతి. క్రిస్మస్‌కి కుటుంబానికి, స్నేహితులకి బహుమతులు ఇస్తారు, అవసరమైన వాళ్ళకి సాయం చేస్తారు.
+  hi: यह तोहफ़ा है। क्रिसमस पर लोग परिवार और दोस्तों को तोहफ़े देते हैं और ज़रूरतमंदों की मदद करते हैं।
+  accept-en: gift, gifts, present, presents, gift box, box
+  accept-te: బహుమతి, బహుమతులు, గిఫ్ట్, కానుక, bahumati, gift
+  accept-hi: तोहफ़ा, तोहफ़े, उपहार, गिफ़्ट, tohfa, gift
+ITEM santa-claus
+  image: santa-claus
+  en: This is Santa Claus, a jolly grandpa with a red coat and a white beard. In stories, he brings gifts. He is a fun Christmas custom.
+  te: ఈయన శాంటా క్లాజ్, ఎర్ర కోటు, తెల్ల గడ్డంతో సరదా తాతయ్య. కథల్లో ఈయన బహుమతులు తెస్తారు. ఇది క్రిస్మస్ సరదా ఆచారం.
+  hi: ये सांता क्लॉज़ हैं, लाल कोट और सफ़ेद दाढ़ी वाले हँसमुख बाबा। कहानियों में ये तोहफ़े लाते हैं। यह क्रिसमस का एक मज़ेदार रिवाज़ है।
+  accept-en: santa, santa claus, father christmas, christmas tata, christmas grandpa
+  accept-te: శాంటా, శాంటా క్లాజ్, క్రిస్మస్ తాత, క్రిస్మస్ తాతయ్య, santa, christmas tata
+  accept-hi: सांता, सांता क्लॉज़, क्रिसमस बाबा, सांता बाबा, santa
+ASK l1-name [name-it]
+  image: christmas-tree
+  en: What is this? It is decorated with lights and has a star on top.
+  te: ఇది ఏమిటి? దీన్ని దీపాలతో అలంకరించారు, పైన నక్షత్రం ఉంది.
+  hi: यह क्या है? यह रोशनी से सजा है और इसके ऊपर एक तारा है।
+  answer: christmas tree
+ASK l1-which [which-one]
+  en: Which one is the crib, with Mary, Joseph and the animals? Show me.
+  te: మరియ, యోసేపు, జంతువులతో ఉన్న క్రిస్మస్ పశువుల పాక ఏది? చూపించు.
+  hi: मरियम, यूसुफ़ और जानवरों वाला क्रिब कौन-सा है? दिखाओ।
+  answer: christmas-crib
+  options: gift-box, christmas-crib, christmas-cake
+ASK l1-tos [true-or-silly]
+  en: Christmas comes on the 25th of December. True, or silly?
+  te: క్రిస్మస్ డిసెంబర్ ఇరవై ఐదున వస్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: क्रिसमस पच्चीस दिसंबर को आता है। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What we do at Christmas ==
+SAY l2-ready
+  en: Before Christmas, families clean and decorate their homes, hang a star outside, and build a little crib.
+  te: క్రిస్మస్ ముందు కుటుంబాలు ఇళ్ళు శుభ్రం చేసి అలంకరిస్తారు, బయట నక్షత్రం వేలాడదీస్తారు, చిన్న పశువుల పాక కడతారు.
+  hi: क्रिसमस से पहले परिवार घर साफ़ करके सजाते हैं, बाहर तारा टाँगते हैं और एक छोटा-सा क्रिब बनाते हैं।
+SAY l2-church
+  en: On Christmas Eve night or Christmas morning, families wear new clothes and go to church to pray and sing.
+  te: క్రిస్మస్ ముందు రాత్రి గానీ క్రిస్మస్ పొద్దున్న గానీ కుటుంబాలు కొత్త బట్టలు వేసుకుని చర్చికి వెళ్ళి ప్రార్థన చేసి పాటలు పాడతారు.
+  hi: क्रिसमस से पहले की रात या क्रिसमस की सुबह परिवार नए कपड़े पहनकर चर्च जाते हैं, प्रार्थना करते हैं और गीत गाते हैं।
+SAY l2-carols
+  en: Carol singers go from house to house, singing happy songs about baby Jesus. Sometimes Santa Claus walks with them.
+  te: క్యారల్ పాటలు పాడేవాళ్ళు ఇంటింటికీ వెళ్ళి బాల యేసు గురించి సంతోషంగా పాటలు పాడతారు. ఒక్కోసారి శాంటా క్లాజ్ కూడా వాళ్ళతో వస్తారు.
+  hi: कैरल गाने वाले घर-घर जाकर बाल यीशु के बारे में खुशी के गीत गाते हैं। कभी-कभी सांता क्लॉज़ भी उनके साथ चलते हैं।
+SAY l2-sweets
+  en: In Kerala, families bake rich plum cake. In Goa, they make kulkuls and other sweets. They send plates of sweets to neighbours.
+  te: కేరళలో కుటుంబాలు ప్లమ్ కేకు చేస్తారు. గోవాలో కుల్‌కుల్, ఇంకా ఎన్నో తీపులు చేస్తారు. ఇరుగుపొరుగు వాళ్ళకి స్వీట్ల పళ్ళాలు పంపుతారు.
+  hi: केरल में परिवार प्लम केक बनाते हैं। गोवा में कुलकुल और दूसरी मिठाइयाँ बनती हैं। पड़ोसियों को मिठाई की थालियाँ भेजी जाती हैं।
+SAY l2-give
+  en: Christmas is a time of giving. People give gifts, and they help people who are poor, sick or alone.
+  te: క్రిస్మస్ ఇచ్చే సమయం. బహుమతులు ఇస్తారు, పేదవాళ్ళకి, జబ్బుపడినవాళ్ళకి, ఒంటరిగా ఉన్నవాళ్ళకి సాయం చేస్తారు.
+  hi: क्रिसमस देने का समय है। लोग तोहफ़े देते हैं, और गरीब, बीमार या अकेले लोगों की मदद करते हैं।
+ASK l2-talk [talk-time]
+  en: Imagine a Christmas tree, still bare. What would you hang on it? Tell me.
+  te: ఇంకా ఖాళీగా ఉన్న క్రిస్మస్ చెట్టుని ఊహించుకో. దాని మీద నువ్వు ఏం వేలాడదీస్తావు? చెప్పు.
+  hi: सोचो, एक क्रिसमस ट्री अभी खाली है। उस पर तुम क्या टाँगना चाहोगे? बताओ।
+  ideas: a star on top, coloured balls, bells, little lights, paper chains, small angels, candy sticks, cotton for snow, a paper heart; any idea is a good answer; ask what colour the star will be
+ASK l2-plan [plan-it]
+  en: It is Christmas morning. Getting dressed, going to church, sharing cake with neighbours. What comes first?
+  te: క్రిస్మస్ పొద్దున్న. తయారవడం, చర్చికి వెళ్ళడం, ఇరుగుపొరుగుతో కేకు పంచుకోవడం. ముందు ఏది?
+  hi: क्रिसमस की सुबह है। तैयार होना, चर्च जाना, पड़ोसियों के साथ केक बाँटना। सबसे पहले क्या?
+  answer: get dressed
+  options: get dressed, go to church, share cake
+  ideas: get dressed first, then go to church, then share cake with neighbours
+
+== STORY: fest-christmas-bethlehem ==
+TITLE-EN: Baby Jesus is born
+TITLE-TE: బాల యేసు పుట్టుక
+TITLE-HI: बाल यीशु का जन्म
+AGES: 3-8
+VALUE: love and welcome; joy at a new baby; giving
+SOURCE: Gospels of Luke and Matthew, retold
+PAGE 01
+  image: fest-christmas-bethlehem-p01
+  en: Long ago, Mary and Joseph made a long journey to a small town called Bethlehem. Mary was going to have a baby very soon.
+  te: చాలా కాలం క్రితం మరియ, యోసేపు బేత్లెహేము అనే చిన్న ఊరికి చాలా దూరం ప్రయాణం చేశారు. మరియకి త్వరలోనే బిడ్డ పుట్టబోతున్నాడు.
+  hi: बहुत समय पहले, मरियम और यूसुफ़ ने बेथलेहेम नाम के छोटे-से नगर तक लंबी यात्रा की। मरियम की गोद में बहुत जल्दी एक बच्चा आने वाला था।
+PAGE 02
+  image: fest-christmas-bethlehem-p02
+  en: The town was full of people. Mary and Joseph looked for a place to sleep, but everywhere they heard, "Sorry, there is no room here."
+  te: ఊరంతా జనాలతో నిండిపోయింది. మరియ, యోసేపు పడుకోవడానికి చోటు వెతికారు, కానీ ప్రతి చోటా "క్షమించండి, ఇక్కడ చోటు లేదు" అనే మాటే వినిపించింది.
+  hi: नगर लोगों से भरा हुआ था। मरियम और यूसुफ़ ने सोने की जगह ढूँढी, पर हर जगह उन्हें यही सुनने को मिला, "माफ़ कीजिए, यहाँ जगह नहीं है।"
+PAGE 03
+  image: fest-christmas-bethlehem-p03
+  en: At last they found a stable, where cows, donkeys and sheep slept. It was simple, but it was warm and quiet.
+  te: చివరికి వాళ్ళకి ఆవులు, గాడిదలు, గొర్రెలు పడుకునే పశువుల పాక దొరికింది. అది సాదాసీదాగా ఉంది, కానీ వెచ్చగా, నిశ్శబ్దంగా ఉంది.
+  hi: आख़िर उन्हें एक पशुशाला मिली, जहाँ गायें, गधे और भेड़ें सोती थीं। वह सादी थी, पर गर्म और शांत थी।
+PAGE 04
+  image: fest-christmas-bethlehem-p04
+  en: That night, baby Jesus was born. Mary wrapped him in soft cloth and laid him in a manger, the box that holds hay for the animals.
+  te: ఆ రాత్రి బాల యేసు పుట్టారు. మరియ ఆయనను మెత్తటి బట్టలో చుట్టి, పశువులకి గడ్డి పెట్టే తొట్టిలో పడుకోబెట్టింది.
+  hi: उसी रात बाल यीशु का जन्म हुआ। मरियम ने उन्हें नरम कपड़े में लपेटा और चरनी में लिटा दिया, यानी उस डिब्बे में जिसमें जानवरों का चारा रखा जाता है।
+PAGE 05
+  image: fest-christmas-bethlehem-p05
+  en: In the fields nearby, shepherds were watching their sheep. An angel brought them good news: "A special baby is born!" The shepherds hurried to see him.
+  te: దగ్గర్లోని పొలాల్లో గొర్రెల కాపరులు తమ గొర్రెలను కాస్తున్నారు. ఒక దేవదూత వాళ్ళకి శుభవార్త చెప్పాడు: "ఒక ప్రత్యేకమైన బిడ్డ పుట్టాడు!" కాపరులు ఆ బిడ్డను చూడటానికి గబగబా వెళ్ళారు.
+  hi: पास के खेतों में चरवाहे अपनी भेड़ों की रखवाली कर रहे थे। एक स्वर्गदूत ने उन्हें खुशखबरी दी: "एक खास बच्चे का जन्म हुआ है!" चरवाहे जल्दी से उसे देखने गए।
+PAGE 06
+  image: fest-christmas-bethlehem-p06
+  en: Far away in the east, wise men saw a bright new star in the sky. They followed the star for many days, carrying gifts.
+  te: దూరంగా తూర్పు దేశంలో జ్ఞానులు ఆకాశంలో ఒక కొత్త, ప్రకాశవంతమైన నక్షత్రాన్ని చూశారు. కానుకలు తీసుకుని ఎన్నో రోజులు ఆ నక్షత్రం వెంట ప్రయాణం చేశారు.
+  hi: दूर पूरब में ज्ञानियों ने आसमान में एक नया, चमकीला तारा देखा। वे तोहफ़े लेकर कई दिनों तक उस तारे के पीछे-पीछे चले।
+PAGE 07
+  image: fest-christmas-bethlehem-p07
+  en: The star led them to the child Jesus. They bowed and gave him gold, frankincense and myrrh. Every Christmas, Christians remember this with a star and a crib.
+  te: ఆ నక్షత్రం వాళ్ళని బాల యేసు దగ్గరికి తీసుకెళ్ళింది. వాళ్ళు నమస్కరించి బంగారం, సాంబ్రాణి, బోళం కానుకలుగా ఇచ్చారు. ప్రతి క్రిస్మస్‌కి క్రైస్తవులు నక్షత్రం, పశువుల పాకతో దీన్ని గుర్తు చేసుకుంటారు.
+  hi: तारा उन्हें बालक यीशु तक ले गया। उन्होंने सिर झुकाया और सोना, लोबान और गंधरस भेंट किए। हर क्रिसमस पर ईसाई लोग तारे और क्रिब से यह याद करते हैं।
+ASK cb-stay [story-ask]
+  en: Where did Mary and Joseph stay when there was no room?
+  te: చోటు దొరకనప్పుడు మరియ, యోసేపు ఎక్కడ ఉన్నారు?
+  hi: जगह न मिलने पर मरियम और यूसुफ़ कहाँ रुके?
+  answer: stable
+  accept-en: stable, a stable, cowshed, shed, barn, with the animals, manger
+  accept-te: పశువుల పాక, పాక, పశువుల కొట్టం, కొట్టం, paka, stable
+  accept-hi: पशुशाला, गौशाला, अस्तबल, चरनी, जानवरों के पास, gaushala, stable
+ASK cb-star [story-ask]
+  en: What did the wise men follow?
+  te: జ్ఞానులు దేని వెంట వెళ్ళారు?
+  hi: ज्ञानी किसके पीछे-पीछे चले?
+  answer: star
+  accept-en: star, a star, the star, bright star, new star
+  accept-te: నక్షత్రం, చుక్క, కొత్త నక్షత్రం, nakshatram, star
+  accept-hi: तारा, तारे, सितारा, चमकीला तारा, tara, star
+ASK cb-why [story-why]
+  en: The wise men travelled a long way to bring gifts to baby Jesus. Why do you think they did that?
+  te: జ్ఞానులు బాల యేసుకి కానుకలు ఇవ్వడానికి చాలా దూరం ప్రయాణం చేశారు. ఎందుకు అలా చేశారని నువ్వు అనుకుంటున్నావు?
+  hi: ज्ञानी बाल यीशु को तोहफ़े देने के लिए बहुत दूर से चलकर गए। तुम्हें क्या लगता है, उन्होंने ऐसा क्यों किया?
+  ideas: they were happy he was born; to show love and respect; gifts welcome a new baby; giving makes people happy; that is why people give gifts at Christmas too
+CHILD-ASKS cb-q-santa
+  q-en: Is Santa Claus in the story of baby Jesus?
+  q-te: బాల యేసు కథలో శాంటా క్లాజ్ ఉంటారా?
+  q-hi: क्या बाल यीशु की कहानी में सांता क्लॉज़ हैं?
+  a-en: No, Santa Claus is not in that story. Santa is a fun Christmas custom that grew later from stories of a kind man, Saint Nicholas, who gave gifts to children.
+  a-te: లేదు, ఆ కథలో శాంటా క్లాజ్ లేరు. శాంటా తర్వాత కాలంలో వచ్చిన సరదా క్రిస్మస్ ఆచారం. పిల్లలకి బహుమతులు ఇచ్చిన సెయింట్ నికోలస్ అనే దయగల మనిషి కథల నుండి ఇది పుట్టింది.
+  a-hi: नहीं, उस कहानी में सांता क्लॉज़ नहीं हैं। सांता क्रिसमस का एक मज़ेदार रिवाज़ है, जो बाद में संत निकोलस नाम के एक दयालु इंसान की कहानियों से बना, जो बच्चों को तोहफ़े देते थे।
+CHILD-ASKS cb-q-star
+  q-en: Why is there a star on top of the Christmas tree?
+  q-te: క్రిస్మస్ చెట్టు పైన నక్షత్రం ఎందుకు ఉంటుంది?
+  q-hi: क्रिसमस ट्री के ऊपर तारा क्यों होता है?
+  a-en: The star reminds Christians of the bright star that led the wise men to baby Jesus. The paper stars outside homes remind us of it too.
+  a-te: జ్ఞానులను బాల యేసు దగ్గరికి తీసుకెళ్ళిన ప్రకాశవంతమైన నక్షత్రాన్ని అది క్రైస్తవులకి గుర్తు చేస్తుంది. ఇళ్ళ బయట వేలాడే కాగితపు నక్షత్రాలు కూడా అదే గుర్తు చేస్తాయి.
+  a-hi: वह तारा ईसाइयों को उस चमकीले तारे की याद दिलाता है जो ज्ञानियों को बाल यीशु तक ले गया था। घरों के बाहर टँगे कागज़ के तारे भी यही याद दिलाते हैं।
+CHILD-ASKS cb-q-birthday
+  q-en: Is Christmas Jesus's birthday?
+  q-te: క్రిస్మస్ యేసు ప్రభువు పుట్టినరోజా?
+  q-hi: क्या क्रिसमस यीशु का जन्मदिन है?
+  a-en: Yes. At Christmas, Christians celebrate the birth of Jesus with joy, like a big birthday party, with songs, cake and gifts.
+  a-te: అవును. క్రిస్మస్‌కి క్రైస్తవులు యేసు ప్రభువు పుట్టుకను సంతోషంగా జరుపుకుంటారు, పాటలు, కేకు, బహుమతులతో పెద్ద పుట్టినరోజు పార్టీలా.
+  a-hi: हाँ। क्रिसमस पर ईसाई लोग यीशु का जन्म खुशी से मनाते हैं, गीतों, केक और तोहफ़ों के साथ, जैसे बड़ी जन्मदिन की पार्टी।
+CONTEXT:
+The Christmas story from the Bible, retold gently for young children. Mary and Joseph travel to the small town of Bethlehem, where Mary is soon to have a baby. The town is crowded and there is no room for them where travellers stay, so they rest in a simple stable with the animals. That night baby Jesus is born; Mary wraps him in cloth and lays him in a manger, the box that holds the animals' hay. Nearby, shepherds watching their sheep hear the good news from an angel and hurry to see the baby. Far away, wise men see a bright new star and follow it, bringing gifts of gold, frankincense and myrrh. Christians remember this each Christmas with the star and the crib. The value is love, welcome, joy at a new baby and giving. Words to use: Mary, Joseph, Bethlehem, stable, manger, baby Jesus, shepherds, angel, star, wise men, gifts. Topics to avoid: King Herod and the danger to babies; arguing about beliefs; comparing religions; saying whether Santa Claus is real. Speak of Jesus with respect: in Telugu "యేసు ప్రభువు" or "బాల యేసు", in Hindi "यीशु" or "बाल यीशु". Community check needed: a Christian community member should review the wording, especially the Telugu and Hindi names (మరియ, యోసేపు, బేత్లెహేము; मरियम, यूसुफ़, बेथलेहेम) and the gift names.
+changed: the accounts of Luke (the journey, no room, the manger, the shepherds and the angel) and Matthew (the star, the wise men and their gifts) are joined into one short story; Matthew says the wise men came later, to a house, and this retelling only says "the star led them to the child Jesus"; the census, King Herod and the escape to Egypt are left out; the animals in the stable come from Christian tradition, not from the Gospel words.
+
+== REVIEW: Christmas ==
+ASK r-name [name-it]
+  image: christmas-star
+  en: What is this? Families hang it outside their homes at Christmas.
+  te: ఇది ఏమిటి? క్రిస్మస్‌కి కుటుంబాలు దీన్ని ఇళ్ళ బయట వేలాడదీస్తారు.
+  hi: यह क्या है? क्रिसमस पर परिवार इसे घरों के बाहर टाँगते हैं।
+  answer: star
+ASK r-which [which-one]
+  en: Which one is the Christmas cake? Show me!
+  te: క్రిస్మస్ కేకు ఏది? చూపించు!
+  hi: क्रिसमस केक कौन-सा है? दिखाओ!
+  answer: christmas-cake
+  options: santa-claus, christmas-cake, church
+ASK r-tos [true-or-silly]
+  en: Surya says Christmas comes in the hot summer, in May. True, or silly?
+  te: సూర్య అంటున్నాడు, క్రిస్మస్ మే నెలలో, ఎండాకాలంలో వస్తుందని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि क्रिसमस मई में, गरम गर्मियों में आता है। सच है या सिल्ली बात?
+  answer: silly
+ASK r-talk [talk-time]
+  en: Who would you like to say "Merry Christmas" to? Tell me. You could say it to a neighbour tomorrow.
+  te: ఎవరికి "మెర్రీ క్రిస్మస్" చెప్పాలని నీకు అనిపిస్తుంది? చెప్పు. రేపు పక్కింటి వాళ్ళకి చెప్పొచ్చు.
+  hi: तुम्हारा मन किसे "मेरी क्रिसमस" कहने का है? बताओ। कल किसी पड़ोसी से भी बोलना।
+  ideas: Christian friends, classmates, neighbours, teachers, family, grandparents; wishing friends on their festival is a kind thing to do

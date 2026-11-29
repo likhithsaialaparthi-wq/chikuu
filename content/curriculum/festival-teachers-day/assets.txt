@@ -1,0 +1,85 @@
+# Assets for festival-teachers-day. Format: ../README.txt
+
+IMAGE teacher
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a woman teacher holding a book beside a blackboard, smiling, plain light background
+
+IMAGE thank-you-card
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a folded handmade card drawn with crayons: a sun, a flower and "Thank you, Teacher!" in a child's big letters, a few crayons beside it, plain light background
+
+IMAGE flower
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one big marigold or hibiscus flower on a green stem with leaves, plain light background
+
+IMAGE radhakrishnan
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a respectful portrait of Dr Sarvepalli Radhakrishnan as an older man in his white turban and long coat, kind calm face, plain light background (real photo: public-domain photo from Wikimedia Commons, note the source)
+
+IMAGE student-teacher
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: an older schoolgirl in uniform, about 14, standing at a blackboard and teaching, little children at desks listening and smiling, a teacher watching proudly from the side (real photo: free-licence site with clear consent, note the source)
+
+IMAGE classroom
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian school classroom with children at desks and a blackboard
+
+IMAGE blackboard
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a green or black school blackboard on a wall with a few white chalk letters and a duster, plain light background
+
+IMAGE fest-teachers-radhakrishnan-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a small South Indian town about 1888 with a hill temple in the distance, a simple tiled house, a mother holding a newborn baby boy, father smiling, gentle bright storybook style
+
+IMAGE fest-teachers-radhakrishnan-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a thin little boy in a white shirt and shorts sitting under a tree reading a big book, more books stacked beside him, gentle bright storybook style
+
+IMAGE fest-teachers-radhakrishnan-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: young Radhakrishnan in a white turban and long coat teaching a college class, pointing kindly to the blackboard, students listening with bright faces, gentle bright storybook style
+
+IMAGE fest-teachers-radhakrishnan-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: happy college students pulling a horse-less carriage decorated with flowers along a road towards a small railway station, Radhakrishnan sitting in it, moved and smiling, gentle bright storybook style
+
+IMAGE fest-teachers-radhakrishnan-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: older Radhakrishnan in his white turban standing in front of the grand Rashtrapati Bhavan building with the Indian flag, smiling gently, gentle bright storybook style
+
+IMAGE fest-teachers-radhakrishnan-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: students and friends gathered around older Radhakrishnan with flowers, he raising one hand kindly and smiling as he speaks, a calendar page showing 5 September, gentle bright storybook style
+
+IMAGE fest-teachers-radhakrishnan-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: a present-day Indian classroom: children giving handmade cards and flowers to their smiling teacher, "Thank you, Teacher!" written on the blackboard, gentle bright storybook style

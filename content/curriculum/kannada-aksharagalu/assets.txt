@@ -1,0 +1,757 @@
+# Assets for kannada-aksharagalu. Format: ../README.txt
+
+IMAGE kn-letter-a
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಅ, drawn big and clear in one bright colour
+
+IMAGE mother
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian mother in a saree, smiling
+
+IMAGE kn-letter-aa
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಆ, drawn big and clear in one bright colour
+
+IMAGE elephant
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian elephant
+
+IMAGE kn-letter-i
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಇ, drawn big and clear in one bright colour
+
+IMAGE mouse
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small grey mouse
+
+IMAGE kn-letter-ii
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಈ, drawn big and clear in one bright colour
+
+IMAGE onion
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one onion, fresh and easy to recognise, plain light background
+
+IMAGE kn-letter-u
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಉ, drawn big and clear in one bright colour
+
+IMAGE salt
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small bowl of white salt crystals with a tiny spoon, plain light background
+
+IMAGE kn-letter-uu
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಊ, drawn big and clear in one bright colour
+
+IMAGE banana-leaf-meal
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a South Indian meal served on a green banana leaf: rice, sambar, vegetables and a sweet, plain light background
+
+IMAGE kn-letter-ru
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಋ, drawn big and clear in one bright colour
+
+IMAGE sage
+  kind: card
+  graphic: yes
+  real: no
+  shows: a kind old Indian sage with a white beard, sitting under a tree
+
+IMAGE kn-letter-e
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಎ, drawn big and clear in one bright colour
+
+IMAGE leaf
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one big green leaf, plain light background Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE kn-letter-ee
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಏ, drawn big and clear in one bright colour
+
+IMAGE ladder
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a wooden ladder leaning against a wall, plain light background
+
+IMAGE kn-letter-ai
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಐ, drawn big and clear in one bright colour
+
+IMAGE number-5
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 5 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE kn-letter-o
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಒ, drawn big and clear in one bright colour
+
+IMAGE camel
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a camel standing in the desert
+
+IMAGE kn-letter-oo
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಓ, drawn big and clear in one bright colour
+
+IMAGE action-read
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, reading a picture book, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE kn-letter-au
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಔ, drawn big and clear in one bright colour
+
+IMAGE medicine
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small medicine bottle with a spoon
+
+IMAGE kn-letter-am
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಅಂ, drawn big and clear in one bright colour
+
+IMAGE shop
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small Indian street shop with jars of sweets
+
+IMAGE kn-letter-ah
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಅಃ, drawn big and clear in one bright colour
+
+IMAGE kn-letter-ka
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಕ, drawn big and clear in one bright colour
+
+IMAGE frog
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a green frog sitting on a leaf
+
+IMAGE kn-letter-ga
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಗ, drawn big and clear in one bright colour
+
+IMAGE clock
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round wall clock with big clear numbers and two hands, plain light background
+
+IMAGE kn-letter-cha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಚ, drawn big and clear in one bright colour
+
+IMAGE spoon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel spoon
+
+IMAGE kn-letter-ja
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಜ, drawn big and clear in one bright colour
+
+IMAGE braid
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian girl seen from the back with one long black braid tied with a ribbon, plain light background
+
+IMAGE kn-letter-kha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಖ, drawn big and clear in one bright colour
+
+IMAGE dates
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small bowl of brown dates
+
+IMAGE kn-letter-gha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಘ, drawn big and clear in one bright colour
+
+IMAGE bell
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian school bell, a brass hand bell or a hanging bell, plain light background
+
+IMAGE kn-letter-chha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಛ, drawn big and clear in one bright colour
+
+IMAGE umbrella
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open umbrella
+
+IMAGE kn-letter-jha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಝ, drawn big and clear in one bright colour
+
+IMAGE waterfall
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small waterfall falling over rocks in a green forest
+
+IMAGE kn-letter-tta
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಟ, drawn big and clear in one bright colour
+
+IMAGE ram
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a strong ram with big curled horns, whole body, side view, plain light background
+
+IMAGE kn-letter-dda
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಡ, drawn big and clear in one bright colour
+
+IMAGE box
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a closed cardboard box
+
+IMAGE kn-letter-nna
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಣ, drawn big and clear in one bright colour
+
+IMAGE arrow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one arrow
+
+IMAGE kn-letter-ta
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ತ, drawn big and clear in one bright colour
+
+IMAGE vegetable-basket
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a basket of vegetables: carrot, brinjal, cabbage, tomato, plain background (real photo: free-licence site, note the source)
+
+IMAGE kn-letter-tha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಥ, drawn big and clear in one bright colour
+
+IMAGE chariot
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a decorated wooden temple chariot
+
+IMAGE kn-letter-da
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ದ, drawn big and clear in one bright colour
+
+IMAGE cow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white Indian cow standing in a village
+
+IMAGE kn-letter-dha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಧ, drawn big and clear in one bright colour
+
+IMAGE flag
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the Indian national flag on a pole
+
+IMAGE kn-letter-na
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ನ, drawn big and clear in one bright colour
+
+IMAGE peacock
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a peacock with its tail open
+
+IMAGE kn-letter-pa
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಪ, drawn big and clear in one bright colour
+
+IMAGE kite
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a colourful kite
+
+IMAGE kn-letter-pha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಫ, drawn big and clear in one bright colour
+
+IMAGE fruit-basket
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a basket of mixed fruits
+
+IMAGE kn-letter-ba
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಬ, drawn big and clear in one bright colour
+
+IMAGE bangles
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a stack of bangles in a red, green, red, green pattern on a wrist, plain background (real photo: free-licence site, note the source)
+
+IMAGE kn-letter-bha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಭ, drawn big and clear in one bright colour
+
+IMAGE paddy
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bunch of golden paddy (rice plants with grain) in a green field
+
+IMAGE kn-letter-ma
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಮ, drawn big and clear in one bright colour
+
+IMAGE house
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small Indian house with a door and two windows
+
+IMAGE kn-letter-ya
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಯ, drawn big and clear in one bright colour
+
+IMAGE yakshagana
+  kind: card
+  graphic: yes
+  real: no
+  shows: a Yakshagana dancer from Karnataka in a tall shining crown, bright face paint and a colourful costume, smiling, plain background
+
+IMAGE kn-letter-ra
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ರ, drawn big and clear in one bright colour
+
+IMAGE road
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a clean village road with green trees on both sides, a cyclist far away
+
+IMAGE kn-letter-la
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಲ, drawn big and clear in one bright colour
+
+IMAGE laddu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: three round yellow laddus on a plate
+
+IMAGE kn-letter-va
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ವ, drawn big and clear in one bright colour
+
+IMAGE vada
+  kind: card
+  graphic: yes
+  real: yes
+  shows: three golden medu vadas with a hole in the middle on a steel plate with chutney, plain light background
+
+IMAGE kn-letter-sha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಶ, drawn big and clear in one bright colour
+
+IMAGE conch
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white conch shell
+
+IMAGE kn-letter-ssa
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಷ, drawn big and clear in one bright colour
+
+IMAGE kn-letter-sa
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಸ, drawn big and clear in one bright colour
+
+IMAGE sea
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a blue sea with gentle waves on an Indian beach, a fishing boat far away, a sunny sky
+
+IMAGE kn-letter-ha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಹ, drawn big and clear in one bright colour
+
+IMAGE tooth
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's big smile showing teeth, the teeth marked with small stars, plain light background
+
+IMAGE kn-letter-lla
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಳ, drawn big and clear in one bright colour
+
+IMAGE banana
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one yellow banana
+
+IMAGE kn-letter-kaa
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಕಾ, drawn big and clear in one bright colour
+
+IMAGE crow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a black crow sitting on a wall
+
+IMAGE kn-letter-ki
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಕಿ, drawn big and clear in one bright colour
+
+IMAGE ear
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child seen from the side, the ear marked with a small star, plain light background
+
+IMAGE kn-letter-kii
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಕೀ, drawn big and clear in one bright colour
+
+IMAGE key
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one brass door key, plain light background
+
+IMAGE kn-letter-ku
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಕು, drawn big and clear in one bright colour
+
+IMAGE sheep
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly sheep, whole body, side view, plain light background
+
+IMAGE kn-letter-kuu
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಕೂ, drawn big and clear in one bright colour
+
+IMAGE hair
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child with black hair, the hair marked with a small star, plain light background
+
+IMAGE kn-letter-kru
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಕೃ, drawn big and clear in one bright colour
+
+IMAGE farmer
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a man farmer in a turban or towel on the head, holding a bunch of rice plants in a green field, smiling
+
+IMAGE kn-letter-ke
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಕೆ, drawn big and clear in one bright colour
+
+IMAGE cheek
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child seen from the side, one round cheek marked with a small star, plain light background
+
+IMAGE kn-letter-kee
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಕೇ, drawn big and clear in one bright colour
+
+IMAGE kn-letter-kai
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಕೈ, drawn big and clear in one bright colour
+
+IMAGE hand
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's open hand showing five fingers
+
+IMAGE kn-letter-ko
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಕೊ, drawn big and clear in one bright colour
+
+IMAGE fish-pond
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a village pond with fish swimming in clear water Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE kn-letter-koo
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಕೋ, drawn big and clear in one bright colour
+
+IMAGE hen
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly hen, whole body, side view, plain light background
+
+IMAGE kn-letter-kau
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಕೌ, drawn big and clear in one bright colour
+
+IMAGE quilt
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a colourful patchwork quilt (kaudi) folded on a cot
+
+IMAGE kn-letter-kam
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಕಂ, drawn big and clear in one bright colour
+
+IMAGE pillar
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a carved stone pillar of an old Karnataka temple hall, plain sky behind
+
+IMAGE kn-letter-kah
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Kannada letter ಕಃ, drawn big and clear in one bright colour
+
+IMAGE father
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian father in a shirt, smiling
+
+IMAGE tree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one green leafy tree with a brown trunk, plain light background (real photo: own photo or a free-licence site such as Pexels or Unsplash; note the source)
+
+IMAGE milk
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a glass of white milk
+
+IMAGE water
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a glass of clear water
+
+IMAGE fish
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one fish
+
+IMAGE cat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a cat sitting
+
+IMAGE dog
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly dog
+
+IMAGE monkey
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a monkey sitting on a branch
+
+IMAGE ball
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round coloured ball
+
+IMAGE boat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small wooden boat on a river
+
+IMAGE flower
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one big marigold or hibiscus flower on a green stem with leaves, plain light background
+
+IMAGE sun
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the bright sun

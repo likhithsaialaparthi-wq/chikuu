@@ -1,0 +1,573 @@
+{
+ "pack": "kn-core",
+ "version": 1,
+ "proto": 1,
+ "files": [
+  {
+   "path": "words.json",
+   "sha256": "0835f47130c6ca61117e12d5e5056dd40bc29a053ce63bed848edf07d73b4235",
+   "bytes": 9497
+  },
+  {
+   "path": "categories.json",
+   "sha256": "a3e76768df03563c2e711684f0d3ce3911f10ac7a765ef97a1676bd460f077cc",
+   "bytes": 4969
+  },
+  {
+   "path": "kn/banned_feedback.txt",
+   "sha256": "b1120952af462d0ba9201ad00f2b3a9754a867c3cb910eb858032f2efb8b3cab",
+   "bytes": 437
+  },
+  {
+   "path": "kn/blocklist.txt",
+   "sha256": "b8b0262887b04b1db37fca4b70069247864542d2698949727fa331cb52de8094",
+   "bytes": 406
+  },
+  {
+   "path": "kn/connectives.txt",
+   "sha256": "7f63c5c7cec80641f752542deb4081469c35692a8c16299b7007cc869ae5bd93",
+   "bytes": 229
+  },
+  {
+   "path": "kn/lines.json",
+   "sha256": "6c7e6608b1f01d6cd1207efc3dbe07224edef201b699d22b5ce3d467c900989b",
+   "bytes": 4959
+  },
+  {
+   "path": "kn/ui.json",
+   "sha256": "fd8ab7c81ab63db9d44ee485cedcf9a2d8b6a8c83dbfa81ffe73afceba060ea9",
+   "bytes": 2659
+  },
+  {
+   "path": "audio/kn/index.json",
+   "sha256": "643d8867b15f42a77f2da9b109fc70dbbb51650a7c8b7f4b320efc0a7a62c298",
+   "bytes": 22046
+  },
+  {
+   "path": "audio/kn/kn.cheer.1.vis",
+   "sha256": "5f9be1fea599fc163443cddfed809d9e21d1fa1528ae5321606ec41ca866c61e",
+   "bytes": 397
+  },
+  {
+   "path": "audio/kn/kn.cheer.2.vis",
+   "sha256": "0985c22c888cd159216db24d336d429541373a6958751c7202bb816ea4368662",
+   "bytes": 833
+  },
+  {
+   "path": "audio/kn/kn.cheer.3.vis",
+   "sha256": "b5ed3f5e8be812c13aaab9f8706078db3305bb1c044ffa5c97019d3b54363e0a",
+   "bytes": 769
+  },
+  {
+   "path": "audio/kn/kn.cheer.4.vis",
+   "sha256": "7f4d65558d1abf23fe69eb35e036a7a19c29bb6f7c55b77d7c8258d545e8a061",
+   "bytes": 557
+  },
+  {
+   "path": "audio/kn/kn.goodtry.vis",
+   "sha256": "33491dc78f4ed599c48a0c17921c0b019a32e1cd58b2aee38f5889896e8afe1f",
+   "bytes": 911
+  },
+  {
+   "path": "audio/kn/kn.greet.akka.vis",
+   "sha256": "06c2b4432ef047b831554e139985b1802d3b38498d0754709de7671c1856fa07",
+   "bytes": 1414
+  },
+  {
+   "path": "audio/kn/kn.greet.surya.vis",
+   "sha256": "3171090f0f50d36beead8d83fa8bceb821ac241b14d67488dd525473f0775699",
+   "bytes": 708
+  },
+  {
+   "path": "audio/kn/kn.greet.tammudu.vis",
+   "sha256": "ea889d68454c880f566e29d5aceffe8f3d6ac22a9d0286deb8160f9701da268c",
+   "bytes": 1233
+  },
+  {
+   "path": "audio/kn/kn.greet.vennela.vis",
+   "sha256": "e123bdf7fedcbd5a0995cb97f6eadd608d5861f7ac77eb008506c91f4fdb18e9",
+   "bytes": 1285
+  },
+  {
+   "path": "audio/kn/kn.night.surya.vis",
+   "sha256": "ea662b33d525a0da5b5abfe923d5a553a6a4d9113ec24cfb83b59addad564aa9",
+   "bytes": 823
+  },
+  {
+   "path": "audio/kn/kn.night.vennela.vis",
+   "sha256": "59ae21c4847880fb9b600b8a6d4a3ff5ed41197f6b1f1c97f1c38491d1f17f53",
+   "bytes": 1805
+  },
+  {
+   "path": "audio/kn/kn.nohear.vis",
+   "sha256": "f6f24bc88656703d28a21422b5bdb8169a025f6a4fdd4780426e3d8b3397a832",
+   "bytes": 1092
+  },
+  {
+   "path": "audio/kn/kn.rar.choice.apple.vis",
+   "sha256": "d701a2e1a60a25acb0898cf1634f88c633533edc3a5313b281bb64accdd1bc65",
+   "bytes": 809
+  },
+  {
+   "path": "audio/kn/kn.rar.choice.banana.vis",
+   "sha256": "4813831711a7550236d5cbb55f2a8995bfd0ae4e608079b96736be3967eec3ca",
+   "bytes": 969
+  },
+  {
+   "path": "audio/kn/kn.rar.choice.bird.vis",
+   "sha256": "edf6543408f3dd470542e7c8baff47c569296d52b1b80b1b1bb45192861c5e37",
+   "bytes": 832
+  },
+  {
+   "path": "audio/kn/kn.rar.choice.cat.vis",
+   "sha256": "bd10c7366237154cece9529bbfa273af2b3896187c1ece18533a8a71cdc2ed69",
+   "bytes": 846
+  },
+  {
+   "path": "audio/kn/kn.rar.choice.cow.vis",
+   "sha256": "5e1d85ade0292f51e8b63d019a6c014659c44d623b621e636273a4b19a0c18e8",
+   "bytes": 797
+  },
+  {
+   "path": "audio/kn/kn.rar.choice.dog.vis",
+   "sha256": "f1aa7ce2070ba443daa4ca0432c83101c3d56aed92047164277dbc24edcbd27a",
+   "bytes": 797
+  },
+  {
+   "path": "audio/kn/kn.rar.choice.elephant.vis",
+   "sha256": "97fd317d66f5c84ac864c4be727338471f7d943423001219ddcf8e1be964bcc4",
+   "bytes": 789
+  },
+  {
+   "path": "audio/kn/kn.rar.choice.fish.vis",
+   "sha256": "5006c43ca7557826d9079efd654a0d2059d23cef6079a55b9dd3eff012084fbe",
+   "bytes": 817
+  },
+  {
+   "path": "audio/kn/kn.rar.choice.grapes.vis",
+   "sha256": "a4a3a6696d2da5010a2a8bedc301113797c93a8e3d0e54848272fc9a2e28aa7e",
+   "bytes": 866
+  },
+  {
+   "path": "audio/kn/kn.rar.choice.guava.vis",
+   "sha256": "17b3e9775001bd1750d44a16ca65b7ae1366e8d7566bc266039e58062014a0b4",
+   "bytes": 979
+  },
+  {
+   "path": "audio/kn/kn.rar.choice.mango.vis",
+   "sha256": "5e4150f26d83b57aeffebde527c353a722db2947bed0d8bd89fbe337b03869f5",
+   "bytes": 1020
+  },
+  {
+   "path": "audio/kn/kn.rar.choice.monkey.vis",
+   "sha256": "ec9b233cb6ecb3552ff4ac249ffe9253114419976a3c741864c353ec30ead77c",
+   "bytes": 797
+  },
+  {
+   "path": "audio/kn/kn.rar.confirm.apple.vis",
+   "sha256": "ba794e0a35692d62c1d9aed4ba0b33727ab70149d656ec0d272602ad0c1df856",
+   "bytes": 531
+  },
+  {
+   "path": "audio/kn/kn.rar.confirm.banana.vis",
+   "sha256": "c267fe8f957be8610fcd1eb9555aff16e3b76efafb1893c7351c0d7b728779d3",
+   "bytes": 688
+  },
+  {
+   "path": "audio/kn/kn.rar.confirm.bird.vis",
+   "sha256": "04a82ac4bb58d00539c9a40fe5ece9144c7f6c0b68c0709049eafa9f08076116",
+   "bytes": 548
+  },
+  {
+   "path": "audio/kn/kn.rar.confirm.cat.vis",
+   "sha256": "13ff5262305ff85c00d2577c82cffa3c6413e3b23581144f16ca43acc0084871",
+   "bytes": 563
+  },
+  {
+   "path": "audio/kn/kn.rar.confirm.cow.vis",
+   "sha256": "9b259065d9e54a95b76bdb6c7e4f8cb755aa971998e89630cd1e2617c8adab18",
+   "bytes": 519
+  },
+  {
+   "path": "audio/kn/kn.rar.confirm.dog.vis",
+   "sha256": "8096b67dc0a859f79f9d49dc83fd5e5c01f6e35c08d8c18f6dec9517855a9a72",
+   "bytes": 519
+  },
+  {
+   "path": "audio/kn/kn.rar.confirm.elephant.vis",
+   "sha256": "44a80a90033f3c79044e6fc07db4ec49b7c19e9816b30aba742cd7920737a0aa",
+   "bytes": 510
+  },
+  {
+   "path": "audio/kn/kn.rar.confirm.fish.vis",
+   "sha256": "4447a47000aa53b88f04ee630f83f4925d1f8ceea8bcac8f1840432bc7598997",
+   "bytes": 539
+  },
+  {
+   "path": "audio/kn/kn.rar.confirm.grapes.vis",
+   "sha256": "5aa94e66f448a45be6a19b6310450a35acdee6dd09aaaa781231600bb1dc73fe",
+   "bytes": 569
+  },
+  {
+   "path": "audio/kn/kn.rar.confirm.guava.vis",
+   "sha256": "74f11e488a8120d0b3a7c5d799f87e70d750acbf4ca461cc121a79c09136cb5e",
+   "bytes": 696
+  },
+  {
+   "path": "audio/kn/kn.rar.confirm.mango.vis",
+   "sha256": "550184787783b1d7908e4227155c33af1c8d60ce14070b13d96c9c9aa7f16c52",
+   "bytes": 740
+  },
+  {
+   "path": "audio/kn/kn.rar.confirm.monkey.vis",
+   "sha256": "08a47b4f2f6360fa3a5d5d4cee60b6c4ff7696a79301daf47fac6c31c8910570",
+   "bytes": 519
+  },
+  {
+   "path": "audio/kn/kn.rar.echo.apple.vis",
+   "sha256": "5b75f89f0e992a8acfa9dd156860eb99aa0910e2db0525bf7b20664ca3b53cde",
+   "bytes": 397
+  },
+  {
+   "path": "audio/kn/kn.rar.echo.banana.vis",
+   "sha256": "2677923c1d72777976431fad80b93e1a854f4873c1283ca1df523f7078b1829d",
+   "bytes": 551
+  },
+  {
+   "path": "audio/kn/kn.rar.echo.bird.vis",
+   "sha256": "acb723680c8aaf368a97c66056948b603bc891fede7ca631be7c021c1a81b199",
+   "bytes": 418
+  },
+  {
+   "path": "audio/kn/kn.rar.echo.cat.vis",
+   "sha256": "4393ef6baf1775948d01ddf6f02134eb95ecc73efba30cf46031cd91f9428878",
+   "bytes": 432
+  },
+  {
+   "path": "audio/kn/kn.rar.echo.cow.vis",
+   "sha256": "92e611e61ee94638b8d6574aa03bd1d6977738834a24381ea1af930cfe26f6a0",
+   "bytes": 385
+  },
+  {
+   "path": "audio/kn/kn.rar.echo.dog.vis",
+   "sha256": "0837f5f6afda5e167fca8a22dfe62670176a4747500c922f86c0e878bb531863",
+   "bytes": 385
+  },
+  {
+   "path": "audio/kn/kn.rar.echo.elephant.vis",
+   "sha256": "0bcf13c625630215928be798ec9c52eebc86233883e3e1152a6778f3ad10ab99",
+   "bytes": 377
+  },
+  {
+   "path": "audio/kn/kn.rar.echo.fish.vis",
+   "sha256": "4a2300813bbc2bdfc88b3d4e8848ac1c8eeb075ce10f65b2c9fdc5847f41c813",
+   "bytes": 405
+  },
+  {
+   "path": "audio/kn/kn.rar.echo.grapes.vis",
+   "sha256": "bad73e30063f41a5672540f3880ad47f9982a2a5c44e3e52113114137710b8ca",
+   "bytes": 447
+  },
+  {
+   "path": "audio/kn/kn.rar.echo.guava.vis",
+   "sha256": "c73264bbbb6fb0d11f61288505030c6600f15512c3ca99d16c291383c122ecf5",
+   "bytes": 561
+  },
+  {
+   "path": "audio/kn/kn.rar.echo.mango.vis",
+   "sha256": "aa1b8616ca2b7b278733a147196800e01cfebc48c3c086de95b825f02b5187d2",
+   "bytes": 606
+  },
+  {
+   "path": "audio/kn/kn.rar.echo.monkey.vis",
+   "sha256": "923bfa1e4c46b0fbe652a392c7cad331b2627bf98b80c947558c95c851db110c",
+   "bytes": 385
+  },
+  {
+   "path": "audio/kn/kn.rar.intro.vis",
+   "sha256": "f0c893214799e34b4713a1cc7f6943f58cfd1d0d34fb172836345d5d4f9938f1",
+   "bytes": 1471
+  },
+  {
+   "path": "audio/kn/kn.rar.prompt.apple.vis",
+   "sha256": "abe86cbb0ada539a220cf11ce706f364d013920c51b62800bf1dcbf98694436a",
+   "bytes": 859
+  },
+  {
+   "path": "audio/kn/kn.rar.prompt.banana.vis",
+   "sha256": "be6b915ebb04c4a8b2683a9852d4aa7f2374209e3d81a6cbde53b6d783957b89",
+   "bytes": 1175
+  },
+  {
+   "path": "audio/kn/kn.rar.prompt.bird.vis",
+   "sha256": "4a202381919eb722290bf16afa7e9042998f01b7939fc2904a7528a9501c51ff",
+   "bytes": 901
+  },
+  {
+   "path": "audio/kn/kn.rar.prompt.cat.vis",
+   "sha256": "884576f5bc96ae754f2181aeea56a55afbd00dedb6a1ce1d6951ecb2cd2ab1d7",
+   "bytes": 930
+  },
+  {
+   "path": "audio/kn/kn.rar.prompt.cow.vis",
+   "sha256": "b943ad32b81bec56df42b3b17819a17cc778a652946210676589cd01e28996ad",
+   "bytes": 835
+  },
+  {
+   "path": "audio/kn/kn.rar.prompt.dog.vis",
+   "sha256": "0b669f1ce87370e7c3804cdd48ce50ce1b092aadb2bdb0cf52b5af3b2a1b6d71",
+   "bytes": 835
+  },
+  {
+   "path": "audio/kn/kn.rar.prompt.elephant.vis",
+   "sha256": "87c250ce2e637f254ed675941a3e0e098b5b3df961c9c6c803e1cd716497cae1",
+   "bytes": 818
+  },
+  {
+   "path": "audio/kn/kn.rar.prompt.fish.vis",
+   "sha256": "08b9fc00884438f57f1876bda05b4827c0930d0590388bdae0aaa31bf697b6a1",
+   "bytes": 875
+  },
+  {
+   "path": "audio/kn/kn.rar.prompt.grapes.vis",
+   "sha256": "e932e21346d7238e36a26c5d11758a90b30152549067ebe227f26166e504a187",
+   "bytes": 952
+  },
+  {
+   "path": "audio/kn/kn.rar.prompt.guava.vis",
+   "sha256": "2fd5bb68a9b8a8b51d90c978e873287013821c37551a67e63b48e7ae48c12216",
+   "bytes": 1194
+  },
+  {
+   "path": "audio/kn/kn.rar.prompt.mango.vis",
+   "sha256": "55b91e90764a5898bc966bd1bf173662252b444cd99bfb885e3e8ff85623a378",
+   "bytes": 1281
+  },
+  {
+   "path": "audio/kn/kn.rar.prompt.monkey.vis",
+   "sha256": "813dc8f7f2e452ce4935aead8f9bf85af752d7a61fd959ace59bcf4a5ac8dee7",
+   "bytes": 835
+  },
+  {
+   "path": "audio/kn/kn.rar.retry.apple.vis",
+   "sha256": "09a86784abe0b38f951fa163d4cb638c8a33f3953488574026ca82556bbe47cc",
+   "bytes": 1254
+  },
+  {
+   "path": "audio/kn/kn.rar.retry.banana.vis",
+   "sha256": "9639876f7c26b1a57dee3277fcfdcd7ff8f47ef5c5b3c4d8cc2b02182a229958",
+   "bytes": 1410
+  },
+  {
+   "path": "audio/kn/kn.rar.retry.bird.vis",
+   "sha256": "82827274723c1cd0056ad9bd87d332ff27fb3f92d6a839c151298dd10c063d32",
+   "bytes": 1278
+  },
+  {
+   "path": "audio/kn/kn.rar.retry.cat.vis",
+   "sha256": "bac2f32a7da25639403af56ca9c7747f3ccadcd5bd08c3afda8514f2db419814",
+   "bytes": 1292
+  },
+  {
+   "path": "audio/kn/kn.rar.retry.cow.vis",
+   "sha256": "e5ee7e506089a73e5a69f1d6adeb9345f2dc174aeac12e31955723f5ac216f82",
+   "bytes": 1242
+  },
+  {
+   "path": "audio/kn/kn.rar.retry.dog.vis",
+   "sha256": "4a03dff813463643453082c17e58f3d83dd49f1cc775119c209506c14579ab7d",
+   "bytes": 1242
+  },
+  {
+   "path": "audio/kn/kn.rar.retry.elephant.vis",
+   "sha256": "ec155f6e201582f1c028c4fc9478b7eb22c54f893632bb1bd075dcc65faf1ffc",
+   "bytes": 1234
+  },
+  {
+   "path": "audio/kn/kn.rar.retry.fish.vis",
+   "sha256": "49dd091c75dee4056248d5f62e8c85b64dcbb95744a2a29c6ff69c326b9f5fdf",
+   "bytes": 1262
+  },
+  {
+   "path": "audio/kn/kn.rar.retry.grapes.vis",
+   "sha256": "ada4e56835ff5647c5f72b08022c3cb4e6fa8d73b23296ab20ad685de90e76b4",
+   "bytes": 1308
+  },
+  {
+   "path": "audio/kn/kn.rar.retry.guava.vis",
+   "sha256": "5d8077a7c08a408352c025ecccd84f8cedb90bdebcdaad931192867cf0bb2be6",
+   "bytes": 1420
+  },
+  {
+   "path": "audio/kn/kn.rar.retry.mango.vis",
+   "sha256": "e241608597eef324469bbc11f7d525481ed4cfe1d9f32fbe18e6b448767f30ee",
+   "bytes": 1466
+  },
+  {
+   "path": "audio/kn/kn.rar.retry.monkey.vis",
+   "sha256": "404f13a3c2751e9611b889f7fd6ff6ac8ee1a209b376c67c40cb9d681761eb0c",
+   "bytes": 1242
+  },
+  {
+   "path": "audio/kn/kn.rar.short.apple.vis",
+   "sha256": "e659ea62502e1e779c9108edc92cffb7c478164ab9845b7410236b93fe954c69",
+   "bytes": 533
+  },
+  {
+   "path": "audio/kn/kn.rar.short.banana.vis",
+   "sha256": "8c5c5d986ba9f8cc06101ccabd2c0209dfdc20914b3e7afe971e37eceef7fc65",
+   "bytes": 693
+  },
+  {
+   "path": "audio/kn/kn.rar.short.bird.vis",
+   "sha256": "69fb4c5ae7f900c59ef40a0f7470b705be6183d919e8dbaf80a338eddfb4d0cb",
+   "bytes": 554
+  },
+  {
+   "path": "audio/kn/kn.rar.short.cat.vis",
+   "sha256": "459fd7714501e56bdc44ce8b6a5e77637061e4b102f57f844a24668924fc3371",
+   "bytes": 568
+  },
+  {
+   "path": "audio/kn/kn.rar.short.cow.vis",
+   "sha256": "65c0d0033729684735fa5c3f08e92f78c861232dcf8049b9d714b00cd4344773",
+   "bytes": 521
+  },
+  {
+   "path": "audio/kn/kn.rar.short.dog.vis",
+   "sha256": "2cc2e85078ded7c92239e28754caa8a7ccebe038f5550a3929c2886e2f3aed6d",
+   "bytes": 521
+  },
+  {
+   "path": "audio/kn/kn.rar.short.elephant.vis",
+   "sha256": "b636914bd0bed4c6875846f1514c5b9052d390295fa2cc4da303f7a4e4d64f65",
+   "bytes": 513
+  },
+  {
+   "path": "audio/kn/kn.rar.short.fish.vis",
+   "sha256": "e73804b89de9c08024f9975d6b272cbf0fb3f61dc40506162fa3d2c46ba095bb",
+   "bytes": 541
+  },
+  {
+   "path": "audio/kn/kn.rar.short.grapes.vis",
+   "sha256": "5e52ac54470f04d56fccc034efa9c1dbccd4ddd3ebade83057ca71e98392949b",
+   "bytes": 589
+  },
+  {
+   "path": "audio/kn/kn.rar.short.guava.vis",
+   "sha256": "c1c383f0ae8a678f42ee3e625d3b5f3c95cd03805e67415971ac696e97de97a6",
+   "bytes": 703
+  },
+  {
+   "path": "audio/kn/kn.rar.short.mango.vis",
+   "sha256": "48f78b198e32432b013f9e21e0b71bc31814d26394b2d1c0373841aeb986c35d",
+   "bytes": 742
+  },
+  {
+   "path": "audio/kn/kn.rar.short.monkey.vis",
+   "sha256": "6c7b5afc714f26a0268ddd9390a0135bedf94fb878d97898aec64163b4a05f33",
+   "bytes": 521
+  },
+  {
+   "path": "audio/kn/kn.skip.offer.vis",
+   "sha256": "0bca4792489456b5b5ed33fd2e7b33ce5286c3aadbbe57643a2efc838bf79192",
+   "bytes": 793
+  },
+  {
+   "path": "audio/kn/kn.sum.end.vis",
+   "sha256": "3da749465be92a7a18b0eae7a05e0d37d3fc22ef5d5c01807073dbc50aec49fa",
+   "bytes": 638
+  },
+  {
+   "path": "audio/kn/kn.sum.learned.vis",
+   "sha256": "d0b111a3d34159cb27979f05e3e322e602fdbaaf6fd7cea78c21cbd5dd06e9ef",
+   "bytes": 819
+  },
+  {
+   "path": "audio/kn/kn.sum.learned_none.vis",
+   "sha256": "a1861409f195e5f394cbc84defaacb48332a58b21d9def675f2cee8cf3c73a71",
+   "bytes": 1113
+  },
+  {
+   "path": "audio/kn/kn.sum.practise.vis",
+   "sha256": "8dc31da5f543a634601964f61e8fc5c7fe605f263d20b5b8062ac9c7f74209fa",
+   "bytes": 835
+  },
+  {
+   "path": "audio/kn/kn.sum.practise_none.vis",
+   "sha256": "b28dd864258dbe6deb74ad5eb589daad3a72039188a15c648117bf334772f153",
+   "bytes": 1052
+  },
+  {
+   "path": "audio/kn/kn.sum.together.vis",
+   "sha256": "bfc95ed2f53ace910f4e7272c2a7f53275dabb27830c7ef23daaacc44f14c2f8",
+   "bytes": 779
+  },
+  {
+   "path": "audio/kn/kn.wait.vis",
+   "sha256": "87ce3702ed5506ef543c996c36bbefecab6f673971d325be56eb612024d4d9ea",
+   "bytes": 1351
+  },
+  {
+   "path": "audio/kn/kn.word.apple.vis",
+   "sha256": "56f29e381ebea421f6266dc054bae09d0157f25c0d6b637a0fb209cd62518705",
+   "bytes": 161
+  },
+  {
+   "path": "audio/kn/kn.word.banana.vis",
+   "sha256": "bf3a5a3ebb65e90af9fc644dda50e1b60b0cd33f7fe39277309391db96802be7",
+   "bytes": 318
+  },
+  {
+   "path": "audio/kn/kn.word.bird.vis",
+   "sha256": "4e32c5d86cd76b2b598d849fdeb571670a590ac5f773c1c957d5ab8e18e6d5c7",
+   "bytes": 182
+  },
+  {
+   "path": "audio/kn/kn.word.cat.vis",
+   "sha256": "39f962a1a5cafaa77794563056471f9623a6f45f2d23be9a78de74005d19ef9c",
+   "bytes": 196
+  },
+  {
+   "path": "audio/kn/kn.word.cow.vis",
+   "sha256": "85430ae582da64ce44f610621779f0c539c075a13e7f43897d9ec23017f6c0f8",
+   "bytes": 149
+  },
+  {
+   "path": "audio/kn/kn.word.dog.vis",
+   "sha256": "84cef3247c6ac8f18d99f06416b85124984687069dc54000fecd2b09444a2359",
+   "bytes": 149
+  },
+  {
+   "path": "audio/kn/kn.word.elephant.vis",
+   "sha256": "abc134dded88d1d34c6aca77c7ebf54a93fffda53441af137e1709c404fd7424",
+   "bytes": 141
+  },
+  {
+   "path": "audio/kn/kn.word.fish.vis",
+   "sha256": "c7286987ce672cc240d2df684af8bc9901c27c7ddcc0e497f5f5477c49c1996f",
+   "bytes": 169
+  },
+  {
+   "path": "audio/kn/kn.word.grapes.vis",
+   "sha256": "52208031afc8f75443c0a0ef13eb02c4d84d39871586d0aef2c2c4f48fe95d39",
+   "bytes": 215
+  },
+  {
+   "path": "audio/kn/kn.word.guava.vis",
+   "sha256": "2ac9797e23a46c2dd5309061a65895d0c34f61ae36c4fbb2586ae6200e3a325b",
+   "bytes": 328
+  },
+  {
+   "path": "audio/kn/kn.word.mango.vis",
+   "sha256": "089d4f4c766edb02639313cfe4697dbf9f5f42d646381c08c0a6d122c68ac319",
+   "bytes": 369
+  },
+  {
+   "path": "audio/kn/kn.word.monkey.vis",
+   "sha256": "f9a129e829e2cfc3277156969c53a991e2535953c769cc2d5d8dd8c30d0b8a09",
+   "bytes": 149
+  }
+ ],
+ "requires": []
+}

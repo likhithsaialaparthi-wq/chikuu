@@ -1,0 +1,274 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-vasant-panchami
+TITLE-EN: Vasant Panchami: spring and Saraswati
+TITLE-TE: వసంత పంచమి: వసంతం, సరస్వతీ దేవి
+TITLE-HI: बसंत पंचमी: बसंत और माँ सरस्वती
+AGES: 3-8
+AREA: festivals
+MONTHS: jan feb
+DAY: fri
+TRADITION: hindu
+REGION: all
+GOAL: The child can say that Vasant Panchami welcomes spring, name Saraswati as the goddess of learning and music with her veena, book and swan, and say what families do on the day.
+ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Vasant Panchami falls on the fifth day of the bright half of the month Magha, so the date moves every year (late January or February). Check the calendar each year and teach this on the Friday before. Never say a date to the child.
+  - Telugu families often call it శ్రీ పంచమి. Many families choose this day for a child's first letters: అక్షరాభ్యాసం in Telugu homes, विद्यारंभ in Hindi homes. A child who already writes can still enjoy this; a child who has not done it yet should never feel left out.
+  - Yellow is the colour of the day: yellow clothes, yellow flowers, sweet yellow rice. In Punjab and parts of North India people fly kites; in Bengal and the east the Saraswati puja is a big school festival.
+  - Kites: open ground only, away from electric wires and roofs without walls, with plain thread (glass-coated manja hurts birds and people).
+  - Speak of Saraswati gently and with respect. Families who do not celebrate are welcome; "we do not do this at home" is a fine answer.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Spring is coming ==
+SAY intro
+  en: Yellow flowers by the roadside today. Spring has come, and so has Vasant Panchami. Shall we find out about it?
+  te: రోడ్డు పక్కన పసుపు పూలు పూశాయి చూడు. వసంతం వచ్చింది, వసంత పంచమి కూడా వచ్చింది. దాని గురించి తెలుసుకుందామా?
+  hi: देखो, सड़क किनारे पीले फूल खिले हैं। बसंत आ गया, और बसंत पंचमी भी। चलो, इसके बारे में पता करें?
+KIND cheer
+  en: That answer was bright as a mustard flower.
+  te: ఆ జవాబు ఆవ పువ్వులా మెరిసింది.
+  hi: तुम्हारा जवाब सरसों के फूल जैसा चमका।
+KIND retry
+  en: Hmm, look at the picture once more. Which colour do you see, white or yellow?
+  te: ఊ, బొమ్మను మళ్ళీ చూడు. ఏ రంగు కనిపిస్తోంది, తెలుపా, పసుపా?
+  hi: हम्म, तस्वीर फिर से देखो। कौन-सा रंग दिख रहा है, सफ़ेद या पीला?
+
+== LESSON 01: What is Vasant Panchami? ==
+SAY l1-what
+  en: Vasant means spring. Panchami means the fifth day. Vasant Panchami is the day we say hello to spring!
+  te: వసంతం అంటే పూలు పూసే కాలం. పంచమి అంటే ఐదో రోజు. వసంత పంచమి రోజు వసంతానికి స్వాగతం చెప్తాం!
+  hi: बसंत मतलब वसंत ऋतु। पंचमी मतलब पाँचवाँ दिन। बसंत पंचमी पर हम बसंत का स्वागत करते हैं!
+SAY l1-yellow
+  en: The cold days are going. The fields fill with yellow mustard flowers, so people wear yellow too.
+  te: చలి రోజులు వెళ్ళిపోతున్నాయి. పొలాలు పసుపు ఆవ పూలతో నిండిపోతాయి. అందుకే అందరూ పసుపు బట్టలు వేసుకుంటారు.
+  hi: ठंड के दिन जा रहे हैं। खेत पीली सरसों के फूलों से भर जाते हैं, इसलिए लोग भी पीले कपड़े पहनते हैं।
+SAY l1-saraswati
+  en: On this day we pray to Saraswati, the goddess of learning, words and music.
+  te: ఈ రోజు సరస్వతీ దేవికి పూజ చేస్తాం. ఆమె చదువుకి, మాటలకి, సంగీతానికి దేవత.
+  hi: इस दिन हम माँ सरस्वती की पूजा करते हैं। वे पढ़ाई, शब्दों और संगीत की देवी हैं।
+SAY l1-letters
+  en: Many little children write their very first letters today. A happy start to learning!
+  te: చాలా మంది చిన్న పిల్లలు ఈ రోజే మొదటి అక్షరాలు రాస్తారు. చదువుకి సంతోషమైన మొదలు!
+  hi: बहुत से छोटे बच्चे आज अपने पहले अक्षर लिखते हैं। पढ़ाई की खुशियों भरी शुरुआत!
+ITEM mustard-flowers
+  image: mustard-flowers
+  en: These are mustard flowers. A whole field of bright yellow, waving in the spring breeze!
+  te: ఇవి ఆవ పూలు. పొలం అంతా పసుపు రంగు, వసంతం గాలికి ఊగుతున్నాయి!
+  hi: ये सरसों के फूल हैं। पूरा खेत चमकीला पीला, बसंत की हवा में झूमता हुआ!
+  accept-en: mustard flowers, mustard, yellow flowers, flowers, sarson, field
+  accept-te: ఆవ పూలు, ఆవాల పూలు, పసుపు పూలు, పూలు, ava poolu, poolu
+  accept-hi: सरसों के फूल, सरसों, पीले फूल, फूल, sarson, phool
+ITEM yellow-clothes
+  image: yellow-clothes
+  en: Yellow clothes! On Vasant Panchami many children and grown-ups wear yellow, bright like the spring sun.
+  te: పసుపు బట్టలు! వసంత పంచమి రోజు చాలా మంది పిల్లలు, పెద్దవాళ్ళు పసుపు బట్టలు వేసుకుంటారు, వసంతం ఎండలా మెరుస్తూ.
+  hi: पीले कपड़े! बसंत पंचमी पर बहुत से बच्चे और बड़े पीले कपड़े पहनते हैं, बसंत की धूप जैसे चमकीले।
+  accept-en: yellow clothes, yellow dress, yellow, clothes, dress, yellow kurta
+  accept-te: పసుపు బట్టలు, పసుపు, బట్టలు, పసుపు గౌను, pasupu battalu, pasupu
+  accept-hi: पीले कपड़े, पीला, कपड़े, पीली ड्रेस, peele kapde, peela
+ITEM saraswati
+  image: saraswati
+  en: This is Saraswati Devi, dressed in white, sitting on a white lotus. She is the goddess of learning and music.
+  te: ఈమె సరస్వతీ దేవి. తెల్లని చీర కట్టుకుని, తెల్ల తామర పువ్వు మీద కూర్చుంది. చదువుకి, సంగీతానికి దేవత.
+  hi: ये माँ सरस्वती हैं। सफ़ेद कपड़े पहने, सफ़ेद कमल पर बैठी हैं। ये विद्या और संगीत की देवी हैं।
+  accept-en: saraswati, saraswati devi, saraswati maa, goddess, sarasvati
+  accept-te: సరస్వతి, సరస్వతీ దేవి, సరస్వతమ్మ, చదువుల తల్లి, saraswati, saraswati devi
+  accept-hi: सरस्वती, माँ सरस्वती, सरस्वती माँ, देवी, saraswati, saraswati maa
+ITEM veena
+  image: veena
+  en: This is a veena. Saraswati plays it, and it makes soft, sweet music. Tiiing!
+  te: ఇది వీణ. సరస్వతీ దేవి దీన్ని వాయిస్తుంది. మెత్తని, తియ్యని సంగీతం వస్తుంది. టింగ్!
+  hi: यह वीणा है। माँ सरस्वती इसे बजाती हैं, और इससे मीठा, कोमल संगीत निकलता है। टिंग!
+  accept-en: veena, vina, music, guitar, instrument
+  accept-te: వీణ, వీణా, veena, vina
+  accept-hi: वीणा, बीना, veena, vina, बाजा
+ITEM swan
+  image: swan
+  en: This is a swan, a big white bird. Saraswati's swan glides softly on the water.
+  te: ఇది హంస, పెద్ద తెల్లని పక్షి. సరస్వతీ దేవి హంస నీళ్ళ మీద మెల్లగా తేలుతూ వెళ్తుంది.
+  hi: यह हंस है, एक बड़ा सफ़ेद पक्षी। माँ सरस्वती का हंस पानी पर धीरे-धीरे तैरता है।
+  accept-en: swan, hamsa, hans, white bird, bird, duck
+  accept-te: హంస, హంసలు, తెల్ల పక్షి, పక్షి, hamsa
+  accept-hi: हंस, सफ़ेद पक्षी, पक्षी, hans, hansa
+ITEM book
+  image: book
+  en: This is a book. Saraswati holds a book, because books keep our words and stories safe.
+  te: ఇది పుస్తకం. సరస్వతీ దేవి చేతిలో పుస్తకం ఉంటుంది. పుస్తకాలు మన మాటల్ని, కథల్ని దాచి ఉంచుతాయి.
+  hi: यह किताब है। माँ सरस्वती के हाथ में किताब होती है, क्योंकि किताबें हमारे शब्दों और कहानियों को सँभालकर रखती हैं।
+  accept-en: book, books, story book, pustak
+  accept-te: పుస్తకం, పుస్తకాలు, బుక్, pustakam, book
+  accept-hi: किताब, पुस्तक, किताबें, kitaab, kitab, pustak, book
+ITEM slate
+  image: slate
+  en: This is a slate. Some children write their first letter on a slate, or in rice grains, on this day.
+  te: ఇది పలక. ఈ రోజు కొంతమంది పిల్లలు అక్షరాభ్యాసంలో పలక మీదో, బియ్యంలోనో మొదటి అక్షరం రాస్తారు.
+  hi: यह स्लेट है। इस दिन कुछ बच्चे विद्यारंभ में स्लेट पर या चावल के दानों में अपना पहला अक्षर लिखते हैं।
+  accept-en: slate, board, palaka, chalk board
+  accept-te: పలక, పలకా, స్లేట్, palaka, slate
+  accept-hi: स्लेट, पट्टी, तख्ती, slate, patti, takhti
+ITEM sweet-yellow-rice
+  image: sweet-yellow-rice
+  en: This is sweet yellow rice, cooked with saffron, sugar, ghee and cashews. Yellow and yummy!
+  te: ఇది తియ్యని పసుపు అన్నం. కుంకుమపువ్వు, పంచదార, నెయ్యి, జీడిపప్పుతో చేస్తారు. పసుపు రంగు, భలే రుచి!
+  hi: ये मीठे पीले चावल हैं, केसर, चीनी, घी और काजू से बने। पीले भी, स्वादिष्ट भी!
+  accept-en: sweet rice, yellow rice, kesari bhaat, meethe chawal, rice, kesari, sweet
+  accept-te: తియ్యని అన్నం, పసుపు అన్నం, కేసరి, కేసరి బాత్, అన్నం, kesari, annam
+  accept-hi: मीठे चावल, पीले चावल, केसरिया भात, केसरी चावल, चावल, meethe chawal, kesari bhaat
+ASK l1-name [name-it]
+  en: This big white bird glides near Saraswati. What is it called?
+  te: సరస్వతీ దేవి పక్కన తేలుతున్న ఈ పెద్ద తెల్ల పక్షి పేరేంటి?
+  hi: माँ सरस्वती के पास तैरते इस बड़े सफ़ेद पक्षी का नाम क्या है?
+  answer: swan
+ASK l1-which [which-one]
+  en: Where is the slate for the first letters? Show me!
+  te: మొదటి అక్షరాలు రాసే పలక ఏది? చూపించు!
+  hi: पहले अक्षर लिखने वाली स्लेट कहाँ है? दिखाओ!
+  answer: slate
+  options: slate, veena, sweet-yellow-rice
+ASK l1-tos [true-or-silly]
+  en: On Vasant Panchami, people love to wear yellow. True, or silly?
+  te: వసంత పంచమి రోజు అందరూ పసుపు బట్టలు ఇష్టంగా వేసుకుంటారు. నిజమా, లేక సిల్లీనా?
+  hi: बसंत पंचमी पर लोग पीले कपड़े पहनना पसंद करते हैं। सच है या सिल्ली बात?
+  answer: yes
+
+== LESSON 02: What we do ==
+SAY l2-morning
+  en: In the morning, families take a bath and wear yellow. They put yellow flowers near Saraswati's picture.
+  te: పొద్దున్నే స్నానం చేసి పసుపు బట్టలు వేసుకుంటారు. సరస్వతీ దేవి పటం దగ్గర పసుపు పూలు పెడతారు.
+  hi: सुबह परिवार नहाकर पीले कपड़े पहनते हैं। माँ सरस्वती की तस्वीर के पास पीले फूल रखते हैं।
+SAY l2-puja
+  en: Children keep their books, pencils and music things near Saraswati, and ask her for a happy, learning mind.
+  te: పిల్లలు తమ పుస్తకాలు, పెన్సిళ్ళు, సంగీత వస్తువులు సరస్వతీ దేవి దగ్గర పెట్టి, మంచి చదువు రావాలని దండం పెడతారు.
+  hi: बच्चे अपनी किताबें, पेंसिलें और बाजे माँ सरस्वती के पास रखते हैं, और अच्छी पढ़ाई का आशीर्वाद माँगते हैं।
+SAY l2-letters
+  en: A little one sits on a grown-up's lap and writes a first letter in rice grains or on a slate. In Telugu homes this is aksharabhyasam. In Hindi homes it is vidyarambh.
+  te: చిన్నారి పెద్దవాళ్ళ ఒడిలో కూర్చుని బియ్యంలోనో, పలక మీదో మొదటి అక్షరం రాస్తుంది. దీన్నే అక్షరాభ్యాసం అంటాం.
+  hi: छोटे बच्चे किसी बड़े की गोद में बैठकर चावल के दानों में या स्लेट पर पहला अक्षर लिखते हैं। इसे विद्यारंभ कहते हैं, तेलुगु घरों में अक्षराभ्यासम।
+SAY l2-food
+  en: We eat sweet yellow rice and share it with friends and neighbours.
+  te: తియ్యని పసుపు అన్నం తింటాం, స్నేహితులతో, పక్కింటి వాళ్ళతో పంచుకుంటాం.
+  hi: हम मीठे पीले चावल खाते हैं और दोस्तों और पड़ोसियों के साथ बाँटते हैं।
+SAY l2-kites
+  en: In some places, like Punjab, the sky fills with yellow kites! Kites fly best in open ground, far from wires.
+  te: పంజాబ్ లాంటి కొన్ని చోట్ల ఆకాశం నిండా పసుపు గాలిపటాలే! గాలిపటాలు తీగలకి దూరంగా, ఖాళీ మైదానంలో ఎగరేయాలి.
+  hi: पंजाब जैसी कुछ जगहों पर आसमान पीली पतंगों से भर जाता है! पतंग खुले मैदान में, तारों से दूर उड़ाई जाती है।
+ASK l2-talk [talk-time]
+  en: Tell me one thing you like to learn, sing or play.
+  te: నీకు నేర్చుకోవడం, పాడటం, ఆడటంలో ఇష్టమైనది ఒకటి చెప్పు.
+  hi: सीखना, गाना या खेलना, तुम्हें जो अच्छा लगे, एक बात बताओ।
+  ideas: letters, numbers, reading stories, drawing, singing a song, dancing, playing a drum or keyboard, a first letter written at home, wearing yellow, sweet rice, flying a kite with a grown-up; any learning or music the child enjoys is welcome, and "we do not celebrate it" is a fine answer too
+ASK l2-find [show-and-find]
+  en: Find something yellow at home, like a flower, a banana or a yellow crayon. Tell me what you found!
+  te: ఇంట్లో పసుపు రంగు వస్తువు ఒకటి వెతుకు, పువ్వు, అరటి పండు, పసుపు క్రేయాన్ లాంటిది. ఏం దొరికిందో చెప్పు!
+  hi: घर में कोई पीली चीज़ ढूँढो, जैसे फूल, केला या पीला क्रेयॉन। बताओ, क्या मिला!
+  ideas: banana, yellow flower, marigold, lemon, yellow crayon or pencil, yellow cloth or dress, turmeric, mango, a yellow toy, a book; any yellow thing the child names is welcome
+
+== STORY: fest-vasant-panchami-gift-of-words ==
+TITLE-EN: Saraswati's gift of words and music
+TITLE-TE: సరస్వతీ దేవి ఇచ్చిన మాటలు, పాటలు
+TITLE-HI: माँ सरस्वती का शब्दों और संगीत का उपहार
+AGES: 3-8
+VALUE: learning and music are gifts to cherish and share
+SOURCE: Hindu tradition, retold
+PAGE 01
+  image: fest-vasant-panchami-gift-of-words-p01
+  en: Long, long ago, Brahma made the world. He made rivers, trees, birds and people. But the new world was very, very quiet.
+  te: చాలా చాలా కాలం క్రితం బ్రహ్మదేవుడు ప్రపంచాన్ని తయారు చేశాడు. నదులు, చెట్లు, పక్షులు, మనుషులు. కానీ కొత్త ప్రపంచం అంతా నిశ్శబ్దంగా ఉంది.
+  hi: बहुत, बहुत पहले ब्रह्मा जी ने दुनिया बनाई। नदियाँ, पेड़, पक्षी और लोग बनाए। पर नई दुनिया बहुत, बहुत चुप थी।
+PAGE 02
+  image: fest-vasant-panchami-gift-of-words-p02
+  en: The rivers did not murmur. The birds did not sing. People could not say "Amma" or call a friend. Something was missing.
+  te: నదులు గలగల పారలేదు. పక్షులు పాడలేదు. మనుషులు "అమ్మా" అని పిలవలేకపోయారు, స్నేహితుడిని పిలవలేకపోయారు. ఏదో లోటుగా ఉంది.
+  hi: नदियाँ कल-कल नहीं करती थीं। पक्षी गाते नहीं थे। लोग "अम्मा" नहीं बोल पाते थे, दोस्त को नहीं बुला पाते थे। कुछ कमी थी।
+PAGE 03
+  image: fest-vasant-panchami-gift-of-words-p03
+  en: Then, in a soft white light, a gentle goddess appeared. It was Saraswati, in white, on a white lotus, with a veena, a book and a white swan.
+  te: అప్పుడు మెత్తని తెల్లని వెలుగులో ఒక చల్లని దేవత కనిపించింది. ఆమె సరస్వతీ దేవి. తెల్లని చీర, తెల్ల తామర, చేతిలో వీణ, పుస్తకం, పక్కన తెల్లని హంస.
+  hi: तभी एक कोमल सफ़ेद रोशनी में एक प्यारी देवी प्रकट हुईं। वे माँ सरस्वती थीं, सफ़ेद कपड़ों में, सफ़ेद कमल पर, हाथ में वीणा और किताब, साथ में सफ़ेद हंस।
+PAGE 04
+  image: fest-vasant-panchami-gift-of-words-p04
+  en: Saraswati smiled and played her veena. Tiiing! The first music filled the world. The rivers began to murmur, and the wind began to hum.
+  te: సరస్వతీ దేవి నవ్వి వీణ వాయించింది. టింగ్! మొదటి సంగీతం ప్రపంచమంతా నిండింది. నదులు గలగల పారాయి, గాలి కూనిరాగం తీసింది.
+  hi: माँ सरस्वती मुस्कुराईं और वीणा बजाई। टिंग! दुनिया में पहला संगीत गूँज उठा। नदियाँ कल-कल करने लगीं, हवा गुनगुनाने लगी।
+PAGE 05
+  image: fest-vasant-panchami-gift-of-words-p05
+  en: The birds heard it and began to sing. The cuckoo sang "koo, koo!" The whole forest was full of happy songs.
+  te: అది విని పక్షులు పాడటం మొదలుపెట్టాయి. కోయిల "కుహూ, కుహూ!" అని పాడింది. అడవి అంతా సంతోషమైన పాటలతో నిండిపోయింది.
+  hi: यह सुनकर पक्षी गाने लगे। कोयल ने गाया, "कुहू, कुहू!" पूरा जंगल खुशी के गीतों से भर गया।
+PAGE 06
+  image: fest-vasant-panchami-gift-of-words-p06
+  en: Then Saraswati gave people words. Now they could say "Amma", call their friends, tell stories and sing songs together.
+  te: తర్వాత సరస్వతీ దేవి మనుషులకి మాటలు ఇచ్చింది. ఇప్పుడు వాళ్ళు "అమ్మా" అని పిలవగలిగారు, స్నేహితులను పిలిచారు, కథలు చెప్పుకున్నారు, కలిసి పాటలు పాడారు.
+  hi: फिर माँ सरस्वती ने लोगों को शब्द दिए। अब वे "अम्मा" बोल पाए, दोस्तों को बुला पाए, कहानियाँ सुना पाए और साथ में गीत गा पाए।
+PAGE 07
+  image: fest-vasant-panchami-gift-of-words-p07
+  en: "Words and music are gifts," said Saraswati. "Keep learning, and share them with love." So every spring, on Vasant Panchami, we thank her and begin to learn.
+  te: "మాటలు, సంగీతం మీకు నా కానుకలు. నేర్చుకుంటూ ఉండండి, ప్రేమగా పంచుకోండి" అంది సరస్వతీ దేవి. అందుకే ప్రతి వసంత పంచమికి ఆమెకి కృతజ్ఞతలు చెప్పి, చదువు మొదలుపెడతాం.
+  hi: माँ सरस्वती ने कहा, "शब्द और संगीत उपहार हैं। सीखते रहो, और प्यार से बाँटो।" इसलिए हर बसंत पंचमी पर हम उन्हें धन्यवाद कहते हैं और सीखना शुरू करते हैं।
+ASK s-veena [story-ask]
+  en: What did Saraswati play to fill the world with music?
+  te: ప్రపంచాన్ని సంగీతంతో నింపడానికి సరస్వతీ దేవి ఏం వాయించింది?
+  hi: दुनिया को संगीत से भरने के लिए माँ सरस्वती ने क्या बजाया?
+  answer: veena
+  accept-en: veena, vina, the veena, music, guitar
+  accept-te: వీణ, వీణా, veena
+  accept-hi: वीणा, बीना, veena, vina
+ASK s-bird [story-ask]
+  en: Which white bird was with Saraswati?
+  te: సరస్వతీ దేవి పక్కన ఉన్న తెల్లని పక్షి ఏది?
+  hi: माँ सरस्वती के साथ कौन-सा सफ़ेद पक्षी था?
+  answer: swan
+  accept-en: swan, hamsa, hans, white swan
+  accept-te: హంస, తెల్ల హంస, hamsa
+  accept-hi: हंस, सफ़ेद हंस, hans, hansa
+ASK s-why [story-why]
+  en: Imagine no words at all, not even Amma. Why are words a special gift?
+  te: అసలు మాటలే లేకపోతే, అమ్మా అని కూడా పిలవలేం. మాటలు ఎందుకు గొప్ప కానుక?
+  hi: सोचो, शब्द ही न होते, अम्मा भी न बोल पाते। शब्द ख़ास उपहार क्यों हैं?
+  ideas: we can call Amma and friends; we can say what we feel or need; we can tell stories and sing songs; we can say thank you and sorry; we can learn and read books; without words the world was quiet
+CHILD-ASKS s-q-white
+  q-en: Why does Saraswati wear white?
+  q-te: సరస్వతీ దేవి తెల్లని బట్టలు ఎందుకు వేసుకుంటుంది?
+  q-hi: माँ सरस्वती सफ़ेद कपड़े क्यों पहनती हैं?
+  a-en: White is the colour of a clean, calm mind, like fresh milk or a full moon. A calm mind is the best mind for learning!
+  a-te: తెలుపు అంటే స్వచ్ఛమైన, ప్రశాంతమైన మనసు, తాజా పాలు లాగా, పున్నమి చంద్రుడి లాగా. ప్రశాంతమైన మనసుతోనే బాగా నేర్చుకోగలం!
+  a-hi: सफ़ेद रंग साफ़ और शांत मन का रंग है, ताज़े दूध या पूरे चाँद जैसा। शांत मन से सीखना सबसे अच्छा होता है!
+CHILD-ASKS s-q-veena
+  q-en: Can I play a veena too?
+  q-te: నేను కూడా వీణ వాయించొచ్చా?
+  q-hi: क्या मैं भी वीणा बजाना सीखूँ?
+  a-en: Yes! Many children learn the veena from a music teacher. You start with soft, slow notes, and every day it sounds a little sweeter.
+  a-te: వాయించొచ్చు! చాలా మంది పిల్లలు సంగీతం టీచర్ దగ్గర వీణ నేర్చుకుంటారు. మెల్లగా, చిన్న చిన్న స్వరాలతో మొదలుపెడతారు, రోజూ కొంచెం కొంచెం తియ్యగా వస్తుంది.
+  a-hi: हाँ! बहुत से बच्चे संगीत के गुरु से वीणा सीखते हैं। धीमे, कोमल सुरों से शुरुआत होती है, और हर दिन संगीत थोड़ा और मीठा लगता है।
+CHILD-ASKS s-q-letters
+  q-en: Why do children write their first letters on this day?
+  q-te: ఈ రోజే పిల్లలు మొదటి అక్షరాలు ఎందుకు రాస్తారు?
+  q-hi: बच्चे इसी दिन पहले अक्षर क्यों लिखते हैं?
+  a-en: It is Saraswati's day, the goddess of learning. Families feel it is a lucky, happy day to start. But learning is good on every day of the year!
+  a-te: ఈ రోజు చదువుల తల్లి సరస్వతీ దేవి రోజు. మొదలుపెట్టడానికి ఇది మంచి, సంతోషమైన రోజు అని కుటుంబాలు అనుకుంటాయి. కానీ నేర్చుకోవడానికి సంవత్సరంలో ప్రతి రోజూ మంచిదే!
+  a-hi: यह विद्या की देवी, माँ सरस्वती का दिन है। परिवारों को लगता है कि शुरुआत के लिए यह शुभ और खुशी का दिन है। पर सीखना तो साल के हर दिन अच्छा है!
+CONTEXT:
+A gentle retelling of a widely told Hindu tradition. When Brahma made the world, it was silent: no sound of rivers, no birdsong, no words. Saraswati appeared in soft white light, seated on a white lotus, holding a veena and a book, with a white swan beside her. She played the veena and the first music filled the world; rivers murmured, the wind hummed, birds sang (the cuckoo, koel, is the spring bird). Then she gave people words, so they could call Amma, call friends, tell stories and sing together. She asked them to keep learning and share it with love, so on Vasant Panchami, in spring, families thank her and children often begin their first letters (aksharabhyasam in Telugu homes, vidyarambh in Hindi homes). The value: learning and music are gifts to cherish and share. Words to use: Saraswati (సరస్వతీ దేవి / माँ सरस्वती), veena (వీణ / वीणा), swan (హంస / हंस), book (పుస్తకం / किताब), lotus (తామర / कमल), spring (వసంతం / बसंत), words, music, learning. Speak of Saraswati with warmth and respect. Topics to avoid: any story where Saraswati is angry or curses, quarrels between gods, Brahma's other stories, exams or marks as a reason to pray, and any suggestion that a child who has not done aksharabhyasam is behind. Families who do not celebrate are welcome.
+
+== REVIEW: Vasant Panchami fun ==
+ASK r-name [name-it]
+  en: Tiiing, tiiing! What is this instrument called?
+  te: టింగ్, టింగ్! ఈ వాయిద్యం పేరేంటి?
+  hi: टिंग, टिंग! इस बाजे का नाम क्या है?
+  answer: veena
+ASK r-which [which-one]
+  en: Spring has painted a field yellow. Where are the mustard flowers? Show me.
+  te: వసంతం పొలాన్ని పసుపు రంగు వేసింది. ఆవ పూలు ఎక్కడ? చూపించు.
+  hi: बसंत ने खेत को पीला रंग दिया है। सरसों के फूल कहाँ हैं? दिखाओ।
+  answer: mustard-flowers
+  options: mustard-flowers, book, swan
+ASK r-tos [true-or-silly]
+  en: Saraswati is the goddess of learning and music. True, or silly?
+  te: సరస్వతీ దేవి చదువుకి, సంగీతానికి దేవత. నిజమా, లేక సిల్లీనా?
+  hi: माँ सरस्वती विद्या और संगीत की देवी हैं। सच है या सिल्ली बात?
+  answer: yes
+ASK r-tos2 [true-or-silly]
+  en: Saraswati's swan is a big black crow. True, or silly?
+  te: సరస్వతీ దేవి హంస ఒక పెద్ద నల్లని కాకి. నిజమా, లేక సిల్లీనా?
+  hi: माँ सरस्वती का हंस एक बड़ा काला कौआ है। सच है या सिल्ली बात?
+  answer: silly

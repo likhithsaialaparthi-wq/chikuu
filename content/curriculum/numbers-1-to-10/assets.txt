@@ -1,0 +1,157 @@
+# Assets for numbers-1-to-10. Format: ../README.txt
+
+IMAGE numbers-1-to-10-one-elephant
+  kind: scene
+  graphic: yes
+  real: no
+  shows: one big friendly decorated Indian elephant standing alone; all 1 easy to count, plain bright background
+
+IMAGE numbers-1-to-10-two-parrots
+  kind: scene
+  graphic: yes
+  real: no
+  shows: two green parrots sitting on a branch; all 2 easy to count, plain bright background
+
+IMAGE numbers-1-to-10-three-mangoes
+  kind: scene
+  graphic: yes
+  real: no
+  shows: three ripe mangoes on a banana leaf; all 3 easy to count, plain bright background
+
+IMAGE numbers-1-to-10-four-balloons
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four bright balloons of four colours, tied with strings; all 4 easy to count, plain bright background
+
+IMAGE numbers-1-to-10-five-flowers
+  kind: scene
+  graphic: yes
+  real: no
+  shows: five orange marigold flowers in a row; all 5 easy to count, plain bright background
+
+IMAGE numbers-1-to-10-six-laddus
+  kind: scene
+  graphic: yes
+  real: no
+  shows: six yellow laddus on a steel plate; all 6 easy to count, plain bright background
+
+IMAGE numbers-1-to-10-seven-butterflies
+  kind: scene
+  graphic: yes
+  real: no
+  shows: seven colourful butterflies in a garden; all 7 easy to count, plain bright background
+
+IMAGE numbers-1-to-10-eight-diyas
+  kind: scene
+  graphic: yes
+  real: no
+  shows: eight small clay diyas with flames in a row; all 8 easy to count, plain bright background
+
+IMAGE numbers-1-to-10-nine-fish
+  kind: scene
+  graphic: yes
+  real: no
+  shows: nine little fish swimming in a pond; all 9 easy to count, plain bright background
+
+IMAGE numbers-1-to-10-ten-stars
+  kind: scene
+  graphic: yes
+  real: no
+  shows: ten yellow stars in a night sky; all 10 easy to count, plain bright background
+
+IMAGE numbers-1-to-10-two-plates
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a red plate with 2 laddus and a blue plate with 5 laddus, side by side, easy to compare
+
+IMAGE numbers-1-to-10-two-plates-b
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a red plate with 9 laddus and a blue plate with 6 laddus, side by side, easy to compare
+
+IMAGE number-1
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 1 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-2
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 2 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-3
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 3 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-4
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 4 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-5
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 5 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-6
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 6 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-7
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 7 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-8
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 8 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-9
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 9 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-10
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 10 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE eye
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child's face with both eyes marked with small stars, plain light background
+
+IMAGE cow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white Indian cow standing in a village
+
+IMAGE hand
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's open hand showing five fingers
+
+IMAGE spoon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel spoon

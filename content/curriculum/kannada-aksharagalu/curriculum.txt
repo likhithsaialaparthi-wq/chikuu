@@ -1,0 +1,3875 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: kannada-aksharagalu
+TITLE-EN: Kannada letters: swaragalu, vyanjanagalu and gunitaakshara
+TITLE-TE: కన్నడ అక్షరాలు: అచ్చులు, హల్లులు, గుణింతాలు
+TITLE-HI: कन्नड़ वर्णमाला: स्वर, व्यंजन और मात्राएँ
+TITLE-KN: ಕನ್ನಡ ಅಕ್ಷರಗಳು: ಸ್ವರಗಳು, ವ್ಯಂಜನಗಳು, ಗುಣಿತಾಕ್ಷರ
+AGES: 4-7
+AREA: literacy
+MONTHS: all
+DAY: thu
+TRADITION: all
+REGION: all
+GOAL: The child knows the Kannada vowels and common consonants with a friend word each, the vowel signs on ka, and can read twelve simple 2-letter words.
+ACTIVITIES: listen-repeat which-one sound-hunt trace-it letter-picture read-aloud
+TEACHER NOTES:
+  - KN: needs native Kannada review
+  - Order: swaragalu (15: ಅ ಆ ಇ ಈ ಉ ಊ ಋ ಎ ಏ ಐ ಒ ಓ ಔ ಅಂ ಅಃ), then common vyanjanagalu in school order, then gunitaakshara with ಕ as the model, then 12 simple words.
+  - One letter per lesson for vowels and the first consonants; later consonants come in small groups of 2-3. A review follows each group.
+  - Each letter has a friend word with a picture (ಅ - ಅಮ್ಮ, ಆ - ಆನೆ, ಇ - ಇಲಿ, ಈ - ಈರುಳ್ಳಿ, ಉ - ಉಪ್ಪು). The kn line is the teaching line; en explains in English, te in Telugu and hi in Hindi, so a child from any of these homes can follow.
+  - ಈ uses ಈರುಳ್ಳಿ (onion), an everyday word that fits every family; ಈಶ can be taught by the family if they like.
+  - Left out for now (rare at this age): ಙ, ಞ, ಠ, ಢ, ಕ್ಷ, ಜ್ಞ. Teach them later from the school book.
+  - ಅಃ is said alone. ಣ, ಥ, ಷ and ಳ do not start everyday words: they are heard inside ಬಾಣ, ರಥ, ಔಷಧ and ಬಾಳೆಹಣ್ಣು.
+  - In the hi lines, ಎ / ಏ are called छोटा ए / लंबा ए and ಒ / ಓ are छोटा ओ / लंबा ओ, because Hindi writes one ए and one ओ.
+  - Ages 4-5: letter, friend word and listen-repeat. Ages 5-7: add trace-it, sound-hunt, which-one and read-aloud.
+  - Picture options in which-one / sound-hunt are image ids from this folder.
+
+== LESSON 00: Hello Kannada letters ==
+SAY intro
+  en: Today we start a new game: Kannada letters! Each letter has a friend word.
+  kn: ಇವತ್ತು ಹೊಸ ಆಟ ಶುರು ಮಾಡೋಣ: ಕನ್ನಡ ಅಕ್ಷರಗಳು! ಪ್ರತಿ ಅಕ್ಷರಕ್ಕೂ ಒಂದು ಗೆಳೆಯ ಪದ ಇದೆ.
+  te: ఈ రోజు కొత్త ఆట మొదలు పెడదాం: కన్నడ అక్షరాలు! ప్రతి అక్షరానికి ఒక స్నేహిత పదం ఉంటుంది.
+  hi: आज हम नया खेल शुरू करते हैं: कन्नड़ अक्षर! हर अक्षर का एक दोस्त शब्द है।
+SAY vowels
+  en: First come the vowels, swaragalu: a, aa, i, ee... one each week!
+  kn: ಮೊದಲು ಸ್ವರಗಳು: ಅ, ಆ, ಇ, ಈ... ಪ್ರತಿ ವಾರ ಒಂದು!
+  te: ముందు అచ్చులు, కన్నడలో స్వరగళు: అ, ఆ, ఇ, ఈ... ప్రతి వారం ఒక్కటి!
+  hi: पहले स्वर आते हैं, कन्नड़ में स्वरगळु: अ, आ, इ, ई... हर हफ़्ते एक!
+KIND cheer-00
+  en: You said that letter so clearly.
+  kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
+KIND retry-00
+  en: Almost there. Listen to the letter sound, then say it with me.
+  kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
+
+== LESSON 01: ಅ ==
+SAY start-01
+  en: Today's new Kannada letter: 'a'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರ: 'ಅ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరం: 'అ'. చూద్దాం!
+  hi: आज का नया कन्नड़ अक्षर है 'अ'। चलो देखते हैं!
+ITEM letter-a
+  image: kn-letter-a
+  en: This is the Kannada letter 'a', as in amma. Say it: 'a'!
+  kn: ಇದು 'ಅ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಅ!
+  te: ఇది కన్నడ అక్షరం 'అ'. 'అమ్మ' దీనితోనే మొదలవుతుంది. చెప్పు: అ!
+  hi: यह कन्नड़ का अक्षर 'अ' है। 'अम्मा' इसी से शुरू होता है। बोलो: अ!
+  accept-en: a
+  accept-kn: ಅ, a
+  accept-te: అ, a
+  accept-hi: अ, a
+ITEM w-amma
+  image: mother
+  en: A for amma. Amma means mother!
+  kn: ಅ - ಅಮ್ಮ. ಅ, ಅ, ಅಮ್ಮ!
+  te: అ - అమ్మ. కన్నడలో అమ్మ అంటే తెలుగులో కూడా అమ్మ!
+  hi: अ से अम्मा। अम्मा मतलब माँ!
+  accept-en: amma, mother
+  accept-kn: ಅಮ್ಮ, amma, mother
+  accept-te: అమ్మ, amma
+  accept-hi: अम्मा, amma, माँ
+ASK a-say [listen-repeat]
+  en: Say it with me, slowly: 'a', 'a'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಅ, ಅ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: అ, అ!
+  hi: मेरे साथ धीरे से बोलो: अ, अ!
+  answer: letter-a
+ASK a-which [which-one]
+  en: Look at the letters. Which one is 'a'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಅ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'అ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'अ' कौन सा है?
+  answer: kn-letter-a
+  options: kn-letter-a, kn-letter-aa, kn-letter-i
+ASK a-hunt [sound-hunt]
+  en: Which picture starts with 'a'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಅ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'అ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'अ' से शुरू होती है?
+  answer: mother
+  options: mother, banana-leaf-meal, action-read
+ASK a-trace [trace-it]
+  en: Now draw 'a' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಅ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'అ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'अ' बनाओ!
+KIND cheer-01
+  en: That is the one. Clap clap for you.
+  kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
+KIND retry-01
+  en: So close. Let us say it together, nice and slow.
+  kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
+
+== LESSON 02: ಆ ==
+SAY start-02
+  en: Today's new Kannada letter: 'aa'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರ: 'ಆ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరం: 'ఆ'. చూద్దాం!
+  hi: आज का नया कन्नड़ अक्षर है 'आ'। चलो देखते हैं!
+ITEM letter-aa
+  image: kn-letter-aa
+  en: This is the Kannada letter 'aa', as in aane. Say it: 'aa'!
+  kn: ಇದು 'ಆ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಆ!
+  te: ఇది కన్నడ అక్షరం 'ఆ'. 'ఆనె' దీనితోనే మొదలవుతుంది. చెప్పు: ఆ!
+  hi: यह कन्नड़ का अक्षर 'आ' है। 'आने' इसी से शुरू होता है। बोलो: आ!
+  accept-en: aa
+  accept-kn: ಆ, aa
+  accept-te: ఆ, aa
+  accept-hi: आ, aa
+ITEM w-aane
+  image: elephant
+  en: Aa for aane. Aane means elephant!
+  kn: ಆ - ಆನೆ. ಆ, ಆ, ಆನೆ!
+  te: ఆ - ఆనె. కన్నడలో ఆనె అంటే ఏనుగు!
+  hi: आ से आने। आने मतलब हाथी!
+  accept-en: aane, elephant
+  accept-kn: ಆನೆ, aane, elephant
+  accept-te: ఆనె, aane, ఏనుగు
+  accept-hi: आने, aane, हाथी
+ASK aa-say [listen-repeat]
+  en: Say it with me, slowly: 'aa', 'aa'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಆ, ಆ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ఆ, ఆ!
+  hi: मेरे साथ धीरे से बोलो: आ, आ!
+  answer: letter-aa
+ASK aa-which [which-one]
+  en: Look at the letters. Which one is 'aa'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಆ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ఆ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'आ' कौन सा है?
+  answer: kn-letter-aa
+  options: kn-letter-aa, kn-letter-i, kn-letter-ii
+ASK aa-hunt [sound-hunt]
+  en: Which picture starts with 'aa'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಆ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ఆ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'आ' से शुरू होती है?
+  answer: elephant
+  options: elephant, sage, medicine
+ASK aa-trace [trace-it]
+  en: Now draw 'aa' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಆ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఆ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'आ' बनाओ!
+KIND cheer-02
+  en: High five! Another Kannada letter is yours.
+  kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
+KIND retry-02
+  en: Good thinking. Let us listen to the letter once more.
+  kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
+
+== LESSON 03: ಇ ==
+SAY start-03
+  en: Today's new Kannada letter: 'i'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರ: 'ಇ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరం: 'ఇ'. చూద్దాం!
+  hi: आज का नया कन्नड़ अक्षर है 'इ'। चलो देखते हैं!
+ITEM letter-i
+  image: kn-letter-i
+  en: This is the Kannada letter 'i', as in ili. Say it: 'i'!
+  kn: ಇದು 'ಇ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಇ!
+  te: ఇది కన్నడ అక్షరం 'ఇ'. 'ఇలి' దీనితోనే మొదలవుతుంది. చెప్పు: ఇ!
+  hi: यह कन्नड़ का अक्षर 'इ' है। 'इलि' इसी से शुरू होता है। बोलो: इ!
+  accept-en: i
+  accept-kn: ಇ, i
+  accept-te: ఇ, i
+  accept-hi: इ, i
+ITEM w-ili
+  image: mouse
+  en: I for ili. Ili means mouse!
+  kn: ಇ - ಇಲಿ. ಇ, ಇ, ಇಲಿ!
+  te: ఇ - ఇలి. కన్నడలో ఇలి అంటే ఎలుక!
+  hi: इ से इलि। इलि मतलब चूहा!
+  accept-en: ili, mouse
+  accept-kn: ಇಲಿ, ili, mouse
+  accept-te: ఇలి, ili, ఎలుక
+  accept-hi: इलि, ili, चूहा
+ASK i-say [listen-repeat]
+  en: Say it with me, slowly: 'i', 'i'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಇ, ಇ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ఇ, ఇ!
+  hi: मेरे साथ धीरे से बोलो: इ, इ!
+  answer: letter-i
+ASK i-which [which-one]
+  en: Look at the letters. Which one is 'i'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಇ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ఇ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'इ' कौन सा है?
+  answer: kn-letter-i
+  options: kn-letter-i, kn-letter-ii, kn-letter-u
+ASK i-hunt [sound-hunt]
+  en: Which picture starts with 'i'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಇ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ఇ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'इ' से शुरू होती है?
+  answer: mouse
+  options: mouse, leaf, shop
+ASK i-trace [trace-it]
+  en: Now draw 'i' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಇ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఇ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'इ' बनाओ!
+KIND cheer-03
+  en: Lovely. Your letters make me so happy.
+  kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
+KIND retry-03
+  en: Almost there. Listen to the letter sound, then say it with me.
+  kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
+
+== LESSON 04: ಈ ==
+SAY start-04
+  en: Today's new Kannada letter: 'ee'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರ: 'ಈ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరం: 'ఈ'. చూద్దాం!
+  hi: आज का नया कन्नड़ अक्षर है 'ई'। चलो देखते हैं!
+ITEM letter-ii
+  image: kn-letter-ii
+  en: This is the Kannada letter 'ee', as in eerulli. Say it: 'ee'!
+  kn: ಇದು 'ಈ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಈ!
+  te: ఇది కన్నడ అక్షరం 'ఈ'. 'ఈరుళ్ళి' దీనితోనే మొదలవుతుంది. చెప్పు: ఈ!
+  hi: यह कन्नड़ का अक्षर 'ई' है। 'ईरुल्ली' इसी से शुरू होता है। बोलो: ई!
+  accept-en: ii, ee
+  accept-kn: ಈ, ii
+  accept-te: ఈ, ii
+  accept-hi: ई, ii
+ITEM w-eerulli
+  image: onion
+  en: Ee for eerulli. Eerulli means onion!
+  kn: ಈ - ಈರುಳ್ಳಿ. ಈ, ಈ, ಈರುಳ್ಳಿ!
+  te: ఈ - ఈరుళ్ళి. కన్నడలో ఈరుళ్ళి అంటే ఉల్లిపాయ!
+  hi: ई से ईरुल्ली। ईरुल्ली मतलब प्याज़!
+  accept-en: eerulli, onion
+  accept-kn: ಈರುಳ್ಳಿ, eerulli, onion
+  accept-te: ఈరుళ్ళి, eerulli, ఉల్లిపాయ
+  accept-hi: ईरुल्ली, eerulli, प्याज़
+ASK ii-say [listen-repeat]
+  en: Say it with me, slowly: 'ee', 'ee'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಈ, ಈ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ఈ, ఈ!
+  hi: मेरे साथ धीरे से बोलो: ई, ई!
+  answer: letter-ii
+ASK ii-which [which-one]
+  en: Look at the letters. Which one is 'ee'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಈ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ఈ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'ई' कौन सा है?
+  answer: kn-letter-ii
+  options: kn-letter-ii, kn-letter-u, kn-letter-uu
+ASK ii-hunt [sound-hunt]
+  en: Which picture starts with 'ee'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಈ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ఈ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'ई' से शुरू होती है?
+  answer: onion
+  options: onion, ladder, frog
+ASK ii-trace [trace-it]
+  en: Now draw 'ee' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಈ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఈ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'ई' बनाओ!
+KIND cheer-04
+  en: You said that letter so clearly.
+  kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
+KIND retry-04
+  en: So close. Let us say it together, nice and slow.
+  kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
+
+== REVIEW: ಅ to ಈ ==
+SAY review-intro-r1
+  en: Let's play with the letters we know! I say a letter, you tell me its friend word.
+  kn: ನಮಗೆ ಗೊತ್ತಿರುವ ಅಕ್ಷರಗಳ ಜೊತೆ ಆಟ ಆಡೋಣ! ನಾನು ಅಕ್ಷರ ಹೇಳ್ತೀನಿ, ನೀನು ಅದರ ಗೆಳೆಯ ಪದ ಹೇಳು.
+  te: మనకు తెలిసిన కన్నడ అక్షరాలతో ఆడుకుందాం! నేను అక్షరం చెప్తా, నువ్వు దాని స్నేహిత పదం చెప్పు.
+  hi: जो कन्नड़ अक्षर हमें आते हैं, उनसे खेलते हैं! मैं अक्षर बताऊँ, तुम उसका दोस्त शब्द बताओ।
+ASK review-a [letter-picture]
+  en: 'A' for...?
+  kn: ಅ - ...? ಹೇಳು!
+  te: కన్నడలో అ - ...? చెప్పు!
+  hi: कन्नड़ में अ से...?
+  answer: mother
+ASK review-aa [letter-picture]
+  en: 'Aa' for...?
+  kn: ಆ - ...? ಹೇಳು!
+  te: కన్నడలో ఆ - ...? చెప్పు!
+  hi: कन्नड़ में आ से...?
+  answer: elephant
+ASK review-i [letter-picture]
+  en: 'I' for...?
+  kn: ಇ - ...? ಹೇಳು!
+  te: కన్నడలో ఇ - ...? చెప్పు!
+  hi: कन्नड़ में इ से...?
+  answer: mouse
+ASK review-ii [letter-picture]
+  en: 'Ee' for...?
+  kn: ಈ - ...? ಹೇಳು!
+  te: కన్నడలో ఈ - ...? చెప్పు!
+  hi: कन्नड़ में ई से...?
+  answer: onion
+KIND cheer-r1
+  en: That is the one. Clap clap for you.
+  kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
+KIND retry-r1
+  en: Good thinking. Let us listen to the letter once more.
+  kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
+
+== LESSON 05: ಉ ==
+SAY start-05
+  en: Today's new Kannada letter: 'u'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರ: 'ಉ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరం: 'ఉ'. చూద్దాం!
+  hi: आज का नया कन्नड़ अक्षर है 'उ'। चलो देखते हैं!
+ITEM letter-u
+  image: kn-letter-u
+  en: This is the Kannada letter 'u', as in uppu. Say it: 'u'!
+  kn: ಇದು 'ಉ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಉ!
+  te: ఇది కన్నడ అక్షరం 'ఉ'. 'ఉప్పు' దీనితోనే మొదలవుతుంది. చెప్పు: ఉ!
+  hi: यह कन्नड़ का अक्षर 'उ' है। 'उप्पु' इसी से शुरू होता है। बोलो: उ!
+  accept-en: u
+  accept-kn: ಉ, u
+  accept-te: ఉ, u
+  accept-hi: उ, u
+ITEM w-uppu
+  image: salt
+  en: U for uppu. Uppu means salt!
+  kn: ಉ - ಉಪ್ಪು. ಉ, ಉ, ಉಪ್ಪು!
+  te: ఉ - ఉప్పు. కన్నడలో ఉప్పు అంటే తెలుగులో కూడా ఉప్పు!
+  hi: उ से उप्पु। उप्पु मतलब नमक!
+  accept-en: uppu, salt
+  accept-kn: ಉಪ್ಪು, uppu, salt
+  accept-te: ఉప్పు, uppu
+  accept-hi: उप्पु, uppu, नमक
+ASK u-say [listen-repeat]
+  en: Say it with me, slowly: 'u', 'u'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಉ, ಉ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ఉ, ఉ!
+  hi: मेरे साथ धीरे से बोलो: उ, उ!
+  answer: letter-u
+ASK u-which [which-one]
+  en: Look at the letters. Which one is 'u'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಉ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ఉ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'उ' कौन सा है?
+  answer: kn-letter-u
+  options: kn-letter-u, kn-letter-uu, kn-letter-ru
+ASK u-hunt [sound-hunt]
+  en: Which picture starts with 'u'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಉ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ఉ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'उ' से शुरू होती है?
+  answer: salt
+  options: salt, number-5, clock
+ASK u-trace [trace-it]
+  en: Now draw 'u' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಉ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఉ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'उ' बनाओ!
+KIND cheer-05
+  en: High five! Another Kannada letter is yours.
+  kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
+KIND retry-05
+  en: Almost there. Listen to the letter sound, then say it with me.
+  kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
+
+== LESSON 06: ಊ ==
+SAY start-06
+  en: Today's new Kannada letter: 'oo'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರ: 'ಊ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరం: 'ఊ'. చూద్దాం!
+  hi: आज का नया कन्नड़ अक्षर है 'ऊ'। चलो देखते हैं!
+ITEM letter-uu
+  image: kn-letter-uu
+  en: This is the Kannada letter 'oo', as in oota. Say it: 'oo'!
+  kn: ಇದು 'ಊ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಊ!
+  te: ఇది కన్నడ అక్షరం 'ఊ'. 'ఊట' దీనితోనే మొదలవుతుంది. చెప్పు: ఊ!
+  hi: यह कन्नड़ का अक्षर 'ऊ' है। 'ऊटा' इसी से शुरू होता है। बोलो: ऊ!
+  accept-en: uu, oo
+  accept-kn: ಊ, uu
+  accept-te: ఊ, uu
+  accept-hi: ऊ, uu
+ITEM w-oota
+  image: banana-leaf-meal
+  en: Oo for oota. Oota means a meal!
+  kn: ಊ - ಊಟ. ಊ, ಊ, ಊಟ!
+  te: ఊ - ఊట. కన్నడలో ఊట అంటే భోజనం!
+  hi: ऊ से ऊटा। ऊटा मतलब खाना!
+  accept-en: oota, a meal
+  accept-kn: ಊಟ, oota, a meal
+  accept-te: ఊట, oota, భోజనం
+  accept-hi: ऊटा, oota, खाना
+ASK uu-say [listen-repeat]
+  en: Say it with me, slowly: 'oo', 'oo'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಊ, ಊ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ఊ, ఊ!
+  hi: मेरे साथ धीरे से बोलो: ऊ, ऊ!
+  answer: letter-uu
+ASK uu-which [which-one]
+  en: Look at the letters. Which one is 'oo'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಊ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ఊ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'ऊ' कौन सा है?
+  answer: kn-letter-uu
+  options: kn-letter-uu, kn-letter-ru, kn-letter-e
+ASK uu-hunt [sound-hunt]
+  en: Which picture starts with 'oo'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಊ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ఊ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'ऊ' से शुरू होती है?
+  answer: banana-leaf-meal
+  options: banana-leaf-meal, camel, spoon
+ASK uu-trace [trace-it]
+  en: Now draw 'oo' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಊ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఊ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'ऊ' बनाओ!
+KIND cheer-06
+  en: Lovely. Your letters make me so happy.
+  kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
+KIND retry-06
+  en: So close. Let us say it together, nice and slow.
+  kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
+
+== LESSON 07: ಋ ==
+SAY start-07
+  en: Today's new Kannada letter: 'ru'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರ: 'ಋ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరం: 'ఋ'. చూద్దాం!
+  hi: आज का नया कन्नड़ अक्षर है 'ऋ'। चलो देखते हैं!
+ITEM letter-ru
+  image: kn-letter-ru
+  en: This is the Kannada letter 'ru', as in rushi. Say it: 'ru'!
+  kn: ಇದು 'ಋ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಋ!
+  te: ఇది కన్నడ అక్షరం 'ఋ'. 'ఋషి' దీనితోనే మొదలవుతుంది. చెప్పు: ఋ!
+  hi: यह कन्नड़ का अक्षर 'ऋ' है। 'ऋषि' इसी से शुरू होता है। बोलो: ऋ!
+  accept-en: ru
+  accept-kn: ಋ, ru
+  accept-te: ఋ, ru
+  accept-hi: ऋ, ru
+ITEM w-rushi
+  image: sage
+  en: Ru for rushi. Rushi means a wise sage!
+  kn: ಋ - ಋಷಿ. ಋ, ಋ, ಋಷಿ!
+  te: ఋ - ఋషి. కన్నడలో ఋషి అంటే ముని!
+  hi: ऋ से ऋषि। ऋषि मतलब मुनि!
+  accept-en: rushi
+  accept-kn: ಋಷಿ, rushi
+  accept-te: ఋషి, rushi, ముని
+  accept-hi: ऋषि, rushi, मुनि
+ASK ru-say [listen-repeat]
+  en: Say it with me, slowly: 'ru', 'ru'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಋ, ಋ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ఋ, ఋ!
+  hi: मेरे साथ धीरे से बोलो: ऋ, ऋ!
+  answer: letter-ru
+ASK ru-which [which-one]
+  en: Look at the letters. Which one is 'ru'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಋ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ఋ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'ऋ' कौन सा है?
+  answer: kn-letter-ru
+  options: kn-letter-ru, kn-letter-e, kn-letter-ee
+ASK ru-hunt [sound-hunt]
+  en: Which picture starts with 'ru'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಋ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ఋ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'ऋ' से शुरू होती है?
+  answer: sage
+  options: sage, action-read, braid
+ASK ru-trace [trace-it]
+  en: Now draw 'ru' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಋ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఋ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'ऋ' बनाओ!
+KIND cheer-07
+  en: You said that letter so clearly.
+  kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
+KIND retry-07
+  en: Good thinking. Let us listen to the letter once more.
+  kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
+
+== LESSON 08: ಎ ==
+SAY start-08
+  en: Today's new Kannada letter: 'e'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರ: 'ಎ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరం: 'ఎ'. చూద్దాం!
+  hi: आज का नया कन्नड़ अक्षर है 'छोटा ए'। चलो देखते हैं!
+ITEM letter-e
+  image: kn-letter-e
+  en: This is the Kannada letter 'e', as in ele. Say it: 'e'!
+  kn: ಇದು 'ಎ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಎ!
+  te: ఇది కన్నడ అక్షరం 'ఎ'. 'ఎలె' దీనితోనే మొదలవుతుంది. చెప్పు: ఎ!
+  hi: यह कन्नड़ का अक्षर 'छोटा ए' है। 'एले' इसी से शुरू होता है। बोलो: ए!
+  accept-en: e
+  accept-kn: ಎ, e
+  accept-te: ఎ, e
+  accept-hi: ए, e
+ITEM w-ele
+  image: leaf
+  en: E for ele. Ele means leaf!
+  kn: ಎ - ಎಲೆ. ಎ, ಎ, ಎಲೆ!
+  te: ఎ - ఎలె. కన్నడలో ఎలె అంటే ఆకు!
+  hi: ए से एले। एले मतलब पत्ता!
+  accept-en: ele, leaf
+  accept-kn: ಎಲೆ, ele, leaf
+  accept-te: ఎలె, ele, ఆకు
+  accept-hi: एले, ele, पत्ता
+ASK e-say [listen-repeat]
+  en: Say it with me, slowly: 'e', 'e'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಎ, ಎ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ఎ, ఎ!
+  hi: मेरे साथ धीरे से बोलो: ए, ए!
+  answer: letter-e
+ASK e-which [which-one]
+  en: Look at the letters. Which one is 'e'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಎ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ఎ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'छोटा ए' कौन सा है?
+  answer: kn-letter-e
+  options: kn-letter-e, kn-letter-ee, kn-letter-ai
+ASK e-hunt [sound-hunt]
+  en: Which picture starts with 'e'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಎ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ఎ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'छोटा ए' से शुरू होती है?
+  answer: leaf
+  options: leaf, medicine, dates
+ASK e-trace [trace-it]
+  en: Now draw 'e' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಎ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఎ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'छोटा ए' बनाओ!
+KIND cheer-08
+  en: That is the one. Clap clap for you.
+  kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
+KIND retry-08
+  en: Almost there. Listen to the letter sound, then say it with me.
+  kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
+
+== LESSON 09: ಏ ==
+SAY start-09
+  en: Today's new Kannada letter: 'ay'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರ: 'ಏ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరం: 'ఏ'. చూద్దాం!
+  hi: आज का नया कन्नड़ अक्षर है 'लंबा ए'। चलो देखते हैं!
+ITEM letter-ee
+  image: kn-letter-ee
+  en: This is the Kannada letter 'ay', as in eNi. Say it: 'ay'!
+  kn: ಇದು 'ಏ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಏ!
+  te: ఇది కన్నడ అక్షరం 'ఏ'. 'ఏణి' దీనితోనే మొదలవుతుంది. చెప్పు: ఏ!
+  hi: यह कन्नड़ का अक्षर 'लंबा ए' है। 'एणि' इसी से शुरू होता है। बोलो: ए!
+  accept-en: ee, ay
+  accept-kn: ಏ, ee
+  accept-te: ఏ, ee
+  accept-hi: ए, ee
+ITEM w-eni
+  image: ladder
+  en: Ay for eNi. ENi means ladder!
+  kn: ಏ - ಏಣಿ. ಏ, ಏ, ಏಣಿ!
+  te: ఏ - ఏణి. కన్నడలో ఏణి అంటే నిచ్చెన!
+  hi: ए से एणि। एणि मतलब सीढ़ी!
+  accept-en: eNi, ladder
+  accept-kn: ಏಣಿ, eNi, ladder
+  accept-te: ఏణి, eNi, నిచ్చెన
+  accept-hi: एणि, eNi, सीढ़ी
+ASK ee-say [listen-repeat]
+  en: Say it with me, slowly: 'ay', 'ay'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಏ, ಏ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ఏ, ఏ!
+  hi: मेरे साथ धीरे से बोलो: ए, ए!
+  answer: letter-ee
+ASK ee-which [which-one]
+  en: Look at the letters. Which one is 'ay'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಏ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ఏ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'लंबा ए' कौन सा है?
+  answer: kn-letter-ee
+  options: kn-letter-ee, kn-letter-ai, kn-letter-o
+ASK ee-hunt [sound-hunt]
+  en: Which picture starts with 'ay'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಏ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ఏ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'लंबा ए' से शुरू होती है?
+  answer: ladder
+  options: ladder, shop, bell
+ASK ee-trace [trace-it]
+  en: Now draw 'ay' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಏ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఏ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'लंबा ए' बनाओ!
+KIND cheer-09
+  en: High five! Another Kannada letter is yours.
+  kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
+KIND retry-09
+  en: So close. Let us say it together, nice and slow.
+  kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
+
+== REVIEW: ಉ to ಏ ==
+SAY review-intro-r2
+  en: Let's play with the letters we know! I say a letter, you tell me its friend word.
+  kn: ನಮಗೆ ಗೊತ್ತಿರುವ ಅಕ್ಷರಗಳ ಜೊತೆ ಆಟ ಆಡೋಣ! ನಾನು ಅಕ್ಷರ ಹೇಳ್ತೀನಿ, ನೀನು ಅದರ ಗೆಳೆಯ ಪದ ಹೇಳು.
+  te: మనకు తెలిసిన కన్నడ అక్షరాలతో ఆడుకుందాం! నేను అక్షరం చెప్తా, నువ్వు దాని స్నేహిత పదం చెప్పు.
+  hi: जो कन्नड़ अक्षर हमें आते हैं, उनसे खेलते हैं! मैं अक्षर बताऊँ, तुम उसका दोस्त शब्द बताओ।
+ASK review-u [letter-picture]
+  en: 'U' for...?
+  kn: ಉ - ...? ಹೇಳು!
+  te: కన్నడలో ఉ - ...? చెప్పు!
+  hi: कन्नड़ में उ से...?
+  answer: salt
+ASK review-uu [letter-picture]
+  en: 'Oo' for...?
+  kn: ಊ - ...? ಹೇಳು!
+  te: కన్నడలో ఊ - ...? చెప్పు!
+  hi: कन्नड़ में ऊ से...?
+  answer: banana-leaf-meal
+ASK review-ru [letter-picture]
+  en: 'Ru' for...?
+  kn: ಋ - ...? ಹೇಳು!
+  te: కన్నడలో ఋ - ...? చెప్పు!
+  hi: कन्नड़ में ऋ से...?
+  answer: sage
+ASK review-e [letter-picture]
+  en: 'E' for...?
+  kn: ಎ - ...? ಹೇಳು!
+  te: కన్నడలో ఎ - ...? చెప్పు!
+  hi: कन्नड़ में ए से...?
+  answer: leaf
+ASK review-ee [letter-picture]
+  en: 'Ay' for...?
+  kn: ಏ - ...? ಹೇಳು!
+  te: కన్నడలో ఏ - ...? చెప్పు!
+  hi: कन्नड़ में ए से...?
+  answer: ladder
+KIND cheer-r2
+  en: Lovely. Your letters make me so happy.
+  kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
+KIND retry-r2
+  en: Good thinking. Let us listen to the letter once more.
+  kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
+
+== LESSON 10: ಐ ==
+SAY start-10
+  en: Today's new Kannada letter: 'ai'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರ: 'ಐ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరం: 'ఐ'. చూద్దాం!
+  hi: आज का नया कन्नड़ अक्षर है 'ऐ'। चलो देखते हैं!
+ITEM letter-ai
+  image: kn-letter-ai
+  en: This is the Kannada letter 'ai', as in aidu. Say it: 'ai'!
+  kn: ಇದು 'ಐ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಐ!
+  te: ఇది కన్నడ అక్షరం 'ఐ'. 'ఐదు' దీనితోనే మొదలవుతుంది. చెప్పు: ఐ!
+  hi: यह कन्नड़ का अक्षर 'ऐ' है। 'ऐदु' इसी से शुरू होता है। बोलो: ऐ!
+  accept-en: ai
+  accept-kn: ಐ, ai
+  accept-te: ఐ, ai
+  accept-hi: ऐ, ai
+ITEM w-aidu
+  image: number-5
+  en: Ai for aidu. Aidu means five!
+  kn: ಐ - ಐದು. ಐ, ಐ, ಐದು!
+  te: ఐ - ఐదు. కన్నడలో ఐదు అంటే తెలుగులో కూడా ఐదు!
+  hi: ऐ से ऐदु। ऐदु मतलब पाँच!
+  accept-en: aidu, five
+  accept-kn: ಐದು, aidu, five
+  accept-te: ఐదు, aidu
+  accept-hi: ऐदु, aidu, पाँच
+ASK ai-say [listen-repeat]
+  en: Say it with me, slowly: 'ai', 'ai'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಐ, ಐ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ఐ, ఐ!
+  hi: मेरे साथ धीरे से बोलो: ऐ, ऐ!
+  answer: letter-ai
+ASK ai-which [which-one]
+  en: Look at the letters. Which one is 'ai'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಐ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ఐ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'ऐ' कौन सा है?
+  answer: kn-letter-ai
+  options: kn-letter-ai, kn-letter-o, kn-letter-oo
+ASK ai-hunt [sound-hunt]
+  en: Which picture starts with 'ai'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಐ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ఐ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'ऐ' से शुरू होती है?
+  answer: number-5
+  options: number-5, frog, umbrella
+ASK ai-trace [trace-it]
+  en: Now draw 'ai' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಐ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఐ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'ऐ' बनाओ!
+KIND cheer-10
+  en: You said that letter so clearly.
+  kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
+KIND retry-10
+  en: Almost there. Listen to the letter sound, then say it with me.
+  kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
+
+== LESSON 11: ಒ ==
+SAY start-11
+  en: Today's new Kannada letter: 'o'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರ: 'ಒ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరం: 'ఒ'. చూద్దాం!
+  hi: आज का नया कन्नड़ अक्षर है 'छोटा ओ'। चलो देखते हैं!
+ITEM letter-o
+  image: kn-letter-o
+  en: This is the Kannada letter 'o', as in onte. Say it: 'o'!
+  kn: ಇದು 'ಒ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಒ!
+  te: ఇది కన్నడ అక్షరం 'ఒ'. 'ఒంటె' దీనితోనే మొదలవుతుంది. చెప్పు: ఒ!
+  hi: यह कन्नड़ का अक्षर 'छोटा ओ' है। 'ओंटे' इसी से शुरू होता है। बोलो: ओ!
+  accept-en: o
+  accept-kn: ಒ, o
+  accept-te: ఒ, o
+  accept-hi: ओ, o
+ITEM w-onte
+  image: camel
+  en: O for onte. Onte means camel!
+  kn: ಒ - ಒಂಟೆ. ಒ, ಒ, ಒಂಟೆ!
+  te: ఒ - ఒంటె. కన్నడలో ఒంటె అంటే తెలుగులో కూడా ఒంటె!
+  hi: ओ से ओंटे। ओंटे मतलब ऊँट!
+  accept-en: onte, camel
+  accept-kn: ಒಂಟೆ, onte, camel
+  accept-te: ఒంటె, onte
+  accept-hi: ओंटे, onte, ऊँट
+ASK o-say [listen-repeat]
+  en: Say it with me, slowly: 'o', 'o'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಒ, ಒ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ఒ, ఒ!
+  hi: मेरे साथ धीरे से बोलो: ओ, ओ!
+  answer: letter-o
+ASK o-which [which-one]
+  en: Look at the letters. Which one is 'o'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಒ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ఒ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'छोटा ओ' कौन सा है?
+  answer: kn-letter-o
+  options: kn-letter-o, kn-letter-oo, kn-letter-au
+ASK o-hunt [sound-hunt]
+  en: Which picture starts with 'o'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಒ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ఒ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'छोटा ओ' से शुरू होती है?
+  answer: camel
+  options: camel, clock, waterfall
+ASK o-trace [trace-it]
+  en: Now draw 'o' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಒ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఒ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'छोटा ओ' बनाओ!
+KIND cheer-11
+  en: That is the one. Clap clap for you.
+  kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
+KIND retry-11
+  en: So close. Let us say it together, nice and slow.
+  kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
+
+== LESSON 12: ಓ ==
+SAY start-12
+  en: Today's new Kannada letter: 'oh'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರ: 'ಓ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరం: 'ఓ'. చూద్దాం!
+  hi: आज का नया कन्नड़ अक्षर है 'लंबा ओ'। चलो देखते हैं!
+ITEM letter-oo
+  image: kn-letter-oo
+  en: This is the Kannada letter 'oh', as in odu. Say it: 'oh'!
+  kn: ಇದು 'ಓ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಓ!
+  te: ఇది కన్నడ అక్షరం 'ఓ'. 'ఓదు' దీనితోనే మొదలవుతుంది. చెప్పు: ఓ!
+  hi: यह कन्नड़ का अक्षर 'लंबा ओ' है। 'ओदु' इसी से शुरू होता है। बोलो: ओ!
+  accept-en: oo, oh
+  accept-kn: ಓ, oo
+  accept-te: ఓ, oo
+  accept-hi: ओ, oo
+ITEM w-odu
+  image: action-read
+  en: Oh for odu. Odu means read!
+  kn: ಓ - ಓದು. ಓ, ಓ, ಓದು!
+  te: ఓ - ఓదు. కన్నడలో ఓదు అంటే చదువు!
+  hi: ओ से ओदु। ओदु मतलब पढ़ना!
+  accept-en: odu, read
+  accept-kn: ಓದು, odu, read
+  accept-te: ఓదు, odu, చదువు
+  accept-hi: ओदु, odu, पढ़ना
+ASK oo-say [listen-repeat]
+  en: Say it with me, slowly: 'oh', 'oh'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಓ, ಓ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ఓ, ఓ!
+  hi: मेरे साथ धीरे से बोलो: ओ, ओ!
+  answer: letter-oo
+ASK oo-which [which-one]
+  en: Look at the letters. Which one is 'oh'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಓ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ఓ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'लंबा ओ' कौन सा है?
+  answer: kn-letter-oo
+  options: kn-letter-oo, kn-letter-au, kn-letter-am
+ASK oo-hunt [sound-hunt]
+  en: Which picture starts with 'oh'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಓ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ఓ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'लंबा ओ' से शुरू होती है?
+  answer: action-read
+  options: action-read, spoon, ram
+ASK oo-trace [trace-it]
+  en: Now draw 'oh' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಓ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఓ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'लंबा ओ' बनाओ!
+KIND cheer-12
+  en: High five! Another Kannada letter is yours.
+  kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
+KIND retry-12
+  en: Good thinking. Let us listen to the letter once more.
+  kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
+
+== LESSON 13: ಔ ==
+SAY start-13
+  en: Today's new Kannada letter: 'au'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರ: 'ಔ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరం: 'ఔ'. చూద్దాం!
+  hi: आज का नया कन्नड़ अक्षर है 'औ'। चलो देखते हैं!
+ITEM letter-au
+  image: kn-letter-au
+  en: This is the Kannada letter 'au', as in aushadha. Say it: 'au'!
+  kn: ಇದು 'ಔ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಔ!
+  te: ఇది కన్నడ అక్షరం 'ఔ'. 'ఔషధ' దీనితోనే మొదలవుతుంది. చెప్పు: ఔ!
+  hi: यह कन्नड़ का अक्षर 'औ' है। 'औषधा' इसी से शुरू होता है। बोलो: औ!
+  accept-en: au
+  accept-kn: ಔ, au
+  accept-te: ఔ, au
+  accept-hi: औ, au
+ITEM w-aushadha
+  image: medicine
+  en: Au for aushadha. Aushadha means medicine!
+  kn: ಔ - ಔಷಧ. ಔ, ಔ, ಔಷಧ!
+  te: ఔ - ఔషధ. కన్నడలో ఔషధ అంటే మందు!
+  hi: औ से औषधा। औषधा मतलब दवाई!
+  accept-en: aushadha, medicine
+  accept-kn: ಔಷಧ, aushadha, medicine
+  accept-te: ఔషధ, aushadha, మందు
+  accept-hi: औषधा, aushadha, दवाई
+ASK au-say [listen-repeat]
+  en: Say it with me, slowly: 'au', 'au'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಔ, ಔ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ఔ, ఔ!
+  hi: मेरे साथ धीरे से बोलो: औ, औ!
+  answer: letter-au
+ASK au-which [which-one]
+  en: Look at the letters. Which one is 'au'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಔ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ఔ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'औ' कौन सा है?
+  answer: kn-letter-au
+  options: kn-letter-au, kn-letter-am, kn-letter-ah
+ASK au-hunt [sound-hunt]
+  en: Which picture starts with 'au'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಔ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ఔ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'औ' से शुरू होती है?
+  answer: medicine
+  options: medicine, braid, box
+ASK au-trace [trace-it]
+  en: Now draw 'au' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಔ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఔ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'औ' बनाओ!
+KIND cheer-13
+  en: Lovely. Your letters make me so happy.
+  kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
+KIND retry-13
+  en: Almost there. Listen to the letter sound, then say it with me.
+  kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
+
+== LESSON 14: ಅಂ ಅಃ ==
+SAY start-14
+  en: Today's new Kannada letters: 'am' and 'ah'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರಗಳು: 'ಅಂ' ಮತ್ತು 'ಅಃ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరంలు: 'అం', 'అః'. చూద్దాం!
+  hi: आज के नए कन्नड़ अक्षर हैं 'अं', 'अः'। चलो देखते हैं!
+ITEM letter-am
+  image: kn-letter-am
+  en: This is the Kannada letter 'am', as in angadi. Say it: 'am'!
+  kn: ಇದು 'ಅಂ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಅಂ!
+  te: ఇది కన్నడ అక్షరం 'అం'. 'అంగడి' దీనితోనే మొదలవుతుంది. చెప్పు: అం!
+  hi: यह कन्नड़ का अक्षर 'अं' है। 'अंगडि' इसी से शुरू होता है। बोलो: अं!
+  accept-en: am
+  accept-kn: ಅಂ, am
+  accept-te: అం, am
+  accept-hi: अं, am
+ITEM w-angadi
+  image: shop
+  en: Am for angadi. Angadi means shop!
+  kn: ಅಂ - ಅಂಗಡಿ. ಅಂ, ಅಂ, ಅಂಗಡಿ!
+  te: అం - అంగడి. కన్నడలో అంగడి అంటే దుకాణం!
+  hi: अं से अंगडि। अंगडि मतलब दुकान!
+  accept-en: angadi, shop
+  accept-kn: ಅಂಗಡಿ, angadi, shop
+  accept-te: అంగడి, angadi, దుకాణం
+  accept-hi: अंगडि, angadi, दुकान
+ASK am-say [listen-repeat]
+  en: Say it with me, slowly: 'am', 'am'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಅಂ, ಅಂ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: అం, అం!
+  hi: मेरे साथ धीरे से बोलो: अं, अं!
+  answer: letter-am
+ASK am-which [which-one]
+  en: Look at the letters. Which one is 'am'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಅಂ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'అం' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'अं' कौन सा है?
+  answer: kn-letter-am
+  options: kn-letter-am, kn-letter-au, kn-letter-oo
+ASK am-hunt [sound-hunt]
+  en: Which picture starts with 'am'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಅಂ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'అం' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'अं' से शुरू होती है?
+  answer: shop
+  options: shop, dates, vegetable-basket
+ASK am-trace [trace-it]
+  en: Now draw 'am' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಅಂ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'అం' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'अं' बनाओ!
+ITEM letter-ah
+  image: kn-letter-ah
+  en: This is the Kannada letter 'ah'. We say it on its own. Say it: 'ah'!
+  kn: ಇದು 'ಅಃ'. ಇದನ್ನು ಒಂಟಿಯಾಗಿ ಹೇಳ್ತೀವಿ. ನನ್ನ ಜೊತೆ ಹೇಳು: ಅಃ!
+  te: ఇది కన్నడ అక్షరం 'అః'. దీన్ని ఒంటరిగా చెప్తాం. చెప్పు: అః!
+  hi: यह कन्नड़ का अक्षर 'अः' है। इसे अकेले बोलते हैं। बोलो: अः!
+  accept-en: ah
+  accept-kn: ಅಃ, ah
+  accept-te: అః, ah
+  accept-hi: अः, ah
+ASK ah-say [listen-repeat]
+  en: Say it with me, slowly: 'ah', 'ah'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಅಃ, ಅಃ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: అః, అః!
+  hi: मेरे साथ धीरे से बोलो: अः, अः!
+  answer: letter-ah
+ASK ah-which [which-one]
+  en: Look at the letters. Which one is 'ah'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಅಃ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'అః' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'अः' कौन सा है?
+  answer: kn-letter-ah
+  options: kn-letter-ah, kn-letter-am, kn-letter-au
+ASK ah-trace [trace-it]
+  en: Now draw 'ah' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಅಃ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'అః' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'अः' बनाओ!
+KIND cheer-14
+  en: You said that letter so clearly.
+  kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
+KIND retry-14
+  en: So close. Let us say it together, nice and slow.
+  kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
+
+== REVIEW: ಐ to ಅಃ ==
+SAY review-intro-r3
+  en: Let's play with the letters we know! I say a letter, you tell me its friend word.
+  kn: ನಮಗೆ ಗೊತ್ತಿರುವ ಅಕ್ಷರಗಳ ಜೊತೆ ಆಟ ಆಡೋಣ! ನಾನು ಅಕ್ಷರ ಹೇಳ್ತೀನಿ, ನೀನು ಅದರ ಗೆಳೆಯ ಪದ ಹೇಳು.
+  te: మనకు తెలిసిన కన్నడ అక్షరాలతో ఆడుకుందాం! నేను అక్షరం చెప్తా, నువ్వు దాని స్నేహిత పదం చెప్పు.
+  hi: जो कन्नड़ अक्षर हमें आते हैं, उनसे खेलते हैं! मैं अक्षर बताऊँ, तुम उसका दोस्त शब्द बताओ।
+ASK review-ai [letter-picture]
+  en: 'Ai' for...?
+  kn: ಐ - ...? ಹೇಳು!
+  te: కన్నడలో ఐ - ...? చెప్పు!
+  hi: कन्नड़ में ऐ से...?
+  answer: number-5
+ASK review-o [letter-picture]
+  en: 'O' for...?
+  kn: ಒ - ...? ಹೇಳು!
+  te: కన్నడలో ఒ - ...? చెప్పు!
+  hi: कन्नड़ में ओ से...?
+  answer: camel
+ASK review-oo [letter-picture]
+  en: 'Oh' for...?
+  kn: ಓ - ...? ಹೇಳು!
+  te: కన్నడలో ఓ - ...? చెప్పు!
+  hi: कन्नड़ में ओ से...?
+  answer: action-read
+ASK review-au [letter-picture]
+  en: 'Au' for...?
+  kn: ಔ - ...? ಹೇಳು!
+  te: కన్నడలో ఔ - ...? చెప్పు!
+  hi: कन्नड़ में औ से...?
+  answer: medicine
+ASK review-am [letter-picture]
+  en: 'Am' for...?
+  kn: ಅಂ - ...? ಹೇಳು!
+  te: కన్నడలో అం - ...? చెప్పు!
+  hi: कन्नड़ में अं से...?
+  answer: shop
+KIND cheer-r3
+  en: That is the one. Clap clap for you.
+  kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
+KIND retry-r3
+  en: Good thinking. Let us listen to the letter once more.
+  kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
+
+== LESSON 15: ಕ ==
+SAY consonants
+  en: Now the consonants, vyanjanagalu! The first one is 'ka'.
+  kn: ಈಗ ವ್ಯಂಜನಗಳು! ಮೊದಲನೆಯದು 'ಕ'.
+  te: ఇప్పుడు హల్లులు, కన్నడలో వ్యంజనగళు! మొదటిది 'క'.
+  hi: अब व्यंजन, कन्नड़ में व्यंजनगळु! पहला है 'क'।
+SAY start-15
+  en: Today's new Kannada letter: 'ka'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರ: 'ಕ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరం: 'క'. చూద్దాం!
+  hi: आज का नया कन्नड़ अक्षर है 'क'। चलो देखते हैं!
+ITEM letter-ka
+  image: kn-letter-ka
+  en: This is the Kannada letter 'ka', as in kappe. Say it: 'ka'!
+  kn: ಇದು 'ಕ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಕ!
+  te: ఇది కన్నడ అక్షరం 'క'. 'కప్పె' దీనితోనే మొదలవుతుంది. చెప్పు: క!
+  hi: यह कन्नड़ का अक्षर 'क' है। 'कप्पे' इसी से शुरू होता है। बोलो: क!
+  accept-en: ka
+  accept-kn: ಕ, ka
+  accept-te: క, ka
+  accept-hi: क, ka
+ITEM w-kappe
+  image: frog
+  en: Ka for kappe. Kappe means frog!
+  kn: ಕ - ಕಪ್ಪೆ. ಕ, ಕ, ಕಪ್ಪೆ!
+  te: క - కప్పె. కన్నడలో కప్పె అంటే కప్ప!
+  hi: क से कप्पे। कप्पे मतलब मेंढक!
+  accept-en: kappe, frog
+  accept-kn: ಕಪ್ಪೆ, kappe, frog
+  accept-te: కప్పె, kappe, కప్ప
+  accept-hi: कप्पे, kappe, मेंढक
+ASK ka-say [listen-repeat]
+  en: Say it with me, slowly: 'ka', 'ka'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಕ, ಕ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: క, క!
+  hi: मेरे साथ धीरे से बोलो: क, क!
+  answer: letter-ka
+ASK ka-which [which-one]
+  en: Look at the letters. Which one is 'ka'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಕ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'క' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'क' कौन सा है?
+  answer: kn-letter-ka
+  options: kn-letter-ka, kn-letter-ga, kn-letter-cha
+ASK ka-hunt [sound-hunt]
+  en: Which picture starts with 'ka'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಕ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'క' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'क' से शुरू होती है?
+  answer: frog
+  options: frog, bell, cow
+ASK ka-trace [trace-it]
+  en: Now draw 'ka' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಕ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'క' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'क' बनाओ!
+KIND cheer-15
+  en: High five! Another Kannada letter is yours.
+  kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
+KIND retry-15
+  en: Almost there. Listen to the letter sound, then say it with me.
+  kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
+
+== LESSON 16: ಗ ==
+SAY start-16
+  en: Today's new Kannada letter: 'ga'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರ: 'ಗ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరం: 'గ'. చూద్దాం!
+  hi: आज का नया कन्नड़ अक्षर है 'ग'। चलो देखते हैं!
+ITEM letter-ga
+  image: kn-letter-ga
+  en: This is the Kannada letter 'ga', as in gadiyaara. Say it: 'ga'!
+  kn: ಇದು 'ಗ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಗ!
+  te: ఇది కన్నడ అక్షరం 'గ'. 'గడియార' దీనితోనే మొదలవుతుంది. చెప్పు: గ!
+  hi: यह कन्नड़ का अक्षर 'ग' है। 'गडियारा' इसी से शुरू होता है। बोलो: ग!
+  accept-en: ga
+  accept-kn: ಗ, ga
+  accept-te: గ, ga
+  accept-hi: ग, ga
+ITEM w-gadiyaara
+  image: clock
+  en: Ga for gadiyaara. Gadiyaara means clock!
+  kn: ಗ - ಗಡಿಯಾರ. ಗ, ಗ, ಗಡಿಯಾರ!
+  te: గ - గడియార. కన్నడలో గడియార అంటే గడియారం!
+  hi: ग से गडियारा। गडियारा मतलब घड़ी!
+  accept-en: gadiyaara, clock
+  accept-kn: ಗಡಿಯಾರ, gadiyaara, clock
+  accept-te: గడియార, gadiyaara, గడియారం
+  accept-hi: गडियारा, gadiyaara, घड़ी
+ASK ga-say [listen-repeat]
+  en: Say it with me, slowly: 'ga', 'ga'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಗ, ಗ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: గ, గ!
+  hi: मेरे साथ धीरे से बोलो: ग, ग!
+  answer: letter-ga
+ASK ga-which [which-one]
+  en: Look at the letters. Which one is 'ga'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಗ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'గ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'ग' कौन सा है?
+  answer: kn-letter-ga
+  options: kn-letter-ga, kn-letter-cha, kn-letter-ja
+ASK ga-hunt [sound-hunt]
+  en: Which picture starts with 'ga'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಗ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'గ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'ग' से शुरू होती है?
+  answer: clock
+  options: clock, umbrella, flag
+ASK ga-trace [trace-it]
+  en: Now draw 'ga' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಗ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'గ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'ग' बनाओ!
+KIND cheer-16
+  en: Lovely. Your letters make me so happy.
+  kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
+KIND retry-16
+  en: So close. Let us say it together, nice and slow.
+  kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
+
+== LESSON 17: ಚ ==
+SAY start-17
+  en: Today's new Kannada letter: 'cha'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರ: 'ಚ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరం: 'చ'. చూద్దాం!
+  hi: आज का नया कन्नड़ अक्षर है 'च'। चलो देखते हैं!
+ITEM letter-cha
+  image: kn-letter-cha
+  en: This is the Kannada letter 'cha', as in chamacha. Say it: 'cha'!
+  kn: ಇದು 'ಚ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಚ!
+  te: ఇది కన్నడ అక్షరం 'చ'. 'చమచ' దీనితోనే మొదలవుతుంది. చెప్పు: చ!
+  hi: यह कन्नड़ का अक्षर 'च' है। 'चमचा' इसी से शुरू होता है। बोलो: च!
+  accept-en: cha
+  accept-kn: ಚ, cha
+  accept-te: చ, cha
+  accept-hi: च, cha
+ITEM w-chamacha
+  image: spoon
+  en: Cha for chamacha. Chamacha means spoon!
+  kn: ಚ - ಚಮಚ. ಚ, ಚ, ಚಮಚ!
+  te: చ - చమచ. కన్నడలో చమచ అంటే చెంచా!
+  hi: च से चमचा। चमचा मतलब चम्मच!
+  accept-en: chamacha, spoon
+  accept-kn: ಚಮಚ, chamacha, spoon
+  accept-te: చమచ, chamacha, చెంచా
+  accept-hi: चमचा, chamacha, चम्मच
+ASK cha-say [listen-repeat]
+  en: Say it with me, slowly: 'cha', 'cha'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಚ, ಚ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: చ, చ!
+  hi: मेरे साथ धीरे से बोलो: च, च!
+  answer: letter-cha
+ASK cha-which [which-one]
+  en: Look at the letters. Which one is 'cha'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಚ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'చ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'च' कौन सा है?
+  answer: kn-letter-cha
+  options: kn-letter-cha, kn-letter-ja, kn-letter-kha
+ASK cha-hunt [sound-hunt]
+  en: Which picture starts with 'cha'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಚ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'చ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'च' से शुरू होती है?
+  answer: spoon
+  options: spoon, waterfall, peacock
+ASK cha-trace [trace-it]
+  en: Now draw 'cha' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಚ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'చ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'च' बनाओ!
+KIND cheer-17
+  en: You said that letter so clearly.
+  kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
+KIND retry-17
+  en: Good thinking. Let us listen to the letter once more.
+  kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
+
+== LESSON 18: ಜ ==
+SAY start-18
+  en: Today's new Kannada letter: 'ja'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರ: 'ಜ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరం: 'జ'. చూద్దాం!
+  hi: आज का नया कन्नड़ अक्षर है 'ज'। चलो देखते हैं!
+ITEM letter-ja
+  image: kn-letter-ja
+  en: This is the Kannada letter 'ja', as in jade. Say it: 'ja'!
+  kn: ಇದು 'ಜ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಜ!
+  te: ఇది కన్నడ అక్షరం 'జ'. 'జడె' దీనితోనే మొదలవుతుంది. చెప్పు: జ!
+  hi: यह कन्नड़ का अक्षर 'ज' है। 'जडे' इसी से शुरू होता है। बोलो: ज!
+  accept-en: ja
+  accept-kn: ಜ, ja
+  accept-te: జ, ja
+  accept-hi: ज, ja
+ITEM w-jade
+  image: braid
+  en: Ja for jade. Jade means a plait of hair!
+  kn: ಜ - ಜಡೆ. ಜ, ಜ, ಜಡೆ!
+  te: జ - జడె. కన్నడలో జడె అంటే జడ!
+  hi: ज से जडे। जडे मतलब चोटी!
+  accept-en: jade
+  accept-kn: ಜಡೆ, jade
+  accept-te: జడె, jade, జడ
+  accept-hi: जडे, jade, चोटी
+ASK ja-say [listen-repeat]
+  en: Say it with me, slowly: 'ja', 'ja'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಜ, ಜ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: జ, జ!
+  hi: मेरे साथ धीरे से बोलो: ज, ज!
+  answer: letter-ja
+ASK ja-which [which-one]
+  en: Look at the letters. Which one is 'ja'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಜ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'జ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'ज' कौन सा है?
+  answer: kn-letter-ja
+  options: kn-letter-ja, kn-letter-kha, kn-letter-gha
+ASK ja-hunt [sound-hunt]
+  en: Which picture starts with 'ja'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಜ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'జ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'ज' से शुरू होती है?
+  answer: braid
+  options: braid, ram, kite
+ASK ja-trace [trace-it]
+  en: Now draw 'ja' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಜ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'జ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'ज' बनाओ!
+KIND cheer-18
+  en: That is the one. Clap clap for you.
+  kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
+KIND retry-18
+  en: Almost there. Listen to the letter sound, then say it with me.
+  kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
+
+== REVIEW: ಕ to ಜ ==
+SAY review-intro-r4
+  en: Let's play with the letters we know! I say a letter, you tell me its friend word.
+  kn: ನಮಗೆ ಗೊತ್ತಿರುವ ಅಕ್ಷರಗಳ ಜೊತೆ ಆಟ ಆಡೋಣ! ನಾನು ಅಕ್ಷರ ಹೇಳ್ತೀನಿ, ನೀನು ಅದರ ಗೆಳೆಯ ಪದ ಹೇಳು.
+  te: మనకు తెలిసిన కన్నడ అక్షరాలతో ఆడుకుందాం! నేను అక్షరం చెప్తా, నువ్వు దాని స్నేహిత పదం చెప్పు.
+  hi: जो कन्नड़ अक्षर हमें आते हैं, उनसे खेलते हैं! मैं अक्षर बताऊँ, तुम उसका दोस्त शब्द बताओ।
+ASK review-ka [letter-picture]
+  en: 'Ka' for...?
+  kn: ಕ - ...? ಹೇಳು!
+  te: కన్నడలో క - ...? చెప్పు!
+  hi: कन्नड़ में क से...?
+  answer: frog
+ASK review-ga [letter-picture]
+  en: 'Ga' for...?
+  kn: ಗ - ...? ಹೇಳು!
+  te: కన్నడలో గ - ...? చెప్పు!
+  hi: कन्नड़ में ग से...?
+  answer: clock
+ASK review-cha [letter-picture]
+  en: 'Cha' for...?
+  kn: ಚ - ...? ಹೇಳು!
+  te: కన్నడలో చ - ...? చెప్పు!
+  hi: कन्नड़ में च से...?
+  answer: spoon
+ASK review-ja [letter-picture]
+  en: 'Ja' for...?
+  kn: ಜ - ...? ಹೇಳು!
+  te: కన్నడలో జ - ...? చెప్పు!
+  hi: कन्नड़ में ज से...?
+  answer: braid
+KIND cheer-r4
+  en: High five! Another Kannada letter is yours.
+  kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
+KIND retry-r4
+  en: So close. Let us say it together, nice and slow.
+  kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
+
+== LESSON 19: ಖ ಘ ==
+SAY start-19
+  en: Today's new Kannada letters: 'kha' and 'gha'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರಗಳು: 'ಖ' ಮತ್ತು 'ಘ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరంలు: 'ఖ', 'ఘ'. చూద్దాం!
+  hi: आज के नए कन्नड़ अक्षर हैं 'ख', 'घ'। चलो देखते हैं!
+ITEM letter-kha
+  image: kn-letter-kha
+  en: This is the Kannada letter 'kha', as in kharjoora. Say it: 'kha'!
+  kn: ಇದು 'ಖ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಖ!
+  te: ఇది కన్నడ అక్షరం 'ఖ'. 'ఖర్జూర' దీనితోనే మొదలవుతుంది. చెప్పు: ఖ!
+  hi: यह कन्नड़ का अक्षर 'ख' है। 'खर्जूरा' इसी से शुरू होता है। बोलो: ख!
+  accept-en: kha
+  accept-kn: ಖ, kha
+  accept-te: ఖ, kha
+  accept-hi: ख, kha
+ITEM w-kharjoora
+  image: dates
+  en: Kha for kharjoora. Kharjoora means dates!
+  kn: ಖ - ಖರ್ಜೂರ. ಖ, ಖ, ಖರ್ಜೂರ!
+  te: ఖ - ఖర్జూర. కన్నడలో ఖర్జూర అంటే ఖర్జూరం!
+  hi: ख से खर्जूरा। खर्जूरा मतलब खजूर!
+  accept-en: kharjoora, dates
+  accept-kn: ಖರ್ಜೂರ, kharjoora, dates
+  accept-te: ఖర్జూర, kharjoora, ఖర్జూరం
+  accept-hi: खर्जूरा, kharjoora, खजूर
+ASK kha-say [listen-repeat]
+  en: Say it with me, slowly: 'kha', 'kha'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಖ, ಖ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ఖ, ఖ!
+  hi: मेरे साथ धीरे से बोलो: ख, ख!
+  answer: letter-kha
+ASK kha-which [which-one]
+  en: Look at the letters. Which one is 'kha'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಖ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ఖ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'ख' कौन सा है?
+  answer: kn-letter-kha
+  options: kn-letter-kha, kn-letter-gha, kn-letter-chha
+ASK kha-hunt [sound-hunt]
+  en: Which picture starts with 'kha'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಖ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ఖ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'ख' से शुरू होती है?
+  answer: dates
+  options: dates, box, fruit-basket
+ASK kha-trace [trace-it]
+  en: Now draw 'kha' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಖ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఖ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'ख' बनाओ!
+ITEM letter-gha
+  image: kn-letter-gha
+  en: This is the Kannada letter 'gha', as in ghante. Say it: 'gha'!
+  kn: ಇದು 'ಘ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಘ!
+  te: ఇది కన్నడ అక్షరం 'ఘ'. 'ఘంటె' దీనితోనే మొదలవుతుంది. చెప్పు: ఘ!
+  hi: यह कन्नड़ का अक्षर 'घ' है। 'घंटे' इसी से शुरू होता है। बोलो: घ!
+  accept-en: gha
+  accept-kn: ಘ, gha
+  accept-te: ఘ, gha
+  accept-hi: घ, gha
+ITEM w-ghante
+  image: bell
+  en: Gha for ghante. Ghante means bell!
+  kn: ಘ - ಘಂಟೆ. ಘ, ಘ, ಘಂಟೆ!
+  te: ఘ - ఘంటె. కన్నడలో ఘంటె అంటే గంట!
+  hi: घ से घंटे। घंटे मतलब घंटी!
+  accept-en: ghante, bell
+  accept-kn: ಘಂಟೆ, ghante, bell
+  accept-te: ఘంటె, ghante, గంట
+  accept-hi: घंटे, ghante, घंटी
+ASK gha-say [listen-repeat]
+  en: Say it with me, slowly: 'gha', 'gha'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಘ, ಘ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ఘ, ఘ!
+  hi: मेरे साथ धीरे से बोलो: घ, घ!
+  answer: letter-gha
+ASK gha-which [which-one]
+  en: Look at the letters. Which one is 'gha'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಘ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ఘ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'घ' कौन सा है?
+  answer: kn-letter-gha
+  options: kn-letter-gha, kn-letter-chha, kn-letter-jha
+ASK gha-hunt [sound-hunt]
+  en: Which picture starts with 'gha'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಘ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ఘ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'घ' से शुरू होती है?
+  answer: bell
+  options: bell, vegetable-basket, bangles
+ASK gha-trace [trace-it]
+  en: Now draw 'gha' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಘ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఘ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'घ' बनाओ!
+KIND cheer-19
+  en: Lovely. Your letters make me so happy.
+  kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
+KIND retry-19
+  en: Good thinking. Let us listen to the letter once more.
+  kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
+
+== LESSON 20: ಛ ಝ ==
+SAY start-20
+  en: Today's new Kannada letters: 'chha' and 'jha'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರಗಳು: 'ಛ' ಮತ್ತು 'ಝ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరంలు: 'ఛ', 'ఝ'. చూద్దాం!
+  hi: आज के नए कन्नड़ अक्षर हैं 'छ', 'झ'। चलो देखते हैं!
+ITEM letter-chha
+  image: kn-letter-chha
+  en: This is the Kannada letter 'chha', as in chhatri. Say it: 'chha'!
+  kn: ಇದು 'ಛ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಛ!
+  te: ఇది కన్నడ అక్షరం 'ఛ'. 'ఛత్రి' దీనితోనే మొదలవుతుంది. చెప్పు: ఛ!
+  hi: यह कन्नड़ का अक्षर 'छ' है। 'छत्री' इसी से शुरू होता है। बोलो: छ!
+  accept-en: chha
+  accept-kn: ಛ, chha
+  accept-te: ఛ, chha
+  accept-hi: छ, chha
+ITEM w-chhatri
+  image: umbrella
+  en: Chha for chhatri. Chhatri means umbrella!
+  kn: ಛ - ಛತ್ರಿ. ಛ, ಛ, ಛತ್ರಿ!
+  te: ఛ - ఛత్రి. కన్నడలో ఛత్రి అంటే గొడుగు!
+  hi: छ से छत्री। छत्री मतलब छाता!
+  accept-en: chhatri, umbrella
+  accept-kn: ಛತ್ರಿ, chhatri, umbrella
+  accept-te: ఛత్రి, chhatri, గొడుగు
+  accept-hi: छत्री, chhatri, छाता
+ASK chha-say [listen-repeat]
+  en: Say it with me, slowly: 'chha', 'chha'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಛ, ಛ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ఛ, ఛ!
+  hi: मेरे साथ धीरे से बोलो: छ, छ!
+  answer: letter-chha
+ASK chha-which [which-one]
+  en: Look at the letters. Which one is 'chha'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಛ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ఛ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'छ' कौन सा है?
+  answer: kn-letter-chha
+  options: kn-letter-chha, kn-letter-jha, kn-letter-tta
+ASK chha-hunt [sound-hunt]
+  en: Which picture starts with 'chha'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಛ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ఛ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'छ' से शुरू होती है?
+  answer: umbrella
+  options: umbrella, cow, paddy
+ASK chha-trace [trace-it]
+  en: Now draw 'chha' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಛ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఛ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'छ' बनाओ!
+ITEM letter-jha
+  image: kn-letter-jha
+  en: This is the Kannada letter 'jha', as in jhari. Say it: 'jha'!
+  kn: ಇದು 'ಝ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಝ!
+  te: ఇది కన్నడ అక్షరం 'ఝ'. 'ఝరి' దీనితోనే మొదలవుతుంది. చెప్పు: ఝ!
+  hi: यह कन्नड़ का अक्षर 'झ' है। 'झरि' इसी से शुरू होता है। बोलो: झ!
+  accept-en: jha
+  accept-kn: ಝ, jha
+  accept-te: ఝ, jha
+  accept-hi: झ, jha
+ITEM w-jhari
+  image: waterfall
+  en: Jha for jhari. Jhari means a small waterfall!
+  kn: ಝ - ಝರಿ. ಝ, ಝ, ಝರಿ!
+  te: ఝ - ఝరి. కన్నడలో ఝరి అంటే జలపాతం!
+  hi: झ से झरि। झरि मतलब झरना!
+  accept-en: jhari
+  accept-kn: ಝರಿ, jhari
+  accept-te: ఝరి, jhari, జలపాతం
+  accept-hi: झरि, jhari, झरना
+ASK jha-say [listen-repeat]
+  en: Say it with me, slowly: 'jha', 'jha'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಝ, ಝ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ఝ, ఝ!
+  hi: मेरे साथ धीरे से बोलो: झ, झ!
+  answer: letter-jha
+ASK jha-which [which-one]
+  en: Look at the letters. Which one is 'jha'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಝ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ఝ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'झ' कौन सा है?
+  answer: kn-letter-jha
+  options: kn-letter-jha, kn-letter-tta, kn-letter-dda
+ASK jha-hunt [sound-hunt]
+  en: Which picture starts with 'jha'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಝ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ఝ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'झ' से शुरू होती है?
+  answer: waterfall
+  options: waterfall, flag, house
+ASK jha-trace [trace-it]
+  en: Now draw 'jha' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಝ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఝ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'झ' बनाओ!
+KIND cheer-20
+  en: You said that letter so clearly.
+  kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
+KIND retry-20
+  en: Almost there. Listen to the letter sound, then say it with me.
+  kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
+
+== LESSON 21: ಟ ಡ ಣ ==
+SAY start-21
+  en: Today's new Kannada letters: 'hard ta' and 'hard da' and 'hard na'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರಗಳು: 'ಟ' ಮತ್ತು 'ಡ' ಮತ್ತು 'ಣ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరంలు: 'ట', 'డ', 'ణ'. చూద్దాం!
+  hi: आज के नए कन्नड़ अक्षर हैं 'ट', 'ड', 'ण'। चलो देखते हैं!
+ITEM letter-tta
+  image: kn-letter-tta
+  en: This is the Kannada letter 'hard ta', as in tagaru. Say it: 'hard ta'!
+  kn: ಇದು 'ಟ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಟ!
+  te: ఇది కన్నడ అక్షరం 'ట'. 'టగరు' దీనితోనే మొదలవుతుంది. చెప్పు: ట!
+  hi: यह कन्नड़ का अक्षर 'ट' है। 'टगरु' इसी से शुरू होता है। बोलो: ट!
+  accept-en: tta, hard ta
+  accept-kn: ಟ, tta
+  accept-te: ట, tta
+  accept-hi: ट, tta
+ITEM w-tagaru
+  image: ram
+  en: Hard ta for tagaru. Tagaru means ram!
+  kn: ಟ - ಟಗರು. ಟ, ಟ, ಟಗರು!
+  te: ట - టగరు. కన్నడలో టగరు అంటే పొట్టేలు!
+  hi: ट से टगरु। टगरु मतलब मेढ़ा!
+  accept-en: tagaru, ram
+  accept-kn: ಟಗರು, tagaru, ram
+  accept-te: టగరు, tagaru, పొట్టేలు
+  accept-hi: टगरु, tagaru, मेढ़ा
+ASK tta-say [listen-repeat]
+  en: Say it with me, slowly: 'hard ta', 'hard ta'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಟ, ಟ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ట, ట!
+  hi: मेरे साथ धीरे से बोलो: ट, ट!
+  answer: letter-tta
+ASK tta-which [which-one]
+  en: Look at the letters. Which one is 'hard ta'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಟ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ట' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'ट' कौन सा है?
+  answer: kn-letter-tta
+  options: kn-letter-tta, kn-letter-dda, kn-letter-nna
+ASK tta-hunt [sound-hunt]
+  en: Which picture starts with 'hard ta'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಟ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ట' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'ट' से शुरू होती है?
+  answer: ram
+  options: ram, peacock, yakshagana
+ASK tta-trace [trace-it]
+  en: Now draw 'hard ta' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಟ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ట' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'ट' बनाओ!
+ITEM letter-dda
+  image: kn-letter-dda
+  en: This is the Kannada letter 'hard da', as in dabba. Say it: 'hard da'!
+  kn: ಇದು 'ಡ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಡ!
+  te: ఇది కన్నడ అక్షరం 'డ'. 'డబ్బ' దీనితోనే మొదలవుతుంది. చెప్పు: డ!
+  hi: यह कन्नड़ का अक्षर 'ड' है। 'डब्बा' इसी से शुरू होता है। बोलो: ड!
+  accept-en: dda, hard da
+  accept-kn: ಡ, dda
+  accept-te: డ, dda
+  accept-hi: ड, dda
+ITEM w-dabba
+  image: box
+  en: Hard da for dabba. Dabba means box!
+  kn: ಡ - ಡಬ್ಬ. ಡ, ಡ, ಡಬ್ಬ!
+  te: డ - డబ్బ. కన్నడలో డబ్బ అంటే డబ్బా!
+  hi: ड से डब्बा। डब्बा मतलब डिब्बा!
+  accept-en: dabba, box
+  accept-kn: ಡಬ್ಬ, dabba, box
+  accept-te: డబ్బ, dabba, డబ్బా
+  accept-hi: डब्बा, dabba, डिब्बा
+ASK dda-say [listen-repeat]
+  en: Say it with me, slowly: 'hard da', 'hard da'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಡ, ಡ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: డ, డ!
+  hi: मेरे साथ धीरे से बोलो: ड, ड!
+  answer: letter-dda
+ASK dda-which [which-one]
+  en: Look at the letters. Which one is 'hard da'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಡ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'డ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'ड' कौन सा है?
+  answer: kn-letter-dda
+  options: kn-letter-dda, kn-letter-nna, kn-letter-ta
+ASK dda-hunt [sound-hunt]
+  en: Which picture starts with 'hard da'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಡ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'డ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'ड' से शुरू होती है?
+  answer: box
+  options: box, kite, road
+ASK dda-trace [trace-it]
+  en: Now draw 'hard da' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಡ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'డ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'ड' बनाओ!
+ITEM letter-nna
+  image: kn-letter-nna
+  en: This is the Kannada letter 'hard na'. It hides inside baana. Say it: 'hard na'!
+  kn: ಇದು 'ಣ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಣ!
+  te: ఇది కన్నడ అక్షరం 'ణ'. ఇది 'బాణ' లోపల ఉంటుంది. చెప్పు: ణ!
+  hi: यह कन्नड़ का अक्षर 'ण' है। यह 'बाणा' के अंदर छिपा है। बोलो: ण!
+  accept-en: nna, hard na
+  accept-kn: ಣ, nna
+  accept-te: ణ, nna
+  accept-hi: ण, nna
+ITEM w-baana-nna
+  image: arrow
+  en: 'Hard na' hides inside baana. Baana means arrow!
+  kn: 'ಣ' ಅಕ್ಷರ 'ಬಾಣ' ಪದದ ಒಳಗೆ ಇದೆ. ಬಾಣ!
+  te: 'ణ' అక్షరం 'బాణ' లోపల ఉంది. కన్నడలో బాణ అంటే బాణం!
+  hi: 'ण' अक्षर 'बाणा' के अंदर छिपा है। बाणा मतलब तीर!
+  accept-en: baana, arrow
+  accept-kn: ಬಾಣ, baana, arrow
+  accept-te: బాణ, baana, బాణం
+  accept-hi: बाणा, baana, तीर
+ASK nna-say [listen-repeat]
+  en: Say it with me, slowly: 'hard na', 'hard na'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಣ, ಣ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ణ, ణ!
+  hi: मेरे साथ धीरे से बोलो: ण, ण!
+  answer: letter-nna
+ASK nna-which [which-one]
+  en: Look at the letters. Which one is 'hard na'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಣ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ణ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'ण' कौन सा है?
+  answer: kn-letter-nna
+  options: kn-letter-nna, kn-letter-ta, kn-letter-tha
+ASK nna-trace [trace-it]
+  en: Now draw 'hard na' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಣ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ణ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'ण' बनाओ!
+KIND cheer-21
+  en: That is the one. Clap clap for you.
+  kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
+KIND retry-21
+  en: So close. Let us say it together, nice and slow.
+  kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
+
+== REVIEW: ಖ to ಣ ==
+SAY review-intro-r5
+  en: Let's play with the letters we know! I say a letter, you tell me its friend word.
+  kn: ನಮಗೆ ಗೊತ್ತಿರುವ ಅಕ್ಷರಗಳ ಜೊತೆ ಆಟ ಆಡೋಣ! ನಾನು ಅಕ್ಷರ ಹೇಳ್ತೀನಿ, ನೀನು ಅದರ ಗೆಳೆಯ ಪದ ಹೇಳು.
+  te: మనకు తెలిసిన కన్నడ అక్షరాలతో ఆడుకుందాం! నేను అక్షరం చెప్తా, నువ్వు దాని స్నేహిత పదం చెప్పు.
+  hi: जो कन्नड़ अक्षर हमें आते हैं, उनसे खेलते हैं! मैं अक्षर बताऊँ, तुम उसका दोस्त शब्द बताओ।
+ASK review-kha [letter-picture]
+  en: 'Kha' for...?
+  kn: ಖ - ...? ಹೇಳು!
+  te: కన్నడలో ఖ - ...? చెప్పు!
+  hi: कन्नड़ में ख से...?
+  answer: dates
+ASK review-gha [letter-picture]
+  en: 'Gha' for...?
+  kn: ಘ - ...? ಹೇಳು!
+  te: కన్నడలో ఘ - ...? చెప్పు!
+  hi: कन्नड़ में घ से...?
+  answer: bell
+ASK review-chha [letter-picture]
+  en: 'Chha' for...?
+  kn: ಛ - ...? ಹೇಳು!
+  te: కన్నడలో ఛ - ...? చెప్పు!
+  hi: कन्नड़ में छ से...?
+  answer: umbrella
+ASK review-jha [letter-picture]
+  en: 'Jha' for...?
+  kn: ಝ - ...? ಹೇಳು!
+  te: కన్నడలో ఝ - ...? చెప్పు!
+  hi: कन्नड़ में झ से...?
+  answer: waterfall
+ASK review-tta [letter-picture]
+  en: 'Hard ta' for...?
+  kn: ಟ - ...? ಹೇಳು!
+  te: కన్నడలో ట - ...? చెప్పు!
+  hi: कन्नड़ में ट से...?
+  answer: ram
+ASK review-dda [letter-picture]
+  en: 'Hard da' for...?
+  kn: ಡ - ...? ಹೇಳು!
+  te: కన్నడలో డ - ...? చెప్పు!
+  hi: कन्नड़ में ड से...?
+  answer: box
+KIND cheer-r5
+  en: High five! Another Kannada letter is yours.
+  kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
+KIND retry-r5
+  en: Good thinking. Let us listen to the letter once more.
+  kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
+
+== LESSON 22: ತ ಥ ==
+SAY start-22
+  en: Today's new Kannada letters: 'ta' and 'tha'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರಗಳು: 'ತ' ಮತ್ತು 'ಥ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరంలు: 'త', 'థ'. చూద్దాం!
+  hi: आज के नए कन्नड़ अक्षर हैं 'त', 'थ'। चलो देखते हैं!
+ITEM letter-ta
+  image: kn-letter-ta
+  en: This is the Kannada letter 'ta', as in tarakaari. Say it: 'ta'!
+  kn: ಇದು 'ತ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ತ!
+  te: ఇది కన్నడ అక్షరం 'త'. 'తరకారి' దీనితోనే మొదలవుతుంది. చెప్పు: త!
+  hi: यह कन्नड़ का अक्षर 'त' है। 'तरकारी' इसी से शुरू होता है। बोलो: त!
+  accept-en: ta
+  accept-kn: ತ, ta
+  accept-te: త, ta
+  accept-hi: त, ta
+ITEM w-tarakaari
+  image: vegetable-basket
+  en: Ta for tarakaari. Tarakaari means vegetables!
+  kn: ತ - ತರಕಾರಿ. ತ, ತ, ತರಕಾರಿ!
+  te: త - తరకారి. కన్నడలో తరకారి అంటే కూరగాయలు!
+  hi: त से तरकारी। तरकारी मतलब सब्ज़ियाँ!
+  accept-en: tarakaari, vegetables
+  accept-kn: ತರಕಾರಿ, tarakaari, vegetables
+  accept-te: తరకారి, tarakaari, కూరగాయలు
+  accept-hi: तरकारी, tarakaari, सब्ज़ियाँ
+ASK ta-say [listen-repeat]
+  en: Say it with me, slowly: 'ta', 'ta'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ತ, ತ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: త, త!
+  hi: मेरे साथ धीरे से बोलो: त, त!
+  answer: letter-ta
+ASK ta-which [which-one]
+  en: Look at the letters. Which one is 'ta'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ತ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'త' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'त' कौन सा है?
+  answer: kn-letter-ta
+  options: kn-letter-ta, kn-letter-tha, kn-letter-da
+ASK ta-hunt [sound-hunt]
+  en: Which picture starts with 'ta'?
+  kn: ಯಾವ ಚಿತ್ರ 'ತ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'త' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'त' से शुरू होती है?
+  answer: vegetable-basket
+  options: vegetable-basket, fruit-basket, laddu
+ASK ta-trace [trace-it]
+  en: Now draw 'ta' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ತ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'త' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'त' बनाओ!
+ITEM letter-tha
+  image: kn-letter-tha
+  en: This is the Kannada letter 'tha'. It hides inside ratha. Say it: 'tha'!
+  kn: ಇದು 'ಥ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಥ!
+  te: ఇది కన్నడ అక్షరం 'థ'. ఇది 'రథ' లోపల ఉంటుంది. చెప్పు: థ!
+  hi: यह कन्नड़ का अक्षर 'थ' है। यह 'रथा' के अंदर छिपा है। बोलो: थ!
+  accept-en: tha
+  accept-kn: ಥ, tha
+  accept-te: థ, tha
+  accept-hi: थ, tha
+ITEM w-ratha-tha
+  image: chariot
+  en: 'Tha' hides inside ratha. Ratha means chariot!
+  kn: 'ಥ' ಅಕ್ಷರ 'ರಥ' ಪದದ ಒಳಗೆ ಇದೆ. ರಥ!
+  te: 'థ' అక్షరం 'రథ' లోపల ఉంది. కన్నడలో రథ అంటే రథం!
+  hi: 'थ' अक्षर 'रथा' के अंदर छिपा है। रथा मतलब रथ!
+  accept-en: ratha, chariot
+  accept-kn: ರಥ, ratha, chariot
+  accept-te: రథ, ratha, రథం
+  accept-hi: रथा, ratha, रथ
+ASK tha-say [listen-repeat]
+  en: Say it with me, slowly: 'tha', 'tha'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಥ, ಥ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: థ, థ!
+  hi: मेरे साथ धीरे से बोलो: थ, थ!
+  answer: letter-tha
+ASK tha-which [which-one]
+  en: Look at the letters. Which one is 'tha'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಥ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'థ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'थ' कौन सा है?
+  answer: kn-letter-tha
+  options: kn-letter-tha, kn-letter-da, kn-letter-dha
+ASK tha-trace [trace-it]
+  en: Now draw 'tha' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಥ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'థ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'थ' बनाओ!
+KIND cheer-22
+  en: Lovely. Your letters make me so happy.
+  kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
+KIND retry-22
+  en: Almost there. Listen to the letter sound, then say it with me.
+  kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
+
+== LESSON 23: ದ ಧ ನ ==
+SAY start-23
+  en: Today's new Kannada letters: 'da' and 'dha' and 'na'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರಗಳು: 'ದ' ಮತ್ತು 'ಧ' ಮತ್ತು 'ನ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరంలు: 'ద', 'ధ', 'న'. చూద్దాం!
+  hi: आज के नए कन्नड़ अक्षर हैं 'द', 'ध', 'न'। चलो देखते हैं!
+ITEM letter-da
+  image: kn-letter-da
+  en: This is the Kannada letter 'da', as in dana. Say it: 'da'!
+  kn: ಇದು 'ದ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ದ!
+  te: ఇది కన్నడ అక్షరం 'ద'. 'దన' దీనితోనే మొదలవుతుంది. చెప్పు: ద!
+  hi: यह कन्नड़ का अक्षर 'द' है। 'दना' इसी से शुरू होता है। बोलो: द!
+  accept-en: da
+  accept-kn: ದ, da
+  accept-te: ద, da
+  accept-hi: द, da
+ITEM w-dana
+  image: cow
+  en: Da for dana. Dana means cow!
+  kn: ದ - ದನ. ದ, ದ, ದನ!
+  te: ద - దన. కన్నడలో దన అంటే ఆవు!
+  hi: द से दना। दना मतलब गाय!
+  accept-en: dana, cow
+  accept-kn: ದನ, dana, cow
+  accept-te: దన, dana, ఆవు
+  accept-hi: दना, dana, गाय
+ASK da-say [listen-repeat]
+  en: Say it with me, slowly: 'da', 'da'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ದ, ದ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ద, ద!
+  hi: मेरे साथ धीरे से बोलो: द, द!
+  answer: letter-da
+ASK da-which [which-one]
+  en: Look at the letters. Which one is 'da'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ದ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ద' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'द' कौन सा है?
+  answer: kn-letter-da
+  options: kn-letter-da, kn-letter-dha, kn-letter-na
+ASK da-hunt [sound-hunt]
+  en: Which picture starts with 'da'?
+  kn: ಯಾವ ಚಿತ್ರ 'ದ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ద' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'द' से शुरू होती है?
+  answer: cow
+  options: cow, bangles, vada
+ASK da-trace [trace-it]
+  en: Now draw 'da' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ದ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ద' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'द' बनाओ!
+ITEM letter-dha
+  image: kn-letter-dha
+  en: This is the Kannada letter 'dha', as in dhvaja. Say it: 'dha'!
+  kn: ಇದು 'ಧ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಧ!
+  te: ఇది కన్నడ అక్షరం 'ధ'. 'ధ్వజ' దీనితోనే మొదలవుతుంది. చెప్పు: ధ!
+  hi: यह कन्नड़ का अक्षर 'ध' है। 'ध्वजा' इसी से शुरू होता है। बोलो: ध!
+  accept-en: dha
+  accept-kn: ಧ, dha
+  accept-te: ధ, dha
+  accept-hi: ध, dha
+ITEM w-dhvaja
+  image: flag
+  en: Dha for dhvaja. Dhvaja means flag!
+  kn: ಧ - ಧ್ವಜ. ಧ, ಧ, ಧ್ವಜ!
+  te: ధ - ధ్వజ. కన్నడలో ధ్వజ అంటే జెండా!
+  hi: ध से ध्वजा। ध्वजा मतलब झंडा!
+  accept-en: dhvaja, flag
+  accept-kn: ಧ್ವಜ, dhvaja, flag
+  accept-te: ధ్వజ, dhvaja, జెండా
+  accept-hi: ध्वजा, dhvaja, झंडा
+ASK dha-say [listen-repeat]
+  en: Say it with me, slowly: 'dha', 'dha'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಧ, ಧ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ధ, ధ!
+  hi: मेरे साथ धीरे से बोलो: ध, ध!
+  answer: letter-dha
+ASK dha-which [which-one]
+  en: Look at the letters. Which one is 'dha'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಧ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ధ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'ध' कौन सा है?
+  answer: kn-letter-dha
+  options: kn-letter-dha, kn-letter-na, kn-letter-pa
+ASK dha-hunt [sound-hunt]
+  en: Which picture starts with 'dha'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಧ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ధ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'ध' से शुरू होती है?
+  answer: flag
+  options: flag, paddy, conch
+ASK dha-trace [trace-it]
+  en: Now draw 'dha' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಧ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ధ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'ध' बनाओ!
+ITEM letter-na
+  image: kn-letter-na
+  en: This is the Kannada letter 'na', as in navilu. Say it: 'na'!
+  kn: ಇದು 'ನ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ನ!
+  te: ఇది కన్నడ అక్షరం 'న'. 'నవిలు' దీనితోనే మొదలవుతుంది. చెప్పు: న!
+  hi: यह कन्नड़ का अक्षर 'न' है। 'नविलु' इसी से शुरू होता है। बोलो: न!
+  accept-en: na
+  accept-kn: ನ, na
+  accept-te: న, na
+  accept-hi: न, na
+ITEM w-navilu
+  image: peacock
+  en: Na for navilu. Navilu means peacock!
+  kn: ನ - ನವಿಲು. ನ, ನ, ನವಿಲು!
+  te: న - నవిలు. కన్నడలో నవిలు అంటే నెమలి!
+  hi: न से नविलु। नविलु मतलब मोर!
+  accept-en: navilu, peacock
+  accept-kn: ನವಿಲು, navilu, peacock
+  accept-te: నవిలు, navilu, నెమలి
+  accept-hi: नविलु, navilu, मोर
+ASK na-say [listen-repeat]
+  en: Say it with me, slowly: 'na', 'na'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ನ, ನ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: న, న!
+  hi: मेरे साथ धीरे से बोलो: न, न!
+  answer: letter-na
+ASK na-which [which-one]
+  en: Look at the letters. Which one is 'na'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ನ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'న' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'न' कौन सा है?
+  answer: kn-letter-na
+  options: kn-letter-na, kn-letter-pa, kn-letter-pha
+ASK na-hunt [sound-hunt]
+  en: Which picture starts with 'na'?
+  kn: ಯಾವ ಚಿತ್ರ 'ನ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'న' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'न' से शुरू होती है?
+  answer: peacock
+  options: peacock, house, sea
+ASK na-trace [trace-it]
+  en: Now draw 'na' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ನ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'న' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'न' बनाओ!
+KIND cheer-23
+  en: You said that letter so clearly.
+  kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
+KIND retry-23
+  en: So close. Let us say it together, nice and slow.
+  kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
+
+== LESSON 24: ಪ ಫ ==
+SAY start-24
+  en: Today's new Kannada letters: 'pa' and 'pha'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರಗಳು: 'ಪ' ಮತ್ತು 'ಫ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరంలు: 'ప', 'ఫ'. చూద్దాం!
+  hi: आज के नए कन्नड़ अक्षर हैं 'प', 'फ'। चलो देखते हैं!
+ITEM letter-pa
+  image: kn-letter-pa
+  en: This is the Kannada letter 'pa', as in pata. Say it: 'pa'!
+  kn: ಇದು 'ಪ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಪ!
+  te: ఇది కన్నడ అక్షరం 'ప'. 'పట' దీనితోనే మొదలవుతుంది. చెప్పు: ప!
+  hi: यह कन्नड़ का अक्षर 'प' है। 'पटा' इसी से शुरू होता है। बोलो: प!
+  accept-en: pa
+  accept-kn: ಪ, pa
+  accept-te: ప, pa
+  accept-hi: प, pa
+ITEM w-pata
+  image: kite
+  en: Pa for pata. Pata means kite!
+  kn: ಪ - ಪಟ. ಪ, ಪ, ಪಟ!
+  te: ప - పట. కన్నడలో పట అంటే గాలిపటం!
+  hi: प से पटा। पटा मतलब पतंग!
+  accept-en: pata, kite
+  accept-kn: ಪಟ, pata, kite
+  accept-te: పట, pata, గాలిపటం
+  accept-hi: पटा, pata, पतंग
+ASK pa-say [listen-repeat]
+  en: Say it with me, slowly: 'pa', 'pa'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಪ, ಪ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ప, ప!
+  hi: मेरे साथ धीरे से बोलो: प, प!
+  answer: letter-pa
+ASK pa-which [which-one]
+  en: Look at the letters. Which one is 'pa'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಪ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ప' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'प' कौन सा है?
+  answer: kn-letter-pa
+  options: kn-letter-pa, kn-letter-pha, kn-letter-ba
+ASK pa-hunt [sound-hunt]
+  en: Which picture starts with 'pa'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಪ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ప' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'प' से शुरू होती है?
+  answer: kite
+  options: kite, yakshagana, tooth
+ASK pa-trace [trace-it]
+  en: Now draw 'pa' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಪ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ప' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'प' बनाओ!
+ITEM letter-pha
+  image: kn-letter-pha
+  en: This is the Kannada letter 'pha', as in phala. Say it: 'pha'!
+  kn: ಇದು 'ಫ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಫ!
+  te: ఇది కన్నడ అక్షరం 'ఫ'. 'ఫల' దీనితోనే మొదలవుతుంది. చెప్పు: ఫ!
+  hi: यह कन्नड़ का अक्षर 'फ' है। 'फला' इसी से शुरू होता है। बोलो: फ!
+  accept-en: pha
+  accept-kn: ಫ, pha
+  accept-te: ఫ, pha
+  accept-hi: फ, pha
+ITEM w-phala
+  image: fruit-basket
+  en: Pha for phala. Phala means fruit!
+  kn: ಫ - ಫಲ. ಫ, ಫ, ಫಲ!
+  te: ఫ - ఫల. కన్నడలో ఫల అంటే పండు!
+  hi: फ से फला। फला मतलब फल!
+  accept-en: phala, fruit
+  accept-kn: ಫಲ, phala, fruit
+  accept-te: ఫల, phala, పండు
+  accept-hi: फला, phala, फल
+ASK pha-say [listen-repeat]
+  en: Say it with me, slowly: 'pha', 'pha'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಫ, ಫ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ఫ, ఫ!
+  hi: मेरे साथ धीरे से बोलो: फ, फ!
+  answer: letter-pha
+ASK pha-which [which-one]
+  en: Look at the letters. Which one is 'pha'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಫ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ఫ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'फ' कौन सा है?
+  answer: kn-letter-pha
+  options: kn-letter-pha, kn-letter-ba, kn-letter-bha
+ASK pha-hunt [sound-hunt]
+  en: Which picture starts with 'pha'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಫ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ఫ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'फ' से शुरू होती है?
+  answer: fruit-basket
+  options: fruit-basket, road, mother
+ASK pha-trace [trace-it]
+  en: Now draw 'pha' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಫ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఫ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'फ' बनाओ!
+KIND cheer-24
+  en: That is the one. Clap clap for you.
+  kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
+KIND retry-24
+  en: Good thinking. Let us listen to the letter once more.
+  kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
+
+== REVIEW: ತ to ಫ ==
+SAY review-intro-r6
+  en: Let's play with the letters we know! I say a letter, you tell me its friend word.
+  kn: ನಮಗೆ ಗೊತ್ತಿರುವ ಅಕ್ಷರಗಳ ಜೊತೆ ಆಟ ಆಡೋಣ! ನಾನು ಅಕ್ಷರ ಹೇಳ್ತೀನಿ, ನೀನು ಅದರ ಗೆಳೆಯ ಪದ ಹೇಳು.
+  te: మనకు తెలిసిన కన్నడ అక్షరాలతో ఆడుకుందాం! నేను అక్షరం చెప్తా, నువ్వు దాని స్నేహిత పదం చెప్పు.
+  hi: जो कन्नड़ अक्षर हमें आते हैं, उनसे खेलते हैं! मैं अक्षर बताऊँ, तुम उसका दोस्त शब्द बताओ।
+ASK review-ta [letter-picture]
+  en: 'Ta' for...?
+  kn: ತ - ...? ಹೇಳು!
+  te: కన్నడలో త - ...? చెప్పు!
+  hi: कन्नड़ में त से...?
+  answer: vegetable-basket
+ASK review-da [letter-picture]
+  en: 'Da' for...?
+  kn: ದ - ...? ಹೇಳು!
+  te: కన్నడలో ద - ...? చెప్పు!
+  hi: कन्नड़ में द से...?
+  answer: cow
+ASK review-dha [letter-picture]
+  en: 'Dha' for...?
+  kn: ಧ - ...? ಹೇಳು!
+  te: కన్నడలో ధ - ...? చెప్పు!
+  hi: कन्नड़ में ध से...?
+  answer: flag
+ASK review-na [letter-picture]
+  en: 'Na' for...?
+  kn: ನ - ...? ಹೇಳು!
+  te: కన్నడలో న - ...? చెప్పు!
+  hi: कन्नड़ में न से...?
+  answer: peacock
+ASK review-pa [letter-picture]
+  en: 'Pa' for...?
+  kn: ಪ - ...? ಹೇಳು!
+  te: కన్నడలో ప - ...? చెప్పు!
+  hi: कन्नड़ में प से...?
+  answer: kite
+ASK review-pha [letter-picture]
+  en: 'Pha' for...?
+  kn: ಫ - ...? ಹೇಳು!
+  te: కన్నడలో ఫ - ...? చెప్పు!
+  hi: कन्नड़ में फ से...?
+  answer: fruit-basket
+KIND cheer-r6
+  en: High five! Another Kannada letter is yours.
+  kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
+KIND retry-r6
+  en: Almost there. Listen to the letter sound, then say it with me.
+  kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
+
+== LESSON 25: ಬ ಭ ಮ ==
+SAY start-25
+  en: Today's new Kannada letters: 'ba' and 'bha' and 'ma'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರಗಳು: 'ಬ' ಮತ್ತು 'ಭ' ಮತ್ತು 'ಮ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరంలు: 'బ', 'భ', 'మ'. చూద్దాం!
+  hi: आज के नए कन्नड़ अक्षर हैं 'ब', 'भ', 'म'। चलो देखते हैं!
+ITEM letter-ba
+  image: kn-letter-ba
+  en: This is the Kannada letter 'ba', as in bale. Say it: 'ba'!
+  kn: ಇದು 'ಬ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಬ!
+  te: ఇది కన్నడ అక్షరం 'బ'. 'బళె' దీనితోనే మొదలవుతుంది. చెప్పు: బ!
+  hi: यह कन्नड़ का अक्षर 'ब' है। 'बळे' इसी से शुरू होता है। बोलो: ब!
+  accept-en: ba
+  accept-kn: ಬ, ba
+  accept-te: బ, ba
+  accept-hi: ब, ba
+ITEM w-bale
+  image: bangles
+  en: Ba for bale. Bale means bangles!
+  kn: ಬ - ಬಳೆ. ಬ, ಬ, ಬಳೆ!
+  te: బ - బళె. కన్నడలో బళె అంటే గాజులు!
+  hi: ब से बळे। बळे मतलब चूड़ियाँ!
+  accept-en: bale, bangles
+  accept-kn: ಬಳೆ, bale, bangles
+  accept-te: బళె, bale, గాజులు
+  accept-hi: बळे, bale, चूड़ियाँ
+ASK ba-say [listen-repeat]
+  en: Say it with me, slowly: 'ba', 'ba'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಬ, ಬ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: బ, బ!
+  hi: मेरे साथ धीरे से बोलो: ब, ब!
+  answer: letter-ba
+ASK ba-which [which-one]
+  en: Look at the letters. Which one is 'ba'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಬ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'బ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'ब' कौन सा है?
+  answer: kn-letter-ba
+  options: kn-letter-ba, kn-letter-bha, kn-letter-ma
+ASK ba-hunt [sound-hunt]
+  en: Which picture starts with 'ba'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಬ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'బ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'ब' से शुरू होती है?
+  answer: bangles
+  options: bangles, laddu, elephant
+ASK ba-trace [trace-it]
+  en: Now draw 'ba' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಬ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'బ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'ब' बनाओ!
+ITEM letter-bha
+  image: kn-letter-bha
+  en: This is the Kannada letter 'bha', as in bhatta. Say it: 'bha'!
+  kn: ಇದು 'ಭ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಭ!
+  te: ఇది కన్నడ అక్షరం 'భ'. 'భత్త' దీనితోనే మొదలవుతుంది. చెప్పు: భ!
+  hi: यह कन्नड़ का अक्षर 'भ' है। 'भत्ता' इसी से शुरू होता है। बोलो: भ!
+  accept-en: bha
+  accept-kn: ಭ, bha
+  accept-te: భ, bha
+  accept-hi: भ, bha
+ITEM w-bhatta
+  image: paddy
+  en: Bha for bhatta. Bhatta means paddy!
+  kn: ಭ - ಭತ್ತ. ಭ, ಭ, ಭತ್ತ!
+  te: భ - భత్త. కన్నడలో భత్త అంటే వడ్లు!
+  hi: भ से भत्ता। भत्ता मतलब धान!
+  accept-en: bhatta, paddy
+  accept-kn: ಭತ್ತ, bhatta, paddy
+  accept-te: భత్త, bhatta, వడ్లు
+  accept-hi: भत्ता, bhatta, धान
+ASK bha-say [listen-repeat]
+  en: Say it with me, slowly: 'bha', 'bha'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಭ, ಭ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: భ, భ!
+  hi: मेरे साथ धीरे से बोलो: भ, भ!
+  answer: letter-bha
+ASK bha-which [which-one]
+  en: Look at the letters. Which one is 'bha'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಭ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'భ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'भ' कौन सा है?
+  answer: kn-letter-bha
+  options: kn-letter-bha, kn-letter-ma, kn-letter-ya
+ASK bha-hunt [sound-hunt]
+  en: Which picture starts with 'bha'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಭ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'భ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'भ' से शुरू होती है?
+  answer: paddy
+  options: paddy, vada, mouse
+ASK bha-trace [trace-it]
+  en: Now draw 'bha' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಭ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'భ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'भ' बनाओ!
+ITEM letter-ma
+  image: kn-letter-ma
+  en: This is the Kannada letter 'ma', as in mane. Say it: 'ma'!
+  kn: ಇದು 'ಮ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಮ!
+  te: ఇది కన్నడ అక్షరం 'మ'. 'మనె' దీనితోనే మొదలవుతుంది. చెప్పు: మ!
+  hi: यह कन्नड़ का अक्षर 'म' है। 'मने' इसी से शुरू होता है। बोलो: म!
+  accept-en: ma
+  accept-kn: ಮ, ma
+  accept-te: మ, ma
+  accept-hi: म, ma
+ITEM w-mane
+  image: house
+  en: Ma for mane. Mane means house!
+  kn: ಮ - ಮನೆ. ಮ, ಮ, ಮನೆ!
+  te: మ - మనె. కన్నడలో మనె అంటే ఇల్లు!
+  hi: म से मने। मने मतलब घर!
+  accept-en: mane, house
+  accept-kn: ಮನೆ, mane, house
+  accept-te: మనె, mane, ఇల్లు
+  accept-hi: मने, mane, घर
+ASK ma-say [listen-repeat]
+  en: Say it with me, slowly: 'ma', 'ma'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಮ, ಮ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: మ, మ!
+  hi: मेरे साथ धीरे से बोलो: म, म!
+  answer: letter-ma
+ASK ma-which [which-one]
+  en: Look at the letters. Which one is 'ma'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಮ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'మ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'म' कौन सा है?
+  answer: kn-letter-ma
+  options: kn-letter-ma, kn-letter-ya, kn-letter-ra
+ASK ma-hunt [sound-hunt]
+  en: Which picture starts with 'ma'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಮ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'మ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'म' से शुरू होती है?
+  answer: house
+  options: house, conch, onion
+ASK ma-trace [trace-it]
+  en: Now draw 'ma' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಮ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'మ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'म' बनाओ!
+KIND cheer-25
+  en: Lovely. Your letters make me so happy.
+  kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
+KIND retry-25
+  en: So close. Let us say it together, nice and slow.
+  kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
+
+== LESSON 26: ಯ ರ ==
+SAY start-26
+  en: Today's new Kannada letters: 'ya' and 'ra'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರಗಳು: 'ಯ' ಮತ್ತು 'ರ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరంలు: 'య', 'ర'. చూద్దాం!
+  hi: आज के नए कन्नड़ अक्षर हैं 'य', 'र'। चलो देखते हैं!
+ITEM letter-ya
+  image: kn-letter-ya
+  en: This is the Kannada letter 'ya', as in yakshagaana. Say it: 'ya'!
+  kn: ಇದು 'ಯ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಯ!
+  te: ఇది కన్నడ అక్షరం 'య'. 'యక్షగాన' దీనితోనే మొదలవుతుంది. చెప్పు: య!
+  hi: यह कन्नड़ का अक्षर 'य' है। 'यक्षगाना' इसी से शुरू होता है। बोलो: य!
+  accept-en: ya
+  accept-kn: ಯ, ya
+  accept-te: య, ya
+  accept-hi: य, ya
+ITEM w-yakshagaana
+  image: yakshagana
+  en: Ya for yakshagaana. Yakshagaana means Yakshagana, a colourful dance-drama of Karnataka!
+  kn: ಯ - ಯಕ್ಷಗಾನ. ಯ, ಯ, ಯಕ್ಷಗಾನ!
+  te: య - యక్షగాన. కన్నడలో యక్షగాన అంటే కర్ణాటక రంగుల నృత్య నాటకం!
+  hi: य से यक्षगाना। यक्षगाना मतलब कर्नाटक का रंग-बिरंगा नाच-नाटक!
+  accept-en: yakshagaana, Yakshagana
+  accept-kn: ಯಕ್ಷಗಾನ, yakshagaana, Yakshagana
+  accept-te: యక్షగాన, yakshagaana
+  accept-hi: यक्षगाना, yakshagaana
+ASK ya-say [listen-repeat]
+  en: Say it with me, slowly: 'ya', 'ya'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಯ, ಯ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: య, య!
+  hi: मेरे साथ धीरे से बोलो: य, य!
+  answer: letter-ya
+ASK ya-which [which-one]
+  en: Look at the letters. Which one is 'ya'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಯ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'య' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'य' कौन सा है?
+  answer: kn-letter-ya
+  options: kn-letter-ya, kn-letter-ra, kn-letter-la
+ASK ya-hunt [sound-hunt]
+  en: Which picture starts with 'ya'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಯ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'య' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'य' से शुरू होती है?
+  answer: yakshagana
+  options: yakshagana, sea, salt
+ASK ya-trace [trace-it]
+  en: Now draw 'ya' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಯ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'య' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'य' बनाओ!
+ITEM letter-ra
+  image: kn-letter-ra
+  en: This is the Kannada letter 'ra', as in raste. Say it: 'ra'!
+  kn: ಇದು 'ರ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ರ!
+  te: ఇది కన్నడ అక్షరం 'ర'. 'రస్తె' దీనితోనే మొదలవుతుంది. చెప్పు: ర!
+  hi: यह कन्नड़ का अक्षर 'र' है। 'रस्ते' इसी से शुरू होता है। बोलो: र!
+  accept-en: ra
+  accept-kn: ರ, ra
+  accept-te: ర, ra
+  accept-hi: र, ra
+ITEM w-raste
+  image: road
+  en: Ra for raste. Raste means road!
+  kn: ರ - ರಸ್ತೆ. ರ, ರ, ರಸ್ತೆ!
+  te: ర - రస్తె. కన్నడలో రస్తె అంటే రోడ్డు!
+  hi: र से रस्ते। रस्ते मतलब सड़क!
+  accept-en: raste, road
+  accept-kn: ರಸ್ತೆ, raste, road
+  accept-te: రస్తె, raste, రోడ్డు
+  accept-hi: रस्ते, raste, सड़क
+ASK ra-say [listen-repeat]
+  en: Say it with me, slowly: 'ra', 'ra'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ರ, ರ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ర, ర!
+  hi: मेरे साथ धीरे से बोलो: र, र!
+  answer: letter-ra
+ASK ra-which [which-one]
+  en: Look at the letters. Which one is 'ra'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ರ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ర' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'र' कौन सा है?
+  answer: kn-letter-ra
+  options: kn-letter-ra, kn-letter-la, kn-letter-va
+ASK ra-hunt [sound-hunt]
+  en: Which picture starts with 'ra'?
+  kn: ಯಾವ ಚಿತ್ರ 'ರ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ర' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'र' से शुरू होती है?
+  answer: road
+  options: road, tooth, banana-leaf-meal
+ASK ra-trace [trace-it]
+  en: Now draw 'ra' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ರ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ర' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'र' बनाओ!
+KIND cheer-26
+  en: You said that letter so clearly.
+  kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
+KIND retry-26
+  en: Good thinking. Let us listen to the letter once more.
+  kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
+
+== LESSON 27: ಲ ವ ==
+SAY start-27
+  en: Today's new Kannada letters: 'la' and 'va'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರಗಳು: 'ಲ' ಮತ್ತು 'ವ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరంలు: 'ల', 'వ'. చూద్దాం!
+  hi: आज के नए कन्नड़ अक्षर हैं 'ल', 'व'। चलो देखते हैं!
+ITEM letter-la
+  image: kn-letter-la
+  en: This is the Kannada letter 'la', as in laddu. Say it: 'la'!
+  kn: ಇದು 'ಲ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಲ!
+  te: ఇది కన్నడ అక్షరం 'ల'. 'లడ్డు' దీనితోనే మొదలవుతుంది. చెప్పు: ల!
+  hi: यह कन्नड़ का अक्षर 'ल' है। 'लड्डु' इसी से शुरू होता है। बोलो: ल!
+  accept-en: la
+  accept-kn: ಲ, la
+  accept-te: ల, la
+  accept-hi: ल, la
+ITEM w-laddu
+  image: laddu
+  en: La for laddu. Laddu means laddu!
+  kn: ಲ - ಲಡ್ಡು. ಲ, ಲ, ಲಡ್ಡು!
+  te: ల - లడ్డు. కన్నడలో లడ్డు అంటే తెలుగులో కూడా లడ్డు!
+  hi: ल से लड्डु। लड्डु मतलब लड्डू!
+  accept-en: laddu
+  accept-kn: ಲಡ್ಡು, laddu
+  accept-te: లడ్డు, laddu
+  accept-hi: लड्डु, laddu, लड्डू
+ASK la-say [listen-repeat]
+  en: Say it with me, slowly: 'la', 'la'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಲ, ಲ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ల, ల!
+  hi: मेरे साथ धीरे से बोलो: ल, ल!
+  answer: letter-la
+ASK la-which [which-one]
+  en: Look at the letters. Which one is 'la'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಲ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ల' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'ल' कौन सा है?
+  answer: kn-letter-la
+  options: kn-letter-la, kn-letter-va, kn-letter-sha
+ASK la-hunt [sound-hunt]
+  en: Which picture starts with 'la'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಲ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'ల' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'ल' से शुरू होती है?
+  answer: laddu
+  options: laddu, mother, sage
+ASK la-trace [trace-it]
+  en: Now draw 'la' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಲ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ల' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'ल' बनाओ!
+ITEM letter-va
+  image: kn-letter-va
+  en: This is the Kannada letter 'va', as in vade. Say it: 'va'!
+  kn: ಇದು 'ವ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ವ!
+  te: ఇది కన్నడ అక్షరం 'వ'. 'వడె' దీనితోనే మొదలవుతుంది. చెప్పు: వ!
+  hi: यह कन्नड़ का अक्षर 'व' है। 'वडे' इसी से शुरू होता है। बोलो: व!
+  accept-en: va
+  accept-kn: ವ, va
+  accept-te: వ, va
+  accept-hi: व, va
+ITEM w-vade
+  image: vada
+  en: Va for vade. Vade means vada!
+  kn: ವ - ವಡೆ. ವ, ವ, ವಡೆ!
+  te: వ - వడె. కన్నడలో వడె అంటే వడ!
+  hi: व से वडे। वडे मतलब वड़ा!
+  accept-en: vade, vada
+  accept-kn: ವಡೆ, vade, vada
+  accept-te: వడె, vade, వడ
+  accept-hi: वडे, vade, वड़ा
+ASK va-say [listen-repeat]
+  en: Say it with me, slowly: 'va', 'va'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ವ, ವ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: వ, వ!
+  hi: मेरे साथ धीरे से बोलो: व, व!
+  answer: letter-va
+ASK va-which [which-one]
+  en: Look at the letters. Which one is 'va'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ವ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'వ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'व' कौन सा है?
+  answer: kn-letter-va
+  options: kn-letter-va, kn-letter-sha, kn-letter-ssa
+ASK va-hunt [sound-hunt]
+  en: Which picture starts with 'va'?
+  kn: ಯಾವ ಚಿತ್ರ 'ವ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'వ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'व' से शुरू होती है?
+  answer: vada
+  options: vada, elephant, leaf
+ASK va-trace [trace-it]
+  en: Now draw 'va' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ವ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'వ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'व' बनाओ!
+KIND cheer-27
+  en: That is the one. Clap clap for you.
+  kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
+KIND retry-27
+  en: Almost there. Listen to the letter sound, then say it with me.
+  kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
+
+== REVIEW: ಬ to ವ ==
+SAY review-intro-r7
+  en: Let's play with the letters we know! I say a letter, you tell me its friend word.
+  kn: ನಮಗೆ ಗೊತ್ತಿರುವ ಅಕ್ಷರಗಳ ಜೊತೆ ಆಟ ಆಡೋಣ! ನಾನು ಅಕ್ಷರ ಹೇಳ್ತೀನಿ, ನೀನು ಅದರ ಗೆಳೆಯ ಪದ ಹೇಳು.
+  te: మనకు తెలిసిన కన్నడ అక్షరాలతో ఆడుకుందాం! నేను అక్షరం చెప్తా, నువ్వు దాని స్నేహిత పదం చెప్పు.
+  hi: जो कन्नड़ अक्षर हमें आते हैं, उनसे खेलते हैं! मैं अक्षर बताऊँ, तुम उसका दोस्त शब्द बताओ।
+ASK review-ba [letter-picture]
+  en: 'Ba' for...?
+  kn: ಬ - ...? ಹೇಳು!
+  te: కన్నడలో బ - ...? చెప్పు!
+  hi: कन्नड़ में ब से...?
+  answer: bangles
+ASK review-bha [letter-picture]
+  en: 'Bha' for...?
+  kn: ಭ - ...? ಹೇಳು!
+  te: కన్నడలో భ - ...? చెప్పు!
+  hi: कन्नड़ में भ से...?
+  answer: paddy
+ASK review-ma [letter-picture]
+  en: 'Ma' for...?
+  kn: ಮ - ...? ಹೇಳು!
+  te: కన్నడలో మ - ...? చెప్పు!
+  hi: कन्नड़ में म से...?
+  answer: house
+ASK review-ya [letter-picture]
+  en: 'Ya' for...?
+  kn: ಯ - ...? ಹೇಳು!
+  te: కన్నడలో య - ...? చెప్పు!
+  hi: कन्नड़ में य से...?
+  answer: yakshagana
+ASK review-ra [letter-picture]
+  en: 'Ra' for...?
+  kn: ರ - ...? ಹೇಳು!
+  te: కన్నడలో ర - ...? చెప్పు!
+  hi: कन्नड़ में र से...?
+  answer: road
+ASK review-la [letter-picture]
+  en: 'La' for...?
+  kn: ಲ - ...? ಹೇಳು!
+  te: కన్నడలో ల - ...? చెప్పు!
+  hi: कन्नड़ में ल से...?
+  answer: laddu
+ASK review-va [letter-picture]
+  en: 'Va' for...?
+  kn: ವ - ...? ಹೇಳು!
+  te: కన్నడలో వ - ...? చెప్పు!
+  hi: कन्नड़ में व से...?
+  answer: vada
+KIND cheer-r7
+  en: High five! Another Kannada letter is yours.
+  kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
+KIND retry-r7
+  en: So close. Let us say it together, nice and slow.
+  kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
+
+== LESSON 28: ಶ ಷ ಸ ==
+SAY start-28
+  en: Today's new Kannada letters: 'sha' and 'hard sha' and 'sa'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರಗಳು: 'ಶ' ಮತ್ತು 'ಷ' ಮತ್ತು 'ಸ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరంలు: 'శ', 'ష', 'స'. చూద్దాం!
+  hi: आज के नए कन्नड़ अक्षर हैं 'श', 'ष', 'स'। चलो देखते हैं!
+ITEM letter-sha
+  image: kn-letter-sha
+  en: This is the Kannada letter 'sha', as in shankha. Say it: 'sha'!
+  kn: ಇದು 'ಶ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಶ!
+  te: ఇది కన్నడ అక్షరం 'శ'. 'శంఖ' దీనితోనే మొదలవుతుంది. చెప్పు: శ!
+  hi: यह कन्नड़ का अक्षर 'श' है। 'शंखा' इसी से शुरू होता है। बोलो: श!
+  accept-en: sha
+  accept-kn: ಶ, sha
+  accept-te: శ, sha
+  accept-hi: श, sha
+ITEM w-shankha
+  image: conch
+  en: Sha for shankha. Shankha means conch shell!
+  kn: ಶ - ಶಂಖ. ಶ, ಶ, ಶಂಖ!
+  te: శ - శంఖ. కన్నడలో శంఖ అంటే శంఖం!
+  hi: श से शंखा। शंखा मतलब शंख!
+  accept-en: shankha, conch shell
+  accept-kn: ಶಂಖ, shankha, conch shell
+  accept-te: శంఖ, shankha, శంఖం
+  accept-hi: शंखा, shankha, शंख
+ASK sha-say [listen-repeat]
+  en: Say it with me, slowly: 'sha', 'sha'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಶ, ಶ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: శ, శ!
+  hi: मेरे साथ धीरे से बोलो: श, श!
+  answer: letter-sha
+ASK sha-which [which-one]
+  en: Look at the letters. Which one is 'sha'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಶ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'శ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'श' कौन सा है?
+  answer: kn-letter-sha
+  options: kn-letter-sha, kn-letter-ssa, kn-letter-sa
+ASK sha-hunt [sound-hunt]
+  en: Which picture starts with 'sha'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಶ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'శ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'श' से शुरू होती है?
+  answer: conch
+  options: conch, mouse, ladder
+ASK sha-trace [trace-it]
+  en: Now draw 'sha' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಶ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'శ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'श' बनाओ!
+ITEM letter-ssa
+  image: kn-letter-ssa
+  en: This is the Kannada letter 'hard sha'. It hides inside aushadha. Say it: 'hard sha'!
+  kn: ಇದು 'ಷ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಷ!
+  te: ఇది కన్నడ అక్షరం 'ష'. ఇది 'ఔషధ' లోపల ఉంటుంది. చెప్పు: ష!
+  hi: यह कन्नड़ का अक्षर 'ष' है। यह 'औषधा' के अंदर छिपा है। बोलो: ष!
+  accept-en: ssa, hard sha
+  accept-kn: ಷ, ssa
+  accept-te: ష, ssa
+  accept-hi: ष, ssa
+ITEM w-aushadha-ssa
+  image: medicine
+  en: 'Hard sha' hides inside aushadha. Aushadha means medicine!
+  kn: 'ಷ' ಅಕ್ಷರ 'ಔಷಧ' ಪದದ ಒಳಗೆ ಇದೆ. ಔಷಧ!
+  te: 'ష' అక్షరం 'ఔషధ' లోపల ఉంది. కన్నడలో ఔషధ అంటే మందు!
+  hi: 'ष' अक्षर 'औषधा' के अंदर छिपा है। औषधा मतलब दवाई!
+  accept-en: aushadha, medicine
+  accept-kn: ಔಷಧ, aushadha, medicine
+  accept-te: ఔషధ, aushadha, మందు
+  accept-hi: औषधा, aushadha, दवाई
+ASK ssa-say [listen-repeat]
+  en: Say it with me, slowly: 'hard sha', 'hard sha'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಷ, ಷ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ష, ష!
+  hi: मेरे साथ धीरे से बोलो: ष, ष!
+  answer: letter-ssa
+ASK ssa-which [which-one]
+  en: Look at the letters. Which one is 'hard sha'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಷ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ష' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'ष' कौन सा है?
+  answer: kn-letter-ssa
+  options: kn-letter-ssa, kn-letter-sa, kn-letter-ha
+ASK ssa-trace [trace-it]
+  en: Now draw 'hard sha' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಷ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ష' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'ष' बनाओ!
+ITEM letter-sa
+  image: kn-letter-sa
+  en: This is the Kannada letter 'sa', as in samudra. Say it: 'sa'!
+  kn: ಇದು 'ಸ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಸ!
+  te: ఇది కన్నడ అక్షరం 'స'. 'సముద్ర' దీనితోనే మొదలవుతుంది. చెప్పు: స!
+  hi: यह कन्नड़ का अक्षर 'स' है। 'समुद्रा' इसी से शुरू होता है। बोलो: स!
+  accept-en: sa
+  accept-kn: ಸ, sa
+  accept-te: స, sa
+  accept-hi: स, sa
+ITEM w-samudra
+  image: sea
+  en: Sa for samudra. Samudra means sea!
+  kn: ಸ - ಸಮುದ್ರ. ಸ, ಸ, ಸಮುದ್ರ!
+  te: స - సముద్ర. కన్నడలో సముద్ర అంటే సముద్రం!
+  hi: स से समुद्रा। समुद्रा मतलब समुद्र!
+  accept-en: samudra, sea
+  accept-kn: ಸಮುದ್ರ, samudra, sea
+  accept-te: సముద్ర, samudra, సముద్రం
+  accept-hi: समुद्रा, samudra, समुद्र
+ASK sa-say [listen-repeat]
+  en: Say it with me, slowly: 'sa', 'sa'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಸ, ಸ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: స, స!
+  hi: मेरे साथ धीरे से बोलो: स, स!
+  answer: letter-sa
+ASK sa-which [which-one]
+  en: Look at the letters. Which one is 'sa'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಸ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'స' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'स' कौन सा है?
+  answer: kn-letter-sa
+  options: kn-letter-sa, kn-letter-ha, kn-letter-lla
+ASK sa-hunt [sound-hunt]
+  en: Which picture starts with 'sa'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಸ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'స' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'स' से शुरू होती है?
+  answer: sea
+  options: sea, onion, number-5
+ASK sa-trace [trace-it]
+  en: Now draw 'sa' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಸ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'స' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'स' बनाओ!
+KIND cheer-28
+  en: Lovely. Your letters make me so happy.
+  kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
+KIND retry-28
+  en: Good thinking. Let us listen to the letter once more.
+  kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
+
+== LESSON 29: ಹ ಳ ==
+SAY start-29
+  en: Today's new Kannada letters: 'ha' and 'hard la'. Let's look!
+  kn: ಇವತ್ತಿನ ಹೊಸ ಅಕ್ಷರಗಳು: 'ಹ' ಮತ್ತು 'ಳ'. ನೋಡೋಣ!
+  te: ఈ రోజు కొత్త కన్నడ అక్షరంలు: 'హ', 'ళ'. చూద్దాం!
+  hi: आज के नए कन्नड़ अक्षर हैं 'ह', 'ळ'। चलो देखते हैं!
+ITEM letter-ha
+  image: kn-letter-ha
+  en: This is the Kannada letter 'ha', as in hallu. Say it: 'ha'!
+  kn: ಇದು 'ಹ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಹ!
+  te: ఇది కన్నడ అక్షరం 'హ'. 'హల్లు' దీనితోనే మొదలవుతుంది. చెప్పు: హ!
+  hi: यह कन्नड़ का अक्षर 'ह' है। 'हल्लु' इसी से शुरू होता है। बोलो: ह!
+  accept-en: ha
+  accept-kn: ಹ, ha
+  accept-te: హ, ha
+  accept-hi: ह, ha
+ITEM w-hallu
+  image: tooth
+  en: Ha for hallu. Hallu means teeth!
+  kn: ಹ - ಹಲ್ಲು. ಹ, ಹ, ಹಲ್ಲು!
+  te: హ - హల్లు. కన్నడలో హల్లు అంటే పళ్ళు!
+  hi: ह से हल्लु। हल्लु मतलब दाँत!
+  accept-en: hallu, teeth
+  accept-kn: ಹಲ್ಲು, hallu, teeth
+  accept-te: హల్లు, hallu, పళ్ళు
+  accept-hi: हल्लु, hallu, दाँत
+ASK ha-say [listen-repeat]
+  en: Say it with me, slowly: 'ha', 'ha'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಹ, ಹ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: హ, హ!
+  hi: मेरे साथ धीरे से बोलो: ह, ह!
+  answer: letter-ha
+ASK ha-which [which-one]
+  en: Look at the letters. Which one is 'ha'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಹ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'హ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'ह' कौन सा है?
+  answer: kn-letter-ha
+  options: kn-letter-ha, kn-letter-sa, kn-letter-ssa
+ASK ha-hunt [sound-hunt]
+  en: Which picture starts with 'ha'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಹ' ಅಕ್ಷರದಿಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'హ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'ह' से शुरू होती है?
+  answer: tooth
+  options: tooth, salt, camel
+ASK ha-trace [trace-it]
+  en: Now draw 'ha' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಹ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'హ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'ह' बनाओ!
+ITEM letter-lla
+  image: kn-letter-lla
+  en: This is the Kannada letter 'hard la'. It hides inside baalehannu. Say it: 'hard la'!
+  kn: ಇದು 'ಳ'. ನನ್ನ ಜೊತೆ ಹೇಳು: ಳ!
+  te: ఇది కన్నడ అక్షరం 'ళ'. ఇది 'బాళెహణ్ణు' లోపల ఉంటుంది. చెప్పు: ళ!
+  hi: यह कन्नड़ का अक्षर 'ळ' है। यह 'बाळेहण्णु' के अंदर छिपा है। बोलो: ळ!
+  accept-en: lla, hard la
+  accept-kn: ಳ, lla
+  accept-te: ళ, lla
+  accept-hi: ळ, lla
+ITEM w-baalehannu-lla
+  image: banana
+  en: 'Hard la' hides inside baalehannu. Baalehannu means banana!
+  kn: 'ಳ' ಅಕ್ಷರ 'ಬಾಳೆಹಣ್ಣು' ಪದದ ಒಳಗೆ ಇದೆ. ಬಾಳೆಹಣ್ಣು!
+  te: 'ళ' అక్షరం 'బాళెహణ్ణు' లోపల ఉంది. కన్నడలో బాళెహణ్ణు అంటే అరటిపండు!
+  hi: 'ळ' अक्षर 'बाळेहण्णु' के अंदर छिपा है। बाळेहण्णु मतलब केला!
+  accept-en: baalehannu, banana
+  accept-kn: ಬಾಳೆಹಣ್ಣು, baalehannu, banana
+  accept-te: బాళెహణ్ణు, baalehannu, అరటిపండు
+  accept-hi: बाळेहण्णु, baalehannu, केला
+ASK lla-say [listen-repeat]
+  en: Say it with me, slowly: 'hard la', 'hard la'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಳ, ಳ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: ళ, ళ!
+  hi: मेरे साथ धीरे से बोलो: ळ, ळ!
+  answer: letter-lla
+ASK lla-which [which-one]
+  en: Look at the letters. Which one is 'hard la'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಳ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'ళ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'ळ' कौन सा है?
+  answer: kn-letter-lla
+  options: kn-letter-lla, kn-letter-ha, kn-letter-sa
+ASK lla-trace [trace-it]
+  en: Now draw 'hard la' with your finger on the phone!
+  kn: ಈಗ ಫೋನ್ ಮೇಲೆ ನಿನ್ನ ಬೆರಳಿನಿಂದ 'ಳ' ಬರೆ!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ళ' రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से 'ळ' बनाओ!
+KIND cheer-29
+  en: You said that letter so clearly.
+  kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
+KIND retry-29
+  en: Almost there. Listen to the letter sound, then say it with me.
+  kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
+
+== REVIEW: ಶ to ಳ ==
+SAY review-intro-r8
+  en: Let's play with the letters we know! I say a letter, you tell me its friend word.
+  kn: ನಮಗೆ ಗೊತ್ತಿರುವ ಅಕ್ಷರಗಳ ಜೊತೆ ಆಟ ಆಡೋಣ! ನಾನು ಅಕ್ಷರ ಹೇಳ್ತೀನಿ, ನೀನು ಅದರ ಗೆಳೆಯ ಪದ ಹೇಳು.
+  te: మనకు తెలిసిన కన్నడ అక్షరాలతో ఆడుకుందాం! నేను అక్షరం చెప్తా, నువ్వు దాని స్నేహిత పదం చెప్పు.
+  hi: जो कन्नड़ अक्षर हमें आते हैं, उनसे खेलते हैं! मैं अक्षर बताऊँ, तुम उसका दोस्त शब्द बताओ।
+ASK review-sha [letter-picture]
+  en: 'Sha' for...?
+  kn: ಶ - ...? ಹೇಳು!
+  te: కన్నడలో శ - ...? చెప్పు!
+  hi: कन्नड़ में श से...?
+  answer: conch
+ASK review-sa [letter-picture]
+  en: 'Sa' for...?
+  kn: ಸ - ...? ಹೇಳು!
+  te: కన్నడలో స - ...? చెప్పు!
+  hi: कन्नड़ में स से...?
+  answer: sea
+ASK review-ha [letter-picture]
+  en: 'Ha' for...?
+  kn: ಹ - ...? ಹೇಳು!
+  te: కన్నడలో హ - ...? చెప్పు!
+  hi: कन्नड़ में ह से...?
+  answer: tooth
+KIND cheer-r8
+  en: That is the one. Clap clap for you.
+  kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
+KIND retry-r8
+  en: So close. Let us say it together, nice and slow.
+  kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
+
+== LESSON 30: ಕ ಕಾ ಕಿ ಕೀ ==
+SAY start-30
+  en: Now letters wear little signs! A sign on ka changes its sound. These are called gunitaakshara.
+  kn: ಈಗ ಗುಣಿತಾಕ್ಷರ! 'ಕ' ಗೆ ಸ್ವರದ ಚಿಹ್ನೆ ಸೇರಿದರೆ ಅದರ ಶಬ್ದ ಬದಲಾಗುತ್ತೆ.
+  te: ఇప్పుడు కన్నడ గుణింతాలు! 'క' కి చిన్న గుర్తు పెడితే, దాని శబ్దం మారుతుంది.
+  hi: अब कन्नड़ की मात्राएँ! 'क' पर छोटा सा निशान लगाओ, तो आवाज़ बदल जाती है।
+ITEM sign-kaa
+  image: kn-letter-kaa
+  en: Ka with the 'aa' sign makes 'kaa'. Say it: 'kaa'!
+  kn: ಕ ಮತ್ತು ಆ ಸೇರಿದರೆ ಕಾ! ನನ್ನ ಜೊತೆ ಹೇಳು: ಕಾ!
+  te: క + ఆ = కా! నాతో చెప్పు: కా!
+  hi: 'क' में 'आ' जोड़ो, तो बनता है 'का'। बोलो: का!
+  accept-en: kaa
+  accept-kn: ಕಾ, kaa
+  accept-te: కా, kaa
+  accept-hi: का, kaa
+ITEM w-kaage
+  image: crow
+  en: Kaa for kaage. Kaage means crow!
+  kn: ಕಾ - ಕಾಗೆ. ಕಾ, ಕಾ, ಕಾಗೆ!
+  te: కా - కాగె. కన్నడలో కాగె అంటే కాకి!
+  hi: का से कागे। कागे मतलब कौआ!
+  accept-en: kaage, crow
+  accept-kn: ಕಾಗೆ, kaage, crow
+  accept-te: కాగె, kaage, కాకి
+  accept-hi: कागे, kaage, कौआ
+ASK kaa-say [listen-repeat]
+  en: Say it with me, slowly: 'kaa', 'kaa'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಕಾ, ಕಾ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: కా, కా!
+  hi: मेरे साथ धीरे से बोलो: का, का!
+  answer: sign-kaa
+ASK kaa-hunt [sound-hunt]
+  en: Which picture starts with 'kaa'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಕಾ' ಇಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'కా' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'का' से शुरू होती है?
+  answer: crow
+  options: crow, hair, fish-pond
+ITEM sign-ki
+  image: kn-letter-ki
+  en: Ka with the 'i' sign makes 'ki'. Say it: 'ki'!
+  kn: ಕ ಮತ್ತು ಇ ಸೇರಿದರೆ ಕಿ! ನನ್ನ ಜೊತೆ ಹೇಳು: ಕಿ!
+  te: క + ఇ = కి! నాతో చెప్పు: కి!
+  hi: 'क' में 'इ' जोड़ो, तो बनता है 'कि'। बोलो: कि!
+  accept-en: ki
+  accept-kn: ಕಿ, ki
+  accept-te: కి, ki
+  accept-hi: कि, ki
+ITEM w-kivi
+  image: ear
+  en: Ki for kivi. Kivi means ear!
+  kn: ಕಿ - ಕಿವಿ. ಕಿ, ಕಿ, ಕಿವಿ!
+  te: కి - కివి. కన్నడలో కివి అంటే చెవి!
+  hi: कि से किवि। किवि मतलब कान!
+  accept-en: kivi, ear
+  accept-kn: ಕಿವಿ, kivi, ear
+  accept-te: కివి, kivi, చెవి
+  accept-hi: किवि, kivi, कान
+ASK ki-say [listen-repeat]
+  en: Say it with me, slowly: 'ki', 'ki'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಕಿ, ಕಿ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: కి, కి!
+  hi: मेरे साथ धीरे से बोलो: कि, कि!
+  answer: sign-ki
+ASK ki-hunt [sound-hunt]
+  en: Which picture starts with 'ki'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಕಿ' ಇಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'కి' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'कि' से शुरू होती है?
+  answer: ear
+  options: ear, farmer, hen
+ITEM sign-kii
+  image: kn-letter-kii
+  en: Ka with the 'ee' sign makes 'kee'. Say it: 'kee'!
+  kn: ಕ ಮತ್ತು ಈ ಸೇರಿದರೆ ಕೀ! ನನ್ನ ಜೊತೆ ಹೇಳು: ಕೀ!
+  te: క + ఈ = కీ! నాతో చెప్పు: కీ!
+  hi: 'क' में 'ई' जोड़ो, तो बनता है 'की'। बोलो: की!
+  accept-en: kii, kee
+  accept-kn: ಕೀ, kii
+  accept-te: కీ, kii
+  accept-hi: की, kii
+ITEM w-keeli
+  image: key
+  en: Kee for keeli. Keeli means key!
+  kn: ಕೀ - ಕೀಲಿ. ಕೀ, ಕೀ, ಕೀಲಿ!
+  te: కీ - కీలి. కన్నడలో కీలి అంటే తాళంచెవి!
+  hi: की से कीलि। कीलि मतलब चाबी!
+  accept-en: keeli, key
+  accept-kn: ಕೀಲಿ, keeli, key
+  accept-te: కీలి, keeli, తాళంచెవి
+  accept-hi: कीलि, keeli, चाबी
+ASK kii-say [listen-repeat]
+  en: Say it with me, slowly: 'kee', 'kee'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಕೀ, ಕೀ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: కీ, కీ!
+  hi: मेरे साथ धीरे से बोलो: की, की!
+  answer: sign-kii
+ASK kii-hunt [sound-hunt]
+  en: Which picture starts with 'kee'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಕೀ' ಇಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'కీ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'की' से शुरू होती है?
+  answer: key
+  options: key, cheek, quilt
+ASK which-30 [which-one]
+  en: Look at the letters. Which one is 'kaa'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಕಾ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'కా' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'का' कौन सा है?
+  answer: kn-letter-kaa
+  options: kn-letter-kaa, kn-letter-ki, kn-letter-kii
+KIND cheer-30
+  en: High five! Another Kannada letter is yours.
+  kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
+KIND retry-30
+  en: Good thinking. Let us listen to the letter once more.
+  kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
+
+== LESSON 31: ಕ ಕು ಕೂ ಕೃ ==
+SAY start-31
+  en: More signs on ka! Listen to how the sound changes.
+  kn: 'ಕ' ಗೆ ಇನ್ನೂ ಚಿಹ್ನೆಗಳು! ಶಬ್ದ ಹೇಗೆ ಬದಲಾಗುತ್ತೆ ಕೇಳು.
+  te: 'క' కి ఇంకా గుర్తులు! శబ్దం ఎలా మారుతుందో విను.
+  hi: 'क' पर और मात्राएँ! सुनो, आवाज़ कैसे बदलती है।
+ITEM sign-ku
+  image: kn-letter-ku
+  en: Ka with the 'u' sign makes 'ku'. Say it: 'ku'!
+  kn: ಕ ಮತ್ತು ಉ ಸೇರಿದರೆ ಕು! ನನ್ನ ಜೊತೆ ಹೇಳು: ಕು!
+  te: క + ఉ = కు! నాతో చెప్పు: కు!
+  hi: 'क' में 'उ' जोड़ो, तो बनता है 'कु'। बोलो: कु!
+  accept-en: ku
+  accept-kn: ಕು, ku
+  accept-te: కు, ku
+  accept-hi: कु, ku
+ITEM w-kuri
+  image: sheep
+  en: Ku for kuri. Kuri means sheep!
+  kn: ಕು - ಕುರಿ. ಕು, ಕು, ಕುರಿ!
+  te: కు - కురి. కన్నడలో కురి అంటే గొర్రె!
+  hi: कु से कुरि। कुरि मतलब भेड़!
+  accept-en: kuri, sheep
+  accept-kn: ಕುರಿ, kuri, sheep
+  accept-te: కురి, kuri, గొర్రె
+  accept-hi: कुरि, kuri, भेड़
+ASK ku-say [listen-repeat]
+  en: Say it with me, slowly: 'ku', 'ku'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಕು, ಕು!
+  te: నాతో కలిసి మెల్లగా చెప్పు: కు, కు!
+  hi: मेरे साथ धीरे से बोलो: कु, कु!
+  answer: sign-ku
+ASK ku-hunt [sound-hunt]
+  en: Which picture starts with 'ku'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಕು' ಇಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'కు' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'कु' से शुरू होती है?
+  answer: sheep
+  options: sheep, hand, pillar
+ITEM sign-kuu
+  image: kn-letter-kuu
+  en: Ka with the 'oo' sign makes 'koo'. Say it: 'koo'!
+  kn: ಕ ಮತ್ತು ಊ ಸೇರಿದರೆ ಕೂ! ನನ್ನ ಜೊತೆ ಹೇಳು: ಕೂ!
+  te: క + ఊ = కూ! నాతో చెప్పు: కూ!
+  hi: 'क' में 'ऊ' जोड़ो, तो बनता है 'कू'। बोलो: कू!
+  accept-en: kuu, koo
+  accept-kn: ಕೂ, kuu
+  accept-te: కూ, kuu
+  accept-hi: कू, kuu
+ITEM w-koodalu
+  image: hair
+  en: Koo for koodalu. Koodalu means hair!
+  kn: ಕೂ - ಕೂದಲು. ಕೂ, ಕೂ, ಕೂದಲು!
+  te: కూ - కూదలు. కన్నడలో కూదలు అంటే జుట్టు!
+  hi: कू से कूदलु। कूदलु मतलब बाल!
+  accept-en: koodalu, hair
+  accept-kn: ಕೂದಲು, koodalu, hair
+  accept-te: కూదలు, koodalu, జుట్టు
+  accept-hi: कूदलु, koodalu, बाल
+ASK kuu-say [listen-repeat]
+  en: Say it with me, slowly: 'koo', 'koo'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಕೂ, ಕೂ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: కూ, కూ!
+  hi: मेरे साथ धीरे से बोलो: कू, कू!
+  answer: sign-kuu
+ASK kuu-hunt [sound-hunt]
+  en: Which picture starts with 'koo'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಕೂ' ಇಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'కూ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'कू' से शुरू होती है?
+  answer: hair
+  options: hair, fish-pond, crow
+ITEM sign-kru
+  image: kn-letter-kru
+  en: Ka with the 'ru' sign makes 'kru'. Say it: 'kru'!
+  kn: ಕ ಮತ್ತು ಋ ಸೇರಿದರೆ ಕೃ! ನನ್ನ ಜೊತೆ ಹೇಳು: ಕೃ!
+  te: క + ఋ = కృ! నాతో చెప్పు: కృ!
+  hi: 'क' में 'ऋ' जोड़ो, तो बनता है 'कृ'। बोलो: कृ!
+  accept-en: kru
+  accept-kn: ಕೃ, kru
+  accept-te: కృ, kru
+  accept-hi: कृ, kru
+ITEM w-krushika
+  image: farmer
+  en: Kru for krushika. Krushika means farmer!
+  kn: ಕೃ - ಕೃಷಿಕ. ಕೃ, ಕೃ, ಕೃಷಿಕ!
+  te: కృ - కృషిక. కన్నడలో కృషిక అంటే రైతు!
+  hi: कृ से कृषिका। कृषिका मतलब किसान!
+  accept-en: krushika, farmer
+  accept-kn: ಕೃಷಿಕ, krushika, farmer
+  accept-te: కృషిక, krushika, రైతు
+  accept-hi: कृषिका, krushika, किसान
+ASK kru-say [listen-repeat]
+  en: Say it with me, slowly: 'kru', 'kru'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಕೃ, ಕೃ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: కృ, కృ!
+  hi: मेरे साथ धीरे से बोलो: कृ, कृ!
+  answer: sign-kru
+ASK kru-hunt [sound-hunt]
+  en: Which picture starts with 'kru'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಕೃ' ಇಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'కృ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'कृ' से शुरू होती है?
+  answer: farmer
+  options: farmer, hen, ear
+ASK which-31 [which-one]
+  en: Look at the letters. Which one is 'ku'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಕು' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'కు' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'कु' कौन सा है?
+  answer: kn-letter-ku
+  options: kn-letter-ku, kn-letter-kuu, kn-letter-kru
+KIND cheer-31
+  en: Lovely. Your letters make me so happy.
+  kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
+KIND retry-31
+  en: Almost there. Listen to the letter sound, then say it with me.
+  kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
+
+== LESSON 32: ಕ ಕೆ ಕೇ ಕೈ ==
+SAY start-32
+  en: More signs on ka! Listen to how the sound changes.
+  kn: 'ಕ' ಗೆ ಇನ್ನೂ ಚಿಹ್ನೆಗಳು! ಶಬ್ದ ಹೇಗೆ ಬದಲಾಗುತ್ತೆ ಕೇಳು.
+  te: 'క' కి ఇంకా గుర్తులు! శబ్దం ఎలా మారుతుందో విను.
+  hi: 'क' पर और मात्राएँ! सुनो, आवाज़ कैसे बदलती है।
+ITEM sign-ke
+  image: kn-letter-ke
+  en: Ka with the 'e' sign makes 'ke'. Say it: 'ke'!
+  kn: ಕ ಮತ್ತು ಎ ಸೇರಿದರೆ ಕೆ! ನನ್ನ ಜೊತೆ ಹೇಳು: ಕೆ!
+  te: క + ఎ = కె! నాతో చెప్పు: కె!
+  hi: 'क' में 'छोटा ए' जोड़ो, तो बनता है 'के (छोटा)'। बोलो: के!
+  accept-en: ke
+  accept-kn: ಕೆ, ke
+  accept-te: కె, ke
+  accept-hi: के, ke
+ITEM w-kenne
+  image: cheek
+  en: Ke for kenne. Kenne means cheek!
+  kn: ಕೆ - ಕೆನ್ನೆ. ಕೆ, ಕೆ, ಕೆನ್ನೆ!
+  te: కె - కెన్నె. కన్నడలో కెన్నె అంటే బుగ్గ!
+  hi: के से केन्ने। केन्ने मतलब गाल!
+  accept-en: kenne, cheek
+  accept-kn: ಕೆನ್ನೆ, kenne, cheek
+  accept-te: కెన్నె, kenne, బుగ్గ
+  accept-hi: केन्ने, kenne, गाल
+ASK ke-say [listen-repeat]
+  en: Say it with me, slowly: 'ke', 'ke'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಕೆ, ಕೆ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: కె, కె!
+  hi: मेरे साथ धीरे से बोलो: के, के!
+  answer: sign-ke
+ASK ke-hunt [sound-hunt]
+  en: Which picture starts with 'ke'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಕೆ' ಇಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'కె' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'के' से शुरू होती है?
+  answer: cheek
+  options: cheek, quilt, key
+ITEM sign-kee
+  image: kn-letter-kee
+  en: Ka with the 'ay' sign makes 'kay'. Say it: 'kay'!
+  kn: ಕ ಮತ್ತು ಏ ಸೇರಿದರೆ ಕೇ! ನನ್ನ ಜೊತೆ ಹೇಳು: ಕೇ!
+  te: క + ఏ = కే! నాతో చెప్పు: కే!
+  hi: 'क' में 'लंबा ए' जोड़ो, तो बनता है 'के (लंबा)'। बोलो: के!
+  accept-en: kee, kay
+  accept-kn: ಕೇ, kee
+  accept-te: కే, kee
+  accept-hi: के, kee
+ASK kee-say [listen-repeat]
+  en: Say it with me, slowly: 'kay', 'kay'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಕೇ, ಕೇ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: కే, కే!
+  hi: मेरे साथ धीरे से बोलो: के, के!
+  answer: sign-kee
+ITEM sign-kai
+  image: kn-letter-kai
+  en: Ka with the 'ai' sign makes 'kai'. Say it: 'kai'!
+  kn: ಕ ಮತ್ತು ಐ ಸೇರಿದರೆ ಕೈ! ನನ್ನ ಜೊತೆ ಹೇಳು: ಕೈ!
+  te: క + ఐ = కై! నాతో చెప్పు: కై!
+  hi: 'क' में 'ऐ' जोड़ो, तो बनता है 'कै'। बोलो: कै!
+  accept-en: kai
+  accept-kn: ಕೈ, kai
+  accept-te: కై, kai
+  accept-hi: कै, kai
+ITEM w-kai
+  image: hand
+  en: Kai for kai. Kai means hand!
+  kn: ಕೈ - ಕೈ. ಕೈ, ಕೈ, ಕೈ!
+  te: కై - కై. కన్నడలో కై అంటే చేయి!
+  hi: कै से कै। कै मतलब हाथ!
+  accept-en: kai, hand
+  accept-kn: ಕೈ, kai, hand
+  accept-te: కై, kai, చేయి
+  accept-hi: कै, kai, हाथ
+ASK kai-say [listen-repeat]
+  en: Say it with me, slowly: 'kai', 'kai'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಕೈ, ಕೈ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: కై, కై!
+  hi: मेरे साथ धीरे से बोलो: कै, कै!
+  answer: sign-kai
+ASK kai-hunt [sound-hunt]
+  en: Which picture starts with 'kai'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಕೈ' ಇಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'కై' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'कै' से शुरू होती है?
+  answer: hand
+  options: hand, crow, hair
+ASK which-32 [which-one]
+  en: Look at the letters. Which one is 'ke'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಕೆ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'కె' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'के (छोटा)' कौन सा है?
+  answer: kn-letter-ke
+  options: kn-letter-ke, kn-letter-kee, kn-letter-kai
+KIND cheer-32
+  en: You said that letter so clearly.
+  kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
+KIND retry-32
+  en: So close. Let us say it together, nice and slow.
+  kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
+
+== LESSON 33: ಕ ಕೊ ಕೋ ಕೌ ==
+SAY start-33
+  en: More signs on ka! Listen to how the sound changes.
+  kn: 'ಕ' ಗೆ ಇನ್ನೂ ಚಿಹ್ನೆಗಳು! ಶಬ್ದ ಹೇಗೆ ಬದಲಾಗುತ್ತೆ ಕೇಳು.
+  te: 'క' కి ఇంకా గుర్తులు! శబ్దం ఎలా మారుతుందో విను.
+  hi: 'क' पर और मात्राएँ! सुनो, आवाज़ कैसे बदलती है।
+ITEM sign-ko
+  image: kn-letter-ko
+  en: Ka with the 'o' sign makes 'ko'. Say it: 'ko'!
+  kn: ಕ ಮತ್ತು ಒ ಸೇರಿದರೆ ಕೊ! ನನ್ನ ಜೊತೆ ಹೇಳು: ಕೊ!
+  te: క + ఒ = కొ! నాతో చెప్పు: కొ!
+  hi: 'क' में 'छोटा ओ' जोड़ो, तो बनता है 'को (छोटा)'। बोलो: को!
+  accept-en: ko
+  accept-kn: ಕೊ, ko
+  accept-te: కొ, ko
+  accept-hi: को, ko
+ITEM w-kola
+  image: fish-pond
+  en: Ko for kola. Kola means pond!
+  kn: ಕೊ - ಕೊಳ. ಕೊ, ಕೊ, ಕೊಳ!
+  te: కొ - కొళ. కన్నడలో కొళ అంటే చెరువు!
+  hi: को से कोळा। कोळा मतलब तालाब!
+  accept-en: kola, pond
+  accept-kn: ಕೊಳ, kola, pond
+  accept-te: కొళ, kola, చెరువు
+  accept-hi: कोळा, kola, तालाब
+ASK ko-say [listen-repeat]
+  en: Say it with me, slowly: 'ko', 'ko'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಕೊ, ಕೊ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: కొ, కొ!
+  hi: मेरे साथ धीरे से बोलो: को, को!
+  answer: sign-ko
+ASK ko-hunt [sound-hunt]
+  en: Which picture starts with 'ko'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಕೊ' ಇಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'కొ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'को' से शुरू होती है?
+  answer: fish-pond
+  options: fish-pond, ear, farmer
+ITEM sign-koo
+  image: kn-letter-koo
+  en: Ka with the 'oh' sign makes 'koh'. Say it: 'koh'!
+  kn: ಕ ಮತ್ತು ಓ ಸೇರಿದರೆ ಕೋ! ನನ್ನ ಜೊತೆ ಹೇಳು: ಕೋ!
+  te: క + ఓ = కో! నాతో చెప్పు: కో!
+  hi: 'क' में 'लंबा ओ' जोड़ो, तो बनता है 'को (लंबा)'। बोलो: को!
+  accept-en: koo, koh
+  accept-kn: ಕೋ, koo
+  accept-te: కో, koo
+  accept-hi: को, koo
+ITEM w-koli
+  image: hen
+  en: Koh for koli. Koli means hen!
+  kn: ಕೋ - ಕೋಳಿ. ಕೋ, ಕೋ, ಕೋಳಿ!
+  te: కో - కోళి. కన్నడలో కోళి అంటే కోడి!
+  hi: को से कोळि। कोळि मतलब मुर्गी!
+  accept-en: koli, hen
+  accept-kn: ಕೋಳಿ, koli, hen
+  accept-te: కోళి, koli, కోడి
+  accept-hi: कोळि, koli, मुर्गी
+ASK koo-say [listen-repeat]
+  en: Say it with me, slowly: 'koh', 'koh'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಕೋ, ಕೋ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: కో, కో!
+  hi: मेरे साथ धीरे से बोलो: को, को!
+  answer: sign-koo
+ASK koo-hunt [sound-hunt]
+  en: Which picture starts with 'koh'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಕೋ' ಇಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'కో' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'को' से शुरू होती है?
+  answer: hen
+  options: hen, key, cheek
+ITEM sign-kau
+  image: kn-letter-kau
+  en: Ka with the 'au' sign makes 'kau'. Say it: 'kau'!
+  kn: ಕ ಮತ್ತು ಔ ಸೇರಿದರೆ ಕೌ! ನನ್ನ ಜೊತೆ ಹೇಳು: ಕೌ!
+  te: క + ఔ = కౌ! నాతో చెప్పు: కౌ!
+  hi: 'क' में 'औ' जोड़ो, तो बनता है 'कौ'। बोलो: कौ!
+  accept-en: kau
+  accept-kn: ಕೌ, kau
+  accept-te: కౌ, kau
+  accept-hi: कौ, kau
+ITEM w-kaudi
+  image: quilt
+  en: Kau for kaudi. Kaudi means quilt!
+  kn: ಕೌ - ಕೌದಿ. ಕೌ, ಕೌ, ಕೌದಿ!
+  te: కౌ - కౌది. కన్నడలో కౌది అంటే బొంత!
+  hi: कौ से कौदि। कौदि मतलब रज़ाई!
+  accept-en: kaudi, quilt
+  accept-kn: ಕೌದಿ, kaudi, quilt
+  accept-te: కౌది, kaudi, బొంత
+  accept-hi: कौदि, kaudi, रज़ाई
+ASK kau-say [listen-repeat]
+  en: Say it with me, slowly: 'kau', 'kau'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಕೌ, ಕೌ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: కౌ, కౌ!
+  hi: मेरे साथ धीरे से बोलो: कौ, कौ!
+  answer: sign-kau
+ASK kau-hunt [sound-hunt]
+  en: Which picture starts with 'kau'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಕೌ' ಇಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'కౌ' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'कौ' से शुरू होती है?
+  answer: quilt
+  options: quilt, sheep, hand
+ASK which-33 [which-one]
+  en: Look at the letters. Which one is 'ko'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಕೊ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'కొ' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'को (छोटा)' कौन सा है?
+  answer: kn-letter-ko
+  options: kn-letter-ko, kn-letter-koo, kn-letter-kau
+KIND cheer-33
+  en: That is the one. Clap clap for you.
+  kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
+KIND retry-33
+  en: Good thinking. Let us listen to the letter once more.
+  kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
+
+== LESSON 34: ಕ ಕಂ ಕಃ ==
+SAY start-34
+  en: More signs on ka! Listen to how the sound changes.
+  kn: 'ಕ' ಗೆ ಇನ್ನೂ ಚಿಹ್ನೆಗಳು! ಶಬ್ದ ಹೇಗೆ ಬದಲಾಗುತ್ತೆ ಕೇಳು.
+  te: 'క' కి ఇంకా గుర్తులు! శబ్దం ఎలా మారుతుందో విను.
+  hi: 'क' पर और मात्राएँ! सुनो, आवाज़ कैसे बदलती है।
+ITEM sign-kam
+  image: kn-letter-kam
+  en: Ka with the 'am' sign makes 'kam'. Say it: 'kam'!
+  kn: ಕ ಮತ್ತು ಅಂ ಸೇರಿದರೆ ಕಂ! ನನ್ನ ಜೊತೆ ಹೇಳು: ಕಂ!
+  te: క + అం = కం! నాతో చెప్పు: కం!
+  hi: 'क' में 'अं' जोड़ो, तो बनता है 'कं'। बोलो: कं!
+  accept-en: kam
+  accept-kn: ಕಂ, kam
+  accept-te: కం, kam
+  accept-hi: कं, kam
+ITEM w-kamba
+  image: pillar
+  en: Kam for kamba. Kamba means pillar!
+  kn: ಕಂ - ಕಂಬ. ಕಂ, ಕಂ, ಕಂಬ!
+  te: కం - కంబ. కన్నడలో కంబ అంటే స్తంభం!
+  hi: कं से कंबा। कंबा मतलब खंभा!
+  accept-en: kamba, pillar
+  accept-kn: ಕಂಬ, kamba, pillar
+  accept-te: కంబ, kamba, స్తంభం
+  accept-hi: कंबा, kamba, खंभा
+ASK kam-say [listen-repeat]
+  en: Say it with me, slowly: 'kam', 'kam'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಕಂ, ಕಂ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: కం, కం!
+  hi: मेरे साथ धीरे से बोलो: कं, कं!
+  answer: sign-kam
+ASK kam-hunt [sound-hunt]
+  en: Which picture starts with 'kam'?
+  kn: ಯಾವ ಚಿತ್ರ 'ಕಂ' ಇಂದ ಶುರುವಾಗುತ್ತೆ?
+  te: కన్నడలో 'కం' తో మొదలయ్యే బొమ్మ ఏది?
+  hi: कौन सी तस्वीर कन्नड़ के 'कं' से शुरू होती है?
+  answer: pillar
+  options: pillar, hair, fish-pond
+ITEM sign-kah
+  image: kn-letter-kah
+  en: Ka with the 'ah' sign makes 'kah'. Say it: 'kah'!
+  kn: ಕ ಮತ್ತು ಅಃ ಸೇರಿದರೆ ಕಃ! ನನ್ನ ಜೊತೆ ಹೇಳು: ಕಃ!
+  te: క + అః = కః! నాతో చెప్పు: కః!
+  hi: 'क' में 'अः' जोड़ो, तो बनता है 'कः'। बोलो: कः!
+  accept-en: kah
+  accept-kn: ಕಃ, kah
+  accept-te: కః, kah
+  accept-hi: कः, kah
+ASK kah-say [listen-repeat]
+  en: Say it with me, slowly: 'kah', 'kah'!
+  kn: ನನ್ನ ಜೊತೆ ನಿಧಾನವಾಗಿ ಹೇಳು: ಕಃ, ಕಃ!
+  te: నాతో కలిసి మెల్లగా చెప్పు: కః, కః!
+  hi: मेरे साथ धीरे से बोलो: कः, कः!
+  answer: sign-kah
+ASK which-34 [which-one]
+  en: Look at the letters. Which one is 'kam'?
+  kn: ಈ ಅಕ್ಷರಗಳನ್ನು ನೋಡು. ಇವುಗಳಲ್ಲಿ 'ಕಂ' ಯಾವುದು?
+  te: ఈ కన్నడ అక్షరాలు చూడు. వీటిలో 'కం' ఏది?
+  hi: ये कन्नड़ अक्षर देखो। इनमें 'कं' कौन सा है?
+  answer: kn-letter-kam
+  options: kn-letter-kam, kn-letter-kah, kn-letter-ka
+KIND cheer-34
+  en: High five! Another Kannada letter is yours.
+  kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
+KIND retry-34
+  en: Almost there. Listen to the letter sound, then say it with me.
+  kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
+
+== REVIEW: ಕ ಕಾ ಕಿ ... ಕಃ ==
+SAY review-intro-r9
+  en: Let's play with ka and its signs! I say the sound, you find the picture.
+  kn: 'ಕ' ಮತ್ತು ಅದರ ಗುಣಿತಾಕ್ಷರಗಳ ಜೊತೆ ಆಡೋಣ! ನಾನು ಶಬ್ದ ಹೇಳ್ತೀನಿ, ನೀನು ಚಿತ್ರ ಹುಡುಕು.
+  te: 'క' గుణింతాలతో ఆడుకుందాం! నేను శబ్దం చెప్తా, నువ్వు బొమ్మ వెతుకు.
+  hi: 'क' और उसकी मात्राओं से खेलते हैं! मैं आवाज़ बोलूँ, तुम तस्वीर ढूँढो।
+ASK review-kaa [letter-picture]
+  en: 'Kaa' for...?
+  kn: ಕಾ - ...? ಹೇಳು!
+  te: కన్నడలో కా - ...? చెప్పు!
+  hi: कन्नड़ में का से...?
+  answer: crow
+ASK review-ki [letter-picture]
+  en: 'Ki' for...?
+  kn: ಕಿ - ...? ಹೇಳು!
+  te: కన్నడలో కి - ...? చెప్పు!
+  hi: कन्नड़ में कि से...?
+  answer: ear
+ASK review-kii [letter-picture]
+  en: 'Kee' for...?
+  kn: ಕೀ - ...? ಹೇಳು!
+  te: కన్నడలో కీ - ...? చెప్పు!
+  hi: कन्नड़ में की से...?
+  answer: key
+ASK review-ku [letter-picture]
+  en: 'Ku' for...?
+  kn: ಕು - ...? ಹೇಳು!
+  te: కన్నడలో కు - ...? చెప్పు!
+  hi: कन्नड़ में कु से...?
+  answer: sheep
+ASK review-kuu [letter-picture]
+  en: 'Koo' for...?
+  kn: ಕೂ - ...? ಹೇಳು!
+  te: కన్నడలో కూ - ...? చెప్పు!
+  hi: कन्नड़ में कू से...?
+  answer: hair
+ASK review-kru [letter-picture]
+  en: 'Kru' for...?
+  kn: ಕೃ - ...? ಹೇಳು!
+  te: కన్నడలో కృ - ...? చెప్పు!
+  hi: कन्नड़ में कृ से...?
+  answer: farmer
+ASK review-ke [letter-picture]
+  en: 'Ke' for...?
+  kn: ಕೆ - ...? ಹೇಳು!
+  te: కన్నడలో కె - ...? చెప్పు!
+  hi: कन्नड़ में के से...?
+  answer: cheek
+ASK review-kai [letter-picture]
+  en: 'Kai' for...?
+  kn: ಕೈ - ...? ಹೇಳು!
+  te: కన్నడలో కై - ...? చెప్పు!
+  hi: कन्नड़ में कै से...?
+  answer: hand
+ASK review-ko [letter-picture]
+  en: 'Ko' for...?
+  kn: ಕೊ - ...? ಹೇಳು!
+  te: కన్నడలో కొ - ...? చెప్పు!
+  hi: कन्नड़ में को से...?
+  answer: fish-pond
+ASK review-koo [letter-picture]
+  en: 'Koh' for...?
+  kn: ಕೋ - ...? ಹೇಳು!
+  te: కన్నడలో కో - ...? చెప్పు!
+  hi: कन्नड़ में को से...?
+  answer: hen
+ASK review-kau [letter-picture]
+  en: 'Kau' for...?
+  kn: ಕೌ - ...? ಹೇಳು!
+  te: కన్నడలో కౌ - ...? చెప్పు!
+  hi: कन्नड़ में कौ से...?
+  answer: quilt
+ASK review-kam [letter-picture]
+  en: 'Kam' for...?
+  kn: ಕಂ - ...? ಹೇಳು!
+  te: కన్నడలో కం - ...? చెప్పు!
+  hi: कन्नड़ में कं से...?
+  answer: pillar
+KIND cheer-r9
+  en: Lovely. Your letters make me so happy.
+  kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
+KIND retry-r9
+  en: So close. Let us say it together, nice and slow.
+  kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
+
+== LESSON 35: Home words ==
+SAY start-35
+  en: Now we join letters to make words! Let's read together.
+  kn: ಈಗ ಅಕ್ಷರಗಳನ್ನು ಸೇರಿಸಿ ಪದ ಮಾಡೋಣ! ಒಟ್ಟಿಗೆ ಓದೋಣ.
+  te: ఇప్పుడు కన్నడ అక్షరాలు కలిపి పదాలు చేద్దాం! కలిసి చదువుదాం.
+  hi: अब कन्नड़ अक्षर जोड़कर शब्द बनाते हैं! चलो साथ में पढ़ें।
+ITEM word-appa
+  image: father
+  en: This word says appa. Appa means father!
+  kn: ಈ ಪದ: ಅ - ಪ್ಪ. ಅಪ್ಪ!
+  te: ఈ పదం: అప్ప. కన్నడలో అప్ప అంటే నాన్న!
+  hi: यह कन्नड़ शब्द है 'अप्पा'। अप्पा मतलब पापा!
+  accept-en: appa, father
+  accept-kn: ಅಪ್ಪ, appa, father
+  accept-te: అప్ప, appa, నాన్న
+  accept-hi: अप्पा, appa, पापा
+ASK word-appa-say [listen-repeat]
+  en: Say it with me: appa, appa!
+  kn: ನನ್ನ ಜೊತೆ ಹೇಳು: ಅಪ್ಪ, ಅಪ್ಪ!
+  te: నాతో చెప్పు: అప్ప, అప్ప!
+  hi: मेरे साथ बोलो: अप्पा, अप्पा!
+  answer: word-appa
+ITEM word-mara
+  image: tree
+  en: This word says mara. Mara means tree!
+  kn: ಈ ಪದ: ಮ - ರ. ಮರ!
+  te: ఈ పదం: మర. కన్నడలో మర అంటే చెట్టు!
+  hi: यह कन्नड़ शब्द है 'मरा'। मरा मतलब पेड़!
+  accept-en: mara, tree
+  accept-kn: ಮರ, mara, tree
+  accept-te: మర, mara, చెట్టు
+  accept-hi: मरा, mara, पेड़
+ASK word-mara-say [listen-repeat]
+  en: Say it with me: mara, mara!
+  kn: ನನ್ನ ಜೊತೆ ಹೇಳು: ಮರ, ಮರ!
+  te: నాతో చెప్పు: మర, మర!
+  hi: मेरे साथ बोलो: मरा, मरा!
+  answer: word-mara
+ITEM word-haalu
+  image: milk
+  en: This word says haalu. Haalu means milk!
+  kn: ಈ ಪದ: ಹಾ - ಲು. ಹಾಲು!
+  te: ఈ పదం: హాలు. కన్నడలో హాలు అంటే పాలు!
+  hi: यह कन्नड़ शब्द है 'हालु'। हालु मतलब दूध!
+  accept-en: haalu, milk
+  accept-kn: ಹಾಲು, haalu, milk
+  accept-te: హాలు, haalu, పాలు
+  accept-hi: हालु, haalu, दूध
+ASK word-haalu-say [listen-repeat]
+  en: Say it with me: haalu, haalu!
+  kn: ನನ್ನ ಜೊತೆ ಹೇಳು: ಹಾಲು, ಹಾಲು!
+  te: నాతో చెప్పు: హాలు, హాలు!
+  hi: मेरे साथ बोलो: हालु, हालु!
+  answer: word-haalu
+ITEM word-neeru
+  image: water
+  en: This word says neeru. Neeru means water!
+  kn: ಈ ಪದ: ನೀ - ರು. ನೀರು!
+  te: ఈ పదం: నీరు. కన్నడలో నీరు అంటే నీళ్ళు!
+  hi: यह कन्नड़ शब्द है 'नीरु'। नीरु मतलब पानी!
+  accept-en: neeru, water
+  accept-kn: ನೀರು, neeru, water
+  accept-te: నీరు, neeru, నీళ్ళు
+  accept-hi: नीरु, neeru, पानी
+ASK word-neeru-say [listen-repeat]
+  en: Say it with me: neeru, neeru!
+  kn: ನನ್ನ ಜೊತೆ ಹೇಳು: ನೀರು, ನೀರು!
+  te: నాతో చెప్పు: నీరు, నీరు!
+  hi: मेरे साथ बोलो: नीरु, नीरु!
+  answer: word-neeru
+KIND cheer-35
+  en: You said that letter so clearly.
+  kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
+KIND retry-35
+  en: Good thinking. Let us listen to the letter once more.
+  kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
+
+== LESSON 36: Animal words ==
+SAY start-36
+  en: Now we join letters to make words! Let's read together.
+  kn: ಈಗ ಅಕ್ಷರಗಳನ್ನು ಸೇರಿಸಿ ಪದ ಮಾಡೋಣ! ಒಟ್ಟಿಗೆ ಓದೋಣ.
+  te: ఇప్పుడు కన్నడ అక్షరాలు కలిపి పదాలు చేద్దాం! కలిసి చదువుదాం.
+  hi: अब कन्नड़ अक्षर जोड़कर शब्द बनाते हैं! चलो साथ में पढ़ें।
+ITEM word-meenu
+  image: fish
+  en: This word says meenu. Meenu means fish!
+  kn: ಈ ಪದ: ಮೀ - ನು. ಮೀನು!
+  te: ఈ పదం: మీను. కన్నడలో మీను అంటే చేప!
+  hi: यह कन्नड़ शब्द है 'मीनु'। मीनु मतलब मछली!
+  accept-en: meenu, fish
+  accept-kn: ಮೀನು, meenu, fish
+  accept-te: మీను, meenu, చేప
+  accept-hi: मीनु, meenu, मछली
+ASK word-meenu-say [listen-repeat]
+  en: Say it with me: meenu, meenu!
+  kn: ನನ್ನ ಜೊತೆ ಹೇಳು: ಮೀನು, ಮೀನು!
+  te: నాతో చెప్పు: మీను, మీను!
+  hi: मेरे साथ बोलो: मीनु, मीनु!
+  answer: word-meenu
+ITEM word-bekku
+  image: cat
+  en: This word says bekku. Bekku means cat!
+  kn: ಈ ಪದ: ಬೆ - ಕ್ಕು. ಬೆಕ್ಕು!
+  te: ఈ పదం: బెక్కు. కన్నడలో బెక్కు అంటే పిల్లి!
+  hi: यह कन्नड़ शब्द है 'बेक्कु'। बेक्कु मतलब बिल्ली!
+  accept-en: bekku, cat
+  accept-kn: ಬೆಕ್ಕು, bekku, cat
+  accept-te: బెక్కు, bekku, పిల్లి
+  accept-hi: बेक्कु, bekku, बिल्ली
+ASK word-bekku-say [listen-repeat]
+  en: Say it with me: bekku, bekku!
+  kn: ನನ್ನ ಜೊತೆ ಹೇಳು: ಬೆಕ್ಕು, ಬೆಕ್ಕು!
+  te: నాతో చెప్పు: బెక్కు, బెక్కు!
+  hi: मेरे साथ बोलो: बेक्कु, बेक्कु!
+  answer: word-bekku
+ITEM word-naayi
+  image: dog
+  en: This word says naayi. Naayi means dog!
+  kn: ಈ ಪದ: ನಾ - ಯಿ. ನಾಯಿ!
+  te: ఈ పదం: నాయి. కన్నడలో నాయి అంటే కుక్క!
+  hi: यह कन्नड़ शब्द है 'नायि'। नायि मतलब कुत्ता!
+  accept-en: naayi, dog
+  accept-kn: ನಾಯಿ, naayi, dog
+  accept-te: నాయి, naayi, కుక్క
+  accept-hi: नायि, naayi, कुत्ता
+ASK word-naayi-say [listen-repeat]
+  en: Say it with me: naayi, naayi!
+  kn: ನನ್ನ ಜೊತೆ ಹೇಳು: ನಾಯಿ, ನಾಯಿ!
+  te: నాతో చెప్పు: నాయి, నాయి!
+  hi: मेरे साथ बोलो: नायि, नायि!
+  answer: word-naayi
+ITEM word-koti
+  image: monkey
+  en: This word says koti. Koti means monkey!
+  kn: ಈ ಪದ: ಕೋ - ತಿ. ಕೋತಿ!
+  te: ఈ పదం: కోతి. కన్నడలో కోతి అంటే తెలుగులో కూడా కోతి!
+  hi: यह कन्नड़ शब्द है 'कोति'। कोति मतलब बंदर!
+  accept-en: koti, monkey
+  accept-kn: ಕೋತಿ, koti, monkey
+  accept-te: కోతి, koti
+  accept-hi: कोति, koti, बंदर
+ASK word-koti-say [listen-repeat]
+  en: Say it with me: koti, koti!
+  kn: ನನ್ನ ಜೊತೆ ಹೇಳು: ಕೋತಿ, ಕೋತಿ!
+  te: నాతో చెప్పు: కోతి, కోతి!
+  hi: मेरे साथ बोलो: कोति, कोति!
+  answer: word-koti
+KIND cheer-36
+  en: That is the one. Clap clap for you.
+  kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
+KIND retry-36
+  en: Almost there. Listen to the letter sound, then say it with me.
+  kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
+
+== LESSON 37: Play words ==
+SAY start-37
+  en: Now we join letters to make words! Let's read together.
+  kn: ಈಗ ಅಕ್ಷರಗಳನ್ನು ಸೇರಿಸಿ ಪದ ಮಾಡೋಣ! ಒಟ್ಟಿಗೆ ಓದೋಣ.
+  te: ఇప్పుడు కన్నడ అక్షరాలు కలిపి పదాలు చేద్దాం! కలిసి చదువుదాం.
+  hi: अब कन्नड़ अक्षर जोड़कर शब्द बनाते हैं! चलो साथ में पढ़ें।
+ITEM word-chendu
+  image: ball
+  en: This word says chendu. Chendu means ball!
+  kn: ಈ ಪದ: ಚೆಂ - ಡು. ಚೆಂಡು!
+  te: ఈ పదం: చెండు. కన్నడలో చెండు అంటే బంతి!
+  hi: यह कन्नड़ शब्द है 'चेंडु'। चेंडु मतलब गेंद!
+  accept-en: chendu, ball
+  accept-kn: ಚೆಂಡು, chendu, ball
+  accept-te: చెండు, chendu, బంతి
+  accept-hi: चेंडु, chendu, गेंद
+ASK word-chendu-say [listen-repeat]
+  en: Say it with me: chendu, chendu!
+  kn: ನನ್ನ ಜೊತೆ ಹೇಳು: ಚೆಂಡು, ಚೆಂಡು!
+  te: నాతో చెప్పు: చెండు, చెండు!
+  hi: मेरे साथ बोलो: चेंडु, चेंडु!
+  answer: word-chendu
+ITEM word-doni
+  image: boat
+  en: This word says doni. Doni means boat!
+  kn: ಈ ಪದ: ದೋ - ಣಿ. ದೋಣಿ!
+  te: ఈ పదం: దోణి. కన్నడలో దోణి అంటే పడవ!
+  hi: यह कन्नड़ शब्द है 'दोणि'। दोणि मतलब नाव!
+  accept-en: doni, boat
+  accept-kn: ದೋಣಿ, doni, boat
+  accept-te: దోణి, doni, పడవ
+  accept-hi: दोणि, doni, नाव
+ASK word-doni-say [listen-repeat]
+  en: Say it with me: doni, doni!
+  kn: ನನ್ನ ಜೊತೆ ಹೇಳು: ದೋಣಿ, ದೋಣಿ!
+  te: నాతో చెప్పు: దోణి, దోణి!
+  hi: मेरे साथ बोलो: दोणि, दोणि!
+  answer: word-doni
+ITEM word-hoovu
+  image: flower
+  en: This word says hoovu. Hoovu means flower!
+  kn: ಈ ಪದ: ಹೂ - ವು. ಹೂವು!
+  te: ఈ పదం: హూవు. కన్నడలో హూవు అంటే పువ్వు!
+  hi: यह कन्नड़ शब्द है 'हूवु'। हूवु मतलब फूल!
+  accept-en: hoovu, flower
+  accept-kn: ಹೂವು, hoovu, flower
+  accept-te: హూవు, hoovu, పువ్వు
+  accept-hi: हूवु, hoovu, फूल
+ASK word-hoovu-say [listen-repeat]
+  en: Say it with me: hoovu, hoovu!
+  kn: ನನ್ನ ಜೊತೆ ಹೇಳು: ಹೂವು, ಹೂವು!
+  te: నాతో చెప్పు: హూవు, హూవు!
+  hi: मेरे साथ बोलो: हूवु, हूवु!
+  answer: word-hoovu
+ITEM word-soorya
+  image: sun
+  en: This word says soorya. Soorya means sun!
+  kn: ಈ ಪದ: ಸೂ - ರ್ಯ. ಸೂರ್ಯ!
+  te: ఈ పదం: సూర్య. కన్నడలో సూర్య అంటే సూర్యుడు!
+  hi: यह कन्नड़ शब्द है 'सूर्या'। सूर्या मतलब सूरज!
+  accept-en: soorya, sun
+  accept-kn: ಸೂರ್ಯ, soorya, sun
+  accept-te: సూర్య, soorya, సూర్యుడు
+  accept-hi: सूर्या, soorya, सूरज
+ASK word-soorya-say [listen-repeat]
+  en: Say it with me: soorya, soorya!
+  kn: ನನ್ನ ಜೊತೆ ಹೇಳು: ಸೂರ್ಯ, ಸೂರ್ಯ!
+  te: నాతో చెప్పు: సూర్య, సూర్య!
+  hi: मेरे साथ बोलो: सूर्या, सूर्या!
+  answer: word-soorya
+KIND cheer-37
+  en: High five! Another Kannada letter is yours.
+  kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
+KIND retry-37
+  en: So close. Let us say it together, nice and slow.
+  kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
+
+== REVIEW: Reading words ==
+SAY review-intro-r10
+  en: You can read Kannada words now! Look at each word and read it out loud.
+  kn: ಈಗ ನೀನು ಕನ್ನಡ ಪದ ಓದಬಹುದು! ಒಂದೊಂದು ಪದ ನೋಡಿ ಜೋರಾಗಿ ಓದು.
+  te: ఇప్పుడు నువ్వు కన్నడ పదాలు చదవగలవు! ఒక్కో పదం చూసి గట్టిగా చదువు.
+  hi: अब तुम कन्नड़ शब्द पढ़ लेते हो! हर शब्द देखो और ज़ोर से पढ़ो।
+ASK review-word-appa [read-aloud]
+  en: Look at the word on the TV. Read it out loud!
+  kn: ಟಿವಿ ಮೇಲೆ ಪದ ನೋಡು. ಜೋರಾಗಿ ಓದು!
+  te: టీవీ మీద పదం చూడు. గట్టిగా చదువు!
+  hi: टीवी पर शब्द देखो। ज़ोर से पढ़ो!
+  answer: word-appa
+ASK review-word-mara [read-aloud]
+  en: Look at the word on the TV. Read it out loud!
+  kn: ಟಿವಿ ಮೇಲೆ ಪದ ನೋಡು. ಜೋರಾಗಿ ಓದು!
+  te: టీవీ మీద పదం చూడు. గట్టిగా చదువు!
+  hi: टीवी पर शब्द देखो। ज़ोर से पढ़ो!
+  answer: word-mara
+ASK review-word-haalu [read-aloud]
+  en: Look at the word on the TV. Read it out loud!
+  kn: ಟಿವಿ ಮೇಲೆ ಪದ ನೋಡು. ಜೋರಾಗಿ ಓದು!
+  te: టీవీ మీద పదం చూడు. గట్టిగా చదువు!
+  hi: टीवी पर शब्द देखो। ज़ोर से पढ़ो!
+  answer: word-haalu
+ASK review-word-neeru [read-aloud]
+  en: Look at the word on the TV. Read it out loud!
+  kn: ಟಿವಿ ಮೇಲೆ ಪದ ನೋಡು. ಜೋರಾಗಿ ಓದು!
+  te: టీవీ మీద పదం చూడు. గట్టిగా చదువు!
+  hi: टीवी पर शब्द देखो। ज़ोर से पढ़ो!
+  answer: word-neeru
+ASK review-word-meenu [read-aloud]
+  en: Look at the word on the TV. Read it out loud!
+  kn: ಟಿವಿ ಮೇಲೆ ಪದ ನೋಡು. ಜೋರಾಗಿ ಓದು!
+  te: టీవీ మీద పదం చూడు. గట్టిగా చదువు!
+  hi: टीवी पर शब्द देखो। ज़ोर से पढ़ो!
+  answer: word-meenu
+ASK review-word-bekku [read-aloud]
+  en: Look at the word on the TV. Read it out loud!
+  kn: ಟಿವಿ ಮೇಲೆ ಪದ ನೋಡು. ಜೋರಾಗಿ ಓದು!
+  te: టీవీ మీద పదం చూడు. గట్టిగా చదువు!
+  hi: टीवी पर शब्द देखो। ज़ोर से पढ़ो!
+  answer: word-bekku
+ASK review-word-naayi [read-aloud]
+  en: Look at the word on the TV. Read it out loud!
+  kn: ಟಿವಿ ಮೇಲೆ ಪದ ನೋಡು. ಜೋರಾಗಿ ಓದು!
+  te: టీవీ మీద పదం చూడు. గట్టిగా చదువు!
+  hi: टीवी पर शब्द देखो। ज़ोर से पढ़ो!
+  answer: word-naayi
+ASK review-word-koti [read-aloud]
+  en: Look at the word on the TV. Read it out loud!
+  kn: ಟಿವಿ ಮೇಲೆ ಪದ ನೋಡು. ಜೋರಾಗಿ ಓದು!
+  te: టీవీ మీద పదం చూడు. గట్టిగా చదువు!
+  hi: टीवी पर शब्द देखो। ज़ोर से पढ़ो!
+  answer: word-koti
+ASK review-word-chendu [read-aloud]
+  en: Look at the word on the TV. Read it out loud!
+  kn: ಟಿವಿ ಮೇಲೆ ಪದ ನೋಡು. ಜೋರಾಗಿ ಓದು!
+  te: టీవీ మీద పదం చూడు. గట్టిగా చదువు!
+  hi: टीवी पर शब्द देखो। ज़ोर से पढ़ो!
+  answer: word-chendu
+ASK review-word-doni [read-aloud]
+  en: Look at the word on the TV. Read it out loud!
+  kn: ಟಿವಿ ಮೇಲೆ ಪದ ನೋಡು. ಜೋರಾಗಿ ಓದು!
+  te: టీవీ మీద పదం చూడు. గట్టిగా చదువు!
+  hi: टीवी पर शब्द देखो। ज़ोर से पढ़ो!
+  answer: word-doni
+ASK review-word-hoovu [read-aloud]
+  en: Look at the word on the TV. Read it out loud!
+  kn: ಟಿವಿ ಮೇಲೆ ಪದ ನೋಡು. ಜೋರಾಗಿ ಓದು!
+  te: టీవీ మీద పదం చూడు. గట్టిగా చదువు!
+  hi: टीवी पर शब्द देखो। ज़ोर से पढ़ो!
+  answer: word-hoovu
+ASK review-word-soorya [read-aloud]
+  en: Look at the word on the TV. Read it out loud!
+  kn: ಟಿವಿ ಮೇಲೆ ಪದ ನೋಡು. ಜೋರಾಗಿ ಓದು!
+  te: టీవీ మీద పదం చూడు. గట్టిగా చదువు!
+  hi: टीवी पर शब्द देखो। ज़ोर से पढ़ो!
+  answer: word-soorya
+KIND cheer-r10
+  en: Lovely. Your letters make me so happy.
+  kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
+KIND retry-r10
+  en: Good thinking. Let us listen to the letter once more.
+  kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
+SAY goodbye
+  en: You know the Kannada letters now! I am so proud of you!
+  kn: ಈಗ ನಿನಗೆ ಕನ್ನಡ ಅಕ್ಷರಗಳು ಗೊತ್ತು! ನನಗೆ ತುಂಬಾ ಹೆಮ್ಮೆ ಆಗ್ತಿದೆ!
+  te: ఇప్పుడు నీకు కన్నడ అక్షరాలు తెలుసు! నాకు చాలా గర్వంగా ఉంది!
+  hi: अब तुम्हें कन्नड़ अक्षर आते हैं! मुझे तुम पर बहुत गर्व है!

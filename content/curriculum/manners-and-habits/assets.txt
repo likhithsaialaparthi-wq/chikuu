@@ -1,0 +1,175 @@
+# Assets for manners-and-habits. Format: ../README.txt
+
+IMAGE manners-please
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child at a dining mat politely holding out a hand to an older sister who passes a bowl of rice; both smiling, warm home colours
+
+IMAGE manners-thank-you
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a grandmother giving a laddu to an Indian child who takes it with both hands, smiling; a small heart above them
+
+IMAGE manners-sorry
+  kind: scene
+  graphic: yes
+  real: no
+  shows: two Indian children; one has bumped the other and is gently touching their arm, saying sorry; both calm and friendly
+
+IMAGE manners-excuse-me
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child in a narrow corridor politely saying excuse me to two grown-ups who smile and step aside
+
+IMAGE manners-tower-fall
+  kind: scene
+  graphic: yes
+  real: no
+  shows: two Indian children on a floor; a block tower has tumbled near a ball; the friends look at it, not upset, ready to rebuild
+
+IMAGE manners-namaste
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child at the front door with folded hands greeting smiling grandparents who have just arrived with a bag
+
+IMAGE manners-offer-water
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child carefully bringing a steel glass of water to a grandfather sitting on a chair, both smiling
+
+IMAGE manners-share
+  kind: scene
+  graphic: yes
+  real: no
+  shows: two Indian children colouring on the floor, one giving a crayon to the other, both smiling
+
+IMAGE manners-turns
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a park swing with one child swinging and another waiting happily beside it
+
+IMAGE manners-wait
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four Indian children standing in a neat line at the bottom of a slide, calm and cheerful
+
+IMAGE manners-listen
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child sitting on a mat, looking at a grandmother telling a story, listening with a calm happy face
+
+IMAGE habit-handwash-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 1 of hand washing: a child's hands under a running tap getting wet, a small 1 in the corner
+
+IMAGE habit-handwash-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 2 of hand washing: a child's hands holding a bar of soap, a few bubbles, a small 2 in the corner
+
+IMAGE habit-handwash-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 3 of hand washing: a child's hands rubbing together, full of foam, a small 3 in the corner
+
+IMAGE habit-handwash-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: step 4 of hand washing: a child drying clean hands on a soft towel, a small 4 in the corner
+
+IMAGE habit-wash-hands
+  kind: card
+  graphic: yes
+  real: no
+  shows: a smiling Indian child washing hands with soap and water at a tap, bubbles in the air, plain light background, Indian setting
+
+IMAGE action-brush
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, brushing her teeth with a toothbrush, a little foam on her lips, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE habit-bath
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child having a happy bucket bath with a mug, seen from the shoulders up, soap bubbles floating
+
+IMAGE action-sleep
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, sleeping peacefully on a mat with a pillow, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE habit-drink-water
+  kind: card
+  graphic: yes
+  real: no
+  shows: a happy Indian child drinking water from a steel glass, a water jug beside, plain light background, Indian setting
+
+IMAGE habit-eat-vegetables
+  kind: card
+  graphic: yes
+  real: no
+  shows: a happy Indian child eating from a plate of colourful vegetables, a carrot in hand, plain light background, Indian setting
+
+IMAGE school-play
+  kind: card
+  graphic: yes
+  real: no
+  shows: children running and playing catch on the school playground in uniform, laughing, sunny day
+
+IMAGE habit-tidy
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child happily putting toys into a big toy box, a clean floor around
+
+IMAGE habit-shoes
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a shoe rack by an Indian front door with pairs of shoes and chappals in neat rows
+
+IMAGE habit-plate
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child carrying an empty steel plate to the kitchen sink, smiling
+
+IMAGE kind-animals
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child with a parent putting a bowl of water down for a friendly dog outside the gate
+
+IMAGE kind-birds
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a clay bowl of water and a few grains on a sunny terrace wall, sparrows drinking
+
+IMAGE kind-plants
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child watering potted plants with a small watering can, flowers blooming
+
+IMAGE manners-friend-sad
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child sitting alone on a school bench looking a little sad, another child walking over with a friendly smile

@@ -1,0 +1,265 @@
+# Assets for multiplication-intro. Format: ../README.txt
+
+IMAGE number-2
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 2 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-3
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 3 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-6
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 6 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE multiplication-intro-plates-3-groups-of-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 3 steel plates, each with the same number of white idlis, every group has exactly 2 and the groups are clearly separate, spread out so each can be counted, no digits drawn
+
+IMAGE number-8
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 8 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-9
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 9 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-12
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 12 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-15
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 15 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE multiplication-intro-baskets-4-groups-of-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 4 baskets, each with the same number of ripe mangoes, every group has exactly 2 and the groups are clearly separate, spread out so each can be counted, no digits drawn
+
+IMAGE multiplication-intro-boxes-3-groups-of-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 3 sweet boxes, each with the same number of yellow laddus, every group has exactly 3 and the groups are clearly separate, spread out so each can be counted, no digits drawn
+
+IMAGE number-16
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 16 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-20
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 20 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-10
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 10 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-14
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 14 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE multiplication-intro-chappals-5-pairs
+  kind: scene
+  graphic: yes
+  real: no
+  shows: five pairs of colourful chappals in a row, each pair clearly separate, spread out so each can be counted, no digits drawn
+
+IMAGE number-25
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 25 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-40
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 40 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-90
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 90 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE multiplication-intro-hands-5
+  kind: scene
+  graphic: yes
+  real: no
+  shows: five open hands in a row, each hand clearly showing five fingers, spread out so each hand can be counted, no digits drawn
+
+IMAGE number-18
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 18 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE multiplication-intro-plates-4-groups-of-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 4 steel plates, each with the same number of white idlis, every group has exactly 2 and the groups are clearly separate, spread out so each can be counted, no digits drawn
+
+IMAGE multiplication-intro-baskets-3-groups-of-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 3 baskets, each with the same number of ripe mangoes, every group has exactly 4 and the groups are clearly separate, spread out so each can be counted, no digits drawn
+
+IMAGE multiplication-intro-boxes-4-groups-of-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 4 sweet boxes, each with the same number of yellow laddus, every group has exactly 3 and the groups are clearly separate, spread out so each can be counted, no digits drawn
+
+IMAGE number-24
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 24 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-30
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 30 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-50
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 50 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-60
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 60 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-70
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 70 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-80
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 80 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-100
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 100 (three digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE multiplication-intro-vases-4-groups-of-5
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 4 vases, each with the same number of marigold flowers, every group has exactly 5 and the groups are clearly separate, spread out so each can be counted, no digits drawn
+
+IMAGE multiplication-intro-boxes-5-groups-of-10
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 5 sweet boxes, each with the same number of yellow laddus, every group has exactly 10 and the groups are clearly separate, spread out so each can be counted, no digits drawn
+
+IMAGE number-4
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 4 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE multiplication-intro-share-laddus-6-among-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a plate of 6 laddus and 2 smiling Indian children sitting around it, ready to share, no digits drawn
+
+IMAGE multiplication-intro-share-mangoes-8-among-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a basket of 8 mangoes and 4 smiling Indian children sitting around it, ready to share, no digits drawn
+
+IMAGE multiplication-intro-share-flowers-10-among-5
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a heap of 10 marigold flowers and 5 smiling Indian children sitting around it, ready to share, no digits drawn
+
+IMAGE multiplication-intro-share-laddus-12-among-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a plate of 12 laddus and 3 smiling Indian children sitting around it, ready to share, no digits drawn
+
+IMAGE number-21
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 21 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-27
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 27 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE multiplication-intro-baskets-3-groups-of-5
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 3 baskets, each with the same number of ripe mangoes, every group has exactly 5 and the groups are clearly separate, spread out so each can be counted, no digits drawn
+
+IMAGE multiplication-intro-share-mangoes-8-among-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a basket of 8 mangoes and 2 smiling Indian children sitting around it, ready to share, no digits drawn
+
+IMAGE number-28
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 28 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-32
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 32 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-36
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 36 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background

@@ -1,5 +1,6 @@
 // Settings come from environment variables, usually loaded from .env (see .env.example).
 import { readFileSync, existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 
 export const LANGS = ['te-IN', 'hi-IN', 'kn-IN', 'en-IN'];
 export const STT_MODES = ['transcribe', 'codemix', 'translit', 'translate', 'verbatim'];
@@ -53,5 +54,7 @@ export function loadConfig(env = process.env) {
     devRoutes: env.CHIKUU_DEV_ROUTES !== '0',
     rateLimitPerMin: int(env.CHIKUU_RATE_LIMIT, 60),
     maxTurnSec: int(env.CHIKUU_MAX_TURN_SEC, 60),
+    // Folder written by studio/library_build.py, served at /library/* (content/LIBRARY-API.md).
+    libraryDir: env.CHIKUU_LIBRARY_DIR || fileURLToPath(new URL('../../library', import.meta.url)),
   };
 }

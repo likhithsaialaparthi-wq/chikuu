@@ -1,0 +1,79 @@
+# Assets for festival-karthika-deepam. Format: ../README.txt
+
+IMAGE karthika-diya-rows
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: rows of small lit clay lamps on the steps and doorway of a South Indian home in the evening, a white muggu (kolam) on the ground, a tulasi plant in its pot with a lamp beside it, warm glow, no people near the flames (real photo: free-licence site, note the source)
+
+IMAGE diya
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small clay oil lamp with a flame
+
+IMAGE karthika-floating-lamp
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small lit clay lamp sitting on a green leaf (or a leaf cup with flowers) floating on calm dark water, a few more tiny floating lamps in the distance, evening light (real photo: free-licence site, note the source)
+
+IMAGE moon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the round moon shining in a dark blue night sky, a few small stars, plain and calm
+
+IMAGE temple
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small South Indian temple with a gopuram
+
+IMAGE arunachala-deepam
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: Arunachala hill at Tiruvannamalai at dusk with a big bright flame (the Maha Deepam) glowing on its top, the tall temple gopurams below lit with lamps, seen from far away; calm, no crowd close up (real photo: free-licence site, note the source)
+
+IMAGE fest-karthika-light-pillar-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: four-faced Brahma with a lotus and blue-skinned Vishnu with a conch, standing among soft clouds facing each other, each pointing to himself as if saying "me!", looking cross but not angry or scary, gentle bright storybook style
+
+IMAGE fest-karthika-light-pillar-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a huge glowing golden-white pillar of light rising between Brahma and Vishnu, going up beyond the clouds and down below the ground, both looking up in surprise, gentle bright storybook style
+
+IMAGE fest-karthika-light-pillar-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a graceful white swan flying up and up alongside the endless glowing pillar of light, stars around, gentle bright storybook style
+
+IMAGE fest-karthika-light-pillar-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: a strong friendly boar with soft blue-grey fur digging down through layers of earth and rocks beside the glowing pillar of light, gentle bright storybook style
+
+IMAGE fest-karthika-light-pillar-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Brahma and Vishnu back in the clouds, tired and quiet, sitting beside the glowing pillar that still has no top or bottom, gentle bright storybook style
+
+IMAGE fest-karthika-light-pillar-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Shiva appearing calmly inside the pillar of light, smiling kindly, with the crescent moon in his hair; Brahma and Vishnu with folded hands, peaceful and smiling, gentle bright storybook style
+
+IMAGE fest-karthika-light-pillar-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: a present-day family on their doorstep at dusk with rows of lit clay lamps, a grown-up lighting a lamp while a child places unlit lamps in a row; far away on a hill a big lamp glows, gentle bright storybook style

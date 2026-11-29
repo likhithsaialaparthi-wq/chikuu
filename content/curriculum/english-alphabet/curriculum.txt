@@ -1,0 +1,919 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: english-alphabet
+TITLE-EN: English alphabet A to Z
+TITLE-TE: ఇంగ్లీష్ అక్షరాలు A నుండి Z వరకు
+TITLE-HI: अंग्रेज़ी वर्णमाला A से Z तक
+AGES: 4-6
+AREA: literacy
+MONTHS: jun jul aug sep oct nov
+DAY: thu
+TRADITION: all
+REGION: all
+GOAL: The child knows the 26 English letters by name and shape and one word for each.
+ACTIVITIES: listen-repeat which-one letter-picture trace-it sound-hunt chant
+TEACHER NOTES:
+  - One letter per lesson, one lesson a week on Thursdays (26 weeks), with a review after F, L, R and Z.
+  - Words are the ones Indian children usually learn (A for apple, J for jackfruit). The meaning is said in the child's language.
+  - X: almost no simple word starts with X, so we teach 'box', where X is the last sound.
+  - Ages 4-5: letter name and word only. Ages 5-6: add trace-it and sound-hunt.
+
+== LESSON 00: Hello letters ==
+SAY intro
+  en: Today we start a letter game. Every letter has a name, and a friend word to go with it.
+  te: ఈ రోజు అక్షరాల ఆట మొదలు పెడదాం. ప్రతి అక్షరానికి ఒక పేరు, దానికి తోడుగా ఒక స్నేహిత పదం ఉంటాయి.
+  hi: आज हम अक्षरों का खेल शुरू करते हैं। हर अक्षर का एक नाम है, और उसके साथ एक दोस्त शब्द।
+SAY abc-chant
+  en: A, B, C, D, E, F, G... we will say them slowly, one new letter each week. Tell Amma at home!
+  te: ఏ, బీ, సీ, డీ, ఈ, ఎఫ్, జీ... ప్రతి వారం ఒక కొత్త అక్షరం, మెల్లగా చెప్దాం. ఇంట్లో అమ్మకి చెప్పు!
+  hi: ए, बी, सी, डी, ई, एफ़, जी... हर हफ़्ते एक नया अक्षर, धीरे-धीरे बोलेंगे। घर पर माँ को बताना!
+KIND cheer
+  en: You said every sound, nice and clear.
+  te: ప్రతి శబ్దం స్పష్టంగా చెప్పావు.
+  hi: तुमने हर आवाज़ साफ़ बोली।
+KIND retry
+  en: Almost there. Listen to the first sound, then say it with me.
+  te: దాదాపు వచ్చింది. మొదటి శబ్దం విను, తర్వాత నాతో చెప్పు.
+  hi: बस थोड़ा और। पहली आवाज़ सुनो, फिर मेरे साथ बोलो।
+
+== LESSON 01: A a ==
+ITEM letter-a
+  image: letter-a
+  en: This is A. Say it with me: A!
+  te: ఇది ఏ. నాతో కలిసి చెప్పు: ఏ!
+  hi: यह है ए। मेरे साथ बोलो: ए!
+  accept-en: a, ay
+  accept-te: ఏ, ay
+  accept-hi: ए, ay
+ITEM apple
+  image: apple
+  en: A for apple. A, A, apple!
+  te: ఏ ఫర్ ఆపిల్. ఆపిల్ అంటే ఆపిల్ పండు!
+  hi: ए फ़ॉर एप्पल। एप्पल मतलब सेब!
+  accept-en: apple
+  accept-te: ఆపిల్, ఆపిల్ పండు, apple, apil
+  accept-hi: एप्पल, सेब, apple, seb
+ASK a-which [which-one]
+  en: Look at the pictures. Which one starts with A?
+  te: బొమ్మలు చూడు. 'ఏ' అక్షరంతో మొదలయ్యేది ఏది?
+  hi: तस्वीरें देखो। ए से कौन शुरू होता है?
+  answer: apple
+  options: apple, hat, parrot
+ASK a-trace [trace-it]
+  en: First draw A in the air. Then draw it on the phone.
+  te: ముందు గాల్లో ఏ రాయి. తర్వాత ఫోన్ మీద రాయి.
+  hi: पहले हवा में ए बनाओ। फिर फ़ोन पर बनाओ।
+
+== LESSON 02: B b ==
+ITEM letter-b
+  image: letter-b
+  en: This is B. Say it with me: B!
+  te: ఇది బీ. నాతో కలిసి చెప్పు: బీ!
+  hi: यह है बी। मेरे साथ बोलो: बी!
+  accept-en: b, bee
+  accept-te: బీ, bee
+  accept-hi: बी, bee
+ITEM ball
+  image: ball
+  en: B for ball. B, B, ball!
+  te: బీ ఫర్ బాల్. బాల్ అంటే బంతి!
+  hi: बी फ़ॉर बॉल। बॉल मतलब गेंद!
+  accept-en: ball
+  accept-te: బాల్, బంతి, ball, banti
+  accept-hi: बॉल, गेंद, ball, gend
+ASK b-which [which-one]
+  en: Surya found three things. Which one starts with B?
+  te: సూర్యకి మూడు వస్తువులు దొరికాయి. 'బీ' తో మొదలయ్యేది ఏది?
+  hi: सूर्या को तीन चीज़ें मिलीं। बी से कौन शुरू होता है?
+  answer: ball
+  options: ball, ice-cream, queen
+ASK b-trace [trace-it]
+  en: Draw B on the phone, slow like writing in sand.
+  te: ఇసుకలో రాసినట్టు, మెల్లగా ఫోన్ మీద బీ రాయి.
+  hi: रेत पर लिखने की तरह, धीरे से फ़ोन पर बी बनाओ।
+
+== LESSON 03: C c ==
+ITEM letter-c
+  image: letter-c
+  en: This is C. Say it with me: C!
+  te: ఇది సీ. నాతో కలిసి చెప్పు: సీ!
+  hi: यह है सी। मेरे साथ बोलो: सी!
+  accept-en: c, see
+  accept-te: సీ, see
+  accept-hi: सी, see
+ITEM cat
+  image: cat
+  en: C for cat. C, C, cat!
+  te: సీ ఫర్ క్యాట్. క్యాట్ అంటే పిల్లి!
+  hi: सी फ़ॉर कैट। कैट मतलब बिल्ली!
+  accept-en: cat
+  accept-te: క్యాట్, పిల్లి, cat, pilli
+  accept-hi: कैट, बिल्ली, cat, billi
+ASK c-which [which-one]
+  en: Say the three names slowly. Which one starts with C?
+  te: మూడు పేర్లూ మెల్లగా చెప్పు. 'సీ' తో మొదలయ్యేది ఏది?
+  hi: तीनों नाम धीरे-धीरे बोलो। सी से कौन शुरू होता है?
+  answer: cat
+  options: cat, jackfruit, rabbit
+ASK c-trace [trace-it]
+  en: Your turn. Draw C with your finger on the phone.
+  te: నీ వంతు. ఫోన్ మీద వేలితో సీ రాయి.
+  hi: तुम्हारी बारी। फ़ोन पर उँगली से सी बनाओ।
+
+== LESSON 04: D d ==
+ITEM letter-d
+  image: letter-d
+  en: This is D. Say it with me: D!
+  te: ఇది డీ. నాతో కలిసి చెప్పు: డీ!
+  hi: यह है डी। मेरे साथ बोलो: डी!
+  accept-en: d, dee
+  accept-te: డీ, dee
+  accept-hi: डी, dee
+ITEM dog
+  image: dog
+  en: D for dog. D, D, dog!
+  te: డీ ఫర్ డాగ్. డాగ్ అంటే కుక్క!
+  hi: डी फ़ॉर डॉग। डॉग मतलब कुत्ता!
+  accept-en: dog
+  accept-te: డాగ్, కుక్క, dog, kukka
+  accept-hi: डॉग, कुत्ता, dog, kutta
+ASK d-which [which-one]
+  en: Which one starts with D?
+  te: 'డీ' అక్షరంతో మొదలయ్యే పదం ఏది?
+  hi: डी से कौन शुरू होता है?
+  answer: dog
+  options: dog, kite, sun
+ASK d-trace [trace-it]
+  en: Now draw D with your finger on the phone!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో డీ రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से डी बनाओ!
+
+== LESSON 05: E e ==
+ITEM letter-e
+  image: letter-e
+  en: This is E. Say it with me: E!
+  te: ఇది ఈ. నాతో కలిసి చెప్పు: ఈ!
+  hi: यह है ई। मेरे साथ बोलो: ई!
+  accept-en: e, ee
+  accept-te: ఈ, ee
+  accept-hi: ई, ee
+ITEM egg
+  image: egg
+  en: E for egg. E, E, egg!
+  te: ఈ ఫర్ ఎగ్. ఎగ్ అంటే గుడ్డు!
+  hi: ई फ़ॉर एग। एग मतलब अंडा!
+  accept-en: egg
+  accept-te: ఎగ్, గుడ్డు, egg, guddu
+  accept-hi: एग, अंडा, egg, anda
+ASK e-which [which-one]
+  en: Look at the pictures. Which one starts with E?
+  te: బొమ్మలు చూడు. 'ఈ' అక్షరంతో మొదలయ్యేది ఏది?
+  hi: तस्वीरें देखो। ई से कौन शुरू होता है?
+  answer: egg
+  options: egg, lion, tiger
+ASK e-trace [trace-it]
+  en: First draw E in the air. Then draw it on the phone.
+  te: ముందు గాల్లో ఈ రాయి. తర్వాత ఫోన్ మీద రాయి.
+  hi: पहले हवा में ई बनाओ। फिर फ़ोन पर बनाओ।
+
+== LESSON 06: F f ==
+ITEM letter-f
+  image: letter-f
+  en: This is F. Say it with me: F!
+  te: ఇది ఎఫ్. నాతో కలిసి చెప్పు: ఎఫ్!
+  hi: यह है एफ़। मेरे साथ बोलो: एफ़!
+  accept-en: f, ef
+  accept-te: ఎఫ్, ef
+  accept-hi: एफ़, ef
+ITEM fish
+  image: fish
+  en: F for fish. F, F, fish!
+  te: ఎఫ్ ఫర్ ఫిష్. ఫిష్ అంటే చేప!
+  hi: एफ़ फ़ॉर फ़िश। फ़िश मतलब मछली!
+  accept-en: fish
+  accept-te: ఫిష్, చేప, fish, chepa
+  accept-hi: फ़िश, मछली, fish, machhli
+ASK f-which [which-one]
+  en: Surya found three things. Which one starts with F?
+  te: సూర్యకి మూడు వస్తువులు దొరికాయి. 'ఎఫ్' తో మొదలయ్యేది ఏది?
+  hi: सूर्या को तीन चीज़ें मिलीं। एफ़ से कौन शुरू होता है?
+  answer: fish
+  options: fish, mango, umbrella
+ASK f-trace [trace-it]
+  en: Draw F on the phone, slow like writing in sand.
+  te: ఇసుకలో రాసినట్టు, మెల్లగా ఫోన్ మీద ఎఫ్ రాయి.
+  hi: रेत पर लिखने की तरह, धीरे से फ़ोन पर एफ़ बनाओ।
+
+== REVIEW: A to F ==
+SAY review-intro-f
+  en: Let us play with the letters we know. I say a letter, you tell me its friend word.
+  te: మనకు తెలిసిన అక్షరాలతో ఆడుకుందాం. నేను అక్షరం చెప్తా, నువ్వు దాని స్నేహిత పదం చెప్పు.
+  hi: जो अक्षर हमें आते हैं, उनसे खेलते हैं। मैं अक्षर बोलूँगा, तुम उसका दोस्त शब्द बताओ।
+ASK review-a [letter-picture]
+  en: A for...?
+  te: ఏ ఫర్...?
+  hi: ए फ़ॉर...?
+  answer: apple
+ASK review-b [letter-picture]
+  en: B for...?
+  te: బీ ఫర్...?
+  hi: बी फ़ॉर...?
+  answer: ball
+ASK review-c [letter-picture]
+  en: C for...?
+  te: సీ ఫర్...?
+  hi: सी फ़ॉर...?
+  answer: cat
+ASK review-d [letter-picture]
+  en: D for...?
+  te: డీ ఫర్...?
+  hi: डी फ़ॉर...?
+  answer: dog
+ASK review-e [letter-picture]
+  en: E for...?
+  te: ఈ ఫర్...?
+  hi: ई फ़ॉर...?
+  answer: egg
+ASK review-f [letter-picture]
+  en: F for...?
+  te: ఎఫ్ ఫర్...?
+  hi: एफ़ फ़ॉर...?
+  answer: fish
+
+== LESSON 07: G g ==
+ITEM letter-g
+  image: letter-g
+  en: This is G. Say it with me: G!
+  te: ఇది జీ. నాతో కలిసి చెప్పు: జీ!
+  hi: यह है जी। मेरे साथ बोलो: जी!
+  accept-en: g, jee
+  accept-te: జీ, jee
+  accept-hi: जी, jee
+ITEM grapes
+  image: grapes
+  en: G for grapes. G, G, grapes!
+  te: జీ ఫర్ గ్రేప్స్. గ్రేప్స్ అంటే ద్రాక్ష!
+  hi: जी फ़ॉर ग्रेप्स। ग्रेप्स मतलब अंगूर!
+  accept-en: grapes
+  accept-te: గ్రేప్స్, ద్రాక్ష, grapes, draksha
+  accept-hi: ग्रेप्स, अंगूर, grapes, angoor
+ASK g-which [which-one]
+  en: Say the three names slowly. Which one starts with G?
+  te: మూడు పేర్లూ మెల్లగా చెప్పు. 'జీ' తో మొదలయ్యేది ఏది?
+  hi: तीनों नाम धीरे-धीरे बोलो। जी से कौन शुरू होता है?
+  answer: grapes
+  options: grapes, nest, van
+ASK g-trace [trace-it]
+  en: Your turn. Draw G with your finger on the phone.
+  te: నీ వంతు. ఫోన్ మీద వేలితో జీ రాయి.
+  hi: तुम्हारी बारी। फ़ोन पर उँगली से जी बनाओ।
+
+== LESSON 08: H h ==
+ITEM letter-h
+  image: letter-h
+  en: This is H. Say it with me: H!
+  te: ఇది హెచ్. నాతో కలిసి చెప్పు: హెచ్!
+  hi: यह है एच। मेरे साथ बोलो: एच!
+  accept-en: h, aitch
+  accept-te: హెచ్, aitch
+  accept-hi: एच, aitch
+ITEM hat
+  image: hat
+  en: H for hat. H, H, hat!
+  te: హెచ్ ఫర్ హ్యాట్. హ్యాట్ అంటే టోపీ!
+  hi: एच फ़ॉर हैट। हैट मतलब टोपी!
+  accept-en: hat
+  accept-te: హ్యాట్, టోపీ, hat, topi
+  accept-hi: हैट, टोपी, hat, topi
+ASK h-which [which-one]
+  en: Which one starts with H?
+  te: 'హెచ్' అక్షరంతో మొదలయ్యే పదం ఏది?
+  hi: एच से कौन शुरू होता है?
+  answer: hat
+  options: hat, orange, watch
+ASK h-trace [trace-it]
+  en: Now draw H with your finger on the phone!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో హెచ్ రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से एच बनाओ!
+
+== LESSON 09: I i ==
+ITEM letter-i
+  image: letter-i
+  en: This is I. Say it with me: I!
+  te: ఇది ఐ. నాతో కలిసి చెప్పు: ఐ!
+  hi: यह है आई। मेरे साथ बोलो: आई!
+  accept-en: i, eye
+  accept-te: ఐ, eye
+  accept-hi: आई, eye
+ITEM ice-cream
+  image: ice-cream
+  en: I for ice cream. I, I, ice cream!
+  te: ఐ ఫర్ ఐస్ క్రీమ్. ఐ, ఐ, ఐస్ క్రీమ్!
+  hi: आई फ़ॉर आइसक्रीम। आई, आई, आइसक्रीम!
+  accept-en: ice cream
+  accept-te: ఐస్ క్రీమ్, ice cream
+  accept-hi: आइसक्रीम, ice cream
+ASK i-which [which-one]
+  en: Look at the pictures. Which one starts with I?
+  te: బొమ్మలు చూడు. 'ఐ' అక్షరంతో మొదలయ్యేది ఏది?
+  hi: तस्वीरें देखो। आई से कौन शुरू होता है?
+  answer: ice-cream
+  options: ice-cream, parrot, box
+ASK i-trace [trace-it]
+  en: First draw I in the air. Then draw it on the phone.
+  te: ముందు గాల్లో ఐ రాయి. తర్వాత ఫోన్ మీద రాయి.
+  hi: पहले हवा में आई बनाओ। फिर फ़ोन पर बनाओ।
+
+== LESSON 10: J j ==
+ITEM letter-j
+  image: letter-j
+  en: This is J. Say it with me: J!
+  te: ఇది జే. నాతో కలిసి చెప్పు: జే!
+  hi: यह है जे। मेरे साथ बोलो: जे!
+  accept-en: j, jay
+  accept-te: జే, jay
+  accept-hi: जे, jay
+ITEM jackfruit
+  image: jackfruit
+  en: J for jackfruit. J, J, jackfruit!
+  te: జే ఫర్ జాక్‌ఫ్రూట్. జాక్‌ఫ్రూట్ అంటే పనస పండు!
+  hi: जे फ़ॉर जैकफ़्रूट। जैकफ़्रूट मतलब कटहल!
+  accept-en: jackfruit
+  accept-te: జాక్‌ఫ్రూట్, పనస పండు, jackfruit, panasa pandu
+  accept-hi: जैकफ़्रूट, कटहल, jackfruit, kathal
+ASK j-which [which-one]
+  en: Surya found three things. Which one starts with J?
+  te: సూర్యకి మూడు వస్తువులు దొరికాయి. 'జే' తో మొదలయ్యేది ఏది?
+  hi: सूर्या को तीन चीज़ें मिलीं। जे से कौन शुरू होता है?
+  answer: jackfruit
+  options: jackfruit, queen, yo-yo
+ASK j-trace [trace-it]
+  en: Draw J on the phone, slow like writing in sand.
+  te: ఇసుకలో రాసినట్టు, మెల్లగా ఫోన్ మీద జే రాయి.
+  hi: रेत पर लिखने की तरह, धीरे से फ़ोन पर जे बनाओ।
+
+== LESSON 11: K k ==
+ITEM letter-k
+  image: letter-k
+  en: This is K. Say it with me: K!
+  te: ఇది కే. నాతో కలిసి చెప్పు: కే!
+  hi: यह है के। मेरे साथ बोलो: के!
+  accept-en: k, kay
+  accept-te: కే, kay
+  accept-hi: के, kay
+ITEM kite
+  image: kite
+  en: K for kite. K, K, kite!
+  te: కే ఫర్ కైట్. కైట్ అంటే గాలిపటం!
+  hi: के फ़ॉर काइट। काइट मतलब पतंग!
+  accept-en: kite
+  accept-te: కైట్, గాలిపటం, kite, galipatam
+  accept-hi: काइट, पतंग, kite, patang
+ASK k-which [which-one]
+  en: Say the three names slowly. Which one starts with K?
+  te: మూడు పేర్లూ మెల్లగా చెప్పు. 'కే' తో మొదలయ్యేది ఏది?
+  hi: तीनों नाम धीरे-धीरे बोलो। के से कौन शुरू होता है?
+  answer: kite
+  options: kite, rabbit, zebra
+ASK k-trace [trace-it]
+  en: Your turn. Draw K with your finger on the phone.
+  te: నీ వంతు. ఫోన్ మీద వేలితో కే రాయి.
+  hi: तुम्हारी बारी। फ़ोन पर उँगली से के बनाओ।
+
+== LESSON 12: L l ==
+ITEM letter-l
+  image: letter-l
+  en: This is L. Say it with me: L!
+  te: ఇది ఎల్. నాతో కలిసి చెప్పు: ఎల్!
+  hi: यह है एल। मेरे साथ बोलो: एल!
+  accept-en: l, el
+  accept-te: ఎల్, el
+  accept-hi: एल, el
+ITEM lion
+  image: lion
+  en: L for lion. L, L, lion!
+  te: ఎల్ ఫర్ లయన్. లయన్ అంటే సింహం!
+  hi: एल फ़ॉर लायन। लायन मतलब शेर!
+  accept-en: lion
+  accept-te: లయన్, సింహం, lion, simham
+  accept-hi: लायन, शेर, lion, sher
+ASK l-which [which-one]
+  en: Which one starts with L?
+  te: 'ఎల్' అక్షరంతో మొదలయ్యే పదం ఏది?
+  hi: एल से कौन शुरू होता है?
+  answer: lion
+  options: lion, sun, apple
+ASK l-trace [trace-it]
+  en: Now draw L with your finger on the phone!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో ఎల్ రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से एल बनाओ!
+
+== REVIEW: G to L ==
+SAY review-intro-l
+  en: Letter game time. I say a letter, and you find its friend word.
+  te: అక్షరాల ఆట టైమ్. నేను అక్షరం చెప్తా, నువ్వు దాని స్నేహిత పదం కనిపెట్టు.
+  hi: अक्षरों का खेल। मैं अक्षर बोलूँगा, तुम उसका दोस्त शब्द ढूँढो।
+ASK review-g [letter-picture]
+  en: G for...?
+  te: జీ ఫర్...?
+  hi: जी फ़ॉर...?
+  answer: grapes
+ASK review-h [letter-picture]
+  en: H for...?
+  te: హెచ్ ఫర్...?
+  hi: एच फ़ॉर...?
+  answer: hat
+ASK review-i [letter-picture]
+  en: I for...?
+  te: ఐ ఫర్...?
+  hi: आई फ़ॉर...?
+  answer: ice-cream
+ASK review-j [letter-picture]
+  en: J for...?
+  te: జే ఫర్...?
+  hi: जे फ़ॉर...?
+  answer: jackfruit
+ASK review-k [letter-picture]
+  en: K for...?
+  te: కే ఫర్...?
+  hi: के फ़ॉर...?
+  answer: kite
+ASK review-l [letter-picture]
+  en: L for...?
+  te: ఎల్ ఫర్...?
+  hi: एल फ़ॉर...?
+  answer: lion
+
+== LESSON 13: M m ==
+ITEM letter-m
+  image: letter-m
+  en: This is M. Say it with me: M!
+  te: ఇది ఎమ్. నాతో కలిసి చెప్పు: ఎమ్!
+  hi: यह है एम। मेरे साथ बोलो: एम!
+  accept-en: m, em
+  accept-te: ఎమ్, em
+  accept-hi: एम, em
+ITEM mango
+  image: mango
+  en: M for mango. M, M, mango!
+  te: ఎమ్ ఫర్ మ్యాంగో. మ్యాంగో అంటే మామిడి పండు!
+  hi: एम फ़ॉर मैंगो। मैंगो मतलब आम!
+  accept-en: mango
+  accept-te: మ్యాంగో, మామిడి పండు, mango, mamidi pandu
+  accept-hi: मैंगो, आम, mango, aam
+ASK m-which [which-one]
+  en: Look at the pictures. Which one starts with M?
+  te: బొమ్మలు చూడు. 'ఎమ్' అక్షరంతో మొదలయ్యేది ఏది?
+  hi: तस्वीरें देखो। एम से कौन शुरू होता है?
+  answer: mango
+  options: mango, tiger, ball
+ASK m-trace [trace-it]
+  en: First draw M in the air. Then draw it on the phone.
+  te: ముందు గాల్లో ఎమ్ రాయి. తర్వాత ఫోన్ మీద రాయి.
+  hi: पहले हवा में एम बनाओ। फिर फ़ोन पर बनाओ।
+
+== LESSON 14: N n ==
+ITEM letter-n
+  image: letter-n
+  en: This is N. Say it with me: N!
+  te: ఇది ఎన్. నాతో కలిసి చెప్పు: ఎన్!
+  hi: यह है एन। मेरे साथ बोलो: एन!
+  accept-en: n, en
+  accept-te: ఎన్, en
+  accept-hi: एन, en
+ITEM nest
+  image: nest
+  en: N for nest. N, N, nest!
+  te: ఎన్ ఫర్ నెస్ట్. నెస్ట్ అంటే గూడు!
+  hi: एन फ़ॉर नेस्ट। नेस्ट मतलब घोंसला!
+  accept-en: nest
+  accept-te: నెస్ట్, గూడు, nest, goodu
+  accept-hi: नेस्ट, घोंसला, nest, ghonsla
+ASK n-which [which-one]
+  en: Surya found three things. Which one starts with N?
+  te: సూర్యకి మూడు వస్తువులు దొరికాయి. 'ఎన్' తో మొదలయ్యేది ఏది?
+  hi: सूर्या को तीन चीज़ें मिलीं। एन से कौन शुरू होता है?
+  answer: nest
+  options: nest, umbrella, cat
+ASK n-trace [trace-it]
+  en: Draw N on the phone, slow like writing in sand.
+  te: ఇసుకలో రాసినట్టు, మెల్లగా ఫోన్ మీద ఎన్ రాయి.
+  hi: रेत पर लिखने की तरह, धीरे से फ़ोन पर एन बनाओ।
+
+== LESSON 15: O o ==
+ITEM letter-o
+  image: letter-o
+  en: This is O. Say it with me: O!
+  te: ఇది ఓ. నాతో కలిసి చెప్పు: ఓ!
+  hi: यह है ओ। मेरे साथ बोलो: ओ!
+  accept-en: o, oh
+  accept-te: ఓ, oh
+  accept-hi: ओ, oh
+ITEM orange
+  image: orange
+  en: O for orange. O, O, orange!
+  te: ఓ ఫర్ ఆరెంజ్. ఆరెంజ్ అంటే కమలా పండు!
+  hi: ओ फ़ॉर ऑरेंज। ऑरेंज मतलब संतरा!
+  accept-en: orange
+  accept-te: ఆరెంజ్, కమలా పండు, orange, kamala pandu
+  accept-hi: ऑरेंज, संतरा, orange, santra
+ASK o-which [which-one]
+  en: Say the three names slowly. Which one starts with O?
+  te: మూడు పేర్లూ మెల్లగా చెప్పు. 'ఓ' తో మొదలయ్యేది ఏది?
+  hi: तीनों नाम धीरे-धीरे बोलो। ओ से कौन शुरू होता है?
+  answer: orange
+  options: orange, van, dog
+ASK o-trace [trace-it]
+  en: Your turn. Draw O with your finger on the phone.
+  te: నీ వంతు. ఫోన్ మీద వేలితో ఓ రాయి.
+  hi: तुम्हारी बारी। फ़ोन पर उँगली से ओ बनाओ।
+
+== LESSON 16: P p ==
+ITEM letter-p
+  image: letter-p
+  en: This is P. Say it with me: P!
+  te: ఇది పీ. నాతో కలిసి చెప్పు: పీ!
+  hi: यह है पी। मेरे साथ बोलो: पी!
+  accept-en: p, pee
+  accept-te: పీ, pee
+  accept-hi: पी, pee
+ITEM parrot
+  image: parrot
+  en: P for parrot. P, P, parrot!
+  te: పీ ఫర్ ప్యారట్. ప్యారట్ అంటే చిలుక!
+  hi: पी फ़ॉर पैरट। पैरट मतलब तोता!
+  accept-en: parrot
+  accept-te: ప్యారట్, చిలుక, parrot, chiluka
+  accept-hi: पैरट, तोता, parrot, tota
+ASK p-which [which-one]
+  en: Which one starts with P?
+  te: 'పీ' అక్షరంతో మొదలయ్యే పదం ఏది?
+  hi: पी से कौन शुरू होता है?
+  answer: parrot
+  options: parrot, watch, egg
+ASK p-trace [trace-it]
+  en: Now draw P with your finger on the phone!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో పీ రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से पी बनाओ!
+
+== LESSON 17: Q q ==
+ITEM letter-q
+  image: letter-q
+  en: This is Q. Say it with me: Q!
+  te: ఇది క్యూ. నాతో కలిసి చెప్పు: క్యూ!
+  hi: यह है क्यू। मेरे साथ बोलो: क्यू!
+  accept-en: q, kyoo
+  accept-te: క్యూ, kyoo
+  accept-hi: क्यू, kyoo
+ITEM queen
+  image: queen
+  en: Q for queen. Q, Q, queen!
+  te: క్యూ ఫర్ క్వీన్. క్వీన్ అంటే రాణి!
+  hi: क्यू फ़ॉर क्वीन। क्वीन मतलब रानी!
+  accept-en: queen
+  accept-te: క్వీన్, రాణి, queen, rani
+  accept-hi: क्वीन, रानी, queen, rani
+ASK q-which [which-one]
+  en: Look at the pictures. Which one starts with Q?
+  te: బొమ్మలు చూడు. 'క్యూ' అక్షరంతో మొదలయ్యేది ఏది?
+  hi: तस्वीरें देखो। क्यू से कौन शुरू होता है?
+  answer: queen
+  options: queen, box, fish
+ASK q-trace [trace-it]
+  en: First draw Q in the air. Then draw it on the phone.
+  te: ముందు గాల్లో క్యూ రాయి. తర్వాత ఫోన్ మీద రాయి.
+  hi: पहले हवा में क्यू बनाओ। फिर फ़ोन पर बनाओ।
+
+== LESSON 18: R r ==
+ITEM letter-r
+  image: letter-r
+  en: This is R. Say it with me: R!
+  te: ఇది ఆర్. నాతో కలిసి చెప్పు: ఆర్!
+  hi: यह है आर। मेरे साथ बोलो: आर!
+  accept-en: r, ar
+  accept-te: ఆర్, ar
+  accept-hi: आर, ar
+ITEM rabbit
+  image: rabbit
+  en: R for rabbit. R, R, rabbit!
+  te: ఆర్ ఫర్ ర్యాబిట్. ర్యాబిట్ అంటే కుందేలు!
+  hi: आर फ़ॉर रैबिट। रैबिट मतलब खरगोश!
+  accept-en: rabbit
+  accept-te: ర్యాబిట్, కుందేలు, rabbit, kundelu
+  accept-hi: रैबिट, खरगोश, rabbit, khargosh
+ASK r-which [which-one]
+  en: Surya found three things. Which one starts with R?
+  te: సూర్యకి మూడు వస్తువులు దొరికాయి. 'ఆర్' తో మొదలయ్యేది ఏది?
+  hi: सूर्या को तीन चीज़ें मिलीं। आर से कौन शुरू होता है?
+  answer: rabbit
+  options: rabbit, yo-yo, grapes
+ASK r-trace [trace-it]
+  en: Draw R on the phone, slow like writing in sand.
+  te: ఇసుకలో రాసినట్టు, మెల్లగా ఫోన్ మీద ఆర్ రాయి.
+  hi: रेत पर लिखने की तरह, धीरे से फ़ोन पर आर बनाओ।
+
+== REVIEW: M to R ==
+SAY review-intro-r
+  en: Surya and Vennela have hidden the words. Say a letter's friend word and they come out.
+  te: సూర్య, వెన్నెల పదాలను దాచేశారు. అక్షరం స్నేహిత పదం చెప్తే అవి బయటికి వస్తాయి.
+  hi: सूर्या और वेन्नेला ने शब्द छिपा दिए हैं। अक्षर का दोस्त शब्द बोलो, तो वे बाहर आ जाते हैं।
+ASK review-m [letter-picture]
+  en: M for...?
+  te: ఎమ్ ఫర్...?
+  hi: एम फ़ॉर...?
+  answer: mango
+ASK review-n [letter-picture]
+  en: N for...?
+  te: ఎన్ ఫర్...?
+  hi: एन फ़ॉर...?
+  answer: nest
+ASK review-o [letter-picture]
+  en: O for...?
+  te: ఓ ఫర్...?
+  hi: ओ फ़ॉर...?
+  answer: orange
+ASK review-p [letter-picture]
+  en: P for...?
+  te: పీ ఫర్...?
+  hi: पी फ़ॉर...?
+  answer: parrot
+ASK review-q [letter-picture]
+  en: Q for...?
+  te: క్యూ ఫర్...?
+  hi: क्यू फ़ॉर...?
+  answer: queen
+ASK review-r [letter-picture]
+  en: R for...?
+  te: ఆర్ ఫర్...?
+  hi: आर फ़ॉर...?
+  answer: rabbit
+
+== LESSON 19: S s ==
+ITEM letter-s
+  image: letter-s
+  en: This is S. Say it with me: S!
+  te: ఇది ఎస్. నాతో కలిసి చెప్పు: ఎస్!
+  hi: यह है एस। मेरे साथ बोलो: एस!
+  accept-en: s, es
+  accept-te: ఎస్, es
+  accept-hi: एस, es
+ITEM sun
+  image: sun
+  en: S for sun. S, S, sun!
+  te: ఎస్ ఫర్ సన్. సన్ అంటే సూర్యుడు!
+  hi: एस फ़ॉर सन। सन मतलब सूरज!
+  accept-en: sun
+  accept-te: సన్, సూర్యుడు, sun, suryudu
+  accept-hi: सन, सूरज, sun, suraj
+ASK s-which [which-one]
+  en: Say the three names slowly. Which one starts with S?
+  te: మూడు పేర్లూ మెల్లగా చెప్పు. 'ఎస్' తో మొదలయ్యేది ఏది?
+  hi: तीनों नाम धीरे-धीरे बोलो। एस से कौन शुरू होता है?
+  answer: sun
+  options: sun, zebra, hat
+ASK s-trace [trace-it]
+  en: Your turn. Draw S with your finger on the phone.
+  te: నీ వంతు. ఫోన్ మీద వేలితో ఎస్ రాయి.
+  hi: तुम्हारी बारी। फ़ोन पर उँगली से एस बनाओ।
+
+== LESSON 20: T t ==
+ITEM letter-t
+  image: letter-t
+  en: This is T. Say it with me: T!
+  te: ఇది టీ. నాతో కలిసి చెప్పు: టీ!
+  hi: यह है टी। मेरे साथ बोलो: टी!
+  accept-en: t, tee
+  accept-te: టీ, tee
+  accept-hi: टी, tee
+ITEM tiger
+  image: tiger
+  en: T for tiger. T, T, tiger!
+  te: టీ ఫర్ టైగర్. టైగర్ అంటే పులి!
+  hi: टी फ़ॉर टाइगर। टाइगर मतलब बाघ!
+  accept-en: tiger
+  accept-te: టైగర్, పులి, tiger, puli
+  accept-hi: टाइगर, बाघ, tiger, baagh
+ASK t-which [which-one]
+  en: Which one starts with T?
+  te: 'టీ' అక్షరంతో మొదలయ్యే పదం ఏది?
+  hi: टी से कौन शुरू होता है?
+  answer: tiger
+  options: tiger, apple, ice-cream
+ASK t-trace [trace-it]
+  en: Now draw T with your finger on the phone!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో టీ రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से टी बनाओ!
+
+== LESSON 21: U u ==
+ITEM letter-u
+  image: letter-u
+  en: This is U. Say it with me: U!
+  te: ఇది యూ. నాతో కలిసి చెప్పు: యూ!
+  hi: यह है यू। मेरे साथ बोलो: यू!
+  accept-en: u, yoo
+  accept-te: యూ, yoo
+  accept-hi: यू, yoo
+ITEM umbrella
+  image: umbrella
+  en: U for umbrella. U, U, umbrella!
+  te: యూ ఫర్ అంబ్రెల్లా. అంబ్రెల్లా అంటే గొడుగు!
+  hi: यू फ़ॉर अम्ब्रेला। अम्ब्रेला मतलब छाता!
+  accept-en: umbrella
+  accept-te: అంబ్రెల్లా, గొడుగు, umbrella, godugu
+  accept-hi: अम्ब्रेला, छाता, umbrella, chhata
+ASK u-which [which-one]
+  en: Look at the pictures. Which one starts with U?
+  te: బొమ్మలు చూడు. 'యూ' అక్షరంతో మొదలయ్యేది ఏది?
+  hi: तस्वीरें देखो। यू से कौन शुरू होता है?
+  answer: umbrella
+  options: umbrella, ball, jackfruit
+ASK u-trace [trace-it]
+  en: First draw U in the air. Then draw it on the phone.
+  te: ముందు గాల్లో యూ రాయి. తర్వాత ఫోన్ మీద రాయి.
+  hi: पहले हवा में यू बनाओ। फिर फ़ोन पर बनाओ।
+
+== LESSON 22: V v ==
+ITEM letter-v
+  image: letter-v
+  en: This is V. Say it with me: V!
+  te: ఇది వీ. నాతో కలిసి చెప్పు: వీ!
+  hi: यह है वी। मेरे साथ बोलो: वी!
+  accept-en: v, vee
+  accept-te: వీ, vee
+  accept-hi: वी, vee
+ITEM van
+  image: van
+  en: V for van. V, V, van!
+  te: వీ ఫర్ వ్యాన్. వీ, వీ, వ్యాన్!
+  hi: वी फ़ॉर वैन। वी, वी, वैन!
+  accept-en: van
+  accept-te: వ్యాన్, van
+  accept-hi: वैन, van
+ASK v-which [which-one]
+  en: Surya found three things. Which one starts with V?
+  te: సూర్యకి మూడు వస్తువులు దొరికాయి. 'వీ' తో మొదలయ్యేది ఏది?
+  hi: सूर्या को तीन चीज़ें मिलीं। वी से कौन शुरू होता है?
+  answer: van
+  options: van, cat, kite
+ASK v-trace [trace-it]
+  en: Draw V on the phone, slow like writing in sand.
+  te: ఇసుకలో రాసినట్టు, మెల్లగా ఫోన్ మీద వీ రాయి.
+  hi: रेत पर लिखने की तरह, धीरे से फ़ोन पर वी बनाओ।
+
+== LESSON 23: W w ==
+ITEM letter-w
+  image: letter-w
+  en: This is W. Say it with me: W!
+  te: ఇది డబ్ల్యూ. నాతో కలిసి చెప్పు: డబ్ల్యూ!
+  hi: यह है डब्ल्यू। मेरे साथ बोलो: डब्ल्यू!
+  accept-en: w, double-yoo
+  accept-te: డబ్ల్యూ, double-yoo
+  accept-hi: डब्ल्यू, double-yoo
+ITEM watch
+  image: watch
+  en: W for watch. W, W, watch!
+  te: డబ్ల్యూ ఫర్ వాచ్. వాచ్ అంటే గడియారం!
+  hi: डब्ल्यू फ़ॉर वॉच। वॉच मतलब घड़ी!
+  accept-en: watch
+  accept-te: వాచ్, గడియారం, watch, gadiyaram
+  accept-hi: वॉच, घड़ी, watch, ghadi
+ASK w-which [which-one]
+  en: Say the three names slowly. Which one starts with W?
+  te: మూడు పేర్లూ మెల్లగా చెప్పు. 'డబ్ల్యూ' తో మొదలయ్యేది ఏది?
+  hi: तीनों नाम धीरे-धीरे बोलो। डब्ल्यू से कौन शुरू होता है?
+  answer: watch
+  options: watch, dog, lion
+ASK w-trace [trace-it]
+  en: Your turn. Draw W with your finger on the phone.
+  te: నీ వంతు. ఫోన్ మీద వేలితో డబ్ల్యూ రాయి.
+  hi: तुम्हारी बारी। फ़ोन पर उँगली से डब्ल्यू बनाओ।
+
+== LESSON 24: X x ==
+ITEM letter-x
+  image: letter-x
+  en: This is X. Say it with me: X!
+  te: ఇది ఎక్స్. నాతో కలిసి చెప్పు: ఎక్స్!
+  hi: यह है एक्स। मेरे साथ बोलो: एक्स!
+  accept-en: x, eks
+  accept-te: ఎక్స్, eks
+  accept-hi: एक्स, eks
+ITEM box
+  image: box
+  en: Box! Listen to the end: bo-ks. X is at the end of box.
+  te: బాక్స్! చివర విను: బా-క్స్. బాక్స్ చివర ఎక్స్ ఉంది. బాక్స్ అంటే పెట్టె!
+  hi: बॉक्स! आख़िर में सुनो: बॉ-क्स। बॉक्स के आख़िर में एक्स है। बॉक्स मतलब डिब्बा!
+  accept-en: box
+  accept-te: బాక్స్, పెట్టె, box, pette
+  accept-hi: बॉक्स, डिब्बा, box, dibba
+ASK x-which [which-one]
+  en: Which one has X at the end?
+  te: ఏ పదం చివర 'ఎక్స్' అక్షరం ఉంది?
+  hi: किस शब्द के आख़िर में एक्स है?
+  answer: box
+  options: box, egg, mango
+ASK x-trace [trace-it]
+  en: Now draw X with your finger on the phone!
+  te: ఇప్పుడు ఫోన్ మీద నీ వేలితో ఎక్స్ రాయి!
+  hi: अब फ़ोन पर अपनी उँगली से एक्स बनाओ!
+
+== LESSON 25: Y y ==
+ITEM letter-y
+  image: letter-y
+  en: This is Y. Say it with me: Y!
+  te: ఇది వై. నాతో కలిసి చెప్పు: వై!
+  hi: यह है वाई। मेरे साथ बोलो: वाई!
+  accept-en: y, why
+  accept-te: వై, why
+  accept-hi: वाई, why
+ITEM yo-yo
+  image: yo-yo
+  en: Y for yo-yo. Y, Y, yo-yo!
+  te: వై ఫర్ యో-యో. వై, వై, యో-యో!
+  hi: वाई फ़ॉर यो-यो। वाई, वाई, यो-यो!
+  accept-en: yo-yo
+  accept-te: యో-యో, yo-yo
+  accept-hi: यो-यो, yo-yo
+ASK y-which [which-one]
+  en: Which one starts with Y?
+  te: 'వై' అక్షరంతో మొదలయ్యే పదం ఏది?
+  hi: वाई से कौन शुरू होता है?
+  answer: yo-yo
+  options: yo-yo, fish, nest
+ASK y-trace [trace-it]
+  en: First draw Y in the air. Then draw it on the phone.
+  te: ముందు గాల్లో వై రాయి. తర్వాత ఫోన్ మీద రాయి.
+  hi: पहले हवा में वाई बनाओ। फिर फ़ोन पर बनाओ।
+
+== LESSON 26: Z z ==
+ITEM letter-z
+  image: letter-z
+  en: This is Z. Say it with me: Z!
+  te: ఇది జెడ్. నాతో కలిసి చెప్పు: జెడ్!
+  hi: यह है ज़ेड। मेरे साथ बोलो: ज़ेड!
+  accept-en: z, zed
+  accept-te: జెడ్, zed
+  accept-hi: ज़ेड, zed
+ITEM zebra
+  image: zebra
+  en: Z for zebra. Z, Z, zebra!
+  te: జెడ్ ఫర్ జీబ్రా. జెడ్, జెడ్, జీబ్రా!
+  hi: ज़ेड फ़ॉर ज़ेबरा। ज़ेड, ज़ेड, ज़ेबरा!
+  accept-en: zebra
+  accept-te: జీబ్రా, zebra
+  accept-hi: ज़ेबरा, zebra
+ASK z-which [which-one]
+  en: Look at the pictures. Which one starts with Z?
+  te: బొమ్మలు చూడు. 'జెడ్' అక్షరంతో మొదలయ్యేది ఏది?
+  hi: तस्वीरें देखो। ज़ेड से कौन शुरू होता है?
+  answer: zebra
+  options: zebra, grapes, orange
+ASK z-trace [trace-it]
+  en: Draw Z on the phone, slow like writing in sand.
+  te: ఇసుకలో రాసినట్టు, మెల్లగా ఫోన్ మీద జెడ్ రాయి.
+  hi: रेत पर लिखने की तरह, धीरे से फ़ोन पर ज़ेड बनाओ।
+
+== REVIEW: S to Z ==
+SAY review-intro-z
+  en: Last round of letters. Say each friend word as loud as a dhol.
+  te: అక్షరాల చివరి రౌండ్. ప్రతి స్నేహిత పదాన్ని డోలులా గట్టిగా చెప్పు.
+  hi: अक्षरों का आख़िरी दौर। हर दोस्त शब्द ढोल की तरह ज़ोर से बोलो।
+ASK review-s [letter-picture]
+  en: S for...?
+  te: ఎస్ ఫర్...?
+  hi: एस फ़ॉर...?
+  answer: sun
+ASK review-t [letter-picture]
+  en: T for...?
+  te: టీ ఫర్...?
+  hi: टी फ़ॉर...?
+  answer: tiger
+ASK review-u [letter-picture]
+  en: U for...?
+  te: యూ ఫర్...?
+  hi: यू फ़ॉर...?
+  answer: umbrella
+ASK review-v [letter-picture]
+  en: V for...?
+  te: వీ ఫర్...?
+  hi: वी फ़ॉर...?
+  answer: van
+ASK review-w [letter-picture]
+  en: W for...?
+  te: డబ్ల్యూ ఫర్...?
+  hi: डब्ल्यू फ़ॉर...?
+  answer: watch
+ASK review-x [letter-picture]
+  en: Which word has X at the end?
+  te: ఏ పదం చివర ఎక్స్ ఉంది?
+  hi: किस शब्द के आख़िर में एक्स है?
+  answer: box
+ASK review-y [letter-picture]
+  en: Y for...?
+  te: వై ఫర్...?
+  hi: वाई फ़ॉर...?
+  answer: yo-yo
+ASK review-z [letter-picture]
+  en: Z for...?
+  te: జెడ్ ఫర్...?
+  hi: ज़ेड फ़ॉर...?
+  answer: zebra
+

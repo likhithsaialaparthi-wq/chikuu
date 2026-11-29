@@ -1,0 +1,91 @@
+# Assets for festival-independence-day. Format: ../README.txt
+
+IMAGE flag
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the Indian national flag on a pole
+
+IMAGE red-fort
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the Red Fort in Delhi, its big red sandstone wall and gate under a blue sky, the tricolour flying on a pole above the gate, plain and cheerful (real photo: free-licence or public domain, note the source)
+
+IMAGE independence-day
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: children and teachers at an Indian school on 15 August, the tricolour flag being raised on a pole, children saluting and holding small flags Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE paper-flag
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one small paper tricolour flag on a thin stick, held upright in a child's hand, plain light background
+
+IMAGE laddu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: three round yellow laddus on a plate
+
+IMAGE kite
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a colourful kite
+
+IMAGE children-singing-patriotic
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a group of smiling Indian school children standing together in a school yard, singing with open mouths, a few holding small paper tricolour flags, the tricolour on a pole behind them (real photo: own school photo with permission, or free-licence site; note the source)
+
+IMAGE fest-independence-day-flag-maker-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a kind Indian man of about 100 years ago with a moustache, a white turban and a simple shirt and dhoti, standing in a green village near the sea in Andhra Pradesh, looking happily at a few small flags of different countries, gentle bright storybook style
+
+IMAGE fest-independence-day-flag-maker-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the same man sitting under a tree with a notebook, thinking, a dream bubble above him showing an empty flag pole waiting for a flag, gentle bright storybook style
+
+IMAGE fest-independence-day-flag-maker-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the man at a wooden desk with coloured pencils, many small flag drawings spread around him and pinned on the wall, an open book full of flag pictures, gentle bright storybook style
+
+IMAGE fest-independence-day-flag-maker-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big friendly meeting under a tent in Vijayawada; the man holding up a flag with a red band and a green band, Gandhiji with round glasses and a white shawl smiling and pointing to add a white band, gentle bright storybook style
+
+IMAGE fest-independence-day-flag-maker-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: a row of three flags from left to right getting more finished: the red and green flag, then a red, white and green flag, then a saffron, white and green flag with a spinning wheel in the middle; friendly people around adding ideas, gentle bright storybook style
+
+IMAGE fest-independence-day-flag-maker-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big hall of happy people clapping as the final tricolour with the navy blue Ashoka Chakra is held up, a calendar page showing 22 July 1947, gentle bright storybook style
+
+IMAGE fest-independence-day-flag-maker-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: today's children in a school yard saluting the tricolour flying high on a pole, the kind flag maker drawn softly in the clouds smiling down at them, gentle bright storybook style
+
+RECORD saare-jahan-se-achha
+  what: the patriotic song "Saare Jahan Se Achha" (words by Muhammad Iqbal, public domain), sung by one person, warmly and clearly, first verse and refrain; name only here
+
+RECORD national-anthem
+  what: the national anthem "Jana Gana Mana", sung in full by one person, steadily and respectfully, at the proper pace (about 52 seconds); name only here

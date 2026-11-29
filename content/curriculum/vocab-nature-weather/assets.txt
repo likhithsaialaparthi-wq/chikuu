@@ -1,0 +1,187 @@
+# Assets for vocab-nature-weather. Format: ../README.txt
+
+IMAGE sun
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the bright sun
+
+IMAGE moon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the round moon shining in a dark blue night sky, a few small stars, plain and calm
+
+IMAGE star
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one bright yellow star with five points, twinkling on a dark blue night sky
+
+IMAGE sky
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the blue sky with a few white clouds above Indian rooftops, bright and plain
+
+IMAGE cloud
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one fluffy white cloud in a blue sky, plain and cheerful
+
+IMAGE rain
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian street on a rainy day, grey clouds, falling rain and puddles, a child in a raincoat splashing, cheerful
+
+IMAGE rainbow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a big rainbow over green fields after rain, Indian countryside, bright and cheerful
+
+IMAGE wind
+  kind: card
+  graphic: yes
+  real: no
+  shows: a windy day in an Indian village: trees bending, clothes on a line flapping, a child's kite flying, no storm
+
+IMAGE thunder
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big grey rain cloud with a few friendly 'boom' sound lines, a child safe at a window inside a home, calm and not scary
+
+IMAGE lightning
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bright yellow lightning flash from a dark cloud far away over green fields, seen through a window from inside a home, calm and not scary
+
+IMAGE river
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a wide river flowing through green Indian countryside with a small boat and trees on the bank
+
+IMAGE sea
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a blue sea with gentle waves on an Indian beach, a fishing boat far away, a sunny sky
+
+IMAGE mountain
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tall mountain with a little snow on top and green slopes, bright blue sky
+
+IMAGE hill
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small green hill with a path and a few trees, Indian countryside, bright and plain
+
+IMAGE sand
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a heap of golden beach sand with a child's small bucket and spade beside it, plain light background
+
+IMAGE tree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one green leafy tree with a brown trunk, plain light background (real photo: own photo or a free-licence site such as Pexels or Unsplash; note the source)
+
+IMAGE flower
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one big marigold or hibiscus flower on a green stem with leaves, plain light background
+
+IMAGE grass
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a patch of fresh green grass with a few tiny wildflowers, close up, plain background
+
+IMAGE stone
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one smooth grey river stone, plain light background
+
+IMAGE fire
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small clay diya with a steady flame on a steel plate, seen from a safe distance, no child touching it, plain light background
+
+IMAGE sunny-day
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bright sunny day in an Indian street, blue sky, strong sun, a child with a cap walking happily, cheerful
+
+IMAGE rainy-day
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a rainy day in an Indian lane, rain falling from grey clouds, a child with a colourful umbrella and puddles, cheerful
+
+IMAGE cloudy-day
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a cloudy day over Indian houses, the sky full of grey and white clouds, no rain, a calm mood
+
+IMAGE windy-day
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a windy day in an Indian park, trees swaying, leaves flying, a child holding a kite string, cheerful
+
+IMAGE hot-day
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a very hot day in an Indian street, strong sun, a child in cotton clothes drinking water and wiping the forehead
+
+IMAGE cold-day
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a cold morning in an Indian town, light mist, a child in a sweater and woollen cap holding warm hands to the cheeks
+
+IMAGE umbrella
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open umbrella
+
+IMAGE sweater
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one warm knitted sweater, laid flat, plain light background
+
+IMAGE fan
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white ceiling fan with three blades, seen from below, plain light background
+
+IMAGE nature-weather-odd-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: river, sea, mountain and a bus; clear, equal size, plain light background
+
+IMAGE nature-weather-odd-review
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: sun, moon, star and a tree; clear, equal size, plain light background

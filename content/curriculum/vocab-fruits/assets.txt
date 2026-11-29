@@ -1,0 +1,133 @@
+# Assets for vocab-fruits. Format: ../README.txt
+
+IMAGE mango
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one mango, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE banana
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one banana, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE apple
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one apple, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE grapes
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one grapes, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE guava
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one guava, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE papaya
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one papaya, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE watermelon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one watermelon, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE orange
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one orange, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE pomegranate
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one pomegranate, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE coconut
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one coconut, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE jackfruit
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one jackfruit, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE pineapple
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one pineapple, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE custard-apple
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one custard apple, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE chikoo
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one chikoo, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE jamun
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one jamun, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE lemon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one lemon, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE strawberry
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one strawberry, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE pear
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one pear, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE cherry
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one cherry, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE muskmelon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one muskmelon, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE fruits-odd-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: jackfruit, pineapple, custard apple and a cow; clear, equal size, plain light background
+
+IMAGE fruits-odd-review
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: mango, pineapple, lemon and cow; clear, equal size, plain light background

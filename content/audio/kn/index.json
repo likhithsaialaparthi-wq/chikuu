@@ -1,0 +1,926 @@
+[
+{
+"id": "kn.greet.akka",
+"role": "akka",
+"text": "ಹಾಯ್ ಪುಟಾಣಿ! ನಾನು ಅಕ್ಕ. ನಾವು ಜೊತೆಯಾಗಿ ಆಟ ಆಡೋಣವಾ?",
+"durMs": 5000,
+"audio": false,
+"vis": "kn.greet.akka.vis"
+},
+{
+"id": "kn.greet.tammudu",
+"role": "tammudu",
+"text": "ಹಲೋ ಪುಟಾಣಿ! ನಾನು ತಮ್ಮ. ಬಾ, ಆಟ ಆಡೋಣ!",
+"durMs": 4225,
+"audio": false,
+"vis": "kn.greet.tammudu.vis"
+},
+{
+"id": "kn.greet.surya",
+"role": "surya",
+"text": "ಹಾಯ್! ನಾನು ಸೂರ್ಯ! ಹಹಹ!",
+"durMs": 2600,
+"audio": false,
+"vis": "kn.greet.surya.vis"
+},
+{
+"id": "kn.greet.vennela",
+"role": "vennela",
+"text": "ನಾನು ವೆನ್ನೆಲ! ನಿನ್ನನ್ನ ನೋಡಿ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!",
+"durMs": 4210,
+"audio": false,
+"vis": "kn.greet.vennela.vis"
+},
+{
+"id": "kn.rar.intro",
+"role": "tammudu",
+"text": "ಈಗ ಒಂದು ಆಟ! ನಾನು ಹೇಳ್ತೀನಿ, ನೀನು ನನ್ನ ಹಿಂದೆ ಹೇಳು.",
+"durMs": 5020,
+"audio": false,
+"vis": "kn.rar.intro.vis"
+},
+{
+"id": "kn.rar.prompt.mango",
+"role": "tammudu",
+"text": "ಮಾವಿನ ಹಣ್ಣು… ಮಾವಿನ ಹಣ್ಣು… ಈಗ ನೀನು ಹೇಳು!",
+"durMs": 4230,
+"audio": false,
+"vis": "kn.rar.prompt.mango.vis",
+"word": "mango"
+},
+{
+"id": "kn.rar.prompt.banana",
+"role": "tammudu",
+"text": "ಬಾಳೆ ಹಣ್ಣು… ಬಾಳೆ ಹಣ್ಣು… ಈಗ ನೀನು ಹೇಳು!",
+"durMs": 3890,
+"audio": false,
+"vis": "kn.rar.prompt.banana.vis",
+"word": "banana"
+},
+{
+"id": "kn.rar.prompt.apple",
+"role": "tammudu",
+"text": "ಸೇಬು… ಸೇಬು… ಈಗ ನೀನು ಹೇಳು!",
+"durMs": 2840,
+"audio": false,
+"vis": "kn.rar.prompt.apple.vis",
+"word": "apple"
+},
+{
+"id": "kn.rar.prompt.grapes",
+"role": "tammudu",
+"text": "ದ್ರಾಕ್ಷಿ… ದ್ರಾಕ್ಷಿ… ಈಗ ನೀನು ಹೇಳು!",
+"durMs": 3220,
+"audio": false,
+"vis": "kn.rar.prompt.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "kn.rar.prompt.guava",
+"role": "tammudu",
+"text": "ಸೀಬೆ ಹಣ್ಣು… ಸೀಬೆ ಹಣ್ಣು… ಈಗ ನೀನು ಹೇಳು!",
+"durMs": 3890,
+"audio": false,
+"vis": "kn.rar.prompt.guava.vis",
+"word": "guava"
+},
+{
+"id": "kn.rar.prompt.elephant",
+"role": "tammudu",
+"text": "ಆನೆ… ಆನೆ… ಈಗ ನೀನು ಹೇಳು!",
+"durMs": 2840,
+"audio": false,
+"vis": "kn.rar.prompt.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "kn.rar.prompt.cat",
+"role": "tammudu",
+"text": "ಬೆಕ್ಕು… ಬೆಕ್ಕು… ಈಗ ನೀನು ಹೇಳು!",
+"durMs": 3030,
+"audio": false,
+"vis": "kn.rar.prompt.cat.vis",
+"word": "cat"
+},
+{
+"id": "kn.rar.prompt.dog",
+"role": "tammudu",
+"text": "ನಾಯಿ… ನಾಯಿ… ಈಗ ನೀನು ಹೇಳು!",
+"durMs": 2840,
+"audio": false,
+"vis": "kn.rar.prompt.dog.vis",
+"word": "dog"
+},
+{
+"id": "kn.rar.prompt.cow",
+"role": "tammudu",
+"text": "ಹಸು… ಹಸು… ಈಗ ನೀನು ಹೇಳು!",
+"durMs": 2840,
+"audio": false,
+"vis": "kn.rar.prompt.cow.vis",
+"word": "cow"
+},
+{
+"id": "kn.rar.prompt.bird",
+"role": "tammudu",
+"text": "ಹಕ್ಕಿ… ಹಕ್ಕಿ… ಈಗ ನೀನು ಹೇಳು!",
+"durMs": 3030,
+"audio": false,
+"vis": "kn.rar.prompt.bird.vis",
+"word": "bird"
+},
+{
+"id": "kn.rar.prompt.fish",
+"role": "tammudu",
+"text": "ಮೀನು… ಮೀನು… ಈಗ ನೀನು ಹೇಳು!",
+"durMs": 2840,
+"audio": false,
+"vis": "kn.rar.prompt.fish.vis",
+"word": "fish"
+},
+{
+"id": "kn.rar.prompt.monkey",
+"role": "tammudu",
+"text": "ಕೋತಿ… ಕೋತಿ… ಈಗ ನೀನು ಹೇಳು!",
+"durMs": 2840,
+"audio": false,
+"vis": "kn.rar.prompt.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "kn.rar.short.mango",
+"role": "tammudu",
+"text": "ಮಾವಿನ ಹಣ್ಣು… ನೀನು ಹೇಳು!",
+"durMs": 2415,
+"audio": false,
+"vis": "kn.rar.short.mango.vis",
+"word": "mango"
+},
+{
+"id": "kn.rar.short.banana",
+"role": "tammudu",
+"text": "ಬಾಳೆ ಹಣ್ಣು… ನೀನು ಹೇಳು!",
+"durMs": 2245,
+"audio": false,
+"vis": "kn.rar.short.banana.vis",
+"word": "banana"
+},
+{
+"id": "kn.rar.short.apple",
+"role": "tammudu",
+"text": "ಸೇಬು… ನೀನು ಹೇಳು!",
+"durMs": 1720,
+"audio": false,
+"vis": "kn.rar.short.apple.vis",
+"word": "apple"
+},
+{
+"id": "kn.rar.short.grapes",
+"role": "tammudu",
+"text": "ದ್ರಾಕ್ಷಿ… ನೀನು ಹೇಳು!",
+"durMs": 1910,
+"audio": false,
+"vis": "kn.rar.short.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "kn.rar.short.guava",
+"role": "tammudu",
+"text": "ಸೀಬೆ ಹಣ್ಣು… ನೀನು ಹೇಳು!",
+"durMs": 2245,
+"audio": false,
+"vis": "kn.rar.short.guava.vis",
+"word": "guava"
+},
+{
+"id": "kn.rar.short.elephant",
+"role": "tammudu",
+"text": "ಆನೆ… ನೀನು ಹೇಳು!",
+"durMs": 1720,
+"audio": false,
+"vis": "kn.rar.short.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "kn.rar.short.cat",
+"role": "tammudu",
+"text": "ಬೆಕ್ಕು… ನೀನು ಹೇಳು!",
+"durMs": 1815,
+"audio": false,
+"vis": "kn.rar.short.cat.vis",
+"word": "cat"
+},
+{
+"id": "kn.rar.short.dog",
+"role": "tammudu",
+"text": "ನಾಯಿ… ನೀನು ಹೇಳು!",
+"durMs": 1720,
+"audio": false,
+"vis": "kn.rar.short.dog.vis",
+"word": "dog"
+},
+{
+"id": "kn.rar.short.cow",
+"role": "tammudu",
+"text": "ಹಸು… ನೀನು ಹೇಳು!",
+"durMs": 1720,
+"audio": false,
+"vis": "kn.rar.short.cow.vis",
+"word": "cow"
+},
+{
+"id": "kn.rar.short.bird",
+"role": "tammudu",
+"text": "ಹಕ್ಕಿ… ನೀನು ಹೇಳು!",
+"durMs": 1815,
+"audio": false,
+"vis": "kn.rar.short.bird.vis",
+"word": "bird"
+},
+{
+"id": "kn.rar.short.fish",
+"role": "tammudu",
+"text": "ಮೀನು… ನೀನು ಹೇಳು!",
+"durMs": 1720,
+"audio": false,
+"vis": "kn.rar.short.fish.vis",
+"word": "fish"
+},
+{
+"id": "kn.rar.short.monkey",
+"role": "tammudu",
+"text": "ಕೋತಿ… ನೀನು ಹೇಳು!",
+"durMs": 1720,
+"audio": false,
+"vis": "kn.rar.short.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "kn.rar.echo.mango",
+"role": "surya",
+"text": "ಮಾವಿನ ಹಣ್ಣು! ಹೌದು!",
+"durMs": 1985,
+"audio": false,
+"vis": "kn.rar.echo.mango.vis",
+"word": "mango"
+},
+{
+"id": "kn.rar.echo.banana",
+"role": "surya",
+"text": "ಬಾಳೆ ಹಣ್ಣು! ಹೌದು!",
+"durMs": 1815,
+"audio": false,
+"vis": "kn.rar.echo.banana.vis",
+"word": "banana"
+},
+{
+"id": "kn.rar.echo.apple",
+"role": "surya",
+"text": "ಸೇಬು! ಹೌದು!",
+"durMs": 1290,
+"audio": false,
+"vis": "kn.rar.echo.apple.vis",
+"word": "apple"
+},
+{
+"id": "kn.rar.echo.grapes",
+"role": "surya",
+"text": "ದ್ರಾಕ್ಷಿ! ಹೌದು!",
+"durMs": 1480,
+"audio": false,
+"vis": "kn.rar.echo.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "kn.rar.echo.guava",
+"role": "surya",
+"text": "ಸೀಬೆ ಹಣ್ಣು! ಹೌದು!",
+"durMs": 1815,
+"audio": false,
+"vis": "kn.rar.echo.guava.vis",
+"word": "guava"
+},
+{
+"id": "kn.rar.echo.elephant",
+"role": "surya",
+"text": "ಆನೆ! ಹೌದು!",
+"durMs": 1290,
+"audio": false,
+"vis": "kn.rar.echo.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "kn.rar.echo.cat",
+"role": "surya",
+"text": "ಬೆಕ್ಕು! ಹೌದು!",
+"durMs": 1385,
+"audio": false,
+"vis": "kn.rar.echo.cat.vis",
+"word": "cat"
+},
+{
+"id": "kn.rar.echo.dog",
+"role": "surya",
+"text": "ನಾಯಿ! ಹೌದು!",
+"durMs": 1290,
+"audio": false,
+"vis": "kn.rar.echo.dog.vis",
+"word": "dog"
+},
+{
+"id": "kn.rar.echo.cow",
+"role": "surya",
+"text": "ಹಸು! ಹೌದು!",
+"durMs": 1290,
+"audio": false,
+"vis": "kn.rar.echo.cow.vis",
+"word": "cow"
+},
+{
+"id": "kn.rar.echo.bird",
+"role": "surya",
+"text": "ಹಕ್ಕಿ! ಹೌದು!",
+"durMs": 1385,
+"audio": false,
+"vis": "kn.rar.echo.bird.vis",
+"word": "bird"
+},
+{
+"id": "kn.rar.echo.fish",
+"role": "surya",
+"text": "ಮೀನು! ಹೌದು!",
+"durMs": 1290,
+"audio": false,
+"vis": "kn.rar.echo.fish.vis",
+"word": "fish"
+},
+{
+"id": "kn.rar.echo.monkey",
+"role": "surya",
+"text": "ಕೋತಿ! ಹೌದು!",
+"durMs": 1290,
+"audio": false,
+"vis": "kn.rar.echo.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "kn.rar.retry.mango",
+"role": "surya",
+"text": "ಮಾವಿನ ಹಣ್ಣು… ಇನ್ನೊಂದ್ಸಲ ಹೇಳು! ನಾನು ಇಲ್ಲೇ ಇದ್ದೀನಿ.",
+"durMs": 4905,
+"audio": false,
+"vis": "kn.rar.retry.mango.vis",
+"word": "mango"
+},
+{
+"id": "kn.rar.retry.banana",
+"role": "surya",
+"text": "ಬಾಳೆ ಹಣ್ಣು… ಇನ್ನೊಂದ್ಸಲ ಹೇಳು! ನಾನು ಇಲ್ಲೇ ಇದ್ದೀನಿ.",
+"durMs": 4735,
+"audio": false,
+"vis": "kn.rar.retry.banana.vis",
+"word": "banana"
+},
+{
+"id": "kn.rar.retry.apple",
+"role": "surya",
+"text": "ಸೇಬು… ಇನ್ನೊಂದ್ಸಲ ಹೇಳು! ನಾನು ಇಲ್ಲೇ ಇದ್ದೀನಿ.",
+"durMs": 4210,
+"audio": false,
+"vis": "kn.rar.retry.apple.vis",
+"word": "apple"
+},
+{
+"id": "kn.rar.retry.grapes",
+"role": "surya",
+"text": "ದ್ರಾಕ್ಷಿ… ಇನ್ನೊಂದ್ಸಲ ಹೇಳು! ನಾನು ಇಲ್ಲೇ ಇದ್ದೀನಿ.",
+"durMs": 4400,
+"audio": false,
+"vis": "kn.rar.retry.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "kn.rar.retry.guava",
+"role": "surya",
+"text": "ಸೀಬೆ ಹಣ್ಣು… ಇನ್ನೊಂದ್ಸಲ ಹೇಳು! ನಾನು ಇಲ್ಲೇ ಇದ್ದೀನಿ.",
+"durMs": 4735,
+"audio": false,
+"vis": "kn.rar.retry.guava.vis",
+"word": "guava"
+},
+{
+"id": "kn.rar.retry.elephant",
+"role": "surya",
+"text": "ಆನೆ… ಇನ್ನೊಂದ್ಸಲ ಹೇಳು! ನಾನು ಇಲ್ಲೇ ಇದ್ದೀನಿ.",
+"durMs": 4210,
+"audio": false,
+"vis": "kn.rar.retry.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "kn.rar.retry.cat",
+"role": "surya",
+"text": "ಬೆಕ್ಕು… ಇನ್ನೊಂದ್ಸಲ ಹೇಳು! ನಾನು ಇಲ್ಲೇ ಇದ್ದೀನಿ.",
+"durMs": 4305,
+"audio": false,
+"vis": "kn.rar.retry.cat.vis",
+"word": "cat"
+},
+{
+"id": "kn.rar.retry.dog",
+"role": "surya",
+"text": "ನಾಯಿ… ಇನ್ನೊಂದ್ಸಲ ಹೇಳು! ನಾನು ಇಲ್ಲೇ ಇದ್ದೀನಿ.",
+"durMs": 4210,
+"audio": false,
+"vis": "kn.rar.retry.dog.vis",
+"word": "dog"
+},
+{
+"id": "kn.rar.retry.cow",
+"role": "surya",
+"text": "ಹಸು… ಇನ್ನೊಂದ್ಸಲ ಹೇಳು! ನಾನು ಇಲ್ಲೇ ಇದ್ದೀನಿ.",
+"durMs": 4210,
+"audio": false,
+"vis": "kn.rar.retry.cow.vis",
+"word": "cow"
+},
+{
+"id": "kn.rar.retry.bird",
+"role": "surya",
+"text": "ಹಕ್ಕಿ… ಇನ್ನೊಂದ್ಸಲ ಹೇಳು! ನಾನು ಇಲ್ಲೇ ಇದ್ದೀನಿ.",
+"durMs": 4305,
+"audio": false,
+"vis": "kn.rar.retry.bird.vis",
+"word": "bird"
+},
+{
+"id": "kn.rar.retry.fish",
+"role": "surya",
+"text": "ಮೀನು… ಇನ್ನೊಂದ್ಸಲ ಹೇಳು! ನಾನು ಇಲ್ಲೇ ಇದ್ದೀನಿ.",
+"durMs": 4210,
+"audio": false,
+"vis": "kn.rar.retry.fish.vis",
+"word": "fish"
+},
+{
+"id": "kn.rar.retry.monkey",
+"role": "surya",
+"text": "ಕೋತಿ… ಇನ್ನೊಂದ್ಸಲ ಹೇಳು! ನಾನು ಇಲ್ಲೇ ಇದ್ದೀನಿ.",
+"durMs": 4210,
+"audio": false,
+"vis": "kn.rar.retry.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "kn.rar.confirm.mango",
+"role": "tammudu",
+"text": "ನೀನು ಮಾವಿನ ಹಣ್ಣು ಅಂದ್ಯಾ?",
+"durMs": 2300,
+"audio": false,
+"vis": "kn.rar.confirm.mango.vis",
+"word": "mango"
+},
+{
+"id": "kn.rar.confirm.banana",
+"role": "tammudu",
+"text": "ನೀನು ಬಾಳೆ ಹಣ್ಣು ಅಂದ್ಯಾ?",
+"durMs": 2130,
+"audio": false,
+"vis": "kn.rar.confirm.banana.vis",
+"word": "banana"
+},
+{
+"id": "kn.rar.confirm.apple",
+"role": "tammudu",
+"text": "ನೀನು ಸೇಬು ಅಂದ್ಯಾ?",
+"durMs": 1605,
+"audio": false,
+"vis": "kn.rar.confirm.apple.vis",
+"word": "apple"
+},
+{
+"id": "kn.rar.confirm.grapes",
+"role": "tammudu",
+"text": "ನೀನು ದ್ರಾಕ್ಷಿ ಅಂದ್ಯಾ?",
+"durMs": 1795,
+"audio": false,
+"vis": "kn.rar.confirm.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "kn.rar.confirm.guava",
+"role": "tammudu",
+"text": "ನೀನು ಸೀಬೆ ಹಣ್ಣು ಅಂದ್ಯಾ?",
+"durMs": 2130,
+"audio": false,
+"vis": "kn.rar.confirm.guava.vis",
+"word": "guava"
+},
+{
+"id": "kn.rar.confirm.elephant",
+"role": "tammudu",
+"text": "ನೀನು ಆನೆ ಅಂದ್ಯಾ?",
+"durMs": 1605,
+"audio": false,
+"vis": "kn.rar.confirm.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "kn.rar.confirm.cat",
+"role": "tammudu",
+"text": "ನೀನು ಬೆಕ್ಕು ಅಂದ್ಯಾ?",
+"durMs": 1700,
+"audio": false,
+"vis": "kn.rar.confirm.cat.vis",
+"word": "cat"
+},
+{
+"id": "kn.rar.confirm.dog",
+"role": "tammudu",
+"text": "ನೀನು ನಾಯಿ ಅಂದ್ಯಾ?",
+"durMs": 1605,
+"audio": false,
+"vis": "kn.rar.confirm.dog.vis",
+"word": "dog"
+},
+{
+"id": "kn.rar.confirm.cow",
+"role": "tammudu",
+"text": "ನೀನು ಹಸು ಅಂದ್ಯಾ?",
+"durMs": 1605,
+"audio": false,
+"vis": "kn.rar.confirm.cow.vis",
+"word": "cow"
+},
+{
+"id": "kn.rar.confirm.bird",
+"role": "tammudu",
+"text": "ನೀನು ಹಕ್ಕಿ ಅಂದ್ಯಾ?",
+"durMs": 1700,
+"audio": false,
+"vis": "kn.rar.confirm.bird.vis",
+"word": "bird"
+},
+{
+"id": "kn.rar.confirm.fish",
+"role": "tammudu",
+"text": "ನೀನು ಮೀನು ಅಂದ್ಯಾ?",
+"durMs": 1605,
+"audio": false,
+"vis": "kn.rar.confirm.fish.vis",
+"word": "fish"
+},
+{
+"id": "kn.rar.confirm.monkey",
+"role": "tammudu",
+"text": "ನೀನು ಕೋತಿ ಅಂದ್ಯಾ?",
+"durMs": 1605,
+"audio": false,
+"vis": "kn.rar.confirm.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "kn.rar.choice.mango",
+"role": "tammudu",
+"text": "ಮಾವಿನ ಹಣ್ಣು ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
+"durMs": 3375,
+"audio": false,
+"vis": "kn.rar.choice.mango.vis",
+"word": "mango"
+},
+{
+"id": "kn.rar.choice.banana",
+"role": "tammudu",
+"text": "ಬಾಳೆ ಹಣ್ಣು ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
+"durMs": 3205,
+"audio": false,
+"vis": "kn.rar.choice.banana.vis",
+"word": "banana"
+},
+{
+"id": "kn.rar.choice.apple",
+"role": "tammudu",
+"text": "ಸೇಬು ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
+"durMs": 2680,
+"audio": false,
+"vis": "kn.rar.choice.apple.vis",
+"word": "apple"
+},
+{
+"id": "kn.rar.choice.grapes",
+"role": "tammudu",
+"text": "ದ್ರಾಕ್ಷಿ ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
+"durMs": 2870,
+"audio": false,
+"vis": "kn.rar.choice.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "kn.rar.choice.guava",
+"role": "tammudu",
+"text": "ಸೀಬೆ ಹಣ್ಣು ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
+"durMs": 3205,
+"audio": false,
+"vis": "kn.rar.choice.guava.vis",
+"word": "guava"
+},
+{
+"id": "kn.rar.choice.elephant",
+"role": "tammudu",
+"text": "ಆನೆ ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
+"durMs": 2680,
+"audio": false,
+"vis": "kn.rar.choice.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "kn.rar.choice.cat",
+"role": "tammudu",
+"text": "ಬೆಕ್ಕು ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
+"durMs": 2775,
+"audio": false,
+"vis": "kn.rar.choice.cat.vis",
+"word": "cat"
+},
+{
+"id": "kn.rar.choice.dog",
+"role": "tammudu",
+"text": "ನಾಯಿ ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
+"durMs": 2680,
+"audio": false,
+"vis": "kn.rar.choice.dog.vis",
+"word": "dog"
+},
+{
+"id": "kn.rar.choice.cow",
+"role": "tammudu",
+"text": "ಹಸು ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
+"durMs": 2680,
+"audio": false,
+"vis": "kn.rar.choice.cow.vis",
+"word": "cow"
+},
+{
+"id": "kn.rar.choice.bird",
+"role": "tammudu",
+"text": "ಹಕ್ಕಿ ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
+"durMs": 2775,
+"audio": false,
+"vis": "kn.rar.choice.bird.vis",
+"word": "bird"
+},
+{
+"id": "kn.rar.choice.fish",
+"role": "tammudu",
+"text": "ಮೀನು ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
+"durMs": 2680,
+"audio": false,
+"vis": "kn.rar.choice.fish.vis",
+"word": "fish"
+},
+{
+"id": "kn.rar.choice.monkey",
+"role": "tammudu",
+"text": "ಕೋತಿ ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
+"durMs": 2680,
+"audio": false,
+"vis": "kn.rar.choice.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "kn.word.mango",
+"role": "akka",
+"text": "ಮಾವಿನ ಹಣ್ಣು",
+"durMs": 1035,
+"audio": false,
+"vis": "kn.word.mango.vis",
+"word": "mango"
+},
+{
+"id": "kn.word.banana",
+"role": "akka",
+"text": "ಬಾಳೆ ಹಣ್ಣು",
+"durMs": 865,
+"audio": false,
+"vis": "kn.word.banana.vis",
+"word": "banana"
+},
+{
+"id": "kn.word.apple",
+"role": "akka",
+"text": "ಸೇಬು",
+"durMs": 340,
+"audio": false,
+"vis": "kn.word.apple.vis",
+"word": "apple"
+},
+{
+"id": "kn.word.grapes",
+"role": "akka",
+"text": "ದ್ರಾಕ್ಷಿ",
+"durMs": 530,
+"audio": false,
+"vis": "kn.word.grapes.vis",
+"word": "grapes"
+},
+{
+"id": "kn.word.guava",
+"role": "akka",
+"text": "ಸೀಬೆ ಹಣ್ಣು",
+"durMs": 865,
+"audio": false,
+"vis": "kn.word.guava.vis",
+"word": "guava"
+},
+{
+"id": "kn.word.elephant",
+"role": "akka",
+"text": "ಆನೆ",
+"durMs": 340,
+"audio": false,
+"vis": "kn.word.elephant.vis",
+"word": "elephant"
+},
+{
+"id": "kn.word.cat",
+"role": "akka",
+"text": "ಬೆಕ್ಕು",
+"durMs": 435,
+"audio": false,
+"vis": "kn.word.cat.vis",
+"word": "cat"
+},
+{
+"id": "kn.word.dog",
+"role": "akka",
+"text": "ನಾಯಿ",
+"durMs": 340,
+"audio": false,
+"vis": "kn.word.dog.vis",
+"word": "dog"
+},
+{
+"id": "kn.word.cow",
+"role": "akka",
+"text": "ಹಸು",
+"durMs": 340,
+"audio": false,
+"vis": "kn.word.cow.vis",
+"word": "cow"
+},
+{
+"id": "kn.word.bird",
+"role": "akka",
+"text": "ಹಕ್ಕಿ",
+"durMs": 435,
+"audio": false,
+"vis": "kn.word.bird.vis",
+"word": "bird"
+},
+{
+"id": "kn.word.fish",
+"role": "akka",
+"text": "ಮೀನು",
+"durMs": 340,
+"audio": false,
+"vis": "kn.word.fish.vis",
+"word": "fish"
+},
+{
+"id": "kn.word.monkey",
+"role": "akka",
+"text": "ಕೋತಿ",
+"durMs": 340,
+"audio": false,
+"vis": "kn.word.monkey.vis",
+"word": "monkey"
+},
+{
+"id": "kn.cheer.1",
+"role": "surya",
+"text": "ಭಲೇ! ಭಲೇ!",
+"durMs": 1290,
+"audio": false,
+"vis": "kn.cheer.1.vis"
+},
+{
+"id": "kn.cheer.2",
+"role": "vennela",
+"text": "ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!",
+"durMs": 2730,
+"audio": false,
+"vis": "kn.cheer.2.vis"
+},
+{
+"id": "kn.cheer.3",
+"role": "surya",
+"text": "ವಾವ್! ಎಷ್ಟು ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!",
+"durMs": 2605,
+"audio": false,
+"vis": "kn.cheer.3.vis"
+},
+{
+"id": "kn.cheer.4",
+"role": "tammudu",
+"text": "ಸಖತ್ತಾಗಿದೆ ಪುಟಾಣಿ!",
+"durMs": 1805,
+"audio": false,
+"vis": "kn.cheer.4.vis"
+},
+{
+"id": "kn.nohear",
+"role": "tammudu",
+"text": "ನನಗೆ ಕೇಳಿಸಲಿಲ್ಲ. ಇನ್ನೊಂದ್ಸಲ ಹೇಳ್ತೀಯಾ?",
+"durMs": 3770,
+"audio": false,
+"vis": "kn.nohear.vis"
+},
+{
+"id": "kn.wait",
+"role": "vennela",
+"text": "ಪರವಾಗಿಲ್ಲ, ನಿಧಾನವಾಗಿ ಹೇಳು. ನಾನು ಕಾಯ್ತಾ ಇದ್ದೀನಿ.",
+"durMs": 4745,
+"audio": false,
+"vis": "kn.wait.vis"
+},
+{
+"id": "kn.skip.offer",
+"role": "tammudu",
+"text": "ಬೇಕಾದ್ರೆ ಮುಂದಿನದಕ್ಕೆ ಹೋಗೋಣವಾ?",
+"durMs": 2720,
+"audio": false,
+"vis": "kn.skip.offer.vis"
+},
+{
+"id": "kn.goodtry",
+"role": "surya",
+"text": "ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಆಡೋಣ!",
+"durMs": 3090,
+"audio": false,
+"vis": "kn.goodtry.vis"
+},
+{
+"id": "kn.sum.learned",
+"role": "akka",
+"text": "ಇವತ್ತು ನೀನು ಕಲಿತ ಪದಗಳು…",
+"durMs": 2665,
+"audio": false,
+"vis": "kn.sum.learned.vis"
+},
+{
+"id": "kn.sum.learned_none",
+"role": "akka",
+"text": "ಇವತ್ತು ನಾವು ತುಂಬಾ ಚೆನ್ನಾಗಿ ಆಟ ಆಡಿದ್ವಿ!",
+"durMs": 3595,
+"audio": false,
+"vis": "kn.sum.learned_none.vis"
+},
+{
+"id": "kn.sum.practise",
+"role": "akka",
+"text": "ಇವನ್ನ ಜೊತೆಯಾಗಿ ಮತ್ತೆ ಹೇಳೋಣ…",
+"durMs": 2760,
+"audio": false,
+"vis": "kn.sum.practise.vis"
+},
+{
+"id": "kn.sum.practise_none",
+"role": "akka",
+"text": "ಎಲ್ಲಾ ಪದಗಳನ್ನೂ ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!",
+"durMs": 3505,
+"audio": false,
+"vis": "kn.sum.practise_none.vis"
+},
+{
+"id": "kn.sum.together",
+"role": "akka",
+"text": "ಮನೆಯಲ್ಲಿ ಎಲ್ಲರ ಜೊತೆ ಸೇರಿ!",
+"durMs": 2590,
+"audio": false,
+"vis": "kn.sum.together.vis"
+},
+{
+"id": "kn.sum.end",
+"role": "akka",
+"text": "ನಾಳೆ ಮತ್ತೆ ಆಟ ಆಡೋಣ!",
+"durMs": 2155,
+"audio": false,
+"vis": "kn.sum.end.vis"
+},
+{
+"id": "kn.night.surya",
+"role": "surya",
+"text": "ಹಾ… ನನಗೆ ನಿದ್ದೆ ಬರ್ತಾ ಇದೆ…",
+"durMs": 2770,
+"audio": false,
+"vis": "kn.night.surya.vis"
+},
+{
+"id": "kn.night.vennela",
+"role": "vennela",
+"text": "ಶುಭರಾತ್ರಿ ಪುಟಾಣಿ! ಚಂದಮಾಮ ನಿನ್ನನ್ನ ನೋಡ್ತಾ ಇರ್ತಾನೆ. ನಾಳೆ ಸಿಗೋಣ!",
+"durMs": 6015,
+"audio": false,
+"vis": "kn.night.vennela.vis"
+}
+]

@@ -1,0 +1,593 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: reading-first-words
+TITLE-EN: Reading first words
+TITLE-TE: మొదటి పదాలు చదువుదాం
+TITLE-HI: पहले शब्द पढ़ें
+AGES: 6-8
+AREA: literacy
+MONTHS: all
+DAY: thu
+TRADITION: all
+REGION: all
+GOAL: The child reads aloud short words, then short sentences and a tiny four-sentence story, in English and in the home language.
+ACTIVITIES: read-aloud which-one true-or-silly
+TEACHER NOTES:
+  - Every ITEM is a text to read. Its en line is the English text, te the Telugu text, hi the Hindi text; all three mean the same. The TV shows the text in the language being played.
+  - read-aloud ASK lines never say the word itself; the answer field names the ITEM whose text the TV shows. The friend reads it together with the child only after a retry.
+  - which-one turns that begin 'Read the word on the TV' (l2-which, r-which) show the answer ITEM's text above the option pictures; the child reads it and picks the matching picture.
+  - Lesson 01 words have no picture. Later items have a picture as a meaning check: show it only after the child has read the text.
+  - Lesson 01 Telugu and Hindi words have no conjunct letters (నాకు, మనం, పైన, పద; मुझे, हम, ऊपर, चलो). From lesson 02 the common animal and object names have doubled letters (పిల్లి, కుక్క, बिल्ली, कुत्ता); point at the doubled letter and read it slowly.
+  - Word counts differ between languages (The dog runs = కుక్క పరిగెడుతుంది = कुत्ता दौड़ता है); lesson titles count the English words.
+  - Sentences about the reader use we forms (మనం / हम) so they never show the child's gender.
+  - Accept a sentence read with small slips (a missing 'the', a different ending). Praise the try, then read it together.
+  - Lesson 08 is a reading page, not a library story: the friend reads lines 1 and 3, the child reads lines 2 and 4.
+
+== LESSON 00: Hello reading ==
+SAY intro
+  en: Look around: bus boards, shop signs, school books. All made of letters. Today we read some together.
+  te: చుట్టూ చూడు: బస్సు బోర్డులు, షాపు పేర్లు, బడి పుస్తకాలు. అన్నీ అక్షరాలతోనే. ఈరోజు కొన్ని కలిసి చదువుదాం.
+  hi: चारों ओर देखो: बस के बोर्ड, दुकानों के नाम, स्कूल की किताबें। सब अक्षरों से बने हैं। आज हम कुछ साथ पढ़ेंगे।
+KIND cheer
+  en: Every letter in its place. You read that clearly.
+  te: ప్రతి అక్షరం సరైన చోట. స్పష్టంగా చదివావు.
+  hi: हर अक्षर अपनी जगह पर। तुमने साफ़ पढ़ा।
+KIND cheer2
+  en: Vennela is smiling. Surya is trying to read it just like you.
+  te: వెన్నెల నవ్వుతోంది. సూర్య కూడా నీలా చదవడానికి ప్రయత్నిస్తున్నాడు.
+  hi: वेन्नेला मुस्कुरा रही है। सूर्या भी तुम्हारी तरह पढ़ने की कोशिश कर रहा है।
+KIND retry
+  en: Almost. Put your finger under the first letter, then read it with me.
+  te: దాదాపు వచ్చింది. మొదటి అక్షరం కింద వేలు పెట్టి, నాతో కలిసి చదువు.
+  hi: लगभग हो गया। पहले अक्षर के नीचे उँगली रखो, फिर मेरे साथ पढ़ो।
+KIND retry2
+  en: Hmm, let us go slowly. Say each sound, then join them.
+  te: సరే, మెల్లగా చూద్దాం. ఒక్కో శబ్దం చెప్పి, తర్వాత కలుపుదాం.
+  hi: चलो, धीरे-धीरे देखते हैं। हर आवाज़ बोलो, फिर उन्हें जोड़ दो।
+
+== LESSON 01: Two-letter words ==
+SAY l1-intro
+  en: Tiny words today, easy to read. Read this one with me.
+  te: ఈరోజు చిన్న పదాలు, చదవడం సులువు. ఇది నాతో కలిసి చదువు.
+  hi: आज छोटे-छोटे शब्द हैं, पढ़ने में आसान। यह मेरे साथ पढ़ो।
+ITEM w-me
+  en: me
+  te: నాకు
+  hi: मुझे
+  accept-en: me
+  accept-te: నాకు, naaku, naku
+  accept-hi: मुझे, mujhe, mujhey
+ITEM w-we
+  en: we
+  te: మనం
+  hi: हम
+  accept-en: we
+  accept-te: మనం, manam
+  accept-hi: हम, hum, ham
+ITEM w-up
+  en: up
+  te: పైన
+  hi: ऊपर
+  accept-en: up
+  accept-te: పైన, paina, pyna
+  accept-hi: ऊपर, upar, oopar
+ITEM w-go
+  en: go
+  te: పద
+  hi: चलो
+  accept-en: go
+  accept-te: పద, pada
+  accept-hi: चलो, chalo
+ASK l1-read1 [read-aloud]
+  en: A tiny word is on the TV. Read it.
+  te: టీవీలో ఒక చిన్న పదం ఉంది. చదువు.
+  hi: टीवी पर एक छोटा शब्द है। पढ़ो।
+  answer: w-we
+ASK l1-read2 [read-aloud]
+  en: Here comes another one. Read it out loud.
+  te: ఇదిగో ఇంకో పదం. గట్టిగా చదువు.
+  hi: यह आया एक और शब्द। ज़ोर से पढ़ो।
+  answer: w-up
+ASK l1-read3 [read-aloud]
+  en: Your turn. What does this word say?
+  te: నీ వంతు. ఈ పదం ఏం చెప్తోంది?
+  hi: तुम्हारी बारी। यह शब्द क्या कहता है?
+  answer: w-go
+ASK l1-tos [true-or-silly]
+  image: kite
+  en: A kite goes up in the sky. True, or silly?
+  te: గాలిపటం పైకి, ఆకాశంలోకి వెళ్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: पतंग ऊपर आसमान में जाती है। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: Three-letter words ==
+SAY l2-intro
+  en: Animals and a bus today. Read each word first, then see its picture.
+  te: ఈరోజు జంతువులు, ఒక బస్సు. ముందు పదం చదువు, తర్వాత దాని బొమ్మ చూడు.
+  hi: आज जानवर और एक बस। पहले शब्द पढ़ो, फिर उसकी तस्वीर देखो।
+ITEM cat
+  image: cat
+  en: cat
+  te: పిల్లి
+  hi: बिल्ली
+  accept-en: cat
+  accept-te: పిల్లి, pilli
+  accept-hi: बिल्ली, billi
+ITEM dog
+  image: dog
+  en: dog
+  te: కుక్క
+  hi: कुत्ता
+  accept-en: dog
+  accept-te: కుక్క, kukka
+  accept-hi: कुत्ता, kutta
+ITEM cow
+  image: cow
+  en: cow
+  te: ఆవు
+  hi: गाय
+  accept-en: cow
+  accept-te: ఆవు, aavu, avu
+  accept-hi: गाय, gaay, gai
+ITEM hen
+  image: hen
+  en: hen
+  te: కోడి
+  hi: मुर्गी
+  accept-en: hen
+  accept-te: కోడి, kodi
+  accept-hi: मुर्गी, murgi
+ITEM bus
+  image: bus
+  en: bus
+  te: బస్సు
+  hi: बस
+  accept-en: bus
+  accept-te: బస్సు, బస్, bassu, bus
+  accept-hi: बस, bus
+ASK l2-read1 [read-aloud]
+  en: The word comes first, the picture comes later. Read the word on the TV.
+  te: ముందు పదం, తర్వాత బొమ్మ. టీవీలో పదం చదువు.
+  hi: पहले शब्द, फिर तस्वीर। टीवी पर शब्द पढ़ो।
+  answer: cow
+ASK l2-read2 [read-aloud]
+  en: Another word to read. Say it loud, so Surya can hear.
+  te: ఇంకో పదం చదువు. గట్టిగా చెప్పు, సూర్యకి వినిపించేలా.
+  hi: एक और शब्द पढ़ो। ज़ोर से बोलो, ताकि सूर्या सुन सके।
+  answer: hen
+ASK l2-read3 [read-aloud]
+  en: One more. What does this word say?
+  te: ఇంకొకటి. ఈ పదం ఏం చెప్తోంది?
+  hi: एक और। यह शब्द क्या कहता है?
+  answer: bus
+ASK l2-which [which-one]
+  en: Read the word on the TV. Which picture matches it? Show me.
+  te: టీవీలో పదం చదువు. ఏ బొమ్మ దానికి సరిపోతుంది? చూపించు.
+  hi: टीवी पर शब्द पढ़ो। कौन-सी तस्वीर उससे मिलती है? दिखाओ।
+  answer: dog
+  options: cat, dog, cow
+
+== LESSON 03: Four-letter words ==
+SAY l3-intro
+  en: Longer words now. Go letter by letter with me, like climbing steps.
+  te: ఇప్పుడు కొంచెం పెద్ద పదాలు. మెట్లు ఎక్కినట్టు, అక్షరం అక్షరం నాతో చదువు.
+  hi: अब थोड़े लंबे शब्द। सीढ़ी चढ़ने की तरह, मेरे साथ अक्षर-अक्षर पढ़ो।
+ITEM milk
+  image: milk
+  en: milk
+  te: పాలు
+  hi: दूध
+  accept-en: milk
+  accept-te: పాలు, paalu, palu
+  accept-hi: दूध, doodh, dudh
+ITEM book
+  image: book
+  en: book
+  te: పుస్తకం
+  hi: किताब
+  accept-en: book
+  accept-te: పుస్తకం, pustakam, pusthakam
+  accept-hi: किताब, kitaab, kitab
+ITEM tree
+  image: tree
+  en: tree
+  te: చెట్టు
+  hi: पेड़
+  accept-en: tree
+  accept-te: చెట్టు, chettu
+  accept-hi: पेड़, ped, per
+ITEM ball
+  image: ball
+  en: ball
+  te: బంతి
+  hi: गेंद
+  accept-en: ball
+  accept-te: బంతి, banti, banthi, ball
+  accept-hi: गेंद, gend, ball
+ITEM fish
+  image: fish
+  en: fish
+  te: చేప
+  hi: मछली
+  accept-en: fish
+  accept-te: చేప, chepa
+  accept-hi: मछली, machhli, machli
+ASK l3-read1 [read-aloud]
+  en: Look at the TV. Go letter by letter, then say the whole word.
+  te: టీవీ చూడు. అక్షరం అక్షరం చదివి, తర్వాత పూర్తి పదం చెప్పు.
+  hi: टीवी देखो। अक्षर-अक्षर पढ़ो, फिर पूरा शब्द बोलो।
+  answer: milk
+ASK l3-read2 [read-aloud]
+  en: Here is the next word. Take your time.
+  te: ఇదిగో తర్వాతి పదం. తొందర లేదు.
+  hi: यह रहा अगला शब्द। जल्दी नहीं है।
+  answer: tree
+ASK l3-read3 [read-aloud]
+  en: Your turn. Read what is on the TV.
+  te: నీ వంతు. టీవీలో ఉన్నది చదువు.
+  hi: तुम्हारी बारी। टीवी पर जो लिखा है, पढ़ो।
+  answer: fish
+ASK l3-tos [true-or-silly]
+  image: fish
+  en: A fish lives in water. True, or silly?
+  te: చేప నీటిలో ఉంటుంది. నిజమా, లేక సిల్లీనా?
+  hi: मछली पानी में रहती है। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 04: Two-word phrases ==
+SAY l4-intro
+  en: Two words can walk together, like this: red ball.
+  te: రెండు పదాలు కలిసి నడవగలవు, ఇలా: ఎర్ర బంతి.
+  hi: दो शब्द साथ चल सकते हैं, ऐसे: लाल गेंद।
+ITEM red-ball
+  image: ball
+  en: red ball
+  te: ఎర్ర బంతి
+  hi: लाल गेंद
+  accept-en: red ball
+  accept-te: ఎర్ర బంతి, erra banti
+  accept-hi: लाल गेंद, laal gend, lal gend
+ITEM big-cow
+  image: cow
+  en: big cow
+  te: పెద్ద ఆవు
+  hi: बड़ी गाय
+  accept-en: big cow
+  accept-te: పెద్ద ఆవు, pedda aavu
+  accept-hi: बड़ी गाय, badi gaay, badi gai
+ITEM small-fish
+  image: fish
+  en: small fish
+  te: చిన్న చేప
+  hi: छोटी मछली
+  accept-en: small fish, little fish
+  accept-te: చిన్న చేప, chinna chepa
+  accept-hi: छोटी मछली, chhoti machhli, choti machli
+ITEM hot-milk
+  image: milk
+  en: hot milk
+  te: వేడి పాలు
+  hi: गरम दूध
+  accept-en: hot milk
+  accept-te: వేడి పాలు, vedi paalu
+  accept-hi: गरम दूध, garam doodh, garam dudh
+ITEM green-tree
+  image: tree
+  en: green tree
+  te: పచ్చని చెట్టు
+  hi: हरा पेड़
+  accept-en: green tree
+  accept-te: పచ్చని చెట్టు, pachani chettu, pachchani chettu
+  accept-hi: हरा पेड़, hara ped
+ASK l4-read1 [read-aloud]
+  en: Two words together. Read them one by one.
+  te: రెండు పదాలు కలిపి ఉన్నాయి. ఒక్కొక్కటిగా చదువు.
+  hi: दो शब्द साथ हैं। एक-एक करके पढ़ो।
+  answer: big-cow
+ASK l4-read2 [read-aloud]
+  en: Another pair. Read it out loud.
+  te: ఇంకో జత. గట్టిగా చదువు.
+  hi: एक और जोड़ी। ज़ोर से पढ़ो।
+  answer: small-fish
+ASK l4-read3 [read-aloud]
+  en: Here is a pair again. Read both words, one after the other.
+  te: మళ్ళీ రెండు పదాలు. ఒకదాని తర్వాత ఒకటి చదువు.
+  hi: फिर दो शब्द। एक के बाद एक पढ़ो।
+  answer: green-tree
+ASK l4-tos [true-or-silly]
+  image: cow
+  en: Surya says a big cow can fly. True, or silly?
+  te: పెద్ద ఆవు ఎగరగలదని సూర్య అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि बड़ी गाय उड़ सकती है। सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 05: Three-word sentences ==
+SAY l5-intro
+  en: One word, then another, then another, and we have a sentence. Let us read some.
+  te: ఒక పదం, ఇంకో పదం, మరో పదం, వాక్యం అయిపోతుంది. కొన్ని చదువుదాం.
+  hi: एक शब्द, फिर दूसरा, फिर तीसरा, और वाक्य बन गया। कुछ पढ़ें।
+ITEM s-dog-runs
+  image: dog
+  en: The dog runs.
+  te: కుక్క పరిగెడుతుంది.
+  hi: कुत्ता दौड़ता है।
+  accept-en: the dog runs, dog runs, a dog runs
+  accept-te: కుక్క పరిగెడుతుంది, కుక్క పరుగెత్తుతుంది, kukka parigeduthundi
+  accept-hi: कुत्ता दौड़ता है, kutta daudta hai
+ITEM s-fish-swim
+  image: fish
+  en: Fish can swim.
+  te: చేపలు ఈదుతాయి.
+  hi: मछली तैरती है।
+  accept-en: fish can swim, fish swim
+  accept-te: చేపలు ఈదుతాయి, chepalu eedutayi, chepalu eeduthayi
+  accept-hi: मछली तैरती है, machhli tairti hai
+ITEM s-we-read
+  image: book
+  en: We read books.
+  te: మనం పుస్తకాలు చదువుతాం.
+  hi: हम किताबें पढ़ते हैं।
+  accept-en: we read books, we read a book
+  accept-te: మనం పుస్తకాలు చదువుతాం, manam pustakalu chaduvutam
+  accept-hi: हम किताबें पढ़ते हैं, hum kitaben padhte hain
+ITEM s-cat-sleeps
+  image: cat
+  en: The cat sleeps.
+  te: పిల్లి నిద్రపోతుంది.
+  hi: बिल्ली सोती है।
+  accept-en: the cat sleeps, cat sleeps
+  accept-te: పిల్లి నిద్రపోతుంది, pilli nidrapotundi
+  accept-hi: बिल्ली सोती है, billi soti hai
+ASK l5-read1 [read-aloud]
+  en: A whole sentence. Say one word at a time, slowly.
+  te: ఇది పూర్తి వాక్యం. ఒక్కో పదం మెల్లగా చెప్పు.
+  hi: पूरा वाक्य है। एक-एक शब्द धीरे से बोलो।
+  answer: s-dog-runs
+ASK l5-read2 [read-aloud]
+  en: Now the next sentence. Read it out loud.
+  te: ఇప్పుడు తర్వాతి వాక్యం. గట్టిగా చదువు.
+  hi: अब अगला वाक्य। ज़ोर से पढ़ो।
+  answer: s-we-read
+ASK l5-read3 [read-aloud]
+  en: Here is another one. Slowly, one word at a time.
+  te: ఇంకోటి ఉంది. మెల్లగా, ఒక్కో పదం.
+  hi: एक और है। धीरे-धीरे, एक-एक शब्द।
+  answer: s-cat-sleeps
+ASK l5-which [which-one]
+  en: Which one can swim? Show me!
+  te: ఏది ఈదగలదు? చూపించు!
+  hi: कौन तैर सकता है? दिखाओ!
+  answer: fish
+  options: cat, fish, bus
+
+== LESSON 06: Four-word sentences ==
+SAY l6-intro
+  en: Longer sentences now. Slide your finger under each word as you read.
+  te: ఇప్పుడు కొంచెం పెద్ద వాక్యాలు. చదువుతూ ప్రతి పదం కింద వేలు జరుపు.
+  hi: अब थोड़े लंबे वाक्य। पढ़ते हुए हर शब्द के नीचे उँगली चलाओ।
+ITEM s-cow-grass
+  image: cow
+  en: The cow eats grass.
+  te: ఆవు గడ్డి తింటుంది.
+  hi: गाय घास खाती है।
+  accept-en: the cow eats grass, cow eats grass
+  accept-te: ఆవు గడ్డి తింటుంది, aavu gaddi tintundi
+  accept-hi: गाय घास खाती है, gaay ghaas khaati hai
+ITEM s-ball-red
+  image: ball
+  en: The ball is red.
+  te: బంతి ఎర్రగా ఉంది.
+  hi: गेंद लाल है।
+  accept-en: the ball is red, ball is red
+  accept-te: బంతి ఎర్రగా ఉంది, banti erraga undi
+  accept-hi: गेंद लाल है, gend laal hai
+ITEM s-hot-milk
+  image: milk
+  en: We drink hot milk.
+  te: మనం వేడి పాలు తాగుతాం.
+  hi: हम गरम दूध पीते हैं।
+  accept-en: we drink hot milk
+  accept-te: మనం వేడి పాలు తాగుతాం, manam vedi paalu taagutam
+  accept-hi: हम गरम दूध पीते हैं, hum garam doodh peete hain
+ITEM s-tree-big
+  image: tree
+  en: The tree is big.
+  te: చెట్టు పెద్దగా ఉంది.
+  hi: पेड़ बड़ा है।
+  accept-en: the tree is big, tree is big
+  accept-te: చెట్టు పెద్దగా ఉంది, chettu peddaga undi
+  accept-hi: पेड़ बड़ा है, ped bada hai
+ASK l6-read1 [read-aloud]
+  en: Read it slowly. Finger under each word.
+  te: మెల్లగా చదువు. ప్రతి పదం కింద వేలు పెట్టు.
+  hi: धीरे पढ़ो। हर शब्द के नीचे उँगली रखो।
+  answer: s-cow-grass
+ASK l6-read2 [read-aloud]
+  en: Next sentence. Read it out loud, clear and strong.
+  te: తర్వాతి వాక్యం. స్పష్టంగా గట్టిగా చదువు.
+  hi: अगला वाक्य। साफ़ और ज़ोर से पढ़ो।
+  answer: s-hot-milk
+ASK l6-read3 [read-aloud]
+  en: One more sentence. Point at each word as you go.
+  te: ఇంకో వాక్యం. చదువుతూ ప్రతి పదం చూపించు.
+  hi: एक और वाक्य। पढ़ते हुए हर शब्द पर उँगली रखो।
+  answer: s-tree-big
+ASK l6-tos [true-or-silly]
+  image: ball
+  en: A ball eats grass. True, or silly?
+  te: బంతి గడ్డి తింటుంది. నిజమా, లేక సిల్లీనా?
+  hi: गेंद घास खाती है। सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 07: Five-word sentences ==
+SAY l7-intro
+  en: These sentences are the longest yet. Take a deep breath, then read slowly.
+  te: ఇవి ఇప్పటివరకు అతి పెద్ద వాక్యాలు. గట్టిగా గాలి పీల్చి, మెల్లగా చదువు.
+  hi: ये अब तक के सबसे लंबे वाक्य हैं। गहरी साँस लो, फिर धीरे-धीरे पढ़ो।
+ITEM s-hen-chick
+  image: chick
+  en: The hen has a chick.
+  te: కోడికి ఒక పిల్ల ఉంది.
+  hi: मुर्गी के पास एक चूज़ा है।
+  accept-en: the hen has a chick, hen has a chick
+  accept-te: కోడికి ఒక పిల్ల ఉంది, kodiki oka pilla undi
+  accept-hi: मुर्गी के पास एक चूज़ा है, murgi ke paas ek chooza hai
+ITEM s-school
+  image: school
+  en: We go to school today.
+  te: మనం ఈరోజు బడికి వెళ్తాం.
+  hi: हम आज स्कूल जाएँगे।
+  accept-en: we go to school today, we go to school
+  accept-te: మనం ఈరోజు బడికి వెళ్తాం, manam eeroju badiki veltam
+  accept-hi: हम आज स्कूल जाएँगे, हम आज स्कूल जाएंगे, hum aaj school jaayenge
+ITEM s-fish-water
+  image: water
+  en: The fish is in water.
+  te: చేప నీటిలో ఉంది.
+  hi: मछली पानी में है।
+  accept-en: the fish is in water, the fish is in the water, fish is in water
+  accept-te: చేప నీటిలో ఉంది, chepa neetilo undi
+  accept-hi: मछली पानी में है, machhli paani mein hai
+ITEM s-dog-ball
+  image: dog
+  en: The dog likes the ball.
+  te: కుక్కకు బంతి అంటే ఇష్టం.
+  hi: कुत्ते को गेंद पसंद है।
+  accept-en: the dog likes the ball, dog likes the ball, dog likes ball
+  accept-te: కుక్కకు బంతి అంటే ఇష్టం, kukkaku banti ante ishtam
+  accept-hi: कुत्ते को गेंद पसंद है, kutte ko gend pasand hai
+ASK l7-read1 [read-aloud]
+  en: Slowly now. One word at a time, no running.
+  te: మెల్లగా. ఒక్కో పదం, పరిగెత్తకుండా.
+  hi: धीरे-धीरे। एक-एक शब्द, भागना नहीं।
+  answer: s-hen-chick
+ASK l7-read2 [read-aloud]
+  en: The next one. Read it out loud.
+  te: తర్వాతిది. గట్టిగా చదువు.
+  hi: अगला। ज़ोर से पढ़ो।
+  answer: s-school
+ASK l7-read3 [read-aloud]
+  en: Another sentence. Read it slowly, then once more, a little faster.
+  te: ఇంకో వాక్యం. మెల్లగా చదివి, ఇంకోసారి కొంచెం వేగంగా చదువు.
+  hi: एक और वाक्य। धीरे पढ़ो, फिर एक बार थोड़ा तेज़।
+  answer: s-dog-ball
+ASK l7-which [which-one]
+  en: Who has a chick? Show me!
+  te: ఎవరికి పిల్ల ఉంది? చూపించు!
+  hi: किसके पास चूज़ा है? दिखाओ!
+  answer: hen
+  options: hen, cow, cat
+
+== LESSON 08: A story to read ==
+SAY l8-intro
+  en: A story with four lines. One line is mine, the next is yours. Shall we start?
+  te: నాలుగు వాక్యాల కథ. ఒకటి నాది, తర్వాతిది నీది. మొదలుపెడదామా?
+  hi: चार पंक्तियों की कहानी। एक मेरी, अगली तुम्हारी। शुरू करें?
+ITEM story-1
+  image: reading-cat-ball
+  en: A cat saw a red ball.
+  te: ఒక పిల్లి ఎర్ర బంతిని చూసింది.
+  hi: एक बिल्ली ने लाल गेंद देखी।
+  accept-en: a cat saw a red ball, the cat saw a red ball
+  accept-te: ఒక పిల్లి ఎర్ర బంతిని చూసింది, oka pilli erra bantini chusindi
+  accept-hi: एक बिल्ली ने लाल गेंद देखी, ek billi ne laal gend dekhi
+ITEM story-2
+  image: reading-cat-ball
+  en: The cat pushed the ball.
+  te: పిల్లి బంతిని తోసింది.
+  hi: बिल्ली ने गेंद को धकेला।
+  accept-en: the cat pushed the ball, cat pushed the ball
+  accept-te: పిల్లి బంతిని తోసింది, pilli bantini tosindi
+  accept-hi: बिल्ली ने गेंद को धकेला, billi ne gend ko dhakela
+ITEM story-3
+  image: reading-cat-ball
+  en: The ball rolled to the dog.
+  te: బంతి కుక్క దగ్గరకు దొర్లింది.
+  hi: गेंद लुढ़ककर कुत्ते के पास गई।
+  accept-en: the ball rolled to the dog
+  accept-te: బంతి కుక్క దగ్గరకు దొర్లింది, banti kukka daggaraku dorlindi
+  accept-hi: गेंद लुढ़ककर कुत्ते के पास गई, gend ludhakkar kutte ke paas gayi
+ITEM story-4
+  image: reading-cat-ball
+  en: Now the cat and the dog play together.
+  te: ఇప్పుడు పిల్లి, కుక్క కలిసి ఆడుకుంటాయి.
+  hi: अब बिल्ली और कुत्ता साथ में खेलते हैं।
+  accept-en: now the cat and the dog play together, the cat and the dog play together
+  accept-te: ఇప్పుడు పిల్లి, కుక్క కలిసి ఆడుకుంటాయి, ippudu pilli kukka kalisi aadukuntayi
+  accept-hi: अब बिल्ली और कुत्ता साथ में खेलते हैं, ab billi aur kutta saath mein khelte hain
+ASK l8-read1 [read-aloud]
+  en: I read line one. Now you read line two!
+  te: మొదటి వాక్యం నేను చదివాను. రెండోది నువ్వు చదువు!
+  hi: पहली पंक्ति मैंने पढ़ी। अब दूसरी तुम पढ़ो!
+  answer: story-2
+ASK l8-read2 [read-aloud]
+  en: I read line three. Now you read the last line!
+  te: మూడో వాక్యం నేను చదివాను. చివరిది నువ్వు చదువు!
+  hi: तीसरी पंक्ति मैंने पढ़ी। आख़िरी पंक्ति तुम पढ़ो!
+  answer: story-4
+ASK l8-which [which-one]
+  en: Who did the ball roll to? Show me!
+  te: బంతి ఎవరి దగ్గరకు దొర్లింది? చూపించు!
+  hi: गेंद लुढ़ककर किसके पास गई? दिखाओ!
+  answer: dog
+  options: cat, dog, cow
+SAY l8-end
+  en: You read a whole story, line by line. Read it again tonight to Amma or Nanna.
+  te: కథ మొత్తం వాక్యం వాక్యం చదివావు. ఈ రాత్రి అమ్మకో నాన్నకో మళ్ళీ చదివి వినిపించు.
+  hi: तुमने पूरी कहानी एक-एक पंक्ति करके पढ़ी। आज रात मम्मी या पापा को फिर पढ़कर सुनाओ।
+
+== REVIEW: Reading first words ==
+SAY review-intro
+  en: Time to check your reading. Words and sentences from every lesson are coming.
+  te: నీ చదువు చూద్దామా? అన్ని పాఠాల్లోని పదాలు, వాక్యాలు వస్తున్నాయి.
+  hi: अब तुम्हारी पढ़ाई देखें? सारे पाठों के शब्द और वाक्य आ रहे हैं।
+ASK r-read1 [read-aloud]
+  en: First word of the review. Read it from the TV.
+  te: రివ్యూలో మొదటి పదం. టీవీలో చదువు.
+  hi: दोहराने का पहला शब्द। टीवी से पढ़ो।
+  answer: w-up
+ASK r-read2 [read-aloud]
+  en: Here is another word from the lessons. Read it out loud.
+  te: పాఠాల్లోని ఇంకో పదం ఇదిగో. గట్టిగా చదువు.
+  hi: पाठों का एक और शब्द यह रहा। ज़ोर से पढ़ो।
+  answer: cow
+ASK r-read3 [read-aloud]
+  en: Remember this one? Read it out loud.
+  te: ఇది గుర్తుందా? గట్టిగా చదువు.
+  hi: यह याद है? ज़ोर से पढ़ो।
+  answer: book
+ASK r-read4 [read-aloud]
+  en: Two words together again. Read them one by one.
+  te: మళ్ళీ రెండు పదాలు కలిపి. ఒక్కొక్కటిగా చదువు.
+  hi: फिर दो शब्द साथ। एक-एक करके पढ़ो।
+  answer: red-ball
+ASK r-read5 [read-aloud]
+  en: A sentence now. Slowly, a word at a time.
+  te: ఇప్పుడు ఒక వాక్యం. మెల్లగా, ఒక్కో పదం.
+  hi: अब एक वाक्य। धीरे से, एक-एक शब्द।
+  answer: s-fish-swim
+ASK r-read6 [read-aloud]
+  en: Another sentence. Slide your finger under each word.
+  te: ఇంకో వాక్యం. ప్రతి పదం కింద వేలు జరుపు.
+  hi: एक और वाक्य। हर शब्द के नीचे उँगली चलाओ।
+  answer: s-ball-red
+ASK r-read7 [read-aloud]
+  en: And this one. Read it out loud.
+  te: ఇది కూడా. గట్టిగా చదువు.
+  hi: और यह भी। ज़ोर से पढ़ो।
+  answer: s-fish-water
+ASK r-tos [true-or-silly]
+  image: hen
+  en: Surya says a hen drives a bus. True, or silly?
+  te: కోడి బస్సు నడుపుతుందని సూర్య అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि मुर्गी बस चलाती है। सच है या सिल्ली बात?
+  answer: silly
+ASK r-which [which-one]
+  en: Read the word on the TV. Which picture is it? Show me!
+  te: టీవీలో పదం చదువు. అది ఏ బొమ్మ? చూపించు!
+  hi: टीवी पर शब्द पढ़ो। यह कौन-सी तस्वीर है? दिखाओ!
+  answer: tree
+  options: tree, milk, bus
+SAY review-end
+  en: Shop boards, bus boards, book covers: you can read them now. Pick one to read today.
+  te: షాపు బోర్డులు, బస్సు బోర్డులు, పుస్తకాల అట్టలు: ఇప్పుడు నువ్వు చదవగలవు. ఈరోజే ఒకటి చదువు.
+  hi: दुकान के बोर्ड, बस के बोर्ड, किताबों के कवर: अब इन्हें पढ़ना तुम्हारे लिए आसान है। आज एक चुनकर पढ़ो।

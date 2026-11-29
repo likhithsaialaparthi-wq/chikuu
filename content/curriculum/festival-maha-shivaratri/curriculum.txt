@@ -1,0 +1,275 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-maha-shivaratri
+TITLE-EN: Maha Shivaratri: the night of Shiva
+TITLE-TE: మహాశివరాత్రి: శివుడి రాత్రి
+TITLE-HI: महाशिवरात्रि: भगवान शिव की रात
+AGES: 3-8
+AREA: festivals
+MONTHS: feb mar
+DAY: fri
+TRADITION: hindu
+REGION: all
+GOAL: The child can say that Maha Shivaratri is Shiva's night, name bilva leaves, the Shiva linga, abhishekam and staying awake, and tell the story of the kind hunter in the bilva tree.
+ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Maha Shivaratri falls on the fourteenth night of the dark half of the month Magha (Phalguna in North Indian calendars), so the date moves every year (February or March). Check the calendar each year and teach this on the Friday before. Never say a date to the child.
+  - The night is dark, with almost no moon. Use the starry night picture, never a full moon.
+  - Fasting is for grown-ups only. Always say that children eat their food as usual. Staying awake (జాగరణ / जागरण) is also for grown-ups; little ones sleep when they are sleepy.
+  - Speak of Shiva gently and with respect: calm, kind, sitting quietly in the mountains. Leave out the snake, ash, Tandava and anything fierce for this age.
+  - The story: no animal is harmed. The hunter is never called bad; he is a tired, worried father whose heart becomes kind.
+  - Families who do not celebrate are welcome; "we do not do this at home" is a fine answer.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Shivaratri is coming ==
+SAY intro
+  en: Look at the little lamps glowing in the dark. Maha Shivaratri, the big night of Shiva, is coming.
+  te: చీకట్లో మెరుస్తున్న చిన్న దీపాలు చూడు. శివుడి పెద్ద రాత్రి, మహాశివరాత్రి వస్తోంది.
+  hi: देखो, अँधेरे में छोटे-छोटे दीये चमक रहे हैं। भगवान शिव की बड़ी रात, महाशिवरात्रि, आ रही है।
+KIND cheer
+  en: Yes, you remembered. You said it softly and clearly, like a prayer.
+  te: అవును, నీకు గుర్తుంది. ప్రార్థనలా మెల్లగా, స్పష్టంగా చెప్పావు.
+  hi: हाँ, तुम्हें याद रहा। प्रार्थना की तरह धीरे और साफ़ बताया।
+KIND retry
+  en: Hmm, let us look again. Say one thing you see, and we will start from there.
+  te: హ్మ్, మళ్ళీ చూద్దాం. నీకు కనిపించేది ఒకటి చెప్పు, అక్కడినుంచి మొదలుపెడదాం.
+  hi: हम्म, फिर से देखते हैं। जो एक चीज़ दिखे वह बताओ, वहीं से शुरू करेंगे।
+
+== LESSON 01: What is Maha Shivaratri? ==
+SAY l1-what
+  en: Maha means big. Ratri means night. Maha Shivaratri is the big night of Shiva.
+  te: మహా అంటే పెద్ద. మహాశివరాత్రి అంటే శివుడి పెద్ద రాత్రి.
+  hi: महा मतलब बड़ी। रात्रि मतलब रात। महाशिवरात्रि मतलब भगवान शिव की बड़ी रात।
+SAY l1-shiva
+  en: Shiva is a kind and calm god. He sits quietly in the snowy mountains, with the moon in his hair.
+  te: శివుడు దయగల, ప్రశాంతమైన దేవుడు. మంచు కొండల మీద నిశ్శబ్దంగా కూర్చుంటాడు, జుట్టులో చంద్రుడు మెరుస్తుంటాడు.
+  hi: भगवान शिव दयालु और शांत भगवान हैं। वे बर्फ़ीले पहाड़ों पर चुपचाप बैठते हैं, उनके बालों में चाँद चमकता है।
+SAY l1-night
+  en: It comes once a year, on a dark night. Many grown-ups stay awake all night, singing and praying.
+  te: ఇది సంవత్సరానికి ఒకసారి, చీకటి రాత్రి వస్తుంది. చాలా మంది పెద్దవాళ్ళు రాత్రంతా మేలుకుని పాటలు పాడుతూ, పూజ చేస్తారు.
+  hi: यह साल में एक बार, अँधेरी रात को आती है। बहुत से बड़े लोग पूरी रात जागकर भजन गाते हैं और पूजा करते हैं।
+SAY l1-where
+  en: Families all over India celebrate it, in big temples and in small homes.
+  te: దేశమంతా కుటుంబాలు ఈ పండుగ చేసుకుంటాయి, పెద్ద గుడుల్లో, చిన్న ఇళ్ళలో.
+  hi: पूरे भारत में परिवार इसे मनाते हैं, बड़े मंदिरों में भी और छोटे घरों में भी।
+ITEM shiva
+  image: shiva
+  en: This is Shiva, sitting calmly with his eyes closed. The moon shines in his hair, and the river Ganga flows from it.
+  te: ఈయన శివుడు. కళ్ళు మూసుకుని ప్రశాంతంగా కూర్చున్నాడు. జుట్టులో చంద్రుడు, జుట్టు నుండి గంగమ్మ ప్రవహిస్తోంది.
+  hi: ये भगवान शिव हैं, आँखें बंद करके शांत बैठे हैं। उनके बालों में चाँद चमकता है, और वहीं से गंगा जी बहती हैं।
+  accept-en: shiva, lord shiva, shiv, shankar, bhole, mahadev, god
+  accept-te: శివుడు, శివ, శివయ్య, ఈశ్వరుడు, శంకరుడు, దేవుడు, shiva, shivudu, shivayya
+  accept-hi: शिव, भगवान शिव, शिव जी, भोले, महादेव, शंकर, भगवान, shiv, shiva, bhole, mahadev
+ITEM shiva-linga
+  image: shiva-linga
+  en: This is a Shiva linga. In the temple, people pray to Shiva in this shape, round and smooth.
+  te: ఇది శివలింగం. గుడిలో శివుడిని ఈ రూపంలో పూజిస్తారు. గుండ్రంగా, నున్నగా ఉంటుంది.
+  hi: यह शिवलिंग है। मंदिर में लोग इसी रूप में भगवान शिव की पूजा करते हैं, गोल और चिकना।
+  accept-en: shiva linga, shivling, linga, lingam, shiva lingam
+  accept-te: శివలింగం, లింగం, లింగాలు, shivalingam, lingam
+  accept-hi: शिवलिंग, लिंग, शिवलिंगम, shivling, shivaling
+ITEM bilva-leaves
+  image: bilva-leaves
+  en: These are bilva leaves, three little leaves together. People offer them to Shiva with love.
+  te: ఇవి మారేడు దళాలు. మూడు చిన్న ఆకులు కలిసి ఉంటాయి. ప్రేమతో శివుడికి సమర్పిస్తారు.
+  hi: ये बेलपत्र हैं, तीन छोटी पत्तियाँ एक साथ। लोग प्यार से इन्हें भगवान शिव को चढ़ाते हैं।
+  accept-en: bilva leaves, bilva, bel leaves, bel patra, belpatra, leaves, leaf
+  accept-te: మారేడు దళాలు, మారేడు ఆకులు, మారేడు, బిల్వ పత్రాలు, బిల్వం, ఆకులు, maredu, maredu dalalu, bilvam
+  accept-hi: बेलपत्र, बेल पत्र, बेल की पत्तियाँ, पत्ते, पत्तियाँ, belpatra, bel patra, patte
+ITEM temple
+  image: temple
+  en: This is a temple. On Shivaratri, families go to the Shiva temple. It is full of lamps, bells and songs.
+  te: ఇది గుడి. శివరాత్రికి కుటుంబాలు శివాలయానికి వెళ్తాయి. గుడి నిండా దీపాలు, గంటలు, పాటలు.
+  hi: यह मंदिर है। शिवरात्रि पर परिवार शिव मंदिर जाते हैं। मंदिर दीयों, घंटियों और भजनों से भरा होता है।
+  accept-en: temple, mandir, gudi, shiva temple, kovil
+  accept-te: గుడి, ఆలయం, శివాలయం, దేవాలయం, gudi, alayam, temple
+  accept-hi: मंदिर, शिव मंदिर, देवालय, mandir, temple
+ITEM milk
+  image: milk
+  en: This is milk. Grown-ups gently pour milk and water over the Shiva linga. This is called abhishekam.
+  te: ఇవి పాలు. పెద్దవాళ్ళు శివలింగం మీద మెల్లగా పాలు, నీళ్ళు పోస్తారు. దీన్నే అభిషేకం అంటారు.
+  hi: यह दूध है। बड़े लोग शिवलिंग पर धीरे-धीरे दूध और पानी चढ़ाते हैं। इसे अभिषेक कहते हैं।
+  accept-en: milk, paalu, doodh, abhishekam
+  accept-te: పాలు, పాలు నీళ్ళు, అభిషేకం, paalu, palu, milk
+  accept-hi: दूध, अभिषेक, doodh, dudh, milk
+ITEM night
+  image: moon-new
+  en: This is the Shivaratri night: a dark sky, many stars and no big moon. Grown-ups stay awake all night. This is called jagaran.
+  te: ఇది శివరాత్రి రాత్రి. చీకటి ఆకాశం, బోలెడు నక్షత్రాలు, చంద్రుడు కనిపించడు. పెద్దవాళ్ళు రాత్రంతా మేలుకుంటారు. దీన్నే జాగరణ అంటారు.
+  hi: यह शिवरात्रि की रात है: अँधेरा आसमान, ढेर सारे तारे, और बड़ा चाँद नहीं। बड़े लोग पूरी रात जागते हैं। इसे जागरण कहते हैं।
+  accept-en: night, dark night, stars, sky, night sky, jagaran
+  accept-te: రాత్రి, చీకటి, నక్షత్రాలు, చుక్కలు, ఆకాశం, జాగరణ, raatri, chukkalu
+  accept-hi: रात, अँधेरी रात, तारे, आसमान, जागरण, raat, taare
+ITEM diya
+  image: diya
+  en: This is a diya, a little clay lamp. On Shivaratri, lamps glow in the temple all night long.
+  te: ఇది ప్రమిద, మట్టి దీపం. శివరాత్రికి గుడిలో రాత్రంతా దీపాలు వెలుగుతాయి.
+  hi: यह दीया है, मिट्टी का छोटा दीपक। शिवरात्रि पर मंदिर में पूरी रात दीये जलते हैं।
+  accept-en: diya, lamp, oil lamp, deepam, light, candle
+  accept-te: దీపం, ప్రమిద, దీపాలు, deepam, pramida, diya
+  accept-hi: दीया, दिया, दीपक, दीये, diya, deepak
+ITEM fruit-basket
+  image: fruit-basket
+  en: Fruits! Many grown-ups fast on Shivaratri and eat only fruits. Children eat their food as usual.
+  te: పండ్లు! శివరాత్రికి చాలా మంది పెద్దవాళ్ళు ఉపవాసం ఉండి, పండ్లు మాత్రమే తింటారు. పిల్లలు మామూలుగా అన్నం తింటారు.
+  hi: फल! शिवरात्रि पर बहुत से बड़े लोग व्रत रखते हैं और सिर्फ़ फल खाते हैं। बच्चे रोज़ की तरह खाना खाते हैं।
+  accept-en: fruits, fruit, fruit basket, basket, phal
+  accept-te: పండ్లు, పళ్ళు, పండ్ల బుట్ట, బుట్ట, pandlu, pallu
+  accept-hi: फल, फलों की टोकरी, टोकरी, phal, fal
+ASK l1-name [name-it]
+  en: Bells ring and lamps glow inside. What is this?
+  te: లోపల గంటలు మోగుతున్నాయి, దీపాలు వెలుగుతున్నాయి. ఇది ఏమిటి?
+  hi: अंदर घंटियाँ बज रही हैं और दीये जल रहे हैं। यह क्या है?
+  answer: temple
+ASK l1-which [which-one]
+  en: Where are the bilva leaves, the three little leaves for Shiva? Show me!
+  te: శివుడికి పెట్టే మూడాకుల మారేడు దళాలు ఏవి? చూపించు!
+  hi: भगवान शिव के लिए तीन पत्तियों वाले बेलपत्र कहाँ हैं? दिखाओ!
+  answer: bilva-leaves
+  options: bilva-leaves, milk, diya
+ASK l1-tos [true-or-silly]
+  en: Surya says that on Shivaratri, many grown-ups stay awake all night. True, or silly?
+  te: సూర్య అంటున్నాడు, శివరాత్రికి చాలా మంది పెద్దవాళ్ళు రాత్రంతా మేలుకుంటారని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि शिवरात्रि पर बहुत से बड़े लोग पूरी रात जागते हैं। सच है या सिल्ली बात?
+  answer: yes
+
+== LESSON 02: What we do ==
+SAY l2-temple
+  en: In the morning, families take a bath, wear clean clothes and go to the Shiva temple.
+  te: పొద్దున్నే స్నానం చేసి, శుభ్రమైన బట్టలు వేసుకుని, కుటుంబాలు శివాలయానికి వెళ్తాయి.
+  hi: सुबह परिवार नहाकर, साफ़ कपड़े पहनकर शिव मंदिर जाते हैं।
+SAY l2-abhishekam
+  en: At the temple, grown-ups pour milk and water over the Shiva linga, slowly and lovingly. This is abhishekam.
+  te: గుడిలో పెద్దవాళ్ళు శివలింగం మీద పాలు, నీళ్ళు మెల్లగా, ప్రేమగా పోస్తారు. ఇదే అభిషేకం.
+  hi: मंदिर में बड़े लोग शिवलिंग पर धीरे-धीरे, प्यार से दूध और पानी चढ़ाते हैं। यही अभिषेक है।
+SAY l2-leaves
+  en: We offer bilva leaves and flowers, and say softly, "Om Namah Shivaya."
+  te: మారేడు దళాలు, పూలు సమర్పించి, మెల్లగా "ఓం నమః శివాయ" అంటాం.
+  hi: हम बेलपत्र और फूल चढ़ाते हैं, और धीरे से बोलते हैं, "ॐ नमः शिवाय।"
+SAY l2-fast
+  en: Many grown-ups fast. They eat only fruits, or a little simple food. Children eat their meals as usual, because growing bodies need food!
+  te: చాలా మంది పెద్దవాళ్ళు ఉపవాసం ఉంటారు. పండ్లు, లేదా కొంచెం తేలికైన ఆహారం మాత్రమే తింటారు. పిల్లలు మాత్రం మామూలుగా అన్నం తింటారు, పెరిగే శరీరానికి ఆహారం కావాలి కదా!
+  hi: बहुत से बड़े लोग व्रत रखते हैं। वे सिर्फ़ फल या थोड़ा सादा खाना खाते हैं। बच्चे रोज़ की तरह खाना खाते हैं, क्योंकि बढ़ते शरीर को खाना चाहिए!
+SAY l2-awake
+  en: At night, grown-ups stay awake, singing songs of Shiva. Little ones listen for a while, then sleep cosily when they are sleepy.
+  te: రాత్రి పెద్దవాళ్ళు మేలుకుని శివుడి పాటలు పాడతారు. చిన్నారులు కాసేపు విని, నిద్ర వచ్చినప్పుడు హాయిగా పడుకుంటారు.
+  hi: रात को बड़े लोग जागकर शिव जी के भजन गाते हैं। छोटे बच्चे थोड़ी देर सुनते हैं, फिर नींद आने पर आराम से सो जाते हैं।
+ASK l2-talk [talk-time]
+  en: Have you been to a temple? What did you see and hear there? Tell me!
+  te: నువ్వు ఎప్పుడైనా గుడికి వెళ్ళావా? అక్కడ ఏం చూశావు, ఏం విన్నావు? నాకు చెప్పు!
+  hi: मंदिर में तुमने क्या-क्या देखा और सुना है? मुझे बताओ!
+  ideas: bells ringing, lamps, flowers, bilva leaves, the Shiva linga, milk abhishekam, priests singing, Om Namah Shivaya, prasadam, many people, a big gopuram, a Nandi bull statue, taking off shoes, folding hands; any temple or family memory is welcome, and "I have not been to a temple" or "we do not celebrate it" are fine answers too
+ASK l2-find [show-and-find]
+  en: With a grown-up, find a green leaf or a flower at home, like the leaves we offer to Shiva. Tell me what you found!
+  te: పెద్దవాళ్ళతో కలిసి ఇంట్లో ఒక పచ్చని ఆకు గానీ, పువ్వు గానీ వెతుకు, శివుడికి పెట్టే ఆకుల్లాగా. ఏం దొరికిందో చెప్పు!
+  hi: किसी बड़े के साथ घर में कोई हरा पत्ता या फूल ढूँढो, जैसे भगवान शिव को चढ़ाए जाने वाले पत्ते। बताओ, क्या मिला!
+  ideas: a green leaf, tulsi leaves, a curry leaf, a flower, marigold, jasmine, a hibiscus, a plant in a pot, a picture of a leaf; any leaf or flower the child names is welcome
+
+== STORY: fest-maha-shivaratri-hunter-bilva-tree ==
+TITLE-EN: The hunter in the bilva tree
+TITLE-TE: మారేడు చెట్టు మీద వేటగాడు
+TITLE-HI: बेल के पेड़ पर शिकारी
+AGES: 4-8
+VALUE: kindness; a kind heart is the best gift
+SOURCE: Shiva Purana (the hunter Gurudruha and Shivaratri), retold gently in our own words
+PAGE 01
+  image: fest-maha-shivaratri-hunter-bilva-tree-p01
+  en: Long ago, a hunter named Gurudruha lived near a big forest. One day there was no food at home, so he went into the forest to look for some.
+  te: చాలా కాలం క్రితం ఒక పెద్ద అడవి దగ్గర గురుద్రుహుడు అనే వేటగాడు ఉండేవాడు. ఒక రోజు ఇంట్లో తినడానికి ఏమీ లేదు. అందుకే ఆహారం వెతుక్కుంటూ అడవికి వెళ్ళాడు.
+  hi: बहुत पहले एक बड़े जंगल के पास गुरुद्रुह नाम का एक शिकारी रहता था। एक दिन घर में खाने को कुछ नहीं था, तो वह खाना ढूँढने जंगल गया।
+PAGE 02
+  image: fest-maha-shivaratri-hunter-bilva-tree-p02
+  en: He walked and walked, but found nothing. Night came, dark and quiet. He climbed up a bilva tree beside a pond and sat on a branch.
+  te: నడిచాడు, నడిచాడు, కానీ ఏమీ దొరకలేదు. చీకటి, నిశ్శబ్దమైన రాత్రి వచ్చింది. ఒక చెరువు పక్కనున్న మారేడు చెట్టు ఎక్కి కొమ్మ మీద కూర్చున్నాడు.
+  hi: वह चलता रहा, चलता रहा, पर कुछ नहीं मिला। अँधेरी, शांत रात आ गई। वह एक तालाब के पास बेल के पेड़ पर चढ़ा और एक डाल पर बैठ गया।
+PAGE 03
+  image: fest-maha-shivaratri-hunter-bilva-tree-p03
+  en: "I must not fall asleep," he said. To stay awake, he picked bilva leaves, one by one, and let them drop. Below the tree, hidden in the grass, was a small Shiva linga. The leaves fell softly on it.
+  te: "నేను నిద్రపోకూడదు" అనుకున్నాడు. మేలుకుని ఉండటానికి మారేడు దళాలు ఒక్కొక్కటిగా తెంపి కిందకి వదిలాడు. చెట్టు కింద గడ్డిలో ఒక చిన్న శివలింగం ఉంది. ఆకులు మెల్లగా దాని మీద పడ్డాయి.
+  hi: उसने सोचा, "मुझे सोना नहीं है।" जागते रहने के लिए वह एक-एक करके बेलपत्र तोड़कर नीचे गिराने लगा। पेड़ के नीचे घास में एक छोटा-सा शिवलिंग छिपा था। पत्ते धीरे-धीरे उस पर गिरते रहे।
+PAGE 04
+  image: fest-maha-shivaratri-hunter-bilva-tree-p04
+  en: A gentle deer came to the pond to drink. She looked up and said, "Please, let me go home first. My little ones are waiting for me. I will see them and come back."
+  te: ఒక సాధువైన జింక నీళ్ళు తాగడానికి చెరువు దగ్గరికి వచ్చింది. పైకి చూసి, "దయచేసి ముందు నన్ను ఇంటికి వెళ్ళనివ్వు. నా పిల్లలు నా కోసం ఎదురు చూస్తున్నారు. వాళ్ళని చూసి మళ్ళీ వస్తాను" అంది.
+  hi: एक भोली-सी हिरनी पानी पीने तालाब पर आई। उसने ऊपर देखकर कहा, "कृपया पहले मुझे घर जाने दो। मेरे छोटे बच्चे मेरा इंतज़ार कर रहे हैं। उनसे मिलकर मैं वापस आऊँगी।"
+PAGE 05
+  image: fest-maha-shivaratri-hunter-bilva-tree-p05
+  en: The hunter thought of his own children at home. His heart felt soft. "Go to your little ones," he said. All night he stayed awake, and the bilva leaves kept falling.
+  te: వేటగాడికి ఇంట్లో ఉన్న తన పిల్లలు గుర్తొచ్చారు. మనసు మెత్తబడింది. "నీ పిల్లల దగ్గరికి వెళ్ళు" అన్నాడు. రాత్రంతా మేలుకునే ఉన్నాడు, మారేడు దళాలు పడుతూనే ఉన్నాయి.
+  hi: शिकारी को घर पर अपने बच्चों की याद आई। उसका मन पिघल गया। उसने कहा, "जाओ, अपने बच्चों के पास।" वह पूरी रात जागता रहा, और बेलपत्र गिरते रहे।
+PAGE 06
+  image: fest-maha-shivaratri-hunter-bilva-tree-p06
+  en: At sunrise, the deer came back with her little fawns. "I kept my promise," she said. The hunter smiled with happy tears. "Go home, all of you, and be happy!"
+  te: తెల్లవారగానే జింక తన చిన్న పిల్లలతో తిరిగి వచ్చింది. "నేను మాట నిలబెట్టుకున్నాను" అంది. వేటగాడు ఆనంద కన్నీళ్ళతో నవ్వాడు. "మీరందరూ ఇంటికి వెళ్ళండి, సంతోషంగా ఉండండి!"
+  hi: सूरज निकलते ही हिरनी अपने छोटे बच्चों के साथ लौट आई। उसने कहा, "मैंने अपना वादा निभाया।" शिकारी की आँखों में खुशी के आँसू थे। वह मुस्कुराया, "तुम सब घर जाओ, और खुश रहो!"
+PAGE 07
+  image: fest-maha-shivaratri-hunter-bilva-tree-p07
+  en: Then Shiva appeared, glowing and smiling. "You stayed awake all night and gave me bilva leaves. Best of all, your heart became kind." Shiva blessed him and his family. And that night was Maha Shivaratri.
+  te: అప్పుడు శివుడు వెలుగుతో, చిరునవ్వుతో ప్రత్యక్షమయ్యాడు. "నువ్వు రాత్రంతా మేలుకున్నావు, నాకు మారేడు దళాలు సమర్పించావు. అన్నిటికంటే గొప్పది, నీ మనసు దయతో నిండింది" అన్నాడు. శివుడు అతన్నీ, అతని కుటుంబాన్నీ దీవించాడు. ఆ రాత్రే మహాశివరాత్రి.
+  hi: तभी भगवान शिव प्रकट हुए, चमकते हुए, मुस्कुराते हुए। "तुम पूरी रात जागे, तुमने मुझे बेलपत्र चढ़ाए। और सबसे अच्छी बात, तुम्हारा मन दयालु हो गया।" भगवान शिव ने उसे और उसके परिवार को आशीर्वाद दिया। वही रात महाशिवरात्रि थी।
+ASK s-leaves [story-ask]
+  en: What leaves did the hunter drop from the tree?
+  te: వేటగాడు చెట్టు మీద నుండి ఏ ఆకులు కిందకి వదిలాడు?
+  hi: शिकारी ने पेड़ से कौन-से पत्ते गिराए?
+  answer: bilva
+  accept-en: bilva, bilva leaves, bel, bel leaves, belpatra, leaves, maredu
+  accept-te: మారేడు, మారేడు దళాలు, మారేడు ఆకులు, బిల్వ పత్రాలు, ఆకులు, maredu, bilva
+  accept-hi: बेलपत्र, बेल, बेल के पत्ते, पत्ते, belpatra, bel
+ASK s-came [story-ask]
+  en: Who came to the pond to drink water?
+  te: చెరువు దగ్గరికి నీళ్ళు తాగడానికి ఎవరు వచ్చారు?
+  hi: तालाब पर पानी पीने कौन आया?
+  answer: deer
+  accept-en: deer, a deer, the deer, mother deer, doe
+  accept-te: జింక, జింకమ్మ, జింక పిల్లలు, jinka
+  accept-hi: हिरनी, हिरन, हिरण, hiran, hirni
+ASK s-why [story-why]
+  en: Why do you think the hunter let the deer go home?
+  te: వేటగాడు జింకని ఇంటికి ఎందుకు వెళ్ళనిచ్చాడు అని నువ్వు అనుకుంటున్నావు?
+  hi: तुम्हें क्या लगता है, शिकारी ने हिरनी को घर क्यों जाने दिया?
+  ideas: he thought of his own children; her little ones were waiting for her; his heart became soft and kind; he felt sorry for her; families should be together; being kind feels good
+CHILD-ASKS s-q-scared
+  q-en: Was the hunter scared, up in the tree all night?
+  q-te: రాత్రంతా చెట్టు మీద వేటగాడికి భయం వేసిందా?
+  q-hi: पूरी रात पेड़ पर शिकारी को डर लगा क्या?
+  a-en: Maybe a little, because it was dark. But he kept busy dropping leaves and thinking kind thoughts, and soon the sun came up, warm and bright.
+  a-te: చీకటిగా ఉంది కదా, కొంచెం భయం వేసి ఉండొచ్చు. కానీ ఆకులు వదులుతూ, మంచి ఆలోచనలు చేస్తూ ఉన్నాడు. కాసేపటికే వెచ్చని, వెలుగైన సూర్యుడు వచ్చేశాడు.
+  a-hi: शायद थोड़ा-सा, क्योंकि अँधेरा था। पर वह पत्ते गिराता रहा और अच्छी बातें सोचता रहा, और जल्दी ही गरम, चमकीला सूरज निकल आया।
+CHILD-ASKS s-q-awake
+  q-en: Do I have to stay awake all night too?
+  q-te: నేను కూడా రాత్రంతా మేలుకుని ఉండాలా?
+  q-hi: क्या मुझे भी पूरी रात जागना है?
+  a-en: No, little ones sleep when they are sleepy. Sleep helps you grow! You can listen to the songs with your family for a while, then snuggle into bed.
+  a-te: అక్కర్లేదు, చిన్నారులు నిద్ర వచ్చినప్పుడు పడుకుంటారు. నిద్ర వల్లే బాగా పెరుగుతాం! కాసేపు కుటుంబంతో పాటలు విని, తర్వాత హాయిగా పడుకో.
+  a-hi: नहीं, छोटे बच्चे नींद आने पर सो जाते हैं। नींद से ही तो बढ़ते हैं! थोड़ी देर परिवार के साथ भजन सुनो, फिर आराम से सो जाओ।
+CHILD-ASKS s-q-bilva
+  q-en: Why does Shiva like bilva leaves?
+  q-te: శివుడికి మారేడు దళాలు అంటే ఎందుకు ఇష్టం?
+  q-hi: भगवान शिव को बेलपत्र क्यों पसंद हैं?
+  a-en: People have offered bilva leaves to Shiva for a very long time. They are fresh, cool and green, with three leaves together. What Shiva loves most is that we give them with love.
+  a-te: చాలా కాలం నుండి శివుడికి మారేడు దళాలు సమర్పిస్తున్నారు. అవి తాజాగా, చల్లగా, పచ్చగా, మూడాకులు కలిసి ఉంటాయి. శివుడికి అన్నిటికంటే ఇష్టం మనం ప్రేమతో ఇవ్వడం.
+  a-hi: बहुत पुराने समय से लोग भगवान शिव को बेलपत्र चढ़ाते आए हैं। ये ताज़े, ठंडे और हरे होते हैं, तीन पत्तियाँ एक साथ। भगवान शिव को सबसे अच्छा लगता है कि हम इन्हें प्यार से देते हैं।
+CONTEXT:
+A gentle retelling of the Shiva Purana story told for Maha Shivaratri. A hunter (named Gurudruha in some versions) has no food at home and goes into the forest. He finds nothing all day; at night he climbs a bilva tree by a pond. To stay awake he drops bilva leaves one by one; without knowing it, they fall on a small Shiva linga hidden below. A mother deer comes to drink and asks to go home first to see her little ones, promising to come back. Thinking of his own children, the hunter's heart softens and he lets her go. He stays awake all night. At sunrise the deer returns with her fawns to keep her promise, and the hunter, now kind, sends them all home happily. Shiva appears, smiling, and blesses him and his family: he stayed awake, offered bilva leaves, and above all his heart became kind. This is why people stay awake on Shivaratri and offer bilva leaves. The value: kindness; a kind heart is the best gift (and keeping promises). Words to use: Shiva (శివుడు / भगवान शिव), bilva leaves (మారేడు దళాలు / बेलपत्र), Shiva linga (శివలింగం / शिवलिंग), deer (జింక / हिरनी), staying awake (జాగరణ / जागरण), kind heart. No animal is ever harmed: never describe aiming, shooting, weapons, blood or the deer being afraid of dying; do not explain why the deer promised to come back. Never call the hunter bad or wicked; he is a worried father who becomes kind. Hunger is mentioned once, softly. Leave out the other deer of longer versions, the snake, ash and anything fierce about Shiva. Families who do not celebrate are welcome.
+
+== REVIEW: Shivaratri fun ==
+ASK r-name [name-it]
+  en: It is white, and grown-ups pour it slowly over the Shiva linga. What is this?
+  te: ఇది తెల్లగా ఉంటుంది, పెద్దవాళ్ళు శివలింగం మీద మెల్లగా పోస్తారు. ఇది ఏమిటి?
+  hi: यह सफ़ेद होता है, और बड़े लोग इसे शिवलिंग पर धीरे से चढ़ाते हैं। यह क्या है?
+  answer: milk
+ASK r-which [which-one]
+  en: Vennela is looking for the Shiva linga. Where is it? Show me!
+  te: వెన్నెల శివలింగం కోసం వెతుకుతోంది. అది ఏది? చూపించు!
+  hi: वेन्नेला शिवलिंग ढूँढ रही है। वह कहाँ है? दिखाओ!
+  answer: shiva-linga
+  options: shiva-linga, fruit-basket, diya
+ASK r-tos [true-or-silly]
+  en: On Shivaratri, we offer bilva leaves to Shiva. True, or silly?
+  te: శివరాత్రికి శివుడికి మారేడు దళాలు సమర్పిస్తాం. నిజమా, లేక సిల్లీనా?
+  hi: शिवरात्रि पर हम भगवान शिव को बेलपत्र चढ़ाते हैं। सच है या सिल्ली बात?
+  answer: yes
+ASK r-tos2 [true-or-silly]
+  en: Surya says that in the story, the hunter fell fast asleep and snored all night. True, or silly?
+  te: సూర్య అంటున్నాడు, కథలో వేటగాడు రాత్రంతా గుర్రు పెట్టి నిద్రపోయాడని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि कहानी में शिकारी पूरी रात खर्राटे लेकर सोता रहा। सच है या सिल्ली बात?
+  answer: silly

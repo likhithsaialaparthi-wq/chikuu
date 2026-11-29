@@ -1,0 +1,97 @@
+# Assets for sounds-and-rhymes. Format: ../README.txt
+
+IMAGE ball
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round coloured ball
+
+IMAGE bus
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a red Indian bus
+
+IMAGE pen
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a blue pen
+
+IMAGE car
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small red car
+
+IMAGE tomato
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one red tomato
+
+IMAGE laddu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: three round yellow laddus on a plate
+
+IMAGE sun
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the bright sun
+
+IMAGE monkey
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a monkey sitting on a branch
+
+IMAGE pineapple
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one pineapple, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE papaya
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one papaya, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE cup
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel or china cup with a handle, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE soap
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bar of soap with a few bubbles, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE tv
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a television showing a cartoon, in an Indian living room, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE pencil
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one yellow pencil with a rubber at the end, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE tea
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small glass of hot Indian chai with a little steam, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE idli
+  kind: card
+  graphic: yes
+  real: yes
+  shows: three white idlis on a steel plate with chutney, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.

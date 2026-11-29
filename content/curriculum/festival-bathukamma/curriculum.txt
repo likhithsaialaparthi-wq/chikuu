@@ -1,0 +1,279 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-bathukamma
+TITLE-EN: Bathukamma: the flower festival
+TITLE-TE: బతుకమ్మ: పూల పండుగ
+TITLE-HI: बतुकम्मा: फूलों का त्योहार
+AGES: 3-8
+AREA: festivals
+MONTHS: sep oct
+DAY: fri
+TRADITION: hindu
+REGION: telangana
+GOAL: The child can say what a bathukamma is, name some of its flowers (tangedu, gunuka, marigold, chamanti, lotus), and say that families sing around it and float it in a lake on Saddula Bathukamma.
+ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Bathukamma runs for nine days before Dussehra. It begins on Mahalaya Amavasya (ఎంగిలి పూల బతుకమ్మ) and ends on Durgashtami with సద్దుల బతుకమ్మ, so it falls in late September or October. The dates move every year with the Telugu calendar: check it each year and teach this on the Friday before it starts.
+  - Bathukamma is the state festival of Telangana. It is mostly a festival of women and girls; everyone is welcome to watch, clap and help pick flowers.
+  - Flowers: తంగేడు (bright yellow, tanner's cassia), గునుగు (soft silvery plumes, often dyed pink, green or purple), బంతి (marigold), చామంతి (chrysanthemum), తామర (lotus). A small Gauramma made of turmeric sits on top.
+  - Water safety: at the lake or pond children stay next to a grown-up and hold hands. Only flowers go into the water, never plastic.
+  - Picking flowers: ask the owner first, pick gently, and leave some for bees and butterflies.
+  - There are several folk stories about the name. Some are sad (a child lost and blessed to live again). We use a gentle telling built on the meaning "come alive, mother"; see the story CONTEXT.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Bathukamma is coming ==
+SAY intro
+  en: Flowers, flowers everywhere. Bathukamma, the flower festival, has come. Shall we go and see?
+  te: ఎటు చూసినా పూలే. పూల పండుగ బతుకమ్మ వచ్చేసింది. వెళ్ళి చూద్దామా?
+  hi: हर तरफ़ फूल ही फूल। फूलों का त्योहार बतुकम्मा आ गया। चलो, देखने चलें?
+KIND cheer
+  en: You looked closely. Every flower has its own colour.
+  te: బాగా చూశావు. ప్రతి పువ్వుకీ తన సొంత రంగు ఉంటుంది.
+  hi: तुमने ध्यान से देखा। हर फूल का अपना रंग होता है।
+KIND retry
+  en: Hmm, let us look again. Look at the shape and the colour.
+  te: హ్మ్, మళ్ళీ చూద్దాం. ఆకారం, రంగు చూడు.
+  hi: हम्म, फिर से देखते हैं। आकार और रंग देखो।
+
+== LESSON 01: What is Bathukamma? ==
+SAY l1-what
+  en: Bathukamma is the flower festival of Telangana. It goes on for nine days before Dussehra, in September or October.
+  te: బతుకమ్మ తెలంగాణ పూల పండుగ. దసరాకి ముందు తొమ్మిది రోజులు జరుగుతుంది, సెప్టెంబర్ లేదా అక్టోబర్‌లో.
+  hi: बतुकम्मा तेलंगाना का फूलों का त्योहार है। यह दशहरे से पहले नौ दिन तक चलता है, सितंबर या अक्टूबर में।
+SAY l1-name
+  en: Bathukamma means "come alive, mother". It is a festival of flowers, water and life.
+  te: బతుకమ్మ అంటే "బతుకు, అమ్మా" అని. ఇది పూలకి, నీళ్ళకి, ప్రాణానికి పండుగ.
+  hi: बतुकम्मा का मतलब है "जी उठो, माँ"। यह फूलों, पानी और जीवन का त्योहार है।
+SAY l1-who
+  en: Women and girls make beautiful flower stacks. They sing and clap together in circles. It is the state festival of Telangana.
+  te: ఆడవాళ్ళు, ఆడపిల్లలు అందమైన పూల బతుకమ్మలు పేరుస్తారు. గుండ్రంగా తిరుగుతూ చప్పట్లు కొడుతూ పాటలు పాడతారు. ఇది తెలంగాణ రాష్ట్ర పండుగ.
+  hi: महिलाएँ और लड़कियाँ फूलों के सुंदर ढेर सजाती हैं। गोल घेरे में घूमकर ताली बजाती और गाती हैं। यह तेलंगाना का राज्य त्योहार है।
+SAY l1-last
+  en: On the last day, Saddula Bathukamma, the flowers are gently floated in a lake or pond.
+  te: చివరి రోజు సద్దుల బతుకమ్మ. ఆ రోజు బతుకమ్మని చెరువులో మెల్లగా వదులుతారు.
+  hi: आख़िरी दिन, सद्दुला बतुकम्मा पर, फूलों को धीरे से झील या तालाब में तैरा देते हैं।
+ITEM bathukamma
+  image: bathukamma
+  en: This is a bathukamma, a stack of flowers. It is wide at the bottom and small at the top, like a temple tower.
+  te: ఇది బతుకమ్మ. కింద వెడల్పుగా, పైన చిన్నగా, గుడి గోపురంలా పూలు పేరుస్తారు.
+  hi: यह बतुकम्मा है, फूलों का ढेर। नीचे चौड़ा और ऊपर छोटा, मंदिर के गोपुरम जैसा।
+  accept-en: bathukamma, batukamma, flowers, flower stack, flower tower
+  accept-te: బతుకమ్మ, బతుకమ్మలు, పూలు, bathukamma, batukamma, poolu
+  accept-hi: बतुकम्मा, फूलों का ढेर, फूल, bathukamma, phool
+ITEM tangedu
+  image: tangedu
+  en: These are tangedu flowers, bright yellow like the sun. They grow by themselves at the edges of fields.
+  te: ఇవి తంగేడు పూలు. సూర్యుడిలా పసుపు పచ్చగా ఉంటాయి. పొలాల గట్ల మీద వాటంతట అవే పెరుగుతాయి.
+  hi: ये तंगेडु के फूल हैं, सूरज जैसे चमकीले पीले। ये खेतों के किनारे अपने आप उगते हैं।
+  accept-en: tangedu, thangedu, tangedu flowers, yellow flowers, flowers
+  accept-te: తంగేడు, తంగేడు పూలు, పసుపు పూలు, పచ్చ పూలు, tangedu, thangedu
+  accept-hi: तंगेडु, पीले फूल, फूल, tangedu, peele phool
+ITEM gunuka
+  image: gunuka
+  en: These are gunuka flowers, soft and fluffy like feathers. Families often colour them pink, green or purple.
+  te: ఇవి గునుగు పూలు. ఈకల్లా మెత్తగా ఉంటాయి. వాటికి గులాబీ, ఆకుపచ్చ, ఊదా రంగులు అద్దుతారు.
+  hi: ये गुनुगु के फूल हैं, पंखों जैसे नरम और रोएँदार। परिवार इन्हें अक्सर गुलाबी, हरे या बैंगनी रंग में रंगते हैं।
+  accept-en: gunuka, gunugu, gunuka flowers, fluffy flowers, flowers
+  accept-te: గునుగు, గునుగు పూలు, గునుక, gunugu, gunuka
+  accept-hi: गुनुगु, गुनुका, फूल, gunugu, gunuka
+ITEM marigold
+  image: marigold
+  en: This is a banti, a marigold. Bright orange and yellow, like a little sun.
+  te: ఇది బంతి పువ్వు. నారింజ, పసుపు రంగుల్లో చిన్న సూర్యుడిలా మెరుస్తుంది.
+  hi: यह गेंदा है, जिसे तेलुगु में बंति कहते हैं। चमकीला नारंगी और पीला, जैसे छोटा सूरज।
+  accept-en: marigold, banti, banti flower, flower
+  accept-te: బంతి, బంతి పువ్వు, బంతి పూలు, banti, banti puvvu
+  accept-hi: गेंदा, गेंदे का फूल, फूल, genda
+ITEM chamanti
+  image: chamanti
+  en: This is a chamanti, a chrysanthemum. It has many, many thin petals.
+  te: ఇది చామంతి పువ్వు. దీనికి సన్నని రేకులు చాలా చాలా ఉంటాయి.
+  hi: यह गुलदाउदी है, जिसे तेलुगु में चामंती कहते हैं। इसकी बहुत सारी पतली-पतली पंखुड़ियाँ होती हैं।
+  accept-en: chamanti, chrysanthemum, mum, flower
+  accept-te: చామంతి, చామంతి పువ్వు, చేమంతి, chamanti, chemanti
+  accept-hi: गुलदाउदी, चामंती, फूल, guldaudi, chamanti
+ITEM lotus
+  image: lotus
+  en: This is a lotus. It grows in ponds. Some families put a lotus on the bathukamma too.
+  te: ఇది తామర పువ్వు. చెరువుల్లో పెరుగుతుంది. కొందరు బతుకమ్మ మీద తామర పువ్వు కూడా పెడతారు.
+  hi: यह कमल है। यह तालाब में उगता है। कुछ परिवार बतुकम्मा पर कमल भी रखते हैं।
+  accept-en: lotus, lotus flower, flower, kamal
+  accept-te: తామర, తామర పువ్వు, కమలం, tamara, kamalam
+  accept-hi: कमल, कमल का फूल, kamal
+ITEM bathukamma-circle
+  image: bathukamma-circle
+  en: See the big circle. Women and girls clap and sing around the bathukammas.
+  te: పెద్ద వృత్తం చూడు. బతుకమ్మల చుట్టూ ఆడవాళ్ళు, ఆడపిల్లలు గుండ్రంగా తిరుగుతూ చప్పట్లు కొడుతూ పాడుతున్నారు.
+  hi: बड़ा घेरा देखो। महिलाएँ और लड़कियाँ बतुकम्मा के चारों ओर ताली बजाकर गा रही हैं।
+  accept-en: circle, singing, clapping, dancing, bathukamma
+  accept-te: బతుకమ్మ ఆట, ఆట, పాట, చప్పట్లు, aata, paata, chappatlu
+  accept-hi: घेरा, गाना, ताली, नाच, ghera, taali, gaana
+ITEM bathukamma-float
+  image: bathukamma-float
+  en: On the last day, the bathukamma floats gently on the lake. Goodbye, bathukamma. See you next year.
+  te: చివరి రోజు బతుకమ్మ చెరువులో మెల్లగా తేలుతూ వెళ్తుంది. పోయిరా బతుకమ్మా, మళ్ళీ రా!
+  hi: आख़िरी दिन बतुकम्मा झील पर धीरे-धीरे तैरती है। विदा बतुकम्मा, अगले साल फिर मिलेंगे।
+  accept-en: lake, pond, water, floating, bathukamma in water
+  accept-te: చెరువు, నీళ్ళు, కొలను, cheruvu, neellu
+  accept-hi: झील, तालाब, पानी, jheel, talaab, paani
+ASK l1-name [name-it]
+  en: Yellow like the sun, growing at the edge of a field. What is this?
+  te: సూర్యుడిలా పసుపు, పొలం గట్టు మీద పెరుగుతాయి. ఇది ఏమిటి?
+  hi: सूरज जैसा पीला, खेत के किनारे उगता है। यह क्या है?
+  answer: tangedu
+ASK l1-which [which-one]
+  en: Which one is the bathukamma, the stack of flowers? Show me.
+  te: బతుకమ్మ ఏది? చూపించు.
+  hi: फूलों का ढेर, बतुकम्मा, कौन-सा है? दिखाओ।
+  answer: bathukamma
+  options: bathukamma, lotus, marigold
+ASK l1-tos [true-or-silly]
+  en: Women and girls clap and sing in a circle around the bathukamma. True, or silly?
+  te: బతుకమ్మ చుట్టూ ఆడవాళ్ళు, ఆడపిల్లలు చప్పట్లు కొడుతూ పాడతారు. నిజమా, లేక సిల్లీనా?
+  hi: महिलाएँ और लड़कियाँ बतुकम्मा के चारों ओर ताली बजाकर गाती हैं। सच है या सिल्ली बात?
+  answer: yes
+
+== LESSON 02: What we do at Bathukamma ==
+SAY l2-pick
+  en: Families pick flowers from the fields and gardens: yellow tangedu, soft gunuka, orange marigolds.
+  te: పొలాల నుండి, తోటల నుండి పూలు కోసుకొస్తారు: పచ్చ తంగేడు, మెత్తటి గునుగు, నారింజ బంతి.
+  hi: परिवार खेतों और बगीचों से फूल चुनते हैं: पीले तंगेडु, नरम गुनुगु, नारंगी गेंदे।
+SAY l2-stack
+  en: Women and girls put the flowers in round rows on a wide plate, big at the bottom, small at the top. A little Gauramma made of turmeric sits on top.
+  te: వెడల్పాటి తాంబాళంలో పూలను గుండ్రంగా వరుసలుగా పేరుస్తారు, కింద పెద్దగా, పైన చిన్నగా. పైన పసుపుతో చేసిన గౌరమ్మని పెడతారు.
+  hi: महिलाएँ और लड़कियाँ एक चौड़ी थाली पर फूलों को गोल-गोल परतों में सजाती हैं, नीचे बड़ा, ऊपर छोटा। सबसे ऊपर हल्दी से बनी छोटी गौरम्मा रखती हैं।
+SAY l2-sing
+  en: In the evening, everyone puts their bathukamma in the middle. They walk in a circle, clap and sing "Bathukamma Bathukamma Uyyalo".
+  te: సాయంత్రం అందరూ బతుకమ్మలను మధ్యలో పెట్టి, చుట్టూ తిరుగుతూ చప్పట్లు కొడుతూ "బతుకమ్మ బతుకమ్మ ఉయ్యాలో" అని పాడతారు.
+  hi: शाम को सब अपनी बतुकम्मा बीच में रखते हैं। घेरे में घूमकर, ताली बजाकर गाते हैं: "बतुकम्मा बतुकम्मा उय्यालो"।
+SAY l2-nine
+  en: For nine evenings they make a bathukamma and play. The first day is called Engili Pula Bathukamma.
+  te: తొమ్మిది రోజులు రోజూ సాయంత్రం బతుకమ్మ పేర్చి ఆడతారు. మొదటి రోజుని ఎంగిలి పూల బతుకమ్మ అంటారు.
+  hi: नौ दिन तक हर शाम बतुकम्मा सजाकर खेलते हैं। पहले दिन को एंगिलि पूला बतुकम्मा कहते हैं।
+SAY l2-float
+  en: On Saddula Bathukamma, families make the biggest one. They float it on the lake and share many kinds of rice dishes, called saddulu.
+  te: సద్దుల బతుకమ్మ రోజు అన్నిటికంటే పెద్ద బతుకమ్మ పేరుస్తారు. చెరువులో వదిలి, రకరకాల సద్దులు అందరితో పంచుకుంటారు.
+  hi: सद्दुला बतुकम्मा के दिन सबसे बड़ी बतुकम्मा बनाते हैं। उसे झील में तैराते हैं और तरह-तरह के चावल, सद्दुलु, सबके साथ बाँटते हैं।
+SAY l2-safety
+  en: Near the water, children stay close to a grown-up and hold hands.
+  te: నీళ్ళ దగ్గర పిల్లలు పెద్దవాళ్ళ చేయి పట్టుకొని దగ్గరగా ఉంటారు.
+  hi: पानी के पास बच्चे किसी बड़े का हाथ पकड़कर पास रहते हैं।
+ASK l2-talk [talk-time]
+  en: Your bathukamma needs flowers. Which ones will you pick?
+  te: నీ బతుకమ్మకి పూలు కావాలి. ఏవి కోస్తావు?
+  hi: तुम्हारी बतुकम्मा में कौन-कौन से फूल लगाएँ? बताओ।
+  ideas: tangedu, gunuka, marigold, chamanti, lotus, roses, any garden flower, many colours, a turmeric Gauramma on top; singing and clapping, going to the lake, sharing saddulu; any family way is welcome, and "we do not celebrate it" is a fine answer too
+ASK l2-find [show-and-find]
+  en: Find one Bathukamma thing at home: a flower, a leaf, a wide plate or some turmeric. Then tell me what you found.
+  te: ఇంట్లో ఒక బతుకమ్మ వస్తువు వెతుకు: ఒక పువ్వు, ఆకు, వెడల్పాటి పళ్ళెం, లేదా పసుపు. తర్వాత ఏం దొరికిందో చెప్పు.
+  hi: घर में बतुकम्मा की एक चीज़ ढूँढो: एक फूल, एक पत्ता, चौड़ी थाली या थोड़ी हल्दी। फिर बताओ, क्या मिला।
+  ideas: a flower, a leaf, a plate, turmeric, a picture of flowers, a pot plant, a new dress; any festival thing the child names
+
+== STORY: fest-bathukamma-come-alive ==
+TITLE-EN: The flowers that said "Come alive"
+TITLE-TE: "బతుకు" అని పాడిన పూలు
+TITLE-HI: "जी उठो" कहने वाले फूल
+AGES: 3-8
+VALUE: caring for nature; flowers, water and life belong together
+SOURCE: Telangana folk tradition
+PAGE 01
+  image: fest-bathukamma-come-alive-p01
+  en: It was Saddula Bathukamma. Harika helped Amma put the flowers in round rows. Yellow, pink, orange, up and up!
+  te: సద్దుల బతుకమ్మ రోజు. హారిక అమ్మతో కలిసి పూలు గుండ్రంగా పేర్చింది. పసుపు, గులాబీ, నారింజ, పైకి పైకి!
+  hi: सद्दुला बतुकम्मा का दिन था। हारिका ने माँ के साथ फूलों को गोल-गोल सजाया। पीले, गुलाबी, नारंगी, ऊपर और ऊपर!
+PAGE 02
+  image: fest-bathukamma-come-alive-p02
+  en: "Amma, what does Bathukamma mean?" asked Harika. Amma smiled. "It means 'come alive, mother'. Listen to an old story."
+  te: "అమ్మా, బతుకమ్మ అంటే ఏంటి?" అని అడిగింది హారిక. అమ్మ నవ్వింది. "బతుకమ్మ అంటే 'బతుకు, అమ్మా' అని. ఒక పాత కథ చెప్తా విను."
+  hi: हारिका ने पूछा, "माँ, बतुकम्मा का मतलब क्या है?" माँ मुस्कुराईं। "इसका मतलब है 'जी उठो, माँ'। सुनो, एक पुरानी कहानी।"
+PAGE 03
+  image: fest-bathukamma-come-alive-p03
+  en: "Long ago, there was a very hot, dry summer. The ponds became small, the fields turned brown, and the flowers were fast asleep."
+  te: "చాలా కాలం క్రితం ఒక ఏడాది ఎండాకాలం చాలా వేడిగా, పొడిగా ఉంది. చెరువులు చిన్నవయ్యాయి, పొలాలు ఎండిపోయాయి, పూలు గాఢ నిద్రలో ఉన్నాయి."
+  hi: "बहुत पहले, एक बार बहुत गरम और सूखी गर्मी पड़ी। तालाब छोटे हो गए, खेत भूरे हो गए, और फूल गहरी नींद में सो गए।"
+PAGE 04
+  image: fest-bathukamma-come-alive-p04
+  en: "Then the rain fell, pitter-patter. A little girl ran outside. Flowers everywhere! Yellow tangedu, soft gunuka, bright marigolds."
+  te: "అప్పుడు టప టప వాన కురిసింది. ఒక చిన్న పాప బయటికి పరిగెత్తింది. ఎటు చూసినా పూలే! పచ్చ తంగేడు, మెత్తటి గునుగు, మెరిసే బంతి."
+  hi: "फिर टप-टप बारिश हुई। एक छोटी बच्ची बाहर दौड़ी। हर तरफ़ फूल ही फूल! पीले तंगेडु, नरम गुनुगु, चमकीले गेंदे।"
+PAGE 05
+  image: fest-bathukamma-come-alive-p05
+  en: "She picked them and made a little tower of flowers. The women gathered around it. They clapped and sang, 'Bathuku, Amma! Come alive, Mother Earth!'"
+  te: "ఆ పాప పూలు కోసి, చిన్న పూల గోపురం పేర్చింది. ఆడవాళ్ళంతా చుట్టూ చేరి, చప్పట్లు కొడుతూ 'బతుకు అమ్మా! భూదేవి అమ్మా, బతుకు!' అని పాడారు."
+  hi: "उसने फूल चुनकर फूलों की एक छोटी मीनार बनाई। महिलाएँ उसके चारों ओर खड़ी हो गईं। ताली बजाकर गाने लगीं, 'जी उठो, माँ! धरती माँ, जी उठो!'"
+PAGE 06
+  image: fest-bathukamma-come-alive-p06
+  en: "Then they gently put the flowers in the pond. Elders say these flowers help keep the water clean. The fish and frogs were happy, and the land came alive again."
+  te: "తర్వాత ఆ పూలను మెల్లగా చెరువులో వదిలారు. ఆ పూలు నీళ్ళను శుభ్రంగా ఉంచుతాయని పెద్దలు చెప్తారు. చేపలు, కప్పలు సంతోషించాయి. నేల మళ్ళీ పచ్చగా బతికింది."
+  hi: "फिर उन्होंने फूलों को धीरे से तालाब में रख दिया। बड़े कहते हैं कि ये फूल पानी को साफ़ रखने में मदद करते हैं। मछलियाँ और मेंढक खुश हो गए, और धरती फिर से जी उठी।"
+PAGE 07
+  image: fest-bathukamma-come-alive-p07
+  en: That evening, Harika and her friends clapped and sang "Bathukamma Bathukamma Uyyalo". Then, holding Amma's hand, Harika floated their bathukamma on the lake. "Stay green, everything! See you next year!"
+  te: ఆ సాయంత్రం హారిక, తన స్నేహితులు చప్పట్లు కొడుతూ "బతుకమ్మ బతుకమ్మ ఉయ్యాలో" అని పాడారు. తర్వాత అమ్మ చేయి పట్టుకొని హారిక బతుకమ్మని చెరువులో వదిలింది. "అన్నీ పచ్చగా బతకాలి! వచ్చే ఏడాది మళ్ళీ కలుద్దాం!"
+  hi: उस शाम हारिका और उसकी सहेलियों ने ताली बजाकर गाया, "बतुकम्मा बतुकम्मा उय्यालो"। फिर माँ का हाथ पकड़कर हारिका ने बतुकम्मा को झील में तैरा दिया। "सब कुछ हरा-भरा रहे! अगले साल फिर मिलेंगे!"
+ASK s-colour [story-ask]
+  en: What colour are the tangedu flowers?
+  te: తంగేడు పూలు ఏ రంగులో ఉంటాయి?
+  hi: तंगेडु के फूल किस रंग के होते हैं?
+  answer: yellow
+  accept-en: yellow, golden, yellow colour, gold
+  accept-te: పసుపు, పసుపు పచ్చ, పచ్చ, pasupu, pacha
+  accept-hi: पीला, पीले, सुनहरा, peela, peele
+ASK s-pond [story-ask]
+  en: Where did they put the flowers at the end?
+  te: చివరికి పూలను ఎక్కడ వదిలారు?
+  hi: आख़िर में फूलों को कहाँ रखा?
+  answer: pond
+  accept-en: pond, lake, water, in the pond, in the lake
+  accept-te: చెరువు, చెరువులో, నీళ్ళలో, కొలను, cheruvu, neellu
+  accept-hi: तालाब, झील, पानी, पानी में, talaab, jheel, paani
+ASK s-why [story-why]
+  en: Why do you think people sing "come alive" to the flowers and the water?
+  te: పూలకి, నీళ్ళకి "బతుకు" అని ఎందుకు పాడతారు అని నువ్వు అనుకుంటున్నావు?
+  hi: तुम्हें क्या लगता है, लोग फूलों और पानी के लिए "जी उठो" क्यों गाते हैं?
+  ideas: after the rain everything grows again; to say thank you to nature; the flowers keep the water clean; to wish good life and health to everyone; fish, frogs and plants need water; singing together makes everyone happy
+CHILD-ASKS s-q-sink
+  q-en: Does the bathukamma sink in the water?
+  q-te: బతుకమ్మ నీళ్ళలో మునిగిపోతుందా?
+  q-hi: क्या बतुकम्मा पानी में डूब जाती है?
+  a-en: Not at once! Flowers are light, so it floats for a while. Slowly the flowers get wet, and over many days they go back to nature.
+  a-te: వెంటనే మునగదు! పూలు తేలికగా ఉంటాయి కాబట్టి కాసేపు తేలుతుంది. మెల్లమెల్లగా తడిసి, కొన్ని రోజులకి ప్రకృతిలో కలిసిపోతాయి.
+  a-hi: तुरंत नहीं! फूल हल्के होते हैं, इसलिए वह कुछ देर तैरती है। धीरे-धीरे फूल भीगते हैं और कई दिनों में प्रकृति में मिल जाते हैं।
+CHILD-ASKS s-q-water
+  q-en: Why do we put the flowers in the water?
+  q-te: పూలను నీళ్ళలో ఎందుకు వదులుతాం?
+  q-hi: फूलों को पानी में क्यों छोड़ते हैं?
+  a-en: It is a way to say thank you to the water that gives us life. Elders say these flowers help keep the pond clean. Only flowers go in, never plastic!
+  a-te: మనకి ప్రాణం ఇచ్చే నీళ్ళకి థ్యాంక్యూ చెప్పే పద్ధతి ఇది. ఈ పూలు చెరువుని శుభ్రంగా ఉంచుతాయని పెద్దలు చెప్తారు. నీళ్ళలోకి పూలు మాత్రమే, ప్లాస్టిక్ అసలు వద్దు!
+  a-hi: यह हमें जीवन देने वाले पानी को धन्यवाद कहने का तरीका है। बड़े कहते हैं कि ये फूल तालाब को साफ़ रखते हैं। पानी में सिर्फ़ फूल, प्लास्टिक कभी नहीं!
+CHILD-ASKS s-q-pick
+  q-en: Can I pick flowers from anywhere?
+  q-te: ఎక్కడి నుండైనా పూలు కోసుకోవచ్చా?
+  q-hi: मैं कहीं से भी फूल तोड़ लूँ?
+  a-en: First ask the person whose garden it is. Pick gently, and leave some flowers for the bees and butterflies!
+  a-te: ముందు తోట ఎవరిదో వాళ్ళని అడుగు. మెల్లగా కోయి, తేనెటీగలకి, సీతాకోకచిలుకలకి కొన్ని పూలు వదిలెయ్!
+  a-hi: पहले बगीचे वाले से पूछो। धीरे से तोड़ो, और मधुमक्खियों और तितलियों के लिए कुछ फूल छोड़ दो!
+CONTEXT:
+Harika, a little girl in Telangana, helps her mother (Amma) stack flowers for Saddula Bathukamma and asks what "Bathukamma" means. Amma says it means "come alive, mother" and tells an old story: long ago, after a very hot, dry summer, the ponds were small, the fields brown and the flowers asleep. When the rain came, a little girl ran out to find flowers everywhere (tangedu, gunuka, marigolds), picked them and stacked them into a little tower. The women gathered round, clapped and sang "Bathuku, Amma! Come alive, Mother Earth!", then gently put the flowers in the pond; elders say these flowers help keep the water clean, and the fish, frogs and land came alive again. That evening Harika and her friends sing "Bathukamma Bathukamma Uyyalo" and, holding Amma's hand, float their bathukamma on the lake. Version note: Telangana has several folk stories about the name Bathukamma; well-known ones tell of a king's daughter born after great loss, or a girl who died and was blessed to live again, which are too sad for this age. We chose a gentle telling built only on the meaning of the name (come alive) and on the festival's link between rain, flowers and water; it is our own telling of the folk tradition, not a scripture story. The value is caring for nature and seeing that flowers, water and life belong together. Words to use: bathukamma (బతుకమ్మ / बतुकम्मा), flowers (పూలు / फूल), tangedu, gunuka, marigold (బంతి / गेंदा), pond or lake (చెరువు / तालाब), come alive (బతుకు / जी उठो), Uyyalo. Topics to avoid: death, a lost or dying child, war or kings fighting, drowning or danger in water (only "hold a grown-up's hand near water"), plastic or pollution in a frightening way.
+
+== REVIEW: Bathukamma fun ==
+ASK r-name [name-it]
+  en: Orange and yellow, and Amma makes garlands with it. What is this?
+  te: నారింజ, పసుపు రంగుల్లో ఉంటుంది, అమ్మ మాలలు కడుతుంది. ఇది ఏమిటి?
+  hi: नारंगी-पीला, माँ इससे माला बनाती है। यह क्या है?
+  answer: marigold
+ASK r-which [which-one]
+  en: Where are the soft, fluffy gunuka flowers? Show me!
+  te: మెత్తటి గునుగు పూలు ఏవి? చూపించు!
+  hi: नरम, रोएँदार गुनुगु के फूल कहाँ हैं? दिखाओ!
+  answer: gunuka
+  options: gunuka, lotus, chamanti
+ASK r-tos [true-or-silly]
+  en: On Saddula Bathukamma, the flowers float on the lake. True, or silly?
+  te: సద్దుల బతుకమ్మ రోజు పూలు చెరువులో తేలుతాయి. నిజమా, లేక సిల్లీనా?
+  hi: सद्दुला बतुकम्मा के दिन फूल झील पर तैरते हैं। सच है या सिल्ली बात?
+  answer: yes
+ASK r-tos2 [true-or-silly]
+  en: Surya says we make a bathukamma out of stones. True, or silly?
+  te: సూర్య అంటున్నాడు, బతుకమ్మని రాళ్ళతో పేరుస్తాం అని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि बतुकम्मा पत्थरों से बनाते हैं। सच है या सिल्ली बात?
+  answer: silly

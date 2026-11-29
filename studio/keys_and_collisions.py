@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent          # chikuu/
 CONTENT = ROOT / "content"
-LANGS = ("te", "hi")
+LANGS = ("te", "hi", "kn")
 
 # Internal markers for the vowel LETTERS ఐ/ऐ and ఔ/औ (7.3). The key turns them into e / o (7.4 step 4);
 # a Latin "ai" typed or heard as two letters is never merged.
@@ -70,6 +70,23 @@ _VISARGA = {"ః", "ः"}
 _NUKTA = "़"
 _ZW = {"‌", "‍"}
 
+# Kannada (U+0C80-U+0CFF) is laid out in parallel with Telugu (U+0C00-U+0C7F): a Kannada character maps to
+# its Telugu counterpart at code point - 0x80, and the Telugu rules above apply. Exceptions:
+#   ೞ (LLLA, old letter)        -> ళ (l)        Telugu U+0C5E is unassigned
+#   ೝ (NAKAARA POLLU, final n)  -> న్ (n)       Telugu U+0C5D is not in the tables
+#   ಀ (spacing candrabindu)     -> ఁ             U+0C00 is a different (combining) sign
+#   ೳ (anusvara above right)    -> ం (anusvara)
+#   ಼ (nukta), ೱ ೲ (jihvamuliya, upadhmaniya) are dropped.
+# The phone's Dart transliteration must apply the same mapping.
+_KN_TO_TE = {cp: cp - 0x80 for cp in range(0x0C80, 0x0D00)}
+_KN_TO_TE.update({0x0CDE: "ళ", 0x0CDD: "న్", 0x0C80: "ఁ", 0x0CF3: "ం",
+                  0x0CBC: None, 0x0CF1: None, 0x0CF2: None})
+
+
+def kannada_to_telugu(text: str) -> str:
+    """Map Kannada letters to the parallel Telugu letters (other text unchanged)."""
+    return text.translate(_KN_TO_TE)
+
 
 def normalise(text: str) -> str:
     """7.2 step 1: NFC, lower case, strip punctuation, symbols and digits, collapse spaces."""
@@ -89,6 +106,7 @@ def normalise(text: str) -> str:
 def _segments(token: str):
     """Split one token into segments: ('C', roman, vowel, inherent) consonant, ('V', vowel) vowel letter,
     ('N', 'n'|'m') nasal, ('L', ch) Latin letter."""
+    token = kannada_to_telugu(token)
     segs = []
     i, n = 0, len(token)
     while i < n:
@@ -322,7 +340,7 @@ def read_list(p: Path) -> list[str]:
 def fill_word_keys(words: list[dict]) -> None:
     for w in words:
         union = []
-        for lang in ("te", "hi", "en"):
+        for lang in ("te", "hi", "en", "kn"):
             if lang not in w:
                 continue
             ks = word_lang_keys(w, lang)
@@ -336,8 +354,8 @@ def fill_word_keys(words: list[dict]) -> None:
 def collisions(words: list[dict], strict: bool = False) -> tuple[list[str], list[str]]:
     """7.6 collision check. Returns (failures, warnings).
 
-    Keys are compared per session language (te, hi, en): a session matches the target's aliases in its
-    own language only, so Telugu, Hindi and English alias sets never meet. English heard in a te/hi
+    Keys are compared per session language (te, hi, en, kn): a session matches the target's aliases in its
+    own language only, so Telugu, Hindi, Kannada and English alias sets never meet. English heard in a te/hi
     session is covered by the English-in-script aliases (ఎలిఫెంట్, एलीफेंट). `allowed` uses the longer
     key's length, because either key can be the target's alias.
     - d <= allowed      → FAIL: saying one word could be ACCEPTED (medium) as the other.
@@ -346,7 +364,7 @@ def collisions(words: list[dict], strict: bool = False) -> tuple[list[str], list
     """
     fails, warns = [], []
     seen = set()
-    for lang in ("te", "hi", "en"):
+    for lang in ("te", "hi", "en", "kn"):
         sets = {w["id"]: w.get(lang, {}).get("keys", []) for w in words}
         for a, b in itertools.combinations(words, 2):
             for ka in sets[a["id"]]:

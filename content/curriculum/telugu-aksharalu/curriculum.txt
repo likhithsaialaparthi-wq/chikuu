@@ -1,0 +1,2777 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: telugu-aksharalu
+TITLE-EN: Telugu letters: achulu, hallulu and guninthalu
+TITLE-TE: తెలుగు అక్షరాలు: అచ్చులు, హల్లులు, గుణింతాలు
+TITLE-HI: तेलुगु वर्णमाला: स्वर, व्यंजन और मात्राएँ
+AGES: 4-7
+AREA: literacy
+MONTHS: all
+DAY: thu
+TRADITION: all
+REGION: all
+GOAL: The child knows the Telugu vowels and common consonants with a friend word each, the vowel signs on ka, and can read a few 2-3 letter words.
+ACTIVITIES: listen-repeat which-one sound-hunt trace-it letter-picture first-sound read-aloud
+TEACHER NOTES:
+  - Order: achulu (15), then common hallulu in school order, then guninthalu with క as the model, then simple words.
+  - One letter per lesson for vowels and the first consonants; later consonants come in small groups of 2-3. A review follows each group.
+  - Each letter has a friend word with a picture (అ - అమ్మ, ఆ - ఆవు, ఇ - ఇల్లు). The en line explains in English and the hi line in Hindi, so a child from a Hindi home can follow.
+  - Left out for now (rare at this age): ఙ, ఞ, ఠ, ఢ, ఱ. Teach them later from the school book.
+  - అః, ణ, థ and ళ do not start everyday words: అః is said alone; ణ, థ, ళ are heard inside బాణం, రథం, తాళం.
+  - Ages 4-5: letter, friend word and listen-repeat. Ages 5-7: add trace-it, sound-hunt, first-sound and read-aloud.
+  - Picture options in which-one / sound-hunt are image ids from this folder.
+
+== LESSON 00: Hello letters ==
+SAY intro
+  en: Letter game time. Each Telugu letter has a friend word waiting on the TV.
+  te: అక్షరాల ఆట సమయం. ప్రతి తెలుగు అక్షరానికి టీవీలో ఒక స్నేహిత పదం ఎదురుచూస్తోంది.
+  hi: अक्षरों के खेल का समय। हर तेलुगु अक्षर का एक दोस्त शब्द टीवी पर इंतज़ार कर रहा है।
+SAY vowels
+  en: First come the vowels, achulu: a, aa, i, ee. We meet them one by one.
+  te: ముందు అచ్చులు: అ, ఆ, ఇ, ఈ. ఒక్కొక్కటిగా కలుద్దాం.
+  hi: पहले स्वर आते हैं: अ, आ, इ, ई। एक-एक करके मिलेंगे।
+KIND cheer-00
+  en: Vennela is smiling. You are ready for the first letter.
+  te: వెన్నెల నవ్వుతోంది. మొదటి అక్షరానికి నువ్వు సిద్ధం.
+  hi: वेन्नेला मुस्कुरा रही है। तुम पहले अक्षर के लिए तैयार हो।
+KIND retry-00
+  en: Let us hear it once more, slowly. Listen to how it starts.
+  te: మళ్ళీ ఒకసారి మెల్లగా వినిపిద్దాం. ఎలా మొదలవుతుందో విను.
+  hi: एक बार और धीरे से सुनते हैं। देखो यह कैसे शुरू होता है।
+
+== LESSON 01: అ ==
+SAY start-01
+  en: A new letter is waiting on the TV: 'a'. Let us look at it.
+  te: టీవీలో కొత్త అక్షరం ఉంది: 'అ'. చూద్దాం.
+  hi: टीवी पर नया अक्षर आया है: 'अ'। चलो देखें।
+ITEM letter-a
+  image: te-letter-a
+  en: This is the Telugu letter 'a', as in amma. Say it: 'a'!
+  te: ఇది 'అ'. నాతో కలిసి చెప్పు: అ!
+  hi: यह तेलुगु का अक्षर 'अ' है। 'अम्मा' इसी से शुरू होता है। बोलो: अ!
+  accept-en: a
+  accept-te: అ, a
+  accept-hi: अ, a
+ITEM mother
+  image: mother
+  en: A for amma. Amma means mother!
+  te: అ - అమ్మ. అ, అ, అమ్మ!
+  hi: अ से अम्मा। अम्मा मतलब माँ!
+  accept-en: amma, mother
+  accept-te: అమ్మ, amma
+  accept-hi: अम्मा, amma, माँ
+ASK a-say [listen-repeat]
+  en: Your turn. Say 'a' two times, nice and slow.
+  te: నీ వంతు. అ రెండుసార్లు మెల్లగా చెప్పు.
+  hi: तुम्हारी बारी। अ दो बार धीरे से बोलो।
+  answer: letter-a
+ASK a-which [which-one]
+  en: Which of these is 'a'? Look at the shapes.
+  te: వీటిలో 'అ' ఏది? ఆకారాలు చూడు.
+  hi: इनमें 'अ' कौन सा है? आकार देखो।
+  answer: te-letter-a
+  options: te-letter-a, te-letter-aa, te-letter-i
+ASK a-hunt [sound-hunt]
+  en: Which picture's name begins with 'a'?
+  te: ఏ బొమ్మ పేరు 'అ' తో మొదలవుతుంది?
+  hi: किस तस्वीर का नाम 'अ' से शुरू होता है?
+  answer: mother
+  options: mother, mouse, clay-pot
+ASK a-trace [trace-it]
+  en: Put your finger on the phone and draw 'a' slowly.
+  te: ఫోన్ మీద వేలు పెట్టి 'అ' మెల్లగా రాయి.
+  hi: फ़ोन पर उँगली रखो और 'अ' धीरे से बनाओ।
+KIND cheer-01
+  en: You said 'a' clearly. Your voice filled the whole room.
+  te: 'అ' స్పష్టంగా చెప్పావు. నీ గొంతు గది అంతా వినిపించింది.
+  hi: तुमने 'अ' साफ़ बोला। तुम्हारी आवाज़ पूरे कमरे में गूँजी।
+KIND retry-01
+  en: Almost. Listen to the sound of 'a', then look again.
+  te: దాదాపు వచ్చింది. 'అ' శబ్దం విని, మళ్ళీ చూడు.
+  hi: बस थोड़ा सा। 'अ' की आवाज़ सुनो, फिर से देखो।
+
+== LESSON 02: ఆ ==
+SAY start-02
+  en: Here comes 'aa'. Have a good look at its shape.
+  te: ఇదిగో 'ఆ'. దాని ఆకారం బాగా చూడు.
+  hi: यह रहा 'आ'। इसका आकार ध्यान से देखो।
+ITEM letter-aa
+  image: te-letter-aa
+  en: This is the Telugu letter 'aa', as in aavu. Say it: 'aa'!
+  te: ఇది 'ఆ'. నాతో కలిసి చెప్పు: ఆ!
+  hi: यह तेलुगु का अक्षर 'आ' है। 'आवु' इसी से शुरू होता है। बोलो: आ!
+  accept-en: aa
+  accept-te: ఆ, aa
+  accept-hi: आ, aa
+ITEM cow
+  image: cow
+  en: Aa for aavu. Aavu means cow!
+  te: ఆ - ఆవు. ఆ, ఆ, ఆవు!
+  hi: आ से आवु। आवु मतलब गाय!
+  accept-en: aavu, cow
+  accept-te: ఆవు, aavu
+  accept-hi: आवु, aavu, गाय
+ASK aa-say [listen-repeat]
+  en: Slowly with me now: 'aa', 'aa'.
+  te: ఇప్పుడు నాతో మెల్లగా: ఆ, ఆ.
+  hi: अब मेरे साथ धीरे से: आ, आ।
+  answer: letter-aa
+ASK aa-which [which-one]
+  en: One of these letters is 'aa'. Can you spot it?
+  te: ఈ అక్షరాల్లో ఒకటి 'ఆ'. కనిపెట్టగలవా?
+  hi: इन अक्षरों में एक 'आ' है। पहचानो।
+  answer: te-letter-aa
+  options: te-letter-aa, te-letter-a, te-letter-i
+ASK aa-hunt [sound-hunt]
+  en: Look at the pictures. Which one begins with 'aa'?
+  te: బొమ్మలు చూడు. వీటిలో ఏది 'ఆ' తో మొదలవుతుంది?
+  hi: तस्वीरें देखो। कौन सी तेलुगु के 'आ' से शुरू होती है?
+  answer: cow
+  options: elephant, frog, cow
+ASK aa-trace [trace-it]
+  en: Time to write 'aa'. Use your finger on the phone.
+  te: 'ఆ' రాద్దాం. ఫోన్ మీద నీ వేలితో రాయి.
+  hi: 'आ' लिखने का समय। फ़ोन पर उँगली से बनाओ।
+KIND cheer-02
+  en: Vennela is smiling. You know 'aa' now.
+  te: వెన్నెల నవ్వుతోంది. నీకు ఇప్పుడు 'ఆ' తెలుసు.
+  hi: वेन्नेला मुस्कुरा रही है। अब तुम्हें 'आ' आता है।
+KIND retry-02
+  en: Hmm, let us look again. 'aa' has its own shape.
+  te: హ్మ్, మళ్ళీ చూద్దాం. 'ఆ' కి దాని సొంత ఆకారం ఉంది.
+  hi: हम्म, फिर देखते हैं। 'आ' का अपना आकार है।
+
+== LESSON 03: ఇ ==
+SAY start-03
+  en: Meet a new letter today: 'i'. Shall we see it?
+  te: ఈ రోజు ఒక కొత్త అక్షరం: 'ఇ'. చూద్దామా?
+  hi: आज एक नया अक्षर: 'इ'। देखें?
+ITEM letter-i
+  image: te-letter-i
+  en: This is the Telugu letter 'i', as in illu. Say it: 'i'!
+  te: ఇది 'ఇ'. నాతో కలిసి చెప్పు: ఇ!
+  hi: यह तेलुगु का अक्षर 'इ' है। 'इल्लु' इसी से शुरू होता है। बोलो: इ!
+  accept-en: i
+  accept-te: ఇ, i
+  accept-hi: इ, i
+ITEM house
+  image: house
+  en: I for illu. Illu means house!
+  te: ఇ - ఇల్లు. ఇ, ఇ, ఇల్లు!
+  hi: इ से इल्लु। इल्लु मतलब घर!
+  accept-en: illu, house
+  accept-te: ఇల్లు, illu
+  accept-hi: इल्लु, illu, घर
+ASK i-say [listen-repeat]
+  en: Say 'i' out loud. Make the sound long and clear.
+  te: ఇ గట్టిగా చెప్పు. శబ్దం పొడవుగా, స్పష్టంగా.
+  hi: इ ज़ोर से बोलो। आवाज़ लंबी और साफ़ रखो।
+  answer: letter-i
+ASK i-which [which-one]
+  en: Here are some letters on the TV. Which one is 'i'?
+  te: టీవీలో ఈ అక్షరాలు చూడు. 'ఇ' ఏది?
+  hi: टीवी पर ये अक्षर देखो। 'इ' कौन सा है?
+  answer: te-letter-i
+  options: te-letter-i, te-letter-aa, te-letter-ii
+ASK i-hunt [sound-hunt]
+  en: One picture starts with 'i'. Which one?
+  te: ఒక బొమ్మ 'ఇ' తో మొదలవుతుంది. ఏది?
+  hi: एक तस्वीर 'इ' से शुरू होती है। कौन सी?
+  answer: house
+  options: egg, house, hand
+ASK i-trace [trace-it]
+  en: Draw 'i' on the phone. Follow its curves, step by step.
+  te: ఫోన్ మీద 'ఇ' రాయి. వంపులు చూసుకుంటూ, ఒక్కొక్కటిగా.
+  hi: फ़ोन पर 'इ' बनाओ। मोड़ों को देखते हुए, एक-एक करके।
+KIND cheer-03
+  en: Surya wants to know how you spotted 'i' so fast.
+  te: 'ఇ' ని అంత త్వరగా ఎలా కనిపెట్టావో సూర్యకి తెలుసుకోవాలని ఉంది.
+  hi: सूर्या जानना चाहता है कि तुमने 'इ' इतनी जल्दी कैसे पहचाना।
+KIND retry-03
+  en: Say 'i' slowly with me, then look at the pictures again.
+  te: 'ఇ' నాతో కలిసి మెల్లగా చెప్పు, తర్వాత బొమ్మలు మళ్ళీ చూడు.
+  hi: 'इ' मेरे साथ धीरे बोलो, फिर तस्वीरें दोबारा देखो।
+
+== LESSON 04: ఈ ==
+SAY start-04
+  en: The TV shows a new letter now. It is 'ee'.
+  te: టీవీలో ఇప్పుడు కొత్త అక్షరం కనిపిస్తోంది. అది 'ఈ'.
+  hi: टीवी पर अब नया अक्षर दिख रहा है। यह 'ई' है।
+ITEM letter-ii
+  image: te-letter-ii
+  en: This is the Telugu letter 'ee', as in eega. Say it: 'ee'!
+  te: ఇది 'ఈ'. నాతో కలిసి చెప్పు: ఈ!
+  hi: यह तेलुगु का अक्षर 'ई' है। 'ईगा' इसी से शुरू होता है। बोलो: ई!
+  accept-en: ee, ii
+  accept-te: ఈ, ii, ee
+  accept-hi: ई, ii, ee
+ITEM housefly
+  image: housefly
+  en: Ee for eega. Eega means housefly!
+  te: ఈ - ఈగ. ఈ, ఈ, ఈగ!
+  hi: ई से ईगा। ईगा मतलब मक्खी!
+  accept-en: eega, housefly
+  accept-te: ఈగ, eega
+  accept-hi: ईगा, eega, मक्खी
+ASK ii-say [listen-repeat]
+  en: Listen, then say it: 'ee', 'ee'. Slowly, like a song.
+  te: విను, తర్వాత చెప్పు: ఈ, ఈ. పాటలా మెల్లగా.
+  hi: सुनो, फिर बोलो: ई, ई। गाने की तरह धीरे-धीरे।
+  answer: letter-ii
+ASK ii-which [which-one]
+  en: Find 'ee' among these letters.
+  te: ఈ అక్షరాల మధ్యలో 'ఈ' వెతుకు.
+  hi: इन अक्षरों में 'ई' ढूँढो।
+  answer: te-letter-ii
+  options: te-letter-ii, te-letter-i, te-letter-u
+ASK ii-hunt [sound-hunt]
+  en: Listen for 'ee' at the start. Which picture is it?
+  te: మొదట 'ఈ' వినపడాలి. ఏ బొమ్మ?
+  hi: शुरू में 'ई' सुनाई देना चाहिए। कौन सी तस्वीर?
+  answer: housefly
+  options: housefly, camel, fish
+ASK ii-trace [trace-it]
+  en: Your finger is the pencil now. Draw 'ee' on the phone.
+  te: ఇప్పుడు నీ వేలే పెన్సిల్. ఫోన్ మీద 'ఈ' రాయి.
+  hi: अब तुम्हारी उँगली ही पेंसिल है। फ़ोन पर 'ई' बनाओ।
+KIND cheer-04
+  en: Your Telugu letter box has 'ee' in it now.
+  te: నీ తెలుగు అక్షరాల పెట్టెలో ఇప్పుడు 'ఈ' ఉంది.
+  hi: तुम्हारे तेलुगु अक्षरों के डिब्बे में अब 'ई' भी है।
+KIND retry-04
+  en: Close your eyes and listen: 'ee'. Now open them and look.
+  te: కళ్ళు మూసుకుని విను: 'ఈ'. ఇప్పుడు తెరిచి, చూడు.
+  hi: आँखें बंद करके सुनो: 'ई'। अब खोलो और देखो।
+
+== REVIEW: అ to ఈ ==
+SAY review-intro-r1
+  en: Let us see which letters stayed with you. I say one, you give its friend word.
+  te: ఏ అక్షరాలు నీ దగ్గర నిలిచాయో చూద్దాం. నేను ఒకటి చెప్తా, నువ్వు దాని స్నేహిత పదం చెప్పు.
+  hi: देखें कौन से अक्षर तुम्हें याद रहे। मैं एक बताऊँ, तुम उसका दोस्त शब्द बताओ।
+ASK review-a [letter-picture]
+  en: 'A' for...? Think of the friend word.
+  te: అ - ...? స్నేహిత పదం గుర్తు తెచ్చుకో.
+  hi: अ से...? दोस्त शब्द याद करो।
+  answer: mother
+ASK review-aa [letter-picture]
+  en: Which friend word starts with 'Aa'?
+  te: ఆ తో మొదలయ్యే స్నేహిత పదం ఏది?
+  hi: आ से कौन सा दोस्त शब्द शुरू होता है?
+  answer: cow
+ASK review-i [letter-picture]
+  en: I say 'I'. You say its friend word.
+  te: నేను ఇ అంటాను. నువ్వు దాని పదం చెప్పు.
+  hi: मैं इ बोलूँ, तुम उसका शब्द बताओ।
+  answer: house
+ASK review-ii [letter-picture]
+  en: 'Ee' starts a friend word. Which one?
+  te: ఈ తో ఒక స్నేహిత పదం మొదలవుతుంది. ఏది?
+  hi: ई से एक दोस्त शब्द शुरू होता है। कौन सा?
+  answer: housefly
+KIND cheer-r1
+  en: Vennela is nodding. You remembered letter after letter.
+  te: వెన్నెల తల ఊపుతోంది. అక్షరం తర్వాత అక్షరం గుర్తుపెట్టుకున్నావు.
+  hi: वेन्नेला सिर हिला रही है। तुम्हें अक्षर-अक्षर याद रहा।
+KIND retry-r1
+  en: Hmm, let us look again. Say the friend word slowly, then find its first sound.
+  te: హ్మ్, మళ్ళీ చూద్దాం. స్నేహిత పదం మెల్లగా చెప్పి, మొదటి శబ్దం పట్టుకో.
+  hi: हम्म, फिर देखते हैं। दोस्त शब्द धीरे बोलो, फिर उसकी पहली आवाज़ पकड़ो।
+
+== LESSON 05: ఉ ==
+SAY start-05
+  en: A new letter is waiting on the TV: 'u'. Let us look at it.
+  te: టీవీలో కొత్త అక్షరం ఉంది: 'ఉ'. చూద్దాం.
+  hi: टीवी पर नया अक्षर आया है: 'उ'। चलो देखें।
+ITEM letter-u
+  image: te-letter-u
+  en: This is the Telugu letter 'u', as in udutha. Say it: 'u'!
+  te: ఇది 'ఉ'. నాతో కలిసి చెప్పు: ఉ!
+  hi: यह तेलुगु का अक्षर 'उ' है। 'उडुता' इसी से शुरू होता है। बोलो: उ!
+  accept-en: u
+  accept-te: ఉ, u
+  accept-hi: उ, u
+ITEM squirrel
+  image: squirrel
+  en: U for udutha. Udutha means squirrel!
+  te: ఉ - ఉడుత. ఉ, ఉ, ఉడుత!
+  hi: उ से उडुता। उडुता मतलब गिलहरी!
+  accept-en: udutha, squirrel
+  accept-te: ఉడుత, udutha
+  accept-hi: उडुता, udutha, गिलहरी
+ASK u-say [listen-repeat]
+  en: Your turn. Say 'u' two times, nice and slow.
+  te: నీ వంతు. ఉ రెండుసార్లు మెల్లగా చెప్పు.
+  hi: तुम्हारी बारी। उ दो बार धीरे से बोलो।
+  answer: letter-u
+ASK u-which [which-one]
+  en: Which of these is 'u'? Look at the shapes.
+  te: వీటిలో 'ఉ' ఏది? ఆకారాలు చూడు.
+  hi: इनमें 'उ' कौन सा है? आकार देखो।
+  answer: te-letter-u
+  options: te-letter-ii, te-letter-uu, te-letter-u
+ASK u-hunt [sound-hunt]
+  en: Which picture's name begins with 'u'?
+  te: ఏ బొమ్మ పేరు 'ఉ' తో మొదలవుతుంది?
+  hi: किस तस्वीर का नाम 'उ' से शुरू होता है?
+  answer: squirrel
+  options: ship, deer, squirrel
+ASK u-trace [trace-it]
+  en: Put your finger on the phone and draw 'u' slowly.
+  te: ఫోన్ మీద వేలు పెట్టి 'ఉ' మెల్లగా రాయి.
+  hi: फ़ोन पर उँगली रखो और 'उ' धीरे से बनाओ।
+KIND cheer-05
+  en: Clap, clap. Thatha will love hearing 'u'.
+  te: చప్పట్లు. 'ఉ' వింటే తాతయ్య చాలా సంతోషిస్తాడు.
+  hi: ताली बजाओ। 'उ' सुनकर दादाजी बहुत खुश होंगे।
+KIND retry-05
+  en: Take your time. First the friend word, then its first sound.
+  te: తొందర లేదు. ముందు స్నేహిత పదం, తర్వాత దాని మొదటి శబ్దం.
+  hi: जल्दी नहीं है। पहले दोस्त शब्द, फिर उसकी पहली आवाज़।
+
+== LESSON 06: ఊ ==
+SAY start-06
+  en: Here comes 'oo'. Have a good look at its shape.
+  te: ఇదిగో 'ఊ'. దాని ఆకారం బాగా చూడు.
+  hi: यह रहा 'ऊ'। इसका आकार ध्यान से देखो।
+ITEM letter-uu
+  image: te-letter-uu
+  en: This is the Telugu letter 'oo', as in ooyala. Say it: 'oo'!
+  te: ఇది 'ఊ'. నాతో కలిసి చెప్పు: ఊ!
+  hi: यह तेलुगु का अक्षर 'ऊ' है। 'ऊयला' इसी से शुरू होता है। बोलो: ऊ!
+  accept-en: oo, uu
+  accept-te: ఊ, uu, oo
+  accept-hi: ऊ, uu, oo
+ITEM swing
+  image: swing
+  en: Oo for ooyala. Ooyala means swing!
+  te: ఊ - ఊయల. ఊ, ఊ, ఊయల!
+  hi: ऊ से ऊयला। ऊयला मतलब झूला!
+  accept-en: ooyala, swing
+  accept-te: ఊయల, ooyala
+  accept-hi: ऊयला, ooyala, झूला
+ASK uu-say [listen-repeat]
+  en: Slowly with me now: 'oo', 'oo'.
+  te: ఇప్పుడు నాతో మెల్లగా: ఊ, ఊ.
+  hi: अब मेरे साथ धीरे से: ऊ, ऊ।
+  answer: letter-uu
+ASK uu-which [which-one]
+  en: One of these letters is 'oo'. Can you spot it?
+  te: ఈ అక్షరాల్లో ఒకటి 'ఊ'. కనిపెట్టగలవా?
+  hi: इन अक्षरों में एक 'ऊ' है। पहचानो।
+  answer: te-letter-uu
+  options: te-letter-u, te-letter-ru, te-letter-uu
+ASK uu-hunt [sound-hunt]
+  en: Look at the pictures. Which one begins with 'oo'?
+  te: బొమ్మలు చూడు. వీటిలో ఏది 'ఊ' తో మొదలవుతుంది?
+  hi: तस्वीरें देखो। कौन सी तेलुगु के 'ऊ' से शुरू होती है?
+  answer: swing
+  options: dates, swing, medicine
+ASK uu-trace [trace-it]
+  en: Time to write 'oo'. Use your finger on the phone.
+  te: 'ఊ' రాద్దాం. ఫోన్ మీద నీ వేలితో రాయి.
+  hi: 'ऊ' लिखने का समय। फ़ोन पर उँगली से बनाओ।
+KIND cheer-06
+  en: Spotting 'oo' is easy for you now.
+  te: 'ఊ' ని కనిపెట్టడం ఇప్పుడు నీకు సులభం.
+  hi: 'ऊ' पहचानना अब तुम्हारे लिए आसान है।
+KIND retry-06
+  en: Almost. Listen to the sound of 'oo', then look again.
+  te: దాదాపు వచ్చింది. 'ఊ' శబ్దం విని, మళ్ళీ చూడు.
+  hi: बस थोड़ा सा। 'ऊ' की आवाज़ सुनो, फिर से देखो।
+
+== LESSON 07: ఋ ==
+SAY start-07
+  en: Meet a new letter today: 'ru'. Shall we see it?
+  te: ఈ రోజు ఒక కొత్త అక్షరం: 'ఋ'. చూద్దామా?
+  hi: आज एक नया अक्षर: 'ऋ'। देखें?
+ITEM letter-ru
+  image: te-letter-ru
+  en: This is the Telugu letter 'ru', as in rushi. Say it: 'ru'!
+  te: ఇది 'ఋ'. నాతో కలిసి చెప్పు: ఋ!
+  hi: यह तेलुगु का अक्षर 'ऋ' है। 'ऋषि' इसी से शुरू होता है। बोलो: ऋ!
+  accept-en: ru
+  accept-te: ఋ, ru
+  accept-hi: ऋ, ru
+ITEM sage
+  image: sage
+  en: Ru for rushi. Rushi means sage!
+  te: ఋ - ఋషి. ఋ, ఋ, ఋషి!
+  hi: ऋ से ऋषि। ऋषि मतलब ऋषि!
+  accept-en: rushi, sage
+  accept-te: ఋషి, rushi
+  accept-hi: ऋषि, rushi
+ASK ru-say [listen-repeat]
+  en: Say 'ru' out loud. Make the sound long and clear.
+  te: ఋ గట్టిగా చెప్పు. శబ్దం పొడవుగా, స్పష్టంగా.
+  hi: ऋ ज़ोर से बोलो। आवाज़ लंबी और साफ़ रखो।
+  answer: letter-ru
+ASK ru-which [which-one]
+  en: Here are some letters on the TV. Which one is 'ru'?
+  te: టీవీలో ఈ అక్షరాలు చూడు. 'ఋ' ఏది?
+  hi: टीवी पर ये अक्षर देखो। 'ऋ' कौन सा है?
+  answer: te-letter-ru
+  options: te-letter-uu, te-letter-e, te-letter-ru
+ASK ru-hunt [sound-hunt]
+  en: One picture starts with 'ru'. Which one?
+  te: ఒక బొమ్మ 'ఋ' తో మొదలవుతుంది. ఏది?
+  hi: एक तस्वीर 'ऋ' से शुरू होती है। कौन सी?
+  answer: sage
+  options: sage, shop, clay-pot
+ASK ru-trace [trace-it]
+  en: Draw 'ru' on the phone. Follow its curves, step by step.
+  te: ఫోన్ మీద 'ఋ' రాయి. వంపులు చూసుకుంటూ, ఒక్కొక్కటిగా.
+  hi: फ़ोन पर 'ऋ' बनाओ। मोड़ों को देखते हुए, एक-एक करके।
+KIND cheer-07
+  en: Right again. You looked first, then you answered.
+  te: మళ్ళీ సరిగ్గా చెప్పావు. ముందు చూసి, తర్వాత చెప్పావు.
+  hi: फिर से सही। तुमने पहले देखा, फिर बताया।
+KIND retry-07
+  en: Hmm, let us look again. 'ru' has its own shape.
+  te: హ్మ్, మళ్ళీ చూద్దాం. 'ఋ' కి దాని సొంత ఆకారం ఉంది.
+  hi: हम्म, फिर देखते हैं। 'ऋ' का अपना आकार है।
+
+== LESSON 08: ఎ ==
+SAY start-08
+  en: The TV shows a new letter now. It is 'e'.
+  te: టీవీలో ఇప్పుడు కొత్త అక్షరం కనిపిస్తోంది. అది 'ఎ'.
+  hi: टीवी पर अब नया अक्षर दिख रहा है। यह 'ए' है।
+ITEM letter-e
+  image: te-letter-e
+  en: This is the Telugu letter 'e', as in eluka. Say it: 'e'!
+  te: ఇది 'ఎ'. నాతో కలిసి చెప్పు: ఎ!
+  hi: यह तेलुगु का अक्षर छोटा 'ए' है। 'एलुका' इसी से शुरू होता है। बोलो: ए!
+  accept-en: e
+  accept-te: ఎ, e
+  accept-hi: ए, e
+ITEM mouse
+  image: mouse
+  en: E for eluka. Eluka means mouse!
+  te: ఎ - ఎలుక. ఎ, ఎ, ఎలుక!
+  hi: ए से एलुका। एलुका मतलब चूहा!
+  accept-en: eluka, mouse
+  accept-te: ఎలుక, eluka
+  accept-hi: एलुका, eluka, चूहा
+ASK e-say [listen-repeat]
+  en: Listen, then say it: 'e', 'e'. Slowly, like a song.
+  te: విను, తర్వాత చెప్పు: ఎ, ఎ. పాటలా మెల్లగా.
+  hi: सुनो, फिर बोलो: ए, ए। गाने की तरह धीरे-धीरे।
+  answer: letter-e
+ASK e-which [which-one]
+  en: Find 'e' among these letters.
+  te: ఈ అక్షరాల మధ్యలో 'ఎ' వెతుకు.
+  hi: इन अक्षरों में 'ए' ढूँढो।
+  answer: te-letter-e
+  options: te-letter-ru, te-letter-ee, te-letter-e
+ASK e-hunt [sound-hunt]
+  en: Listen for 'e' at the start. Which picture is it?
+  te: మొదట 'ఎ' వినపడాలి. ఏ బొమ్మ?
+  hi: शुरू में 'ए' सुनाई देना चाहिए। कौन सी तस्वीर?
+  answer: mouse
+  options: frog, umbrella, mouse
+ASK e-trace [trace-it]
+  en: Your finger is the pencil now. Draw 'e' on the phone.
+  te: ఇప్పుడు నీ వేలే పెన్సిల్. ఫోన్ మీద 'ఎ' రాయి.
+  hi: अब तुम्हारी उँगली ही पेंसिल है। फ़ोन पर 'ए' बनाओ।
+KIND cheer-08
+  en: Surya keeps whispering 'e'. That came from you.
+  te: సూర్య 'ఎ' అంటూ గుసగుసలాడుతున్నాడు. అది నీ దగ్గరే నేర్చుకున్నాడు.
+  hi: सूर्या 'ए' फुसफुसा रहा है। यह तुमसे ही सीखा है।
+KIND retry-08
+  en: Say 'e' slowly with me, then look at the pictures again.
+  te: 'ఎ' నాతో కలిసి మెల్లగా చెప్పు, తర్వాత బొమ్మలు మళ్ళీ చూడు.
+  hi: 'ए' मेरे साथ धीरे बोलो, फिर तस्वीरें दोबारा देखो।
+
+== LESSON 09: ఏ ==
+SAY start-09
+  en: A new letter is waiting on the TV: 'ae'. Let us look at it.
+  te: టీవీలో కొత్త అక్షరం ఉంది: 'ఏ'. చూద్దాం.
+  hi: टीवी पर नया अक्षर आया है: 'ए'। चलो देखें।
+ITEM letter-ee
+  image: te-letter-ee
+  en: This is the Telugu letter 'ae', as in enugu. Say it: 'ae'!
+  te: ఇది 'ఏ'. నాతో కలిసి చెప్పు: ఏ!
+  hi: यह तेलुगु का अक्षर लंबा 'ए' है। 'एनुगु' इसी से शुरू होता है। बोलो: ए!
+  accept-en: ae, ee
+  accept-te: ఏ, ee, ae
+  accept-hi: ए, ee, ae
+ITEM elephant
+  image: elephant
+  en: Ae for enugu. Enugu means elephant!
+  te: ఏ - ఏనుగు. ఏ, ఏ, ఏనుగు!
+  hi: ए से एनुगु। एनुगु मतलब हाथी!
+  accept-en: enugu, elephant
+  accept-te: ఏనుగు, enugu
+  accept-hi: एनुगु, enugu, हाथी
+ASK ee-say [listen-repeat]
+  en: Your turn. Say 'ae' two times, nice and slow.
+  te: నీ వంతు. ఏ రెండుసార్లు మెల్లగా చెప్పు.
+  hi: तुम्हारी बारी। ए दो बार धीरे से बोलो।
+  answer: letter-ee
+ASK ee-which [which-one]
+  en: Which of these is 'ae'? Look at the shapes.
+  te: వీటిలో 'ఏ' ఏది? ఆకారాలు చూడు.
+  hi: इनमें 'ए' कौन सा है? आकार देखो।
+  answer: te-letter-ee
+  options: te-letter-e, te-letter-ai, te-letter-ee
+ASK ee-hunt [sound-hunt]
+  en: Which picture's name begins with 'ae'?
+  te: ఏ బొమ్మ పేరు 'ఏ' తో మొదలవుతుంది?
+  hi: किस तस्वीर का नाम 'ए' से शुरू होता है?
+  answer: elephant
+  options: flag, elephant, egg
+ASK ee-trace [trace-it]
+  en: Put your finger on the phone and draw 'ae' slowly.
+  te: ఫోన్ మీద వేలు పెట్టి 'ఏ' మెల్లగా రాయి.
+  hi: फ़ोन पर उँगली रखो और 'ए' धीरे से बनाओ।
+KIND cheer-09
+  en: You said 'ae' clearly. Your voice filled the whole room.
+  te: 'ఏ' స్పష్టంగా చెప్పావు. నీ గొంతు గది అంతా వినిపించింది.
+  hi: तुमने 'ए' साफ़ बोला। तुम्हारी आवाज़ पूरे कमरे में गूँजी।
+KIND retry-09
+  en: Close your eyes and listen: 'ae'. Now open them and look.
+  te: కళ్ళు మూసుకుని విను: 'ఏ'. ఇప్పుడు తెరిచి, చూడు.
+  hi: आँखें बंद करके सुनो: 'ए'। अब खोलो और देखो।
+
+== REVIEW: ఉ to ఏ ==
+SAY review-intro-r2
+  en: Little quiz. Every letter has a friend word hiding behind it. Find it.
+  te: చిన్న క్విజ్. ప్రతి అక్షరం వెనక ఒక స్నేహిత పదం దాక్కుంది. కనిపెట్టు.
+  hi: छोटी सी क्विज़। हर अक्षर के पीछे एक दोस्त शब्द छिपा है। ढूँढो।
+ASK review-u [letter-picture]
+  en: 'U' for...? Think of the friend word.
+  te: ఉ - ...? స్నేహిత పదం గుర్తు తెచ్చుకో.
+  hi: उ से...? दोस्त शब्द याद करो।
+  answer: squirrel
+ASK review-uu [letter-picture]
+  en: Which friend word starts with 'Oo'?
+  te: ఊ తో మొదలయ్యే స్నేహిత పదం ఏది?
+  hi: ऊ से कौन सा दोस्त शब्द शुरू होता है?
+  answer: swing
+ASK review-ru [letter-picture]
+  en: I say 'Ru'. You say its friend word.
+  te: నేను ఋ అంటాను. నువ్వు దాని పదం చెప్పు.
+  hi: मैं ऋ बोलूँ, तुम उसका शब्द बताओ।
+  answer: sage
+ASK review-e [letter-picture]
+  en: 'E' starts a friend word. Which one?
+  te: ఎ తో ఒక స్నేహిత పదం మొదలవుతుంది. ఏది?
+  hi: ए से एक दोस्त शब्द शुरू होता है। कौन सा?
+  answer: mouse
+ASK review-ee [letter-picture]
+  en: 'Ae' for...? Think of the friend word.
+  te: ఏ - ...? స్నేహిత పదం గుర్తు తెచ్చుకో.
+  hi: ए से...? दोस्त शब्द याद करो।
+  answer: elephant
+KIND cheer-r2
+  en: Surya wants a turn. You make it look easy.
+  te: సూర్యకి కూడా వంతు కావాలి. నువ్వు చాలా సులభంగా చేసేశావు.
+  hi: सूर्या को भी बारी चाहिए। तुमने इसे आसान बना दिया।
+KIND retry-r2
+  en: Almost. Look at the picture, then listen to the first sound.
+  te: దాదాపు వచ్చింది. బొమ్మ చూసి, మొదటి శబ్దం విను.
+  hi: बस थोड़ा सा। तस्वीर देखो, फिर पहली आवाज़ सुनो।
+
+== LESSON 10: ఐ ==
+SAY start-10
+  en: Here comes 'ai'. Have a good look at its shape.
+  te: ఇదిగో 'ఐ'. దాని ఆకారం బాగా చూడు.
+  hi: यह रहा 'ऐ'। इसका आकार ध्यान से देखो।
+ITEM letter-ai
+  image: te-letter-ai
+  en: This is the Telugu letter 'ai', as in aidu. Say it: 'ai'!
+  te: ఇది 'ఐ'. నాతో కలిసి చెప్పు: ఐ!
+  hi: यह तेलुगु का अक्षर 'ऐ' है। 'ऐदु' इसी से शुरू होता है। बोलो: ऐ!
+  accept-en: ai
+  accept-te: ఐ, ai
+  accept-hi: ऐ, ai
+ITEM hand
+  image: hand
+  en: Ai for aidu. Aidu means five!
+  te: ఐ - ఐదు. ఐ, ఐ, ఐదు!
+  hi: ऐ से ऐदु। ऐदु मतलब पाँच!
+  accept-en: aidu, five
+  accept-te: ఐదు, aidu
+  accept-hi: ऐदु, aidu, पाँच
+ASK ai-say [listen-repeat]
+  en: Slowly with me now: 'ai', 'ai'.
+  te: ఇప్పుడు నాతో మెల్లగా: ఐ, ఐ.
+  hi: अब मेरे साथ धीरे से: ऐ, ऐ।
+  answer: letter-ai
+ASK ai-which [which-one]
+  en: One of these letters is 'ai'. Can you spot it?
+  te: ఈ అక్షరాల్లో ఒకటి 'ఐ'. కనిపెట్టగలవా?
+  hi: इन अक्षरों में एक 'ऐ' है। पहचानो।
+  answer: te-letter-ai
+  options: te-letter-ee, te-letter-o, te-letter-ai
+ASK ai-hunt [sound-hunt]
+  en: Look at the pictures. Which one begins with 'ai'?
+  te: బొమ్మలు చూడు. వీటిలో ఏది 'ఐ' తో మొదలవుతుంది?
+  hi: तस्वीरें देखो। कौन सी तेलुगु के 'ऐ' से शुरू होती है?
+  answer: hand
+  options: hand, fish, tomato
+ASK ai-trace [trace-it]
+  en: Time to write 'ai'. Use your finger on the phone.
+  te: 'ఐ' రాద్దాం. ఫోన్ మీద నీ వేలితో రాయి.
+  hi: 'ऐ' लिखने का समय। फ़ोन पर उँगली से बनाओ।
+KIND cheer-10
+  en: Vennela is smiling. You know 'ai' now.
+  te: వెన్నెల నవ్వుతోంది. నీకు ఇప్పుడు 'ఐ' తెలుసు.
+  hi: वेन्नेला मुस्कुरा रही है। अब तुम्हें 'ऐ' आता है।
+KIND retry-10
+  en: Take your time. First the friend word, then its first sound.
+  te: తొందర లేదు. ముందు స్నేహిత పదం, తర్వాత దాని మొదటి శబ్దం.
+  hi: जल्दी नहीं है। पहले दोस्त शब्द, फिर उसकी पहली आवाज़।
+
+== LESSON 11: ఒ ==
+SAY start-11
+  en: Meet a new letter today: 'o'. Shall we see it?
+  te: ఈ రోజు ఒక కొత్త అక్షరం: 'ఒ'. చూద్దామా?
+  hi: आज एक नया अक्षर: 'ओ'। देखें?
+ITEM letter-o
+  image: te-letter-o
+  en: This is the Telugu letter 'o', as in onte. Say it: 'o'!
+  te: ఇది 'ఒ'. నాతో కలిసి చెప్పు: ఒ!
+  hi: यह तेलुगु का अक्षर छोटा 'ओ' है। 'ओंटे' इसी से शुरू होता है। बोलो: ओ!
+  accept-en: o
+  accept-te: ఒ, o
+  accept-hi: ओ, o
+ITEM camel
+  image: camel
+  en: O for onte. Onte means camel!
+  te: ఒ - ఒంటె. ఒ, ఒ, ఒంటె!
+  hi: ओ से ओंटे। ओंटे मतलब ऊँट!
+  accept-en: onte, camel
+  accept-te: ఒంటె, onte
+  accept-hi: ओंटे, onte, ऊँट
+ASK o-say [listen-repeat]
+  en: Say 'o' out loud. Make the sound long and clear.
+  te: ఒ గట్టిగా చెప్పు. శబ్దం పొడవుగా, స్పష్టంగా.
+  hi: ओ ज़ोर से बोलो। आवाज़ लंबी और साफ़ रखो।
+  answer: letter-o
+ASK o-which [which-one]
+  en: Here are some letters on the TV. Which one is 'o'?
+  te: టీవీలో ఈ అక్షరాలు చూడు. 'ఒ' ఏది?
+  hi: टीवी पर ये अक्षर देखो। 'ओ' कौन सा है?
+  answer: te-letter-o
+  options: te-letter-ai, te-letter-oo, te-letter-o
+ASK o-hunt [sound-hunt]
+  en: One picture starts with 'o'. Which one?
+  te: ఒక బొమ్మ 'ఒ' తో మొదలవుతుంది. ఏది?
+  hi: एक तस्वीर 'ओ' से शुरू होती है। कौन सी?
+  answer: camel
+  options: deer, dappu, camel
+ASK o-trace [trace-it]
+  en: Draw 'o' on the phone. Follow its curves, step by step.
+  te: ఫోన్ మీద 'ఒ' రాయి. వంపులు చూసుకుంటూ, ఒక్కొక్కటిగా.
+  hi: फ़ोन पर 'ओ' बनाओ। मोड़ों को देखते हुए, एक-एक करके।
+KIND cheer-11
+  en: Surya wants to know how you spotted 'o' so fast.
+  te: 'ఒ' ని అంత త్వరగా ఎలా కనిపెట్టావో సూర్యకి తెలుసుకోవాలని ఉంది.
+  hi: सूर्या जानना चाहता है कि तुमने 'ओ' इतनी जल्दी कैसे पहचाना।
+KIND retry-11
+  en: Almost. Listen to the sound of 'o', then look again.
+  te: దాదాపు వచ్చింది. 'ఒ' శబ్దం విని, మళ్ళీ చూడు.
+  hi: बस थोड़ा सा। 'ओ' की आवाज़ सुनो, फिर से देखो।
+
+== LESSON 12: ఓ ==
+SAY start-12
+  en: The TV shows a new letter now. It is 'oh'.
+  te: టీవీలో ఇప్పుడు కొత్త అక్షరం కనిపిస్తోంది. అది 'ఓ'.
+  hi: टीवी पर अब नया अक्षर दिख रहा है। यह 'ओ' है।
+ITEM letter-oo
+  image: te-letter-oo
+  en: This is the Telugu letter 'oh', as in oda. Say it: 'oh'!
+  te: ఇది 'ఓ'. నాతో కలిసి చెప్పు: ఓ!
+  hi: यह तेलुगु का अक्षर लंबा 'ओ' है। 'ओडा' इसी से शुरू होता है। बोलो: ओ!
+  accept-en: oh, oo
+  accept-te: ఓ, oo, oh
+  accept-hi: ओ, oo, oh
+ITEM ship
+  image: ship
+  en: Oh for oda. Oda means ship!
+  te: ఓ - ఓడ. ఓ, ఓ, ఓడ!
+  hi: ओ से ओडा। ओडा मतलब जहाज़!
+  accept-en: oda, ship
+  accept-te: ఓడ, oda
+  accept-hi: ओडा, oda, जहाज़
+ASK oo-say [listen-repeat]
+  en: Listen, then say it: 'oh', 'oh'. Slowly, like a song.
+  te: విను, తర్వాత చెప్పు: ఓ, ఓ. పాటలా మెల్లగా.
+  hi: सुनो, फिर बोलो: ओ, ओ। गाने की तरह धीरे-धीरे।
+  answer: letter-oo
+ASK oo-which [which-one]
+  en: Find 'oh' among these letters.
+  te: ఈ అక్షరాల మధ్యలో 'ఓ' వెతుకు.
+  hi: इन अक्षरों में 'ओ' ढूँढो।
+  answer: te-letter-oo
+  options: te-letter-o, te-letter-au, te-letter-oo
+ASK oo-hunt [sound-hunt]
+  en: Listen for 'oh' at the start. Which picture is it?
+  te: మొదట 'ఓ' వినపడాలి. ఏ బొమ్మ?
+  hi: शुरू में 'ओ' सुनाई देना चाहिए। कौन सी तस्वीर?
+  answer: ship
+  options: tortoise, ship, dates
+ASK oo-trace [trace-it]
+  en: Your finger is the pencil now. Draw 'oh' on the phone.
+  te: ఇప్పుడు నీ వేలే పెన్సిల్. ఫోన్ మీద 'ఓ' రాయి.
+  hi: अब तुम्हारी उँगली ही पेंसिल है। फ़ोन पर 'ओ' बनाओ।
+KIND cheer-12
+  en: Your Telugu letter box has 'oh' in it now.
+  te: నీ తెలుగు అక్షరాల పెట్టెలో ఇప్పుడు 'ఓ' ఉంది.
+  hi: तुम्हारे तेलुगु अक्षरों के डिब्बे में अब 'ओ' भी है।
+KIND retry-12
+  en: Hmm, let us look again. 'oh' has its own shape.
+  te: హ్మ్, మళ్ళీ చూద్దాం. 'ఓ' కి దాని సొంత ఆకారం ఉంది.
+  hi: हम्म, फिर देखते हैं। 'ओ' का अपना आकार है।
+
+== LESSON 13: ఔ ==
+SAY start-13
+  en: A new letter is waiting on the TV: 'au'. Let us look at it.
+  te: టీవీలో కొత్త అక్షరం ఉంది: 'ఔ'. చూద్దాం.
+  hi: टीवी पर नया अक्षर आया है: 'औ'। चलो देखें।
+ITEM letter-au
+  image: te-letter-au
+  en: This is the Telugu letter 'au', as in aushadham. Say it: 'au'!
+  te: ఇది 'ఔ'. నాతో కలిసి చెప్పు: ఔ!
+  hi: यह तेलुगु का अक्षर 'औ' है। 'औषधम्' इसी से शुरू होता है। बोलो: औ!
+  accept-en: au
+  accept-te: ఔ, au
+  accept-hi: औ, au
+ITEM medicine
+  image: medicine
+  en: Au for aushadham. Aushadham means medicine!
+  te: ఔ - ఔషధం. ఔ, ఔ, ఔషధం!
+  hi: औ से औषधम्। औषधम् मतलब दवाई!
+  accept-en: aushadham, medicine
+  accept-te: ఔషధం, aushadham
+  accept-hi: औषधम्, aushadham, दवाई
+ASK au-say [listen-repeat]
+  en: Your turn. Say 'au' two times, nice and slow.
+  te: నీ వంతు. ఔ రెండుసార్లు మెల్లగా చెప్పు.
+  hi: तुम्हारी बारी। औ दो बार धीरे से बोलो।
+  answer: letter-au
+ASK au-which [which-one]
+  en: Which of these is 'au'? Look at the shapes.
+  te: వీటిలో 'ఔ' ఏది? ఆకారాలు చూడు.
+  hi: इनमें 'औ' कौन सा है? आकार देखो।
+  answer: te-letter-au
+  options: te-letter-oo, te-letter-am, te-letter-au
+ASK au-hunt [sound-hunt]
+  en: Which picture's name begins with 'au'?
+  te: ఏ బొమ్మ పేరు 'ఔ' తో మొదలవుతుంది?
+  hi: किस तस्वीर का नाम 'औ' से शुरू होता है?
+  answer: medicine
+  options: medicine, clay-pot, diya
+ASK au-trace [trace-it]
+  en: Put your finger on the phone and draw 'au' slowly.
+  te: ఫోన్ మీద వేలు పెట్టి 'ఔ' మెల్లగా రాయి.
+  hi: फ़ोन पर उँगली रखो और 'औ' धीरे से बनाओ।
+KIND cheer-13
+  en: Clap, clap. Thatha will love hearing 'au'.
+  te: చప్పట్లు. 'ఔ' వింటే తాతయ్య చాలా సంతోషిస్తాడు.
+  hi: ताली बजाओ। 'औ' सुनकर दादाजी बहुत खुश होंगे।
+KIND retry-13
+  en: Say 'au' slowly with me, then look at the pictures again.
+  te: 'ఔ' నాతో కలిసి మెల్లగా చెప్పు, తర్వాత బొమ్మలు మళ్ళీ చూడు.
+  hi: 'औ' मेरे साथ धीरे बोलो, फिर तस्वीरें दोबारा देखो।
+
+== LESSON 14: అం అః ==
+SAY start-14
+  en: Come and meet two new letters: 'am', 'aha'.
+  te: రెండు కొత్త అక్షరాలను కలుద్దాం: 'అం', 'అః'.
+  hi: चलो दो नए अक्षरों से मिलते हैं: 'अं', 'अः'।
+ITEM letter-am
+  image: te-letter-am
+  en: This is the Telugu letter 'am', as in angadi. Say it: 'am'!
+  te: ఇది 'అం'. నాతో కలిసి చెప్పు: అం!
+  hi: यह तेलुगु का अक्षर 'अं' है। 'अंगडि' इसी से शुरू होता है। बोलो: अं!
+  accept-en: am
+  accept-te: అం, am
+  accept-hi: अं, am
+ITEM shop
+  image: shop
+  en: Am for angadi. Angadi means shop!
+  te: అం - అంగడి. అం, అం, అంగడి!
+  hi: अं से अंगडि। अंगडि मतलब दुकान!
+  accept-en: angadi, shop
+  accept-te: అంగడి, angadi
+  accept-hi: अंगडि, angadi, दुकान
+ITEM letter-aha
+  image: te-letter-aha
+  en: This is the Telugu letter 'aha'. No word starts with it. Say it with a little breath: 'aha'!
+  te: ఇది 'అః'. దీనితో మొదలయ్యే పదం లేదు. చిన్న ఊపిరితో చెప్పు: అః!
+  hi: यह तेलुगु का अक्षर 'अः' है। इससे कोई शब्द शुरू नहीं होता। हल्की साँस से बोलो: अः!
+  accept-en: aha
+  accept-te: అః, aha
+  accept-hi: अः, aha
+ASK am-say [listen-repeat]
+  en: Slowly with me now: 'am', 'am'.
+  te: ఇప్పుడు నాతో మెల్లగా: అం, అం.
+  hi: अब मेरे साथ धीरे से: अं, अं।
+  answer: letter-am
+ASK aha-which [which-one]
+  en: One of these letters is 'aha'. Can you spot it?
+  te: ఈ అక్షరాల్లో ఒకటి 'అః'. కనిపెట్టగలవా?
+  hi: इन अक्षरों में एक 'अः' है। पहचानो।
+  answer: te-letter-aha
+  options: te-letter-am, te-letter-aha, te-letter-ka
+ASK am-hunt [sound-hunt]
+  en: Look at the pictures. Which one begins with 'am'?
+  te: బొమ్మలు చూడు. వీటిలో ఏది 'అం' తో మొదలవుతుంది?
+  hi: तस्वीरें देखो। कौन सी तेलुगु के 'अं' से शुरू होती है?
+  answer: shop
+  options: umbrella, archery-bow, shop
+ASK am-trace [trace-it]
+  en: Time to write 'am'. Use your finger on the phone.
+  te: 'అం' రాద్దాం. ఫోన్ మీద నీ వేలితో రాయి.
+  hi: 'अं' लिखने का समय। फ़ोन पर उँगली से बनाओ।
+KIND cheer-14
+  en: Spotting 'am', 'aha' is easy for you now.
+  te: 'అం', 'అః' ని కనిపెట్టడం ఇప్పుడు నీకు సులభం.
+  hi: 'अं', 'अः' पहचानना अब तुम्हारे लिए आसान है।
+KIND retry-14
+  en: Close your eyes and listen: 'am', 'aha'. Now open them and look.
+  te: కళ్ళు మూసుకుని విను: 'అం', 'అః'. ఇప్పుడు తెరిచి, చూడు.
+  hi: आँखें बंद करके सुनो: 'अं', 'अः'। अब खोलो और देखो।
+
+== REVIEW: ఐ to అః ==
+SAY review-intro-r3
+  en: The vowels are done, so let us go through them once. Letter first, then its friend word.
+  te: అచ్చులు అయిపోయాయి, ఒకసారి చూద్దాం. ముందు అక్షరం, తర్వాత దాని స్నేహిత పదం.
+  hi: स्वर पूरे हो गए, तो एक बार देख लें। पहले अक्षर, फिर उसका दोस्त शब्द।
+ASK review-ai [letter-picture]
+  en: Which friend word starts with 'Ai'?
+  te: ఐ తో మొదలయ్యే స్నేహిత పదం ఏది?
+  hi: ऐ से कौन सा दोस्त शब्द शुरू होता है?
+  answer: hand
+ASK review-o [letter-picture]
+  en: I say 'O'. You say its friend word.
+  te: నేను ఒ అంటాను. నువ్వు దాని పదం చెప్పు.
+  hi: मैं ओ बोलूँ, तुम उसका शब्द बताओ।
+  answer: camel
+ASK review-oo [letter-picture]
+  en: 'Oh' starts a friend word. Which one?
+  te: ఓ తో ఒక స్నేహిత పదం మొదలవుతుంది. ఏది?
+  hi: ओ से एक दोस्त शब्द शुरू होता है। कौन सा?
+  answer: ship
+ASK review-au [letter-picture]
+  en: 'Au' for...? Think of the friend word.
+  te: ఔ - ...? స్నేహిత పదం గుర్తు తెచ్చుకో.
+  hi: औ से...? दोस्त शब्द याद करो।
+  answer: medicine
+ASK review-am [letter-picture]
+  en: Which friend word starts with 'Am'?
+  te: అం తో మొదలయ్యే స్నేహిత పదం ఏది?
+  hi: अं से कौन सा दोस्त शब्द शुरू होता है?
+  answer: shop
+ASK review-aha [which-one]
+  en: Here are some letters on the TV. Which one is 'aha'?
+  te: టీవీలో ఈ అక్షరాలు చూడు. 'అః' ఏది?
+  hi: टीवी पर ये अक्षर देखो। 'अः' कौन सा है?
+  answer: te-letter-aha
+  options: te-letter-am, te-letter-ka, te-letter-aha
+KIND cheer-r3
+  en: Your letter box is filling up, and each letter sits in its place.
+  te: నీ అక్షరాల పెట్టె నిండుతోంది. ప్రతి అక్షరం తన చోటే ఉంది.
+  hi: तुम्हारा अक्षरों का डिब्बा भर रहा है। हर अक्षर अपनी जगह है।
+KIND retry-r3
+  en: Not yet, and that is fine. Hear it once more, slowly.
+  te: ఇంకా కాదు, పర్వాలేదు. ఇంకోసారి మెల్లగా విను.
+  hi: अभी नहीं, कोई बात नहीं। एक बार और धीरे से सुनो।
+
+== LESSON 15: క ==
+SAY start-15-section
+  en: The vowels are done. Now the consonants, hallulu. First one: ka.
+  te: అచ్చులు అయ్యాయి. ఇప్పుడు హల్లులు. మొదటిది: క.
+  hi: स्वर पूरे हुए। अब व्यंजन आते हैं। पहला है 'क'।
+SAY start-15
+  en: Meet a new letter today: 'ka'. Shall we see it?
+  te: ఈ రోజు ఒక కొత్త అక్షరం: 'క'. చూద్దామా?
+  hi: आज एक नया अक्षर: 'क'। देखें?
+ITEM letter-ka
+  image: te-letter-ka
+  en: This is the Telugu letter 'ka', as in kappa. Say it: 'ka'!
+  te: ఇది 'క'. నాతో కలిసి చెప్పు: క!
+  hi: यह तेलुगु का अक्षर 'क' है। 'कप्पा' इसी से शुरू होता है। बोलो: क!
+  accept-en: ka
+  accept-te: క, ka
+  accept-hi: क, ka
+ITEM frog
+  image: frog
+  en: Ka for kappa. Kappa means frog!
+  te: క - కప్ప. క, క, కప్ప!
+  hi: क से कप्पा। कप्पा मतलब मेंढक!
+  accept-en: kappa, frog
+  accept-te: కప్ప, kappa
+  accept-hi: कप्पा, kappa, मेंढक
+ASK ka-say [listen-repeat]
+  en: Say 'ka' out loud. Make the sound long and clear.
+  te: క గట్టిగా చెప్పు. శబ్దం పొడవుగా, స్పష్టంగా.
+  hi: क ज़ोर से बोलो। आवाज़ लंबी और साफ़ रखो।
+  answer: letter-ka
+ASK ka-which [which-one]
+  en: Find 'ka' among these letters.
+  te: ఈ అక్షరాల మధ్యలో 'క' వెతుకు.
+  hi: इन अक्षरों में 'क' ढूँढो।
+  answer: te-letter-ka
+  options: te-letter-aha, te-letter-ga, te-letter-ka
+ASK ka-hunt [sound-hunt]
+  en: One picture starts with 'ka'. Which one?
+  te: ఒక బొమ్మ 'క' తో మొదలవుతుంది. ఏది?
+  hi: एक तस्वीर 'क' से शुरू होती है। कौन सी?
+  answer: frog
+  options: peacock, frog, flag
+ASK ka-trace [trace-it]
+  en: Draw 'ka' on the phone. Follow its curves, step by step.
+  te: ఫోన్ మీద 'క' రాయి. వంపులు చూసుకుంటూ, ఒక్కొక్కటిగా.
+  hi: फ़ोन पर 'क' बनाओ। मोड़ों को देखते हुए, एक-एक करके।
+KIND cheer-15
+  en: Right again. You looked first, then you answered.
+  te: మళ్ళీ సరిగ్గా చెప్పావు. ముందు చూసి, తర్వాత చెప్పావు.
+  hi: फिर से सही। तुमने पहले देखा, फिर बताया।
+KIND retry-15
+  en: Take your time. First the friend word, then its first sound.
+  te: తొందర లేదు. ముందు స్నేహిత పదం, తర్వాత దాని మొదటి శబ్దం.
+  hi: जल्दी नहीं है। पहले दोस्त शब्द, फिर उसकी पहली आवाज़।
+
+== LESSON 16: గ ==
+SAY start-16
+  en: The TV shows a new letter now. It is 'ga'.
+  te: టీవీలో ఇప్పుడు కొత్త అక్షరం కనిపిస్తోంది. అది 'గ'.
+  hi: टीवी पर अब नया अक्षर दिख रहा है। यह 'ग' है।
+ITEM letter-ga
+  image: te-letter-ga
+  en: This is the Telugu letter 'ga', as in guddu. Say it: 'ga'!
+  te: ఇది 'గ'. నాతో కలిసి చెప్పు: గ!
+  hi: यह तेलुगु का अक्षर 'ग' है। 'गुड्डु' इसी से शुरू होता है। बोलो: ग!
+  accept-en: ga
+  accept-te: గ, ga
+  accept-hi: ग, ga
+ITEM egg
+  image: egg
+  en: Ga for guddu. Guddu means egg!
+  te: గ - గుడ్డు. గ, గ, గుడ్డు!
+  hi: ग से गुड्डु। गुड्डु मतलब अंडा!
+  accept-en: guddu, egg
+  accept-te: గుడ్డు, guddu
+  accept-hi: गुड्डु, guddu, अंडा
+ASK ga-say [listen-repeat]
+  en: Listen, then say it: 'ga', 'ga'. Slowly, like a song.
+  te: విను, తర్వాత చెప్పు: గ, గ. పాటలా మెల్లగా.
+  hi: सुनो, फिर बोलो: ग, ग। गाने की तरह धीरे-धीरे।
+  answer: letter-ga
+ASK ga-which [which-one]
+  en: Which of these is 'ga'? Look at the shapes.
+  te: వీటిలో 'గ' ఏది? ఆకారాలు చూడు.
+  hi: इनमें 'ग' कौन सा है? आकार देखो।
+  answer: te-letter-ga
+  options: te-letter-ka, te-letter-cha, te-letter-ga
+ASK ga-hunt [sound-hunt]
+  en: Listen for 'ga' at the start. Which picture is it?
+  te: మొదట 'గ' వినపడాలి. ఏ బొమ్మ?
+  hi: शुरू में 'ग' सुनाई देना चाहिए। कौन सी तस्वीर?
+  answer: egg
+  options: egg, tomato, boat
+ASK ga-trace [trace-it]
+  en: Your finger is the pencil now. Draw 'ga' on the phone.
+  te: ఇప్పుడు నీ వేలే పెన్సిల్. ఫోన్ మీద 'గ' రాయి.
+  hi: अब तुम्हारी उँगली ही पेंसिल है। फ़ोन पर 'ग' बनाओ।
+KIND cheer-16
+  en: Surya keeps whispering 'ga'. That came from you.
+  te: సూర్య 'గ' అంటూ గుసగుసలాడుతున్నాడు. అది నీ దగ్గరే నేర్చుకున్నాడు.
+  hi: सूर्या 'ग' फुसफुसा रहा है। यह तुमसे ही सीखा है।
+KIND retry-16
+  en: Almost. Listen to the sound of 'ga', then look again.
+  te: దాదాపు వచ్చింది. 'గ' శబ్దం విని, మళ్ళీ చూడు.
+  hi: बस थोड़ा सा। 'ग' की आवाज़ सुनो, फिर से देखो।
+
+== LESSON 17: చ ==
+SAY start-17
+  en: A new letter is waiting on the TV: 'cha'. Let us look at it.
+  te: టీవీలో కొత్త అక్షరం ఉంది: 'చ'. చూద్దాం.
+  hi: टीवी पर नया अक्षर आया है: 'च'। चलो देखें।
+ITEM letter-cha
+  image: te-letter-cha
+  en: This is the Telugu letter 'cha', as in chepa. Say it: 'cha'!
+  te: ఇది 'చ'. నాతో కలిసి చెప్పు: చ!
+  hi: यह तेलुगु का अक्षर 'च' है। 'चेपा' इसी से शुरू होता है। बोलो: च!
+  accept-en: cha
+  accept-te: చ, cha
+  accept-hi: च, cha
+ITEM fish
+  image: fish
+  en: Cha for chepa. Chepa means fish!
+  te: చ - చేప. చ, చ, చేప!
+  hi: च से चेपा। चेपा मतलब मछली!
+  accept-en: chepa, fish
+  accept-te: చేప, chepa
+  accept-hi: चेपा, chepa, मछली
+ASK cha-say [listen-repeat]
+  en: Your turn. Say 'cha' two times, nice and slow.
+  te: నీ వంతు. చ రెండుసార్లు మెల్లగా చెప్పు.
+  hi: तुम्हारी बारी। च दो बार धीरे से बोलो।
+  answer: letter-cha
+ASK cha-which [which-one]
+  en: One of these letters is 'cha'. Can you spot it?
+  te: ఈ అక్షరాల్లో ఒకటి 'చ'. కనిపెట్టగలవా?
+  hi: इन अक्षरों में एक 'च' है। पहचानो।
+  answer: te-letter-cha
+  options: te-letter-ga, te-letter-ja, te-letter-cha
+ASK cha-hunt [sound-hunt]
+  en: Which picture's name begins with 'cha'?
+  te: ఏ బొమ్మ పేరు 'చ' తో మొదలవుతుంది?
+  hi: किस तस्वीर का नाम 'च' से शुरू होता है?
+  answer: fish
+  options: dappu, fruit-basket, fish
+ASK cha-trace [trace-it]
+  en: Put your finger on the phone and draw 'cha' slowly.
+  te: ఫోన్ మీద వేలు పెట్టి 'చ' మెల్లగా రాయి.
+  hi: फ़ोन पर उँगली रखो और 'च' धीरे से बनाओ।
+KIND cheer-17
+  en: You said 'cha' clearly. Your voice filled the whole room.
+  te: 'చ' స్పష్టంగా చెప్పావు. నీ గొంతు గది అంతా వినిపించింది.
+  hi: तुमने 'च' साफ़ बोला। तुम्हारी आवाज़ पूरे कमरे में गूँजी।
+KIND retry-17
+  en: Hmm, let us look again. 'cha' has its own shape.
+  te: హ్మ్, మళ్ళీ చూద్దాం. 'చ' కి దాని సొంత ఆకారం ఉంది.
+  hi: हम्म, फिर देखते हैं। 'च' का अपना आकार है।
+
+== LESSON 18: జ ==
+SAY start-18
+  en: Here comes 'ja'. Have a good look at its shape.
+  te: ఇదిగో 'జ'. దాని ఆకారం బాగా చూడు.
+  hi: यह रहा 'ज'। इसका आकार ध्यान से देखो।
+ITEM letter-ja
+  image: te-letter-ja
+  en: This is the Telugu letter 'ja', as in jinka. Say it: 'ja'!
+  te: ఇది 'జ'. నాతో కలిసి చెప్పు: జ!
+  hi: यह तेलुगु का अक्षर 'ज' है। 'जिंका' इसी से शुरू होता है। बोलो: ज!
+  accept-en: ja
+  accept-te: జ, ja
+  accept-hi: ज, ja
+ITEM deer
+  image: deer
+  en: Ja for jinka. Jinka means deer!
+  te: జ - జింక. జ, జ, జింక!
+  hi: ज से जिंका। जिंका मतलब हिरन!
+  accept-en: jinka, deer
+  accept-te: జింక, jinka
+  accept-hi: जिंका, jinka, हिरन
+ASK ja-say [listen-repeat]
+  en: Slowly with me now: 'ja', 'ja'.
+  te: ఇప్పుడు నాతో మెల్లగా: జ, జ.
+  hi: अब मेरे साथ धीरे से: ज, ज।
+  answer: letter-ja
+ASK ja-which [which-one]
+  en: Here are some letters on the TV. Which one is 'ja'?
+  te: టీవీలో ఈ అక్షరాలు చూడు. 'జ' ఏది?
+  hi: टीवी पर ये अक्षर देखो। 'ज' कौन सा है?
+  answer: te-letter-ja
+  options: te-letter-cha, te-letter-kha, te-letter-ja
+ASK ja-hunt [sound-hunt]
+  en: Look at the pictures. Which one begins with 'ja'?
+  te: బొమ్మలు చూడు. వీటిలో ఏది 'జ' తో మొదలవుతుంది?
+  hi: तस्वीरें देखो। कौन सी तेलुगु के 'ज' से शुरू होती है?
+  answer: deer
+  options: ball, deer, tortoise
+ASK ja-trace [trace-it]
+  en: Time to write 'ja'. Use your finger on the phone.
+  te: 'జ' రాద్దాం. ఫోన్ మీద నీ వేలితో రాయి.
+  hi: 'ज' लिखने का समय। फ़ोन पर उँगली से बनाओ।
+KIND cheer-18
+  en: Vennela is smiling. You know 'ja' now.
+  te: వెన్నెల నవ్వుతోంది. నీకు ఇప్పుడు 'జ' తెలుసు.
+  hi: वेन्नेला मुस्कुरा रही है। अब तुम्हें 'ज' आता है।
+KIND retry-18
+  en: Say 'ja' slowly with me, then look at the pictures again.
+  te: 'జ' నాతో కలిసి మెల్లగా చెప్పు, తర్వాత బొమ్మలు మళ్ళీ చూడు.
+  hi: 'ज' मेरे साथ धीरे बोलो, फिर तस्वीरें दोबारा देखो।
+
+== REVIEW: క గ చ జ ==
+SAY review-intro-r4
+  en: Four consonants so far. When I say a letter, tell me its friend word.
+  te: ఇప్పటి వరకు నాలుగు హల్లులు. నేను అక్షరం చెప్తే, స్నేహిత పదం చెప్పు.
+  hi: अब तक चार व्यंजन हुए। मैं अक्षर बोलूँ, तो दोस्त शब्द बताओ।
+ASK review-ka [letter-picture]
+  en: I say 'Ka'. You say its friend word.
+  te: నేను క అంటాను. నువ్వు దాని పదం చెప్పు.
+  hi: मैं क बोलूँ, तुम उसका शब्द बताओ।
+  answer: frog
+ASK review-ga [letter-picture]
+  en: 'Ga' starts a friend word. Which one?
+  te: గ తో ఒక స్నేహిత పదం మొదలవుతుంది. ఏది?
+  hi: ग से एक दोस्त शब्द शुरू होता है। कौन सा?
+  answer: egg
+ASK review-cha [letter-picture]
+  en: 'Cha' for...? Think of the friend word.
+  te: చ - ...? స్నేహిత పదం గుర్తు తెచ్చుకో.
+  hi: च से...? दोस्त शब्द याद करो।
+  answer: fish
+ASK review-ja [letter-picture]
+  en: Which friend word starts with 'Ja'?
+  te: జ తో మొదలయ్యే స్నేహిత పదం ఏది?
+  hi: ज से कौन सा दोस्त शब्द शुरू होता है?
+  answer: deer
+KIND cheer-r4
+  en: Tell Ammamma one of these at home. She will clap.
+  te: ఇంట్లో అమ్మమ్మకి వీటిలో ఒకటి చెప్పు. ఆమె చప్పట్లు కొడుతుంది.
+  hi: घर पर नानी को इनमें से एक बताओ। वे ताली बजाएँगी।
+KIND retry-r4
+  en: Think of the friend word first. Its first sound is the letter.
+  te: ముందు స్నేహిత పదం గుర్తు తెచ్చుకో. దాని మొదటి శబ్దమే అక్షరం.
+  hi: पहले दोस्त शब्द याद करो। उसकी पहली आवाज़ ही अक्षर है।
+
+== LESSON 19: ఖ ఘ ==
+SAY start-19
+  en: Look at the TV. Two new letters are here: 'kha', 'gha'.
+  te: టీవీ చూడు. రెండు కొత్త అక్షరాలు వచ్చాయి: 'ఖ', 'ఘ'.
+  hi: टीवी देखो। दो नए अक्षर आए हैं: 'ख', 'घ'।
+ITEM letter-kha
+  image: te-letter-kha
+  en: This is the Telugu letter 'kha', as in kharjuuram. Say it: 'kha'!
+  te: ఇది 'ఖ'. నాతో కలిసి చెప్పు: ఖ!
+  hi: यह तेलुगु का अक्षर 'ख' है। 'खर्जूरम्' इसी से शुरू होता है। बोलो: ख!
+  accept-en: kha
+  accept-te: ఖ, kha
+  accept-hi: ख, kha
+ITEM dates
+  image: dates
+  en: Kha for kharjuuram. Kharjuuram means dates!
+  te: ఖ - ఖర్జూరం. ఖ, ఖ, ఖర్జూరం!
+  hi: ख से खर्जूरम्। खर्जूरम् मतलब खजूर!
+  accept-en: kharjuuram, dates
+  accept-te: ఖర్జూరం, kharjuuram
+  accept-hi: खर्जूरम्, kharjuuram, खजूर
+ITEM letter-gha
+  image: te-letter-gha
+  en: This is the Telugu letter 'gha', as in ghatam. Say it: 'gha'!
+  te: ఇది 'ఘ'. నాతో కలిసి చెప్పు: ఘ!
+  hi: यह तेलुगु का अक्षर 'घ' है। 'घटम्' इसी से शुरू होता है। बोलो: घ!
+  accept-en: gha
+  accept-te: ఘ, gha
+  accept-hi: घ, gha
+ITEM clay-pot
+  image: clay-pot
+  en: Gha for ghatam. Ghatam means pot!
+  te: ఘ - ఘటం. ఘ, ఘ, ఘటం!
+  hi: घ से घटम्। घटम् मतलब घड़ा!
+  accept-en: ghatam, pot
+  accept-te: ఘటం, ghatam
+  accept-hi: घटम्, ghatam, घड़ा
+ASK kha-say [listen-repeat]
+  en: Say 'kha' out loud. Make the sound long and clear.
+  te: ఖ గట్టిగా చెప్పు. శబ్దం పొడవుగా, స్పష్టంగా.
+  hi: ख ज़ोर से बोलो। आवाज़ लंबी और साफ़ रखो।
+  answer: letter-kha
+ASK gha-which [which-one]
+  en: Find 'gha' among these letters.
+  te: ఈ అక్షరాల మధ్యలో 'ఘ' వెతుకు.
+  hi: इन अक्षरों में 'घ' ढूँढो।
+  answer: te-letter-gha
+  options: te-letter-kha, te-letter-gha, te-letter-chha
+ASK gha-hunt [sound-hunt]
+  en: One picture starts with 'gha'. Which one?
+  te: ఒక బొమ్మ 'ఘ' తో మొదలవుతుంది. ఏది?
+  hi: एक तस्वीर 'घ' से शुरू होती है। कौन सी?
+  answer: clay-pot
+  options: archery-bow, mango, clay-pot
+ASK kha-trace [trace-it]
+  en: Draw 'kha' on the phone. Follow its curves, step by step.
+  te: ఫోన్ మీద 'ఖ' రాయి. వంపులు చూసుకుంటూ, ఒక్కొక్కటిగా.
+  hi: फ़ोन पर 'ख' बनाओ। मोड़ों को देखते हुए, एक-एक करके।
+KIND cheer-19
+  en: Surya wants to know how you spotted 'kha', 'gha' so fast.
+  te: 'ఖ', 'ఘ' ని అంత త్వరగా ఎలా కనిపెట్టావో సూర్యకి తెలుసుకోవాలని ఉంది.
+  hi: सूर्या जानना चाहता है कि तुमने 'ख', 'घ' इतनी जल्दी कैसे पहचाना।
+KIND retry-19
+  en: Close your eyes and listen: 'kha', 'gha'. Now open them and look.
+  te: కళ్ళు మూసుకుని విను: 'ఖ', 'ఘ'. ఇప్పుడు తెరిచి, చూడు.
+  hi: आँखें बंद करके सुनो: 'ख', 'घ'। अब खोलो और देखो।
+
+== LESSON 20: ఛ ఝ ==
+SAY start-20
+  en: Today's letters: 'chha', 'jha'. Look closely at each one.
+  te: ఈ రోజు అక్షరాలు: 'ఛ', 'ఝ'. ఒక్కొక్కటీ బాగా చూడు.
+  hi: आज के अक्षर: 'छ', 'झ'। हर एक को ध्यान से देखो।
+ITEM letter-chha
+  image: te-letter-chha
+  en: This is the Telugu letter 'chha', as in chhatri. Say it: 'chha'!
+  te: ఇది 'ఛ'. నాతో కలిసి చెప్పు: ఛ!
+  hi: यह तेलुगु का अक्षर 'छ' है। 'छत्रि' इसी से शुरू होता है। बोलो: छ!
+  accept-en: chha
+  accept-te: ఛ, chha
+  accept-hi: छ, chha
+ITEM umbrella
+  image: umbrella
+  en: Chha for chhatri. Chhatri means umbrella!
+  te: ఛ - ఛత్రి. ఛ, ఛ, ఛత్రి!
+  hi: छ से छत्रि। छत्रि मतलब छाता!
+  accept-en: chhatri, umbrella
+  accept-te: ఛత్రి, chhatri
+  accept-hi: छत्रि, chhatri, छाता
+ITEM letter-jha
+  image: te-letter-jha
+  en: This is the Telugu letter 'jha', as in jhanda. Say it: 'jha'!
+  te: ఇది 'ఝ'. నాతో కలిసి చెప్పు: ఝ!
+  hi: यह तेलुगु का अक्षर 'झ' है। 'झंडा' इसी से शुरू होता है। बोलो: झ!
+  accept-en: jha
+  accept-te: ఝ, jha
+  accept-hi: झ, jha
+ITEM flag
+  image: flag
+  en: Jha for jhanda. Jhanda means flag!
+  te: ఝ - ఝండా. ఝ, ఝ, ఝండా!
+  hi: झ से झंडा। झंडा मतलब झंडा!
+  accept-en: jhanda, flag
+  accept-te: ఝండా, jhanda
+  accept-hi: झंडा, jhanda
+ASK chha-say [listen-repeat]
+  en: Listen, then say it: 'chha', 'chha'. Slowly, like a song.
+  te: విను, తర్వాత చెప్పు: ఛ, ఛ. పాటలా మెల్లగా.
+  hi: सुनो, फिर बोलो: छ, छ। गाने की तरह धीरे-धीरे।
+  answer: letter-chha
+ASK jha-which [which-one]
+  en: Which of these is 'jha'? Look at the shapes.
+  te: వీటిలో 'ఝ' ఏది? ఆకారాలు చూడు.
+  hi: इनमें 'झ' कौन सा है? आकार देखो।
+  answer: te-letter-jha
+  options: te-letter-jha, te-letter-tta, te-letter-chha
+ASK jha-hunt [sound-hunt]
+  en: Listen for 'jha' at the start. Which picture is it?
+  te: మొదట 'ఝ' వినపడాలి. ఏ బొమ్మ?
+  hi: शुरू में 'झ' सुनाई देना चाहिए। कौन सी तस्वीर?
+  answer: flag
+  options: flag, boat, train
+ASK chha-trace [trace-it]
+  en: Your finger is the pencil now. Draw 'chha' on the phone.
+  te: ఇప్పుడు నీ వేలే పెన్సిల్. ఫోన్ మీద 'ఛ' రాయి.
+  hi: अब तुम्हारी उँगली ही पेंसिल है। फ़ोन पर 'छ' बनाओ।
+KIND cheer-20
+  en: Your Telugu letter box has 'chha', 'jha' in it now.
+  te: నీ తెలుగు అక్షరాల పెట్టెలో ఇప్పుడు 'ఛ', 'ఝ' ఉన్నాయి.
+  hi: तुम्हारे तेलुगु अक्षरों के डिब्बे में अब 'छ', 'झ' भी है।
+KIND retry-20
+  en: Take your time. First the friend word, then its first sound.
+  te: తొందర లేదు. ముందు స్నేహిత పదం, తర్వాత దాని మొదటి శబ్దం.
+  hi: जल्दी नहीं है। पहले दोस्त शब्द, फिर उसकी पहली आवाज़।
+
+== LESSON 21: ట డ ణ ==
+SAY start-21
+  en: Three new letters on the TV today: 'ta', 'da', 'na'.
+  te: ఈ రోజు టీవీలో మూడు కొత్త అక్షరాలు: 'ట', 'డ', 'ణ'.
+  hi: आज टीवी पर तीन नए अक्षर: 'ट', 'ड', 'ण'।
+ITEM letter-tta
+  image: te-letter-tta
+  en: This is the Telugu letter 'ta', the hard one, as in tomaata. Say it: 'ta'!
+  te: ఇది 'ట'. నాతో కలిసి చెప్పు: ట!
+  hi: यह तेलुगु का अक्षर 'ट' है। 'टमाटा' इसी से शुरू होता है। बोलो: ट!
+  accept-en: ta, tta
+  accept-te: ట, tta, ta
+  accept-hi: ट, tta, ta
+ITEM tomato
+  image: tomato
+  en: Ta for tomaata. Tomaata means tomato!
+  te: ట - టమాట. ట, ట, టమాట!
+  hi: ट से टमाटा। टमाटा मतलब टमाटर!
+  accept-en: tomaata, tomato
+  accept-te: టమాట, tomaata
+  accept-hi: टमाटा, tomaata, टमाटर
+ITEM letter-dda
+  image: te-letter-dda
+  en: This is the Telugu letter 'da', the hard one, as in dappu. Say it: 'da'!
+  te: ఇది 'డ'. నాతో కలిసి చెప్పు: డ!
+  hi: यह तेलुगु का अक्षर 'ड' है। 'डप्पु' इसी से शुरू होता है। बोलो: ड!
+  accept-en: da, dda
+  accept-te: డ, dda, da
+  accept-hi: ड, dda, da
+ITEM dappu
+  image: dappu
+  en: Da for dappu. Dappu means drum!
+  te: డ - డప్పు. డ, డ, డప్పు!
+  hi: ड से डप्पु। डप्पु मतलब ढोल!
+  accept-en: dappu, drum
+  accept-te: డప్పు, dappu
+  accept-hi: डप्पु, dappu, ढोल
+ITEM letter-nna
+  image: te-letter-nna
+  en: This is the Telugu letter 'na', the hard one. We hear it inside baanam. Say it: 'na'!
+  te: ఇది 'ణ'. నాతో కలిసి చెప్పు: ణ!
+  hi: यह तेलुगु का अक्षर 'ण' है। यह 'बाणम्' के बीच में आता है। बोलो: ण!
+  accept-en: na, nna
+  accept-te: ణ, nna, na
+  accept-hi: ण, nna, na
+ITEM arrow
+  image: arrow
+  en: Listen: baanam. The 'na' sound is inside it. Baanam means arrow!
+  te: బాణం - ఈ మాటలో ణ ఉంది. విను: బాణం!
+  hi: सुनो: बाणम्। इसके अंदर ण है। बाणम् मतलब तीर!
+  accept-en: baanam, arrow
+  accept-te: బాణం, baanam
+  accept-hi: बाणम्, baanam, तीर
+ASK tta-say [listen-repeat]
+  en: Your turn. Say 'ta' two times, nice and slow.
+  te: నీ వంతు. ట రెండుసార్లు మెల్లగా చెప్పు.
+  hi: तुम्हारी बारी। ट दो बार धीरे से बोलो।
+  answer: letter-tta
+ASK nna-which [which-one]
+  en: One of these letters is 'na'. Can you spot it?
+  te: ఈ అక్షరాల్లో ఒకటి 'ణ'. కనిపెట్టగలవా?
+  hi: इन अक्षरों में एक 'ण' है। पहचानो।
+  answer: te-letter-nna
+  options: te-letter-tta, te-letter-dda, te-letter-nna
+ASK dda-hunt [sound-hunt]
+  en: Which picture's name begins with 'da'?
+  te: ఏ బొమ్మ పేరు 'డ' తో మొదలవుతుంది?
+  hi: किस तस्वीर का नाम 'ड' से शुरू होता है?
+  answer: dappu
+  options: brinjal, dappu, ball
+ASK tta-trace [trace-it]
+  en: Put your finger on the phone and draw 'ta' slowly.
+  te: ఫోన్ మీద వేలు పెట్టి 'ట' మెల్లగా రాయి.
+  hi: फ़ोन पर उँगली रखो और 'ट' धीरे से बनाओ।
+KIND cheer-21
+  en: Clap, clap. Thatha will love hearing 'ta', 'da', 'na'.
+  te: చప్పట్లు. 'ట', 'డ', 'ణ' వింటే తాతయ్య చాలా సంతోషిస్తాడు.
+  hi: ताली बजाओ। 'ट', 'ड', 'ण' सुनकर दादाजी बहुत खुश होंगे।
+KIND retry-21
+  en: Almost. Listen to the sound of 'ta', 'da', 'na', then look again.
+  te: దాదాపు వచ్చింది. 'ట', 'డ', 'ణ' శబ్దం విని, మళ్ళీ చూడు.
+  hi: बस थोड़ा सा। 'ट', 'ड', 'ण' की आवाज़ सुनो, फिर से देखो।
+
+== LESSON 22: త థ ==
+SAY start-22
+  en: Come and meet two new letters: 'ta', 'tha'.
+  te: రెండు కొత్త అక్షరాలను కలుద్దాం: 'త', 'థ'.
+  hi: चलो दो नए अक्षरों से मिलते हैं: 'त', 'थ'।
+ITEM letter-ta
+  image: te-letter-ta
+  en: This is the Telugu letter 'ta', as in taabelu. Say it: 'ta'!
+  te: ఇది 'త'. నాతో కలిసి చెప్పు: త!
+  hi: यह तेलुगु का अक्षर 'त' है। 'ताबेलु' इसी से शुरू होता है। बोलो: त!
+  accept-en: ta
+  accept-te: త, ta
+  accept-hi: त, ta
+ITEM tortoise
+  image: tortoise
+  en: Ta for taabelu. Taabelu means tortoise!
+  te: త - తాబేలు. త, త, తాబేలు!
+  hi: त से ताबेलु। ताबेलु मतलब कछुआ!
+  accept-en: taabelu, tortoise
+  accept-te: తాబేలు, taabelu
+  accept-hi: ताबेलु, taabelu, कछुआ
+ITEM letter-tha
+  image: te-letter-tha
+  en: This is the Telugu letter 'tha'. We hear it inside ratham. Say it: 'tha'!
+  te: ఇది 'థ'. నాతో కలిసి చెప్పు: థ!
+  hi: यह तेलुगु का अक्षर 'थ' है। यह 'रथम्' के बीच में आता है। बोलो: थ!
+  accept-en: tha
+  accept-te: థ, tha
+  accept-hi: थ, tha
+ITEM chariot
+  image: chariot
+  en: Listen: ratham. The 'tha' sound is inside it. Ratham means chariot!
+  te: రథం - ఈ మాటలో థ ఉంది. విను: రథం!
+  hi: सुनो: रथम्। इसके अंदर थ है। रथम् मतलब रथ!
+  accept-en: ratham, chariot
+  accept-te: రథం, ratham
+  accept-hi: रथम्, ratham, रथ
+ASK ta-say [listen-repeat]
+  en: Slowly with me now: 'ta', 'ta'.
+  te: ఇప్పుడు నాతో మెల్లగా: త, త.
+  hi: अब मेरे साथ धीरे से: त, त।
+  answer: letter-ta
+ASK tha-which [which-one]
+  en: Here are some letters on the TV. Which one is 'tha'?
+  te: టీవీలో ఈ అక్షరాలు చూడు. 'థ' ఏది?
+  hi: टीवी पर ये अक्षर देखो। 'थ' कौन सा है?
+  answer: te-letter-tha
+  options: te-letter-tha, te-letter-da, te-letter-ta
+ASK ta-hunt [sound-hunt]
+  en: Look at the pictures. Which one begins with 'ta'?
+  te: బొమ్మలు చూడు. వీటిలో ఏది 'త' తో మొదలవుతుంది?
+  hi: तस्वीरें देखो। कौन सी तेलुगु के 'त' से शुरू होती है?
+  answer: tortoise
+  options: tortoise, building, conch
+ASK ta-trace [trace-it]
+  en: Time to write 'ta'. Use your finger on the phone.
+  te: 'త' రాద్దాం. ఫోన్ మీద నీ వేలితో రాయి.
+  hi: 'त' लिखने का समय। फ़ोन पर उँगली से बनाओ।
+KIND cheer-22
+  en: Spotting 'ta', 'tha' is easy for you now.
+  te: 'త', 'థ' ని కనిపెట్టడం ఇప్పుడు నీకు సులభం.
+  hi: 'त', 'थ' पहचानना अब तुम्हारे लिए आसान है।
+KIND retry-22
+  en: Hmm, let us look again. 'ta', 'tha' has its own shape.
+  te: హ్మ్, మళ్ళీ చూద్దాం. 'త', 'థ' కి దాని సొంత ఆకారం ఉంది.
+  hi: हम्म, फिर देखते हैं। 'त', 'थ' का अपना आकार है।
+
+== LESSON 23: ద ధ న ==
+SAY start-23
+  en: Look at the TV. Three new letters are here: 'da', 'dha', 'na'.
+  te: టీవీ చూడు. మూడు కొత్త అక్షరాలు వచ్చాయి: 'ద', 'ధ', 'న'.
+  hi: टीवी देखो। तीन नए अक्षर आए हैं: 'द', 'ध', 'न'।
+ITEM letter-da
+  image: te-letter-da
+  en: This is the Telugu letter 'da', as in deepam. Say it: 'da'!
+  te: ఇది 'ద'. నాతో కలిసి చెప్పు: ద!
+  hi: यह तेलुगु का अक्षर 'द' है। 'दीपम्' इसी से शुरू होता है। बोलो: द!
+  accept-en: da
+  accept-te: ద, da
+  accept-hi: द, da
+ITEM diya
+  image: diya
+  en: Da for deepam. Deepam means lamp!
+  te: ద - దీపం. ద, ద, దీపం!
+  hi: द से दीपम्। दीपम् मतलब दीया!
+  accept-en: deepam, lamp
+  accept-te: దీపం, deepam
+  accept-hi: दीपम्, deepam, दीया
+ITEM letter-dha
+  image: te-letter-dha
+  en: This is the Telugu letter 'dha', as in dhanussu. Say it: 'dha'!
+  te: ఇది 'ధ'. నాతో కలిసి చెప్పు: ధ!
+  hi: यह तेलुगु का अक्षर 'ध' है। 'धनुस्सु' इसी से शुरू होता है। बोलो: ध!
+  accept-en: dha
+  accept-te: ధ, dha
+  accept-hi: ध, dha
+ITEM archery-bow
+  image: archery-bow
+  en: Dha for dhanussu. Dhanussu means bow!
+  te: ధ - ధనుస్సు. ధ, ధ, ధనుస్సు!
+  hi: ध से धनुस्सु। धनुस्सु मतलब धनुष!
+  accept-en: dhanussu, bow
+  accept-te: ధనుస్సు, dhanussu
+  accept-hi: धनुस्सु, dhanussu, धनुष
+ITEM letter-na
+  image: te-letter-na
+  en: This is the Telugu letter 'na', as in nemali. Say it: 'na'!
+  te: ఇది 'న'. నాతో కలిసి చెప్పు: న!
+  hi: यह तेलुगु का अक्षर 'न' है। 'नेमलि' इसी से शुरू होता है। बोलो: न!
+  accept-en: na
+  accept-te: న, na
+  accept-hi: न, na
+ITEM peacock
+  image: peacock
+  en: Na for nemali. Nemali means peacock!
+  te: న - నెమలి. న, న, నెమలి!
+  hi: न से नेमलि। नेमलि मतलब मोर!
+  accept-en: nemali, peacock
+  accept-te: నెమలి, nemali
+  accept-hi: नेमलि, nemali, मोर
+ASK da-say [listen-repeat]
+  en: Say 'da' out loud. Make the sound long and clear.
+  te: ద గట్టిగా చెప్పు. శబ్దం పొడవుగా, స్పష్టంగా.
+  hi: द ज़ोर से बोलो। आवाज़ लंबी और साफ़ रखो।
+  answer: letter-da
+ASK na-which [which-one]
+  en: Find 'na' among these letters.
+  te: ఈ అక్షరాల మధ్యలో 'న' వెతుకు.
+  hi: इन अक्षरों में 'न' ढूँढो।
+  answer: te-letter-na
+  options: te-letter-da, te-letter-dha, te-letter-na
+ASK dha-hunt [sound-hunt]
+  en: One picture starts with 'dha'. Which one?
+  te: ఒక బొమ్మ 'ధ' తో మొదలవుతుంది. ఏది?
+  hi: एक तस्वीर 'ध' से शुरू होती है। कौन सी?
+  answer: archery-bow
+  options: lion, archery-bow, yoga-pose
+ASK da-trace [trace-it]
+  en: Draw 'da' on the phone. Follow its curves, step by step.
+  te: ఫోన్ మీద 'ద' రాయి. వంపులు చూసుకుంటూ, ఒక్కొక్కటిగా.
+  hi: फ़ोन पर 'द' बनाओ। मोड़ों को देखते हुए, एक-एक करके।
+KIND cheer-23
+  en: Right again. You looked first, then you answered.
+  te: మళ్ళీ సరిగ్గా చెప్పావు. ముందు చూసి, తర్వాత చెప్పావు.
+  hi: फिर से सही। तुमने पहले देखा, फिर बताया।
+KIND retry-23
+  en: Say 'da', 'dha', 'na' slowly with me, then look at the pictures again.
+  te: 'ద', 'ధ', 'న' నాతో కలిసి మెల్లగా చెప్పు, తర్వాత బొమ్మలు మళ్ళీ చూడు.
+  hi: 'द', 'ध', 'न' मेरे साथ धीरे बोलो, फिर तस्वीरें दोबारा देखो।
+
+== REVIEW: ఖ to న ==
+SAY review-intro-r5
+  en: Many new letters now. Take a breath, then give me each friend word.
+  te: ఇప్పుడు చాలా కొత్త అక్షరాలు. ఊపిరి తీసుకో, ఒక్కో స్నేహిత పదం చెప్పు.
+  hi: अब बहुत सारे नए अक्षर हैं। साँस लो, फिर हर एक का दोस्त शब्द बताओ।
+ASK review-kha [letter-picture]
+  en: I say 'Kha'. You say its friend word.
+  te: నేను ఖ అంటాను. నువ్వు దాని పదం చెప్పు.
+  hi: मैं ख बोलूँ, तुम उसका शब्द बताओ।
+  answer: dates
+ASK review-gha [letter-picture]
+  en: 'Gha' starts a friend word. Which one?
+  te: ఘ తో ఒక స్నేహిత పదం మొదలవుతుంది. ఏది?
+  hi: घ से एक दोस्त शब्द शुरू होता है। कौन सा?
+  answer: clay-pot
+ASK review-chha [letter-picture]
+  en: 'Chha' for...? Think of the friend word.
+  te: ఛ - ...? స్నేహిత పదం గుర్తు తెచ్చుకో.
+  hi: छ से...? दोस्त शब्द याद करो।
+  answer: umbrella
+ASK review-jha [letter-picture]
+  en: Which friend word starts with 'Jha'?
+  te: ఝ తో మొదలయ్యే స్నేహిత పదం ఏది?
+  hi: झ से कौन सा दोस्त शब्द शुरू होता है?
+  answer: flag
+ASK review-tta [letter-picture]
+  en: I say 'Ta'. You say its friend word.
+  te: నేను ట అంటాను. నువ్వు దాని పదం చెప్పు.
+  hi: मैं ट बोलूँ, तुम उसका शब्द बताओ।
+  answer: tomato
+ASK review-dda [letter-picture]
+  en: 'Da' starts a friend word. Which one?
+  te: డ తో ఒక స్నేహిత పదం మొదలవుతుంది. ఏది?
+  hi: ड से एक दोस्त शब्द शुरू होता है। कौन सा?
+  answer: dappu
+ASK review-nna [which-one]
+  en: Which of these is 'na'? Look at the shapes.
+  te: వీటిలో 'ణ' ఏది? ఆకారాలు చూడు.
+  hi: इनमें 'ण' कौन सा है? आकार देखो।
+  answer: te-letter-nna
+  options: te-letter-nna, te-letter-dda, te-letter-ta
+ASK review-ta [letter-picture]
+  en: 'Ta' for...? Think of the friend word.
+  te: త - ...? స్నేహిత పదం గుర్తు తెచ్చుకో.
+  hi: त से...? दोस्त शब्द याद करो।
+  answer: tortoise
+ASK review-tha [which-one]
+  en: One of these letters is 'tha'. Can you spot it?
+  te: ఈ అక్షరాల్లో ఒకటి 'థ'. కనిపెట్టగలవా?
+  hi: इन अक्षरों में एक 'थ' है। पहचानो।
+  answer: te-letter-tha
+  options: te-letter-da, te-letter-tha, te-letter-ta
+ASK review-da [letter-picture]
+  en: Which friend word starts with 'Da'?
+  te: ద తో మొదలయ్యే స్నేహిత పదం ఏది?
+  hi: द से कौन सा दोस्त शब्द शुरू होता है?
+  answer: diya
+ASK review-dha [letter-picture]
+  en: I say 'Dha'. You say its friend word.
+  te: నేను ధ అంటాను. నువ్వు దాని పదం చెప్పు.
+  hi: मैं ध बोलूँ, तुम उसका शब्द बताओ।
+  answer: archery-bow
+ASK review-na [letter-picture]
+  en: 'Na' starts a friend word. Which one?
+  te: న తో ఒక స్నేహిత పదం మొదలవుతుంది. ఏది?
+  hi: न से एक दोस्त शब्द शुरू होता है। कौन सा?
+  answer: peacock
+KIND cheer-r5
+  en: That was quick. Your eyes and ears worked together.
+  te: అదిరింది. నీ కళ్ళు, చెవులు కలిసి పని చేశాయి.
+  hi: बहुत तेज़। तुम्हारी आँखों और कानों ने साथ में काम किया।
+KIND retry-r5
+  en: Hmm, let us look again. Say the friend word slowly, then find its first sound.
+  te: హ్మ్, మళ్ళీ చూద్దాం. స్నేహిత పదం మెల్లగా చెప్పి, మొదటి శబ్దం పట్టుకో.
+  hi: हम्म, फिर देखते हैं। दोस्त शब्द धीरे बोलो, फिर उसकी पहली आवाज़ पकड़ो।
+
+== LESSON 24: ప ఫ ==
+SAY start-24
+  en: Today's letters: 'pa', 'pha'. Look closely at each one.
+  te: ఈ రోజు అక్షరాలు: 'ప', 'ఫ'. ఒక్కొక్కటీ బాగా చూడు.
+  hi: आज के अक्षर: 'प', 'फ'। हर एक को ध्यान से देखो।
+ITEM letter-pa
+  image: te-letter-pa
+  en: This is the Telugu letter 'pa', as in padava. Say it: 'pa'!
+  te: ఇది 'ప'. నాతో కలిసి చెప్పు: ప!
+  hi: यह तेलुगु का अक्षर 'प' है। 'पडवा' इसी से शुरू होता है। बोलो: प!
+  accept-en: pa
+  accept-te: ప, pa
+  accept-hi: प, pa
+ITEM boat
+  image: boat
+  en: Pa for padava. Padava means boat!
+  te: ప - పడవ. ప, ప, పడవ!
+  hi: प से पडवा। पडवा मतलब नाव!
+  accept-en: padava, boat
+  accept-te: పడవ, padava
+  accept-hi: पडवा, padava, नाव
+ITEM letter-pha
+  image: te-letter-pha
+  en: This is the Telugu letter 'pha', as in phalam. Say it: 'pha'!
+  te: ఇది 'ఫ'. నాతో కలిసి చెప్పు: ఫ!
+  hi: यह तेलुगु का अक्षर 'फ' है। 'फलम्' इसी से शुरू होता है। बोलो: फ!
+  accept-en: pha
+  accept-te: ఫ, pha
+  accept-hi: फ, pha
+ITEM fruit-basket
+  image: fruit-basket
+  en: Pha for phalam. Phalam means fruit!
+  te: ఫ - ఫలం. ఫ, ఫ, ఫలం!
+  hi: फ से फलम्। फलम् मतलब फल!
+  accept-en: phalam, fruit
+  accept-te: ఫలం, phalam
+  accept-hi: फलम्, phalam, फल
+ASK pa-say [listen-repeat]
+  en: Listen, then say it: 'pa', 'pa'. Slowly, like a song.
+  te: విను, తర్వాత చెప్పు: ప, ప. పాటలా మెల్లగా.
+  hi: सुनो, फिर बोलो: प, प। गाने की तरह धीरे-धीरे।
+  answer: letter-pa
+ASK pha-which [which-one]
+  en: Here are some letters on the TV. Which one is 'pha'?
+  te: టీవీలో ఈ అక్షరాలు చూడు. 'ఫ' ఏది?
+  hi: टीवी पर ये अक्षर देखो। 'फ' कौन सा है?
+  answer: te-letter-pha
+  options: te-letter-ba, te-letter-pa, te-letter-pha
+ASK pha-hunt [sound-hunt]
+  en: Listen for 'pha' at the start. Which picture is it?
+  te: మొదట 'ఫ' వినపడాలి. ఏ బొమ్మ?
+  hi: शुरू में 'फ' सुनाई देना चाहिए। कौन सी तस्वीर?
+  answer: fruit-basket
+  options: mother, fruit-basket, brinjal
+ASK pa-trace [trace-it]
+  en: Your finger is the pencil now. Draw 'pa' on the phone.
+  te: ఇప్పుడు నీ వేలే పెన్సిల్. ఫోన్ మీద 'ప' రాయి.
+  hi: अब तुम्हारी उँगली ही पेंसिल है। फ़ोन पर 'प' बनाओ।
+KIND cheer-24
+  en: Surya keeps whispering 'pa', 'pha'. That came from you.
+  te: సూర్య 'ప', 'ఫ' అంటూ గుసగుసలాడుతున్నాడు. అది నీ దగ్గరే నేర్చుకున్నాడు.
+  hi: सूर्या 'प', 'फ' फुसफुसा रहा है। यह तुमसे ही सीखा है।
+KIND retry-24
+  en: Close your eyes and listen: 'pa', 'pha'. Now open them and look.
+  te: కళ్ళు మూసుకుని విను: 'ప', 'ఫ'. ఇప్పుడు తెరిచి, చూడు.
+  hi: आँखें बंद करके सुनो: 'प', 'फ'। अब खोलो और देखो।
+
+== LESSON 25: బ భ మ ==
+SAY start-25
+  en: Three new letters on the TV today: 'ba', 'bha', 'ma'.
+  te: ఈ రోజు టీవీలో మూడు కొత్త అక్షరాలు: 'బ', 'భ', 'మ'.
+  hi: आज टीवी पर तीन नए अक्षर: 'ब', 'भ', 'म'।
+ITEM letter-ba
+  image: te-letter-ba
+  en: This is the Telugu letter 'ba', as in banti. Say it: 'ba'!
+  te: ఇది 'బ'. నాతో కలిసి చెప్పు: బ!
+  hi: यह तेलुगु का अक्षर 'ब' है। 'बंति' इसी से शुरू होता है। बोलो: ब!
+  accept-en: ba
+  accept-te: బ, ba
+  accept-hi: ब, ba
+ITEM ball
+  image: ball
+  en: Ba for banti. Banti means ball!
+  te: బ - బంతి. బ, బ, బంతి!
+  hi: ब से बंति। बंति मतलब गेंद!
+  accept-en: banti, ball
+  accept-te: బంతి, banti
+  accept-hi: बंति, banti, गेंद
+ITEM letter-bha
+  image: te-letter-bha
+  en: This is the Telugu letter 'bha', as in bhavanam. Say it: 'bha'!
+  te: ఇది 'భ'. నాతో కలిసి చెప్పు: భ!
+  hi: यह तेलुगु का अक्षर 'भ' है। 'भवनम्' इसी से शुरू होता है। बोलो: भ!
+  accept-en: bha
+  accept-te: భ, bha
+  accept-hi: भ, bha
+ITEM building
+  image: building
+  en: Bha for bhavanam. Bhavanam means building!
+  te: భ - భవనం. భ, భ, భవనం!
+  hi: भ से भवनम्। भवनम् मतलब इमारत!
+  accept-en: bhavanam, building
+  accept-te: భవనం, bhavanam
+  accept-hi: भवनम्, bhavanam, इमारत
+ITEM letter-ma
+  image: te-letter-ma
+  en: This is the Telugu letter 'ma', as in maamidi. Say it: 'ma'!
+  te: ఇది 'మ'. నాతో కలిసి చెప్పు: మ!
+  hi: यह तेलुगु का अक्षर 'म' है। 'मामिडि' इसी से शुरू होता है। बोलो: म!
+  accept-en: ma
+  accept-te: మ, ma
+  accept-hi: म, ma
+ITEM mango
+  image: mango
+  en: Ma for maamidi. Maamidi means mango!
+  te: మ - మామిడి. మ, మ, మామిడి!
+  hi: म से मामिडि। मामिडि मतलब आम!
+  accept-en: maamidi, mango
+  accept-te: మామిడి, maamidi
+  accept-hi: मामिडि, maamidi, आम
+ASK ba-say [listen-repeat]
+  en: Your turn. Say 'ba' two times, nice and slow.
+  te: నీ వంతు. బ రెండుసార్లు మెల్లగా చెప్పు.
+  hi: तुम्हारी बारी। ब दो बार धीरे से बोलो।
+  answer: letter-ba
+ASK ma-which [which-one]
+  en: Find 'ma' among these letters.
+  te: ఈ అక్షరాల మధ్యలో 'మ' వెతుకు.
+  hi: इन अक्षरों में 'म' ढूँढो।
+  answer: te-letter-ma
+  options: te-letter-bha, te-letter-ma, te-letter-ba
+ASK bha-hunt [sound-hunt]
+  en: Which picture's name begins with 'bha'?
+  te: ఏ బొమ్మ పేరు 'భ' తో మొదలవుతుంది?
+  hi: किस तस्वीर का नाम 'भ' से शुरू होता है?
+  answer: building
+  options: shirt, house, building
+ASK ba-trace [trace-it]
+  en: Put your finger on the phone and draw 'ba' slowly.
+  te: ఫోన్ మీద వేలు పెట్టి 'బ' మెల్లగా రాయి.
+  hi: फ़ोन पर उँगली रखो और 'ब' धीरे से बनाओ।
+KIND cheer-25
+  en: You said 'ba', 'bha', 'ma' clearly. Your voice filled the whole room.
+  te: 'బ', 'భ', 'మ' స్పష్టంగా చెప్పావు. నీ గొంతు గది అంతా వినిపించింది.
+  hi: तुमने 'ब', 'भ', 'म' साफ़ बोला। तुम्हारी आवाज़ पूरे कमरे में गूँजी।
+KIND retry-25
+  en: Take your time. First the friend word, then its first sound.
+  te: తొందర లేదు. ముందు స్నేహిత పదం, తర్వాత దాని మొదటి శబ్దం.
+  hi: जल्दी नहीं है। पहले दोस्त शब्द, फिर उसकी पहली आवाज़।
+
+== LESSON 26: య ర ==
+SAY start-26
+  en: Come and meet two new letters: 'ya', 'ra'.
+  te: రెండు కొత్త అక్షరాలను కలుద్దాం: 'య', 'ర'.
+  hi: चलो दो नए अक्षरों से मिलते हैं: 'य', 'र'।
+ITEM letter-ya
+  image: te-letter-ya
+  en: This is the Telugu letter 'ya', as in yoga. Say it: 'ya'!
+  te: ఇది 'య'. నాతో కలిసి చెప్పు: య!
+  hi: यह तेलुगु का अक्षर 'य' है। 'योगा' इसी से शुरू होता है। बोलो: य!
+  accept-en: ya
+  accept-te: య, ya
+  accept-hi: य, ya
+ITEM yoga-pose
+  image: yoga-pose
+  en: Ya for yoga. Yoga means yoga!
+  te: య - యోగా. య, య, యోగా!
+  hi: य से योगा। योगा मतलब योग!
+  accept-en: yoga
+  accept-te: యోగా, yoga
+  accept-hi: योगा, yoga, योग
+ITEM letter-ra
+  image: te-letter-ra
+  en: This is the Telugu letter 'ra', as in railu. Say it: 'ra'!
+  te: ఇది 'ర'. నాతో కలిసి చెప్పు: ర!
+  hi: यह तेलुगु का अक्षर 'र' है। 'रैलु' इसी से शुरू होता है। बोलो: र!
+  accept-en: ra
+  accept-te: ర, ra
+  accept-hi: र, ra
+ITEM train
+  image: train
+  en: Ra for railu. Railu means train!
+  te: ర - రైలు. ర, ర, రైలు!
+  hi: र से रैलु। रैलु मतलब रेलगाड़ी!
+  accept-en: railu, train
+  accept-te: రైలు, railu
+  accept-hi: रैलु, railu, रेलगाड़ी
+ASK ya-say [listen-repeat]
+  en: Slowly with me now: 'ya', 'ya'.
+  te: ఇప్పుడు నాతో మెల్లగా: య, య.
+  hi: अब मेरे साथ धीरे से: य, य।
+  answer: letter-ya
+ASK ra-which [which-one]
+  en: Which of these is 'ra'? Look at the shapes.
+  te: వీటిలో 'ర' ఏది? ఆకారాలు చూడు.
+  hi: इनमें 'र' कौन सा है? आकार देखो।
+  answer: te-letter-ra
+  options: te-letter-la, te-letter-ya, te-letter-ra
+ASK ra-hunt [sound-hunt]
+  en: Look at the pictures. Which one begins with 'ra'?
+  te: బొమ్మలు చూడు. వీటిలో ఏది 'ర' తో మొదలవుతుంది?
+  hi: तस्वीरें देखो। कौन सी तेलुगु के 'र' से शुरू होती है?
+  answer: train
+  options: milk, swing, train
+ASK ya-trace [trace-it]
+  en: Time to write 'ya'. Use your finger on the phone.
+  te: 'య' రాద్దాం. ఫోన్ మీద నీ వేలితో రాయి.
+  hi: 'य' लिखने का समय। फ़ोन पर उँगली से बनाओ।
+KIND cheer-26
+  en: Vennela is smiling. You know 'ya', 'ra' now.
+  te: వెన్నెల నవ్వుతోంది. నీకు ఇప్పుడు 'య', 'ర' తెలుసు.
+  hi: वेन्नेला मुस्कुरा रही है। अब तुम्हें 'य', 'र' आता है।
+KIND retry-26
+  en: Almost. Listen to the sound of 'ya', 'ra', then look again.
+  te: దాదాపు వచ్చింది. 'య', 'ర' శబ్దం విని, మళ్ళీ చూడు.
+  hi: बस थोड़ा सा। 'य', 'र' की आवाज़ सुनो, फिर से देखो।
+
+== LESSON 27: ల వ ==
+SAY start-27
+  en: Look at the TV. Two new letters are here: 'la', 'va'.
+  te: టీవీ చూడు. రెండు కొత్త అక్షరాలు వచ్చాయి: 'ల', 'వ'.
+  hi: टीवी देखो। दो नए अक्षर आए हैं: 'ल', 'व'।
+ITEM letter-la
+  image: te-letter-la
+  en: This is the Telugu letter 'la', as in laddu. Say it: 'la'!
+  te: ఇది 'ల'. నాతో కలిసి చెప్పు: ల!
+  hi: यह तेलुगु का अक्षर 'ल' है। 'लड्डु' इसी से शुरू होता है। बोलो: ल!
+  accept-en: la
+  accept-te: ల, la
+  accept-hi: ल, la
+ITEM laddu
+  image: laddu
+  en: La for laddu. Laddu means laddu!
+  te: ల - లడ్డు. ల, ల, లడ్డు!
+  hi: ल से लड्डु। लड्डु मतलब लड्डू!
+  accept-en: laddu
+  accept-te: లడ్డు, laddu
+  accept-hi: लड्डु, laddu, लड्डू
+ITEM letter-va
+  image: te-letter-va
+  en: This is the Telugu letter 'va', as in vankaaya. Say it: 'va'!
+  te: ఇది 'వ'. నాతో కలిసి చెప్పు: వ!
+  hi: यह तेलुगु का अक्षर 'व' है। 'वंकाया' इसी से शुरू होता है। बोलो: व!
+  accept-en: va
+  accept-te: వ, va
+  accept-hi: व, va
+ITEM brinjal
+  image: brinjal
+  en: Va for vankaaya. Vankaaya means brinjal!
+  te: వ - వంకాయ. వ, వ, వంకాయ!
+  hi: व से वंकाया। वंकाया मतलब बैंगन!
+  accept-en: vankaaya, brinjal
+  accept-te: వంకాయ, vankaaya
+  accept-hi: वंकाया, vankaaya, बैंगन
+ASK la-say [listen-repeat]
+  en: Say 'la' out loud. Make the sound long and clear.
+  te: ల గట్టిగా చెప్పు. శబ్దం పొడవుగా, స్పష్టంగా.
+  hi: ल ज़ोर से बोलो। आवाज़ लंबी और साफ़ रखो।
+  answer: letter-la
+ASK va-which [which-one]
+  en: One of these letters is 'va'. Can you spot it?
+  te: ఈ అక్షరాల్లో ఒకటి 'వ'. కనిపెట్టగలవా?
+  hi: इन अक्षरों में एक 'व' है। पहचानो।
+  answer: te-letter-va
+  options: te-letter-la, te-letter-va, te-letter-sha
+ASK va-hunt [sound-hunt]
+  en: One picture starts with 'va'. Which one?
+  te: ఒక బొమ్మ 'వ' తో మొదలవుతుంది. ఏది?
+  hi: एक तस्वीर 'व' से शुरू होती है। कौन सी?
+  answer: brinjal
+  options: brinjal, cow, mouse
+ASK la-trace [trace-it]
+  en: Draw 'la' on the phone. Follow its curves, step by step.
+  te: ఫోన్ మీద 'ల' రాయి. వంపులు చూసుకుంటూ, ఒక్కొక్కటిగా.
+  hi: फ़ोन पर 'ल' बनाओ। मोड़ों को देखते हुए, एक-एक करके।
+KIND cheer-27
+  en: Surya wants to know how you spotted 'la', 'va' so fast.
+  te: 'ల', 'వ' ని అంత త్వరగా ఎలా కనిపెట్టావో సూర్యకి తెలుసుకోవాలని ఉంది.
+  hi: सूर्या जानना चाहता है कि तुमने 'ल', 'व' इतनी जल्दी कैसे पहचाना।
+KIND retry-27
+  en: Hmm, let us look again. 'la', 'va' has its own shape.
+  te: హ్మ్, మళ్ళీ చూద్దాం. 'ల', 'వ' కి దాని సొంత ఆకారం ఉంది.
+  hi: हम्म, फिर देखते हैं। 'ल', 'व' का अपना आकार है।
+
+== REVIEW: ప to వ ==
+SAY review-intro-r6
+  en: You know most of the consonants now. Hear a letter, give its friend word.
+  te: హల్లుల్లో చాలా వరకు నీకు తెలుసు. అక్షరం వినగానే, స్నేహిత పదం చెప్పు.
+  hi: ज़्यादातर व्यंजन तुम्हें आते हैं। अक्षर सुनो और दोस्त शब्द बताओ।
+ASK review-pa [letter-picture]
+  en: 'Pa' for...? Think of the friend word.
+  te: ప - ...? స్నేహిత పదం గుర్తు తెచ్చుకో.
+  hi: प से...? दोस्त शब्द याद करो।
+  answer: boat
+ASK review-pha [letter-picture]
+  en: Which friend word starts with 'Pha'?
+  te: ఫ తో మొదలయ్యే స్నేహిత పదం ఏది?
+  hi: फ से कौन सा दोस्त शब्द शुरू होता है?
+  answer: fruit-basket
+ASK review-ba [letter-picture]
+  en: I say 'Ba'. You say its friend word.
+  te: నేను బ అంటాను. నువ్వు దాని పదం చెప్పు.
+  hi: मैं ब बोलूँ, तुम उसका शब्द बताओ।
+  answer: ball
+ASK review-bha [letter-picture]
+  en: 'Bha' starts a friend word. Which one?
+  te: భ తో ఒక స్నేహిత పదం మొదలవుతుంది. ఏది?
+  hi: भ से एक दोस्त शब्द शुरू होता है। कौन सा?
+  answer: building
+ASK review-ma [letter-picture]
+  en: 'Ma' for...? Think of the friend word.
+  te: మ - ...? స్నేహిత పదం గుర్తు తెచ్చుకో.
+  hi: म से...? दोस्त शब्द याद करो।
+  answer: mango
+ASK review-ya [letter-picture]
+  en: Which friend word starts with 'Ya'?
+  te: య తో మొదలయ్యే స్నేహిత పదం ఏది?
+  hi: य से कौन सा दोस्त शब्द शुरू होता है?
+  answer: yoga-pose
+ASK review-ra [letter-picture]
+  en: I say 'Ra'. You say its friend word.
+  te: నేను ర అంటాను. నువ్వు దాని పదం చెప్పు.
+  hi: मैं र बोलूँ, तुम उसका शब्द बताओ।
+  answer: train
+ASK review-la [letter-picture]
+  en: 'La' starts a friend word. Which one?
+  te: ల తో ఒక స్నేహిత పదం మొదలవుతుంది. ఏది?
+  hi: ल से एक दोस्त शब्द शुरू होता है। कौन सा?
+  answer: laddu
+ASK review-va [letter-picture]
+  en: 'Va' for...? Think of the friend word.
+  te: వ - ...? స్నేహిత పదం గుర్తు తెచ్చుకో.
+  hi: व से...? दोस्त शब्द याद करो।
+  answer: brinjal
+KIND cheer-r6
+  en: Right on. Those letters are yours now.
+  te: సరిగ్గా చెప్పావు. ఈ అక్షరాలు ఇప్పుడు నీవి.
+  hi: बिल्कुल सही। ये अक्षर अब तुम्हारे हैं।
+KIND retry-r6
+  en: Almost. Look at the picture, then listen to the first sound.
+  te: దాదాపు వచ్చింది. బొమ్మ చూసి, మొదటి శబ్దం విను.
+  hi: बस थोड़ा सा। तस्वीर देखो, फिर पहली आवाज़ सुनो।
+
+== LESSON 28: శ ష స ==
+SAY start-28
+  en: Today's letters: 'sha', 'sha', 'sa'. Look closely at each one.
+  te: ఈ రోజు అక్షరాలు: 'శ', 'ష', 'స'. ఒక్కొక్కటీ బాగా చూడు.
+  hi: आज के अक्षर: 'श', 'ष', 'स'। हर एक को ध्यान से देखो।
+ITEM letter-sha
+  image: te-letter-sha
+  en: This is the Telugu letter 'sha', as in shankham. Say it: 'sha'!
+  te: ఇది 'శ'. నాతో కలిసి చెప్పు: శ!
+  hi: यह तेलुगु का अक्षर 'श' है। 'शंखम्' इसी से शुरू होता है। बोलो: श!
+  accept-en: sha
+  accept-te: శ, sha
+  accept-hi: श, sha
+ITEM conch
+  image: conch
+  en: Sha for shankham. Shankham means conch!
+  te: శ - శంఖం. శ, శ, శంఖం!
+  hi: श से शंखम्। शंखम् मतलब शंख!
+  accept-en: shankham, conch
+  accept-te: శంఖం, shankham
+  accept-hi: शंखम्, shankham, शंख
+ITEM letter-ssha
+  image: te-letter-ssha
+  en: This is the Telugu letter 'sha', the hard one, as in shartu. Say it: 'sha'!
+  te: ఇది 'ష'. నాతో కలిసి చెప్పు: ష!
+  hi: यह तेलुगु का अक्षर 'ष' है। 'शर्टु' इसी से शुरू होता है। बोलो: ष!
+  accept-en: sha, ssha
+  accept-te: ష, ssha, sha
+  accept-hi: ष, ssha, sha
+ITEM shirt
+  image: shirt
+  en: Sha for shartu. Shartu means shirt!
+  te: ష - షర్టు. ష, ష, షర్టు!
+  hi: ष से शर्टु। शर्टु मतलब कमीज़!
+  accept-en: shartu, shirt
+  accept-te: షర్టు, shartu
+  accept-hi: शर्टु, shartu, कमीज़
+ITEM letter-sa
+  image: te-letter-sa
+  en: This is the Telugu letter 'sa', as in simham. Say it: 'sa'!
+  te: ఇది 'స'. నాతో కలిసి చెప్పు: స!
+  hi: यह तेलुगु का अक्षर 'स' है। 'सिंहम्' इसी से शुरू होता है। बोलो: स!
+  accept-en: sa
+  accept-te: స, sa
+  accept-hi: स, sa
+ITEM lion
+  image: lion
+  en: Sa for simham. Simham means lion!
+  te: స - సింహం. స, స, సింహం!
+  hi: स से सिंहम्। सिंहम् मतलब शेर!
+  accept-en: simham, lion
+  accept-te: సింహం, simham
+  accept-hi: सिंहम्, simham, शेर
+ASK sha-say [listen-repeat]
+  en: Listen, then say it: 'sha', 'sha'. Slowly, like a song.
+  te: విను, తర్వాత చెప్పు: శ, శ. పాటలా మెల్లగా.
+  hi: सुनो, फिर बोलो: श, श। गाने की तरह धीरे-धीरे।
+  answer: letter-sha
+ASK sa-which [which-one]
+  en: Here are some letters on the TV. Which one is 'sa'?
+  te: టీవీలో ఈ అక్షరాలు చూడు. 'స' ఏది?
+  hi: टीवी पर ये अक्षर देखो। 'स' कौन सा है?
+  answer: te-letter-sa
+  options: te-letter-ssha, te-letter-sa, te-letter-sha
+ASK ssha-hunt [sound-hunt]
+  en: Listen for 'sha' at the start. Which picture is it?
+  te: మొదట 'ష' వినపడాలి. ఏ బొమ్మ?
+  hi: शुरू में 'ष' सुनाई देना चाहिए। कौन सी तस्वीर?
+  answer: shirt
+  options: hand, shirt, housefly
+ASK sha-trace [trace-it]
+  en: Your finger is the pencil now. Draw 'sha' on the phone.
+  te: ఇప్పుడు నీ వేలే పెన్సిల్. ఫోన్ మీద 'శ' రాయి.
+  hi: अब तुम्हारी उँगली ही पेंसिल है। फ़ोन पर 'श' बनाओ।
+KIND cheer-28
+  en: Your Telugu letter box has 'sha', 'sha', 'sa' in it now.
+  te: నీ తెలుగు అక్షరాల పెట్టెలో ఇప్పుడు 'శ', 'ష', 'స' ఉన్నాయి.
+  hi: तुम्हारे तेलुगु अक्षरों के डिब्बे में अब 'श', 'ष', 'स' भी है।
+KIND retry-28
+  en: Say 'sha', 'sha', 'sa' slowly with me, then look at the pictures again.
+  te: 'శ', 'ష', 'స' నాతో కలిసి మెల్లగా చెప్పు, తర్వాత బొమ్మలు మళ్ళీ చూడు.
+  hi: 'श', 'ष', 'स' मेरे साथ धीरे बोलो, फिर तस्वीरें दोबारा देखो।
+
+== LESSON 29: హ ళ క్ష ==
+SAY start-29
+  en: Three new letters on the TV today: 'ha', 'la', 'ksha'.
+  te: ఈ రోజు టీవీలో మూడు కొత్త అక్షరాలు: 'హ', 'ళ', 'క్ష'.
+  hi: आज टीवी पर तीन नए अक्षर: 'ह', 'ळ', 'क्ष'।
+ITEM letter-ha
+  image: te-letter-ha
+  en: This is the Telugu letter 'ha', as in hamsa. Say it: 'ha'!
+  te: ఇది 'హ'. నాతో కలిసి చెప్పు: హ!
+  hi: यह तेलुगु का अक्षर 'ह' है। 'हंसा' इसी से शुरू होता है। बोलो: ह!
+  accept-en: ha
+  accept-te: హ, ha
+  accept-hi: ह, ha
+ITEM swan
+  image: swan
+  en: Ha for hamsa. Hamsa means swan!
+  te: హ - హంస. హ, హ, హంస!
+  hi: ह से हंसा। हंसा मतलब हंस!
+  accept-en: hamsa, swan
+  accept-te: హంస, hamsa
+  accept-hi: हंसा, hamsa, हंस
+ITEM letter-lla
+  image: te-letter-lla
+  en: This is the Telugu letter 'la', the hard one. We hear it inside taalam. Say it: 'la'!
+  te: ఇది 'ళ'. నాతో కలిసి చెప్పు: ళ!
+  hi: यह तेलुगु का अक्षर 'ळ' (मोटा 'ल') है। यह 'ताळम्' के बीच में आता है। बोलो: ळ!
+  accept-en: la, lla
+  accept-te: ళ, lla, la
+  accept-hi: ळ, lla, la
+ITEM lock
+  image: lock
+  en: Listen: taalam. The 'la' sound is inside it. Taalam means lock!
+  te: తాళం - ఈ మాటలో ళ ఉంది. విను: తాళం!
+  hi: सुनो: ताळम्। इसके अंदर ळ है। ताळम् मतलब ताला!
+  accept-en: taalam, lock
+  accept-te: తాళం, taalam
+  accept-hi: ताळम्, taalam, ताला
+ITEM letter-ksha
+  image: te-letter-ksha
+  en: This is the Telugu letter 'ksha', as in ksheeram. Say it: 'ksha'!
+  te: ఇది 'క్ష'. నాతో కలిసి చెప్పు: క్ష!
+  hi: यह तेलुगु का अक्षर 'क्ष' है। 'क्षीरम्' इसी से शुरू होता है। बोलो: क्ष!
+  accept-en: ksha
+  accept-te: క్ష, ksha
+  accept-hi: क्ष, ksha
+ITEM milk
+  image: milk
+  en: Ksha for ksheeram. Ksheeram means milk!
+  te: క్ష - క్షీరం. క్ష, క్ష, క్షీరం!
+  hi: क्ष से क्षीरम्। क्षीरम् मतलब दूध!
+  accept-en: ksheeram, milk
+  accept-te: క్షీరం, ksheeram
+  accept-hi: क्षीरम्, ksheeram, दूध
+ASK ha-say [listen-repeat]
+  en: Your turn. Say 'ha' two times, nice and slow.
+  te: నీ వంతు. హ రెండుసార్లు మెల్లగా చెప్పు.
+  hi: तुम्हारी बारी। ह दो बार धीरे से बोलो।
+  answer: letter-ha
+ASK ksha-which [which-one]
+  en: Find 'ksha' among these letters.
+  te: ఈ అక్షరాల మధ్యలో 'క్ష' వెతుకు.
+  hi: इन अक्षरों में 'क्ष' ढूँढो।
+  answer: te-letter-ksha
+  options: te-letter-ha, te-letter-lla, te-letter-ksha
+ASK ksha-hunt [sound-hunt]
+  en: Which picture's name begins with 'ksha'?
+  te: ఏ బొమ్మ పేరు 'క్ష' తో మొదలవుతుంది?
+  hi: किस तस्वीर का नाम 'क्ष' से शुरू होता है?
+  answer: milk
+  options: medicine, milk, sage
+ASK ha-trace [trace-it]
+  en: Put your finger on the phone and draw 'ha' slowly.
+  te: ఫోన్ మీద వేలు పెట్టి 'హ' మెల్లగా రాయి.
+  hi: फ़ोन पर उँगली रखो और 'ह' धीरे से बनाओ।
+KIND cheer-29
+  en: Clap, clap. Thatha will love hearing 'ha', 'la', 'ksha'.
+  te: చప్పట్లు. 'హ', 'ళ', 'క్ష' వింటే తాతయ్య చాలా సంతోషిస్తాడు.
+  hi: ताली बजाओ। 'ह', 'ळ', 'क्ष' सुनकर दादाजी बहुत खुश होंगे।
+KIND retry-29
+  en: Close your eyes and listen: 'ha', 'la', 'ksha'. Now open them and look.
+  te: కళ్ళు మూసుకుని విను: 'హ', 'ళ', 'క్ష'. ఇప్పుడు తెరిచి, చూడు.
+  hi: आँखें बंद करके सुनो: 'ह', 'ळ', 'क्ष'। अब खोलो और देखो।
+
+== REVIEW: శ to క్ష ==
+SAY review-intro-r7
+  en: This is the last group of consonants. Tell me the friend word for each.
+  te: హల్లుల్లో చివరి గుంపు ఇది. ఒక్కోదానికి స్నేహిత పదం చెప్పు.
+  hi: व्यंजनों का आख़िरी समूह है। हर एक का दोस्त शब्द बताओ।
+ASK review-sha [letter-picture]
+  en: Which friend word starts with 'Sha'?
+  te: శ తో మొదలయ్యే స్నేహిత పదం ఏది?
+  hi: श से कौन सा दोस्त शब्द शुरू होता है?
+  answer: conch
+ASK review-ssha [letter-picture]
+  en: I say 'Sha'. You say its friend word.
+  te: నేను ష అంటాను. నువ్వు దాని పదం చెప్పు.
+  hi: मैं ष बोलूँ, तुम उसका शब्द बताओ।
+  answer: shirt
+ASK review-sa [letter-picture]
+  en: 'Sa' starts a friend word. Which one?
+  te: స తో ఒక స్నేహిత పదం మొదలవుతుంది. ఏది?
+  hi: स से एक दोस्त शब्द शुरू होता है। कौन सा?
+  answer: lion
+ASK review-ha [letter-picture]
+  en: 'Ha' for...? Think of the friend word.
+  te: హ - ...? స్నేహిత పదం గుర్తు తెచ్చుకో.
+  hi: ह से...? दोस्त शब्द याद करो।
+  answer: swan
+ASK review-lla [which-one]
+  en: Which of these is 'la'? Look at the shapes.
+  te: వీటిలో 'ళ' ఏది? ఆకారాలు చూడు.
+  hi: इनमें 'ळ' कौन सा है? आकार देखो।
+  answer: te-letter-lla
+  options: te-letter-ksha, te-letter-lla, te-letter-ha
+ASK review-ksha [letter-picture]
+  en: Which friend word starts with 'Ksha'?
+  te: క్ష తో మొదలయ్యే స్నేహిత పదం ఏది?
+  hi: क्ष से कौन सा दोस्त शब्द शुरू होता है?
+  answer: milk
+KIND cheer-r7
+  en: Vennela is nodding. You remembered letter after letter.
+  te: వెన్నెల తల ఊపుతోంది. అక్షరం తర్వాత అక్షరం గుర్తుపెట్టుకున్నావు.
+  hi: वेन्नेला सिर हिला रही है। तुम्हें अक्षर-अक्षर याद रहा।
+KIND retry-r7
+  en: Not yet, and that is fine. Hear it once more, slowly.
+  te: ఇంకా కాదు, పర్వాలేదు. ఇంకోసారి మెల్లగా విను.
+  hi: अभी नहीं, कोई बात नहीं। एक बार और धीरे से सुनो।
+
+== LESSON 30: క కా కి కీ ==
+SAY start-30
+  en: Letters can wear little signs. A sign on ka changes its sound. These are guninthalu.
+  te: అక్షరాలకు చిన్న గుర్తులు పెట్టవచ్చు. క కి గుర్తు పెడితే శబ్దం మారుతుంది. వీటిని గుణింతాలు అంటారు.
+  hi: अक्षरों पर छोटे निशान लग सकते हैं। 'क' पर निशान लगे तो आवाज़ बदलती है। ये तेलुगु की मात्राएँ हैं।
+ITEM sign-kaa
+  image: te-letter-kaa
+  en: Ka with the 'aa' sign makes 'kaa'. Say it: 'kaa'!
+  te: క కి దీర్ఘం, కా! నాతో చెప్పు: కా!
+  hi: 'क' में 'आ' की मात्रा लगाओ, तो बनता है 'का'। बोलो: का!
+  accept-en: kaa
+  accept-te: కా, kaa
+  accept-hi: का, kaa
+ITEM crow
+  image: crow
+  en: Kaa for kaaki. Kaaki means crow!
+  te: కా - కాకి. కా, కా, కాకి!
+  hi: का से काकि। काकि मतलब कौआ!
+  accept-en: kaaki, crow
+  accept-te: కాకి, kaaki
+  accept-hi: काकि, kaaki, कौआ
+ITEM sign-ki
+  image: te-letter-ki
+  en: Ka with the 'i' sign makes 'ki'. Say it: 'ki'!
+  te: క కి గుడి, కి! నాతో చెప్పు: కి!
+  hi: 'क' में छोटी 'इ' की मात्रा लगाओ, तो बनता है 'कि'। बोलो: कि!
+  accept-en: ki
+  accept-te: కి, ki
+  accept-hi: कि, ki
+ITEM window
+  image: window
+  en: Ki for kitiki. Kitiki means window!
+  te: కి - కిటికీ. కి, కి, కిటికీ!
+  hi: कि से किटिकी। किटिकी मतलब खिड़की!
+  accept-en: kitiki, window
+  accept-te: కిటికీ, kitiki
+  accept-hi: किटिकी, kitiki, खिड़की
+ITEM sign-kii
+  image: te-letter-kii
+  en: Ka with the 'ee' sign makes 'kee'. Say it: 'kee'!
+  te: క కి గుడి దీర్ఘం, కీ! నాతో చెప్పు: కీ!
+  hi: 'क' में बड़ी 'ई' की मात्रा लगाओ, तो बनता है 'की'। बोलो: की!
+  accept-en: kee, kii
+  accept-te: కీ, kii
+  accept-hi: की, kii
+ASK kaa-say [listen-repeat]
+  en: Say with me: ka, kaa, ki, kee!
+  te: నాతో చెప్పు: క, కా, కి, కీ!
+  hi: मेरे साथ बोलो: क, का, कि, की!
+  answer: sign-kaa
+ASK ki-which [which-one]
+  en: Find 'ki' among these.
+  te: వీటిలో 'కి' కనిపెట్టు.
+  hi: इनमें 'कि' ढूँढो।
+  answer: te-letter-ki
+  options: te-letter-kaa, te-letter-ki, te-letter-kii
+ASK kaaki-first [first-sound]
+  en: Say kaaki slowly. What is the first sound?
+  te: కాకి మెల్లగా చెప్పు. మొదటి శబ్దం ఏది?
+  hi: 'काकि' धीरे बोलो। पहली आवाज़ कौन सी है?
+  answer: sign-kaa
+ASK kaa-trace [trace-it]
+  en: Time to write 'kaa'. Use your finger on the phone.
+  te: 'కా' రాద్దాం. ఫోన్ మీద నీ వేలితో రాయి.
+  hi: 'का' लिखने का समय। फ़ोन पर उँगली से बनाओ।
+KIND cheer-30
+  en: Surya wants a turn. You make it look easy.
+  te: సూర్యకి కూడా వంతు కావాలి. నువ్వు చాలా సులభంగా చేసేశావు.
+  hi: सूर्या को भी बारी चाहिए। तुमने इसे आसान बना दिया।
+KIND retry-30
+  en: Almost. Listen to how the sound changes when the sign is added.
+  te: దాదాపు వచ్చింది. గుర్తు పెడితే శబ్దం ఎలా మారుతుందో విను.
+  hi: बस थोड़ा सा। निशान लगने पर आवाज़ कैसे बदलती है, सुनो।
+
+== LESSON 31: క కు కూ కృ ==
+SAY start-31
+  en: Next signs on ka: ka, ku, koo, kru. Say them with me.
+  te: క కి మరికొన్ని గుర్తులు: క, కు, కూ, కృ. నాతో చెప్పు.
+  hi: 'क' पर कुछ और निशान: क, कु, कू, कृ। मेरे साथ बोलो।
+ITEM sign-ku
+  image: te-letter-ku
+  en: Ka with the 'u' sign makes 'ku'. Say it: 'ku'!
+  te: క కి కొమ్ము, కు! నాతో చెప్పు: కు!
+  hi: 'क' में छोटे 'उ' की मात्रा लगाओ, तो बनता है 'कु'। बोलो: कु!
+  accept-en: ku
+  accept-te: కు, ku
+  accept-hi: कु, ku
+ITEM dog
+  image: dog
+  en: Ku for kukka. Kukka means dog!
+  te: కు - కుక్క. కు, కు, కుక్క!
+  hi: कु से कुक्का। कुक्का मतलब कुत्ता!
+  accept-en: kukka, dog
+  accept-te: కుక్క, kukka
+  accept-hi: कुक्का, kukka, कुत्ता
+ITEM sign-kuu
+  image: te-letter-kuu
+  en: Ka with the 'oo' sign makes 'koo'. Say it: 'koo'!
+  te: క కి కొమ్ము దీర్ఘం, కూ! నాతో చెప్పు: కూ!
+  hi: 'क' में बड़े 'ऊ' की मात्रा लगाओ, तो बनता है 'कू'। बोलो: कू!
+  accept-en: koo, kuu
+  accept-te: కూ, kuu
+  accept-hi: कू, kuu
+ITEM sign-kru
+  image: te-letter-kru
+  en: Ka with the 'ru' sign makes 'kru'. Say it: 'kru'!
+  te: క కి వట్రసుడి, కృ! నాతో చెప్పు: కృ!
+  hi: 'क' में 'ऋ' की मात्रा लगाओ, तो बनता है 'कृ'। बोलो: कृ!
+  accept-en: kru
+  accept-te: కృ, kru
+  accept-hi: कृ, kru
+ASK ku-say [listen-repeat]
+  en: Say with me: ka, ku, koo, kru!
+  te: నాతో చెప్పు: క, కు, కూ, కృ!
+  hi: मेरे साथ बोलो: क, कु, कू, कृ!
+  answer: sign-ku
+ASK kuu-which [which-one]
+  en: Which sign makes 'koo'? Look closely.
+  te: ఏ గుర్తు 'కూ' అవుతుంది? దగ్గరగా చూడు.
+  hi: कौन सी निशानी 'कू' बनाती है? ध्यान से देखो।
+  answer: te-letter-kuu
+  options: te-letter-ku, te-letter-kuu, te-letter-kru
+ASK kukka-first [first-sound]
+  en: Listen to the start of kukka. Which sound is it?
+  te: కుక్క మొదలు విను. ఏ శబ్దం అది?
+  hi: 'कुक्का' की शुरुआत सुनो। कौन सी आवाज़ है?
+  answer: sign-ku
+ASK ku-trace [trace-it]
+  en: Draw 'ku' on the phone. Follow its curves, step by step.
+  te: ఫోన్ మీద 'కు' రాయి. వంపులు చూసుకుంటూ, ఒక్కొక్కటిగా.
+  hi: फ़ोन पर 'कु' बनाओ। मोड़ों को देखते हुए, एक-एक करके।
+KIND cheer-31
+  en: Your letter box is filling up, and each letter sits in its place.
+  te: నీ అక్షరాల పెట్టె నిండుతోంది. ప్రతి అక్షరం తన చోటే ఉంది.
+  hi: तुम्हारा अक्षरों का डिब्बा भर रहा है। हर अक्षर अपनी जगह है।
+KIND retry-31
+  en: Hmm, look at the sign next to ka. Which sound does it make?
+  te: హ్మ్, క పక్కన గుర్తు చూడు. అది ఏ శబ్దం ఇస్తుంది?
+  hi: हम्म, 'क' के पास का निशान देखो। यह कौन सी आवाज़ देता है?
+
+== LESSON 32: క కె కే కై ==
+SAY start-32
+  en: Same ka, new sounds: ka, ke, kae, kai. Listen first.
+  te: అదే క, కొత్త శబ్దాలు: క, కె, కే, కై. ముందు విను.
+  hi: वही 'क', नई आवाज़ें: क, के, के, कै। पहले सुनो।
+ITEM sign-ke
+  image: te-letter-ke
+  en: Ka with the 'e' sign makes 'ke'. Say it: 'ke'!
+  te: క కి ఎత్వం, కె! నాతో చెప్పు: కె!
+  hi: 'क' में छोटे 'ए' की मात्रा लगाओ, तो बनता है 'के'। बोलो: के!
+  accept-en: ke
+  accept-te: కె, ke
+  accept-hi: के, ke
+ITEM sign-kee
+  image: te-letter-kee
+  en: Ka with the 'ae' sign makes 'kae'. Say it: 'kae'!
+  te: క కి ఏత్వం, కే! నాతో చెప్పు: కే!
+  hi: 'क' में लंबे 'ए' की मात्रा लगाओ, तो बनता है 'के'। बोलो: के!
+  accept-en: kae, kee
+  accept-te: కే, kee
+  accept-hi: के, kee
+ITEM cake
+  image: cake
+  en: Kae for keku. Keku means cake!
+  te: కే - కేకు. కే, కే, కేకు!
+  hi: के से केकु। केकु मतलब केक!
+  accept-en: keku, cake
+  accept-te: కేకు, keku
+  accept-hi: केकु, keku, केक
+ITEM sign-kai
+  image: te-letter-kai
+  en: Ka with the 'ai' sign makes 'kai'. Say it: 'kai'!
+  te: క కి ఐత్వం, కై! నాతో చెప్పు: కై!
+  hi: 'क' में 'ऐ' की मात्रा लगाओ, तो बनता है 'कै'। बोलो: कै!
+  accept-en: kai
+  accept-te: కై, kai
+  accept-hi: कै, kai
+ASK ke-say [listen-repeat]
+  en: Say with me: ka, ke, kae, kai!
+  te: నాతో చెప్పు: క, కె, కే, కై!
+  hi: मेरे साथ बोलो: क, के, के, कै!
+  answer: sign-ke
+ASK kee-which [which-one]
+  en: Look at the shapes. Which one is 'kae'?
+  te: ఆకారాలు చూడు. 'కే' ఏది?
+  hi: आकार देखो। 'के' कौन सा है?
+  answer: te-letter-kee
+  options: te-letter-ke, te-letter-kee, te-letter-kai
+ASK keku-first [first-sound]
+  en: keku begins with one sound. Which one?
+  te: కేకు ఒక శబ్దంతో మొదలవుతుంది. ఏది?
+  hi: 'केकु' एक आवाज़ से शुरू होता है। कौन सी?
+  answer: sign-kee
+ASK ke-trace [trace-it]
+  en: Your finger is the pencil now. Draw 'ke' on the phone.
+  te: ఇప్పుడు నీ వేలే పెన్సిల్. ఫోన్ మీద 'కె' రాయి.
+  hi: अब तुम्हारी उँगली ही पेंसिल है। फ़ोन पर 'के' बनाओ।
+KIND cheer-32
+  en: Tell Ammamma one of these at home. She will clap.
+  te: ఇంట్లో అమ్మమ్మకి వీటిలో ఒకటి చెప్పు. ఆమె చప్పట్లు కొడుతుంది.
+  hi: घर पर नानी को इनमें से एक बताओ। वे ताली बजाएँगी।
+KIND retry-32
+  en: Say ka first, then say the new sound slowly.
+  te: ముందు క చెప్పు, తర్వాత కొత్త శబ్దం మెల్లగా చెప్పు.
+  hi: पहले 'क' बोलो, फिर नई आवाज़ धीरे बोलो।
+
+== LESSON 33: క కొ కో కౌ ==
+SAY start-33
+  en: Here they are: ka, ko, koh, kau. Say them like a little song.
+  te: ఇవిగో: క, కొ, కో, కౌ. చిన్న పాటలా చెప్పు.
+  hi: ये रहे: क, को, को, कौ। छोटे गाने की तरह बोलो।
+ITEM sign-ko
+  image: te-letter-ko
+  en: Ka with the 'o' sign makes 'ko'. Say it: 'ko'!
+  te: క కి ఒత్వం, కొ! నాతో చెప్పు: కొ!
+  hi: 'क' में छोटे 'ओ' की मात्रा लगाओ, तो बनता है 'को'। बोलो: को!
+  accept-en: ko
+  accept-te: కొ, ko
+  accept-hi: को, ko
+ITEM coconut
+  image: coconut
+  en: Ko for kobbarikaaya. Kobbarikaaya means coconut!
+  te: కొ - కొబ్బరికాయ. కొ, కొ, కొబ్బరికాయ!
+  hi: को से कोब्बरिकाया। कोब्बरिकाया मतलब नारियल!
+  accept-en: kobbarikaaya, coconut
+  accept-te: కొబ్బరికాయ, kobbarikaaya
+  accept-hi: कोब्बरिकाया, kobbarikaaya, नारियल
+ITEM sign-koo
+  image: te-letter-koo
+  en: Ka with the 'oh' sign makes 'koh'. Say it: 'koh'!
+  te: క కి ఓత్వం, కో! నాతో చెప్పు: కో!
+  hi: 'क' में लंबे 'ओ' की मात्रा लगाओ, तो बनता है 'को'। बोलो: को!
+  accept-en: koh, koo
+  accept-te: కో, koo
+  accept-hi: को, koo
+ITEM monkey
+  image: monkey
+  en: Koh for kothi. Kothi means monkey!
+  te: కో - కోతి. కో, కో, కోతి!
+  hi: को से कोति। कोति मतलब बंदर!
+  accept-en: kothi, monkey
+  accept-te: కోతి, kothi
+  accept-hi: कोति, kothi, बंदर
+ITEM sign-kau
+  image: te-letter-kau
+  en: Ka with the 'au' sign makes 'kau'. Say it: 'kau'!
+  te: క కి ఔత్వం, కౌ! నాతో చెప్పు: కౌ!
+  hi: 'क' में 'औ' की मात्रा लगाओ, तो बनता है 'कौ'। बोलो: कौ!
+  accept-en: kau
+  accept-te: కౌ, kau
+  accept-hi: कौ, kau
+ASK ko-say [listen-repeat]
+  en: Say with me: ka, ko, koh, kau!
+  te: నాతో చెప్పు: క, కొ, కో, కౌ!
+  hi: मेरे साथ बोलो: क, को, को, कौ!
+  answer: sign-ko
+ASK koo-which [which-one]
+  en: One of these says 'koh'. Which one?
+  te: వీటిలో ఒకటి 'కో'. ఏది?
+  hi: इनमें एक 'को' है। कौन सा?
+  answer: te-letter-koo
+  options: te-letter-kau, te-letter-ko, te-letter-koo
+ASK kobbarikaaya-first [first-sound]
+  en: Say kobbarikaaya slowly. What is the first sound?
+  te: కొబ్బరికాయ మెల్లగా చెప్పు. మొదటి శబ్దం ఏది?
+  hi: 'कोब्बरिकाया' धीरे बोलो। पहली आवाज़ कौन सी है?
+  answer: sign-ko
+ASK ko-trace [trace-it]
+  en: Put your finger on the phone and draw 'ko' slowly.
+  te: ఫోన్ మీద వేలు పెట్టి 'కొ' మెల్లగా రాయి.
+  hi: फ़ोन पर उँगली रखो और 'को' धीरे से बनाओ।
+KIND cheer-33
+  en: That was quick. Your eyes and ears worked together.
+  te: అదిరింది. నీ కళ్ళు, చెవులు కలిసి పని చేశాయి.
+  hi: बहुत तेज़। तुम्हारी आँखों और कानों ने साथ में काम किया।
+KIND retry-33
+  en: Not yet, and that is fine. Compare the signs once more.
+  te: ఇంకా కాదు, పర్వాలేదు. గుర్తులను మరోసారి పోల్చి చూడు.
+  hi: अभी नहीं, कोई बात नहीं। निशानों को एक बार और मिलाकर देखो।
+
+== LESSON 34: క కం కః ==
+SAY start-34
+  en: ka, kam, kaha. Your mouth shapes each one a little differently.
+  te: క, కం, కః. ప్రతి దానికీ నోరు కొంచెం కొంచెం మారుతుంది.
+  hi: क, कं, कः। हर आवाज़ में मुँह थोड़ा अलग बनता है।
+ITEM sign-kam
+  image: te-letter-kam
+  en: Ka with the 'am' sign makes 'kam'. Say it: 'kam'!
+  te: క కి సున్నా, కం! నాతో చెప్పు: కం!
+  hi: 'क' में बिंदी (अनुस्वार) लगाओ, तो बनता है 'कं'। बोलो: कं!
+  accept-en: kam
+  accept-te: కం, kam
+  accept-hi: कं, kam
+ITEM sign-kaha
+  image: te-letter-kaha
+  en: Ka with the 'aha' sign makes 'kaha'. Say it: 'kaha'!
+  te: క కి విసర్గ, కః! నాతో చెప్పు: కః!
+  hi: 'क' में दो बिंदु (विसर्ग) लगाओ, तो बनता है 'कः'। बोलो: कः!
+  accept-en: kaha
+  accept-te: కః, kaha
+  accept-hi: कः, kaha
+ASK kam-say [listen-repeat]
+  en: Say with me: ka, kam, kaha!
+  te: నాతో చెప్పు: క, కం, కః!
+  hi: मेरे साथ बोलो: क, कं, कः!
+  answer: sign-kam
+ASK kaha-which [which-one]
+  en: Find 'kaha' among these.
+  te: వీటిలో 'కః' కనిపెట్టు.
+  hi: इनमें 'कः' ढूँढो।
+  answer: te-letter-kaha
+  options: te-letter-kaha, te-letter-kaa, te-letter-kam
+ASK kam-trace [trace-it]
+  en: Time to write 'kam'. Use your finger on the phone.
+  te: 'కం' రాద్దాం. ఫోన్ మీద నీ వేలితో రాయి.
+  hi: 'कं' लिखने का समय। फ़ोन पर उँगली से बनाओ।
+KIND cheer-34
+  en: Right on. Those letters are yours now.
+  te: సరిగ్గా చెప్పావు. ఈ అక్షరాలు ఇప్పుడు నీవి.
+  hi: बिल्कुल सही। ये अक्षर अब तुम्हारे हैं।
+KIND retry-34
+  en: Almost. Listen to how the sound changes when the sign is added.
+  te: దాదాపు వచ్చింది. గుర్తు పెడితే శబ్దం ఎలా మారుతుందో విను.
+  hi: बस थोड़ा सा। निशान लगने पर आवाज़ कैसे बदलती है, सुनो।
+
+== REVIEW: Guninthalu ==
+SAY review-intro-r8
+  en: Same ka, different signs. Look at each one and tell me.
+  te: అదే క, వేరే గుర్తులు. ఒక్కోటి చూసి చెప్పు.
+  hi: वही 'क', अलग मात्राएँ। हर एक को देखकर बताओ।
+ASK review-kaa [which-one]
+  en: Which sign makes 'kaa'? Look closely.
+  te: ఏ గుర్తు 'కా' అవుతుంది? దగ్గరగా చూడు.
+  hi: कौन सी निशानी 'का' बनाती है? ध्यान से देखो।
+  answer: te-letter-kaa
+  options: te-letter-kaa, te-letter-ki, te-letter-kii
+ASK review-ki [which-one]
+  en: Look at the shapes. Which one is 'ki'?
+  te: ఆకారాలు చూడు. 'కి' ఏది?
+  hi: आकार देखो। 'कि' कौन सा है?
+  answer: te-letter-ki
+  options: te-letter-kaa, te-letter-kii, te-letter-ki
+ASK review-ku [which-one]
+  en: One of these says 'ku'. Which one?
+  te: వీటిలో ఒకటి 'కు'. ఏది?
+  hi: इनमें एक 'कु' है। कौन सा?
+  answer: te-letter-ku
+  options: te-letter-kuu, te-letter-ku, te-letter-kii
+ASK review-kee [which-one]
+  en: Find 'kae' among these.
+  te: వీటిలో 'కే' కనిపెట్టు.
+  hi: इनमें 'के' ढूँढो।
+  answer: te-letter-kee
+  options: te-letter-kee, te-letter-ke, te-letter-kai
+ASK review-kai [which-one]
+  en: Which sign makes 'kai'? Look closely.
+  te: ఏ గుర్తు 'కై' అవుతుంది? దగ్గరగా చూడు.
+  hi: कौन सी निशानी 'कै' बनाती है? ध्यान से देखो।
+  answer: te-letter-kai
+  options: te-letter-kee, te-letter-ko, te-letter-kai
+ASK review-koo [which-one]
+  en: Look at the shapes. Which one is 'koh'?
+  te: ఆకారాలు చూడు. 'కో' ఏది?
+  hi: आकार देखो। 'को' कौन सा है?
+  answer: te-letter-koo
+  options: te-letter-kau, te-letter-koo, te-letter-ko
+ASK review-kau [which-one]
+  en: One of these says 'kau'. Which one?
+  te: వీటిలో ఒకటి 'కౌ'. ఏది?
+  hi: इनमें एक 'कौ' है। कौन सा?
+  answer: te-letter-kau
+  options: te-letter-kau, te-letter-koo, te-letter-kam
+ASK review-kam [which-one]
+  en: Find 'kam' among these.
+  te: వీటిలో 'కం' కనిపెట్టు.
+  hi: इनमें 'कं' ढूँढो।
+  answer: te-letter-kam
+  options: te-letter-kau, te-letter-kaha, te-letter-kam
+KIND cheer-r8
+  en: Vennela is nodding. You remembered letter after letter.
+  te: వెన్నెల తల ఊపుతోంది. అక్షరం తర్వాత అక్షరం గుర్తుపెట్టుకున్నావు.
+  hi: वेन्नेला सिर हिला रही है। तुम्हें अक्षर-अक्षर याद रहा।
+KIND retry-r8
+  en: Hmm, look at the sign next to ka. Which sound does it make?
+  te: హ్మ్, క పక్కన గుర్తు చూడు. అది ఏ శబ్దం ఇస్తుంది?
+  hi: हम्म, 'क' के पास का निशान देखो। यह कौन सी आवाज़ देता है?
+
+== LESSON 35: Family words ==
+SAY start-35
+  en: Letters can join hands and make words. Let us read together.
+  te: అక్షరాలు చేతులు కలిపి పదాలవుతాయి. కలిసి చదువుదాం.
+  hi: अक्षर हाथ मिलाकर शब्द बनाते हैं। चलो साथ में पढ़ें।
+ITEM word-amma
+  image: mother
+  en: This word says amma. Amma means mother!
+  te: ఈ పదం: అ - మ్మ. అమ్మ!
+  hi: यह शब्द है 'अम्मा'। अम्मा मतलब माँ!
+  accept-en: amma, mother
+  accept-te: అమ్మ, amma
+  accept-hi: अम्मा, amma, माँ
+ITEM word-naanna
+  image: father
+  en: This word says naanna. Naanna means father!
+  te: ఈ పదం: నా - న్న. నాన్న!
+  hi: यह शब्द है 'नान्ना'। नान्ना मतलब पापा!
+  accept-en: naanna, father
+  accept-te: నాన్న, naanna
+  accept-hi: नान्ना, naanna, पापा
+ITEM word-taata
+  image: grandfather
+  en: This word says taata. Taata means grandfather!
+  te: ఈ పదం: తా - త. తాత!
+  hi: यह शब्द है 'ताता'। ताता मतलब दादाजी!
+  accept-en: taata, grandfather
+  accept-te: తాత, taata
+  accept-hi: ताता, taata, दादाजी
+ASK word-amma-say [listen-repeat]
+  en: Say amma with me, nice and slow.
+  te: అమ్మ నాతో కలిసి మెల్లగా చెప్పు.
+  hi: अम्मा मेरे साथ धीरे-धीरे बोलो।
+  answer: word-amma
+ASK word-naanna-which [which-one]
+  en: Look at the pictures. Which one is naanna?
+  te: బొమ్మలు చూడు. నాన్న బొమ్మ ఏది?
+  hi: तस्वीरें देखो। 'नान्ना' वाली कौन सी है?
+  answer: father
+  options: grandfather, mother, father
+ASK word-taata-read [read-aloud]
+  en: What does the word on the TV say? Read it.
+  te: టీవీలో పదం ఏమంటోంది? చదువు.
+  hi: टीवी पर शब्द क्या कह रहा है? पढ़ो।
+  answer: word-taata
+ASK word-amma-first [first-sound]
+  en: Listen to the start of amma. Which sound is it?
+  te: అమ్మ మొదలు విను. ఏ శబ్దం అది?
+  hi: 'अम्मा' की शुरुआत सुनो। कौन सी आवाज़ है?
+  answer: letter-a
+KIND cheer-35
+  en: Surya wants a turn. You make it look easy.
+  te: సూర్యకి కూడా వంతు కావాలి. నువ్వు చాలా సులభంగా చేసేశావు.
+  hi: सूर्या को भी बारी चाहिए। तुमने इसे आसान बना दिया।
+KIND retry-35
+  en: Hmm, go letter by letter. Say each one slowly, then join them.
+  te: హ్మ్, అక్షరం అక్షరంగా వెళ్దాం. ఒక్కొక్కటి మెల్లగా చెప్పి, కలుపు.
+  hi: हम्म, एक-एक अक्षर करके चलते हैं। हर एक धीरे बोलो, फिर जोड़ो।
+
+== LESSON 36: Animal words ==
+ITEM word-aavu
+  image: cow
+  en: This word says aavu. Aavu means cow!
+  te: ఈ పదం: ఆ - వు. ఆవు!
+  hi: यह शब्द है 'आवु'। आवु मतलब गाय!
+  accept-en: aavu, cow
+  accept-te: ఆవు, aavu
+  accept-hi: आवु, aavu, गाय
+ITEM word-meka
+  image: goat
+  en: This word says meka. Meka means goat!
+  te: ఈ పదం: మే - క. మేక!
+  hi: यह शब्द है 'मेका'। मेका मतलब बकरी!
+  accept-en: meka, goat
+  accept-te: మేక, meka
+  accept-hi: मेका, meka, बकरी
+ITEM word-kothi
+  image: monkey
+  en: This word says kothi. Kothi means monkey!
+  te: ఈ పదం: కో - తి. కోతి!
+  hi: यह शब्द है 'कोति'। कोति मतलब बंदर!
+  accept-en: kothi, monkey
+  accept-te: కోతి, kothi
+  accept-hi: कोति, kothi, बंदर
+ASK word-aavu-say [listen-repeat]
+  en: Your turn: aavu, aavu. Say it twice.
+  te: నీ వంతు: ఆవు, ఆవు. రెండుసార్లు చెప్పు.
+  hi: तुम्हारी बारी: आवु, आवु। दो बार बोलो।
+  answer: word-aavu
+ASK word-meka-which [which-one]
+  en: Where is meka in these pictures?
+  te: ఈ బొమ్మల్లో మేక ఎక్కడ ఉంది?
+  hi: इन तस्वीरों में 'मेका' कहाँ है?
+  answer: goat
+  options: cow, goat, monkey
+ASK word-kothi-read [read-aloud]
+  en: Look at the word. Say it the way you say it at home.
+  te: పదం చూడు. ఇంట్లో అనేలా చదువు.
+  hi: शब्द देखो। जैसे घर में बोलते हैं, वैसे पढ़ो।
+  answer: word-kothi
+ASK word-aavu-first [first-sound]
+  en: aavu begins with one sound. Which one?
+  te: ఆవు ఒక శబ్దంతో మొదలవుతుంది. ఏది?
+  hi: 'आवु' एक आवाज़ से शुरू होता है। कौन सी?
+  answer: letter-aa
+KIND cheer-36
+  en: Your letter box is filling up, and each letter sits in its place.
+  te: నీ అక్షరాల పెట్టె నిండుతోంది. ప్రతి అక్షరం తన చోటే ఉంది.
+  hi: तुम्हारा अक्षरों का डिब्बा भर रहा है। हर अक्षर अपनी जगह है।
+KIND retry-36
+  en: Almost. Look at the first letter and say its sound.
+  te: దాదాపు వచ్చింది. మొదటి అక్షరం చూసి, దాని శబ్దం చెప్పు.
+  hi: बस थोड़ा सा। पहला अक्षर देखो और उसकी आवाज़ बोलो।
+
+== LESSON 37: Place words ==
+ITEM word-illu
+  image: house
+  en: This word says illu. Illu means house!
+  te: ఈ పదం: ఇ - ల్లు. ఇల్లు!
+  hi: यह शब्द है 'इल्लु'। इल्लु मतलब घर!
+  accept-en: illu, house
+  accept-te: ఇల్లు, illu
+  accept-hi: इल्लु, illu, घर
+ITEM word-badi
+  image: school
+  en: This word says badi. Badi means school!
+  te: ఈ పదం: బ - డి. బడి!
+  hi: यह शब्द है 'बडि'। बडि मतलब स्कूल!
+  accept-en: badi, school
+  accept-te: బడి, badi
+  accept-hi: बडि, badi, स्कूल
+ITEM word-gudi
+  image: temple
+  en: This word says gudi. Gudi means temple!
+  te: ఈ పదం: గు - డి. గుడి!
+  hi: यह शब्द है 'गुडि'। गुडि मतलब मंदिर!
+  accept-en: gudi, temple
+  accept-te: గుడి, gudi
+  accept-hi: गुडि, gudi, मंदिर
+ASK word-illu-say [listen-repeat]
+  en: Listen to illu, then say it back to me.
+  te: ఇల్లు విను, తర్వాత నాకు తిరిగి చెప్పు.
+  hi: इल्लु सुनो, फिर मुझे दोहराकर सुनाओ।
+  answer: word-illu
+ASK word-badi-which [which-one]
+  en: Find badi. Which picture shows it?
+  te: బడి వెతుకు. ఏ బొమ్మ దాన్ని చూపిస్తోంది?
+  hi: 'बडि' ढूँढो। कौन सी तस्वीर उसे दिखा रही है?
+  answer: school
+  options: school, temple, house
+ASK word-gudi-read [read-aloud]
+  en: A word is on the TV. Read it out loud.
+  te: టీవీలో ఒక పదం ఉంది. గట్టిగా చదువు.
+  hi: टीवी पर एक शब्द है। ज़ोर से पढ़ो।
+  answer: word-gudi
+ASK word-illu-first [first-sound]
+  en: Say illu slowly. What is the first sound?
+  te: ఇల్లు మెల్లగా చెప్పు. మొదటి శబ్దం ఏది?
+  hi: 'इल्लु' धीरे बोलो। पहली आवाज़ कौन सी है?
+  answer: letter-i
+KIND cheer-37
+  en: Tell Ammamma one of these at home. She will clap.
+  te: ఇంట్లో అమ్మమ్మకి వీటిలో ఒకటి చెప్పు. ఆమె చప్పట్లు కొడుతుంది.
+  hi: घर पर नानी को इनमें से एक बताओ। वे ताली बजाएँगी।
+KIND retry-37
+  en: Look at the picture first. Then read the word slowly.
+  te: ముందు బొమ్మ చూడు. తర్వాత పదం మెల్లగా చదువు.
+  hi: पहले तस्वीर देखो। फिर शब्द धीरे पढ़ो।
+
+== LESSON 38: Food words ==
+ITEM word-paalu
+  image: milk
+  en: This word says paalu. Paalu means milk!
+  te: ఈ పదం: పా - లు. పాలు!
+  hi: यह शब्द है 'पालु'। पालु मतलब दूध!
+  accept-en: paalu, milk
+  accept-te: పాలు, paalu
+  accept-hi: पालु, paalu, दूध
+ITEM word-neellu
+  image: water
+  en: This word says neellu. Neellu means water!
+  te: ఈ పదం: నీ - ళ్ళు. నీళ్ళు!
+  hi: यह शब्द है 'नीळ्ळु'। नीळ्ळु मतलब पानी!
+  accept-en: neellu, water
+  accept-te: నీళ్ళు, neellu
+  accept-hi: नीळ्ळु, neellu, पानी
+ITEM word-arati
+  image: banana
+  en: This word says arati. Arati means banana!
+  te: ఈ పదం: అ - ర - టి. అరటి!
+  hi: यह शब्द है 'अरटि'। अरटि मतलब केला!
+  accept-en: arati, banana
+  accept-te: అరటి, arati
+  accept-hi: अरटि, arati, केला
+ASK word-paalu-say [listen-repeat]
+  en: Say paalu the way you say it at home.
+  te: ఇంట్లో అనేలా పాలు అని చెప్పు.
+  hi: घर में जैसे बोलते हैं, वैसे पालु बोलो।
+  answer: word-paalu
+ASK word-neellu-which [which-one]
+  en: One picture is neellu. Which one?
+  te: ఒక బొమ్మ నీళ్ళు. ఏది?
+  hi: एक तस्वीर 'नीळ्ळु' है। कौन सी?
+  answer: water
+  options: banana, milk, water
+ASK word-arati-read [read-aloud]
+  en: Read this word letter by letter, then all together.
+  te: ఈ పదం అక్షరం అక్షరంగా చదువు, తర్వాత అన్నీ కలిపి.
+  hi: यह शब्द एक-एक अक्षर करके पढ़ो, फिर पूरा।
+  answer: word-arati
+ASK word-arati-first [first-sound]
+  en: Listen to the start of arati. Which sound is it?
+  te: అరటి మొదలు విను. ఏ శబ్దం అది?
+  hi: 'अरटि' की शुरुआत सुनो। कौन सी आवाज़ है?
+  answer: letter-a
+KIND cheer-38
+  en: That was quick. Your eyes and ears worked together.
+  te: అదిరింది. నీ కళ్ళు, చెవులు కలిసి పని చేశాయి.
+  hi: बहुत तेज़। तुम्हारी आँखों और कानों ने साथ में काम किया।
+KIND retry-38
+  en: Not yet. Take it slowly, one letter at a time, from the left.
+  te: ఇంకా కాదు. మెల్లగా, ఎడమ వైపు నుంచి ఒక్కో అక్షరం.
+  hi: अभी नहीं। धीरे-धीरे, बाईं तरफ़ से एक-एक अक्षर।
+
+== REVIEW: All our words ==
+SAY review-intro-r9
+  en: Time to read our words. Look at each one and read it out.
+  te: మన పదాలు చదివే సమయం. ఒక్కోటి చూసి గట్టిగా చదువు.
+  hi: अब हमारे शब्द पढ़ने का समय। हर एक को देखो और ज़ोर से पढ़ो।
+ASK review-word-amma [read-aloud]
+  en: What does the word on the TV say? Read it.
+  te: టీవీలో పదం ఏమంటోంది? చదువు.
+  hi: टीवी पर शब्द क्या कह रहा है? पढ़ो।
+  answer: word-amma
+ASK review-word-taata [read-aloud]
+  en: Look at the word. Say it the way you say it at home.
+  te: పదం చూడు. ఇంట్లో అనేలా చదువు.
+  hi: शब्द देखो। जैसे घर में बोलते हैं, वैसे पढ़ो।
+  answer: word-taata
+ASK review-word-meka [read-aloud]
+  en: A word is on the TV. Read it out loud.
+  te: టీవీలో ఒక పదం ఉంది. గట్టిగా చదువు.
+  hi: टीवी पर एक शब्द है। ज़ोर से पढ़ो।
+  answer: word-meka
+ASK review-word-illu [read-aloud]
+  en: Read this word letter by letter, then all together.
+  te: ఈ పదం అక్షరం అక్షరంగా చదువు, తర్వాత అన్నీ కలిపి.
+  hi: यह शब्द एक-एक अक्षर करके पढ़ो, फिर पूरा।
+  answer: word-illu
+ASK review-word-gudi [read-aloud]
+  en: What does the word on the TV say? Read it.
+  te: టీవీలో పదం ఏమంటోంది? చదువు.
+  hi: टीवी पर शब्द क्या कह रहा है? पढ़ो।
+  answer: word-gudi
+ASK review-word-neellu [read-aloud]
+  en: Look at the word. Say it the way you say it at home.
+  te: పదం చూడు. ఇంట్లో అనేలా చదువు.
+  hi: शब्द देखो। जैसे घर में बोलते हैं, वैसे पढ़ो।
+  answer: word-neellu
+KIND cheer-r9
+  en: Right on. Those letters are yours now.
+  te: సరిగ్గా చెప్పావు. ఈ అక్షరాలు ఇప్పుడు నీవి.
+  hi: बिल्कुल सही। ये अक्षर अब तुम्हारे हैं।
+KIND retry-r9
+  en: Hmm, go letter by letter. Say each one slowly, then join them.
+  te: హ్మ్, అక్షరం అక్షరంగా వెళ్దాం. ఒక్కొక్కటి మెల్లగా చెప్పి, కలుపు.
+  hi: हम्म, एक-एक अक्षर करके चलते हैं। हर एक धीरे बोलो, फिर जोड़ो।
+SAY goodbye
+  en: All the Telugu letters are in your box now. Surya and Vennela are smiling. Read one word at home today.
+  te: తెలుగు అక్షరాలన్నీ ఇప్పుడు నీ పెట్టెలో ఉన్నాయి. సూర్య, వెన్నెల నవ్వుతున్నారు. ఈ రోజు ఇంట్లో ఒక పదం చదువు.
+  hi: तेलुगु के सारे अक्षर अब तुम्हारे डिब्बे में हैं। सूर्या और वेन्नेला मुस्कुरा रहे हैं। आज घर पर एक शब्द पढ़ो।

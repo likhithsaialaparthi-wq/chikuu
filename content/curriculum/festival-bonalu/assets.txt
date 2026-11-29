@@ -1,0 +1,85 @@
+# Assets for festival-bonalu. Format: ../README.txt
+
+IMAGE bonam
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bonam: a clay or brass pot decorated with turmeric, red kumkum dots and a ring of fresh neem leaves, a small lit oil lamp on the lid, plain light background (real photo: free-licence site, note the source)
+
+IMAGE neem-leaves
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small bunch of fresh green neem leaves on a twig, pointed leaflets clearly visible, plain light background
+
+IMAGE turmeric-kumkum
+  kind: card
+  graphic: yes
+  real: yes
+  shows: two small bowls side by side, one of bright yellow turmeric powder and one of red kumkum powder, plain light background
+
+IMAGE dappu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round flat Telugu dappu drum with a stick
+
+IMAGE pothuraju
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Pothuraju dancer in a red dhoti, turmeric on his arms, a red kumkum mark on his forehead, small bells on his ankles, dancing happily in a festive street; no whip, calm and friendly (real photo: free-licence site, note the source)
+
+IMAGE bonalu-procession
+  kind: card
+  graphic: yes
+  real: yes
+  shows: women in bright sarees walking together on a festive street, each carrying a decorated bonam with neem leaves on her head, drummers with dappu beside them, families watching happily (real photo: free-licence site, note the source)
+
+IMAGE mahankali-temple
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the front of the Ujjaini Mahankali temple in Secunderabad decorated with flowers and lights for Bonalu, families outside (real photo: free-licence site, note the source)
+
+IMAGE fest-bonalu-little-bonam-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a green, rain-washed Hyderabad lane; inside a home, a kind grandmother in a saree decorating a big bonam, a little boy, Charan, beside her pointing excitedly at it, gentle bright storybook style
+
+IMAGE fest-bonalu-little-bonam-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Nanamma handing Charan a small clay pot, bowls of rice, jaggery and curd on the floor between them, both smiling, gentle bright storybook style
+
+IMAGE fest-bonalu-little-bonam-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Charan tying neem leaves around his little pot while Nanamma helps him put yellow turmeric and red kumkum dots on it, gentle bright storybook style
+
+IMAGE fest-bonalu-little-bonam-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Charan walking along a festive street with a little bonam on his head held by one hand, his other hand holding Nanamma's hand, Nanamma carrying a big bonam, a drummer with a dappu nearby, gentle bright storybook style
+
+IMAGE fest-bonalu-little-bonam-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Charan looking up at Nanamma and asking a question as they walk, soft rain clouds and green trees in the background, gentle bright storybook style
+
+IMAGE fest-bonalu-little-bonam-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: a warm picture of a family sharing a meal together on the floor at home, with a decorated bonam in the middle, everyone smiling, gentle bright storybook style
+
+IMAGE fest-bonalu-little-bonam-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Charan with folded hands in front of a flower-decorated temple, his little bonam placed beside other bonalu, then Charan and Nanamma handing food to smiling neighbours, gentle bright storybook style

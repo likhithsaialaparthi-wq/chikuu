@@ -1,0 +1,606 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: stories-tenali-rama
+TITLE-EN: Tenali Rama stories
+TITLE-TE: తెనాలి రామకృష్ణుడి కథలు
+TITLE-HI: तेनालीराम की कहानियाँ
+AGES: 6-8
+AREA: stories
+MONTHS: all
+DAY: fri
+TRADITION: all
+REGION: all
+GOAL: The child listens to six Tenali Rama stories, says how Tenali solved each problem and thinks of other clever ways to solve it.
+ACTIVITIES: story-listen story-ask story-why story-choice story-talk
+TEACHER NOTES:
+  - One story each Friday, in this order. Each story is told page by page (story-listen), then the questions.
+  - The story-choice question comes at the choice point inside the story; any answer is fine, then the next page shows what Tenali really did.
+  - These are thinking stories. In story-why, praise every idea the child has, even ones different from Tenali's: "That could work too!"
+  - All stories are gentle versions: nobody is beaten, hurt or punished harshly, and nobody is laughed at. Each CONTEXT says what was changed.
+  - Tenali Rama (Tenali Ramakrishna) was a real poet at King Krishnadevaraya's court in Vijayanagara, about 500 years ago. The stories are folk tales told about him.
+
+== LESSON 00: Story time ==
+SAY intro
+  en: Come, sit down. Today Surya and Vennela have a Tenali Rama story for you. Tenali is the clever poet in King Krishnadevaraya's court. When there is a problem, he does not shout. He thinks.
+  te: రా, కూర్చో. ఈ రోజు సూర్య, వెన్నెల నీకు ఒక తెనాలి రామకృష్ణుడి కథ చెప్తారు. తెనాలి కృష్ణదేవరాయల కొలువులో ఉండే తెలివైన కవి. సమస్య వస్తే అతను అరవడు. ఆలోచిస్తాడు.
+  hi: आओ, बैठो। आज सूर्या और वेन्नेला तुम्हें तेनालीराम की एक कहानी सुनाएँगे। तेनालीराम राजा कृष्णदेवराय के दरबार के समझदार कवि हैं। कोई मुश्किल आए तो वे चिल्लाते नहीं। वे सोचते हैं।
+KIND cheer
+  en: You worked it out like Tenali, one step at a time. Surya is still thinking about your answer.
+  te: నువ్వు తెనాలిలాగే ఒక్కో అడుగు ఆలోచించి చెప్పావు. సూర్య ఇంకా నీ జవాబు గురించే ఆలోచిస్తున్నాడు.
+  hi: तुमने तेनालीराम की तरह एक-एक कदम सोचकर बताया। सूर्या अब भी तुम्हारे जवाब के बारे में सोच रहा है।
+KIND retry
+  en: Hmm, let us slow down like Tenali. Look at the picture. What is the clue?
+  te: హ్మ్, తెనాలిలాగే నెమ్మదిగా చూద్దాం. బొమ్మ చూడు. క్లూ ఏంటి?
+  hi: हम्म, तेनालीराम की तरह धीरे-धीरे देखते हैं। तस्वीर देखो। इशारा क्या है?
+
+== STORY: tenali-thieves-and-the-well ==
+TITLE-EN: Tenali and the Thieves at the Well
+TITLE-TE: తెనాలి, బావి దగ్గర దొంగలు
+TITLE-HI: तेनालीराम और कुएँ वाले चोर
+AGES: 6-8
+VALUE: stay calm and use your head; a clever idea can turn a problem into help
+SOURCE: Telugu folk tale of Tenali Ramakrishna (16th century court of Krishnadevaraya)
+PAGE 01
+  image: tenali-thieves-and-the-well-p01
+  en: One hot summer, no rain fell in Vijayanagara. The ground cracked and the leaves turned brown. Tenali Rama looked at his dry garden. "Who will pull up so much water from the well?" he sighed.
+  te: ఒక వేసవిలో విజయనగరంలో వాన కురవలేదు. నేల నెర్రెలిచ్చింది, ఆకులు గోధుమ రంగులోకి మారాయి. తెనాలి రామకృష్ణుడు తన ఎండిపోయిన తోటని చూశాడు. "ఇంత నీళ్ళు బావిలోంచి ఎవరు తోడుతారు?" అని నిట్టూర్చాడు.
+  hi: एक गरम गर्मी में विजयनगर में बारिश नहीं हुई। ज़मीन में दरारें पड़ गईं और पत्ते भूरे हो गए। तेनालीराम ने अपना सूखा बगीचा देखा। उन्होंने आह भरी, "इतना पानी कुएँ से कौन खींचेगा?"
+PAGE 02
+  image: tenali-thieves-and-the-well-p02
+  en: That night, Tenali saw two thieves hiding behind the bushes near his house. They were waiting for everyone to sleep.
+  te: ఆ రాత్రి తెనాలి తన ఇంటి దగ్గర పొదల వెనకాల ఇద్దరు దొంగలు దాక్కుని ఉండడం చూశాడు. అందరూ నిద్రపోయే దాకా వాళ్ళు కాచుకుని ఉన్నారు.
+  hi: उस रात तेनालीराम ने देखा कि उनके घर के पास झाड़ियों के पीछे दो चोर छिपे हैं। वे सबके सोने का इंतज़ार कर रहे थे।
+ASK tw-choice [story-choice]
+  en: Tenali has seen the thieves. What would you do, if you were Tenali: shout for help, or think of a clever plan?
+  te: తెనాలి దొంగల్ని చూశాడు. నువ్వు తెనాలి స్థానంలో ఉంటే ఏం చేస్తావు? సాయం కోసం అరుస్తావా, లేక ఒక తెలివైన ఉపాయం ఆలోచిస్తావా?
+  hi: तेनालीराम ने चोरों को देख लिया है। अगर तेनालीराम की जगह तुम हो, तो क्या करना ठीक लगता है: मदद के लिए आवाज़ लगाना, या कोई चतुर उपाय सोचना?
+  options: shout, plan
+PAGE 03
+  image: tenali-thieves-and-the-well-p03
+  en: Tenali smiled and said loudly to his wife, "Thieves are about! Let's hide our gold in a box and drop it in the well." Then they filled a box with stones, and splash! In it went.
+  te: తెనాలి నవ్వుకుని భార్యతో గట్టిగా అన్నాడు: "ఊళ్ళో దొంగలు తిరుగుతున్నారట! మన బంగారాన్ని పెట్టెలో పెట్టి బావిలో వేసేద్దాం." తర్వాత ఒక పెట్టె నిండా రాళ్ళు నింపి, బావిలో వేశారు. డబుక్!
+  hi: तेनालीराम मुस्कुराए और पत्नी से ज़ोर से बोले, "आजकल चोर घूम रहे हैं! चलो, अपना सोना संदूक में रखकर कुएँ में डाल दें।" फिर उन्होंने संदूक में पत्थर भरे, और छपाक! कुएँ में डाल दिया।
+PAGE 04
+  image: tenali-thieves-and-the-well-p04
+  en: The thieves heard every word. All night long they pulled up bucket after bucket of water, to reach the box. They poured the water out into the garden.
+  te: దొంగలు ఆ మాటలన్నీ విన్నారు. పెట్టె దొరకాలని రాత్రంతా బకెట్ మీద బకెట్ నీళ్ళు తోడారు. ఆ నీళ్ళన్నీ తోటలోకి పోశారు.
+  hi: चोरों ने हर बात सुन ली। संदूक तक पहुँचने के लिए वे रात भर बाल्टी पर बाल्टी पानी खींचते रहे, और सारा पानी बगीचे में उड़ेलते रहे।
+PAGE 05
+  image: tenali-thieves-and-the-well-p05
+  en: By morning the well was nearly empty, and the thieves were very tired. Creak, creak, the last bucket came up with the box. They opened it. Only stones!
+  te: తెల్లారేసరికి బావి దాదాపు ఖాళీ అయింది, దొంగలు బాగా అలిసిపోయారు. కీచ్ కీచ్ మంటూ చివరి బకెట్‌తో పెట్టె పైకి వచ్చింది. తెరిచి చూశారు. రాళ్ళు మాత్రమే!
+  hi: सुबह तक कुआँ लगभग खाली हो गया, और चोर बहुत थक गए। चरर-चरर करती आखिरी बाल्टी के साथ संदूक ऊपर आया। उन्होंने खोला। बस पत्थर ही पत्थर!
+PAGE 06
+  image: tenali-thieves-and-the-well-p06
+  en: Tenali opened his door. "Thank you, friends, for watering my whole garden! You must be tired. Go home and rest." The thieves felt so silly that they ran off and never came back.
+  te: తెనాలి తలుపు తీసి అన్నాడు: "నా తోటంతా నీళ్ళు పోసినందుకు ధన్యవాదాలు, మిత్రులారా! అలసిపోయి ఉంటారు. ఇంటికి వెళ్ళి విశ్రాంతి తీసుకోండి." దొంగలు సిగ్గుపడి పారిపోయారు, మళ్ళీ ఎప్పుడూ రాలేదు.
+  hi: तेनालीराम ने दरवाज़ा खोला। "दोस्तो, मेरे पूरे बगीचे को पानी देने के लिए धन्यवाद! थक गए होगे, घर जाकर आराम करो।" चोर इतने शर्मिंदा हुए कि भाग गए और फिर कभी नहीं लौटे।
+PAGE 07
+  image: tenali-thieves-and-the-well-p07
+  en: Soon Tenali's garden was green again, full of flowers. Tenali laughed, "One good idea did the work of a hundred buckets!"
+  te: కొన్ని రోజుల్లోనే తెనాలి తోట మళ్ళీ పచ్చగా, పూలతో నిండిపోయింది. "ఒక్క మంచి ఉపాయం వంద బకెట్ల పని చేసింది!" అని తెనాలి నవ్వాడు.
+  hi: जल्दी ही तेनालीराम का बगीचा फिर हरा-भरा हो गया, फूलों से भर गया। तेनालीराम हँसे, "एक अच्छे उपाय ने सौ बाल्टियों का काम कर दिया!"
+ASK tw-box [story-ask]
+  en: What was really inside the box that Tenali dropped in the well?
+  te: తెనాలి బావిలో వేసిన పెట్టెలో నిజంగా ఏముంది?
+  hi: तेनालीराम ने कुएँ में जो संदूक डाला, उसमें सच में क्या था?
+  answer: stones
+  accept-en: stones, stone, rocks, rock, only stones, just stones
+  accept-te: రాళ్ళు, రాయి, రాళ్లు, rallu, raallu
+  accept-hi: पत्थर, कंकड़, patthar, pathar
+ASK tw-night [story-ask]
+  en: What did the thieves do all night long?
+  te: దొంగలు రాత్రంతా ఏం చేశారు?
+  hi: चोरों ने रात भर क्या किया?
+  answer: water
+  accept-en: water, pulled water, drew water, watered the garden, buckets of water, took out water
+  accept-te: నీళ్ళు, నీళ్ళు తోడారు, నీళ్లు, నీళ్ళు పోశారు, తోటకి నీళ్ళు, neellu, neeru
+  accept-hi: पानी, पानी खींचा, पानी निकाला, बगीचे में पानी, pani, paani
+ASK tw-why [story-why]
+  en: How did Tenali get his whole garden watered without lifting one bucket? Can you think of another clever way he could have watered it?
+  te: తెనాలి ఒక్క బకెట్ కూడా ఎత్తకుండా తోటంతా నీళ్ళు ఎలా పోయించాడు? ఇంకో తెలివైన ఉపాయం నీకేమైనా తోస్తుందా?
+  hi: तेनालीराम ने एक भी बाल्टी उठाए बिना पूरे बगीचे में पानी कैसे डलवाया? क्या तुम्हें कोई और चतुर उपाय सूझता है?
+  ideas: he let the thieves hear about gold in the well; they had to empty the well to reach it; the water went onto the garden; he stayed calm instead of shouting; other ideas: ask neighbours to help and share flowers, dig a little channel, collect rain water, make the watering a game with friends
+CHILD-ASKS tw-ca-lie
+  q-en: Was Tenali telling a lie?
+  q-te: తెనాలి అబద్ధం చెప్పాడా?
+  q-hi: क्या तेनालीराम ने झूठ बोला?
+  a-en: He said it on purpose so the thieves would hear, to keep his house safe from them. With friends and family, we always tell the truth. Tenali used a trick only to stop the thieves.
+  a-te: దొంగలు వినాలనే ఆయన కావాలని అలా అన్నాడు, తన ఇంటిని కాపాడుకోవడానికి. స్నేహితులతో, ఇంట్లో వాళ్ళతో మనం ఎప్పుడూ నిజమే చెప్తాం. తెనాలి దొంగల్ని ఆపడానికి మాత్రమే ఆ ఉపాయం వాడాడు.
+  a-hi: उन्होंने जान-बूझकर ऐसा कहा ताकि चोर सुनें, और घर चोरों से बचा रहे। दोस्तों और घरवालों से हम हमेशा सच बोलते हैं। तेनालीराम ने यह तरकीब सिर्फ़ चोरों को रोकने के लिए लगाई।
+CHILD-ASKS tw-ca-guards
+  q-en: Why didn't Tenali just call the guards?
+  q-te: తెనాలి సైనికుల్ని ఎందుకు పిలవలేదు?
+  q-hi: तेनालीराम ने सिपाहियों को क्यों नहीं बुलाया?
+  a-en: He could have! But it was night, and the guards were far. Tenali's plan kept everyone safe, got his garden watered, and taught the thieves a lesson, all at once.
+  a-te: పిలవచ్చు! కానీ అప్పుడు రాత్రి, సైనికులు దూరంగా ఉన్నారు. తెనాలి ఉపాయంతో అందరూ భద్రంగా ఉన్నారు, తోటకి నీళ్ళు అందాయి, దొంగలకి బుద్ధి వచ్చింది. అన్నీ ఒకేసారి!
+  a-hi: बुला सकते थे! पर रात थी और सिपाही दूर थे। तेनालीराम के उपाय से सब सुरक्षित रहे, बगीचे को पानी मिला और चोरों को सबक भी मिल गया। सब एक साथ!
+CHILD-ASKS tw-ca-well
+  q-en: What is a well?
+  q-te: బావి అంటే ఏంటి?
+  q-hi: कुआँ क्या होता है?
+  a-en: A well is a deep round hole in the ground with water at the bottom. People tie a bucket to a rope, let it down, and pull the water up. Many villages still have wells.
+  a-te: బావి అంటే నేలలో లోతుగా తవ్విన గుండ్రని గుంట. అడుగున నీళ్ళు ఉంటాయి. తాడుకి బకెట్ కట్టి కిందకి వదిలి, నీళ్ళు పైకి తోడతారు. చాలా ఊళ్ళలో ఇప్పటికీ బావులు ఉన్నాయి.
+  a-hi: कुआँ ज़मीन में खुदा एक गहरा, गोल गड्ढा होता है, जिसके नीचे पानी होता है। रस्सी से बाल्टी बाँधकर नीचे डालते हैं और पानी ऊपर खींचते हैं। कई गाँवों में आज भी कुएँ हैं।
+CHILD-ASKS tw-ca-after
+  q-en: What happened to the thieves after that?
+  q-te: ఆ తర్వాత దొంగలకి ఏమైంది?
+  q-hi: उसके बाद चोरों का क्या हुआ?
+  a-en: The story says they never came back. Maybe they learned that hard work is better than stealing, after working so hard all night! What do you think?
+  a-te: వాళ్ళు మళ్ళీ రాలేదని కథ చెప్తుంది. రాత్రంతా అంత కష్టపడ్డాక, దొంగతనం కన్నా కష్టపడి పని చేయడమే మంచిదని నేర్చుకున్నారేమో! నువ్వేమనుకుంటున్నావు?
+  a-hi: कहानी कहती है कि वे फिर कभी नहीं लौटे। रात भर इतनी मेहनत के बाद शायद उन्होंने सीखा कि चोरी से अच्छी मेहनत की कमाई है! तुम्हें क्या लगता है?
+CONTEXT: In a dry summer, Tenali Rama's garden is drying up and the well is deep. At night he notices two thieves hiding near his house. Instead of panicking, he tells his wife loudly (so the thieves hear) that they will hide their gold in the well, and they drop in a box full of stones. The thieves spend the whole night drawing water to reach the box, pouring it onto the garden. At dawn they find only stones; Tenali thanks them for watering his garden, and they run away, never to return. Characters: Tenali Rama (calm, clever, good-humoured), his wife (helps with the plan), two thieves (greedy, then embarrassed). The clever idea: make the thieves' greed do the hard work he needed. Value: stay calm, think instead of panicking; a problem can become help. Words to use: calm, clever plan, idea, well, bucket, garden. Avoid: any fighting, catching or hurting the thieves; do not call the thieves stupid; if the child asks about lying, explain the trick was only to stop thieves and we tell family and friends the truth. changed: in some tellings the thieves are caught and punished by the king's guards; here they simply run away embarrassed.
+
+== STORY: tenali-three-dolls ==
+TITLE-EN: Tenali and the Three Dolls
+TITLE-TE: తెనాలి, మూడు బొమ్మలు
+TITLE-HI: तेनालीराम और तीन गुड़िया
+AGES: 6-8
+VALUE: look closely before you decide; a good friend listens and keeps your words safe
+SOURCE: Telugu folk tale of Tenali Ramakrishna (16th century court of Krishnadevaraya)
+PAGE 01
+  image: tenali-three-dolls-p01
+  en: One day a merchant from a far land came to King Krishnadevaraya's court. He set down three dolls. "They look the same, but one is the best. Who can find it?"
+  te: ఒక రోజు దూర దేశం నుంచి ఒక వ్యాపారి శ్రీకృష్ణదేవరాయల సభకి వచ్చాడు. మూడు బొమ్మలు ముందు పెట్టాడు. "ఇవి ఒకేలా కనిపిస్తాయి, కానీ ఒకటే అన్నిటికన్నా మంచిది. ఏదో ఎవరు చెప్తారు?"
+  hi: एक दिन दूर देश का एक व्यापारी राजा कृष्णदेव राय के दरबार में आया। उसने तीन गुड़िया सामने रखीं। "ये एक जैसी दिखती हैं, पर इनमें एक सबसे अच्छी है। कौन बताएगा कि कौन-सी?"
+PAGE 02
+  image: tenali-three-dolls-p02
+  en: The ministers turned the dolls round and round, held them up to the light, and tapped them. Same face, same clothes, same size. Nobody could tell them apart.
+  te: మంత్రులు బొమ్మలను అటూ ఇటూ తిప్పి చూశారు, వెలుగులో పట్టుకుని చూశారు, వేలితో తట్టి చూశారు. ఒకే ముఖం, ఒకే బట్టలు, ఒకే సైజు. ఏది ఏదో ఎవరూ చెప్పలేకపోయారు.
+  hi: मंत्रियों ने गुड़ियों को घुमा-घुमाकर देखा, रोशनी में पकड़कर देखा, और उँगली से थपथपाया। वही चेहरा, वही कपड़े, वही आकार। कोई उन्हें अलग नहीं कर सका।
+PAGE 03
+  image: tenali-three-dolls-p03
+  en: Tenali Rama looked very, very closely. In the ear of each doll, he found a tiny hole.
+  te: తెనాలి రామకృష్ణుడు చాలా, చాలా దగ్గరగా చూశాడు. ప్రతి బొమ్మ చెవిలో ఒక చిన్న రంధ్రం కనిపించింది.
+  hi: तेनालीराम ने बहुत, बहुत ध्यान से देखा। हर गुड़िया के कान में उन्हें एक छोटा-सा छेद दिखा।
+ASK td-choice [story-choice]
+  en: Tenali found tiny holes in the ears. What would you do, if you were Tenali: give up, or try something with the tiny holes?
+  te: తెనాలికి చెవుల్లో చిన్న రంధ్రాలు కనిపించాయి. నువ్వు తెనాలి స్థానంలో ఉంటే ఏం చేస్తావు? వదిలేస్తావా, లేక ఆ రంధ్రాలతో ఏదైనా ప్రయత్నిస్తావా?
+  hi: तेनालीराम को कानों में छोटे छेद मिले। अगर तेनालीराम की जगह तुम हो, तो क्या करना ठीक लगता है: हार मान लेना, या उन छेदों के साथ कुछ आज़माना?
+  options: give up, try
+PAGE 04
+  image: tenali-three-dolls-p04
+  en: Tenali slid a thin straw into the first doll's ear. It came straight out of the other ear! "This doll hears, but nothing stays inside."
+  te: తెనాలి మొదటి బొమ్మ చెవిలో ఒక సన్నని పుల్ల దూర్చాడు. అది రెండో చెవిలోంచి బయటికి వచ్చేసింది! "ఈ బొమ్మ వింటుంది, కానీ ఏదీ లోపల ఉంచుకోదు."
+  hi: तेनालीराम ने पहली गुड़िया के कान में एक पतला तिनका डाला। वह सीधा दूसरे कान से बाहर निकल आया! "यह गुड़िया सुनती है, पर कुछ भी अंदर नहीं रखती।"
+PAGE 05
+  image: tenali-three-dolls-p05
+  en: In the second doll, the straw came out of its mouth. "This one hears a secret and tells everyone at once."
+  te: రెండో బొమ్మలో పుల్ల నోట్లోంచి బయటికి వచ్చింది. "ఇది ఒక రహస్యం వినగానే అందరికీ చెప్పేస్తుంది."
+  hi: दूसरी गुड़िया में तिनका मुँह से बाहर आया। "यह कोई राज़ सुनते ही सबको बता देती है।"
+PAGE 06
+  image: tenali-three-dolls-p06
+  en: In the third doll, the straw went in and stayed inside, near its heart. "This one listens and keeps good words safe in its heart. This is the best doll!"
+  te: మూడో బొమ్మలో పుల్ల లోపలికి వెళ్ళి, గుండె దగ్గరే ఉండిపోయింది. "ఇది శ్రద్ధగా వింటుంది, మంచి మాటల్ని గుండెలో భద్రంగా దాచుకుంటుంది. ఇదే అన్నిటికన్నా మంచి బొమ్మ!"
+  hi: तीसरी गुड़िया में तिनका अंदर गया और दिल के पास ही रुक गया। "यह ध्यान से सुनती है और अच्छी बातें दिल में सँभालकर रखती है। यही सबसे अच्छी गुड़िया है!"
+PAGE 07
+  image: tenali-three-dolls-p07
+  en: The merchant smiled and bowed. "You are right!" The king was proud of Tenali and gave him a fine shawl.
+  te: వ్యాపారి నవ్వి నమస్కరించాడు. "మీరు చెప్పింది నిజమే!" రాజు గారు తెనాలిని చూసి గర్వపడి, ఒక మంచి శాలువా బహుమతిగా ఇచ్చారు.
+  hi: व्यापारी मुस्कुराया और झुककर बोला, "आप बिल्कुल ठीक हैं!" राजा को तेनालीराम पर गर्व हुआ और उन्होंने उन्हें एक सुंदर शॉल भेंट की।
+ASK td-count [story-ask]
+  en: How many dolls did the merchant bring?
+  te: వ్యాపారి ఎన్ని బొమ్మలు తెచ్చాడు?
+  hi: व्यापारी कितनी गुड़िया लाया था?
+  answer: three
+  accept-en: three, 3, three dolls
+  accept-te: మూడు, మూడు బొమ్మలు, 3, moodu, mudu
+  accept-hi: तीन, तीन गुड़िया, 3, teen
+ASK td-hole [story-ask]
+  en: What did Tenali find in the ear of each doll?
+  te: ప్రతి బొమ్మ చెవిలో తెనాలికి ఏం కనిపించింది?
+  hi: तेनालीराम को हर गुड़िया के कान में क्या मिला?
+  answer: hole
+  accept-en: hole, a hole, tiny hole, small hole, holes
+  accept-te: రంధ్రం, చిన్న రంధ్రం, బొక్క, కన్నం, randhram, bokka
+  accept-hi: छेद, छोटा छेद, सुराख़, chhed, ched
+ASK td-why [story-why]
+  en: The dolls looked the same. How did Tenali find the best one? And why is the third doll the best?
+  te: బొమ్మలన్నీ ఒకేలా ఉన్నాయి. తెనాలి మంచి బొమ్మని ఎలా కనిపెట్టాడు? మూడో బొమ్మే ఎందుకు మంచిది?
+  hi: गुड़िया एक जैसी थीं। तेनालीराम ने सबसे अच्छी गुड़िया कैसे पहचानी? और तीसरी गुड़िया ही सबसे अच्छी क्यों है?
+  ideas: he looked very closely and noticed the tiny holes; he tested each doll with a straw; he did not guess, he checked; the third doll keeps what it hears inside; it is like a good friend who listens and keeps secrets; the first does not remember, the second tells everyone
+CHILD-ASKS td-ca-secret
+  q-en: What is a secret?
+  q-te: రహస్యం అంటే ఏంటి?
+  q-hi: राज़ क्या होता है?
+  a-en: A secret is something a friend tells only you, like a surprise gift for Amma. A good friend keeps it safe. But if a secret makes you sad or scared, always tell a grown-up you trust.
+  a-te: రహస్యం అంటే ఒక స్నేహితుడు నీకు మాత్రమే చెప్పే విషయం, అమ్మ కోసం దాచిన సర్‌ప్రైజ్ బహుమతి లాగా. మంచి స్నేహితులు దాన్ని భద్రంగా దాస్తారు. కానీ ఏదైనా రహస్యం నిన్ను బాధపెడితే, భయపెడితే, నువ్వు నమ్మే పెద్దవాళ్ళకి ఎప్పుడైనా చెప్పు.
+  a-hi: राज़ वह बात है जो कोई दोस्त सिर्फ़ तुम्हें बताए, जैसे माँ के लिए छिपाया हुआ सरप्राइज़ तोहफ़ा। अच्छे दोस्त उसे सँभालकर रखते हैं। पर अगर कोई राज़ तुम्हें दुखी करे या डराए, तो किसी भरोसेमंद बड़े को ज़रूर बताओ।
+CHILD-ASKS td-ca-listen
+  q-en: Can dolls really listen?
+  q-te: బొమ్మలు నిజంగా వింటాయా?
+  q-hi: क्या गुड़िया सच में सुनती हैं?
+  a-en: Not really! The merchant made the dolls as a puzzle. Each doll shows a kind of person: one forgets, one tells everyone, and one listens well.
+  a-te: నిజంగా వినవు! వ్యాపారి ఆ బొమ్మల్ని ఒక పొడుపుకథ లాగా చేశాడు. ఒక్కో బొమ్మ ఒక్కో రకం మనిషిని చూపిస్తుంది: ఒకరు మర్చిపోతారు, ఒకరు అందరికీ చెప్పేస్తారు, ఒకరు శ్రద్ధగా వింటారు.
+  a-hi: सच में नहीं! व्यापारी ने गुड़िया एक पहेली की तरह बनाई थीं। हर गुड़िया एक तरह के इंसान को दिखाती है: एक भूल जाता है, एक सबको बता देता है, और एक ध्यान से सुनता है।
+CHILD-ASKS td-ca-which
+  q-en: Which doll am I like?
+  q-te: నేను ఏ బొమ్మ లాగా ఉంటాను?
+  q-hi: मेरे जैसी गुड़िया कौन-सी है?
+  a-en: You listened to this whole story so well, just like the third doll! Everybody forgets sometimes. We can all practise listening and keeping good words in our heart.
+  a-te: నువ్వు ఈ కథంతా ఎంత బాగా విన్నావు, అచ్చం మూడో బొమ్మ లాగా! అప్పుడప్పుడు అందరూ మర్చిపోతారు. శ్రద్ధగా వినడం, మంచి మాటల్ని గుండెలో దాచుకోవడం మనమందరం అలవాటు చేసుకోవచ్చు.
+  a-hi: तुमने यह पूरी कहानी कितने ध्यान से सुनी, बिल्कुल तीसरी गुड़िया की तरह! कभी-कभी सब भूल जाते हैं। ध्यान से सुनना और अच्छी बातें दिल में रखना, हम सब सीख सकते हैं।
+CHILD-ASKS td-ca-straw
+  q-en: What did Tenali put in the ear?
+  q-te: తెనాలి చెవిలో ఏం పెట్టాడు?
+  q-hi: तेनालीराम ने कान में क्या डाला?
+  a-en: A thin straw, like a long dry blade of grass. It was a doll, so it did not hurt. We never put anything in our own ears, only the doctor checks them!
+  a-te: ఒక సన్నని పుల్ల, ఎండిన గడ్డి పోచ లాంటిది. అది బొమ్మ కాబట్టి దానికి నొప్పి లేదు. మనం మాత్రం మన చెవుల్లో ఏమీ పెట్టుకోం, డాక్టర్ గారే చూస్తారు!
+  a-hi: एक पतला तिनका, सूखी घास की लंबी पत्ती जैसा। वह गुड़िया थी, उसे दर्द नहीं हुआ। हम अपने कानों में कभी कुछ नहीं डालते, बस डॉक्टर ही कान देखते हैं!
+CONTEXT: A merchant from a far land brings three identical dolls to King Krishnadevaraya's court and challenges anyone to find the best one. The ministers cannot see any difference. Tenali Rama looks closely, finds a tiny hole in each doll's ear and tests each with a thin straw: in the first it comes out of the other ear (hears but keeps nothing), in the second it comes out of the mouth (tells every secret), in the third it stays inside near the heart (listens and keeps good words safe). He names the third as best; the merchant agrees and the king rewards Tenali with a shawl. Characters: Tenali Rama (observant, patient), the merchant (sets the puzzle, fair), the king, the ministers. The clever idea: look closely and test, instead of guessing. Value: careful looking; good listening; a good friend keeps your words safe. Words to use: look closely, test, listen, secret, heart, straw. Avoid: calling the first two dolls bad or stupid, or comparing the child to them; never encourage putting things in ears; if secrets come up, always add that a secret that makes you sad or scared must be told to a trusted grown-up. changed: some tellings call the first two dolls "worthless" or "bad"; here they are just described by what they do.
+
+== STORY: tenali-list-of-fools ==
+TITLE-EN: Tenali's List of Silly Mistakes
+TITLE-TE: తెనాలి రాసిన పొరపాట్ల జాబితా
+TITLE-HI: तेनालीराम की भूलों वाली सूची
+AGES: 6-8
+VALUE: think before you trust; see the thing before you pay
+SOURCE: Telugu folk tale of Tenali Ramakrishna (16th century court of Krishnadevaraya)
+PAGE 01
+  image: tenali-list-of-fools-p01
+  en: King Krishnadevaraya loved fine horses. One day a merchant came from a faraway land. "I sell the best horses in the world! Give me gold now, and I will bring you a hundred."
+  te: కృష్ణదేవరాయలకి మంచి గుర్రాలంటే చాలా ఇష్టం. ఒక రోజు ఎక్కడో దూరం నుంచి ఒక వ్యాపారి వచ్చాడు. "ప్రపంచంలో అన్నిటికంటే మంచి గుర్రాలు నావే! ఇప్పుడే బంగారం ఇవ్వండి, వంద గుర్రాలు తెచ్చి ఇస్తాను."
+  hi: राजा कृष्णदेवराय को अच्छे घोड़े बहुत पसंद थे। एक दिन दूर देश से एक व्यापारी आया। "दुनिया के सबसे अच्छे घोड़े मेरे पास हैं! अभी सोना दीजिए, मैं सौ घोड़े लाकर दूँगा।"
+PAGE 02
+  image: tenali-list-of-fools-p02
+  en: The king was so happy that he gave the merchant a big bag of gold. The merchant went away. Days passed, then weeks. No horses came.
+  te: రాజు గారు ఎంత సంతోషపడ్డారంటే, వ్యాపారికి ఒక పెద్ద సంచి నిండా బంగారం ఇచ్చేశారు. వ్యాపారి వెళ్ళిపోయాడు. రోజులు గడిచాయి, వారాలు గడిచాయి. ఒక్క గుర్రం కూడా రాలేదు.
+  hi: राजा इतने खुश हुए कि उन्होंने व्यापारी को सोने से भरी एक बड़ी थैली दे दी। व्यापारी चला गया। दिन बीते, फिर हफ़्ते बीते। एक भी घोड़ा नहीं आया।
+PAGE 03
+  image: tenali-list-of-fools-p03
+  en: Tenali Rama wanted to help the king see what had happened. He took out a little notebook and began to write.
+  te: జరిగింది రాజు గారికి అర్థమయ్యేలా చేయాలని తెనాలి రామకృష్ణుడు అనుకున్నాడు. ఒక చిన్న పుస్తకం తీసి ఏదో రాయడం మొదలుపెట్టాడు.
+  hi: तेनालीराम चाहते थे कि राजा समझ जाएँ कि क्या हुआ। उन्होंने एक छोटी-सी कॉपी निकाली और कुछ लिखने लगे।
+ASK tf-choice [story-choice]
+  en: Tenali wants the king to see his mistake. What would you do, if you were Tenali: tell the king straight away, or show him with a funny idea?
+  te: రాజు గారు తన పొరపాటు గుర్తించాలని తెనాలి కోరుకుంటున్నాడు. నువ్వు తెనాలి స్థానంలో ఉంటే ఏం చేస్తావు? నేరుగా చెప్పేస్తావా, లేక ఒక సరదా ఉపాయంతో చూపిస్తావా?
+  hi: तेनालीराम चाहते हैं कि राजा अपनी भूल समझें। अगर तेनालीराम की जगह तुम हो, तो क्या करना ठीक लगता है: सीधे राजा को बताना, या किसी मज़ेदार उपाय से दिखाना?
+  options: tell, funny idea
+PAGE 04
+  image: tenali-list-of-fools-p04
+  en: "What are you writing, Tenali?" asked the king. "A list of the silliest mistakes of the year, Maharaja. Your name is at the top! You gave gold to a stranger before seeing even one horse."
+  te: "ఏం రాస్తున్నావు తెనాలి?" అని రాజు గారు అడిగారు. "ఈ సంవత్సరం జరిగిన పెద్ద పొరపాట్ల జాబితా, మహారాజా. మొదట మీ పేరే ఉంది! ఒక్క గుర్రాన్ని కూడా చూడకుండానే తెలియని మనిషికి బంగారం ఇచ్చేశారు."
+  hi: "क्या लिख रहे हो, तेनालीराम?" राजा ने पूछा। "इस साल की सबसे बड़ी भूलों की सूची, महाराज। सबसे ऊपर आपका नाम है! आपने एक भी घोड़ा देखे बिना एक अनजान आदमी को सोना दे दिया।"
+PAGE 05
+  image: tenali-list-of-fools-p05
+  en: "But what if the merchant comes back with the horses?" asked the king. Tenali smiled. "Then I will rub out your name and write his! Who brings horses after getting all the gold first?"
+  te: "ఒకవేళ వ్యాపారి గుర్రాలు తీసుకుని తిరిగి వస్తే?" అని రాజు గారు అడిగారు. తెనాలి నవ్వాడు. "అప్పుడు మీ పేరు చెరిపేసి అతని పేరు రాస్తాను! బంగారం ముందే తీసేసుకున్నాక కూడా గుర్రాలు తెచ్చేవాడు ఎవరుంటారు?"
+  hi: "और अगर व्यापारी घोड़े लेकर लौट आया तो?" राजा ने पूछा। तेनालीराम मुस्कुराए। "तब मैं आपका नाम मिटाकर उसका नाम लिख दूँगा! पूरा सोना पहले लेकर भी घोड़े लाने वाला कौन होता है?"
+PAGE 06
+  image: tenali-list-of-fools-p06
+  en: The king laughed and laughed. "You are right, Tenali! From today, I will see the horses first and pay after."
+  te: రాజు గారు పగలబడి నవ్వారు. "నువ్వు చెప్పింది నిజమే తెనాలి! ఈ రోజు నుంచి ముందు గుర్రాలు చూస్తాను, తర్వాతే డబ్బు ఇస్తాను."
+  hi: राजा खूब हँसे। "तुम ठीक कहते हो, तेनालीराम! आज से मैं पहले घोड़े देखूँगा, फिर पैसे दूँगा।"
+ASK tf-promise [story-ask]
+  en: What did the merchant promise to bring the king?
+  te: వ్యాపారి రాజు గారికి ఏం తెస్తానని మాటిచ్చాడు?
+  hi: व्यापारी ने राजा को क्या लाने का वादा किया?
+  answer: horses
+  accept-en: horses, horse, a hundred horses, 100 horses
+  accept-te: గుర్రాలు, గుర్రం, వంద గుర్రాలు, gurralu, gurram
+  accept-hi: घोड़े, घोड़ा, सौ घोड़े, ghode, ghoda
+ASK tf-gave [story-ask]
+  en: What did the king give the merchant first?
+  te: రాజు గారు వ్యాపారికి ముందే ఏం ఇచ్చారు?
+  hi: राजा ने व्यापारी को पहले ही क्या दे दिया?
+  answer: gold
+  accept-en: gold, a bag of gold, gold coins, money
+  accept-te: బంగారం, బంగారు నాణేలు, డబ్బు, bangaram
+  accept-hi: सोना, सोने के सिक्के, पैसे, sona
+ASK tf-why [story-why]
+  en: How did Tenali help the king see his mistake without making him angry? What is a better way to buy horses?
+  te: రాజు గారికి కోపం రాకుండా తెనాలి ఆయన పొరపాటుని ఎలా చూపించాడు? గుర్రాలు కొనడానికి ఇంకా మంచి పద్ధతి ఏంటి?
+  hi: तेनालीराम ने राजा को नाराज़ किए बिना उनकी भूल कैसे दिखाई? घोड़े खरीदने का अच्छा तरीका क्या है?
+  ideas: he used a funny list instead of scolding; the king laughed and understood; he showed that giving all the gold first was risky; better ways: see the horses first, pay after, pay a little first and the rest later, send someone with the merchant, ask people who know him
+CHILD-ASKS tf-ca-came
+  q-en: Did the horses ever come?
+  q-te: ఆ గుర్రాలు ఎప్పటికైనా వచ్చాయా?
+  q-hi: क्या घोड़े कभी आए?
+  a-en: The story does not say. That was Tenali's joke: if the merchant came back, he would be the silly one! What do you think happened?
+  a-te: కథలో అది చెప్పలేదు. అదే తెనాలి జోక్: వ్యాపారి తిరిగి వస్తే, పొరపాటు అతనిదే అవుతుంది! నీకేం అనిపిస్తుంది, ఏం జరిగి ఉంటుంది?
+  a-hi: कहानी में यह नहीं बताया। यही तो तेनालीराम का मज़ाक था: अगर व्यापारी लौट आता, तो भूल उसकी होती! तुम्हें क्या लगता है, क्या हुआ होगा?
+CHILD-ASKS tf-ca-rude
+  q-en: Was Tenali being rude to the king?
+  q-te: తెనాలి రాజు గారితో మర్యాద లేకుండా మాట్లాడాడా?
+  q-hi: क्या तेनालीराम ने राजा से बदतमीज़ी की?
+  a-en: No, he was gentle and funny. He wanted to help the king, and the king knew it. That is why the king laughed instead of getting angry.
+  a-te: లేదు, ఆయన సరదాగా, మెత్తగా చెప్పాడు. రాజు గారికి సాయం చేయాలనే అలా చేశాడు, ఆ సంగతి రాజు గారికీ తెలుసు. అందుకే ఆయన కోప్పడకుండా నవ్వారు.
+  a-hi: नहीं, उन्होंने प्यार से और मज़ाक में बात कही। वे राजा की मदद करना चाहते थे, और राजा यह जानते थे। इसीलिए राजा नाराज़ होने के बजाय हँस पड़े।
+CHILD-ASKS tf-ca-why-gold
+  q-en: Why did the king give the gold so fast?
+  q-te: రాజు గారు అంత తొందరగా బంగారం ఎందుకు ఇచ్చేశారు?
+  q-hi: राजा ने इतनी जल्दी सोना क्यों दे दिया?
+  a-en: He loved horses so much that he got too excited to stop and think. That happens to everyone sometimes. When we are very excited, it helps to wait a little and think.
+  a-te: ఆయనకి గుర్రాలంటే ఎంత ఇష్టమంటే, సంతోషంలో ఆగి ఆలోచించలేదు. అలా అప్పుడప్పుడు అందరికీ జరుగుతుంది. బాగా ఉత్సాహంగా ఉన్నప్పుడు, కాసేపు ఆగి ఆలోచిస్తే మంచిది.
+  a-hi: उन्हें घोड़े इतने पसंद थे कि खुशी में रुककर सोचा ही नहीं। ऐसा कभी-कभी सबके साथ होता है। जब बहुत जोश में हों, तब थोड़ा रुककर सोचना अच्छा रहता है।
+CHILD-ASKS tf-ca-merchant
+  q-en: What is a merchant?
+  q-te: వ్యాపారి అంటే ఎవరు?
+  q-hi: व्यापारी कौन होता है?
+  a-en: A merchant is someone who buys and sells things, like a shopkeeper. Long ago, merchants travelled far with horses, cloth and spices to sell.
+  a-te: వ్యాపారి అంటే వస్తువులు కొని అమ్మేవాళ్ళు, కొట్టు నడిపేవాళ్ళ లాగా. చాలా కాలం క్రితం వ్యాపారులు గుర్రాలు, బట్టలు, సుగంధ ద్రవ్యాలు అమ్మడానికి దూర దేశాలకి వెళ్ళేవాళ్ళు.
+  a-hi: व्यापारी वह होता है जो चीज़ें खरीदता और बेचता है, जैसे दुकानदार। बहुत पहले व्यापारी घोड़े, कपड़े और मसाले बेचने दूर-दूर तक जाते थे।
+CONTEXT: King Krishnadevaraya, who loves horses, gives a big bag of gold in advance to a foreign merchant who promises to bring a hundred fine horses. Weeks pass and no horses come. Tenali Rama starts writing a list of the year's silliest mistakes and puts the king's name at the top, for giving gold to a stranger before seeing a single horse. When the king asks what happens if the merchant does return, Tenali says he will then rub out the king's name and write the merchant's, since only a silly person would deliver after already being paid. The king laughs and decides to see goods before paying. Characters: Tenali Rama (honest, gentle, funny), the king (generous, too quick, good-humoured), the merchant (offstage after the start). The clever idea: point out a mistake with humour so the listener laughs and learns instead of feeling hurt. Value: think before you trust; see before you pay; correct people kindly. Words to use: mistake, think first, trust, merchant, list. Avoid: the word "fool" or "stupid" for anyone; do not call the merchant a thief or cheat outright (the story leaves it open). changed: the traditional title is "the list of fools"; here it is a "list of silly mistakes", so nobody is called a fool.
+
+== STORY: tenali-unlucky-face ==
+TITLE-EN: Tenali and the Man Called Unlucky
+TITLE-TE: తెనాలి, దురదృష్టవంతుడనే రామయ్య
+TITLE-HI: तेनालीराम और 'अभागा' रामय्या
+AGES: 6-8
+VALUE: no person is lucky or unlucky; be fair and stand up for someone who is blamed
+SOURCE: Telugu folk tale of Tenali Ramakrishna (16th century court of Krishnadevaraya)
+PAGE 01
+  image: tenali-unlucky-face-p01
+  en: In Vijayanagara lived a poor, kind man called Ramayya. People whispered, "If you see Ramayya's face first in the morning, your whole day goes badly!" Ramayya heard it, and his heart felt heavy.
+  te: విజయనగరంలో రామయ్య అనే పేదవాడు, మంచివాడు ఉండేవాడు. "పొద్దున్నే రామయ్య ముఖం ముందు చూస్తే రోజంతా చెడిపోతుంది!" అని ప్రజలు గుసగుసలాడేవాళ్ళు. రామయ్య అది విని మనసులో చాలా బాధపడ్డాడు.
+  hi: विजयनगर में रामय्या नाम का एक गरीब, भला आदमी रहता था। लोग फुसफुसाते, "सुबह सबसे पहले रामय्या का चेहरा देख लो तो पूरा दिन बिगड़ जाता है!" रामय्या ने यह सुना और उसका मन भारी हो गया।
+PAGE 02
+  image: tenali-unlucky-face-p02
+  en: The king heard this and wanted to check. He asked Ramayya to sleep in the palace. In the morning, the first face the king saw was Ramayya's.
+  te: రాజు గారు ఈ మాట విని, నిజమో కాదో చూడాలనుకున్నారు. రామయ్యని రాజభవనంలో పడుకోమన్నారు. పొద్దున్న రాజు గారు మొదట చూసింది రామయ్య ముఖమే.
+  hi: राजा ने यह सुना और परखना चाहा। उन्होंने रामय्या को महल में सोने के लिए बुलाया। सुबह राजा ने सबसे पहले रामय्या का ही चेहरा देखा।
+PAGE 03
+  image: tenali-unlucky-face-p03
+  en: That day the king was so busy that he had no time to eat lunch. He was hungry and cross. "It is true! Ramayya is unlucky. Send him away from the city!"
+  te: ఆ రోజు రాజు గారికి ఎంత పని ఉందంటే, మధ్యాహ్నం భోజనం చేయడానికి కూడా సమయం దొరకలేదు. ఆకలితో చిరాకు వచ్చింది. "నిజమే! రామయ్య దురదృష్టవంతుడు. అతన్ని ఊరి నుంచి పంపించేయండి!"
+  hi: उस दिन राजा इतने व्यस्त रहे कि दोपहर का खाना खाने का समय ही नहीं मिला। भूख से वे चिड़चिड़े हो गए। "सच है! रामय्या अभागा है। उसे शहर से बाहर भेज दो!"
+PAGE 04
+  image: tenali-unlucky-face-p04
+  en: Ramayya ran to Tenali Rama with tears in his eyes. Tenali listened, thought for a moment, and whispered something in his ear.
+  te: రామయ్య కళ్ళ నిండా నీళ్ళతో తెనాలి రామకృష్ణుడి దగ్గరకి పరిగెత్తాడు. తెనాలి అంతా విని, ఒక్క క్షణం ఆలోచించి, అతని చెవిలో ఏదో చెప్పాడు.
+  hi: रामय्या आँखों में आँसू लिए तेनालीराम के पास दौड़ा। तेनालीराम ने पूरी बात सुनी, एक पल सोचा, और उसके कान में कुछ कहा।
+ASK tu-choice [story-choice]
+  en: Ramayya is sad and scared. What would you do, if you were Tenali: tell Ramayya to run away, or help him talk to the king?
+  te: రామయ్య బాధలో, భయంలో ఉన్నాడు. నువ్వు తెనాలి స్థానంలో ఉంటే ఏం చేస్తావు? పారిపో అని చెప్తావా, లేక రాజు గారితో మాట్లాడడానికి సాయం చేస్తావా?
+  hi: रामय्या दुखी है और डरा हुआ है। अगर तेनालीराम की जगह तुम हो, तो क्या करना ठीक लगता है: रामय्या से भाग जाने को कहना, या राजा से बात करने में उसकी मदद करना?
+  options: run away, help
+PAGE 05
+  image: tenali-unlucky-face-p05
+  en: Ramayya went to the king and bowed. "Maharaja, may I say one thing? You saw my face first, and you missed your lunch. But I saw your face first, and now I must leave my home! So whose face is unluckier?"
+  te: రామయ్య రాజు గారి దగ్గరకి వెళ్ళి నమస్కరించాడు. "మహారాజా, ఒక్క మాట చెప్పనా? మీరు నా ముఖం చూశారు, మీకు భోజనమే కుదరలేదు. కానీ నేను మొదట మీ ముఖం చూశాను, ఇప్పుడు నా ఇల్లే వదిలి వెళ్ళాలి! మరి ఎవరి ముఖం ఎక్కువ దురదృష్టం?"
+  hi: रामय्या राजा के पास गया और प्रणाम किया। "महाराज, एक बात कहूँ? आपने मेरा मुँह देखा, तो आपका खाना छूट गया। पर मैंने सबसे पहले आपका मुँह देखा, और अब मुझे अपना घर छोड़ना पड़ रहा है! तो किसका मुँह ज़्यादा अभागा हुआ?"
+PAGE 06
+  image: tenali-unlucky-face-p06
+  en: The king was quiet for a long time. Then he smiled. "You are right. No face brings good luck or bad luck. I was unfair to you." He gave Ramayya a bag of gold coins.
+  te: రాజు గారు చాలా సేపు మౌనంగా ఉన్నారు. తర్వాత నవ్వారు. "నువ్వు చెప్పింది నిజం. ఏ ముఖమూ అదృష్టాన్నీ తేదు, దురదృష్టాన్నీ తేదు. నీకు అన్యాయం చేశాను." రామయ్యకి ఒక సంచి బంగారు నాణేలు ఇచ్చారు.
+  hi: राजा बहुत देर तक चुप रहे। फिर मुस्कुराए। "तुम ठीक कहते हो। कोई चेहरा अच्छी या बुरी किस्मत नहीं लाता। मैंने तुम्हारे साथ अन्याय किया।" उन्होंने रामय्या को सोने के सिक्कों की एक थैली दी।
+PAGE 07
+  image: tenali-unlucky-face-p07
+  en: "This sounds like Tenali's idea!" laughed the king. From that day, nobody in Vijayanagara called Ramayya unlucky again.
+  te: "ఇది తెనాలి ఉపాయంలాగే ఉంది!" అని రాజు గారు నవ్వారు. ఆ రోజు నుంచి విజయనగరంలో ఎవరూ రామయ్యని దురదృష్టవంతుడని అనలేదు.
+  hi: "यह तो तेनालीराम का उपाय लगता है!" राजा हँसे। उस दिन से विजयनगर में किसी ने रामय्या को फिर कभी अभागा नहीं कहा।
+ASK tu-lunch [story-ask]
+  en: What did the king miss that busy day?
+  te: ఆ రోజు పని హడావుడిలో రాజు గారు ఏం చేయలేకపోయారు?
+  hi: उस व्यस्त दिन राजा का क्या छूट गया?
+  answer: lunch
+  accept-en: lunch, his lunch, food, eating, meal
+  accept-te: భోజనం, అన్నం, మధ్యాహ్న భోజనం, తినడం, bhojanam, annam
+  accept-hi: खाना, दोपहर का खाना, भोजन, khana, khaana
+ASK tu-face [story-ask]
+  en: Whose face did Ramayya see first that morning?
+  te: ఆ పొద్దున్న రామయ్య మొదట ఎవరి ముఖం చూశాడు?
+  hi: उस सुबह रामय्या ने सबसे पहले किसका चेहरा देखा?
+  answer: king
+  accept-en: king, the king, king's face, the king's, maharaja
+  accept-te: రాజు, రాజు గారు, రాజు గారి ముఖం, మహారాజు, raju
+  accept-hi: राजा, राजा का, राजा का चेहरा, महाराज, raja
+ASK tu-why [story-why]
+  en: How did Tenali's idea make the king change his mind? Can you think of another way to show that nobody is unlucky?
+  te: తెనాలి ఉపాయంతో రాజు గారి మనసు ఎలా మారింది? ఎవరూ దురదృష్టవంతులు కాదని చూపించడానికి ఇంకో దారి నీకేమైనా తోస్తుందా?
+  hi: तेनालीराम के उपाय से राजा का मन कैसे बदला? कोई भी अभागा नहीं होता, यह दिखाने का कोई और तरीका तुम्हें सूझता है?
+  ideas: Ramayya used the king's own rule back on him; if seeing Ramayya was unlucky for the king, seeing the king was even unluckier for Ramayya; so the rule made no sense; the king was simply busy, not unlucky; other ways: ask many people to see Ramayya first and have a good day, count good days and busy days, remind the king that missing lunch happens to everyone
+CHILD-ASKS tu-ca-lucky
+  q-en: Are some people really unlucky?
+  q-te: కొంతమంది నిజంగా దురదృష్టవంతులా?
+  q-hi: क्या कुछ लोग सच में अभागे होते हैं?
+  a-en: No. Seeing someone's face cannot make your day good or bad. Days have happy parts and hard parts for everyone. The king missed lunch because he was busy, that is all.
+  a-te: కాదు. ఒకరి ముఖం చూస్తే మన రోజు మంచిగానో చెడ్డగానో అవ్వదు. ప్రతి రోజులో అందరికీ సంతోషమూ ఉంటుంది, కష్టమూ ఉంటుంది. రాజు గారికి పని ఎక్కువై భోజనం కుదరలేదు, అంతే.
+  a-hi: नहीं। किसी का चेहरा देखने से दिन अच्छा या बुरा नहीं होता। हर किसी के दिन में खुशी भी होती है और मुश्किल भी। राजा व्यस्त थे, इसलिए खाना छूट गया, बस इतनी बात है।
+CHILD-ASKS tu-ca-mean
+  q-en: Why did people say that about Ramayya?
+  q-te: జనం రామయ్య గురించి అలా ఎందుకు అన్నారు?
+  q-hi: लोग रामय्या के बारे में ऐसा क्यों कहते थे?
+  a-en: Sometimes people repeat things they hear without thinking. It made Ramayya very sad. When we hear an unkind thing about someone, we can stop and ask, "Is that really true?"
+  a-te: కొన్నిసార్లు జనం విన్న మాటల్ని ఆలోచించకుండా మళ్ళీ మళ్ళీ అంటారు. దాని వల్ల రామయ్యకి చాలా బాధ కలిగింది. ఎవరి గురించైనా అలాంటి మాట వింటే, "ఇది నిజమేనా?" అని ఆగి ఆలోచించాలి.
+  a-hi: कभी-कभी लोग सुनी-सुनाई बात बिना सोचे दोहराते रहते हैं। इससे रामय्या को बहुत दुख हुआ। जब किसी के बारे में ऐसी बात सुनें, तो रुककर पूछें, "क्या यह सच में सही है?"
+CHILD-ASKS tu-ca-king
+  q-en: Was the king bad?
+  q-te: రాజు గారు చెడ్డవారా?
+  q-hi: क्या राजा बुरे थे?
+  a-en: The king was hungry and tired, so he made a quick, unfair choice. But when Ramayya explained, he listened, said sorry in his own way and made things right. That is a good thing to do.
+  a-te: రాజు గారు ఆకలితో, అలసటతో ఉండి తొందరపడి అన్యాయమైన నిర్ణయం తీసుకున్నారు. కానీ రామయ్య చెప్పగానే విన్నారు, తన పొరపాటు ఒప్పుకుని సరిచేశారు. అది మంచి పనే.
+  a-hi: राजा भूखे और थके थे, इसलिए उन्होंने जल्दी में एक अन्याय वाला फ़ैसला लिया। पर जब रामय्या ने समझाया, तो उन्होंने बात सुनी, अपनी भूल मानी और सब ठीक किया। यह अच्छी बात है।
+CHILD-ASKS tu-ca-word
+  q-en: What does unlucky mean?
+  q-te: దురదృష్టం అంటే ఏంటి?
+  q-hi: अभागा का क्या मतलब है?
+  a-en: Unlucky means things keep going badly for you, without anyone doing it on purpose. But in this story we learn that a person cannot bring bad luck to anyone. Ramayya was just a kind man.
+  a-te: దురదృష్టం అంటే ఎవరూ కావాలని చేయకపోయినా పనులు సరిగ్గా జరగకపోవడం. కానీ ఒక మనిషి వల్ల ఇంకొకరికి దురదృష్టం రాదని ఈ కథ చెప్తుంది. రామయ్య ఒక మంచి మనిషి, అంతే.
+  a-hi: अभागा मतलब जिसके साथ बिना किसी वजह के बातें बिगड़ती रहें। पर यह कहानी बताती है कि कोई इंसान किसी के लिए बुरी किस्मत नहीं लाता। रामय्या तो बस एक भला आदमी था।
+CONTEXT: People in Vijayanagara say that seeing a poor, kind man called Ramayya first thing in the morning ruins your day. King Krishnadevaraya tests this by having Ramayya sleep in the palace and seeing his face first; that day the king is too busy to eat lunch, gets cross, and orders Ramayya sent out of the city. Ramayya goes to Tenali Rama, who whispers a plan. Ramayya tells the king: you saw my face and missed lunch, but I saw your face first and must lose my home, so whose face is unluckier? The king realises the belief is nonsense and that he was unfair, gives Ramayya gold, guesses it was Tenali's idea, and nobody calls Ramayya unlucky again. Characters: Ramayya (poor, kind, sad), Tenali Rama (fair, helps the weak), the king (hasty when hungry, then fair). The clever idea: turn the unfair rule around so everyone can see it makes no sense. Value: no person brings bad luck; do not repeat unkind talk; stand up for someone treated unfairly; a leader who listens and fixes a mistake. Words to use: fair, unfair, lucky, unlucky, busy, sorry. Avoid: any execution or hanging; do not let the child call anyone unlucky or a bad-luck person; do not mock Ramayya's looks. changed: in the traditional story the king orders Ramayya to be hanged; here he is only to be sent away from the city.
+
+== STORY: tenali-dream-palace ==
+TITLE-EN: Tenali and the Dream Palace
+TITLE-TE: తెనాలి, కలలోని మేడ
+TITLE-HI: तेनालीराम और सपनों का महल
+AGES: 6-8
+VALUE: dreams are not real; find a kind way to help someone see the truth
+SOURCE: Telugu folk tale of Tenali Ramakrishna (16th century court of Krishnadevaraya)
+PAGE 01
+  image: tenali-dream-palace-p01
+  en: One morning King Krishnadevaraya woke up smiling. "Last night I dreamed of a magic palace floating in the sky, shining in a thousand colours!" His eyes were still full of the dream.
+  te: ఒక ఉదయం కృష్ణదేవరాయలు నవ్వుతూ నిద్ర లేచాడు. "నిన్న రాత్రి ఆకాశంలో తేలుతున్న ఒక మాయా మేడ కలలో కనిపించింది, వెయ్యి రంగులతో మెరిసిపోతోంది!" ఆయన కళ్ళలో ఇంకా ఆ కల మిగిలే ఉంది.
+  hi: एक सुबह राजा कृष्णदेवराय मुस्कुराते हुए जागे। "कल रात मैंने सपना देखा, आसमान में तैरता एक जादुई महल, हज़ार रंगों में चमकता हुआ!" उनकी आँखों में अब भी वही सपना था।
+PAGE 02
+  image: tenali-dream-palace-p02
+  en: The king told the court, "Whoever builds me that palace will get a big prize of gold!" The ministers looked at one another. How can anyone build a dream?
+  te: రాజు గారు సభలో ప్రకటించారు: "ఆ మేడ కట్టి ఇచ్చిన వాళ్ళకి పెద్ద బంగారు బహుమతి!" మంత్రులు ఒకరి ముఖం ఒకరు చూసుకున్నారు. కలని ఎవరైనా ఎలా కడతారు?
+  hi: राजा ने दरबार में कहा, "जो मेरे लिए वह महल बनाएगा, उसे सोने का बड़ा इनाम मिलेगा!" मंत्री एक-दूसरे का मुँह देखने लगे। सपने को कोई कैसे बनाए?
+ASK tp-choice [story-choice]
+  en: The king wants a palace from his dream. What would you do, if you were Tenali: try to build it, or help the king see that dreams are not real?
+  te: రాజు గారికి కలలోని మేడ కావాలి. నువ్వు తెనాలి స్థానంలో ఉంటే ఏం చేస్తావు? కట్టడానికి ప్రయత్నిస్తావా, లేక కలలు నిజం కావని రాజు గారికి అర్థమయ్యేలా చేస్తావా?
+  hi: राजा को सपने वाला महल चाहिए। अगर तेनालीराम की जगह तुम हो, तो क्या करना ठीक लगता है: महल बनाने की कोशिश, या राजा को समझाना कि सपने सच नहीं होते?
+  options: build, help the king see
+PAGE 03
+  image: tenali-dream-palace-p03
+  en: A few days later, an old man with a long white beard came to the court, crying. "Maharaja, please help me! Someone took all my gold!"
+  te: కొన్ని రోజుల తర్వాత పొడవాటి తెల్ల గడ్డం ఉన్న ఒక ముసలాయన ఏడుస్తూ సభకి వచ్చాడు. "మహారాజా, నన్ను కాపాడండి! ఎవరో నా బంగారమంతా తీసుకెళ్ళారు!"
+  hi: कुछ दिन बाद लंबी सफ़ेद दाढ़ी वाला एक बूढ़ा आदमी रोता हुआ दरबार में आया। "महाराज, मेरी मदद कीजिए! किसी ने मेरा सारा सोना ले लिया!"
+PAGE 04
+  image: tenali-dream-palace-p04
+  en: "Who took it?" asked the king. The old man said, "You did, Maharaja! Last night I dreamed that you came to my house and took my gold. Please give it back!"
+  te: "ఎవరు తీసుకెళ్ళారు?" అని రాజు గారు అడిగారు. ముసలాయన అన్నాడు: "మీరే, మహారాజా! రాత్రి నా కలలో మీరు మా ఇంటికి వచ్చి నా బంగారం తీసుకెళ్ళారు. దయచేసి తిరిగి ఇచ్చేయండి!"
+  hi: "किसने लिया?" राजा ने पूछा। बूढ़ा बोला, "आपने, महाराज! कल रात सपने में आप मेरे घर आए और मेरा सोना ले गए। कृपया लौटा दीजिए!"
+PAGE 05
+  image: tenali-dream-palace-p05
+  en: "What nonsense!" said the king. "A dream is not real!" The old man smiled. "Then, Maharaja, is your palace in the sky real?"
+  te: "ఏం మాటలివి!" అన్నారు రాజు గారు. "కల నిజం కాదు కదా!" ముసలాయన నవ్వాడు. "అలాగైతే మహారాజా, మీ ఆకాశ మేడ మాత్రం నిజమా?"
+  hi: "क्या बात करते हो!" राजा बोले। "सपना सच थोड़े ही होता है!" बूढ़ा मुस्कुराया। "तो महाराज, क्या आपका आसमानी महल सच है?"
+PAGE 06
+  image: tenali-dream-palace-p06
+  en: The old man pulled off his white beard. It was Tenali Rama! The king laughed. "Dreams are only dreams. Thank you, Tenali, for helping me see it."
+  te: ముసలాయన తన తెల్ల గడ్డం తీసేశాడు. అది తెనాలి రామకృష్ణుడే! రాజు గారు నవ్వారు. "కలలు కలలే. నాకు అర్థమయ్యేలా చేసినందుకు ధన్యవాదాలు, తెనాలి."
+  hi: बूढ़े ने अपनी सफ़ेद दाढ़ी उतार दी। वह तो तेनालीराम थे! राजा हँस पड़े। "सपने तो बस सपने होते हैं। मुझे यह समझाने के लिए धन्यवाद, तेनालीराम।"
+ASK tp-where [story-ask]
+  en: Where was the palace floating in the king's dream?
+  te: రాజు గారి కలలో ఆ మేడ ఎక్కడ తేలుతోంది?
+  hi: राजा के सपने में महल कहाँ तैर रहा था?
+  answer: sky
+  accept-en: sky, in the sky, the sky, up in the sky, air, clouds
+  accept-te: ఆకాశం, ఆకాశంలో, గాలిలో, మబ్బుల్లో, akasham, aakasam
+  accept-hi: आसमान, आसमान में, आकाश, हवा में, बादलों में, aasman, asman
+ASK tp-who [story-ask]
+  en: Who was the old man with the white beard, really?
+  te: తెల్ల గడ్డం ముసలాయన నిజానికి ఎవరు?
+  hi: सफ़ेद दाढ़ी वाला बूढ़ा असल में कौन था?
+  answer: Tenali
+  accept-en: tenali, tenali rama, tenali raman, rama, it was tenali
+  accept-te: తెనాలి, తెనాలి రామకృష్ణుడు, రామకృష్ణుడు, తెనాలి రాముడు, tenali
+  accept-hi: तेनालीराम, तेनाली, तेनाली राम, tenali, tenaliram
+ASK tp-why [story-why]
+  en: Why did Tenali dress up and tell his own dream, instead of just saying "Maharaja, dreams are not real"? What else could he have done?
+  te: "మహారాజా, కలలు నిజం కావు" అని నేరుగా చెప్పకుండా, తెనాలి వేషం వేసుకుని తన కల ఎందుకు చెప్పాడు? ఇంకేం చేసి ఉండొచ్చు?
+  hi: तेनालीराम ने सीधे "महाराज, सपने सच नहीं होते" कहने के बजाय भेस बदलकर अपना सपना क्यों सुनाया? वे और क्या कर सकते थे?
+  ideas: the king himself said a dream is not real, so he understood it in his own words; it was funny, so the king was not angry; nobody had to tell the king he was silly; other ideas: draw a picture of the palace instead, build a small model or a painted palace, ask the king how to build it on air, tell a funny story
+CHILD-ASKS tp-ca-dream
+  q-en: Why do we dream?
+  q-te: మనకి కలలు ఎందుకు వస్తాయి?
+  q-hi: हमें सपने क्यों आते हैं?
+  a-en: When we sleep, our brain keeps playing with pictures and thoughts from the day, and that makes dreams. Scientists are still learning about it! Dreams are like stories in our head.
+  a-te: మనం నిద్రపోయినప్పుడు కూడా మన మెదడు ఆ రోజు చూసిన బొమ్మలతో, ఆలోచనలతో ఆడుకుంటూ ఉంటుంది. అవే కలలు. శాస్త్రవేత్తలు ఇంకా దీని గురించి నేర్చుకుంటూనే ఉన్నారు! కలలు మన తలలోని కథల లాంటివి.
+  a-hi: जब हम सोते हैं, तब भी दिमाग़ दिन भर की तस्वीरों और बातों से खेलता रहता है, उसी से सपने बनते हैं। वैज्ञानिक अभी भी इसके बारे में सीख रहे हैं! सपने हमारे सिर के अंदर की कहानियों जैसे हैं।
+CHILD-ASKS tp-ca-float
+  q-en: Can a palace float in the sky?
+  q-te: మేడ ఆకాశంలో తేలుతుందా?
+  q-hi: क्या महल आसमान में तैर सकता है?
+  a-en: Not a real one! Stones and bricks are heavy, so buildings stand on the ground. But in dreams, drawings and stories, anything can float. Shall we imagine one together?
+  a-te: నిజమైన మేడ తేలదు! రాళ్ళు, ఇటుకలు బరువుగా ఉంటాయి, అందుకే ఇళ్ళు నేల మీదే ఉంటాయి. కానీ కలల్లో, బొమ్మల్లో, కథల్లో ఏదైనా తేలుతుంది. మనమూ కలిసి ఒకటి ఊహిద్దామా?
+  a-hi: असली महल नहीं! पत्थर और ईंटें भारी होती हैं, इसलिए इमारतें ज़मीन पर खड़ी रहती हैं। पर सपनों, चित्रों और कहानियों में कुछ भी तैर सकता है। चलो, साथ में एक सोचें?
+CHILD-ASKS tp-ca-trouble
+  q-en: Did Tenali get in trouble for tricking the king?
+  q-te: రాజు గారిని ఆట పట్టించినందుకు తెనాలికి ఏమైనా ఇబ్బంది వచ్చిందా?
+  q-hi: राजा के साथ तरकीब करने पर क्या तेनालीराम मुसीबत में पड़े?
+  a-en: Not at all! The king knew Tenali was helping him, not teasing him. He laughed and thanked him. A friend who helps us see the truth kindly is a real friend.
+  a-te: అస్సలు లేదు! తెనాలి తనని ఏడిపించడం కాదు, సాయం చేస్తున్నాడని రాజు గారికి తెలుసు. నవ్వి ధన్యవాదాలు చెప్పారు. నిజాన్ని ప్రేమగా చూపించే వాళ్ళే నిజమైన స్నేహితులు.
+  a-hi: बिल्कुल नहीं! राजा जानते थे कि तेनालीराम उन्हें चिढ़ा नहीं रहे, मदद कर रहे हैं। वे हँसे और धन्यवाद दिया। जो प्यार से सच दिखाए, वही सच्चा दोस्त होता है।
+CHILD-ASKS tp-ca-scary
+  q-en: Sometimes I have scary dreams.
+  q-te: నాకు అప్పుడప్పుడు భయంకరమైన కలలు వస్తాయి.
+  q-hi: मुझे कभी-कभी डरावने सपने आते हैं।
+  a-en: Lots of people do, even grown-ups. Remember what the king learned: dreams are not real. When you wake up, you can hug Amma or Nanna and tell them. Then think of something happy.
+  a-te: చాలా మందికి వస్తాయి, పెద్దవాళ్ళకి కూడా. రాజు గారు నేర్చుకున్నది గుర్తుందా? కలలు నిజం కావు. లేచాక అమ్మనో నాన్ననో హత్తుకుని చెప్పు. తర్వాత ఏదైనా సంతోషమైన విషయం గుర్తు చేసుకో.
+  a-hi: बहुत लोगों को आते हैं, बड़ों को भी। राजा ने क्या सीखा, याद है? सपने सच नहीं होते। जागकर मम्मी या पापा को गले लगाओ और उन्हें बताओ। फिर कोई खुशी वाली बात सोचो।
+CONTEXT: King Krishnadevaraya dreams of a magic palace floating in the sky and offers a big gold prize to whoever builds it. The ministers are worried, since nobody can build a dream. A few days later an old man with a long white beard comes to court crying that the king took all his gold, and explains that he saw it in a dream. The king says a dream is not real, and the old man asks whether the king's sky palace is real then. The old man pulls off his false beard: it is Tenali Rama. The king laughs and thanks him. Characters: the king (dreamy, excitable, good-humoured), Tenali Rama in disguise, the ministers. The clever idea: let the king say the truth himself by giving him a matching example, instead of telling him he is wrong. Value: dreams are not real; help someone see the truth kindly; humour can teach. Words to use: dream, real, pretend, disguise, palace, sky. Avoid: making dreams sound scary; any punishment for Tenali; calling the king silly. If the child mentions bad dreams, comfort them and suggest telling a parent. changed: no change of substance; the prize amount is just "a big prize of gold".
+
+== STORY: tenali-rasgulla-root ==
+TITLE-EN: Tenali and the Root of the Rasgulla
+TITLE-TE: తెనాలి, రసగుల్లా వేరు
+TITLE-HI: तेनालीराम और रसगुल्ले की जड़
+AGES: 6-8
+VALUE: think about where things come from; a puzzling question can have a clever answer
+SOURCE: Telugu folk tale of Tenali Ramakrishna (16th century court of Krishnadevaraya)
+PAGE 01
+  image: tenali-rasgulla-root-p01
+  en: A guest from a faraway land came to visit King Krishnadevaraya. The king gave him a grand feast. At the end came soft, sweet rasgullas, floating in syrup.
+  te: ఎక్కడో దూర దేశం నుంచి ఒక అతిథి కృష్ణదేవరాయలను చూడటానికి వచ్చాడు. రాజు గొప్ప విందు పెట్టించాడు. చివర్లో పాకంలో తేలుతున్న మెత్తటి, తియ్యటి రసగుల్లాలు వచ్చాయి.
+  hi: दूर देश से एक मेहमान राजा कृष्णदेवराय से मिलने आया। राजा ने उसे शानदार दावत दी। आखिर में चाशनी में तैरते नरम, मीठे रसगुल्ले आए।
+PAGE 02
+  image: tenali-rasgulla-root-p02
+  en: The guest loved them. Then he said, "Now I would like to see the root of the rasgulla!" Everyone was puzzled. Do sweets have roots?
+  te: అతిథికి అవి చాలా నచ్చాయి. తర్వాత అన్నాడు: "ఇప్పుడు నాకు రసగుల్లా వేరు చూడాలని ఉంది!" అందరూ అయోమయంలో పడ్డారు. మిఠాయిలకి వేర్లు ఉంటాయా?
+  hi: मेहमान को रसगुल्ले बहुत पसंद आए। फिर बोला, "अब मैं रसगुल्ले की जड़ देखना चाहता हूँ!" सब हैरान रह गए। क्या मिठाई की भी जड़ होती है?
+PAGE 03
+  image: tenali-rasgulla-root-p03
+  en: The cooks searched the kitchen. The ministers scratched their heads. At last the king turned to Tenali Rama. "Tenali, can you find the root of the rasgulla?"
+  te: వంటవాళ్ళు వంటగదంతా వెతికారు. మంత్రులు తల గోక్కున్నారు. చివరికి రాజు గారు తెనాలి రామకృష్ణుడి వైపు తిరిగారు. "తెనాలి, రసగుల్లా వేరు తేగలవా?"
+  hi: रसोइयों ने पूरी रसोई छान मारी। मंत्री सिर खुजाते रहे। आख़िर राजा ने तेनालीराम की ओर देखा। "तेनालीराम, क्या तुम रसगुल्ले की जड़ ला सकते हो?"
+ASK tr-choice [story-choice]
+  en: Nobody knows the root of a rasgulla. What would you do, if you were Tenali: give up, or think about what a rasgulla is made from?
+  te: రసగుల్లా వేరు ఏంటో ఎవరికీ తెలియదు. నువ్వు తెనాలి స్థానంలో ఉంటే ఏం చేస్తావు? వదిలేస్తావా, లేక రసగుల్లా దేనితో తయారవుతుందో ఆలోచిస్తావా?
+  hi: रसगुल्ले की जड़ किसी को नहीं पता। अगर तेनालीराम की जगह तुम हो, तो क्या करना ठीक लगता है: हार मान लेना, या सोचना कि रसगुल्ला किस चीज़ से बनता है?
+  options: give up, think
+PAGE 04
+  image: tenali-rasgulla-root-p04
+  en: Tenali smiled. "Yes, Maharaja. Give me a silver bowl and a cloth. I will bring it by evening."
+  te: తెనాలి నవ్వాడు. "అలాగే మహారాజా. నాకు ఒక వెండి గిన్నె, ఒక గుడ్డ ఇప్పించండి. సాయంత్రానికల్లా తెస్తాను."
+  hi: तेनालीराम मुस्कुराए। "जी महाराज। मुझे चाँदी का एक कटोरा और एक कपड़ा दिलवा दीजिए। शाम तक ले आऊँगा।"
+PAGE 05
+  image: tenali-rasgulla-root-p05
+  en: In the evening Tenali came back with the covered bowl. He lifted the cloth. Inside were juicy pieces of peeled sugarcane!
+  te: సాయంత్రం తెనాలి గుడ్డ కప్పిన గిన్నెతో వచ్చాడు. గుడ్డ తీశాడు. లోపల తొక్క తీసిన రసం నిండిన చెరుకు ముక్కలు!
+  hi: शाम को तेनालीराम ढका हुआ कटोरा लेकर आए। उन्होंने कपड़ा हटाया। अंदर छिले हुए, रसीले गन्ने के टुकड़े थे!
+PAGE 06
+  image: tenali-rasgulla-root-p06
+  en: "A rasgulla is soaked in sugar syrup, and sugar comes from sugarcane. So sugarcane is the root of the rasgulla!" The guest tasted a piece and laughed. "Sweet, and very clever!"
+  te: "రసగుల్లా చక్కెర పాకంలో నానుతుంది. చక్కెర చెరుకు నుంచి వస్తుంది. కాబట్టి రసగుల్లాకి వేరు చెరుకే!" అతిథి ఒక ముక్క రుచి చూసి నవ్వాడు. "తియ్యగానూ ఉంది, తెలివిగానూ ఉంది!"
+  hi: "रसगुल्ला चीनी की चाशनी में डूबा रहता है, और चीनी गन्ने से बनती है। तो रसगुल्ले की जड़ हुआ गन्ना!" मेहमान ने एक टुकड़ा चखा और हँस पड़ा। "मीठा भी, और बहुत चतुर भी!"
+ASK tr-sweet [story-ask]
+  en: Which sweet did the guest love?
+  te: అతిథికి ఏ మిఠాయి బాగా నచ్చింది?
+  hi: मेहमान को कौन-सी मिठाई बहुत पसंद आई?
+  answer: rasgulla
+  accept-en: rasgulla, rasgullas, rasagulla, rosogolla, rasgulla sweet
+  accept-te: రసగుల్లా, రసగుల్లాలు, రసగుల్ల, rasgulla, rasagulla
+  accept-hi: रसगुल्ला, रसगुल्ले, rasgulla, rasgulle
+ASK tr-root [story-ask]
+  en: What did Tenali bring as the root of the rasgulla?
+  te: రసగుల్లా వేరు అని తెనాలి ఏం తెచ్చాడు?
+  hi: तेनालीराम रसगुल्ले की जड़ के रूप में क्या लाए?
+  answer: sugarcane
+  accept-en: sugarcane, sugar cane, cane, pieces of sugarcane
+  accept-te: చెరుకు, చెరకు, చెరుకు ముక్కలు, చెరుకు గడ, cheruku, cheraku
+  accept-hi: गन्ना, गन्ने, गन्ने के टुकड़े, ganna, ganne
+ASK tr-why [story-why]
+  en: How did Tenali work out that sugarcane is the root of the rasgulla? What would be the root of a laddu, or of a cup of milk?
+  te: రసగుల్లా వేరు చెరుకే అని తెనాలి ఎలా కనిపెట్టాడు? మరి లడ్డూకి వేరు ఏంటి? ఒక గ్లాసు పాలకి వేరు ఏంటి?
+  hi: तेनालीराम ने कैसे सोचा कि रसगुल्ले की जड़ गन्ना है? तो लड्डू की जड़ क्या होगी? और एक गिलास दूध की?
+  ideas: he thought about what makes the rasgulla sweet; sweetness comes from sugar, sugar comes from sugarcane; a plant has a root, so he went back to the plant; laddu: besan or gram, wheat, sugar, sugarcane, jaggery; milk: cow or buffalo, grass the cow eats; any thoughtful chain of where things come from is a good answer
+CHILD-ASKS tr-ca-made
+  q-en: How is a rasgulla made?
+  q-te: రసగుల్లా ఎలా చేస్తారు?
+  q-hi: रसगुल्ला कैसे बनता है?
+  a-en: Milk is turned into soft paneer, called chenna. Little balls of chenna are cooked in sugar syrup until they are spongy and sweet. A grown-up makes it, because the syrup is very hot.
+  a-te: పాలని విరగ్గొట్టి మెత్తటి పనీర్ చేస్తారు, దాన్ని ఛెనా అంటారు. ఆ ఛెనాతో చిన్న ఉండలు చేసి, చక్కెర పాకంలో ఉడికిస్తారు. అవి మెత్తగా, తియ్యగా అవుతాయి. పాకం బాగా వేడిగా ఉంటుంది కాబట్టి పెద్దవాళ్ళే చేస్తారు.
+  a-hi: दूध फाड़कर नरम पनीर बनाते हैं, जिसे छेना कहते हैं। छेने की छोटी गोलियाँ चीनी की चाशनी में पकाते हैं, जब तक वे स्पंज जैसी नरम और मीठी न हो जाएँ। चाशनी बहुत गरम होती है, इसलिए बड़े ही बनाते हैं।
+CHILD-ASKS tr-ca-sugar
+  q-en: How do they make sugar from sugarcane?
+  q-te: చెరుకు నుంచి చక్కెర ఎలా చేస్తారు?
+  q-hi: गन्ने से चीनी कैसे बनती है?
+  a-en: The sugarcane is crushed to get sweet juice. The juice is boiled for a long time until only sugar crystals are left. Jaggery, bellam, is made from the same juice!
+  a-te: చెరుకుని నలగ్గొట్టి తియ్యటి రసం తీస్తారు. ఆ రసాన్ని చాలా సేపు మరిగిస్తే చక్కెర పలుకులు మిగులుతాయి. బెల్లం కూడా అదే రసం నుంచే చేస్తారు!
+  a-hi: गन्ने को पेरकर मीठा रस निकालते हैं। उस रस को देर तक उबालते हैं, तो चीनी के दाने बच जाते हैं। गुड़ भी इसी रस से बनता है!
+CHILD-ASKS tr-ca-roots
+  q-en: Do sweets really have roots?
+  q-te: మిఠాయిలకి నిజంగా వేర్లు ఉంటాయా?
+  q-hi: क्या मिठाइयों की सच में जड़ होती है?
+  a-en: Not like a tree! Tenali was playing with the word. He meant "where does it come from at the very start?" And for the rasgulla's sweetness, the start is the sugarcane plant, which really does have roots.
+  a-te: చెట్టు లాగా ఉండవు! తెనాలి మాటతో ఆడుకున్నాడు. "అసలు ఇది ఎక్కడి నుంచి మొదలైంది?" అని ఆయన ఆలోచన. రసగుల్లా తీపికి మొదలు చెరుకు మొక్క, దానికి నిజంగానే వేర్లు ఉంటాయి.
+  a-hi: पेड़ जैसी तो नहीं! तेनालीराम शब्दों से खेल रहे थे। उनका मतलब था, "यह शुरू में कहाँ से आता है?" रसगुल्ले की मिठास की शुरुआत गन्ने का पौधा है, और उसकी सच में जड़ें होती हैं।
+CHILD-ASKS tr-ca-many
+  q-en: Is it okay to eat lots of sweets?
+  q-te: చాలా మిఠాయిలు తినొచ్చా?
+  q-hi: क्या बहुत सारी मिठाई खाना ठीक है?
+  a-en: A little sweet is a lovely treat, especially at a festival. Too many can hurt our teeth and tummy. So enjoy one, then drink water and brush your teeth at night!
+  a-te: కొంచెం మిఠాయి తింటే బాగుంటుంది, పండగ రోజు ఇంకా బాగుంటుంది. ఎక్కువ తింటే పళ్ళకి, పొట్టకి మంచిది కాదు. ఒకటి తిని ఆనందించు, తర్వాత నీళ్ళు తాగు, రాత్రి పళ్ళు తోముకో!
+  a-hi: थोड़ी मिठाई बहुत मज़ेदार होती है, ख़ासकर त्योहार पर। ज़्यादा खाने से दाँत और पेट को तकलीफ़ होती है। तो एक खाओ, मज़े लो, फिर पानी पियो और रात को ब्रश करो!
+CONTEXT: A guest from a faraway land (in many tellings, from Persia) visits King Krishnadevaraya and loves the rasgullas served at the feast. He then asks to see "the root of the rasgulla", a puzzle meant to test the court. The cooks and ministers are stuck; the king asks Tenali Rama, who asks for a silver bowl and a cloth and returns in the evening with peeled pieces of sugarcane, explaining that rasgullas are soaked in sugar syrup and sugar comes from sugarcane, so sugarcane is the root. The guest tastes it, laughs and praises his wit. Characters: Tenali Rama (calm, thinks backwards from the thing to its source), the guest (curious, playful), the king, the cooks and ministers. The clever idea: think about where something comes from, step by step, back to the plant. Value: curiosity about where food comes from; a strange question can have a smart answer. Words to use: root, sugarcane, sugar, syrup, where does it come from, step by step. Avoid: teasing the guest as foreign or strange; encouraging lots of sweets. changed: no change of substance; the guest's country is left as "a faraway land".

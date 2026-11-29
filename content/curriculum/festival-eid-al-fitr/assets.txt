@@ -1,0 +1,79 @@
+# Assets for festival-eid-al-fitr. Format: ../README.txt
+
+IMAGE crescent-moon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a thin curved crescent new moon low in a deep blue evening sky just after sunset, a few rooftops below, calm and pretty (real photo: free-licence site, note the source)
+
+IMAGE moon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the round moon shining in a dark blue night sky, a few small stars, plain and calm
+
+IMAGE dates
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small bowl of brown dates
+
+IMAGE mosque
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the outside of an Indian mosque with white domes and two tall minarets in morning light, a few people in clean clothes walking towards it; no people shown praying, no writing or holy text in close-up (real photo: free-licence site, note the source)
+
+IMAGE sheer-khurma
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bowl of sheer khurma, thin vermicelli in creamy milk topped with chopped dates, almonds, pistachios and a few raisins, plain light background
+
+IMAGE eidi
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small bright green and gold Eidi envelope with a crescent-moon pattern, a few coins and a folded note peeping out, plain light background; no writing on it
+
+IMAGE fest-eid-sharing-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: evening on a flat rooftop, a little girl Zoya in a simple kurta pointing up happily at a thin crescent moon, her mother in a dupatta and father in a kurta-pyjama and skullcap smiling beside her, other rooftops with people looking up, gentle bright storybook style, Indian setting
+
+IMAGE fest-eid-sharing-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a warm home kitchen in the morning, Zoya twirling in a new green frock, her mother stirring a big pot of sheer khurma with steam curling up, gentle bright storybook style, Indian setting
+
+IMAGE fest-eid-sharing-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a smiling grandmother in a white dupatta hugging Zoya and putting a few shiny coins into her small hand, the family in new clothes in the living room, gentle bright storybook style, Indian setting
+
+IMAGE fest-eid-sharing-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Zoya looking out of a window at the house next door, where a little boy Ravi sits quietly on his front step with his chin in his hands, a plain quiet doorway behind him, gentle bright storybook style, Indian setting
+
+IMAGE fest-eid-sharing-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Zoya tugging her mother's dupatta with a bright idea face, her mother smiling and ladling sheer khurma into a steel bowl, gentle bright storybook style, Indian setting
+
+IMAGE fest-eid-sharing-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Zoya at Ravi's door holding out a covered bowl with both hands and giving him some shiny coins, Ravi's face lighting up, gentle bright storybook style, Indian setting
+
+IMAGE fest-eid-sharing-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: inside Ravi's simple home, his mother resting in bed with a soft smile, Ravi hugging Zoya tightly, the bowl of sheer khurma on a small table, warm light, gentle bright storybook style, Indian setting

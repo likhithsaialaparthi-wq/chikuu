@@ -1,0 +1,253 @@
+# Assets for stories-akbar-birbal. Format: ../README.txt
+
+IMAGE birbal-count-the-crows-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: Akbar (crowned turban, kind face, rich robe) on his throne in a grand court with arches, handing a scroll puzzle to Birbal (slim, neat turban, small moustache, smiling); courtiers smiling; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-count-the-crows-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Akbar (crowned turban, kind face, rich robe) and Birbal (slim, neat turban, small moustache, smiling) walking in a palace garden with fountains, the sky full of black crows flying; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-count-the-crows-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Akbar (crowned turban, kind face, rich robe) pointing up at the crows with a playful smile, Birbal (slim, neat turban, small moustache, smiling) looking up thoughtfully; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-count-the-crows-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: other ministers whispering and shrugging, Birbal (slim, neat turban, small moustache, smiling) standing calmly with eyes closed, thinking; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-count-the-crows-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Birbal (slim, neat turban, small moustache, smiling) answering confidently with a big number written in a speech cloud, Akbar (crowned turban, kind face, rich robe) raising one eyebrow; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-count-the-crows-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: a few cheerful cartoon crows flying away over hills to another town where other crows wave, and guest crows arriving; friendly, funny; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-count-the-crows-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the whole court laughing, Akbar (crowned turban, kind face, rich robe) laughing loudest and giving Birbal (slim, neat turban, small moustache, smiling) a shining gift box; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-khichdi-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: Akbar (crowned turban, kind face, rich robe) on his throne on a cold winter day, courtiers in shawls, a calm lake visible outside; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-khichdi-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a poor man in simple clothes standing waist-deep in a moonlit lake at night, looking at a tiny glowing lamp far away in a palace window; calm, not frightening; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-khichdi-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: morning in court, Akbar (crowned turban, kind face, rich robe) speaking with a raised hand, the poor man walking away with drooping shoulders; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-khichdi-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Birbal (slim, neat turban, small moustache, smiling) sitting calmly in his home courtyard beside a small cooking fire, a palace messenger at the door; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-khichdi-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Akbar (crowned turban, kind face, rich robe) arriving at Birbal (slim, neat turban, small moustache, smiling)'s courtyard and staring: a clay pot of khichdi hanging very high on a tall bamboo pole, a tiny fire far below on the ground; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-khichdi-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Birbal (slim, neat turban, small moustache, smiling) smiling and pointing from the high pot to the small fire, Akbar (crowned turban, kind face, rich robe) starting to understand; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-khichdi-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Akbar (crowned turban, kind face, rich robe) laughing at himself and giving a bag of coins to the happy poor man, Birbal (slim, neat turban, small moustache, smiling) smiling beside them; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-shorter-line-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: Akbar (crowned turban, kind face, rich robe) kneeling on a patterned court floor drawing one straight white chalk line; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-shorter-line-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Akbar (crowned turban, kind face, rich robe) standing by the chalk line, asking the court with open hands; ministers gathered; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-shorter-line-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: ministers staring at the chalk line and scratching their heads, puzzled but friendly; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-shorter-line-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Birbal (slim, neat turban, small moustache, smiling) drawing a much longer chalk line right next to the first one, not touching it; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-shorter-line-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Birbal (slim, neat turban, small moustache, smiling) gesturing to the two lines side by side: the first line now clearly looks short next to the long one; Akbar (crowned turban, kind face, rich robe) looking; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-shorter-line-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Akbar (crowned turban, kind face, rich robe) clapping happily beside the two chalk lines; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-shorter-line-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Birbal (slim, neat turban, small moustache, smiling) speaking warmly to Akbar (crowned turban, kind face, rich robe), a small picture of a growing line in a speech cloud; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-well-and-water-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a farmer Hari (simple dhoti, turban) giving coins to neighbour Mohan beside a stone well near green fields; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-well-and-water-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Hari with a bucket and rope at the well, Mohan standing in the way with arms crossed and a sly look; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-well-and-water-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Hari, looking worried, explaining to Akbar (crowned turban, kind face, rich robe) in court while Birbal (slim, neat turban, small moustache, smiling) listens; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-well-and-water-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Birbal (slim, neat turban, small moustache, smiling) asking Mohan a question in court; Mohan nodding, Hari waiting; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-well-and-water-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Birbal (slim, neat turban, small moustache, smiling) pointing to a picture of the full well, Mohan looking surprised; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-well-and-water-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Mohan looking down and saying sorry with joined hands; Hari relieved; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-well-and-water-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Hari happily watering green fields from the well with a bucket; Akbar (crowned turban, kind face, rich robe) and Birbal (slim, neat turban, small moustache, smiling) smiling; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-mango-tree-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: two neighbours, Kishan and Madhav, each pointing at a big mango tree heavy with mangoes between their two houses; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-mango-tree-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Kishan and Madhav in Akbar (crowned turban, kind face, rich robe)'s court, Akbar (crowned turban, kind face, rich robe) turning to Birbal (slim, neat turban, small moustache, smiling); Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-mango-tree-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Birbal (slim, neat turban, small moustache, smiling) sending two helpers off in the evening, one to each house; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-mango-tree-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Kishan at home eating dinner and yawning, a helper at his door; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-mango-tree-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Madhav running out with an oil lamp at night and hugging the trunk of the safe mango tree; no thieves shown; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-mango-tree-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Birbal (slim, neat turban, small moustache, smiling) explaining to Akbar (crowned turban, kind face, rich robe) in court, Madhav standing proudly, Kishan looking down; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-mango-tree-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Madhav smiling and giving Kishan a basket of mangoes under the tree, both friendly; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-sand-and-sugar-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: Akbar (crowned turban, kind face, rich robe) holding a bowl of mixed sand and white sugar grains in court, a close-up of the tiny grains; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-sand-and-sugar-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: ministers sighing and looking at the bowl, one picking a single grain with tweezer-like fingers; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-sand-and-sugar-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Birbal (slim, neat turban, small moustache, smiling) gently sprinkling the mixture on the ground near a small ant hill under a tree in the garden; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-sand-and-sugar-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Akbar (crowned turban, kind face, rich robe) asking a puzzled question, Birbal (slim, neat turban, small moustache, smiling) calmly saying wait, both standing near the ant hill; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-sand-and-sugar-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: close-up of a long friendly line of small ants each carrying one white sugar grain back to the ant hill, sand left behind; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-sand-and-sugar-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: evening light, only a small patch of brown sand left on the ground, Birbal (slim, neat turban, small moustache, smiling) pointing at it; Mughal-era Indian court or village setting, gentle storybook style
+
+IMAGE birbal-sand-and-sugar-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Akbar (crowned turban, kind face, rich robe) laughing and the court clapping, a tiny cartoon ant waving with a sugar grain; Mughal-era Indian court or village setting, gentle storybook style

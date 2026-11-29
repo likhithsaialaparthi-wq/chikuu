@@ -1,0 +1,199 @@
+# Assets for measurement. Format: ../README.txt
+
+IMAGE measure-long-rope
+  kind: card
+  graphic: yes
+  real: no
+  shows: one long rope laid straight across the picture, drawn in the Chikuu style, plain light background
+
+IMAGE measure-short-rope
+  kind: card
+  graphic: yes
+  real: no
+  shows: one short rope laid straight, about a third of the picture wide, drawn in the Chikuu style, plain light background
+
+IMAGE measure-long-pencil
+  kind: card
+  graphic: yes
+  real: no
+  shows: one long yellow pencil laid across the picture, drawn in the Chikuu style, plain light background
+
+IMAGE measure-short-pencil
+  kind: card
+  graphic: yes
+  real: no
+  shows: one short yellow pencil, stubby, same style, drawn in the Chikuu style, plain light background
+
+IMAGE measure-tall-tree
+  kind: card
+  graphic: yes
+  real: no
+  shows: a tall tree with a small child standing beside it for size, drawn in the Chikuu style, plain light background
+
+IMAGE measure-short-plant
+  kind: card
+  graphic: yes
+  real: no
+  shows: a small potted plant with the same small child standing beside it, drawn in the Chikuu style, plain light background
+
+IMAGE giraffe
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly giraffe, whole body, in a natural setting, plain light background
+
+IMAGE measure-short-puppy
+  kind: card
+  graphic: yes
+  real: no
+  shows: a small puppy standing next to a child's knee, drawn in the Chikuu style, plain light background
+
+IMAGE measure-hand-span
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child's hand opened wide, thumb to little finger, lying flat on a book, drawn in the Chikuu style, plain light background
+
+IMAGE measure-footstep
+  kind: card
+  graphic: yes
+  real: no
+  shows: footprints in a straight row on a floor, one foot in front of the other, drawn in the Chikuu style, plain light background
+
+IMAGE span-mat-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a floor mat with a child's hand measuring along it, three hand spans marked
+
+IMAGE span-bed-6
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a bed with a child's hand measuring along it, six hand spans marked
+
+IMAGE steps-window-5
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a room: footprints from a door to a window, five footsteps marked
+
+IMAGE steps-kitchen-9
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a house: footprints from a door to the kitchen, nine footsteps marked
+
+IMAGE measure-balance
+  kind: card
+  graphic: yes
+  real: no
+  shows: a simple Indian balance (taraazu) with two pans hanging level, drawn in the Chikuu style, plain light background
+
+IMAGE stone
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one smooth grey river stone, plain light background
+
+IMAGE measure-feather
+  kind: card
+  graphic: yes
+  real: no
+  shows: one soft white feather, drawn in the Chikuu style, plain light background
+
+IMAGE pumpkin
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one pumpkin, fresh and easy to recognise, plain light background
+
+IMAGE balloon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one red balloon on a string, plain background (real photo: free-licence site, note the source)
+
+IMAGE measure-full-glass
+  kind: card
+  graphic: yes
+  real: no
+  shows: a steel glass filled with water right to the top, drawn in the Chikuu style, plain light background
+
+IMAGE glass
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one empty steel glass, tall and shining, plain light background
+
+IMAGE measure-more-water
+  kind: card
+  graphic: yes
+  real: no
+  shows: a jug filled almost to the top with water, drawn in the Chikuu style, plain light background
+
+IMAGE measure-less-water
+  kind: card
+  graphic: yes
+  real: no
+  shows: a jug with only a little water at the bottom, drawn in the Chikuu style, plain light background
+
+IMAGE measure-trio-short
+  kind: card
+  graphic: yes
+  real: no
+  shows: the shortest of three pencils, one pencil laid flat, drawn in the Chikuu style, plain light background
+
+IMAGE measure-trio-middle
+  kind: card
+  graphic: yes
+  real: no
+  shows: the middle-sized one of three pencils, one pencil laid flat, drawn in the Chikuu style, plain light background
+
+IMAGE measure-trio-long
+  kind: card
+  graphic: yes
+  real: no
+  shows: the longest of three pencils, one pencil laid flat, drawn in the Chikuu style, plain light background
+
+IMAGE measure-glass-least
+  kind: card
+  graphic: yes
+  real: no
+  shows: a glass with only a little water, drawn in the Chikuu style, plain light background
+
+IMAGE measure-glass-middle
+  kind: card
+  graphic: yes
+  real: no
+  shows: the same glass with water up to the middle, drawn in the Chikuu style, plain light background
+
+IMAGE measure-glass-most
+  kind: card
+  graphic: yes
+  real: no
+  shows: the same glass with water almost to the top, drawn in the Chikuu style, plain light background
+
+IMAGE ruler
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one clear plastic ruler (scale) with centimetre marks, plain light background
+
+IMAGE measure-veg-scale
+  kind: card
+  graphic: yes
+  real: no
+  shows: a vegetable seller weighing red tomatoes on a hanging scale, a small sign 1 kilo, drawn in the Chikuu style, plain light background
+
+IMAGE measure-milk-litre
+  kind: card
+  graphic: yes
+  real: no
+  shows: a one litre milk packet beside a steel jug of milk, drawn in the Chikuu style, plain light background
+
+IMAGE measure-pencil-on-ruler-6
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a yellow pencil lying on a ruler with its tip exactly at 0 and its other end exactly at 6 centimetres

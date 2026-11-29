@@ -1,0 +1,157 @@
+# Assets for vocab-helpers. Format: ../README.txt
+
+IMAGE doctor
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a woman doctor in a white coat with a stethoscope round her neck, smiling kindly, plain light background
+
+IMAGE nurse
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a man nurse in nurse's uniform holding a clipboard, smiling kindly, plain light background
+
+IMAGE teacher
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a woman teacher holding a book beside a blackboard, smiling, plain light background
+
+IMAGE police-officer
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian police officer in khaki uniform and cap (a man), standing friendly, plain light background
+
+IMAGE firefighter
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a woman firefighter in a helmet and fire-resistant coat, friendly smile, plain light background
+
+IMAGE farmer
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a man farmer in a turban or towel on the head, holding a bunch of rice plants in a green field, smiling
+
+IMAGE cook
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a woman cook in an apron stirring a big pot in a kitchen, smiling, plain light background
+
+IMAGE milkman
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a man delivering milk with steel cans on a cycle in an Indian lane, smiling
+
+IMAGE vegetable-seller
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a woman vegetable seller with a basket of fresh vegetables at a roadside stall, smiling
+
+IMAGE shopkeeper
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a man shopkeeper behind the counter of a small Indian shop with jars and packets, smiling
+
+IMAGE tailor
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a woman tailor sitting at a sewing machine with cloth, smiling, plain light background
+
+IMAGE carpenter
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a man carpenter sawing a wooden plank in a workshop, wearing simple clothes, smiling
+
+IMAGE cobbler
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a woman fixing a chappal with a needle and thread at a small roadside spot, smiling
+
+IMAGE barber
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a man barber trimming a child's hair with scissors in a small salon, child smiling
+
+IMAGE electrician
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a woman electrician in a safety helmet fixing a wall switch with a screwdriver, smiling
+
+IMAGE postman
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a man postman in khaki uniform with a bag of letters, standing at a gate, smiling
+
+IMAGE driver
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a woman bus driver holding the steering wheel of an Indian bus, smiling
+
+IMAGE pilot
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a man pilot in uniform and cap with an aeroplane behind him, smiling
+
+IMAGE soldier
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian woman soldier in army uniform standing proudly, friendly, plain light background
+
+IMAGE sweeper
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a man street sweeper with a long broom in a clean Indian street, wearing gloves, smiling
+
+IMAGE helpers-odd-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: farmer, cook, milkman and a car; clear, equal size, plain light background
+
+IMAGE helpers-odd-review
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: doctor, teacher, farmer and an apple; clear, equal size, plain light background
+
+IMAGE stethoscope
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one stethoscope, plain light background
+
+IMAGE plough
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one wooden Indian farm plough, plain light background
+
+IMAGE sewing-machine
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one sewing machine with cloth, plain light background
+
+IMAGE post-letters
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small bundle of letters tied with string, plain light background

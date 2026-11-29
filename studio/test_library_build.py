@@ -1,0 +1,216 @@
+"""Tests for library_build.py, run against the real content/ folder.
+
+Run:  python -m unittest discover -s studio -v      (from chikuu/)
+"""
+import hashlib
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import curriculum_check as cc  # noqa: E402
+import library_build as lb  # noqa: E402
+
+
+def snapshot(d: Path) -> dict[str, str]:
+    return {p.relative_to(d).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
+            for p in sorted(d.rglob("*")) if p.is_file()}
+
+
+class LibraryBuild(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls._tmp = tempfile.TemporaryDirectory()
+        cls.out = Path(cls._tmp.name) / "a"
+        # commit dates are an input that other sessions move by committing; pin them so only content counts
+        cls._dates = mock.patch.object(lb, "last_commit_dates", return_value={"vocab-fruits": "2026-01-02"})
+        cls._dates.start()
+        cls.manifest = lb.build(cls.out)
+        cls.files = snapshot(cls.out)
+
+    @classmethod
+    def tearDownClass(cls):
+        cls._dates.stop()
+        cls._tmp.cleanup()
+
+    def pack(self, entry):
+        return json.loads((self.out / entry["url"]).read_bytes().decode("utf-8"))
+
+    def test_deterministic(self):
+        # back-to-back builds: other sessions edit content/ live, so compare builds made seconds apart
+        b, c = Path(self._tmp.name) / "b", Path(self._tmp.name) / "c2"
+        lb.build(b, check=False)
+        lb.build(c, check=False)
+        self.assertEqual(snapshot(b), snapshot(c))
+        lb.build(c, check=False)  # rebuilding in place changes nothing either
+        self.assertEqual(snapshot(b), snapshot(c))
+
+    def test_manifest_hashes_and_sizes_match_packs(self):
+        m = self.manifest
+        listed = [m["core"]] + m["topics"]
+        for e in listed:
+            data = (self.out / e["url"]).read_bytes()
+            self.assertEqual(hashlib.sha256(data).hexdigest(), e["sha256"], e["url"])
+            self.assertEqual(len(data), e["size"], e["url"])
+            self.assertIn(e["sha256"][:12], e["url"])
+        on_disk = {k for k in self.files if k.startswith("packs/")}
+        self.assertEqual(on_disk, {e["url"] for e in listed}, "no unlisted or missing packs")
+        self.assertEqual(json.loads((self.out / "manifest.json").read_bytes()), m)
+
+    def test_stale_pack_removed(self):
+        stale = self.out.parent / "c"
+        (stale / "packs").mkdir(parents=True)
+        (stale / "packs" / "old-000000000000.json").write_text("{}", encoding="utf-8")
+        lb.build(stale, check=False)
+        self.assertFalse((stale / "packs" / "old-000000000000.json").exists())
+
+    def test_every_curriculum_folder_and_entry_present(self):
+        folders = sorted(p.name for p in cc.CUR.iterdir() if p.is_dir())
+        self.assertGreaterEqual(len(folders), 110)
+        self.assertEqual([t["id"] for t in self.manifest["topics"]], folders)
+        acts = cc.activity_ids()
+        for t in self.manifest["topics"]:
+            errs = []
+            header, entries, stories = cc.parse_curriculum(cc.CUR / t["id"] / "curriculum.txt", acts, errs)
+            pack = self.pack(t)
+            got = [(e["kind"], e["id"]) for b in pack["blocks"] for e in b["entries"]]
+            self.assertEqual(got, [(e["kind"], e["id"]) for e in entries], t["id"])
+            self.assertEqual([b["id"] for b in pack["blocks"] if b["type"] == "story"], [s for s, _ in stories])
+            images = cc.parse_assets(cc.CUR / t["id"] / "assets.txt", errs)
+            self.assertEqual(sorted(pack["images"]), sorted(images), t["id"])
+            self.assertEqual(t["counts"]["entries"], len(entries))
+
+    def test_filter_tags_match_header(self):
+        acts = cc.activity_ids()
+        for t in self.manifest["topics"]:
+            h, _, _ = cc.parse_curriculum(cc.CUR / t["id"] / "curriculum.txt", acts, [])
+            lo, hi = (int(x) for x in h["AGES"].split("-"))
+            self.assertEqual(t["ages"], [lo, hi])
+            self.assertEqual(t["area"], h["AREA"])
+            self.assertEqual(t["day"], h["DAY"])
+            self.assertEqual(t["months"], h["MONTHS"].split())
+            self.assertEqual(t["tradition"], h["TRADITION"].split())
+            self.assertEqual(t["region"], h["REGION"].split())
+            self.assertEqual(t["title"]["en"], h["TITLE-EN"])
+            self.assertTrue({"en", "te", "hi"} <= set(t["languages"]), t["id"])
+            pack = self.pack(t)
+            for k in ("id", "title", "ages", "area", "months", "day", "tradition", "region", "languages"):
+                self.assertEqual(pack[k], t[k], f"{t['id']} {k}")
+        by_id = {t["id"]: t for t in self.manifest["topics"]}
+        self.assertIn("kn", by_id["rhymes-kannada"]["languages"])
+        self.assertNotIn("kn", by_id["vocab-fruits"]["languages"])
+
+    def test_story_carries_live_reply_context(self):
+        pack = self.pack(next(t for t in self.manifest["topics"] if t["id"] == "stories-panchatantra"))
+        story = next(b for b in pack["blocks"] if b["type"] == "story")
+        self.assertEqual(story["id"], "monkey-and-crocodile")
+        self.assertTrue(story["context"].startswith("A monkey lives"))
+        self.assertEqual(set(story["title"]), {"en", "te", "hi"})
+        self.assertTrue(story["value"] and story["source"])
+        asks = [e for e in story["entries"] if e["kind"] == "CHILD-ASKS"]
+        self.assertTrue(asks and set(asks[0]["q"]) == {"en", "te", "hi"} == set(asks[0]["a"]))
+        self.assertTrue(pack["goal"] and pack["teacherNotes"])
+
+    def test_entry_fields(self):
+        e = lb._entry({"kind": "ASK", "id": "x", "act": "which-one", "line": 1,
+                       "f": {"en": "Which?", "te": "ఏది?", "accept-te": "ఆపిల్, apple", "options": "a, b ,c",
+                             "answer": "a", "image": "apple", "q-en": "Q"}})
+        self.assertEqual(e, {"kind": "ASK", "id": "x", "activity": "which-one", "text": {"en": "Which?", "te": "ఏది?"},
+                             "accept": {"te": ["ఆపిల్", "apple"]}, "options": ["a", "b", "c"], "answer": "a",
+                             "image": "apple", "q": {"en": "Q"}})
+
+    def test_core_pack(self):
+        core = self.pack(self.manifest["core"])
+        self.assertEqual(core["words"], lb.drop_audio(json.loads((lb.CONTENT / "words.json").read_text(encoding="utf-8"))))
+        self.assertNotIn('"audio"', json.dumps(core))  # audio is a separate interface
+        self.assertIn("categories", core["categories"])
+        self.assertTrue({"te", "hi"} <= set(core["lines"]))
+
+    def test_check_failure_stops_build(self):
+        target = Path(self._tmp.name) / "d"
+        with mock.patch.object(lb, "run_check", return_value=(1, "FAIL: something")):
+            with self.assertRaises(lb.BuildError):
+                lb.build(target)
+            self.assertEqual(lb.main(["--out", str(target), "--quiet"]), 1)
+        self.assertFalse(target.exists())
+
+    def test_no_audio_in_packs(self):
+        self.assertIsNone(self.manifest["audio"])
+        self.assertEqual(next(t for t in self.manifest["topics"] if t["id"] == "vocab-fruits")["updated"], "2026-01-02")
+        pack = self.pack(next(t for t in self.manifest["topics"] if t["id"] == "vocab-animals-home"))
+        self.assertNotIn("sounds", pack)
+        self.assertFalse(any("sound" in e for b in pack["blocks"] for e in b["entries"]))
+
+    def test_last_commit_dates(self):
+        dates = lb.last_commit_dates()
+        if dates:  # empty when git is missing
+            self.assertRegex(next(iter(dates.values())), r"^\d{4}-\d{2}-\d{2}$")
+
+    def test_friend_tokens(self):
+        f = lb.load_friends()
+        e = f.entry({"text": {"en": "Surya and Vennela say hi.", "te": "సూర్యకి వెన్నెల హాయ్. సూర్యుడు.",
+                              "hi": "सूर्या और वेन्नेला। सूर्यास्त।"}})
+        self.assertEqual(e["text"], {"en": "{surya} and {vennela} say hi.", "te": "{surya}కి {vennela} హాయ్. సూర్యుడు.",
+                                     "hi": "{surya} और {vennela}। सूर्यास्त।"})
+        moon = {"en": "The moon gives light at night.", "te": "చందమామ! రాత్రి వెన్నెల ఇస్తాడు."}
+        self.assertEqual(f.lang_map(dict(moon)), moon)  # English twin has no friend: untouched
+        self.assertEqual(f.en("He did Surya Namaskar with Surya."), "He did Surya Namaskar with {surya}.")
+        self.assertEqual(f.render("{surya}కి", "te"), "సూర్యకి")
+
+    def test_sun_god_is_not_the_friend(self):
+        f = lb.load_friends()
+        for en in ("thank the Sun God, Surya, and Chhathi Maiya", "Surya Dev rises", "Lord Surya shines",
+                   "He did Surya Namaskar"):
+            self.assertEqual(f.en(en), en)
+        e = f.entry({"text": {"en": "Thank the Sun God, Surya.", "te": "సూర్య భగవానుడికి కృతజ్ఞతలు."}})
+        self.assertNotIn("{surya}", str(e))
+        e = f.entry({"text": {"en": "Surya waves at Sun God Surya.", "te": "సూర్య సూర్య భగవానుడికి చేయి ఊపాడు."}})
+        self.assertEqual(e["text"]["te"], "{surya} సూర్య భగవానుడికి చేయి ఊపాడు.")
+        self.assertEqual(f.en("Surya laughs."), "{surya} laughs.")
+
+    def test_chhath_sun_god_is_plain_but_friend_is_token(self):
+        pack = self.pack(next(t for t in self.manifest["topics"] if t["id"] == "festival-chhath"))
+        entries = {e["id"]: e for b in pack["blocks"] for e in b["entries"]}
+        for lg in ("en", "te", "hi"):  # "the Sun God, Surya" / సూర్య భగవానుడికి stays plain text
+            self.assertNotIn("{surya}", entries["l1-what"]["text"][lg])
+        self.assertTrue(entries["l1-what"]["text"]["en"].count("Surya") == 1)
+        # the playful friend in the review question is a token, in every language
+        for lg in ("en", "te", "hi"):
+            self.assertIn("{surya}", entries["r-tos"]["text"][lg])
+
+    def test_tokens_render_back_to_source_text(self):
+        f = lb.load_friends()
+        acts = cc.activity_ids()
+        for t in self.manifest["topics"]:
+            _, entries, _ = cc.parse_curriculum(cc.CUR / t["id"] / "curriculum.txt", acts, [])
+            pack, _ = lb.topic_pack(cc.CUR / t["id"], acts, f)  # same moment as the parse (content is edited live)
+            got = [e for b in pack["blocks"] for e in b["entries"]]
+            for src, e in zip(entries, got):
+                for key in ("text", "q", "a"):
+                    for lg, txt in e.get(key, {}).items():
+                        field = lg if key == "text" else f"{key}-{lg}"
+                        self.assertEqual(f.render(txt, lg), src["f"][field], f"{t['id']} {e['id']} {field}")
+        core = self.pack(self.manifest["core"])
+        self.assertEqual([x["id"] for x in core["characters"]["friends"]], ["surya", "vennela"])
+
+    def test_check_leaves_report_files_alone(self):
+        # spy on file opens (an mtime check races with other sessions running the checker)
+        import io
+        real_open, written = io.open, []
+
+        def spy(file, mode="r", *a, **k):
+            if any(c in mode for c in "wax"):
+                written.append(Path(file).resolve())
+            return real_open(file, mode, *a, **k)
+
+        with mock.patch("io.open", spy):
+            code, report = lb.run_check()
+        self.assertFalse([p for p in written if p.parent == cc.CUR.resolve()])
+        self.assertIn("curricula", report)
+        self.assertIn(code, (0, 1))
+
+if __name__ == "__main__":
+    unittest.main()

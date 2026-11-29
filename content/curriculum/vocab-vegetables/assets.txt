@@ -1,0 +1,133 @@
+# Assets for vocab-vegetables. Format: ../README.txt
+
+IMAGE tomato
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one tomato, fresh and easy to recognise, plain light background
+
+IMAGE potato
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one potato, fresh and easy to recognise, plain light background
+
+IMAGE onion
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one onion, fresh and easy to recognise, plain light background
+
+IMAGE brinjal
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one brinjal, fresh and easy to recognise, plain light background
+
+IMAGE ladies-finger
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one ladies finger, fresh and easy to recognise, plain light background
+
+IMAGE carrot
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one carrot, fresh and easy to recognise, plain light background
+
+IMAGE cabbage
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one cabbage, fresh and easy to recognise, plain light background
+
+IMAGE cauliflower
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one cauliflower, fresh and easy to recognise, plain light background
+
+IMAGE beans
+  kind: card
+  graphic: yes
+  real: yes
+  shows: some beans, fresh and easy to recognise, plain light background
+
+IMAGE peas
+  kind: card
+  graphic: yes
+  real: yes
+  shows: some peas, fresh and easy to recognise, plain light background
+
+IMAGE cucumber
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one cucumber, fresh and easy to recognise, plain light background
+
+IMAGE pumpkin
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one pumpkin, fresh and easy to recognise, plain light background
+
+IMAGE bitter-gourd
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one bitter gourd, fresh and easy to recognise, plain light background
+
+IMAGE drumstick
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one drumstick, fresh and easy to recognise, plain light background
+
+IMAGE spinach
+  kind: card
+  graphic: yes
+  real: yes
+  shows: some spinach, fresh and easy to recognise, plain light background
+
+IMAGE chilli
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one chilli, fresh and easy to recognise, plain light background
+
+IMAGE capsicum
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one capsicum, fresh and easy to recognise, plain light background
+
+IMAGE radish
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one radish, fresh and easy to recognise, plain light background
+
+IMAGE beetroot
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one beetroot, fresh and easy to recognise, plain light background
+
+IMAGE corn
+  kind: card
+  graphic: yes
+  real: yes
+  shows: some corn, fresh and easy to recognise, plain light background
+
+IMAGE vegetables-odd-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: cucumber, pumpkin, bitter gourd and a dog; clear, equal size, plain light background
+
+IMAGE vegetables-odd-review
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: carrot, onion, radish and dog; clear, equal size, plain light background

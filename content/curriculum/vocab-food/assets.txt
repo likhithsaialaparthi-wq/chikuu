@@ -1,0 +1,211 @@
+# Assets for vocab-food. Format: ../README.txt
+
+IMAGE rice
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel plate of white cooked rice, Indian home setting, plain light background
+
+IMAGE roti
+  kind: card
+  graphic: yes
+  real: yes
+  shows: two soft round rotis (chapatis) stacked on a plate, plain light background
+
+IMAGE dal
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel bowl of yellow dal with a little steam and a spoon, plain light background
+
+IMAGE curd
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white bowl of fresh curd (dahi), plain light background
+
+IMAGE sambar
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel bowl of orange-brown sambar with vegetables and a little steam, plain light background
+
+IMAGE sugar
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small steel bowl of white sugar with a spoon, plain light background
+
+IMAGE salt
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small bowl of white salt crystals with a tiny spoon, plain light background
+
+IMAGE dosa
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one golden crispy dosa on a plate with coconut chutney, plain light background
+
+IMAGE upma
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel plate of yellow upma with mustard seeds and curry leaves, a little steam, plain light background
+
+IMAGE poori
+  kind: card
+  graphic: yes
+  real: yes
+  shows: two golden puffed pooris on a plate, plain light background
+
+IMAGE chutney
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small bowl of white coconut chutney with green flecks, plain light background
+
+IMAGE kheer
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel bowl of creamy kheer (payasam) with cashews and raisins, plain light background
+
+IMAGE biscuit
+  kind: card
+  graphic: yes
+  real: yes
+  shows: three round plain biscuits on a plate, plain light background
+
+IMAGE bread
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a few slices of bread, one with a bite taken out, plain light background
+
+IMAGE plate
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one round steel plate, empty and shining, plain light background
+
+IMAGE glass
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one empty steel glass, tall and shining, plain light background
+
+IMAGE bowl
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one steel bowl (katori), empty and shining, plain light background
+
+IMAGE pot
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round cooking pot with two handles and a lid, steel or clay, plain light background
+
+IMAGE taste-sweet
+  kind: card
+  graphic: yes
+  real: no
+  shows: a smiling Indian child happily eating a laddu, with tiny hearts around, plain light background, Indian setting
+
+IMAGE taste-sour
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian child making a funny scrunched-up face after tasting a lemon, a slice of lemon in hand, plain light background, Indian setting
+
+IMAGE taste-salty
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian child licking a tiny pinch of salt from a finger with a surprised face, a salt bowl nearby, plain light background, Indian setting
+
+IMAGE taste-spicy
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian child with wide open mouth and little steam puffs, holding a green chilli, a glass of water nearby, plain light background, Indian setting
+
+IMAGE habit-wash-hands
+  kind: card
+  graphic: yes
+  real: no
+  shows: a smiling Indian child washing hands with soap and water at a tap, bubbles in the air, plain light background, Indian setting
+
+IMAGE habit-eat-vegetables
+  kind: card
+  graphic: yes
+  real: no
+  shows: a happy Indian child eating from a plate of colourful vegetables, a carrot in hand, plain light background, Indian setting
+
+IMAGE habit-drink-water
+  kind: card
+  graphic: yes
+  real: no
+  shows: a happy Indian child drinking water from a steel glass, a water jug beside, plain light background, Indian setting
+
+IMAGE food-odd-5
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: plate, glass, spoon and an idli; clear, equal size, plain light background
+
+IMAGE food-odd-review
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: rice, roti, dal and a steel spoon; clear, equal size, plain light background
+
+IMAGE milk
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a glass of white milk
+
+IMAGE water
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a glass of clear water
+
+IMAGE egg
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one white egg
+
+IMAGE idli
+  kind: card
+  graphic: yes
+  real: yes
+  shows: three white idlis on a steel plate with chutney, plain light background
+
+IMAGE laddu
+  kind: card
+  graphic: yes
+  real: yes
+  shows: three round yellow laddus on a plate
+
+IMAGE spoon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel spoon
+
+IMAGE lemon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one lemon, whole and easy to recognise, bright natural colours, plain light background
+
+IMAGE chilli
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one chilli, fresh and easy to recognise, plain light background

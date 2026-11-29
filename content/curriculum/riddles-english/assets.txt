@@ -1,0 +1,91 @@
+# Assets for riddles-english. Format: ../README.txt
+
+IMAGE banana
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one yellow banana
+
+IMAGE egg
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one white egg
+
+IMAGE umbrella
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open umbrella
+
+IMAGE moon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the round moon shining in a dark blue night sky, a few small stars, plain and calm
+
+IMAGE star
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one bright yellow star with five points, twinkling on a dark blue night sky
+
+IMAGE clock
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round wall clock with big clear numbers and two hands, plain light background
+
+IMAGE comb
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one plastic comb, plain light background
+
+IMAGE onion
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one onion, fresh and easy to recognise, plain light background
+
+IMAGE fan
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white ceiling fan with three blades, seen from below, plain light background
+
+IMAGE eye
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child's face with both eyes marked with small stars, plain light background
+
+IMAGE needle
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one silver sewing needle with a red thread through its eye, plain light background
+
+IMAGE towel
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one folded soft towel, plain light background
+
+IMAGE shadow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian child standing on sunny ground with a long dark shadow stretching beside them, plain and cheerful
+
+IMAGE river
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a wide river flowing through green Indian countryside with a small boat and trees on the bank
+
+IMAGE diya
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small clay oil lamp with a flame

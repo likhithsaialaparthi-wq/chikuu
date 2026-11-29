@@ -1,4 +1,4 @@
-"""Write content/REVIEW-CHECKLIST.md: every Telugu and Hindi string, for a native-speaker check.
+"""Write content/REVIEW-CHECKLIST.md: every Telugu, Hindi and Kannada string, for a native-speaker check.
 
 Run:  python studio/review_checklist.py
 """
@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
-NAMES = {"te": "Telugu", "hi": "Hindi"}
+NAMES = {"te": "Telugu", "hi": "Hindi", "kn": "Kannada"}
 MEANING = {
     "greet": "greeting", "rar.intro": "introduces Repeat after me", "rar.prompt": "word twice, slowly, then 'now you say it'",
     "rar.short": "word once, slowly, 'you say it'", "rar.echo": "says the word back, 'Yes!'",
@@ -44,12 +44,13 @@ def main() -> int:
            "**How to review:** tick each box when the text is natural for a child of 3–8, kind, and correctly spelled.",
            "Write a correction next to anything that sounds odd. Check especially:",
            "- Nothing sounds like \"wrong\" or blames the child (the build also checks this by key).",
-           "- Words a child at home would really say (e.g. ఆపిల్ vs యాపిల్, जानवर vs पशु).",
+           "- Words a child at home would really say (e.g. ఆపిల్ vs యాపిల్, जानवर vs पशु, ಹಕ್ಕಿ vs ಪಕ್ಷಿ).",
            "- Gender: friends speak to the child without assuming boy or girl where the language allows.",
            "- The `aliases` are what a child, or speech recognition, might produce for the word.",
            "- Hindi lines use role ids akka/tammudu but say दीदी / no name; confirm that works.",
+           "- Kannada lines call the child ಪುಟಾಣಿ (little one); Akka is ಅಕ್ಕ, Tammudu is ತಮ್ಮ.",
            ""]
-    for lang in ("te", "hi"):
+    for lang in ("te", "hi", "kn"):
         out += [f"## {NAMES[lang]}", "", "### Words", "",
                 "| ✓ | id | word | roman | aliases |", "|---|---|---|---|---|"]
         for w in words:

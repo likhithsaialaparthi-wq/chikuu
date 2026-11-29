@@ -1,0 +1,409 @@
+# Assets for stories-panchatantra. Format: ../README.txt
+
+IMAGE monkey-and-crocodile-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a wide Indian river with a big jamun tree on the bank, a cheerful brown monkey in the branches eating purple jamuns; Indian setting, gentle storybook style
+
+IMAGE monkey-and-crocodile-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a friendly green crocodile in the river looking up, the monkey in the tree tossing him purple jamuns, both smiling; Indian setting, gentle storybook style
+
+IMAGE monkey-and-crocodile-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the crocodile at his riverside home giving jamuns to his wife crocodile, who looks greedy, with a thought bubble of a heart shape (no blood, no food); Indian setting, gentle storybook style
+
+IMAGE monkey-and-crocodile-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the crocodile in the water by the tree, the monkey happily jumping down onto his back; Indian setting, gentle storybook style
+
+IMAGE monkey-and-crocodile-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: middle of a wide river, the monkey on the crocodile's back looking surprised, the crocodile turned back speaking, calm water, nothing scary; Indian setting, gentle storybook style
+
+IMAGE monkey-and-crocodile-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the monkey on the crocodile's back with one finger raised and a bright-idea face, pointing back to the jamun tree; Indian setting, gentle storybook style
+
+IMAGE monkey-and-crocodile-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the monkey leaping from the crocodile's back up into the jamun tree branches, the crocodile at the bank; Indian setting, gentle storybook style
+
+IMAGE monkey-and-crocodile-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: the monkey safe high in the jamun tree waving goodbye, the crocodile below in the river looking sheepish; Indian setting, gentle storybook style
+
+IMAGE talkative-tortoise-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a lotus lake in an Indian forest, a smiling tortoise talking happily to two white swans at the water's edge; Indian setting, gentle storybook style
+
+IMAGE talkative-tortoise-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the same lake almost dry, cracked mud edges, a small puddle left, the tortoise and two swans looking worried, hot sun; Indian setting, gentle storybook style
+
+IMAGE talkative-tortoise-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the two swans holding a straight stick, the tortoise biting the middle of the stick, ready to fly; Indian setting, gentle storybook style
+
+IMAGE talkative-tortoise-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the swans gently warning the tortoise, one wing raised like a finger, the tortoise nodding with the stick in its mouth; Indian setting, gentle storybook style
+
+IMAGE talkative-tortoise-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the swans flying high carrying the tortoise on the stick over green fields and an Indian village, children below pointing and laughing happily; Indian setting, gentle storybook style
+
+IMAGE talkative-tortoise-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the tortoise in the sky with its mouth open, letting go of the stick, the swans looking surprised (light, not frightening); Indian setting, gentle storybook style
+
+IMAGE talkative-tortoise-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the tortoise sitting in a small village pond with a splash, unhurt and surprised, the two swans landing beside it; Indian setting, gentle storybook style
+
+IMAGE talkative-tortoise-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: the swans flying again with the tortoise holding the stick, mouth shut tight and smiling, a big blue lake ahead; Indian setting, gentle storybook style
+
+IMAGE blue-jackal-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a skinny jackal at the edge of an Indian town, two barking street dogs running after it (playful, not fierce); Indian setting, gentle storybook style
+
+IMAGE blue-jackal-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a dyer's courtyard with big tubs of coloured dye and drying cloth, the jackal jumping into a tub of blue dye with a splash; Indian setting, gentle storybook style
+
+IMAGE blue-jackal-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the jackal climbing out bright blue from nose to tail, the dogs stopping and looking confused; Indian setting, gentle storybook style
+
+IMAGE blue-jackal-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Indian forest clearing, a lion, a tiger and an elephant staring curiously at the bright blue jackal; Indian setting, gentle storybook style
+
+IMAGE blue-jackal-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the blue jackal standing proudly with chest puffed out, the forest animals bowing to it; Indian setting, gentle storybook style
+
+IMAGE blue-jackal-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the blue jackal sitting on a throne of leaves, looking a little sad and lonely while animals bring it things; Indian setting, gentle storybook style
+
+IMAGE blue-jackal-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: moonlit night, the blue jackal on its throne with its nose lifted, howling, small jackals howling on a distant hill; Indian setting, gentle storybook style
+
+IMAGE blue-jackal-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: forest animals laughing (friendly, not cruel), the blue jackal running off toward its jackal family by a river; Indian setting, gentle storybook style
+
+IMAGE blue-jackal-p09
+  kind: page
+  graphic: yes
+  real: no
+  shows: the jackal, now its normal sandy colour, sitting happily with its jackal family by the river, washed clean; Indian setting, gentle storybook style
+
+IMAGE lion-and-hare-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: an Indian forest with a big bossy lion roaring, small animals (deer, rabbits, birds) running away (cartoon, not frightening); Indian setting, gentle storybook style
+
+IMAGE lion-and-hare-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: forest animals (deer, monkey, boar, hare) standing together speaking to the lion, a big basket of fruit and food beside them; Indian setting, gentle storybook style
+
+IMAGE lion-and-hare-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a small brown hare walking slowly on a forest path, paw on chin, thinking; Indian setting, gentle storybook style
+
+IMAGE lion-and-hare-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the hare arriving with empty paws, the lion standing and roaring at him, the hare calm; Indian setting, gentle storybook style
+
+IMAGE lion-and-hare-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the hare bowing politely and telling the lion a story, the lion listening with an angry, curious face; Indian setting, gentle storybook style
+
+IMAGE lion-and-hare-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the hare leading the lion to an old stone well in the forest, pointing down into it; Indian setting, gentle storybook style
+
+IMAGE lion-and-hare-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the lion leaning over the well, its reflection looking up from the water, echo sound lines coming back up; Indian setting, gentle storybook style
+
+IMAGE lion-and-hare-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: water flowing away from the well into a stream, the lion swimming far off into the distance, small and harmless; Indian setting, gentle storybook style
+
+IMAGE lion-and-hare-p09
+  kind: page
+  graphic: yes
+  real: no
+  shows: forest animals cheering and lifting the happy little hare, sunshine, everyone playing; Indian setting, gentle storybook style
+
+IMAGE crows-and-snake-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big banyan tree with hanging roots, a crow couple in a nest high up with small speckled eggs; Indian setting, gentle storybook style
+
+IMAGE crows-and-snake-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: the foot of the banyan tree with a hole, a big black snake sliding up the trunk toward the nest, the crows flapping worriedly (not scary); Indian setting, gentle storybook style
+
+IMAGE crows-and-snake-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the two crows talking to a wise jackal sitting under a tree; Indian setting, gentle storybook style
+
+IMAGE crows-and-snake-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the jackal whispering into the crow's ear, the crow listening with a clever look; Indian setting, gentle storybook style
+
+IMAGE crows-and-snake-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: a palace pond with stone steps, the queen bathing, a gold necklace on the steps, the crow flying off with the necklace in its beak; Indian setting, gentle storybook style
+
+IMAGE crows-and-snake-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the crow flying slowly above, palace guards with sticks running after it, pointing up; Indian setting, gentle storybook style
+
+IMAGE crows-and-snake-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the crow dropping the gold necklace into the snake's hole at the foot of the banyan tree, guards arriving; Indian setting, gentle storybook style
+
+IMAGE crows-and-snake-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: guards waving sticks and shouting, the snake sliding fast away into the forest (snake unharmed); Indian setting, gentle storybook style
+
+IMAGE crows-and-snake-p09
+  kind: page
+  graphic: yes
+  real: no
+  shows: guards handing the gold necklace back to the smiling queen, the crow couple happy in their nest with the eggs; Indian setting, gentle storybook style
+
+IMAGE mice-and-elephants-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: the ruins of an old Indian village, many little mice outside small burrow homes in the ground; Indian setting, gentle storybook style
+
+IMAGE mice-and-elephants-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a herd of elephants walking past toward a lake, burrow homes squashed, mice running away to hide (no mice hurt); Indian setting, gentle storybook style
+
+IMAGE mice-and-elephants-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a tiny mouse king with a small crown standing bravely before a huge elephant king with a crown; Indian setting, gentle storybook style
+
+IMAGE mice-and-elephants-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the elephant king smiling, the herd turning onto a different path away from the mice's homes; Indian setting, gentle storybook style
+
+IMAGE mice-and-elephants-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: elephants caught in big rope nets in a forest, pulling hard, ropes tight (no hunters hurting them); Indian setting, gentle storybook style
+
+IMAGE mice-and-elephants-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: one free elephant running to the mouse king and asking for help; Indian setting, gentle storybook style
+
+IMAGE mice-and-elephants-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: hundreds of mice nibbling through the thick ropes of the nets around the elephants; Indian setting, gentle storybook style
+
+IMAGE mice-and-elephants-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: elephants free, the elephant king bowing its head to the mouse king, mice cheering on the elephants' backs; Indian setting, gentle storybook style
+
+IMAGE doves-and-hunter-net-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a flock of grey doves flying over an Indian forest, a dove king with a slightly bigger, colourful neck leading them; Indian setting, gentle storybook style
+
+IMAGE doves-and-hunter-net-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: rice grains scattered on the forest ground seen from above, young doves excited, the dove king raising a wing to say wait; Indian setting, gentle storybook style
+
+IMAGE doves-and-hunter-net-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: doves on the ground eating rice as a big net falls over them all; Indian setting, gentle storybook style
+
+IMAGE doves-and-hunter-net-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: doves under the net flapping, a hunter running from behind trees in the distance, the dove king calm and speaking; Indian setting, gentle storybook style
+
+IMAGE doves-and-hunter-net-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: all the doves flying up together carrying the whole net into the sky; Indian setting, gentle storybook style
+
+IMAGE doves-and-hunter-net-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the doves with the net flying over hills and a river, the tired hunter far below giving up; Indian setting, gentle storybook style
+
+IMAGE doves-and-hunter-net-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the doves landing with the net by a hole in a tree root where a mouse looks out; Indian setting, gentle storybook style
+
+IMAGE doves-and-hunter-net-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: the mouse nibbling the ropes, the dove king pointing to free the other doves first; Indian setting, gentle storybook style
+
+IMAGE doves-and-hunter-net-p09
+  kind: page
+  graphic: yes
+  real: no
+  shows: all doves free, flying around happily, thanking the little mouse; Indian setting, gentle storybook style
+
+IMAGE brahmin-and-three-cheats-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a kind Indian man in a white dhoti and angavastram walking on a village road with a little white goat on his shoulders; Indian setting, gentle storybook style
+
+IMAGE brahmin-and-three-cheats-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: three sneaky but comic men hiding behind a bush, whispering and watching the man with the goat; Indian setting, gentle storybook style
+
+IMAGE brahmin-and-three-cheats-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the first cheat on the road pointing at the goat and pretending to see a dog, the man laughing; Indian setting, gentle storybook style
+
+IMAGE brahmin-and-three-cheats-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the second cheat pointing at the goat, the man looking at the goat with a puzzled face; Indian setting, gentle storybook style
+
+IMAGE brahmin-and-three-cheats-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the third cheat pointing, the man looking worried, a confused thought bubble with a goat, dog, calf and donkey; Indian setting, gentle storybook style
+
+IMAGE brahmin-and-three-cheats-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the man putting the goat down and hurrying away, the three cheats laughing and leading the goat by a rope; Indian setting, gentle storybook style
+
+IMAGE brahmin-and-three-cheats-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: night, the little goat slipping away from the sleeping cheats and trotting home under the moon; Indian setting, gentle storybook style
+
+IMAGE brahmin-and-three-cheats-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: the man hugging the happy goat at his house door, smiling; Indian setting, gentle storybook style

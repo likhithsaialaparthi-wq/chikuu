@@ -1,0 +1,181 @@
+# Assets for movement-chikuu-says. Format: ../README.txt
+
+IMAGE action-hop
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, hopping on one foot, the other foot lifted, arms out for balance, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-spin
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, spinning around slowly with arms out, her frock flaring, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-march
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, marching with one knee raised high and arms swinging, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-stretch
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, standing on tiptoe stretching both arms high above her head, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE move-elephant
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child walking slowly with big heavy steps, one arm swinging in front like a trunk, a friendly elephant walking beside doing the same; gentle bright storybook style
+
+IMAGE move-frog
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child squatting and hopping like a frog on a green lawn, a happy green frog hopping beside; gentle bright storybook style
+
+IMAGE move-bird
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child running gently with arms spread wide like wings, a green parrot flying beside; gentle bright storybook style
+
+IMAGE move-snake
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child lying on the tummy on a mat, wiggling forward like a snake, a friendly cartoon snake with round eyes beside, nothing scary; gentle bright storybook style
+
+IMAGE move-duck
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child waddling with hands tucked under the arms like wings, a white duck waddling beside; gentle bright storybook style
+
+IMAGE pose-mountain
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian child standing tall on a yoga mat, feet together, arms by the sides, calm face (mountain pose, tadasana), plain light background Real photo: an Indian child doing the pose, own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE pose-tree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian child on a yoga mat balancing on one foot, the other foot resting on the inner leg, palms together at the chest (tree pose, vrikshasana), plain light background Real photo: an Indian child doing the pose, own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE pose-butterfly
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian child sitting on a yoga mat with the soles of the feet together and knees out like butterfly wings, holding the feet, smiling (butterfly pose), plain light background Real photo: an Indian child doing the pose, own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE pose-cat-cow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: two small pictures side by side of an Indian child on hands and knees on a yoga mat: back dipped and looking up (cow), then back rounded and looking down (cat), plain light background Real photo: an Indian child doing the pose, own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE pose-cobra
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian child lying on the tummy on a yoga mat, hands under the shoulders, chest gently lifted, smiling (cobra pose, bhujangasana), plain light background Real photo: an Indian child doing the pose, own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE pose-child
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian child kneeling on a yoga mat, sitting back on the heels, folded forward with forehead on the mat and arms resting (child's pose, balasana), plain light background Real photo: an Indian child doing the pose, own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE pose-rest
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian child lying on the back on a yoga mat, arms and legs spread out like a starfish, eyes gently closed, peaceful (resting pose), plain light background Real photo: an Indian child doing the pose, own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE nose
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's smiling face with the nose marked
+
+IMAGE ear
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child seen from the side, the ear marked with a small star, plain light background
+
+IMAGE head
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child, head and shoulders, a small star marking the head, plain light background
+
+IMAGE shoulder
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child from the front, both shoulders marked with small stars, plain light background
+
+IMAGE knee
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child in shorts, both knees marked with small stars, plain light background
+
+IMAGE toe
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's bare foot from above with the five toes marked with small dots, plain light background
+
+IMAGE eye
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child's face with both eyes marked with small stars, plain light background
+
+IMAGE action-jump
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, jumping high with both feet off the ground, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-clap
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, clapping his hands and smiling, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-stomp
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child stomping one foot on the ground, plain light background
+
+IMAGE action-run
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, running fast in a park, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-stand
+  kind: card
+  graphic: yes
+  real: yes
+  shows: girl: an Indian girl, about 5, standing straight with her arms by her sides, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE action-dance
+  kind: card
+  graphic: yes
+  real: yes
+  shows: boy: an Indian boy, about 5, dancing with both arms up, plain light background Real photo: own family with permission, or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE tortoise
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tortoise walking slowly

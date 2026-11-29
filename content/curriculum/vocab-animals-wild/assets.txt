@@ -1,0 +1,121 @@
+# Assets for vocab-animals-wild. Format: ../README.txt
+
+IMAGE lion
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly lion, whole body, in a natural setting, plain light background
+
+IMAGE tiger
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly tiger, whole body, in a natural setting, plain light background
+
+IMAGE elephant
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly elephant, whole body, in a natural setting, plain light background
+
+IMAGE monkey
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly monkey, whole body, in a natural setting, plain light background
+
+IMAGE bear
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly bear, whole body, in a natural setting, plain light background
+
+IMAGE deer
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly deer, whole body, in a natural setting, plain light background
+
+IMAGE fox
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly fox, whole body, in a natural setting, plain light background
+
+IMAGE wolf
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly wolf, whole body, in a natural setting, plain light background
+
+IMAGE squirrel
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly squirrel, whole body, in a natural setting, plain light background
+
+IMAGE giraffe
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly giraffe, whole body, in a natural setting, plain light background
+
+IMAGE zebra
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly zebra, whole body, in a natural setting, plain light background
+
+IMAGE rhino
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly rhino, whole body, in a natural setting, plain light background
+
+IMAGE hippo
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly hippo, whole body, in a natural setting, plain light background
+
+IMAGE kangaroo
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly kangaroo, whole body, in a natural setting, plain light background
+
+IMAGE snake
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly snake, whole body, in a natural setting, plain light background
+
+IMAGE crocodile
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly crocodile, whole body, in a natural setting, plain light background
+
+IMAGE frog
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly frog, whole body, in a natural setting, plain light background
+
+IMAGE tortoise
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly tortoise, whole body, in a natural setting, plain light background
+
+IMAGE animals-wild-odd-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: giraffe, zebra, rhino and a cow; clear, equal size, plain light background
+
+IMAGE animals-wild-odd-review
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four pictures in a row: lion, bear, zebra and cow; clear, equal size, plain light background

@@ -1,0 +1,181 @@
+# Assets for plants-and-trees. Format: ../README.txt
+
+IMAGE plant-root
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small green plant lifted gently from the soil, roots clearly visible, plain light background Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE plant-stem
+  kind: card
+  graphic: yes
+  real: no
+  shows: a green plant stem with a few leaves, shown big and clear, plain light background
+
+IMAGE leaf
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one big green leaf, plain light background Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE soil
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a heap of dark brown garden soil, plain light background Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE seed
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a few seeds in a child's open palm, plain light background Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE sprout
+  kind: card
+  graphic: yes
+  real: no
+  shows: a tiny green sprout coming out of brown soil, plain light background
+
+IMAGE plant-small
+  kind: card
+  graphic: yes
+  real: no
+  shows: a small potted plant with four green leaves, plain light background
+
+IMAGE plant-big
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big healthy potted plant with flowers and small fruits, plain light background
+
+IMAGE neem-tree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a big neem tree with small pointed leaflets and cool shade, Indian village Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE banyan-tree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a huge banyan tree with long hanging roots, Indian village Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE peepal-tree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a peepal tree with heart-shaped leaves, Indian village Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE mango-tree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a mango tree full of ripe mangoes, Indian village Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE coconut-tree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tall coconut tree with coconuts, Indian village Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE tamarind-tree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tamarind tree with brown pods hanging, Indian village Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE banana-plant
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a banana plant with big leaves and a bunch of bananas, Indian village Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE tree-shade
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child resting in the cool shade under a big tree on a sunny day
+
+IMAGE wood-logs
+  kind: card
+  graphic: yes
+  real: no
+  shows: a neat pile of wooden logs and planks, plain light background
+
+IMAGE tree-breathe
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child taking a deep breath under a green tree, soft swirls of fresh air
+
+IMAGE watering-plant
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child gently watering a small plant with a little watering can
+
+IMAGE plant-in-sun
+  kind: card
+  graphic: yes
+  real: no
+  shows: a potted plant on a sunny window sill with sunlight falling on it
+
+IMAGE gentle-leaf
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child gently touching one leaf of a plant with a finger
+
+IMAGE careful-walk
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child walking carefully around small plants in a garden bed
+
+IMAGE flower
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one big marigold or hibiscus flower on a green stem with leaves, plain light background
+
+IMAGE fruit-basket
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a basket of mixed fruits
+
+IMAGE water
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a glass of clear water
+
+IMAGE sun
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the bright sun
+
+IMAGE wind
+  kind: card
+  graphic: yes
+  real: no
+  shows: a windy day in an Indian village: trees bending, clothes on a line flapping, a child's kite flying, no storm
+
+IMAGE vegetable-basket
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a basket of vegetables: carrot, brinjal, cabbage, tomato, plain background (real photo: free-licence site, note the source)
+
+IMAGE rice
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel plate of white cooked rice, Indian home setting, plain light background
+
+IMAGE mango
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one ripe mango

@@ -1,0 +1,270 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-independence-day
+TITLE-EN: Independence Day: 15 August
+TITLE-TE: స్వాతంత్ర్య దినోత్సవం: ఆగస్టు 15
+TITLE-HI: स्वतंत्रता दिवस: 15 अगस्त
+AGES: 3-8
+AREA: festivals
+MONTHS: aug
+DAY: fri
+TRADITION: all
+REGION: all
+GOAL: The child can say that Independence Day is on 15 August, that India became free on that day in 1947, and name the tiranga, the Red Fort, paper flags and the sweets and songs of the day.
+ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Independence Day is fixed: 15 August every year. India became free on 15 August 1947. Teach this on the Friday before.
+  - In Delhi, the Prime Minister hoists the flag at the Red Fort and speaks to the whole country; it is shown on TV. Schools hoist the flag, sing the national anthem and patriotic songs, and share sweets. In some cities, such as Delhi, people fly kites.
+  - Respect for the flag: stand still and quiet while the flag goes up and the anthem plays. Paper flags are kept safely after the day; never throw them on the ground or in the dustbin.
+  - Speak of freedom simply: before 1947, India was ruled by the British; many brave people worked for a long time, and India became free. No violence, no Partition, no party politics, and no present-day leaders by name.
+  - Story facts we use: Pingali Venkayya was from Bhatlapenumarru, near Machilipatnam, Andhra Pradesh; in 1916 he wrote a book with about thirty flag designs; in 1921, at a meeting in Vijayawada, he showed Gandhiji a red and green flag, and white was added at Gandhiji's suggestion; in 1931 a saffron, white and green flag with a spinning wheel was taken up; on 22 July 1947 the Constituent Assembly chose the flag we have today, with the blue Ashoka Chakra in the middle. Say "about thirty" designs, not an exact number.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Independence Day is coming ==
+SAY intro
+  en: Look, our tiranga is waving in the wind. Independence Day is here, the day our country became free.
+  te: చూడు, మన మువ్వన్నెల జెండా గాలిలో రెపరెపలాడుతోంది. స్వాతంత్ర్య దినోత్సవం వచ్చేసింది, మన దేశానికి స్వేచ్ఛ వచ్చిన రోజు.
+  hi: देखो, हमारा तिरंगा हवा में लहरा रहा है। स्वतंत्रता दिवस आ गया, हमारे देश की आज़ादी का दिन।
+KIND cheer
+  en: Yes, you remembered. Vennela is smiling.
+  te: అవును, నీకు గుర్తుంది. వెన్నెల నవ్వుతోంది.
+  hi: हाँ, तुम्हें याद रहा। वेन्नेला मुस्कुरा रही है।
+KIND retry
+  en: Hmm, let us look at the picture again. What do you see first?
+  te: హ్మ్, బొమ్మని మళ్ళీ చూద్దాం. ముందు నీకు ఏం కనిపిస్తోంది?
+  hi: हम्म, तस्वीर फिर से देखते हैं। सबसे पहले तुम्हें क्या दिखता है?
+
+== LESSON 01: What is Independence Day? ==
+SAY l1-what
+  en: Independence Day is our country's freedom day. It comes every year on 15 August.
+  te: స్వాతంత్ర్య దినోత్సవం మన దేశానికి స్వేచ్ఛ వచ్చిన రోజు. ఇది ప్రతి సంవత్సరం ఆగస్టు 15న వస్తుంది.
+  hi: स्वतंत्रता दिवस हमारे देश की आज़ादी का दिन है। यह हर साल 15 अगस्त को आता है।
+SAY l1-free
+  en: Long ago, India was ruled by the British. Many brave people worked for years, and on 15 August 1947, India became free!
+  te: చాలా కాలం క్రితం మన దేశాన్ని బ్రిటిష్ వాళ్ళు పాలించారు. ఎంతో మంది ధైర్యవంతులు ఏళ్ళ తరబడి కష్టపడ్డారు. 1947 ఆగస్టు 15న భారతదేశానికి స్వాతంత్ర్యం వచ్చింది!
+  hi: बहुत पहले भारत पर अंग्रेज़ों का राज था। बहुत से बहादुर लोगों ने सालों मेहनत की, और 15 अगस्त 1947 को भारत आज़ाद हुआ!
+SAY l1-redfort
+  en: On this day, the Prime Minister hoists our flag at the Red Fort in Delhi and speaks to the whole country.
+  te: ఈ రోజు ప్రధానమంత్రి ఢిల్లీలోని ఎర్రకోట మీద మన జెండా ఎగరేసి, దేశం మొత్తంతో మాట్లాడతారు.
+  hi: इस दिन प्रधानमंत्री दिल्ली के लाल क़िले पर हमारा झंडा फहराते हैं और पूरे देश से बात करते हैं।
+SAY l1-all
+  en: All over India, in every town and village, people celebrate together with flags, songs and sweets.
+  te: భారతదేశం అంతటా, ప్రతి ఊరిలో, ప్రతి పల్లెలో అందరూ జెండాలు, పాటలు, మిఠాయిలతో కలిసి జరుపుకుంటారు.
+  hi: पूरे भारत में, हर शहर और हर गाँव में, लोग झंडों, गीतों और मिठाई के साथ मिलकर यह दिन मनाते हैं।
+ITEM flag
+  image: flag
+  en: This is our flag, the tiranga: saffron, white and green, with a blue wheel in the middle.
+  te: ఇది మన జెండా, మువ్వన్నెల జెండా: కాషాయం, తెలుపు, ఆకుపచ్చ, మధ్యలో నీలి చక్రం.
+  hi: यह हमारा झंडा है, तिरंगा: केसरिया, सफ़ेद और हरा, बीच में नीला चक्र।
+  accept-en: flag, tiranga, tricolour, tricolor, indian flag, national flag
+  accept-te: జెండా, మువ్వన్నెల జెండా, త్రివర్ణ పతాకం, జాతీయ జెండా, jenda, tiranga, flag
+  accept-hi: झंडा, तिरंगा, राष्ट्रीय ध्वज, jhanda, tiranga, flag
+ITEM red-fort
+  image: red-fort
+  en: This is the Red Fort in Delhi. It is big and made of red stone. On 15 August, our flag flies high on top of it.
+  te: ఇది ఢిల్లీలోని ఎర్రకోట. ఇది ఎర్రటి రాళ్ళతో కట్టిన పెద్ద కోట. ఆగస్టు 15న దాని మీద మన జెండా ఎత్తుగా ఎగురుతుంది.
+  hi: यह दिल्ली का लाल क़िला है। यह लाल पत्थर से बना बड़ा क़िला है। 15 अगस्त को इस पर हमारा झंडा ऊँचा लहराता है।
+  accept-en: red fort, fort, lal qila, lal kila, delhi
+  accept-te: ఎర్రకోట, ఎర్ర కోట, కోట, లాల్ ఖిలా, errakota, red fort, lal qila
+  accept-hi: लाल क़िला, लाल किला, क़िला, किला, lal qila, lal kila, red fort
+ITEM school-flag
+  image: independence-day
+  en: At school, the flag goes up, and everyone salutes. Children hold little flags and smile!
+  te: బడిలో జెండా ఎగరేస్తారు, అందరూ వందనం చేస్తారు. పిల్లలు చిన్న జెండాలు పట్టుకుని నవ్వుతారు!
+  hi: स्कूल में झंडा फहराया जाता है, और सब सलामी देते हैं। बच्चे छोटे-छोटे झंडे पकड़कर मुस्कुराते हैं!
+  accept-en: flag hoisting, hoisting the flag, school, salute, flag
+  accept-te: జెండా ఎగరేయడం, జెండా వందనం, వందనం, బడి, స్కూల్, జెండా, jenda, flag
+  accept-hi: झंडा फहराना, झंडा वंदन, सलामी, स्कूल, झंडा, jhanda, flag
+ITEM paper-flag
+  image: paper-flag
+  en: This is a small paper flag. We wave it with joy, and after the day we keep it safely.
+  te: ఇది చిన్న కాగితం జెండా. దాన్ని సంతోషంగా ఊపుతాం, పండుగ అయ్యాక జాగ్రత్తగా దాచుకుంటాం.
+  hi: यह कागज़ का छोटा झंडा है। हम इसे खुशी से लहराते हैं, और दिन पूरा होने पर संभालकर रखते हैं।
+  accept-en: paper flag, small flag, little flag, flag, tiranga
+  accept-te: కాగితం జెండా, చిన్న జెండా, జెండా, jenda, flag
+  accept-hi: कागज़ का झंडा, कागज का झंडा, छोटा झंडा, झंडा, jhanda, flag
+ITEM laddu
+  image: laddu
+  en: These are laddus. On Independence Day, sweets are shared at school and at home.
+  te: ఇవి లడ్డూలు. స్వాతంత్ర్య దినోత్సవం రోజు బడిలో, ఇంట్లో మిఠాయిలు పంచుకుంటారు.
+  hi: ये लड्डू हैं। स्वतंत्रता दिवस पर स्कूल और घर में मिठाई बाँटी जाती है।
+  accept-en: laddu, laddoo, ladoo, laddus, sweet, sweets
+  accept-te: లడ్డూ, లడ్డు, లడ్డూలు, మిఠాయి, మిఠాయిలు, స్వీట్, laddu, sweet
+  accept-hi: लड्डू, मिठाई, laddu, ladoo, mithai, sweet
+ITEM kite
+  image: kite
+  en: This is a kite. In some cities, like Delhi, the sky fills with kites on Independence Day!
+  te: ఇది గాలిపటం. ఢిల్లీ లాంటి కొన్ని నగరాల్లో స్వాతంత్ర్య దినోత్సవం రోజు ఆకాశం నిండా గాలిపటాలే!
+  hi: यह पतंग है। दिल्ली जैसे कुछ शहरों में स्वतंत्रता दिवस पर आसमान पतंगों से भर जाता है!
+  accept-en: kite, kites, patang
+  accept-te: గాలిపటం, గాలిపటాలు, పతంగి, galipatam, patang, kite
+  accept-hi: पतंग, पतंगें, patang, kite
+ITEM songs
+  image: children-singing-patriotic
+  en: Children sing songs about our country, like Saare Jahan Se Achha. Singing together feels happy and proud!
+  te: పిల్లలు మన దేశం గురించి పాటలు పాడతారు, సారే జహాఁ సే అచ్ఛా లాంటివి. కలిసి పాడితే సంతోషంగా, గర్వంగా ఉంటుంది!
+  hi: बच्चे अपने देश के गीत गाते हैं, जैसे सारे जहाँ से अच्छा। साथ मिलकर गाना खुशी और गर्व देता है!
+  accept-en: singing, song, songs, children singing, patriotic song
+  accept-te: పాట, పాటలు, పాడటం, దేశభక్తి పాట, paata, song
+  accept-hi: गाना, गीत, गाते बच्चे, देशभक्ति गीत, gaana, geet, song
+ASK l1-name [name-it]
+  en: Look at the red stone walls. What place is this?
+  te: ఎర్రటి రాతి గోడలు చూడు. ఇది ఏ ప్రదేశం?
+  hi: लाल पत्थर की दीवारें देखो। यह कौन-सी जगह है?
+  answer: red-fort
+ASK l1-which [which-one]
+  en: Surya is looking for the kite. Show him where it is!
+  te: సూర్య గాలిపటం వెతుకుతున్నాడు. అది ఎక్కడ ఉందో చూపించు!
+  hi: सूर्या पतंग ढूँढ रहा है। उसे दिखाओ, वह कहाँ है!
+  answer: kite
+  options: kite, laddu, paper-flag
+ASK l1-tos [true-or-silly]
+  en: Surya says India became free on 15 August 1947. True, or silly?
+  te: సూర్య అంటున్నాడు, 1947 ఆగస్టు 15న భారతదేశానికి స్వాతంత్ర్యం వచ్చింది. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि 15 अगस्त 1947 को भारत आज़ाद हुआ। सच है या सिल्ली बात?
+  answer: yes
+
+== LESSON 02: What we do on Independence Day ==
+SAY l2-school
+  en: In the morning, children go to school in clean clothes. The flag is hoisted, and everyone sings the national anthem.
+  te: పొద్దున్నే పిల్లలు శుభ్రమైన బట్టలు వేసుకుని బడికి వెళ్తారు. జెండా ఎగరేస్తారు, అందరూ కలిసి జాతీయ గీతం పాడతారు.
+  hi: सुबह बच्चे साफ़-सुथरे कपड़े पहनकर स्कूल जाते हैं। झंडा फहराया जाता है, और सब मिलकर राष्ट्रगान गाते हैं।
+SAY l2-still
+  en: While the flag goes up and the anthem plays, we stand still and tall. That is our way of saying thank you to our country.
+  te: జెండా ఎగిరేటప్పుడు, జాతీయ గీతం వినిపించేటప్పుడు మనం కదలకుండా నిటారుగా నిలబడతాం. అలా మన దేశానికి కృతజ్ఞత చెప్తాం.
+  hi: जब झंडा ऊपर जाता है और राष्ट्रगान बजता है, तब हम बिना हिले सीधे खड़े रहते हैं। ऐसे हम अपने देश को धन्यवाद कहते हैं।
+SAY l2-tv
+  en: Switch on the TV in the morning. We can watch the Prime Minister hoist the flag at the Red Fort and speak to all of India.
+  te: పొద్దున్నే టీవీ పెడితే ప్రధానమంత్రి ఎర్రకోట మీద జెండా ఎగరేయడం, దేశ ప్రజలందరితో మాట్లాడటం చూడొచ్చు.
+  hi: सुबह टीवी चलाओ, तो हम प्रधानमंत्री को लाल क़िले पर झंडा फहराते और पूरे भारत से बात करते देख सकते हैं।
+SAY l2-songs
+  en: Then we sing songs about India and share sweets. Some children dress up as freedom fighters and stand very proud.
+  te: తర్వాత భారతదేశం గురించి పాటలు పాడతాం, మిఠాయిలు పంచుకుంటాం. కొంతమంది పిల్లలు స్వాతంత్ర్య సమరయోధుల్లా వేషం వేసుకుని గర్వంగా నిలబడతారు.
+  hi: फिर हम भारत के गीत गाते हैं और मिठाई बाँटते हैं। कुछ बच्चे स्वतंत्रता सेनानियों की तरह तैयार होकर बड़े गर्व से खड़े होते हैं।
+SAY l2-kites
+  en: In some cities, families go up to their rooftops and fly colourful kites, some in saffron, white and green!
+  te: కొన్ని నగరాల్లో కుటుంబాలు డాబా మీదికి వెళ్ళి రంగురంగుల గాలిపటాలు ఎగరేస్తాయి, కొన్ని కాషాయం, తెలుపు, ఆకుపచ్చ రంగుల్లో!
+  hi: कुछ शहरों में परिवार छत पर जाकर रंग-बिरंगी पतंगें उड़ाते हैं, कुछ केसरिया, सफ़ेद और हरे रंग की!
+SAY l2-flagcare
+  en: After the day, keep your paper flag safely at home. Our flag never goes on the ground or in the dustbin.
+  te: పండుగ అయ్యాక నీ కాగితం జెండాని ఇంట్లో జాగ్రత్తగా దాచుకో. మన జెండా ఎప్పుడూ నేల మీద గానీ, చెత్తబుట్టలో గానీ పడకూడదు.
+  hi: दिन पूरा होने पर अपना कागज़ का झंडा घर में संभालकर रखो। हमारा झंडा कभी ज़मीन पर या कूड़ेदान में नहीं जाता।
+ASK l2-talk [talk-time]
+  en: Vennela loves watching the flag go up. What do you like best: the flag, the songs, the kites or the sweets?
+  te: వెన్నెలకి జెండా పైకి వెళ్ళడం చూడటం చాలా ఇష్టం. నీకు ఏది బాగా నచ్చుతుంది: జెండా, పాటలు, గాలిపటాలు, లేక మిఠాయిలు?
+  hi: वेन्नेला को झंडा ऊपर जाते देखना बहुत अच्छा लगता है। तुम्हें सबसे अच्छा क्या लगता है: झंडा, गीत, पतंगें या मिठाई?
+  ideas: the flag going up, saluting, singing the anthem, Saare Jahan Se Achha, the Red Fort on TV, kites on the roof, laddus at school, waving a paper flag, dressing up as a freedom fighter, a holiday with family; any answer is welcome, and "I have not seen it yet" is fine too
+ASK l2-find [show-and-find]
+  en: The wheel in our flag is round. Find something round at home and show me!
+  te: మన జెండాలోని చక్రం గుండ్రంగా ఉంటుంది. ఇంట్లో గుండ్రంగా ఉన్న ఏదైనా వస్తువు వెతికి చూపించు!
+  hi: हमारे झंडे का चक्र गोल है। घर में कोई गोल चीज़ ढूँढो और मुझे दिखाओ!
+  ideas: a plate, a bangle, a clock, a coin, a roti, a ball, a bottle cap, a toy car wheel; anything round is a good answer
+
+== STORY: fest-independence-day-flag-maker ==
+TITLE-EN: The man who dreamed of a flag
+TITLE-TE: జెండా కలగన్న మనిషి
+TITLE-HI: झंडे का सपना देखने वाले
+AGES: 5-8
+VALUE: patience and hard work; a dream shared and made better together
+SOURCE: true history of Pingali Venkayya and the Indian national flag (his 1916 book of flag designs, the 1921 Vijayawada meeting, the 1931 flag, the flag chosen on 22 July 1947); our own simple telling
+PAGE 01
+  image: fest-independence-day-flag-maker-p01
+  en: Long ago, near Machilipatnam in Andhra Pradesh, there lived a man named Pingali Venkayya. He loved to learn new things, and most of all, he loved flags.
+  te: చాలా కాలం క్రితం ఆంధ్రప్రదేశ్‌లో మచిలీపట్నం దగ్గర పింగళి వెంకయ్య అనే ఆయన ఉండేవారు. ఆయనకు కొత్త విషయాలు నేర్చుకోవడం ఇష్టం. అన్నిటికంటే జెండాలంటే ఇంకా ఇష్టం.
+  hi: बहुत पहले, आंध्र प्रदेश में मछलीपट्टनम के पास, पिंगली वेंकय्या नाम के एक व्यक्ति रहते थे। उन्हें नई बातें सीखना बहुत पसंद था, और सबसे ज़्यादा उन्हें झंडे पसंद थे।
+PAGE 02
+  image: fest-independence-day-flag-maker-p02
+  en: In those days, India was not free. Venkayya saw that free countries had their own flags. "One day, India must have a flag of its own," he thought.
+  te: ఆ రోజుల్లో భారతదేశానికి స్వాతంత్ర్యం లేదు. స్వతంత్ర దేశాలకు సొంత జెండాలు ఉండటం వెంకయ్య గారు చూశారు. "ఒక రోజు మన దేశానికి కూడా సొంత జెండా ఉండాలి" అనుకున్నారు.
+  hi: उन दिनों भारत आज़ाद नहीं था। वेंकय्या जी ने देखा कि आज़ाद देशों के अपने झंडे होते हैं। उन्होंने सोचा, "एक दिन भारत का भी अपना झंडा होना चाहिए।"
+PAGE 03
+  image: fest-independence-day-flag-maker-p03
+  en: So he drew, and drew, and drew. He made a whole book with about thirty flag ideas for India!
+  te: అందుకే ఆయన బొమ్మలు గీస్తూనే ఉన్నారు, గీస్తూనే ఉన్నారు. మన దేశం కోసం దాదాపు ముప్పై జెండా ఆలోచనలతో ఒక పుస్తకమే తయారు చేశారు!
+  hi: तो उन्होंने चित्र बनाए, और बनाए, और बनाते ही गए। उन्होंने भारत के लिए लगभग तीस झंडों के चित्रों वाली पूरी एक किताब बना दी!
+PAGE 04
+  image: fest-independence-day-flag-maker-p04
+  en: In 1921, there was a big meeting in Vijayawada. Venkayya showed Gandhiji a flag with two colours, red and green. Gandhiji smiled and said, "Let us add white too."
+  te: 1921లో విజయవాడలో ఒక పెద్ద సమావేశం జరిగింది. వెంకయ్య గారు ఎరుపు, ఆకుపచ్చ అనే రెండు రంగుల జెండాని గాంధీజీకి చూపించారు. గాంధీజీ నవ్వి, "తెలుపు రంగు కూడా చేరుద్దాం" అన్నారు.
+  hi: 1921 में विजयवाड़ा में एक बड़ी सभा हुई। वेंकय्या जी ने गांधीजी को लाल और हरे, दो रंगों वाला एक झंडा दिखाया। गांधीजी ने मुस्कुराकर कहा, "चलो, इसमें सफ़ेद रंग भी जोड़ें।"
+PAGE 05
+  image: fest-independence-day-flag-maker-p05
+  en: Over the years, people made the flag a little better, step by step. It became saffron, white and green, with a spinning wheel in the middle.
+  te: ఏళ్ళు గడిచేకొద్దీ అందరూ కలిసి ఆ జెండాని కొంచెం కొంచెంగా ఇంకా బాగా చేశారు. అది కాషాయం, తెలుపు, ఆకుపచ్చ రంగుల్లోకి మారింది, మధ్యలో రాట్నం వచ్చింది.
+  hi: सालों में लोगों ने मिलकर झंडे को धीरे-धीरे और अच्छा बनाया। वह केसरिया, सफ़ेद और हरा हो गया, और बीच में चरखा बना।
+PAGE 06
+  image: fest-independence-day-flag-maker-p06
+  en: On 22 July 1947, just before India became free, the leaders chose our flag: saffron, white and green, with a blue wheel, the Ashoka Chakra, in the middle. The tiranga!
+  te: 1947 జూలై 22న, స్వాతంత్ర్యం రావడానికి కొద్ది రోజుల ముందు, నాయకులు మన జెండాని ఎంచుకున్నారు: కాషాయం, తెలుపు, ఆకుపచ్చ, మధ్యలో నీలి అశోక చక్రం. మన మువ్వన్నెల జెండా!
+  hi: 22 जुलाई 1947 को, भारत के आज़ाद होने से कुछ ही दिन पहले, नेताओं ने हमारा झंडा चुना: केसरिया, सफ़ेद और हरा, बीच में नीला अशोक चक्र। हमारा तिरंगा!
+PAGE 07
+  image: fest-independence-day-flag-maker-p07
+  en: On 15 August 1947, the tiranga flew high over a free India. Every Independence Day, when our flag goes up, we can remember Venkayya garu and his big dream.
+  te: 1947 ఆగస్టు 15న స్వతంత్ర భారతదేశంలో మువ్వన్నెల జెండా ఎత్తుగా ఎగిరింది. ప్రతి స్వాతంత్ర్య దినోత్సవం రోజు జెండా పైకి వెళ్ళేటప్పుడు వెంకయ్య గారిని, ఆయన పెద్ద కలని గుర్తు చేసుకుందాం.
+  hi: 15 अगस्त 1947 को आज़ाद भारत में तिरंगा ऊँचा लहराया। हर स्वतंत्रता दिवस पर, जब हमारा झंडा ऊपर जाता है, हम वेंकय्या जी और उनके बड़े सपने को याद करते हैं।
+ASK s-where [story-ask]
+  en: Which state was Pingali Venkayya from?
+  te: పింగళి వెంకయ్య గారు ఏ రాష్ట్రం వారు?
+  hi: पिंगली वेंकय्या जी किस राज्य से थे?
+  answer: Andhra Pradesh
+  accept-en: andhra pradesh, andhra, machilipatnam
+  accept-te: ఆంధ్రప్రదేశ్, ఆంధ్ర, మచిలీపట్నం, andhra pradesh, andhra
+  accept-hi: आंध्र प्रदेश, आंध्र, मछलीपट्टनम, andhra pradesh, andhra
+ASK s-colours [story-ask]
+  en: Close your eyes and picture the tiranga. What are its three colours?
+  te: కళ్ళు మూసుకుని మన జెండాని ఊహించుకో. అందులో మూడు రంగులు ఏవి?
+  hi: आँखें बंद करके तिरंगे को सोचो। उसके तीन रंग कौन-से हैं?
+  answer: saffron, white and green
+  accept-en: saffron white green, saffron white and green, orange white green, saffron, white, green
+  accept-te: కాషాయం తెలుపు ఆకుపచ్చ, కాషాయం, తెలుపు, ఆకుపచ్చ, ఆరెంజ్, kashayam, saffron
+  accept-hi: केसरिया सफ़ेद हरा, केसरिया, सफ़ेद, सफेद, हरा, नारंगी, kesariya, saffron
+ASK s-why [story-why]
+  en: Venkayya drew so many flags, again and again. Why do you think he did not stop?
+  te: వెంకయ్య గారు మళ్ళీ మళ్ళీ ఎన్నో జెండాలు గీశారు. ఆయన ఎందుకు ఆపలేదు అనుకుంటున్నావు? చెప్పు!
+  hi: वेंकय्या जी ने बार-बार कितने सारे झंडे बनाए। तुम्हें क्या लगता है, उन्होंने रुकना क्यों नहीं चाहा? बताओ!
+  ideas: he loved his country; he had a big dream; he wanted India to have its own flag; he wanted to make it just right; good things take practice; he was patient; he did not give up
+CHILD-ASKS s-q-wheel
+  q-en: What is the blue wheel in the middle?
+  q-te: మధ్యలో ఉన్న నీలి చక్రం ఏమిటి?
+  q-hi: बीच में जो नीला चक्र है, वह क्या है?
+  a-en: It is the Ashoka Chakra. It has 24 spokes, like the lines of a bicycle wheel. A wheel keeps moving, so it reminds us to keep going forward and to be fair.
+  a-te: అది అశోక చక్రం. దానికి సైకిల్ చక్రంలోని తీగల్లా 24 ఆకులు ఉంటాయి. చక్రం ఎప్పుడూ ముందుకు కదులుతుంది, అందుకే అది మనం ముందుకు సాగాలని, న్యాయంగా ఉండాలని గుర్తు చేస్తుంది.
+  a-hi: वह अशोक चक्र है। उसमें साइकिल के पहिये की तीलियों जैसी 24 तीलियाँ हैं। पहिया आगे बढ़ता रहता है, इसलिए यह हमें याद दिलाता है कि आगे बढ़ते रहो और सबके साथ ठीक बर्ताव करो।
+CHILD-ASKS s-q-colours
+  q-en: What do the colours mean?
+  q-te: ఆ రంగులకు అర్థం ఏమిటి?
+  q-hi: इन रंगों का मतलब क्या है?
+  a-en: Many people say saffron is for courage, white is for peace and truth, and green is for growing things and our green land.
+  a-te: చాలా మంది ఇలా చెప్తారు: కాషాయం ధైర్యానికి, తెలుపు శాంతికి, సత్యానికి, ఆకుపచ్చ పెరిగే పంటలకు, మన పచ్చని నేలకు గుర్తు.
+  a-hi: बहुत से लोग कहते हैं: केसरिया हिम्मत के लिए, सफ़ेद शांति और सच के लिए, और हरा फसलों और हमारी हरी-भरी धरती के लिए है।
+CHILD-ASKS s-q-change
+  q-en: Why did the flag change so many times?
+  q-te: జెండా ఎందుకు అన్ని సార్లు మారింది?
+  q-hi: झंडा इतनी बार क्यों बदला?
+  a-en: Because many people shared ideas to make it just right for everyone. Venkayya started the dream, and others helped to finish it. Good work often grows like that, together.
+  a-te: అందరికీ సరిపోయేలా చేయడానికి ఎంతో మంది తమ ఆలోచనలు పంచుకున్నారు. వెంకయ్య గారు ఆ కలని మొదలుపెట్టారు, ఇంకా ఎంతో మంది దాన్ని పూర్తి చేయడానికి సాయం చేశారు. మంచి పని తరచుగా అలా కలిసి పెరుగుతుంది.
+  a-hi: क्योंकि बहुत से लोगों ने इसे सबके लिए सही बनाने के लिए अपने विचार दिए। वेंकय्या जी ने सपना शुरू किया, और दूसरों ने उसे पूरा करने में मदद की। अच्छा काम अक्सर ऐसे ही, मिलकर बढ़ता है।
+CONTEXT:
+Pingali Venkayya was from Bhatlapenumarru, near Machilipatnam, in today's Andhra Pradesh. He loved learning and was especially interested in flags; long before India became free, he believed India should have a flag of its own. In 1916 he published a book with about thirty possible flag designs. In 1921, at a big meeting in Vijayawada (then called Bezawada), he showed Gandhiji a flag of red and green, and white was added at Gandhiji's suggestion. The flag was adapted later by others: in 1931 a flag of saffron, white and green with a spinning wheel (charkha) in the middle was taken up, and on 22 July 1947 the Constituent Assembly chose the final national flag, keeping saffron, white and green and putting the navy blue Ashoka Chakra in place of the spinning wheel. So Venkayya designed the first version, and the tiranga we know grew from it with changes made by others; we do not say he drew today's exact flag alone. On 15 August 1947 India became free and the tiranga flew over the free country. The value is patience and hard work for a dream, and making a good idea better together. Words to use: flag (జెండా / झंडा), tiranga (మువ్వన్నెల జెండా / तिरंगा), freedom (స్వాతంత్ర్యం / आज़ादी), Independence Day (స్వాతంత్ర్య దినోత్సవం / स्वतंत्रता दिवस), Ashoka Chakra (అశోక చక్రం / अशोक चक्र). Sources differ on his birth year (1876 or 1878) and on whether the 1921 flag already had a spinning wheel, so the story leaves both out. Topics to avoid: the old meanings given to the red and green bands, his later poverty, Partition, wars, party politics, and present-day leaders by name.
+
+== REVIEW: Independence Day fun ==
+ASK r-name [name-it]
+  en: It flies on a string above the rooftops. What is this?
+  te: ఇది దారం చివర డాబాల మీద ఎగురుతుంది. ఇది ఏమిటి?
+  hi: यह डोर के सहारे छतों के ऊपर उड़ता है। यह क्या है?
+  answer: kite
+ASK r-which [which-one]
+  en: Vennela wants to wave a flag. Which one is the little paper flag?
+  te: వెన్నెల జెండా ఊపాలనుకుంటోంది. చిన్న కాగితం జెండా ఏది?
+  hi: वेन्नेला झंडा लहराना चाहती है। कागज़ का छोटा झंडा कौन-सा है?
+  answer: paper-flag
+  options: paper-flag, laddu, red-fort
+ASK r-tos [true-or-silly]
+  en: Independence Day comes on 15 August. True, or silly?
+  te: స్వాతంత్ర్య దినోత్సవం ఆగస్టు 15న వస్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: स्वतंत्रता दिवस 15 अगस्त को आता है। सच है या सिल्ली बात?
+  answer: yes
+ASK r-tos2 [true-or-silly]
+  en: After the day, we leave our paper flags on the ground. True, or silly?
+  te: పండుగ అయ్యాక మన కాగితం జెండాలను నేల మీద వదిలేస్తాం. నిజమా, లేక సిల్లీనా?
+  hi: दिन पूरा होने पर हम अपने कागज़ के झंडे ज़मीन पर छोड़ देते हैं। सच है या सिल्ली बात?
+  answer: silly

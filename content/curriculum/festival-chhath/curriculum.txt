@@ -1,0 +1,211 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-chhath
+TITLE-EN: Chhath Puja, thank you to the Sun
+TITLE-TE: ఛఠ్ పూజ, సూర్య భగవానుడికి కృతజ్ఞతలు
+TITLE-HI: छठ पूजा, सूरज देव को धन्यवाद
+AGES: 3-8
+AREA: festivals
+MONTHS: oct nov
+DAY: fri
+TRADITION: hindu
+REGION: north
+GOAL: The child can name Chhath Puja things (the soop basket, thekua, the offering at the river at sunset and sunrise, the clean ghat), say that families thank the Sun and Chhathi Maiya, and tell why we thank the sun.
+ACTIVITIES: name-it which-one true-or-silly talk-time
+TEACHER NOTES:
+  - When: Chhath Puja is on the sixth day (Shashthi) of the bright half of the month Kartik, about six days after Diwali, so the date moves every year, in October or November. Check the calendar and never say a date.
+  - It is a four-day festival: a holy bath and a simple meal (Nahay Khay), Kharna (a day of fasting that ends with jaggery kheer and roti in the evening), the evening offering to the setting sun (Sandhya Arghya), and the morning offering to the rising sun (Usha Arghya). A smaller Chaiti Chhath is kept in spring by some families.
+  - It is celebrated mostly in Bihar, Jharkhand and eastern Uttar Pradesh, and by families from there living all over India and the world.
+  - The fast is long and strict, and only grown-ups keep it. Children eat their meals as usual. Never suggest a child should fast.
+  - Water safety: grown-ups stand in the water; children watch from the bank, holding a grown-up's hand. Never suggest a child go into a river or pond alone.
+  - Chhathi Maiya is a gentle mother goddess who is believed to look after children; keep her description simple and loving.
+  - Talk about "families who celebrate Chhath", never as better than another festival.
+  - Ages 3-4: Lesson 01 items and Lesson 03. Ages 5-8: everything.
+
+== LESSON 00: Chhath Puja is coming ==
+SAY intro
+  en: Early morning, cold river, and the whole family walks to the ghat. A thank-you festival for the Sun is coming. It is called Chhath Puja.
+  te: తెల్లవారుజామున, చల్లని నది, కుటుంబమంతా ఘాట్‌కి నడుస్తోంది. సూర్యుడికి కృతజ్ఞతలు చెప్పే పండుగ వస్తోంది. దాని పేరు ఛఠ్ పూజ.
+  hi: सुबह-सुबह ठंडी नदी, और पूरा परिवार घाट की ओर चल रहा है। सूरज देव को धन्यवाद कहने का त्योहार आ रहा है। इसका नाम है छठ पूजा।
+KIND cheer
+  en: You remembered the little details. That is how stories stay with us.
+  te: చిన్న చిన్న విషయాలు కూడా గుర్తు పెట్టుకున్నావు. అలాగే కథలు మనతో ఉండిపోతాయి.
+  hi: तुम्हें छोटी-छोटी बातें भी याद रहीं। ऐसे ही कहानियाँ हमारे साथ रहती हैं।
+KIND retry
+  en: Hmm, let us look again. Is it something to eat, something to carry or something to light?
+  te: హ్మ్, మళ్ళీ చూద్దాం. ఇది తినేదా, మోసేదా, లేక వెలిగించేదా?
+  hi: हम्म, फिर से देखते हैं। यह खाने की चीज़ है, उठाने की या जलाने की?
+
+== LESSON 01: What is Chhath Puja? ==
+SAY l1-what
+  en: Chhath Puja is a festival to thank the Sun God, Surya, and Chhathi Maiya, a loving mother goddess who looks after children.
+  te: ఛఠ్ పూజ సూర్య భగవానుడికి, పిల్లలను కాపాడే ప్రేమగల అమ్మవారు ఛఠీ మైయాకి కృతజ్ఞతలు చెప్పే పండుగ.
+  hi: छठ पूजा सूरज देव और छठी मैया को धन्यवाद कहने का त्योहार है। छठी मैया बच्चों का ध्यान रखने वाली प्यारी माँ हैं।
+SAY l1-when
+  en: It comes in autumn, a few days after Diwali, and it lasts four days.
+  te: ఇది దీపావళి అయిన కొన్ని రోజులకి వస్తుంది. నాలుగు రోజులు జరుగుతుంది.
+  hi: यह दिवाली के कुछ दिन बाद आती है और चार दिन चलती है।
+SAY l1-who
+  en: Families in Bihar, Jharkhand and eastern Uttar Pradesh celebrate it, and their families living everywhere else too.
+  te: బీహార్, ఝార్ఖండ్, తూర్పు ఉత్తరప్రదేశ్ కుటుంబాలు, ఇంకా వేరే ఊళ్ళలో ఉండే వాళ్ళ కుటుంబాలు కూడా ఈ పండుగ చేసుకుంటాయి.
+  hi: बिहार, झारखंड और पूर्वी उत्तर प्रदेश के परिवार यह त्योहार मनाते हैं, और वहाँ के जो परिवार दूसरी जगहों पर रहते हैं, वे भी।
+ITEM chhath-arghya
+  image: chhath-arghya
+  en: This is the Chhath offering. Grown-ups stand in the river and offer water and fruits to the setting sun.
+  te: ఇది ఛఠ్ అర్ఘ్యం. పెద్దవాళ్ళు నదిలో నిలబడి అస్తమించే సూర్యుడికి నీళ్ళు, పండ్లు సమర్పిస్తారు.
+  hi: यह छठ का अर्घ्य है। बड़े लोग नदी में खड़े होकर डूबते सूरज को जल और फल चढ़ाते हैं।
+  accept-en: arghya, offering, chhath, river, praying, prayer, puja, sun puja
+  accept-te: అర్ఘ్యం, ఛఠ్ పూజ, పూజ, నది, arghyam, puja
+  accept-hi: अर्घ्य, छठ, छठ पूजा, पूजा, नदी, arghya, puja
+ITEM chhath-soop
+  image: chhath-soop
+  en: This is a soop, a flat bamboo basket. It is filled with fruits, thekua and a little lamp for the Sun.
+  te: ఇది సూప్, వెదురుతో చేసిన చేట. అందులో సూర్యుడి కోసం పండ్లు, ఠేకువా, చిన్న దీపం పెడతారు.
+  hi: यह सूप है, बाँस की बनी चपटी टोकरी। इसमें सूरज देव के लिए फल, ठेकुआ और एक छोटा दीया रखते हैं।
+  accept-en: soop, supa, basket, bamboo basket, winnowing basket, cheta
+  accept-te: సూప్, చేట, బుట్ట, వెదురు బుట్ట, soop, cheta
+  accept-hi: सूप, टोकरी, डलिया, दउरा, बाँस की टोकरी, soop
+ITEM thekua
+  image: thekua
+  en: This is thekua, a crunchy sweet made with wheat flour, jaggery and ghee. It smells of ghee and tastes of jaggery.
+  te: ఇది ఠేకువా, గోధుమ పిండి, బెల్లం, నెయ్యితో చేసే కరకరలాడే తీపి వంటకం. నెయ్యి వాసన, బెల్లం రుచి.
+  hi: यह ठेकुआ है, गेहूँ के आटे, गुड़ और घी से बनी कुरकुरी मिठाई। इसमें घी की खुशबू और गुड़ का स्वाद होता है।
+  accept-en: thekua, thekuwa, sweet, cookie, biscuit
+  accept-te: ఠేకువా, తీపి, స్వీటు, thekua
+  accept-hi: ठेकुआ, मिठाई, खजूरिया, thekua
+ITEM sugarcane
+  image: sugarcane
+  en: These are sticks of sugarcane. Families keep tall sugarcane at the Chhath puja.
+  te: ఇవి చెరకు గడలు. ఛఠ్ పూజలో పొడవాటి చెరకు గడలు పెడతారు.
+  hi: ये गन्ने हैं। छठ पूजा में लंबे-लंबे गन्ने रखे जाते हैं।
+  accept-en: sugarcane, sugar cane, ganna, cherukulu
+  accept-te: చెరకు, చెరుకు, చెరకు గడ, cheraku
+  accept-hi: गन्ना, गन्ने, ईख, ganna
+ITEM diya
+  image: diya
+  en: This is a diya, a small clay lamp. Lamps glow at the riverbank during Chhath.
+  te: ఇది దీపం, మట్టి ప్రమిద. ఛఠ్ రోజున నది ఒడ్డున దీపాలు వెలుగుతాయి.
+  hi: यह दीया है, मिट्टी का छोटा दीपक। छठ पर नदी किनारे दीये जगमगाते हैं।
+  accept-en: diya, lamp, deepam, light, oil lamp
+  accept-te: దీపం, ప్రమిద, దీపాలు, deepam
+  accept-hi: दीया, दीपक, दिया, diya
+ITEM chhath-ghat
+  image: chhath-ghat
+  en: This is a ghat, the steps by the river. Before Chhath, people sweep it clean and decorate it.
+  te: ఇది ఘాట్, నది ఒడ్డున మెట్లు. ఛఠ్ ముందు అందరూ కలిసి దాన్ని శుభ్రం చేసి అలంకరిస్తారు.
+  hi: यह घाट है, नदी किनारे की सीढ़ियाँ। छठ से पहले लोग इसे साफ़ करके सजाते हैं।
+  accept-en: ghat, river steps, steps, riverbank, river bank, river
+  accept-te: ఘాట్, మెట్లు, నది ఒడ్డు, రేవు, ghat
+  accept-hi: घाट, सीढ़ियाँ, नदी किनारा, ghat
+ITEM sunrise
+  image: sunrise
+  en: This is the sunrise. On the last morning, families wait at the water to greet the rising sun.
+  te: ఇది సూర్యోదయం. చివరి రోజు పొద్దున్నే ఉదయించే సూర్యుడికి నమస్కారం చెప్పడానికి నీటి దగ్గర ఎదురు చూస్తారు.
+  hi: यह सूर्योदय है। आखिरी सुबह परिवार उगते सूरज को प्रणाम करने के लिए पानी के पास इंतज़ार करते हैं।
+  accept-en: sunrise, sun, rising sun, morning, surya
+  accept-te: సూర్యోదయం, సూర్యుడు, పొద్దు, suryudu
+  accept-hi: सूर्योदय, सूरज, उगता सूरज, सुबह, suraj
+ASK l1-name [name-it]
+  image: thekua
+  en: What is this crunchy sweet made with jaggery?
+  te: బెల్లంతో చేసిన ఈ కరకరలాడే తీపి వంటకం ఏమిటి?
+  hi: गुड़ से बनी यह कुरकुरी मिठाई क्या है?
+  answer: thekua
+ASK l1-which [which-one]
+  en: Which one is the soop basket? Show me!
+  te: సూప్ బుట్ట ఏది? చూపించు!
+  hi: सूप वाली टोकरी कौन-सी है? दिखाओ!
+  answer: chhath-soop
+  options: sugarcane, chhath-soop, diya
+ASK l1-tos [true-or-silly]
+  en: At Chhath, families thank the Sun. True, or silly?
+  te: ఛఠ్ పూజలో కుటుంబాలు సూర్యుడికి కృతజ్ఞతలు చెబుతాయి. నిజమా, లేక సిల్లీనా?
+  hi: छठ पर परिवार सूरज देव को धन्यवाद कहते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What families do ==
+SAY l2-clean
+  en: First, everyone cleans the house and the riverbank. A clean place is a happy place for the festival.
+  te: ముందుగా అందరూ ఇల్లు, నది ఒడ్డు శుభ్రం చేస్తారు. శుభ్రమైన చోటే పండుగకి సంతోషమైన చోటు.
+  hi: सबसे पहले सब लोग घर और नदी का किनारा साफ़ करते हैं। साफ़ जगह पर त्योहार और भी अच्छा लगता है।
+SAY l2-cook
+  en: Families make thekua and fill soop baskets with bananas, sugarcane, coconut and other fruits.
+  te: కుటుంబాలు ఠేకువా చేసి, సూప్ బుట్టల్లో అరటిపళ్ళు, చెరకు, కొబ్బరికాయ, ఇంకా పండ్లు నింపుతాయి.
+  hi: परिवार ठेकुआ बनाते हैं और सूप में केले, गन्ना, नारियल और दूसरे फल सजाते हैं।
+SAY l2-fast
+  en: Some grown-ups fast for the festival, even without water for a while. Children eat their meals as usual.
+  te: కొందరు పెద్దవాళ్ళు ఉపవాసం ఉంటారు, కొంతసేపు నీళ్ళు కూడా తాగరు. పిల్లలు మామూలుగానే భోజనం చేస్తారు.
+  hi: कुछ बड़े लोग व्रत रखते हैं, कुछ समय तक पानी भी नहीं पीते। बच्चे हमेशा की तरह खाना खाते हैं।
+SAY l2-river
+  en: At sunset, and again at sunrise, grown-ups stand in the water and offer the soop to the Sun. Children watch from the bank, holding a grown-up's hand.
+  te: సాయంత్రం సూర్యాస్తమయం అప్పుడు, మళ్ళీ పొద్దున్న సూర్యోదయం అప్పుడు, పెద్దవాళ్ళు నీళ్ళలో నిలబడి సూర్యుడికి సూప్ సమర్పిస్తారు. పిల్లలు పెద్దవాళ్ళ చెయ్యి పట్టుకుని ఒడ్డు నుంచి చూస్తారు.
+  hi: शाम को डूबते सूरज को और फिर सुबह उगते सूरज को बड़े लोग पानी में खड़े होकर सूप चढ़ाते हैं। बच्चे किसी बड़े का हाथ पकड़कर किनारे से देखते हैं।
+SAY l2-songs
+  en: Everyone sings old Chhath songs together. After the morning offering, the thekua and fruits are shared with everyone.
+  te: అందరూ కలిసి పాత ఛఠ్ పాటలు పాడతారు. పొద్దున్నటి పూజ తర్వాత ఠేకువా, పండ్లు అందరికీ పంచుతారు.
+  hi: सब मिलकर छठ के पुराने गीत गाते हैं। सुबह के अर्घ्य के बाद ठेकुआ और फल सबमें बाँटे जाते हैं।
+ASK l2-talk [talk-time]
+  en: Our river and our pond need friends. How can we keep them clean? Tell me.
+  te: మన నది, చెరువుకి స్నేహితులు కావాలి. వాటిని శుభ్రంగా ఎలా ఉంచాలి? చెప్పు.
+  hi: हमारी नदी और तालाब को दोस्त चाहिए। उन्हें साफ़ कैसे रखें? बताओ।
+  ideas: do not throw plastic or rubbish in the water, put waste in the dustbin, help sweep the steps with a grown-up, use clay lamps and leaf plates, tell others kindly; any caring idea is a good answer
+ASK l2-tos [true-or-silly]
+  en: Children go into the river alone at Chhath. True, or silly?
+  te: ఛఠ్ రోజున పిల్లలు ఒంటరిగా నదిలోకి వెళ్తారు. నిజమా, లేక సిల్లీనా?
+  hi: छठ पर बच्चे अकेले नदी में जाते हैं। सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 03: Why we thank the sun ==
+SAY l3-light
+  en: Every morning the sun comes up and gives us light, so we can see, play and learn.
+  te: ప్రతి రోజు పొద్దున్నే సూర్యుడు ఉదయించి మనకి వెలుగు ఇస్తాడు. అందుకే మనం చూడగలం, ఆడుకోగలం, నేర్చుకోగలం.
+  hi: हर सुबह सूरज निकलकर हमें रोशनी देता है, ताकि हम देख सकें, खेल सकें और सीख सकें।
+SAY l3-warm
+  en: The sun keeps us warm. It dries our clothes and warms the earth.
+  te: సూర్యుడు మనల్ని వెచ్చగా ఉంచుతాడు. మన బట్టలు ఆరబెడతాడు, భూమిని వెచ్చగా చేస్తాడు.
+  hi: सूरज हमें गरमाहट देता है। वह हमारे कपड़े सुखाता है और धरती को गरम रखता है।
+SAY l3-food
+  en: Plants need sunlight to grow. Rice, wheat, bananas and sugarcane all grow with the sun's help.
+  te: మొక్కలు పెరగడానికి ఎండ కావాలి. బియ్యం, గోధుమలు, అరటిపళ్ళు, చెరకు అన్నీ సూర్యుడి సాయంతోనే పెరుగుతాయి.
+  hi: पौधों को बढ़ने के लिए धूप चाहिए। चावल, गेहूँ, केले और गन्ना, सब सूरज की मदद से उगते हैं।
+SAY l3-thanks
+  en: So at Chhath, families offer the sun the very food it helped to grow, and say thank you.
+  te: అందుకే ఛఠ్ పూజలో సూర్యుడి సాయంతో పండిన ఆహారాన్నే ఆయనకి సమర్పించి, కృతజ్ఞతలు చెబుతారు.
+  hi: इसीलिए छठ पर परिवार सूरज देव को वही अन्न और फल चढ़ाते हैं जो उनकी मदद से उगे, और धन्यवाद कहते हैं।
+SAY l3-safe
+  en: Remember, we never look straight at the sun. It is too bright for our eyes.
+  te: గుర్తుంచుకో, మనం సూర్యుడిని ఎప్పుడూ నేరుగా చూడం. మన కళ్ళకి అది చాలా ప్రకాశవంతం.
+  hi: याद रखना, हम सूरज को कभी सीधे नहीं देखते। हमारी आँखों के लिए वह बहुत तेज़ है।
+ASK l3-talk [talk-time]
+  en: Think of your morning. What does the sun give you? Tell me one thing.
+  te: ఈ ఉదయాన్ని గుర్తు చేసుకో. సూర్యుడు నీకు ఏం ఇస్తాడు? ఒకటి చెప్పు.
+  hi: अपनी सुबह को याद करो। सूरज तुम्हें क्या देता है? एक बात बताओ।
+  ideas: light, warmth, food, fruits, rice, dry clothes, day time, playing outside, flowers grow; any answer is a good answer
+ASK l3-tos [true-or-silly]
+  en: Plants need sunlight to grow. True, or silly?
+  te: మొక్కలు పెరగడానికి ఎండ కావాలి. నిజమా, లేక సిల్లీనా?
+  hi: पौधों को बढ़ने के लिए धूप चाहिए। सच है या सिल्ली बात?
+  answer: true
+
+== REVIEW: Chhath Puja ==
+ASK r-name [name-it]
+  image: chhath-soop
+  en: What is this flat bamboo basket called?
+  te: వెదురుతో చేసిన ఈ చేటని ఏమంటారు?
+  hi: बाँस की इस चपटी टोकरी को क्या कहते हैं?
+  answer: chhath-soop
+ASK r-which [which-one]
+  en: Which one is the clean ghat by the river? Show me!
+  te: నది ఒడ్డున శుభ్రమైన ఘాట్ ఏది? చూపించు!
+  hi: नदी किनारे का साफ़ घाट कौन-सा है? दिखाओ!
+  answer: chhath-ghat
+  options: thekua, chhath-ghat, sunrise
+ASK r-tos [true-or-silly]
+  en: Surya says that at Chhath, families thank the moon at midnight. True, or silly?
+  te: సూర్య అంటున్నాడు, ఛఠ్ పూజలో అర్ధరాత్రి చంద్రుడికి కృతజ్ఞతలు చెప్తారని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि छठ पर आधी रात को चाँद को धन्यवाद कहते हैं। सच है या सिल्ली बात?
+  answer: silly
+ASK r-talk [talk-time]
+  en: What do you like most about Chhath Puja? Tell me. Next time you see the sun, say a small thank you.
+  te: ఛఠ్ పూజలో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు. ఈసారి సూర్యుడిని చూసినప్పుడు, చిన్న థ్యాంక్యూ చెప్పు.
+  hi: छठ पूजा की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ। अगली बार सूरज को देखो तो छोटा-सा धन्यवाद कहना।
+  ideas: the thekua, the lamps on the water, the songs, the sunrise, the fruits, cleaning the ghat, being with family; any answer is a good answer

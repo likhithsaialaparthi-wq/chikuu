@@ -1,0 +1,543 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: stories-krishna
+TITLE-EN: Stories of little Krishna
+TITLE-TE: చిన్ని కృష్ణుడి కథలు
+TITLE-HI: बाल कृष्ण की कहानियाँ
+AGES: 4-7
+AREA: stories
+MONTHS: aug
+DAY: fri
+TRADITION: hindu
+REGION: all
+GOAL: The child knows five gentle Krishna stories and can say in their own words what each one teaches: honesty and saying sorry, wonder, helping together, courage and true friendship.
+ACTIVITIES: story-listen story-ask story-why story-choice story-talk
+TEACHER NOTES:
+  - One story per Friday in August, in this order, around Janmashtami. Krishna's birth is NOT here; it is in the Janmashtami festival folder.
+  - Ages 4-5: tell the pages and ask the story-ask questions. Ages 6-7: add the story-why and story-choice questions and let the child ask freely (story-talk).
+  - Little Krishna is చిన్ని కృష్ణుడు / కన్నయ్య in Telugu and कान्हा (singular, affectionate) in Hindi. In krishna-and-sudama he is a grown king, so Hindi uses respectful plural verbs there.
+  - Yashoda is యశోదమ్మ / यशोदा मैया. Sudama is సుదాముడు in Telugu, also known as కుచేలుడు.
+  - Kaliya is never scary: no biting, no injury, no fighting words. Krishna only dances until the snake is calm, and the snake moves to the sea.
+
+== LESSON 00: Story time ==
+SAY intro
+  en: Come, sit close. Vennela has a story about Krishna, the playful little boy everyone in Gokul loved.
+  te: రా, దగ్గరగా కూర్చో. వెన్నెల దగ్గర కృష్ణుడి కథ ఉంది. గోకులంలో అందరూ ముద్దుగా చూసుకునే అల్లరి కన్నయ్య కథ.
+  hi: आओ, पास बैठो। वेन्नेला के पास कान्हा की कहानी है, गोकुल के उस नटखट बालक की, जिसे सब बहुत प्यार करते थे।
+KIND cheer
+  en: That is how a good friend of Krishna thinks. Surya is nodding along.
+  te: కృష్ణుడి మంచి స్నేహితుడు ఇలాగే ఆలోచిస్తాడు. సూర్య కూడా తల ఊపుతున్నాడు.
+  hi: कान्हा का सच्चा दोस्त ऐसे ही सोचता है। सूर्या भी सिर हिला रहा है।
+KIND retry
+  en: Hmm, let us walk back into Gokul. Look at the picture. What do you see?
+  te: హ్మ్, మళ్ళీ గోకులంలోకి నడిచి వెళ్దాం. బొమ్మ చూడు. ఏం కనిపిస్తోంది?
+  hi: हम्म, चलो फिर से गोकुल में चलते हैं। तस्वीर देखो। तुम्हें क्या दिखता है?
+
+== STORY: krishna-butter-pot ==
+TITLE-EN: Little Krishna and the butter pot
+TITLE-TE: చిన్ని కృష్ణుడు, వెన్న కుండ
+TITLE-HI: कान्हा और माखन की मटकी
+AGES: 4-7
+VALUE: honesty; saying sorry
+SOURCE: Bhagavata Purana, Book 10 (Krishna's butter play in Gokul); the friends' tower and the gentle ending follow popular retellings
+PAGE 01
+  image: krishna-butter-pot-p01
+  en: In the village of Gokul lived a little boy named Krishna. He loved two things most: his flute and fresh white butter!
+  te: గోకులం అనే ఊరిలో చిన్ని కృష్ణుడు ఉండేవాడు. వాడికి అన్నిటికంటే ఇష్టమైనవి రెండు: వేణువు, తెల్లటి తాజా వెన్న!
+  hi: गोकुल गाँव में नन्हा कान्हा रहता था। उसे दो चीज़ें सबसे प्यारी थीं: अपनी बाँसुरी और ताज़ा सफ़ेद माखन!
+PAGE 02
+  image: krishna-butter-pot-p02
+  en: Every morning, Yashoda Maa churned the curd, round and round, until butter came up. She put it in a pot and hung it high up near the roof. "Now little hands can't reach it," she smiled.
+  te: యశోదమ్మ రోజూ పొద్దున్నే గిర్రు గిర్రున పెరుగు చిలికి వెన్న తీసేది. దాన్ని ఒక కుండలో పెట్టి, పైకప్పు దగ్గర ఎత్తుగా ఉట్టికి వేలాడదీసేది. "ఇప్పుడు చిన్ని చేతులకు అందదు," అని నవ్వుకునేది.
+  hi: यशोदा मैया रोज़ सुबह घर्र-घर्र दही बिलोकर माखन निकालती थीं। फिर उसे मटकी में रखकर छत के पास ऊँचे छींके पर टाँग देतीं। "अब नन्हे हाथ वहाँ तक नहीं पहुँचेंगे," वे मुस्कुरातीं।
+PAGE 03
+  image: krishna-butter-pot-p03
+  en: But Krishna had an idea. He called his friends. One friend bent down, another climbed on his back, and Krishna climbed right to the top!
+  te: కానీ కృష్ణుడికి ఒక ఆలోచన వచ్చింది. స్నేహితులందరినీ పిలిచాడు. ఒకడు వంగాడు, ఇంకొకడు వాడి వీపు మీద ఎక్కాడు, కృష్ణుడు అందరికంటే పైకి ఎక్కేశాడు!
+  hi: पर कान्हा को एक तरकीब सूझी। उसने अपने दोस्तों को बुलाया। एक दोस्त झुका, दूसरा उसकी पीठ पर चढ़ा, और कान्हा सबसे ऊपर चढ़ गया!
+PAGE 04
+  image: krishna-butter-pot-p04
+  en: Krishna reached the pot! He scooped out butter and shared it with all his friends. Even the monkeys at the window got some. Yum!
+  te: కృష్ణుడికి కుండ అందింది! చేతి నిండా వెన్న తీసి స్నేహితులందరికీ పంచాడు. కిటికీ దగ్గర కూర్చున్న కోతులకి కూడా కొంచెం ఇచ్చాడు. ఆహా, ఎంత రుచో!
+  hi: कान्हा का हाथ मटकी तक पहुँच गया! उसने मुट्ठी भर-भर माखन निकाला और सब दोस्तों में बाँट दिया। खिड़की पर बैठे बंदरों को भी थोड़ा मिला। वाह, कितना स्वाद!
+PAGE 05
+  image: krishna-butter-pot-p05
+  en: Just then: jingle, jingle! Yashoda Maa's bangles. She was coming! The friends ran away, but Krishna stood there with butter all over his face.
+  te: అప్పుడే గల్ గల్ అని గాజుల చప్పుడు! యశోదమ్మ వస్తోంది! స్నేహితులు పరిగెత్తిపోయారు, కానీ కృష్ణుడు మూతి నిండా వెన్నతో అక్కడే నిలబడిపోయాడు.
+  hi: तभी छन-छन! यशोदा मैया की चूड़ियों की आवाज़। मैया आ रही थीं! दोस्त भाग गए, पर कान्हा मुँह पर माखन लगाए वहीं खड़ा रह गया।
+PAGE 06
+  image: krishna-butter-pot-p06
+  en: "Krishna, did you eat the butter?" asked Yashoda. Krishna looked down. Then he said softly, "Yes, Maa. I took it without asking. I am sorry."
+  te: "కృష్ణా, వెన్న తిన్నావా?" అని అడిగింది యశోదమ్మ. కృష్ణుడు తల దించుకున్నాడు. తర్వాత మెల్లగా అన్నాడు, "అవును అమ్మా. అడగకుండా తీసుకున్నాను. సారీ అమ్మా."
+  hi: "कान्हा, माखन तुमने खाया?" यशोदा मैया ने पूछा। कान्हा ने सिर झुका लिया। फिर धीरे से बोला, "हाँ मैया, मैंने बिना पूछे लिया। मुझे माफ़ कर दो।"
+PAGE 07
+  image: krishna-butter-pot-p07
+  en: Yashoda's face became soft. She wiped his cheeks and hugged him tight. "Thank you for telling the truth, my little one. Next time, just ask me!" And she gave him some butter, all for himself.
+  te: యశోదమ్మ ముఖం మెత్తబడింది. వాడి బుగ్గలు తుడిచి, గట్టిగా హత్తుకుంది. "నిజం చెప్పావు, నా కన్నా! ఈసారి నన్ను అడుగు, సరేనా?" అని కొంచెం వెన్న వాడికే ఇచ్చింది.
+  hi: मैया का चेहरा नरम पड़ गया। उन्होंने कान्हा के गाल पोंछे और उसे कसकर गले लगा लिया। "सच बताया, शाबाश मेरे लल्ला! अगली बार बस मुझसे माँग लेना।" और फिर थोड़ा माखन सिर्फ़ उसी के लिए दे दिया।
+ASK kb-where [story-ask]
+  en: Where did Yashoda Maa keep the butter pot?
+  te: యశోదమ్మ వెన్న కుండని ఎక్కడ పెట్టింది?
+  hi: यशोदा मैया ने माखन की मटकी कहाँ रखी थी?
+  answer: high up
+  accept-en: high, high up, up, near the roof, on top, hanging, hanging up
+  accept-te: పైన, ఎత్తులో, ఎత్తుగా, ఉట్టి, ఉట్టి మీద, ఉట్టికి, paina, ettulo, utti
+  accept-hi: ऊपर, ऊँचे, ऊँचाई पर, छींका, छींके पर, छत के पास, upar, oonche
+ASK kb-how [story-ask]
+  en: How did Krishna reach the pot that was so high?
+  te: అంత ఎత్తులో ఉన్న కుండ కృష్ణుడికి ఎలా అందింది?
+  hi: इतनी ऊँची मटकी तक कान्हा कैसे पहुँचा?
+  answer: friends
+  accept-en: friends, his friends, climbed on friends, on their backs, friends helped, climbed
+  accept-te: స్నేహితులు, స్నేహితుల మీద ఎక్కి, ఫ్రెండ్స్, వీపు మీద ఎక్కి, ఎక్కి, snehithulu, friends
+  accept-hi: दोस्त, दोस्तों पर चढ़कर, दोस्तों ने मदद की, पीठ पर चढ़कर, चढ़कर, dost, doston
+ASK kb-why [story-why]
+  en: Krishna told the truth and said sorry. Why do you think Yashoda Maa hugged him instead of staying cross?
+  te: కృష్ణుడు నిజం చెప్పి సారీ చెప్పాడు. యశోదమ్మ కోప్పడకుండా వాడిని ఎందుకు హత్తుకుంది అని నువ్వు అనుకుంటున్నావు?
+  hi: कान्हा ने सच बताया और माफ़ी माँगी। तुम्हें क्या लगता है, यशोदा मैया ने नाराज़ रहने की जगह उसे गले क्यों लगाया?
+  ideas: she loved him very much; he was honest; she was happy he told the truth; saying sorry makes things better; mothers forgive; telling the truth makes everyone feel close again; he did not hide
+ASK kb-choice [story-choice]
+  en: Yashoda Maa asks, "Did you eat the butter?" What should Krishna do: hide behind the door, or tell the truth?
+  te: "వెన్న తిన్నావా?" అని యశోదమ్మ అడిగింది. కృష్ణుడు ఏం చేయాలి: తలుపు వెనకాల దాక్కోవాలా, లేక నిజం చెప్పాలా?
+  hi: यशोदा मैया पूछती हैं, "माखन तुमने खाया?" कान्हा को क्या करना चाहिए: दरवाज़े के पीछे छिप जाए, या सच बता दे?
+  options: hide, tell the truth
+  answer: tell the truth
+CHILD-ASKS kb-q-asking
+  q-en: Is it okay to take butter without asking?
+  q-te: అడగకుండా వెన్న తీసుకోవచ్చా?
+  q-hi: क्या बिना पूछे माखन लेना ठीक है?
+  a-en: It is better to ask first. Krishna was very little, and that day he learned it too. When we ask, Amma and Nanna are happy to share, and nobody has to worry.
+  a-te: ముందు అడిగి తీసుకోవడమే మంచిది. కృష్ణుడు చాలా చిన్నవాడు, ఆ రోజు వాడు కూడా అదే నేర్చుకున్నాడు. మనం అడిగితే అమ్మా నాన్న సంతోషంగా పంచుకుంటారు, ఎవ్వరూ కంగారుపడరు.
+  a-hi: पहले पूछ लेना ही अच्छा है। कान्हा बहुत छोटा था, और उस दिन उसने भी यही सीखा। जब हम पूछते हैं, तो मम्मी-पापा खुशी से बाँटते हैं, और किसी को चिंता नहीं होती।
+CHILD-ASKS kb-q-monkeys
+  q-en: Did the monkeys really eat butter?
+  q-te: కోతులు నిజంగా వెన్న తిన్నాయా?
+  q-hi: क्या बंदरों ने सच में माखन खाया?
+  a-en: In the story, yes! Krishna shared with everyone, even the monkeys. But real monkeys are wild animals, so we watch them from far away and let them find their own food.
+  a-te: కథలో అవును! కృష్ణుడు అందరితో పంచుకున్నాడు, కోతులతో కూడా. కానీ నిజమైన కోతులు అడవి జంతువులు. అందుకే వాటిని దూరం నుండే చూద్దాం, వాటి తిండి అవే వెతుక్కుంటాయి.
+  a-hi: कहानी में तो हाँ! कान्हा ने सबके साथ बाँटा, बंदरों के साथ भी। पर असली बंदर जंगली जानवर होते हैं, इसलिए उन्हें दूर से ही देखते हैं और अपना खाना उन्हें ख़ुद ढूँढने देते हैं।
+CHILD-ASKS kb-q-angry
+  q-en: Was Yashoda angry?
+  q-te: యశోదమ్మకి కోపం వచ్చిందా?
+  q-hi: क्या यशोदा मैया को गुस्सा आया?
+  a-en: Just a little, for a moment. But when Krishna told the truth, her crossness melted away, like butter in the warm sun. Mothers love their children always, even on messy days.
+  a-te: కొంచెం, ఒక్క క్షణం అంతే. కానీ కృష్ణుడు నిజం చెప్పగానే, ఎండలో వెన్న కరిగినట్టు ఆ కోపం కరిగిపోయింది. అమ్మలకి పిల్లలంటే ఎప్పుడూ ప్రేమే.
+  a-hi: बस थोड़ा-सा, एक पल के लिए। पर जैसे ही कान्हा ने सच बताया, उनका गुस्सा धूप में माखन की तरह पिघल गया। माँ अपने बच्चों से हमेशा प्यार करती है।
+CHILD-ASKS kb-q-making
+  q-en: How do you make butter?
+  q-te: వెన్న ఎలా తయారు చేస్తారు?
+  q-hi: माखन कैसे बनता है?
+  a-en: We churn curd with a wooden churner, round and round, until soft white butter comes up on top. Ask Amma or Ammamma to show you!
+  a-te: పెరుగుని కవ్వంతో గిర్రు గిర్రున చిలుకుతాం. అప్పుడు పైకి మెత్తటి తెల్లటి వెన్న తేలుతుంది. అమ్మనో అమ్మమ్మనో చూపించమని అడుగు!
+  a-hi: दही को मथानी से गोल-गोल मथते हैं, तब ऊपर नरम सफ़ेद माखन आ जाता है। मम्मी या नानी से कहो, वे तुम्हें दिखाएँगी!
+CONTEXT:
+Little Krishna lives in Gokul with his mother Yashoda. He loves butter, so Yashoda hangs the butter pot high near the roof on a rope sling (uri / chheenka). Krishna and his friends make a tower (one bends, one climbs on his back, Krishna on top), reach the pot, share the butter with each other and with monkeys at the window. Yashoda's bangles jingle, the friends run, Krishna is caught with butter on his face. When she asks, he tells the truth and says sorry; she wipes his face, hugs him and gives him butter of his own. The value is honesty and saying sorry, and the story should feel funny and warm. Words to use: butter (venna / makhan), pot, friends, truth, sorry, ask first. Topics to avoid: calling Krishna a thief or "chor" as a label for the child; punishment of any kind; making the child feel caught or ashamed if they talk about taking things.
+changed: in the Bhagavata Purana Yashoda ties Krishna to a grinding mortar (Damodara) after a butter episode, and Krishna does not confess; here there is no tying, Krishna owns up and says sorry, and the ending is a hug.
+
+== STORY: yashoda-sees-the-world ==
+TITLE-EN: Yashoda sees the whole world
+TITLE-TE: యశోదమ్మ చూసిన ప్రపంచం
+TITLE-HI: यशोदा मैया ने देखा पूरा संसार
+AGES: 4-7
+VALUE: wonder at the world
+SOURCE: Bhagavata Purana, Book 10 (Yashoda sees the universe in Krishna's mouth)
+PAGE 01
+  image: yashoda-sees-the-world-p01
+  en: One day little Krishna was playing in the yard with his big brother Balarama and their friends. They ran, they jumped, and squelch, squelch, they rolled in the soft mud.
+  te: ఒక రోజు చిన్ని కృష్ణుడు అన్నయ్య బలరాముడితో, స్నేహితులతో కలిసి వాకిట్లో ఆడుకుంటున్నాడు. పరిగెత్తారు, ఎగిరారు, చప్ చప్ మంటూ మెత్తటి మట్టిలో దొర్లారు.
+  hi: एक दिन नन्हा कान्हा अपने बड़े भैया बलराम और दोस्तों के साथ आँगन में खेल रहा था। सब दौड़े, कूदे और छप-छप करते नरम मिट्टी में लोट-पोट हुए।
+PAGE 02
+  image: yashoda-sees-the-world-p02
+  en: Then the friends ran to Yashoda Maa. "Maa! Maa! Krishna ate mud!"
+  te: అప్పుడు స్నేహితులు యశోదమ్మ దగ్గరికి పరిగెత్తుకుంటూ వచ్చారు. "అమ్మా! అమ్మా! కృష్ణుడు మట్టి తిన్నాడు!"
+  hi: फिर दोस्त दौड़कर यशोदा मैया के पास आए। "मैया! मैया! कान्हा ने मिट्टी खाई!"
+PAGE 03
+  image: yashoda-sees-the-world-p03
+  en: Yashoda came quickly and held Krishna's hand. "Krishna, did you eat mud? Mud can give you a tummy ache!" Krishna smiled. "See for yourself, Maa!"
+  te: యశోదమ్మ గబగబా వచ్చి కృష్ణుడి చెయ్యి పట్టుకుంది. "కృష్ణా, మట్టి తిన్నావా? మట్టి తింటే కడుపు నొప్పి వస్తుంది!" కృష్ణుడు నవ్వి, "నువ్వే చూడు అమ్మా!" అన్నాడు.
+  hi: यशोदा मैया जल्दी से आईं और कान्हा का हाथ पकड़ लिया। "कान्हा, मिट्टी खाई? मिट्टी से पेट में दर्द होता है!" कान्हा मुस्कुराया, "ख़ुद देख लो, मैया!"
+PAGE 04
+  image: yashoda-sees-the-world-p04
+  en: "Open your mouth," said Yashoda. Krishna opened his little mouth wide. "Aaaah!"
+  te: "నోరు తెరువు," అంది యశోదమ్మ. కృష్ణుడు తన చిన్ని నోరు పెద్దగా తెరిచాడు. "ఆఆఆ!"
+  hi: "मुँह खोलो," मैया ने कहा। कान्हा ने अपना छोटा-सा मुँह पूरा खोल दिया। "आआआ!"
+PAGE 05
+  image: yashoda-sees-the-world-p05
+  en: Yashoda looked inside, and she gasped! There was no mud. There was the whole sky, with the sun, the moon and twinkling stars!
+  te: యశోదమ్మ లోపలికి చూసి ఆశ్చర్యపోయింది! అక్కడ మట్టి లేదు. ఆకాశం మొత్తం ఉంది! సూర్యుడు, చంద్రుడు, మెరిసే నక్షత్రాలు!
+  hi: मैया ने अंदर झाँका और हैरान रह गईं! वहाँ मिट्टी नहीं थी। वहाँ पूरा आसमान था: सूरज, चाँद और टिमटिमाते तारे!
+PAGE 06
+  image: yashoda-sees-the-world-p06
+  en: She saw mountains and oceans, rivers and forests, birds and animals. She even saw the village of Gokul, and herself, standing there looking!
+  te: కొండలు, సముద్రాలు, నదులు, అడవులు, పక్షులు, జంతువులు అన్నీ కనిపించాయి. గోకులం ఊరు కూడా కనిపించింది. అక్కడ నిలబడి చూస్తున్న తనే తనకి కనిపించింది!
+  hi: उन्हें पहाड़ और समुद्र, नदियाँ और जंगल, पंछी और जानवर दिखे। गोकुल गाँव भी दिखा, और वहाँ खड़ी होकर देखती हुई वे ख़ुद भी दिखीं!
+PAGE 07
+  image: yashoda-sees-the-world-p07
+  en: Yashoda blinked, and the picture was gone. There was only her little Krishna, smiling. She hugged him close and whispered, "My little one, the world is so full of wonders!"
+  te: యశోదమ్మ కళ్ళు ఆర్పింది. ఆ దృశ్యం మాయమైపోయింది. ఎదురుగా నవ్వుతూ చిన్ని కృష్ణుడు మాత్రమే ఉన్నాడు. వాడిని దగ్గరికి తీసుకుని, "నా చిన్ని కన్నయ్యా, ఈ ప్రపంచం ఎన్ని అద్భుతాలతో నిండి ఉందో!" అని మెల్లగా అంది.
+  hi: मैया ने पलकें झपकाईं, और वह नज़ारा गायब हो गया। सामने बस उनका नन्हा कान्हा मुस्कुरा रहा था। उन्होंने उसे पास खींचकर गले लगाया और धीरे से बोलीं, "मेरे लल्ला, यह दुनिया कितने अजूबों से भरी है!"
+ASK ys-who-told [story-ask]
+  en: Who told Yashoda Maa that Krishna ate mud?
+  te: కృష్ణుడు మట్టి తిన్నాడని యశోదమ్మకి ఎవరు చెప్పారు?
+  hi: यशोदा मैया को किसने बताया कि कान्हा ने मिट्टी खाई?
+  answer: friends
+  accept-en: friends, his friends, the friends, children, Balarama, brother
+  accept-te: స్నేహితులు, ఫ్రెండ్స్, పిల్లలు, బలరాముడు, అన్నయ్య, snehithulu, friends
+  accept-hi: दोस्त, दोस्तों ने, बच्चे, बलराम, भैया, dost, doston ne
+ASK ys-saw-sky [story-ask]
+  en: Yashoda looked inside Krishna's mouth. What did she see up in the sky?
+  te: యశోదమ్మ కృష్ణుడి నోట్లోకి చూసింది. అక్కడ ఆకాశంలో ఏమేమి కనిపించాయి?
+  hi: यशोदा मैया ने कान्हा के मुँह में झाँका। वहाँ आसमान में उन्हें क्या-क्या दिखा?
+  answer: stars
+  accept-en: stars, sun, moon, sun and moon, sky, the whole world, world
+  accept-te: నక్షత్రాలు, చుక్కలు, సూర్యుడు, చంద్రుడు, ఆకాశం, ప్రపంచం, chukkalu, suryudu, chandrudu
+  accept-hi: तारे, सूरज, चाँद, आसमान, दुनिया, संसार, taare, suraj, chaand
+ASK ys-why [story-why]
+  en: Yashoda said the world is full of wonders. What is one wonder you have seen that made you say "Wow!", and why?
+  te: ఈ ప్రపంచం అద్భుతాలతో నిండి ఉంది అని యశోదమ్మ అంది. నువ్వు చూసిన ఏ అద్భుతం చూసి "వావ్!" అన్నావు? ఎందుకు? చెప్పు!
+  hi: यशोदा मैया ने कहा कि दुनिया अजूबों से भरी है। तुमने कौन-सा अजूबा देखा जिसे देखकर "वाह!" निकला? और क्यों? बताओ!
+  ideas: stars at night; the moon; a rainbow; the sea; a big mountain or hill; rain; a butterfly; birds flying; a seed growing into a plant; a baby animal; fireflies; lightning; a waterfall; flowers; any thing in nature with a reason (big, beautiful, colourful, surprising)
+ASK ys-choice [story-choice]
+  en: After playing in the mud, what should we do before eating: eat right away, or wash our hands first?
+  te: మట్టిలో ఆడుకున్నాక, తినే ముందు ఏం చేయాలి: వెంటనే తినేయాలా, లేక ముందు చేతులు కడుక్కోవాలా?
+  hi: मिट्टी में खेलने के बाद, खाने से पहले क्या करना चाहिए: तुरंत खा लें, या पहले हाथ धोएँ?
+  options: eat right away, wash hands
+  answer: wash hands
+CHILD-ASKS ys-q-mud
+  q-en: Is it okay to eat mud?
+  q-te: మట్టి తినొచ్చా?
+  q-hi: क्या मिट्टी खाना ठीक है?
+  a-en: Mud is for playing, not for eating. It has tiny germs we cannot see, and they can give us a tummy ache. After playing in mud, we wash our hands with soap.
+  a-te: మట్టి ఆడుకోవడానికి, తినడానికి కాదు. అందులో కంటికి కనిపించని చిన్న చిన్న క్రిములు ఉంటాయి, అవి కడుపు నొప్పి తెస్తాయి. మట్టిలో ఆడుకున్నాక సబ్బుతో చేతులు కడుక్కుందాం.
+  a-hi: मिट्टी खेलने के लिए है, खाने के लिए नहीं। उसमें छोटे-छोटे कीटाणु होते हैं जो दिखते नहीं, और उनसे पेट में दर्द हो जाता है। मिट्टी में खेलने के बाद हम साबुन से हाथ धोते हैं।
+CHILD-ASKS ys-q-fit
+  q-en: How could the whole world fit in his little mouth?
+  q-te: అంత పెద్ద ప్రపంచం ఆ చిన్ని నోట్లో ఎలా పట్టింది?
+  q-hi: इतनी बड़ी दुनिया उस छोटे-से मुँह में कैसे समा गई?
+  a-en: That is the wonder of this story! People who love Krishna believe he is so great inside that the whole world fits in him. It is a story that makes us say "Wow!"
+  a-te: అదే ఈ కథలోని అద్భుతం! కృష్ణుడు లోపల ఎంత గొప్పవాడంటే, ప్రపంచం మొత్తం అతనిలోనే ఉంటుంది అని కృష్ణుడిని ప్రేమించేవాళ్ళు నమ్ముతారు. అందుకే ఈ కథ వింటే "వావ్!" అనిపిస్తుంది.
+  a-hi: यही तो इस कहानी का अजूबा है! कृष्ण को प्यार करने वाले मानते हैं कि वे भीतर से इतने बड़े हैं कि पूरी दुनिया उनमें समा जाती है। इसीलिए यह कहानी सुनकर "वाह!" निकलता है।
+CHILD-ASKS ys-q-forget
+  q-en: Why did the picture go away so fast?
+  q-te: ఆ దృశ్యం అంత తొందరగా ఎందుకు మాయమైపోయింది?
+  q-hi: वह नज़ारा इतनी जल्दी क्यों गायब हो गया?
+  a-en: The story says Krishna wanted Yashoda to simply be his loving Maa, happy and not worried. So the big picture went away, and only the love stayed.
+  a-te: యశోదమ్మ ఏ కంగారూ లేకుండా తన ప్రేమగల అమ్మలాగే ఉండాలని కృష్ణుడు కోరుకున్నాడట. అందుకే ఆ పెద్ద దృశ్యం వెళ్ళిపోయింది, ప్రేమ మాత్రం అలాగే ఉండిపోయింది.
+  a-hi: कहानी कहती है कि कान्हा चाहता था कि मैया बस उसकी प्यारी मैया बनी रहें, खुश और बेफ़िक्र। इसलिए वह बड़ा नज़ारा चला गया, और बस प्यार रह गया।
+CHILD-ASKS ys-q-stars
+  q-en: Are there really so many stars in the sky?
+  q-te: ఆకాశంలో నిజంగా అన్ని నక్షత్రాలు ఉన్నాయా?
+  q-hi: क्या आसमान में सच में इतने सारे तारे हैं?
+  a-en: Yes! There are more stars than all the grains of sand on a beach. On a dark night, away from city lights, look up with Amma or Nanna and count as many as you can.
+  a-te: అవును! సముద్ర తీరంలో ఉన్న ఇసుక రేణువుల కంటే ఎక్కువ నక్షత్రాలు ఉన్నాయి. ఊరి లైట్లకి దూరంగా, చీకటి రాత్రి అమ్మా నాన్నతో కలిసి పైకి చూడు, ఎన్ని లెక్కపెట్టగలవో చూడు!
+  a-hi: हाँ! समुद्र किनारे की रेत के सारे दानों से भी ज़्यादा तारे हैं। किसी अँधेरी रात, शहर की रोशनी से दूर, मम्मी-पापा के साथ ऊपर देखो और जितने गिन पाओ, गिनो!
+CONTEXT:
+Little Krishna plays in the mud with his brother Balarama and friends in Gokul. The friends run to tell Yashoda that Krishna ate mud. Yashoda worries about his tummy and asks him to open his mouth. Inside she sees the whole universe: sky, sun, moon, stars, mountains, oceans, rivers, forests, animals, the village of Gokul and even herself. She blinks, the vision is gone, and she hugs her little boy. The value is wonder at how big and amazing the world is. Words to use: mud, open your mouth, sky, stars, sun, moon, mountains, oceans, wonder, wow. Topics to avoid: telling the child Krishna lied; heavy philosophy about maya or illusion; any fear in Yashoda's reaction (she is amazed, not frightened). Health note: always say mud is for playing, not eating, and hands are washed after.
+changed: in the Bhagavata Purana Krishna says he did not eat mud and Yashoda is cross at first; here she only checks gently, and Krishna's line is "See for yourself", so the story does not turn on a denial. The ending line about wonders is our own.
+
+== STORY: govardhan-hill ==
+TITLE-EN: Krishna lifts Govardhan hill
+TITLE-TE: గోవర్ధన గిరిని ఎత్తిన కృష్ణుడు
+TITLE-HI: कान्हा और गोवर्धन पर्वत
+AGES: 4-7
+VALUE: helping together; thanking nature
+SOURCE: Bhagavata Purana, Book 10 (the lifting of Govardhan hill); the friends' sticks follow popular retellings
+PAGE 01
+  image: govardhan-hill-p01
+  en: Near Krishna's village was a big green hill called Govardhan. Its grass fed the cows, its trees gave fruits, and its streams gave cool water.
+  te: కృష్ణుడి ఊరి దగ్గర గోవర్ధనం అనే పెద్ద పచ్చని కొండ ఉండేది. దాని గడ్డి ఆవులకి మేత, దాని చెట్లు పండ్లు ఇచ్చేవి, దాని సెలయేళ్ళు చల్లటి నీళ్ళు ఇచ్చేవి.
+  hi: कान्हा के गाँव के पास गोवर्धन नाम का एक बड़ा हरा-भरा पर्वत था। उसकी घास गायें चरतीं, उसके पेड़ फल देते, और उसके झरने ठंडा पानी देते।
+PAGE 02
+  image: govardhan-hill-p02
+  en: Krishna said, "This hill takes care of us and our cows. Let's thank the hill!" So everyone brought sweets and flowers and had a happy festival near the hill.
+  te: కృష్ణుడు అన్నాడు, "ఈ కొండ మనల్ని, మన ఆవులని చూసుకుంటోంది. కొండకి థాంక్స్ చెప్దాం!" అందరూ స్వీట్లు, పూలు తెచ్చి కొండ దగ్గర సంతోషంగా పండగ చేసుకున్నారు.
+  hi: कान्हा ने कहा, "यह पर्वत हमारा और हमारी गायों का ध्यान रखता है। चलो, पर्वत को धन्यवाद कहें!" तो सब मिठाइयाँ और फूल लाए और पर्वत के पास खुशी से त्योहार मनाया।
+PAGE 03
+  image: govardhan-hill-p03
+  en: Then dark clouds came. Boom! went the thunder. The rain poured and poured, and the wind blew hard. The cows mooed, and the children held their mothers' hands.
+  te: అంతలో నల్లటి మేఘాలు కమ్ముకొచ్చాయి. ఢాం! అని ఉరుము. వాన కుండపోతగా కురిసింది, గాలి గట్టిగా వీచింది. ఆవులు అంబా అన్నాయి, పిల్లలు అమ్మల చేతులు పట్టుకున్నారు.
+  hi: तभी काले बादल छा गए। धड़ाम! बादल गरजे। मूसलाधार बारिश होने लगी और तेज़ हवा चली। गायें रंभाने लगीं, और बच्चों ने अपनी माँओं का हाथ पकड़ लिया।
+PAGE 04
+  image: govardhan-hill-p04
+  en: "Come with me, everyone!" called Krishna. He went to Govardhan hill, and with his little finger he lifted the whole hill up, like a giant umbrella!
+  te: "అందరూ నాతో రండి!" అని పిలిచాడు కృష్ణుడు. గోవర్ధన కొండ దగ్గరికి వెళ్ళి, తన చిటికెన వేలితో కొండ మొత్తాన్ని పైకి ఎత్తాడు, ఒక పెద్ద గొడుగులా!
+  hi: "सब मेरे साथ आओ!" कान्हा ने पुकारा। वह गोवर्धन पर्वत के पास गया और अपनी छोटी उँगली पर पूरा पर्वत उठा लिया, एक बड़े-से छाते की तरह!
+PAGE 05
+  image: govardhan-hill-p05
+  en: Everyone came under the hill: grandmothers and grandfathers, babies, cows and calves, even the dogs and the birds. Underneath, it was dry and safe.
+  te: అందరూ కొండ కిందకి వచ్చేశారు: బామ్మలు, తాతయ్యలు, చిన్న పాపలు, ఆవులు, దూడలు, కుక్కలు, పక్షులు కూడా. కొండ కింద పొడిగా, క్షేమంగా ఉంది.
+  hi: सब पर्वत के नीचे आ गए: दादी-दादा, छोटे बच्चे, गायें, बछड़े, कुत्ते और पंछी भी। नीचे सूखा और सुरक्षित था।
+PAGE 06
+  image: govardhan-hill-p06
+  en: Krishna's friends said, "We'll help too!" They pushed their long sticks up against the hill. Everyone held it up together, and Krishna smiled.
+  te: కృష్ణుడి స్నేహితులు "మేమూ సాయం చేస్తాం!" అన్నారు. తమ పొడవాటి కర్రలతో కొండని పైకి ఆనించి పట్టుకున్నారు. అందరూ కలిసి కొండని ఎత్తి పట్టుకున్నారు. కృష్ణుడు నవ్వాడు.
+  hi: कान्हा के दोस्त बोले, "हम भी मदद करेंगे!" उन्होंने अपनी लंबी लाठियाँ पर्वत से टिका दीं। सबने मिलकर पर्वत थामा, और कान्हा मुस्कुरा दिया।
+PAGE 07
+  image: govardhan-hill-p07
+  en: For seven days and seven nights it rained. At last the clouds went away and the sun came out, and the air smelled of wet earth. Krishna put the hill back gently, and everyone danced and sang.
+  te: ఏడు రోజులు, ఏడు రాత్రులు వాన కురిసింది. చివరికి మేఘాలు వెళ్ళిపోయి సూర్యుడు బయటికి వచ్చాడు, గాలిలో తడి మట్టి వాసన నిండింది. కృష్ణుడు కొండని మెల్లగా మళ్ళీ కింద పెట్టాడు. అందరూ ఆడి పాడారు.
+  hi: सात दिन और सात रात बारिश होती रही। आख़िर में बादल चले गए और सूरज निकल आया, और हवा में गीली मिट्टी की महक थी। कान्हा ने पर्वत को धीरे से वापस रख दिया, और सब नाचने-गाने लगे।
+ASK gh-finger [story-ask]
+  en: Which finger did Krishna use to lift the hill?
+  te: కృష్ణుడు కొండని ఏ వేలితో ఎత్తాడు?
+  hi: कान्हा ने पर्वत किस उँगली पर उठाया?
+  answer: little finger
+  accept-en: little finger, little, small finger, smallest finger, pinky, pinky finger
+  accept-te: చిటికెన వేలు, చిటికెన వేలితో, చిన్న వేలు, chitikena velu, chinna velu
+  accept-hi: छोटी उँगली, छोटी उंगली, सबसे छोटी उँगली, कनिष्ठा, choti ungli
+ASK gh-sticks [story-ask]
+  en: What did Krishna's friends use to help hold up the hill?
+  te: కొండని పట్టుకోవడానికి కృష్ణుడి స్నేహితులు దేనితో సాయం చేశారు?
+  hi: पर्वत थामने में कान्हा के दोस्तों ने किस चीज़ से मदद की?
+  answer: sticks
+  accept-en: sticks, stick, long sticks, walking sticks, poles
+  accept-te: కర్రలు, కర్ర, కర్రలతో, పొడవాటి కర్రలు, karralu, karra
+  accept-hi: लाठी, लाठियाँ, लाठियों से, डंडे, डंडा, lathi, dande
+ASK gh-why [story-why]
+  en: Krishna could hold the hill all by himself, but his friends still helped with their sticks. Why do you think helping together feels so good?
+  te: కృష్ణుడు ఒక్కడే కొండని పట్టుకోగలడు. అయినా స్నేహితులు కర్రలతో సాయం చేశారు. అందరూ కలిసి సాయం చేస్తే ఎందుకు అంత బాగుంటుంది అని నువ్వు అనుకుంటున్నావు?
+  hi: कान्हा अकेले भी पर्वत थाम सकता था, फिर भी दोस्तों ने लाठियों से मदद की। तुम्हें क्या लगता है, मिलकर मदद करना इतना अच्छा क्यों लगता है?
+  ideas: everyone feels part of it; work becomes easier; nobody gets tired alone; friends care for each other; it is fun to do things together; we feel strong together; Krishna felt happy that his friends cared
+ASK gh-choice [story-choice]
+  en: The big storm has come. What should everyone do: stay outside in the rain, or come under the hill together?
+  te: పెద్ద తుఫాను వచ్చింది. అందరూ ఏం చేయాలి: బయట వానలోనే ఉండాలా, లేక అందరూ కలిసి కొండ కిందకి రావాలా?
+  hi: बड़ा तूफ़ान आ गया है। सबको क्या करना चाहिए: बाहर बारिश में रहें, या सब मिलकर पर्वत के नीचे आ जाएँ?
+  options: stay outside, come under the hill
+  answer: come under the hill
+CHILD-ASKS gh-q-heavy
+  q-en: Wasn't the hill too heavy?
+  q-te: కొండ చాలా బరువు కదా?
+  q-hi: पर्वत तो बहुत भारी होता है ना?
+  a-en: For anyone else, very, very heavy! But in this story Krishna is special and full of wonder, so he held it as easily as a flower. The friends' sticks show that everyone wanted to help.
+  a-te: మిగతా ఎవరికైనా చాలా చాలా బరువే! కానీ ఈ కథలో కృష్ణుడు ప్రత్యేకమైనవాడు, అందుకే ఒక పువ్వుని పట్టుకున్నంత సులువుగా కొండని పట్టుకున్నాడు. స్నేహితుల కర్రలు చూస్తే, అందరూ సాయం చేయాలనుకున్నారని తెలుస్తుంది.
+  a-hi: किसी और के लिए तो बहुत-बहुत भारी! पर इस कहानी में कान्हा ख़ास है, इसलिए उसने पर्वत को फूल की तरह आसानी से थाम लिया। दोस्तों की लाठियाँ बताती हैं कि सब मदद करना चाहते थे।
+CHILD-ASKS gh-q-storm
+  q-en: Why did such a big storm come?
+  q-te: అంత పెద్ద తుఫాను ఎందుకు వచ్చింది?
+  q-hi: इतना बड़ा तूफ़ान क्यों आया?
+  a-en: The old story says the rain god Indra felt a little upset that people thanked the hill instead of him. But when he saw how Krishna cared for everyone, he felt sorry, the rain stopped, and they became friends.
+  a-te: పాత కథ ప్రకారం, ప్రజలు తనకి కాకుండా కొండకి థాంక్స్ చెప్పారని వానదేవుడు ఇంద్రుడు కొంచెం అలిగాడు. కానీ కృష్ణుడు అందరినీ ఎంత ప్రేమగా చూసుకున్నాడో చూసి, ఇంద్రుడు సారీ చెప్పాడు. వాన ఆగిపోయింది, ఇద్దరూ స్నేహితులయ్యారు.
+  a-hi: पुरानी कहानी कहती है कि बारिश के देवता इंद्र थोड़े रूठ गए थे, क्योंकि लोगों ने उनकी जगह पर्वत को धन्यवाद कहा। पर जब उन्होंने देखा कि कान्हा सबका कितना ध्यान रखता है, तो उन्होंने माफ़ी माँगी, बारिश रुक गई और दोनों दोस्त बन गए।
+CHILD-ASKS gh-q-thank-nature
+  q-en: How can I say thank you to nature?
+  q-te: నేను ప్రకృతికి థాంక్స్ ఎలా చెప్పాలి?
+  q-hi: मैं प्रकृति को धन्यवाद कैसे कहूँ?
+  a-en: Water a plant, turn off the tap when you are done, put rubbish in the dustbin, and keep a bowl of water for birds in summer. That is like saying thank you to our hills and trees!
+  a-te: ఒక మొక్కకి నీళ్ళు పొయ్యి, పని అయిపోగానే కుళాయి కట్టేయి, చెత్త డస్ట్‌బిన్‌లో వేయి, ఎండాకాలంలో పక్షుల కోసం ఒక గిన్నెలో నీళ్ళు పెట్టు. అదే మన కొండలకి, చెట్లకి థాంక్స్ చెప్పడం!
+  a-hi: किसी पौधे को पानी दो, काम होते ही नल बंद करो, कूड़ा डस्टबिन में डालो, और गर्मी में पंछियों के लिए एक कटोरी पानी रखो। यही हमारे पहाड़ों और पेड़ों को धन्यवाद कहना है!
+CHILD-ASKS gh-q-umbrella
+  q-en: Didn't they have umbrellas?
+  q-te: వాళ్ళకి గొడుగులు లేవా?
+  q-hi: क्या उनके पास छाते नहीं थे?
+  a-en: Small umbrellas cannot stop such a big storm! So the hill became one giant umbrella for the whole village, cows and all. What do you use when it rains?
+  a-te: అంత పెద్ద తుఫానుకి చిన్న గొడుగులు ఏం సరిపోతాయి! అందుకే ఊరు మొత్తానికి, ఆవులతో సహా, కొండే ఒక పెద్ద గొడుగు అయింది. వాన పడితే నువ్వు ఏం వాడతావు?
+  a-hi: इतने बड़े तूफ़ान में छोटे छाते कहाँ काम आते! इसलिए पूरा पर्वत ही पूरे गाँव के लिए, गायों समेत, एक बड़ा-सा छाता बन गया। बारिश में तुम्हारे पास क्या होता है, बताओ?
+CONTEXT:
+The cowherd village of Vraja depends on Govardhan hill for grass, fruit and water. Krishna suggests that everyone thank the hill, the cows and nature with a festival of food and flowers. A huge storm comes with thunder and heavy rain. Krishna lifts the whole hill on the little finger of one hand like an umbrella, and everyone shelters underneath: elders, babies, cows, calves, dogs, birds. His friends prop their long sticks against the hill to help hold it. After seven days the storm ends, the sun comes out and Krishna sets the hill down. The value is helping together and caring for nature. Words to use: hill, little finger, umbrella, storm, together, help, thank you, nature. Topics to avoid: Indra as an angry or scary god (if asked, he was "a little upset" and later said sorry and became friends); danger, floods or anyone getting hurt. This story is linked to Govardhan Puja / Annakut the day after Diwali; it is fine to mention that.
+changed: in the Bhagavata Purana the storm is sent by an angry Indra and the people stay under the hill in fear for seven days; here Indra appears only in a child-ask answer, softly, and the mood under the hill is safe and cosy. The friends' sticks are from popular retellings, not the Purana.
+
+== STORY: kaliya-the-snake ==
+TITLE-EN: Krishna and Kaliya the snake
+TITLE-TE: కృష్ణుడు, కాళీయుడు
+TITLE-HI: कान्हा और कालिया नाग
+AGES: 4-7
+VALUE: courage; clean water for all
+SOURCE: Bhagavata Purana, Book 10 (Kaliya in the Yamuna)
+PAGE 01
+  image: kaliya-the-snake-p01
+  en: Krishna and his friends loved to play by the river Yamuna. The cows drank its water, and the children splashed in its cool waves.
+  te: కృష్ణుడికి, వాడి స్నేహితులకి యమునా నది ఒడ్డున ఆడుకోవడం అంటే చాలా ఇష్టం. ఆవులు ఆ నీళ్ళు తాగేవి, పిల్లలు చల్లటి నీళ్ళలో చిందులేసేవాళ్ళు.
+  hi: कान्हा और उसके दोस्तों को यमुना नदी के किनारे खेलना बहुत अच्छा लगता था। गायें उसका पानी पीतीं, और बच्चे उसके ठंडे पानी में छप-छप करते।
+PAGE 02
+  image: kaliya-the-snake-p02
+  en: But one day, the water in one part of the river turned dark and bitter. The fish swam away and the plants on the bank drooped. Nobody could drink it.
+  te: కానీ ఒక రోజు, నదిలో ఒక చోట నీళ్ళు నల్లగా, చేదుగా మారిపోయాయి. చేపలు దూరంగా ఈదుకుంటూ వెళ్ళిపోయాయి, ఒడ్డున మొక్కలు వాడిపోయాయి. ఆ నీళ్ళు ఎవ్వరూ తాగలేకపోయారు.
+  hi: पर एक दिन नदी के एक हिस्से का पानी काला और कड़वा हो गया। मछलियाँ दूर तैर गईं, और किनारे के पौधे मुरझा गए। वह पानी कोई नहीं पी पाया।
+PAGE 03
+  image: kaliya-the-snake-p03
+  en: Do you know why? A big snake named Kaliya had come to live there. He had many heads, and his breath made the water bad.
+  te: ఎందుకో తెలుసా? కాళీయుడు అనే పెద్ద పాము అక్కడ ఉండడానికి వచ్చింది. దానికి చాలా తలలు ఉన్నాయి. దాని ఊపిరి వల్ల నీళ్ళు పాడైపోయాయి.
+  hi: पता है क्यों? वहाँ कालिया नाम का एक बड़ा नाग रहने आ गया था। उसके बहुत सारे फन थे, और उसकी साँस से पानी ख़राब हो गया था।
+PAGE 04
+  image: kaliya-the-snake-p04
+  en: Krishna said, "This river belongs to everyone. I will ask Kaliya to move." He climbed a tall kadamba tree and jumped into the water. Splash!
+  te: కృష్ణుడు అన్నాడు, "ఈ నది అందరిదీ. కాళీయుడిని ఇక్కడి నుండి వెళ్ళమని చెప్తాను." ఒక ఎత్తైన కదంబ చెట్టు ఎక్కి నీళ్ళలోకి దూకాడు. ధబ్!
+  hi: कान्हा ने कहा, "यह नदी सबकी है। मैं कालिया से कहूँगा कि वह यहाँ से चला जाए।" वह ऊँचे कदंब के पेड़ पर चढ़ा और पानी में कूद गया। छपाक!
+PAGE 05
+  image: kaliya-the-snake-p05
+  en: Kaliya rose up out of the water, puffing and hissing. But Krishna was brave. He hopped lightly up onto Kaliya's heads.
+  te: కాళీయుడు బుస బుసలాడుతూ నీళ్ళలోంచి పైకి లేచాడు. కానీ కృష్ణుడు ధైర్యంగా ఉన్నాడు. చటుక్కున దాని తలల మీదకి గెంతాడు.
+  hi: कालिया फुफकारता हुआ पानी से ऊपर उठा। पर कान्हा बहादुर था। वह फुर्ती से उछलकर कालिया के फनों पर चढ़ गया।
+PAGE 06
+  image: kaliya-the-snake-p06
+  en: Then Krishna began to dance! Tap, tap, tap, from one head to the next, playing his flute. He danced and danced until Kaliya grew tired and calm.
+  te: తర్వాత కృష్ణుడు నాట్యం మొదలుపెట్టాడు! టక్ టక్ టక్ అని ఒక తల మీద నుండి ఇంకో తల మీదకి, వేణువు ఊదుతూ. కాళీయుడు అలసిపోయి శాంతపడే వరకు అలా ఆడుతూనే ఉన్నాడు.
+  hi: फिर कान्हा नाचने लगा! ठुमक-ठुमक, एक फन से दूसरे फन पर, बाँसुरी बजाते हुए। वह तब तक नाचता रहा, जब तक कालिया थककर शांत नहीं हो गया।
+PAGE 07
+  image: kaliya-the-snake-p07
+  en: Kaliya bowed his heads. "I am sorry, Krishna. I did not think about the others." Krishna said kindly, "Go and live in the big sea. There is lots of room for you there."
+  te: కాళీయుడు తలలు వంచాడు. "సారీ కృష్ణా. మిగతా వాళ్ళ గురించి ఆలోచించలేదు." కృష్ణుడు ప్రేమగా అన్నాడు, "పెద్ద సముద్రంలోకి వెళ్ళి ఉండు. అక్కడ నీకు బోలెడంత చోటు ఉంది."
+  hi: कालिया ने अपने फन झुका दिए। "माफ़ करना कान्हा, मैंने दूसरों के बारे में नहीं सोचा।" कान्हा ने प्यार से कहा, "तुम बड़े समुद्र में जाकर रहो। वहाँ तुम्हारे लिए बहुत जगह है।"
+PAGE 08
+  image: kaliya-the-snake-p08
+  en: Kaliya and his family swam away to the sea. Slowly the river became clean and sparkly again. The fish came back, the cows drank, and the children cheered!
+  te: కాళీయుడు, వాడి కుటుంబం సముద్రం వైపు ఈదుకుంటూ వెళ్ళిపోయారు. మెల్లగా నది మళ్ళీ శుభ్రంగా, తళతళలాడుతూ మారింది. చేపలు తిరిగి వచ్చాయి, ఆవులు నీళ్ళు తాగాయి, పిల్లలు హుర్రే అని అరిచారు!
+  hi: कालिया और उसका परिवार तैरकर समुद्र की ओर चले गए। धीरे-धीरे नदी फिर से साफ़ और चमकदार हो गई। मछलियाँ लौट आईं, गायों ने पानी पिया, और बच्चे खुशी से झूम उठे!
+ASK ks-name [story-ask]
+  en: What was the name of the big snake in the river?
+  te: నదిలో ఉన్న పెద్ద పాము పేరు ఏంటి?
+  hi: नदी में रहने वाले बड़े नाग का नाम क्या था?
+  answer: Kaliya
+  accept-en: Kaliya, kalia, kaliya snake, kaliyan, kaliyudu
+  accept-te: కాళీయుడు, కాళీయ, కాళింగుడు, కాళీయ నాగు, kaliyudu, kaliya
+  accept-hi: कालिया, कालिया नाग, कालीय, kaliya, kalia
+ASK ks-sea [story-ask]
+  en: Where did Krishna ask Kaliya to go and live?
+  te: కాళీయుడిని ఎక్కడికి వెళ్ళి ఉండమని కృష్ణుడు చెప్పాడు?
+  hi: कान्हा ने कालिया से कहाँ जाकर रहने को कहा?
+  answer: sea
+  accept-en: sea, the sea, big sea, ocean, the ocean
+  accept-te: సముద్రం, సముద్రానికి, సముద్రంలో, పెద్ద సముద్రం, samudram
+  accept-hi: समुद्र, समुद्र में, सागर, बड़ा समुद्र, samudra, sagar
+ASK ks-why [story-why]
+  en: Krishna said, "This river belongs to everyone." Why is clean water so important for everybody?
+  te: "ఈ నది అందరిదీ" అని కృష్ణుడు అన్నాడు. శుభ్రమైన నీళ్ళు అందరికీ ఎందుకు అంత ముఖ్యం అని నువ్వు అనుకుంటున్నావు?
+  hi: कान्हा ने कहा, "यह नदी सबकी है।" तुम्हें क्या लगता है, साफ़ पानी सबके लिए इतना ज़रूरी क्यों है?
+  ideas: we drink it; cows and animals drink it; fish live in it; plants and trees need it; dirty water makes us sick; everyone shares the river; we cook and bathe with it; so we should not throw rubbish in rivers
+ASK ks-choice [story-choice]
+  en: Kaliya said sorry. What should Krishna do now: stay cross with Kaliya, or kindly show him a new home?
+  te: కాళీయుడు సారీ చెప్పాడు. ఇప్పుడు కృష్ణుడు ఏం చేయాలి: కాళీయుడి మీద కోపంగానే ఉండాలా, లేక ప్రేమగా కొత్త ఇల్లు చూపించాలా?
+  hi: कालिया ने माफ़ी माँगी। अब कान्हा को क्या करना चाहिए: कालिया से नाराज़ ही रहे, या प्यार से उसे नया घर दिखाए?
+  options: stay cross, show a new home
+  answer: show a new home
+CHILD-ASKS ks-q-hurt
+  q-en: Did Krishna hurt the snake?
+  q-te: కృష్ణుడు పాముని బాధపెట్టాడా?
+  q-hi: क्या कान्हा ने नाग को चोट पहुँचाई?
+  a-en: Krishna only danced until Kaliya was calm and ready to listen. Then he helped Kaliya find a new home in the sea. The river was saved, and Kaliya got a better home.
+  a-te: కాళీయుడు శాంతపడి మాట వినే వరకు కృష్ణుడు నాట్యం మాత్రమే చేశాడు. తర్వాత సముద్రంలో కొత్త ఇల్లు వెతుక్కోవడానికి సాయం చేశాడు. నది బాగుపడింది, కాళీయుడికి ఇంకా మంచి ఇల్లు దొరికింది.
+  a-hi: कान्हा बस तब तक नाचा, जब तक कालिया शांत होकर बात सुनने को तैयार नहीं हुआ। फिर उसने कालिया को समुद्र में नया घर ढूँढने में मदद की। नदी बच गई, और कालिया को भी अच्छा घर मिल गया।
+CHILD-ASKS ks-q-scared
+  q-en: Wasn't Krishna scared?
+  q-te: కృష్ణుడికి భయం వేయలేదా?
+  q-hi: क्या कान्हा को डर नहीं लगा?
+  a-en: His friends were worried, but Krishna was brave. Being brave means doing the right thing to help others, even when it feels big. And when something is really dangerous, the bravest thing is to call a grown-up.
+  a-te: స్నేహితులు కంగారుపడ్డారు, కానీ కృష్ణుడు ధైర్యంగా ఉన్నాడు. పని పెద్దదిగా అనిపించినా, ఇతరులకి సాయం చేయడానికి ముందుకు రావడమే ధైర్యం. నిజంగా ప్రమాదం అనిపిస్తే, వెంటనే పెద్దవాళ్ళని పిలవడమే అసలైన ధైర్యం.
+  a-hi: दोस्त घबरा गए थे, पर कान्हा बहादुर था। बहादुरी का मतलब है दूसरों की मदद के लिए आगे आना, चाहे काम बड़ा लगे। और अगर कुछ सच में ख़तरनाक हो, तो सबसे बहादुरी की बात है किसी बड़े को बुलाना।
+CHILD-ASKS ks-q-real-snake
+  q-en: What if I see a snake?
+  q-te: నాకు పాము కనిపిస్తే ఏం చేయాలి?
+  q-hi: अगर मुझे साँप दिखे तो क्या करूँ?
+  a-en: Stay far away, walk back slowly, and tell a grown-up straight away. Snakes don't want to bother us; they just want space. Dancing on snakes is only for Krishna in stories!
+  a-te: దూరంగా ఉండు, మెల్లగా వెనక్కి వెళ్ళు, వెంటనే పెద్దవాళ్ళకి చెప్పు. పాములకి మనల్ని ఇబ్బంది పెట్టాలని ఉండదు, వాటికి కొంచెం చోటు కావాలి అంతే. పాము మీద నాట్యం కథల్లో కృష్ణుడు మాత్రమే చేస్తాడు!
+  a-hi: दूर रहो, धीरे-धीरे पीछे हटो, और तुरंत किसी बड़े को बताओ। साँप हमें परेशान नहीं करना चाहते, उन्हें बस अपनी जगह चाहिए। साँप पर नाचना तो सिर्फ़ कहानी वाले कान्हा का काम है!
+CHILD-ASKS ks-q-clean
+  q-en: How can we keep rivers clean?
+  q-te: నదులని శుభ్రంగా ఎలా ఉంచాలి?
+  q-hi: हम नदियों को साफ़ कैसे रखें?
+  a-en: Never throw plastic or rubbish into water, don't waste water, and remind others too. When water stays clean, fish, birds, cows and people are all happy.
+  a-te: నీళ్ళలో ప్లాస్టిక్, చెత్త ఎప్పుడూ వేయొద్దు, నీళ్ళు వృథా చేయొద్దు, ఇతరులకి కూడా గుర్తు చేద్దాం. నీళ్ళు శుభ్రంగా ఉంటే చేపలు, పక్షులు, ఆవులు, మనుషులు అందరూ సంతోషంగా ఉంటారు.
+  a-hi: पानी में प्लास्टिक या कूड़ा कभी मत डालो, पानी बर्बाद मत करो, और दूसरों को भी याद दिलाओ। जब पानी साफ़ रहता है, तो मछलियाँ, पंछी, गायें और लोग सब खुश रहते हैं।
+CONTEXT:
+Krishna and his friends play by the river Yamuna, where the cows drink. One part of the river turns dark and bitter because the many-headed snake Kaliya has come to live there; fish leave and plants droop. Krishna says the river belongs to everyone, climbs a kadamba tree and jumps in. Kaliya rises, hissing; Krishna hops onto his heads and dances, playing the flute, until Kaliya is tired and calm. Kaliya says sorry; Krishna kindly tells him to live in the big sea, where there is room. Kaliya and his family swim away and the river becomes clean again. The value is courage (doing the right thing for others) and clean water for all. Words to use: river, snake, heads, dance, flute, brave, sorry, sea, clean water. Topics to avoid: poison deaths of cows or children, biting, coiling, blood, Krishna being crushed or anyone being hurt; never describe Kaliya's face as frightening. If the child is afraid of snakes, reassure: stay away and tell a grown-up. Kaliya's wives pleading and Garuda can be left out.
+changed: in the Bhagavata Purana the poisoned water makes cows and cowherd boys collapse, Kaliya coils around Krishna, and Krishna's dance leaves Kaliya bleeding until his wives plead for mercy; here nobody falls ill, there is no coiling or injury, the dance only tires Kaliya, and he says sorry himself.
+
+== STORY: krishna-and-sudama ==
+TITLE-EN: Krishna and his friend Sudama
+TITLE-TE: కృష్ణుడు, సుదాముడు
+TITLE-HI: कृष्ण और सुदामा
+AGES: 4-7
+VALUE: true friendship; love matters more than gifts
+SOURCE: Bhagavata Purana, Book 10 (the story of Sudama, also called Kuchela)
+PAGE 01
+  image: krishna-and-sudama-p01
+  en: When Krishna was a boy, he went to study at Guru Sandipani's ashram. There he had a dear friend named Sudama. They studied, played and shared everything.
+  te: కృష్ణుడు చిన్నప్పుడు సాందీపని గురువుగారి ఆశ్రమంలో చదువుకున్నాడు. అక్కడ అతనికి సుదాముడు అనే ప్రాణ స్నేహితుడు ఉండేవాడు. మనం అతన్ని కుచేలుడు అని కూడా అంటాం. ఇద్దరూ కలిసి చదువుకున్నారు, ఆడుకున్నారు, అన్నీ పంచుకున్నారు.
+  hi: जब कृष्ण छोटे थे, वे गुरु सांदीपनि के आश्रम में पढ़ने गए। वहाँ उनका एक प्यारा दोस्त था, सुदामा। दोनों साथ पढ़ते, साथ खेलते और सब कुछ बाँटते।
+PAGE 02
+  image: krishna-and-sudama-p02
+  en: Years later, Krishna became the king of Dwaraka. Sudama lived far away in a small hut. He was very poor, and sometimes his children did not have enough to eat.
+  te: చాలా ఏళ్ళ తర్వాత కృష్ణుడు ద్వారకకు రాజు అయ్యాడు. సుదాముడు దూరంగా ఒక చిన్న గుడిసెలో ఉండేవాడు. చాలా పేదవాడు. ఒక్కోసారి పిల్లలకి సరిపడా తిండి కూడా ఉండేది కాదు.
+  hi: बरसों बाद कृष्ण द्वारका के राजा बने। सुदामा दूर एक छोटी-सी झोपड़ी में रहते थे। वे बहुत गरीब थे, और कभी-कभी उनके बच्चों को भरपेट खाना भी नहीं मिलता था।
+PAGE 03
+  image: krishna-and-sudama-p03
+  en: His wife said, "Go and meet your friend Krishna." But Sudama had no gift to take. So she tied a small handful of flattened rice in an old cloth.
+  te: అతని భార్య అంది, "మీ స్నేహితుడు కృష్ణుడిని కలిసి రండి." కానీ తీసుకెళ్ళడానికి కానుక ఏమీ లేదు. అందుకే ఆమె పిడికెడు అటుకులని ఒక పాత గుడ్డలో మూట కట్టి ఇచ్చింది.
+  hi: उनकी पत्नी ने कहा, "अपने दोस्त कृष्ण से मिल आइए।" पर ले जाने के लिए कोई तोहफ़ा नहीं था। तो उन्होंने मुट्ठी भर चिवड़ा एक पुराने कपड़े में बाँधकर दे दिया।
+PAGE 04
+  image: krishna-and-sudama-p04
+  en: Sudama walked and walked all the way to Dwaraka. At the shining palace gate he felt shy. "Will Krishna even remember me?" he wondered.
+  te: సుదాముడు నడిచి నడిచి ద్వారకకు చేరాడు. మెరిసిపోతున్న రాజభవనం గుమ్మం దగ్గర అతనికి మొహమాటంగా అనిపించింది. "కృష్ణుడికి నేను గుర్తున్నానో లేదో," అనుకున్నాడు.
+  hi: सुदामा चलते-चलते द्वारका पहुँचे। चमचमाते महल के दरवाज़े पर उन्हें संकोच हुआ। "क्या कृष्ण को मैं याद भी हूँ?" उन्होंने सोचा।
+PAGE 05
+  image: krishna-and-sudama-p05
+  en: But when Krishna heard "Sudama is here!", he ran out barefoot with his arms wide open. He hugged his old friend with happy tears and took him inside like a king.
+  te: కానీ "సుదాముడు వచ్చాడు!" అని వినగానే కృష్ణుడు చెప్పులు కూడా వేసుకోకుండా చేతులు చాచి పరిగెత్తుకుంటూ వచ్చాడు. ఆనందంతో కళ్ళలో నీళ్ళు తిరుగుతుండగా పాత స్నేహితుడిని గట్టిగా హత్తుకున్నాడు, ఒక రాజులా లోపలికి తీసుకెళ్ళాడు.
+  hi: पर जैसे ही कृष्ण ने सुना, "सुदामा आए हैं!", वे बाँहें फैलाए नंगे पाँव दौड़ते हुए बाहर आए। खुशी के आँसुओं के साथ उन्होंने अपने पुराने दोस्त को गले लगाया और राजा की तरह अंदर ले गए।
+PAGE 06
+  image: krishna-and-sudama-p06
+  en: Sudama hid his little bundle. But Krishna saw it. "What did you bring for me?" He opened it and ate a handful of flattened rice. "Mmm! The tastiest gift ever!"
+  te: సుదాముడు తన చిన్న మూటని దాచుకున్నాడు. కానీ కృష్ణుడు చూసేశాడు. "నా కోసం ఏం తెచ్చావు?" అని మూట విప్పి, పిడికెడు అటుకులు నోట్లో వేసుకున్నాడు. "ఆహా! ఇంత రుచికరమైన కానుక ఎప్పుడూ తినలేదు!"
+  hi: सुदामा ने अपनी छोटी-सी पोटली छिपा ली। पर कृष्ण ने देख ली। "मेरे लिए क्या लाए हो?" उन्होंने पोटली खोली और मुट्ठी भर चिवड़ा खाया। "वाह! इतना स्वादिष्ट तोहफ़ा पहले कभी नहीं मिला!"
+PAGE 07
+  image: krishna-and-sudama-p07
+  en: Sudama was so happy that he forgot to ask for anything. But when he reached home, what a surprise! His hut had become a comfortable house, and his family was smiling, with plenty to eat.
+  te: సుదాముడు ఎంత సంతోషపడ్డాడంటే, ఏమీ అడగడమే మర్చిపోయాడు. కానీ ఇంటికి చేరేసరికి ఆశ్చర్యం! అతని గుడిసె హాయిగా ఉండే ఇల్లుగా మారింది. కుటుంబం అంతా కడుపు నిండా తిని నవ్వుతూ ఉంది.
+  hi: सुदामा इतने खुश थे कि कुछ माँगना ही भूल गए। पर घर पहुँचे तो क्या देखा! उनकी झोपड़ी एक आरामदायक घर बन गई थी, और उनका परिवार भरपेट खाकर मुस्कुरा रहा था।
+ASK su-gift [story-ask]
+  en: What gift did Sudama bring for Krishna?
+  te: సుదాముడు కృష్ణుడి కోసం ఏం కానుక తెచ్చాడు?
+  hi: सुदामा कृष्ण के लिए क्या तोहफ़ा लाए?
+  answer: flattened rice
+  accept-en: flattened rice, beaten rice, rice, poha, atukulu, aval, chivda, rice flakes
+  accept-te: అటుకులు, అటుకులు తెచ్చాడు, పోహా, atukulu, poha
+  accept-hi: चिवड़ा, पोहा, चावल, चिउड़ा, chivda, poha, chawal
+ASK su-ran [story-ask]
+  en: When Krishna heard that Sudama had come, what did he do?
+  te: సుదాముడు వచ్చాడని వినగానే కృష్ణుడు ఏం చేశాడు?
+  hi: सुदामा के आने की बात सुनकर कृष्ण ने क्या किया?
+  answer: ran and hugged
+  accept-en: ran, ran out, hugged, hug, ran and hugged, hugged him, ran to him, ran barefoot
+  accept-te: పరిగెత్తాడు, పరిగెత్తుకుంటూ వచ్చాడు, హత్తుకున్నాడు, కౌగిలించుకున్నాడు, hug
+  accept-hi: दौड़े, दौड़कर आए, गले लगाया, गले मिले, दौड़कर गले लगाया, hug
+ASK su-why [story-why]
+  en: Sudama brought only a small handful of rice, but Krishna said it was the tastiest gift ever. Why do you think he said that?
+  te: సుదాముడు తెచ్చింది పిడికెడు అటుకులే. అయినా అది అన్నిటికంటే రుచికరమైన కానుక అని కృష్ణుడు ఎందుకు అన్నాడు అని నువ్వు అనుకుంటున్నావు?
+  hi: सुदामा बस मुट्ठी भर चिवड़ा लाए थे, फिर भी कृष्ण ने कहा कि यह सबसे स्वादिष्ट तोहफ़ा है। तुम्हें क्या लगता है, उन्होंने ऐसा क्यों कहा?
+  ideas: it was given with love; friends care about each other, not about gifts; Sudama gave what he had; love is bigger than money; Krishna had missed his friend; a small gift from the heart is the best
+ASK su-choice [story-choice]
+  en: Sudama hides his little bundle because it is so small. What should Krishna do: laugh at the small gift, or open it happily?
+  te: మూట చిన్నదని సుదాముడు దాన్ని దాచుకున్నాడు. కృష్ణుడు ఏం చేయాలి: చిన్న కానుక అని నవ్వాలా, లేక సంతోషంగా విప్పి చూడాలా?
+  hi: पोटली छोटी है, इसलिए सुदामा उसे छिपा लेते हैं। कृष्ण को क्या करना चाहिए: छोटे तोहफ़े पर हँसें, या खुशी से उसे खोलें?
+  options: laugh at it, open it happily
+  answer: open it happily
+CHILD-ASKS su-q-poor
+  q-en: Why was Sudama poor?
+  q-te: సుదాముడు ఎందుకు పేదవాడు?
+  q-hi: सुदामा गरीब क्यों थे?
+  a-en: Sudama was a gentle, learned man who did not care much about money. Some families have a lot and some have a little. A true friend loves you the same either way.
+  a-te: సుదాముడు చాలా మంచివాడు, బాగా చదువుకున్నవాడు, డబ్బు గురించి పెద్దగా పట్టించుకునేవాడు కాదు. కొందరి దగ్గర ఎక్కువ ఉంటుంది, కొందరి దగ్గర తక్కువ. నిజమైన స్నేహితుడు ఎలా ఉన్నా ఒకేలా ప్రేమిస్తాడు.
+  a-hi: सुदामा बहुत सीधे-सादे और ज्ञानी थे, उन्हें पैसों की ज़्यादा परवाह नहीं थी। किसी के पास ज़्यादा होता है, किसी के पास कम। सच्चा दोस्त हर हाल में एक जैसा प्यार करता है।
+CHILD-ASKS su-q-poha
+  q-en: What is flattened rice?
+  q-te: అటుకులు అంటే ఏంటి?
+  q-hi: चिवड़ा क्या होता है?
+  a-en: It is rice that is pressed flat and dried. In Telugu homes we call it atukulu, and in Hindi homes chivda or poha. You can eat it with jaggery, or make poha for breakfast!
+  a-te: బియ్యాన్ని నొక్కి చదునుగా చేసి ఎండబెడితే అటుకులు అవుతాయి. హిందీలో వాటిని పోహా అంటారు. బెల్లంతో కలిపి తినొచ్చు, పొద్దున్నే పోహా కూడా చేసుకోవచ్చు!
+  a-hi: चावल को दबाकर चपटा करके सुखाया जाता है, वही चिवड़ा है। इसे पोहा भी कहते हैं, और तेलुगु में अटुकुलु। गुड़ के साथ खाओ, या नाश्ते में पोहा बनवाओ!
+CHILD-ASKS su-q-ask
+  q-en: Why didn't Sudama ask Krishna for help?
+  q-te: సుదాముడు కృష్ణుడిని సాయం ఎందుకు అడగలేదు?
+  q-hi: सुदामा ने कृष्ण से मदद क्यों नहीं माँगी?
+  a-en: He was so full of joy at meeting his friend that he forgot! And Krishna understood without being told. Good friends notice when we need help.
+  a-te: స్నేహితుడిని కలిసిన ఆనందంలో అడగడమే మర్చిపోయాడు! కృష్ణుడు చెప్పకుండానే అర్థం చేసుకున్నాడు. మంచి స్నేహితులు మనకి సాయం కావాలని గమనిస్తారు.
+  a-hi: दोस्त से मिलकर वे इतने खुश थे कि माँगना ही भूल गए! और कृष्ण बिना कहे समझ गए। अच्छे दोस्त समझ जाते हैं कि हमें कब मदद चाहिए।
+CHILD-ASKS su-q-small-gift
+  q-en: Is it okay to give a small gift?
+  q-te: చిన్న కానుక ఇవ్వొచ్చా?
+  q-hi: क्या छोटा तोहफ़ा देना ठीक है?
+  a-en: Yes! A gift is not about how big it is; it is about the love inside it. A drawing, a flower or a big hug can be the very best gift.
+  a-te: అవును! కానుక ఎంత పెద్దది అన్నది కాదు, అందులో ఎంత ప్రేమ ఉంది అన్నదే ముఖ్యం. నువ్వు గీసిన బొమ్మ, ఒక పువ్వు, ఒక గట్టి హగ్ కూడా అన్నిటికంటే మంచి కానుక అవ్వొచ్చు.
+  a-hi: हाँ! तोहफ़ा कितना बड़ा है, यह नहीं, उसमें कितना प्यार है, यह ज़रूरी है। तुम्हारी बनाई तस्वीर, एक फूल या एक प्यारी-सी झप्पी भी सबसे अच्छा तोहफ़ा हो सकती है।
+CONTEXT:
+Krishna and Sudama are best friends as boys at Guru Sandipani's ashram. Years later Krishna is king of Dwaraka and Sudama is a poor, gentle scholar living in a small hut. His wife urges him to visit Krishna and ties a handful of flattened rice (atukulu / chivda / poha) in an old cloth as a gift. At the palace gate Sudama feels shy and unsure Krishna will remember him. Krishna runs out barefoot, hugs him with happy tears and welcomes him like a king. Sudama hides the small bundle; Krishna finds it and eats a handful with joy. Sudama forgets to ask for anything, but returns home to find his hut turned into a comfortable house and his family well fed. The value is true friendship: love matters more than gifts or money. Words to use: friend, gift, flattened rice, hug, welcome, share, love. Topics to avoid: shaming poverty, calling Sudama's family "hungry and suffering" in detail, comparing rich and poor children; keep the new home "comfortable", not a palace of gold. In Telugu homes Sudama is often called Kuchela (కుచేలుడు); both names are fine.
+changed: the Bhagavata describes Sudama's hut turning into a golden palace and Krishna washing Sudama's feet; here the home becomes "comfortable" to keep the focus on friendship, and the foot-washing is left out. Krishna's line "the tastiest gift ever" is our own wording.

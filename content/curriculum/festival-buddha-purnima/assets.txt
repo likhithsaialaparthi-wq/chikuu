@@ -1,0 +1,100 @@
+# Assets for festival-buddha-purnima. Format: ../README.txt
+
+IMAGE buddha-statue
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a calm seated Buddha statue in meditation, eyes gently closed, hands resting in the lap, a few flowers and a small lamp placed respectfully in front, plain light background (real photo: free-licence site, note the source)
+
+IMAGE moon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the round moon shining in a dark blue night sky, a few small stars, plain and calm
+
+IMAGE bodhi-tree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the big Bodhi tree at Bodh Gaya with spreading branches and heart-shaped leaves, colourful prayer flags, a stone railing around it (real photo: free-licence site, note the source)
+
+IMAGE diya
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small clay oil lamp with a flame
+
+IMAGE lotus
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a pink lotus flower on water
+
+IMAGE kheer
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel bowl of creamy kheer (payasam) with cashews and raisins, plain light background
+
+IMAGE mahabodhi-temple
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the Mahabodhi Temple at Bodh Gaya, a tall carved stone tower against a blue sky, pilgrims walking calmly around it (real photo: free-licence site, note the source)
+
+IMAGE amaravati-stupa
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the ancient Buddhist stupa site at Amaravati, Andhra Pradesh: the round base of the stupa with carved stone panels, green lawn, blue sky (real photo: free-licence site, note the source)
+
+IMAGE swan
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white swan on water
+
+IMAGE fest-buddha-swan-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: young Prince Siddhartha, a gentle boy in simple royal clothes, smiling at birds and a deer in a green palace garden full of trees, gentle bright storybook style
+
+IMAGE fest-buddha-swan-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Siddhartha sitting peacefully under a tree in the palace garden, looking up at white swans flying high in a blue sky, gentle bright storybook style
+
+IMAGE fest-buddha-swan-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: cousin Devadatta, a boy holding a bow, at the edge of the garden; one white swan gently fluttering down onto the grass with a ruffled wing; no blood, gentle bright storybook style
+
+IMAGE fest-buddha-swan-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Siddhartha kneeling and holding the white swan softly in his lap, laying cool green leaves on its wing, a small arrow set aside on the grass; no blood, gentle bright storybook style
+
+IMAGE fest-buddha-swan-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Devadatta with his bow, hand held out asking for the swan, and Siddhartha calmly holding the swan close to his chest, both boys standing in the garden, nobody fighting, gentle bright storybook style
+
+IMAGE fest-buddha-swan-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the two boys standing before a group of kind, wise elders with white beards in a palace hall, Siddhartha holding the swan, an elder pointing gently to Siddhartha, gentle bright storybook style
+
+IMAGE fest-buddha-swan-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Siddhartha in the garden with open hands as the healed white swan flies free into a bright sky, a faint picture of the grown-up Buddha sitting calmly under a tree in the corner, gentle bright storybook style
+
+RECORD buddham-saranam-gacchami
+  what: the traditional Pali refuge chant (Tisarana), first line only: "Buddham saranam gacchami"; one person chants it slowly and calmly

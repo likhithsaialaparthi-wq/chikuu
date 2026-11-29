@@ -1,0 +1,157 @@
+# Assets for safety. Format: ../README.txt
+
+IMAGE safety-hold-hand
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child holding a mother's hand, walking on a footpath beside a busy road, both calm and smiling
+
+IMAGE zebra-crossing
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian road with a zebra crossing; a woman and a child holding hands wait while a man stands beside them; cars stopped, cheerful
+
+IMAGE traffic-light
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one traffic light on a pole showing red, plain light background
+
+IMAGE safety-light-yellow
+  kind: card
+  graphic: yes
+  real: no
+  shows: one traffic light on a pole with only the yellow light glowing, plain light background
+
+IMAGE safety-light-green
+  kind: card
+  graphic: yes
+  real: no
+  shows: one traffic light on a pole with only the green light glowing, plain light background
+
+IMAGE seat-belt
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child in a car seat in a car, wearing a seat belt, smiling, a grown-up beside the child
+
+IMAGE helmet
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one bright children's cycle helmet, plain light background
+
+IMAGE safety-stove
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian kitchen: a mother cooking at the stove, a child sitting at a table a few steps away, drawing happily
+
+IMAGE safety-knife
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a grown-up cutting vegetables on a board, a child watching beside with hands behind back, smiling
+
+IMAGE safety-socket
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a wall socket with a safety cover; a child playing with blocks on the floor far from it
+
+IMAGE medicine
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small medicine bottle with a spoon
+
+IMAGE safety-balcony
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a balcony with a tall railing and potted plants; a child standing on the floor holding a grandmother's hand, looking at birds
+
+IMAGE safety-swim
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child with arm floats in a shallow pool, a parent standing right beside, both laughing
+
+IMAGE safety-fire
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a little grey smoke from a kitchen far behind; an Indian child calmly walking out of the door towards a father, pointing back; no flames shown
+
+IMAGE fire-engine
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one red fire engine with a ladder and a hose, side view, plain light background
+
+IMAGE safety-number-112
+  kind: card
+  graphic: yes
+  real: no
+  shows: the number 112 drawn big and clear with a small phone and a star, bright friendly colours
+
+IMAGE safety-number-100
+  kind: card
+  graphic: yes
+  real: no
+  shows: the number 100 drawn big and clear with a small police cap
+
+IMAGE safety-number-101
+  kind: card
+  graphic: yes
+  real: no
+  shows: the number 101 drawn big and clear with a small red fire engine
+
+IMAGE safety-number-108
+  kind: card
+  graphic: yes
+  real: no
+  shows: the number 108 drawn big and clear with a small white ambulance
+
+IMAGE phone
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a mobile phone with a clear screen, plain light background
+
+IMAGE safety-stranger
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a sunny park: an Indian child calmly shaking their head and walking to their mother; far away a person holding out a toffee; bright colours, nobody looks scary
+
+IMAGE safety-trusted
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child in the middle, smiling, with mother, father, a grandparent and a teacher around them in a warm circle
+
+IMAGE safety-lost
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a busy, colourful Indian fair; an Indian child standing still and calm beside a balloon stall, looking around
+
+IMAGE police-officer
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian police officer in khaki uniform and cap (a man), standing friendly, plain light background
+
+IMAGE safety-body-mine
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a happy Indian child standing tall with arms open wide, a parent smiling nearby, soft warm colours
+
+IMAGE safety-body-tell
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian child talking to their mother, who kneels at the child's level and listens kindly, holding the child's hands

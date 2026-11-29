@@ -1,0 +1,94 @@
+# Assets for festival-vasant-panchami. Format: ../README.txt
+
+IMAGE mustard-flowers
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a field of bright yellow mustard flowers under a clear blue spring sky, a few flowers close up in front (real photo: free-licence site, note the source)
+
+IMAGE yellow-clothes
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian girl and boy, about 5, smiling in bright yellow festival clothes (a yellow langa or frock and a yellow kurta), plain light background (real photo: own family with permission, or a free-licence site; note the source)
+
+IMAGE saraswati
+  kind: card
+  graphic: yes
+  real: yes
+  shows: Saraswati Devi, calm and kind, in a white saree, seated on a white lotus, playing a veena, a book beside her and a white swan at her feet, soft gentle colours (real photo: a Saraswati idol decorated with yellow flowers at a home or school puja, free-licence site, note the source)
+
+IMAGE veena
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a Saraswati veena, the South Indian stringed instrument with a long wooden neck and a round body at each end, plain light background (real photo: free-licence site, note the source)
+
+IMAGE swan
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white swan on water
+
+IMAGE book
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open picture book
+
+IMAGE slate
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one small slate with a wooden frame and a few chalk letters, plain light background
+
+IMAGE sweet-yellow-rice
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bowl of sweet yellow saffron rice (kesari bhaat / meethe chawal) with cashews and raisins on top, plain light background (real photo: own photo or a free-licence site, note the source)
+
+IMAGE fest-vasant-panchami-gift-of-words-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a new, beautiful but very still world at dawn: a river, green trees, birds sitting quietly, a few people standing silently and looking puzzled; Brahma shown small and kind on a lotus in the soft sky, gentle bright storybook style
+
+IMAGE fest-vasant-panchami-gift-of-words-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a quiet village by a still river, a child reaching out towards a mother with an open mouth but no sound, birds on branches with closed beaks, soft muted colours, gentle bright storybook style
+
+IMAGE fest-vasant-panchami-gift-of-words-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Saraswati appearing in a soft white glow, calm and smiling, in a white saree on a white lotus on the water, holding a veena and a book, a white swan beside her, gentle bright storybook style
+
+IMAGE fest-vasant-panchami-gift-of-words-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Saraswati playing her veena, soft musical notes floating out over a river that now ripples and sparkles, leaves and grass swaying in the breeze, gentle bright storybook style
+
+IMAGE fest-vasant-panchami-gift-of-words-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: a spring forest full of singing birds, a black koel cuckoo on a mango branch in front with musical notes, yellow flowers blooming, gentle bright storybook style
+
+IMAGE fest-vasant-panchami-gift-of-words-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: a happy village: a child calling to a mother who turns and smiles, children waving to friends, a grandmother telling a story to little ones, people singing together, speech bubbles with simple pictures, gentle bright storybook style
+
+IMAGE fest-vasant-panchami-gift-of-words-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: a family in yellow clothes on Vasant Panchami folding hands before a small picture of Saraswati decorated with yellow flowers; a little child on a grandparent's lap writing a first letter in a plate of rice grains; mustard fields outside the window, gentle bright storybook style
+
+RECORD vasant-panchami-saraswati-vandana
+  what: the traditional Saraswati Vandana "Ya Kundendu Tushara Haradhavala", first verse only; one person sings it slowly and gently

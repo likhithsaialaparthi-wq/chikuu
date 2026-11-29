@@ -1,0 +1,420 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: numbers-11-to-20
+TITLE-EN: Numbers 11 to 20
+TITLE-TE: సంఖ్యలు 11 నుండి 20
+TITLE-HI: संख्याएँ 11 से 20
+AGES: 5-6
+AREA: numbers
+MONTHS: all
+DAY: tue
+TRADITION: all
+REGION: all
+GOAL: The child says 11 to 20, knows that each is ten and some ones, counts things up to 20 and counts backwards from 10.
+ACTIVITIES: count-it more-or-less what-next story-sum chikuu-says
+TEACHER NOTES:
+  - Five lessons of two numbers each, then 'ten and some more', counting backwards and a review.
+  - Every number has a spoken name in en, te and hi. The child may answer in any of them, or in English; accept lists have digits, script and roman spellings.
+  - Drawn digit pictures (number-N) and counting scenes are graphic only. Real objects (eye, hand, cow, spoon) reuse the global pictures.
+  - Counting scenes show the objects spread out, never overlapping, so a small child can count them one by one.
+  - No answer is ever 'wrong'. The kind retry says it is okay and counts together, slowly, touching each object.
+  - Every counting scene shows ten objects in a top row and the rest in a second row, so a child sees 'ten and some more'.
+  - The rocket picture is a friendly, simple rocket on a launch pad; no fire or scary noise.
+
+== LESSON 00: Hello bigger numbers ==
+SAY intro
+  en: Ten fingers are done. What comes after ten? Eleven, twelve, and more are waiting.
+  te: పది వేళ్ళు అయిపోయాయి. పది తర్వాత ఏముంది? పదకొండు, పన్నెండు, ఇంకా చాలా ఉన్నాయి.
+  hi: दस उँगलियाँ पूरी हो गईं। दस के बाद क्या आता है? ग्यारह, बारह और भी बहुत सारे इंतज़ार कर रहे हैं।
+KIND cheer
+  en: You counted past ten and did not get lost. Nice and steady.
+  te: పది దాటి లెక్కపెట్టావు, తడబడలేదు. నెమ్మదిగా, స్థిరంగా చేశావు.
+  hi: तुमने दस के आगे गिना और रुके नहीं। आराम से, सही गिना।
+KIND cheer2
+  en: Vennela is smiling. Surya wants to know how you counted so fast.
+  te: వెన్నెల నవ్వుతోంది. నువ్వు అంత తొందరగా ఎలా లెక్కపెట్టావో సూర్యకి తెలుసుకోవాలని ఉంది.
+  hi: वेन्नेला मुस्कुरा रही है। सूर्या जानना चाहता है कि तुमने इतनी जल्दी कैसे गिना।
+KIND retry
+  en: Almost. Say the number slowly, one count at a time, and I will count along.
+  te: దాదాపు వచ్చింది. ఒక్కో లెక్క నెమ్మదిగా చెప్పు, నేను కూడా నీతో లెక్కపెడతాను.
+  hi: लगभग सही। हर गिनती धीरे-धीरे बोलो, मैं भी तुम्हारे साथ गिनता हूँ।
+KIND retry2
+  en: Hmm, let us touch each one and count from ten. Ready?
+  te: హ్మ్, ఒక్కొక్కటి తాకుతూ పది నుండి లెక్కపెడదాం. సిద్ధమా?
+  hi: हम्म, हर एक को छूते हुए दस से गिनते हैं। तैयार?
+
+== LESSON 01: Eleven and twelve ==
+SAY l1-intro
+  en: First, eleven and twelve. Each one is a full ten, plus a few more.
+  te: ముందు పదకొండు, పన్నెండు. రెండూ పూర్తి పది, దాని మీద ఇంకొన్ని.
+  hi: पहले ग्यारह और बारह। दोनों पूरे दस हैं, और उनके ऊपर कुछ और।
+ITEM n11
+  image: number-11
+  en: Eleven! Eleven is ten and one. Say it: eleven!
+  te: పదకొండు! పదకొండు అంటే పది, ఇంకా ఒకటి. చెప్పు: పదకొండు!
+  hi: ग्यारह! ग्यारह यानी दस और एक। बोलो: ग्यारह!
+  accept-en: 11, eleven
+  accept-te: 11, పదకొండు, padakondu, eleven
+  accept-hi: 11, ग्यारह, gyaarah, eleven
+ITEM n12
+  image: number-12
+  en: Twelve! Twelve is ten and two. Say it: twelve!
+  te: పన్నెండు! పన్నెండు అంటే పది, ఇంకా రెండు. చెప్పు: పన్నెండు!
+  hi: बारह! बारह यानी दस और दो। बोलो: बारह!
+  accept-en: 12, twelve
+  accept-te: 12, పన్నెండు, pannendu, twelve
+  accept-hi: 12, बारह, baarah, twelve
+ASK l1-count11 [count-it]
+  image: numbers-11-to-20-kites-11
+  en: Surya has been flying kites. How many? Count the top row first.
+  te: సూర్య గాలిపటాలు ఎగరేస్తున్నాడు. ఎన్ని? ముందు పై వరుస లెక్కపెట్టు.
+  hi: सूर्या पतंगें उड़ा रहा है। कितनी हैं? पहले ऊपर की लाइन गिनो।
+  answer: n11
+ASK l1-count12 [count-it]
+  image: numbers-11-to-20-eggs-12
+  en: Vennela found eggs in the basket. How many? Count the top row first.
+  te: వెన్నెలకి బుట్టలో గుడ్లు దొరికాయి. ఎన్ని? ముందు పై వరుస లెక్కపెట్టు.
+  hi: वेन्नेला को टोकरी में अंडे मिले। कितने हैं? पहले ऊपर की लाइन गिनो।
+  answer: n12
+ASK l1-next [what-next]
+  en: Listen to the pattern: nine, ten, eleven. Which number comes next?
+  te: వరుసని విను: తొమ్మిది, పది, పదకొండు. తర్వాత ఏ సంఖ్య వస్తుంది?
+  hi: क्रम सुनो: नौ, दस, ग्यारह। इसके बाद कौन सी संख्या आती है?
+  answer: n12
+ASK l1-more [more-or-less]
+  en: Which is more, eleven or twelve?
+  te: ఏది ఎక్కువ, పదకొండునా, లేక పన్నెండునా?
+  hi: कौन सा ज़्यादा है, ग्यारह या बारह?
+  answer: n12
+  options: n11, n12
+
+== LESSON 02: Thirteen and fourteen ==
+SAY l2-intro
+  en: Next, thirteen and fourteen. Ten and a few more again.
+  te: ఇప్పుడు పదమూడు, పద్నాలుగు. మళ్ళీ పది, ఇంకొన్ని.
+  hi: अब तेरह और चौदह। फिर से दस और कुछ और।
+ITEM n13
+  image: number-13
+  en: Thirteen! Thirteen is ten and three. Say it: thirteen!
+  te: పదమూడు! పదమూడు అంటే పది, ఇంకా మూడు. చెప్పు: పదమూడు!
+  hi: तेरह! तेरह यानी दस और तीन। बोलो: तेरह!
+  accept-en: 13, thirteen
+  accept-te: 13, పదమూడు, padamoodu, thirteen
+  accept-hi: 13, तेरह, terah, thirteen
+ITEM n14
+  image: number-14
+  en: Fourteen! Fourteen is ten and four. Say it: fourteen!
+  te: పద్నాలుగు! పద్నాలుగు అంటే పది, ఇంకా నాలుగు. చెప్పు: పద్నాలుగు!
+  hi: चौदह! चौदह यानी दस और चार। बोलो: चौदह!
+  accept-en: 14, fourteen
+  accept-te: 14, పద్నాలుగు, padinaalugu, fourteen
+  accept-hi: 14, चौदह, chaudah, fourteen
+ASK l2-count13 [count-it]
+  image: numbers-11-to-20-pencils-13
+  en: School bag time. How many pencils are in the box? Count the top row first.
+  te: స్కూల్ బ్యాగ్ టైమ్. పెట్టెలో ఎన్ని పెన్సిళ్ళు ఉన్నాయి? ముందు పై వరుస లెక్కపెట్టు.
+  hi: स्कूल बैग का समय। डिब्बे में कितनी पेंसिलें हैं? पहले ऊपर की लाइन गिनो।
+  answer: n13
+ASK l2-count14 [count-it]
+  image: numbers-11-to-20-marbles-14
+  en: Marbles are rolling on the floor. How many? Count the top row first.
+  te: నేల మీద గోళీలు దొర్లుతున్నాయి. ఎన్ని? ముందు పై వరుస లెక్కపెట్టు.
+  hi: फ़र्श पर कंचे लुढ़क रहे हैं। कितने हैं? पहले ऊपर की लाइन गिनो।
+  answer: n14
+ASK l2-next [what-next]
+  en: eleven, twelve, thirteen. What comes next?
+  te: పదకొండు, పన్నెండు, పదమూడు. తర్వాత ఏది వస్తుంది?
+  hi: ग्यारह, बारह, तेरह। इसके बाद कौन सी संख्या आती है?
+  answer: n14
+ASK l2-sum [story-sum]
+  en: Ten bananas are on the plate. Thatha brings four more. How many now?
+  te: పళ్ళెంలో పది అరటి పండ్లు ఉన్నాయి. తాతయ్య ఇంకో నాలుగు తెచ్చారు. ఇప్పుడు ఎన్ని?
+  hi: थाली में दस केले हैं। दादाजी चार और लाए। अब कुल कितने हुए?
+  answer: n14
+
+== LESSON 03: Fifteen and sixteen ==
+SAY l3-intro
+  en: Now fifteen and sixteen. Ten, and a few more.
+  te: ఇప్పుడు పదిహేను, పదహారు. పది, ఇంకొన్ని.
+  hi: अब पंद्रह और सोलह। दस और कुछ और।
+ITEM n15
+  image: number-15
+  en: Fifteen! Fifteen is ten and five. Say it: fifteen!
+  te: పదిహేను! పదిహేను అంటే పది, ఇంకా ఐదు. చెప్పు: పదిహేను!
+  hi: पंद्रह! पंद्रह यानी दस और पाँच। बोलो: पंद्रह!
+  accept-en: 15, fifteen
+  accept-te: 15, పదిహేను, padihenu, fifteen
+  accept-hi: 15, पंद्रह, pndrah, fifteen
+ITEM n16
+  image: number-16
+  en: Sixteen! Sixteen is ten and six. Say it: sixteen!
+  te: పదహారు! పదహారు అంటే పది, ఇంకా ఆరు. చెప్పు: పదహారు!
+  hi: सोलह! सोलह यानी दस और छह। बोलो: सोलह!
+  accept-en: 16, sixteen
+  accept-te: 16, పదహారు, padahaaru, sixteen
+  accept-hi: 16, सोलह, solah, sixteen
+ASK l3-count15 [count-it]
+  image: numbers-11-to-20-mangoes-15
+  en: Mango season. How many mangoes are in the basket? Count the top row first.
+  te: మామిడి కాలం. బుట్టలో ఎన్ని మామిడి పండ్లు ఉన్నాయి? ముందు పై వరుస లెక్కపెట్టు.
+  hi: आम का मौसम है। टोकरी में कितने आम हैं? पहले ऊपर की लाइन गिनो।
+  answer: n15
+ASK l3-count16 [count-it]
+  image: numbers-11-to-20-balloons-16
+  en: The balloon seller has a bunch. How many balloons? Count the top row first.
+  te: బెలూన్ల అతని దగ్గర ఒక గుత్తి ఉంది. ఎన్ని బెలూన్లు? ముందు పై వరుస లెక్కపెట్టు.
+  hi: गुब्बारे वाले के पास एक गुच्छा है। कितने गुब्बारे हैं? पहले ऊपर की लाइन गिनो।
+  answer: n16
+ASK l3-next [what-next]
+  en: thirteen, fourteen, fifteen. What comes next?
+  te: పదమూడు, పద్నాలుగు, పదిహేను. తర్వాత ఏది వస్తుంది?
+  hi: तेरह, चौदह, पंद्रह। इसके बाद कौन सी संख्या आती है?
+  answer: n16
+ASK l3-more [more-or-less]
+  en: Which is more, sixteen or fifteen?
+  te: ఏది ఎక్కువ, పదహారునా, లేక పదిహేనునా?
+  hi: कौन सा ज़्यादा है, सोलह या पंद्रह?
+  answer: n16
+  options: n16, n15
+
+== LESSON 04: Seventeen and eighteen ==
+SAY l4-intro
+  en: Seventeen and eighteen are next. Ten, plus a few more.
+  te: తర్వాత పదిహేడు, పద్దెనిమిది. పది, ఇంకొన్ని.
+  hi: अब सत्रह और अठारह। दस और कुछ और।
+ITEM n17
+  image: number-17
+  en: Seventeen! Seventeen is ten and seven. Say it: seventeen!
+  te: పదిహేడు! పదిహేడు అంటే పది, ఇంకా ఏడు. చెప్పు: పదిహేడు!
+  hi: सत्रह! सत्रह यानी दस और सात। बोलो: सत्रह!
+  accept-en: 17, seventeen
+  accept-te: 17, పదిహేడు, padihedu, seventeen
+  accept-hi: 17, सत्रह, satrah, seventeen
+ITEM n18
+  image: number-18
+  en: Eighteen! Eighteen is ten and eight. Say it: eighteen!
+  te: పద్దెనిమిది! పద్దెనిమిది అంటే పది, ఇంకా ఎనిమిది. చెప్పు: పద్దెనిమిది!
+  hi: अठारह! अठारह यानी दस और आठ। बोलो: अठारह!
+  accept-en: 18, eighteen
+  accept-te: 18, పద్దెనిమిది, paddenimidi, eighteen
+  accept-hi: 18, अठारह, athaarah, eighteen
+ASK l4-count17 [count-it]
+  image: numbers-11-to-20-birds-17
+  en: Birds are sitting on the wire. How many? Count the top row first.
+  te: తీగ మీద పక్షులు కూర్చున్నాయి. ఎన్ని? ముందు పై వరుస లెక్కపెట్టు.
+  hi: तार पर चिड़ियाँ बैठी हैं। कितनी हैं? पहले ऊपर की लाइन गिनो।
+  answer: n17
+ASK l4-count18 [count-it]
+  image: numbers-11-to-20-stars-18
+  en: The night sky is full of twinkling stars. How many? Count the top row first.
+  te: రాత్రి ఆకాశం మెరిసే చుక్కలతో నిండిపోయింది. ఎన్ని? ముందు పై వరుస లెక్కపెట్టు.
+  hi: रात का आसमान टिमटिमाते तारों से भरा है। कितने हैं? पहले ऊपर की लाइन गिनो।
+  answer: n18
+ASK l4-next [what-next]
+  en: fifteen, sixteen, seventeen. What comes next?
+  te: పదిహేను, పదహారు, పదిహేడు. తర్వాత ఏది వస్తుంది?
+  hi: पंद्रह, सोलह, सत्रह। इसके बाद कौन सी संख्या आती है?
+  answer: n18
+ASK l4-sum [story-sum]
+  en: Ten kites are in the sky. Eight more fly up. How many now?
+  te: ఆకాశంలో పది గాలిపటాలు ఉన్నాయి. ఇంకో ఎనిమిది ఎగిరాయి. ఇప్పుడు ఎన్ని?
+  hi: आसमान में दस पतंगें हैं। आठ और उड़ीं। अब कुल कितनी हुईं?
+  answer: n18
+
+== LESSON 05: Nineteen and twenty ==
+SAY l5-intro
+  en: Last two: nineteen and twenty. Almost at two full tens.
+  te: చివరి రెండు: పంతొమ్మిది, ఇరవై. రెండు పూర్తి పదులకి దగ్గరగా వచ్చాం.
+  hi: आख़िरी दो: उन्नीस और बीस। दो पूरे दस अब बिल्कुल पास हैं।
+ITEM n19
+  image: number-19
+  en: Nineteen! Nineteen is ten and nine. Say it: nineteen!
+  te: పంతొమ్మిది! పంతొమ్మిది అంటే పది, ఇంకా తొమ్మిది. చెప్పు: పంతొమ్మిది!
+  hi: उन्नीस! उन्नीस यानी दस और नौ। बोलो: उन्नीस!
+  accept-en: 19, nineteen
+  accept-te: 19, పంతొమ్మిది, pantommidi, nineteen
+  accept-hi: 19, उन्नीस, unnees, nineteen
+ITEM n20
+  image: number-20
+  en: Twenty! Twenty is ten and ten. Say it: twenty!
+  te: ఇరవై! ఇరవై అంటే పది, ఇంకా పది. చెప్పు: ఇరవై!
+  hi: बीस! बीस यानी दस और दस। बोलो: बीस!
+  accept-en: 20, twenty
+  accept-te: 20, ఇరవై, iravai, twenty
+  accept-hi: 20, बीस, bees, twenty
+ASK l5-count19 [count-it]
+  image: numbers-11-to-20-diyas-19
+  en: Diyas are lined up for the festival. How many? Count the top row first.
+  te: పండుగకి దీపాలు వరుసగా పెట్టారు. ఎన్ని? ముందు పై వరుస లెక్కపెట్టు.
+  hi: त्योहार के लिए दीये कतार में रखे हैं। कितने हैं? पहले ऊपर की लाइन गिनो।
+  answer: n19
+ASK l5-count20 [count-it]
+  image: numbers-11-to-20-bangles-20
+  en: Ammamma's bangles jingle on her arm. How many? Count the top row first.
+  te: అమ్మమ్మ చేతికి గాజులు గలగలమంటున్నాయి. ఎన్ని? ముందు పై వరుస లెక్కపెట్టు.
+  hi: नानी के हाथ में चूड़ियाँ खनक रही हैं। कितनी हैं? पहले ऊपर की लाइन गिनो।
+  answer: n20
+ASK l5-next [what-next]
+  en: seventeen, eighteen, nineteen. What comes next?
+  te: పదిహేడు, పద్దెనిమిది, పంతొమ్మిది. తర్వాత ఏది వస్తుంది?
+  hi: सत्रह, अठारह, उन्नीस। इसके बाद कौन सी संख्या आती है?
+  answer: n20
+ASK l5-more [more-or-less]
+  en: Which is more, nineteen or twenty?
+  te: ఏది ఎక్కువ, పంతొమ్మిదినా, లేక ఇరవైనా?
+  hi: कौन सा ज़्यादा है, उन्नीस या बीस?
+  answer: n20
+  options: n19, n20
+
+== LESSON 06: Ten and some more ==
+SAY l6-intro
+  en: Here is the secret. Every number from eleven on is a ten, plus a few more.
+  te: ఇదే రహస్యం. పదకొండు నుండి ప్రతి సంఖ్య ఒక పది, దాని మీద ఇంకొన్ని.
+  hi: यही राज़ है। ग्यारह से हर संख्या एक दस है, और उसके ऊपर कुछ और।
+ITEM n5
+  en: Five! Say it with me: five!
+  te: ఐదు! నాతో చెప్పు: ఐదు!
+  hi: पाँच! मेरे साथ बोलो: पाँच!
+  accept-en: 5, five
+  accept-te: 5, ఐదు, aidu, five
+  accept-hi: 5, पाँच, paanch, five
+ITEM n4
+  en: Four! Say it with me: four!
+  te: నాలుగు! నాతో చెప్పు: నాలుగు!
+  hi: चार! मेरे साथ बोलो: चार!
+  accept-en: 4, four
+  accept-te: 4, నాలుగు, naalugu, four
+  accept-hi: 4, चार, chaar, four
+ITEM n3
+  en: Three! Say it with me: three!
+  te: మూడు! నాతో చెప్పు: మూడు!
+  hi: तीन! मेरे साथ बोलो: तीन!
+  accept-en: 3, three
+  accept-te: 3, మూడు, moodu, three
+  accept-hi: 3, तीन, teen, three
+ASK l6-rows [count-it]
+  image: numbers-11-to-20-mangoes-15
+  en: Ten mangoes sit in the top row. The second row has some too. How many?
+  te: పై వరుసలో పది మామిడి పండ్లు ఉన్నాయి. రెండో వరుసలో కూడా ఉన్నాయి. ఎన్ని?
+  hi: ऊपर की लाइन में दस आम हैं। दूसरी लाइन में भी कुछ हैं। कितने हैं?
+  answer: n5
+ASK l6-tenand [count-it]
+  en: Fourteen is ten and how many?
+  te: పద్నాలుగు అంటే పది, ఇంకా ఎన్ని?
+  hi: चौदह यानी दस और कितने?
+  answer: n4
+ASK l6-tenand2 [story-sum]
+  en: Ten and three makes which number?
+  te: పది, ఇంకా మూడు కలిపితే ఏ సంఖ్య?
+  hi: दस और तीन मिलकर कौन सी संख्या बनती है?
+  answer: n13
+ASK l6-tenand3 [count-it]
+  image: numbers-11-to-20-marbles-14
+  en: Look at the marbles. Ten and how many?
+  te: గోళీలు చూడు. పది, ఇంకా ఎన్ని?
+  hi: कंचे देखो। दस और कितने?
+  answer: n4
+
+== LESSON 07: Counting backwards from ten ==
+SAY l7-intro
+  en: Rocket time. We count backwards, from ten down. Ten, nine, eight!
+  te: రాకెట్ టైమ్. పది నుండి వెనక్కి లెక్కపెడదాం. పది, తొమ్మిది, ఎనిమిది!
+  hi: रॉकेट का समय। दस से उल्टा गिनते हैं। दस, नौ, आठ!
+ITEM n7
+  en: Seven! Say it with me: seven!
+  te: ఏడు! నాతో చెప్పు: ఏడు!
+  hi: सात! मेरे साथ बोलो: सात!
+  accept-en: 7, seven
+  accept-te: 7, ఏడు, edu, seven
+  accept-hi: 7, सात, saat, seven
+ITEM n1
+  en: One! Say it with me: one!
+  te: ఒకటి! నాతో చెప్పు: ఒకటి!
+  hi: एक! मेरे साथ बोलो: एक!
+  accept-en: 1, one
+  accept-te: 1, ఒకటి, okati, one
+  accept-hi: 1, एक, ek, one
+ITEM n2
+  en: Two! Say it with me: two!
+  te: రెండు! నాతో చెప్పు: రెండు!
+  hi: दो! मेरे साथ बोलो: दो!
+  accept-en: 2, two
+  accept-te: 2, రెండు, rendu, two
+  accept-hi: 2, दो, do, two
+ITEM countdown
+  image: numbers-11-to-20-rocket
+  en: Ten, nine, eight, seven, six, five, four, three, two, one. Blast off! Say it with me!
+  te: పది, తొమ్మిది, ఎనిమిది, ఏడు, ఆరు, ఐదు, నాలుగు, మూడు, రెండు, ఒకటి. రాకెట్ ఎగిరింది! నాతో చెప్పు!
+  hi: दस, नौ, आठ, सात, छह, पाँच, चार, तीन, दो, एक। रॉकेट उड़ा! मेरे साथ बोलो!
+  accept-en: 10 9 8 7 6 5 4 3 2 1, ten nine eight seven six five four three two one, countdown, blast off
+  accept-te: 10 9 8 7 6 5 4 3 2 1, పది తొమ్మిది ఎనిమిది ఏడు ఆరు ఐదు నాలుగు మూడు రెండు ఒకటి, padi tommidi enimidi edu aaru aidu naalugu moodu rendu okati, countdown
+  accept-hi: 10 9 8 7 6 5 4 3 2 1, दस नौ आठ सात छह पाँच चार तीन दो एक, das nau aath saat chhah paanch chaar teen do ek, countdown
+ASK l7-back [what-next]
+  en: ten, nine, eight. What comes next?
+  te: పది, తొమ్మిది, ఎనిమిది. తర్వాత ఏది వస్తుంది?
+  hi: दस, नौ, आठ। इसके बाद कौन सी संख्या आती है?
+  answer: n7
+ASK l7-back2 [what-next]
+  en: Five, four, three, ... what comes next?
+  te: ఐదు, నాలుగు, మూడు, ... తర్వాత ఏది?
+  hi: पाँच, चार, तीन, ... इसके बाद कौन सी संख्या?
+  answer: n2
+ASK l7-back3 [what-next]
+  en: Three, two, ... what comes next?
+  te: మూడు, రెండు, ... తర్వాత ఏది వస్తుంది?
+  hi: तीन, दो, ... इसके बाद कौन सी संख्या आती है?
+  answer: n1
+ASK l7-cs [chikuu-says]
+  en: Chikuu says: count down from ten with me, then jump high.
+  te: చిక్కు చెబుతోంది: నాతో పది నుండి వెనక్కి లెక్కపెట్టు, తర్వాత ఎత్తుగా ఎగురు.
+  hi: चिक्कू कहता है: मेरे साथ दस से उल्टा गिनो, फिर ऊँचा कूदो।
+
+== REVIEW: Numbers 11 to 20 ==
+SAY r-intro
+  en: Last round. Numbers eleven to twenty, all yours.
+  te: చివరి రౌండ్. పదకొండు నుండి ఇరవై సంఖ్యలు, అన్నీ నీవే.
+  hi: आख़िरी राउंड। ग्यारह से बीस तक की संख्याएँ, सब तुम्हारी।
+ITEM n6
+  en: Six! Say it with me: six!
+  te: ఆరు! నాతో చెప్పు: ఆరు!
+  hi: छह! मेरे साथ बोलो: छह!
+  accept-en: 6, six
+  accept-te: 6, ఆరు, aaru, six
+  accept-hi: 6, छह, chhah, six
+ASK r-count [count-it]
+  image: numbers-11-to-20-birds-17
+  en: Birds on the wire again. How many?
+  te: మళ్ళీ తీగ మీద పక్షులు. ఎన్ని?
+  hi: फिर तार पर चिड़ियाँ। कितनी हैं?
+  answer: n17
+ASK r-count2 [count-it]
+  image: numbers-11-to-20-bangles-20
+  en: How many bangles?
+  te: ఎన్ని గాజులు?
+  hi: कितनी चूड़ियाँ?
+  answer: n20
+ASK r-more [more-or-less]
+  en: Which is more, eighteen or fifteen?
+  te: ఏది ఎక్కువ, పద్దెనిమిదినా, లేక పదిహేనునా?
+  hi: कौन सा ज़्यादा है, अठारह या पंद्रह?
+  answer: n18
+  options: n18, n15
+ASK r-next [what-next]
+  en: sixteen, seventeen, eighteen. What comes next?
+  te: పదహారు, పదిహేడు, పద్దెనిమిది. తర్వాత ఏది వస్తుంది?
+  hi: सोलह, सत्रह, अठारह। इसके बाद कौन सी संख्या आती है?
+  answer: n19
+ASK r-back [what-next]
+  en: Six, five, four, ... what comes next?
+  te: ఆరు, ఐదు, నాలుగు, ... తర్వాత ఏది?
+  hi: छह, पाँच, चार, ... इसके बाद कौन सी संख्या?
+  answer: n3
+ASK r-sum [story-sum]
+  en: Ten kites are flying. Five more join. How many now?
+  te: పది గాలిపటాలు ఎగురుతున్నాయి. ఇంకో ఐదు వచ్చాయి. ఇప్పుడు ఎన్ని?
+  hi: दस पतंगें उड़ रही हैं। पाँच और आ गईं। अब कुल कितनी हुईं?
+  answer: n15
+ASK r-tenand [count-it]
+  en: Seventeen is ten and how many?
+  te: పదిహేడు అంటే పది, ఇంకా ఎన్ని?
+  hi: सत्रह यानी दस और कितने?
+  answer: n7

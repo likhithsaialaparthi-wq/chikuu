@@ -1,0 +1,199 @@
+# Assets for money-and-shop. Format: ../README.txt
+
+IMAGE coin-1
+  kind: card
+  graphic: yes
+  real: no
+  shows: one 1 rupee coin, round and shiny, big number 1 in the middle, simple drawing (not a photo or copy of real money), drawn in the Chikuu style, plain light background
+
+IMAGE coin-2
+  kind: card
+  graphic: yes
+  real: no
+  shows: one 2 rupee coin, round and shiny, big number 2 in the middle, simple drawing (not a photo or copy of real money), drawn in the Chikuu style, plain light background
+
+IMAGE coin-5
+  kind: card
+  graphic: yes
+  real: no
+  shows: one 5 rupee coin, round and shiny, big number 5 in the middle, simple drawing (not a photo or copy of real money), drawn in the Chikuu style, plain light background
+
+IMAGE coin-10
+  kind: card
+  graphic: yes
+  real: no
+  shows: one 10 rupee coin, round and shiny, big number 10 in the middle, simple drawing (not a photo or copy of real money), drawn in the Chikuu style, plain light background
+
+IMAGE coin-20
+  kind: card
+  graphic: yes
+  real: no
+  shows: one 20 rupee coin, round and shiny, big number 20 in the middle, simple drawing (not a photo or copy of real money), drawn in the Chikuu style, plain light background
+
+IMAGE note-10
+  kind: card
+  graphic: yes
+  real: no
+  shows: one 10 rupee note drawn as a simple colourful rectangle with a big number 10, simple drawing (not a copy of a real note), drawn in the Chikuu style, plain light background
+
+IMAGE note-20
+  kind: card
+  graphic: yes
+  real: no
+  shows: one 20 rupee note drawn as a simple colourful rectangle with a big number 20, simple drawing (not a copy of a real note), drawn in the Chikuu style, plain light background
+
+IMAGE note-50
+  kind: card
+  graphic: yes
+  real: no
+  shows: one 50 rupee note drawn as a simple colourful rectangle with a big number 50, simple drawing (not a copy of a real note), drawn in the Chikuu style, plain light background
+
+IMAGE note-100
+  kind: card
+  graphic: yes
+  real: no
+  shows: one 100 rupee note drawn as a simple colourful rectangle with a big number 100, simple drawing (not a copy of a real note), drawn in the Chikuu style, plain light background
+
+IMAGE coins-count-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 3 one rupee coins in a row, laid out on a table so each coin is easy to see, simple drawing, no overlapping
+
+IMAGE coins-count-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 4 one rupee coins in a row, laid out on a table so each coin is easy to see, simple drawing, no overlapping
+
+IMAGE coins-count-5
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 5 one rupee coins in two tidy rows, laid out on a table so each coin is easy to see, simple drawing, no overlapping
+
+IMAGE coins-count-6
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 6 one rupee coins in two tidy rows, laid out on a table so each coin is easy to see, simple drawing, no overlapping
+
+IMAGE coins-2-2-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: two two-rupee coins and one one-rupee coin, laid out on a table so each coin is easy to see, simple drawing, no overlapping
+
+IMAGE coins-5-2-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: one five-rupee coin, one two-rupee coin and one one-rupee coin, laid out on a table so each coin is easy to see, simple drawing, no overlapping
+
+IMAGE coins-5-5
+  kind: scene
+  graphic: yes
+  real: no
+  shows: two five-rupee coins, laid out on a table so each coin is easy to see, simple drawing, no overlapping
+
+IMAGE coins-10-5-5
+  kind: scene
+  graphic: yes
+  real: no
+  shows: one ten-rupee coin and two five-rupee coins, laid out on a table so each coin is easy to see, simple drawing, no overlapping
+
+IMAGE shop-banana-5
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a small Indian shop counter with a smiling shopkeeper, a bunch of bananas, price tag 5 rupees with a clear price tag, simple drawing
+
+IMAGE shop-toffee-1
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a small Indian shop counter with a smiling shopkeeper, a jar of toffees, price tag 1 rupee with a clear price tag, simple drawing
+
+IMAGE shop-pencil-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a small Indian shop counter with a smiling shopkeeper, yellow pencils in a cup, price tag 2 rupees with a clear price tag, simple drawing
+
+IMAGE shop-apple-10
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a small Indian shop counter with a smiling shopkeeper, red apples in a basket, price tag 10 rupees with a clear price tag, simple drawing
+
+IMAGE shop-banana-toffee
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a small Indian shop counter with a smiling shopkeeper, bananas (price tag 5 rupees) and a jar of toffees (price tag 1 rupee) with a clear price tag, simple drawing
+
+IMAGE shop-pencil-rubber
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a small Indian shop counter with a smiling shopkeeper, a pencil (price tag 2 rupees) and a rubber (price tag 2 rupees) with a clear price tag, simple drawing
+
+IMAGE shop-apple-banana
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a small Indian shop counter with a smiling shopkeeper, apples (price tag 10 rupees) and bananas (price tag 5 rupees) with a clear price tag, simple drawing
+
+IMAGE piggy-bank
+  kind: card
+  graphic: yes
+  real: no
+  shows: a cheerful pink piggy bank with a coin slot and a coin going in, drawn in the Chikuu style, plain light background
+
+IMAGE piggy-5-plus-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a piggy bank with a sign 5 rupees on it, and two one-rupee coins waiting beside it
+
+IMAGE piggy-10-plus-10
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a piggy bank with a sign 10 rupees on it, and a ten-rupee coin waiting beside it
+
+IMAGE piggy-10-plus-5
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a piggy bank with a sign 10 rupees on it, and a five-rupee coin waiting beside it
+
+IMAGE piggy-20-take-10
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a piggy bank with a sign 20 rupees on it, and a ten-rupee coin coming out; a book on the table
+
+IMAGE rice
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel plate of white cooked rice, Indian home setting, plain light background
+
+IMAGE kite
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a colourful kite
+
+IMAGE book
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open picture book
+
+IMAGE ball
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round coloured ball

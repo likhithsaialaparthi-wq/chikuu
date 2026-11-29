@@ -1,0 +1,88 @@
+# Assets for festival-telugu-language-day. Format: ../README.txt
+
+IMAGE telugu-letters
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bright children's chart with four big clear Telugu letters అ ఆ ఇ ఈ in different colours, plain light background
+
+IMAGE gidugu-ramamurthy
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a respectful portrait of Gidugu Venkata Ramamurthy, an elderly Telugu scholar with a white turban-like headwear, a moustache and a shawl, calm and kind face, plain light background (real photo: an old public-domain photograph only, note the source)
+
+IMAGE book
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open picture book
+
+IMAGE slate
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one small slate with a wooden frame and a few chalk letters, plain light background
+
+IMAGE school
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian school building with children at the gate
+
+IMAGE mango
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one ripe mango
+
+IMAGE telugu-storytime
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a grandmother in a cotton saree sitting on a mat on a home veranda telling a story with her hands moving, two or three children sitting close and listening with big smiles, a Telugu storybook beside her (real photo: free-licence site with clear consent, note the source)
+
+IMAGE fest-telugu-gidugu-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a small village in coastal Andhra long ago with thatched houses and palm trees, a happy family holding a newborn baby boy, gentle bright storybook style
+
+IMAGE fest-telugu-gidugu-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: young Ramamurthy as a grown-up teacher in simple old-style clothes, standing beside a blackboard and smiling at children sitting on mats, gentle bright storybook style
+
+IMAGE fest-telugu-gidugu-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: children in an old-style village classroom looking puzzled at a thick heavy book, while outside the window people chat happily at a market; a soft speech bubble with simple Telugu letters, gentle bright storybook style
+
+IMAGE fest-telugu-gidugu-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Ramamurthy sitting at a small wooden desk with a pen and paper, smiling with a bright idea, a little light bulb or a glowing lamp beside him, gentle bright storybook style
+
+IMAGE fest-telugu-gidugu-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Ramamurthy, now older with a white moustache, giving a friendly talk to a gathering of people; beside it a stack of new Telugu books and a newspaper, and children happily reading, gentle bright storybook style
+
+IMAGE fest-telugu-gidugu-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: green hills with a small hill village; Ramamurthy sitting with Savara villagers and children, listening and writing in a notebook, everyone smiling, gentle bright storybook style
+
+IMAGE fest-telugu-gidugu-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: a present-day school celebration of Telugu Language Day: a garlanded picture of Gidugu Ramamurthy, children on a small stage saying poems, a big chart of Telugu letters, happy teachers and parents clapping, gentle bright storybook style
+
+RECORD maa-telugu-talliki
+  what: Sankarambadi Sundarachari's song "మా తెలుగు తల్లికి మల్లె పూదండ" (name only); one person sings it gently, as sung in schools on Telugu Language Day

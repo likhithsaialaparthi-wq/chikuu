@@ -1,0 +1,121 @@
+# Assets for riddles-telugu. Format: ../README.txt
+
+IMAGE banana
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one yellow banana
+
+IMAGE egg
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one white egg
+
+IMAGE umbrella
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open umbrella
+
+IMAGE moon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the round moon shining in a dark blue night sky, a few small stars, plain and calm
+
+IMAGE coconut
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one brown coconut
+
+IMAGE eye
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child's face with both eyes marked with small stars, plain light background
+
+IMAGE tongue
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's open mouth with the tongue sticking out, marked with a small star, plain light background
+
+IMAGE comb
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one plastic comb, plain light background
+
+IMAGE broom
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a traditional Indian broom (jhadu) made of thin sticks, plain light background
+
+IMAGE onion
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one onion, fresh and easy to recognise, plain light background
+
+IMAGE diya
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small clay oil lamp with a flame
+
+IMAGE fan
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white ceiling fan with three blades, seen from below, plain light background
+
+IMAGE clock
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round wall clock with big clear numbers and two hands, plain light background
+
+IMAGE shadow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian child standing on sunny ground with a long dark shadow stretching beside them, plain and cheerful
+
+IMAGE salt
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small bowl of white salt crystals with a tiny spoon, plain light background
+
+IMAGE needle
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one silver sewing needle with a red thread through its eye, plain light background
+
+IMAGE matchbox
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one closed small Indian matchbox, plain light background, no flame
+
+IMAGE star
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one bright yellow star with five points, twinkling on a dark blue night sky
+
+IMAGE post-letter
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a folded paper letter in an envelope with a stamp, plain light background
+
+IMAGE river
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a wide river flowing through green Indian countryside with a small boat and trees on the bank

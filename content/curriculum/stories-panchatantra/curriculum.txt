@@ -1,0 +1,884 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: stories-panchatantra
+TITLE-EN: Panchatantra stories
+TITLE-TE: పంచతంత్రం కథలు
+TITLE-HI: पंचतंत्र की कहानियाँ
+AGES: 4-7
+AREA: stories
+MONTHS: all
+DAY: fri
+TRADITION: all
+REGION: all
+GOAL: The child listens to eight Panchatantra stories, answers simple questions about them and talks about why the animals chose what they did.
+ACTIVITIES: story-listen story-ask story-why story-choice story-talk
+TEACHER NOTES:
+  - One story each Friday, in this order. Each story is told page by page (story-listen), then the questions.
+  - The story-choice question comes at the choice point inside the story; any answer is fine, then the next page shows what really happened.
+  - All stories are gentle versions: no animal is killed or eaten. Each CONTEXT says what was changed from the traditional telling.
+  - Ages 4-5: pages and the two story-ask questions. Ages 6-7: add story-why and let the child ask questions (story-talk).
+
+== STORY: monkey-and-crocodile ==
+TITLE-EN: The Monkey and the Crocodile
+TITLE-TE: కోతి, మొసలి
+TITLE-HI: बंदर और मगरमच्छ
+AGES: 4-7
+VALUE: quick thinking; stay calm and use your head when you are in trouble
+SOURCE: Panchatantra, Book 4 (Labdhapranasam), frame story
+KIND cheer
+  en: You caught every little detail of that story. Surya is checking if he missed something.
+  te: ఆ కథలో ప్రతి చిన్న విషయం నువ్వు పట్టుకున్నావు. తనకేమైనా మిస్ అయిందేమో అని సూర్య చూసుకుంటున్నాడు.
+  hi: तुमने कहानी की हर छोटी बात पकड़ ली। सूर्या देख रहा है कि उससे कुछ छूट तो नहीं गया।
+KIND retry
+  en: Hmm, let us go back into the story. Who was there, and what happened?
+  te: హ్మ్, కథలోకి మళ్ళీ వెళ్దాం. అక్కడ ఎవరు ఉన్నారు, ఏం జరిగింది?
+  hi: हम्म, चलो कहानी में वापस चलते हैं। वहाँ कौन था, और क्या हुआ?
+PAGE 01
+  image: monkey-and-crocodile-p01
+  en: By a wide river stood a big jamun tree. A happy monkey lived in it and ate sweet jamuns all day. Plop, plop, the ripe ones fell in the water.
+  te: ఒక పెద్ద నది ఒడ్డున ఒక నేరేడు చెట్టు ఉండేది. ఆ చెట్టు మీద ఒక సంతోషమైన కోతి ఉండేది. అది రోజంతా తియ్యటి నేరేడు పండ్లు తినేది. పండినవి టప్ టప్ మని నీళ్ళలో పడేవి.
+  hi: एक बड़ी नदी के किनारे जामुन का एक बड़ा पेड़ था। उस पर एक खुशमिज़ाज बंदर रहता था। वह दिन भर मीठे जामुन खाता था। पके जामुन टप-टप पानी में गिरते थे।
+PAGE 02
+  image: monkey-and-crocodile-p02
+  en: One day a crocodile swam up to the tree. The monkey threw him some jamuns. "Have some, friend!" Soon they were best friends.
+  te: ఒక రోజు ఒక మొసలి ఈదుకుంటూ ఆ చెట్టు దగ్గరకు వచ్చింది. కోతి దానికి కొన్ని నేరేడు పండ్లు విసిరింది. "తిను, మిత్రమా!" కొన్ని రోజుల్లోనే రెండూ మంచి స్నేహితులు అయిపోయాయి.
+  hi: एक दिन एक मगरमच्छ तैरता हुआ पेड़ के पास आया। बंदर ने उसे कुछ जामुन फेंके। "लो दोस्त, खाओ!" जल्दी ही दोनों पक्के दोस्त बन गए।
+PAGE 03
+  image: monkey-and-crocodile-p03
+  en: The crocodile took jamuns home to his wife. She was greedy. "The monkey eats sweet fruit all day. His heart must be very sweet. I want it!"
+  te: మొసలి నేరేడు పండ్లు ఇంటికి తీసుకెళ్ళి భార్యకు ఇచ్చింది. ఆమెకు అత్యాశ ఎక్కువ. "రోజూ తియ్యటి పండ్లు తినే కోతి గుండె ఇంకా తియ్యగా ఉంటుంది. ఆ గుండె నాకు కావాలి!"
+  hi: मगरमच्छ जामुन घर ले गया और अपनी पत्नी को दिए। पत्नी लालची थी। बोली, "जो बंदर रोज़ मीठे फल खाता है, उसका दिल तो और भी मीठा होगा। मुझे वह दिल चाहिए!"
+PAGE 04
+  image: monkey-and-crocodile-p04
+  en: The crocodile said to the monkey, "Come to my home for dinner! Sit on my back." The monkey happily jumped on.
+  te: మొసలి కోతితో అంది: "మా ఇంటికి భోజనానికి రా! నా వీపు మీద కూర్చో." కోతి సంతోషంగా దూకి కూర్చుంది.
+  hi: मगरमच्छ ने बंदर से कहा, "मेरे घर खाने पर चलो! मेरी पीठ पर बैठ जाओ।" बंदर खुशी-खुशी कूदकर बैठ गया।
+PAGE 05
+  image: monkey-and-crocodile-p05
+  en: In the middle of the deep river, the crocodile said, "Sorry, friend. My wife wants your heart."
+  te: లోతైన నది మధ్యలోకి వెళ్ళాక మొసలి అంది: "క్షమించు మిత్రమా. మా ఆవిడకి నీ గుండె కావాలట."
+  hi: गहरी नदी के बीच में पहुँचकर मगरमच्छ बोला, "माफ़ करना दोस्त। मेरी पत्नी को तुम्हारा दिल चाहिए।"
+ASK mc-choice [story-choice]
+  en: The monkey is in the middle of the river. What should the monkey do now: cry, or think of a clever idea?
+  te: కోతి నది మధ్యలో ఉంది. ఇప్పుడు కోతి ఏం చేయాలి? ఏడవాలా, లేక ఒక తెలివైన ఉపాయం ఆలోచించాలా?
+  hi: बंदर नदी के बीच में है। अब बंदर क्या करे? रोए, या कोई चतुर उपाय सोचे?
+  options: cry, think
+PAGE 06
+  image: monkey-and-crocodile-p06
+  en: The monkey stayed calm and thought fast. "Oh! I keep my heart safe up in my tree. Take me back, and I will bring it!"
+  te: కోతి కంగారు పడలేదు, వెంటనే ఆలోచించింది. "అయ్యో! నా గుండెని నేను చెట్టు మీద భద్రంగా దాచిపెట్టాను. నన్ను వెనక్కి తీసుకెళ్ళు, తెచ్చిస్తాను!"
+  hi: बंदर घबराया नहीं, उसने झट से सोचा। "अरे! मेरा दिल तो मैंने पेड़ पर सँभालकर रखा है। मुझे वापस ले चलो, मैं ले आता हूँ!"
+PAGE 07
+  image: monkey-and-crocodile-p07
+  en: The crocodile believed him and swam back. In one big jump, the monkey was up in his tree, high and safe.
+  te: మొసలి నమ్మి వెనక్కి ఈదింది. కోతి ఒక్క దూకుతో చెట్టు పైకి ఎక్కేసింది. ఇప్పుడు అది పైన భద్రంగా ఉంది.
+  hi: मगरमच्छ ने बात मान ली और वापस तैर आया। बंदर एक छलाँग में पेड़ पर ऊपर चढ़ गया, एकदम सुरक्षित।
+PAGE 08
+  image: monkey-and-crocodile-p08
+  en: "My heart is inside me, friend! A true friend never tricks a friend. Goodbye!" And the monkey lived happily in his jamun tree.
+  te: "నా గుండె నా లోపలే ఉంది, మిత్రమా! నిజమైన స్నేహితుడు స్నేహితుణ్ణి మోసం చేయడు. ఇక వెళ్ళు!" కోతి తన నేరేడు చెట్టు మీద హాయిగా ఉండిపోయింది.
+  hi: "मेरा दिल तो मेरे अंदर ही है, दोस्त! सच्चा दोस्त कभी धोखा नहीं देता। अब जाओ!" और बंदर अपने जामुन के पेड़ पर खुशी से रहने लगा।
+ASK mc-fruit [story-ask]
+  en: What fruit did the monkey give the crocodile?
+  te: కోతి మొసలికి ఏ పండ్లు ఇచ్చింది?
+  hi: बंदर ने मगरमच्छ को कौन-से फल दिए?
+  answer: jamun
+  accept-en: jamun, jamuns, jamun fruit, java plum
+  accept-te: నేరేడు, నేరేడు పండ్లు, నేరేడు పండు, neredu, jamun
+  accept-hi: जामुन, jamun
+ASK mc-where [story-ask]
+  en: Where did the monkey say he kept his heart?
+  te: తన గుండె ఎక్కడ ఉందని కోతి చెప్పింది?
+  hi: बंदर ने अपना दिल कहाँ रखा होने की बात कही?
+  answer: tree
+  accept-en: tree, in the tree, on the tree, jamun tree
+  accept-te: చెట్టు, చెట్టు మీద, చెట్టు పైన, chettu
+  accept-hi: पेड़, पेड़ पर, ped, pedh
+ASK mc-why [story-why]
+  en: How did the monkey save himself? Why was that a clever idea?
+  te: కోతి తనని తాను ఎలా కాపాడుకుంది? అది ఎందుకు తెలివైన ఉపాయం?
+  hi: बंदर ने खुद को कैसे बचाया? वह उपाय चतुर क्यों था?
+  ideas: he stayed calm and did not cry; he thought fast; he said his heart was in the tree; that made the crocodile take him back to land; monkeys can climb, so the tree was safe; crying would not help in the river
+CHILD-ASKS mc-ca-heart
+  q-en: Can you really keep your heart in a tree?
+  q-te: నిజంగా గుండెని చెట్టు మీద పెట్టుకోవచ్చా?
+  q-hi: क्या सच में दिल पेड़ पर रख सकते हैं?
+  a-en: Not at all! Your heart is always inside you, going thump-thump. Put your hand on your chest and feel it! The monkey only said that to get back to his tree.
+  a-te: అస్సలు కాదు! మన గుండె ఎప్పుడూ మన లోపలే ఉంటుంది, డుబ్ డుబ్ అని కొట్టుకుంటుంది. నీ ఛాతీ మీద చెయ్యి పెట్టి చూడు! కోతి తన చెట్టుకి తిరిగి వెళ్ళడానికి అలా చెప్పింది, అంతే.
+  a-hi: बिल्कुल नहीं! दिल तो हमेशा हमारे अंदर रहता है, धक-धक करता है। अपने सीने पर हाथ रखकर देखो! बंदर ने तो बस अपने पेड़ तक लौटने के लिए ऐसा कहा।
+CHILD-ASKS mc-ca-swim
+  q-en: Why didn't the monkey just swim home?
+  q-te: కోతి ఈదుకుంటూ ఇంటికి ఎందుకు వెళ్ళలేదు?
+  q-hi: बंदर तैरकर घर क्यों नहीं चला गया?
+  a-en: Monkeys are super climbers, but a deep, wide river is very hard for them. So the monkey used his brain instead of his arms!
+  a-te: కోతులు చెట్లు బాగా ఎక్కుతాయి, కానీ లోతైన, వెడల్పాటి నదిలో ఈదడం వాటికి చాలా కష్టం. అందుకే కోతి చేతులు కాదు, బుర్ర వాడింది!
+  a-hi: बंदर पेड़ पर चढ़ने में उस्ताद होते हैं, पर गहरी, चौड़ी नदी में तैरना उनके लिए बहुत मुश्किल है। इसलिए बंदर ने हाथ-पैर नहीं, दिमाग़ चलाया!
+CHILD-ASKS mc-ca-croc
+  q-en: Is the crocodile bad?
+  q-te: మొసలి చెడ్డదా?
+  q-hi: क्या मगरमच्छ बुरा है?
+  a-en: The crocodile made an unkind choice because his wife asked him. Tricking a friend is not nice, and that is how he lost a good friend. The monkey stayed safe.
+  a-te: భార్య అడిగిందని మొసలి ఒక మంచి కాని పని చేసింది. స్నేహితుణ్ణి మోసం చేయడం బాగుండదు. అందుకే దానికి ఒక మంచి స్నేహితుడు దూరమయ్యాడు. కోతి మాత్రం భద్రంగా ఉంది.
+  a-hi: पत्नी के कहने पर मगरमच्छ ने एक अच्छा काम नहीं किया। दोस्त को धोखा देना अच्छी बात नहीं है, इसीलिए उसने एक अच्छा दोस्त खो दिया। बंदर तो सुरक्षित रहा।
+CHILD-ASKS mc-ca-jamun
+  q-en: What is a jamun?
+  q-te: నేరేడు పండు అంటే ఏంటి?
+  q-hi: जामुन क्या होता है?
+  a-en: A small purple-black fruit, sweet and a little sour. It makes your tongue purple! Jamun trees grow all over India, and the fruit comes in the rainy season.
+  a-te: చిన్న, ఊదా-నలుపు రంగు పండు. తియ్యగా, కొంచెం వగరుగా ఉంటుంది. తింటే నాలుక ఊదా రంగు అవుతుంది! నేరేడు చెట్లు మన దేశమంతా ఉంటాయి, వానాకాలంలో పండ్లు వస్తాయి.
+  a-hi: एक छोटा, बैंगनी-काला फल, मीठा और थोड़ा कसैला। खाओ तो जीभ बैंगनी हो जाती है! जामुन के पेड़ पूरे भारत में होते हैं, और बारिश के मौसम में फल आते हैं।
+CHILD-ASKS mc-ca-friends
+  q-en: Did they become friends again?
+  q-te: అవి మళ్ళీ స్నేహితులు అయ్యాయా?
+  q-hi: क्या वे फिर से दोस्त बन गए?
+  a-en: The story does not say. The monkey stayed safe in his tree. Maybe one day the crocodile came and said sorry. What do you think?
+  a-te: కథలో అది చెప్పలేదు. కోతి తన చెట్టు మీద భద్రంగా ఉంది. ఏమో, ఒక రోజు మొసలి వచ్చి సారీ చెప్పిందేమో. నువ్వేమనుకుంటున్నావు?
+  a-hi: कहानी में यह नहीं बताया। बंदर अपने पेड़ पर सुरक्षित रहा। शायद किसी दिन मगरमच्छ ने आकर माफ़ी माँगी हो। तुम्हें क्या लगता है?
+CONTEXT: A monkey lives in a jamun (rose-apple / java plum) tree by a river and makes friends with a crocodile, sharing fruit. The crocodile's greedy wife wants the monkey's heart, so the crocodile invites the monkey home on his back and tells him the truth in mid-river. The monkey stays calm and says he left his heart in the tree; the crocodile brings him back, the monkey climbs to safety and ends the friendship. Characters: the monkey (calm, quick), the crocodile (weak, easily led), the crocodile's wife (greedy, offstage). Value: quick thinking; stay calm in trouble; a true friend does not trick a friend. Words to use: calm, think fast, clever idea, true friend, jamun. Avoid: any talk of eating the monkey or of hearts being cut out; do not call the crocodile's wife evil; never say the crocodile is "stupid". changed: the wife's wish is told only as "she wants his heart" with no eating; the ending is a calm goodbye rather than a scolding.
+
+== STORY: talkative-tortoise ==
+TITLE-EN: The Talkative Tortoise
+TITLE-TE: మాటల తాబేలు
+TITLE-HI: बातूनी कछुआ
+AGES: 4-7
+VALUE: think before you speak; sometimes it is best to wait and stay quiet
+SOURCE: Panchatantra, Book 1 (Mitrabheda)
+PAGE 01
+  image: talkative-tortoise-p01
+  en: In a lake lived a tortoise who loved to talk. He talked and talked all day! His best friends were two kind swans.
+  te: ఒక చెరువులో ఒక తాబేలు ఉండేది. దానికి మాట్లాడడం అంటే చాలా ఇష్టం. రోజంతా మాట్లాడుతూనే ఉండేది! దానికి రెండు మంచి హంసలు ప్రాణ స్నేహితులు.
+  hi: एक तालाब में एक कछुआ रहता था। उसे बातें करना बहुत पसंद था, दिन भर बोलता ही रहता! दो प्यारे हंस उसके पक्के दोस्त थे।
+PAGE 02
+  image: talkative-tortoise-p02
+  en: Then no rain came for a long time. The lake became smaller and smaller, and the mud cracked in the sun. "We must go to a big lake far away," said the swans.
+  te: చాలా రోజులు వాన పడలేదు. చెరువు ఎండిపోతూ చిన్నదైపోయింది, బురద ఎండకి పగుళ్ళు పడ్డాయి. "దూరంగా ఉన్న పెద్ద చెరువుకి వెళ్ళాలి," అన్నాయి హంసలు.
+  hi: फिर बहुत दिनों तक बारिश नहीं हुई। तालाब सूखकर छोटा होता गया और धूप में कीचड़ में दरारें पड़ गईं। हंस बोले, "हमें दूर वाले बड़े तालाब में जाना होगा।"
+PAGE 03
+  image: talkative-tortoise-p03
+  en: "But I can't fly!" said the tortoise sadly. The swans had an idea. "Hold this stick tight in your mouth. We will hold the two ends and fly."
+  te: "కానీ నాకు ఎగరడం రాదు కదా!" అని తాబేలు బాధపడింది. హంసలకు ఒక ఉపాయం తట్టింది. "ఈ కర్రని నోటితో గట్టిగా పట్టుకో. మేమిద్దరం రెండు చివర్లు పట్టుకుని ఎగురుతాం."
+  hi: "पर मुझे तो उड़ना नहीं आता!" कछुआ उदास होकर बोला। हंसों को एक उपाय सूझा। "यह लकड़ी अपने मुँह से कसकर पकड़ लो। हम दोनों इसके दोनों सिरे पकड़कर उड़ेंगे।"
+PAGE 04
+  image: talkative-tortoise-p04
+  en: "But remember," said the swans, "do not open your mouth. Not even one word!" "Okay, okay!" said the tortoise.
+  te: "కానీ గుర్తుంచుకో," అన్నాయి హంసలు, "నోరు అస్సలు తెరవకూడదు. ఒక్క మాట కూడా మాట్లాడకూడదు!" "సరే, సరే!" అంది తాబేలు.
+  hi: "पर याद रखना," हंसों ने कहा, "मुँह बिल्कुल मत खोलना। एक शब्द भी नहीं!" "ठीक है, ठीक है!" कछुए ने कहा।
+PAGE 05
+  image: talkative-tortoise-p05
+  en: Up, up they flew, over fields and over a village! Children below shouted, "Look! A flying tortoise! How funny!"
+  te: పైకి, ఇంకా పైకి ఎగిరాయి! పొలాల మీదుగా, ఒక ఊరి మీదుగా. కింద పిల్లలు అరిచారు: "చూడండి! ఎగిరే తాబేలు! భలే తమాషాగా ఉంది!"
+  hi: ऊपर, और ऊपर वे उड़ चले, खेतों के ऊपर से, एक गाँव के ऊपर से! नीचे बच्चे चिल्लाए, "देखो! उड़ने वाला कछुआ! कितना मज़ेदार!"
+ASK tt-choice [story-choice]
+  en: The children are laughing and shouting. What should the tortoise do: stay quiet, or answer them?
+  te: పిల్లలు నవ్వుతూ అరుస్తున్నారు. ఇప్పుడు తాబేలు ఏం చేయాలి? మౌనంగా ఉండాలా, లేక వాళ్ళకి జవాబు చెప్పాలా?
+  hi: बच्चे हँस रहे हैं और चिल्ला रहे हैं। अब कछुआ क्या करे? चुप रहे, या उन्हें जवाब दे?
+  options: quiet, answer
+PAGE 06
+  image: talkative-tortoise-p06
+  en: The tortoise just had to answer. He opened his mouth: "What's so funny?" And down he fell, down, down!
+  te: తాబేలు జవాబు చెప్పకుండా ఉండలేకపోయింది. "ఏంటి అంత నవ్వు?" అంటూ నోరు తెరిచింది. అంతే, కిందకి, కిందకి జారి పడిపోయింది!
+  hi: कछुए से रहा नहीं गया। उसने मुँह खोला, "इसमें हँसने की क्या बात है?" और वह नीचे, नीचे गिरता चला गया!
+PAGE 07
+  image: talkative-tortoise-p07
+  en: Splash! He landed in a little pond. He was not hurt, but he was very surprised. The swans flew down to their friend.
+  te: చప్! అది ఒక చిన్న కుంటలో పడింది. దెబ్బ ఏమీ తగల్లేదు, కానీ బాగా ఆశ్చర్యపోయింది. హంసలు స్నేహితుడి దగ్గరకు కిందకు దిగి వచ్చాయి.
+  hi: छपाक! वह एक छोटे-से तालाब में गिरा। चोट नहीं लगी, पर वह बहुत हैरान था। हंस अपने दोस्त के पास नीचे उतर आए।
+PAGE 08
+  image: talkative-tortoise-p08
+  en: "Next time I will think first, then speak," said the tortoise. They flew again, and this time he did not say one word, all the way to the big lake!
+  te: "ఇక నుంచి ముందు ఆలోచిస్తాను, తర్వాతే మాట్లాడతాను," అంది తాబేలు. మళ్ళీ ఎగిరారు. ఈసారి పెద్ద చెరువు చేరే వరకు అది ఒక్క మాట కూడా మాట్లాడలేదు!
+  hi: "अब से पहले सोचूँगा, फिर बोलूँगा," कछुए ने कहा। वे फिर से उड़े। इस बार बड़े तालाब तक पहुँचने तक उसने एक शब्द भी नहीं बोला!
+ASK tt-stick [story-ask]
+  en: What did the tortoise hold in his mouth?
+  te: తాబేలు నోటితో ఏం పట్టుకుంది?
+  hi: कछुए ने मुँह में क्या पकड़ा था?
+  answer: stick
+  accept-en: stick, a stick, stick of wood, wood
+  accept-te: కర్ర, కట్టె, పుల్ల, karra, stick
+  accept-hi: लकड़ी, डंडा, छड़ी, lakdi, danda, stick
+ASK tt-who [story-ask]
+  en: Who carried the tortoise up into the sky?
+  te: తాబేలుని ఆకాశంలోకి ఎవరు తీసుకెళ్ళారు?
+  hi: कछुए को आसमान में कौन ले गया?
+  answer: swans
+  accept-en: swans, swan, the swans, birds, geese
+  accept-te: హంసలు, హంస, పక్షులు, hamsalu, swans
+  accept-hi: हंस, हंसों, पक्षी, चिड़िया, hans, swans
+ASK tt-why [story-why]
+  en: Why did the tortoise fall? What could he have done instead?
+  te: తాబేలు ఎందుకు కింద పడింది? దానికి బదులు అది ఏం చేసి ఉండొచ్చు?
+  hi: कछुआ क्यों गिरा? उसकी जगह वह और क्या कर सकता था?
+  ideas: he opened his mouth to talk; he forgot what the swans said; he could stay quiet; he could answer later after landing; he could just smile; he could wave a foot; not every question needs an answer right away
+CHILD-ASKS tt-ca-hurt
+  q-en: Did the tortoise get hurt?
+  q-te: తాబేలుకి దెబ్బ తగిలిందా?
+  q-hi: क्या कछुए को चोट लगी?
+  a-en: No, he landed softly in a little pond. And a tortoise has a strong hard shell, like a helmet. He was just very surprised!
+  a-te: లేదు, అది మెల్లగా ఒక చిన్న కుంటలో పడింది. పైగా తాబేలుకి హెల్మెట్ లాగా గట్టి డిప్ప ఉంటుంది. అది కేవలం ఆశ్చర్యపోయింది, అంతే!
+  a-hi: नहीं, वह आराम से एक छोटे तालाब में गिरा। और कछुए की पीठ पर हेलमेट जैसा मज़बूत, कड़ा खोल होता है। वह बस बहुत हैरान हुआ!
+CHILD-ASKS tt-ca-talk
+  q-en: Is talking bad?
+  q-te: మాట్లాడడం చెడ్డ పనా?
+  q-hi: क्या बातें करना बुरा है?
+  a-en: Talking is lovely! We love to hear you talk. We just choose the right time, like not talking with food in our mouth, or when holding a stick up in the sky!
+  a-te: మాట్లాడడం చాలా మంచిది! నువ్వు మాట్లాడుతుంటే మాకు ఎంతో ఇష్టం. సరైన సమయం చూసుకుంటే చాలు. నోట్లో అన్నం ఉన్నప్పుడు, ఆకాశంలో కర్ర పట్టుకున్నప్పుడు మాత్రం కాదు!
+  a-hi: बातें करना तो बहुत अच्छा है! तुम्हारी बातें सुनना हमें बहुत पसंद है। बस सही समय देखना होता है, जैसे मुँह में खाना हो तब नहीं, या आसमान में लकड़ी पकड़े हों तब नहीं!
+CHILD-ASKS tt-ca-laugh
+  q-en: Why were the children laughing?
+  q-te: పిల్లలు ఎందుకు నవ్వారు?
+  q-hi: बच्चे क्यों हँस रहे थे?
+  a-en: They had never seen a tortoise fly before! It looked so surprising and funny. They were happy and excited.
+  a-te: వాళ్ళు ఇంతకు ముందు ఎప్పుడూ ఎగిరే తాబేలుని చూడలేదు! అది చాలా వింతగా, తమాషాగా అనిపించింది. వాళ్ళు సంతోషంతో అరిచారు.
+  a-hi: उन्होंने पहले कभी कछुए को उड़ते नहीं देखा था! यह बहुत अनोखा और मज़ेदार लगा। वे खुशी और जोश में चिल्ला रहे थे।
+CHILD-ASKS tt-ca-fly
+  q-en: Can tortoises really fly?
+  q-te: తాబేళ్ళు నిజంగా ఎగురుతాయా?
+  q-hi: क्या कछुए सच में उड़ सकते हैं?
+  a-en: Only in stories! Real tortoises walk slowly on land, and turtles swim in water. They have no wings.
+  a-te: కథల్లో మాత్రమే! నిజమైన తాబేళ్ళు నేల మీద మెల్లగా నడుస్తాయి, నీళ్ళలో ఈదుతాయి. వాటికి రెక్కలు ఉండవు.
+  a-hi: सिर्फ़ कहानियों में! असली कछुए ज़मीन पर धीरे-धीरे चलते हैं और पानी में तैरते हैं। उनके पंख नहीं होते।
+CONTEXT: In a drought, two swans (geese in some tellings) offer to carry their tortoise friend (Kambugriva) to a bigger lake: he bites the middle of a stick and they hold the ends, on the strict condition that he does not speak. Over a village, people below shout and laugh; the tortoise cannot resist answering, opens his mouth and falls. Value: think before you speak; listen to friends' advice; not every remark needs an answer. Words to use: think first, quiet, wait, remember, friends' advice. Avoid: calling the tortoise "stupid" or a "chatterbox" as an insult; never suggest the child talks too much. changed: in the traditional story the tortoise falls to his death (and in some versions the villagers take him to eat). Here he lands safely in a pond, unhurt, learns, and the swans carry him again; this time he stays quiet and reaches the big lake.
+
+== STORY: blue-jackal ==
+TITLE-EN: The Blue Jackal
+TITLE-TE: నీలి నక్క
+TITLE-HI: नीला सियार
+AGES: 4-7
+VALUE: be yourself; you do not need to pretend to be someone else
+SOURCE: Panchatantra, Book 1 (Mitrabheda)
+PAGE 01
+  image: blue-jackal-p01
+  en: A hungry jackal went near a town looking for food. The town dogs barked, "Woof! Woof!" and chased him.
+  te: ఆకలిగా ఉన్న ఒక నక్క తిండి కోసం ఒక ఊరి దగ్గరకు వెళ్ళింది. ఊర కుక్కలు "భౌ భౌ!" అని మొరుగుతూ దాని వెంట పడ్డాయి.
+  hi: एक भूखा सियार खाना ढूँढते-ढूँढते शहर के पास पहुँचा। शहर के कुत्ते "भौं भौं!" करते हुए उसके पीछे दौड़े।
+PAGE 02
+  image: blue-jackal-p02
+  en: The jackal ran and ran, and jumped into a big tub at a dyer's house. It was full of blue colour! Splash!
+  te: నక్క పరిగెత్తి పరిగెత్తి, బట్టలకు రంగులు వేసే ఒకాయన ఇంట్లో పెద్ద తొట్టిలోకి దూకింది. ఆ తొట్టి నిండా నీలి రంగు! చప్!
+  hi: सियार भागता रहा, भागता रहा, और कपड़े रँगने वाले के घर एक बड़े टब में कूद गया। उसमें नीला रंग भरा था! छपाक!
+PAGE 03
+  image: blue-jackal-p03
+  en: When he came out, he was blue from nose to tail! The dogs got confused and went away.
+  te: బయటికి వచ్చేసరికి అది ముక్కు నుంచి తోక దాకా నీలంగా మారిపోయింది! కుక్కలు అయోమయంలో పడి వెళ్ళిపోయాయి.
+  hi: जब वह बाहर निकला, तो नाक से पूँछ तक नीला हो चुका था! कुत्ते उलझन में पड़ गए और चले गए।
+PAGE 04
+  image: blue-jackal-p04
+  en: Back in the forest, the animals had never seen a blue animal. "Who are you?" asked the lion, the tiger and the elephant.
+  te: అడవిలో జంతువులు ఎప్పుడూ నీలి రంగు జంతువుని చూడలేదు. "నువ్వు ఎవరు?" అని సింహం, పులి, ఏనుగు అడిగాయి.
+  hi: जंगल के जानवरों ने कभी नीला जानवर नहीं देखा था। शेर, बाघ और हाथी ने पूछा, "तुम कौन हो?"
+PAGE 05
+  image: blue-jackal-p05
+  en: The jackal puffed up his chest. "I am a special king, sent from the sky! You must all obey me." The animals believed him and bowed.
+  te: నక్క గొప్పగా ఛాతీ ఉబ్బించింది. "నేను ఆకాశం నుంచి వచ్చిన ప్రత్యేకమైన రాజుని! మీరంతా నా మాట వినాలి." జంతువులు నమ్మి తల వంచాయి.
+  hi: सियार अकड़कर बोला, "मैं आसमान से भेजा गया खास राजा हूँ! तुम सब मेरी बात मानोगे।" जानवरों ने यकीन कर लिया और सिर झुकाया।
+PAGE 06
+  image: blue-jackal-p06
+  en: He sat on a throne of leaves and pretended all day. But he was not happy inside. He always had to hide who he really was, even his own howl.
+  te: ఆకుల సింహాసనం మీద కూర్చుని రోజంతా నటించేది. కానీ దాని మనసులో సంతోషం లేదు. తను నిజంగా ఎవరో ఎప్పుడూ దాచిపెట్టాల్సి వచ్చేది, తన ఊళని కూడా.
+  hi: वह पत्तों के सिंहासन पर बैठकर दिन भर नाटक करता। पर अंदर से वह खुश नहीं था। उसे हमेशा छिपाना पड़ता था कि वह असल में कौन है, अपनी हुआँ-हुआँ भी।
+ASK bj-choice [story-choice]
+  en: The blue jackal is tired of pretending. What should he do: keep pretending to be a king, or tell everyone the truth?
+  te: నీలి నక్కకి నటించి నటించి అలసట వచ్చింది. అది ఏం చేయాలి? రాజులాగా నటిస్తూనే ఉండాలా, లేక అందరికీ నిజం చెప్పేయాలా?
+  hi: नीला सियार नाटक करते-करते थक गया है। अब वह क्या करे? राजा होने का नाटक करता रहे, या सबको सच बता दे?
+  options: pretend, truth
+PAGE 07
+  image: blue-jackal-p07
+  en: One night, far away, the jackals began to howl: "Hoo-oo-oo!" The blue jackal could not stop himself. He lifted his nose and howled too!
+  te: ఒక రాత్రి దూరంగా నక్కలన్నీ "ఊ... ఊ... ఊ!" అని ఊళ పెట్టాయి. నీలి నక్క ఆపుకోలేకపోయింది. ముక్కు పైకెత్తి అది కూడా ఊళ పెట్టింది!
+  hi: एक रात दूर कहीं सियार "हुआँ... हुआँ!" करने लगे। नीला सियार खुद को रोक नहीं पाया। उसने भी नाक ऊपर उठाई और "हुआँ... हुआँ!" किया!
+PAGE 08
+  image: blue-jackal-p08
+  en: "He is just a jackal with blue paint!" the animals laughed. The jackal ran home to his jackal family and washed the blue away in the river.
+  te: "ఇది నీలి రంగు పూసుకున్న మామూలు నక్కే!" అని జంతువులు నవ్వాయి. నక్క పరిగెత్తి తన నక్కల కుటుంబం దగ్గరకు వెళ్ళిపోయింది. నదిలో నీలి రంగు కడిగేసుకుంది.
+  hi: "अरे, यह तो नीले रंग में रँगा सियार है!" जानवर हँस पड़े। सियार भागकर अपने सियार परिवार के पास चला गया और नदी में नीला रंग धो डाला।
+PAGE 09
+  image: blue-jackal-p09
+  en: He felt light and happy again. "Being me is the best!" said the jackal. And he never pretended again.
+  te: దానికి మళ్ళీ తేలికగా, సంతోషంగా అనిపించింది. "నేను నేనుగా ఉండడమే అన్నిటికంటే బాగుంది!" అనుకుంది నక్క. ఆ తర్వాత ఎప్పుడూ నటించలేదు.
+  hi: उसे फिर से हल्का और खुश महसूस हुआ। "मैं जैसा हूँ, वैसा ही सबसे अच्छा!" सियार ने कहा। और उसने फिर कभी नाटक नहीं किया।
+ASK bj-colour [story-ask]
+  en: What colour did the jackal become?
+  te: నక్క ఏ రంగులోకి మారింది?
+  hi: सियार किस रंग का हो गया?
+  answer: blue
+  accept-en: blue
+  accept-te: నీలం, నీలి, నీలి రంగు, neelam, blue
+  accept-hi: नीला, नीले, नीला रंग, neela, blue
+ASK bj-howl [story-ask]
+  en: At night the jackal made a sound that showed who he really was. What sound did he make?
+  te: రాత్రి నక్క ఒక శబ్దం చేసింది, దాంతో అది ఎవరో అందరికీ తెలిసిపోయింది. ఏ శబ్దం చేసింది?
+  hi: रात को सियार ने एक आवाज़ निकाली, जिससे सबको पता चल गया कि वह असल में कौन है। कौन-सी आवाज़ निकाली?
+  answer: howl
+  accept-en: howl, howled, hoo, hooo, auooo
+  accept-te: ఊళ, ఊళ పెట్టింది, ఊ, ఊ ఊ, oola, howl
+  accept-hi: हुआँ, हुआँ हुआँ, हुआ, howl, hua
+ASK bj-why [story-why]
+  en: The jackal was a king. So why was he not happy?
+  te: నక్క రాజు అయిపోయింది కదా. మరి అది ఎందుకు సంతోషంగా లేదు?
+  hi: सियार तो राजा बन गया था। फिर भी वह खुश क्यों नहीं था?
+  ideas: he had to pretend all the time; he was worried they would find out; he missed his jackal family; he could not howl or be himself; hiding the truth feels heavy
+CHILD-ASKS bj-ca-dyer
+  q-en: What is a dyer?
+  q-te: రంగులు వేసే ఆయన అంటే ఎవరు?
+  q-hi: कपड़े रँगने वाला कौन होता है?
+  a-en: A dyer colours cloth. He dips white cloth into big tubs of colour and makes it red, yellow or blue, for saris and dupattas.
+  a-te: బట్టలకు రంగులు అద్దే మనిషి. తెల్లటి బట్టని పెద్ద రంగు తొట్టెల్లో ముంచి ఎరుపు, పసుపు, నీలం రంగుల చీరలు, దుపట్టాలు తయారు చేస్తాడు.
+  a-hi: रंगरेज़ कपड़े रँगता है। वह सफ़ेद कपड़े को रंग के बड़े टबों में डुबोकर लाल, पीला या नीला बना देता है, साड़ियों और दुपट्टों के लिए।
+CHILD-ASKS bj-ca-jackal
+  q-en: Are jackals real?
+  q-te: నక్కలు నిజంగా ఉంటాయా?
+  q-hi: क्या सियार सच में होते हैं?
+  a-en: Yes! A jackal looks like a small wild dog with a bushy tail. Jackals live in Indian fields and forests, and at night they call to each other: hoo-oo-oo!
+  a-te: ఉంటాయి! నక్క కుచ్చు తోక ఉన్న చిన్న అడవి కుక్కలా ఉంటుంది. మన దేశంలో పొలాల్లో, అడవుల్లో ఉంటాయి. రాత్రి పూట "ఊ... ఊ..." అని ఒకదాన్నొకటి పిలుచుకుంటాయి!
+  a-hi: हाँ! सियार झबरी पूँछ वाले छोटे जंगली कुत्ते जैसा दिखता है। सियार भारत के खेतों और जंगलों में रहते हैं, और रात को एक-दूसरे को "हुआँ... हुआँ!" करके बुलाते हैं।
+CHILD-ASKS bj-ca-pretend
+  q-en: Why did the jackal pretend?
+  q-te: నక్క ఎందుకు నటించింది?
+  q-hi: सियार ने नाटक क्यों किया?
+  a-en: He wanted to feel big and important. But he did not need to pretend. You are special just as you are, and so was the jackal.
+  a-te: తను గొప్పవాడిలా, ముఖ్యమైనవాడిలా అనిపించాలని. కానీ నటించాల్సిన అవసరమే లేదు. నువ్వు నువ్వుగానే ప్రత్యేకం, ఆ నక్క కూడా అంతే.
+  a-hi: वह खुद को बड़ा और ख़ास महसूस करना चाहता था। पर नाटक करने की ज़रूरत ही नहीं थी। तुम अपने आप में ख़ास हो, और वह सियार भी अपने आप में ख़ास था।
+CHILD-ASKS bj-ca-angry
+  q-en: Were the other animals angry with him?
+  q-te: మిగతా జంతువులకి దాని మీద కోపం వచ్చిందా?
+  q-hi: क्या बाकी जानवर उससे नाराज़ हुए?
+  a-en: They were surprised, and they laughed. The jackal went back to his family, where he could be himself. That made him much happier than being a pretend king.
+  a-te: అవి ఆశ్చర్యపోయి నవ్వాయి. నక్క తన కుటుంబం దగ్గరకు వెళ్ళిపోయింది, అక్కడ అది తనలాగే ఉండొచ్చు. నకిలీ రాజుగా ఉండడం కంటే అదే దానికి ఎక్కువ సంతోషం.
+  a-hi: वे हैरान हुए और हँस पड़े। सियार अपने परिवार के पास लौट गया, जहाँ वह जैसा है वैसा रह सकता था। नकली राजा बनने से उसे यह कहीं ज़्यादा अच्छा लगा।
+CONTEXT: A jackal (Chandarava in some tellings) is chased by town dogs and falls into a dyer's vat of indigo. Coming out blue, he tells the forest animals he is a king sent from the sky, and they obey him. One night he hears jackals howling and cannot help howling too, and everyone sees he is only a jackal. Value: be yourself; pretending is tiring and does not bring happiness; you are special as you are. Words to use: pretend, be yourself, the truth, special, family. Avoid: mocking the jackal; suggesting it is bad to look different; the word "fool". changed: in the traditional story the jackal also drives away his own kin while king, and when found out he is killed by the other animals (a tiger or lion). Here the animals only laugh, he goes home to his family, washes off the blue and is happier being himself.
+
+== STORY: lion-and-hare ==
+TITLE-EN: The Lion and the Clever Hare
+TITLE-TE: సింహం, తెలివైన కుందేలు
+TITLE-HI: शेर और चतुर खरगोश
+AGES: 4-7
+VALUE: being small is fine when you think clearly; a clever idea can beat big strength
+SOURCE: Panchatantra, Book 1 (Mitrabheda)
+PAGE 01
+  image: lion-and-hare-p01
+  en: In a forest lived a big, bossy lion. Every day he roared and chased the animals. Nobody could play or rest.
+  te: ఒక అడవిలో పెద్ద, పొగరుబోతు సింహం ఉండేది. రోజూ గర్జిస్తూ జంతువుల వెంట పడేది. ఎవరూ ఆడుకోలేకపోయారు, విశ్రాంతి తీసుకోలేకపోయారు.
+  hi: एक जंगल में एक बड़ा, रौब जमाने वाला शेर रहता था। वह रोज़ दहाड़ता और जानवरों के पीछे भागता। कोई न खेल पाता, न आराम कर पाता।
+PAGE 02
+  image: lion-and-hare-p02
+  en: The animals said, "King Lion, please stop chasing us. Every day one of us will bring you a big basket of food." The lion agreed.
+  te: జంతువులన్నీ కలిసి అన్నాయి: "సింహరాజా, మా వెంట పడొద్దు. రోజూ మాలో ఒకరు నీకు పెద్ద బుట్ట నిండా ఆహారం తెస్తాం." సింహం ఒప్పుకుంది.
+  hi: जानवरों ने कहा, "शेर राजा, हमारे पीछे भागना बंद करो। हर दिन हम में से कोई एक तुम्हारे लिए खाने की बड़ी टोकरी लाएगा।" शेर मान गया।
+PAGE 03
+  image: lion-and-hare-p03
+  en: One day it was the little hare's turn. He walked very slowly and thought, "How can I make this bossy lion go away for ever?"
+  te: ఒక రోజు చిన్న కుందేలు వంతు వచ్చింది. అది మెల్లమెల్లగా నడుస్తూ ఆలోచించింది: "ఈ పొగరుబోతు సింహాన్ని శాశ్వతంగా ఎలా పంపించేయాలి?"
+  hi: एक दिन छोटे खरगोश की बारी आई। वह बहुत धीरे-धीरे चला और सोचता रहा, "इस रौबीले शेर को हमेशा के लिए कैसे भगाऊँ?"
+ASK lh-choice [story-choice]
+  en: The lion is big and the hare is small. What should the hare do: run away from the forest, or think of a clever plan?
+  te: సింహం పెద్దది, కుందేలు చిన్నది. కుందేలు ఏం చేయాలి? అడవి వదిలి పారిపోవాలా, లేక తెలివైన ఉపాయం ఆలోచించాలా?
+  hi: शेर बड़ा है और खरगोश छोटा। खरगोश क्या करे? जंगल छोड़कर भाग जाए, या कोई चतुर उपाय सोचे?
+  options: run, plan
+PAGE 04
+  image: lion-and-hare-p04
+  en: He reached the lion very late, with no basket. "Why are you so late?" roared the lion. "Where is my food?"
+  te: అది చాలా ఆలస్యంగా, ఖాళీ చేతులతో సింహం దగ్గరకు చేరింది. "ఎందుకు ఇంత ఆలస్యం? నా ఆహారం ఏది?" అని సింహం గర్జించింది.
+  hi: वह बहुत देर से, खाली हाथ शेर के पास पहुँचा। शेर दहाड़ा, "इतनी देर क्यों? मेरा खाना कहाँ है?"
+PAGE 05
+  image: lion-and-hare-p05
+  en: "Sorry, King," said the hare. "Another lion took the basket. He says HE is the king of this forest!"
+  te: "క్షమించు రాజా," అంది కుందేలు. "ఇంకో సింహం బుట్ట లాక్కుంది. ఈ అడవికి రాజు తనే అంటోంది!"
+  hi: "माफ़ करना राजा," खरगोश बोला। "एक दूसरे शेर ने टोकरी छीन ली। वह कहता है कि इस जंगल का राजा वही है!"
+PAGE 06
+  image: lion-and-hare-p06
+  en: "Show me this other lion!" roared the lion. The hare took him to an old, deep well. "He lives down there."
+  te: "ఆ ఇంకో సింహాన్ని నాకు చూపించు!" అని సింహం గర్జించింది. కుందేలు దాన్ని ఒక పాత, లోతైన బావి దగ్గరకు తీసుకెళ్ళింది. "అది ఇందులోనే ఉంటుంది."
+  hi: "दिखाओ मुझे वह दूसरा शेर!" शेर दहाड़ा। खरगोश उसे एक पुराने, गहरे कुएँ के पास ले गया। "वह इसी में रहता है।"
+PAGE 07
+  image: lion-and-hare-p07
+  en: The lion looked down into the water. A lion was looking back at him! It was only his own reflection. He roared, and the well roared back: "Grrr!"
+  te: సింహం బావిలో నీళ్ళలోకి తొంగి చూసింది. అక్కడ ఒక సింహం దాన్నే చూస్తోంది! అది తన ప్రతిబింబమే. సింహం గర్జించింది, బావిలో నుంచి కూడా "గర్ర్!" అని తిరిగి వినిపించింది.
+  hi: शेर ने कुएँ के पानी में झाँका। वहाँ एक शेर उसे देख रहा था! वह तो उसकी अपनी परछाईं थी। शेर दहाड़ा, और कुएँ से भी आवाज़ गूँजी, "गर्रर्र!"
+PAGE 08
+  image: lion-and-hare-p08
+  en: The angry lion jumped in to fight. Splash! The water carried him off, and he swam far, far away to another land. He never came back.
+  te: కోపంతో సింహం పోట్లాడడానికి బావిలోకి దూకింది. చప్! నీళ్ళ ప్రవాహం దాన్ని తీసుకుపోయింది. అది ఈదుకుంటూ చాలా చాలా దూరం వెళ్ళిపోయింది. మళ్ళీ ఎప్పుడూ తిరిగి రాలేదు.
+  hi: गुस्से में शेर लड़ने के लिए कुएँ में कूद गया। छपाक! पानी की धारा उसे बहा ले गई, और वह तैरता हुआ बहुत दूर किसी और जगह चला गया। फिर कभी वापस नहीं आया।
+PAGE 09
+  image: lion-and-hare-p09
+  en: All the animals cheered for the little hare. "You are small, but your idea was big!" Now everyone could play and rest again.
+  te: జంతువులన్నీ చిన్న కుందేలుకి జేజేలు కొట్టాయి. "నువ్వు చిన్నగా ఉన్నా, నీ ఆలోచన చాలా పెద్దది!" ఇప్పుడు అందరూ మళ్ళీ హాయిగా ఆడుకున్నారు.
+  hi: सब जानवरों ने छोटे खरगोश के लिए तालियाँ बजाईं। "तुम छोटे हो, पर तुम्हारा उपाय बहुत बड़ा था!" अब सब फिर से खेल और आराम कर सकते थे।
+ASK lh-where [story-ask]
+  en: Where did the hare take the lion?
+  te: కుందేలు సింహాన్ని ఎక్కడికి తీసుకెళ్ళింది?
+  hi: खरगोश शेर को कहाँ ले गया?
+  answer: well
+  accept-en: well, a well, the well, deep well, old well
+  accept-te: బావి, బావి దగ్గరకు, baavi, bavi, well
+  accept-hi: कुआँ, कुएँ, कुएँ पर, kuan, kuaan, well
+ASK lh-saw [story-ask]
+  en: What did the lion see in the water?
+  te: సింహం నీళ్ళలో ఏం చూసింది?
+  hi: शेर ने पानी में क्या देखा?
+  answer: himself
+  accept-en: himself, his reflection, reflection, his face, a lion, lion, another lion
+  accept-te: తన ప్రతిబింబం, ప్రతిబింబం, తనని, తన ముఖం, సింహం, ఇంకో సింహం, simham
+  accept-hi: अपनी परछाईं, परछाईं, परछाई, खुद को, अपना चेहरा, शेर, दूसरा शेर, sher
+ASK lh-why [story-why]
+  en: The hare was small. How did he win? What else could the hare have done?
+  te: కుందేలు చిన్నది కదా. అయినా ఎలా గెలిచింది? కుందేలు ఇంకా ఏం చేసి ఉండొచ్చు?
+  hi: खरगोश तो छोटा था। फिर भी वह कैसे जीता? खरगोश और क्या कर सकता था?
+  ideas: he used his brain, not his strength; he made the lion think there was another lion; he knew the water shows a reflection; he stayed calm; other ideas: all the animals could talk to the lion together, ask the elephant for help, hide, or ask the lion to be kind
+CHILD-ASKS lh-ca-reflection
+  q-en: What is a reflection?
+  q-te: ప్రతిబింబం అంటే ఏంటి?
+  q-hi: परछाईं क्या होती है?
+  a-en: When you look into a mirror or very still water, you see yourself looking back. That picture of you is your reflection. Try it today in a bucket of water or a shiny steel plate.
+  a-te: అద్దంలో గానీ, కదలని నీళ్ళలో గానీ చూస్తే నువ్వే కనిపిస్తావు కదా. అదే ప్రతిబింబం. ఈ రోజే ఒక బకెట్ నీళ్ళలోనో, మెరిసే స్టీల్ ప్లేట్‌లోనో చూడు.
+  a-hi: आईने में या एकदम शांत पानी में देखो, तो अपना ही चेहरा दिखता है। वही तुम्हारी परछाईं है, जिसे प्रतिबिंब भी कहते हैं। आज बाल्टी के पानी में या चमकती स्टील की थाली में देखकर आज़माओ।
+CHILD-ASKS lh-ca-where
+  q-en: Where did the lion go?
+  q-te: సింహం ఎక్కడికి వెళ్ళింది?
+  q-hi: शेर कहाँ गया?
+  a-en: The water carried him far away, and he swam to another land. He never came back, so the forest became calm and happy again.
+  a-te: నీళ్ళు దాన్ని చాలా దూరం తీసుకుపోయాయి. అది ఈదుకుంటూ వేరే చోటికి వెళ్ళిపోయింది. మళ్ళీ రాలేదు. అందుకే అడవి మళ్ళీ ప్రశాంతంగా, సంతోషంగా మారింది.
+  a-hi: पानी उसे बहुत दूर बहा ले गया, और वह तैरकर किसी और जगह चला गया। वह फिर कभी नहीं लौटा, इसलिए जंगल फिर से शांत और खुश हो गया।
+CHILD-ASKS lh-ca-echo
+  q-en: Why did the well roar back?
+  q-te: బావి తిరిగి ఎందుకు గర్జించింది?
+  q-hi: कुएँ से दहाड़ वापस क्यों आई?
+  a-en: That is an echo. A deep well sends your voice back to you. Say "hello" in a big empty room or near a well, and listen: hello, hello!
+  a-te: దాన్ని ప్రతిధ్వని అంటారు. లోతైన బావి మన గొంతుని మళ్ళీ మనకే వినిపిస్తుంది. ఖాళీ గదిలో "హలో" అని పిలిచి విను: హలో, హలో!
+  a-hi: इसे गूँज कहते हैं। गहरा कुआँ हमारी आवाज़ हमें वापस सुना देता है। किसी बड़े खाली कमरे में "हैलो" बोलकर सुनो: हैलो, हैलो!
+CHILD-ASKS lh-ca-scared
+  q-en: Was the hare scared?
+  q-te: కుందేలుకి భయం వేసిందా?
+  q-hi: क्या खरगोश डरा हुआ था?
+  a-en: Maybe a little. Even brave ones feel scared sometimes. But the hare took a slow, deep breath and kept thinking. That was his strength.
+  a-te: కొంచెం వేసి ఉండొచ్చు. ధైర్యం ఉన్నవాళ్ళకి కూడా అప్పుడప్పుడు భయం వేస్తుంది. కానీ కుందేలు నెమ్మదిగా గట్టిగా ఊపిరి పీల్చుకుని ఆలోచిస్తూనే ఉంది. అదే దాని బలం.
+  a-hi: शायद थोड़ा-सा। हिम्मत वालों को भी कभी-कभी डर लगता है। पर खरगोश ने धीरे से गहरी साँस ली और सोचता रहा। यही उसकी ताक़त थी।
+CHILD-ASKS lh-ca-trick
+  q-en: Is it okay to trick someone?
+  q-te: ఎవరినైనా మోసం చేయడం మంచిదేనా?
+  q-hi: क्या किसी को चकमा देना ठीक है?
+  a-en: The hare used a trick only to keep all the animals safe from a bully. With our friends and family, we always tell the truth. And if someone is bossy with you, tell a grown-up you trust.
+  a-te: అందరినీ ఒక పొగరుబోతు నుంచి కాపాడడానికి మాత్రమే కుందేలు ఉపాయం చేసింది. మన స్నేహితులతో, ఇంట్లో వాళ్ళతో మనం ఎప్పుడూ నిజమే చెప్తాం. ఎవరైనా నిన్ను ఇబ్బంది పెడితే, నువ్వు నమ్మే పెద్దవాళ్ళకి చెప్పు.
+  a-hi: खरगोश ने चकमा सिर्फ़ सब जानवरों को एक रौब जमाने वाले से बचाने के लिए दिया। अपने दोस्तों और घरवालों से हम हमेशा सच बोलते हैं। और अगर कोई तुम पर रौब जमाए, तो किसी भरोसे वाले बड़े को बताओ।
+CONTEXT: A lion (Bhasuraka in some tellings) terrorises the forest, so the animals strike a deal: one animal comes to him each day. When the hare's turn comes he arrives late on purpose and says a rival lion stopped him and claims to be king. He leads the lion to a deep well; the lion sees his reflection, hears his roar echo, takes it for a rival and leaps in. Value: a small creature who stays calm and thinks can beat a big bully; brains over strength. Words to use: clever plan, reflection, echo, calm, small but smart. Avoid: the lion eating animals; the lion drowning; praising tricks in general (the hare tricks a bully to protect everyone; with friends we tell the truth). changed: traditionally each day one animal is sent to be the lion's meal and the lion drowns in the well. Here the animals send a basket of food instead, and the lion is carried off by the water, swims far away to another land and never comes back.
+
+== STORY: crows-and-snake ==
+TITLE-EN: The Crows and the Snake
+TITLE-TE: కాకులు, పాము
+TITLE-HI: कौए और साँप
+AGES: 4-7
+VALUE: when a problem is too big for you, ask a wise friend and find a clever way to get help
+SOURCE: Panchatantra, Book 1 (Mitrabheda)
+PAGE 01
+  image: crows-and-snake-p01
+  en: High up in a big banyan tree, a crow and his wife had a nest. Inside lay little eggs, snug and warm.
+  te: ఒక పెద్ద మర్రి చెట్టు పైన గూటిలో ఒక కాకి, దాని భార్య ఉండేవి. గూటిలో చిన్న చిన్న గుడ్లు వెచ్చగా పడుకుని ఉండేవి.
+  hi: एक बड़े बरगद के पेड़ पर ऊपर घोंसले में एक कौआ और उसकी पत्नी रहते थे। घोंसले में छोटे-छोटे अंडे गरम-गरम रखे थे।
+PAGE 02
+  image: crows-and-snake-p02
+  en: But a big black snake lived in a hole at the bottom of the tree. Sss, sss, he kept sliding up to the nest, trying to grab the eggs. The crows were very worried.
+  te: కానీ ఆ చెట్టు కింద కలుగులో ఒక పెద్ద నల్ల పాము ఉండేది. అది మాటిమాటికీ బుస్ బుస్ అంటూ గూటి దాకా పాకి వచ్చి, గుడ్లని పట్టుకుపోవాలని చూసేది. కాకులకి చాలా దిగులుగా ఉండేది.
+  hi: पर पेड़ के नीचे एक बिल में एक बड़ा काला साँप रहता था। वह बार-बार सर्र-सर्र रेंगकर घोंसले तक आता और अंडे ले जाने की कोशिश करता। कौए बहुत परेशान थे।
+PAGE 03
+  image: crows-and-snake-p03
+  en: The crows went to their wise friend, the jackal. "The snake is much bigger than us. What can we do?"
+  te: కాకులు తమ తెలివైన స్నేహితుడు నక్క దగ్గరకు వెళ్ళాయి. "ఆ పాము మాకంటే చాలా పెద్దది. మేము ఏం చేయాలి?"
+  hi: कौए अपने समझदार दोस्त सियार के पास गए। "वह साँप हमसे बहुत बड़ा है। हम क्या करें?"
+ASK cs-choice [story-choice]
+  en: The snake is big and the crows are small. What should the crows do: fight the snake by themselves, or find a clever way to get help?
+  te: పాము పెద్దది, కాకులు చిన్నవి. కాకులు ఏం చేయాలి? తామే పాముతో పోట్లాడాలా, లేక సాయం తెచ్చుకునే తెలివైన దారి వెతకాలా?
+  hi: साँप बड़ा है और कौए छोटे। कौए क्या करें? खुद साँप से लड़ें, या मदद लाने का कोई चतुर रास्ता ढूँढें?
+  options: fight, help
+PAGE 04
+  image: crows-and-snake-p04
+  en: The jackal smiled. "When you are small, use your brain. Find something shiny that belongs to the queen..." And he whispered a plan.
+  te: నక్క నవ్వింది. "మనం చిన్నవాళ్ళం అయితే బుర్ర వాడాలి. రాణి గారి మెరిసే వస్తువు ఏదైనా..." అంటూ చెవిలో ఒక ఉపాయం చెప్పింది.
+  hi: सियार मुस्कुराया। "जब हम छोटे हों, तो दिमाग़ से काम लें। रानी की कोई चमकती चीज़..." और उसने कान में एक उपाय बता दिया।
+PAGE 05
+  image: crows-and-snake-p05
+  en: The queen was bathing in the palace pond. Her shiny gold necklace lay on the steps. Whoosh! The crow picked it up in his beak and flew off.
+  te: రాణి గారు రాజభవనం కొలనులో స్నానం చేస్తున్నారు. ఆవిడ మెరిసే బంగారు హారం మెట్ల మీద ఉంది. వుష్! కాకి దాన్ని ముక్కుతో పట్టుకుని ఎగిరిపోయింది.
+  hi: रानी महल के तालाब में नहा रही थीं। उनका चमकता सोने का हार सीढ़ियों पर रखा था। सर्र! कौआ उसे चोंच में दबाकर उड़ गया।
+PAGE 06
+  image: crows-and-snake-p06
+  en: "Caw! Caw!" The crow flew slowly, so the guards could follow. "Catch that crow! He has the queen's necklace!" shouted the guards.
+  te: "కావ్! కావ్!" కాపలావాళ్ళు వెంట రాగలిగేలా కాకి మెల్లగా ఎగిరింది. "ఆ కాకిని పట్టుకోండి! రాణి గారి హారం దాని దగ్గర ఉంది!" అని కాపలావాళ్ళు అరిచారు.
+  hi: "काँव! काँव!" कौआ धीरे-धीरे उड़ा, ताकि सिपाही पीछे-पीछे आ सकें। सिपाही चिल्लाए, "पकड़ो उस कौए को! उसके पास रानी का हार है!"
+PAGE 07
+  image: crows-and-snake-p07
+  en: The crow dropped the necklace right into the snake's hole. The guards came running with long sticks to get it back.
+  te: కాకి ఆ హారాన్ని సరిగ్గా పాము కలుగులోకి జారవిడిచింది. హారం తీసుకోవడానికి కాపలావాళ్ళు పొడవాటి కర్రలతో పరిగెత్తుకొచ్చారు.
+  hi: कौए ने हार सीधा साँप के बिल में गिरा दिया। सिपाही हार वापस लेने के लिए लंबे-लंबे डंडे लेकर दौड़े आए।
+PAGE 08
+  image: crows-and-snake-p08
+  en: The snake popped out, hissing. The guards shouted and waved their sticks. The snake was so surprised that it slid far away into the forest and never came back.
+  te: పాము బుస కొడుతూ బయటికి వచ్చింది. కాపలావాళ్ళు కర్రలు ఊపుతూ గట్టిగా అరిచారు. పాము ఉలిక్కిపడి అడవిలోకి చాలా దూరం పాకి వెళ్ళిపోయింది. మళ్ళీ ఎప్పుడూ రాలేదు.
+  hi: साँप फुफकारता हुआ बाहर निकला। सिपाहियों ने डंडे घुमाए और ज़ोर से आवाज़ लगाई। साँप चौंक गया और दूर जंगल में रेंग गया, फिर कभी नहीं लौटा।
+PAGE 09
+  image: crows-and-snake-p09
+  en: The guards carried the necklace back to the queen, and it sparkled on her again. The crows were happy: their little eggs were safe in the nest.
+  te: కాపలావాళ్ళు హారాన్ని రాణి గారికి తిరిగి ఇచ్చేశారు. అది మళ్ళీ ఆవిడ మెడలో మెరిసింది. కాకులు గూటిలో హాయిగా ఉన్నాయి, చిన్ని గుడ్లు భద్రంగా ఉన్నాయి.
+  hi: सिपाहियों ने हार रानी को लौटा दिया, और वह फिर उनके गले में चमकने लगा। कौए खुश थे, उनके छोटे अंडे घोंसले में सुरक्षित थे।
+ASK cs-shiny [story-ask]
+  en: What shiny thing did the crow pick up?
+  te: కాకి ఏ మెరిసే వస్తువుని పట్టుకుంది?
+  hi: कौए ने कौन-सी चमकती चीज़ उठाई?
+  answer: necklace
+  accept-en: necklace, gold necklace, chain, the queen's necklace
+  accept-te: హారం, బంగారు హారం, నెక్లెస్, గొలుసు, haaram, necklace
+  accept-hi: हार, सोने का हार, नेकलेस, haar, necklace
+ASK cs-who [story-ask]
+  en: Who chased the snake away?
+  te: పాముని ఎవరు తరిమేశారు?
+  hi: साँप को किसने भगाया?
+  answer: guards
+  accept-en: guards, the guards, soldiers, the king's men
+  accept-te: కాపలావాళ్ళు, భటులు, సైనికులు, సిపాయిలు, guards
+  accept-hi: सिपाही, सिपाहियों, सैनिक, पहरेदार, guards
+ASK cs-why [story-why]
+  en: Why did the crow drop the necklace into the snake's hole?
+  te: కాకి హారాన్ని సరిగ్గా పాము కలుగులోనే ఎందుకు వేసింది?
+  hi: कौए ने हार साँप के बिल में ही क्यों गिराया?
+  ideas: so the guards would come to the snake's hole; the guards are big and strong; the crows were too small to fight the snake; the guards would find the snake and chase it away; the queen would get her necklace back too
+CHILD-ASKS cs-ca-steal
+  q-en: Did the crow steal the necklace?
+  q-te: కాకి హారాన్ని దొంగిలించిందా?
+  q-hi: क्या कौए ने हार चुरा लिया?
+  a-en: The crow only borrowed it for a moment, for the plan. The queen got her necklace back safely. In real life, we always ask before we take something.
+  a-te: కాకి ఉపాయం కోసం కాసేపు మాత్రమే తీసుకుంది. రాణి గారికి హారం భద్రంగా తిరిగి వచ్చేసింది. మనం మాత్రం ఏదైనా తీసుకునే ముందు ఎప్పుడూ అడిగి తీసుకుంటాం.
+  a-hi: कौए ने तो बस उपाय के लिए थोड़ी देर के लिए लिया था। रानी को उनका हार सही-सलामत वापस मिल गया। असल ज़िंदगी में हम कुछ भी लेने से पहले हमेशा पूछते हैं।
+CHILD-ASKS cs-ca-snakes
+  q-en: Are snakes bad?
+  q-te: పాములు చెడ్డవా?
+  q-hi: क्या साँप बुरे होते हैं?
+  a-en: Snakes are part of nature, and most of them just want to be left alone. If you ever see a snake, stay away, stand still, and call a grown-up.
+  a-te: పాములు కూడా ప్రకృతిలో భాగమే. చాలా పాములు తమ మానాన తాము ఉండాలనే అనుకుంటాయి. ఎప్పుడైనా పాము కనిపిస్తే దూరంగా ఉండు, కదలకుండా నిలబడు, పెద్దవాళ్ళని పిలువు.
+  a-hi: साँप भी प्रकृति का हिस्सा हैं, और ज़्यादातर साँप बस अकेले रहना चाहते हैं। अगर कभी साँप दिखे, तो दूर रहो, एक जगह खड़े रहो और किसी बड़े को बुलाओ।
+CHILD-ASKS cs-ca-eggs
+  q-en: Did the eggs hatch?
+  q-te: గుడ్లలో నుంచి పిల్లలు వచ్చాయా?
+  q-hi: क्या अंडों से बच्चे निकले?
+  a-en: Yes, they did. Crack, crack, out came tiny baby crows. "Caw, caw!" Mother and Father Crow were so happy.
+  a-te: వచ్చాయి. టక్, టక్ అంటూ గుడ్లు పగిలి చిన్ని కాకి పిల్లలు బయటికి వచ్చాయి. "కావ్, కావ్!" అమ్మా నాన్న కాకులు ఎంతో సంతోషపడ్డాయి.
+  a-hi: हाँ, निकले। चट, चट, और अंडों से नन्हे-नन्हे कौए निकल आए। "काँव, काँव!" उनके मम्मी-पापा बहुत खुश हुए।
+CHILD-ASKS cs-ca-slow
+  q-en: Why did the crow fly slowly?
+  q-te: కాకి మెల్లగా ఎందుకు ఎగిరింది?
+  q-hi: कौआ धीरे-धीरे क्यों उड़ा?
+  a-en: So the guards could see where he was going and follow him all the way to the snake's hole. That was part of the clever plan!
+  a-te: కాపలావాళ్ళు అది ఎక్కడికి వెళ్తోందో చూసి, పాము కలుగు దాకా వెంట రావాలని. అది కూడా ఉపాయంలో భాగమే!
+  a-hi: ताकि सिपाही देख सकें कि वह कहाँ जा रहा है, और साँप के बिल तक उसके पीछे-पीछे आएँ। यह भी चतुर उपाय का हिस्सा था!
+CONTEXT: A pair of crows nest in a banyan tree; a snake living in a hollow at its foot keeps raiding their nest. Their friend the jackal advises cunning instead of force: the crow snatches a gold necklace (or chain) from a royal lady bathing, flies slowly so the guards follow, and drops it into the snake's hole. The guards dig it out, find the snake and deal with it, and the crows live in peace. Characters: the crow couple (worried parents), the wise jackal, the queen, the guards, the snake. Value: when a problem is too big for you, ask a wise friend and find a way to get help; brains over force. Words to use: plan, help, wise friend, clever, safe. Avoid: the snake eating the eggs or chicks; killing the snake; encouraging children to take things or to go near snakes. changed: traditionally the snake has eaten earlier broods and the guards kill it. Here the snake only tries to grab the eggs, and the guards chase it away; it slides into the forest and never comes back. The queen gets her necklace back.
+
+== STORY: mice-and-elephants ==
+TITLE-EN: The Mice and the Elephants
+TITLE-TE: ఎలుకలు, ఏనుగులు
+TITLE-HI: चूहे और हाथी
+AGES: 4-7
+VALUE: small friends can help big friends; be kind to everyone, big or small
+SOURCE: Panchatantra, Book 2 (Mitrasamprapti)
+PAGE 01
+  image: mice-and-elephants-p01
+  en: Near an old village lived hundreds of little mice in cosy homes under the ground. All day it went squeak, squeak, squeak.
+  te: ఒక పాత ఊరి దగ్గర వందల కొద్దీ చిన్న ఎలుకలు నేల కింద వెచ్చని ఇళ్ళలో ఉండేవి. రోజంతా కీచ్ కీచ్ మని సందడిగా ఉండేది.
+  hi: एक पुराने गाँव के पास सैकड़ों छोटे-छोटे चूहे ज़मीन के नीचे आरामदेह घरों में रहते थे। दिनभर चीं-चीं की आवाज़ आती रहती थी।
+PAGE 02
+  image: mice-and-elephants-p02
+  en: One day a herd of elephants walked past on their way to the lake. Thump, thump! Their big feet broke the mice's homes. The mice ran to hide.
+  te: ఒక రోజు ఏనుగుల గుంపు చెరువుకి వెళ్తూ అటుగా నడిచింది. ధమ్, ధమ్! వాటి పెద్ద కాళ్ళ కింద ఎలుకల ఇళ్ళు పాడైపోయాయి. ఎలుకలు పరిగెత్తి దాక్కున్నాయి.
+  hi: एक दिन हाथियों का झुंड तालाब की ओर जाते हुए वहाँ से गुज़रा। धम, धम! उनके बड़े-बड़े पैरों से चूहों के घर टूट गए। चूहे भागकर छिप गए।
+PAGE 03
+  image: mice-and-elephants-p03
+  en: The mouse king bravely went to the elephant king. "Please, great elephant, take another path. Our homes are here. One day, we may help you too."
+  te: ఎలుకల రాజు ధైర్యంగా ఏనుగుల రాజు దగ్గరకు వెళ్ళింది. "గొప్ప ఏనుగు రాజా, దయచేసి వేరే దారిలో వెళ్ళండి. మా ఇళ్ళు ఇక్కడే ఉన్నాయి. ఎప్పుడైనా మేము కూడా మీకు సాయం చేస్తాం."
+  hi: चूहों का राजा हिम्मत करके हाथियों के राजा के पास गया। "महान हाथी राजा, कृपया दूसरे रास्ते से जाइए। हमारे घर यहीं हैं। कभी हम भी आपकी मदद करेंगे।"
+PAGE 04
+  image: mice-and-elephants-p04
+  en: The elephant king smiled. "How can tiny mice help us? But all right, we will take another path." And they did.
+  te: ఏనుగుల రాజు నవ్వింది. "చిన్ని ఎలుకలు మాకు ఏం సాయం చేస్తాయి? సరేలే, వేరే దారిలో వెళ్తాం." అన్నట్టే వేరే దారిలో వెళ్ళాయి.
+  hi: हाथी राजा मुस्कुराया। "नन्हे चूहे हमारी क्या मदद करेंगे? पर ठीक है, हम दूसरे रास्ते से जाएँगे।" और वे सच में दूसरे रास्ते से जाने लगे।
+PAGE 05
+  image: mice-and-elephants-p05
+  en: Some months later, hunters set big rope nets in the forest. The elephants got stuck! They pulled and pulled, but the ropes held tight.
+  te: కొన్ని నెలల తర్వాత వేటగాళ్ళు అడవిలో పెద్ద పెద్ద తాళ్ళ వలలు పన్నారు. ఏనుగులు అందులో చిక్కుకుపోయాయి! ఎంత లాగినా తాళ్ళు తెగలేదు.
+  hi: कुछ महीनों बाद शिकारियों ने जंगल में रस्सियों के बड़े-बड़े जाल बिछाए। हाथी उनमें फँस गए! उन्होंने खूब ज़ोर लगाया, पर रस्सियाँ नहीं टूटीं।
+ASK me-choice [story-choice]
+  en: One elephant is still free. What should he do: try to pull the ropes alone, or run and ask the mice for help?
+  te: ఒక్క ఏనుగు మాత్రం వలలో పడలేదు. అది ఏం చేయాలి? ఒక్కటే తాళ్ళు లాగాలా, లేక పరిగెత్తి ఎలుకల సాయం అడగాలా?
+  hi: एक हाथी अभी भी आज़ाद है। वह क्या करे? अकेले रस्सियाँ खींचे, या दौड़कर चूहों से मदद माँगे?
+  options: pull, mice
+PAGE 06
+  image: mice-and-elephants-p06
+  en: One elephant had not been caught. He remembered the mouse king and ran to him. "Please help us, little friend!"
+  te: ఒక్క ఏనుగు మాత్రం వలలో పడలేదు. దానికి ఎలుకల రాజు గుర్తొచ్చింది. పరిగెత్తుకెళ్ళి అడిగింది: "చిన్ని మిత్రమా, మాకు సాయం చేయవా!"
+  hi: एक हाथी जाल में नहीं फँसा था। उसे चूहों का राजा याद आया। वह दौड़कर उसके पास गया। "नन्हे दोस्त, हमारी मदद करो!"
+PAGE 07
+  image: mice-and-elephants-p07
+  en: Hundreds of mice came running. Nibble, nibble, nibble! With their tiny sharp teeth, they cut every rope.
+  te: వందల ఎలుకలు పరిగెత్తుకొచ్చాయి. కొరుకు, కొరుకు, కొరుకు! చిన్న చిన్న పదునైన పళ్ళతో ప్రతి తాడునీ కొరికేశాయి.
+  hi: सैकड़ों चूहे दौड़े चले आए। कुतर, कुतर, कुतर! अपने छोटे-छोटे तेज़ दाँतों से उन्होंने हर रस्सी काट डाली।
+PAGE 08
+  image: mice-and-elephants-p08
+  en: The elephants were free! The elephant king bowed his big head. "Thank you, little friends. Small friends can do big things!"
+  te: ఏనుగులన్నీ విడుదలయ్యాయి! ఏనుగుల రాజు తన పెద్ద తల వంచింది. "థ్యాంక్యూ, చిన్ని మిత్రులారా. చిన్న స్నేహితులు కూడా పెద్ద పనులు చేయగలరు!"
+  hi: हाथी आज़ाद हो गए! हाथी राजा ने अपना बड़ा सिर झुकाया। "धन्यवाद, नन्हे दोस्तो। छोटे दोस्त भी बड़े काम कर सकते हैं!"
+ASK me-teeth [story-ask]
+  en: How did the mice cut the ropes?
+  te: ఎలుకలు తాళ్ళని ఎలా తెంపాయి?
+  hi: चूहों ने रस्सियाँ कैसे काटीं?
+  answer: teeth
+  accept-en: teeth, with their teeth, nibbled, bit, biting, chewed
+  accept-te: పళ్ళు, పళ్ళతో, కొరికి, కొరికాయి, pallu, teeth
+  accept-hi: दाँत, दाँतों से, कुतरकर, कुतर, daant, teeth
+ASK me-who [story-ask]
+  en: Who got stuck in the hunters' nets?
+  te: వేటగాళ్ళ వలలో ఎవరు చిక్కుకున్నారు?
+  hi: शिकारियों के जाल में कौन फँसे?
+  answer: elephants
+  accept-en: elephants, elephant, the elephants
+  accept-te: ఏనుగులు, ఏనుగు, enugulu, enugu, elephants
+  accept-hi: हाथी, हाथियों, haathi, hathi, elephants
+ASK me-why [story-why]
+  en: Why did the little mice help the big elephants?
+  te: చిన్న ఎలుకలు పెద్ద ఏనుగులకి ఎందుకు సాయం చేశాయి?
+  hi: छोटे चूहों ने बड़े हाथियों की मदद क्यों की?
+  ideas: the elephants had been kind and changed their path; the mice had promised to help; friends help friends; the mice had sharp teeth that could cut ropes; being kind comes back to you
+CHILD-ASKS me-ca-how
+  q-en: How can a tiny mouse help a huge elephant?
+  q-te: చిన్ని ఎలుక అంత పెద్ద ఏనుగుకి ఎలా సాయం చేస్తుంది?
+  q-hi: नन्हा-सा चूहा इतने बड़े हाथी की मदद कैसे कर सकता है?
+  a-en: Everyone is good at something! Elephants are strong, but ropes are hard for them. Mice have tiny sharp teeth that nibble through ropes. Together, they got the whole herd free.
+  a-te: ప్రతి ఒక్కరికీ ఏదో ఒక గొప్పతనం ఉంటుంది! ఏనుగులు బలమైనవి, కానీ తాళ్ళని తెంపలేవు. ఎలుకల చిన్ని పదునైన పళ్ళు తాళ్ళని కొరికేస్తాయి. రెండూ కలిసి ఏనుగుల గుంపుని విడిపించాయి.
+  a-hi: हर कोई किसी न किसी चीज़ में अच्छा होता है! हाथी ताक़तवर हैं, पर रस्सियाँ उनके लिए मुश्किल हैं। चूहों के नन्हे तेज़ दाँत रस्सियाँ कुतर देते हैं। दोनों ने मिलकर पूरे झुंड को छुड़ा लिया।
+CHILD-ASKS me-ca-hunters
+  q-en: Why did the hunters want the elephants?
+  q-te: వేటగాళ్ళకి ఏనుగులు ఎందుకు కావాలి?
+  q-hi: शिकारियों को हाथी क्यों चाहिए थे?
+  a-en: Long ago, people caught wild elephants to make them work. Today in India, wild elephants are protected, and they live free in the forests.
+  a-te: చాలా కాలం క్రితం మనుషులు అడవి ఏనుగుల్ని పట్టుకుని పనులు చేయించేవాళ్ళు. ఇప్పుడు మన దేశంలో అడవి ఏనుగుల్ని కాపాడుతున్నారు. అవి అడవుల్లో స్వేచ్ఛగా ఉంటాయి.
+  a-hi: बहुत पहले लोग जंगली हाथियों को पकड़कर उनसे काम करवाते थे। आज भारत में जंगली हाथियों की रक्षा की जाती है, और वे जंगलों में आज़ाद रहते हैं।
+CHILD-ASKS me-ca-homes
+  q-en: Did the mice get their homes back?
+  q-te: ఎలుకలకి మళ్ళీ ఇళ్ళు వచ్చాయా?
+  q-hi: क्या चूहों के घर फिर से बन गए?
+  a-en: Yes. The mice dug new cosy homes, deeper and snugger. The elephants never walked there again. Mice and elephants stayed friends for a long, long time.
+  a-te: వచ్చాయి. ఎలుకలు ఈసారి ఇంకా లోతుగా, ఇంకా వెచ్చగా కొత్త ఇళ్ళు తవ్వుకున్నాయి. ఏనుగులు మళ్ళీ ఎప్పుడూ అటు నడవలేదు. ఎలుకలు, ఏనుగులు చాలా కాలం స్నేహితులుగా ఉన్నాయి.
+  a-hi: हाँ। चूहों ने इस बार और गहरे, और आरामदेह नए घर खोदे, और हाथी फिर कभी वहाँ से नहीं गुज़रे। चूहे और हाथी बहुत, बहुत समय तक दोस्त रहे।
+CHILD-ASKS me-ca-me
+  q-en: Can I help someone bigger than me?
+  q-te: నేను నాకంటే పెద్దవాళ్ళకి సాయం చేయగలనా?
+  q-hi: क्या छोटे बच्चे भी बड़ों की मदद कर सकते हैं?
+  a-en: Of course. You can help Amma find her keys, help Nanna carry a small bag, or water the plants with Ammamma. Small helpers do big things!
+  a-te: ఖచ్చితంగా. అమ్మకి తాళాలు వెతికి పెట్టొచ్చు, నాన్నకి చిన్న సంచి మోసి పెట్టొచ్చు, అమ్మమ్మతో కలిసి మొక్కలకి నీళ్ళు పోయొచ్చు. చిన్న సాయం చేసేవాళ్ళు పెద్ద పనులు చేస్తారు!
+  a-hi: बिल्कुल। मम्मी की चाबियाँ ढूँढने में मदद करो, पापा का छोटा थैला उठाओ, या नानी के साथ पौधों में पानी डालो। छोटे मददगार बड़े काम करते हैं!
+CONTEXT: A large colony of mice lives in the ruins of an old village; a herd of elephants passing to a lake crushes their homes. The mouse king politely asks the elephant king to use another path and promises help in return; the elephant king agrees, a little amused. Later, hunters (the king's men catching wild elephants) trap the herd in strong rope nets. A free elephant fetches the mice, who gnaw through every rope and free the herd. Value: small friends can help big friends; be kind to everyone, because everyone can help in some way. Words to use: small, big, help, promise, kind, team. Avoid: mice being crushed or hurt (only their homes are broken and they run to hide); hunting details. changed: traditionally many mice are crushed under the elephants' feet; here only their homes are broken.
+
+== STORY: doves-and-hunter-net ==
+TITLE-EN: The Doves and the Hunter's Net
+TITLE-TE: పావురాలు, వేటగాడి వల
+TITLE-HI: कबूतर और शिकारी का जाल
+AGES: 4-7
+VALUE: working together makes us strong; a good leader takes care of others first
+SOURCE: Panchatantra, Book 2 (Mitrasamprapti), frame story
+PAGE 01
+  image: doves-and-hunter-net-p01
+  en: A flock of doves flew over the forest, wings going flap, flap. Their king, Chitragriva, was wise and kind.
+  te: అడవి మీదుగా పావురాల గుంపు రెక్కలు టప టప కొట్టుకుంటూ ఎగురుతోంది. వాటి రాజు చిత్రగ్రీవుడు తెలివైనవాడు, మంచివాడు.
+  hi: जंगल के ऊपर कबूतरों का झुंड फड़-फड़ करता उड़ रहा था। उनका राजा चित्रग्रीव समझदार भी था और दयालु भी।
+PAGE 02
+  image: doves-and-hunter-net-p02
+  en: Below, they saw rice grains on the ground. "Yummy, let's eat!" said the young doves. The king said, "Wait. Why is there rice in the middle of a forest?"
+  te: కింద నేల మీద బియ్యం గింజలు కనిపించాయి. "ఆహా, తిందాం రండి!" అన్నాయి చిన్న పావురాలు. రాజు అన్నాడు, "ఆగండి. అడవి మధ్యలో బియ్యం ఎక్కడి నుంచి వచ్చాయి?"
+  hi: नीचे ज़मीन पर चावल के दाने दिखे। छोटे कबूतर बोले, "वाह, चलो खाते हैं!" राजा ने कहा, "रुको। जंगल के बीच में चावल कहाँ से आए?"
+PAGE 03
+  image: doves-and-hunter-net-p03
+  en: But the doves were too hungry to listen. Down they flew, and swish! A hunter's net fell on them all.
+  te: కానీ ఆకలితో పావురాలు రాజు మాట వినలేదు. కిందకి దిగాయి. అంతే, సర్ర్! ఒక వేటగాడి వల వాటన్నిటి మీదా పడింది.
+  hi: पर भूख के मारे कबूतरों ने बात नहीं सुनी। वे नीचे उतरे, और सर्र! शिकारी का जाल सब पर आ गिरा।
+PAGE 04
+  image: doves-and-hunter-net-p04
+  en: The hunter was coming. The doves fluttered their wings, worried. The king said calmly, "Do not be scared. Listen to me."
+  te: వేటగాడు వస్తున్నాడు. పావురాలు కంగారుగా రెక్కలు కొట్టుకున్నాయి. రాజు ప్రశాంతంగా అన్నాడు, "భయపడకండి. నా మాట వినండి."
+  hi: शिकारी आ रहा था। कबूतर घबराकर पंख फड़फड़ाने लगे। राजा ने शांति से कहा, "डरो मत। मेरी बात सुनो।"
+ASK dn-choice [story-choice]
+  en: The doves are stuck in the net. What should they do: each dove pull a different way, or all fly up together?
+  te: పావురాలు వలలో చిక్కుకున్నాయి. అవి ఏం చేయాలి? ఒక్కొక్కటి ఒక్కో వైపు లాగాలా, లేక అన్నీ కలిసి ఒకేసారి పైకి ఎగరాలా?
+  hi: कबूतर जाल में फँस गए हैं। वे क्या करें? हर कबूतर अलग तरफ़ खींचे, या सब एक साथ ऊपर उड़ें?
+  options: alone, together
+PAGE 05
+  image: doves-and-hunter-net-p05
+  en: "All together! When I say three, fly up! One, two, three!" Flap, flap, flap! Up went all the doves, carrying the net with them!
+  te: "అందరం కలిసి! మూడు అనగానే పైకి ఎగరండి! ఒకటి, రెండు, మూడు!" టప టప టప! పావురాలన్నీ వలతో సహా పైకి ఎగిరాయి!
+  hi: "सब एक साथ! तीन बोलते ही ऊपर उड़ो! एक, दो, तीन!" फड़-फड़-फड़! सारे कबूतर जाल समेत ऊपर उड़ गए!
+PAGE 06
+  image: doves-and-hunter-net-p06
+  en: The hunter ran and ran below, but the doves flew over hills and rivers. At last he got tired and went home.
+  te: కింద వేటగాడు ఎంత పరిగెత్తినా లాభం లేకపోయింది. పావురాలు కొండలు, నదులు దాటి ఎగిరిపోయాయి. చివరికి వేటగాడు అలసిపోయి ఇంటికి వెళ్ళిపోయాడు.
+  hi: नीचे शिकारी भागता रहा, पर कबूतर पहाड़ों और नदियों के ऊपर उड़ते गए। आख़िर वह थककर घर लौट गया।
+PAGE 07
+  image: doves-and-hunter-net-p07
+  en: The king took them to his old friend, Hiranyaka the mouse. "Dear friend, please help us out of this net."
+  te: రాజు వాటిని తన పాత స్నేహితుడు, హిరణ్యకుడు అనే ఎలుక దగ్గరకు తీసుకెళ్ళాడు. "ప్రియ మిత్రమా, ఈ వల నుంచి మమ్మల్ని బయటికి తీయవా."
+  hi: राजा उन्हें अपने पुराने दोस्त, हिरण्यक चूहे के पास ले गया। "प्यारे दोस्त, हमें इस जाल से निकालो।"
+PAGE 08
+  image: doves-and-hunter-net-p08
+  en: The mouse began with the king's ropes. "Wait," said the king. "Free my doves first, then me." Nibble, nibble! The mouse cut the ropes one by one.
+  te: ఎలుక ముందు రాజు తాళ్ళు కొరకడం మొదలుపెట్టింది. "ఆగు," అన్నాడు రాజు. "ముందు నా పావురాలని విడిపించు, తర్వాత నన్ను." కొరుకు, కొరుకు! ఎలుక ఒక్కో తాడునీ కొరికేసింది.
+  hi: चूहा पहले राजा की रस्सियाँ काटने लगा। "रुको," राजा ने कहा। "पहले मेरे कबूतरों को छुड़ाओ, फिर मुझे।" कुतर, कुतर! चूहे ने एक-एक करके सारी रस्सियाँ काट दीं।
+PAGE 09
+  image: doves-and-hunter-net-p09
+  en: All the doves were free! "Together we flew, together we are safe!" they sang, and thanked their little mouse friend.
+  te: పావురాలన్నీ విడుదలయ్యాయి! "కలిసి ఎగిరాం, కలిసి బయటపడ్డాం!" అని పాడుతూ చిన్ని ఎలుక మిత్రుడికి థ్యాంక్స్ చెప్పాయి.
+  hi: सारे कबूतर आज़ाद हो गए! "साथ उड़े, साथ बचे!" वे गाने लगे, और अपने नन्हे चूहे दोस्त को धन्यवाद दिया।
+ASK dn-food [story-ask]
+  en: What did the doves see on the ground?
+  te: పావురాలకి నేల మీద ఏం కనిపించింది?
+  hi: कबूतरों को ज़मीन पर क्या दिखा?
+  answer: rice
+  accept-en: rice, rice grains, grains, food
+  accept-te: బియ్యం, బియ్యం గింజలు, గింజలు, biyyam, rice
+  accept-hi: चावल, चावल के दाने, दाने, chawal, rice
+ASK dn-mouse [story-ask]
+  en: Who cut the net and set the doves free?
+  te: వలని కొరికి పావురాలని ఎవరు విడిపించారు?
+  hi: जाल काटकर कबूतरों को किसने छुड़ाया?
+  answer: mouse
+  accept-en: mouse, the mouse, rat, Hiranyaka
+  accept-te: ఎలుక, హిరణ్యకుడు, eluka, mouse
+  accept-hi: चूहा, चूहे, हिरण्यक, chuha, mouse
+ASK dn-why [story-why]
+  en: One dove alone could not lift the net. So how did they fly away with it? What would happen if each dove pulled a different way?
+  te: ఒక్క పావురం ఒంటరిగా వలని ఎత్తలేదు. మరి అవి వలతో సహా ఎలా ఎగిరాయి? ఒక్కొక్కటి ఒక్కో వైపు లాగితే ఏమయ్యేది?
+  hi: अकेला कबूतर जाल नहीं उठा सकता था। तो वे जाल समेत कैसे उड़ गए? अगर हर कबूतर अलग तरफ़ खींचता, तो क्या होता?
+  ideas: they all flew up at the same time; they listened to their king; together they were strong; pulling different ways the net would not move; teamwork
+CHILD-ASKS dn-ca-last
+  q-en: Why did the king want to be freed last?
+  q-te: రాజు తనని చివర్లో విడిపించమని ఎందుకు చెప్పాడు?
+  q-hi: राजा ने खुद को सबसे आख़िर में छुड़ाने को क्यों कहा?
+  a-en: A good leader takes care of everyone else first. It is like Amma serving everyone at the table before she eats.
+  a-te: మంచి నాయకుడు ముందు అందరినీ చూసుకుంటాడు. అమ్మ అందరికీ వడ్డించి, తర్వాత తను తిన్నట్టు.
+  a-hi: अच्छा नेता पहले सबका ध्यान रखता है। जैसे मम्मी पहले सबको खाना परोसती हैं, फिर खुद खाती हैं।
+CHILD-ASKS dn-ca-rice
+  q-en: Why was there rice in the forest?
+  q-te: అడవిలో బియ్యం ఎందుకు ఉన్నాయి?
+  q-hi: जंगल में चावल क्यों थे?
+  a-en: The hunter put it there to bring the doves down to his net. That is why the wise king asked them to wait and think first.
+  a-te: పావురాల్ని వలలోకి రప్పించడానికి వేటగాడే వాటిని చల్లాడు. అందుకే తెలివైన రాజు ముందు ఆగి ఆలోచించమన్నాడు.
+  a-hi: शिकारी ने ही वहाँ चावल बिखेरे थे, ताकि कबूतर नीचे उसके जाल में आएँ। इसीलिए समझदार राजा ने कहा था, रुको और पहले सोचो।
+CHILD-ASKS dn-ca-hunter
+  q-en: What did the hunter want?
+  q-te: వేటగాడికి ఏం కావాలి?
+  q-hi: शिकारी क्या चाहता था?
+  a-en: He wanted to catch the doves and take them away. But the doves flew off together, and he went home with empty hands.
+  a-te: పావురాల్ని పట్టుకుని తీసుకెళ్ళాలని అనుకున్నాడు. కానీ పావురాలు కలిసి ఎగిరిపోయాయి. వేటగాడు ఖాళీ చేతులతో ఇంటికి వెళ్ళాడు.
+  a-hi: वह कबूतरों को पकड़कर ले जाना चाहता था। पर कबूतर सब मिलकर उड़ गए, और शिकारी खाली हाथ घर लौट गया।
+CHILD-ASKS dn-ca-together
+  q-en: Can I lift something heavy with my friends?
+  q-te: నేను నా స్నేహితులతో కలిసి బరువైనది ఎత్తగలనా?
+  q-hi: क्या दोस्त मिलकर कोई भारी चीज़ उठा सकते हैं?
+  a-en: Yes. A big mat, a box of toys, a bag of rice: when everyone lifts together on "one, two, three", it feels light. Try it with your family!
+  a-te: ఎత్తగలవు. పెద్ద చాప, బొమ్మల డబ్బా, బియ్యం సంచి: అందరూ "ఒకటి, రెండు, మూడు" అని ఒకేసారి ఎత్తితే తేలికగా అనిపిస్తుంది. ఇంట్లో వాళ్ళతో కలిసి ప్రయత్నించి చూడు!
+  a-hi: हाँ। बड़ी चटाई, खिलौनों का डिब्बा, चावल का थैला: जब सब "एक, दो, तीन" पर साथ उठाते हैं, तो हल्का लगता है। घरवालों के साथ आज़माकर देखो!
+CONTEXT: Chitragriva, king of a flock of doves (pigeons), sees rice scattered in a forest; he is suspicious, but the hungry flock lands and is caught in a fowler's net. Chitragriva tells them to rise together; they fly off with the net while the hunter chases below and gives up. They go to his friend Hiranyaka the mouse, who starts gnawing the king's bonds first; the king insists his followers be freed first. All are freed. (A crow, Laghupatanaka, watches and later befriends the mouse; that part belongs to the rest of Book 2 and is not told here.) Value: working together makes us strong; listen to wise advice; a good leader cares for others first. Words to use: together, teamwork, one-two-three, leader, friend. Avoid: what the hunter would do with the doves; calling the young doves greedy. changed: nothing important; the hunter's purpose is left vague ("take them away").
+
+== STORY: brahmin-and-three-cheats ==
+TITLE-EN: The Brahmin and the Three Cheats
+TITLE-TE: బ్రాహ్మణుడు, ముగ్గురు మోసగాళ్ళు
+TITLE-HI: ब्राह्मण और तीन ठग
+AGES: 5-7
+VALUE: do not believe something just because many people say it; check with your own eyes
+SOURCE: Panchatantra, Book 3 (Kakolukiyam)
+PAGE 01
+  image: brahmin-and-three-cheats-p01
+  en: A good man named Mitra Sharma was given a little goat as a gift. He put the goat on his shoulders and walked home, humming.
+  te: మిత్రశర్మ అనే ఒక మంచి బ్రాహ్మణుడికి బహుమతిగా ఒక మేకపిల్ల వచ్చింది. మేకని భుజాల మీద ఎత్తుకుని, పాట గుణగుణలాడుతూ ఇంటికి నడుస్తున్నాడు.
+  hi: मित्र शर्मा नाम के एक भले ब्राह्मण को तोहफ़े में एक छोटी बकरी मिली। वह बकरी को कंधों पर उठाकर गुनगुनाते हुए घर चल पड़ा।
+PAGE 02
+  image: brahmin-and-three-cheats-p02
+  en: Three cheats saw him. They whispered, "Let's trick him and take that goat!"
+  te: ముగ్గురు మోసగాళ్ళు అతన్ని చూశారు. "ఇతన్ని బోల్తా కొట్టించి ఆ మేకని తీసేసుకుందాం!" అని గుసగుసలాడుకున్నారు.
+  hi: तीन ठगों ने उसे देखा। वे फुसफुसाए, "चलो, इसे चकमा देकर बकरी ले लेते हैं!"
+PAGE 03
+  image: brahmin-and-three-cheats-p03
+  en: The first cheat met him on the road. "Sir, why are you carrying a dog on your shoulders?" Mitra Sharma laughed. "This is a goat!"
+  te: మొదటి మోసగాడు దారిలో ఎదురై అన్నాడు: "అయ్యా, భుజాల మీద కుక్కని ఎందుకు మోస్తున్నారు?" మిత్రశర్మ నవ్వాడు. "ఇది మేక!"
+  hi: पहला ठग रास्ते में मिला। "पंडित जी, कंधे पर कुत्ता क्यों उठाए हो?" मित्र शर्मा हँसा। "यह तो बकरी है!"
+PAGE 04
+  image: brahmin-and-three-cheats-p04
+  en: A little later, the second cheat came. "Sir, why are you carrying a calf?" Mitra Sharma looked at the goat. "Hmm... a calf?"
+  te: కొంచెం దూరం వెళ్ళాక రెండో మోసగాడు ఎదురయ్యాడు. "అయ్యా, దూడని ఎందుకు మోస్తున్నారు?" మిత్రశర్మ మేక వైపు చూశాడు. "హ్మ్... దూడా?"
+  hi: थोड़ी दूर पर दूसरा ठग मिला। "पंडित जी, बछड़ा क्यों उठाए हो?" मित्र शर्मा ने बकरी को देखा। "हम्म... बछड़ा?"
+PAGE 05
+  image: brahmin-and-three-cheats-p05
+  en: Then the third cheat came. "Sir, why are you carrying a donkey?" Now Mitra Sharma got worried. "Three people are saying it... Is this a magic animal?"
+  te: అప్పుడు మూడో మోసగాడు వచ్చాడు. "అయ్యా, గాడిదని ఎందుకు మోస్తున్నారు?" ఇప్పుడు మిత్రశర్మకి కంగారు పట్టుకుంది. "ముగ్గురు మనుషులు చెప్తున్నారు... ఇది ఏదైనా మాయ జంతువా?"
+  hi: फिर तीसरा ठग मिला। "पंडित जी, गधा क्यों उठाए हो?" अब मित्र शर्मा घबरा गया। "तीन-तीन लोग कह रहे हैं... कहीं यह कोई जादुई जानवर तो नहीं?"
+ASK bc-choice [story-choice]
+  en: Three men said three different things. What should Mitra Sharma do: believe the three men, or look carefully at the animal himself?
+  te: ముగ్గురు మనుషులు మూడు రకాలుగా చెప్పారు. మిత్రశర్మ ఏం చేయాలి? ఆ ముగ్గురి మాట నమ్మాలా, లేక తనే ఆ జంతువుని జాగ్రత్తగా చూడాలా?
+  hi: तीन लोगों ने तीन अलग बातें कहीं। मित्र शर्मा क्या करे? तीनों की बात मान ले, या खुद ध्यान से जानवर को देखे?
+  options: believe, look
+PAGE 06
+  image: brahmin-and-three-cheats-p06
+  en: But Mitra Sharma did not look again. He felt so confused that he put the goat down and hurried home. The three cheats laughed and led the goat away.
+  te: కానీ మిత్రశర్మ మళ్ళీ చూడలేదు. అయోమయంలో మేకని కింద దించి గబగబా ఇంటికి వెళ్ళిపోయాడు. ముగ్గురు మోసగాళ్ళు నవ్వుకుంటూ మేకని తీసుకుపోయారు.
+  hi: पर मित्र शर्मा ने दोबारा नहीं देखा। वह उलझन में पड़ गया, बकरी को नीचे रखा और जल्दी-जल्दी घर चला गया। तीनों ठग हँसते हुए बकरी को ले गए।
+PAGE 07
+  image: brahmin-and-three-cheats-p07
+  en: But the clever goat did not like the cheats. That night it slipped away and trotted all the way back to Mitra Sharma's house. "Meh-eh-eh!"
+  te: కానీ తెలివైన మేకకి ఆ మోసగాళ్ళు నచ్చలేదు. ఆ రాత్రి మెల్లగా జారుకుని, మిత్రశర్మ ఇంటికి తిరిగి వచ్చేసింది. "మే... మే...!"
+  hi: पर समझदार बकरी को ठग अच्छे नहीं लगे। उस रात वह चुपके से निकली और दौड़ती हुई मित्र शर्मा के घर वापस आ गई। "मैं-मैं-मैं!"
+PAGE 08
+  image: brahmin-and-three-cheats-p08
+  en: Mitra Sharma hugged his goat. "You were a goat all along! Next time I will trust my own eyes, not just what many people say."
+  te: మిత్రశర్మ మేకని కౌగిలించుకున్నాడు. "నువ్వు ముందు నుంచీ మేకవే! ఇక నుంచి ఎంతమంది ఏం చెప్పినా, నా కళ్ళతో నేను చూసిందే నమ్ముతాను."
+  hi: मित्र शर्मा ने बकरी को गले लगा लिया। "तुम तो शुरू से बकरी ही थीं! अब से मैं अपनी आँखों पर भरोसा करूँगा, सिर्फ़ इसलिए नहीं मानूँगा कि बहुत लोग कह रहे हैं।"
+ASK bc-animal [story-ask]
+  en: What animal was Mitra Sharma really carrying?
+  te: మిత్రశర్మ నిజంగా ఏ జంతువుని మోస్తున్నాడు?
+  hi: मित्र शर्मा असल में कौन-सा जानवर उठाए हुए था?
+  answer: goat
+  accept-en: goat, a goat, little goat, baby goat
+  accept-te: మేక, మేకపిల్ల, meka, goat
+  accept-hi: बकरी, बकरा, bakri, goat
+ASK bc-count [story-ask]
+  en: How many cheats were there?
+  te: మోసగాళ్ళు ఎంతమంది ఉన్నారు?
+  hi: कितने ठग थे?
+  answer: three
+  accept-en: three, 3, three cheats
+  accept-te: ముగ్గురు, మూడు, 3, mugguru, moodu
+  accept-hi: तीन, 3, teen
+ASK bc-why [story-why]
+  en: Why did Mitra Sharma believe the cheats? What could he do to check?
+  te: మిత్రశర్మ మోసగాళ్ళ మాటలు ఎందుకు నమ్మాడు? నిజం తెలుసుకోవడానికి అతను ఏం చేసి ఉండొచ్చు?
+  hi: मित्र शर्मा ने ठगों की बात क्यों मान ली? सच जानने के लिए वह क्या कर सकता था?
+  ideas: many people said it, so he got confused; he got scared; he could look at the goat carefully; touch its horns and beard; listen to it say meh; ask a friend he trusts; remember that he was given a goat
+CHILD-ASKS bc-ca-lie
+  q-en: Why did the cheats say those things?
+  q-te: మోసగాళ్ళు అలా ఎందుకు చెప్పారు?
+  q-hi: ठगों ने ऐसी बातें क्यों कहीं?
+  a-en: They wanted the goat without asking or paying for it. So they tried to confuse Mitra Sharma. Tricking people is unkind, and in the end they did not even keep the goat.
+  a-te: అడగకుండా, డబ్బులు ఇవ్వకుండా మేకని తీసుకోవాలని. అందుకే మిత్రశర్మని అయోమయంలో పడేశారు. ఇతరులని మోసం చేయడం మంచిది కాదు. చివరికి మేక కూడా వాళ్ళకి దక్కలేదు.
+  a-hi: वे बिना पूछे, बिना पैसे दिए बकरी लेना चाहते थे। इसलिए उन्होंने मित्र शर्मा को उलझा दिया। किसी को चकमा देना अच्छी बात नहीं, और आख़िर में बकरी भी उनके पास नहीं रही।
+CHILD-ASKS bc-ca-change
+  q-en: Can a goat turn into a dog?
+  q-te: మేక కుక్కగా మారుతుందా?
+  q-hi: क्या बकरी कुत्ता बन सकती है?
+  a-en: Never! A goat is always a goat, with little horns, a beard and a "meh-meh" voice. It only changed in Mitra Sharma's worried mind.
+  a-te: ఎప్పటికీ మారదు! మేక ఎప్పుడూ మేకే. చిన్న కొమ్ములు, గడ్డం, "మే మే" అనే గొంతు. మిత్రశర్మ కంగారులో అలా అనిపించింది, అంతే.
+  a-hi: कभी नहीं! बकरी हमेशा बकरी ही रहती है, छोटे सींग, दाढ़ी और "मैं-मैं" वाली आवाज़ के साथ। वह तो बस मित्र शर्मा की घबराहट में बदली लगी।
+CHILD-ASKS bc-ca-cheat
+  q-en: What is a cheat?
+  q-te: మోసగాడు అంటే ఎవరు?
+  q-hi: ठग कौन होता है?
+  a-en: A cheat is someone who tricks people to take their things. If a stranger ever tells you something strange, check with Amma, Nanna or your teacher.
+  a-te: మనుషుల్ని మోసం చేసి వాళ్ళ వస్తువులు తీసుకునేవాడే మోసగాడు. తెలియని వాళ్ళు ఎప్పుడైనా వింత మాటలు చెప్తే, అమ్మనో, నాన్ననో, టీచర్‌నో అడిగి తెలుసుకో.
+  a-hi: ठग वह होता है जो लोगों को चकमा देकर उनकी चीज़ें ले लेता है। अगर कभी कोई अनजान आदमी अजीब बात कहे, तो मम्मी, पापा या टीचर से पूछ लेना।
+CHILD-ASKS bc-ca-many
+  q-en: What if all my friends say something?
+  q-te: నా స్నేహితులందరూ ఒకటే మాట చెప్తే?
+  q-hi: अगर मेरे सारे दोस्त एक ही बात कहें तो?
+  a-en: Listen to them kindly, and then check for yourself. Look with your own eyes, think, or ask a grown-up you trust. Many voices are not always the true answer.
+  a-te: వాళ్ళ మాట ప్రేమగా విను, తర్వాత నువ్వే చూసి తెలుసుకో. నీ కళ్ళతో చూడు, ఆలోచించు, లేదా నువ్వు నమ్మే పెద్దవాళ్ళని అడుగు. ఎక్కువ మంది చెప్పింది ఎప్పుడూ నిజం కావాలని లేదు.
+  a-hi: उनकी बात प्यार से सुनो, फिर खुद जाँचो। अपनी आँखों से देखो, सोचो, या किसी भरोसे वाले बड़े से पूछो। ज़्यादा लोगों की बात हमेशा सच हो, ऐसा ज़रूरी नहीं।
+CONTEXT: A brahmin (Mitra Sharma in many tellings) is carrying home a goat he was given for a ritual. Three rogues plan to get it: placed along his path one after another, each asks why he carries an unclean or odd animal (a dog, a calf, a donkey). Hearing it three times, he doubts his own eyes, thinks the goat may be a shape-changing spirit, drops it and runs; the rogues take the goat. Value: do not believe something just because many people say it; check with your own eyes and with people you trust. Words to use: check, look carefully, trust your eyes, cheats, confused. Avoid: the cheats eating the goat; ritual sacrifice; caste; making fun of the brahmin. changed: traditionally the rogues take the goat and eat it, and the second rogue calls it a dead calf. Here the second cheat just says "a calf", and the goat slips away from the cheats that night and comes home to Mitra Sharma, who learns to trust his own eyes.

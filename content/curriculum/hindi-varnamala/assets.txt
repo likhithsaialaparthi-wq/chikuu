@@ -1,0 +1,751 @@
+# Assets for hindi-varnamala. Format: ../README.txt
+
+IMAGE hi-letter-a
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter अ, drawn big and clear in one bright colour
+
+IMAGE pomegranate
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open red pomegranate showing its seeds
+
+IMAGE hi-letter-aa
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter आ, drawn big and clear in one bright colour
+
+IMAGE mango
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one ripe mango
+
+IMAGE hi-letter-i
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter इ, drawn big and clear in one bright colour
+
+IMAGE tamarind
+  kind: card
+  graphic: yes
+  real: yes
+  shows: brown tamarind pods
+
+IMAGE hi-letter-ii
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ई, drawn big and clear in one bright colour
+
+IMAGE sugarcane
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a few sticks of sugarcane
+
+IMAGE hi-letter-u
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter उ, drawn big and clear in one bright colour
+
+IMAGE owl
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an owl sitting on a branch
+
+IMAGE hi-letter-uu
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ऊ, drawn big and clear in one bright colour
+
+IMAGE wool
+  kind: card
+  graphic: yes
+  real: yes
+  shows: balls of colourful wool with knitting needles
+
+IMAGE hi-letter-ri
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ऋ, drawn big and clear in one bright colour
+
+IMAGE sage
+  kind: card
+  graphic: yes
+  real: no
+  shows: a kind old Indian sage with a white beard, sitting under a tree
+
+IMAGE hi-letter-e
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ए, drawn big and clear in one bright colour
+
+IMAGE heel
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's bare foot from the side, the heel marked with a small star
+
+IMAGE hi-letter-ai
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ऐ, drawn big and clear in one bright colour
+
+IMAGE spectacles
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a pair of spectacles
+
+IMAGE hi-letter-o
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ओ, drawn big and clear in one bright colour
+
+IMAGE mortar
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a stone mortar (okhli) with a wooden pestle
+
+IMAGE hi-letter-au
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter औ, drawn big and clear in one bright colour
+
+IMAGE woman
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian woman
+
+IMAGE hi-letter-am
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter अं, drawn big and clear in one bright colour
+
+IMAGE grapes
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bunch of green grapes
+
+IMAGE hi-letter-ah
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter अः, drawn big and clear in one bright colour
+
+IMAGE hi-letter-ka
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter क, drawn big and clear in one bright colour
+
+IMAGE pigeon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a grey pigeon
+
+IMAGE hi-letter-kha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ख, drawn big and clear in one bright colour
+
+IMAGE rabbit
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white rabbit
+
+IMAGE hi-letter-ga
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ग, drawn big and clear in one bright colour
+
+IMAGE cow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white Indian cow standing in a village
+
+IMAGE hi-letter-gha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter घ, drawn big and clear in one bright colour
+
+IMAGE watch
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a wrist watch
+
+IMAGE hi-letter-nga
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ङ, drawn big and clear in one bright colour
+
+IMAGE hi-letter-cha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter च, drawn big and clear in one bright colour
+
+IMAGE spoon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel spoon
+
+IMAGE hi-letter-chha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter छ, drawn big and clear in one bright colour
+
+IMAGE umbrella
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open umbrella
+
+IMAGE hi-letter-ja
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ज, drawn big and clear in one bright colour
+
+IMAGE ship
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a big ship on the sea
+
+IMAGE hi-letter-jha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter झ, drawn big and clear in one bright colour
+
+IMAGE flag
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the Indian national flag on a pole
+
+IMAGE hi-letter-nya
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ञ, drawn big and clear in one bright colour
+
+IMAGE hi-letter-tta
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ट, drawn big and clear in one bright colour
+
+IMAGE tomato
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one red tomato
+
+IMAGE hi-letter-ttha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ठ, drawn big and clear in one bright colour
+
+IMAGE handcart
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a vegetable seller's wooden handcart full of vegetables
+
+IMAGE hi-letter-dda
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ड, drawn big and clear in one bright colour
+
+IMAGE damaru
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small damaru drum, shaped like an hourglass
+
+IMAGE hi-letter-ddha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ढ, drawn big and clear in one bright colour
+
+IMAGE dhol
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a big Indian dhol drum with a strap
+
+IMAGE hi-letter-nna
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ण, drawn big and clear in one bright colour
+
+IMAGE arrow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one arrow
+
+IMAGE hi-letter-ta
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter त, drawn big and clear in one bright colour
+
+IMAGE butterfly
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a colourful butterfly
+
+IMAGE hi-letter-tha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter थ, drawn big and clear in one bright colour
+
+IMAGE thali
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel thali plate with small bowls
+
+IMAGE hi-letter-da
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter द, drawn big and clear in one bright colour
+
+IMAGE door
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a wooden door of an Indian house
+
+IMAGE hi-letter-dha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ध, drawn big and clear in one bright colour
+
+IMAGE archery-bow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a wooden bow for shooting arrows
+
+IMAGE hi-letter-na
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter न, drawn big and clear in one bright colour
+
+IMAGE tap
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a water tap with a drop of water
+
+IMAGE hi-letter-pa
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter प, drawn big and clear in one bright colour
+
+IMAGE kite
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a colourful kite
+
+IMAGE hi-letter-pha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter फ, drawn big and clear in one bright colour
+
+IMAGE fruit-basket
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a basket of mixed fruits
+
+IMAGE hi-letter-ba
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ब, drawn big and clear in one bright colour
+
+IMAGE goat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a brown goat
+
+IMAGE hi-letter-bha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter भ, drawn big and clear in one bright colour
+
+IMAGE bear
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a black bear (friendly face)
+
+IMAGE hi-letter-ma
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter म, drawn big and clear in one bright colour
+
+IMAGE fish
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one fish
+
+IMAGE hi-letter-ya
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter य, drawn big and clear in one bright colour
+
+IMAGE yoga-pose
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child doing a simple yoga pose on a mat
+
+IMAGE hi-letter-ra
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter र, drawn big and clear in one bright colour
+
+IMAGE chariot
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a decorated wooden temple chariot
+
+IMAGE hi-letter-la
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ल, drawn big and clear in one bright colour
+
+IMAGE spinning-top
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a wooden spinning top with a string
+
+IMAGE hi-letter-va
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter व, drawn big and clear in one bright colour
+
+IMAGE forest
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a green forest with tall trees
+
+IMAGE hi-letter-sha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter श, drawn big and clear in one bright colour
+
+IMAGE lion
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a lion (friendly face)
+
+IMAGE hi-letter-ssha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ष, drawn big and clear in one bright colour
+
+IMAGE hexagon
+  kind: card
+  graphic: yes
+  real: no
+  shows: a hexagon shape with six equal sides, one bright colour
+
+IMAGE hi-letter-sa
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter स, drawn big and clear in one bright colour
+
+IMAGE apple
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one red apple
+
+IMAGE hi-letter-ha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ह, drawn big and clear in one bright colour
+
+IMAGE elephant
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian elephant
+
+IMAGE hi-letter-ksha
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter क्ष, drawn big and clear in one bright colour
+
+IMAGE classroom
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian school classroom with children at desks and a blackboard
+
+IMAGE hi-letter-tra
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter त्र, drawn big and clear in one bright colour
+
+IMAGE triangle
+  kind: card
+  graphic: yes
+  real: no
+  shows: a triangle shape, one bright colour
+
+IMAGE hi-letter-gya
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter ज्ञ, drawn big and clear in one bright colour
+
+IMAGE scholar
+  kind: card
+  graphic: yes
+  real: no
+  shows: a wise old Indian grandfather reading a big book
+
+IMAGE hi-letter-kaa
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter का (क with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE car
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small red car
+
+IMAGE hi-letter-ki
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter कि (क with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE book
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open picture book
+
+IMAGE hi-letter-kii
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter की (क with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE hi-letter-ku
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter कु (क with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE dog
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly dog
+
+IMAGE hi-letter-kuu
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter कू (क with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE hi-letter-kri
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter कृ (क with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE hi-letter-ke
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter के (क with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE banana
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one yellow banana
+
+IMAGE hi-letter-kai
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter कै (क with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE scissors
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a pair of child-safe scissors
+
+IMAGE hi-letter-ko
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter को (क with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE cuckoo
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a koel (Indian cuckoo) singing on a branch
+
+IMAGE hi-letter-kau
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter कौ (क with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE crow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a black crow sitting on a wall
+
+IMAGE hi-letter-kam
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter कं (क with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE hi-letter-kah
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the Hindi letter कः (क with its vowel sign), big and clear, the sign in a second colour
+
+IMAGE house
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small Indian house with a door and two windows
+
+IMAGE lotus
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a pink lotus flower on water
+
+IMAGE pen
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a blue pen
+
+IMAGE bus
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a red Indian bus
+
+IMAGE duck
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white duck
+
+IMAGE peas
+  kind: card
+  graphic: yes
+  real: yes
+  shows: green peas in an open pod
+
+IMAGE mother
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian mother in a saree, smiling
+
+IMAGE nose
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's smiling face with the nose marked
+
+IMAGE peacock
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a peacock with its tail open
+
+IMAGE milk
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a glass of white milk
+
+IMAGE water
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a glass of clear water

@@ -1,0 +1,313 @@
+# Assets for english-alphabet. Format: ../README.txt
+
+IMAGE letter-a
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital A and small a side by side, big and clear, one bright colour
+
+IMAGE letter-b
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital B and small b side by side, big and clear, one bright colour
+
+IMAGE letter-c
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital C and small c side by side, big and clear, one bright colour
+
+IMAGE letter-d
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital D and small d side by side, big and clear, one bright colour
+
+IMAGE letter-e
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital E and small e side by side, big and clear, one bright colour
+
+IMAGE letter-f
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital F and small f side by side, big and clear, one bright colour
+
+IMAGE letter-g
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital G and small g side by side, big and clear, one bright colour
+
+IMAGE letter-h
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital H and small h side by side, big and clear, one bright colour
+
+IMAGE letter-i
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital I and small i side by side, big and clear, one bright colour
+
+IMAGE letter-j
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital J and small j side by side, big and clear, one bright colour
+
+IMAGE letter-k
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital K and small k side by side, big and clear, one bright colour
+
+IMAGE letter-l
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital L and small l side by side, big and clear, one bright colour
+
+IMAGE letter-m
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital M and small m side by side, big and clear, one bright colour
+
+IMAGE letter-n
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital N and small n side by side, big and clear, one bright colour
+
+IMAGE letter-o
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital O and small o side by side, big and clear, one bright colour
+
+IMAGE letter-p
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital P and small p side by side, big and clear, one bright colour
+
+IMAGE letter-q
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital Q and small q side by side, big and clear, one bright colour
+
+IMAGE letter-r
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital R and small r side by side, big and clear, one bright colour
+
+IMAGE letter-s
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital S and small s side by side, big and clear, one bright colour
+
+IMAGE letter-t
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital T and small t side by side, big and clear, one bright colour
+
+IMAGE letter-u
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital U and small u side by side, big and clear, one bright colour
+
+IMAGE letter-v
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital V and small v side by side, big and clear, one bright colour
+
+IMAGE letter-w
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital W and small w side by side, big and clear, one bright colour
+
+IMAGE letter-x
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital X and small x side by side, big and clear, one bright colour
+
+IMAGE letter-y
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital Y and small y side by side, big and clear, one bright colour
+
+IMAGE letter-z
+  kind: letter
+  graphic: yes
+  real: no
+  shows: capital Z and small z side by side, big and clear, one bright colour
+
+IMAGE apple
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one red apple
+
+IMAGE ball
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round coloured ball
+
+IMAGE cat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a cat sitting
+
+IMAGE dog
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly dog
+
+IMAGE egg
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one white egg
+
+IMAGE fish
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one fish
+
+IMAGE grapes
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bunch of green grapes
+
+IMAGE hat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a sun hat
+
+IMAGE ice-cream
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an ice cream cone
+
+IMAGE jackfruit
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a whole jackfruit
+
+IMAGE kite
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a colourful kite
+
+IMAGE lion
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a lion (friendly face)
+
+IMAGE mango
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one ripe mango
+
+IMAGE nest
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bird's nest with eggs
+
+IMAGE orange
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one orange
+
+IMAGE parrot
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a green parrot
+
+IMAGE queen
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling queen with a crown
+
+IMAGE rabbit
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white rabbit
+
+IMAGE sun
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the bright sun
+
+IMAGE tiger
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tiger (friendly face)
+
+IMAGE umbrella
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open umbrella
+
+IMAGE van
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small van
+
+IMAGE watch
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a wrist watch
+
+IMAGE box
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a closed cardboard box
+
+IMAGE yo-yo
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a yo-yo on a string
+
+IMAGE zebra
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a zebra

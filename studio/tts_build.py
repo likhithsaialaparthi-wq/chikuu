@@ -12,7 +12,7 @@ The backend must be running (chikuu/server/start.cmd) with SARVAM_API_KEY set; t
 chikuu/server/.env (CHIKUU_DEV_TOKEN) and never printed. Without them the script still writes every .vis from
 text and says clearly that audio is missing.
 
-Run:  python studio/tts_build.py [--lang te hi] [--backend http://127.0.0.1:8787] [--force] [--text-only]
+Run:  python studio/tts_build.py [--lang te hi kn] [--backend http://127.0.0.1:8787] [--force] [--text-only]
 Optional voices: content/<lang>/voices.json {"akka": "<speaker id>", ...}; missing roles use the backend default.
 """
 from __future__ import annotations
@@ -31,11 +31,12 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import visemes  # noqa: E402
+from keys_and_collisions import kannada_to_telugu  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 ENV_FILE = ROOT / "server" / ".env"
-LANG_CODES = {"te": "te-IN", "hi": "hi-IN", "en": "en-IN"}
+LANG_CODES = {"te": "te-IN", "hi": "hi-IN", "kn": "kn-IN", "en": "en-IN"}
 SAMPLE_RATE = 24000
 STEP_MS = 20
 CACHE_TAG = "bulbul-v1"  # change to force a re-render of everything
@@ -118,6 +119,7 @@ def read_wav(path: Path) -> tuple[np.ndarray, int]:
 
 def vis_from_audio(text: str, path: Path) -> dict:
     x, sr = read_wav(path)
+    text = kannada_to_telugu(text)  # visemes.py knows Telugu, and Kannada letters map 1:1 onto it
     dur_ms = int(round(len(x) * 1000 / sr))
     hop = max(1, sr * STEP_MS // 1000)
     frames = [x[i:i + hop] for i in range(0, len(x), hop)]
@@ -132,6 +134,7 @@ def vis_from_audio(text: str, path: Path) -> dict:
 
 
 def vis_from_text(text: str) -> dict:
+    text = kannada_to_telugu(text)
     dur = visemes.estimate_ms(text)
     pairs = visemes.track(text, dur)
     return {"durMs": dur, "v": pairs, "env": visemes.env_from_track(pairs, dur, STEP_MS), "src": "text"}
@@ -185,7 +188,7 @@ def build_lang(lang: str, args, audio_ok: bool, token: str | None) -> dict:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="Render Chikuu voice lines and viseme tracks")
-    ap.add_argument("--lang", nargs="+", default=["te", "hi"])
+    ap.add_argument("--lang", nargs="+", default=["te", "hi", "kn"])
     ap.add_argument("--backend", default="http://127.0.0.1:8787")
     ap.add_argument("--force", action="store_true", help="re-render all audio")
     ap.add_argument("--text-only", action="store_true", help="do not call the backend; .vis from text")

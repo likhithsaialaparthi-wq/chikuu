@@ -1,0 +1,94 @@
+# Assets for festival-lohri. Format: ../README.txt
+
+IMAGE lohri-bonfire
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a Lohri bonfire of wood logs burning in an open courtyard on a winter evening, a Punjabi family in warm shawls sitting around it at a safe distance, a plate of peanuts, popcorn and rewri beside them (real photo: free-licence site, note the source)
+
+IMAGE rewri
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small bowl of rewri: little round jaggery sweets coated with white sesame seeds, plain light background
+
+IMAGE peanuts
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small heap of peanuts in their shells with a few shelled peanuts in front, plain light background
+
+IMAGE gajak
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a few square pieces of gajak, a thin flat sweet of sesame and jaggery, on a steel plate, plain light background
+
+IMAGE popcorn
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bowl full of white popcorn, plain light background
+
+IMAGE dhol
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a big Indian dhol drum with a strap
+
+IMAGE bhangra
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a group of Punjabi men and women in bright kurtas, turbans and dupattas dancing bhangra with arms raised, a dhol player beside them, happy faces (real photo: free-licence site, note the source)
+
+IMAGE lohri-first
+  kind: card
+  graphic: yes
+  real: no
+  shows: a happy Punjabi family sitting at a safe distance from a Lohri bonfire, the mother holding a small baby wrapped in a warm shawl, grandparents giving gifts of rewri, gajak and new clothes, drawn in Chikuu's warm style
+
+IMAGE fest-lohri-dulla-bhatti-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a kind, smiling Punjabi man, Dulla Bhatti, in a turban and simple old-time clothes, handing a sack of grain to a poor village family outside their mud house, wheat fields behind, gentle bright storybook style
+
+IMAGE fest-lohri-dulla-bhatti-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: two young sisters, Sundri and Mundri, in colourful salwar kameez and dupattas, standing with their poor farmer father outside a small village home in Punjab, all smiling, gentle bright storybook style
+
+IMAGE fest-lohri-dulla-bhatti-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the farmer father sitting on a charpai with his head in his hand, looking worried; far away on the road, a rich man in fancy clothes walking off with a proud frown; no weapons, gentle bright storybook style
+
+IMAGE fest-lohri-dulla-bhatti-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Dulla Bhatti kneeling beside the worried father and smiling kindly, his hand on the father's shoulder, the two sisters peeping hopefully from the doorway, gentle bright storybook style
+
+IMAGE fest-lohri-dulla-bhatti-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: a cold starry night in a village, elders standing beside a small wedding fire, two brides with red dupattas and two grooms in turbans, Dulla Bhatti standing proudly beside the sisters like a father, families around them, gentle bright storybook style
+
+IMAGE fest-lohri-dulla-bhatti-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Dulla Bhatti giving each bride a small cloth bundle of sugar with a blessing hand raised, everyone around them singing and dancing with a dhol, gentle bright storybook style
+
+IMAGE fest-lohri-dulla-bhatti-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: today's Lohri night: children in warm jackets singing and clapping together, sitting a safe distance from a bonfire while grown-ups stand by it, a faint storybook picture of kind Dulla Bhatti smiling in the sky above the smoke, gentle bright storybook style
+
+RECORD lohri-sundar-mundriye
+  what: the Lohri song "Sundar mundriye", sung cheerfully by one grown-up (or a few children) with clapping, as families sing it on Lohri evening; name only here, the singer uses the words their own family knows

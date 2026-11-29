@@ -1,0 +1,94 @@
+# Assets for festival-gandhi-jayanti. Format: ../README.txt
+
+IMAGE gandhi-portrait
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a respectful, friendly portrait of Mahatma Gandhi in later life, bald head, round wire glasses, a kind smile, a plain white khadi shawl over his shoulders, plain light background (real photo: a public-domain historical photograph, note the source)
+
+IMAGE charkha
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one wooden Indian charkha (spinning wheel) with its big wheel, a spindle and a little white cotton thread, standing on a floor mat, plain light background
+
+IMAGE khadi
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a neat pile of folded off-white handwoven khadi cloth with a soft visible weave, a small ball of hand-spun cotton thread beside it, plain light background
+
+IMAGE gandhi-glasses
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one pair of simple round wire-rimmed spectacles, folded open, lying on a plain light background
+
+IMAGE dove-peace
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one white dove flying with its wings open, a small green leaf in its beak, clear blue sky, calm and gentle
+
+IMAGE broom
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a traditional Indian broom (jhadu) made of thin sticks, plain light background
+
+IMAGE dustbin
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a green dustbin with a lid, with a child dropping a wrapper in, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE gandhi-jayanti-prayer-meeting
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: people of many backgrounds, old and young, sitting calmly together on mats in an open courtyard in the morning, some singing softly, a garlanded picture of Mahatma Gandhi and a small charkha in front, peaceful and simple (real photo: own photo with permission, or free-licence site; note the source)
+
+IMAGE fest-gandhi-jayanti-kettle-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a seaside Indian town of long ago with old houses and boats, a mother holding a baby and a shy little boy peeping from behind a doorway, gentle bright storybook style
+
+IMAGE fest-gandhi-jayanti-kettle-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: an old-time Indian classroom of long ago, boys in caps sitting on benches with slates, a teacher in a turban, and a tall visiting inspector in a hat and coat walking in at the door; a quiet thin boy of about twelve in the middle, gentle bright storybook style
+
+IMAGE fest-gandhi-jayanti-kettle-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the inspector standing at the blackboard speaking, a small picture of a kettle drawn in a thought bubble, the thin boy holding his slate and chalk looking unsure, gentle bright storybook style
+
+IMAGE fest-gandhi-jayanti-kettle-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the teacher in a turban gently nudging the boy's foot with the tip of his shoe and nodding sideways towards the next boy's slate, the boy looking surprised, gentle and light, no one upset, gentle bright storybook style
+
+IMAGE fest-gandhi-jayanti-kettle-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the thin boy sitting straight and calm, eyes on his own slate, not looking at his neighbour, a soft warm glow around him, gentle bright storybook style
+
+IMAGE fest-gandhi-jayanti-kettle-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: a teenage boy of long ago giving a folded paper note to his father, who is resting on a simple wooden bed, the father reading with gentle tears and a loving face, soft lamp light, gentle bright storybook style
+
+IMAGE fest-gandhi-jayanti-kettle-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the grown-up Mahatma Gandhi with round glasses and a white shawl, smiling kindly and walking with a group of happy children of today, a white dove flying above, gentle bright storybook style
+
+RECORD raghupati-raghava-raja-ram
+  what: the bhajan "Raghupati Raghava Raja Ram", Gandhiji's favourite, sung by one person, softly and clearly, first verse and refrain; name only here

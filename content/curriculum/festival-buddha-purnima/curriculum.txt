@@ -1,0 +1,284 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-buddha-purnima
+TITLE-EN: Buddha Purnima, the Buddha's full-moon day
+TITLE-TE: బుద్ధ పూర్ణిమ, బుద్ధుడి పౌర్ణమి
+TITLE-HI: बुद्ध पूर्णिमा, बुद्ध की पूर्णिमा
+AGES: 3-8
+AREA: festivals
+MONTHS: apr may
+DAY: fri
+TRADITION: buddhist
+REGION: all
+GOAL: The child can name Buddha Purnima things (the Buddha, the Bodhi tree, the full moon, lamps, lotus, kheer), tell the gentle story of Siddhartha and the swan, and sit quietly for three slow breaths.
+ACTIVITIES: name-it which-one true-or-silly talk-time plan-it story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Buddha Purnima (also called Buddha Jayanti or Vesak) is on the full-moon day of the month Vaishakha, in April or May, so the date moves every year. Check the calendar and never say a date.
+  - The day remembers three things: the Buddha's birth (at Lumbini, now in Nepal), his enlightenment under the Bodhi tree at Bodh Gaya, and his passing at Kushinagar. With children say only "he left this world peacefully".
+  - Places: Bodh Gaya in Bihar, Sarnath near Varanasi (where he first taught), Kushinagar; in Andhra Pradesh, Amaravati and Nagarjunakonda have very old Buddhist stupas.
+  - Quiet sitting: three slow breaths, eyes closed or looking down. Never force it; a child who wiggles or peeks is fine.
+  - Kindness to animals means caring for them where they are (water for birds, gentleness with pets and street animals), never buying birds or animals to set free.
+  - The story is told gently: the swan is hurt and gets better, no blood. Devadatta is a cousin who made an unkind choice, not a villain.
+  - Talk about "Buddhist families and many others who remember the Buddha". Buddha images are treated with respect, never as a toy or a joke.
+  - Ages 3-4: Lesson 01 items, the breathing and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Buddha Purnima is coming ==
+SAY intro
+  en: Look at the big round moon. On a full moon like this, we remember the Buddha. This is Buddha Purnima.
+  te: చూడు, గుండ్రటి పెద్ద చందమామ. ఇలాంటి పౌర్ణమి రోజు మనం బుద్ధుడిని గుర్తు చేసుకుంటాం. ఇది బుద్ధ పూర్ణిమ.
+  hi: देखो, बड़ा गोल चाँद। ऐसी पूर्णिमा पर हम बुद्ध को याद करते हैं। यह बुद्ध पूर्णिमा है।
+KIND cheer
+  en: You listened carefully. Now the room feels a little calmer.
+  te: నువ్వు జాగ్రత్తగా విన్నావు. ఇప్పుడు ఇక్కడ అంతా కొంచెం ప్రశాంతంగా ఉంది.
+  hi: तुमने ध्यान से सुना। अब यहाँ सब थोड़ा शांत लगता है।
+KIND retry
+  en: Hmm, let us look again, slowly. What is the first thing you notice?
+  te: హ్మ్, మళ్ళీ నెమ్మదిగా చూద్దాం. మొదట నీకు ఏం కనిపిస్తోంది?
+  hi: हम्म, फिर से धीरे-धीरे देखते हैं। सबसे पहले तुम्हें क्या दिखता है?
+
+== LESSON 01: What is Buddha Purnima? ==
+SAY l1-what
+  en: Buddha Purnima is the full-moon day of the Buddha. The Buddha was a wise and gentle teacher who taught kindness to all.
+  te: బుద్ధ పూర్ణిమ బుద్ధుడి పౌర్ణమి రోజు. బుద్ధుడు అందరి పట్ల దయగా ఉండమని నేర్పిన జ్ఞాని, సౌమ్యుడైన గురువు.
+  hi: बुद्ध पूर्णिमा बुद्ध की पूर्णिमा का दिन है। बुद्ध एक ज्ञानी और शांत गुरु थे, जिन्होंने सबके प्रति दया सिखाई।
+SAY l1-three
+  en: On this day we remember three things: the Buddha was born, he became wise under the Bodhi tree, and he left this world peacefully.
+  te: ఈ రోజు మూడు విషయాలు గుర్తు చేసుకుంటాం: బుద్ధుడు పుట్టడం, బోధి వృక్షం కింద జ్ఞానం పొందడం, ప్రశాంతంగా ఈ లోకం విడిచి వెళ్ళడం.
+  hi: इस दिन हम तीन बातें याद करते हैं: बुद्ध का जन्म, बोधि वृक्ष के नीचे उनका ज्ञान पाना, और उनका शांति से यह दुनिया छोड़ना।
+SAY l1-when
+  en: Buddha Purnima comes in April or May, on a full-moon day. The date moves a little every year.
+  te: బుద్ధ పూర్ణిమ ఏప్రిల్ లేదా మే నెలలో, పౌర్ణమి రోజు వస్తుంది. ప్రతి ఏడాది తేదీ కొంచెం మారుతుంది.
+  hi: बुद्ध पूर्णिमा अप्रैल या मई में, पूर्णिमा के दिन आती है। हर साल तारीख़ थोड़ी बदल जाती है।
+SAY l1-where
+  en: India has special Buddha places: Bodh Gaya, Sarnath, and in Andhra, Amaravati and Nagarjunakonda.
+  te: మన దేశంలో బుద్ధుడికి సంబంధించిన ప్రత్యేక స్థలాలు ఉన్నాయి: బోధ్ గయ, సారనాథ్, మన ఆంధ్రలో అమరావతి, నాగార్జునకొండ.
+  hi: भारत में बुद्ध से जुड़ी खास जगहें हैं: बोधगया, सारनाथ, और आंध्र में अमरावती और नागार्जुनकोंडा।
+ITEM buddha-statue
+  image: buddha-statue
+  en: This is the Buddha, sitting very still and calm. His eyes are gently closed.
+  te: ఈయన బుద్ధుడు, ప్రశాంతంగా, కదలకుండా కూర్చున్నారు. కళ్ళు మెల్లగా మూసుకున్నారు.
+  hi: ये बुद्ध हैं, बहुत शांत और स्थिर बैठे हुए। उनकी आँखें धीरे से बंद हैं।
+  accept-en: buddha, the buddha, lord buddha, gautama, statue
+  accept-te: బుద్ధుడు, బుద్ధ, గౌతమ బుద్ధుడు, విగ్రహం, buddha, buddhudu
+  accept-hi: बुद्ध, भगवान बुद्ध, गौतम बुद्ध, मूर्ति, buddha
+ITEM moon
+  image: moon
+  en: This is the full moon, big and round. Buddha Purnima comes on a full-moon day.
+  te: ఇది పౌర్ణమి చందమామ, పెద్దగా, గుండ్రంగా. బుద్ధ పూర్ణిమ పౌర్ణమి రోజు వస్తుంది.
+  hi: यह पूरा चाँद है, बड़ा और गोल। बुद्ध पूर्णिमा पूर्णिमा के दिन आती है।
+  accept-en: moon, full moon, purnima, chand
+  accept-te: చందమామ, చంద్రుడు, పౌర్ణమి, జాబిల్లి, chandamama, moon
+  accept-hi: चाँद, चंदा, पूरा चाँद, पूर्णिमा, chand, moon
+ITEM bodhi-tree
+  image: bodhi-tree
+  en: This is the Bodhi tree at Bodh Gaya. Under a tree like this, the Buddha sat and became wise.
+  te: ఇది బోధ్ గయలోని బోధి వృక్షం. ఇలాంటి చెట్టు కింద కూర్చుని బుద్ధుడు జ్ఞానం పొందారు.
+  hi: यह बोधगया का बोधि वृक्ष है। ऐसे ही पेड़ के नीचे बैठकर बुद्ध ने ज्ञान पाया।
+  accept-en: bodhi tree, tree, bodhi, peepal tree, peepal, pipal
+  accept-te: బోధి వృక్షం, చెట్టు, రావి చెట్టు, బోధి, chettu, bodhi
+  accept-hi: बोधि वृक्ष, पेड़, पीपल, बोधि, ped, peepal
+ITEM diya
+  image: diya
+  en: This is a little lamp, a diya. On Buddha Purnima, people light lamps at home and at the vihara.
+  te: ఇది చిన్న దీపం, ప్రమిద. బుద్ధ పూర్ణిమ రోజు ఇంట్లో, విహారంలో దీపాలు వెలిగిస్తారు.
+  hi: यह छोटा दीया है। बुद्ध पूर्णिमा पर लोग घर में और विहार में दीये जलाते हैं।
+  accept-en: lamp, diya, light, oil lamp, deepam
+  accept-te: దీపం, ప్రమిద, దివ్వె, deepam, diya
+  accept-hi: दीया, दिया, दीपक, दीप, diya, deepak
+ITEM lotus
+  image: lotus
+  en: This is a lotus flower. People bring flowers like this to the Buddha.
+  te: ఇది తామర పువ్వు. ఇలాంటి పూలు బుద్ధుడికి సమర్పిస్తారు.
+  hi: यह कमल का फूल है। लोग बुद्ध को ऐसे फूल चढ़ाते हैं।
+  accept-en: lotus, flower, lotus flower, kamal
+  accept-te: తామర, తామర పువ్వు, పువ్వు, కమలం, tamara, puvvu
+  accept-hi: कमल, फूल, कमल का फूल, kamal, phool
+ITEM kheer
+  image: kheer
+  en: This is kheer, sweet rice cooked in milk. Many families make it and share it on Buddha Purnima.
+  te: ఇది పాయసం, పాలలో ఉడికించిన తియ్యటి అన్నం. బుద్ధ పూర్ణిమకి చాలా కుటుంబాలు చేసి పంచుకుంటాయి.
+  hi: यह खीर है, दूध में पका मीठा चावल। बुद्ध पूर्णिमा पर बहुत परिवार इसे बनाकर बाँटते हैं।
+  accept-en: kheer, payasam, rice pudding, sweet, paramannam
+  accept-te: పాయసం, పరమాన్నం, తీపి, payasam, kheer
+  accept-hi: खीर, मिठाई, kheer, payasam
+ITEM mahabodhi-temple
+  image: mahabodhi-temple
+  en: This is the big temple at Bodh Gaya, right next to the Bodhi tree. People come from all over the world.
+  te: ఇది బోధ్ గయలోని పెద్ద ఆలయం, బోధి వృక్షం పక్కనే ఉంది. ప్రపంచం నలుమూలల నుండి ప్రజలు వస్తారు.
+  hi: यह बोधगया का बड़ा मंदिर है, बोधि वृक्ष के ठीक पास। यहाँ दुनिया भर से लोग आते हैं।
+  accept-en: temple, bodh gaya, mahabodhi, mahabodhi temple
+  accept-te: ఆలయం, గుడి, బోధ్ గయ, మహాబోధి, gudi, bodh gaya
+  accept-hi: मंदिर, बोधगया, महाबोधि, mandir, bodh gaya
+ITEM amaravati-stupa
+  image: amaravati-stupa
+  en: This is the stupa at Amaravati in Andhra. A stupa is a big round dome where people remember the Buddha.
+  te: ఇది ఆంధ్రలోని అమరావతి స్తూపం. స్తూపం అంటే బుద్ధుడిని గుర్తు చేసుకునే పెద్ద గుండ్రటి గుమ్మటం.
+  hi: यह आंध्र में अमरावती का स्तूप है। स्तूप एक बड़ा गोल गुंबद होता है, जहाँ लोग बुद्ध को याद करते हैं।
+  accept-en: stupa, amaravati, dome, amaravati stupa
+  accept-te: స్తూపం, అమరావతి, గుమ్మటం, stupam, amaravati
+  accept-hi: स्तूप, अमरावती, गुंबद, stupa, amaravati
+ASK l1-name [name-it]
+  image: bodhi-tree
+  en: What is this tree called? The Buddha sat under it.
+  te: ఈ చెట్టుని ఏమంటారు? బుద్ధుడు దీని కింద కూర్చున్నారు.
+  hi: इस पेड़ को क्या कहते हैं? बुद्ध इसके नीचे बैठे थे।
+  answer: bodhi tree
+ASK l1-which [which-one]
+  en: Which one is the Buddha, sitting calm and still? Show me.
+  te: ప్రశాంతంగా, కదలకుండా కూర్చున్న బుద్ధుడు ఏది? చూపించు.
+  hi: शांत और स्थिर बैठे बुद्ध कौन-से हैं? दिखाओ।
+  answer: buddha-statue
+  options: lotus, buddha-statue, kheer
+ASK l1-tos [true-or-silly]
+  en: Buddha Purnima comes on a full-moon day. True, or silly?
+  te: బుద్ధ పూర్ణిమ పౌర్ణమి రోజు వస్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: बुद्ध पूर्णिमा पूर्णिमा के दिन आती है। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What we do on Buddha Purnima ==
+SAY l2-lamps
+  en: Families clean the home, light lamps and bring flowers to the Buddha. Some visit a vihara, a quiet Buddhist temple.
+  te: కుటుంబాలు ఇల్లు శుభ్రం చేసి, దీపాలు వెలిగించి, బుద్ధుడికి పూలు సమర్పిస్తారు. కొందరు విహారానికి వెళ్తారు, అది ప్రశాంతమైన బౌద్ధ ఆలయం.
+  hi: परिवार घर साफ़ करते हैं, दीये जलाते हैं और बुद्ध को फूल चढ़ाते हैं। कुछ लोग विहार जाते हैं, जो एक शांत बौद्ध मंदिर है।
+SAY l2-white
+  en: Many people wear simple white clothes on this day. Everything feels calm and clean.
+  te: ఈ రోజు చాలా మంది సాదా తెల్ల బట్టలు వేసుకుంటారు. అంతా ప్రశాంతంగా, శుభ్రంగా అనిపిస్తుంది.
+  hi: इस दिन बहुत लोग सादे सफ़ेद कपड़े पहनते हैं। सब कुछ शांत और साफ़-सुथरा लगता है।
+SAY l2-share
+  en: People share food, like sweet kheer, with family, neighbours and anyone who is hungry.
+  te: పాయసం లాంటి ఆహారాన్ని కుటుంబం, పక్కింటి వాళ్ళు, ఆకలితో ఉన్న ఎవరితోనైనా పంచుకుంటారు.
+  hi: लोग खीर जैसा खाना परिवार, पड़ोसियों और भूखे लोगों के साथ बाँटते हैं।
+SAY l2-animals
+  en: The Buddha said: be kind to every living thing. So we give water to birds and are gentle with animals.
+  te: ప్రతి ప్రాణి పట్ల దయగా ఉండమని బుద్ధుడు చెప్పారు. అందుకే పక్షులకి నీళ్ళు పెడతాం, జంతువులతో మెత్తగా ఉంటాం.
+  hi: बुद्ध ने कहा: हर जीव पर दया करो। इसलिए हम पक्षियों को पानी देते हैं और जानवरों से प्यार से पेश आते हैं।
+SAY l2-breathe
+  en: We also sit quietly, like the Buddha. Sit still, close your eyes, and take three slow breaths: in... and out.
+  te: బుద్ధుడిలా మనం కూడా ప్రశాంతంగా కూర్చుంటాం. కదలకుండా కూర్చుని, కళ్ళు మూసుకుని, మూడు సార్లు నెమ్మదిగా గాలి పీల్చి వదులుదాం: లోపలికి... బయటికి.
+  hi: हम भी बुद्ध की तरह शांति से बैठते हैं। स्थिर बैठो, आँखें बंद करो, और तीन धीमी साँसें लो: अंदर... और बाहर।
+ASK l2-talk [talk-time]
+  en: How can you be kind to a bird or an animal today? Tell me one way.
+  te: ఈ రోజు పక్షికి లేదా జంతువుకి నువ్వు ఎలా దయ చూపించగలవు? ఒక్క మార్గం చెప్పు.
+  hi: आज किसी पक्षी या जानवर के साथ दया कैसे दिखाएँ? एक तरीका बताओ।
+  ideas: put out water for birds; feed a street dog with a grown-up; stroke a pet gently; never throw stones; let ants walk by; speak softly to animals; tell a grown-up about a hurt animal; every kind idea is a good answer
+ASK l2-plan [plan-it]
+  en: Time to sit quietly, like the Buddha. We sit still, close our eyes and take three slow breaths. What comes first?
+  te: బుద్ధుడిలా ప్రశాంతంగా కూర్చునే సమయం. కదలకుండా కూర్చుంటాం, కళ్ళు మూసుకుంటాం, మూడు నెమ్మది శ్వాసలు తీసుకుంటాం. ముందు ఏది?
+  hi: बुद्ध की तरह शांत बैठने का समय। हम स्थिर बैठते हैं, आँखें बंद करते हैं, तीन धीमी साँसें लेते हैं। सबसे पहले क्या?
+  answer: sit still
+  options: sit still, close eyes, three slow breaths
+  ideas: first sit still, then close your eyes, then take three slow breaths in and out
+
+== STORY: fest-buddha-swan ==
+TITLE-EN: Siddhartha and the swan
+TITLE-TE: సిద్ధార్థుడు, హంస
+TITLE-HI: सिद्धार्थ और हंस
+AGES: 4-8
+VALUE: kindness to every living thing; caring for the hurt; saving is greater than hurting
+SOURCE: the traditional story of Prince Siddhartha, Devadatta and the swan from the Buddha's early life, as told in later Buddhist tellings and popular retellings such as Edwin Arnold's The Light of Asia; retold gently
+PAGE 01
+  image: fest-buddha-swan-p01
+  en: Long ago, there lived a young prince named Siddhartha. He loved the trees, the birds and every living thing.
+  te: చాలా కాలం క్రితం సిద్ధార్థుడు అనే యువరాజు ఉండేవాడు. చెట్లు, పక్షులు, ప్రతి ప్రాణి అంటే అతనికి ఎంతో ప్రేమ.
+  hi: बहुत पहले सिद्धार्थ नाम का एक राजकुमार था। उसे पेड़ों, पक्षियों और हर जीव से बहुत प्यार था।
+PAGE 02
+  image: fest-buddha-swan-p02
+  en: One day, Siddhartha was sitting in the palace garden. White swans were flying high in the blue sky.
+  te: ఒక రోజు సిద్ధార్థుడు రాజభవనం తోటలో కూర్చున్నాడు. నీలి ఆకాశంలో తెల్లటి హంసలు ఎత్తుగా ఎగురుతున్నాయి.
+  hi: एक दिन सिद्धार्थ महल के बगीचे में बैठा था। नीले आसमान में सफ़ेद हंस ऊँचे उड़ रहे थे।
+PAGE 03
+  image: fest-buddha-swan-p03
+  en: His cousin Devadatta shot an arrow. One swan was hurt and came fluttering down into the garden.
+  te: అతని బంధువు దేవదత్తుడు ఒక బాణం వేశాడు. ఒక హంసకి దెబ్బ తగిలి, రెక్కలు కొట్టుకుంటూ తోటలో పడింది.
+  hi: उसके चचेरे भाई देवदत्त ने एक तीर चलाया। एक हंस को चोट लगी और वह फड़फड़ाता हुआ बगीचे में आ गिरा।
+PAGE 04
+  image: fest-buddha-swan-p04
+  en: Siddhartha ran to the swan. He held it softly, gently took out the arrow, and put cool leaves on its wing. "Don't be afraid," he whispered.
+  te: సిద్ధార్థుడు హంస దగ్గరికి పరిగెత్తాడు. దాన్ని మెల్లగా పట్టుకుని, నెమ్మదిగా బాణం తీసి, రెక్కకి చల్లటి ఆకులు పెట్టాడు. "భయపడకు" అని గుసగుసగా అన్నాడు.
+  hi: सिद्धार्थ दौड़कर हंस के पास गया। उसने उसे प्यार से पकड़ा, धीरे से तीर निकाला और पंख पर ठंडी पत्तियाँ रखीं। "डरो मत," उसने धीरे से कहा।
+PAGE 05
+  image: fest-buddha-swan-p05
+  en: Devadatta came running. "Give me that swan! I brought it down, so it is mine." Siddhartha said, "It is hurt. I will take care of it."
+  te: దేవదత్తుడు పరిగెత్తుకుంటూ వచ్చాడు. "ఆ హంసని నాకు ఇవ్వు! నేనే దాన్ని కింద పడేశాను, అది నాది." సిద్ధార్థుడు అన్నాడు, "దానికి దెబ్బ తగిలింది. నేను దాన్ని చూసుకుంటాను."
+  hi: देवदत्त दौड़ता हुआ आया। "वह हंस मुझे दो! मैंने उसे गिराया, वह मेरा है।" सिद्धार्थ ने कहा, "उसे चोट लगी है। मैं उसकी देखभाल करूँगा।"
+PAGE 06
+  image: fest-buddha-swan-p06
+  en: The two boys went to the wise elders of the palace. The elders said, "A life belongs to the one who saves it, not the one who hurts it. The swan belongs to Siddhartha."
+  te: ఇద్దరూ రాజభవనంలోని పెద్దల దగ్గరికి వెళ్ళారు. పెద్దలు అన్నారు, "ప్రాణం దాన్ని కాపాడిన వాళ్ళది, బాధ పెట్టిన వాళ్ళది కాదు. హంస సిద్ధార్థుడిది."
+  hi: दोनों लड़के महल के ज्ञानी बुज़ुर्गों के पास गए। बुज़ुर्गों ने कहा, "जीवन उसका होता है जो उसे बचाए, उसका नहीं जो चोट पहुँचाए। हंस सिद्धार्थ का है।"
+PAGE 07
+  image: fest-buddha-swan-p07
+  en: Siddhartha cared for the swan every day until its wing got better. Then he let it fly free into the sky. When he grew up, Siddhartha became the Buddha, who taught kindness to all.
+  te: రెక్క బాగయ్యే వరకు సిద్ధార్థుడు రోజూ హంసని చూసుకున్నాడు. తర్వాత దాన్ని ఆకాశంలోకి స్వేచ్ఛగా ఎగరనిచ్చాడు. పెద్దయ్యాక సిద్ధార్థుడే బుద్ధుడు అయ్యాడు, అందరికీ దయ నేర్పాడు.
+  hi: पंख ठीक होने तक सिद्धार्थ ने हर दिन हंस की देखभाल की। फिर उसने उसे आसमान में आज़ाद उड़ने दिया। बड़े होकर सिद्धार्थ ही बुद्ध बने, जिन्होंने सबको दया सिखाई।
+ASK bs-who [story-ask]
+  en: Who took care of the hurt swan?
+  te: దెబ్బ తగిలిన హంసని ఎవరు చూసుకున్నారు?
+  hi: घायल हंस की देखभाल किसने की?
+  answer: Siddhartha
+  accept-en: siddhartha, siddharth, the prince, prince, buddha
+  accept-te: సిద్ధార్థుడు, సిద్ధార్థ, యువరాజు, బుద్ధుడు, siddhartha
+  accept-hi: सिद्धार्थ, राजकुमार, बुद्ध, siddharth, siddhartha
+ASK bs-arrow [story-ask]
+  en: What did Siddhartha gently take out of the swan's wing?
+  te: హంస రెక్కలోంచి సిద్ధార్థుడు నెమ్మదిగా ఏమి తీశాడు?
+  hi: सिद्धार्थ ने हंस के पंख से धीरे से क्या निकाला?
+  answer: arrow
+  accept-en: arrow, the arrow, an arrow, baan
+  accept-te: బాణం, బాణము, banam, arrow
+  accept-hi: तीर, बाण, teer, arrow
+ASK bs-why [story-why]
+  en: The elders gave the swan to Siddhartha, not to Devadatta. Why do you think they did that?
+  te: పెద్దలు హంసని దేవదత్తుడికి కాకుండా సిద్ధార్థుడికి ఇచ్చారు. ఎందుకు అని నువ్వు అనుకుంటున్నావు?
+  hi: बुज़ुर्गों ने हंस देवदत्त को नहीं, सिद्धार्थ को दिया। तुम्हें क्या लगता है, क्यों?
+  ideas: he saved it; he was kind; he took care of it; helping is better than hurting; the swan felt safe with him; a life belongs to the one who saves it
+CHILD-ASKS bs-q-better
+  q-en: Did the swan get better?
+  q-te: హంస బాగయిందా?
+  q-hi: क्या हंस ठीक हो गया?
+  a-en: Yes. Siddhartha looked after it every day. Its wing healed, and it flew happily back into the sky.
+  a-te: అవును. సిద్ధార్థుడు రోజూ దాన్ని చూసుకున్నాడు. రెక్క నయమైంది, అది సంతోషంగా ఆకాశంలోకి ఎగిరిపోయింది.
+  a-hi: हाँ। सिद्धार्थ रोज़ उसकी देखभाल करता था। उसका पंख ठीक हो गया और वह खुशी से आसमान में उड़ गया।
+CHILD-ASKS bs-q-devadatta
+  q-en: Why did Devadatta shoot the swan?
+  q-te: దేవదత్తుడు హంస మీద బాణం ఎందుకు వేశాడు?
+  q-hi: देवदत्त ने हंस पर तीर क्यों चलाया?
+  a-en: He wanted to show he was good with his bow. He did not think about how the swan would feel. The story helps us remember: birds feel hurt too.
+  a-te: విల్లు బాగా వాడగలనని చూపించాలనుకున్నాడు. హంసకి ఎలా అనిపిస్తుందో ఆలోచించలేదు. పక్షులకి కూడా నొప్పి తెలుస్తుందని ఈ కథ గుర్తు చేస్తుంది.
+  a-hi: वह दिखाना चाहता था कि वह तीर चलाने में अच्छा है। उसने नहीं सोचा कि हंस को कैसा लगेगा। यह कहानी याद दिलाती है: पक्षियों को भी दर्द होता है।
+CHILD-ASKS bs-q-hurt-bird
+  q-en: What do I do if I find a hurt bird?
+  q-te: దెబ్బ తగిలిన పక్షి కనిపిస్తే నేనేం చేయాలి?
+  q-hi: अगर मुझे कोई घायल पक्षी मिले, तो मैं क्या करूँ?
+  a-en: Tell a grown-up right away. Stay calm and quiet so the bird is not scared. A grown-up will help it, just like Siddhartha did.
+  a-te: వెంటనే పెద్దవాళ్ళకి చెప్పు. పక్షి భయపడకుండా నెమ్మదిగా, నిశ్శబ్దంగా ఉండు. సిద్ధార్థుడిలాగే పెద్దవాళ్ళు దానికి సాయం చేస్తారు.
+  a-hi: तुरंत किसी बड़े को बताओ। शांत और चुप रहो, ताकि पक्षी डरे नहीं। कोई बड़ा उसकी मदद करेगा, जैसे सिद्धार्थ ने की थी।
+CONTEXT:
+Long ago young Prince Siddhartha loved every living thing. One day, in the palace garden, swans were flying overhead; his cousin Devadatta shot an arrow and one swan came fluttering down, hurt. Siddhartha ran to it, held it gently, took out the arrow and put cool leaves on the wing, whispering to it not to be afraid. Devadatta came and claimed the swan because he had brought it down; Siddhartha said it was hurt and he would care for it. The two boys went to the wise elders of the court, who said that a life belongs to the one who saves it, not the one who hurts it, so the swan belonged to Siddhartha. He cared for the swan until its wing was better and then let it fly free. Siddhartha grew up to be the Buddha, who taught kindness to all. The value is kindness to every living thing and that saving is greater than hurting. Words to use: prince, swan, arrow, hurt, gently, wise elders, kind, free. Topics to avoid: blood or pain described; hunting as fun; calling Devadatta bad or evil; his later stories against the Buddha; the Buddha's passing in any detail. If a child is upset, stress that the swan got better.
+changed: tellings differ on whether the swan was let go or kept; here it is healed and set free. The cool leaves are an added detail for children. community check needed: please have a Buddhist teacher or family check the story wording, the Telugu and Hindi terms for the Buddha and the vihara, and the RECORD chant before release.
+
+== REVIEW: Buddha Purnima ==
+ASK r-name [name-it]
+  image: swan
+  en: What is this white bird? Siddhartha saved one.
+  te: ఈ తెల్లటి పక్షి ఏమిటి? సిద్ధార్థుడు ఇలాంటి ఒకదాన్ని కాపాడాడు.
+  hi: यह सफ़ेद पक्षी क्या है? सिद्धार्थ ने ऐसे ही एक को बचाया था।
+  answer: swan
+  accept-en: swan, hamsa, bird, white bird
+  accept-te: హంస, పక్షి, hamsa, swan
+  accept-hi: हंस, पक्षी, hans, swan
+ASK r-which [which-one]
+  en: Which one is the Bodhi tree? Show me.
+  te: బోధి చెట్టు ఏది? చూపించు.
+  hi: बोधि वृक्ष कौन-सा है? दिखाओ।
+  answer: bodhi-tree
+  options: diya, bodhi-tree, lotus
+ASK r-tos [true-or-silly]
+  en: Surya says that on Buddha Purnima we are rough with animals. True, or silly?
+  te: సూర్య అంటున్నాడు, బుద్ధ పూర్ణిమ రోజు జంతువులతో మొరటుగా ఉంటామని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि बुद्ध पूर्णिमा पर हम जानवरों से रूखेपन से पेश आते हैं। सच है या सिल्ली बात?
+  answer: silly
+ASK r-talk [talk-time]
+  en: Let us take three slow breaths together: in... and out. How do you feel now? Tell me. Try it again at bedtime.
+  te: కలిసి మూడు సార్లు నెమ్మదిగా శ్వాస తీసుకుందాం: లోపలికి... బయటికి. ఇప్పుడు నీకు ఎలా అనిపిస్తోంది? చెప్పు. రాత్రి పడుకునే ముందు మళ్ళీ చేసి చూడు.
+  hi: चलो, साथ में तीन धीमी साँसें लें: अंदर... और बाहर। अब तुम्हें कैसा लग रहा है? बताओ। सोने से पहले फिर करके देखना।
+  ideas: calm, happy, quiet, sleepy, relaxed, light, still wiggly; every feeling is a good answer; praise them for trying

@@ -1,0 +1,94 @@
+# Assets for festival-holi. Format: ../README.txt
+
+IMAGE gulal
+  kind: card
+  graphic: yes
+  real: yes
+  shows: small heaps of dry gulal powder in pink, green, yellow and red on a steel plate, plain light background (real photo: free-licence site, note the source)
+
+IMAGE pichkari
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one colourful plastic pichkari (Holi water squirter), side view, plain light background
+
+IMAGE gujiya
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a plate of golden half-moon gujiyas with crimped edges, one broken open to show the sweet khoya and coconut filling, plain light background
+
+IMAGE holika-bonfire
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the Holika Dahan bonfire of wood and cow-dung cakes in a lane at night, grown-ups standing beside it, children watching from a safe distance with a grown-up; no person in or touching the fire (real photo: free-licence site, note the source)
+
+IMAGE natural-colours
+  kind: card
+  graphic: yes
+  real: yes
+  shows: small bowls of natural Holi colours (yellow from turmeric, pink from beetroot, orange from flowers) with a few marigold and palash flowers and a beetroot beside them, plain light background
+
+IMAGE flower
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one big marigold or hibiscus flower on a green stem with leaves, plain light background
+
+IMAGE holi-play
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: happy Indian children in old white clothes playing Holi with dry colours in a courtyard, colourful faces, big smiles, one child holding a pichkari, a grown-up nearby; no colour near eyes (real photo: free-licence site with clear consent, note the source)
+
+IMAGE fest-holi-prahlad-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a proud king with a tall crown and big moustache on a golden throne in a grand palace, arms crossed, looking stern but not scary, gentle bright storybook style
+
+IMAGE fest-holi-prahlad-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: little Prahlad, a small boy in a simple dhoti, sitting peacefully in a palace garden with folded hands and closed eyes, a soft glow and flowers around him, gentle bright storybook style
+
+IMAGE fest-holi-prahlad-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: the king pointing with a cross face, little Prahlad standing calmly before him with folded hands and a gentle smile, gentle bright storybook style
+
+IMAGE fest-holi-prahlad-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Holika, the king's sister, holding up a shimmering magic shawl with sparkles, palace room, she looks sly rather than frightening, gentle bright storybook style
+
+IMAGE fest-holi-prahlad-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Holika wrapped in the shimmering shawl sitting with calm little Prahlad, a big orange fire glowing behind them at the edge of the picture, Prahlad's eyes closed and hands folded; no flames on anyone, gentle bright storybook style
+
+IMAGE fest-holi-prahlad-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: a swirl of wind lifting the shimmering shawl away from Holika and wrapping it around Prahlad, who glows softly and smiles; flames kept away from him, nobody hurt, gentle bright storybook style
+
+IMAGE fest-holi-prahlad-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: little Prahlad walking out safe and smiling in the morning light, people with folded hands and happy faces welcoming him; Holika not shown, gentle bright storybook style
+
+IMAGE fest-holi-prahlad-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: split picture: on the left a family watching a small Holika bonfire from a safe distance at night; on the right the next morning, children laughing with colourful faces and gulal in the air, gentle bright storybook style
+
+RECORD holi-rasiya-song
+  what: the traditional Braj Holi folk song (rasiya), first line only: "आज बिरज में होली रे रसिया"; one person sings it happily, with a dholak if possible

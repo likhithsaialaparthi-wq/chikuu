@@ -1,0 +1,627 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: stories-akbar-birbal
+TITLE-EN: Akbar and Birbal stories
+TITLE-TE: అక్బర్, బీర్బల్ కథలు
+TITLE-HI: अकबर-बीरबल की कहानियाँ
+AGES: 6-8
+AREA: stories
+MONTHS: all
+DAY: fri
+TRADITION: all
+REGION: all
+GOAL: The child listens to six Akbar-Birbal stories, answers questions about them and talks about how Birbal solved each puzzle and what else could work.
+ACTIVITIES: story-listen story-ask story-why story-choice story-talk
+TEACHER NOTES:
+  - One story each Friday, in this order. Start the first time with LESSON 00 (the intro), then tell each story page by page (story-listen), then the questions.
+  - The story-choice question comes at the puzzle point, before Birbal's answer. Any answer is fine; praise the thinking, then the next page shows what Birbal did.
+  - The heart of these stories is thinking. After story-why, ask: "Can you think of another way?" Every sensible idea is a good idea.
+  - All stories are gentle versions: nobody is beaten, fined or locked up, and no group of people is laughed at. Each CONTEXT says what was changed from the usual telling.
+  - Ages 6-7: pages, the two story-ask questions and the choice. Ages 7-8: add story-why and let the child ask questions (story-talk).
+
+== LESSON 00: Story time ==
+SAY intro
+  en: Story time. Long, long ago, Emperor Akbar held court in a grand hall. When a tricky puzzle came, his minister Birbal would smile and think. Think along with him.
+  te: కథల సమయం. చాలా చాలా ఏళ్ళ క్రితం అక్బర్ చక్రవర్తి ఒక పెద్ద సభలో కూర్చునేవాడు. చిక్కు ప్రశ్న వస్తే ఆయన మంత్రి బీర్బల్ నవ్వుతూ ఆలోచించేవాడు. నువ్వూ ఆయనతో కలిసి ఆలోచించు.
+  hi: कहानी का समय। बहुत पहले बादशाह अकबर एक बड़े दरबार में बैठा करते थे। जब कोई मुश्किल पहेली आती, उनके मंत्री बीरबल मुस्कुराते और सोचते। तुम भी उनके साथ सोचो।
+KIND cheer
+  en: You thought it through step by step, just like Birbal.
+  te: బీర్బల్ లాగే నువ్వూ ఒక్కో అడుగు ఆలోచించి చెప్పావు.
+  hi: बीरबल की तरह तुमने भी एक-एक बात सोचकर बताया।
+KIND retry
+  en: Hmm, not quite. Look at the picture again. What would Birbal notice first?
+  te: హ్మ్, ఇంకొంచెం. బొమ్మని మళ్ళీ చూడు. బీర్బల్ మొదట ఏం గమనిస్తాడు?
+  hi: हम्म, लगभग। तस्वीर फिर से देखो। बीरबल सबसे पहले क्या देखते?
+
+== STORY: birbal-count-the-crows ==
+TITLE-EN: How Many Crows?
+TITLE-TE: ఎన్ని కాకులు?
+TITLE-HI: कितने कौए?
+AGES: 6-8
+VALUE: quick, cheerful thinking; a smart answer can turn an impossible question into fun
+SOURCE: Akbar-Birbal tales, North Indian oral tradition (16th century Mughal court)
+PAGE 01
+  image: birbal-count-the-crows-p01
+  en: Emperor Akbar loved puzzles. Every day he gave his clever minister Birbal a new one to solve.
+  te: అక్బర్ చక్రవర్తికి పొడుపు ప్రశ్నలు అంటే చాలా ఇష్టం. రోజూ తన తెలివైన మంత్రి బీర్బల్‌కి ఒక కొత్త ప్రశ్న వేసేవాడు.
+  hi: बादशाह अकबर को पहेलियाँ बहुत पसंद थीं। वे हर दिन अपने चतुर मंत्री बीरबल को एक नई पहेली देते थे।
+PAGE 02
+  image: birbal-count-the-crows-p02
+  en: One morning they walked in the palace garden. Flap, flap, the sky was full of crows. Caw, caw, caw!
+  te: ఒక రోజు పొద్దున ఇద్దరూ రాజభవనం తోటలో నడుస్తున్నారు. రెక్కలు టపటపమంటూ ఆకాశం నిండా కాకులు. కావ్, కావ్, కావ్!
+  hi: एक सुबह दोनों महल के बाग़ में टहल रहे थे। फड़-फड़ करते आसमान कौओं से भर गया। काँव, काँव, काँव!
+PAGE 03
+  image: birbal-count-the-crows-p03
+  en: Akbar smiled. "Birbal, tell me. How many crows are there in our whole city?"
+  te: అక్బర్ నవ్వాడు. "బీర్బల్, చెప్పు. మన నగరం మొత్తంలో ఎన్ని కాకులు ఉన్నాయి?"
+  hi: अकबर मुस्कुराए। "बीरबल, बताओ। हमारे पूरे शहर में कितने कौए हैं?"
+PAGE 04
+  image: birbal-count-the-crows-p04
+  en: The other ministers whispered. "Crows fly here and there all day. Nobody can count them!" But Birbal closed his eyes and thought.
+  te: మిగతా మంత్రులు గుసగుసలాడారు. "కాకులు రోజంతా అటూ ఇటూ ఎగురుతాయి. వాటిని ఎవరూ లెక్కపెట్టలేరు!" కానీ బీర్బల్ కళ్ళు మూసుకుని ఆలోచించాడు.
+  hi: बाकी मंत्री फुसफुसाए। "कौए तो दिन भर इधर-उधर उड़ते हैं। उन्हें कोई नहीं गिन सकता!" पर बीरबल ने आँखें बंद कीं और सोचा।
+PAGE 05
+  image: birbal-count-the-crows-p05
+  en: "Ninety-five thousand, four hundred and sixty-three crows, Jahanpanah!" said Birbal. Akbar raised an eyebrow. "And if we count, and there are fewer?"
+  te: "తొంభై ఐదు వేల నాలుగు వందల అరవై మూడు కాకులు, జహాపనా!" అన్నాడు బీర్బల్. అక్బర్ కనుబొమ్మ ఎగరేశాడు. "మరి లెక్కపెడితే అంతకంటే తక్కువ ఉంటే?"
+  hi: "पचानवे हज़ार चार सौ तिरसठ कौए, जहाँपनाह!" बीरबल बोले। अकबर ने भौंह उठाई। "और अगर गिनने पर कम निकले तो?"
+ASK cr-choice [story-choice]
+  en: What would you say, if you were Birbal? Say that the crows went somewhere, or say "let's count them all again"?
+  te: నువ్వు బీర్బల్ అయితే ఏం చెప్తావు? కాకులు ఎక్కడికో వెళ్ళాయి అంటావా, లేక "మళ్ళీ అన్నీ లెక్కపెడదాం" అంటావా?
+  hi: बीरबल की जगह तुम्हारा जवाब क्या होता? कौए कहीं चले गए, या "चलो, सब फिर से गिनें"?
+  options: crows went away, count again
+PAGE 06
+  image: birbal-count-the-crows-p06
+  en: "Then some crows have gone to visit their aunties in other towns!" said Birbal. "And if there are more, then crow guests have come to visit us!"
+  te: "అయితే కొన్ని కాకులు వేరే ఊళ్ళలో ఉన్న తమ అత్తల్ని చూడడానికి వెళ్ళాయి!" అన్నాడు బీర్బల్. "ఎక్కువ ఉంటే, వేరే ఊరి కాకులు మన ఊరికి చుట్టాలుగా వచ్చాయి!"
+  hi: "तो कुछ कौए दूसरे शहरों में अपनी मौसी से मिलने गए होंगे!" बीरबल बोले। "और अगर ज़्यादा निकलें, तो बाहर के कौए हमारे यहाँ मेहमान बनकर आए होंगे!"
+PAGE 07
+  image: birbal-count-the-crows-p07
+  en: Everyone laughed, and Akbar laughed the loudest. "Birbal, you always find an answer!" And he gave Birbal a shining gift.
+  te: అందరూ నవ్వారు, అక్బర్ అందరికంటే గట్టిగా నవ్వాడు. "బీర్బల్, నీ దగ్గర ఎప్పుడూ ఒక జవాబు ఉంటుంది!" అని బీర్బల్‌కి ఒక మెరిసే బహుమతి ఇచ్చాడు.
+  hi: सब हँस पड़े, और अकबर सबसे ज़ोर से हँसे। "बीरबल, तुम्हारे पास हमेशा कोई न कोई जवाब होता है!" और उन्होंने बीरबल को एक चमचमाता इनाम दिया।
+ASK cr-what [story-ask]
+  en: What did Akbar ask Birbal to count?
+  te: అక్బర్ బీర్బల్‌ని ఏం లెక్కపెట్టమన్నాడు?
+  hi: अकबर ने बीरबल से क्या गिनने को कहा?
+  answer: crows
+  accept-en: crows, crow, the crows, birds, how many crows
+  accept-te: కాకులు, కాకి, kaakulu, kaki
+  accept-hi: कौए, कौवे, कौआ, कौवा, kauve, kauwa
+ASK cr-fewer [story-ask]
+  en: If there were fewer crows, where did Birbal say they had gone?
+  te: కాకులు తక్కువ ఉంటే అవి ఎక్కడికి వెళ్ళాయని బీర్బల్ చెప్పాడు?
+  hi: कौए कम निकलें, तो बीरबल ने कहा वे कहाँ गए?
+  answer: to visit relatives
+  accept-en: visit, visiting, aunty, aunties, relatives, family, other towns, other town
+  accept-te: అత్త, అత్తల్ని, చుట్టాలు, చుట్టాల, వేరే ఊరు, వేరే ఊళ్ళు, chuttalu
+  accept-hi: मौसी, रिश्तेदार, दूसरे शहर, मिलने, mausi, rishtedar
+ASK cr-why [story-why]
+  en: Can anyone really count every crow in a city? Why was Birbal's answer so clever? What else could Birbal say?
+  te: నగరంలో ఉన్న ప్రతి కాకిని నిజంగా ఎవరైనా లెక్కపెట్టగలరా? బీర్బల్ జవాబు ఎందుకు అంత తెలివైనది? బీర్బల్ ఇంకా ఏం చెప్పొచ్చు?
+  hi: क्या सच में कोई शहर का हर कौआ गिन सकता है? बीरबल का जवाब इतना चतुर क्यों था? बीरबल और क्या कह सकते थे?
+  ideas: crows keep flying so nobody can count them; nobody could check his number; he had an answer ready for fewer and for more; he made it funny so everyone laughed; he stayed calm; another idea: "as many as the stars", or "let us count together tomorrow", or "count the trees and guess"
+CHILD-ASKS cr-ca-count
+  q-en: Can we really count all the crows?
+  q-te: నిజంగా అన్ని కాకుల్ని లెక్కపెట్టగలమా?
+  q-hi: क्या सच में सारे कौए गिन सकते हैं?
+  a-en: It is very, very hard, because crows keep flying. Bird watchers count a small part and then make a good guess. Let's count the birds outside the window together!
+  a-te: చాలా చాలా కష్టం, ఎందుకంటే కాకులు ఎగురుతూనే ఉంటాయి. పక్షుల్ని గమనించేవాళ్ళు కొంత భాగం లెక్కపెట్టి, మిగతాది అంచనా వేస్తారు. చలో, కిటికీ బయట పక్షుల్ని మనం కలిసి లెక్కపెడదాం!
+  a-hi: बहुत ही मुश्किल है, क्योंकि कौए उड़ते ही रहते हैं। पक्षियों को देखने वाले लोग थोड़े-से गिनते हैं और फिर अच्छा अंदाज़ा लगाते हैं। चलो, खिड़की के बाहर के पक्षी हम साथ में गिनते हैं!
+CHILD-ASKS cr-ca-birbal
+  q-en: Who was Birbal?
+  q-te: బీర్బల్ ఎవరు?
+  q-hi: बीरबल कौन थे?
+  a-en: Birbal was a real minister in Emperor Akbar's court, more than four hundred years ago. People loved his clever, funny answers, and grandparents have told Birbal stories ever since.
+  a-te: బీర్బల్ నాలుగు వందల ఏళ్ళ కంటే ముందు అక్బర్ చక్రవర్తి సభలో నిజంగా ఉన్న మంత్రి. ఆయన తెలివైన, నవ్వు తెప్పించే జవాబులు అందరికీ ఇష్టం. అప్పటి నుంచి తాతయ్యలు, అమ్మమ్మలు బీర్బల్ కథలు చెప్తూనే ఉన్నారు.
+  a-hi: बीरबल चार सौ साल से भी पहले बादशाह अकबर के दरबार के सच्चे मंत्री थे। लोगों को उनके चतुर और मज़ेदार जवाब बहुत पसंद थे। तब से दादा-दादी, नाना-नानी बीरबल की कहानियाँ सुनाते आ रहे हैं।
+CHILD-ASKS cr-ca-jahanpanah
+  q-en: What does Jahanpanah mean?
+  q-te: జహాపనా అంటే ఏంటి?
+  q-hi: जहाँपनाह का क्या मतलब है?
+  a-en: It is a respectful way to speak to an emperor. It means "the one who looks after the world". Birbal said it to Akbar, like we say "sir" or "ji".
+  a-te: చక్రవర్తిని గౌరవంగా పిలిచే మాట అది. "లోకాన్ని కాపాడేవాడు" అని అర్థం. మనం "గారు" అన్నట్టు, బీర్బల్ అక్బర్‌ని అలా పిలిచేవాడు.
+  a-hi: यह बादशाह से इज़्ज़त से बात करने का तरीका है। इसका मतलब है "दुनिया की रक्षा करने वाले"। जैसे हम "जी" कहते हैं, वैसे बीरबल अकबर को जहाँपनाह कहते थे।
+CHILD-ASKS cr-ca-visit
+  q-en: Do crows really visit their relatives?
+  q-te: కాకులు నిజంగా చుట్టాల దగ్గరికి వెళ్తాయా?
+  q-hi: क्या कौए सच में रिश्तेदारों से मिलने जाते हैं?
+  a-en: Not like we do! But crows are smart, they live in big families, and they do fly far to find food. Birbal just made a funny guess.
+  a-te: మనలాగా కాదు! కానీ కాకులు చాలా తెలివైనవి, పెద్ద గుంపులుగా ఉంటాయి, ఆహారం కోసం చాలా దూరం ఎగురుతాయి కూడా. బీర్బల్ సరదాగా అలా అన్నాడు, అంతే.
+  a-hi: हमारी तरह तो नहीं! पर कौए बहुत होशियार होते हैं, बड़े झुंड में रहते हैं, और खाने के लिए दूर-दूर तक उड़ते भी हैं। बीरबल ने तो बस मज़ाक में ऐसा कहा।
+CONTEXT:
+Emperor Akbar, who loves puzzles, asks Birbal how many crows live in the city. The other ministers say it cannot be done; Birbal names a big exact number. When Akbar asks what if a count finds fewer, Birbal says some crows have gone to visit relatives in other towns, and if there are more, crow guests have come visiting. Everyone laughs and Akbar rewards him. Characters: Akbar (curious, playful, fair), Birbal (calm, witty), other ministers (doubtful, not mocked). The clever idea: an answer nobody can check, with a ready explanation for "fewer" and for "more", so the impossible question becomes a joke. Value: quick, cheerful thinking; stay calm with a hard question. Words to use: puzzle, think, guess, clever, count, Jahanpanah. Good follow-up: how would we estimate the crows (count one tree and multiply, count for one minute). Avoid: calling the other ministers stupid; any talk of hurting or catching birds. changed: nothing important; the reward is just "a shining gift".
+
+== STORY: birbal-khichdi ==
+TITLE-EN: Birbal's Khichdi
+TITLE-TE: బీర్బల్ కిచిడీ
+TITLE-HI: बीरबल की खिचड़ी
+AGES: 6-8
+VALUE: fairness; a promise must be kept; show the truth gently instead of arguing
+SOURCE: Akbar-Birbal tales, North Indian oral tradition (16th century Mughal court)
+PAGE 01
+  image: birbal-khichdi-p01
+  en: It was a very cold winter. Everyone sat wrapped in blankets. Akbar said, "Whoever can stand in the cold lake all night will get a big reward!"
+  te: అది చాలా చలికాలం. అందరూ రగ్గులు కప్పుకుని కూర్చున్నారు. అక్బర్ అన్నాడు: "రాత్రంతా చల్లటి చెరువు నీళ్ళలో నిలబడగలిగిన వాళ్ళకి పెద్ద బహుమతి ఇస్తాను!"
+  hi: बहुत ठंडी सर्दी थी। सब कंबल ओढ़े बैठे थे। अकबर ने कहा, "जो पूरी रात ठंडे तालाब में खड़ा रह सके, उसे बड़ा इनाम मिलेगा!"
+PAGE 02
+  image: birbal-khichdi-p02
+  en: A poor man needed money for his family. He stood in the lake all night. To feel brave, he kept looking at a tiny lamp, far away in a palace window.
+  te: ఒక పేదవాడికి కుటుంబం కోసం డబ్బు కావాలి. అతను రాత్రంతా చెరువులో నిలబడ్డాడు. ధైర్యం కోసం, దూరంగా రాజభవనం కిటికీలో వెలుగుతున్న ఒక చిన్న దీపాన్నే చూస్తూ ఉన్నాడు.
+  hi: एक गरीब आदमी को अपने परिवार के लिए पैसों की ज़रूरत थी। वह पूरी रात तालाब में खड़ा रहा। हिम्मत के लिए वह दूर महल की खिड़की में जलते एक छोटे-से दीये को देखता रहा।
+PAGE 03
+  image: birbal-khichdi-p03
+  en: In the morning Akbar asked, "How did you do it?" "I looked at the palace lamp, Jahanpanah." "Aha! So the lamp kept you warm. No reward!" The poor man walked away, sad.
+  te: పొద్దున అక్బర్ అడిగాడు: "ఎలా చేయగలిగావు?" "రాజభవనం దీపాన్ని చూస్తూ ఉన్నాను, జహాపనా." "ఓహో! అయితే ఆ దీపం నీకు వెచ్చదనం ఇచ్చింది. బహుమతి లేదు!" పేదవాడు బాధగా వెళ్ళిపోయాడు.
+  hi: सुबह अकबर ने पूछा, "तुमने यह कैसे किया?" "मैं महल का दीया देखता रहा, जहाँपनाह।" "अच्छा! तो दीये ने तुम्हें गर्मी दी। इनाम नहीं मिलेगा!" गरीब आदमी उदास होकर चला गया।
+PAGE 04
+  image: birbal-khichdi-p04
+  en: Birbal heard this. The next day he did not come to court. A messenger came back and said, "Birbal is cooking khichdi. He will come when it is ready."
+  te: బీర్బల్ ఇది విన్నాడు. మరుసటి రోజు సభకి రాలేదు. పిలవడానికి వెళ్ళిన దూత వచ్చి చెప్పాడు: "బీర్బల్ కిచిడీ వండుతున్నాడు. అది అయ్యాక వస్తాడట."
+  hi: बीरबल ने यह सुना। अगले दिन वे दरबार नहीं आए। बुलाने गया दूत लौटकर बोला, "बीरबल खिचड़ी पका रहे हैं। पकते ही आएँगे।"
+PAGE 05
+  image: birbal-khichdi-p05
+  en: Hours went by. At last Akbar went to Birbal's house himself. The pot of khichdi hung high up on a tall pole, and the little fire flickered far below on the ground.
+  te: గంటలు గడిచాయి. చివరికి అక్బర్ స్వయంగా బీర్బల్ ఇంటికి వెళ్ళాడు. కిచిడీ కుండ ఒక పొడవాటి కర్ర మీద చాలా పైన వేలాడుతోంది. చిన్న మంట ఎక్కడో కింద, నేల మీద మిణుకుమిణుకుమంటోంది.
+  hi: घंटों बीत गए। आख़िर अकबर ख़ुद बीरबल के घर गए। खिचड़ी की हांडी एक लंबे बाँस पर बहुत ऊपर लटकी थी, और छोटी-सी आग बहुत नीचे ज़मीन पर टिमटिमा रही थी।
+ASK kh-choice [story-choice]
+  en: Akbar said, "How can it cook, so far from the fire?" What would you say, if you were Birbal? Remind him of the lamp, or just say "please wait"?
+  te: అక్బర్ అన్నాడు: "మంటకి అంత దూరంలో ఎలా ఉడుకుతుంది?" నువ్వు బీర్బల్ అయితే ఏం చెప్తావు? దీపం సంగతి గుర్తు చేస్తావా, లేక "కొంచెం ఆగండి" అంటావా?
+  hi: अकबर बोले, "आग से इतनी दूर यह कैसे पकेगी?" बीरबल की जगह तुम्हारा जवाब क्या होता? दीये की बात याद दिलाना, या बस "थोड़ा रुकिए"?
+  options: remind about the lamp, please wait
+PAGE 06
+  image: birbal-khichdi-p06
+  en: Birbal smiled. "Jahanpanah, if a lamp far away can warm a man in the lake, then this fire can surely cook my khichdi!"
+  te: బీర్బల్ నవ్వాడు. "జహాపనా, దూరంగా ఉన్న దీపం చెరువులో ఉన్న మనిషికి వెచ్చదనం ఇవ్వగలిగితే, ఈ మంట నా కిచిడీని కూడా ఉడికించగలదు కదా!"
+  hi: बीरबल मुस्कुराए। "जहाँपनाह, अगर दूर का दीया तालाब में खड़े आदमी को गर्मी दे सकता है, तो यह आग भी मेरी खिचड़ी ज़रूर पका देगी!"
+PAGE 07
+  image: birbal-khichdi-p07
+  en: Akbar understood and laughed at himself. He called the poor man back and gave him his full reward. "Thank you, Birbal, for showing me what is fair."
+  te: అక్బర్‌కి అర్థమైంది, తన మీద తానే నవ్వుకున్నాడు. పేదవాణ్ణి వెనక్కి పిలిచి, మాట ఇచ్చిన పూర్తి బహుమతి ఇచ్చాడు. "బీర్బల్, న్యాయం ఏంటో చూపించావు. ధన్యవాదాలు."
+  hi: अकबर समझ गए और ख़ुद पर ही हँस पड़े। उन्होंने गरीब आदमी को वापस बुलाया और उसे पूरा इनाम दिया। "शुक्रिया बीरबल, तुमने मुझे दिखा दिया कि सही क्या है।"
+ASK kh-cook [story-ask]
+  en: What was Birbal cooking?
+  te: బీర్బల్ ఏం వండుతున్నాడు?
+  hi: बीरबल क्या पका रहे थे?
+  answer: khichdi
+  accept-en: khichdi, kichdi, khichri, kichidi, rice and dal
+  accept-te: కిచిడీ, కిచిడి, కిచ్డీ, kichidi, khichdi
+  accept-hi: खिचड़ी, खिचड़ी, khichdi, khichri
+ASK kh-lamp [story-ask]
+  en: What did the poor man look at, all night in the lake?
+  te: పేదవాడు రాత్రంతా చెరువులో ఉండి దేన్ని చూస్తూ ఉన్నాడు?
+  hi: गरीब आदमी पूरी रात तालाब में खड़े-खड़े क्या देखता रहा?
+  answer: lamp
+  accept-en: lamp, a lamp, the lamp, light, palace lamp, diya
+  accept-te: దీపం, దీపాన్ని, వెలుగు, deepam, deepamu
+  accept-hi: दीया, दिया, दीपक, रोशनी, diya, deepak
+ASK kh-why [story-why]
+  en: Why did Birbal hang the pot so high? How did that help the poor man? What else could Birbal do?
+  te: బీర్బల్ కుండని అంత పైన ఎందుకు వేలాడదీశాడు? దానివల్ల పేదవాడికి ఎలా సహాయం అయింది? బీర్బల్ ఇంకా ఏం చేయొచ్చు?
+  hi: बीरबल ने हांडी इतनी ऊपर क्यों लटकाई? इससे गरीब आदमी की मदद कैसे हुई? बीरबल और क्या कर सकते थे?
+  ideas: to show that a fire far away cannot cook, just like a lamp far away cannot warm; Akbar saw it with his own eyes; Birbal did not argue or say the emperor was not fair, he let Akbar understand himself; then Akbar kept his promise; other ideas: ask Akbar to stand near a far lamp in the cold, or hold his hands near a far candle
+CHILD-ASKS kh-ca-what
+  q-en: What is khichdi?
+  q-te: కిచిడీ అంటే ఏంటి?
+  q-hi: खिचड़ी क्या होती है?
+  a-en: Khichdi is rice and dal cooked together, soft and warm, with a little ghee on top. Many homes make it on cold days or when someone is not feeling well.
+  a-te: బియ్యం, పప్పు కలిపి మెత్తగా వండేదే కిచిడీ, పైన కొంచెం నెయ్యి వేస్తారు. చలి రోజుల్లో, ఒంట్లో బాగాలేనప్పుడు చాలా ఇళ్ళలో చేస్తారు.
+  a-hi: चावल और दाल साथ में पकाकर बनी नरम, गरम खिचड़ी, ऊपर से थोड़ा घी। कई घरों में ठंड के दिनों में या तबीयत ठीक न हो तब बनती है।
+CHILD-ASKS kh-ca-warm
+  q-en: Can a lamp far away make you warm?
+  q-te: దూరంగా ఉన్న దీపం మనకి వెచ్చదనం ఇస్తుందా?
+  q-hi: क्या दूर का दीया गर्मी दे सकता है?
+  a-en: Not at all! You feel a lamp's warmth only when your hands are close to it, with a grown-up nearby. Far away, you only see its light. That is the whole point of the story!
+  a-te: అస్సలు ఇవ్వదు! దీపం వేడి దాని దగ్గర చేతులు పెడితేనే తెలుస్తుంది, అది కూడా పెద్దవాళ్ళు పక్కన ఉన్నప్పుడే. దూరం నుంచి దాని వెలుగు మాత్రమే కనిపిస్తుంది. కథలో ముఖ్యమైన విషయం అదే!
+  a-hi: बिल्कुल नहीं! दीये की गर्मी तो तभी लगती है जब हाथ उसके पास हों, और तब कोई बड़ा साथ हो। दूर से तो बस उसकी रोशनी दिखती है। कहानी की असली बात यही है!
+CHILD-ASKS kh-ca-tell
+  q-en: Why didn't Birbal just tell Akbar he was not fair?
+  q-te: బీర్బల్ అక్బర్‌తో నేరుగా "ఇది న్యాయం కాదు" అని ఎందుకు చెప్పలేదు?
+  q-hi: बीरबल ने अकबर को सीधे क्यों नहीं कहा कि यह ठीक नहीं है?
+  a-en: Sometimes people don't like being told. But when they see it with their own eyes, they understand at once. Birbal let Akbar find the answer himself, kindly.
+  a-te: కొన్నిసార్లు ఎవరైనా నేరుగా చెప్తే నచ్చదు. కానీ తమ కళ్ళతో చూస్తే వెంటనే అర్థం అవుతుంది. బీర్బల్ మర్యాదగా అక్బర్ తనే జవాబు కనుక్కునేలా చేశాడు.
+  a-hi: कभी-कभी सीधे कहने पर बात अच्छी नहीं लगती। पर जब अपनी आँखों से दिखे, तो तुरंत समझ आ जाती है। बीरबल ने प्यार से अकबर को ख़ुद जवाब ढूँढने दिया।
+CHILD-ASKS kh-ca-lake
+  q-en: Is it okay to stand in cold water at night?
+  q-te: రాత్రి చల్లటి నీళ్ళలో నిలబడడం మంచిదేనా?
+  q-hi: क्या रात को ठंडे पानी में खड़े रहना ठीक है?
+  a-en: It is not safe, and it can make you very sick. That only happens in the story. We stay warm and cosy at night, and never go near a lake without a grown-up.
+  a-te: అది సురక్షితం కాదు, జబ్బు చేయొచ్చు. అది కథలో మాత్రమే. రాత్రి మనం వెచ్చగా, హాయిగా ఉంటాం. పెద్దవాళ్ళు లేకుండా చెరువు దగ్గరికి వెళ్ళం.
+  a-hi: यह सुरक्षित नहीं है, इससे बहुत बीमार हो सकते हैं। ऐसा बस कहानी में होता है। रात को हम गरम कपड़ों में आराम से रहते हैं, और बड़ों के बिना तालाब के पास नहीं जाते।
+CONTEXT:
+On a freezing winter night Akbar promises a reward to anyone who can stand in a cold lake all night. A poor man does it, keeping his courage up by gazing at a distant lamp in a palace window. Akbar decides the lamp warmed him and refuses the reward. Birbal stays home "cooking khichdi" with the pot hung high on a pole far above a small fire. When Akbar comes and says it can never cook so far from the fire, Birbal points out that a distant lamp cannot warm anyone either. Akbar understands, laughs at himself and gives the full reward. Characters: Akbar (makes a hasty, unfair decision but is big enough to change it), Birbal (fair, gentle, clever), the poor man (brave, honest). The clever idea: show, do not argue; a picture the emperor can see makes the point. Value: fairness, keeping promises, correcting gently. Words to use: fair, promise, warm, far, near, khichdi, lamp. Avoid: describing the man's suffering in detail; any suggestion that children try cold water or fire; calling Akbar bad. changed: in some tellings a courtier mocks the man or he is a washerman; here he is simply a poor man, and the focus is on fairness.
+
+== STORY: birbal-shorter-line ==
+TITLE-EN: Make the Line Shorter
+TITLE-TE: గీతను చిన్నది చేయి
+TITLE-HI: लकीर छोटी करो
+AGES: 6-8
+VALUE: to grow bigger, grow yourself; you never need to make others smaller
+SOURCE: Akbar-Birbal tales, North Indian oral tradition (16th century Mughal court)
+PAGE 01
+  image: birbal-shorter-line-p01
+  en: One day Akbar took a piece of chalk. Scritch, scratch, he drew a straight line on the floor of his court.
+  te: ఒక రోజు అక్బర్ ఒక సుద్దముక్క తీసుకున్నాడు. కరకర మంటూ సభలో నేల మీద ఒక తిన్నటి గీత గీశాడు.
+  hi: एक दिन अकबर ने खड़िया का एक टुकड़ा लिया। घिस-घिस करके उन्होंने दरबार के फ़र्श पर एक सीधी लकीर खींची।
+PAGE 02
+  image: birbal-shorter-line-p02
+  en: "Who can make this line shorter," he asked, "without rubbing out even a tiny bit of it?"
+  te: "ఈ గీతని ఎవరు చిన్నది చేయగలరు?" అని అడిగాడు. "కానీ ఒక్క ముక్క కూడా చెరపకూడదు!"
+  hi: उन्होंने पूछा, "इस लकीर को कौन छोटा कर सकता है? पर इसका ज़रा-सा हिस्सा भी मिटाना नहीं है!"
+PAGE 03
+  image: birbal-shorter-line-p03
+  en: The ministers looked and looked. They scratched their heads. "Shorter, without rubbing it out? That cannot be done!"
+  te: మంత్రులు చూస్తూనే ఉన్నారు. తలలు గోక్కున్నారు. "చెరపకుండా చిన్నదా? అది అయ్యే పని కాదు!"
+  hi: मंत्री देखते रहे, देखते रहे। सिर खुजाने लगे। "बिना मिटाए छोटी? यह तो हो ही नहीं सकता!"
+ASK ln-choice [story-choice]
+  en: What would you say, if you were Birbal? "It cannot be done", or "Let me draw something next to it"?
+  te: నువ్వు బీర్బల్ అయితే ఏం చెప్తావు? "అది అయ్యే పని కాదు" అంటావా, లేక "దాని పక్కన నేనొకటి గీస్తాను" అంటావా?
+  hi: बीरबल की जगह तुम्हारा जवाब क्या होता? "यह नहीं हो सकता", या "इसके पास मैं कुछ बनाता हूँ"?
+  options: it cannot be done, draw something next to it
+PAGE 04
+  image: birbal-shorter-line-p04
+  en: Birbal smiled, took the chalk, and drew a new line right next to Akbar's line. His line was much, much longer. He did not touch Akbar's line at all.
+  te: బీర్బల్ నవ్వి, సుద్దముక్క తీసుకుని, అక్బర్ గీత పక్కనే ఒక కొత్త గీత గీశాడు. అది ఇంకా చాలా పొడవుగా ఉంది. అక్బర్ గీతని అస్సలు ముట్టుకోలేదు.
+  hi: बीरबल मुस्कुराए, खड़िया ली, और अकबर की लकीर के ठीक पास एक नई लकीर खींची। वह बहुत-बहुत लंबी थी। अकबर की लकीर को उन्होंने छुआ तक नहीं।
+PAGE 05
+  image: birbal-shorter-line-p05
+  en: "Look now, Jahanpanah," said Birbal. Next to the long new line, Akbar's line looked short!
+  te: "ఇప్పుడు చూడండి, జహాపనా," అన్నాడు బీర్బల్. పొడవాటి కొత్త గీత పక్కన అక్బర్ గీత చిన్నగా కనిపించింది!
+  hi: "अब देखिए, जहाँपनाह," बीरबल बोले। लंबी नई लकीर के पास अकबर की लकीर छोटी दिखने लगी!
+PAGE 06
+  image: birbal-shorter-line-p06
+  en: Akbar clapped. "Not one bit rubbed out, and still my line is the shorter one!"
+  te: అక్బర్ చప్పట్లు కొట్టాడు. "ఒక్క ముక్క కూడా చెరపలేదు, అయినా నా గీతే చిన్నది అయిపోయింది!"
+  hi: अकबर ने ताली बजाई। "ज़रा-सा भी नहीं मिटाया, फिर भी मेरी लकीर छोटी हो गई!"
+PAGE 07
+  image: birbal-shorter-line-p07
+  en: Birbal said, "To be bigger, we don't need to make others smaller. We can just grow our own line." Akbar liked that very much.
+  te: బీర్బల్ అన్నాడు: "మనం పెద్దవాళ్ళం కావడానికి వేరేవాళ్ళని చిన్నవాళ్ళని చేయక్కర్లేదు. మన గీతని మనమే పెంచుకుంటే చాలు." అక్బర్‌కి ఆ మాట చాలా నచ్చింది.
+  hi: बीरबल बोले, "बड़ा बनने के लिए दूसरों को छोटा करने की ज़रूरत नहीं। बस अपनी लकीर बड़ी कर लो।" अकबर को यह बात बहुत अच्छी लगी।
+ASK ln-draw [story-ask]
+  en: What did Birbal draw?
+  te: బీర్బల్ ఏం గీశాడు?
+  hi: बीरबल ने क्या खींचा?
+  answer: a longer line
+  accept-en: line, longer line, long line, a bigger line, big line, another line
+  accept-te: గీత, పొడవాటి గీత, పెద్ద గీత, ఇంకో గీత, geetha, geeta
+  accept-hi: लकीर, लंबी लकीर, बड़ी लकीर, रेखा, lakeer, lakir
+ASK ln-where [story-ask]
+  en: Where did Birbal draw his new line?
+  te: బీర్బల్ తన కొత్త గీతని ఎక్కడ గీశాడు?
+  hi: बीरबल ने अपनी नई लकीर कहाँ खींची?
+  answer: next to Akbar's line
+  accept-en: next to it, next to, beside, near, near it, next to Akbar's line, on the side
+  accept-te: పక్కన, పక్కనే, దగ్గర, pakkana
+  accept-hi: पास, बगल में, बगल, साथ में, paas, bagal
+ASK ln-why [story-why]
+  en: Why did Akbar's line look shorter? Can you think of another way to make it look shorter?
+  te: అక్బర్ గీత ఎందుకు చిన్నగా కనిపించింది? దాన్ని చిన్నగా కనిపించేలా చేయడానికి ఇంకో ఉపాయం ఏదైనా చెప్పు.
+  hi: अकबर की लकीर छोटी क्यों दिखी? उसे छोटा दिखाने का कोई और तरीका बताओ।
+  ideas: we see short and long by comparing; next to a longer line it looks short; Akbar's line did not change, only what was next to it; other ways: draw a very long line on the other side, a big circle around, or place a long stick or rope next to it
+CHILD-ASKS ln-ca-really
+  q-en: Did Akbar's line really get shorter?
+  q-te: అక్బర్ గీత నిజంగా చిన్నది అయిందా?
+  q-hi: क्या अकबर की लकीर सच में छोटी हो गई?
+  a-en: It stayed the same size! It only looked shorter next to the long one. Put a small pencil next to a big one and see. Short and long depend on what we compare with.
+  a-te: అది అంతే పొడవు ఉంది! పొడవాటి గీత పక్కన మాత్రమే చిన్నగా కనిపించింది. ఒక పెద్ద పెన్సిల్ పక్కన చిన్న పెన్సిల్ పెట్టి చూడు. దేనితో పోలుస్తామో దాన్ని బట్టే చిన్నదీ, పెద్దదీ.
+  a-hi: वह उतनी ही लंबी रही! लंबी लकीर के पास बस छोटी दिखी। एक बड़ी पेंसिल के पास छोटी पेंसिल रखकर देखो। छोटा-बड़ा इस पर है कि हम किससे मिलाकर देखते हैं।
+CHILD-ASKS ln-ca-try
+  q-en: Can I try this at home?
+  q-te: నేను ఇంట్లో ఇది చేసి చూడొచ్చా?
+  q-hi: क्या घर पर भी यह करके देख सकते हैं?
+  a-en: Yes! Draw a line on paper. Then draw a much longer line next to it. Ask someone at home which line looks short. Let's do it together!
+  a-te: ఓ, చేయొచ్చు! కాగితం మీద ఒక గీత గీయి. దాని పక్కన ఇంకా పొడవాటి గీత గీయి. ఇంట్లో ఎవరినైనా ఏ గీత చిన్నగా ఉంది అని అడుగు. చలో, కలిసి చేద్దాం!
+  a-hi: हाँ, बिल्कुल! कागज़ पर एक लकीर खींचो। फिर उसके पास एक बहुत लंबी लकीर खींचो। घर में किसी से पूछो कि कौन-सी लकीर छोटी दिखती है। चलो, साथ में करते हैं!
+CHILD-ASKS ln-ca-ministers
+  q-en: Why didn't the other ministers think of it?
+  q-te: మిగతా మంత్రులకి ఈ ఆలోచన ఎందుకు రాలేదు?
+  q-hi: बाकी मंत्रियों को यह क्यों नहीं सूझा?
+  a-en: They only thought about the old line. Birbal thought about what he could add. When something seems impossible, try looking at it in a new way!
+  a-te: వాళ్ళు పాత గీత గురించి మాత్రమే ఆలోచించారు. బీర్బల్ తను కొత్తగా ఏం చేర్చొచ్చో ఆలోచించాడు. ఏదైనా అయ్యే పని కాదు అనిపిస్తే, దాన్ని కొత్తగా చూసి ఆలోచించు!
+  a-hi: वे बस पुरानी लकीर के बारे में सोचते रहे। बीरबल ने सोचा कि वे क्या नया जोड़ सकते हैं। जब कोई बात नामुमकिन लगे, तो उसे नए तरीके से देखो!
+CHILD-ASKS ln-ca-meaning
+  q-en: What does "grow your own line" mean?
+  q-te: "మన గీతని మనమే పెంచుకోవడం" అంటే ఏంటి?
+  q-hi: "अपनी लकीर बड़ी करना" का क्या मतलब है?
+  a-en: It means: if you want to be good at something, practise and learn more. We don't need to push others down or tease them. Everyone can grow their own line!
+  a-te: ఏదైనా బాగా చేయాలంటే మనమే సాధన చేసి, ఇంకా నేర్చుకోవాలి అని అర్థం. వేరేవాళ్ళని తక్కువ చేయక్కర్లేదు, ఏడిపించక్కర్లేదు. అందరూ తమ గీతని పెంచుకోవచ్చు!
+  a-hi: मतलब, अगर किसी काम में अच्छा बनना है, तो ख़ुद अभ्यास करो और और सीखो। दूसरों को नीचा दिखाने या चिढ़ाने की ज़रूरत नहीं। हर कोई अपनी लकीर बड़ी कर सकता है!
+CONTEXT:
+Akbar draws a chalk line on the court floor and asks his ministers to make it shorter without rubbing out any of it. The ministers say it is impossible. Birbal draws a much longer line beside it without touching the first; next to it, Akbar's line now looks short. Birbal adds that to be bigger you do not need to make others smaller, you can grow your own line. Characters: Akbar (sets the puzzle, delighted by the answer), Birbal (thinks sideways), ministers (stuck, not mocked). The clever idea: short and long are about comparison; change what is next to the line, not the line itself. Value: grow yourself instead of pulling others down; look at problems in a new way. Words to use: line, long, longer, short, shorter, compare, next to. Good maths link: compare two pencils, two ropes. Avoid: teasing the ministers. changed: nothing; some tellings use a board instead of the floor.
+
+== STORY: birbal-well-and-water ==
+TITLE-EN: The Well and the Water
+TITLE-TE: బావి, నీళ్ళు
+TITLE-HI: कुआँ और पानी
+AGES: 6-8
+VALUE: honesty; a trick does not stay hidden; be fair in a deal
+SOURCE: Akbar-Birbal tales, North Indian oral tradition (16th century Mughal court)
+PAGE 01
+  image: birbal-well-and-water-p01
+  en: A farmer named Hari needed water for his fields. He bought a well from his neighbour Mohan and paid him a fair price.
+  te: హరి అనే రైతుకి తన పొలాలకి నీళ్ళు కావాలి. పక్కింటి మోహన్ దగ్గర ఒక బావి కొన్నాడు, సరైన ధర ఇచ్చాడు.
+  hi: हरि नाम के एक किसान को अपने खेतों के लिए पानी चाहिए था। उसने अपने पड़ोसी मोहन से एक कुआँ ख़रीदा और उसे सही दाम दिया।
+PAGE 02
+  image: birbal-well-and-water-p02
+  en: The next morning Hari came with his bucket. But Mohan stood in the way. "I sold you the well, not the water! The water is still mine. Pay me more!"
+  te: మరుసటి రోజు పొద్దున హరి బకెట్ పట్టుకుని వచ్చాడు. కానీ మోహన్ అడ్డం నిలబడ్డాడు. "నేను నీకు బావి అమ్మాను, నీళ్ళు కాదు! నీళ్ళు ఇంకా నావే. ఇంకా డబ్బు ఇవ్వు!"
+  hi: अगली सुबह हरि बाल्टी लेकर आया। पर मोहन रास्ते में खड़ा हो गया। "मैंने तुम्हें कुआँ बेचा था, पानी नहीं! पानी तो अब भी मेरा है। और पैसे दो!"
+PAGE 03
+  image: birbal-well-and-water-p03
+  en: Hari felt sad and confused. He went to Emperor Akbar's court. Akbar listened and said, "Birbal, please help."
+  te: హరికి బాధ వేసింది, ఏం చేయాలో అర్థం కాలేదు. అక్బర్ చక్రవర్తి సభకి వెళ్ళాడు. అక్బర్ అంతా విని, "బీర్బల్, నువ్వు సహాయం చెయ్యి" అన్నాడు.
+  hi: हरि उदास हुआ, उसे कुछ समझ नहीं आया। वह बादशाह अकबर के दरबार गया। अकबर ने सब सुना और कहा, "बीरबल, तुम मदद करो।"
+PAGE 04
+  image: birbal-well-and-water-p04
+  en: Birbal asked Mohan, "Did you sell the well to Hari?" Mohan nodded. "Yes. But only the well. Not the water!"
+  te: బీర్బల్ మోహన్‌ని అడిగాడు: "నువ్వు హరికి బావి అమ్మావా?" మోహన్ తల ఊపాడు. "అవును. కానీ బావి మాత్రమే. నీళ్ళు కాదు!"
+  hi: बीरबल ने मोहन से पूछा, "क्या तुमने हरि को कुआँ बेचा?" मोहन ने सिर हिलाया। "हाँ। पर सिर्फ़ कुआँ। पानी नहीं!"
+ASK wl-choice [story-choice]
+  en: What would you say, if you were Birbal? "Then take your water out of Hari's well", or "Hari, just pay a little more"?
+  te: నువ్వు బీర్బల్ అయితే ఏం చెప్తావు? "అయితే నీ నీళ్ళు హరి బావిలోంచి తీసేసుకో" అంటావా, లేక "హరీ, ఇంకొంచెం డబ్బు ఇచ్చేయ్" అంటావా?
+  hi: बीरबल की जगह तुम्हारा जवाब क्या होता? "तो अपना पानी हरि के कुएँ से निकाल लो", या "हरि, थोड़े और पैसे दे दो"?
+  options: take your water out, pay a little more
+PAGE 05
+  image: birbal-well-and-water-p05
+  en: "All right," said Birbal. "Then your water is sitting in Hari's well. Please take all your water out today, or pay Hari rent for keeping it there!"
+  te: "సరే," అన్నాడు బీర్బల్. "అయితే నీ నీళ్ళు హరి బావిలో ఉన్నాయి. ఈ రోజే నీ నీళ్ళన్నీ బయటికి తీసేసుకో. లేదంటే హరి బావిలో ఉంచినందుకు అతనికి అద్దె కట్టు!"
+  hi: "ठीक है," बीरबल बोले। "तो तुम्हारा पानी हरि के कुएँ में रखा है। आज ही अपना सारा पानी निकाल लो, या हरि के कुएँ में रखने का किराया दो!"
+PAGE 06
+  image: birbal-well-and-water-p06
+  en: Mohan's mouth fell open. Nobody can empty a whole well in one day! He looked down. "I am sorry. The well and its water both belong to Hari."
+  te: మోహన్ నోరు తెరుచుకుని ఉండిపోయాడు. ఒక్క రోజులో బావి మొత్తం ఖాళీ చేయడం ఎవరి వల్లా కాదు! తల దించుకుని అన్నాడు: "క్షమించండి. బావీ, అందులో నీళ్ళూ రెండూ హరివే."
+  hi: मोहन का मुँह खुला रह गया। एक दिन में पूरा कुआँ कौन खाली कर सकता है! उसने सिर झुकाया। "माफ़ कीजिए। कुआँ और उसका पानी, दोनों हरि के हैं।"
+PAGE 07
+  image: birbal-well-and-water-p07
+  en: Hari happily watered his green fields. Akbar smiled. "Being clever is good, but being honest is even better."
+  te: హరి సంతోషంగా తన పచ్చని పొలాలకి నీళ్ళు పెట్టాడు. అక్బర్ నవ్వి అన్నాడు: "తెలివిగా ఉండడం మంచిదే, కానీ నిజాయితీగా ఉండడం ఇంకా మంచిది."
+  hi: हरि ने ख़ुशी-ख़ुशी अपने हरे-भरे खेतों में पानी दिया। अकबर मुस्कुराए। "चतुर होना अच्छा है, पर ईमानदार होना उससे भी अच्छा है।"
+ASK wl-bought [story-ask]
+  en: What did Hari buy from Mohan?
+  te: హరి మోహన్ దగ్గర ఏం కొన్నాడు?
+  hi: हरि ने मोहन से क्या ख़रीदा?
+  answer: a well
+  accept-en: well, a well, the well, kuan
+  accept-te: బావి, bavi, baavi
+  accept-hi: कुआँ, कुँआ, कुआ, kuan, kuaan
+ASK wl-notsold [story-ask]
+  en: What did Mohan say he did not sell?
+  te: తను ఏది అమ్మలేదని మోహన్ అన్నాడు?
+  hi: मोहन ने कहा उसने क्या नहीं बेचा?
+  answer: water
+  accept-en: water, the water, paani
+  accept-te: నీళ్ళు, నీరు, neellu, neeru
+  accept-hi: पानी, जल, paani, pani
+ASK wl-why [story-why]
+  en: Why could Mohan not keep his trick? How did Birbal use Mohan's own words? What else could Birbal say?
+  te: మోహన్ మోసం ఎందుకు నిలవలేదు? బీర్బల్ మోహన్ మాటల్నే ఎలా వాడుకున్నాడు? బీర్బల్ ఇంకా ఏం చెప్పొచ్చు?
+  hi: मोहन की चालाकी क्यों नहीं चली? बीरबल ने मोहन की अपनी ही बात का इस्तेमाल कैसे किया? बीरबल और क्या कह सकते थे?
+  ideas: if the water is Mohan's, it is sitting in Hari's well; Mohan cannot take a whole well of water out; so he must pay rent or give up; Birbal used Mohan's own words; other ideas: water in a well always comes with the well; ask the village who sells a well without water; ask Mohan to stop the rain filling the well
+CHILD-ASKS wl-ca-well
+  q-en: What is a well?
+  q-te: బావి అంటే ఏంటి?
+  q-hi: कुआँ क्या होता है?
+  a-en: A well is a deep hole dug in the ground, down to where water lives under the earth. People drop a bucket on a rope and pull the water up. We never lean over a well; we look from a safe place with a grown-up.
+  a-te: బావి అంటే నేలలో లోతుగా తవ్విన గుంట. భూమి లోపల ఉండే నీళ్ళ దాకా తవ్వుతారు. తాడుకి బకెట్ కట్టి కిందకి వదిలి నీళ్ళు పైకి లాగుతారు. మనం బావి మీదకి వంగం, పెద్దవాళ్ళతో దూరం నుంచే చూస్తాం.
+  a-hi: कुआँ ज़मीन में खोदा गया एक गहरा गड्ढा है, जो नीचे पानी तक जाता है। लोग रस्सी से बाल्टी नीचे डालकर पानी ऊपर खींचते हैं। हम कुएँ पर कभी नहीं झुकते, बड़ों के साथ दूर से ही देखते हैं।
+CHILD-ASKS wl-ca-sell
+  q-en: Can someone sell water?
+  q-te: నీళ్ళు అమ్ముతారా?
+  q-hi: क्या पानी बेचा जाता है?
+  a-en: Yes, sometimes, like water bottles in a shop. But when you buy a well, the water inside comes with it. That is why Mohan's trick did not work.
+  a-te: అవును, కొన్నిసార్లు అమ్ముతారు, షాపులో నీళ్ళ సీసాలు లాగా. కానీ బావి కొంటే అందులో నీళ్ళు కూడా దానితో పాటే వస్తాయి. అందుకే మోహన్ ఉపాయం పని చేయలేదు.
+  a-hi: हाँ, कभी-कभी, जैसे दुकान में पानी की बोतलें। पर कुआँ ख़रीदो तो उसका पानी भी साथ आता है। इसीलिए मोहन की चाल नहीं चली।
+CHILD-ASKS wl-ca-mohan
+  q-en: Why did Mohan play a trick?
+  q-te: మోహన్ ఎందుకు మోసం చేయాలనుకున్నాడు?
+  q-hi: मोहन ने चालाकी क्यों की?
+  a-en: He wanted more money than was fair. Being greedy made him unkind. But he said sorry in the end, and that was a good thing to do.
+  a-te: న్యాయంగా రావాల్సిన దాని కంటే ఎక్కువ డబ్బు కావాలనుకున్నాడు. ఆశ ఎక్కువై మంచిగా ప్రవర్తించలేదు. కానీ చివరికి క్షమాపణ అడిగాడు, అది మంచి పనే.
+  a-hi: उसे जितना ठीक था, उससे ज़्यादा पैसे चाहिए थे। लालच ने उससे अच्छा बर्ताव नहीं करवाया। पर आख़िर में उसने माफ़ी माँगी, और वह अच्छी बात थी।
+CHILD-ASKS wl-ca-rent
+  q-en: What is rent?
+  q-te: అద్దె అంటే ఏంటి?
+  q-hi: किराया क्या होता है?
+  a-en: Rent is money you pay to use something that belongs to someone else, like a house or a shop. Birbal said Mohan's water was staying in Hari's well, so Mohan should pay rent!
+  a-te: వేరేవాళ్ళ ఇల్లు, షాపు లాంటివి వాడుకున్నందుకు ఇచ్చే డబ్బే అద్దె. మోహన్ నీళ్ళు హరి బావిలో ఉంటున్నాయి కాబట్టి మోహనే అద్దె కట్టాలి అన్నాడు బీర్బల్!
+  a-hi: किसी और की चीज़, जैसे घर या दुकान, इस्तेमाल करने के बदले जो पैसे देते हैं, उसे किराया कहते हैं। बीरबल ने कहा कि मोहन का पानी हरि के कुएँ में रह रहा है, तो मोहन किराया दे!
+CONTEXT:
+Hari, a farmer, buys a well from his neighbour Mohan at a fair price. Next morning Mohan stops him drawing water, saying he sold the well but not the water. Hari takes the matter to Akbar, who asks Birbal. Birbal accepts Mohan's claim and turns it around: if the water is Mohan's, it is occupying Hari's well, so Mohan must remove all of it today or pay rent. Mohan cannot empty a well, admits the trick and says sorry; Hari waters his fields. Characters: Hari (honest, worried), Mohan (greedy, then sorry), Akbar (listens, fair), Birbal (calm, uses the other person's own words). The clever idea: agree with the trickster's rule and show where it leads. Value: honesty and fair deals; a trick does not stay hidden. Words to use: well, water, buy, sell, fair, rent, honest, sorry. Avoid: calling Mohan a thief or bad man; any punishment. changed: in the usual telling the trickster is fined or punished; here he simply says sorry and the matter ends kindly. The names Hari and Mohan are ours.
+
+== STORY: birbal-mango-tree ==
+TITLE-EN: Whose Mango Tree?
+TITLE-TE: మామిడి చెట్టు ఎవరిది?
+TITLE-HI: आम का पेड़ किसका?
+AGES: 6-8
+VALUE: real care shows; the truth comes out when we see who truly cares
+SOURCE: Akbar-Birbal tales, North Indian oral tradition (16th century Mughal court)
+PAGE 01
+  image: birbal-mango-tree-p01
+  en: Between two houses stood a big mango tree, bent low with ripe, yellow mangoes. Two neighbours, Kishan and Madhav, both said, "This tree is mine!"
+  te: రెండు ఇళ్ళ మధ్య పండిన పసుపు రంగు మామిడి పండ్లతో వంగిపోయిన ఒక పెద్ద మామిడి చెట్టు ఉండేది. పక్కపక్క ఇళ్ళ కిషన్, మాధవ్ ఇద్దరూ "ఈ చెట్టు నాదే!" అన్నారు.
+  hi: दो घरों के बीच पके, पीले आमों से झुका एक बड़ा आम का पेड़ था। दो पड़ोसी, किशन और माधव, दोनों कहते, "यह पेड़ मेरा है!"
+PAGE 02
+  image: birbal-mango-tree-p02
+  en: They came to Akbar's court. Nobody had seen who planted the tree long ago. Akbar asked, "Birbal, how will we know the real owner?"
+  te: ఇద్దరూ అక్బర్ సభకి వచ్చారు. చాలా ఏళ్ళ క్రితం చెట్టు ఎవరు నాటారో ఎవరూ చూడలేదు. అక్బర్ అడిగాడు: "బీర్బల్, అసలు యజమాని ఎవరో ఎలా తెలుస్తుంది?"
+  hi: दोनों अकबर के दरबार आए। बहुत पहले पेड़ किसने लगाया, यह किसी ने नहीं देखा था। अकबर ने पूछा, "बीरबल, असली मालिक का पता कैसे चलेगा?"
+ASK mg-choice [story-choice]
+  en: What would you say, if you were Birbal? "Tell me who planted it", or "Let me see who truly cares for the tree"?
+  te: నువ్వు బీర్బల్ అయితే ఏం చెప్తావు? "ఎవరు నాటారో చెప్పండి" అంటావా, లేక "చెట్టుని నిజంగా ఎవరు ప్రేమిస్తున్నారో చూస్తాను" అంటావా?
+  hi: बीरबल की जगह तुम्हारा जवाब क्या होता? "बताओ, किसने लगाया", या "देखता हूँ, पेड़ की सच्ची परवाह किसे है"?
+  options: ask who planted it, see who cares
+PAGE 03
+  image: birbal-mango-tree-p03
+  en: "Go home for tonight," said Birbal. Late that evening he sent a helper to each house with the same message: "Come quick! Someone is in the mango tree, breaking its branches!"
+  te: "ఈ రాత్రికి ఇంటికి వెళ్ళండి," అన్నాడు బీర్బల్. ఆ రాత్రి ప్రతి ఇంటికీ ఒక సహాయకుణ్ణి ఒకే మాటతో పంపాడు: "త్వరగా రండి! ఎవరో మామిడి చెట్టు ఎక్కి కొమ్మలు విరిచేస్తున్నారు!"
+  hi: "आज रात घर जाओ," बीरबल बोले। उस शाम उन्होंने दोनों घरों में एक-एक सहायक को एक ही संदेश के साथ भेजा: "जल्दी चलो! कोई आम के पेड़ पर चढ़कर डालियाँ तोड़ रहा है!"
+PAGE 04
+  image: birbal-mango-tree-p04
+  en: Kishan was eating his dinner. He yawned and scooped up more rice. "It's late. I will see it in the morning," and he went on eating.
+  te: కిషన్ భోజనం చేస్తున్నాడు. ఆవులించి, ఇంకొంచెం అన్నం కలుపుకున్నాడు. "ఇప్పుడు ఆలస్యం అయింది. పొద్దున చూస్తాలే," అని తింటూనే ఉన్నాడు.
+  hi: किशन खाना खा रहा था। उसने जम्हाई ली और थाली में और चावल ले लिए। "अब बहुत देर हो गई। सुबह देख लूँगा," और खाता रहा।
+PAGE 05
+  image: birbal-mango-tree-p05
+  en: Madhav jumped up and ran out with a lamp. "My tree! I have watered it every day since it was tiny!" He found the tree safe and hugged its trunk.
+  te: మాధవ్ వెంటనే లేచి దీపం పట్టుకుని పరుగెత్తాడు. "నా చెట్టు! అది చిన్న మొక్కగా ఉన్నప్పటి నుంచి రోజూ నీళ్ళు పోశాను!" చెట్టు భద్రంగా ఉండడం చూసి దాని కాండాన్ని కౌగిలించుకున్నాడు.
+  hi: माधव झट से उठा और दीया लेकर दौड़ा। "मेरा पेड़! जब यह छोटा-सा पौधा था, तब से मैं इसे रोज़ पानी देता हूँ!" पेड़ को सुरक्षित देखकर उसने उसका तना गले लगा लिया।
+PAGE 06
+  image: birbal-mango-tree-p06
+  en: Next day Birbal told the court, "The one who truly cares for the tree ran to save it. Madhav is the real owner."
+  te: మరుసటి రోజు బీర్బల్ సభలో చెప్పాడు: "చెట్టుని నిజంగా ప్రేమించేవాడే దాన్ని కాపాడడానికి పరుగెత్తాడు. మాధవే అసలు యజమాని."
+  hi: अगले दिन बीरबल ने दरबार में कहा, "जिसे पेड़ की सच्ची परवाह है, वही उसे बचाने दौड़ा। माधव ही असली मालिक है।"
+PAGE 07
+  image: birbal-mango-tree-p07
+  en: Kishan said sorry. Madhav smiled and gave him a basket of mangoes anyway. "Neighbours should share," he said.
+  te: కిషన్ క్షమాపణ అడిగాడు. మాధవ్ నవ్వి, అయినా అతనికి ఒక బుట్ట మామిడి పండ్లు ఇచ్చాడు. "పక్కింటివాళ్ళం, పంచుకోవాలి కదా," అన్నాడు.
+  hi: किशन ने माफ़ी माँगी। माधव मुस्कुराया और फिर भी उसे आमों की एक टोकरी दे दी। "पड़ोसी हैं, बाँटकर खाना चाहिए," उसने कहा।
+ASK mg-tree [story-ask]
+  en: What kind of tree was it?
+  te: అది ఏ చెట్టు?
+  hi: वह किस चीज़ का पेड़ था?
+  answer: mango
+  accept-en: mango, mango tree, mangoes, aam
+  accept-te: మామిడి, మామిడి చెట్టు, మామిడి పండ్లు, mamidi
+  accept-hi: आम, आम का पेड़, aam
+ASK mg-ran [story-ask]
+  en: Who ran to save the tree?
+  te: చెట్టుని కాపాడడానికి ఎవరు పరుగెత్తారు?
+  hi: पेड़ को बचाने कौन दौड़ा?
+  answer: Madhav
+  accept-en: Madhav, madav, madhu
+  accept-te: మాధవ్, మాధవుడు, madhav
+  accept-hi: माधव, madhav
+ASK mg-why [story-why]
+  en: How did Birbal's test show who the real owner was? Can you think of another way to find out?
+  te: బీర్బల్ పెట్టిన పరీక్ష అసలు యజమాని ఎవరో ఎలా చూపించింది? తెలుసుకోవడానికి ఇంకో ఉపాయం ఏదైనా చెప్పు.
+  hi: बीरबल की परीक्षा से असली मालिक का पता कैसे चला? पता करने का कोई और तरीका बताओ।
+  ideas: the real owner loves the tree and worries about it; Madhav ran at once, Kishan did not care; how people act shows the truth; other ways: ask the neighbours who waters it, ask each one how many branches or what the mangoes taste like, see whose garden path leads to it, ask who planted it and when
+CHILD-ASKS mg-ca-thieves
+  q-en: Was someone really breaking the tree?
+  q-te: నిజంగా ఎవరైనా చెట్టు కొమ్మలు విరిచారా?
+  q-hi: क्या सच में कोई पेड़ तोड़ रहा था?
+  a-en: No one at all! It was only Birbal's test, and the tree was safe the whole time. In our own life, if something seems worrying, we tell a grown-up.
+  a-te: ఎవరూ లేరు! అది బీర్బల్ పెట్టిన పరీక్ష మాత్రమే. చెట్టు అంతసేపూ భద్రంగానే ఉంది. మన జీవితంలో ఏదైనా భయంగా అనిపిస్తే పెద్దవాళ్ళకి చెప్తాం.
+  a-hi: कोई भी नहीं! वह तो बस बीरबल की परीक्षा थी, पेड़ पूरे समय सुरक्षित था। अपनी ज़िंदगी में कुछ चिंता वाली बात लगे, तो हम बड़ों को बताते हैं।
+CHILD-ASKS mg-ca-truth
+  q-en: Is it okay to say something that is not true?
+  q-te: నిజం కాని మాట చెప్పొచ్చా?
+  q-hi: क्या झूठी बात कहना ठीक है?
+  a-en: In everyday life, we tell the truth. Birbal was a judge using a pretend test, like a game, only to find the truth. Nobody was hurt, and he explained it all the next day.
+  a-te: మామూలుగా మనం నిజమే చెప్తాం. బీర్బల్ న్యాయం చెప్పేవాడు, నిజం తెలుసుకోవడానికి మాత్రమే ఆట లాంటి ఒక పరీక్ష పెట్టాడు. ఎవరికీ హాని జరగలేదు, మరుసటి రోజు అంతా వివరంగా చెప్పాడు.
+  a-hi: रोज़ की ज़िंदगी में हम सच ही बोलते हैं। बीरबल न्याय कर रहे थे, और सिर्फ़ सच पता करने के लिए खेल जैसी एक परीक्षा ली। किसी को नुकसान नहीं हुआ, और अगले दिन उन्होंने सब समझा दिया।
+CHILD-ASKS mg-ca-grow
+  q-en: How long does a mango tree take to grow?
+  q-te: మామిడి చెట్టు పెరగడానికి ఎంత కాలం పడుతుంది?
+  q-hi: आम का पेड़ बड़ा होने में कितना समय लेता है?
+  a-en: A long time! A mango seed grows into a small plant, and it takes about four or five years before it gives mangoes. That is why Madhav loved his tree so much.
+  a-te: చాలా కాలం! మామిడి టెంక మొలకెత్తి చిన్న మొక్క అవుతుంది. పండ్లు రావడానికి నాలుగైదు ఏళ్ళు పడుతుంది. అందుకే మాధవ్‌కి తన చెట్టు అంటే అంత ఇష్టం.
+  a-hi: बहुत समय! आम की गुठली से छोटा पौधा निकलता है, और आम आने में चार-पाँच साल लग जाते हैं। इसीलिए माधव को अपने पेड़ से इतना प्यार था।
+CHILD-ASKS mg-ca-share
+  q-en: Why did Madhav give Kishan mangoes?
+  q-te: మాధవ్ కిషన్‌కి మామిడి పండ్లు ఎందుకు ఇచ్చాడు?
+  q-hi: माधव ने किशन को आम क्यों दिए?
+  a-en: Because Kishan said sorry, and Madhav wanted to stay good neighbours. Sharing makes friends. Let's share something today too!
+  a-te: కిషన్ క్షమాపణ అడిగాడు, మాధవ్ మంచి పొరుగువాళ్ళుగా ఉండాలనుకున్నాడు. పంచుకుంటే స్నేహం పెరుగుతుంది. చలో, ఈ రోజు మనమూ ఏదైనా పంచుకుందాం!
+  a-hi: क्योंकि किशन ने माफ़ी माँगी, और माधव अच्छे पड़ोसी बने रहना चाहता था। बाँटने से दोस्ती बढ़ती है। चलो, आज हम भी कुछ बाँटते हैं!
+CONTEXT:
+Two neighbours, Kishan and Madhav, both claim a mango tree that grows between their houses, and nobody saw who planted it. Akbar asks Birbal to decide. Birbal sends both home and that evening sends a helper to each house with the news that someone is in the tree breaking its branches. Kishan, busy with dinner, says he will look in the morning; Madhav runs out with a lamp, finds the tree safe and hugs it. Birbal tells the court that the one who truly cares is the owner. Kishan says sorry and Madhav shares a basket of mangoes. Characters: Madhav (caring, generous), Kishan (careless, says sorry), Akbar, Birbal (finds truth by watching what people do). The clever idea: you cannot see ownership, but you can see care; a test reveals feelings. Value: real care shows; truth comes out through actions; sharing. Words to use: owner, care, test, neighbour, share, mango. Avoid: thieves or fighting at the tree; calling Kishan a liar or bad; any punishment. changed: in the usual telling the false claimant is a servant or tenant and is punished, and the message says thieves are cutting the tree or stealing mangoes; here they are two neighbours, the message is only about branches, nobody is punished, and the ending is about sharing. The names are ours.
+
+== STORY: birbal-sand-and-sugar ==
+TITLE-EN: Sand and Sugar
+TITLE-TE: ఇసుక, చక్కెర
+TITLE-HI: रेत और चीनी
+AGES: 6-8
+VALUE: think in a new way; even the smallest helpers can solve a big problem
+SOURCE: Akbar-Birbal tales, North Indian oral tradition (16th century Mughal court)
+PAGE 01
+  image: birbal-sand-and-sugar-p01
+  en: One day Akbar brought a bowl to court. Inside were sand and sugar, all mixed up. The tiny grains looked almost the same!
+  te: ఒక రోజు అక్బర్ సభకి ఒక గిన్నె తెచ్చాడు. అందులో ఇసుక, చక్కెర అంతా కలిసిపోయి ఉన్నాయి. ఆ చిన్న చిన్న రేణువులు దాదాపు ఒకేలా కనిపిస్తున్నాయి!
+  hi: एक दिन अकबर दरबार में एक कटोरा लाए। उसमें रेत और चीनी आपस में मिली हुई थीं। छोटे-छोटे दाने लगभग एक जैसे दिख रहे थे!
+PAGE 02
+  image: birbal-sand-and-sugar-p02
+  en: "Who can take out every grain of sugar, without water and without tasting?" asked Akbar. The ministers sighed. "Picking one by one will take a hundred days!"
+  te: "నీళ్ళు వాడకుండా, రుచి చూడకుండా చక్కెర రేణువులన్నీ ఎవరు వేరు చేయగలరు?" అని అడిగాడు అక్బర్. మంత్రులు నిట్టూర్చారు. "ఒక్కొక్కటీ ఏరితే వంద రోజులు పడుతుంది!"
+  hi: अकबर ने पूछा, "बिना पानी और बिना चखे, चीनी का हर दाना कौन अलग कर सकता है?" मंत्रियों ने लंबी साँस ली। "एक-एक दाना चुनें तो सौ दिन लग जाएँगे!"
+ASK sg-choice [story-choice]
+  en: What would you say, if you were Birbal? "I will pick them one by one", or "I know some tiny helpers"?
+  te: నువ్వు బీర్బల్ అయితే ఏం చెప్తావు? "ఒక్కొక్కటీ నేనే ఏరుతాను" అంటావా, లేక "నాకు కొందరు చిన్న సహాయకులు తెలుసు" అంటావా?
+  hi: बीरबल की जगह तुम्हारा जवाब क्या होता? "एक-एक दाना चुनना", या "मुझे कुछ नन्हे मददगार पता हैं"?
+  options: pick one by one, tiny helpers
+PAGE 03
+  image: birbal-sand-and-sugar-p03
+  en: Birbal smiled. He carried the bowl into the garden and gently spread the mixture on the ground, near a little ant hill under a tree.
+  te: బీర్బల్ నవ్వాడు. గిన్నెని తోటలోకి తీసుకెళ్ళి, ఒక చెట్టు కింద చిన్న చీమల పుట్ట దగ్గర ఆ మిశ్రమాన్ని నెమ్మదిగా నేల మీద చల్లాడు.
+  hi: बीरबल मुस्कुराए। वे कटोरा बाग़ में ले गए और एक पेड़ के नीचे चींटियों की छोटी-सी बाँबी के पास मिश्रण को धीरे से ज़मीन पर फैला दिया।
+PAGE 04
+  image: birbal-sand-and-sugar-p04
+  en: "Birbal, what are you doing?" asked Akbar. "Just wait and watch, Jahanpanah," said Birbal. "My helpers are coming."
+  te: "బీర్బల్, ఏం చేస్తున్నావు?" అని అడిగాడు అక్బర్. "కొంచెం ఆగి చూడండి, జహాపనా," అన్నాడు బీర్బల్. "నా సహాయకులు వస్తున్నారు."
+  hi: "बीरबल, यह क्या कर रहे हो?" अकबर ने पूछा। "बस रुककर देखिए, जहाँपनाह," बीरबल बोले। "मेरे मददगार आ रहे हैं।"
+PAGE 05
+  image: birbal-sand-and-sugar-p05
+  en: Out came the ants, in a long, busy line. Each ant picked up one grain of sugar and carried it home. They left every grain of sand behind.
+  te: చీమలు బారులు తీరి, హడావుడిగా బయటికి వచ్చాయి. ప్రతి చీమా ఒక చక్కెర రేణువు ఎత్తుకుని ఇంటికి తీసుకెళ్ళింది. ఇసుక రేణువుల్ని మాత్రం అలాగే వదిలేశాయి.
+  hi: चींटियाँ लंबी, व्यस्त कतार में बाहर निकलीं। हर चींटी चीनी का एक दाना उठाकर घर ले गई। रेत का हर दाना उन्होंने वहीं छोड़ दिया।
+PAGE 06
+  image: birbal-sand-and-sugar-p06
+  en: By evening, only sand was left on the ground. "The sugar and the sand are separate now, Jahanpanah!" said Birbal.
+  te: సాయంత్రానికి నేల మీద ఇసుక మాత్రమే మిగిలింది. "చక్కెర, ఇసుక ఇప్పుడు వేరు వేరు అయిపోయాయి, జహాపనా!" అన్నాడు బీర్బల్.
+  hi: शाम तक ज़मीन पर सिर्फ़ रेत बची थी। "चीनी और रेत अब अलग-अलग हो गईं, जहाँपनाह!" बीरबल बोले।
+PAGE 07
+  image: birbal-sand-and-sugar-p07
+  en: Akbar laughed. "But where is the sugar?" "The ants worked hard, so they got the sugar as their sweet reward!" said Birbal, and everyone clapped.
+  te: అక్బర్ నవ్వాడు. "మరి చక్కెర ఎక్కడ?" "చీమలు కష్టపడి పని చేశాయి కదా, ఆ చక్కెరే వాటికి తియ్యటి బహుమతి!" అన్నాడు బీర్బల్. అందరూ చప్పట్లు కొట్టారు.
+  hi: अकबर हँसे। "पर चीनी कहाँ गई?" "चींटियों ने मेहनत की, तो चीनी उनका मीठा इनाम हो गई!" बीरबल बोले, और सबने तालियाँ बजाईं।
+ASK sg-helpers [story-ask]
+  en: Who were Birbal's tiny helpers?
+  te: బీర్బల్ చిన్న సహాయకులు ఎవరు?
+  hi: बीरबल के नन्हे मददगार कौन थे?
+  answer: ants
+  accept-en: ants, ant, the ants, cheenti, chinti
+  accept-te: చీమలు, చీమ, cheemalu, cheema
+  accept-hi: चींटी, चींटियाँ, चींटियां, cheenti, chiti
+ASK sg-carried [story-ask]
+  en: What did the ants carry away?
+  te: చీమలు ఏం ఎత్తుకెళ్ళాయి?
+  hi: चींटियाँ क्या उठाकर ले गईं?
+  answer: sugar
+  accept-en: sugar, the sugar, sugar grains, cheeni
+  accept-te: చక్కెర, పంచదార, షుగర్, chakkera, panchadara
+  accept-hi: चीनी, शक्कर, cheeni, shakkar
+ASK sg-why [story-why]
+  en: Why did the ants take only the sugar? Why was this better than picking grains by hand? What else could help?
+  te: చీమలు చక్కెర మాత్రమే ఎందుకు తీసుకెళ్ళాయి? చేత్తో ఏరడం కంటే ఇది ఎందుకు మంచి ఉపాయం? ఇంకా ఏమైనా సహాయం చేయొచ్చా?
+  hi: चींटियाँ सिर्फ़ चीनी ही क्यों ले गईं? हाथ से दाने चुनने से यह तरीका अच्छा क्यों था? और क्या मदद कर सकता था?
+  ideas: ants love sweet things and can smell sugar; sand has no taste so they leave it; hundreds of ants work at once, much faster than one person; Birbal used what he knew about nature; other ideas: a fine sieve if the grains are different sizes, a magnifying glass, many friends helping, putting it in water and boiling off the water (but Akbar said no water)
+CHILD-ASKS sg-ca-know
+  q-en: How do ants know which one is sugar?
+  q-te: ఏది చక్కెరో చీమలకి ఎలా తెలుస్తుంది?
+  q-hi: चींटियों को कैसे पता चलता है कि चीनी कौन-सी है?
+  a-en: Ants smell with their feelers, the two thin sticks on their heads. Sugar smells and tastes sweet to them. Sand has no smell and no taste, so they leave it.
+  a-te: చీమలు తల మీద ఉండే రెండు సన్నటి మీసాలతో వాసన చూస్తాయి. చక్కెర వాటికి తియ్యటి వాసన, రుచి. ఇసుకకి వాసనా లేదు, రుచీ లేదు, అందుకే దాన్ని వదిలేస్తాయి.
+  a-hi: चींटियाँ अपने सिर की दो पतली मूँछों से सूँघती हैं। चीनी उन्हें मीठी लगती है, उसकी ख़ुशबू आती है। रेत में न ख़ुशबू, न स्वाद, इसलिए उसे छोड़ देती हैं।
+CHILD-ASKS sg-ca-waste
+  q-en: Didn't Birbal waste the sugar?
+  q-te: బీర్బల్ చక్కెర వృథా చేశాడా?
+  q-hi: क्या बीरबल ने चीनी बर्बाद कर दी?
+  a-en: Not really! The ants had a big sweet feast, and Akbar's puzzle was solved. It was only a small bowl. Everyone was happy, even the ants!
+  a-te: అలా ఏమీ కాదు! చీమలకి పెద్ద తియ్యటి విందు దొరికింది, అక్బర్ ప్రశ్నకి జవాబు దొరికింది. అది చిన్న గిన్నే కదా. అందరూ సంతోషంగా ఉన్నారు, చీమలు కూడా!
+  a-hi: ऐसा नहीं है! चींटियों की तो मीठी दावत हो गई, और अकबर की पहेली भी हल हो गई। कटोरा छोटा-सा ही तो था। सब ख़ुश थे, चींटियाँ भी!
+CHILD-ASKS sg-ca-bite
+  q-en: Do ants bite?
+  q-te: చీమలు కుడతాయా?
+  q-hi: क्या चींटियाँ काटती हैं?
+  a-en: Some ants can give a small bite if we touch them. So we watch ants from a little distance, and we don't poke their home. Then they stay busy and happy.
+  a-te: కొన్ని చీమల్ని ముట్టుకుంటే కొంచెం కుడతాయి. అందుకే మనం కొంచెం దూరం నుంచే చీమల్ని చూస్తాం, వాటి పుట్టని కదపం. అప్పుడు అవి హాయిగా పని చేసుకుంటాయి.
+  a-hi: कुछ चींटियाँ छूने पर हल्का-सा काट लेती हैं। इसलिए हम चींटियों को थोड़ी दूर से देखते हैं और उनके घर को नहीं छेड़ते। तब वे आराम से अपने काम में लगी रहती हैं।
+CHILD-ASKS sg-ca-try
+  q-en: Can I try it with ants?
+  q-te: నేను కూడా చీమలతో ఇది చేసి చూడొచ్చా?
+  q-hi: क्या घर पर भी चींटियों के साथ यह करके देख सकते हैं?
+  a-en: Yes, with a grown-up! Put a tiny pinch of sugar and a little sand outside, away from the house. Then watch quietly. Let's see what the ants pick!
+  a-te: ఓ, పెద్దవాళ్ళతో కలిసి చేయొచ్చు! ఇంటికి దూరంగా బయట చిటికెడు చక్కెర, కొంచెం ఇసుక పెట్టు. తర్వాత నిశ్శబ్దంగా చూడు. చీమలు ఏది ఎత్తుకెళ్తాయో చూద్దాం!
+  a-hi: हाँ, किसी बड़े के साथ! घर से दूर बाहर चुटकी भर चीनी और थोड़ी रेत रखो। फिर चुपचाप देखो। चलो, देखते हैं चींटियाँ क्या उठाती हैं!
+CONTEXT:
+Akbar brings a bowl of sand and sugar mixed together and asks who can separate every sugar grain without water and without tasting. The ministers say picking grain by grain would take a hundred days. Birbal spreads the mixture near an ant hill in the garden and tells Akbar to wait. The ants come in a line and carry away only the sugar, leaving the sand, so by evening the two are separated. When Akbar asks where the sugar went, Birbal says it was the ants' sweet reward for their work. Characters: Akbar (sets the challenge, enjoys the answer), Birbal (patient, knows nature), the ants (busy helpers), ministers (doubtful, not mocked). The clever idea: use what you know about nature; ants love sweet things and leave sand alone; many small helpers work faster than one person. Value: think in a new way; small helpers matter; patience. Words to use: mix, separate, grain, sand, sugar, ants, helpers, patience. Avoid: hurting or squashing ants; suggesting sugar indoors (it brings ants into the house). changed: nothing important; in some tellings a courtier sets the challenge; here Akbar does.

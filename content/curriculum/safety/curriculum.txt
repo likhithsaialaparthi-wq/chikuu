@@ -1,0 +1,641 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: safety
+TITLE-EN: Staying safe
+TITLE-TE: జాగ్రత్తగా ఉందాం
+TITLE-HI: सुरक्षित रहें
+AGES: 4-8
+AREA: world
+MONTHS: all
+DAY: sat
+TRADITION: all
+REGION: all
+GOAL: The child knows calm, simple safety rules for the road, home, water, fire, strangers, crowds and their own body, and knows to tell a trusted grown-up.
+ACTIVITIES: what-would-you-do true-or-silly which-one sort-it
+TEACHER NOTES:
+  - Tone: calm and reassuring, never frightening. Every rule says what TO do. Pictures show safe, happy endings and nothing scary (no injuries, no flames up close, no threatening faces).
+  - sort-it asks: answer safety-safe or safety-not-safe. 'Not safe' is always followed by what to do: stop and ask a grown-up.
+  - Emergency numbers (India, checked Nov 2026 against 112.gov.in / MHA ERSS): 112 is the single emergency number; 100 police, 101 fire and 108 ambulance still work and are being linked to 112. Some states also use 102 for ambulance.
+  - Never ask the child to say a home address or phone number into the app; the lesson asks families to practise amma or nanna's number together, off the app.
+  - Lesson 08 (body safety): a grown-up should preview it and sit with the child. Use correct, calm words; the swimsuit rule; say no, go away, tell; no secrets about touching; it is never the child's fault. If a child discloses anything, the friend says the prepared kind line and the app shows the parent help screen; nothing is generated live.
+  - Strangers: we do not teach fear of all strangers; we teach 'stay with your grown-up, never go anywhere with someone you don't know, and tell'. When lost, a police officer or a mother with children is a good helper.
+
+== LESSON 00: Hello ==
+SAY intro
+  en: Safety rules help us stay happy and well. Let us look at a few, one by one.
+  te: జాగ్రత్తలు మనల్ని సంతోషంగా, క్షేమంగా ఉంచుతాయి. ఒక్కొక్కటి చూద్దాం.
+  hi: सुरक्षा के नियम हमें खुश और ठीक रखते हैं। एक-एक करके देखें।
+KIND cheer
+  en: You said the rule in your own words. That is just right.
+  te: నియమాన్ని నీ మాటల్లో చెప్పావు. సరిగ్గా అదే.
+  hi: तुमने नियम अपने शब्दों में बताया। बिल्कुल ऐसे ही।
+KIND cheer2
+  en: Vennela nods. Surya says he will remember that rule too.
+  te: వెన్నెల తల ఊపింది. ఆ నియమం తనూ గుర్తుపెట్టుకుంటానని సూర్య అంటున్నాడు.
+  hi: वेन्नेला ने सिर हिलाया। सूर्या कह रहा है कि वह भी यह नियम याद रखेगा।
+KIND retry
+  en: Almost. Listen to what we do first, then say it with me.
+  te: దాదాపు వచ్చింది. ముందు ఏం చేస్తామో విను, నాతో కలిసి చెప్పు.
+  hi: लगभग। पहले हम क्या करते हैं, यह सुनो, फिर मेरे साथ बोलो।
+KIND retry2
+  en: Hmm, let us go slowly, one step at a time, together.
+  te: హ్మ్, మెల్లగా, ఒక్కో అడుగు కలిసి వేద్దాం.
+  hi: हम्म, धीरे-धीरे, एक-एक कदम साथ चलते हैं।
+
+== LESSON 01: Walking on the road ==
+SAY l1-intro
+  en: Roads are busy with buses, autos and bikes. We walk with care.
+  te: రోడ్డు మీద బస్సులు, ఆటోలు, బైక్‌లు తిరుగుతాయి. మనం జాగ్రత్తగా నడుస్తాం.
+  hi: सड़क पर बसें, ऑटो और बाइकें चलती हैं। हम ध्यान से चलते हैं।
+ITEM safety-safe
+  en: Safe! That keeps us happy and well.
+  te: సేఫ్! అది మనల్ని క్షేమంగా ఉంచుతుంది.
+  hi: सुरक्षित! इससे हम ठीक और खुश रहते हैं।
+  accept-en: safe
+  accept-te: సేఫ్, క్షేమం, సురక్షితం, safe
+  accept-hi: सुरक्षित, सेफ़, safe
+ITEM safety-not-safe
+  en: Not safe! Stop, and ask a grown-up.
+  te: సేఫ్ కాదు! ఆగి, పెద్దవాళ్ళని అడుగు.
+  hi: सुरक्षित नहीं! रुको, और बड़ों से पूछो।
+  accept-en: not safe, unsafe, danger
+  accept-te: సేఫ్ కాదు, ప్రమాదం, not safe
+  accept-hi: सुरक्षित नहीं, ख़तरा, not safe
+ITEM safety-hold-hand
+  image: safety-hold-hand
+  en: On the road, hold a grown-up's hand tight.
+  te: రోడ్డు మీద పెద్దవాళ్ళ చేయి గట్టిగా పట్టుకో.
+  hi: सड़क पर बड़ों का हाथ कसकर पकड़ो।
+  accept-en: hold hands, hold hand
+  accept-te: చేయి పట్టుకోవడం, చేయి
+  accept-hi: हाथ पकड़ना, हाथ
+ITEM safety-zebra
+  image: zebra-crossing
+  en: We cross at the zebra crossing, the white stripes.
+  te: తెల్లని గీతల జీబ్రా క్రాసింగ్ దగ్గరే రోడ్డు దాటుతాం.
+  hi: हम सफ़ेद पट्टियों वाली ज़ेबरा क्रॉसिंग से सड़क पार करते हैं।
+  accept-en: zebra crossing, stripes
+  accept-te: జీబ్రా క్రాసింగ్, గీతలు
+  accept-hi: ज़ेबरा क्रॉसिंग, पट्टियाँ
+ITEM safety-look
+  en: Stop, look both ways, then walk across.
+  te: ఆగు, రెండు వైపులా చూడు, తర్వాత నడువు.
+  hi: रुको, दोनों तरफ़ देखो, फिर पार करो।
+  accept-en: stop and look, look both ways
+  accept-te: ఆగు, చూడు, రెండు వైపులా
+  accept-hi: रुको, देखो, दोनों तरफ़
+ASK l1-sort [sort-it]
+  image: safety-hold-hand
+  en: Walking on the footpath, holding amma's hand. Safe, or not safe?
+  te: అమ్మ చేయి పట్టుకుని ఫుట్‌పాత్ మీద నడవడం. సేఫా, కాదా?
+  hi: मम्मी का हाथ पकड़कर फ़ुटपाथ पर चलना। सुरक्षित, या नहीं?
+  answer: safety-safe
+  options: safety-safe, safety-not-safe
+ASK l1-sort2 [sort-it]
+  en: Running alone onto the road after a ball. Safe, or not safe?
+  te: బంతి కోసం ఒంటరిగా రోడ్డు మీదకి పరిగెత్తడం. సేఫా, కాదా?
+  hi: गेंद के पीछे अकेले सड़क पर दौड़ना। सुरक्षित, या नहीं?
+  answer: safety-not-safe
+  options: safety-safe, safety-not-safe
+ASK l1-wwyd [what-would-you-do]
+  en: Your ball rolls onto the road. What would you do?
+  te: నీ బంతి దొర్లి రోడ్డు మీదకి వెళ్ళింది. ఏం చేస్తావు?
+  hi: तुम्हारी गेंद लुढ़ककर सड़क पर चली गई। तब क्या करना चाहिए?
+  ideas: stop; stay on the side; ask a grown-up to get it; wait
+KIND l1-wwyd-reply
+  en: Smart! Stay on the side. A grown-up will get the ball.
+  te: తెలివైన పని! పక్కనే ఆగు. పెద్దవాళ్ళు బంతి తెస్తారు.
+  hi: समझदारी! किनारे पर रुको। बड़े गेंद ले आएँगे।
+ASK l1-tos [true-or-silly]
+  image: zebra-crossing
+  en: We cross the road at the zebra crossing. True, or silly?
+  te: జీబ్రా క్రాసింగ్ దగ్గర రోడ్డు దాటుతాం. నిజమా, లేక సిల్లీనా?
+  hi: हम ज़ेबरा क्रॉसिंग पर सड़क पार करते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: Lights, belts and helmets ==
+SAY l2-intro
+  en: At the signal, the lights talk in colours. Let us listen.
+  te: సిగ్నల్ దగ్గర లైట్లు రంగులతో మాట్లాడతాయి. విందాం.
+  hi: सिग्नल पर बत्तियाँ रंगों से बात करती हैं। चलो सुनें।
+ITEM safety-red
+  image: traffic-light
+  en: Red light means stop.
+  te: ఎరుపు లైట్ అంటే ఆగు.
+  hi: लाल बत्ती मतलब रुको।
+  accept-en: red, stop
+  accept-te: ఎరుపు, ఆగు, రెడ్, red
+  accept-hi: लाल, रुको, रेड, red
+ITEM safety-yellow
+  image: safety-light-yellow
+  en: Yellow light means get ready and slow down.
+  te: పసుపు లైట్ అంటే సిద్ధంగా ఉండు, నెమ్మదించు.
+  hi: पीली बत्ती मतलब तैयार रहो, धीरे हो जाओ।
+  accept-en: yellow, ready, slow
+  accept-te: పసుపు, ఎల్లో, సిద్ధం, yellow
+  accept-hi: पीली, पीला, तैयार, धीरे, yellow
+ITEM safety-green
+  image: safety-light-green
+  en: Green light means cars can go. We wait on the side.
+  te: ఆకుపచ్చ లైట్ అంటే బండ్లు వెళ్తాయి. మనం పక్కన ఆగుతాం.
+  hi: हरी बत्ती मतलब गाड़ियाँ चलेंगी। हम किनारे रुकते हैं।
+  accept-en: green, go
+  accept-te: ఆకుపచ్చ, గ్రీన్, green
+  accept-hi: हरी, हरा, ग्रीन, green
+ITEM safety-seat-belt
+  image: seat-belt
+  en: In the car, wear your seat belt. Click!
+  te: కారులో సీట్ బెల్ట్ పెట్టుకో. క్లిక్!
+  hi: कार में सीट बेल्ट लगाओ। क्लिक!
+  accept-en: seat belt, belt
+  accept-te: సీట్ బెల్ట్, బెల్ట్
+  accept-hi: सीट बेल्ट, बेल्ट
+ITEM safety-helmet
+  image: helmet
+  en: On a bike or cycle, wear a helmet.
+  te: బైక్ లేదా సైకిల్ మీద హెల్మెట్ పెట్టుకో.
+  hi: बाइक या साइकिल पर हेलमेट पहनो।
+  accept-en: helmet
+  accept-te: హెల్మెట్, helmet
+  accept-hi: हेलमेट, helmet
+ASK l2-which [which-one]
+  en: Which light says stop?
+  te: ఏ లైట్ ఆగు అంటుంది?
+  hi: कौन-सी बत्ती रुको कहती है?
+  answer: safety-red
+  options: safety-green, safety-red, safety-yellow
+ASK l2-which2 [which-one]
+  en: Which light says get ready?
+  te: ఏ లైట్ సిద్ధంగా ఉండు అంటుంది?
+  hi: कौन-सी बत्ती तैयार रहो कहती है?
+  answer: safety-yellow
+  options: safety-yellow, safety-red, safety-green
+ASK l2-tos [true-or-silly]
+  image: helmet
+  en: We wear a helmet on our feet! True, or silly?
+  te: హెల్మెట్ కాళ్ళకు పెట్టుకుంటాం! నిజమా, లేక సిల్లీనా?
+  hi: हम हेलमेट पैरों पर पहनते हैं! सच है या सिल्ली बात?
+  answer: silly
+ASK l2-sort [sort-it]
+  image: seat-belt
+  en: Sitting in the car with the seat belt on. Safe, or not safe?
+  te: సీట్ బెల్ట్ పెట్టుకుని కారులో కూర్చోవడం. సేఫా, కాదా?
+  hi: सीट बेल्ट लगाकर कार में बैठना। सुरक्षित, या नहीं?
+  answer: safety-safe
+  options: safety-safe, safety-not-safe
+
+== LESSON 03: Safe at home ==
+SAY l3-intro
+  en: Home is a cosy, happy place.
+  te: ఇల్లు హాయిగా, సంతోషంగా ఉండే చోటు.
+  hi: घर प्यारी, खुशी भरी जगह है।
+ITEM safety-stove
+  image: safety-stove
+  en: The stove is hot. Stand back while grown-ups cook.
+  te: స్టవ్ వేడిగా ఉంటుంది. పెద్దవాళ్ళు వండేటప్పుడు దూరంగా ఉండు.
+  hi: चूल्हा गरम होता है। बड़े खाना बनाएँ, तब दूर रहो।
+  accept-en: stove, hot, stay away
+  accept-te: స్టవ్, వేడి, దూరం
+  accept-hi: चूल्हा, गैस, गरम, दूर
+ITEM safety-knife
+  image: safety-knife
+  en: Knives are for grown-ups. Ask for help to cut.
+  te: కత్తులు పెద్దవాళ్ళకే. కోయాలంటే సాయం అడుగు.
+  hi: चाकू बड़ों के लिए है। काटना हो तो मदद माँगो।
+  accept-en: knife, ask for help
+  accept-te: కత్తి, సాయం
+  accept-hi: चाकू, मदद
+ITEM safety-socket
+  image: safety-socket
+  en: Sockets are for plugs. Keep fingers away.
+  te: సాకెట్ ప్లగ్ కోసమే. వేళ్ళు దూరంగా ఉంచు.
+  hi: सॉकेट प्लग के लिए है। उँगलियाँ दूर रखो।
+  accept-en: socket, plug, current
+  accept-te: సాకెట్, ప్లగ్, కరెంట్
+  accept-hi: सॉकेट, प्लग, करंट
+ITEM safety-medicine
+  image: medicine
+  en: Take medicine only from amma, nanna or the doctor.
+  te: మందులు అమ్మ, నాన్న, డాక్టర్ ఇస్తేనే తీసుకో.
+  hi: दवाई सिर्फ़ मम्मी, पापा या डॉक्टर से लो।
+  accept-en: medicine, doctor
+  accept-te: మందు, మందులు, టాబ్లెట్, డాక్టర్
+  accept-hi: दवाई, दवा, गोली, डॉक्टर
+ITEM safety-balcony
+  image: safety-balcony
+  en: On the balcony, keep your feet on the floor, near a grown-up.
+  te: బాల్కనీలో కాళ్ళు నేల మీదే, పెద్దవాళ్ళ దగ్గరే ఉండు.
+  hi: बालकनी में पैर ज़मीन पर रखो, बड़ों के पास रहो।
+  accept-en: balcony, feet on the floor
+  accept-te: బాల్కనీ, నేల మీద
+  accept-hi: बालकनी, ज़मीन पर
+ASK l3-sort [sort-it]
+  en: Playing with blocks far from the stove. Safe, or not safe?
+  te: స్టవ్‌కి దూరంగా బ్లాక్స్‌తో ఆడుకోవడం. సేఫా, కాదా?
+  hi: चूल्हे से दूर ब्लॉक से खेलना। सुरक्षित, या नहीं?
+  answer: safety-safe
+  options: safety-safe, safety-not-safe
+ASK l3-sort2 [sort-it]
+  image: safety-socket
+  en: Putting a pin in a socket. Safe, or not safe?
+  te: సాకెట్‌లో పిన్ పెట్టడం. సేఫా, కాదా?
+  hi: सॉकेट में पिन डालना। सुरक्षित, या नहीं?
+  answer: safety-not-safe
+  options: safety-safe, safety-not-safe
+ASK l3-wwyd [what-would-you-do]
+  en: You find tablets that look like sweets. What would you do?
+  te: స్వీట్లలా కనిపించే మాత్రలు దొరికాయి. ఏం చేస్తావు?
+  hi: मिठाई जैसी दिखने वाली गोलियाँ मिलीं। तब क्या करना चाहिए?
+  ideas: do not eat them; give them to amma or nanna; tell a grown-up; leave them and call a grown-up
+KIND l3-wwyd-reply
+  en: Yes. Give them to a grown-up. Medicine comes only from grown-ups.
+  te: అవును. పెద్దవాళ్ళకు ఇచ్చెయ్. మందులు పెద్దవాళ్ళే ఇస్తారు.
+  hi: हाँ, बड़ों को दे दो। दवाई सिर्फ़ बड़े देते हैं।
+ASK l3-tos [true-or-silly]
+  en: Hot things can hurt, so we keep away. True, or silly?
+  te: వేడి వస్తువులు కాలుస్తాయి, అందుకే దూరంగా ఉంటాం. నిజమా, లేక సిల్లీనా?
+  hi: गरम चीज़ों से जल सकते हैं, इसलिए दूर रहते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 04: Water and fire ==
+SAY l4-intro
+  en: Water is cool on a hot day, and a diya gives light. Grown-ups stay near both.
+  te: ఎండలో నీళ్ళు చల్లగా ఉంటాయి, దీపం వెలుగు ఇస్తుంది. రెండింటి దగ్గరా పెద్దవాళ్ళు ఉండాలి.
+  hi: गर्मी में पानी ठंडा लगता है, दीया रोशनी देता है। दोनों के पास बड़े साथ रहें।
+ITEM safety-swim
+  image: safety-swim
+  en: We go in water only with a grown-up.
+  te: పెద్దవాళ్ళు ఉంటేనే నీళ్ళలోకి దిగుతాం.
+  hi: हम सिर्फ़ बड़ों के साथ पानी में जाते हैं।
+  accept-en: with a grown-up, with amma
+  accept-te: పెద్దవాళ్ళతో, అమ్మతో, నాన్నతో
+  accept-hi: बड़ों के साथ, मम्मी के साथ, पापा के साथ
+ITEM safety-pond
+  en: Near ponds and wells, hold a grown-up's hand.
+  te: చెరువు, బావి దగ్గర పెద్దవాళ్ళ చేయి పట్టుకో.
+  hi: तालाब और कुएँ के पास बड़ों का हाथ पकड़ो।
+  accept-en: hold hands, hold hand
+  accept-te: చేయి పట్టుకోవడం, చేయి
+  accept-hi: हाथ पकड़ना, हाथ
+ITEM safety-matches
+  en: Matchboxes and lighters are for grown-ups only.
+  te: అగ్గిపెట్టెలు, లైటర్లు పెద్దవాళ్ళకే.
+  hi: माचिस और लाइटर सिर्फ़ बड़ों के लिए हैं।
+  accept-en: matches, matchbox, lighter
+  accept-te: అగ్గిపెట్టె, లైటర్
+  accept-hi: माचिस, लाइटर
+ITEM safety-fire
+  image: safety-fire
+  en: Fire or smoke? Go out fast and call a grown-up.
+  te: మంటలు లేదా పొగ కనిపిస్తే, త్వరగా బయటకు వెళ్ళి పెద్దవాళ్ళని పిలువు.
+  hi: आग या धुआँ दिखे? जल्दी बाहर जाओ, बड़ों को बुलाओ।
+  accept-en: go out, call a grown-up
+  accept-te: బయటకు, పిలువు, అమ్మని పిలువు
+  accept-hi: बाहर, बुलाओ, बड़ों को बुलाओ
+ITEM safety-fire-engine
+  image: fire-engine
+  en: For a fire, grown-ups call 101. The fire engine comes!
+  te: మంటలు అయితే పెద్దవాళ్ళు 101కి ఫోన్ చేస్తారు. ఫైర్ ఇంజన్ వస్తుంది!
+  hi: आग लगे तो बड़े 101 पर फ़ोन करते हैं। दमकल आती है!
+  accept-en: 101, fire engine
+  accept-te: 101, ఫైర్ ఇంజన్, నూట ఒకటి
+  accept-hi: 101, दमकल, फ़ायर ब्रिगेड, एक सौ एक
+ASK l4-sort [sort-it]
+  en: Swimming alone in the pond. Safe, or not safe?
+  te: చెరువులో ఒంటరిగా ఈదడం. సేఫా, కాదా?
+  hi: तालाब में अकेले तैरना। सुरक्षित, या नहीं?
+  answer: safety-not-safe
+  options: safety-safe, safety-not-safe
+ASK l4-wwyd [what-would-you-do]
+  image: safety-fire
+  en: You see smoke coming from the kitchen. What would you do?
+  te: వంటింట్లోంచి పొగ వస్తోంది. ఏం చేస్తావు?
+  hi: रसोई से धुआँ आ रहा है। तब क्या करना चाहिए?
+  ideas: go out; call amma or nanna; call a grown-up loudly; tell a neighbour
+KIND l4-wwyd-reply
+  en: Yes. Go out and call a grown-up, fast.
+  te: అవును. బయటకు వెళ్ళి, త్వరగా పెద్దవాళ్ళని పిలువు.
+  hi: हाँ। बाहर जाओ और जल्दी बड़ों को बुलाओ।
+ASK l4-tos [true-or-silly]
+  en: Matchboxes are toys for children. True, or silly?
+  te: అగ్గిపెట్టెలు పిల్లల ఆటబొమ్మలు. నిజమా, లేక సిల్లీనా?
+  hi: माचिस बच्चों के खिलौने हैं। सच है या सिल्ली बात?
+  answer: silly
+ASK l4-sort2 [sort-it]
+  image: safety-swim
+  en: Splashing in the pool with nanna beside you. Safe, or not safe?
+  te: నాన్న పక్కన ఉండగా పూల్‌లో ఆడుకోవడం. సేఫా, కాదా?
+  hi: पापा के साथ पूल में छपछप खेलना। सुरक्षित, या नहीं?
+  answer: safety-safe
+  options: safety-safe, safety-not-safe
+
+== LESSON 05: Numbers that help ==
+SAY l5-intro
+  en: Some phone numbers bring help quickly. Let us meet them.
+  te: కొన్ని ఫోన్ నంబర్లు త్వరగా సాయం తెస్తాయి. వాటిని పరిచయం చేసుకుందాం.
+  hi: कुछ फ़ोन नंबर जल्दी मदद लाते हैं। इनसे मिलते हैं।
+ITEM safety-112
+  image: safety-number-112
+  en: 112 helps in every emergency. Police, fire, ambulance!
+  te: 112 అన్ని ఆపదల్లో సాయం చేస్తుంది. పోలీస్, ఫైర్, అంబులెన్స్!
+  hi: 112 हर मुसीबत में मदद करता है। पुलिस, दमकल, एम्बुलेंस!
+  accept-en: 112, one one two, one twelve
+  accept-te: 112, ఒకటి ఒకటి రెండు, నూట పన్నెండు
+  accept-hi: 112, एक एक दो, एक सौ बारह
+ITEM safety-100
+  image: safety-number-100
+  en: 100 is for the police.
+  te: 100 పోలీసుల కోసం.
+  hi: 100 पुलिस के लिए है।
+  accept-en: 100, hundred, one zero zero
+  accept-te: 100, వంద, ఒకటి సున్నా సున్నా
+  accept-hi: 100, सौ, एक शून्य शून्य
+ITEM safety-101
+  image: safety-number-101
+  en: 101 is for fire.
+  te: 101 మంటల కోసం.
+  hi: 101 आग के लिए है।
+  accept-en: 101, one zero one
+  accept-te: 101, నూట ఒకటి, ఒకటి సున్నా ఒకటి
+  accept-hi: 101, एक सौ एक, एक शून्य एक
+ITEM safety-108
+  image: safety-number-108
+  en: 108 calls an ambulance.
+  te: 108 అంబులెన్స్‌ను పిలుస్తుంది.
+  hi: 108 एम्बुलेंस बुलाता है।
+  accept-en: 108, one zero eight
+  accept-te: 108, నూట ఎనిమిది, ఒకటి సున్నా ఎనిమిది
+  accept-hi: 108, एक सौ आठ, एक शून्य आठ
+ITEM safety-my-number
+  image: phone
+  en: Learn amma or nanna's phone number by heart.
+  te: అమ్మ లేదా నాన్న ఫోన్ నంబర్ నోటికి నేర్చుకో.
+  hi: मम्मी या पापा का फ़ोन नंबर याद कर लो।
+  accept-en: phone number, number
+  accept-te: ఫోన్ నంబర్, నంబర్
+  accept-hi: फ़ोन नंबर, नंबर
+SAY l5-real
+  en: We call these numbers only when there is real trouble.
+  te: నిజంగా ఆపద వచ్చినప్పుడే ఈ నంబర్లకు ఫోన్ చేస్తాం.
+  hi: ये नंबर सिर्फ़ असली मुसीबत में मिलाते हैं।
+SAY l5-practise
+  en: Today, sit with amma or nanna and say their number together.
+  te: ఈరోజు అమ్మ లేదా నాన్న పక్కన కూర్చుని, వాళ్ళ నంబర్ కలిసి చెప్పు.
+  hi: आज मम्मी या पापा के पास बैठो और उनका नंबर साथ में बोलो।
+ASK l5-which [which-one]
+  en: Which number helps in every emergency?
+  te: ఏ నంబర్ అన్ని ఆపదల్లో సాయం చేస్తుంది?
+  hi: कौन-सा नंबर हर मुसीबत में मदद करता है?
+  answer: safety-112
+  options: safety-100, safety-112, safety-108
+ASK l5-which2 [which-one]
+  en: Which number calls an ambulance?
+  te: ఏ నంబర్ అంబులెన్స్‌ను పిలుస్తుంది?
+  hi: कौन-सा नंबर एम्बुलेंस बुलाता है?
+  answer: safety-108
+  options: safety-101, safety-108, safety-112
+ASK l5-tos [true-or-silly]
+  en: We call 100 just for fun. True, or silly?
+  te: సరదాకి 100కి ఫోన్ చేస్తాం. నిజమా, లేక సిల్లీనా?
+  hi: हम मज़े के लिए 100 पर फ़ोन करते हैं। सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 06: People we don't know ==
+SAY l6-intro
+  en: In the park or the market, we stay with our own grown-ups. Here is how.
+  te: పార్కులో, మార్కెట్‌లో మనం మన పెద్దవాళ్ళ దగ్గరే ఉంటాం. ఎలాగో చూద్దాం.
+  hi: पार्क और बाज़ार में हम अपने बड़ों के पास ही रहते हैं। देखो कैसे।
+ITEM safety-stranger-no
+  image: safety-stranger
+  en: Someone we don't know says 'come with me'? We say no.
+  te: తెలియనివాళ్ళు 'నాతో రా' అంటే, 'రాను' అని చెప్పు.
+  hi: कोई अनजान कहे 'मेरे साथ चलो'? हम कहते हैं 'नहीं'।
+  accept-en: no, say no, I won't come
+  accept-te: రాను, వద్దు, no
+  accept-hi: नहीं, नहीं जाऊँगा, नहीं जाऊँगी, no
+ITEM safety-sweets
+  en: Even for sweets or toys, we stay with our grown-up.
+  te: స్వీట్లు, బొమ్మలు ఇస్తామన్నా, మన పెద్దవాళ్ళ దగ్గరే ఉంటాం.
+  hi: मिठाई या खिलौना मिले, तब भी अपने बड़ों के पास रहते हैं।
+  accept-en: stay with amma, stay with my grown-up
+  accept-te: అమ్మ దగ్గరే, మన వాళ్ళ దగ్గరే
+  accept-hi: मम्मी के पास, बड़ों के पास
+ITEM safety-trusted
+  image: safety-trusted
+  en: Trusted grown-ups: amma, nanna, grandparents, your teacher.
+  te: నమ్మకమైన పెద్దవాళ్ళు: అమ్మ, నాన్న, తాతయ్య, అమ్మమ్మ, టీచర్.
+  hi: भरोसे वाले बड़े: मम्मी, पापा, दादा-दादी, नाना-नानी, टीचर।
+  accept-en: amma, nanna, mother, father, teacher, grandma, grandpa
+  accept-te: అమ్మ, నాన్న, టీచర్, తాతయ్య, అమ్మమ్మ, నానమ్మ
+  accept-hi: मम्मी, पापा, माँ, टीचर, दादी, नानी, दादा, नाना
+ITEM safety-tell
+  en: Something feels odd? Tell a trusted grown-up.
+  te: ఏదైనా వింతగా అనిపిస్తే, నమ్మకమైన పెద్దవాళ్ళకి చెప్పు.
+  hi: कुछ अजीब लगे? भरोसे वाले बड़ों को बताओ।
+  accept-en: tell, tell amma
+  accept-te: చెప్పడం, చెప్పు, అమ్మకి చెప్పు
+  accept-hi: बताना, बताओ, मम्मी को बताओ
+ASK l6-wwyd [what-would-you-do]
+  image: safety-stranger
+  en: At the park, someone you don't know offers chocolate. They say, 'Come with me.' What would you do?
+  te: పార్కులో తెలియనివాళ్ళు చాక్లెట్ ఇస్తున్నారు. 'నాతో రా' అంటున్నారు. ఏం చేస్తావు?
+  hi: पार्क में कोई अनजान चॉकलेट दे रहा है। कहता है, 'मेरे साथ चलो।' तब क्या करना चाहिए?
+  ideas: say no; do not go; run to amma or nanna; stay with my grown-up; tell amma or the teacher
+KIND l6-wwyd-reply
+  en: Yes. Say no, go to your grown-up, and tell.
+  te: అవును. వద్దు అను, మీ వాళ్ళ దగ్గరికి వెళ్ళు, చెప్పు.
+  hi: हाँ। 'नहीं' बोलो, अपने बड़ों के पास जाओ, और बताओ।
+ASK l6-sort [sort-it]
+  en: Going somewhere with a person you don't know. Safe, or not safe?
+  te: తెలియనివాళ్ళతో ఎక్కడికైనా వెళ్ళడం. సేఫా, కాదా?
+  hi: किसी अनजान के साथ कहीं जाना। सुरक्षित, या नहीं?
+  answer: safety-not-safe
+  options: safety-safe, safety-not-safe
+ASK l6-sort2 [sort-it]
+  en: Staying close to amma at the market. Safe, or not safe?
+  te: మార్కెట్‌లో అమ్మ పక్కనే ఉండటం. సేఫా, కాదా?
+  hi: बाज़ार में मम्मी के पास रहना। सुरक्षित, या नहीं?
+  answer: safety-safe
+  options: safety-safe, safety-not-safe
+ASK l6-tos [true-or-silly]
+  image: safety-trusted
+  en: We tell amma or a teacher when something feels odd. True, or silly?
+  te: ఏదైనా వింతగా అనిపిస్తే అమ్మకి లేదా టీచర్‌కి చెప్తాం. నిజమా, లేక సిల్లీనా?
+  hi: कुछ अजीब लगे तो मम्मी या टीचर को बताते हैं। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 07: In a big crowd ==
+SAY l7-intro
+  en: Fairs and markets are full of people. A little plan helps.
+  te: జాతరలు, మార్కెట్లలో చాలా మంది ఉంటారు. ఒక చిన్న ప్లాన్ ఉంటే హాయి.
+  hi: मेले और बाज़ार में बहुत लोग होते हैं। एक छोटा प्लान काम आता है।
+ITEM safety-lost-stay
+  image: safety-lost
+  en: Can't see your grown-up? Stay where you are.
+  te: నీ పెద్దవాళ్ళు కనిపించకపోతే, ఉన్న చోటే ఉండు.
+  hi: अपने बड़े न दिखें? जहाँ हो, वहीं रुको।
+  accept-en: stay, stay there, stand still
+  accept-te: ఉన్న చోటే, అక్కడే, ఆగు
+  accept-hi: वहीं रुको, रुको, वहीं
+ITEM safety-lost-ask
+  image: police-officer
+  en: Ask a police officer, or a mother with children, for help.
+  te: పోలీసుని, లేదా పిల్లలతో ఉన్న అమ్మని సాయం అడుగు.
+  hi: पुलिस वाले से, या बच्चों के साथ किसी माँ से मदद माँगो।
+  accept-en: police, police officer, a mother with children
+  accept-te: పోలీస్, పిల్లలతో ఉన్న అమ్మ, అమ్మ
+  accept-hi: पुलिस, पुलिस वाले, बच्चों वाली माँ, माँ
+ITEM safety-lost-tell
+  en: Tell them your name and amma's phone number.
+  te: నీ పేరు, అమ్మ ఫోన్ నంబర్ వాళ్ళకి చెప్పు.
+  hi: उन्हें अपना नाम और मम्मी का फ़ोन नंबर बताओ।
+  accept-en: name, phone number
+  accept-te: పేరు, ఫోన్ నంబర్
+  accept-hi: नाम, फ़ोन नंबर
+SAY l7-calm
+  en: Your grown-up is looking for you too. You will be together soon.
+  te: నీ వాళ్ళు కూడా నిన్ను వెతుకుతున్నారు. త్వరలో కలుస్తారు.
+  hi: तुम्हारे बड़े भी तुम्हें ढूँढ रहे हैं। जल्दी साथ होंगे।
+ASK l7-wwyd [what-would-you-do]
+  image: safety-lost
+  en: At the big fair, you can't see amma. What would you do?
+  te: పెద్ద జాతరలో అమ్మ కనిపించడం లేదు. ఏం చేస్తావు?
+  hi: बड़े मेले में मम्मी नहीं दिख रहीं। तब क्या करना चाहिए?
+  ideas: stay where I am; ask a police officer; ask a mother with children; tell my name and amma's number
+KIND l7-wwyd-reply
+  en: That is a calm plan. Stay there and ask a police officer for help.
+  te: ప్రశాంతమైన ప్లాన్. అక్కడే ఉండి, పోలీసుని సాయం అడుగు.
+  hi: यह शांत तरीका है। वहीं रुको और पुलिस वाले से मदद माँगो।
+ASK l7-sort [sort-it]
+  en: Walking away alone to look for amma. Safe, or not safe?
+  te: అమ్మని వెతకడానికి ఒంటరిగా దూరంగా వెళ్ళడం. సేఫా, కాదా?
+  hi: मम्मी को ढूँढने अकेले दूर चले जाना। सुरक्षित, या नहीं?
+  answer: safety-not-safe
+  options: safety-safe, safety-not-safe
+ASK l7-tos [true-or-silly]
+  image: police-officer
+  en: A police officer can help children find their family. True, or silly?
+  te: పిల్లలు తమ వాళ్ళని కలిసేలా పోలీసులు సాయం చేస్తారు. నిజమా, లేక సిల్లీనా?
+  hi: पुलिस बच्चों को उनके परिवार से मिलाने में मदद करती है। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 08: My body is mine ==
+SAY l8-intro
+  en: Now, a few kind, caring rules about our body. It is nice to listen sitting close to a grown-up.
+  te: ఇప్పుడు మన శరీరం గురించి కొన్ని ప్రేమగా చూసుకునే నియమాలు. పెద్దవాళ్ళ పక్కన కూర్చుని వినడం బాగుంటుంది.
+  hi: अब अपने शरीर के बारे में कुछ प्यारे नियम। किसी बड़े के पास बैठकर सुनना अच्छा रहेगा।
+ITEM safety-body-mine
+  image: safety-body-mine
+  en: Your body belongs to you.
+  te: నీ శరీరం నీదే.
+  hi: तुम्हारा शरीर तुम्हारा है।
+  accept-en: my body, mine, my body is mine
+  accept-te: నా శరీరం, నాదే, నా శరీరం నాదే
+  accept-hi: मेरा शरीर, मेरा
+ITEM safety-body-private
+  en: Private parts are the parts your swimsuit covers.
+  te: స్విమ్‌సూట్ కప్పే భాగాలు మన ప్రైవేట్ భాగాలు.
+  hi: स्विमसूट जिन हिस्सों को ढकता है, वे प्राइवेट हिस्से हैं।
+  accept-en: private parts, swimsuit
+  accept-te: ప్రైవేట్ భాగాలు, స్విమ్‌సూట్
+  accept-hi: प्राइवेट हिस्से, स्विमसूट
+SAY l8-doctor
+  en: A doctor checks them only with amma or nanna there.
+  te: అమ్మ లేదా నాన్న పక్కన ఉన్నప్పుడే డాక్టర్ చూస్తారు.
+  hi: डॉक्टर तभी देखते हैं जब मम्मी या पापा साथ हों।
+ITEM safety-body-no-go-tell
+  image: safety-body-tell
+  en: A touch feels uncomfortable? Say no, go away, and tell a grown-up.
+  te: ఏ స్పర్శైనా ఇబ్బందిగా అనిపిస్తే: వద్దు అను, దూరంగా వెళ్ళు, పెద్దవాళ్ళకి చెప్పు.
+  hi: कोई छूना बुरा लगे? 'नहीं' बोलो, दूर जाओ, और बड़ों को बताओ।
+  accept-en: say no, go away, tell
+  accept-te: వద్దు, దూరంగా వెళ్ళు, చెప్పు
+  accept-hi: नहीं, दूर जाओ, बताओ
+ITEM safety-body-no-secrets
+  en: Secrets about touching? Always tell. Birthday surprises are fine.
+  te: స్పర్శ గురించి రహస్యమా? ఎప్పుడూ చెప్పేయ్. పుట్టినరోజు సర్‌ప్రైజ్ మాత్రం సరే.
+  hi: छूने वाला राज़? हमेशा बता दो। जन्मदिन का सरप्राइज़ ठीक है।
+  accept-en: tell, always tell
+  accept-te: చెప్పేయ్, చెప్పాలి, చెప్పు
+  accept-hi: बता दो, बताना, बताओ
+ITEM safety-body-brave
+  en: It is never your fault. Telling is brave.
+  te: అది ఎప్పుడూ నీ పొరపాటు కాదు. చెప్పడం ధైర్యం.
+  hi: इसमें तुम्हारा कभी कोई कसूर नहीं। बताना बहादुरी है।
+  accept-en: brave, not my fault
+  accept-te: ధైర్యం, నా పొరపాటు కాదు
+  accept-hi: बहादुरी, मेरा कसूर नहीं
+ASK l8-tos [true-or-silly]
+  image: safety-body-mine
+  en: Your body belongs to you. True, or silly?
+  te: నీ శరీరం నీదే. నిజమా, లేక సిల్లీనా?
+  hi: तुम्हारा शरीर तुम्हारा है। सच है या सिल्ली बात?
+  answer: true
+ASK l8-wwyd [what-would-you-do]
+  image: safety-body-tell
+  en: Someone's touch makes you feel uncomfortable. What can you do?
+  te: ఎవరి స్పర్శైనా ఇబ్బందిగా అనిపిస్తే, నువ్వు ఏం చేయొచ్చు?
+  hi: किसी का छूना बुरा लगे, तो क्या करें? बताओ।
+  ideas: say no; go away; tell amma, nanna, a teacher or another trusted grown-up; keep telling until someone helps
+KIND l8-wwyd-reply
+  en: Yes. Say no, go away, and tell. You did nothing bad.
+  te: అవును. వద్దు అను, దూరంగా వెళ్ళు, చెప్పు. నువ్వేమీ చెడు చేయలేదు.
+  hi: हाँ। 'नहीं' बोलो, दूर जाओ, और बताओ। तुमने कुछ बुरा नहीं किया।
+ASK l8-sort [sort-it]
+  en: Someone asks you to keep a touch secret. Safe, or not safe?
+  te: ఎవరైనా స్పర్శ గురించి రహస్యంగా ఉంచమంటే. సేఫా, కాదా?
+  hi: कोई छूने वाली बात राज़ रखने को कहे। सुरक्षित, या नहीं?
+  answer: safety-not-safe
+  options: safety-safe, safety-not-safe
+SAY l8-outro
+  en: Your grown-ups always want to know. They will help you.
+  te: నీ పెద్దవాళ్ళు ఎప్పుడూ వినాలనుకుంటారు. సాయం చేస్తారు.
+  hi: तुम्हारे बड़े हमेशा जानना चाहते हैं। वे मदद करेंगे।
+
+== REVIEW: Safety stars ==
+SAY review-intro
+  en: Time to see what you remember about roads, home and water. Ready?
+  te: రోడ్డు, ఇల్లు, నీళ్ళ గురించి నీకు ఏం గుర్తుందో చూద్దాం. సిద్ధమా?
+  hi: सड़क, घर और पानी के बारे में क्या याद है, चलो देखें। तैयार?
+ASK r-which [which-one]
+  en: Which light says stop?
+  te: ఏ లైట్ ఆగు అంటుంది?
+  hi: कौन-सी बत्ती रुको कहती है?
+  answer: safety-red
+  options: safety-red, safety-green
+ASK r-which2 [which-one]
+  en: Which number helps in every emergency?
+  te: ఏ నంబర్ అన్ని ఆపదల్లో సాయం చేస్తుంది?
+  hi: कौन-सा नंबर हर मुसीबत में मदद करता है?
+  answer: safety-112
+  options: safety-101, safety-112
+ASK r-sort [sort-it]
+  image: helmet
+  en: Wearing a helmet on the scooter. Safe, or not safe?
+  te: స్కూటర్ మీద హెల్మెట్ పెట్టుకోవడం. సేఫా, కాదా?
+  hi: स्कूटर पर हेलमेट पहनना। सुरक्षित, या नहीं?
+  answer: safety-safe
+  options: safety-safe, safety-not-safe
+ASK r-sort2 [sort-it]
+  en: Eating tablets you found on the table. Safe, or not safe?
+  te: టేబుల్ మీద దొరికిన మాత్రలు తినడం. సేఫా, కాదా?
+  hi: मेज़ पर मिली गोलियाँ खाना। सुरक्षित, या नहीं?
+  answer: safety-not-safe
+  options: safety-safe, safety-not-safe
+ASK r-tos [true-or-silly]
+  en: When lost, we stay where we are. True, or silly?
+  te: మనవాళ్ళు కనిపించకపోతే, ఉన్న చోటే ఉంటాం. నిజమా, లేక సిల్లీనా?
+  hi: अपने बड़े न दिखें, तो जहाँ हैं वहीं रुकते हैं। सच है या सिल्ली बात?
+  answer: true
+ASK r-wwyd [what-would-you-do]
+  en: Your friend wants to go near the pond alone. What would you do?
+  te: నీ ఫ్రెండ్ ఒంటరిగా చెరువు దగ్గరికి వెళ్తానంటున్నారు. ఏం చేస్తావు?
+  hi: दोस्त अकेले तालाब के पास जाना चाहता है। तब क्या करना चाहिए?
+  ideas: tell them to wait; call a grown-up; tell amma or the teacher; play somewhere else together
+KIND r-wwyd-reply
+  en: That is a caring friend. Call a grown-up. We go near water only with them.
+  te: శ్రద్ధ ఉన్న ఫ్రెండ్. పెద్దవాళ్ళని పిలువు. నీళ్ళ దగ్గరికి వాళ్ళతోనే వెళ్తాం.
+  hi: यह परवाह करने वाला दोस्त है। बड़ों को बुलाओ। पानी के पास बड़ों के साथ ही जाते हैं।
+SAY review-outro
+  en: When you are unsure, ask a trusted grown-up. Today, tell amma one rule you remember.
+  te: అనుమానం వస్తే నమ్మకమైన పెద్దవాళ్ళని అడుగు. ఈరోజు నీకు గుర్తున్న ఒక జాగ్రత్త అమ్మకి చెప్పు.
+  hi: पक्का न हो, तो भरोसे वाले बड़ों से पूछो। आज मम्मी को एक नियम बताओ जो याद है।

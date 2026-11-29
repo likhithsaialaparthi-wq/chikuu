@@ -9,6 +9,7 @@ import { devStt, devTranslate, devTranslit, devTts } from './dev_routes.mjs';
 import { devChat } from './chat.mjs';
 import { attachSttProxy } from './stt_proxy.mjs';
 import { isStaticPath, serveStatic, staticRoots } from './static.mjs';
+import { serveLibrary } from './library.mjs';
 import { log } from './log.mjs';
 
 export const VERSION = '0.1.0';
@@ -49,6 +50,11 @@ export function createApp({ config, anthropic = null }) {
     const key = `${req.method} ${url.pathname}`;
     let status = 200;
     try {
+      // The content library is public static files (no child data), like the S3/CDN copy it becomes later.
+      if ((req.method === 'GET' || req.method === 'HEAD') && url.pathname.startsWith('/library/')) {
+        await serveLibrary(req, res, url, config.libraryDir);
+        return;
+      }
       // Chikuu Lab (dev only): static files for loopback clients, no token (see static.mjs).
       if (config.devRoutes && req.method === 'GET' && isStaticPath(url.pathname)) {
         await serveStatic(req, res, url, { config, roots });

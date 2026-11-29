@@ -1,0 +1,272 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-telugu-language-day
+TITLE-EN: Telugu Language Day
+TITLE-TE: తెలుగు భాషా దినోత్సవం
+TITLE-HI: तेलुगु भाषा दिवस
+AGES: 4-8
+AREA: festivals
+MONTHS: aug
+DAY: fri
+TRADITION: all
+REGION: telangana andhra
+GOAL: The child can say what Telugu Language Day is and when it comes (29 August), name things we use to learn Telugu (the letters, books, the slate, school, stories), say a few everyday Telugu words, tell simply how Gidugu Ramamurthy worked for the Telugu people really speak, and feel proud of every language.
+ACTIVITIES: name-it which-one true-or-silly talk-time listen-repeat story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Telugu Language Day (Telugu Bhasha Dinotsavam) is on 29 August every year, the birthday of Gidugu Venkata Ramamurthy (born 29 August 1863). It is celebrated in Telangana and Andhra Pradesh, in schools and by Telugu families everywhere.
+  - Gidugu Ramamurthy led the movement for vyavaharika bhasha (the Telugu people speak every day) in books and schools, instead of only the old book language (grandhika bhasha). He also learned the Savara tribal language and wrote books for it. Keep the story simple and true; do not add details that are not in the story.
+  - Every language is precious. Hindi, English, Urdu and every other language are friends of Telugu. Never say one language is better than another, and welcome children whose home language is not Telugu: invite them to share a word from their own language too.
+  - Every Telugu way of speaking (from every district and every family) is good Telugu. Never correct a child's home words.
+  - Ages 4-5: Lesson 01 items, the listen-repeat word and the story pages. Ages 6-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Telugu Language Day is coming ==
+SAY intro
+  en: Think of a word you say at home, maybe అమ్మ or నీళ్ళు. A whole day for the Telugu language is coming.
+  te: ఇంట్లో రోజూ అనే ఒక మాట ఆలోచించు, అమ్మ లేదా నీళ్ళు లాంటిది. తెలుగు భాషకే ఒక రోజు రాబోతోంది.
+  hi: घर में रोज़ बोला जाने वाला कोई शब्द सोचो, जैसे अम्मा या अन्नम। तेलुगु भाषा के लिए एक पूरा दिन आने वाला है।
+KIND cheer
+  en: That was a word worth writing on a slate.
+  te: అది పలక మీద రాయదగిన మాట.
+  hi: यह तो स्लेट पर लिखने लायक बात थी।
+KIND retry
+  en: Almost. Look closely at the picture, then think where you have seen it.
+  te: దాదాపు వచ్చింది. బొమ్మని దగ్గరగా చూసి, ఇది ఎక్కడ చూశావో గుర్తు చేసుకో.
+  hi: लगभग। तस्वीर को ध्यान से देखो और सोचो, यह तुमने कहाँ देखा है।
+
+== LESSON 01: What is Telugu Language Day? ==
+SAY l1-what
+  en: Telugu Language Day is a happy day for our language, full of poems, stories and songs.
+  te: తెలుగు భాషా దినోత్సవం మన భాష కోసం సంతోషంగా జరుపుకునే రోజు, పద్యాలు, కథలు, పాటలతో.
+  hi: तेलुगु भाषा दिवस हमारी भाषा का खुशी भरा दिन है, कविताओं, कहानियों और गीतों से भरा।
+SAY l1-when
+  en: It comes every year on 29 August. That is the birthday of Gidugu Ramamurthy, who loved Telugu very much.
+  te: ఇది ప్రతి ఏడాది ఆగస్టు 29న వస్తుంది. ఆ రోజు తెలుగుని ఎంతో ప్రేమించిన గిడుగు రామమూర్తి గారి పుట్టినరోజు.
+  hi: यह हर साल 29 अगस्त को आता है। उस दिन गिडुगु राममूर्ति जी का जन्मदिन है, जिन्हें तेलुगु से बहुत प्यार था।
+SAY l1-who
+  en: Schools in Telangana and Andhra Pradesh celebrate it with poems, and Telugu families far away do too.
+  te: తెలంగాణ, ఆంధ్రప్రదేశ్ బడుల్లో పద్యాలతో జరుపుకుంటారు. దూరంగా ఉన్న తెలుగు కుటుంబాలు కూడా జరుపుకుంటాయి.
+  hi: तेलंगाना और आंध्र प्रदेश के स्कूल कविताओं के साथ इसे मनाते हैं, और दूर बसे तेलुगु परिवार भी।
+SAY l1-why
+  en: Every language is precious. Telugu, Hindi and English are all friends, and today we say thank you to Telugu.
+  te: ప్రతి భాషా విలువైనదే. తెలుగు, హిందీ, ఇంగ్లీషు అన్నీ స్నేహితులే. ఈ రోజు మనం తెలుగుకి ధన్యవాదాలు చెబుతాం.
+  hi: हर भाषा अनमोल है। तेलुगु, हिंदी और अंग्रेज़ी सब दोस्त हैं, और आज हम तेलुगु को धन्यवाद कहते हैं।
+ITEM telugu-letters
+  image: telugu-letters
+  en: These are Telugu letters: అ, ఆ, ఇ, ఈ. We put letters together to make words.
+  te: ఇవి తెలుగు అక్షరాలు: అ, ఆ, ఇ, ఈ. అక్షరాలు కలిపి పదాలు చేస్తాం.
+  hi: ये तेलुगु अक्षर हैं: अ, आ, इ, ई। अक्षरों को मिलाकर हम शब्द बनाते हैं।
+  accept-en: telugu letters, letters, alphabet, telugu alphabet, aksharalu, a aa i ee
+  accept-te: తెలుగు అక్షరాలు, అక్షరాలు, అక్షరమాల, ఓనమాలు, aksharalu
+  accept-hi: तेलुगु अक्षर, अक्षर, वर्णमाला, aksharalu, akshar
+ITEM gidugu-ramamurthy
+  image: gidugu-ramamurthy
+  en: This is Gidugu Ramamurthy. He was a teacher who worked so that books and schools could use the Telugu we really speak.
+  te: ఈయన గిడుగు రామమూర్తి గారు. మనం మాట్లాడే తెలుగునే పుస్తకాల్లో, బడుల్లో వాడాలని కృషి చేసిన ఉపాధ్యాయుడు.
+  hi: ये गिडुगु राममूर्ति जी हैं। वे एक शिक्षक थे, जिन्होंने मेहनत की ताकि किताबों और स्कूलों में वही तेलुगु हो जो हम सच में बोलते हैं।
+  accept-en: gidugu ramamurthy, gidugu, ramamurthy, gidugu venkata ramamurthy, teacher, grandfather
+  accept-te: గిడుగు రామమూర్తి, గిడుగు, రామమూర్తి, గిడుగు వెంకట రామమూర్తి, తాతయ్య, gidugu
+  accept-hi: गिडुगु राममूर्ति, गिडुगु, राममूर्ति, शिक्षक, दादाजी, gidugu
+ITEM book
+  image: book
+  en: This is a book. Open it, and Telugu stories and poems are waiting inside.
+  te: ఇది పుస్తకం. తెరిస్తే తెలుగు కథలు, పద్యాలు లోపల ఎదురు చూస్తుంటాయి.
+  hi: यह किताब है। खोलो तो अंदर तेलुगु कहानियाँ और कविताएँ इंतज़ार कर रही हैं।
+  accept-en: book, books, story book, pustakam, kitab
+  accept-te: పుస్తకం, పుస్తకాలు, బుక్కు, pustakam
+  accept-hi: किताब, पुस्तक, कहानी की किताब, kitab, pustak
+ITEM slate
+  image: slate
+  en: This is a slate. Children write their first Telugu letters on it with chalk.
+  te: ఇది పలక. పిల్లలు బలపంతో మొదటి తెలుగు అక్షరాలు దీని మీద రాస్తారు.
+  hi: यह स्लेट है। बच्चे इस पर चॉक से अपने पहले तेलुगु अक्षर लिखते हैं।
+  accept-en: slate, palaka, board, chalk board
+  accept-te: పలక, బలపం, palaka
+  accept-hi: स्लेट, पट्टी, तख्ती, slate
+ITEM school
+  image: school
+  en: This is a school. On Telugu Language Day, schools have poems, songs and stories in Telugu.
+  te: ఇది బడి. తెలుగు భాషా దినోత్సవం రోజు బడుల్లో తెలుగు పద్యాలు, పాటలు, కథలు చెబుతారు.
+  hi: यह स्कूल है। तेलुगु भाषा दिवस पर स्कूलों में तेलुगु कविताएँ, गीत और कहानियाँ होती हैं।
+  accept-en: school, badi, paathashala, vidyalaya
+  accept-te: బడి, పాఠశాల, స్కూలు, badi
+  accept-hi: स्कूल, विद्यालय, पाठशाला, school
+ITEM mango
+  image: mango
+  en: This is a mango. In Telugu we call it మామిడి పండు, mamidi pandu.
+  te: ఇది మామిడి పండు. ఇంగ్లీషులో మ్యాంగో, హిందీలో ఆమ్ అంటారు.
+  hi: यह आम है। तेलुगु में इसे मामिडि पंडु कहते हैं।
+  accept-en: mango, mamidi pandu, mamidi, aam
+  accept-te: మామిడి పండు, మామిడి, మామిడిపండు, mamidi pandu, mango
+  accept-hi: आम, मामिडि पंडु, aam, mango
+ITEM telugu-storytime
+  image: telugu-storytime
+  en: A grandmother is telling a Telugu story. Stories and sayings from grandparents keep our language alive.
+  te: నాయనమ్మ తెలుగు కథ చెబుతోంది. పెద్దవాళ్ళు చెప్పే కథలు, సామెతలు మన భాషని బతికిస్తాయి.
+  hi: दादी तेलुगु कहानी सुना रही हैं। दादा-दादी की कहानियाँ और कहावतें हमारी भाषा को ज़िंदा रखती हैं।
+  accept-en: story, story time, grandmother, grandma, ammamma, nanamma, telling a story, katha
+  accept-te: కథ, కథలు, నాయనమ్మ, అమ్మమ్మ, బామ్మ, కథ చెప్పడం, katha
+  accept-hi: कहानी, दादी, नानी, कहानी सुनाना, kahani, dadi
+ASK l1-name [name-it]
+  image: slate
+  en: What is this? Children write their first letters on it.
+  te: ఇది ఏమిటి? పిల్లలు మొదటి అక్షరాలు దీని మీద రాస్తారు.
+  hi: यह क्या है? बच्चे इस पर अपने पहले अक्षर लिखते हैं।
+  answer: slate
+ASK l1-which [which-one]
+  en: Which one shows Telugu letters? Show me!
+  te: తెలుగు అక్షరాలు ఏ బొమ్మలో ఉన్నాయి? చూపించు!
+  hi: किस तस्वीर में तेलुगु अक्षर हैं? दिखाओ!
+  answer: telugu-letters
+  options: mango, telugu-letters, school
+ASK l1-tos [true-or-silly]
+  en: Telugu Language Day is Gidugu Ramamurthy's birthday, on 29 August. True, or silly?
+  te: తెలుగు భాషా దినోత్సవం గిడుగు రామమూర్తి గారి పుట్టినరోజు, ఆగస్టు 29న వస్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: तेलुगु भाषा दिवस गिडुगु राममूर्ति जी का जन्मदिन है, 29 अगस्त को आता है। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What we do on Telugu Language Day ==
+SAY l2-school
+  en: In schools, children say Telugu poems, sing songs and tell stories. Teachers remember Gidugu Ramamurthy.
+  te: బడుల్లో పిల్లలు తెలుగు పద్యాలు చెబుతారు, పాటలు పాడతారు, కథలు చెబుతారు. ఉపాధ్యాయులు గిడుగు రామమూర్తి గారిని గుర్తు చేసుకుంటారు.
+  hi: स्कूलों में बच्चे तेलुगु कविताएँ बोलते हैं, गीत गाते हैं और कहानियाँ सुनाते हैं। शिक्षक गिडुगु राममूर्ति जी को याद करते हैं।
+SAY l2-letters
+  en: We say the Telugu letters out loud together: అ, ఆ, ఇ, ఈ, ఉ, ఊ. Like a song!
+  te: అందరం కలిసి గట్టిగా తెలుగు అక్షరాలు చెబుతాం: అ, ఆ, ఇ, ఈ, ఉ, ఊ. పాటలా!
+  hi: हम सब मिलकर ज़ोर से तेलुगु अक्षर बोलते हैं: अ, आ, इ, ई, उ, ऊ। गाने की तरह!
+SAY l2-words
+  en: We use Telugu words every day: అమ్మ for mother, నీళ్ళు for water, అన్నం for rice.
+  te: మనం రోజూ తెలుగు పదాలు వాడతాం: అమ్మ, నాన్న, నీళ్ళు, అన్నం, ఇల్లు.
+  hi: हम हर दिन तेलुगु शब्द बोलते हैं: माँ को अम्मा, पानी को नीळ्ळु, चावल को अन्नम।
+SAY l2-stories
+  en: At home, grandparents tell Telugu stories, rhymes and sayings. Tonight, ask for one, and that is your celebration.
+  te: ఇంట్లో తాతయ్య, నాయనమ్మ తెలుగు కథలు, పాటలు, సామెతలు చెబుతారు. ఈ రాత్రి ఒకటి అడిగి విను, అదే నీ పండుగ.
+  hi: घर पर दादा-दादी तेलुगु कहानियाँ, कविताएँ और कहावतें सुनाते हैं। आज रात उनसे एक सुनाने को कहो, यही तुम्हारा उत्सव है।
+SAY l2-friends
+  en: We are proud of Telugu, and we are proud of every language. Hindi, English and all languages are friends.
+  te: మనకి తెలుగు అంటే గర్వం, ప్రతి భాష అంటే కూడా గౌరవం. హిందీ, ఇంగ్లీషు, అన్ని భాషలూ స్నేహితులే.
+  hi: हमें तेलुगु पर गर्व है, और हर भाषा पर भी। हिंदी, अंग्रेज़ी और सारी भाषाएँ दोस्त हैं।
+ASK l2-talk [talk-time]
+  en: Which Telugu word makes you smile? A sweet one, a funny one, or the name of a food, any will do.
+  te: ఏ తెలుగు మాట వింటే నీకు నవ్వు వస్తుంది? తియ్యటిదైనా, సరదాదైనా, తిండి పేరైనా సరే.
+  hi: कौन-सा तेलुगु शब्द सुनकर तुम्हें हँसी आती है? मीठा, मज़ेदार या खाने का नाम, कोई भी चलेगा।
+  ideas: అమ్మ, నాన్న, తాతయ్య, బుజ్జి, చందమామ, పువ్వు, మామిడి పండు, ఆట, బొమ్మ; any word is a good answer, and a word from another language the child loves is welcome too; ask what the word means and why they like it
+ASK l2-repeat [listen-repeat]
+  image: mango
+  en: A juicy word. Listen and say it with me: మామిడి పండు, mamidi pandu.
+  te: రసమైన మాట. విని నాతో కలిసి చెప్పు: మామిడి పండు.
+  hi: रसीला शब्द। सुनो और मेरे साथ बोलो: मामिडि पंडु।
+  answer: mamidi pandu
+  accept-en: mamidi pandu, mamidi, mamidipandu
+  accept-te: మామిడి పండు, మామిడి, మామిడిపండు, mamidi pandu
+  accept-hi: मामिडि पंडु, मामिडि, mamidi pandu
+
+== STORY: fest-telugu-gidugu ==
+TITLE-EN: Gidugu Ramamurthy and the Telugu we speak
+TITLE-TE: గిడుగు రామమూర్తి, మన వాడుక భాష
+TITLE-HI: गिडुगु राममूर्ति और बोलचाल की तेलुगु
+AGES: 4-8
+VALUE: love for our language; respect for every language; making learning easy for everyone
+SOURCE: The life of Gidugu Venkata Ramamurthy (1863-1940), told simply
+PAGE 01
+  image: fest-telugu-gidugu-p01
+  en: Long ago, on 29 August 1863, a baby boy was born in a village in Andhra, near Srikakulam. His name was Gidugu Venkata Ramamurthy.
+  te: చాలా కాలం క్రితం, 1863 ఆగస్టు 29న, శ్రీకాకుళం దగ్గర ఒక పల్లెలో ఒక బాబు పుట్టాడు. ఆ బాబు పేరు గిడుగు వెంకట రామమూర్తి.
+  hi: बहुत पहले, 29 अगस्त 1863 को, आंध्र में श्रीकाकुलम के पास एक गाँव में एक बच्चे का जन्म हुआ। उसका नाम था गिडुगु वेंकट राममूर्ति।
+PAGE 02
+  image: fest-telugu-gidugu-p02
+  en: Ramamurthy loved to read and learn. He grew up and became a teacher.
+  te: రామమూర్తికి చదవడం, నేర్చుకోవడం అంటే చాలా ఇష్టం. ఆయన పెద్దయి ఉపాధ్యాయుడు అయ్యారు.
+  hi: राममूर्ति को पढ़ना और सीखना बहुत अच्छा लगता था। बड़े होकर वे शिक्षक बने।
+PAGE 03
+  image: fest-telugu-gidugu-p03
+  en: In those days, books were written in an old, hard Telugu. It was very different from the Telugu people spoke at home. Many children found it hard to read.
+  te: ఆ రోజుల్లో పుస్తకాలు పాత, కష్టమైన తెలుగులో రాసేవాళ్ళు. ఇంట్లో మాట్లాడే తెలుగుకీ దానికీ చాలా తేడా ఉండేది. చాలా మంది పిల్లలకి చదవడం కష్టంగా ఉండేది.
+  hi: उन दिनों किताबें पुरानी, कठिन तेलुगु में लिखी जाती थीं। वह घर पर बोली जाने वाली तेलुगु से बहुत अलग थी। बहुत से बच्चों को उसे पढ़ना मुश्किल लगता था।
+PAGE 04
+  image: fest-telugu-gidugu-p04
+  en: Ramamurthy thought, "Why not write the Telugu we speak every day? Then everyone can read and learn easily." This simple Telugu is called vyavaharika bhasha.
+  te: రామమూర్తి గారు ఆలోచించారు: "మనం రోజూ మాట్లాడే తెలుగునే ఎందుకు రాయకూడదు? అప్పుడు అందరూ తేలికగా చదువుకుంటారు." ఈ తేలికైన తెలుగునే వాడుక భాష అంటారు.
+  hi: राममूर्ति जी ने सोचा, "जो तेलुगु हम रोज़ बोलते हैं, वही क्यों न लिखें? तब सब आसानी से पढ़-लिख पाएँगे।" इस आसान तेलुगु को व्यावहारिक भाषा, यानी बोलचाल की भाषा कहते हैं।
+PAGE 05
+  image: fest-telugu-gidugu-p05
+  en: For many years he wrote, gave talks and explained his idea to many people. Slowly, books, newspapers and schools began to use the Telugu people really speak.
+  te: ఎన్నో ఏళ్ళు ఆయన రాశారు, ఉపన్యాసాలు ఇచ్చారు, చాలా మందికి తన ఆలోచన వివరించారు. మెల్లమెల్లగా పుస్తకాలు, వార్తాపత్రికలు, బడులు మనం మాట్లాడే తెలుగునే వాడడం మొదలుపెట్టాయి.
+  hi: कई साल तक उन्होंने लिखा, भाषण दिए और बहुत लोगों को अपनी बात समझाई। धीरे-धीरे किताबों, अख़बारों और स्कूलों में वही तेलुगु आने लगी जो लोग सच में बोलते हैं।
+PAGE 06
+  image: fest-telugu-gidugu-p06
+  en: He loved other languages too. In the hills lived the Savara people, who had their own language but no books in it. Ramamurthy learned their language and wrote books for it, so Savara children could learn in their own language.
+  te: ఆయనకి వేరే భాషలన్నా ప్రేమే. కొండల్లో సవర ప్రజలు ఉండేవాళ్ళు. వాళ్ళకి సొంత భాష ఉంది, కానీ ఆ భాషలో పుస్తకాలు లేవు. రామమూర్తి గారు సవర భాష నేర్చుకుని, ఆ భాషలో పుస్తకాలు రాశారు, సవర పిల్లలు తమ భాషలోనే చదువుకోవడానికి.
+  hi: उन्हें दूसरी भाषाओं से भी प्यार था। पहाड़ों में सवरा लोग रहते थे, जिनकी अपनी भाषा थी, पर उसमें कोई किताब नहीं थी। राममूर्ति जी ने उनकी भाषा सीखी और उसके लिए किताबें लिखीं, ताकि सवरा बच्चे अपनी ही भाषा में पढ़ें।
+PAGE 07
+  image: fest-telugu-gidugu-p07
+  en: So every year on his birthday, 29 August, we celebrate Telugu Language Day. We say poems, tell stories and sing, and we are proud of Telugu and of every language.
+  te: అందుకే ప్రతి ఏడాది ఆయన పుట్టినరోజు, ఆగస్టు 29న, తెలుగు భాషా దినోత్సవం జరుపుకుంటాం. పద్యాలు చెబుతాం, కథలు చెబుతాం, పాటలు పాడతాం. తెలుగుని, ప్రతి భాషనీ గౌరవిస్తాం.
+  hi: इसीलिए हर साल उनके जन्मदिन, 29 अगस्त को, हम तेलुगु भाषा दिवस मनाते हैं। हम कविताएँ बोलते हैं, कहानियाँ सुनाते हैं, गीत गाते हैं, और हमें तेलुगु पर और हर भाषा पर गर्व है।
+ASK tg-date [story-ask]
+  en: On which day was Gidugu Ramamurthy born?
+  te: గిడుగు రామమూర్తి గారు ఏ రోజు పుట్టారు?
+  hi: गिडुगु राममूर्ति जी किस दिन पैदा हुए थे?
+  answer: 29 August
+  accept-en: 29 august, august 29, 29th august, twenty ninth august, 29
+  accept-te: ఆగస్టు 29, 29 ఆగస్టు, ఇరవై తొమ్మిది, 29, august 29
+  accept-hi: 29 अगस्त, अगस्त 29, उनतीस अगस्त, 29, 29 august
+ASK tg-telugu [story-ask]
+  en: Which Telugu did Ramamurthy want in books and schools: the old, hard Telugu, or the Telugu we speak every day?
+  te: పుస్తకాల్లో, బడుల్లో రామమూర్తి గారు ఏ తెలుగు కావాలనుకున్నారు: పాత కష్టమైన తెలుగా, లేక మనం రోజూ మాట్లాడే తెలుగా?
+  hi: राममूर्ति जी किताबों और स्कूलों में कौन-सी तेलुगु चाहते थे: पुरानी कठिन तेलुगु, या रोज़ बोली जाने वाली तेलुगु?
+  answer: the Telugu we speak every day
+  accept-en: the telugu we speak, telugu we speak every day, spoken telugu, simple telugu, easy telugu, vyavaharika bhasha, the one we speak, everyday telugu
+  accept-te: మాట్లాడే తెలుగు, రోజూ మాట్లాడే తెలుగు, వాడుక భాష, తేలికైన తెలుగు, వ్యావహారిక భాష, vaduka bhasha
+  accept-hi: बोलचाल की तेलुगु, रोज़ बोली जाने वाली, आसान तेलुगु, व्यावहारिक भाषा, बोलचाल की भाषा, bolchal
+ASK tg-why [story-why]
+  en: Ramamurthy wanted books in the Telugu we speak. Why do you think that makes learning easier for children?
+  te: మనం మాట్లాడే తెలుగులోనే పుస్తకాలు ఉండాలని రామమూర్తి గారు కోరుకున్నారు. దాని వల్ల పిల్లలకి నేర్చుకోవడం ఎందుకు తేలిక అని నువ్వు అనుకుంటున్నావు?
+  hi: राममूर्ति जी चाहते थे कि किताबें बोलचाल की तेलुगु में हों। तुम्हें क्या लगता है, इससे बच्चों के लिए सीखना आसान क्यों होता है?
+  ideas: we already know those words; it sounds like home and like Amma talking; we understand the story quickly; reading feels happy, not hard; everyone can read, not only a few people; the Savara children could learn in their own language too
+CHILD-ASKS tg-q-why-date
+  q-en: Why is Telugu Language Day on 29 August?
+  q-te: తెలుగు భాషా దినోత్సవం ఆగస్టు 29నే ఎందుకు?
+  q-hi: तेलुगु भाषा दिवस 29 अगस्त को ही क्यों है?
+  a-en: Because 29 August is Gidugu Ramamurthy's birthday. He worked hard for the Telugu we speak, so we remember him on his birthday.
+  a-te: ఎందుకంటే ఆగస్టు 29 గిడుగు రామమూర్తి గారి పుట్టినరోజు. మనం మాట్లాడే తెలుగు కోసం ఆయన ఎంతో కష్టపడ్డారు, అందుకే ఆయన పుట్టినరోజున గుర్తు చేసుకుంటాం.
+  a-hi: क्योंकि 29 अगस्त गिडुगु राममूर्ति जी का जन्मदिन है। उन्होंने बोलचाल की तेलुगु के लिए बहुत मेहनत की, इसलिए हम उनके जन्मदिन पर उन्हें याद करते हैं।
+CHILD-ASKS tg-q-savara
+  q-en: Who are the Savara people?
+  q-te: సవర ప్రజలు ఎవరు?
+  q-hi: सवरा लोग कौन हैं?
+  a-en: The Savara people live in the hills of Andhra Pradesh and Odisha. They have their own language, and Gidugu Ramamurthy helped write books in it.
+  a-te: సవర ప్రజలు ఆంధ్రప్రదేశ్, ఒడిశా కొండల్లో ఉంటారు. వాళ్ళకి సొంత భాష ఉంది. ఆ భాషలో పుస్తకాలు రాయడానికి గిడుగు రామమూర్తి గారు సహాయం చేశారు.
+  a-hi: सवरा लोग आंध्र प्रदेश और ओडिशा के पहाड़ों में रहते हैं। उनकी अपनी भाषा है, और गिडुगु राममूर्ति जी ने उसमें किताबें लिखने में मदद की।
+CHILD-ASKS tg-q-other-languages
+  q-en: Is it okay to love Hindi and English too?
+  q-te: హిందీ, ఇంగ్లీషు కూడా ఇష్టపడొచ్చా?
+  q-hi: क्या हिंदी और अंग्रेज़ी से भी प्यार करना ठीक है?
+  a-en: Yes, of course! Every language is precious. Gidugu Ramamurthy loved Telugu and also learned other languages. Loving one language makes it easy to love them all.
+  a-te: అవును, ఇష్టపడొచ్చు! ప్రతి భాషా విలువైనదే. గిడుగు రామమూర్తి గారు తెలుగుని ప్రేమించారు, వేరే భాషలూ నేర్చుకున్నారు. ఒక భాషని ప్రేమిస్తే అన్ని భాషలనీ ప్రేమించడం తేలిక.
+  a-hi: हाँ, बिल्कुल! हर भाषा अनमोल है। गिडुगु राममूर्ति जी को तेलुगु से प्यार था, और उन्होंने दूसरी भाषाएँ भी सीखीं। एक भाषा से प्यार हो, तो सब भाषाओं से प्यार करना आसान हो जाता है।
+CONTEXT:
+Gidugu Venkata Ramamurthy is born on 29 August 1863 in a village near Srikakulam in Andhra. He loves to learn and becomes a teacher. In his time, books are written in an old, difficult book Telugu (grandhika bhasha), very different from the Telugu people speak, so many children find reading hard. He has the idea that books and schools should use the Telugu people really speak (vyavaharika bhasha, vaduka bhasha), so that everyone can read and learn easily. For many years he writes, gives talks and explains this idea, and slowly books, newspapers and schools begin to use spoken Telugu. He also learns the language of the Savara people, who live in the hills and have no books in their language, and writes books for it so Savara children can learn in their own language. His birthday, 29 August, is celebrated as Telugu Language Day with poems, stories and songs. The value is love for our own language, respect for every language, and making learning easy for everyone. Words to use: language, teacher, book, school, speak, simple, easy, proud, Savara, birthday. Topics to avoid: the arguments with scholars who disagreed with him, any idea that old Telugu or any language is bad, his later deafness and illness, politics about languages. Keep it simple and true.
+changed: the long public debate between the spoken-language movement and the classical-language scholars is told only as "he wrote, gave talks and explained his idea"; his work on the Savara language (a grammar, a dictionary and reading books) is told simply as "wrote books for it".
+
+== REVIEW: Telugu Language Day ==
+ASK r-name [name-it]
+  image: book
+  en: What is this? Open it, and stories are inside.
+  te: ఇది ఏమిటి? తెరిస్తే లోపల కథలు ఉంటాయి.
+  hi: यह क्या है? खोलो तो अंदर कहानियाँ मिलती हैं।
+  answer: book
+ASK r-which [which-one]
+  en: Which one is Gidugu Ramamurthy, the teacher who wanted easy books? Show me.
+  te: సులభమైన పుస్తకాలు కావాలన్న ఉపాధ్యాయుడు గిడుగు రామమూర్తి గారు ఏ బొమ్మలో ఉన్నారు? చూపించు.
+  hi: आसान किताबें चाहने वाले शिक्षक गिडुगु राममूर्ति जी कौन-से हैं? दिखाओ।
+  answer: gidugu-ramamurthy
+  options: telugu-storytime, gidugu-ramamurthy, slate
+ASK r-tos [true-or-silly]
+  en: Gidugu Ramamurthy wanted books in a hard language that nobody speaks. True, or silly?
+  te: ఎవరూ మాట్లాడని కష్టమైన భాషలో పుస్తకాలు ఉండాలని గిడుగు రామమూర్తి గారు కోరుకున్నారు. నిజమా, లేక సిల్లీనా?
+  hi: गिडुगु राममूर्ति जी चाहते थे कि किताबें ऐसी कठिन भाषा में हों जो कोई नहीं बोलता। सच है या सिल्ली बात?
+  answer: silly
+ASK r-talk [talk-time]
+  en: Today, tell someone at home your favourite Telugu word, or a word from your own language. Then tell me which one you picked.
+  te: ఈ రోజు ఇంట్లో ఎవరికైనా నీకిష్టమైన తెలుగు మాట, లేదా నీ సొంత భాషలో మాట చెప్పు. ఏది చెప్పావో నాకు చెప్పు.
+  hi: आज घर में किसी को अपना पसंदीदा तेलुगु शब्द, या अपनी भाषा का कोई शब्द बताओ। फिर मुझे बताओ कि कौन-सा चुना।
+  ideas: the stories, the poems, the songs, the letters, talking with Amma or grandparents, a favourite word, chandamama rhymes; any answer is a good answer, and a child may also share a word from their own home language

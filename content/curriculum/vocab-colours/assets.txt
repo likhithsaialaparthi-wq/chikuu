@@ -1,0 +1,97 @@
+# Assets for vocab-colours. Format: ../README.txt
+
+IMAGE colour-red
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of red colour filling the whole picture, soft round edges, nothing else
+
+IMAGE colour-yellow
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of yellow colour filling the whole picture, soft round edges, nothing else
+
+IMAGE colour-green
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of green colour filling the whole picture, soft round edges, nothing else
+
+IMAGE colour-blue
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of blue colour filling the whole picture, soft round edges, nothing else
+
+IMAGE colour-orange
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of orange colour filling the whole picture, soft round edges, nothing else
+
+IMAGE colour-pink
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of pink colour filling the whole picture, soft round edges, nothing else
+
+IMAGE colour-purple
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of purple colour filling the whole picture, soft round edges, nothing else
+
+IMAGE colour-brown
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of brown colour filling the whole picture, soft round edges, nothing else
+
+IMAGE colour-black
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of black colour filling the whole picture, soft round edges, nothing else
+
+IMAGE colour-white
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of white colour filling the whole picture, soft round edges, nothing else
+
+IMAGE colour-grey
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big, flat splash of grey colour filling the whole picture, soft round edges, nothing else
+
+IMAGE colour-rainbow
+  kind: card
+  graphic: yes
+  real: no
+  shows: a big bright rainbow arc with its seven colours over a plain sky and green hills, simple and clear
+
+IMAGE banana
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one yellow banana
+
+IMAGE apple
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one red apple
+
+IMAGE sky
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the blue sky with a few white clouds above Indian rooftops, bright and plain
+
+IMAGE colours-odd-red
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four things in a row: a red apple, a red tomato, a red strawberry and a yellow banana; clear, equal size, plain light background

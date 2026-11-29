@@ -1,0 +1,205 @@
+# Assets for animal-homes-and-food. Format: ../README.txt
+
+IMAGE dog-kennel
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small wooden dog house with a friendly dog looking out Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE lion-den
+  kind: card
+  graphic: yes
+  real: no
+  shows: a calm lion resting at the mouth of a big cave, gentle storybook style
+
+IMAGE bee-hive
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a honeycomb beehive hanging from a branch with a few bees, seen from a safe distance Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE rabbit-burrow
+  kind: card
+  graphic: yes
+  real: no
+  shows: a white rabbit at the round entrance of its burrow in the ground
+
+IMAGE spider-web
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a spider in the middle of its web with dew drops Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE fish-pond
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a village pond with fish swimming in clear water Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE horse-stable
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a horse looking out of a stable door Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE cow-shed
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a cow standing in a village cow shed with straw Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE anthill
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an anthill, a small mound of soil, with a line of ants Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE plant-eaters
+  kind: card
+  graphic: yes
+  real: no
+  shows: a cow, a goat and a rabbit eating green grass together, calm
+
+IMAGE meat-eaters
+  kind: card
+  graphic: yes
+  real: no
+  shows: a friendly lion and a tiger resting calmly side by side, no hunting, no blood
+
+IMAGE both-eaters
+  kind: card
+  graphic: yes
+  real: no
+  shows: a dog eating rice from a bowl and a crow picking a grain nearby
+
+IMAGE hen-grains
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a hen pecking at grains on the ground Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE bee-flower
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bee sitting on a flower drinking nectar Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE monkey-banana
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a monkey holding and eating a banana Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE honey
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a jar of golden honey with a wooden spoon, plain light background Real photo: own photo or Pexels / Unsplash with a clear licence; note the source.
+
+IMAGE water-bowl
+  kind: card
+  graphic: yes
+  real: no
+  shows: a steel bowl of water on the ground with a thirsty street dog drinking
+
+IMAGE bird-water
+  kind: card
+  graphic: yes
+  real: no
+  shows: a clay pot of water on a roof ledge with small birds drinking
+
+IMAGE gentle-pat
+  kind: card
+  graphic: yes
+  real: no
+  shows: a child gently patting a calm puppy with a grown-up standing beside
+
+IMAGE adult-and-child-animal
+  kind: card
+  graphic: yes
+  real: no
+  shows: a parent holding a child's hand and looking at a street dog from a little distance, calm
+
+IMAGE nest
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a bird's nest with eggs
+
+IMAGE bee
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a tiny bee shown big and friendly, clear, plain light background
+
+IMAGE rabbit
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white rabbit
+
+IMAGE fish
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one fish
+
+IMAGE cow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a white Indian cow standing in a village
+
+IMAGE grass
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a patch of fresh green grass with a few tiny wildflowers, close up, plain background
+
+IMAGE milk
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a glass of white milk
+
+IMAGE egg
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one white egg
+
+IMAGE wool
+  kind: card
+  graphic: yes
+  real: yes
+  shows: balls of colourful wool with knitting needles
+
+IMAGE hen
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly hen, whole body, side view, plain light background
+
+IMAGE sheep
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly sheep, whole body, side view, plain light background
+
+IMAGE lion
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a lion (friendly face)
+
+IMAGE dog
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a friendly dog
+
+IMAGE monkey
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a monkey sitting on a branch

@@ -1,17 +1,17 @@
 {
  "pack": "te-core",
- "version": 1,
+ "version": 2,
  "proto": 1,
  "files": [
   {
    "path": "words.json",
-   "sha256": "6cfdb3caa494c0654104eca348083ed29fb7cccb084d9991e167814cedb9858c",
-   "bytes": 7299
+   "sha256": "0835f47130c6ca61117e12d5e5056dd40bc29a053ce63bed848edf07d73b4235",
+   "bytes": 9497
   },
   {
    "path": "categories.json",
-   "sha256": "28db241be96c9fcd9aca4074f8ded7936be068c7bfdd4699bd1aac42553afeee",
-   "bytes": 3643
+   "sha256": "a3e76768df03563c2e711684f0d3ce3911f10ac7a765ef97a1676bd460f077cc",
+   "bytes": 4969
   },
   {
    "path": "te/banned_feedback.txt",

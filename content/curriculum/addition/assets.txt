@@ -1,0 +1,295 @@
+# Assets for addition. Format: ../README.txt
+
+IMAGE number-0
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 0 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-1
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 1 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-2
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 2 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-3
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 3 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-4
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 4 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-5
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 5 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-6
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 6 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-7
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 7 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-8
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 8 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-9
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 9 (one digit) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-10
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 10 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE addition-birds-2-plus-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a wire between two poles with 2 small birds sitting on it and 2 more birds flying in from the right; objects spread out and easy to count, no digits drawn
+
+IMAGE addition-laddus-3-plus-2
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a steel plate with 3 yellow laddus and 2 more laddus in a bowl beside it; objects spread out and easy to count, no digits drawn
+
+IMAGE addition-mangoes-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: 4 ripe mangoes spread out so each can be counted, none overlapping, plain Indian everyday setting, no digits drawn
+
+IMAGE addition-birds-4-plus-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a wire between two poles with 4 small birds sitting on it and 3 more birds flying in from the right; objects spread out and easy to count, no digits drawn
+
+IMAGE addition-mangoes-5-plus-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a basket with 5 ripe mangoes and 3 more mangoes beside it waiting to go in; objects spread out and easy to count, no digits drawn
+
+IMAGE number-13
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 13 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-15
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 15 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-17
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 17 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-18
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 18 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-19
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 19 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE addition-idlis-8-plus-5
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a steel plate with 8 white idlis and 5 more idlis in a bowl beside it; objects spread out and easy to count, no digits drawn
+
+IMAGE addition-bangles-9-plus-6
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian mother's hand with 9 bangles on it and 6 more bangles on a tray beside it; objects spread out and easy to count, no digits drawn
+
+IMAGE addition-laddus-10-plus-7
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a steel plate with 10 yellow laddus and 7 more laddus in a bowl beside it; objects spread out and easy to count, no digits drawn
+
+IMAGE addition-and-bangles-3-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a box with 3 red bangles and 4 green bangles, kept in two separate heaps; all easy to count, no digits drawn
+
+IMAGE addition-and-flowers-5-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a basket with 5 red flowers and 4 yellow flowers in two separate groups; all easy to count, no digits drawn
+
+IMAGE addition-and-crows-6-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a tree with 6 black crows on the left branch and 4 green parrots on the right branch; all easy to count, no digits drawn
+
+IMAGE addition-laddus-5-plus-0
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a steel plate with 5 yellow laddus and an empty bowl beside it; easy to count, no digits drawn
+
+IMAGE addition-plate-0-plus-6
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an empty steel plate on the left and six yellow laddus in a bowl on the right; easy to count, no digits drawn
+
+IMAGE number-12
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 12 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-14
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 14 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE addition-bangles-3-and-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian girl showing both hands, 3 bangles on the left wrist and 3 bangles on the right wrist, clearly separate, no digits drawn
+
+IMAGE addition-laddus-4-and-4
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a red plate with 4 yellow laddus and a blue plate with 4 yellow laddus, side by side, no digits drawn
+
+IMAGE addition-mangoes-6-of-10
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a basket with room for ten mangoes drawn as ten round slots; 6 slots hold ripe mangoes and 4 slots are empty, no digits drawn
+
+IMAGE addition-laddus-7-of-10
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a sweet box with room for ten laddus drawn as ten round slots; 7 slots hold yellow laddus and 3 slots are empty, no digits drawn
+
+IMAGE number-50
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 50 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-60
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 60 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-70
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 70 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-80
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 80 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-37
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 37 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-55
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 55 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE addition-laddus-20-plus-30
+  kind: scene
+  graphic: yes
+  real: no
+  shows: two big boxes, one full of 20 laddus and one full of 30 laddus, each laddu drawn as a small yellow ball (shown as tidy groups of ten and ones), no digits drawn
+
+IMAGE addition-bangles-23-plus-14
+  kind: scene
+  graphic: yes
+  real: no
+  shows: two cloth bags, one with 23 bangles and one with 14 bangles (shown as tidy bundles of ten and ones), no digits drawn
+
+IMAGE addition-laddus-31-plus-24
+  kind: scene
+  graphic: yes
+  real: no
+  shows: two big boxes, one full of 31 laddus and one full of 24 laddus, each laddu drawn as a small yellow ball (shown as tidy groups of ten and ones), no digits drawn
+
+IMAGE number-11
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 11 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-16
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 16 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE number-20
+  kind: letter
+  graphic: yes
+  real: no
+  shows: the number 20 (two digits side by side) drawn big, bold and friendly in the Chikuu style, plain light background
+
+IMAGE addition-mangoes-6-plus-3
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a basket with 6 ripe mangoes and 3 more mangoes beside it waiting to go in; objects spread out and easy to count, no digits drawn
+
+IMAGE addition-bangles-8-plus-7
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian mother's hand with 8 bangles on it and 7 more bangles on a tray beside it; objects spread out and easy to count, no digits drawn

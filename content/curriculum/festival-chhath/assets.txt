@@ -1,0 +1,46 @@
+# Assets for festival-chhath. Format: ../README.txt
+
+IMAGE chhath-arghya
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: Chhath Puja evening offering: women and men in colourful saris and dhotis standing waist-deep in a calm river at sunset, holding up soop baskets of fruits toward the orange setting sun; children watching from the bank holding a grown-up's hand; lamps on the steps; calm and not crowded (real photo: free-licence site, note the source)
+
+IMAGE chhath-soop
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a flat bamboo soop (winnowing basket) filled with bananas, a coconut, citrus fruit, thekua and a small lit clay lamp, a little sindoor and a marigold, plain light background
+
+IMAGE thekua
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a plate of golden-brown thekua, round crunchy sweets made of wheat flour and jaggery with a pressed pattern on top, plain light background
+
+IMAGE sugarcane
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a few sticks of sugarcane
+
+IMAGE diya
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small clay oil lamp with a flame
+
+IMAGE chhath-ghat
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: clean river steps (a ghat) decorated for Chhath with sugarcane stalks, small clay lamps, rangoli and marigold strings, families sweeping and putting rubbish in a dustbin, calm water, no crowd (real photo: free-licence site, note the source)
+
+IMAGE sunrise
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the sun rising over green Indian fields in the early morning, orange sky, drawn in the Chikuu style, plain light background
+
+RECORD kanch-hi-bans-ke-bahangiya
+  what: the traditional Chhath folk song "कांच ही बांस के बहंगिया" (name only); one person sings it gently, as sung at the Chhath ghat

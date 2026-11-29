@@ -1,0 +1,365 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-ganesh-chaturthi
+TITLE-EN: Ganesh Chaturthi, Ganesha's birthday
+TITLE-TE: వినాయక చవితి, గణపతి పుట్టినరోజు
+TITLE-HI: गणेश चतुर्थी, गणपति बप्पा का जन्मदिन
+AGES: 3-8
+AREA: festivals
+MONTHS: aug sep
+DAY: fri
+TRADITION: hindu
+REGION: all
+GOAL: The child can name Ganesh Chaturthi things (the clay Ganesha, modak, undrallu, kudumulu, the patri leaves, the pandal, the visarjan), tell the gentle stories of how Ganesha got his elephant head and how he went around his parents, and say why we choose clay idols to keep lakes clean.
+ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Ganesh Chaturthi (Vinayaka Chavithi) is the fourth day (Chaturthi) of the bright half of the month Bhadrapada, so the date moves every year, in August or September. Check the calendar and never say a date.
+  - Clay idols: we praise idols of plain natural clay (matti Vinayakudu) with natural colours, because they melt in water and keep lakes clean. Idols of plaster (Plaster of Paris) and bright chemical paints harm fish and lakes. Say this gently; never shame a family for the idol they have.
+  - Visarjan: only grown-ups go near the water. Children watch from a safe place, holding a grown-up's hand. Many families now do the visarjan at home in a bucket or tub of water and pour the clay water on plants.
+  - Modak, undrallu and kudumulu are steamed sweets and snacks. Offer a taste, never push; mind allergies (coconut, jaggery).
+  - The patri puja uses 21 kinds of leaves. Children may help to sort clean leaves; they never pick leaves from plants they do not know.
+  - Story (a) is told very gently: "Ganesha's head was changed." Never describe cutting or hurting. If a child is upset, stress the happy ending: Shiva was sorry, Ganesha woke up, and he was made leader of all.
+  - Story (b): in some tellings Kartikeya is upset and goes away to Palani; here the brothers stay friends. If a child knows the other ending, say "families tell it in different ways".
+  - Some families do not look at the moon on the night of Chavithi and listen to a story (the Syamantaka jewel) instead. If a child asks, say it is a family custom; never frighten a child about the moon.
+  - Talk about "families who celebrate Ganesh Chaturthi", never as better than another festival.
+  - Ages 3-4: Lesson 01 items and one story. Ages 5-8: everything, and let the child ask freely after each story.
+
+== LESSON 00: Ganesh Chaturthi is coming ==
+SAY intro
+  en: Ganesha's birthday is coming. Families call it Ganesh Chaturthi, or Vinayaka Chavithi. Can you smell the modaks already?
+  te: గణపతి పుట్టినరోజు వస్తోంది. దీన్ని వినాయక చవితి అంటారు. అప్పుడే ఉండ్రాళ్ళ వాసన వస్తోందా?
+  hi: गणपति बप्पा का जन्मदिन आने वाला है। इसे गणेश चतुर्थी कहते हैं। मोदक की खुशबू अभी से आ रही है क्या?
+KIND cheer
+  en: You remembered that. Ganesha is smiling, big ears and all.
+  te: నువ్వు గుర్తుపెట్టుకున్నావు. గణపతి పెద్ద చెవులతో నవ్వుతున్నాడు.
+  hi: तुम्हें याद रहा। गणपति बप्पा बड़े-बड़े कानों के साथ मुस्कुरा रहे हैं।
+KIND retry
+  en: Almost there. Look at the picture once more. What do you notice first?
+  te: దాదాపు వచ్చేసింది. బొమ్మ ఇంకోసారి చూడు. ముందు ఏం కనిపిస్తోంది?
+  hi: बस पास ही हो। तस्वीर एक बार और देखो। सबसे पहले क्या दिख रहा है?
+
+== LESSON 01: What is Ganesh Chaturthi? ==
+SAY l1-what
+  en: Ganesh Chaturthi is Ganesha's birthday. Ganesha has an elephant head, big kind ears and a little mouse friend.
+  te: వినాయక చవితి గణపతి పుట్టినరోజు. గణపతికి ఏనుగు తల, పెద్ద చెవులు, ఒక చిన్న ఎలుక స్నేహితుడు ఉన్నారు.
+  hi: गणेश चतुर्थी गणपति बप्पा का जन्मदिन है। गणपति का सिर हाथी का है, बड़े-बड़े कान हैं और एक छोटा-सा चूहा उनका दोस्त है।
+SAY l1-when
+  en: It comes at the end of the rainy season, on the fourth day of the month Bhadrapada. Chaturthi and Chavithi both mean the fourth day.
+  te: ఇది వానాకాలం చివర్లో, భాద్రపద మాసంలో నాలుగో రోజు వస్తుంది. చవితి అంటే నాలుగో రోజు.
+  hi: यह बारिश के मौसम के आखिर में, भाद्रपद महीने के चौथे दिन आती है। चतुर्थी का मतलब है चौथा दिन।
+SAY l1-who
+  en: Families who pray to Ganesha celebrate all over India. Before starting anything new, they pray to Ganesha first.
+  te: గణపతిని పూజించే కుటుంబాలు దేశమంతా ఈ పండుగ చేసుకుంటాయి. ఏ కొత్త పని మొదలుపెట్టినా ముందు గణపతినే పూజిస్తారు.
+  hi: गणपति को पूजने वाले परिवार पूरे भारत में यह त्योहार मनाते हैं। कोई भी नया काम शुरू करने से पहले वे सबसे पहले गणपति की पूजा करते हैं।
+SAY l1-clay
+  en: Many families make or bring a Ganesha of plain clay. A clay Ganesha melts in water and keeps our lakes clean for the fish.
+  te: చాలా కుటుంబాలు మట్టి వినాయకుడిని చేస్తారు లేదా తెచ్చుకుంటారు. మట్టి వినాయకుడు నీళ్ళలో కరిగిపోతాడు, చెరువులు చేపలకి శుభ్రంగా ఉంటాయి.
+  hi: बहुत से परिवार सादी मिट्टी के गणपति बनाते या लाते हैं। मिट्टी के गणपति पानी में घुल जाते हैं, और हमारी झीलें मछलियों के लिए साफ़ रहती हैं।
+ITEM clay-ganesha
+  image: clay-ganesha
+  en: This is a clay Ganesha, made of plain brown clay from the earth. Friendly to the lakes and the fish!
+  te: ఇది మట్టి వినాయకుడు, నేల మట్టితో చేసింది. చెరువులకి, చేపలకి మంచిది!
+  hi: यह मिट्टी के गणपति हैं, धरती की सादी मिट्टी से बने। झीलों और मछलियों के दोस्त!
+  accept-en: ganesha, ganesh, ganapati, vinayaka, clay ganesha, idol, ganpati, clay
+  accept-te: వినాయకుడు, గణపతి, మట్టి వినాయకుడు, విగ్రహం, vinayakudu, ganapati
+  accept-hi: गणपति, गणेश, गणेश जी, मूर्ति, मिट्टी के गणपति, ganpati, ganesh
+ITEM modak
+  image: modak
+  en: These are modaks, sweet dumplings filled with coconut and jaggery. Ganesha loves modaks!
+  te: ఇవి మోదకాలు, కొబ్బరి, బెల్లం నింపిన తీపి కుడుములు. గణపతికి మోదకాలు అంటే చాలా ఇష్టం!
+  hi: ये मोदक हैं, नारियल और गुड़ से भरे मीठे मोदक। गणपति बप्पा को मोदक बहुत पसंद हैं!
+  accept-en: modak, modaks, modakam, sweet, dumpling, kozhukattai
+  accept-te: మోదకం, మోదకాలు, కుడుములు, తీపి కుడుములు, modakam, modak
+  accept-hi: मोदक, लड्डू, मिठाई, modak
+ITEM undrallu
+  image: undrallu
+  en: These are undrallu, small round balls of rice, steamed soft. Ganesha's favourite in Telugu homes!
+  te: ఇవి ఉండ్రాళ్ళు, బియ్యపు రవ్వతో చేసిన చిన్న గుండ్రటి ఉండలు, ఆవిరిలో ఉడికిస్తారు. తెలుగు ఇళ్ళలో గణపతికి ఇష్టమైనవి!
+  hi: ये उंड्राल्लु हैं, चावल से बनी छोटी-छोटी गोल गोलियाँ, भाप में पकी हुई। तेलुगु घरों में गणपति को ये बहुत पसंद हैं!
+  accept-en: undrallu, undralu, rice balls, balls, laddu, undrallu balls
+  accept-te: ఉండ్రాళ్ళు, ఉండ్రాళ్లు, ఉండలు, undrallu
+  accept-hi: उंड्राल्लु, चावल की गोलियाँ, गोलियाँ, undrallu
+ITEM kudumulu
+  image: kudumulu
+  en: These are kudumulu, steamed rice dumplings. Some are sweet and some are a little salty.
+  te: ఇవి కుడుములు, ఆవిరిలో ఉడికించిన బియ్యపు పిండి కుడుములు. కొన్ని తియ్యగా, కొన్ని కొంచెం ఉప్పగా ఉంటాయి.
+  hi: ये कुडुमुलु हैं, भाप में पकी चावल की पिट्ठियाँ। कुछ मीठी होती हैं और कुछ थोड़ी नमकीन।
+  accept-en: kudumulu, kudumu, dumplings, dumpling, kozhukattai
+  accept-te: కుడుములు, కుడుము, kudumulu
+  accept-hi: कुडुमुलु, पिट्ठी, कुडुमु, kudumulu
+ITEM patri
+  image: patri
+  en: This is patri, a pile of 21 kinds of fresh leaves. Families offer the leaves to Ganesha in the puja.
+  te: ఇది పత్రి, ఇరవై ఒక్క రకాల తాజా ఆకులు. పూజలో ఈ ఆకులు గణపతికి సమర్పిస్తారు.
+  hi: यह पत्री है, 21 तरह की ताज़ी पत्तियाँ। परिवार पूजा में ये पत्तियाँ गणपति को चढ़ाते हैं।
+  accept-en: patri, leaves, leaf, green leaves, patra, 21 leaves
+  accept-te: పత్రి, ఆకులు, ఆకు, patri, aakulu
+  accept-hi: पत्री, पत्ते, पत्तियाँ, पत्ता, patri, patte
+ITEM ganesh-pandal
+  image: ganesh-pandal
+  en: This is a pandal, a big decorated tent in the street. Neighbours keep Ganesha here and pray and sing together.
+  te: ఇది మండపం, వీధిలో అలంకరించిన పెద్ద పందిరి. ఇరుగుపొరుగు వాళ్ళు ఇక్కడ గణపతిని పెట్టి కలిసి పూజ చేసి, పాటలు పాడతారు.
+  hi: यह पंडाल है, गली में सजा हुआ बड़ा तंबू। पड़ोसी यहाँ गणपति को रखकर साथ में पूजा करते और गाते हैं।
+  accept-en: pandal, mandapam, tent, mandal, pandal ganesha
+  accept-te: మండపం, పందిరి, mandapam, pandiri
+  accept-hi: पंडाल, मंडप, तंबू, pandal
+ITEM ganesh-visarjan
+  image: ganesh-visarjan
+  en: This is the visarjan. At the end, grown-ups gently place Ganesha in water and say, "Come again next year!"
+  te: ఇది నిమజ్జనం. చివర్లో పెద్దవాళ్ళు గణపతిని మెల్లగా నీళ్ళలో ఉంచి, "వచ్చే ఏడాది మళ్ళీ రా!" అంటారు.
+  hi: यह विसर्जन है। आखिर में बड़े लोग गणपति को धीरे से पानी में रखते हैं और कहते हैं, "अगले बरस तू जल्दी आ!"
+  accept-en: visarjan, immersion, nimajjanam, water, goodbye ganesha
+  accept-te: నిమజ్జనం, nimajjanam, నీళ్ళు
+  accept-hi: विसर्जन, पानी, visarjan
+ASK l1-name [name-it]
+  image: modak
+  en: Round and sweet, with coconut and jaggery inside. What is it called?
+  te: గుండ్రంగా, తియ్యగా, లోపల కొబ్బరి బెల్లం ఉంటుంది. దీని పేరేంటి?
+  hi: गोल और मीठा, अंदर नारियल और गुड़ भरा होता है। इसका नाम क्या है?
+  answer: modak
+ASK l1-which [which-one]
+  en: Which one is the clay Ganesha that keeps lakes clean? Show me!
+  te: చెరువులని శుభ్రంగా ఉంచే మట్టి వినాయకుడు ఏది? చూపించు!
+  hi: झीलों को साफ़ रखने वाले मिट्टी के गणपति कौन-से हैं? दिखाओ!
+  answer: clay-ganesha
+  options: patri, clay-ganesha, ganesh-pandal
+ASK l1-tos [true-or-silly]
+  en: Ganesh Chaturthi is Ganesha's birthday. True, or silly?
+  te: వినాయక చవితి గణపతి పుట్టినరోజు. నిజమా, లేక సిల్లీనా?
+  hi: गणेश चतुर्थी गणपति बप्पा का जन्मदिन है। सच है या सिल्ली बात?
+  answer: true
+
+== LESSON 02: What we do ==
+SAY l2-idol
+  en: In the morning, families bring home a clay Ganesha and place him on a small decorated seat with flowers.
+  te: పొద్దున్నే కుటుంబాలు మట్టి వినాయకుడిని ఇంటికి తెచ్చి, పూలతో అలంకరించిన పీట మీద పెడతారు.
+  hi: सुबह परिवार मिट्टी के गणपति घर लाते हैं और उन्हें फूलों से सजे छोटे आसन पर बिठाते हैं।
+SAY l2-patri
+  en: In the puja, we offer 21 kinds of leaves, flowers and green grass, and sing songs to Ganesha.
+  te: పూజలో ఇరవై ఒక్క రకాల పత్రి, పూలు, గరిక సమర్పించి, గణపతి పాటలు పాడతాం.
+  hi: पूजा में हम 21 तरह की पत्तियाँ, फूल और हरी दूब चढ़ाते हैं और गणपति के गीत गाते हैं।
+SAY l2-food
+  en: Families steam modaks, undrallu and kudumulu, offer them to Ganesha and then share them with everyone. Hot and soft!
+  te: కుటుంబాలు మోదకాలు, ఉండ్రాళ్ళు, కుడుములు ఆవిరిలో చేసి, గణపతికి నైవేద్యం పెట్టి, అందరితో పంచుకుంటారు. వేడిగా, మెత్తగా!
+  hi: परिवार मोदक, उंड्राल्लु और कुडुमुलु भाप में बनाते हैं, गणपति को भोग लगाते हैं और फिर सबके साथ बाँटते हैं। गरमागरम और नरम!
+SAY l2-pandal
+  en: In many streets, neighbours set up a big pandal. For some days there are songs, lights and prayers together.
+  te: చాలా వీధుల్లో ఇరుగుపొరుగు వాళ్ళు పెద్ద మండపం వేస్తారు. కొన్ని రోజులు పాటలు, దీపాలు, పూజలు కలిసి చేస్తారు.
+  hi: बहुत-सी गलियों में पड़ोसी मिलकर बड़ा पंडाल सजाते हैं। कुछ दिनों तक साथ में गीत, रोशनी और पूजा होती है।
+SAY l2-visarjan
+  en: At the end, grown-ups gently place Ganesha in water. Only grown-ups go near the water; children watch and wave from a safe place.
+  te: చివర్లో పెద్దవాళ్ళు గణపతిని మెల్లగా నీళ్ళలో నిమజ్జనం చేస్తారు. నీళ్ళ దగ్గరికి పెద్దవాళ్ళే వెళ్తారు; పిల్లలు దూరం నుండి చూస్తూ చేయి ఊపుతారు.
+  hi: आखिर में बड़े लोग गणपति को धीरे से पानी में विसर्जित करते हैं। पानी के पास सिर्फ़ बड़े लोग जाते हैं; बच्चे सुरक्षित जगह से देखते और हाथ हिलाते हैं।
+SAY l2-lake
+  en: Some families do the visarjan at home in a bucket of water. Then they pour the clay water on plants. The lake stays clean!
+  te: కొన్ని కుటుంబాలు ఇంట్లోనే బకెట్ నీళ్ళలో నిమజ్జనం చేస్తారు. ఆ మట్టి నీళ్ళు మొక్కలకి పోస్తారు. చెరువు శుభ్రంగా ఉంటుంది!
+  hi: कुछ परिवार घर पर ही बाल्टी के पानी में विसर्जन करते हैं। फिर वह मिट्टी वाला पानी पौधों में डाल देते हैं। झील साफ़ रहती है!
+ASK l2-talk [talk-time]
+  en: If you made a little Ganesha of clay, how would he look? Would he hold a modak?
+  te: నువ్వు మట్టితో చిన్న గణపతిని చేస్తే ఎలా ఉంటాడు? ఆయన చేతిలో మోదకం ఉంటుందా?
+  hi: अगर तुम मिट्टी से छोटे गणपति बनाओ, तो वे कैसे दिखेंगे? क्या उनके हाथ में मोदक होगा?
+  ideas: big ears, a long trunk, a round tummy, a modak in his hand, a little mouse beside him, a smile, a crown; any idea is a good answer; ask what colour leaves or flowers they would put around him
+ASK l2-tos [true-or-silly]
+  en: Children go deep into the lake for the visarjan. True, or silly?
+  te: నిమజ్జనానికి పిల్లలు చెరువులో లోపలికి వెళ్తారు. నిజమా, లేక సిల్లీనా?
+  hi: विसर्जन के लिए बच्चे झील में गहरे पानी में जाते हैं। सच है या सिल्ली बात?
+  answer: silly
+
+== STORY: fest-ganesh-head ==
+TITLE-EN: How Ganesha got his elephant head
+TITLE-TE: గణపతికి ఏనుగు తల ఎలా వచ్చింది
+TITLE-HI: गणपति को हाथी का सिर कैसे मिला
+AGES: 3-8
+VALUE: a mother's love; saying sorry and making things right
+SOURCE: Shiva Purana (Rudra Samhita, Kumara Khanda), the birth of Ganesha, retold very gently
+PAGE 01
+  image: fest-ganesh-head-p01
+  en: Long ago, on the snowy mountain Kailasa, lived Goddess Parvati. One day she wanted someone to guard her door.
+  te: చాలా కాలం క్రితం, మంచు కొండ కైలాసంలో పార్వతీ దేవి ఉండేది. ఒకరోజు తన తలుపు దగ్గర కాపలా ఉండటానికి ఎవరైనా ఉంటే బాగుండు అనుకుంది.
+  hi: बहुत पहले, बर्फ़ीले पर्वत कैलाश पर देवी पार्वती रहती थीं। एक दिन उन्होंने सोचा, कोई उनके दरवाज़े की रखवाली करे।
+PAGE 02
+  image: fest-ganesh-head-p02
+  en: Parvati took soft clay and made a little boy with her own hands. She gave him life and said, "You are my son!"
+  te: పార్వతి మెత్తటి మట్టితో తన చేతులతో ఒక చిన్న బాబుని చేసింది. ప్రాణం పోసి, "నువ్వు నా కొడుకువి!" అంది.
+  hi: पार्वती जी ने नरम मिट्टी लेकर अपने हाथों से एक छोटा-सा बालक बनाया। उसमें प्राण डाले और कहा, "तुम मेरे बेटे हो!"
+PAGE 03
+  image: fest-ganesh-head-p03
+  en: "Stand at the door, and let no one come in," said Parvati. The little boy stood at the door, brave and proud.
+  te: "తలుపు దగ్గర నిలబడు, ఎవరినీ లోపలికి రానివ్వకు," అంది పార్వతి. చిన్న బాబు ధైర్యంగా, గర్వంగా తలుపు దగ్గర నిలబడ్డాడు.
+  hi: "दरवाज़े पर खड़े रहो, किसी को अंदर मत आने देना," पार्वती जी ने कहा। नन्हा बालक बहादुरी और गर्व से दरवाज़े पर खड़ा हो गया।
+PAGE 04
+  image: fest-ganesh-head-p04
+  en: Then Lord Shiva came home. He did not know this boy, and the boy did not know him. "You may not go in!" said the boy.
+  te: అప్పుడు శివుడు ఇంటికి వచ్చాడు. ఆయనకి ఈ బాబు తెలీదు, బాబుకి ఆయన తెలీదు. "లోపలికి వెళ్ళకూడదు!" అన్నాడు బాబు.
+  hi: तभी भगवान शिव घर लौटे। वे इस बालक को नहीं जानते थे, और बालक उन्हें नहीं जानता था। "आप अंदर नहीं जा सकते!" बालक बोला।
+PAGE 05
+  image: fest-ganesh-head-p05
+  en: There was a big quarrel, and Ganesha's head was changed. Parvati came out and was very, very sad.
+  te: పెద్ద గొడవ జరిగింది, గణపతి తల మారిపోయింది. పార్వతి బయటికి వచ్చి చాలా చాలా బాధపడింది.
+  hi: बड़ा झगड़ा हुआ, और गणपति का सिर बदल गया। पार्वती जी बाहर निकलीं और बहुत-बहुत दुखी हुईं।
+PAGE 06
+  image: fest-ganesh-head-p06
+  en: Shiva was sorry. He gave the boy the head of a wise, gentle elephant. The boy opened his eyes and smiled!
+  te: శివుడు చాలా బాధపడ్డాడు. ఆ బాబుకి తెలివైన, సాధువైన ఏనుగు తల ఇచ్చాడు. బాబు కళ్ళు తెరిచి నవ్వాడు!
+  hi: शिव जी को बहुत अफ़सोस हुआ। उन्होंने बालक को एक समझदार, सीधे-सादे हाथी का सिर दिया। बालक ने आँखें खोलीं और मुस्कुराया!
+PAGE 07
+  image: fest-ganesh-head-p07
+  en: Shiva hugged him and made him the leader of all, Ganapati. "Everyone will pray to you first," he said. So we pray to Ganesha before everything!
+  te: శివుడు అతన్ని హత్తుకుని అందరికీ నాయకుడిని చేశాడు, అతనే గణపతి. "అందరూ ముందు నిన్నే పూజిస్తారు," అన్నాడు. అందుకే ఏ పనికైనా ముందు గణపతిని పూజిస్తాం!
+  hi: शिव जी ने उसे गले लगाया और सबका नेता बनाया, गणपति। "सब सबसे पहले तुम्हारी पूजा करेंगे," उन्होंने कहा। इसीलिए हम हर काम से पहले गणपति की पूजा करते हैं!
+ASK gh-made [story-ask]
+  en: What did Parvati use to make the little boy?
+  te: పార్వతి చిన్న బాబుని దేనితో చేసింది?
+  hi: पार्वती जी ने नन्हे बालक को किससे बनाया?
+  answer: clay
+  accept-en: clay, mud, soft clay, earth, matti
+  accept-te: మట్టి, మెత్తటి మట్టి, matti
+  accept-hi: मिट्टी, नरम मिट्टी, mitti
+ASK gh-head [story-ask]
+  en: Whose head did Ganesha get?
+  te: గణపతికి ఎవరి తల వచ్చింది?
+  hi: गणपति को किसका सिर मिला?
+  answer: an elephant's
+  accept-en: elephant, an elephant, elephant head, elephant's head, haathi
+  accept-te: ఏనుగు, ఏనుగు తల, enugu
+  accept-hi: हाथी, हाथी का सिर, haathi
+ASK gh-why [story-why]
+  en: The boy would not let Shiva in. Why do you think he stood at the door so bravely?
+  te: బాబు శివుడిని లోపలికి రానివ్వలేదు. అతను అంత ధైర్యంగా తలుపు దగ్గర ఎందుకు నిలబడ్డాడని నువ్వు అనుకుంటున్నావు?
+  hi: बालक ने शिव जी को अंदर नहीं जाने दिया। तुम्हें क्या लगता है, वह इतनी बहादुरी से दरवाज़े पर क्यों खड़ा रहा?
+  ideas: his mother asked him to; he loved his mother; he wanted to keep his promise; he did not know who Shiva was; he was a good helper; doing what amma asks; any kind reason is a good answer
+CHILD-ASKS gh-q-hurt
+  q-en: Did Ganesha get hurt?
+  q-te: గణపతికి దెబ్బ తగిలిందా?
+  q-hi: क्या गणपति को चोट लगी?
+  a-en: Ganesha is fine! His head was changed, and he woke up with a new elephant head, smiling. Then everyone was happy again.
+  a-te: గణపతి బాగున్నాడు! ఆయన తల మారింది, కొత్త ఏనుగు తలతో నవ్వుతూ లేచాడు. తర్వాత అందరూ మళ్ళీ సంతోషంగా ఉన్నారు.
+  a-hi: गणपति बिल्कुल ठीक हैं! उनका सिर बदल गया, और वे हाथी के नए सिर के साथ मुस्कुराते हुए उठे। फिर सब खुश हो गए।
+CHILD-ASKS gh-q-angry
+  q-en: Why was Shiva angry?
+  q-te: శివుడికి కోపం ఎందుకు వచ్చింది?
+  q-hi: शिव जी नाराज़ क्यों हुए?
+  a-en: Shiva did not know the boy, and the boy did not let him into his own home. When he found out the boy was Parvati's son, he was very sorry and made it right.
+  a-te: శివుడికి ఆ బాబు తెలీదు, బాబు ఆయన్ని ఆయన ఇంట్లోకే రానివ్వలేదు. ఆ బాబు పార్వతి కొడుకు అని తెలియగానే చాలా బాధపడి, అంతా సరిచేశాడు.
+  a-hi: शिव जी बालक को नहीं जानते थे, और बालक ने उन्हें उनके अपने घर में नहीं जाने दिया। जब उन्हें पता चला कि बालक पार्वती जी का बेटा है, तो उन्हें बहुत अफ़सोस हुआ और उन्होंने सब ठीक कर दिया।
+CHILD-ASKS gh-q-first
+  q-en: Why do we pray to Ganesha first?
+  q-te: మనం ముందు గణపతినే ఎందుకు పూజిస్తాం?
+  q-hi: हम सबसे पहले गणपति की पूजा क्यों करते हैं?
+  a-en: Shiva made Ganesha the leader of all and said everyone would pray to him first. Families believe he helps every new work to begin well.
+  a-te: శివుడు గణపతిని అందరికీ నాయకుడిని చేసి, అందరూ ముందు ఆయన్నే పూజిస్తారు అన్నాడు. ఏ కొత్త పనైనా బాగా మొదలవ్వాలని గణపతి సహాయం చేస్తాడని కుటుంబాలు నమ్ముతాయి.
+  a-hi: शिव जी ने गणपति को सबका नेता बनाया और कहा कि सब पहले उनकी पूजा करेंगे। परिवार मानते हैं कि वे हर नए काम की अच्छी शुरुआत में मदद करते हैं।
+CONTEXT:
+Goddess Parvati lives on Mount Kailasa. She wants someone to guard her door, so she makes a little boy from soft clay with her own hands, gives him life and calls him her son. She asks him to let no one in. Lord Shiva comes home; he does not know the boy and the boy does not know him, and the boy will not let him in. There is a big quarrel and Ganesha's head is changed. Parvati is very sad. Shiva is sorry and gives the boy the head of a wise, gentle elephant; the boy wakes up smiling. Shiva hugs him, makes him leader of all (Ganapati) and says everyone will pray to him first. That is why families pray to Ganesha before any new work. The value is a mother's love and saying sorry and making things right. Words to use: clay, mother, son, door, guard, brave, sorry, elephant, leader. Topics to avoid: any cutting, weapons, fighting or hurting described; the battle with Shiva's ganas; blood; anything that makes Shiva seem cruel. Keep it soft: "Ganesha's head was changed".
+changed: in the Shiva Purana Parvati shapes the boy from turmeric paste or the dirt of her body and there is a battle in which Shiva cuts off the boy's head with his trident; here she uses soft clay, the battle is a "big quarrel", the head is simply "changed", and the search for the elephant is left out.
+
+== STORY: fest-ganesh-race ==
+TITLE-EN: Ganesha and Kartikeya's race around the world
+TITLE-TE: గణపతి, కుమారస్వామి ప్రపంచ ప్రదక్షిణ
+TITLE-HI: गणपति और कार्तिकेय की दुनिया की दौड़
+AGES: 3-8
+VALUE: loving and honouring our parents; thinking cleverly instead of only rushing
+SOURCE: a popular Puranic story told in many families and temples (linked to Palani in Tamil Nadu), retold gently
+PAGE 01
+  image: fest-ganesh-race-p01
+  en: Ganesha had a brother called Kartikeya. Kartikeya rode a fast peacock. Ganesha rode a little mouse.
+  te: గణపతికి కుమారస్వామి అనే తమ్ముడు ఉండేవాడు. కుమారస్వామి వేగంగా వెళ్ళే నెమలి మీద తిరిగేవాడు. గణపతి చిన్న ఎలుక మీద.
+  hi: गणपति के एक भाई थे, कार्तिकेय। कार्तिकेय तेज़ उड़ने वाले मोर पर चलते थे। गणपति एक छोटे-से चूहे पर।
+PAGE 02
+  image: fest-ganesh-race-p02
+  en: One day, Shiva and Parvati showed them a special, sweet fruit. Both brothers wanted it!
+  te: ఒకరోజు శివ పార్వతులు వాళ్ళకి ఒక ప్రత్యేకమైన తియ్యటి పండు చూపించారు. ఇద్దరు అన్నదమ్ములకీ అది కావాలి!
+  hi: एक दिन शिव जी और पार्वती जी ने उन्हें एक खास, मीठा फल दिखाया। दोनों भाइयों को वह चाहिए था!
+PAGE 03
+  image: fest-ganesh-race-p03
+  en: "Whoever goes around the whole world and comes back first will get the fruit," said their parents.
+  te: "ప్రపంచమంతా చుట్టి ముందు తిరిగి వచ్చిన వాళ్ళకి ఈ పండు," అన్నారు అమ్మా నాన్న.
+  hi: "जो पूरी दुनिया का चक्कर लगाकर सबसे पहले लौटेगा, उसे यह फल मिलेगा," माता-पिता ने कहा।
+PAGE 04
+  image: fest-ganesh-race-p04
+  en: Whoosh! Kartikeya jumped on his peacock and flew away over mountains, rivers and seas.
+  te: రివ్వున! కుమారస్వామి నెమలి ఎక్కి కొండలు, నదులు, సముద్రాలు దాటి ఎగిరిపోయాడు.
+  hi: सर्र! कार्तिकेय अपने मोर पर बैठे और पहाड़ों, नदियों और समुद्रों के ऊपर उड़ चले।
+PAGE 05
+  image: fest-ganesh-race-p05
+  en: Ganesha looked at his little mouse and thought. Then he smiled, folded his hands and slowly walked around his mother and father.
+  te: గణపతి తన చిన్న ఎలుకని చూసి ఆలోచించాడు. తర్వాత నవ్వి, చేతులు జోడించి, మెల్లగా అమ్మా నాన్న చుట్టూ ప్రదక్షిణ చేశాడు.
+  hi: गणपति ने अपने छोटे-से चूहे को देखा और सोचा। फिर वे मुस्कुराए, हाथ जोड़े और धीरे-धीरे अपने माता-पिता के चारों ओर परिक्रमा की।
+PAGE 06
+  image: fest-ganesh-race-p06
+  en: "You are my whole world," said Ganesha. Shiva and Parvati were so happy. They gave him the sweet fruit.
+  te: "మీరే నా ప్రపంచం," అన్నాడు గణపతి. శివ పార్వతులు చాలా సంతోషించారు. ఆ తియ్యటి పండు గణపతికి ఇచ్చారు.
+  hi: "आप ही मेरी पूरी दुनिया हो," गणपति बोले। शिव जी और पार्वती जी बहुत खुश हुए। उन्होंने मीठा फल गणपति को दे दिया।
+PAGE 07
+  image: fest-ganesh-race-p07
+  en: Kartikeya flew back, tired. When he heard what Ganesha said, he smiled too. Everyone hugged, and the family was happy together.
+  te: కుమారస్వామి అలసిపోయి తిరిగి వచ్చాడు. గణపతి ఏమన్నాడో విని, అతను కూడా నవ్వాడు. అందరూ హత్తుకున్నారు, కుటుంబమంతా సంతోషంగా ఉంది.
+  hi: कार्तिकेय थककर लौटे। गणपति की बात सुनकर वे भी मुस्कुराए। सबने एक-दूसरे को गले लगाया, और पूरा परिवार साथ में खुश था।
+ASK gr-bird [story-ask]
+  en: Which bird did Kartikeya ride?
+  te: కుమారస్వామి ఏ పక్షి మీద వెళ్ళాడు?
+  hi: कार्तिकेय किस पक्षी पर बैठकर गए?
+  answer: a peacock
+  accept-en: peacock, a peacock, mor, nemali
+  accept-te: నెమలి, nemali
+  accept-hi: मोर, mor
+ASK gr-around [story-ask]
+  en: Around whom did Ganesha walk?
+  te: గణపతి ఎవరి చుట్టూ ప్రదక్షిణ చేశాడు?
+  hi: गणपति ने किसके चारों ओर परिक्रमा की?
+  answer: his mother and father
+  accept-en: mother and father, parents, his parents, amma and nanna, shiva and parvati, mom and dad
+  accept-te: అమ్మా నాన్న, అమ్మ నాన్న, తల్లిదండ్రులు, శివ పార్వతులు, amma nanna
+  accept-hi: माता-पिता, माँ और पिता, मम्मी पापा, शिव पार्वती, mata pita
+ASK gr-why [story-why]
+  en: Ganesha said, "You are my whole world." Why do you think he said that about his mother and father?
+  te: గణపతి "మీరే నా ప్రపంచం" అన్నాడు. అమ్మా నాన్న గురించి అలా ఎందుకు అన్నాడని నువ్వు అనుకుంటున్నావు?
+  hi: गणपति ने कहा, "आप ही मेरी पूरी दुनिया हो।" तुम्हें क्या लगता है, उन्होंने माता-पिता के बारे में ऐसा क्यों कहा?
+  ideas: parents love us and take care of us; they gave him everything; he loved them most; family is the most important; he thought cleverly; his mouse was slow so he found another way; any loving answer is a good answer
+CHILD-ASKS gr-q-fair
+  q-en: Was it fair that Ganesha won?
+  q-te: గణపతి గెలవడం న్యాయమేనా?
+  q-hi: क्या गणपति का जीतना ठीक था?
+  a-en: His parents thought so! Ganesha showed that his mother and father mean the whole world to him. Kartikeya was very brave and fast too, and both brothers are loved.
+  a-te: అమ్మా నాన్న అలాగే అనుకున్నారు! అమ్మా నాన్నే తన ప్రపంచం అని గణపతి చూపించాడు. కుమారస్వామి కూడా చాలా ధైర్యంగా, వేగంగా వెళ్ళాడు; ఇద్దరూ అమ్మా నాన్నకి ఇష్టమే.
+  a-hi: उनके माता-पिता को तो ऐसा ही लगा! गणपति ने दिखाया कि माता-पिता ही उनकी पूरी दुनिया हैं। कार्तिकेय भी बहुत बहादुर और तेज़ थे, और दोनों भाई प्यारे हैं।
+CHILD-ASKS gr-q-mouse
+  q-en: Why does Ganesha ride a mouse?
+  q-te: గణపతి ఎలుక మీద ఎందుకు తిరుగుతాడు?
+  q-hi: गणपति चूहे पर क्यों चलते हैं?
+  a-en: The little mouse is Ganesha's friend and helper. It shows that even a small one can be important, and that Ganesha cares for the smallest creatures.
+  a-te: చిన్న ఎలుక గణపతికి స్నేహితుడు, సహాయకుడు. చిన్నవాళ్ళు కూడా ముఖ్యమే అని, గణపతి చిన్న ప్రాణులని కూడా ప్రేమిస్తాడని అది చెబుతుంది.
+  a-hi: छोटा-सा चूहा गणपति का दोस्त और साथी है। इससे पता चलता है कि छोटे भी ज़रूरी होते हैं, और गणपति सबसे छोटे जीवों का भी ध्यान रखते हैं।
+CHILD-ASKS gr-q-share
+  q-en: Did Ganesha share the fruit?
+  q-te: గణపతి పండు పంచుకున్నాడా?
+  q-hi: क्या गणपति ने फल बाँटा?
+  a-en: Families tell this story in different ways. In our story, the family hugged and was happy together. Next time you get something sweet, share a little with someone at home.
+  a-te: ఈ కథని కుటుంబాలు రకరకాలుగా చెబుతాయి. మన కథలో కుటుంబమంతా హత్తుకుని సంతోషంగా ఉంది. ఈసారి నీకు ఏదైనా తీపి దొరికితే, ఇంట్లో ఎవరికైనా కొంచెం పంచు.
+  a-hi: परिवार यह कहानी अलग-अलग तरह से सुनाते हैं। हमारी कहानी में पूरा परिवार गले मिला और साथ में खुश था। अगली बार कुछ मीठा मिले, तो घर में किसी के साथ थोड़ा बाँटना।
+CONTEXT:
+Ganesha and his brother Kartikeya (Subrahmanya, Murugan) are the sons of Shiva and Parvati. Kartikeya rides a fast peacock and Ganesha rides a little mouse. Their parents show them a special sweet fruit and say that whoever goes around the whole world and comes back first will get it. Kartikeya flies off on his peacock over mountains, rivers and seas. Ganesha thinks, then folds his hands and walks around his mother and father, saying "You are my whole world." The parents are delighted and give him the fruit. Kartikeya returns tired, hears what Ganesha said, smiles, and the family hugs. The value is loving and honouring our parents and thinking cleverly. Words to use: brother, peacock, mouse, fruit, race, around, whole world, clever. Topics to avoid: Kartikeya being angry, sulking or leaving home; any brother being called a loser; teasing the slower one.
+changed: in many tellings the fruit is a mango or the fruit of wisdom (jnana pazham), the race is three times around the world, and Kartikeya, upset, leaves for Palani hill; here it is simply a sweet fruit, one trip around the world, and the brothers stay happy together.
+
+== REVIEW: Ganesh Chaturthi ==
+ASK r-name [name-it]
+  image: undrallu
+  en: What are these small round rice balls called?
+  te: ఈ చిన్న గుండ్రటి బియ్యపు ఉండలని ఏమంటారు?
+  hi: इन छोटी गोल चावल की गोलियों को क्या कहते हैं?
+  answer: undrallu
+ASK r-which [which-one]
+  en: Which one is the patri, the 21 kinds of leaves? Show me!
+  te: ఇరవై ఒక్క రకాల ఆకుల పత్రి ఏది? చూపించు!
+  hi: 21 तरह की पत्तियों वाली पत्री कौन-सी है? दिखाओ!
+  answer: patri
+  options: kudumulu, patri, ganesh-visarjan
+ASK r-tos [true-or-silly]
+  en: A clay Ganesha helps keep our lakes clean. True, or silly?
+  te: మట్టి వినాయకుడు చెరువులని శుభ్రంగా ఉంచుతాడు. నిజమా, లేక సిల్లీనా?
+  hi: मिट्टी के गणपति हमारी झीलों को साफ़ रखने में मदद करते हैं। सच है या सिल्ली बात?
+  answer: true
+ASK r-talk [talk-time]
+  en: Which part of Ganesh Chaturthi do you like most: the sweets, the songs or the clay Ganesha? Tell me.
+  te: వినాయక చవితిలో నీకు ఏది ఎక్కువ ఇష్టం: తీపి వంటకాలు, పాటలు, లేక మట్టి వినాయకుడు? చెప్పు.
+  hi: गणेश चतुर्थी की कौन-सी बात तुम्हें सबसे अच्छी लगती है: मिठाइयाँ, गीत या मिट्टी के गणपति? बताओ।
+  ideas: the clay Ganesha, modaks, undrallu, kudumulu, the patri leaves, the pandal, the songs, the stories, waving goodbye at the visarjan; any answer is a good answer

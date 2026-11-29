@@ -1,0 +1,224 @@
+# Assets for stories-vikram-betal. Format: ../README.txt
+# Look for all pages: King Vikram (Vikramaditya) is a tall, kind, brave young king with a golden crown, moustache, sword at his belt and a royal shawl. Betal is a small, round, softly glowing pale-blue spirit with big friendly eyes, a wide grin and wispy floaty legs, like a cheerful cartoon lantern, NEVER scary (no skulls, bones, fangs or dead bodies). The old tree is a big gnarled banyan under a moon and stars, cosy rather than spooky. Gentle storybook style, warm colours, nobody frightening.
+
+IMAGE betal-three-fussy-brothers-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a starry night; King Vikram walking towards a big old banyan tree; Betal, a small glowing friendly spirit, hanging upside down from a branch and waving cheerfully
+
+IMAGE betal-three-fussy-brothers-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: King Vikram lifting a giggling, glowing Betal onto his shoulder; Betal's light makes a warm circle around them; a kind old sage with a white beard is a small figure far away on a hill
+
+IMAGE betal-three-fussy-brothers-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: King Vikram walking along a moonlit path with Betal on his shoulder, Betal holding up one finger as if starting a story, a thought bubble showing three brothers
+
+IMAGE betal-three-fussy-brothers-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: a royal feast hall; a fussy young man sniffing a plate of rice with his nose wrinkled; a surprised cook; through the window, a rice field beside a goat shed with goats
+
+IMAGE betal-three-fussy-brothers-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: night bedroom; a second brother sitting up in bed with hands over his ears; guards with a lantern in the garden finding a tiny cricket on a leaf, three walls away
+
+IMAGE betal-three-fussy-brothers-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: morning; a third brother on top of a tall stack of seven colourful mattresses, rubbing his back where a thin red line shows; a servant pulling out a single hair from under the bottom mattress
+
+IMAGE betal-three-fussy-brothers-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Betal on King Vikram's shoulder, swinging his glowing legs and grinning, a big question mark glowing above him; the king looking thoughtful
+
+IMAGE betal-the-sleeping-lion-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: King Vikram walking under the moon with Betal on his shoulder; Betal giving a big glowing yawn; the banyan tree behind them
+
+IMAGE betal-the-sleeping-lion-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: four young friends walking on a forest path in old Indian clothes; three carry big piles of books and scrolls; the fourth carries only a walking stick and a cheerful smile
+
+IMAGE betal-the-sleeping-lion-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big lion fast asleep under a tree with "Z" snore bubbles; one friend pointing at its paw, another pointing at its mane, all standing a little distance away
+
+IMAGE betal-the-sleeping-lion-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the third friend striking a proud pose, one hand raised, ready to sing; music notes floating; the other friends watching; the lion still asleep
+
+IMAGE betal-the-sleeping-lion-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the fourth friend with hands raised saying "Wait!", then quickly climbing a tall tree; the third friend not listening, already singing
+
+IMAGE betal-the-sleeping-lion-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the lion awake with a big comic ROAR (mouth open, no blood, more grumpy than fierce); three friends running with books flying, scrambling up the same tree where the fourth friend sits
+
+IMAGE betal-the-sleeping-lion-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the lion stretching and strolling away into the forest; all four friends sitting on tree branches, relieved; the third friend looking sorry and whispering to the fourth
+
+IMAGE betal-the-sleeping-lion-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: Betal clapping his glowing hands on King Vikram's shoulder, a glowing question mark and four small friend faces in a bubble above
+
+IMAGE betal-who-brought-the-calf-home-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: King Vikram striding along a moonlit path with Betal on his shoulder chuckling; in a thought bubble, a small brown calf
+
+IMAGE betal-who-brought-the-calf-home-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a village at night in a thunderstorm; a small brown calf with a white spot running away from a little cowshed; old Lakshmi Amma at the door with a lamp, worried
+
+IMAGE betal-who-brought-the-calf-home-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: morning after the storm; old Lakshmi Amma holding a basket of green guavas; three young friends (Ravi, Gopal, Bhanu) running towards her to help
+
+IMAGE betal-who-brought-the-calf-home-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: Ravi kneeling and pointing at hoof prints in mud leading to a river with a small island; Gopal tying logs together with rope to make a raft
+
+IMAGE betal-who-brought-the-calf-home-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: brave Bhanu on the raft pushing with a long pole across a fast river, then carrying the shivering little calf safely in his arms; Ravi and Gopal cheering from the bank
+
+IMAGE betal-who-brought-the-calf-home-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Lakshmi Amma hugging the calf Nandu; the three friends standing in a row; one basket of guavas in front of them; a small thinking bubble above Lakshmi Amma
+
+IMAGE betal-who-brought-the-calf-home-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Betal wiggling happily on King Vikram's shoulder; above them three small bubbles: a magnifying glass on hoof prints, a log raft, a boy carrying a calf, and a question mark
+
+IMAGE betal-the-diwali-promise-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: King Vikram walking a dark path with Betal on his shoulder sniffing the air happily; a thought bubble with a box of round yellow laddoos
+
+IMAGE betal-the-diwali-promise-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a girl, Madana, talking to her smiling grandmother at a village doorway; a bubble shows the two of them lighting clay lamps together
+
+IMAGE betal-the-diwali-promise-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Diwali evening with dark clouds; Madana holding a box of laddoos and a lantern at her doorway; her worried but kind father waving her off; a few lamps already lit on the house
+
+IMAGE betal-the-diwali-promise-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: a forest path in the evening; a gruff but not scary robber with a big moustache and a cloth around his head stepping out from behind a tree; Madana holding her sweet box close and speaking politely
+
+IMAGE betal-the-diwali-promise-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: the robber scratching his head, puzzled, stepping aside to let Madana pass; Madana walking on with her lantern
+
+IMAGE betal-the-diwali-promise-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: left side: Madana and grandmother lighting rows of clay lamps and sharing laddoos; right side: Madana back at the robber's tree holding out the box to him
+
+IMAGE betal-the-diwali-promise-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the robber smiling warmly for the first time, gently pushing the laddoo box back to Madana; lamps glowing in the distant village; a few Diwali lights in the sky
+
+IMAGE betal-the-diwali-promise-p08
+  kind: page
+  graphic: yes
+  real: no
+  shows: Betal on King Vikram's shoulder licking his glowing lips; a bubble above with three small faces (father, Madana, robber) and a question mark
+
+IMAGE betal-the-three-amla-fruits-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big moon above the banyan tree; King Vikram lifting Betal down; Betal giggling and patting the king's shoulder like a favourite seat
+
+IMAGE betal-the-three-amla-fruits-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a palace courtyard; busy King Chandra on a throne talking to ministers; a poor, humble helper, Satya, in a plain dhoti, quietly sweeping in the corner
+
+IMAGE betal-the-three-amla-fruits-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a hot, dry forest with a bright sun; King Chandra on a tired horse looking lost; Satya walking behind, following him faithfully
+
+IMAGE betal-the-three-amla-fruits-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the king sitting tired under a dry tree; Satya opening a small cloth bundle with exactly three round light-green amla fruits inside
+
+IMAGE betal-the-three-amla-fruits-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Satya handing all three amla fruits to the king with both hands, his own bundle empty; the king eating and looking refreshed; a path out of the forest ahead
+
+IMAGE betal-the-three-amla-fruits-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: the palace; the grateful king giving Satya a small house, a cow and a bag of gold coins; Satya surprised and bowing with folded hands
+
+IMAGE betal-the-three-amla-fruits-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: Betal tapping King Vikram's crown with a glowing finger; a bubble above showing a house, a cow and gold on one side and three small amla fruits on the other, with a question mark

@@ -1,0 +1,379 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: vocab-animals-wild
+TITLE-EN: Wild animals
+TITLE-TE: అడవి జంతువులు
+TITLE-HI: जंगली जानवर
+AGES: 3-6
+AREA: language
+MONTHS: apr
+DAY: mon
+TRADITION: all
+REGION: all
+GOAL: The child names 18 wild animals in English, Telugu or Hindi and says one thing about some of them.
+ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out show-and-find talk-time
+TEACHER NOTES:
+  - Four lessons on Mondays in April: jungle animals, forest animals, grassland and water animals, then slow and small animals.
+  - Peacock is a bird and lives in the birds and insects curriculum.
+  - Keep snake and crocodile calm and friendly; say they live in their own home far from us.
+
+== LESSON 00: Hello friends ==
+SAY intro
+  en: The jungle is quiet. Something big is walking. Who could it be?
+  te: అడవి నిశ్శబ్దంగా ఉంది. పెద్దగా ఏదో నడుస్తోంది. ఎవరై ఉంటారు?
+  hi: जंगल शांत है। कोई बड़ा जानवर चल रहा है। कौन होगा?
+KIND cheer
+  en: You said that name boldly. The whole jungle heard.
+  te: ఆ పేరు ధైర్యంగా చెప్పావు. అడవి అంతా విన్నది.
+  hi: तुमने नाम हिम्मत से बोला। पूरे जंगल ने सुना।
+KIND cheer2
+  en: Your jungle list keeps growing. One more name to remember.
+  te: నీ అడవి జాబితా పెరుగుతోంది. ఇంకో పేరు గుర్తుపెట్టుకున్నావు.
+  hi: तुम्हारी जंगल की सूची बढ़ती जा रही है। एक और नाम याद हो गया।
+KIND cheer3
+  en: Vennela nods slowly. Surya asks you to say it once more.
+  te: వెన్నెల మెల్లగా తల ఊపుతోంది. ఇంకోసారి చెప్పమని సూర్య అడుగుతున్నాడు.
+  hi: वेन्नेला धीरे से सिर हिला रही है। सूर्या कह रहा है, एक बार फिर बताओ।
+KIND retry
+  en: Nearly. Listen to the last sound of the name, then say it with me.
+  te: దాదాపు వచ్చింది. పేరు చివరి శబ్దం విను, తర్వాత నాతో చెప్పు.
+  hi: लगभग। नाम की आख़िरी आवाज़ सुनो, फिर मेरे साथ बोलो।
+KIND retry2
+  en: Let us look closely. How big is it?
+  te: జాగ్రత్తగా చూద్దాం. ఇది ఎంత పెద్దది?
+  hi: ध्यान से देखते हैं। यह कितना बड़ा है?
+
+== LESSON 01: Lion, tiger, elephant, monkey ==
+SAY l1-intro
+  en: Four big names to start: lion, tiger, elephant, monkey.
+  te: మొదట నాలుగు పెద్ద పేర్లు: సింహం, పులి, ఏనుగు, కోతి.
+  hi: शुरू में चार बड़े नाम: शेर, बाघ, हाथी, बंदर।
+ITEM lion
+  image: lion
+  en: Listen. Roar! This is a lion. Say it with me: lion!
+  te: విను, గర్జన! ఇది సింహం. నాతో చెప్పు: సింహం!
+  hi: सुनो, दहाड़! यह शेर है। मेरे साथ बोलो: शेर!
+  accept-en: lion, lions
+  accept-te: సింహం, సింహాలు, లయన్, simham, lion
+  accept-hi: शेर, सिंह, लायन, sher, lion
+ITEM tiger
+  image: tiger
+  en: This is a tiger. Say it with me: tiger!
+  te: ఇది పులి. నాతో కలిసి చెప్పు: పులి!
+  hi: यह बाघ है। मेरे साथ बोलो: बाघ!
+  accept-en: tiger, tigers
+  accept-te: పులి, పులులు, టైగర్, puli, tiger
+  accept-hi: बाघ, शेर, टाइगर, bagh, tiger
+ITEM elephant
+  image: elephant
+  en: This is an elephant. Say it with me: elephant!
+  te: ఇది ఏనుగు. నాతో కలిసి చెప్పు: ఏనుగు!
+  hi: यह हाथी है। मेरे साथ बोलो: हाथी!
+  accept-en: elephant, elephants
+  accept-te: ఏనుగు, ఏనుగులు, ఎలిఫెంట్, enugu, elephant
+  accept-hi: हाथी, एलीफेंट, hathi, elephant
+ITEM monkey
+  image: monkey
+  en: This is a monkey. Say it with me: monkey!
+  te: ఇది కోతి. నాతో కలిసి చెప్పు: కోతి!
+  hi: यह बंदर है। मेरे साथ बोलो: बंदर!
+  accept-en: monkey, monkeys
+  accept-te: కోతి, కోతులు, మంకీ, koti, monkey
+  accept-hi: बंदर, बन्दर, मंकी, bandar, monkey
+SAY l1-fact1
+  en: A lion is called the king of the jungle.
+  te: సింహాన్ని అడవికి రాజు అంటారు.
+  hi: शेर को जंगल का राजा कहते हैं।
+SAY l1-fact2
+  en: An elephant has a long trunk. It drinks and has a bath with it.
+  te: ఏనుగుకు పొడవాటి తొండం ఉంటుంది. దానితో నీళ్ళు తాగుతుంది, స్నానం చేస్తుంది.
+  hi: हाथी की सूँड लंबी होती है। उससे वह पानी पीता है और नहाता है।
+ASK l1-lr [listen-repeat]
+  en: Say it slowly: lion!
+  te: మెల్లగా చెప్పు: సింహం!
+  hi: धीरे-धीरे बोलो: शेर!
+  answer: lion
+ASK l1-which [which-one]
+  en: Which one has the long trunk? Show me.
+  te: పొడవాటి తొండం ఉన్నది ఏది? చూపించు.
+  hi: लंबी सूँड वाला कौन है? दिखाओ।
+  answer: elephant
+  options: elephant, lion, monkey
+ASK l1-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: tiger
+ASK l1-tos [true-or-silly]
+  en: Surya says a monkey can fly like a bird. True, or silly?
+  te: కోతి పక్షిలా ఎగరగలదని సూర్య అంటున్నాడు. నిజమా, సిల్లీనా?
+  hi: सूर्या कहता है, बंदर चिड़िया की तरह उड़ सकता है। सच है या सिल्ली बात?
+  answer: silly
+
+== LESSON 02: Bear, deer, fox, wolf, squirrel ==
+SAY l2-intro
+  en: Deeper into the forest: bear, deer, fox, wolf, squirrel.
+  te: అడవి లోపలికి: ఎలుగుబంటి, జింక, నక్క, తోడేలు, ఉడుత.
+  hi: जंगल के अंदर: भालू, हिरण, लोमड़ी, भेड़िया, गिलहरी।
+ITEM bear
+  image: bear
+  en: This is a bear. Say it with me: bear!
+  te: ఇది ఎలుగుబంటి. నాతో కలిసి చెప్పు: ఎలుగుబంటి!
+  hi: यह भालू है। मेरे साथ बोलो: भालू!
+  accept-en: bear, bears
+  accept-te: ఎలుగుబంటి, భల్లూకం, బేర్, elugubanti, bear
+  accept-hi: भालू, बेयर, bhalu, bear
+ITEM deer
+  image: deer
+  en: This is deer. Say it with me: deer!
+  te: ఇది జింక. నాతో కలిసి చెప్పు: జింక!
+  hi: यह हिरण है। मेरे साथ बोलो: हिरण!
+  accept-en: deer
+  accept-te: జింక, జింకలు, డీర్, jinka, deer
+  accept-hi: हिरण, डियर, hiran, deer
+ITEM fox
+  image: fox
+  en: This is a fox. Say it with me: fox!
+  te: ఇది నక్క. నాతో కలిసి చెప్పు: నక్క!
+  hi: यह लोमड़ी है। मेरे साथ बोलो: लोमड़ी!
+  accept-en: fox, foxes
+  accept-te: నక్క, నక్కలు, ఫాక్స్, nakka, fox
+  accept-hi: लोमड़ी, फॉक्स, lomdi, fox
+ITEM wolf
+  image: wolf
+  en: This is a wolf. Say it with me: wolf!
+  te: ఇది తోడేలు. నాతో కలిసి చెప్పు: తోడేలు!
+  hi: यह भेड़िया है। मेरे साथ बोलो: भेड़िया!
+  accept-en: wolf, wolves
+  accept-te: తోడేలు, తోడేళ్ళు, వుల్ఫ్, thodelu, wolf
+  accept-hi: भेड़िया, वुल्फ, bhediya, wolf
+ITEM squirrel
+  image: squirrel
+  en: This is a squirrel. Say it with me: squirrel!
+  te: ఇది ఉడుత. నాతో కలిసి చెప్పు: ఉడుత!
+  hi: यह गिलहरी है। मेरे साथ बोलो: गिलहरी!
+  accept-en: squirrel, squirrels
+  accept-te: ఉడుత, ఉడతలు, స్క్విరల్, udutha, squirrel
+  accept-hi: गिलहरी, स्क्विरल, gilahri, squirrel
+SAY l2-fact1
+  en: A deer runs very fast. Blink, and it is gone.
+  te: జింక చాలా వేగంగా పరిగెడుతుంది. కళ్ళు మూసి తెరిచేలోగా మాయం.
+  hi: हिरण बहुत तेज़ दौड़ता है। पलक झपकी और गायब।
+SAY l2-fact2
+  en: A squirrel has a fluffy tail. It zips up a tree.
+  te: ఉడుతకు మెత్తని తోక ఉంటుంది. అది రయ్యిన చెట్టు ఎక్కుతుంది.
+  hi: गिलहरी की पूँछ झबरीली होती है। वह फटाफट पेड़ पर चढ़ती है।
+ASK l2-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: deer
+ASK l2-which [which-one]
+  en: Point to the fox.
+  te: నక్కని చూపించు.
+  hi: लोमड़ी को दिखाओ।
+  answer: fox
+  options: fox, bear, squirrel
+ASK l2-sort [sort-it]
+  en: Is a bear an animal or a bird?
+  te: ఎలుగుబంటి జంతువా, పక్షా?
+  hi: भालू जानवर है या पक्षी?
+  answer: animal
+  options: animal, bird
+ASK l2-tos [true-or-silly]
+  en: Thatha says a bear loves honey. True, or silly?
+  te: ఎలుగుబంటికి తేనె ఇష్టమని తాతయ్య అంటారు. నిజమా, సిల్లీనా?
+  hi: दादाजी कहते हैं, भालू को शहद पसंद है। सच है या सिल्ली बात?
+  answer: yes
+
+== LESSON 03: Giraffe, zebra, rhino, hippo, kangaroo ==
+SAY l3-intro
+  en: Five more friends: giraffe, zebra, rhino, hippo, kangaroo.
+  te: ఇంకో ఐదుగురు: జిరాఫీ, జీబ్రా, ఖడ్గమృగం, హిప్పో, కంగారూ.
+  hi: पाँच और साथी: जिराफ़, ज़ेबरा, गैंडा, दरियाई घोड़ा, कंगारू।
+ITEM giraffe
+  image: giraffe
+  en: This is a giraffe. Say it with me: giraffe!
+  te: ఇది జిరాఫీ. నాతో కలిసి చెప్పు: జిరాఫీ!
+  hi: यह जिराफ़ है। मेरे साथ बोलो: जिराफ़!
+  accept-en: giraffe, giraffes
+  accept-te: జిరాఫీ, giraffe
+  accept-hi: जिराफ़, जिराफ, giraffe
+ITEM zebra
+  image: zebra
+  en: This is a zebra. Say it with me: zebra!
+  te: ఇది జీబ్రా. నాతో కలిసి చెప్పు: జీబ్రా!
+  hi: यह ज़ेबरा है। मेरे साथ बोलो: ज़ेबरा!
+  accept-en: zebra, zebras
+  accept-te: జీబ్రా, zebra
+  accept-hi: ज़ेबरा, ज़ीब्रा, zebra
+ITEM rhino
+  image: rhino
+  en: This is a rhino. Say it with me: rhino!
+  te: ఇది ఖడ్గమృగం. నాతో కలిసి చెప్పు: ఖడ్గమృగం!
+  hi: यह गैंडा है। मेरे साथ बोलो: गैंडा!
+  accept-en: rhino, rhinoceros
+  accept-te: ఖడ్గమృగం, రైనో, khadgamrugam, rhino
+  accept-hi: गैंडा, राइनो, gainda, rhino
+ITEM hippo
+  image: hippo
+  en: This is a hippo. Say it with me: hippo!
+  te: ఇది హిప్పో. నాతో కలిసి చెప్పు: హిప్పో!
+  hi: यह दरियाई घोड़ा है। मेरे साथ बोलो: दरियाई घोड़ा!
+  accept-en: hippo, hippopotamus
+  accept-te: హిప్పో, నీటి గుర్రం, hippo
+  accept-hi: दरियाई घोड़ा, हिप्पो, hippo, dariyai ghoda
+ITEM kangaroo
+  image: kangaroo
+  en: This is a kangaroo. Say it with me: kangaroo!
+  te: ఇది కంగారూ. నాతో కలిసి చెప్పు: కంగారూ!
+  hi: यह कंगारू है। मेरे साथ बोलो: कंगारू!
+  accept-en: kangaroo, kangaroos
+  accept-te: కంగారూ, kangaroo
+  accept-hi: कंगारू, kangaroo
+SAY l3-fact1
+  en: A giraffe has a very long neck. It eats leaves from tall trees.
+  te: జిరాఫీకి చాలా పొడవైన మెడ ఉంటుంది. అది ఎత్తైన చెట్ల ఆకులు తింటుంది.
+  hi: जिराफ़ की गर्दन बहुत लंबी होती है। वह ऊँचे पेड़ों की पत्तियाँ खाता है।
+SAY l3-fact2
+  en: A zebra has black and white stripes. No two are the same.
+  te: జీబ్రాకు నలుపు, తెలుపు చారలు ఉంటాయి. రెండు జీబ్రాల చారలు ఒకేలా ఉండవు.
+  hi: ज़ेबरा पर काली-सफ़ेद धारियाँ होती हैं। दो ज़ेबरा की धारियाँ एक जैसी नहीं होतीं।
+ASK l3-lr [listen-repeat]
+  en: Say it slowly: giraffe!
+  te: మెల్లగా చెప్పు: జిరాఫీ!
+  hi: धीरे-धीरे बोलो: जिराफ़!
+  answer: giraffe
+ASK l3-which [which-one]
+  en: Which one has a horn on its nose? Show me.
+  te: ముక్కు మీద కొమ్ము ఉన్నది ఏది? చూపించు.
+  hi: किसकी नाक पर सींग है? दिखाओ।
+  answer: rhino
+  options: rhino, giraffe, kangaroo
+ASK l3-odd [odd-one-out]
+  image: animals-wild-odd-3
+  en: One of these is not like the others. Which one?
+  te: ఇందులో ఒకటి మిగతావాటిలా కాదు. ఏది?
+  hi: इनमें एक बाकियों जैसा नहीं है। कौन सा?
+  answer: cow
+  options: giraffe, zebra, rhino, cow
+ASK l3-tos [true-or-silly]
+  en: A kangaroo carries its baby in a pocket on its tummy. True, or silly?
+  te: కంగారూ తన పిల్లను పొట్ట మీది సంచిలో మోస్తుంది. నిజమా, సిల్లీనా?
+  hi: कंगारू अपने बच्चे को पेट की थैली में रखता है। सच है या सिल्ली बात?
+  answer: yes
+
+== LESSON 04: Snake, crocodile, frog, tortoise ==
+SAY l4-intro
+  en: Last four: snake, crocodile, frog, tortoise. Each has its own home.
+  te: చివరి నలుగురు: పాము, మొసలి, కప్ప, తాబేలు. ఎవరి ఇల్లు వాళ్ళకి ఉంది.
+  hi: आख़िरी चार: साँप, मगरमच्छ, मेंढक, कछुआ। सबका अपना घर है।
+ITEM snake
+  image: snake
+  en: This is a snake. Say it with me: snake!
+  te: ఇది పాము. నాతో కలిసి చెప్పు: పాము!
+  hi: यह साँप है। मेरे साथ बोलो: साँप!
+  accept-en: snake, snakes
+  accept-te: పాము, పాములు, స్నేక్, paamu, snake
+  accept-hi: साँप, सांप, स्नेक, saanp, snake
+ITEM crocodile
+  image: crocodile
+  en: This is a crocodile. Say it with me: crocodile!
+  te: ఇది మొసలి. నాతో కలిసి చెప్పు: మొసలి!
+  hi: यह मगरमच्छ है। मेरे साथ बोलो: मगरमच्छ!
+  accept-en: crocodile, crocodiles, croc
+  accept-te: మొసలి, మొసళ్ళు, క్రొకడైల్, mosali, crocodile
+  accept-hi: मगरमच्छ, मगर, क्रोकोडाइल, magarmach, crocodile
+ITEM frog
+  image: frog
+  en: This is a frog. Say it with me: frog!
+  te: ఇది కప్ప. నాతో కలిసి చెప్పు: కప్ప!
+  hi: यह मेंढक है। मेरे साथ बोलो: मेंढक!
+  accept-en: frog, frogs
+  accept-te: కప్ప, కప్పలు, ఫ్రాగ్, kappa, frog
+  accept-hi: मेंढक, फ्रॉग, mendhak, frog
+ITEM tortoise
+  image: tortoise
+  en: This is a tortoise. Say it with me: tortoise!
+  te: ఇది తాబేలు. నాతో కలిసి చెప్పు: తాబేలు!
+  hi: यह कछुआ है। मेरे साथ बोलो: कछुआ!
+  accept-en: tortoise, turtle
+  accept-te: తాబేలు, తాబేళ్ళు, టార్టాయిజ్, tabelu, tortoise
+  accept-hi: कछुआ, कछुवा, टर्टल, kachua, tortoise
+SAY l4-fact1
+  en: A tortoise walks slowly. It carries its home on its back.
+  te: తాబేలు మెల్లగా నడుస్తుంది. తన ఇంటిని వీపు మీద మోస్తుంది.
+  hi: कछुआ धीरे चलता है। वह अपना घर पीठ पर ले जाता है।
+SAY l4-fact2
+  en: A snake has no legs. It slides on the ground.
+  te: పాముకు కాళ్ళు ఉండవు. అది నేల మీద జారుతూ వెళ్తుంది.
+  hi: साँप के पैर नहीं होते। वह ज़मीन पर सरकता है।
+ASK l4-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: crocodile
+ASK l4-which [which-one]
+  en: Who goes ribbit by the pond? Show me.
+  te: చెరువు దగ్గర బెక బెక అనేది ఏది? చూపించు.
+  hi: तालाब के पास टर्र-टर्र कौन करता है? दिखाओ।
+  answer: frog
+  options: frog, snake, tortoise
+ASK l4-find [show-and-find]
+  en: Look for a picture or toy of a wild animal. Tell me its name.
+  te: ఒక అడవి జంతువు బొమ్మ కోసం వెతుకు. దాని పేరు చెప్పు.
+  hi: जंगली जानवर की तस्वीर या खिलौना ढूँढो। उसका नाम बताओ।
+  ideas: any wild animal name in English, Telugu or Hindi
+ASK l4-tos [true-or-silly]
+  en: Race day. A tortoise runs faster than a deer. True, or silly?
+  te: పందెం రోజు. తాబేలు జింక కంటే వేగంగా పరిగెడుతుంది. నిజమా, సిల్లీనా?
+  hi: दौड़ का दिन। कछुआ हिरण से तेज़ दौड़ता है। सच है या सिल्ली बात?
+  answer: silly
+
+== REVIEW: Let's play with all our words ==
+SAY review-intro
+  en: The whole jungle has come to play. Ready?
+  te: అడవి అంతా ఆడటానికి వచ్చింది. సిద్ధమా?
+  hi: पूरा जंगल खेलने आया है। तैयार हो?
+ASK r-which [which-one]
+  en: Which one is the bear? Point to it.
+  te: ఎలుగుబంటి ఏదో చూపించు.
+  hi: भालू कौन सा है? दिखाओ।
+  answer: bear
+  options: bear, lion, snake
+ASK r-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: tortoise
+ASK r-sort [sort-it]
+  en: Is a tiger an animal or a bird?
+  te: పులి జంతువా, పక్షా?
+  hi: बाघ जानवर है या पक्षी?
+  answer: animal
+  options: animal, bird
+ASK r-odd [odd-one-out]
+  image: animals-wild-odd-review
+  en: Spot the odd one out. Which one?
+  te: వేరుగా ఉన్నదాన్ని పట్టుకో. ఏది?
+  hi: अलग वाले को पकड़ो। कौन सा है?
+  answer: cow
+  options: lion, bear, zebra, cow
+ASK r-tos [true-or-silly]
+  en: A giraffe has a very short neck. True, or silly?
+  te: జిరాఫీకి చాలా పొట్టి మెడ ఉంటుంది. నిజమా, సిల్లీనా?
+  hi: जिराफ़ की गर्दन बहुत छोटी होती है। सच है या सिल्ली बात?
+  answer: silly
+ASK r-find [show-and-find]
+  en: One last hunt. Find a wild animal picture or toy. Name it.
+  te: ఆఖరి వేట. అడవి జంతువు బొమ్మ వెతుకు. దాని పేరు చెప్పు.
+  hi: एक आख़िरी खोज। जंगली जानवर की तस्वीर या खिलौना ढूँढो। नाम बताओ।
+  ideas: any wild animal name in English, Telugu or Hindi
+ASK r-talk [talk-time]
+  en: Which wild animal would you like to meet? Tell me.
+  te: నువ్వు ఏ అడవి జంతువును కలవాలనుకుంటున్నావు? చెప్పు.
+  hi: किस जंगली जानवर से मिलना है? बताओ।
+  ideas: any wild animal; friend says one friendly fact about it or asks what it eats
+SAY review-outro
+  en: Which wild animal is your favourite? Next time, tell me why.
+  te: నీకు ఇష్టమైన అడవి జంతువు ఏది? ఈసారి ఎందుకో చెప్పు.
+  hi: तुम्हारा पसंदीदा जंगली जानवर कौन सा है? अगली बार बताना, क्यों।

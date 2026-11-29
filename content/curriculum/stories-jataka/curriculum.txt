@@ -1,0 +1,595 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: stories-jataka
+TITLE-EN: Jataka stories
+TITLE-TE: జాతక కథలు
+TITLE-HI: जातक कथाएँ
+AGES: 5-8
+AREA: stories
+MONTHS: may
+DAY: fri
+TRADITION: all
+REGION: all
+GOAL: The child listens to five Jataka stories about kind and brave animals, answers questions about them and talks about why the animals chose to help others.
+ACTIVITIES: story-listen story-ask story-why story-choice story-talk
+TEACHER NOTES:
+  - One story each Friday in May, in this order. Each story is told page by page (story-listen), then the questions.
+  - The story-choice question comes at the choice point inside the story; any answer is fine, then the next page shows what really happened.
+  - All stories are gentle versions: no animal is killed or eaten. Each CONTEXT says what was changed from the traditional telling.
+  - Ages 5-6: pages and the two story-ask questions. Ages 7-8: add story-why and let the child ask questions (story-talk).
+
+== LESSON 00: Story time ==
+SAY intro
+  en: Come, sit close. Vennela has a very old story for you, a Jataka tale. The animals in these stories are kind, brave and wise.
+  te: రా, దగ్గరగా కూర్చో. వెన్నెల దగ్గర నీ కోసం ఒక చాలా పాత కథ ఉంది, జాతక కథ. ఈ కథల్లో జంతువులు మంచి మనసుతో, ధైర్యంగా, తెలివిగా ఉంటాయి.
+  hi: आओ, पास बैठो। वेन्नेला के पास तुम्हारे लिए एक बहुत पुरानी कहानी है, जातक कथा। इन कहानियों के जानवर दयालु, बहादुर और समझदार होते हैं।
+KIND cheer
+  en: You thought about how the animal felt. That is how Jataka heroes think.
+  te: ఆ జంతువు మనసులో ఏముందో ఆలోచించావు. జాతక కథల హీరోలు అలాగే ఆలోచిస్తారు.
+  hi: तुमने सोचा कि उस जानवर को कैसा लगा होगा। जातक कथा के हीरो ऐसे ही सोचते हैं।
+KIND retry
+  en: Think back to the story. Look at the picture again. What do you see?
+  te: కథని గుర్తు చేసుకో. బొమ్మని మళ్ళీ చూడు. ఏం కనిపిస్తోంది?
+  hi: कहानी याद करो। तस्वीर फिर देखो। तुम्हें क्या दिखता है?
+
+== STORY: monkey-king-bridge ==
+TITLE-EN: The Monkey King's Bridge
+TITLE-TE: కోతుల రాజు వంతెన
+TITLE-HI: बंदरों के राजा का पुल
+AGES: 5-8
+VALUE: a good leader takes care of everyone; courage and caring for others
+SOURCE: Jataka 407 (Mahakapi Jataka, The Great Monkey King)
+PAGE 01
+  image: monkey-king-bridge-p01
+  en: Long ago, a huge mango tree grew by the river Ganga. When the wind blew, its leaves went swish, swish. A wise monkey king lived in it with his big monkey family.
+  te: చాలా కాలం క్రితం, గంగా నది ఒడ్డున ఒక పెద్ద మామిడి చెట్టు ఉండేది. గాలి వీస్తే దాని ఆకులు సర్సర్ మని ఊగేవి. ఆ చెట్టు మీద ఒక తెలివైన కోతుల రాజు, తన పెద్ద కోతుల కుటుంబంతో ఉండేవాడు.
+  hi: बहुत समय पहले, गंगा नदी के किनारे आम का एक बहुत बड़ा पेड़ था। हवा चलती तो उसके पत्ते सरसर करते। उस पर एक समझदार बंदरों का राजा अपने बड़े बंदर परिवार के साथ रहता था।
+PAGE 02
+  image: monkey-king-bridge-p02
+  en: The monkey king said, "Never let a mango fall into the river, or people will come for our tree." But one ripe mango hid behind the leaves, and one day, plop! It fell into the water.
+  te: కోతుల రాజు చెప్పాడు: "ఒక్క మామిడి పండు కూడా నదిలో పడనివ్వద్దు. పడితే మనుషులు మన చెట్టు కోసం వస్తారు." కానీ ఒక పండు ఆకుల వెనక దాక్కుంది. ఒక రోజు, డుబుక్! అది నీళ్ళలో పడిపోయింది.
+  hi: बंदरों के राजा ने कहा, "एक भी आम नदी में मत गिरने देना, वरना लोग हमारे पेड़ के लिए आ जाएँगे।" पर एक पका आम पत्तों के पीछे छिपा रह गया, और एक दिन, छपाक! वह पानी में गिर गया।
+PAGE 03
+  image: monkey-king-bridge-p03
+  en: The mango floated far away to the city of Varanasi. The human king tasted it. "So sweet! I want that tree!" He went up the river with his men.
+  te: ఆ మామిడి పండు తేలుతూ తేలుతూ దూరంగా వారణాసి నగరానికి చేరింది. అక్కడి రాజు దాన్ని రుచి చూశాడు. "ఎంత తియ్యగా ఉంది! ఆ చెట్టు నాకు కావాలి!" అని తన మనుషులతో నది వెంబడి బయల్దేరాడు.
+  hi: वह आम तैरते-तैरते दूर वाराणसी शहर पहुँच गया। वहाँ के राजा ने उसे चखा। "कितना मीठा! मुझे वह पेड़ चाहिए!" और वह अपने आदमियों के साथ नदी के रास्ते चल पड़ा।
+PAGE 04
+  image: monkey-king-bridge-p04
+  en: At night the king's men came with torches and drums to chase the monkeys away. The monkeys shivered. "Where can we go? The river is so wide!"
+  te: రాత్రి రాజుగారి మనుషులు కాగడాలు, డప్పులతో కోతులను తరిమేయడానికి వచ్చారు. కోతులు వణికిపోయాయి. "మనం ఎక్కడికి వెళ్ళాలి? నది చాలా వెడల్పుగా ఉంది!"
+  hi: रात को राजा के आदमी मशालें और ढोल लेकर बंदरों को भगाने आए। बंदर काँपने लगे। "हम कहाँ जाएँ? नदी तो बहुत चौड़ी है!"
+ASK mk-choice [story-choice]
+  en: The monkeys are frightened. What should the monkey king do now: jump away alone, or find a way to save everyone?
+  te: కోతులన్నీ భయపడుతున్నాయి. ఇప్పుడు కోతుల రాజు ఏం చేయాలి? ఒక్కడే దూకి వెళ్ళిపోవాలా, లేక అందరినీ కాపాడే దారి వెతకాలా?
+  hi: सारे बंदर डरे हुए हैं। अब बंदरों का राजा क्या करे? अकेले कूदकर चला जाए, या सबको बचाने का रास्ता ढूँढे?
+  options: go alone, save everyone
+PAGE 05
+  image: monkey-king-bridge-p05
+  en: The monkey king made a mighty leap across the river and tied a long creeper to a tree there. He leapt back, but the creeper was too short to reach!
+  te: కోతుల రాజు ఒక పెద్ద దూకుతో నది అవతలికి వెళ్ళి, అక్కడ ఒక చెట్టుకి పొడవాటి తీగ కట్టాడు. మళ్ళీ ఇవతలికి దూకాడు. కానీ ఆ తీగ సరిపోలేదు, కొంచెం చిన్నదైపోయింది!
+  hi: बंदरों के राजा ने एक लंबी छलाँग लगाई, नदी के उस पार गया और वहाँ एक पेड़ से लंबी बेल बाँध दी। वह वापस कूदा, पर बेल थोड़ी छोटी पड़ गई!
+PAGE 06
+  image: monkey-king-bridge-p06
+  en: So he held the creeper with his feet and the mango branch with his hands. He stretched his own body across the gap. He became the bridge!
+  te: అప్పుడు అతను కాళ్ళతో తీగని, చేతులతో మామిడి కొమ్మని గట్టిగా పట్టుకున్నాడు. తన ఒంటినే సాగదీసి మధ్యలో ఖాళీని కలిపాడు. తానే వంతెన అయిపోయాడు!
+  hi: तब उसने पैरों से बेल पकड़ी और हाथों से आम की डाल। अपने शरीर को तानकर बीच की खाली जगह जोड़ दी। वह खुद पुल बन गया!
+PAGE 07
+  image: monkey-king-bridge-p07
+  en: "Walk across my back, quickly and gently!" Pit-pat, pit-pat, one by one, every monkey crossed the river, big ones, small ones and baby monkeys holding on to their mothers.
+  te: "నా వీపు మీదుగా త్వరగా, జాగ్రత్తగా దాటండి!" టప్ టప్, ఒక్కొక్కటిగా కోతులన్నీ నది దాటాయి. పెద్ద కోతులు, చిన్న కోతులు, అమ్మని పట్టుకున్న బుజ్జి కోతి పిల్లలు కూడా.
+  hi: "मेरी पीठ पर से जल्दी पर संभलकर पार करो!" पट-पट, एक-एक करके सारे बंदर नदी पार कर गए, बड़े बंदर, छोटे बंदर, और माँ से चिपके नन्हे बच्चे भी।
+PAGE 08
+  image: monkey-king-bridge-p08
+  en: Now the monkey king was so tired. His arms ached and he could not hold on any more. The human king had seen everything. "Catch him gently!" His men held out a soft cloth and brought him safely down.
+  te: ఇప్పుడు కోతుల రాజు బాగా అలసిపోయాడు. చేతులు నొప్పి పెట్టాయి, ఇక పట్టుకోలేకపోయాడు. రాజు అంతా చూశాడు. "అతన్ని మెల్లగా పట్టుకోండి!" రాజుగారి మనుషులు మెత్తటి బట్ట పట్టి, అతన్ని భద్రంగా కిందకి దింపారు.
+  hi: अब बंदरों का राजा बहुत थक गया था। उसकी बाँहें दुख रही थीं, वह और नहीं पकड़ पा रहा था। राजा ने सब कुछ देखा था। "इसे धीरे से पकड़ो!" राजा के आदमियों ने एक नरम कपड़ा फैलाया और उसे सँभालकर नीचे उतार लिया।
+PAGE 09
+  image: monkey-king-bridge-p09
+  en: The king gave him water and soft fruit until he was strong again. "Why did you do this?" "A king must take care of everyone who needs him." The king learned this, and let the monkeys live in peace.
+  te: అతనికి మళ్ళీ బలం వచ్చే వరకు రాజు నీళ్ళు, మెత్తటి పండ్లు ఇచ్చి చూసుకున్నాడు. "ఇదంతా ఎందుకు చేశావు?" "రాజు అంటే తన మీద ఆధారపడిన అందరినీ కాపాడాలి." రాజు ఆ మాట నేర్చుకున్నాడు. కోతులను ప్రశాంతంగా బతకనిచ్చాడు.
+  hi: जब तक वह फिर से ताकतवर नहीं हो गया, राजा ने उसे पानी और नरम फल दिए। "तुमने ऐसा क्यों किया?" "राजा का काम है, जिसे उसकी ज़रूरत हो, उसका ध्यान रखना।" राजा ने यह बात सीख ली और बंदरों को चैन से रहने दिया।
+ASK mk-fruit [story-ask]
+  en: What fell into the river and floated to the city?
+  te: నదిలో పడి తేలుతూ నగరానికి వెళ్ళింది ఏంటి?
+  hi: नदी में गिरकर तैरते हुए शहर तक क्या पहुँचा?
+  answer: mango
+  accept-en: mango, a mango, mango fruit, ripe mango
+  accept-te: మామిడి, మామిడి పండు, మామిడిపండు, mamidi, mango
+  accept-hi: आम, आम का फल, aam, mango
+ASK mk-bridge [story-ask]
+  en: What did the monkey king make with his own body?
+  te: కోతుల రాజు తన ఒంటితో ఏం చేశాడు?
+  hi: बंदरों के राजा ने अपने शरीर से क्या बनाया?
+  answer: bridge
+  accept-en: bridge, a bridge, a monkey bridge
+  accept-te: వంతెన, వారధి, బ్రిడ్జి, vantena, bridge
+  accept-hi: पुल, ब्रिज, pul, bridge
+ASK mk-why [story-why]
+  en: The monkey king could have jumped away alone. Why do you think he stayed and became a bridge?
+  te: కోతుల రాజు ఒక్కడే దూకి వెళ్ళిపోవచ్చు కదా. మరి అతను ఎందుకు ఆగి వంతెన అయ్యాడని నీకు అనిపిస్తోంది?
+  hi: बंदरों का राजा अकेले कूदकर जा सकता था। तुम्हें क्या लगता है, वह रुककर पुल क्यों बना?
+  ideas: he loved his monkey family; a king takes care of everyone; he did not want anyone left behind; the babies could not jump so far; he was brave; helping others made him happy
+CHILD-ASKS mk-ca-hurt
+  q-en: Did the monkey king get hurt?
+  q-te: కోతుల రాజుకి దెబ్బ తగిలిందా?
+  q-hi: क्या बंदरों के राजा को चोट लगी?
+  a-en: His arms were very tired and sore from holding on so long. But the king's men caught him gently and looked after him, and soon he was strong and jumping again.
+  a-te: అంతసేపు పట్టుకుని ఉండటం వల్ల అతని చేతులు బాగా అలసిపోయి నొప్పి పెట్టాయి. కానీ రాజుగారి మనుషులు అతన్ని మెల్లగా పట్టుకుని బాగా చూసుకున్నారు. కొన్ని రోజుల్లోనే మళ్ళీ బలంగా దూకడం మొదలుపెట్టాడు.
+  a-hi: इतनी देर पकड़े रहने से उसकी बाँहें बहुत थक गईं और दुखने लगीं। पर राजा के आदमियों ने उसे धीरे से पकड़ा और उसका ख्याल रखा, और जल्दी ही वह फिर से ताकतवर होकर कूदने लगा।
+CHILD-ASKS mk-ca-swim
+  q-en: Why didn't the monkeys swim across?
+  q-te: కోతులు ఈదుకుంటూ ఎందుకు దాటలేదు?
+  q-hi: बंदर तैरकर पार क्यों नहीं गए?
+  a-en: The Ganga is a very big, wide river and the water moves fast. Monkeys are great climbers, but swimming so far is very hard for them, especially for the babies.
+  a-te: గంగా నది చాలా పెద్దది, వెడల్పైనది, నీళ్ళు వేగంగా పారుతాయి. కోతులు చెట్లు బాగా ఎక్కుతాయి కానీ అంత దూరం ఈదడం వాటికి చాలా కష్టం, బుజ్జి పిల్లలకి ఇంకా కష్టం.
+  a-hi: गंगा बहुत बड़ी और चौड़ी नदी है, और पानी तेज़ बहता है। बंदर पेड़ पर चढ़ने में उस्ताद हैं, पर इतनी दूर तैरना उनके लिए बहुत मुश्किल है, खासकर छोटे बच्चों के लिए।
+CHILD-ASKS mk-ca-king
+  q-en: Was the human king bad?
+  q-te: ఆ రాజు చెడ్డవాడా?
+  q-hi: क्या वह राजा बुरा था?
+  a-en: He wanted all the sweet mangoes for himself, and that was not kind. But when he saw the monkey king's big heart, he changed. He learned to care for others too.
+  a-te: తియ్యటి మామిడి పండ్లన్నీ తనకే కావాలనుకున్నాడు, అది మంచి పని కాదు. కానీ కోతుల రాజు మంచి మనసు చూసి అతను మారిపోయాడు. ఇతరులను చూసుకోవడం నేర్చుకున్నాడు.
+  a-hi: वह सारे मीठे आम खुद लेना चाहता था, यह अच्छी बात नहीं थी। पर बंदरों के राजा का बड़ा दिल देखकर वह बदल गया। उसने भी दूसरों का ध्यान रखना सीख लिया।
+CHILD-ASKS mk-ca-creeper
+  q-en: What is a creeper?
+  q-te: తీగ అంటే ఏంటి?
+  q-hi: बेल क्या होती है?
+  a-en: A creeper is a long, thin plant that climbs up trees, like a green rope. Have you seen a money plant or a bean plant climbing a wall? That is a creeper!
+  a-te: తీగ అంటే చెట్ల మీదకు ఎక్కే పొడవాటి, సన్నటి మొక్క, ఆకుపచ్చ తాడు లాగా. గోడ మీదకు పాకే మనీ ప్లాంట్ లేదా చిక్కుడు తీగ చూశావా? అదే తీగ!
+  a-hi: बेल एक लंबा, पतला पौधा होता है जो पेड़ों पर चढ़ता है, हरी रस्सी जैसा। दीवार पर चढ़ता मनी प्लांट या सेम की बेल देखी है? वही बेल है!
+CHILD-ASKS mk-ca-me
+  q-en: Can I be a bridge for my friends too?
+  q-te: నేను కూడా నా స్నేహితులకి వంతెన అవ్వచ్చా?
+  q-hi: क्या मैं भी अपने दोस्तों के लिए पुल बनूँ?
+  a-en: Not with your body, that is only for story monkeys! But you can be a helping bridge in other ways: hold a friend's hand when they are scared, or help them carry something heavy.
+  a-te: ఒంటితో కాదు, అది కథలో కోతులకే! కానీ వేరే విధాలుగా నువ్వు సాయం చేసే వంతెన అవ్వచ్చు. స్నేహితుడు భయపడితే చెయ్యి పట్టుకో, బరువు మొయ్యడంలో సాయం చెయ్యి.
+  a-hi: शरीर से नहीं, वह तो बस कहानी के बंदरों के लिए है! पर दूसरे तरीकों से मदद का पुल बनना बहुत आसान है: डरे हुए दोस्त का हाथ पकड़ो, या भारी चीज़ उठाने में उसकी मदद करो।
+CONTEXT: A wise monkey king (the Bodhisatta in the Jataka) lives with his troop in a great mango tree on the bank of the Ganga. He warns that no mango must fall into the river, but one hidden fruit does; it floats to Varanasi, the king (Brahmadatta) tastes it and comes up the river with his men to take the tree. At night the men surround the tree and the monkeys are trapped. The monkey king leaps across the river, ties a creeper (bamboo in some tellings) to a tree on the far bank, leaps back, finds it too short and holds on with his hands so his body completes the bridge; the whole troop crosses on his back. The human king sees this, has him brought down gently and cares for him; the monkey king tells him a ruler must care for all who depend on him, and the king lets the monkeys live in peace. Characters: the monkey king (wise, brave, selfless), the monkey troop, the human king of Varanasi (greedy at first, then learns), the king's men. Value: a good leader takes care of everyone; courage; caring for others before yourself. Words to use: brave, bridge, take care, family, together, gentle. Avoid: archers, arrows or soldiers aiming weapons; any monkey stepping on him hard; the monkey king dying; do not encourage children to make bridges with their bodies or climb over water. changed: in the Jataka the king's archers surround the tree to shoot the monkeys, a jealous monkey (Devadatta) jumps hard on the monkey king's back and breaks it, and the monkey king dies after teaching the king. Here the men only come with torches and drums to chase the monkeys, there is no jealous monkey, the monkey king is only very tired with sore arms, and the king's men catch him in a cloth and care for him until he recovers.
+
+== STORY: hare-in-the-moon ==
+TITLE-EN: The Hare in the Moon
+TITLE-TE: చందమామలో కుందేలు
+TITLE-HI: चाँद में खरगोश
+AGES: 5-8
+VALUE: generosity; giving what you can from the heart
+SOURCE: Jataka 316 (Sasa Jataka, The Hare)
+PAGE 01
+  image: hare-in-the-moon-p01
+  en: At the edge of a forest lived four good friends: a little hare, a monkey, a jackal and an otter. Every day they played together until the sun went down.
+  te: ఒక అడవి అంచున నలుగురు మంచి స్నేహితులు ఉండేవారు: ఒక చిన్న కుందేలు, ఒక కోతి, ఒక నక్క, ఒక నీటికుక్క. రోజూ సూర్యుడు అస్తమించే వరకు కలిసి ఆడుకునేవారు.
+  hi: एक जंगल के किनारे चार अच्छे दोस्त रहते थे: एक छोटा खरगोश, एक बंदर, एक सियार और एक ऊदबिलाव। वे रोज़ सूरज डूबने तक साथ में खेलते थे।
+PAGE 02
+  image: hare-in-the-moon-p02
+  en: The wise little hare said, "Tomorrow is a special day. If anyone hungry comes to us, let us each give them food."
+  te: తెలివైన చిన్న కుందేలు అంది: "రేపు ఒక ప్రత్యేకమైన రోజు. ఆకలితో ఎవరైనా మన దగ్గరకు వస్తే, మనలో ప్రతి ఒక్కరం వాళ్ళకి ఏదైనా తినడానికి ఇద్దాం."
+  hi: समझदार छोटे खरगोश ने कहा, "कल एक खास दिन है। अगर कोई भूखा हमारे पास आए, तो हम सब उसे कुछ खाने को देंगे।"
+PAGE 03
+  image: hare-in-the-moon-p03
+  en: Next day, an old man came slowly, tap, tap, tap, with his stick. "I am so hungry," he said softly.
+  te: మర్నాడు ఒక ముసలి తాత కర్ర పట్టుకుని టక్ టక్ మంటూ నెమ్మదిగా వచ్చాడు. "నాకు చాలా ఆకలిగా ఉంది," అని మెల్లగా అన్నాడు.
+  hi: अगले दिन एक बूढ़े बाबा लाठी टेकते, ठक-ठक करते धीरे-धीरे आए। "मुझे बहुत भूख लगी है," उन्होंने धीरे से कहा।
+PAGE 04
+  image: hare-in-the-moon-p04
+  en: The otter brought lotus seeds from the river. The monkey brought ripe mangoes. The jackal brought a pot of curd.
+  te: నీటికుక్క నదిలోంచి తామర గింజలు తెచ్చింది. కోతి పండిన మామిడి పండ్లు తెచ్చింది. నక్క ఒక కుండ నిండా పెరుగు తెచ్చింది.
+  hi: ऊदबिलाव नदी से कमल के बीज लाया। बंदर पके आम लाया। सियार दही की एक हाँडी लाया।
+PAGE 05
+  image: hare-in-the-moon-p05
+  en: But the little hare ate only grass. "People cannot eat grass. What can I give him?" The hare thought and thought.
+  te: కానీ చిన్న కుందేలు గడ్డి మాత్రమే తింటుంది. "మనుషులు గడ్డి తినరు కదా. నేను తాతకి ఏమివ్వాలి?" అని కుందేలు ఆలోచిస్తూనే ఉంది.
+  hi: पर छोटा खरगोश तो बस घास खाता था। "इंसान घास तो नहीं खाते। मैं बाबा को क्या दूँ?" खरगोश सोचता ही रहा।
+ASK hm-choice [story-choice]
+  en: The hare has only grass. What should the hare do: say "Sorry, I have nothing", or find some way to give?
+  te: కుందేలు దగ్గర గడ్డి మాత్రమే ఉంది. ఇప్పుడు కుందేలు ఏం చేయాలి? "సారీ, నా దగ్గర ఏమీ లేదు" అనాలా, లేక ఏదో ఒక విధంగా ఇవ్వాలా?
+  hi: खरगोश के पास बस घास है। अब खरगोश क्या करे? "माफ़ करना, मेरे पास कुछ नहीं है" कहे, या किसी तरह कुछ दे?
+  options: say sorry, find a way to give
+PAGE 06
+  image: hare-in-the-moon-p06
+  en: The hare hopped up to the old man. "Grandfather, I have nothing else. I give you myself!"
+  te: కుందేలు గెంతుకుంటూ తాత దగ్గరకి వెళ్ళింది. "తాతా, నా దగ్గర ఇంకేమీ లేదు. నన్నే నీకు ఇచ్చేస్తాను!"
+  hi: खरगोश फुदककर बाबा के पास गया। "बाबा, मेरे पास और कुछ नहीं है। मैं खुद को ही आपको दे देता हूँ!"
+PAGE 07
+  image: hare-in-the-moon-p07
+  en: At once the old man lifted the hare gently in his hands. "Stop, little one! You are safe. I am Sakka, king of the gods. I came to see your kind hearts."
+  te: వెంటనే తాత కుందేలుని మెల్లగా చేతుల్లోకి ఎత్తుకున్నాడు. "ఆగు, చిన్నారి! నువ్వు భద్రంగా ఉన్నావు. నేను శక్రుడిని, దేవతల రాజుని. మీ మంచి మనసులు చూడడానికి వచ్చాను."
+  hi: तुरंत बाबा ने खरगोश को प्यार से हाथों में उठा लिया। "रुको, नन्हे! तुम सुरक्षित हो। मैं शक्र हूँ, देवताओं का राजा। मैं तुम सबका अच्छा दिल देखने आया था।"
+PAGE 08
+  image: hare-in-the-moon-p08
+  en: "Your heart is so big, little hare. Everyone should remember it." Sakka reached up and painted a picture of the hare on the bright moon.
+  te: "నీ మనసు చాలా పెద్దది, చిన్న కుందేలూ. అందరూ దీన్ని గుర్తుంచుకోవాలి." శక్రుడు పైకి చెయ్యి చాచి, మెరిసే చందమామ మీద కుందేలు బొమ్మ గీశాడు.
+  hi: "तुम्हारा दिल बहुत बड़ा है, नन्हे खरगोश। सबको यह याद रहना चाहिए।" शक्र ने ऊपर हाथ बढ़ाया और चमकते चाँद पर खरगोश की तस्वीर बना दी।
+PAGE 09
+  image: hare-in-the-moon-p09
+  en: The four friends sat together, happy. Next time you see the full moon, look closely. Can you see the hare?
+  te: నలుగురు స్నేహితులు సంతోషంగా కలిసి కూర్చున్నారు. ఈసారి నిండు చందమామని చూసినప్పుడు బాగా గమనించి చూడు. కుందేలు కనిపిస్తోందా?
+  hi: चारों दोस्त खुशी-खुशी साथ बैठ गए। अगली बार पूरा चाँद देखो, तो ध्यान से देखना। क्या तुम्हें खरगोश दिखता है?
+ASK hm-monkey [story-ask]
+  en: What did the monkey bring for the old man?
+  te: కోతి తాత కోసం ఏం తెచ్చింది?
+  hi: बंदर बाबा के लिए क्या लाया?
+  answer: mangoes
+  accept-en: mango, mangoes, ripe mangoes, mango fruit
+  accept-te: మామిడి, మామిడి పండ్లు, మామిడిపండ్లు, mamidi, mango
+  accept-hi: आम, पके आम, aam, mango
+ASK hm-moon [story-ask]
+  en: Where did Sakka paint the picture of the hare?
+  te: శక్రుడు కుందేలు బొమ్మని ఎక్కడ గీశాడు?
+  hi: शक्र ने खरगोश की तस्वीर कहाँ बनाई?
+  answer: moon
+  accept-en: moon, on the moon, the moon, full moon
+  accept-te: చందమామ, చంద్రుడు, చందమామ మీద, జాబిల్లి, chandamama, moon
+  accept-hi: चाँद, चाँद पर, चंदा, चंद्रमा, chand, moon
+ASK hm-why [story-why]
+  en: The hare had only grass, but it still wanted to give. Why do you think the hare's gift was the biggest of all?
+  te: కుందేలు దగ్గర గడ్డి మాత్రమే ఉంది, అయినా ఇవ్వాలనుకుంది. కుందేలు ఇచ్చిందే అన్నిటికంటే గొప్ప బహుమతి ఎందుకో చెప్పు?
+  hi: खरगोश के पास बस घास थी, फिर भी वह कुछ देना चाहता था। तुम्हें क्या लगता है, खरगोश का तोहफ़ा सबसे बड़ा क्यों था?
+  ideas: it gave everything it had; it gave from the heart; it did not keep anything for itself; the others gave some food but the hare was ready to give all; it cared about the hungry old man more than itself
+CHILD-ASKS hm-ca-real
+  q-en: Is there really a hare on the moon?
+  q-te: చందమామ మీద నిజంగా కుందేలు ఉందా?
+  q-hi: क्या चाँद पर सच में खरगोश है?
+  a-en: There are dark and light patches on the moon, made of rocks and big flat plains. In India, Japan and many places, people look at those patches and see the shape of a hare. That is why one name of the moon is Shashi, the one with the hare!
+  a-te: చందమామ మీద రాళ్ళు, పెద్ద చదునైన మైదానాల వల్ల నల్లటి, తెల్లటి మచ్చలు ఉంటాయి. మన దేశంలో, జపాన్‌లో, ఇంకా చాలా చోట్ల ఆ మచ్చల్లో కుందేలు ఆకారం చూస్తారు. అందుకే చంద్రుడికి శశాంకుడు అని పేరు, అంటే కుందేలు గుర్తు ఉన్నవాడు!
+  a-hi: चाँद पर चट्टानों और बड़े-बड़े सपाट मैदानों से काले और सफ़ेद धब्बे बनते हैं। भारत, जापान और कई जगह लोग उन धब्बों में खरगोश की शक्ल देखते हैं। इसीलिए चाँद का एक नाम शशि है, यानी खरगोश वाला!
+CHILD-ASKS hm-ca-safe
+  q-en: Was the hare hurt?
+  q-te: కుందేలుకి ఏమైనా అయ్యిందా?
+  q-hi: क्या खरगोश को कुछ हुआ?
+  a-en: Not at all! Sakka stopped it right away and held it safe and warm. He only wanted to see how kind the friends were.
+  a-te: అస్సలు ఏమీ కాలేదు! శక్రుడు వెంటనే ఆపేసి, దాన్ని భద్రంగా, వెచ్చగా పట్టుకున్నాడు. స్నేహితులు ఎంత మంచివాళ్ళో చూడాలనుకున్నాడు, అంతే.
+  a-hi: बिल्कुल नहीं! शक्र ने उसे तुरंत रोक लिया और सुरक्षित, गरमाहट से पकड़े रखा। वह बस देखना चाहते थे कि दोस्त कितने दयालु हैं।
+CHILD-ASKS hm-ca-otter
+  q-en: What is an otter?
+  q-te: నీటికుక్క అంటే ఏంటి?
+  q-hi: ऊदबिलाव क्या होता है?
+  a-en: An otter is a playful brown animal with a long body and soft fur. It lives near rivers and is a super swimmer. Otters even hold hands while they float!
+  a-te: నీటికుక్క అంటే పొడవాటి ఒళ్ళు, మెత్తటి బొచ్చు ఉన్న, ఆటలాడే గోధుమ రంగు జంతువు. అది నదుల దగ్గర ఉంటుంది, చాలా బాగా ఈదుతుంది. నీళ్ళలో తేలుతూ ఒకదాని చెయ్యి ఒకటి పట్టుకుంటాయి కూడా!
+  a-hi: ऊदबिलाव एक चंचल, भूरे रंग का जानवर है, लंबा शरीर और मुलायम फ़र वाला। वह नदियों के पास रहता है और बहुत अच्छा तैरता है। तैरते हुए ऊदबिलाव एक-दूसरे का हाथ भी पकड़ लेते हैं!
+CHILD-ASKS hm-ca-give
+  q-en: I don't have money. What can I give?
+  q-te: నా దగ్గర డబ్బులు లేవు. నేను ఏమివ్వగలను?
+  q-hi: मेरे पास पैसे नहीं हैं। मैं क्या दूँ?
+  a-en: Lots of things! A big smile, a hug for Amma, sharing your toy, helping Thatha find his glasses. Like the hare, the best gifts come from your heart.
+  a-te: చాలా ఉన్నాయి! ఒక పెద్ద నవ్వు, అమ్మకి ఒక హగ్, నీ బొమ్మని పంచుకోవడం, తాతకి కళ్ళజోడు వెతికి ఇవ్వడం. కుందేలు లాగే, మనసు నుండి ఇచ్చేదే గొప్ప బహుమతి.
+  a-hi: बहुत कुछ! एक बड़ी मुस्कान, मम्मी को एक झप्पी, अपना खिलौना बाँटना, दादाजी का चश्मा ढूँढ देना। खरगोश की तरह, सबसे अच्छा तोहफ़ा दिल से दिया जाता है।
+CHILD-ASKS hm-ca-sakka
+  q-en: Who is Sakka?
+  q-te: శక్రుడు ఎవరు?
+  q-hi: शक्र कौन हैं?
+  a-en: In the old stories, Sakka is the king of the gods who lives up in the sky. Many people also call him Indra. In this story he dressed up as an old man to see who had a kind heart.
+  a-te: పాత కథల్లో శక్రుడు ఆకాశంలో ఉండే దేవతల రాజు. చాలా మంది ఆయన్ని ఇంద్రుడు అని కూడా అంటారు. ఈ కథలో ఎవరికి మంచి మనసు ఉందో చూడడానికి ముసలి తాతలా వేషం వేసుకుని వచ్చాడు.
+  a-hi: पुरानी कहानियों में शक्र देवताओं के राजा हैं, जो ऊपर आसमान में रहते हैं। बहुत लोग उन्हें इंद्र भी कहते हैं। इस कहानी में वह बूढ़े बाबा बनकर आए थे, यह देखने कि किसका दिल अच्छा है।
+CONTEXT: In the Sasa Jataka the Bodhisatta is a wise hare living with three friends, a monkey, a jackal and an otter. On a holy (uposatha) day the hare urges them to give food to anyone who asks. Sakka, king of the gods (Indra), comes disguised as a hungry old man (a brahmin). The otter, jackal and monkey each bring food; the hare eats only grass and has nothing a man can eat, so it offers itself. Sakka reveals himself, praises the hare's generosity and paints its picture on the moon so that everyone will remember it; this is why people in India and East Asia see a hare (rabbit) on the moon, and why the moon is called Shashi / Shashanka. Characters: the hare (generous, wise), the monkey, the jackal, the otter, the old man who is Sakka. Value: generosity; giving from the heart; even the smallest one can give the biggest gift. Words to use: give, share, kind heart, hungry, moon, gift. Avoid: fire, jumping into fire, cooking or eating an animal, any talk of giving one's body; do not suggest the child should give themselves away or go with strangers. If a child asks about offering itself, say the hare meant "I will give everything I have" and Sakka stopped it at once. changed: in the Jataka the otter brings fish and the jackal brings stolen meat and curd, and the hare leaps into a fire Sakka has made (the fire is magically cool and does not burn it). Here the otter brings lotus seeds, the jackal brings curd, there is no fire at all, and Sakka lifts the hare gently the moment it offers itself, before any harm.
+
+== STORY: banyan-deer ==
+TITLE-EN: The Banyan Deer
+TITLE-TE: మర్రి జింక
+TITLE-HI: बरगद हिरण
+AGES: 5-8
+VALUE: kindness and courage for others; kindness can change hearts
+SOURCE: Jataka 12 (Nigrodhamiga Jataka, The Banyan Deer)
+PAGE 01
+  image: banyan-deer-p01
+  en: Long ago, near Varanasi, a herd of deer lived in a green forest. Their king was a beautiful golden deer called the Banyan Deer.
+  te: చాలా కాలం క్రితం, వారణాసి దగ్గర ఒక పచ్చని అడవిలో జింకల గుంపు ఉండేది. వాటి రాజు ఒక అందమైన బంగారు రంగు జింక. దాని పేరు మర్రి జింక.
+  hi: बहुत समय पहले, वाराणसी के पास एक हरे-भरे जंगल में हिरणों का एक झुंड रहता था। उनका राजा एक सुंदर सुनहरा हिरण था, जिसका नाम था बरगद हिरण।
+PAGE 02
+  image: banyan-deer-p02
+  en: The king of the land liked to go hunting. Every day his men chased the deer all over the forest. The deer were tired and frightened.
+  te: ఆ దేశపు రాజుకి వేట అంటే ఇష్టం. రోజూ అతని మనుషులు అడవంతా జింకల వెంటపడేవారు. జింకలు అలసిపోయి, భయపడిపోయేవి.
+  hi: उस देश के राजा को शिकार का शौक था। हर दिन उसके आदमी पूरे जंगल में हिरणों का पीछा करते। हिरण थक जाते और डर जाते।
+PAGE 03
+  image: banyan-deer-p03
+  en: The deer king made a deal with the king. "Please stop chasing us all. Each day, one deer will come to your palace." The king agreed. "And you, golden deer king, will always be safe."
+  te: జింకల రాజు ఆ రాజుతో ఒక ఒప్పందం చేసుకుంది. "దయచేసి మా అందరి వెంట పడకండి. రోజుకి ఒక జింక మీ రాజభవనానికి వస్తుంది." రాజు ఒప్పుకున్నాడు. "బంగారు జింకల రాజా, నువ్వు మాత్రం ఎప్పుడూ భద్రంగా ఉంటావు."
+  hi: हिरणों के राजा ने राजा से एक समझौता किया। "कृपया हम सबका पीछा मत कीजिए। हर दिन एक हिरण आपके महल में आ जाएगा।" राजा मान गया। "और सुनहरे हिरण राजा, तुम हमेशा सुरक्षित रहोगे।"
+PAGE 04
+  image: banyan-deer-p04
+  en: One day it was the turn of a mother deer. She had a tiny baby fawn. "Please, who will look after my little one?" she cried.
+  te: ఒక రోజు ఒక అమ్మ జింక వంతు వచ్చింది. దానికి ఒక బుజ్జి జింక పిల్ల ఉంది. "అయ్యో, నా చిన్నారిని ఎవరు చూసుకుంటారు?" అని ఏడ్చింది.
+  hi: एक दिन एक माँ हिरणी की बारी आई। उसका एक नन्हा-सा बच्चा था। "हाय, मेरे छोटे बच्चे का ध्यान कौन रखेगा?" वह रोने लगी।
+ASK bd-choice [story-choice]
+  en: The mother deer is crying for her baby. What should the deer king do: say "It is your turn", or help her somehow?
+  te: అమ్మ జింక తన పిల్ల కోసం ఏడుస్తోంది. ఇప్పుడు జింకల రాజు ఏం చేయాలి? "నీ వంతే కదా" అనాలా, లేక ఏదో విధంగా సాయం చేయాలా?
+  hi: माँ हिरणी अपने बच्चे के लिए रो रही है। अब हिरणों का राजा क्या करे? "तुम्हारी बारी है" कहे, या किसी तरह उसकी मदद करे?
+  options: your turn, help her
+PAGE 05
+  image: banyan-deer-p05
+  en: The deer king said softly, "Stay with your baby. I will go in your place."
+  te: జింకల రాజు మెల్లగా అంది: "నువ్వు నీ పిల్ల దగ్గరే ఉండు. నీ బదులు నేను వెళ్తాను."
+  hi: हिरणों के राजा ने प्यार से कहा, "तुम अपने बच्चे के पास रहो। तुम्हारी जगह मैं जाऊँगा।"
+PAGE 06
+  image: banyan-deer-p06
+  en: The golden deer walked to the palace all alone and stood there quietly. The king's men ran to the king. "Your Majesty, the deer king has come himself!"
+  te: బంగారు జింక ఒంటరిగా రాజభవనానికి నడిచి వెళ్ళి, నిశ్శబ్దంగా నిలబడింది. రాజుగారి మనుషులు పరిగెత్తుకుంటూ రాజు దగ్గరకి వెళ్ళారు. "మహారాజా, జింకల రాజే స్వయంగా వచ్చింది!"
+  hi: सुनहरा हिरण अकेले चलकर महल पहुँचा और चुपचाप खड़ा हो गया। राजा के आदमी दौड़कर राजा के पास गए। "महाराज, हिरणों का राजा खुद आया है!"
+PAGE 07
+  image: banyan-deer-p07
+  en: The king came out. "I promised you would always be safe. Why are you here?" The deer king told him about the mother and her tiny baby.
+  te: రాజు బయటికి వచ్చాడు. "నువ్వు ఎప్పుడూ భద్రంగా ఉంటావని మాట ఇచ్చాను కదా. ఎందుకు వచ్చావు?" జింకల రాజు అమ్మ జింక గురించి, దాని బుజ్జి పిల్ల గురించి చెప్పింది.
+  hi: राजा बाहर आया। "मैंने वादा किया था कि तुम हमेशा सुरक्षित रहोगे। तुम यहाँ क्यों आए?" हिरणों के राजा ने उसे माँ हिरणी और उसके नन्हे बच्चे के बारे में बताया।
+PAGE 08
+  image: banyan-deer-p08
+  en: The king's eyes filled with tears. "You are a deer, yet you are kinder than me. From today no deer will ever come to my palace. You are all free and safe."
+  te: రాజు కళ్ళలో నీళ్ళు తిరిగాయి. "నువ్వు ఒక జింకవి, అయినా నాకంటే మంచి మనసు నీది. ఈ రోజు నుండి ఏ జింకా నా భవనానికి రావక్కర్లేదు. మీరందరూ స్వేచ్ఛగా, భద్రంగా ఉండండి."
+  hi: राजा की आँखें भर आईं। "तुम एक हिरण हो, फिर भी मुझसे ज़्यादा दयालु हो। आज से कोई हिरण मेरे महल नहीं आएगा। तुम सब आज़ाद और सुरक्षित हो।"
+PAGE 09
+  image: banyan-deer-p09
+  en: "And the other animals too?" asked the deer king. "Yes! Every animal and bird in my land will be safe," said the king. And the forest filled with happy animals, and birds sang in every tree.
+  te: "మరి మిగతా జంతువులు కూడా?" అని జింకల రాజు అడిగింది. "అవును! నా దేశంలో ప్రతి జంతువూ, ప్రతి పక్షీ భద్రంగా ఉంటాయి," అన్నాడు రాజు. అడవంతా సంతోషంగా ఉన్న జంతువులతో నిండిపోయింది, ప్రతి చెట్టు మీద పక్షులు పాడాయి.
+  hi: "और बाकी जानवर भी?" हिरणों के राजा ने पूछा। "हाँ! मेरे देश का हर जानवर और हर पंछी सुरक्षित रहेगा," राजा ने कहा। और जंगल खुश जानवरों से भर गया, हर पेड़ पर पंछी गाने लगे।
+ASK bd-who [story-ask]
+  en: Who did the deer king go in place of?
+  te: జింకల రాజు ఎవరి బదులు వెళ్ళింది?
+  hi: हिरणों का राजा किसकी जगह गया?
+  answer: mother deer
+  accept-en: mother deer, the mother, mother, the mother deer, the mummy deer, mummy deer, the baby's mother
+  accept-te: అమ్మ జింక, తల్లి జింక, అమ్మ, తల్లి, amma jinka, talli jinka
+  accept-hi: माँ हिरणी, हिरणी, माँ, माँ हिरण, maa hirni, hirni
+ASK bd-colour [story-ask]
+  en: What colour was the deer king?
+  te: జింకల రాజు ఏ రంగులో ఉంది?
+  hi: हिरणों का राजा किस रंग का था?
+  answer: golden
+  accept-en: golden, gold, gold colour, yellow
+  accept-te: బంగారు, బంగారు రంగు, బంగారం, bangaru, golden, gold
+  accept-hi: सुनहरा, सोने जैसा, सोना, sunehra, sunahra, golden, gold
+ASK bd-why [story-why]
+  en: The deer king was safe, but he went in the mother's place. Why do you think he did that? And why did the human king change his mind?
+  te: జింకల రాజు భద్రంగా ఉండచ్చు, అయినా అమ్మ జింక బదులు వెళ్ళింది. ఎందుకు అలా చేసిందని నీకు అనిపిస్తోంది? ఆ మనిషి రాజు మనసు ఎందుకు మారింది?
+  hi: हिरणों का राजा तो सुरक्षित था, फिर भी माँ हिरणी की जगह गया। तुम्हें क्या लगता है, उसने ऐसा क्यों किया? और इंसान राजा का मन क्यों बदल गया?
+  ideas: the baby needed its mother; he cared about every deer in his herd; a good leader protects the weak; he was brave; the human king saw his kindness and felt ashamed; kindness made the king kind too
+CHILD-ASKS bd-ca-palace
+  q-en: What would happen to the deer at the palace?
+  q-te: రాజభవనానికి వెళ్ళిన జింకకి ఏమవుతుంది?
+  q-hi: महल जाने वाले हिरण का क्या होता?
+  a-en: It would have to stay with the king's men, far away from its forest and its family, and never come home. That made the deer very sad. But the deer king's kindness stopped all that for good.
+  a-te: అది రాజుగారి మనుషుల దగ్గరే ఉండిపోవాలి, తన అడవికి, తన కుటుంబానికి దూరంగా, మళ్ళీ ఇంటికి రాలేదు. అందుకే జింకలు చాలా బాధపడేవి. కానీ జింకల రాజు మంచితనంతో అదంతా శాశ్వతంగా ఆగిపోయింది.
+  a-hi: उसे राजा के आदमियों के पास ही रहना पड़ता, अपने जंगल और परिवार से दूर, और वह कभी घर नहीं लौटता। इसलिए हिरण बहुत दुखी थे। पर हिरणों के राजा की दया से यह सब हमेशा के लिए रुक गया।
+CHILD-ASKS bd-ca-baby
+  q-en: What happened to the baby deer?
+  q-te: జింక పిల్ల ఏమైంది?
+  q-hi: हिरण के बच्चे का क्या हुआ?
+  a-en: The baby stayed with its mother, drinking milk and playing in the forest. It grew up big and strong, and it always remembered the kind deer king.
+  a-te: జింక పిల్ల తన అమ్మ దగ్గరే ఉండి, పాలు తాగుతూ అడవిలో ఆడుకుంది. పెద్దగా, బలంగా పెరిగింది. మంచి జింకల రాజుని ఎప్పుడూ గుర్తుంచుకుంది.
+  a-hi: बच्चा अपनी माँ के पास ही रहा, दूध पीता और जंगल में खेलता रहा। वह बड़ा और ताकतवर हुआ, और उसे दयालु हिरण राजा हमेशा याद रहा।
+CHILD-ASKS bd-ca-scared
+  q-en: Was the deer king scared?
+  q-te: జింకల రాజుకి భయం వేసిందా?
+  q-hi: क्या हिरणों के राजा को डर लगा?
+  a-en: Maybe a little. Being brave does not mean you feel no fear. It means you do the kind thing even when you feel a little scared. That is what the deer king did.
+  a-te: కొంచెం వేసి ఉండచ్చు. ధైర్యం అంటే అస్సలు భయం లేకపోవడం కాదు. కొంచెం భయం వేసినా మంచి పని చేయడమే ధైర్యం. జింకల రాజు చేసింది అదే.
+  a-hi: शायद थोड़ा-सा। बहादुर होने का मतलब यह नहीं कि डर बिल्कुल न लगे। मतलब है, थोड़ा डर लगे तब भी अच्छा काम करना। हिरणों के राजा ने यही किया।
+CHILD-ASKS bd-ca-banyan
+  q-en: Why is he called the Banyan Deer?
+  q-te: దాన్ని మర్రి జింక అని ఎందుకు అంటారు?
+  q-hi: उसे बरगद हिरण क्यों कहते हैं?
+  a-en: In the old story, his herd lived near big banyan trees, the trees with long roots hanging down like ropes. So he was called the Banyan Deer, like a name from his home.
+  a-te: పాత కథలో అతని గుంపు పెద్ద మర్రి చెట్ల దగ్గర ఉండేది. మర్రి చెట్టుకి తాళ్ళలా వేలాడే పొడవాటి ఊడలు ఉంటాయి కదా. అందుకే ఇంటి పేరులాగా మర్రి జింక అని పిలిచారు.
+  a-hi: पुरानी कहानी में उसका झुंड बड़े बरगद के पेड़ों के पास रहता था, जिनकी लंबी जड़ें रस्सियों की तरह लटकती हैं। इसलिए उसे बरगद हिरण कहा गया, जैसे घर से मिला नाम।
+CHILD-ASKS bd-ca-animals
+  q-en: Do people still keep animals safe today?
+  q-te: ఇప్పుడు కూడా మనుషులు జంతువులను కాపాడతారా?
+  q-hi: क्या आज भी लोग जानवरों को सुरक्षित रखते हैं?
+  a-en: Yes! India has many forests and parks where animals are protected, so tigers, elephants and deer can live safely. And we can help too, by being gentle with animals and keeping their homes clean.
+  a-te: అవును! మన దేశంలో జంతువులను కాపాడే అడవులు, పార్కులు చాలా ఉన్నాయి. అక్కడ పులులు, ఏనుగులు, జింకలు భద్రంగా ఉంటాయి. మనం కూడా జంతువులతో మెల్లగా ఉండి, వాటి ఇళ్ళను శుభ్రంగా ఉంచి సాయం చేయచ్చు.
+  a-hi: हाँ! भारत में बहुत-से जंगल और पार्क हैं जहाँ जानवरों की रक्षा होती है, ताकि बाघ, हाथी और हिरण सुरक्षित रह सकें। और हम भी मदद कर सकते हैं, जानवरों से प्यार से पेश आकर और उनके घर साफ़ रखकर।
+CONTEXT: In the Nigrodhamiga Jataka the Bodhisatta is the golden Banyan Deer king, leading one herd; another herd is led by the Branch Deer. The king of Varanasi loves venison and hunts daily, so the deer are driven into the royal park; the king grants the two deer kings immunity. To stop the panic of the daily chase, the deer agree that each day one deer, chosen by turn, will go to the king's block. When the turn falls on a pregnant doe of the Branch herd and her own leader refuses to spare her, the Banyan king goes in her place. The king, told that the immune deer king has come, asks why; moved by his self-sacrifice he grants life to him, then to all deer, then to all four-footed animals, birds and fish. Characters: the Banyan Deer king (golden, brave, compassionate), the mother deer and her baby, the human king, the king's men. Value: kindness and courage for others; protecting the weak; kindness can change hearts. Words to use: kind, brave, safe, in your place, promise, free. Avoid: the words kill, cook, eat or meat; the chopping block; hunters aiming bows; any detail of what happens to the deer at the palace beyond "never comes home". changed: the Branch Deer herd and its unkind leader are left out; the daily rule is told only as "one deer goes to the palace" with no killing or eating shown; the doe already has a tiny fawn instead of being pregnant; the king's protection of all animals comes in one scene.
+
+== STORY: elephant-and-dog ==
+TITLE-EN: The Elephant and the Dog
+TITLE-TE: ఏనుగు, కుక్క
+TITLE-HI: हाथी और कुत्ता
+AGES: 5-8
+VALUE: friendship; noticing how others feel
+SOURCE: Jataka 27 (Abhinha Jataka, The Elephant and the Dog)
+PAGE 01
+  image: elephant-and-dog-p01
+  en: In a king's palace lived a big royal elephant. Every day his keeper, the mahout, brought him a big pile of rice and sweet sugarcane. Crunch, crunch.
+  te: ఒక రాజుగారి భవనంలో ఒక పెద్ద రాజ ఏనుగు ఉండేది. రోజూ దాని మావటివాడు దానికి బోలెడు అన్నం, తియ్యటి చెరకు తెచ్చి పెట్టేవాడు. కరకర, కరకర.
+  hi: एक राजा के महल में एक बड़ा शाही हाथी रहता था। उसका महावत हर दिन उसके लिए ढेर सारा चावल और मीठा गन्ना लाता था। कुरकुर, कुरकुर।
+PAGE 02
+  image: elephant-and-dog-p02
+  en: A thin, hungry little dog came by and ate the grains of rice that fell near the elephant's feet. The elephant did not mind at all.
+  te: ఒక సన్నటి, ఆకలితో ఉన్న చిన్న కుక్క అక్కడికి వచ్చి, ఏనుగు కాళ్ళ దగ్గర పడిన అన్నం మెతుకులు తినేది. ఏనుగు ఏమీ అనలేదు.
+  hi: एक दुबला-पतला, भूखा छोटा कुत्ता वहाँ आता और हाथी के पैरों के पास गिरे चावल के दाने खा लेता। हाथी को इससे कोई परेशानी नहीं थी।
+PAGE 03
+  image: elephant-and-dog-p03
+  en: Soon they became best friends. They ate together and slept close together. The little dog swung on the elephant's trunk. Wheee!
+  te: కొన్ని రోజులకే రెండూ ప్రాణ స్నేహితులు అయ్యాయి. కలిసి తినేవి, దగ్గర దగ్గరగా పడుకునేవి. చిన్న కుక్క ఏనుగు తొండం మీద ఉయ్యాల ఊగేది. ఊఊఊ!
+  hi: जल्दी ही दोनों पक्के दोस्त बन गए। साथ खाते, पास-पास सोते। छोटा कुत्ता हाथी की सूँड पर झूला झूलता। वाह, मज़ा!
+PAGE 04
+  image: elephant-and-dog-p04
+  en: One day a man from a far village gave the mahout some coins and took the little dog home with him.
+  te: ఒక రోజు దూరపు ఊరి నుండి ఒక మనిషి వచ్చి, మావటివాడికి కొన్ని నాణేలు ఇచ్చి, చిన్న కుక్కని తన ఇంటికి తీసుకెళ్ళిపోయాడు.
+  hi: एक दिन दूर के गाँव से एक आदमी आया, महावत को कुछ सिक्के दिए और छोटे कुत्ते को अपने घर ले गया।
+PAGE 05
+  image: elephant-and-dog-p05
+  en: The elephant was so sad. He would not eat. He would not drink. He would not even take his bath in the river.
+  te: ఏనుగు చాలా బాధపడింది. తినలేదు. నీళ్ళు తాగలేదు. నదిలో స్నానం కూడా చేయలేదు.
+  hi: हाथी बहुत उदास हो गया। उसने खाना नहीं खाया। पानी नहीं पिया। नदी में नहाया तक नहीं।
+ASK ed-choice [story-choice]
+  en: The elephant will not eat. What do you think will make him happy again: medicine, or his friend?
+  te: ఏనుగు ఏమీ తినడం లేదు. దాన్ని మళ్ళీ సంతోషపెట్టేది ఏంటని నీకు అనిపిస్తోంది: మందులా, లేక దాని స్నేహితుడా?
+  hi: हाथी कुछ नहीं खा रहा। तुम्हें क्या लगता है, उसे फिर से खुश क्या करेगा: दवाई, या उसका दोस्त?
+  options: medicine, his friend
+PAGE 06
+  image: elephant-and-dog-p06
+  en: The king sent his wise minister. The minister looked at the elephant carefully. "He is not sick. He is missing his friend."
+  te: రాజు తన తెలివైన మంత్రిని పంపించాడు. మంత్రి ఏనుగుని జాగ్రత్తగా చూశాడు. "దీనికి జబ్బేమీ లేదు. తన స్నేహితుడి కోసం బెంగ పెట్టుకుంది."
+  hi: राजा ने अपने समझदार मंत्री को भेजा। मंत्री ने हाथी को ध्यान से देखा। "यह बीमार नहीं है। इसे अपने दोस्त की याद आ रही है।"
+PAGE 07
+  image: elephant-and-dog-p07
+  en: The king said to everyone, "Whoever has the elephant's little dog, please let it come home!" The man in the far village heard this, and he let the dog go.
+  te: రాజు అందరికీ చెప్పించాడు: "ఏనుగు స్నేహితుడైన చిన్న కుక్క ఎవరి దగ్గర ఉన్నా, దాన్ని ఇంటికి పంపించండి!" దూరపు ఊళ్ళో ఉన్న ఆ మనిషి ఈ మాట విని కుక్కని వదిలేశాడు.
+  hi: राजा ने सबको कहलवाया, "जिसके पास भी हाथी का छोटा कुत्ता है, कृपया उसे घर आने दो!" दूर गाँव के उस आदमी ने यह सुना और कुत्ते को छोड़ दिया।
+PAGE 08
+  image: elephant-and-dog-p08
+  en: The little dog ran and ran, all the way back to the palace. The elephant lifted his friend up with his trunk and trumpeted with joy. Now he ate, and drank, and splashed in the river with his best friend!
+  te: చిన్న కుక్క పరిగెత్తి, పరిగెత్తి భవనానికి తిరిగి వచ్చేసింది. ఏనుగు తన స్నేహితుణ్ణి తొండంతో పైకి ఎత్తి, సంతోషంగా ఘీంకరించింది. ఇప్పుడు అది తిన్నది, తాగింది, తన ప్రాణ స్నేహితుడితో నదిలో నీళ్ళు చిమ్ముకుంటూ ఆడుకుంది!
+  hi: छोटा कुत्ता दौड़ता-दौड़ता वापस महल पहुँच गया। हाथी ने अपने दोस्त को सूँड से ऊपर उठा लिया और खुशी से चिंघाड़ा। अब उसने खाया, पानी पिया, और अपने पक्के दोस्त के साथ नदी में छप-छप खेला!
+ASK ed-swing [story-ask]
+  en: What did the little dog swing on?
+  te: చిన్న కుక్క దేని మీద ఉయ్యాల ఊగింది?
+  hi: छोटा कुत्ता किस पर झूला झूलता था?
+  answer: trunk
+  accept-en: trunk, the trunk, elephant's trunk, the elephant's trunk, nose
+  accept-te: తొండం, ఏనుగు తొండం, తొండము, tondam, trunk
+  accept-hi: सूँड, सूंड, हाथी की सूँड, soond, sund, trunk
+ASK ed-miss [story-ask]
+  en: The elephant was not sick. Who was he missing?
+  te: ఏనుగుకి జబ్బేమీ లేదు. అది ఎవరి కోసం బెంగ పెట్టుకుంది?
+  hi: हाथी बीमार नहीं था। उसे किसकी याद आ रही थी?
+  answer: dog
+  accept-en: dog, the dog, little dog, his friend, friend, the little dog, puppy
+  accept-te: కుక్క, చిన్న కుక్క, స్నేహితుడు, ఫ్రెండ్, kukka, dog
+  accept-hi: कुत्ता, छोटा कुत्ता, दोस्त, kutta, dog
+ASK ed-why [story-why]
+  en: The minister saw that the elephant was not sick, only sad. How did he know? How can you tell when a friend is sad?
+  te: ఏనుగుకి జబ్బు లేదని, బాధలో ఉందని మంత్రి ఎలా కనిపెట్టాడు? నీ స్నేహితుడు బాధగా ఉంటే నీకు ఎలా తెలుస్తుంది?
+  hi: मंत्री ने कैसे जाना कि हाथी बीमार नहीं, बस उदास है? जब कोई दोस्त उदास हो, तो तुम्हें कैसे पता चलता है?
+  ideas: he looked carefully; the elephant's body was healthy; the elephant stopped eating after the dog left; sad friends are quiet, do not want to play, do not eat, look down or cry; you can ask them how they feel; you can sit with them
+CHILD-ASKS ed-ca-man
+  q-en: Was the man who took the dog bad?
+  q-te: కుక్కని తీసుకెళ్ళిన మనిషి చెడ్డవాడా?
+  q-hi: क्या कुत्ते को ले जाने वाला आदमी बुरा था?
+  a-en: He just did not know the dog had a best friend. When he heard how sad the elephant was, he let the dog go home. That was kind of him.
+  a-te: ఆ కుక్కకి ఒక ప్రాణ స్నేహితుడు ఉన్నాడని అతనికి తెలియదు. ఏనుగు ఎంత బాధపడుతోందో విన్న వెంటనే కుక్కని ఇంటికి పంపించేశాడు. అది మంచి పనే.
+  a-hi: उसे बस यह नहीं पता था कि कुत्ते का एक पक्का दोस्त है। जब उसने सुना कि हाथी कितना उदास है, तो उसने कुत्ते को घर जाने दिया। यह उसकी अच्छाई थी।
+CHILD-ASKS ed-ca-big
+  q-en: How can a big elephant and a small dog be friends?
+  q-te: అంత పెద్ద ఏనుగు, ఇంత చిన్న కుక్క స్నేహితులు ఎలా అవుతాయి?
+  q-hi: इतना बड़ा हाथी और इतना छोटा कुत्ता दोस्त कैसे बन सकते हैं?
+  a-en: Friends can be big or small, look different or speak differently. What matters is that they are kind to each other and happy together. Your friends can be like that too!
+  a-te: స్నేహితులు పెద్దవాళ్ళైనా, చిన్నవాళ్ళైనా, వేరేలా కనిపించినా, వేరే భాష మాట్లాడినా పర్లేదు. ఒకరితో ఒకరు మంచిగా ఉండి, కలిసి సంతోషంగా ఉండడమే ముఖ్యం. నీ స్నేహితులు కూడా అలాగే ఉండచ్చు!
+  a-hi: दोस्त बड़े हों या छोटे, अलग दिखें या अलग भाषा बोलें, कोई बात नहीं। ज़रूरी यह है कि वे एक-दूसरे से प्यार से रहें और साथ में खुश रहें। तुम्हारे दोस्त भी ऐसे हो सकते हैं!
+CHILD-ASKS ed-ca-mahout
+  q-en: What is a mahout?
+  q-te: మావటివాడు అంటే ఎవరు?
+  q-hi: महावत कौन होता है?
+  a-en: A mahout is the person who looks after an elephant: feeds it, bathes it in the river and rides on its neck. A mahout and an elephant often stay together for many, many years.
+  a-te: ఏనుగుని చూసుకునే మనిషే మావటివాడు. దానికి తిండి పెడతాడు, నదిలో స్నానం చేయిస్తాడు, దాని మెడ మీద కూర్చుని వెళ్తాడు. మావటివాడు, ఏనుగు చాలా చాలా సంవత్సరాలు కలిసి ఉంటారు.
+  a-hi: महावत वह इंसान है जो हाथी की देखभाल करता है: उसे खाना खिलाता है, नदी में नहलाता है और उसकी गर्दन पर बैठकर चलाता है। महावत और हाथी अक्सर बहुत-बहुत साल साथ रहते हैं।
+CHILD-ASKS ed-ca-miss
+  q-en: I miss my friend sometimes. What do I do?
+  q-te: నాకు కూడా అప్పుడప్పుడు నా స్నేహితుడు గుర్తొస్తాడు. ఏం చేయాలి?
+  q-hi: मुझे भी कभी-कभी अपने दोस्त की याद आती है। क्या करूँ?
+  a-en: That feeling is okay; it means you love your friend. You can tell Amma or Nanna, draw a picture for your friend, or ask to call them. And soon you will play together again!
+  a-te: అలా అనిపించడం సహజమే. అంటే నీకు నీ స్నేహితుడంటే ఇష్టం. అమ్మకో నాన్నకో చెప్పు, స్నేహితుడి కోసం ఒక బొమ్మ గియ్యి, లేదా ఫోన్ చేయించమని అడుగు. త్వరలోనే మళ్ళీ కలిసి ఆడుకుంటారు!
+  a-hi: ऐसा लगना ठीक है, इसका मतलब है कि तुम्हें अपने दोस्त से प्यार है। मम्मी या पापा को बताओ, दोस्त के लिए एक तस्वीर बनाओ, या फ़ोन करवाने को कहो। और जल्दी ही फिर साथ खेलने का मौका मिलेगा!
+CONTEXT: In the Abhinha Jataka a starving dog comes to the royal elephant's stall to eat the fallen rice; the elephant lets it, and the two become inseparable: they eat together, sleep together and the dog swings on the elephant's trunk. A villager pays the mahout and takes the dog away. The elephant stops eating, drinking and bathing. The king sends his wise minister (the Bodhisatta), who finds the elephant healthy in body and realises he is grieving for his friend. The king proclaims that whoever has the dog must let it go; the man releases it and the dog runs straight back to the elephant, who is happy again. Characters: the royal elephant (gentle, loyal), the little dog (playful), the mahout, the man from the far village, the wise minister, the king. Value: friendship; noticing feelings; the wise minister looks carefully instead of guessing. Words to use: best friend, miss, sad, happy again, together, look carefully, trunk, mahout. Avoid: calling the man a thief or bad; any punishment; elephants being chained or beaten; the dog being hurt. changed: in the Jataka the dog is starving and the king threatens a penalty on whoever keeps it; here the king simply asks for the dog to be let go home and the man does so kindly. Otherwise close to the original.
+
+== STORY: golden-swan ==
+TITLE-EN: The Golden Swan
+TITLE-TE: బంగారు హంస
+TITLE-HI: सुनहरा हंस
+AGES: 5-8
+VALUE: be thankful for what you are given; greed makes us lose what we have
+SOURCE: Jataka 136 (Suvannahamsa Jataka, The Golden Swan)
+PAGE 01
+  image: golden-swan-p01
+  en: In a small village lived a poor mother and her two daughters. Their hut was old, and some days there was only a little rice to eat.
+  te: ఒక చిన్న ఊళ్ళో ఒక పేద అమ్మ, ఆమె ఇద్దరు కూతుళ్ళు ఉండేవారు. వాళ్ళ గుడిసె పాతది. కొన్ని రోజులు తినడానికి కొంచెం అన్నమే ఉండేది.
+  hi: एक छोटे गाँव में एक गरीब माँ और उसकी दो बेटियाँ रहती थीं। उनकी झोंपड़ी पुरानी थी, और कुछ दिन खाने को बस थोड़ा-सा चावल होता।
+PAGE 02
+  image: golden-swan-p02
+  en: Far away, on a quiet lake, lived a swan with shining golden feathers. The kind swan saw the poor family and wanted to help them.
+  te: దూరంగా, ఒక ప్రశాంతమైన చెరువులో మెరిసే బంగారు ఈకలున్న ఒక హంస ఉండేది. మంచి మనసున్న ఆ హంస ఆ పేద కుటుంబాన్ని చూసి సాయం చేయాలనుకుంది.
+  hi: दूर, एक शांत झील में चमकते सुनहरे पंखों वाला एक हंस रहता था। उस दयालु हंस ने गरीब परिवार को देखा और उनकी मदद करनी चाही।
+PAGE 03
+  image: golden-swan-p03
+  en: The swan flew to their hut. "I will give you one golden feather. Sell it, and buy what you need." The family was amazed!
+  te: హంస వాళ్ళ గుడిసె దగ్గరకి ఎగిరి వచ్చింది. "నేను మీకు ఒక బంగారు ఈక ఇస్తాను. దాన్ని అమ్మి, మీకు కావాల్సింది కొనుక్కోండి." ఆ కుటుంబం ఆశ్చర్యపోయింది!
+  hi: हंस उड़कर उनकी झोंपड़ी पर आया। "मैं तुम्हें एक सुनहरा पंख देता हूँ। इसे बेचकर जो चाहिए वह खरीद लो।" परिवार हैरान रह गया!
+PAGE 04
+  image: golden-swan-p04
+  en: They sold the feather and bought rice, new clothes and a new roof. Now the monsoon rain stayed outside. The swan came again and again, giving one feather each time.
+  te: వాళ్ళు ఆ ఈకని అమ్మి బియ్యం, కొత్త బట్టలు, కొత్త పైకప్పు కొనుక్కున్నారు. ఇప్పుడు వర్షం లోపలికి రాలేదు. హంస మళ్ళీ మళ్ళీ వచ్చి, ప్రతిసారీ ఒక్క ఈక ఇచ్చేది.
+  hi: उन्होंने पंख बेचकर चावल, नए कपड़े और नई छत खरीदी। अब बारिश का पानी अंदर नहीं आता था। हंस बार-बार आता और हर बार एक पंख दे जाता।
+PAGE 05
+  image: golden-swan-p05
+  en: But the mother began to think, "Why only one feather? If I take ALL the feathers, we will be rich today!" The girls said, "Amma, please don't, the swan is our friend!"
+  te: కానీ అమ్మకి ఒక ఆలోచన వచ్చింది: "ఒక్కో ఈకే ఎందుకు? ఈకలన్నీ ఒకేసారి తీసుకుంటే ఈ రోజే మనం ధనవంతులం అయిపోతాం!" కూతుళ్ళు అన్నారు: "అమ్మా, వద్దు, హంస మన స్నేహితుడు!"
+  hi: पर माँ सोचने लगी, "बस एक पंख क्यों? अगर सारे पंख ले लूँ, तो आज ही हम अमीर हो जाएँगे!" बेटियों ने कहा, "माँ, मत करो, हंस हमारा दोस्त है!"
+ASK gs-choice [story-choice]
+  en: What should the mother do: say thank you and wait for the swan's gift, or grab all the feathers?
+  te: అమ్మ ఏం చేయాలి? థ్యాంక్యూ చెప్పి హంస ఇచ్చే బహుమతి కోసం ఆగాలా, లేక ఈకలన్నీ లాక్కోవాలా?
+  hi: माँ को क्या करना चाहिए? धन्यवाद कहकर हंस के तोहफ़े का इंतज़ार करे, या सारे पंख झपट ले?
+  options: say thank you, grab all
+PAGE 06
+  image: golden-swan-p06
+  en: The next time the swan came, the mother grabbed it and pulled at its feathers. The swan was very frightened!
+  te: మర్నాడు హంస రాగానే, అమ్మ దాన్ని పట్టుకుని ఈకలు లాగింది. హంస చాలా భయపడిపోయింది!
+  hi: अगली बार जब हंस आया, माँ ने उसे पकड़ लिया और उसके पंख खींचे। हंस बहुत डर गया!
+PAGE 07
+  image: golden-swan-p07
+  en: Look! The few feathers in her hand turned plain and white, just like any bird's feathers. They were not gold any more.
+  te: చూడు! ఆమె చేతిలోకి వచ్చిన ఆ కొన్ని ఈకలు మామూలు తెల్ల ఈకలు అయిపోయాయి, ఏ పక్షి ఈకల్లాగో. ఇక అవి బంగారం కాదు.
+  hi: देखो! उसके हाथ में आए वे कुछ पंख सादे सफ़ेद हो गए, बिल्कुल किसी भी चिड़िया के पंखों जैसे। अब वे सोने के नहीं रहे।
+PAGE 08
+  image: golden-swan-p08
+  en: The swan flapped free and flew far away to its lake. New feathers grew back, but white, not gold. And it never came to the hut again.
+  te: హంస రెక్కలు ఆడించి విడిపించుకుని, దూరంగా తన చెరువుకి ఎగిరిపోయింది. దానికి కొత్త ఈకలు మళ్ళీ వచ్చాయి, కానీ తెల్లగా, బంగారు రంగులో కాదు. అది మళ్ళీ ఆ గుడిసెకి రాలేదు.
+  hi: हंस पंख फड़फड़ाकर छूट गया और दूर अपनी झील पर उड़ गया। उसके नए पंख फिर उग आए, पर सफ़ेद, सुनहरे नहीं। और वह फिर कभी झोंपड़ी पर नहीं आया।
+PAGE 09
+  image: golden-swan-p09
+  en: The mother sat quietly. "The swan gave us a gift every time, and I wanted everything at once." From then on, the family worked hard and said thank you for what they had.
+  te: అమ్మ మౌనంగా కూర్చుంది. "హంస ప్రతిసారీ మనకి బహుమతి ఇచ్చింది. నేనేమో అంతా ఒకేసారి కావాలనుకున్నాను." అప్పటినుండి ఆ కుటుంబం కష్టపడి పని చేసింది. ఉన్నదానికి సంతోషంగా థ్యాంక్స్ చెప్పుకుంది.
+  hi: माँ चुपचाप बैठ गई। "हंस हर बार हमें तोहफ़ा देता था, और मुझे सब कुछ एक साथ चाहिए था।" उस दिन से परिवार ने मेहनत की और जो पास था, उसके लिए धन्यवाद कहा।
+ASK gs-gift [story-ask]
+  en: What did the swan give the family each time?
+  te: హంస ప్రతిసారీ ఆ కుటుంబానికి ఏమిచ్చింది?
+  hi: हंस हर बार परिवार को क्या देता था?
+  answer: feather
+  accept-en: feather, a feather, golden feather, a golden feather, one feather, gold feather
+  accept-te: ఈక, బంగారు ఈక, ఒక ఈక, ఒక బంగారు ఈక, eeka, feather
+  accept-hi: पंख, सुनहरा पंख, एक पंख, सोने का पंख, pankh, feather
+ASK gs-white [story-ask]
+  en: What colour did the feathers become after the mother grabbed them?
+  te: అమ్మ లాగిన తర్వాత ఈకలు ఏ రంగులోకి మారాయి?
+  hi: माँ के खींचने के बाद पंख किस रंग के हो गए?
+  answer: white
+  accept-en: white, plain white, white colour
+  accept-te: తెలుపు, తెల్లగా, తెల్ల, తెల్లటి, tella, white
+  accept-hi: सफ़ेद, सफेद, safed, white
+ASK gs-why [story-why]
+  en: The swan was giving one feather every time. Why did grabbing all the feathers make the family lose everything? What would you do if a friend kept giving you gifts?
+  te: హంస ప్రతిసారీ ఒక ఈక ఇస్తూనే ఉంది కదా. అన్ని ఈకలూ లాక్కుంటే ఆ కుటుంబానికి అంతా ఎందుకు పోయింది? ఒక స్నేహితుడు నీకు బహుమతులు ఇస్తూ ఉంటే, నువ్వైతే ఏం చేస్తావు?
+  hi: हंस हर बार एक पंख दे रहा था। सारे पंख झपटने से परिवार का सब कुछ क्यों चला गया? अगर कोई दोस्त तुम्हें बार-बार तोहफ़े दे, तो तुम्हारे हिसाब से क्या करना अच्छा है?
+  ideas: grabbing frightened the swan so it never came back; a gift is given, not taken; she was greedy and wanted everything at once; the swan was a friend and she hurt its trust; say thank you; be happy with what you get; share; do not grab
+CHILD-ASKS gs-ca-hurt
+  q-en: Did it hurt the swan?
+  q-te: హంసకి నొప్పి పుట్టిందా?
+  q-hi: क्या हंस को दर्द हुआ?
+  a-en: Only a little pinch, but it was very frightened. It flew home to its quiet lake and rested. Soon its new feathers grew back and it was swimming happily again.
+  a-te: కొంచెం గిల్లినట్టు అనిపించింది, అంతే. కానీ చాలా భయపడిపోయింది. తన ప్రశాంతమైన చెరువుకి ఎగిరిపోయి విశ్రాంతి తీసుకుంది. కొన్ని రోజుల్లో కొత్త ఈకలు వచ్చాయి, మళ్ళీ సంతోషంగా ఈదుతోంది.
+  a-hi: बस थोड़ी-सी चुटकी जैसी, पर वह बहुत डर गया था। वह उड़कर अपनी शांत झील पर चला गया और आराम किया। जल्दी ही उसके नए पंख उग आए और वह फिर से खुशी से तैरने लगा।
+CHILD-ASKS gs-ca-gold
+  q-en: Are there real swans with golden feathers?
+  q-te: నిజంగా బంగారు ఈకలున్న హంసలు ఉంటాయా?
+  q-hi: क्या सच में सुनहरे पंखों वाले हंस होते हैं?
+  a-en: Only in stories! Real swans are white or black, and some have an orange beak. But a swan's white feathers are beautiful too, soft and shining in the sun.
+  a-te: కథల్లో మాత్రమే! నిజమైన హంసలు తెల్లగానో, నల్లగానో ఉంటాయి, కొన్నిటికి నారింజ రంగు ముక్కు ఉంటుంది. కానీ హంస తెల్ల ఈకలు కూడా అందంగా, మెత్తగా, ఎండలో మెరుస్తూ ఉంటాయి.
+  a-hi: बस कहानियों में! असली हंस सफ़ेद या काले होते हैं, और कुछ की चोंच नारंगी होती है। पर हंस के सफ़ेद पंख भी बहुत सुंदर होते हैं, मुलायम और धूप में चमकते हुए।
+CHILD-ASKS gs-ca-mother
+  q-en: Was the mother bad?
+  q-te: ఆ అమ్మ చెడ్డదా?
+  q-hi: क्या वह माँ बुरी थी?
+  a-en: She was worried about her girls and wanted too much, too fast. That is called greed. Grabbing was not kind. But she understood her mistake, and her family learned to be thankful.
+  a-te: ఆమెకి తన పిల్లల గురించి దిగులు, అందుకే చాలా ఎక్కువ, చాలా త్వరగా కావాలనుకుంది. దాన్నే అత్యాశ అంటారు. లాక్కోవడం మంచి పని కాదు. కానీ ఆమెకి తర్వాత అర్థమైంది. ఆ కుటుంబం ఉన్నదానికి థ్యాంక్స్ చెప్పడం నేర్చుకుంది.
+  a-hi: उसे अपनी बेटियों की चिंता थी, और वह बहुत ज़्यादा, बहुत जल्दी चाहने लगी। इसे लालच कहते हैं। झपटना अच्छी बात नहीं थी। पर बाद में उसे समझ आ गया, और परिवार ने जो है उसके लिए धन्यवाद कहना सीख लिया।
+CHILD-ASKS gs-ca-back
+  q-en: Will the swan ever come back?
+  q-te: హంస మళ్ళీ ఎప్పుడైనా వస్తుందా?
+  q-hi: क्या हंस कभी वापस आएगा?
+  a-en: The story says it never came back to the hut. When we grab from a friend, the friend may not feel safe with us any more. But if we are gentle and say sorry, friends often come back.
+  a-te: కథలో అది మళ్ళీ ఆ గుడిసెకి రాలేదని ఉంది. మనం స్నేహితుడి దగ్గర నుండి లాక్కుంటే, వాళ్ళకి మన దగ్గర భద్రంగా అనిపించదు. కానీ మెల్లగా ఉండి సారీ చెప్తే, స్నేహితులు చాలాసార్లు మళ్ళీ వస్తారు.
+  a-hi: कहानी कहती है कि वह फिर कभी झोंपड़ी पर नहीं आया। जब हम दोस्त से कुछ झपटते हैं, तो उसे हमारे पास सुरक्षित नहीं लगता। पर अगर हम प्यार से रहें और माफ़ी माँगें, तो दोस्त अक्सर लौट आते हैं।
+CHILD-ASKS gs-ca-feather
+  q-en: Can you sell a feather?
+  q-te: ఈకని అమ్మచ్చా?
+  q-hi: क्या पंख बेचा जा सकता है?
+  a-en: An ordinary feather is not worth much money. But in the story the feathers were real gold, and gold is very precious. One gold feather could buy rice for many days!
+  a-te: మామూలు ఈకకి పెద్ద డబ్బులు రావు. కానీ కథలో ఆ ఈకలు నిజమైన బంగారం. బంగారం చాలా విలువైనది. ఒక్క బంగారు ఈకతో చాలా రోజులకి బియ్యం కొనచ్చు!
+  a-hi: साधारण पंख के ज़्यादा पैसे नहीं मिलते। पर कहानी में पंख असली सोने के थे, और सोना बहुत कीमती होता है। एक सुनहरे पंख से कई दिनों का चावल आ सकता था!
+CONTEXT: In the Suvannahamsa Jataka the Bodhisatta, after his life as a husband and father, is reborn as a swan with golden feathers. Remembering his former family, now poor, he visits them and gives them one golden feather at a time to sell, and they live comfortably. The widow grows greedy and, against her daughters' wishes, seizes the swan and plucks out all its feathers; because they were taken against the swan's will they turn into ordinary white feathers. The swan cannot fly until new feathers grow, and they grow back white; it then flies away and never returns. Characters: the golden swan (kind, generous), the poor mother (worried, then greedy, then sorry), her two daughters (kind, they try to stop her). Value: be thankful for what you are given; a gift is given, not taken; greed makes us lose what we have. Words to use: gift, feather, thank you, greedy, grab, enough, friend. Avoid: the father's death and rebirth; plucking all the feathers; the swan being kept in a pot or unable to fly; calling the mother bad or wicked; talk of being rich as the goal. changed: there is no father who dies and returns as the swan; the swan is simply a kind bird who sees the poor family. The mother only grabs and pulls at a few feathers; the swan is frightened, flaps free and flies away at once, and its new feathers grow back white. The daughters protest, as in the original, and the mother understands her mistake at the end.

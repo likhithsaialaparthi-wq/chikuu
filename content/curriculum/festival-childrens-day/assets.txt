@@ -1,0 +1,91 @@
+# Assets for festival-childrens-day. Format: ../README.txt
+
+IMAGE nehru-portrait
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a respectful, friendly portrait of Jawaharlal Nehru, smiling, wearing a white cap and a long buttoned coat (achkan) with a red rose pinned on it, plain light background (real photo: a public-domain historical photograph, note the source)
+
+IMAGE rose
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one fresh red rose on a short green stem with two leaves, plain light background
+
+IMAGE childrens-day-teachers-perform
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: smiling teachers singing and dancing on a small decorated school stage with balloons and paper streamers, Indian school children sitting on mats in front, clapping and laughing (real photo: own school photo with permission, or free-licence site; note the source)
+
+IMAGE childrens-day-games
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: Indian school children on a sunny school ground playing a sack race and a lemon-and-spoon race, other children cheering, a teacher holding a whistle, happy and safe (real photo: own school photo with permission, or free-licence site; note the source)
+
+IMAGE playground
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian school playground with a slide, swings and children playing happily, sunny day
+
+IMAGE school
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian school building with children at the gate
+
+IMAGE book
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an open picture book
+
+IMAGE balloon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one red balloon on a string, plain background (real photo: free-licence site, note the source)
+
+IMAGE fest-childrens-day-rose-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a big old house with a garden in an Indian city of long ago, a happy mother holding a baby boy, a sparkling jewel drawn softly in the air beside them, gentle bright storybook style
+
+IMAGE fest-childrens-day-rose-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a young Jawaharlal Nehru in a white kurta and cap walking with Gandhiji and a friendly crowd of people of many kinds, peaceful and hopeful, no fighting, gentle bright storybook style
+
+IMAGE fest-childrens-day-rose-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Nehru in a long coat at a busy desk with piles of papers and letters, a tricolour flag on the desk, sunlight through the window, gentle bright storybook style
+
+IMAGE fest-childrens-day-rose-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: close view of Nehru smiling as he pins a fresh red rose onto his long buttoned coat, a vase of roses nearby, gentle bright storybook style
+
+IMAGE fest-childrens-day-rose-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Nehru with a rose on his coat laughing and talking with a happy group of Indian children of many kinds in a garden, one child showing him a drawing, gentle bright storybook style
+
+IMAGE fest-childrens-day-rose-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: a garden of rose plants with many small rose buds, a watering can and warm sunshine, some buds opening into roses, children's smiling faces drawn softly in the buds, gentle bright storybook style
+
+IMAGE fest-childrens-day-rose-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: today's Indian children at school on Children's Day playing, reading and laughing, one child holding a red rose, balloons above, gentle bright storybook style

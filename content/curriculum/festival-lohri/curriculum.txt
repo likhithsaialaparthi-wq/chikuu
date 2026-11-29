@@ -1,0 +1,279 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-lohri
+TITLE-EN: Lohri: the winter bonfire festival
+TITLE-TE: లోహ్రి: చలికాలపు మంటల పండుగ
+TITLE-HI: लोहड़ी: सर्दियों में अलाव का त्योहार
+AGES: 3-8
+AREA: festivals
+MONTHS: jan
+DAY: fri
+TRADITION: sikh hindu
+REGION: north
+GOAL: The child can name the Lohri bonfire and the Lohri foods, say what families do on Lohri, and tell how kind Dulla Bhatti helped Sundri and Mundri.
+ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Lohri is usually on 13 January, the night before Makar Sankranti. Check the calendar each year and teach this on the Friday before.
+  - Who: Lohri is a winter and harvest festival of Punjab. Sikh and Hindu families keep it in Punjab, Haryana, Himachal, Jammu and Delhi, and Punjabi families keep it everywhere. It is close in spirit to Sankranti and Pongal.
+  - Fire safety: only grown-ups light the Lohri fire. Children sit or stand a safe distance away and hand their peanuts and popcorn to a grown-up to offer. Say this every time the fire comes up.
+  - First Lohri: the first Lohri after a baby is born or after a wedding is a big, happy one, with gifts of rewri, gajak and new clothes. Speak of every baby, girl or boy, as the same joy.
+  - Dulla Bhatti is a Punjabi folk hero from Akbar's time. Tell only the kind part: he made sure Sundri and Mundri married the grooms they were promised to, stood by them like a father and gave them his blessing. No fighting, raids or punishment, and do not call him a robber or bandit.
+  - The song "Sundar mundriye" is sung by children going from house to house on Lohri evening. We only name it; a grown-up who knows it can sing it with the child.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Lohri is coming ==
+SAY intro
+  en: Listen to the dhol! Dhum, dhum! Lohri is coming, the festival of the warm bonfire. Wear your sweater!
+  te: ఢోల్ చప్పుడు విను! ఢమ ఢమ! చలికాలపు మంటల పండుగ లోహ్రి వచ్చేసింది. స్వెటర్ వేసుకో!
+  hi: ढोल की आवाज़ सुनो! ढम, ढम! सर्दियों में अलाव का त्योहार, लोहड़ी आ गई। स्वेटर पहन लो!
+KIND cheer
+  en: Yes, you got it. Even the dhol goes dhum!
+  te: అవును, నీకు తెలిసింది. ఢోల్ కూడా ఢమ అంటోంది!
+  hi: हाँ, तुम्हें याद रहा। ढोल भी ढम-ढम बोल उठा!
+KIND retry
+  en: Hmm, let us look again. Is it something we eat, play or sit around?
+  te: హ్మ్, మళ్ళీ చూద్దాం. ఇది తినేదా, వాయించేదా, లేక చుట్టూ కూర్చునేదా?
+  hi: हम्म, फिर से देखते हैं। यह खाने की चीज़ है, बजाने की या आसपास बैठने की?
+
+== LESSON 01: What is Lohri? ==
+SAY l1-what
+  en: Lohri is a winter festival from Punjab. It comes in January, on a cold night.
+  te: లోహ్రి పంజాబ్‌లో జరుపుకునే చలికాలపు పండుగ. ఇది జనవరిలో, ఒక చల్లటి రాత్రి వస్తుంది.
+  hi: लोहड़ी पंजाब का सर्दियों का त्योहार है। यह जनवरी में, एक ठंडी रात को आती है।
+SAY l1-why
+  en: The coldest days are ending, and the wheat fields are green. Families say thank you for the harvest and pray for good days.
+  te: బాగా చలి రోజులు అయిపోతున్నాయి, గోధుమ పొలాలు పచ్చగా ఉన్నాయి. కుటుంబాలు పంటకి థ్యాంక్యూ చెప్పి, మంచి రోజుల కోసం దండం పెడతాయి.
+  hi: सबसे ठंडे दिन जा रहे हैं, और गेहूँ के खेत हरे-भरे हैं। परिवार फ़सल के लिए धन्यवाद कहते हैं और अच्छे दिनों की प्रार्थना करते हैं।
+SAY l1-fire
+  en: In the evening, everyone sits around a big bonfire. It is so warm and bright!
+  te: సాయంత్రం అందరూ పెద్ద మంట చుట్టూ కూర్చుంటారు. ఎంత వెచ్చగా, ఎంత వెలుగుగా ఉంటుందో!
+  hi: शाम को सब एक बड़े अलाव के चारों ओर बैठते हैं। कितना गरम और कितना उजाला!
+SAY l1-who
+  en: Sikh and Hindu families in Punjab and nearby places keep Lohri. It comes one day before Makar Sankranti.
+  te: పంజాబ్, దాని చుట్టుపక్కల ఉండే సిక్కు, హిందూ కుటుంబాలు లోహ్రి జరుపుకుంటాయి. ఇది సంక్రాంతికి ఒక రోజు ముందు వస్తుంది.
+  hi: पंजाब और आस-पास के सिख और हिंदू परिवार लोहड़ी मनाते हैं। यह मकर संक्रांति से एक दिन पहले आती है।
+ITEM lohri-bonfire
+  image: lohri-bonfire
+  en: This is the Lohri bonfire. Grown-ups light it in the evening, and everyone sits around it.
+  te: ఇది లోహ్రి మంట. సాయంత్రం పెద్దవాళ్ళు దీన్ని వెలిగిస్తారు, అందరూ దాని చుట్టూ కూర్చుంటారు.
+  hi: यह लोहड़ी का अलाव है। शाम को बड़े लोग इसे जलाते हैं, और सब इसके चारों ओर बैठते हैं।
+  accept-en: bonfire, fire, lohri fire, lohri bonfire, lohri, campfire
+  accept-te: మంట, మంటలు, లోహ్రి మంట, భోగి మంట, లోహ్రి, manta, lohri manta, bonfire
+  accept-hi: आग, अलाव, लोहड़ी की आग, लोहड़ी, aag, alaav, lohri, bonfire
+ITEM rewri
+  image: rewri
+  en: These are rewri, little sweets made with sesame seeds and jaggery. Crunchy and sweet!
+  te: ఇవి రేవ్డీలు, నువ్వులు, బెల్లంతో చేసిన చిన్న చిన్న మిఠాయిలు. కరకరలాడుతూ తియ్యగా ఉంటాయి!
+  hi: ये रेवड़ियाँ हैं, तिल और गुड़ से बनी छोटी-छोटी मिठाइयाँ। कुरकुरी और मीठी!
+  accept-en: rewri, revri, revdi, rewari, sweets, sesame sweets, til sweets
+  accept-te: రేవ్డీ, రేవ్డీలు, రేవడి, నువ్వుల మిఠాయి, మిఠాయి, మిఠాయిలు, rewri, revdi
+  accept-hi: रेवड़ी, रेवड़ियाँ, रेवड़ियां, मिठाई, तिल की मिठाई, rewri, revdi
+ITEM peanuts
+  image: peanuts
+  en: These are peanuts. On Lohri, people eat them warm, sitting near the fire.
+  te: ఇవి పల్లీలు. లోహ్రి రోజు మంట దగ్గర కూర్చుని వేడి వేడిగా తింటారు.
+  hi: यह मूँगफली है। लोहड़ी पर लोग आग के पास बैठकर गरम-गरम मूँगफली खाते हैं।
+  accept-en: peanuts, peanut, groundnuts, groundnut, nuts
+  accept-te: పల్లీలు, పల్లీ, వేరుశనగలు, వేరుశెనగలు, వేరుశనగ, palli, pallilu, verusenaga
+  accept-hi: मूँगफली, मूंगफली, moongphali, mungfali, peanut, peanuts
+ITEM gajak
+  image: gajak
+  en: This is gajak, a flat, crunchy sweet made with sesame and jaggery. A warm winter treat!
+  te: ఇది గజక్, నువ్వులు, బెల్లంతో చేసిన పలుచటి కరకర మిఠాయి. చలికాలంలో తినే రుచికరమైన మిఠాయి!
+  hi: यह गजक है, तिल और गुड़ से बनी पतली, कुरकुरी मिठाई। सर्दियों की मज़ेदार मिठाई!
+  accept-en: gajak, gajjak, chikki, sweet, sesame sweet
+  accept-te: గజక్, గజ్జక్, చిక్కీ, మిఠాయి, gajak, chikki
+  accept-hi: गजक, गज्जक, चिक्की, मिठाई, gajak, chikki
+ITEM popcorn
+  image: popcorn
+  en: This is popcorn! Pop, pop, pop! Families share it at the Lohri fire.
+  te: ఇది పాప్‌కార్న్! పట్, పట్, పట్! లోహ్రి మంట దగ్గర అందరూ పంచుకుని తింటారు.
+  hi: यह पॉपकॉर्न है! पॉप, पॉप, पॉप! लोहड़ी की आग के पास सब मिल-बाँटकर खाते हैं।
+  accept-en: popcorn, pop corn, corn
+  accept-te: పాప్‌కార్న్, పాప్ కార్న్, పేలాలు, మొక్కజొన్న పేలాలు, popcorn, pelalu
+  accept-hi: पॉपकॉर्न, पॉप कॉर्न, मक्की के फुल्ले, फुल्ले, popcorn, phulle
+ITEM dhol
+  image: dhol
+  en: This is a dhol, a big drum. Dhum, dhum! Everyone dances to it.
+  te: ఇది ఢోల్, ఒక పెద్ద డోలు. ఢమ ఢమ! దాని చప్పుడుకి అందరూ డాన్స్ చేస్తారు.
+  hi: यह ढोल है, एक बड़ा ड्रम। ढम, ढम! इसकी ताल पर सब नाचते हैं।
+  accept-en: dhol, drum, big drum
+  accept-te: ఢోల్, డోల్, డోలు, డప్పు, dhol, dolu, dappu, drum
+  accept-hi: ढोल, ढोलक, ड्रम, dhol, dholak, drum
+ITEM bhangra
+  image: bhangra
+  en: This is bhangra, a happy Punjabi dance. Arms up high, shoulders bouncing, hoi, hoi!
+  te: ఇది భాంగ్రా, సంతోషంగా చేసే పంజాబీ డాన్స్. చేతులు పైకెత్తి, భుజాలు ఎగరేస్తూ, హోయ్, హోయ్!
+  hi: यह भांगड़ा है, खुशी का पंजाबी नाच। हाथ ऊपर, कंधे ऊपर-नीचे, होए, होए!
+  accept-en: bhangra, dance, dancing, punjabi dance, giddha
+  accept-te: భాంగ్రా, డాన్స్, నాట్యం, నృత్యం, bhangra, dance
+  accept-hi: भांगड़ा, नाच, डांस, गिद्धा, bhangra, naach, dance
+ITEM first-lohri
+  image: lohri-first
+  en: This family has a new little baby. A baby's first Lohri is a very happy party! Newly-weds have a big first Lohri too.
+  te: ఈ ఇంట్లో కొత్తగా ఒక బుజ్జి పాపాయి ఉంది. పాపాయి మొదటి లోహ్రి చాలా సంతోషమైన వేడుక! కొత్తగా పెళ్ళైన వాళ్ళకి కూడా మొదటి లోహ్రి పెద్ద వేడుకే.
+  hi: इस परिवार में एक नया नन्हा बच्चा है। बच्चे की पहली लोहड़ी बड़ी खुशी की दावत होती है! नई-नई शादी वालों की पहली लोहड़ी भी धूमधाम से मनती है।
+  accept-en: baby, new baby, first lohri, baby's first lohri, family
+  accept-te: పాపాయి, బుజ్జాయి, బేబీ, పాప, బాబు, మొదటి లోహ్రి, papayi, baby
+  accept-hi: बच्चा, नन्हा बच्चा, बेबी, पहली लोहड़ी, bachcha, baby
+ASK l1-name [name-it]
+  en: Pop, pop, pop! What is this?
+  te: పట్, పట్, పట్! ఇది ఏమిటి?
+  hi: पॉप, पॉप, पॉप! यह क्या है?
+  answer: popcorn
+ASK l1-which [which-one]
+  en: Surya wants to play the big drum. Where is the dhol? Show me!
+  te: సూర్య పెద్ద డోలు వాయించాలనుకుంటున్నాడు. ఢోల్ ఏది? చూపించు!
+  hi: सूर्या बड़ा ढोल बजाना चाहता है। ढोल कहाँ है? दिखाओ!
+  answer: dhol
+  options: dhol, gajak, lohri-bonfire
+ASK l1-tos [true-or-silly]
+  en: On Lohri, families sit together around a warm bonfire. True, or silly?
+  te: లోహ్రి రోజు కుటుంబాలు వెచ్చటి మంట చుట్టూ కలిసి కూర్చుంటాయి. నిజమా, లేక సిల్లీనా?
+  hi: लोहड़ी पर परिवार गरम अलाव के चारों ओर साथ बैठते हैं। सच है या सिल्ली बात?
+  answer: yes
+
+== LESSON 02: What we do on Lohri ==
+SAY l2-evening
+  en: On Lohri evening, families and neighbours come together. Grown-ups light the bonfire.
+  te: లోహ్రి సాయంత్రం కుటుంబాలు, ఇరుగుపొరుగు వాళ్ళు అందరూ కలుస్తారు. పెద్దవాళ్ళు మంట వెలిగిస్తారు.
+  hi: लोहड़ी की शाम परिवार और पड़ोसी सब इकट्ठा होते हैं। बड़े लोग अलाव जलाते हैं।
+SAY l2-safety
+  en: Only grown-ups light the fire. Children sit a safe distance away and watch. Fire is hot!
+  te: మంట వెలిగించేది పెద్దవాళ్ళే. పిల్లలు దూరంగా కూర్చుని చూస్తారు. మంట చాలా వేడి!
+  hi: आग सिर्फ़ बड़े लोग जलाते हैं। बच्चे दूर बैठकर देखते हैं। आग बहुत गरम होती है!
+SAY l2-offer
+  en: People walk around the fire and offer peanuts, popcorn and rewri to it, as a thank you. Children hand theirs to a grown-up, and the grown-up puts them in.
+  te: అందరూ మంట చుట్టూ తిరుగుతూ, థ్యాంక్యూ చెప్తూ పల్లీలు, పాప్‌కార్న్, రేవ్డీలు మంటలో వేస్తారు. పిల్లలు తమ దగ్గర ఉన్నవి పెద్దవాళ్ళ చేతికి ఇస్తారు, పెద్దవాళ్ళు మంటలో వేస్తారు.
+  hi: लोग आग के चारों ओर घूमते हैं और धन्यवाद के लिए उसमें मूँगफली, पॉपकॉर्न और रेवड़ी डालते हैं। बच्चे अपने दाने बड़ों को दे देते हैं, और बड़े उन्हें आग में डालते हैं।
+SAY l2-songs
+  en: Children go from house to house singing Lohri songs. People give them rewri, peanuts and sweets. One famous song is "Sundar mundriye".
+  te: పిల్లలు ఇంటింటికీ వెళ్ళి లోహ్రి పాటలు పాడతారు. అందరూ వాళ్ళకి రేవ్డీలు, పల్లీలు, మిఠాయిలు ఇస్తారు. బాగా పేరున్న ఒక పాట "సుందర్ ముందరియే".
+  hi: बच्चे घर-घर जाकर लोहड़ी के गीत गाते हैं। लोग उन्हें रेवड़ी, मूँगफली और मिठाई देते हैं। एक मशहूर गीत है "सुंदर मुंदरिये"।
+SAY l2-dance
+  en: Then the dhol plays! Everyone dances bhangra and giddha, and eats sarson da saag with makki di roti.
+  te: తర్వాత ఢోల్ మోగుతుంది! అందరూ భాంగ్రా, గిద్దా డాన్స్ చేస్తారు. ఆవ ఆకు కూర, మొక్కజొన్న రొట్టె తింటారు.
+  hi: फिर ढोल बजता है! सब भांगड़ा और गिद्धा नाचते हैं, और सरसों का साग और मक्की की रोटी खाते हैं।
+SAY l2-first
+  en: If a baby was born this year, or someone got married, it is their first Lohri. The whole family gives gifts and blessings.
+  te: ఈ సంవత్సరం ఇంట్లో పాపాయి పుట్టినా, ఎవరికైనా పెళ్ళైనా, అది వాళ్ళ మొదటి లోహ్రి. కుటుంబం అంతా కానుకలు ఇచ్చి దీవిస్తారు.
+  hi: अगर इस साल घर में बच्चा पैदा हुआ हो, या किसी की शादी हुई हो, तो यह उनकी पहली लोहड़ी होती है। पूरा परिवार तोहफ़े और आशीर्वाद देता है।
+ASK l2-talk [talk-time]
+  en: At a Lohri party, what would you like best: the fire, the dhol, the dancing or the sweets? Tell me!
+  te: లోహ్రి వేడుకలో నీకు ఏది బాగా నచ్చుతుంది: మంట, ఢోల్, డాన్స్, లేక మిఠాయిలు? నాకు చెప్పు!
+  hi: लोहड़ी की दावत में तुम्हें सबसे अच्छा क्या लगेगा: आग, ढोल, नाच या मिठाई? मुझे बताओ!
+  ideas: watching the bonfire from a safe place, peanuts, popcorn, rewri, gajak, dhol, bhangra or giddha, singing songs, going house to house, a baby's first Lohri in the family, sarson da saag and makki di roti, being with grandparents and cousins; any family way is welcome, and "we do not celebrate it" or "I have never seen it" is a fine answer too
+ASK l2-find [show-and-find]
+  en: Find one Lohri thing at home: peanuts, jaggery, sesame seeds or popcorn. Tell me what you found!
+  te: ఇంట్లో ఒక లోహ్రి వస్తువు వెతుకు: పల్లీలు, బెల్లం, నువ్వులు, లేదా పాప్‌కార్న్. ఏం దొరికిందో చెప్పు!
+  hi: घर में लोहड़ी की एक चीज़ ढूँढो: मूँगफली, गुड़, तिल या पॉपकॉर्न। बताओ, क्या मिला!
+  ideas: peanuts, jaggery, sesame seeds, popcorn, corn, a sweet, chikki, a warm shawl, a drum or a toy drum; any festival thing the child names
+
+== STORY: fest-lohri-dulla-bhatti ==
+TITLE-EN: Dulla Bhatti and the two sisters
+TITLE-TE: దుల్లా భట్టి, ఇద్దరు అక్కాచెల్లెళ్ళు
+TITLE-HI: दुल्ला भट्टी और दो बहनें
+AGES: 4-8
+VALUE: kindness; helping people who need it; keeping a promise
+SOURCE: Punjabi folk tale of Dulla Bhatti, set in Emperor Akbar's time and remembered in the Lohri song "Sundar mundriye"; our own gentle telling
+PAGE 01
+  image: fest-lohri-dulla-bhatti-p01
+  en: Long, long ago, when Akbar was the king, a man called Dulla Bhatti lived in Punjab. He had a big, kind heart. He always helped poor families.
+  te: చాలా చాలా కాలం క్రితం, అక్బర్ రాజుగా ఉన్న రోజుల్లో, పంజాబ్‌లో దుల్లా భట్టి అనే ఆయన ఉండేవారు. ఆయనది చాలా మంచి మనసు. పేద కుటుంబాలకి ఎప్పుడూ సాయం చేసేవారు.
+  hi: बहुत समय पहले, जब अकबर बादशाह थे, पंजाब में दुल्ला भट्टी नाम के एक आदमी रहते थे। उनका दिल बड़ा और दयालु था। वे हमेशा गरीब परिवारों की मदद करते थे।
+PAGE 02
+  image: fest-lohri-dulla-bhatti-p02
+  en: In a village lived two sisters, Sundri and Mundri. Their father was a poor farmer. The girls were promised in marriage to two good young men from the next village.
+  te: ఒక ఊరిలో సుందరి, ముందరి అనే ఇద్దరు అక్కాచెల్లెళ్ళు ఉండేవారు. వాళ్ళ నాన్న ఒక పేద రైతు. పక్క ఊరిలోని ఇద్దరు మంచి అబ్బాయిలతో వాళ్ళ పెళ్ళి మాట అయింది.
+  hi: एक गाँव में दो बहनें रहती थीं, सुंदरी और मुंदरी। उनके पिता एक गरीब किसान थे। दोनों की शादी पास के गाँव के दो अच्छे लड़कों से तय हुई थी।
+PAGE 03
+  image: fest-lohri-dulla-bhatti-p03
+  en: But a rich, greedy man wanted to stop the weddings. The father felt very worried. "Who will help us?" he thought.
+  te: కానీ ఒక ధనవంతుడు, అత్యాశ ఉన్నవాడు, ఆ పెళ్ళిళ్ళు ఆపాలనుకున్నాడు. నాన్నకి చాలా దిగులు వేసింది. "మాకు ఎవరు సాయం చేస్తారు?" అనుకున్నాడు.
+  hi: लेकिन एक अमीर और लालची आदमी ये शादियाँ रोकना चाहता था। पिता बहुत चिंता में पड़ गए। उन्होंने सोचा, "हमारी मदद कौन करेगा?"
+PAGE 04
+  image: fest-lohri-dulla-bhatti-p04
+  en: Dulla Bhatti heard about it. He came to the father and smiled. "Do not worry. Sundri and Mundri will marry the grooms they were promised to."
+  te: ఈ సంగతి దుల్లా భట్టికి తెలిసింది. ఆయన ఆ నాన్న దగ్గరికి వచ్చి నవ్వుతూ అన్నారు, "దిగులు పడకండి. సుందరి, ముందరి పెళ్ళి, మాట ఇచ్చిన అబ్బాయిలతోనే జరుగుతుంది."
+  hi: दुल्ला भट्टी को यह बात पता चली। वे पिता के पास आए और मुस्कुराकर बोले, "चिंता मत कीजिए। सुंदरी और मुंदरी की शादी उन्हीं लड़कों से होगी, जिनसे तय हुई है।"
+PAGE 05
+  image: fest-lohri-dulla-bhatti-p05
+  en: He sent word to the grooms' families. On a cold night, the elders lit a fire, and the two weddings took place beside it. Dulla Bhatti stood with the sisters, just like a loving father.
+  te: పెళ్ళికొడుకుల ఇళ్ళకి ఆయన కబురు పంపారు. ఒక చల్లటి రాత్రి పెద్దవాళ్ళు మంట వెలిగించారు, దాని దగ్గర రెండు పెళ్ళిళ్ళూ జరిగాయి. దుల్లా భట్టి ప్రేమగల నాన్నలా ఆ అక్కాచెల్లెళ్ళ పక్కన నిలబడ్డారు.
+  hi: उन्होंने दूल्हों के परिवारों को संदेश भेजा। एक ठंडी रात बड़ों ने आग जलाई, और उसके पास दोनों शादियाँ हुईं। दुल्ला भट्टी एक प्यारे पिता की तरह दोनों बहनों के साथ खड़े रहे।
+PAGE 06
+  image: fest-lohri-dulla-bhatti-p06
+  en: He had no gold to give. So he gave each sister a little sugar, with his blessing: "Be happy always!" Then everyone sang and danced.
+  te: ఇవ్వడానికి ఆయన దగ్గర బంగారం లేదు. అందుకే ఒక్కొక్కరికి కొంచెం చక్కెర ఇచ్చి, "ఎప్పుడూ సంతోషంగా ఉండండి!" అని దీవించారు. తర్వాత అందరూ పాడారు, డాన్స్ చేశారు.
+  hi: उनके पास देने को सोना नहीं था। तो उन्होंने दोनों बहनों को थोड़ी-थोड़ी शक्कर दी और आशीर्वाद दिया, "हमेशा खुश रहो!" फिर सबने गाया और नाचा।
+PAGE 07
+  image: fest-lohri-dulla-bhatti-p07
+  en: People never forgot kind Dulla Bhatti. Even today, on Lohri night, children sing "Sundar mundriye" around the fire and remember him.
+  te: మంచి మనసున్న దుల్లా భట్టిని ప్రజలు ఎప్పుడూ మర్చిపోలేదు. ఈ రోజుకీ లోహ్రి రాత్రి మంట దగ్గర పిల్లలు "సుందర్ ముందరియే" పాడుతూ ఆయన్ని గుర్తు చేసుకుంటారు.
+  hi: लोग दयालु दुल्ला भट्टी को कभी नहीं भूले। आज भी लोहड़ी की रात आग के पास बच्चे "सुंदर मुंदरिये" गाते हैं और उन्हें याद करते हैं।
+ASK s-names [story-ask]
+  en: What were the names of the two sisters?
+  te: ఆ ఇద్దరు అక్కాచెల్లెళ్ళ పేర్లు ఏమిటి?
+  hi: दोनों बहनों के नाम क्या थे?
+  answer: Sundri and Mundri
+  accept-en: sundri, mundri, sundri and mundri, sundari, sunder mundri
+  accept-te: సుందరి, ముందరి, సుందరి ముందరి, sundri, mundri, sundari
+  accept-hi: सुंदरी, मुंदरी, सुंदरी और मुंदरी, sundri, mundri
+ASK s-gift [story-ask]
+  en: What did Dulla Bhatti give the sisters?
+  te: దుల్లా భట్టి ఆ అక్కాచెల్లెళ్ళకి ఏం ఇచ్చారు?
+  hi: दुल्ला भट्टी ने बहनों को क्या दिया?
+  answer: sugar
+  accept-en: sugar, shakkar, sweet, sweets, blessing, blessings
+  accept-te: చక్కెర, పంచదార, తీపి, దీవెన, దీవెనలు, chakkera, panchadara, shakkar
+  accept-hi: शक्कर, चीनी, मीठा, आशीर्वाद, shakkar, cheeni
+ASK s-why [story-why]
+  en: Why do you think people still remember Dulla Bhatti?
+  te: దుల్లా భట్టిని ప్రజలు ఇప్పటికీ ఎందుకు గుర్తు చేసుకుంటారు అని నువ్వు అనుకుంటున్నావు?
+  hi: तुम्हें क्या लगता है, लोग आज भी दुल्ला भट्टी को क्यों याद करते हैं?
+  ideas: he was kind; he helped the two sisters; he helped poor families; the promise was kept; he stood by them like a father; he gave what he had, even if it was only a little sugar; he did not let a greedy man spoil the happy day
+CHILD-ASKS s-q-real
+  q-en: Was Dulla Bhatti a real person?
+  q-te: దుల్లా భట్టి నిజంగా ఉండేవారా?
+  q-hi: क्या दुल्ला भट्टी सच में थे?
+  a-en: People say he lived in Punjab long ago, in Akbar's time. Many stories grew around him, and at Lohri families tell the kind ones.
+  a-te: చాలా కాలం క్రితం, అక్బర్ రోజుల్లో, ఆయన పంజాబ్‌లో ఉండేవారని చెప్తారు. ఆయన గురించి చాలా కథలు ఉన్నాయి. లోహ్రికి కుటుంబాలు ఆయన మంచి మనసు కథలు చెప్పుకుంటాయి.
+  a-hi: लोग कहते हैं कि वे बहुत पहले, अकबर के समय में, पंजाब में रहते थे। उनके बारे में बहुत सी कहानियाँ हैं, और लोहड़ी पर परिवार उनकी दया की कहानियाँ सुनाते हैं।
+CHILD-ASKS s-q-sugar
+  q-en: Why did he give sugar and not gold?
+  q-te: బంగారం బదులు చక్కెర ఎందుకు ఇచ్చారు?
+  q-hi: उन्होंने सोने की जगह शक्कर क्यों दी?
+  a-en: Sugar was what he had. A small gift with a big blessing is very special! And something sweet means sweet wishes for a happy life.
+  a-te: ఆయన దగ్గర ఉన్నది చక్కెరే. పెద్ద దీవెనతో ఇచ్చే చిన్న కానుక చాలా గొప్పది! తీపి అంటే జీవితం తియ్యగా, సంతోషంగా ఉండాలనే కోరిక.
+  a-hi: उनके पास शक्कर ही थी। बड़े आशीर्वाद के साथ दिया गया छोटा तोहफ़ा बहुत खास होता है! और मीठा देने का मतलब है, जीवन मीठा और खुशहाल रहे।
+CHILD-ASKS s-q-song
+  q-en: Who teaches the Lohri songs?
+  q-te: లోహ్రి పాటలు ఎవరు నేర్పిస్తారు?
+  q-hi: लोहड़ी के गीत कौन सिखाता है?
+  a-en: Grandparents, parents, and big brothers and sisters teach them, year after year. A grown-up who knows "Sundar mundriye" can sing it with you. Clap along!
+  a-te: అమ్మమ్మ తాతయ్యలు, అమ్మానాన్నలు, అక్కలు, అన్నలు ప్రతి సంవత్సరం నేర్పిస్తారు. "సుందర్ ముందరియే" తెలిసిన పెద్దవాళ్ళు నీతో కలిసి పాడతారు. చప్పట్లు కొడుతూ పాడు!
+  a-hi: दादा-दादी, मम्मी-पापा और बड़े भाई-बहन हर साल ये गीत सिखाते हैं। जो बड़े "सुंदर मुंदरिये" जानते हैं, वे तुम्हारे साथ गा सकते हैं। ताली बजाओ!
+CONTEXT:
+Long ago, in Emperor Akbar's time, Dulla Bhatti lived in Punjab and was known for helping poor families. In a village, two sisters, Sundri and Mundri, were promised in marriage to two good young men from the next village, but a rich, greedy man wanted to stop the weddings, and their poor farmer father was worried. Dulla Bhatti told the father not to worry, sent word to the grooms' families, and on a cold night the elders lit a fire and both weddings took place beside it, with Dulla Bhatti standing by the sisters like a loving father. He had no gold, so he gave each a little sugar (shakkar) with his blessing. People remember him every Lohri in the song "Sundar mundriye", which children sing from house to house. This is a Punjabi folk tale, told here in a gentle form. The value is kindness, helping people who need it, and keeping a promise. Words to use: kind (మంచి మనసు / दयालु), wedding (పెళ్ళి / शादी), promise (మాట / वादा), blessing (దీవెన / आशीर्वाद), sugar (చక్కెర / शक्कर), Lohri fire (లోహ్రి మంట / लोहड़ी का अलाव). Topics to avoid: fighting, raids, kidnapping, swords, Dulla Bhatti's death or punishment, calling him a robber or bandit, and anything about fire beyond "grown-ups light it, children watch from a safe distance". Do not sing or quote the song's words; name it only.
+
+== REVIEW: Lohri fun ==
+ASK r-name [name-it]
+  en: A flat, crunchy sweet with sesame and jaggery. What is this?
+  te: నువ్వులు, బెల్లంతో చేసిన పలుచటి కరకర మిఠాయి. ఇది ఏమిటి?
+  hi: तिल और गुड़ की पतली, कुरकुरी मिठाई। यह क्या है?
+  answer: gajak
+ASK r-which [which-one]
+  en: Vennela wants something warm and crunchy. Where are the peanuts? Show me!
+  te: వెన్నెలకి వేడి వేడిగా కరకరలాడేవి కావాలి. పల్లీలు ఏవి? చూపించు!
+  hi: वेन्नेला को कुछ गरम और कुरकुरा चाहिए। मूँगफली कहाँ है? दिखाओ!
+  answer: peanuts
+  options: peanuts, dhol, popcorn
+ASK r-tos [true-or-silly]
+  en: Surya says children light the Lohri fire all by themselves. True, or silly?
+  te: సూర్య అంటున్నాడు, లోహ్రి మంటని పిల్లలే ఒంటరిగా వెలిగిస్తారని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि लोहड़ी की आग बच्चे अकेले ही जलाते हैं। सच है या सिल्ली बात?
+  answer: silly
+ASK r-tos2 [true-or-silly]
+  en: A baby's first Lohri is a happy party for the whole family. True, or silly?
+  te: పాపాయి మొదటి లోహ్రి ఇంట్లో అందరికీ సంతోషమైన వేడుక. నిజమా, లేక సిల్లీనా?
+  hi: बच्चे की पहली लोहड़ी पूरे परिवार के लिए खुशी की दावत होती है। सच है या सिल्ली बात?
+  answer: yes

@@ -1,0 +1,79 @@
+# Assets for festival-guru-purnima. Format: ../README.txt
+
+IMAGE moon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the round moon shining in a dark blue night sky, a few small stars, plain and calm
+
+IMAGE teacher
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a woman teacher holding a book beside a blackboard, smiling, plain light background
+
+IMAGE vyasa
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a respectful traditional painting-style picture of Sage Vyasa as an old sage with a long white beard, sitting calmly under a tree with palm-leaf manuscripts beside him, plain light background (real photo: a public-domain painting or temple art from Wikimedia Commons, note the source)
+
+IMAGE sarnath-stupa
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the big round Dhamek Stupa at Sarnath, near Varanasi, standing in a green lawn under a blue sky, a few visitors walking far away (real photo: free-licence site, note the source)
+
+IMAGE namaste-elder
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a smiling Indian child, about 6, folding hands in namaste to a smiling grandfather, who raises one hand in blessing, Indian home setting, plain light background (real photo: free-licence site with clear consent, note the source)
+
+IMAGE flower
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one big marigold or hibiscus flower on a green stem with leaves, plain light background
+
+IMAGE fest-guru-aruni-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a peaceful forest ashram long ago with thatched huts, a kind older teacher with a short grey beard sitting under a tree, boys in simple white dhotis sitting around him learning, gentle bright storybook style
+
+IMAGE fest-guru-aruni-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a cheerful boy of about 10, Aruni, in a white dhoti, carrying a water pot and smiling at his teacher, the ashram behind, gentle bright storybook style
+
+IMAGE fest-guru-aruni-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: dark rain clouds and heavy rain over a green rice field beside the ashram, water trickling through a small gap in the low mud wall around the field, no lightning strikes, gentle bright storybook style
+
+IMAGE fest-guru-aruni-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: the teacher at the hut door pointing kindly towards the field, Aruni already running off through the rain, gentle bright storybook style
+
+IMAGE fest-guru-aruni-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: Aruni lying calmly across a small gap in the low mud wall in shallow water, his head and shoulders well above the water, the rain now light, the water on the field side stopped, his face determined and peaceful, gentle bright storybook style
+
+IMAGE fest-guru-aruni-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: early morning after the rain, the teacher at the edge of the field calling out with hands around his mouth, muddy Aruni getting up from the mud wall and running towards him smiling, gentle bright storybook style
+
+IMAGE fest-guru-aruni-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the teacher hugging Aruni warmly and placing a hand on his head in blessing, the morning sun shining on the safe green field, other students smiling nearby, gentle bright storybook style

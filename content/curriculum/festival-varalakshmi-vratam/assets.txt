@@ -1,0 +1,94 @@
+# Assets for festival-varalakshmi-vratam. Format: ../README.txt
+
+IMAGE varalakshmi-kalasham
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a brass or silver kalasham dressed as Goddess Lakshmi for Varalakshmi Vratam: a coconut with a gentle smiling goddess face on top, mango leaves around the rim, a small silk saree, flower garlands and a little jewellery, on a decorated low stand, plain soft background (real photo: free-licence site, note the source)
+
+IMAGE thoram
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a yellow cotton thread (thoram) with a few small knots and one small flower tied in the middle, tied on a woman's wrist, plain light background
+
+IMAGE rangoli
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a colourful rangoli with flowers and dots that repeat around the circle, plain background (real photo: free-licence site, note the source)
+
+IMAGE marigold
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a few bright orange and yellow marigold (banti) flowers, plain light background
+
+IMAGE kheer
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a steel bowl of creamy kheer (payasam) with cashews and raisins, plain light background
+
+IMAGE pulihora
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a plate or leaf of yellow tamarind rice (pulihora) with peanuts, curry leaves and a dry red chilli on top, plain light background
+
+IMAGE tamboolam
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a small steel plate of tamboolam: two green betel leaves, two bananas, a small heap of turmeric and a small heap of red kumkum, plain light background
+
+IMAGE turmeric-kumkum
+  kind: card
+  graphic: yes
+  real: yes
+  shows: two small bowls side by side, one of bright yellow turmeric powder and one of red kumkum powder, plain light background
+
+IMAGE fest-varalakshmi-charumathi-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: a small neat home in an old Indian town, Charumathi (a kind young woman in a simple cotton saree) sweeping the front yard in the morning while her family smiles at the door, gentle bright storybook style
+
+IMAGE fest-varalakshmi-charumathi-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: Charumathi handing a plate of food to a tired traveller at her door, and helping an older neighbour carry a water pot, everyone smiling, gentle bright storybook style
+
+IMAGE fest-varalakshmi-charumathi-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: Charumathi asleep on a simple mat at night; in a soft glowing dream cloud above her, Goddess Lakshmi in a pink saree sitting on a lotus, smiling kindly, gentle bright storybook style
+
+IMAGE fest-varalakshmi-charumathi-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: in the dream, Goddess Lakshmi gently raising her hand in blessing, a small calendar picture of a Friday and a full moon floating near her, Charumathi listening with folded hands and a happy face, gentle bright storybook style
+
+IMAGE fest-varalakshmi-charumathi-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: morning in the lane, Charumathi talking excitedly to her family and a group of neighbour women and children, everyone smiling and nodding, gentle bright storybook style
+
+IMAGE fest-varalakshmi-charumathi-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: Charumathi and the neighbour women sitting together before a kalasham dressed as the goddess, rangoli on the floor, flowers and plates of sweets, tying yellow threads on each other's wrists, children watching happily; the lamp small and tended by grown-ups, gentle bright storybook style
+
+IMAGE fest-varalakshmi-charumathi-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: on the left the lane of happy homes with mango-leaf toranams and full kitchens, families smiling; on the right a present-day family giving tamboolam to a smiling neighbour at the door, gentle bright storybook style
+
+RECORD bhagyada-lakshmi-baramma
+  what: Purandara Dasa's Kannada song "ಭಾಗ್ಯದ ಲಕ್ಷ್ಮೀ ಬಾರಮ್ಮ" (Bhagyada Lakshmi Baramma) (name only); one person sings it gently, as sung on Varalakshmi Vratam

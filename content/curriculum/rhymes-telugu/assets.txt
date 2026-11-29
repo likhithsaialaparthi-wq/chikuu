@@ -1,0 +1,121 @@
+# Assets for rhymes-telugu. Format: ../README.txt
+
+IMAGE rhyme-te-chandamama
+  kind: scene
+  graphic: yes
+  real: no
+  shows: an Indian mother on a moonlit courtyard feeding her small child from a bowl, pointing up at a big round smiling moon, a hill, a bullock cart and marigold flowers in the distance
+
+IMAGE rhyme-te-chilaka
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a small green parrot flying out of a garden with a red fruit in its beak towards its nest in a tree hollow, cheerful and playful
+
+IMAGE rhyme-te-vaana
+  kind: scene
+  graphic: yes
+  real: no
+  shows: four Indian children holding hands and spinning in a circle in light rain outside a village house door, laughing, puddles on the ground
+
+IMAGE rhyme-te-chemmachekka
+  kind: scene
+  graphic: yes
+  real: no
+  shows: two Indian girls sitting face to face on a veranda playing a clapping game, a rangoli on the floor and a small decorated pandal behind them
+
+IMAGE rhyme-te-enugu
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a happy elephant with big flapping ears spraying water from its raised trunk, children laughing nearby by a pond
+
+IMAGE rhyme-te-meka
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a tiny white baby goat hopping on green grass eating leaves, then curled up asleep beside its mother goat
+
+IMAGE rhyme-te-kaaki
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a black crow on a village wall with a ball of rice, calling other crows that fly in to share it
+
+IMAGE rhyme-te-ooyala
+  kind: scene
+  graphic: yes
+  real: no
+  shows: a child laughing on a wooden swing hanging from a big tree, swinging high towards white clouds
+
+IMAGE moon
+  kind: card
+  graphic: yes
+  real: yes
+  shows: the round moon shining in a dark blue night sky, a few small stars, plain and calm
+
+IMAGE parrot
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a green parrot
+
+IMAGE rain
+  kind: card
+  graphic: yes
+  real: no
+  shows: an Indian street on a rainy day, grey clouds, falling rain and puddles, a child in a raincoat splashing, cheerful
+
+IMAGE hand
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a child's open hand showing five fingers
+
+IMAGE elephant
+  kind: card
+  graphic: yes
+  real: yes
+  shows: an Indian elephant
+
+IMAGE goat
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a brown goat
+
+IMAGE crow
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a black crow sitting on a wall
+
+IMAGE swing
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a wooden swing hanging from a tree branch
+
+RECORD sing-chandamama
+  what: sung recording of Chandamama Raave, traditional lullaby tune
+
+RECORD sing-chilaka
+  what: sung recording of Chitti Chilakamma, traditional tune
+
+RECORD sing-vaana
+  what: sung recording of Vaana Vaana Vallappa, traditional folk tune (not the film song)
+
+RECORD sing-chemmachekka
+  what: sung recording of Chemmachekka, traditional clapping-game tune, with claps on the beat
+
+RECORD sing-enugu
+  what: sung recording of Enugu (Chikuu original), new simple tune
+
+RECORD sing-meka
+  what: sung recording of Meka Pilla (Chikuu original), new simple tune
+
+RECORD sing-kaaki
+  what: sung recording of Nalla Kaakamma (Chikuu original), new simple tune
+
+RECORD sing-ooyala
+  what: sung recording of Ooyala (Chikuu original), new simple tune

@@ -1,0 +1,270 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: festival-bonalu
+TITLE-EN: Bonalu: a thank-you to the mother goddess
+TITLE-TE: బోనాలు: అమ్మవారికి థ్యాంక్యూ
+TITLE-HI: बोनालु: माता को धन्यवाद
+AGES: 3-8
+AREA: festivals
+MONTHS: jul aug
+DAY: fri
+TRADITION: hindu
+REGION: telangana
+GOAL: The child can say what a bonam is, name the things on it (neem leaves, turmeric, kumkum), and say that Bonalu is a thank-you to the mother goddess for keeping everyone healthy after the rains.
+ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
+TEACHER NOTES:
+  - When: Bonalu is held on Sundays in the Ashada month, so it falls in July and early August. It begins at the Jagadamba temple in Golconda fort, then Ujjaini Mahankali in Secunderabad, then Lal Darwaza and other temples in the old city of Hyderabad. The dates move every year with the Telugu calendar: check it each year and teach this on the Friday before the first Bonalu Sunday.
+  - Bonalu is the state festival of Telangana. Families in Hyderabad, Secunderabad and across Telangana celebrate it.
+  - Keep the tone calm and warm: the mother goddess (మహంకాళి అమ్మవారు / ఎల్లమ్మ) is a loving mother who keeps everyone healthy. Leave out fierce pictures, animal offerings, trance, and the whip that some Pothurajus carry.
+  - Crowds: the roads and temples are very crowded. Children always hold a grown-up's hand.
+  - Not every family celebrates Bonalu. Any family way, or "we do not celebrate it", is a fine answer.
+  - Ages 3-4: Lesson 01 items and the story pages. Ages 5-8: everything, and let the child ask freely after the story.
+
+== LESSON 00: Bonalu is coming ==
+SAY intro
+  en: Dum, dum, the dappu is playing. Bonalu is here. Shall we follow the drum?
+  te: ఢం ఢం, డప్పు మోగుతోంది. బోనాల పండుగ వచ్చేసింది. డప్పు వెనకే వెళ్దామా?
+  hi: ढम, ढम, डप्पु बज रहा है। बोनालु का त्योहार आ गया। चलो, ढोल के पीछे चलें?
+KIND cheer
+  en: You remembered that all by yourself.
+  te: అదంతా నువ్వే గుర్తు పెట్టుకున్నావు.
+  hi: यह सब तुम्हें खुद याद रहा।
+KIND retry
+  en: Almost there. Look at the picture once more. What do you see first?
+  te: దాదాపు వచ్చేసింది. బొమ్మని ఇంకోసారి చూడు. మొదట ఏం కనిపిస్తోంది?
+  hi: लगभग हो गया। तस्वीर एक बार और देखो। सबसे पहले क्या दिखता है?
+
+== LESSON 01: What is Bonalu? ==
+SAY l1-what
+  en: Bonalu is a big festival of Telangana. It comes in the Ashada month, in July or August.
+  te: బోనాలు తెలంగాణ పెద్ద పండుగ. ఇది ఆషాఢ మాసంలో, జూలై లేదా ఆగస్టులో వస్తుంది.
+  hi: बोनालु तेलंगाना का बड़ा त्योहार है। यह आषाढ़ के महीने में, जुलाई या अगस्त में आता है।
+SAY l1-why
+  en: It is a big thank-you to the mother goddess, Mahankali Ammavaru, for keeping everyone healthy in the rainy season.
+  te: వానాకాలంలో అందరినీ ఆరోగ్యంగా చూసినందుకు మహంకాళి అమ్మవారికి చెప్పే పెద్ద థ్యాంక్యూ ఇది.
+  hi: बारिश के मौसम में सबको स्वस्थ रखने के लिए यह महांकाली माता को एक बड़ा धन्यवाद है।
+SAY l1-where
+  en: Families in Hyderabad, Secunderabad and all over Telangana celebrate it. It is the state festival of Telangana.
+  te: హైదరాబాద్, సికింద్రాబాద్ లోనే కాదు, తెలంగాణ అంతటా బోనాలు జరుపుకుంటారు. ఇది తెలంగాణ రాష్ట్ర పండుగ.
+  hi: हैदराबाद, सिकंदराबाद और पूरे तेलंगाना में परिवार इसे मनाते हैं। यह तेलंगाना का राज्य त्योहार है।
+SAY l1-word
+  en: A bonam is a meal made with love. Many of them together are called Bonalu.
+  te: బోనం అంటే ప్రేమతో వండిన భోజనం. ఒకటైతే బోనం, చాలా అయితే బోనాలు.
+  hi: बोनम का मतलब है प्यार से बना भोजन। बहुत सारे बोनम को मिलाकर बोनालु कहते हैं।
+ITEM bonam
+  image: bonam
+  en: This is a bonam, a decorated pot. Inside is rice cooked with jaggery and curd. Women carry it on their heads to the temple.
+  te: ఇది బోనం, అలంకరించిన కుండ. లోపల బెల్లం, పెరుగుతో వండిన అన్నం ఉంటుంది. ఆడవాళ్ళు దీన్ని తల మీద పెట్టుకొని గుడికి తీసుకెళ్తారు.
+  hi: यह बोनम है, सजा हुआ मिट्टी का घड़ा। इसमें गुड़ और दही के साथ पके चावल होते हैं। महिलाएँ इसे सिर पर रखकर मंदिर ले जाती हैं।
+  accept-en: bonam, bonalu, pot, decorated pot, matka
+  accept-te: బోనం, బోనాలు, కుండ, bonam, bonalu, kunda
+  accept-hi: बोनम, बोनालु, घड़ा, मटका, bonam, ghada, matka
+ITEM neem-leaves
+  image: neem-leaves
+  en: These are neem leaves. We tie them around the bonam. People say neem keeps germs away.
+  te: ఇవి వేప ఆకులు. బోనం చుట్టూ కడతారు. వేప క్రిములను దూరంగా ఉంచుతుందని పెద్దలు చెప్తారు.
+  hi: ये नीम की पत्तियाँ हैं। इन्हें बोनम के चारों ओर बाँधते हैं। बड़े कहते हैं कि नीम कीटाणुओं को दूर रखता है।
+  accept-en: neem, neem leaves, leaves, leaf
+  accept-te: వేప, వేప ఆకులు, వేపాకు, ఆకులు, vepa, vepaku
+  accept-hi: नीम, नीम की पत्तियाँ, पत्तियाँ, पत्ते, neem
+ITEM turmeric-kumkum
+  image: turmeric-kumkum
+  en: This is turmeric and kumkum, yellow and red. We put little dots of them on the bonam to make it pretty.
+  te: ఇవి పసుపు, కుంకుమ. పసుపు పచ్చగా, కుంకుమ ఎర్రగా ఉంటాయి. బోనానికి పసుపు, కుంకుమ బొట్లు పెట్టి అందంగా అలంకరిస్తారు.
+  hi: यह हल्दी और कुमकुम है, पीला और लाल। बोनम को सुंदर बनाने के लिए इनके छोटे-छोटे टीके लगाते हैं।
+  accept-en: turmeric, kumkum, turmeric and kumkum, haldi, pasupu, yellow and red
+  accept-te: పసుపు, కుంకుమ, పసుపు కుంకుమ, pasupu, kumkuma
+  accept-hi: हल्दी, कुमकुम, हल्दी कुमकुम, सिंदूर, haldi, kumkum
+ITEM dappu
+  image: dappu
+  en: This is a dappu, a round, flat drum. Dum, dum, dum! It plays when families walk to the temple.
+  te: ఇది డప్పు. గుండ్రటి డోలు. ఢం ఢం ఢం! బోనాలు గుడికి వెళ్ళేటప్పుడు మోగుతుంది.
+  hi: यह डप्पु है, एक गोल, चपटा ढोल। ढम, ढम, ढम! परिवार जब मंदिर की ओर चलते हैं, तब यह बजता है।
+  accept-en: dappu, drum, drums, dhol
+  accept-te: డప్పు, డప్పులు, డోలు, dappu, dolu
+  accept-hi: डप्पु, ढोल, ड्रम, नगाड़ा, dhol, dappu
+ITEM pothuraju
+  image: pothuraju
+  en: This is Pothuraju. People say he is the mother goddess's brother. He dances in front of the bonalu, with bells on his feet.
+  te: ఈయన పోతరాజు. అమ్మవారి తమ్ముడు అని చెప్తారు. కాళ్ళకి గజ్జెలు కట్టుకొని బోనాల ముందు నాట్యం చేస్తారు.
+  hi: ये पोतराजु हैं। कहते हैं कि ये माता के भाई हैं। ये पैरों में घुँघरू बाँधकर बोनालु के आगे नाचते हैं।
+  accept-en: pothuraju, potharaju, pota raju, dancer
+  accept-te: పోతరాజు, పోతురాజు, pothuraju, potharaju
+  accept-hi: पोतराजु, पोतराज, नाचने वाले, pothuraju
+ITEM bonalu-procession
+  image: bonalu-procession
+  en: This is the Bonalu walk. Many women walk together to the temple, carrying bonalu, with drums and songs.
+  te: ఇది బోనాల ఊరేగింపు. చాలా మంది ఆడవాళ్ళు బోనాలు ఎత్తుకొని, డప్పులతో, పాటలతో కలిసి గుడికి వెళ్తారు.
+  hi: यह बोनालु की यात्रा है। बहुत सी महिलाएँ बोनम सिर पर रखकर, ढोल और गानों के साथ, मिलकर मंदिर जाती हैं।
+  accept-en: procession, walk, parade, bonalu, jatara
+  accept-te: ఊరేగింపు, బోనాలు, జాతర, ooregimpu, bonalu, jathara
+  accept-hi: यात्रा, जुलूस, शोभायात्रा, बोनालु, yatra, julus
+ITEM mahankali-temple
+  image: mahankali-temple
+  en: This is the Ujjaini Mahankali temple in Secunderabad. Thousands of families bring bonalu here.
+  te: ఇది సికింద్రాబాద్ లోని ఉజ్జయిని మహంకాళి గుడి. వేల కుటుంబాలు ఇక్కడికి బోనాలు తీసుకొస్తాయి.
+  hi: यह सिकंदराबाद का उज्जैनी महांकाली मंदिर है। हज़ारों परिवार यहाँ बोनम लेकर जाते हैं।
+  accept-en: temple, mahankali temple, gudi, mandir
+  accept-te: గుడి, ఆలయం, మహంకాళి గుడి, gudi, alayam
+  accept-hi: मंदिर, महांकाली मंदिर, mandir
+ASK l1-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: bonam
+ASK l1-which [which-one]
+  en: Dum, dum, dum. Which one is the dappu, the drum? Show me.
+  te: ఢం ఢం ఢం. డప్పు ఏది? చూపించు.
+  hi: ढम, ढम, ढम। डप्पु, यानी ढोल, कौन-सा है? दिखाओ।
+  answer: dappu
+  options: dappu, neem-leaves, pothuraju
+ASK l1-tos [true-or-silly]
+  en: At Bonalu, women carry the bonam on their heads. True, or silly?
+  te: బోనాల పండుగకి ఆడవాళ్ళు బోనాన్ని తల మీద పెట్టుకొని తీసుకెళ్తారు. నిజమా, లేక సిల్లీనా?
+  hi: बोनालु पर महिलाएँ बोनम सिर पर रखकर ले जाती हैं। सच है या सिल्ली बात?
+  answer: yes
+
+== LESSON 02: What we do at Bonalu ==
+SAY l2-clean
+  en: Before Bonalu, families clean the house. They hang neem and mango leaves at the door.
+  te: బోనాలకి ముందు ఇల్లంతా శుభ్రం చేస్తారు. గుమ్మానికి వేప, మామిడి ఆకులు కడతారు.
+  hi: बोनालु से पहले परिवार घर साफ़ करते हैं। दरवाज़े पर नीम और आम के पत्ते बाँधते हैं।
+SAY l2-cook
+  en: Early in the morning, women cook rice with jaggery and curd or milk, and fill the bonam. On top they keep a small lamp.
+  te: పొద్దున్నే ఆడవాళ్ళు బెల్లం, పెరుగు లేదా పాలతో అన్నం వండి బోనంలో పెడతారు. పైన చిన్న దీపం పెడతారు.
+  hi: सुबह-सुबह महिलाएँ गुड़ और दही या दूध के साथ चावल पकाकर बोनम में भरती हैं। ऊपर एक छोटा दीया रखती हैं।
+SAY l2-walk
+  en: Women wear new sarees, carry the bonam on their heads and walk to the temple with the family, singing, with dappu drums.
+  te: ఆడవాళ్ళు కొత్త చీరలు కట్టుకొని, బోనం తల మీద పెట్టుకొని, కుటుంబంతో కలిసి పాటలు పాడుతూ, డప్పుల మోతతో గుడికి వెళ్తారు.
+  hi: महिलाएँ नई साड़ी पहनकर, बोनम सिर पर रखकर, परिवार के साथ गाते हुए, डप्पु की थाप पर मंदिर जाती हैं।
+SAY l2-offer
+  en: At the temple, they give the bonam to Mahankali Ammavaru and pray: "Thank you, Amma. Keep everyone healthy."
+  te: గుడిలో మహంకాళి అమ్మవారికి బోనం సమర్పిస్తారు. "అమ్మా, థ్యాంక్యూ. అందరినీ ఆరోగ్యంగా చూడు" అని దండం పెడతారు.
+  hi: मंदिर में वे महांकाली माता को बोनम चढ़ाते हैं और प्रार्थना करते हैं: "धन्यवाद, माँ। सबको स्वस्थ रखना।"
+SAY l2-places
+  en: Bonalu starts at the temple in Golconda fort. Then come Ujjaini Mahankali in Secunderabad and Lal Darwaza in the old city. The whole month feels like a festival.
+  te: బోనాలు గోల్కొండ కోటలోని గుడిలో మొదలవుతాయి. తర్వాత సికింద్రాబాద్ ఉజ్జయిని మహంకాళి, పాతబస్తీలో లాల్ దర్వాజా బోనాలు. నెల అంతా పండుగ సందడే.
+  hi: बोनालु गोलकोंडा किले के मंदिर से शुरू होता है। फिर सिकंदराबाद में उज्जैनी महांकाली और पुराने शहर में लाल दरवाज़ा के बोनालु। पूरा महीना त्योहार जैसा लगता है।
+SAY l2-safety
+  en: The roads are very crowded. Children always hold a grown-up's hand.
+  te: రోడ్ల మీద చాలా రద్దీ ఉంటుంది. పిల్లలు ఎప్పుడూ పెద్దవాళ్ళ చేయి పట్టుకొని ఉంటారు.
+  hi: सड़कों पर बहुत भीड़ होती है। बच्चे हमेशा किसी बड़े का हाथ पकड़कर रहते हैं।
+ASK l2-talk [talk-time]
+  en: How does your family celebrate Bonalu, or another festival for the mother goddess? Tell me!
+  te: మీ ఇంట్లో బోనాలు గానీ, అమ్మవారి పండుగ గానీ ఎలా జరుపుకుంటారు? నాకు చెప్పు!
+  hi: तुम्हारे घर में बोनालु या माता का कोई त्योहार कैसे मनाते हैं? मुझे बताओ!
+  ideas: cleaning the house, neem and mango leaves at the door, cooking rice with jaggery, decorating the bonam, new clothes, going to the temple, dappu drums, seeing Pothuraju dance, sharing food with neighbours, a small lamp; any family way is welcome, and "we do not celebrate it" is a fine answer too
+ASK l2-find [show-and-find]
+  en: Find one Bonalu thing at home: neem leaves, turmeric, kumkum, a small pot or a lamp. Smell it, then tell me what you found.
+  te: ఇంట్లో ఒక బోనాల వస్తువు వెతుకు: వేప ఆకులు, పసుపు, కుంకుమ, చిన్న కుండ, లేదా దీపం. వాసన చూసి, ఏం దొరికిందో చెప్పు.
+  hi: घर में बोनालु की एक चीज़ ढूँढो: नीम की पत्तियाँ, हल्दी, कुमकुम, छोटा घड़ा या दीया। सूँघकर देखो, फिर बताओ क्या मिला।
+  ideas: neem leaves, mango leaves, turmeric, kumkum, a small pot, a lamp, rice, jaggery, curd, a new dress; any festival thing the child names
+
+== STORY: fest-bonalu-little-bonam ==
+TITLE-EN: Charan's little bonam
+TITLE-TE: చరణ్ చిన్న బోనం
+TITLE-HI: चरण का छोटा बोनम
+AGES: 3-8
+VALUE: gratitude; caring for everyone's health
+SOURCE: Telangana tradition, Chikuu family story
+PAGE 01
+  image: fest-bonalu-little-bonam-p01
+  en: It was the Ashada month. The rain had made everything green. Nanamma was getting her bonam ready. "Nanamma, I want to carry a bonam too!" said Charan.
+  te: ఆషాఢ మాసం. వానలకి అంతా పచ్చగా ఉంది. నానమ్మ బోనం సిద్ధం చేస్తోంది. "నానమ్మా, నేను కూడా బోనం ఎత్తుకుంటా!" అన్నాడు చరణ్.
+  hi: आषाढ़ का महीना था। बारिश से सब कुछ हरा-भरा था। दादी अपना बोनम तैयार कर रही थीं। चरण बोला, "दादी, मैं भी बोनम उठाऊँगा!"
+PAGE 02
+  image: fest-bonalu-little-bonam-p02
+  en: Nanamma smiled and gave him a small clay pot. Together they filled it with rice, jaggery and curd.
+  te: నానమ్మ నవ్వి ఒక చిన్న మట్టి కుండ ఇచ్చింది. ఇద్దరూ కలిసి అందులో అన్నం, బెల్లం, పెరుగు వేశారు.
+  hi: दादी मुस्कुराईं और उसे एक छोटा मिट्टी का घड़ा दिया। दोनों ने मिलकर उसमें चावल, गुड़ और दही भरा।
+PAGE 03
+  image: fest-bonalu-little-bonam-p03
+  en: Charan tied fresh neem leaves around the pot. Nanamma helped him put little dots of turmeric and kumkum on it. "So pretty," said Charan.
+  te: చరణ్ కుండ చుట్టూ పచ్చని వేప ఆకులు కట్టాడు. నానమ్మ సాయంతో పసుపు, కుంకుమ బొట్లు పెట్టాడు. "ఎంత బాగుందో," అన్నాడు చరణ్.
+  hi: चरण ने घड़े के चारों ओर ताज़ी नीम की पत्तियाँ बाँधीं। दादी की मदद से उसने हल्दी और कुमकुम के छोटे-छोटे टीके लगाए। "कितना सुंदर," चरण बोला।
+PAGE 04
+  image: fest-bonalu-little-bonam-p04
+  en: In the morning they walked to the temple. Charan held the little bonam on his head with one hand, and Nanamma's hand with the other. Dum, dum, went the dappu!
+  te: పొద్దున్నే ఇద్దరూ గుడికి బయలుదేరారు. చరణ్ ఒక చేత్తో తల మీది చిన్న బోనం పట్టుకున్నాడు, ఇంకో చేత్తో నానమ్మ చేయి. ఢం ఢం అని డప్పు మోగింది!
+  hi: सुबह दोनों मंदिर की ओर चले। चरण ने एक हाथ से सिर पर रखा छोटा बोनम पकड़ा, और दूसरे हाथ से दादी का हाथ। ढम, ढम, डप्पु बजा!
+PAGE 05
+  image: fest-bonalu-little-bonam-p05
+  en: On the way, Charan asked, "Nanamma, why do we bring a bonam to Ammavaru?" Nanamma said, "In the rainy season, many people catch colds and fevers. Amma keeps us all healthy."
+  te: దారిలో చరణ్ అడిగాడు, "నానమ్మా, అమ్మవారికి బోనం ఎందుకు తీసుకెళ్తాం?" నానమ్మ చెప్పింది, "వానాకాలంలో చాలా మందికి జలుబు, జ్వరం వస్తాయి. అమ్మవారు మనందరినీ ఆరోగ్యంగా చూస్తుంది."
+  hi: रास्ते में चरण ने पूछा, "दादी, हम माता के लिए बोनम क्यों ले जाते हैं?" दादी ने कहा, "बारिश के मौसम में बहुत लोगों को सर्दी-बुखार हो जाता है। माता हम सबको स्वस्थ रखती हैं।"
+PAGE 06
+  image: fest-bonalu-little-bonam-p06
+  en: "So Bonalu is our thank-you. We cook food at home and bring it to her, just like we share food with someone we love."
+  te: "అందుకే బోనాలు మన థ్యాంక్యూ. మనకి ఇష్టమైన వాళ్ళకి భోజనం పెట్టినట్టే, ఇంట్లో వండి అమ్మవారికి తీసుకెళ్తాం."
+  hi: "इसलिए बोनालु हमारा धन्यवाद है। जैसे हम अपने प्यारे लोगों के साथ खाना बाँटते हैं, वैसे ही घर पर बनाकर माता के लिए ले जाते हैं।"
+PAGE 07
+  image: fest-bonalu-little-bonam-p07
+  en: At the temple, Charan gently put down his little bonam and folded his hands. "Thank you, Amma! Keep Nanamma and everyone healthy." Then they shared the food with their neighbours.
+  te: గుడిలో చరణ్ తన చిన్న బోనాన్ని మెల్లగా దించి, దండం పెట్టాడు. "థ్యాంక్యూ అమ్మా! నానమ్మని, అందరినీ ఆరోగ్యంగా చూడు." తర్వాత ఇరుగుపొరుగు వాళ్ళతో ప్రసాదం పంచుకున్నారు.
+  hi: मंदिर में चरण ने अपना छोटा बोनम धीरे से नीचे रखा और हाथ जोड़े। "धन्यवाद, माँ! दादी को और सबको स्वस्थ रखना।" फिर उन्होंने पड़ोसियों के साथ प्रसाद बाँटा।
+ASK s-inside [story-ask]
+  en: What did Charan and Nanamma put inside the little bonam?
+  te: చరణ్, నానమ్మ చిన్న బోనంలో ఏం వేశారు?
+  hi: चरण और दादी ने छोटे बोनम में क्या भरा?
+  answer: rice
+  accept-en: rice, jaggery, curd, rice jaggery and curd, food
+  accept-te: అన్నం, బెల్లం, పెరుగు, annam, bellam, perugu
+  accept-hi: चावल, गुड़, दही, chawal, gud, dahi
+ASK s-leaves [story-ask]
+  en: What leaves did Charan tie around the pot?
+  te: చరణ్ కుండ చుట్టూ ఏ ఆకులు కట్టాడు?
+  hi: चरण ने घड़े के चारों ओर कौन सी पत्तियाँ बाँधीं?
+  answer: neem
+  accept-en: neem, neem leaves, leaves
+  accept-te: వేప, వేప ఆకులు, వేపాకు, vepa, vepaku
+  accept-hi: नीम, नीम की पत्तियाँ, neem
+ASK s-why [story-why]
+  en: Why do you think families say thank you to the mother goddess at Bonalu?
+  te: బోనాలకి అమ్మవారికి ఎందుకు థ్యాంక్యూ చెప్తారు అని నువ్వు అనుకుంటున్నావు?
+  hi: तुम्हें क्या लगता है, बोनालु पर परिवार माता को धन्यवाद क्यों कहते हैं?
+  ideas: she keeps everyone healthy; the rains came and we stayed well; to show love; to share our food with her; so everyone in the family stays happy and healthy
+CHILD-ASKS s-q-heavy
+  q-en: Is a big bonam heavy?
+  q-te: పెద్ద బోనం బరువుగా ఉంటుందా?
+  q-hi: क्या बड़ा बोनम भारी होता है?
+  a-en: A big one is a little heavy! Women put a soft cloth ring on the head, balance the bonam on it, and walk slowly and carefully.
+  a-te: పెద్దది కొంచెం బరువే! తల మీద మెత్తటి గుడ్డ చుట్ట పెట్టుకొని, బోనాన్ని బ్యాలెన్స్ చేస్తూ మెల్లగా నడుస్తారు.
+  a-hi: बड़ा बोनम थोड़ा भारी होता है! महिलाएँ सिर पर कपड़े की नरम गोल गद्दी रखकर बोनम संभालती हैं और धीरे-धीरे चलती हैं।
+CHILD-ASKS s-q-neem
+  q-en: Why do we tie neem leaves on the bonam?
+  q-te: బోనానికి వేప ఆకులు ఎందుకు కడతారు?
+  q-hi: बोनम पर नीम की पत्तियाँ क्यों बाँधते हैं?
+  a-en: Neem is a healthy leaf. People believe it keeps germs and little bugs away, especially in the rainy season. And it looks so fresh and green!
+  a-te: వేప ఆరోగ్యానికి మంచి ఆకు. వానాకాలంలో క్రిములను, పురుగులను దూరంగా ఉంచుతుందని నమ్ముతారు. పైగా పచ్చగా ఎంత బాగుంటుందో!
+  a-hi: नीम सेहत के लिए अच्छी पत्ती है। लोग मानते हैं कि बारिश के मौसम में यह कीटाणुओं और कीड़ों को दूर रखती है। और यह कितनी हरी-भरी दिखती है!
+CHILD-ASKS s-q-carry
+  q-en: Can I carry a little bonam too?
+  q-te: నేను కూడా చిన్న బోనం ఎత్తుకోవచ్చా?
+  q-hi: मैं भी छोटा बोनम उठाऊँ?
+  a-en: If your family celebrates Bonalu, ask them! Many children carry a small bonam, always walking right next to a grown-up.
+  a-te: మీ ఇంట్లో బోనాలు జరుపుకుంటే, పెద్దవాళ్ళని అడుగు! చాలా మంది పిల్లలు పెద్దవాళ్ళ పక్కనే నడుస్తూ చిన్న బోనం ఎత్తుకుంటారు.
+  a-hi: अगर तुम्हारे घर में बोनालु मनाते हैं, तो बड़ों से पूछो! बहुत से बच्चे किसी बड़े के साथ-साथ चलते हुए छोटा बोनम उठाते हैं।
+CONTEXT:
+Charan, a little boy in Hyderabad, wants to carry a bonam like his grandmother (Nanamma, his father's mother) in the Ashada month. Nanamma gives him a small clay pot; together they fill it with rice, jaggery and curd, and Charan ties neem leaves around it and puts dots of turmeric and kumkum on it. In the morning they walk to the temple, Charan holding the bonam with one hand and Nanamma's hand with the other, while the dappu plays. On the way Nanamma explains that in the rainy season many people catch colds and fevers, and the mother goddess (Mahankali Ammavaru) keeps everyone healthy; Bonalu is the family's thank-you, food cooked at home and brought to her the way we share food with someone we love. At the temple Charan offers his little bonam, prays for everyone's health, and they share the food with neighbours. This is a Chikuu family story built on the Telangana tradition, not a scripture story. The value is gratitude and caring for everyone's health. Words to use: bonam (బోనం / बोनम), Ammavaru (అమ్మవారు / माता), neem (వేప / नीम), turmeric (పసుపు / हल्दी), kumkum, dappu, thank you, healthy (ఆరోగ్యం / स्वस्थ). Topics to avoid: fierce or angry images of the goddess, animal offerings, trance or possession, the whip some Pothurajus carry, toddy or alcohol, serious illness or death; keep colds and fevers light and brief.
+
+== REVIEW: Bonalu fun ==
+ASK r-name [name-it]
+  en: What is this?
+  te: ఇది ఏమిటి?
+  hi: यह क्या है?
+  answer: neem-leaves
+ASK r-which [which-one]
+  en: Where are the turmeric and kumkum, yellow and red? Show me!
+  te: పసుపు, కుంకుమ ఏవి? చూపించు!
+  hi: पीली हल्दी और लाल कुमकुम कहाँ हैं? दिखाओ!
+  answer: turmeric-kumkum
+  options: turmeric-kumkum, bonam, pothuraju
+ASK r-tos [true-or-silly]
+  en: Bonalu is a thank-you to the mother goddess for keeping everyone healthy. True, or silly?
+  te: అందరినీ ఆరోగ్యంగా చూసినందుకు అమ్మవారికి చెప్పే థ్యాంక్యూ బోనాలు. నిజమా, లేక సిల్లీనా?
+  hi: सबको स्वस्थ रखने के लिए माता को धन्यवाद कहना ही बोनालु है। सच है या सिल्ली बात?
+  answer: yes
+ASK r-tos2 [true-or-silly]
+  en: Surya says the bonam pot is filled with ice cream. True, or silly?
+  te: సూర్య అంటున్నాడు, బోనంలో ఐస్ క్రీమ్ నింపుతారని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि बोनम में आइसक्रीम भरते हैं। सच है या सिल्ली बात?
+  answer: silly

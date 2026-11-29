@@ -1,0 +1,39 @@
+{
+  "lang": "kn",
+  "note": "Lines with {word} are rendered once per word (id + '.' + wordId). {word} is replaced by the word's kn.script. No nickname: friends call the child ಪುಟಾಣಿ ('little one', used for any child). Akka = ಅಕ್ಕ, Tammudu = ತಮ್ಮ. Everyday Bengaluru/Mysuru Kannada; needs a native-speaker review.",
+  "lines": [
+    {"id":"kn.greet.akka","role":"akka","lang":"kn","text":"ಹಾಯ್ ಪುಟಾಣಿ! ನಾನು ಅಕ್ಕ. ನಾವು ಜೊತೆಯಾಗಿ ಆಟ ಆಡೋಣವಾ?","tags":["greeting"]},
+    {"id":"kn.greet.tammudu","role":"tammudu","lang":"kn","text":"ಹಲೋ ಪುಟಾಣಿ! ನಾನು ತಮ್ಮ. ಬಾ, ಆಟ ಆಡೋಣ!","tags":["greeting"]},
+    {"id":"kn.greet.surya","role":"surya","lang":"kn","text":"ಹಾಯ್! ನಾನು ಸೂರ್ಯ! ಹಹಹ!","tags":["greeting"]},
+    {"id":"kn.greet.vennela","role":"vennela","lang":"kn","text":"ನಾನು ವೆನ್ನೆಲ! ನಿನ್ನನ್ನ ನೋಡಿ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!","tags":["greeting"]},
+
+    {"id":"kn.rar.intro","role":"tammudu","lang":"kn","text":"ಈಗ ಒಂದು ಆಟ! ನಾನು ಹೇಳ್ತೀನಿ, ನೀನು ನನ್ನ ಹಿಂದೆ ಹೇಳು.","tags":["rar","intro"]},
+    {"id":"kn.rar.prompt","role":"tammudu","lang":"kn","text":"{word}… {word}… ಈಗ ನೀನು ಹೇಳು!","tags":["rar","prompt"]},
+    {"id":"kn.rar.short","role":"tammudu","lang":"kn","text":"{word}… ನೀನು ಹೇಳು!","tags":["rar","prompt","short"]},
+    {"id":"kn.rar.echo","role":"surya","lang":"kn","text":"{word}! ಹೌದು!","tags":["rar","accept","echo"]},
+    {"id":"kn.rar.retry","role":"surya","lang":"kn","text":"{word}… ಇನ್ನೊಂದ್ಸಲ ಹೇಳು! ನಾನು ಇಲ್ಲೇ ಇದ್ದೀನಿ.","tags":["rar","retry"]},
+    {"id":"kn.rar.confirm","role":"tammudu","lang":"kn","text":"ನೀನು {word} ಅಂದ್ಯಾ?","tags":["rar","confirm"]},
+    {"id":"kn.rar.choice","role":"tammudu","lang":"kn","text":"{word} ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!","tags":["rar","choice"]},
+    {"id":"kn.word","role":"akka","lang":"kn","text":"{word}","tags":["word","summary"]},
+
+    {"id":"kn.cheer.1","role":"surya","lang":"kn","text":"ಭಲೇ! ಭಲೇ!","tags":["accept","cheer"]},
+    {"id":"kn.cheer.2","role":"vennela","lang":"kn","text":"ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!","tags":["accept","cheer"]},
+    {"id":"kn.cheer.3","role":"surya","lang":"kn","text":"ವಾವ್! ಎಷ್ಟು ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!","tags":["accept","cheer"]},
+    {"id":"kn.cheer.4","role":"tammudu","lang":"kn","text":"ಸಖತ್ತಾಗಿದೆ ಪುಟಾಣಿ!","tags":["accept","cheer"]},
+
+    {"id":"kn.nohear","role":"tammudu","lang":"kn","text":"ನನಗೆ ಕೇಳಿಸಲಿಲ್ಲ. ಇನ್ನೊಂದ್ಸಲ ಹೇಳ್ತೀಯಾ?","tags":["empty"]},
+    {"id":"kn.wait","role":"vennela","lang":"kn","text":"ಪರವಾಗಿಲ್ಲ, ನಿಧಾನವಾಗಿ ಹೇಳು. ನಾನು ಕಾಯ್ತಾ ಇದ್ದೀನಿ.","tags":["wait"]},
+    {"id":"kn.skip.offer","role":"tammudu","lang":"kn","text":"ಬೇಕಾದ್ರೆ ಮುಂದಿನದಕ್ಕೆ ಹೋಗೋಣವಾ?","tags":["skip"]},
+    {"id":"kn.goodtry","role":"surya","lang":"kn","text":"ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಆಡೋಣ!","tags":["notYet"]},
+
+    {"id":"kn.sum.learned","role":"akka","lang":"kn","text":"ಇವತ್ತು ನೀನು ಕಲಿತ ಪದಗಳು…","tags":["summary"]},
+    {"id":"kn.sum.learned_none","role":"akka","lang":"kn","text":"ಇವತ್ತು ನಾವು ತುಂಬಾ ಚೆನ್ನಾಗಿ ಆಟ ಆಡಿದ್ವಿ!","tags":["summary","empty_list"]},
+    {"id":"kn.sum.practise","role":"akka","lang":"kn","text":"ಇವನ್ನ ಜೊತೆಯಾಗಿ ಮತ್ತೆ ಹೇಳೋಣ…","tags":["summary"]},
+    {"id":"kn.sum.practise_none","role":"akka","lang":"kn","text":"ಎಲ್ಲಾ ಪದಗಳನ್ನೂ ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!","tags":["summary","empty_list"]},
+    {"id":"kn.sum.together","role":"akka","lang":"kn","text":"ಮನೆಯಲ್ಲಿ ಎಲ್ಲರ ಜೊತೆ ಸೇರಿ!","tags":["summary"]},
+    {"id":"kn.sum.end","role":"akka","lang":"kn","text":"ನಾಳೆ ಮತ್ತೆ ಆಟ ಆಡೋಣ!","tags":["summary"]},
+
+    {"id":"kn.night.surya","role":"surya","lang":"kn","text":"ಹಾ… ನನಗೆ ನಿದ್ದೆ ಬರ್ತಾ ಇದೆ…","tags":["goodnight"]},
+    {"id":"kn.night.vennela","role":"vennela","lang":"kn","text":"ಶುಭರಾತ್ರಿ ಪುಟಾಣಿ! ಚಂದಮಾಮ ನಿನ್ನನ್ನ ನೋಡ್ತಾ ಇರ್ತಾನೆ. ನಾಳೆ ಸಿಗೋಣ!","tags":["goodnight"]}
+  ]
+}

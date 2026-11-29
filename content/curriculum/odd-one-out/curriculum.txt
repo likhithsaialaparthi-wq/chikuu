@@ -1,0 +1,449 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: odd-one-out
+TITLE-EN: Odd one out
+TITLE-TE: ఏది వేరు?
+TITLE-HI: कौन अलग है?
+AGES: 4-7
+AREA: thinking
+MONTHS: all
+DAY: wed
+TRADITION: all
+REGION: all
+GOAL: The child finds the one picture that does not belong in a group of four and, from age 5, says why.
+ACTIVITIES: odd-one-out talk-time
+TEACHER NOTES:
+  - Each odd-one-out ASK shows the four pictures named in options (global picture ids); answer is the ITEM id.
+  - Lessons rise in difficulty: kind (fruit/animal), colour, use (wear/eat), water/land, shape, then legs and birds.
+  - ASKs ending in -why have no fixed answer: the judge accepts any sensible reason (ideas list a few). For children under 5 the friend gives the reason and the child repeats it.
+  - A different but sensible grouping (for example 'the hen, because it cannot fly high') is praised, then the friend shows the planned reason too.
+  - Dosa and idli are round, so they never sit in the shape questions as 'not round'.
+
+== LESSON 00: Which one is different? ==
+SAY intro
+  en: Surya has mixed up the pictures again. Let us play 'Which one is different?' Look carefully.
+  te: సూర్య మళ్ళీ బొమ్మలన్నీ కలిపేశాడు. 'ఏది వేరుగా ఉంది?' ఆట ఆడదాం. జాగ్రత్తగా చూడు.
+  hi: सूर्या ने फिर सारी तस्वीरें मिला दी हैं। चलो 'कौन अलग है?' खेलते हैं। ध्यान से देखो।
+KIND cheer
+  en: You spotted the one that does not belong. Sharp eyes.
+  te: సరిపడని దాన్ని పట్టుకున్నావు. చురుకైన కళ్ళు.
+  hi: जो चीज़ मेल नहीं खाती थी, तुमने उसे पकड़ लिया। तेज़ नज़र है।
+KIND cheer2
+  en: Vennela nods slowly. Surya scratches his head and asks how you knew.
+  te: వెన్నెల మెల్లగా తల ఊపింది. నీకు ఎలా తెలిసిందా అని సూర్య తల గోక్కుంటున్నాడు.
+  hi: वेन्नेला धीरे से सिर हिलाती है। सूर्या सिर खुजाते हुए पूछता है कि तुम्हें कैसे पता चला।
+KIND retry
+  en: Almost. Look at all four pictures again. Which one does not belong with the others?
+  te: దాదాపు వచ్చింది. నాలుగు బొమ్మలూ మళ్ళీ చూడు. వాటితో కలవనిది ఏది?
+  hi: लगभग सही। चारों तस्वीरें फिर से देखो। बाकियों के साथ कौन मेल नहीं खाता?
+KIND retry2
+  en: Hmm, let us look at them one by one. What is each one?
+  te: హ్మ్, ఒక్కొక్కటిగా చూద్దాం. ఇది ఏమిటి, ఇది ఏమిటి?
+  hi: हम्म, एक-एक करके देखते हैं। यह क्या है, यह क्या है?
+
+== LESSON 01: Fruits and animals ==
+SAY l1-intro
+  en: Three are fruits. One is an animal, sneaking in. Find the animal.
+  te: మూడు పండ్లు. ఒకటి జంతువు, దొంగచాటుగా వచ్చి చేరింది. ఆ జంతువును కనుక్కో.
+  hi: तीन फल हैं। एक जानवर चुपके से आ गया है। जानवर ढूँढो।
+ITEM apple
+  image: apple
+  en: An apple. It is a fruit.
+  te: ఆపిల్. ఇది ఒక పండు.
+  hi: सेब। यह एक फल है।
+  accept-en: apple
+  accept-te: ఆపిల్, ఆపిల్ పండు, aapil, apple
+  accept-hi: सेब, seb, एप्पल, apple
+ITEM banana
+  image: banana
+  en: A banana. It is a fruit.
+  te: అరటిపండు. ఇది ఒక పండు.
+  hi: केला। यह एक फल है।
+  accept-en: banana
+  accept-te: అరటిపండు, అరటి, aratipandu, arati, banana
+  accept-hi: केला, kela, banana
+ITEM mango
+  image: mango
+  en: A mango. It is a fruit too.
+  te: మామిడిపండు. ఇది కూడా పండే.
+  hi: आम। यह भी एक फल है।
+  accept-en: mango
+  accept-te: మామిడిపండు, మామిడి, mamidi, mango
+  accept-hi: आम, aam, mango
+ITEM cow
+  image: cow
+  en: A cow. It is an animal.
+  te: ఆవు. ఇది ఒక జంతువు.
+  hi: गाय। यह एक जानवर है।
+  accept-en: cow
+  accept-te: ఆవు, aavu, avu, cow
+  accept-hi: गाय, gaay, gai, cow
+ITEM dog
+  image: dog
+  en: A dog. It is an animal. Bow bow, it barks at the gate.
+  te: కుక్క. ఇది ఒక జంతువు. భౌ భౌ, గేటు దగ్గర మొరుగుతుంది.
+  hi: कुत्ता। यह एक जानवर है। भौं भौं, गेट पर भौंकता है।
+  accept-en: dog
+  accept-te: కుక్క, kukka, dog
+  accept-hi: कुत्ता, kutta, dog
+ASK l1-odd1 [odd-one-out]
+  en: Apple, banana, mango, cow. Which one is different?
+  te: ఆపిల్, అరటిపండు, మామిడిపండు, ఆవు. ఏది వేరుగా ఉంది?
+  hi: सेब, केला, आम, गाय। इनमें कौन अलग है?
+  answer: cow
+  options: apple, banana, cow, mango
+ASK l1-odd2 [odd-one-out]
+  en: Surya says they are all fruits. Look again. Which one is not a fruit?
+  te: అన్నీ పండ్లే అని సూర్య అంటున్నాడు. మళ్ళీ చూడు. పండు కానిది ఏది?
+  hi: सूर्या कहता है कि सब फल हैं। फिर से देखो। कौन सा फल नहीं है?
+  answer: dog
+  options: dog, mango, apple, banana
+
+== LESSON 02: Same colour ==
+SAY l2-intro
+  en: Now look at the colours. One colour is not like the others.
+  te: ఇప్పుడు రంగులు చూడు. ఒక రంగు మిగిలిన వాటిలా లేదు.
+  hi: अब रंग देखो। एक रंग बाकियों जैसा नहीं है।
+ITEM tomato
+  image: tomato
+  en: A tomato. It is red.
+  te: టమాటా. ఇది ఎర్రగా ఉంది.
+  hi: टमाटर। यह लाल है।
+  accept-en: tomato
+  accept-te: టమాటా, టమాట, tomato
+  accept-hi: टमाटर, tamatar, tomato
+ITEM strawberry
+  image: strawberry
+  en: A strawberry. It is red too.
+  te: స్ట్రాబెర్రీ. ఇది కూడా ఎర్రగా ఉంది.
+  hi: स्ट्रॉबेरी। यह भी लाल है।
+  accept-en: strawberry
+  accept-te: స్ట్రాబెర్రీ, strawberry
+  accept-hi: स्ट्रॉबेरी, strawberry
+ITEM cucumber
+  image: cucumber
+  en: A cucumber. It is green.
+  te: దోసకాయ. ఇది ఆకుపచ్చగా ఉంది.
+  hi: खीरा। यह हरा है।
+  accept-en: cucumber
+  accept-te: దోసకాయ, dosakaya, cucumber
+  accept-hi: खीरा, kheera, cucumber
+ITEM carrot
+  image: carrot
+  en: A carrot. It is orange.
+  te: క్యారెట్. ఇది నారింజ రంగులో ఉంది.
+  hi: गाजर। यह नारंगी है।
+  accept-en: carrot
+  accept-te: క్యారెట్, carrot
+  accept-hi: गाजर, gajar, carrot
+ASK l2-odd1 [odd-one-out]
+  en: Three are red, like the vegetable stall at the market. Which one is not red?
+  te: మూడు ఎరుపు రంగులో ఉన్నాయి, సంతలో కూరగాయల దుకాణంలా. ఎరుపు కానిది ఏది?
+  hi: तीन लाल हैं, जैसे बाज़ार की सब्ज़ी की दुकान पर। कौन सा लाल नहीं है?
+  answer: banana
+  options: apple, banana, tomato, strawberry
+ASK l2-odd2 [odd-one-out]
+  en: Look at the colours again. Which one stands out here?
+  te: రంగులు మళ్ళీ చూడు. ఇక్కడ వేరుగా కనిపిస్తున్నది ఏది?
+  hi: रंग फिर से देखो। यहाँ कौन अलग दिख रहा है?
+  answer: cucumber
+  options: tomato, cucumber, apple, strawberry
+ASK l2-odd3 [odd-one-out]
+  en: Colours again. Which one does not match the other three?
+  te: మళ్ళీ రంగులు. మిగిలిన మూడింటితో కలవనిది ఏది?
+  hi: फिर से रंग। बाकी तीन से कौन मेल नहीं खाता?
+  answer: carrot
+  options: strawberry, apple, carrot, tomato
+ASK l2-why [odd-one-out]
+  en: Think about its colour. Why is the carrot different? Tell me.
+  te: దాని రంగు గురించి ఆలోచించు. క్యారెట్ ఎందుకు వేరుగా ఉంది? చెప్పు.
+  hi: उसके रंग के बारे में सोचो। गाजर अलग क्यों है? मुझे बताओ।
+  ideas: the carrot is orange and the others are red; any sensible colour reason
+
+== LESSON 03: We wear it or we eat it ==
+SAY l3-intro
+  en: Some things we wear. Some things we eat. Amma packs the tiffin, and Thatha tucks in his shirt.
+  te: కొన్ని వాటిని మనం వేసుకుంటాం. కొన్ని తింటాం. అమ్మ టిఫిన్ సర్దుతుంది, తాతయ్య చొక్కా లోపలికి దోపుకుంటారు.
+  hi: कुछ चीज़ें हम पहनते हैं। कुछ खाते हैं। माँ टिफ़िन पैक करती है, और दादाजी कमीज़ अंदर खोंसते हैं।
+ITEM shirt
+  image: shirt
+  en: A shirt. We wear it.
+  te: చొక్కా. దీన్ని మనం వేసుకుంటాం.
+  hi: कमीज़। इसे हम पहनते हैं।
+  accept-en: shirt
+  accept-te: చొక్కా, షర్ట్, chokka, shirt
+  accept-hi: कमीज़, कमीज, शर्ट, kameez, shirt
+ITEM cap
+  image: cap
+  en: A cap. We wear it on the head.
+  te: టోపీ. దీన్ని తల మీద పెట్టుకుంటాం.
+  hi: टोपी। इसे हम सिर पर पहनते हैं।
+  accept-en: cap, hat
+  accept-te: టోపీ, topi, cap
+  accept-hi: टोपी, topi, cap
+ITEM socks
+  image: socks
+  en: Socks. We wear them on our feet.
+  te: సాక్స్. వీటిని కాళ్ళకు వేసుకుంటాం.
+  hi: मोज़े। इन्हें हम पैरों में पहनते हैं।
+  accept-en: socks, sock
+  accept-te: సాక్స్, socks
+  accept-hi: मोज़े, मोजे, जुराब, moze, socks
+ITEM idli
+  image: idli
+  en: Idli. We eat it, hot and soft, with chutney.
+  te: ఇడ్లీ. పచ్చడితో వేడి వేడిగా, మెత్తగా తింటాం.
+  hi: इडली। इसे हम चटनी के साथ गरमागरम और मुलायम खाते हैं।
+  accept-en: idli, idly
+  accept-te: ఇడ్లీ, idli
+  accept-hi: इडली, idli
+ITEM dosa
+  image: dosa
+  en: Dosa. We eat it too, crispy and golden.
+  te: దోసె. ఇది కూడా తింటాం, కరకరలాడుతూ బంగారు రంగులో.
+  hi: डोसा। यह भी हम खाते हैं, कुरकुरा और सुनहरा।
+  accept-en: dosa, dosai
+  accept-te: దోసె, దోస, dose, dosa
+  accept-hi: डोसा, dosa
+ASK l3-odd1 [odd-one-out]
+  en: Shirt, cap, socks, idli. Think about what we do with each. Which one is different?
+  te: చొక్కా, టోపీ, సాక్సులు, ఇడ్లీ. వాటితో మనం ఏం చేస్తామో ఆలోచించు. ఏది వేరుగా ఉంది?
+  hi: कमीज़, टोपी, मोज़े, इडली। हर एक के साथ हम क्या करते हैं, सोचो। कौन अलग है?
+  answer: idli
+  options: shirt, cap, idli, socks
+ASK l3-odd2 [odd-one-out]
+  en: Surya is hungry. Which one do we not eat?
+  te: సూర్యకి ఆకలిగా ఉంది. వీటిలో దేన్ని మనం తినం?
+  hi: सूर्या को भूख लगी है। इनमें से किसे हम नहीं खाते?
+  answer: cap
+  options: idli, cap, dosa, banana
+ASK l3-odd3 [odd-one-out]
+  en: Look at what we wear and what we eat. Find the different one.
+  te: మనం వేసుకునేవి, తినేవి చూడు. వేరుగా ఉన్నదాన్ని కనుక్కో.
+  hi: जो हम पहनते हैं और जो खाते हैं, उन्हें देखो। अलग वाला ढूँढो।
+  answer: dosa
+  options: socks, dosa, shirt, cap
+ASK l3-why [odd-one-out]
+  en: Think about wearing and eating. Why is the dosa different? Tell me.
+  te: వేసుకోవడం, తినడం గురించి ఆలోచించు. దోసె ఎందుకు వేరుగా ఉంది? చెప్పు.
+  hi: पहनने और खाने के बारे में सोचो। डोसा अलग क्यों है? मुझे बताओ।
+  ideas: we eat dosa and we wear the others; dosa is food, the others are clothes
+
+== LESSON 04: In water or on land ==
+SAY l4-intro
+  en: Some live in water, like the fish in the village pond. Some live on land.
+  te: కొన్ని ఊరి చెరువులోని చేపల్లా నీళ్ళలో ఉంటాయి. కొన్ని నేల మీద ఉంటాయి.
+  hi: कुछ गाँव के तालाब की मछलियों की तरह पानी में रहते हैं। कुछ ज़मीन पर रहते हैं।
+ITEM fish
+  image: fish
+  en: A fish lives in water.
+  te: చేప నీళ్ళలో ఉంటుంది.
+  hi: मछली पानी में रहती है।
+  accept-en: fish
+  accept-te: చేప, chepa, fish
+  accept-hi: मछली, machhli, machli, fish
+ITEM goat
+  image: goat
+  en: A goat lives on land.
+  te: మేక నేల మీద ఉంటుంది.
+  hi: बकरी ज़मीन पर रहती है।
+  accept-en: goat
+  accept-te: మేక, meka, goat
+  accept-hi: बकरी, bakri, goat
+ITEM boat
+  image: boat
+  en: A boat goes on water.
+  te: పడవ నీళ్ళ మీద వెళ్తుంది.
+  hi: नाव पानी पर चलती है।
+  accept-en: boat
+  accept-te: పడవ, padava, boat
+  accept-hi: नाव, naav, boat
+ITEM ship
+  image: ship
+  en: A ship goes on the sea.
+  te: ఓడ సముద్రం మీద వెళ్తుంది.
+  hi: जहाज़ समुद्र पर चलता है।
+  accept-en: ship
+  accept-te: ఓడ, షిప్, oda, ship
+  accept-hi: जहाज़, जहाज, jahaz, ship
+ITEM bus
+  image: bus
+  en: A bus goes on the road.
+  te: బస్సు రోడ్డు మీద వెళ్తుంది.
+  hi: बस सड़क पर चलती है।
+  accept-en: bus
+  accept-te: బస్సు, బస్, bassu, bus
+  accept-hi: बस, bus
+ASK l4-odd1 [odd-one-out]
+  en: Cow, goat, dog, fish. Think about where each one lives. Which one is different?
+  te: ఆవు, మేక, కుక్క, చేప. ఒక్కొక్కటి ఎక్కడ ఉంటుందో ఆలోచించు. ఏది వేరుగా ఉంది?
+  hi: गाय, बकरी, कुत्ता, मछली। हर एक कहाँ रहता है, सोचो। कौन अलग है?
+  answer: fish
+  options: cow, fish, goat, dog
+ASK l4-why [odd-one-out]
+  en: Where does a fish live? Why is the fish different? Tell me.
+  te: చేప ఎక్కడ ఉంటుంది? చేప ఎందుకు వేరుగా ఉంది? చెప్పు.
+  hi: मछली कहाँ रहती है? मछली अलग क्यों है? मुझे बताओ।
+  ideas: the fish lives in water and the others live on land; the fish swims; the fish has no legs
+ASK l4-odd2 [odd-one-out]
+  en: Now think about water. Which one does not go on water?
+  te: ఇప్పుడు నీళ్ళ గురించి ఆలోచించు. నీళ్ళ మీద వెళ్ళనిది ఏది?
+  hi: अब पानी के बारे में सोचो। कौन पानी पर नहीं चलता?
+  answer: bus
+  options: boat, bus, ship, fish
+
+== LESSON 05: Round or with corners ==
+SAY l5-intro
+  en: Look at the shapes. Does it roll like a ball, or not?
+  te: ఆకారాలు చూడు. బంతిలా దొర్లుతుందా, లేదా?
+  hi: आकार देखो। गेंद की तरह लुढ़कता है या नहीं?
+ITEM ball
+  image: ball
+  en: A ball is round.
+  te: బంతి గుండ్రంగా ఉంటుంది.
+  hi: गेंद गोल होती है।
+  accept-en: ball
+  accept-te: బంతి, banthi, ball
+  accept-hi: गेंद, gend, ball
+ITEM plate
+  image: plate
+  en: A plate is round.
+  te: పళ్ళెం గుండ్రంగా ఉంటుంది.
+  hi: प्लेट गोल होती है।
+  accept-en: plate
+  accept-te: పళ్ళెం, ప్లేట్, pallem, plate
+  accept-hi: प्लेट, थाली, plate, thali
+ITEM book
+  image: book
+  en: A book has four corners.
+  te: పుస్తకానికి నాలుగు మూలలు ఉంటాయి.
+  hi: किताब के चार कोने होते हैं।
+  accept-en: book
+  accept-te: పుస్తకం, pustakam, book
+  accept-hi: किताब, kitaab, book
+ITEM door
+  image: door
+  en: A door has four corners.
+  te: తలుపుకు నాలుగు మూలలు ఉంటాయి.
+  hi: दरवाज़े के चार कोने होते हैं।
+  accept-en: door
+  accept-te: తలుపు, thalupu, door
+  accept-hi: दरवाज़ा, दरवाजा, darwaza, door
+ITEM window
+  image: window
+  en: A window has four corners too.
+  te: కిటికీకి కూడా నాలుగు మూలలు ఉంటాయి.
+  hi: खिड़की के भी चार कोने होते हैं।
+  accept-en: window
+  accept-te: కిటికీ, kitiki, window
+  accept-hi: खिड़की, khidki, window
+ASK l5-odd1 [odd-one-out]
+  en: Three are round and would roll away. Which one is not round?
+  te: మూడు గుండ్రంగా ఉన్నాయి, దొర్లిపోతాయి. గుండ్రంగా లేనిది ఏది?
+  hi: तीन गोल हैं और लुढ़क जाएँगे। कौन गोल नहीं है?
+  answer: book
+  options: ball, book, plate, idli
+ASK l5-odd2 [odd-one-out]
+  en: Now look at the corners. Which one is different?
+  te: ఇప్పుడు మూలలు చూడు. ఏది వేరుగా ఉంది?
+  hi: अब कोने देखो। कौन अलग है?
+  answer: ball
+  options: door, window, ball, book
+ASK l5-why [odd-one-out]
+  en: Think about corners. Why is the ball different? Tell me.
+  te: మూలల గురించి ఆలోచించు. బంతి ఎందుకు వేరుగా ఉంది? చెప్పు.
+  hi: कोनों के बारे में सोचो। गेंद अलग क्यों है? मुझे बताओ।
+  ideas: the ball is round and the others have corners; the ball can roll
+
+== LESSON 06: Think and tell why ==
+SAY l6-intro
+  en: These ones are tricky. Look closely and think.
+  te: ఇవి కొంచెం కష్టం. బాగా చూసి ఆలోచించు.
+  hi: ये थोड़े मुश्किल हैं। ध्यान से देखो और सोचो।
+ITEM hen
+  image: hen
+  en: A hen has two legs.
+  te: కోడికి రెండు కాళ్ళు ఉంటాయి.
+  hi: मुर्गी के दो पैर होते हैं।
+  accept-en: hen, chicken
+  accept-te: కోడి, kodi, hen
+  accept-hi: मुर्गी, murgi, hen
+ITEM crow
+  image: crow
+  en: A crow is a bird. It flies.
+  te: కాకి ఒక పక్షి. అది ఎగురుతుంది.
+  hi: कौआ एक चिड़िया है। वह उड़ता है।
+  accept-en: crow
+  accept-te: కాకి, kaaki, kaki, crow
+  accept-hi: कौआ, कौवा, kauwa, crow
+ITEM parrot
+  image: parrot
+  en: A parrot is a bird too.
+  te: చిలుక కూడా ఒక పక్షి.
+  hi: तोता भी एक चिड़िया है।
+  accept-en: parrot
+  accept-te: చిలుక, chiluka, parrot
+  accept-hi: तोता, tota, parrot
+ITEM butterfly
+  image: butterfly
+  en: A butterfly is an insect. It has six legs.
+  te: సీతాకోకచిలుక ఒక కీటకం. దానికి ఆరు కాళ్ళు.
+  hi: तितली एक कीट है। उसके छह पैर होते हैं।
+  accept-en: butterfly
+  accept-te: సీతాకోకచిలుక, seethakokachiluka, butterfly
+  accept-hi: तितली, titli, butterfly
+ASK l6-odd1 [odd-one-out]
+  en: Cow, goat, hen, dog. Count the legs of each. Which one is different?
+  te: ఆవు, మేక, కోడి, కుక్క. ఒక్కొక్కదానికి ఎన్ని కాళ్ళో లెక్కపెట్టు. ఏది వేరుగా ఉంది?
+  hi: गाय, बकरी, मुर्गी, कुत्ता। हर एक के पैर गिनो। कौन अलग है?
+  answer: hen
+  options: cow, goat, hen, dog
+ASK l6-why1 [odd-one-out]
+  en: Why is the hen different? Count the legs of the hen, then the cow.
+  te: కోడి ఎందుకు వేరుగా ఉంది? కోడి కాళ్ళు లెక్కపెట్టు, తర్వాత ఆవు కాళ్ళు.
+  hi: मुर्गी अलग क्यों है? मुर्गी के पैर गिनो, फिर गाय के।
+  ideas: the hen has two legs and the others have four; the hen is a bird; it has feathers; it lays eggs
+ASK l6-odd2 [odd-one-out]
+  en: Crow, parrot, hen, butterfly. Think about wings and legs. Which one is different?
+  te: కాకి, చిలుక, కోడి, సీతాకోకచిలుక. రెక్కలు, కాళ్ళ గురించి ఆలోచించు. ఏది వేరుగా ఉంది?
+  hi: कौआ, तोता, मुर्गी, तितली। पंखों और पैरों के बारे में सोचो। कौन अलग है?
+  answer: butterfly
+  options: crow, butterfly, parrot, hen
+ASK l6-why2 [odd-one-out]
+  en: Count the butterfly's legs, and the crow's. Why is the butterfly different? Tell me.
+  te: సీతాకోకచిలుక కాళ్ళు, కాకి కాళ్ళు లెక్కపెట్టు. సీతాకోకచిలుక ఎందుకు వేరుగా ఉంది? చెప్పు.
+  hi: तितली के पैर गिनो, और कौए के भी। तितली अलग क्यों है? मुझे बताओ।
+  ideas: the butterfly is an insect, not a bird; it has six legs; it has no feathers; the others are birds
+
+== REVIEW: Which one is different? ==
+SAY r-intro
+  en: Last round. Let us play all our games once more.
+  te: చివరి రౌండ్. మన ఆటలన్నీ ఇంకోసారి ఆడదాం.
+  hi: आख़िरी राउंड। चलो, सारे खेल एक बार फिर खेलते हैं।
+ASK r-odd1 [odd-one-out]
+  en: Look closely at all four. Which one is different?
+  te: నాలుగూ బాగా చూడు. ఏది వేరుగా ఉంది?
+  hi: चारों को ध्यान से देखो। कौन अलग है?
+  answer: dog
+  options: mango, banana, dog, apple
+ASK r-odd2 [odd-one-out]
+  en: Fish, boat, goat, ship. Which one does not go in water?
+  te: చేప, పడవ, మేక, ఓడ. నీళ్ళలో వెళ్ళనిది ఏది?
+  hi: मछली, नाव, बकरी, जहाज़। कौन पानी में नहीं जाता?
+  answer: goat
+  options: fish, boat, goat, ship
+ASK r-odd3 [odd-one-out]
+  en: Look at the shapes of all four. Which one is different?
+  te: నాలుగు ఆకారాలూ చూడు. ఏది వేరుగా ఉంది?
+  hi: चारों के आकार देखो। कौन अलग है?
+  answer: window
+  options: plate, ball, window, idli
+ASK r-why [odd-one-out]
+  en: Why is the window different? Tell me.
+  te: కిటికీ ఎందుకు వేరు? నాకు చెప్పు.
+  hi: खिड़की अलग क्यों है? मुझे बताओ।
+  ideas: the window has corners and the others are round; we cannot eat or play with a window
+ASK r-talk [talk-time]
+  en: Your turn to be the teacher. Say three fruits and one animal.
+  te: ఇప్పుడు నువ్వే టీచర్. మూడు పండ్లు, ఒక జంతువు చెప్పు.
+  hi: अब तुम टीचर बनो। तीन फल और एक जानवर बोलो।
+  ideas: any three fruits and one animal, for example guava, grapes, orange and cat; then the friend asks which one is different

@@ -1,0 +1,91 @@
+# Assets for festival-christmas. Format: ../README.txt
+
+IMAGE church
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a church with a tall tower and a cross on top, calm and peaceful, drawn in the Chikuu style, plain light background Real photo: own photo or Pexels / Unsplash / Wikimedia public domain; note the source.
+
+IMAGE christmas-star
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a big five-pointed Indian paper Christmas star lantern in bright red and gold, glowing from a light inside, hanging from a house veranda at dusk (real photo: free-licence site, note the source)
+
+IMAGE christmas-crib
+  kind: scene
+  graphic: yes
+  real: yes
+  shows: a small home Christmas crib (nativity scene) made of straw and wood, with little figures of baby Jesus in a manger, Mary, Joseph, a cow, a donkey and sheep, a paper star above, warm soft light (real photo: free-licence site, note the source)
+
+IMAGE christmas-tree
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a green Christmas tree decorated with shiny red and gold balls, little bells, small lights and a yellow star on top, a few wrapped gifts below, plain light background (real photo: free-licence site, note the source)
+
+IMAGE christmas-cake
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a round dark Kerala-style plum cake with a slice cut out on a plate, beside a small bowl of golden curly Goan kulkuls, plain light background (real photo: free-licence site, note the source)
+
+IMAGE gift-box
+  kind: card
+  graphic: yes
+  real: yes
+  shows: one small gift box wrapped in bright coloured paper with a ribbon and bow on top, plain light background
+
+IMAGE santa-claus
+  kind: card
+  graphic: yes
+  real: yes
+  shows: a jolly Santa Claus with a red coat and cap, white beard and a small sack of gifts, waving and smiling, plain light background (real photo: a person dressed as Santa at a community event, free-licence site with clear consent, note the source)
+
+IMAGE fest-christmas-bethlehem-p01
+  kind: page
+  graphic: yes
+  real: no
+  shows: Mary, a young woman in a blue shawl, riding gently on a donkey, and Joseph walking beside her holding a staff, on a long dusty road toward a small hill town at sunset, gentle bright storybook style
+
+IMAGE fest-christmas-bethlehem-p02
+  kind: page
+  graphic: yes
+  real: no
+  shows: a busy little town street at evening, crowds of travellers, Joseph knocking at a doorway and a person inside shaking their head kindly, Mary waiting tired on the donkey, gentle bright storybook style
+
+IMAGE fest-christmas-bethlehem-p03
+  kind: page
+  graphic: yes
+  real: no
+  shows: a simple wooden stable with straw on the floor, a cow, a donkey and a few sheep resting, Mary and Joseph stepping inside with relief, a small lamp glowing warmly, gentle bright storybook style
+
+IMAGE fest-christmas-bethlehem-p04
+  kind: page
+  graphic: yes
+  real: no
+  shows: inside the stable at night, Mary smiling down at baby Jesus wrapped in soft cloth lying in a wooden manger of hay, Joseph kneeling beside them, the animals watching peacefully, soft golden glow, gentle respectful storybook style
+
+IMAGE fest-christmas-bethlehem-p05
+  kind: page
+  graphic: yes
+  real: no
+  shows: shepherds with their sheep on a dark grassy hillside looking up in wonder at a shining angel in white in the starry sky, one young shepherd already running toward the town, gentle bright storybook style, nothing frightening
+
+IMAGE fest-christmas-bethlehem-p06
+  kind: page
+  graphic: yes
+  real: no
+  shows: three wise men in rich colourful robes riding camels across sandy hills at night, carrying small gift boxes, pointing up at one big bright star, gentle bright storybook style
+
+IMAGE fest-christmas-bethlehem-p07
+  kind: page
+  graphic: yes
+  real: no
+  shows: the bright star shining above, the three wise men kneeling and offering a small golden box, a jar of frankincense and a jar of myrrh to the child Jesus held by Mary, Joseph standing beside, warm loving light, gentle respectful storybook style
+
+RECORD silent-night
+  what: the traditional Christmas carol "Silent Night" (Franz Xaver Gruber, 1818, public domain), name only; one person sings it softly and gently
+
+RECORD joy-to-the-world
+  what: the traditional Christmas carol "Joy to the World" (words by Isaac Watts, public domain), name only; one person sings it joyfully
