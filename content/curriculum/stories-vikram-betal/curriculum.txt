@@ -19,17 +19,17 @@ TEACHER NOTES:
 
 == LESSON 00: Story time ==
 SAY bt-intro
-  en: Story time! Tonight brave King Vikram walks to an old tree to carry a funny, chatty spirit called Betal. Betal loves telling stories, and every story ends with a riddle. Listen carefully, because Betal asks YOU first!
-  te: కథల సమయం! ఈ రాత్రి ధైర్యవంతుడైన విక్రమార్క మహారాజు ఒక పాత చెట్టు దగ్గరికి వెళ్తాడు, బేతాళుడు అనే సరదా, వాగుడుకాయ భూతాన్ని మోసుకురావడానికి. బేతాళుడికి కథలంటే చాలా ఇష్టం. ప్రతి కథ చివర ఒక ప్రశ్న అడుగుతాడు. జాగ్రత్తగా విను, ఎందుకంటే ముందు నిన్నే అడుగుతాడు!
-  hi: कहानी का समय! आज रात बहादुर राजा विक्रम एक पुराने पेड़ के पास जाते हैं, बेताल नाम की एक मज़ेदार, बातूनी आत्मा को लाने। बेताल को कहानियाँ सुनाना बहुत पसंद है, और हर कहानी के अंत में एक पहेली होती है। ध्यान से सुनो, क्योंकि बेताल पहले तुमसे ही पूछेगा!
+  en: Night has fallen. King Vikram walks to an old tree to carry Betal, a glowing, chatty spirit who loves riddles. Every story ends with a riddle, and Betal asks you first. Listen closely.
+  te: రాత్రయింది. విక్రమార్క మహారాజు ఒక పాత చెట్టు దగ్గరికి వెళ్తున్నాడు, మెరిసే వాగుడుకాయ బేతాళుడిని మోసుకురావడానికి. బేతాళుడికి కథలు, ప్రశ్నలు అంటే ఇష్టం. ప్రతి కథ చివర ఒక ప్రశ్న ఉంటుంది, ముందు నిన్నే అడుగుతాడు. బాగా విను.
+  hi: रात हो गई है। राजा विक्रम एक पुराने पेड़ के पास जा रहे हैं, चमकते, बातूनी बेताल को लाने। बेताल को कहानियाँ और पहेलियाँ बहुत पसंद हैं। हर कहानी के अंत में पहेली होती है, और पहले वह तुमसे पूछेगा। ध्यान से सुनना।
 KIND bt-cheer
-  en: What a wise answer! Even King Vikram would nod and smile!
-  te: ఎంత తెలివైన జవాబు! విక్రమార్కుడు కూడా తల ఊపి నవ్వుతాడు!
-  hi: कितना समझदारी भरा जवाब! राजा विक्रम भी मुस्कुराकर सिर हिलाते!
+  en: That answer came from careful thinking. Betal is nodding, and so is King Vikram.
+  te: జాగ్రత్తగా ఆలోచించి చెప్పావు. బేతాళుడు తల ఊపుతున్నాడు, విక్రమార్కుడు కూడా.
+  hi: ध्यान से सोचकर बताया तुमने। बेताल सिर हिला रहा है, राजा विक्रम भी।
 KIND bt-retry
-  en: Good try! Betal says, "Hmm, think once more!" Let's look at the picture and think together.
-  te: మంచి ప్రయత్నం! బేతాళుడు అంటున్నాడు, "ఊఁ, ఇంకోసారి ఆలోచించు!" బొమ్మ చూసి కలిసి ఆలోచిద్దాం.
-  hi: अच्छी कोशिश! बेताल कह रहा है, "हम्म, एक बार और सोचो!" चलो, तस्वीर देखकर साथ में सोचें।
+  en: Betal whispers, "Hmm, remember the story. Who was there, and what did they do?" Look at the picture for a clue.
+  te: బేతాళుడు గుసగుసగా అంటున్నాడు, "ఊఁ, కథ గుర్తు తెచ్చుకో. ఎవరున్నారు, ఏం చేశారు?" బొమ్మ చూస్తే క్లూ దొరుకుతుంది.
+  hi: बेताल फुसफुसाया, "हम्म, कहानी याद करो। कौन था, उसने क्या किया?" तस्वीर देखो, उसमें इशारा मिलेगा।
 
 == STORY: betal-three-fussy-brothers ==
 TITLE-EN: Betal and the Three Fussy Brothers
@@ -74,9 +74,9 @@ PAGE 07
   te: బేతాళుడు మెరిసే కాళ్ళు ఊపుతూ నవ్వాడు. "ఇప్పుడు చెప్పు రాజా, ముగ్గురిలో అందరికన్నా సున్నితమైనవాడు ఎవరు?"
   hi: बेताल ने अपने चमकते पैर झुलाए और मुस्कुराया। "अब बताओ, राजा: तीनों में सबसे ज़्यादा नखरीला कौन था?"
 ASK bf-riddle [story-why]
-  en: Betal's riddle! Before the king answers, you tell me: which brother was the fussiest, the rice brother, the cricket brother or the mattress brother? Why do you think so?
-  te: బేతాళుడి ప్రశ్న! రాజు చెప్పే ముందు నువ్వు చెప్పు: అన్నం అన్న, కీచురాయి అన్న, పరుపుల తమ్ముడు... వీళ్ళలో అందరికన్నా సున్నితమైనవాడు ఎవరు? ఎందుకు అనుకుంటున్నావు?
-  hi: बेताल की पहेली! राजा के जवाब से पहले तुम बताओ: चावल वाला भाई, झींगुर वाला भाई या गद्दों वाला भाई, सबसे ज़्यादा नखरीला कौन था? तुम्हें ऐसा क्यों लगता है?
+  en: Betal's riddle, and you go first. Rice brother, cricket brother or mattress brother: who was the fussiest? Tell me why.
+  te: బేతాళుడి ప్రశ్న, ముందు నువ్వే. అన్నం అన్న, కీచురాయి అన్న, పరుపుల తమ్ముడు... అందరికన్నా సున్నితమైనవాడు ఎవరు? ఎందుకో చెప్పు.
+  hi: बेताल की पहेली, और पहले तुम्हारी बारी। चावल वाला, झींगुर वाला या गद्दों वाला भाई: सबसे ज़्यादा नखरीला कौन? वजह भी बताओ।
   ideas: the mattress brother, because he felt one hair through seven mattresses and the red line on his back proved it; the rice brother, because smelling where rice grew is amazing; the cricket brother, because hearing through three walls is amazing; any answer with a reason is good
 SAY bf-king
   en: King Vikram thought and said, "The mattress brother! The others smelled and heard things, but he felt one hair through seven mattresses, and the red line on his back was proof." "Clever king!" giggled Betal, and whoosh, he flew back to his tree!
@@ -177,9 +177,9 @@ PAGE 08
   te: బేతాళుడు మెరిసే చేతులతో చప్పట్లు కొట్టాడు. "ఇప్పుడు చెప్పు విక్రమార్కా: నలుగురిలో అందరికన్నా వివేకవంతుడు ఎవరు?"
   hi: बेताल ने अपने चमकते हाथों से ताली बजाई। "तो राजा विक्रम, बताओ: चारों दोस्तों में सबसे समझदार कौन था?"
 ASK bl-riddle [story-why]
-  en: Betal's riddle! You answer first: which of the four friends was the wisest? Why do you think so?
-  te: బేతాళుడి ప్రశ్న! ముందు నువ్వే చెప్పు: నలుగురు స్నేహితుల్లో అందరికన్నా వివేకవంతుడు ఎవరు? ఎందుకు అనుకుంటున్నావు?
-  hi: बेताल की पहेली! पहले तुम बताओ: चारों दोस्तों में सबसे समझदार कौन था? तुम्हें ऐसा क्यों लगता है?
+  en: Your turn before the king's. Which of the four friends was the wisest? Give Betal a reason.
+  te: రాజు కన్నా ముందు నీ వంతు. నలుగురు స్నేహితుల్లో అందరికన్నా వివేకవంతుడు ఎవరు? బేతాళుడికి కారణం చెప్పు.
+  hi: राजा से पहले तुम्हारी बारी। चारों दोस्तों में सबसे समझदार कौन था? बेताल को वजह बताओ।
   ideas: the fourth friend, because he knew waking a lion is unsafe and he warned the others; he used common sense; knowing many things is not enough, you must know when not to do something; the first or second friend because they knew a lot; any answer with a reason is good
 SAY bl-king
   en: King Vikram smiled. "The fourth friend, who had read the fewest books. Knowing many things is good, but knowing when NOT to do something is wisdom." "Ha! Right on the nose!" laughed Betal, and whoosh, back to his tree he flew!
@@ -267,9 +267,9 @@ PAGE 07
   te: బేతాళుడు సంతోషంగా ఊగిపోయాడు. "అదే నా ప్రశ్న, రాజా! రవి దారి కనిపెట్టాడు, గోపాల్ తెప్ప కట్టాడు, భాను దూడని తెచ్చాడు. బుట్ట ఎవరికి దక్కాలి?"
   hi: बेताल खुशी से हिलने लगा। "हाँ राजा, यही मेरी पहेली है! रवि ने रास्ता ढूँढा, गोपाल ने बेड़ा बनाया, भानु बछड़ा लाया। टोकरी किसे मिलनी चाहिए?"
 ASK bc-riddle [story-why]
-  en: Betal's riddle! You tell me first: who should get the basket of guavas, Ravi, Gopal or Bhanu? Why is that fair?
-  te: బేతాళుడి ప్రశ్న! ముందు నువ్వే చెప్పు: జామపండ్ల బుట్ట ఎవరికి ఇవ్వాలి? రవికా, గోపాల్‌కా, భానుకా? అది న్యాయం ఎందుకు?
-  hi: बेताल की पहेली! पहले तुम बताओ: अमरूदों की टोकरी किसे मिलनी चाहिए, रवि को, गोपाल को या भानु को? ऐसा करना ठीक क्यों है?
+  en: Betal waits for your answer. Who should get the basket of guavas: Ravi, Gopal or Bhanu? What makes it fair?
+  te: బేతాళుడు నీ జవాబు కోసం చూస్తున్నాడు. జామపండ్ల బుట్ట రవికా, గోపాల్‌కా, భానుకా? ఎందుకు న్యాయం?
+  hi: बेताल तुम्हारे जवाब का इंतज़ार कर रहा है। अमरूदों की टोकरी रवि को, गोपाल को या भानु को मिले? यह ठीक क्यों है?
   ideas: Bhanu, because he did the hardest and bravest part and actually brought Nandu home; share it among all three because everyone helped; Ravi, because without his tracking nobody would know where to go; Gopal, because without the raft nobody could cross; any answer with a fair reason is good
 SAY bc-king
   en: King Vikram said, "Bhanu. Ravi's tracking and Gopal's raft were great help, like a map and a boat. But Bhanu crossed the fast river and carried Nandu home himself. And a good friend would share the guavas with the others!" "Fair and wise!" cheered Betal, and whoosh, off he flew to his tree!
@@ -302,9 +302,9 @@ CHILD-ASKS bc-ca-fair
   q-en: But Ravi and Gopal helped too! Is it fair?
   q-te: కానీ రవి, గోపాల్ కూడా సాయం చేశారు కదా! అది న్యాయమేనా?
   q-hi: पर रवि और गोपाल ने भी तो मदद की! क्या यह ठीक है?
-  a-en: Great question! That's exactly what Betal wanted us to think about. The king gave the prize to Bhanu, but he also said a good friend shares. What do you think: how could they share one basket fairly?
-  a-te: మంచి ప్రశ్న! బేతాళుడు మనల్ని ఆలోచింపజేయాలనుకున్నది అదే. రాజు బహుమతి భానుకే ఇవ్వమన్నాడు, కానీ మంచి స్నేహితుడు పంచుకుంటాడని కూడా అన్నాడు. నువ్వేమనుకుంటున్నావు: ఒక్క బుట్టని ముగ్గురూ న్యాయంగా ఎలా పంచుకోవచ్చు?
-  a-hi: बढ़िया सवाल! बेताल हमसे यही तो सोचवाना चाहता था। राजा ने इनाम भानु को दिया, पर यह भी कहा कि अच्छा दोस्त बाँटता है। तुम्हें क्या लगता है: एक टोकरी तीनों में ठीक से कैसे बँटे?
+  a-en: Betal wanted us to wonder about exactly that. The king gave the prize to Bhanu, but he also said a good friend shares. How could the three share one basket fairly?
+  a-te: బేతాళుడు మనల్ని ఆలోచింపజేయాలనుకున్నది ఇదే. రాజు బహుమతి భానుకే ఇవ్వమన్నాడు, కానీ మంచి స్నేహితుడు పంచుకుంటాడని కూడా అన్నాడు. ఒక్క బుట్టని ముగ్గురూ న్యాయంగా ఎలా పంచుకోవచ్చు?
+  a-hi: बेताल हमसे ठीक यही सोचवाना चाहता था। राजा ने इनाम भानु को दिया, पर यह भी कहा कि अच्छा दोस्त बाँटता है। एक टोकरी तीनों में ठीक से कैसे बँटे?
 CHILD-ASKS bc-ca-scared
   q-en: Why did Nandu run away?
   q-te: నందు ఎందుకు పారిపోయింది?
@@ -370,9 +370,9 @@ PAGE 08
   te: బేతాళుడు మెరిసే పెదాలు చప్పరించాడు. "ఇప్పుడు చెప్పు రాజా: నాన్న, మదన, దొంగ... వీళ్ళలో అందరికన్నా దయగలవాడు ఎవరు?"
   hi: बेताल ने अपने चमकते होंठों पर जीभ फेरी। "अब बताओ, राजा: पिताजी, मदना या डाकू, सबसे ज़्यादा दयालु कौन था?"
 ASK bd-riddle [story-why]
-  en: Betal's riddle! You go first: who was the kindest, the father, Madana or the robber? Tell me why.
-  te: బేతాళుడి ప్రశ్న! ముందు నువ్వే చెప్పు: నాన్న, మదన, దొంగ... అందరికన్నా దయగలవాళ్ళు ఎవరు? ఎందుకో చెప్పు.
-  hi: बेताल की पहेली! पहले तुम बताओ: पिताजी, मदना या डाकू, सबसे दयालु कौन था? क्यों, यह भी बताओ।
+  en: A kindness riddle. Who was the kindest: the father, Madana or the robber? Say why.
+  te: దయ గురించిన ప్రశ్న. నాన్న, మదన, దొంగ... అందరికన్నా దయగలవాళ్ళు ఎవరు? ఎందుకో చెప్పు.
+  hi: दया की पहेली। पिताजी, मदना या डाकू, सबसे दयालु कौन था? वजह बताओ।
   ideas: the robber, because he had no reason to be kind and still gave up the sweets; Madana, because she kept her promise even to a robber and shared her sweets; the father, because he let her keep her promise even though he was worried; any answer with a reason is good
 SAY bd-king
   en: King Vikram said, "The robber. The father loves his daughter, so letting her go came easily. Madana was keeping her own promise. But the robber had no reason to be kind, and still he let her go and gave back the sweets." "Ha! You're too clever for me!" laughed Betal, and whoosh, he zoomed back to his tree!
@@ -468,9 +468,9 @@ PAGE 07
   te: బేతాళుడు విక్రమార్కుడి కిరీటం మీద తట్టాడు. "ఇప్పుడు చెప్పు రాజా: ఇల్లు, ఆవు, బంగారం ఇచ్చిన రాజా, మూడు చిన్న ఉసిరికాయలు ఇచ్చిన సత్యా, ఎవరు ఎక్కువ దానగుణం ఉన్నవాడు?"
   hi: बेताल ने विक्रम के मुकुट पर थपकी दी। "अब बताओ, राजा: घर, गाय और सोना देने वाला राजा ज़्यादा उदार था, या तीन छोटे आँवले देने वाला सत्य?"
 ASK ba-riddle [story-why]
-  en: Betal's riddle! Before the king speaks, you tell me: who was more generous, the king or Satya? Why?
-  te: బేతాళుడి ప్రశ్న! రాజు మాట్లాడే ముందు నువ్వు చెప్పు: రాజా, సత్యా, ఎవరిది గొప్ప దానం? ఎందుకు?
-  hi: बेताल की पहेली! राजा के बोलने से पहले तुम बताओ: राजा ज़्यादा उदार था या सत्य? क्यों?
+  en: Betal is tapping his glowing foot. Who was more generous, the king or Satya? Why?
+  te: బేతాళుడు మెరిసే కాలితో తాళం వేస్తున్నాడు. రాజా, సత్యా, ఎవరిది గొప్ప దానం? ఎందుకు?
+  hi: बेताल अपने चमकते पैर से ताल दे रहा है। राजा ज़्यादा उदार था या सत्य? क्यों?
   ideas: Satya, because he gave everything he had while he was hungry too; the king had plenty and gave only a little of it; a small gift from the heart can be the biggest; the king, because his gifts were bigger and changed Satya's life; both were generous in their own way; any answer with a reason is good
 SAY ba-king
   en: King Vikram said, "Satya. The king gave a little from the lots he had. Satya gave everything he had, even though he was hungry too. That is the biggest gift." "Oho, wise as always!" sang Betal, and whoosh, he whizzed back to his tree!
@@ -496,9 +496,9 @@ CHILD-ASKS ba-ca-amla
   q-en: What is an amla?
   q-te: ఉసిరికాయ అంటే ఏంటి?
   q-hi: आँवला क्या होता है?
-  a-en: Amla is a small, round, light green fruit, also called Indian gooseberry. It tastes sour and a little bitter, and after you drink water it tastes sweet! It's very good for us.
-  a-te: ఉసిరికాయ చిన్నగా, గుండ్రంగా, లేత ఆకుపచ్చగా ఉండే పండు. పుల్లగా, కొంచెం వగరుగా ఉంటుంది. తిన్నాక నీళ్ళు తాగితే తియ్యగా అనిపిస్తుంది! ఆరోగ్యానికి చాలా మంచిది.
-  a-hi: आँवला एक छोटा, गोल, हल्का हरा फल है। यह खट्टा और थोड़ा कसैला होता है, और खाकर पानी पियो तो मीठा लगता है! यह सेहत के लिए बहुत अच्छा है।
+  a-en: Amla is a small, round, light green fruit, also called Indian gooseberry. It tastes sour and a little bitter, and after you drink water it tastes sweet. Is there amla pickle at home? Ask for a taste.
+  a-te: ఉసిరికాయ చిన్నగా, గుండ్రంగా, లేత ఆకుపచ్చగా ఉండే పండు. పుల్లగా, కొంచెం వగరుగా ఉంటుంది. తిన్నాక నీళ్ళు తాగితే తియ్యగా అనిపిస్తుంది. ఇంట్లో ఉసిరి ఊరగాయ ఉందేమో అడిగి, రుచి చూడు.
+  a-hi: आँवला एक छोटा, गोल, हल्का हरा फल है। यह खट्टा और थोड़ा कसैला होता है, और खाकर पानी पियो तो मीठा लगता है। घर में आँवले का अचार है क्या? माँगकर चखो।
 CHILD-ASKS ba-ca-small-gift
   q-en: Is a small gift not as good as a big one?
   q-te: చిన్న కానుక పెద్ద కానుకంత మంచిది కాదా?

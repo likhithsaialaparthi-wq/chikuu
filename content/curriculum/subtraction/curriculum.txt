@@ -21,25 +21,25 @@ TEACHER NOTES:
 
 == LESSON 00: Hello taking away ==
 SAY intro
-  en: Today we take away! Some go away, and we find how many are left.
-  te: ఈరోజు తీసివేత నేర్చుకుందాం! కొన్ని వెళ్ళిపోతే ఎన్ని మిగిలాయో చూద్దాం.
-  hi: आज घटाना सीखेंगे! कुछ चले जाएँ तो देखेंगे कि कितने बचे।
+  en: Some laddus disappear from the plate. Taking away tells us how many are left.
+  te: ప్లేటులోంచి కొన్ని లడ్డూలు మాయమయ్యాయి. తీసివేతతో ఎన్ని మిగిలాయో తెలుస్తుంది.
+  hi: थाली से कुछ लड्डू गायब हो गए। घटाने से पता चलता है कि कितने बचे।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: You counted what was left, slowly and clearly.
+  te: మిగిలినవి మెల్లగా, స్పష్టంగా లెక్కపెట్టావు.
+  hi: जो बचे, उन्हें तुमने धीरे-धीरे और साफ़ गिना।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Vennela checks the plate again. Surya says your answer matches.
+  te: వెన్నెల ప్లేటు మళ్ళీ చూసింది. నీ జవాబు సరిపోయిందని సూర్య అంటున్నాడు.
+  hi: वेन्नेला ने थाली फिर से देखी। सूर्या कह रहा है कि तुम्हारा जवाब बिल्कुल मेल खाता है।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Hmm, let us look again. Cover the ones that went away, then count the ones still here.
+  te: ఊఁ, మళ్ళీ చూద్దాం. వెళ్ళిపోయినవి కప్పేసి, ఇక్కడ ఉన్నవి లెక్కపెట్టు.
+  hi: हम्म, चलो फिर से देखें। जो चले गए उन्हें ढक दो, फिर जो यहाँ हैं उन्हें गिनो।
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: Let us count together. Touch each one, slowly.
+  te: కలిసి లెక్కపెడదాం. ఒక్కోదాన్ని ముట్టుకుంటూ మెల్లగా.
+  hi: चलो साथ में गिनें। हर एक को छूते हुए, धीरे-धीरे।
 
 == LESSON 01: Taking away up to 5 ==
 SAY l1-intro
@@ -143,9 +143,9 @@ ASK l2-bangles [story-sum]
 
 == LESSON 03: Taking away up to 20 ==
 SAY l3-intro
-  en: Big numbers are just the same. Take away, then count what is left.
-  te: పెద్ద సంఖ్యలు కూడా అంతే. తీసేసి, మిగిలినవి లెక్కపెట్టు.
-  hi: बड़ी संख्याएँ भी वैसी ही हैं। घटाओ, फिर जो बचे उन्हें गिनो।
+  en: Fifteen idlis sound like a lot. Same game: take away, then count what is left.
+  te: పదిహేను ఇడ్లీలు చాలా అనిపిస్తాయి. ఆట అదే: తీసేసి, మిగిలినవి లెక్కపెట్టు.
+  hi: पंद्रह इडली बहुत लगती हैं। खेल वही है: घटाओ, फिर जो बचे उन्हें गिनो।
 ITEM n7
   image: number-7
   en: Seven! Say it with me: seven!
@@ -197,9 +197,9 @@ ASK l3-birds [story-sum]
 
 == LESSON 04: Counting back ==
 SAY l4-intro
-  en: To take away, we can count back. Nine, eight, seven, six!
-  te: తీసేయడానికి వెనక్కి లెక్కపెట్టవచ్చు. తొమ్మిది, ఎనిమిది, ఏడు, ఆరు!
-  hi: घटाने के लिए पीछे गिन सकते हैं। नौ, आठ, सात, छह!
+  en: A frog is on the stones. To take away, hop back. Nine, eight, seven, six!
+  te: కప్ప రాళ్ళ మీద ఉంది. తీసేయడానికి వెనక్కి దూకుదాం. తొమ్మిది, ఎనిమిది, ఏడు, ఆరు!
+  hi: मेंढक पत्थरों पर है। घटाने के लिए पीछे कूदो। नौ, आठ, सात, छह!
 ITEM n6
   image: number-6
   en: Six! Say it with me: six!
@@ -229,9 +229,9 @@ ASK l4-count [count-it]
 
 == LESSON 05: How many more to make 10? ==
 SAY l5-intro
-  en: Sometimes we need ten. We ask how many more.
-  te: కొన్నిసార్లు మనకు పది కావాలి. ఇంకా ఎన్ని కావాలో అడుగుతాం.
-  hi: कभी हमें दस चाहिए होते हैं। हम पूछते हैं कि और कितने चाहिए।
+  en: A full box has ten laddus. We ask how many more fill it.
+  te: నిండిన డబ్బాలో పది లడ్డూలు ఉంటాయి. నింపడానికి ఇంకా ఎన్ని కావాలో అడుగుతాం.
+  hi: भरे डिब्बे में दस लड्डू होते हैं। भरने के लिए और कितने चाहिए, यह हम पूछते हैं।
 ITEM n10
   image: number-10
   en: Ten! Say it with me: ten!
@@ -261,9 +261,9 @@ ASK l5-flowers [story-sum]
 
 == LESSON 06: How many more? The difference ==
 SAY l6-intro
-  en: Two groups can be different. We find how many more one has.
-  te: రెండు గుంపులు వేర్వేరుగా ఉండవచ్చు. ఒకదానిలో ఎన్ని ఎక్కువో కనుగొంటాం.
-  hi: दो समूह अलग-अलग हो सकते हैं। हम देखते हैं कि एक में कितने ज़्यादा हैं।
+  en: Two plates, and one has more. We find out how many more.
+  te: రెండు ప్లేట్లు, ఒకదానిలో ఎక్కువ ఉన్నాయి. ఎన్ని ఎక్కువో కనుక్కుందాం.
+  hi: दो थालियाँ हैं, और एक में ज़्यादा हैं। कितने ज़्यादा हैं, यह पता करें।
 ITEM plate-left
   image: subtraction-plates-7-vs-4
   en: Left plate! Say it with me: left plate!
@@ -387,9 +387,9 @@ ASK l7-tens [story-sum]
 
 == REVIEW: Taking away ==
 SAY r-intro
-  en: Let's play with all our taking away!
-  te: మన తీసివేతలన్నిటితో ఆడుకుందాం!
-  hi: चलो अपने सारे घटाने से खेलें!
+  en: Review time. Laddus, idlis and mangoes are waiting for you.
+  te: మళ్ళీ చూద్దాం. లడ్డూలు, ఇడ్లీలు, మామిడి పండ్లు నీ కోసం ఎదురుచూస్తున్నాయి.
+  hi: दोहराने का समय। लड्डू, इडली और आम तुम्हारा इंतज़ार कर रहे हैं।
 ITEM n14
   image: number-14
   en: Fourteen! Say it with me: fourteen!

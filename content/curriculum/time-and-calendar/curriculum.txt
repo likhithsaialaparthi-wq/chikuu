@@ -22,25 +22,25 @@ TEACHER NOTES:
 
 == LESSON 00: Time and the calendar ==
 SAY intro
-  en: Hello, friend! Akka has a big clock and a calendar. Let us learn about time!
-  te: హలో! అక్క దగ్గర పెద్ద గడియారం, క్యాలెండర్ ఉన్నాయి. సమయం గురించి నేర్చుకుందాం!
-  hi: नमस्ते! अक्का के पास बड़ी घड़ी और कैलेंडर है। चलो समय के बारे में सीखें!
+  en: Tick tock. Vennela has a big clock and a calendar on her wall. Come and see.
+  te: టిక్ టిక్. వెన్నెల గోడ మీద పెద్ద గడియారం, క్యాలెండర్ ఉన్నాయి. రా, చూద్దాం.
+  hi: टिक-टिक। वेन्नेला की दीवार पर बड़ी घड़ी और कैलेंडर है। आओ, देखें।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: You remembered the order of things. That is how time works.
+  te: వరసగా గుర్తుపెట్టుకున్నావు. సమయం అలాగే నడుస్తుంది.
+  hi: तुम्हें क्रम याद रहा। समय ऐसे ही चलता है।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Surya looks at the clock, then at you. Your answer fits.
+  te: సూర్య గడియారం వైపు, తర్వాత నీ వైపు చూశాడు. నీ జవాబు సరిపోయింది.
+  hi: सूर्या ने घड़ी को देखा, फिर तुम्हें। तुम्हारा जवाब ठीक बैठता है।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Hmm, look at the clock or the calendar again. What is it showing?
+  te: ఊఁ, గడియారాన్ని లేదా క్యాలెండర్‌ని మళ్ళీ చూడు. ఏం చూపిస్తోంది?
+  hi: हम्म, घड़ी या कैलेंडर को फिर से देखो। यह क्या बता रहा है?
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: No hurry. Point at the picture and go one step at a time.
+  te: తొందర లేదు. బొమ్మ మీద వేలు పెట్టి ఒక్కో అడుగు వేద్దాం.
+  hi: जल्दी नहीं है। तस्वीर पर उँगली रखकर एक-एक कदम चलें।
 
 == LESSON 01: Morning, afternoon, evening, night ==
 SAY l1-intro
@@ -212,9 +212,9 @@ ASK l2-last [plan-it]
 
 == LESSON 03: Days of the week ==
 SAY l3-intro
-  en: A week has seven days. Let us say them in a row!
-  te: ఒక వారంలో ఏడు రోజులు ఉన్నాయి. వరుసగా చెబుదాం!
-  hi: एक हफ़्ते में सात दिन होते हैं। चलो एक-एक करके बोलें!
+  en: Seven days make a week. Say them in a row, like a train.
+  te: ఏడు రోజులు ఒక వారం. రైలు పెట్టెల్లా వరుసగా చెప్దాం.
+  hi: सात दिन का एक हफ़्ता। रेल के डिब्बों की तरह एक-एक करके बोलें।
 ITEM day-mon
   image: calendar-week
   en: Monday! Say it with me: Monday!
@@ -292,9 +292,9 @@ ASK l3-d [order-it]
 
 == LESSON 04: Today, yesterday, tomorrow ==
 SAY l4-intro
-  en: Some days are now, some are gone, some are coming!
-  te: కొన్ని రోజులు ఇప్పుడు, కొన్ని గడిచినవి, కొన్ని రాబోయేవి!
-  hi: कुछ दिन अभी हैं, कुछ बीत गए, कुछ आने वाले हैं!
+  en: Yesterday has gone, today is here, and tomorrow is on its way.
+  te: నిన్న వెళ్ళిపోయింది, ఈ రోజు ఇక్కడే ఉంది, రేపు వస్తోంది.
+  hi: बीता कल जा चुका है, आज यहीं है, और आने वाला कल रास्ते में है।
 ITEM today
   en: Today! Today is the day we are in.
   te: ఈరోజు! ఈరోజు అంటే మనం ఇప్పుడు ఉన్న రోజు.
@@ -343,9 +343,9 @@ ASK l4-d [order-it]
 
 == LESSON 05: Months of the year ==
 SAY l5-intro
-  en: A year has twelve months. Say them with Surya!
-  te: ఒక సంవత్సరంలో పన్నెండు నెలలు ఉన్నాయి. సూర్యతో కలిసి చెప్పు!
-  hi: एक साल में बारह महीने होते हैं। सूर्या के साथ बोलो!
+  en: Twelve months make a year. Say them with Surya, one by one.
+  te: పన్నెండు నెలలు ఒక సంవత్సరం. సూర్యతో కలిసి ఒక్కొక్కటిగా చెప్పు.
+  hi: बारह महीने का एक साल। सूर्या के साथ एक-एक करके बोलो।
 ITEM month-jan
   image: calendar-year
   en: January! Say it with me: January!
@@ -520,9 +520,9 @@ ASK l6-d [what-next]
 
 == LESSON 07: The clock, o'clock ==
 SAY l7-intro
-  en: Akka's clock has two hands. The short hand shows the hour.
-  te: అక్క గడియారానికి రెండు ముళ్ళు ఉన్నాయి. పొట్టి ముల్లు గంటను చూపిస్తుంది.
-  hi: अक्का की घड़ी में दो सुइयाँ हैं। छोटी सुई घंटा बताती है।
+  en: Vennela's clock has two hands. The short hand shows the hour.
+  te: వెన్నెల గడియారానికి రెండు ముళ్ళు ఉన్నాయి. పొట్టి ముల్లు గంటను చూపిస్తుంది.
+  hi: वेन्नेला की घड़ी में दो सुइयाँ हैं। छोटी सुई घंटा बताती है।
 SAY l7-oclock
   en: When the long hand is on twelve, it is o'clock.
   te: పొడవైన ముల్లు పన్నెండు మీద ఉంటే, అది గంట అవుతుంది.
@@ -780,9 +780,9 @@ ASK l8-12 [clock-time]
 
 == REVIEW: Time and the calendar ==
 SAY r-intro
-  en: Let us play with everything about time!
-  te: సమయం గురించి అన్నీ కలిసి ఆడుకుందాం!
-  hi: चलो समय के बारे में सब कुछ मिलकर खेलें!
+  en: Review time. Clocks, days and months are lined up for you.
+  te: మళ్ళీ చూద్దాం. గడియారాలు, రోజులు, నెలలు నీ కోసం వరుసలో ఉన్నాయి.
+  hi: दोहराने का समय। घड़ियाँ, दिन और महीने तुम्हारे लिए कतार में हैं।
 ASK r-order [order-it]
   en: Which comes first in the day, evening or morning?
   te: రోజులో ముందు ఏది వస్తుంది, సాయంత్రమా, ఉదయమా?
