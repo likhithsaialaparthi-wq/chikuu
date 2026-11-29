@@ -86,6 +86,9 @@ class LibraryDb extends GeneratedDatabase {
     return (status: r.read<int>('status'), path: r.readNullable<String>('path'), checkedAt: r.read<int>('checked_at'));
   }
 
+  /// Forget remembered 404s so missing pictures are asked for again (new art may exist).
+  Future<void> forgetMissingImages() => customStatement('DELETE FROM image_cache WHERE status = 1');
+
   Future<void> setImageState(String id, String kind, int status, String? path) => customStatement(
       'INSERT OR REPLACE INTO image_cache (id, kind, path, status, checked_at) VALUES (?, ?, ?, ?, ?)',
       [id, kind, path, status, DateTime.now().millisecondsSinceEpoch]);

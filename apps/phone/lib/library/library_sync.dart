@@ -31,6 +31,9 @@ class LibrarySync {
   Future<SyncResult> sync() async {
     lastError = null;
     try {
+      await db.forgetMissingImages(); // each launch / "Update now" retries missing pictures
+    } catch (_) {}
+    try {
       return await _sync();
     } on SocketException catch (e) {
       lastError = '$e';

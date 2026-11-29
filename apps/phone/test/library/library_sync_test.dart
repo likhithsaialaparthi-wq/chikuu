@@ -144,4 +144,11 @@ void main() {
     lib.setManifest({'format': 2, 'minApp': 2, 'core': 'something new'});
     expect(await sync().sync(), SyncResult.appTooOld);
   });
+
+  test('sync forgets remembered missing pictures so new art is fetched', () async {
+    await db.setImageState('images/graphic/x.webp', 'graphic', 1, null);
+    expect((await db.imageState('images/graphic/x.webp'))!.status, 1);
+    await sync().sync();
+    expect(await db.imageState('images/graphic/x.webp'), isNull);
+  });
 }
