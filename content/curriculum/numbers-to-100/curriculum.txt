@@ -23,31 +23,31 @@ TEACHER NOTES:
 
 == LESSON 00: Hello big numbers ==
 SAY intro
-  en: Now we go all the way to one hundred!
-  te: ఇప్పుడు వంద వరకు వెళ్దాం!
-  hi: अब हम सौ तक जाएँगे!
+  en: Count with me, all the way up. At the very top is one hundred.
+  te: నాతో కలిసి పైపైకి లెక్కపెడదాం. అన్నిటికన్నా పైన వందే.
+  hi: मेरे साथ ऊपर-ऊपर गिनते हैं। सबसे ऊपर है सौ।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: You kept the big numbers in order. That takes a good memory.
+  te: పెద్ద సంఖ్యలను వరుసగా చెప్పావు. దానికి మంచి జ్ఞాపకశక్తి కావాలి.
+  hi: तुमने बड़ी संख्याएँ क्रम से बोलीं। इसके लिए अच्छी याद चाहिए।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Surya counted on his fingers and ran out of fingers. Vennela laughed with you.
+  te: సూర్య వేళ్ళతో లెక్కపెట్టి వేళ్ళు అయిపోయాయి. వెన్నెల నీతో కలిసి నవ్వింది.
+  hi: सूर्या ने उँगलियों पर गिना और उँगलियाँ कम पड़ गईं। वेन्नेला तुम्हारे साथ हँस पड़ी।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost. Listen to the last part of the number, then say it with me.
+  te: దాదాపు వచ్చింది. సంఖ్య చివరి భాగం విను, తర్వాత నాతో చెప్పు.
+  hi: लगभग सही। संख्या का आख़िरी हिस्सा सुनो, फिर मेरे साथ बोलो।
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: Hmm, let us climb up the numbers one step at a time.
+  te: హ్మ్, సంఖ్యల మెట్లు ఒక్కొక్కటే ఎక్కుదాం.
+  hi: हम्म, संख्याओं की सीढ़ी एक-एक क़दम करके चढ़ते हैं।
 
 == LESSON 01: Counting by tens, ten to fifty ==
 SAY l1-intro
-  en: Jump in tens! Ten, twenty, thirty, forty, fifty.
-  te: పదులలో ఎగురుదాం! పది, ఇరవై, ముప్పై, నలభై, యాభై.
-  hi: दहाइयों में कूदते हैं! दस, बीस, तीस, चालीस, पचास।
+  en: Big jumps now, in tens. Ten, twenty, thirty, forty, fifty.
+  te: ఇప్పుడు పెద్ద గెంతులు, పదులలో. పది, ఇరవై, ముప్పై, నలభై, యాభై.
+  hi: अब बड़ी छलाँगें, दहाइयों में। दस, बीस, तीस, चालीस, पचास।
 ITEM n10
   image: number-10
   en: Ten! Say it with me: ten!
@@ -90,26 +90,26 @@ ITEM n50
   accept-hi: 50, पचास, pachaas, fifty
 ASK l1-count [count-it]
   image: numbers-to-100-bundles-3
-  en: How many pencils? Count by tens!
-  te: ఎన్ని పెన్సిళ్ళు? పదులలో లెక్కపెట్టు!
-  hi: कितनी पेंसिलें? दस-दस करके गिनो!
+  en: The school bag has bundles of pencils. How many pencils? Count by tens.
+  te: స్కూల్ బ్యాగ్‌లో పెన్సిళ్ళ కట్టలు ఉన్నాయి. ఎన్ని పెన్సిళ్ళు? పదులలో లెక్కపెట్టు.
+  hi: स्कूल बैग में पेंसिलों के बंडल हैं। कितनी पेंसिलें हैं? दस-दस करके गिनो।
   answer: n30
 ASK l1-next [what-next]
-  en: ten, twenty, thirty. What comes next?
-  te: పది, ఇరవై, ముప్పై. తర్వాత ఏది వస్తుంది?
-  hi: दस, बीस, तीस। इसके बाद कौन सी संख्या आती है?
+  en: Listen to the jumps: ten, twenty, thirty. Where do we land next?
+  te: గెంతులు విను: పది, ఇరవై, ముప్పై. తర్వాత ఎక్కడ దిగుతాం?
+  hi: छलाँगें सुनो: दस, बीस, तीस। अगली बार कहाँ पहुँचेंगे?
   answer: n40
 ASK l1-sum [story-sum]
-  en: Two boxes. Ten pencils in each box. How many pencils?
-  te: రెండు డబ్బాలు. ప్రతి డబ్బాలో పది పెన్సిళ్ళు. మొత్తం ఎన్ని?
-  hi: दो डिब्बे। हर डिब्बे में दस पेंसिलें। कुल कितनी?
+  en: There are two boxes on the desk, with ten pencils in each. How many pencils in all?
+  te: బల్ల మీద రెండు పెట్టెలు ఉన్నాయి, ఒక్కో పెట్టెలో పది పెన్సిళ్ళు. మొత్తం ఎన్ని పెన్సిళ్ళు?
+  hi: मेज़ पर दो डिब्बे हैं, हर डिब्बे में दस पेंसिलें। कुल कितनी पेंसिलें हुईं?
   answer: n20
 
 == LESSON 02: Counting by tens, sixty to one hundred ==
 SAY l2-intro
-  en: Keep jumping! Sixty, seventy, eighty, ninety, one hundred.
-  te: ఇంకా ఎగురుదాం! అరవై, డెబ్భై, ఎనభై, తొంభై, వంద.
-  hi: कूदते रहो! साठ, सत्तर, अस्सी, नब्बे, सौ।
+  en: Do not stop. Sixty, seventy, eighty, ninety, one hundred.
+  te: ఆగకు. అరవై, డెబ్బై, ఎనభై, తొంభై, వంద.
+  hi: रुकना नहीं। साठ, सत्तर, अस्सी, नब्बे, सौ।
 ITEM n60
   image: number-60
   en: Sixty! Say it with me: sixty!
@@ -152,31 +152,31 @@ ITEM n100
   accept-hi: 100, सौ, sau, one hundred, hundred
 ASK l2-count [count-it]
   image: numbers-to-100-bundles-7
-  en: How many pencils? Count by tens!
-  te: ఎన్ని పెన్సిళ్ళు? పదులలో లెక్కపెట్టు!
-  hi: कितनी पेंसिलें? दस-दस करके गिनो!
+  en: Pencils again, in bigger bundles. How many? Count by tens.
+  te: మళ్ళీ పెన్సిళ్ళు, ఈసారి పెద్ద కట్టలు. ఎన్ని? పదులలో లెక్కపెట్టు.
+  hi: फिर से पेंसिलें, इस बार बड़े बंडलों में। कितनी हैं? दस-दस करके गिनो।
   answer: n70
 ASK l2-next [what-next]
-  en: sixty, seventy, eighty. What comes next?
-  te: అరవై, డెబ్భై, ఎనభై. తర్వాత ఏది వస్తుంది?
-  hi: साठ, सत्तर, अस्सी। इसके बाद कौन सी संख्या आती है?
+  en: Hear the pattern: sixty, seventy, eighty. What comes next?
+  te: వరుస విను: అరవై, డెబ్బై, ఎనభై. తర్వాత ఏది వస్తుంది?
+  hi: क्रम सुनो: साठ, सत्तर, अस्सी। इसके बाद कौन सी संख्या आती है?
   answer: n90
 ASK l2-more [more-or-less]
-  en: Which is more, eighty or sixty?
-  te: ఏది ఎక్కువ, ఎనభైనా, లేక అరవైనా?
-  hi: कौन सा ज़्यादा है, अस्सी या साठ?
+  en: Surya says eighty and sixty are the same size. Which one is more?
+  te: ఎనభై, అరవై ఒకటే పరిమాణం అని సూర్య అంటున్నాడు. ఏది ఎక్కువ?
+  hi: सूर्या कहता है कि अस्सी और साठ बराबर हैं। कौन सा ज़्यादा है?
   answer: n80
   options: n80, n60
 ASK l2-cs [chikuu-says]
-  en: Chikuu says: clap ten times, and count by ones!
-  te: చిక్కు చెబుతోంది: పది సార్లు చప్పట్లు కొట్టు, ఒకటి ఒకటిగా లెక్కపెట్టు!
-  hi: चिक्कू कहता है: दस बार ताली बजाओ, एक-एक करके गिनो!
+  en: Chikuu says: clap ten times, and count each clap by ones.
+  te: చిక్కు చెబుతోంది: పది సార్లు చప్పట్లు కొట్టి, ఒక్కో చప్పట్టు ఒకటిగా లెక్కపెట్టు.
+  hi: चिक्कू कहता है: दस बार ताली बजाओ, और हर ताली को एक-एक करके गिनो।
 
 == LESSON 03: Tens and ones ==
 SAY l3-intro
-  en: Each bundle is a ten. Each single stick is a one.
-  te: ప్రతి కట్ట ఒక పది. ప్రతి ఒక్క పుల్ల ఒక ఒకటి.
-  hi: हर गुच्छा एक दहाई है। हर अकेली तीली एक इकाई है।
+  en: పది పుల్లల కట్ట అంటే ఒక పది. విడిగా ఉన్న ఒక్క పుల్ల అంటే ఒకటి.
+  te: ఒక కట్ట పుల్లలు ఒక పది. ఒక్క పుల్ల ఒక ఒకటి.
+  hi: तीलियों का एक गुच्छा एक दहाई है। एक अकेली तीली एक इकाई है।
 ITEM n34
   en: Thirty-four is three tens and four ones. Say it: thirty-four!
   te: ముప్పై నాలుగు అంటే మూడు పదులు, నాలుగు ఒకట్లు. చెప్పు: ముప్పై నాలుగు!
@@ -207,28 +207,28 @@ ITEM n72
   accept-hi: 72, बहत्तर, bahattar, seventy-two
 ASK l3-count [count-it]
   image: numbers-to-100-sticks-34
-  en: Count the tens and the ones. What number is it?
-  te: పదులు, ఒకట్లు లెక్కపెట్టు. ఇది ఏ సంఖ్య?
-  hi: दहाई और इकाई गिनो। यह कौन सी संख्या है?
+  en: Look at the bundles and the single sticks. What number is it?
+  te: కట్టలు, విడి పుల్లలు చూడు. ఇది ఏ సంఖ్య?
+  hi: गुच्छे और अकेली तीलियाँ देखो। यह कौन सी संख्या है?
   answer: n34
 ASK l3-count2 [count-it]
   image: numbers-to-100-sticks-52
-  en: Count the tens and the ones. What number is it?
-  te: పదులు, ఒకట్లు లెక్కపెట్టు. ఇది ఏ సంఖ్య?
-  hi: दहाई और इकाई गिनो। यह कौन सी संख्या है?
+  en: Bundles and single sticks again. Count the tens first, then the ones.
+  te: మళ్ళీ కట్టలు, విడి పుల్లలు. ముందు పదులు, తర్వాత ఒకట్లు లెక్కపెట్టు.
+  hi: फिर से गुच्छे और अकेली तीलियाँ। पहले दहाई, फिर इकाई गिनो।
   answer: n52
 ASK l3-which [which-one]
-  en: Which number is two tens and seven ones?
-  te: రెండు పదులు, ఏడు ఒకట్లు ఏ సంఖ్య?
-  hi: दो दहाई और सात इकाई कौन सी संख्या है?
+  en: Surya has a puzzle. Which number is two tens and seven ones?
+  te: సూర్య దగ్గర ఒక పజిల్ ఉంది. రెండు పదులు, ఏడు ఒకట్లు ఉన్న సంఖ్య ఏది?
+  hi: सूर्या के पास एक पहेली है। दो दहाई और सात इकाई वाली संख्या कौन सी है?
   answer: n27
   options: n72, n27, n20
 
 == LESSON 04: Before, after and between ==
 SAY l4-intro
-  en: Numbers stand in a line. Who is before? Who is after?
-  te: సంఖ్యలు వరుసలో నిలబడతాయి. ముందు ఎవరు? తర్వాత ఎవరు?
-  hi: संख्याएँ लाइन में खड़ी हैं। पहले कौन? बाद में कौन?
+  en: Numbers stand in a queue, like children at school assembly. Who is before? Who is after?
+  te: సంఖ్యలు స్కూల్ అసెంబ్లీలో పిల్లల్లా వరుసలో నిలబడ్డాయి. ముందు ఎవరు? వెనక ఎవరు?
+  hi: संख्याएँ स्कूल की प्रार्थना सभा में बच्चों की तरह कतार में खड़ी हैं। पहले कौन? बाद में कौन?
 ITEM n59
   en: Fifty-nine! Say it with me: fifty-nine!
   te: యాభై తొమ్మిది! నాతో చెప్పు: యాభై తొమ్మిది!
@@ -244,31 +244,31 @@ ITEM n48
   accept-te: 48, నలభై ఎనిమిది, nalabhai enimidi, forty-eight
   accept-hi: 48, अड़तालीस, adataalees, forty-eight
 ASK l4-after [what-next]
-  en: What comes after thirty-nine?
-  te: ముప్పై తొమ్మిది తర్వాత ఏది వస్తుంది?
-  hi: उनतालीस के बाद कौन सी संख्या आती है?
+  en: Walk one step forward from thirty-nine. Where do you land?
+  te: ముప్పై తొమ్మిది నుండి ఒక అడుగు ముందుకు వెయ్యి. ఎక్కడ ఆగుతావు?
+  hi: उनतालीस से एक क़दम आगे चलो। कहाँ पहुँचे?
   answer: n40
 ASK l4-before [what-next]
-  en: What comes before sixty?
-  te: అరవై కంటే ముందు ఏది వస్తుంది?
-  hi: साठ से पहले कौन सी संख्या आती है?
+  en: Take one step back from sixty. Which number is standing there?
+  te: అరవై నుండి ఒక అడుగు వెనక్కి వెయ్యి. అక్కడ ఏ సంఖ్య నిలబడి ఉంది?
+  hi: साठ से एक क़दम पीछे जाओ। वहाँ कौन सी संख्या खड़ी है?
   answer: n59
 ASK l4-between [what-next]
-  en: What is between forty-seven and forty-nine?
-  te: నలభై ఏడు, నలభై తొమ్మిది మధ్యలో ఏది ఉంది?
-  hi: सैंतालीस और उनचास के बीच में कौन सी संख्या है?
+  en: Two neighbours: forty-seven and forty-nine. Which number lives between them?
+  te: ఇద్దరు పొరుగువాళ్ళు: నలభై ఏడు, నలభై తొమ్మిది. వాళ్ళ మధ్యలో ఏ సంఖ్య ఉంటుంది?
+  hi: दो पड़ोसी हैं: सैंतालीस और उनचास। उनके बीच में कौन सी संख्या रहती है?
   answer: n48
 ASK l4-after2 [what-next]
-  en: What comes after ninety-nine?
-  te: తొంభై తొమ్మిది తర్వాత ఏది వస్తుంది?
-  hi: निन्यानवे के बाद कौन सी संख्या आती है?
+  en: The last step before one hundred is ninety-nine. And after ninety-nine?
+  te: వందకి ముందు చివరి మెట్టు తొంభై తొమ్మిది. మరి తొంభై తొమ్మిది తర్వాత?
+  hi: सौ से पहले की आख़िरी सीढ़ी निन्यानवे है। और निन्यानवे के बाद?
   answer: n100
 
 == LESSON 05: Counting by twos ==
 SAY l5-intro
-  en: Two, four, six! We count shoes in pairs.
-  te: రెండు, నాలుగు, ఆరు! చెప్పులను జతలుగా లెక్కపెడతాం.
-  hi: दो, चार, छह! हम जूते जोड़ी में गिनते हैं।
+  en: Two, four, six. Chappals and shoes come in pairs, so we count by twos.
+  te: రెండు, నాలుగు, ఆరు. చెప్పులు, బూట్లు జంటగా ఉంటాయి, అందుకే రెండేసి లెక్కపెడతాం.
+  hi: दो, चार, छह। चप्पल और जूते जोड़ी में होते हैं, इसलिए दो-दो करके गिनते हैं।
 ITEM n8
   en: Eight! Say it with me: eight!
   te: ఎనిమిది! నాతో చెప్పు: ఎనిమిది!
@@ -292,14 +292,14 @@ ITEM n6
   accept-hi: 6, छह, chhah, six
 ASK l5-count [count-it]
   image: numbers-to-100-chappal-pairs-5
-  en: How many chappals? Count by twos!
-  te: ఎన్ని చెప్పులు? రెండేసి చొప్పున లెక్కపెట్టు!
-  hi: कितनी चप्पलें? दो-दो करके गिनो!
+  en: Chappals are lined up at the door. How many? Count by twos.
+  te: గుమ్మం దగ్గర చెప్పులు వరుసగా ఉన్నాయి. ఎన్ని? రెండేసి చొప్పున లెక్కపెట్టు.
+  hi: दरवाज़े के पास चप्पलें कतार में रखी हैं। कितनी हैं? दो-दो करके गिनो।
   answer: n10
 ASK l5-next [what-next]
-  en: two, four, six. What comes next?
-  te: రెండు, నాలుగు, ఆరు. తర్వాత ఏది వస్తుంది?
-  hi: दो, चार, छह। इसके बाद कौन सी संख्या आती है?
+  en: Listen: two, four, six. What comes next?
+  te: విను: రెండు, నాలుగు, ఆరు. తర్వాత ఏది వస్తుంది?
+  hi: सुनो: दो, चार, छह। इसके बाद कौन सी संख्या आती है?
   answer: n8
 ASK l5-next2 [what-next]
   en: ten, twelve, fourteen. What comes next?
@@ -307,16 +307,16 @@ ASK l5-next2 [what-next]
   hi: दस, बारह, चौदह। इसके बाद कौन सी संख्या आती है?
   answer: n16
 ASK l5-sum [story-sum]
-  en: Three pairs of socks. How many socks?
-  te: మూడు జతల సాక్స్. మొత్తం ఎన్ని సాక్స్?
-  hi: तीन जोड़ी मोज़े। कुल कितने मोज़े?
+  en: Ammamma knitted three pairs of socks. How many socks in all?
+  te: అమ్మమ్మ మూడు జతల సాక్సులు అల్లింది. మొత్తం ఎన్ని సాక్సులు?
+  hi: नानी ने तीन जोड़ी मोज़े बुने। कुल कितने मोज़े हुए?
   answer: n6
 
 == LESSON 06: Counting by fives ==
 SAY l6-intro
-  en: Five, ten, fifteen! One hand has five fingers.
-  te: ఐదు, పది, పదిహేను! ఒక చేతికి ఐదు వేళ్ళు.
-  hi: पाँच, दस, पंद्रह! एक हाथ में पाँच उँगलियाँ।
+  en: Five, ten, fifteen. Look at one hand: five fingers.
+  te: ఐదు, పది, పదిహేను. ఒక చేతిని చూడు: ఐదు వేళ్ళు.
+  hi: पाँच, दस, पंद्रह। एक हाथ को देखो: पाँच उँगलियाँ।
 ITEM n15
   en: Fifteen! Say it with me: fifteen!
   te: పదిహేను! నాతో చెప్పు: పదిహేను!
@@ -326,9 +326,9 @@ ITEM n15
   accept-hi: 15, पंद्रह, pndrah, fifteen
 ASK l6-count [count-it]
   image: numbers-to-100-hands-4
-  en: How many fingers? Count by fives!
-  te: ఎన్ని వేళ్ళు? ఐదేసి చొప్పున లెక్కపెట్టు!
-  hi: कितनी उँगलियाँ? पाँच-पाँच करके गिनो!
+  en: Look at the hands on the screen. How many fingers? Count by fives.
+  te: తెర మీద చేతులు చూడు. ఎన్ని వేళ్ళు? ఐదేసి చొప్పున లెక్కపెట్టు.
+  hi: स्क्रीन पर हाथ देखो। कितनी उँगलियाँ हैं? पाँच-पाँच करके गिनो।
   answer: n20
 ASK l6-next [what-next]
   en: five, ten, fifteen. What comes next?
@@ -341,16 +341,16 @@ ASK l6-next2 [what-next]
   hi: पच्चीस, तीस, पैंतीस। इसके बाद कौन सी संख्या आती है?
   answer: n40
 ASK l6-shop [shop]
-  en: A flower costs five rupees. How much for four flowers?
-  te: ఒక పువ్వు ఐదు రూపాయలు. నాలుగు పువ్వులకు ఎంత?
-  hi: एक फूल पाँच रुपये का है। चार फूल कितने के होंगे?
+  en: At the flower stall, one flower costs five rupees. How much for four flowers?
+  te: పూల దుకాణంలో ఒక పువ్వు ఐదు రూపాయలు. నాలుగు పువ్వులు ఎంత?
+  hi: फूल की दुकान पर एक फूल पाँच रुपये का है। चार फूल कितने के होंगे?
   answer: n20
 
 == LESSON 07: Reading numbers aloud ==
 SAY l7-intro
-  en: Look at the TV and read the number out loud!
-  te: టీవీ చూసి సంఖ్యను గట్టిగా చదువు!
-  hi: टीवी देखकर संख्या ज़ोर से पढ़ो!
+  en: A number is waiting on the TV. Read it out loud.
+  te: టీవీలో ఒక సంఖ్య ఎదురుచూస్తోంది. గట్టిగా చదువు.
+  hi: टीवी पर एक संख्या इंतज़ार कर रही है। ज़ोर से पढ़ो।
 ITEM n23
   en: Twenty-three! Say it with me: twenty-three!
   te: ఇరవై మూడు! నాతో చెప్పు: ఇరవై మూడు!
@@ -373,9 +373,9 @@ ITEM n81
   accept-te: 81, ఎనభై ఒకటి, enabhai okati, eighty-one
   accept-hi: 81, इक्यासी, ikyaasee, eighty-one
 ASK l7-read1 [read-aloud]
-  en: Read the number on the TV out loud!
-  te: టీవీలో ఉన్న సంఖ్యను గట్టిగా చదువు!
-  hi: टीवी पर लिखी संख्या ज़ोर से पढ़ो!
+  en: Look at the TV. Say the number loud and clear.
+  te: టీవీ చూడు. సంఖ్యను గట్టిగా, స్పష్టంగా చెప్పు.
+  hi: टीवी देखो। संख्या ज़ोर से और साफ़ बोलो।
   answer: n23
 ASK l7-read2 [read-aloud]
   en: Read the number on the TV out loud!
@@ -388,16 +388,16 @@ ASK l7-read3 [read-aloud]
   hi: टीवी पर लिखी संख्या ज़ोर से पढ़ो!
   answer: n81
 ASK l7-find [show-and-find]
-  en: Find a number on a calendar, bus or shop board. Read it to me!
-  te: క్యాలెండర్, బస్సు లేదా షాపు బోర్డులో ఒక సంఖ్య వెతుకు. నాకు చదివి వినిపించు!
-  hi: कैलेंडर, बस या दुकान के बोर्ड पर कोई संख्या ढूँढो। मुझे पढ़कर सुनाओ!
+  en: Look around for a number on a calendar, a bus or a shop board. Read it to me when you find it.
+  te: క్యాలెండర్, బస్సు లేదా షాప్ బోర్డు మీద ఒక సంఖ్య వెతుకు. దొరికాక నాకు చదివి వినిపించు.
+  hi: कैलेंडर, बस या दुकान के बोर्ड पर कोई संख्या ढूँढो। मिल जाए तो मुझे पढ़कर सुनाओ।
   ideas: a date on the calendar, a bus number, a price on a shop board; the child reads the number aloud
 
 == LESSON 08: Which is bigger? ==
 SAY l8-intro
-  en: Look at the tens first. The bigger tens wins!
-  te: ముందు పదులు చూడు. పెద్ద పదులు గెలుస్తాయి!
-  hi: पहले दहाई देखो। बड़ी दहाई जीतती है!
+  en: Compare the tens first. Whoever has more tens is bigger.
+  te: ముందు పదులు చూడు. ఎవరికి ఎక్కువ పదులు ఉంటే వాళ్ళే పెద్దవి.
+  hi: पहले दहाई देखो। जिसमें ज़्यादा दहाई हो, वही बड़ी है।
 ITEM n45
   en: Forty-five! Say it with me: forty-five!
   te: నలభై ఐదు! నాతో చెప్పు: నలభై ఐదు!
@@ -441,29 +441,29 @@ ITEM n69
   accept-te: 69, అరవై తొమ్మిది, aravai tommidi, sixty-nine
   accept-hi: 69, उनहत्तर, unahattar, sixty-nine
 ASK l8-big [more-or-less]
-  en: Which is bigger, forty-five or fifty-four?
-  te: ఏది పెద్దది, నలభై ఐదునా, లేక యాభై నాలుగునా?
-  hi: कौन सा बड़ा है, पैंतालीस या चौवन?
+  en: Surya is comparing forty-five and fifty-four. Which is bigger?
+  te: సూర్య నలభై ఐదు, యాభై నాలుగు పోల్చి చూస్తున్నాడు. ఏది పెద్దది?
+  hi: सूर्या पैंतालीस और चौवन की तुलना कर रहा है। कौन सा बड़ा है?
   answer: n54
   options: n45, n54
 ASK l8-small [more-or-less]
-  en: Which is smaller, thirty-eight or eighty-three?
-  te: ఏది చిన్నది, ముప్పై ఎనిమిదినా, లేక ఎనభై మూడునా?
-  hi: कौन सा छोटा है, अड़तीस या तिरासी?
+  en: Look at the tens of thirty-eight and eighty-three. Which is smaller?
+  te: ముప్పై ఎనిమిది, ఎనభై మూడు పదులు చూడు. ఏది చిన్నది?
+  hi: अड़तीस और तिरासी की दहाई देखो। कौन सा छोटा है?
   answer: n38
   options: n38, n83
 ASK l8-big2 [more-or-less]
-  en: Which is bigger, seventy-one or sixty-nine?
-  te: ఏది పెద్దది, డెబ్భై ఒకటినా, లేక అరవై తొమ్మిదినా?
-  hi: कौन सा बड़ा है, इकहत्तर या उनहत्तर?
+  en: Seventy-one and sixty-nine are close. Look at the tens. Which is bigger?
+  te: డెబ్బై ఒకటి, అరవై తొమ్మిది దగ్గరగా ఉన్నాయి. పదులు చూడు. ఏది పెద్దది?
+  hi: इकहत्तर और उनहत्तर पास-पास हैं। दहाई देखो। कौन सा बड़ा है?
   answer: n71
   options: n71, n69
 
 == REVIEW: Numbers to 100 ==
 SAY r-intro
-  en: Let's play with all our big numbers!
-  te: మన పెద్ద సంఖ్యలన్నిటితో ఆడుకుందాం!
-  hi: चलो अपनी सारी बड़ी संख्याओं से खेलें!
+  en: Last round. Show me what you know about the big numbers.
+  te: చివరి రౌండ్. పెద్ద సంఖ్యల గురించి నీకు తెలిసింది చూపించు.
+  hi: आख़िरी राउंड। बड़ी संख्याओं के बारे में जो जानते हो, दिखाओ।
 ITEM n62
   en: Sixty-two! Say it with me: sixty-two!
   te: అరవై రెండు! నాతో చెప్పు: అరవై రెండు!
@@ -485,9 +485,9 @@ ASK r-tens [what-next]
   answer: n60
 ASK r-count [count-it]
   image: numbers-to-100-sticks-34
-  en: Count the tens and the ones. What number is it?
-  te: పదులు, ఒకట్లు లెక్కపెట్టు. ఇది ఏ సంఖ్య?
-  hi: दहाई और इकाई गिनो। यह कौन सी संख्या है?
+  en: Bundles and sticks once more. Count the tens and the ones.
+  te: మళ్ళీ కట్టలు, పుల్లలు. పదులు, ఒకట్లు లెక్కపెట్టు.
+  hi: फिर गुच्छे और तीलियाँ। दहाई और इकाई गिनो।
   answer: n34
 ASK r-after [what-next]
   en: What comes after seventy-nine?
@@ -500,8 +500,8 @@ ASK r-fives [what-next]
   hi: पाँच, दस, पंद्रह। इसके बाद कौन सी संख्या आती है?
   answer: n20
 ASK r-big [more-or-less]
-  en: Which is more, sixty-two or twenty-six?
-  te: ఏది ఎక్కువ, అరవై రెండునా, లేక ఇరవై ఆరునా?
-  hi: कौन सा ज़्यादा है, बासठ या छब्बीस?
+  en: Look at the tens of sixty-two and twenty-six. Which is more?
+  te: అరవై రెండు, ఇరవై ఆరు పదులు చూడు. ఏది ఎక్కువ?
+  hi: बासठ और छब्बीस की दहाई देखो। कौन सा ज़्यादा है?
   answer: n62
   options: n62, n26

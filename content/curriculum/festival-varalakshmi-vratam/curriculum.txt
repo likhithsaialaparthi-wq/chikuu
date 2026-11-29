@@ -23,17 +23,17 @@ TEACHER NOTES:
 
 == LESSON 00: Varalakshmi Vratam is coming ==
 SAY intro
-  en: A special Friday is coming! On Varalakshmi Vratam, families pray to Goddess Lakshmi. Let's learn about it!
-  te: ఒక ప్రత్యేకమైన శుక్రవారం వస్తోంది! వరలక్ష్మీ వ్రతం రోజు కుటుంబాలు లక్ష్మీదేవిని పూజిస్తాయి. దాని గురించి తెలుసుకుందాం!
-  hi: एक खास शुक्रवार आ रहा है! वरलक्ष्मी व्रत के दिन परिवार लक्ष्मी माता की पूजा करते हैं। चलो, इसके बारे में जानें!
+  en: A special Friday is on its way. On Varalakshmi Vratam, families pray to Goddess Lakshmi. Vennela wants to tell you about it.
+  te: ఒక ప్రత్యేకమైన శుక్రవారం వస్తోంది. వరలక్ష్మీ వ్రతం రోజు కుటుంబాలు లక్ష్మీదేవిని పూజిస్తాయి. వెన్నెల నీకు దాని గురించి చెప్తుంది.
+  hi: एक खास शुक्रवार आने वाला है। वरलक्ष्मी व्रत के दिन परिवार लक्ष्मी माता की पूजा करते हैं। वेन्नेला तुम्हें इसके बारे में बताएगी।
 KIND cheer
-  en: Lovely! You got it!
-  te: భలే! బాగా చెప్పావు!
-  hi: बहुत बढ़िया! तुमने सही बताया!
+  en: Yes, just like that. You remembered the festival well.
+  te: అవును, అలాగే. పండుగ సంగతులు బాగా గుర్తుపెట్టుకున్నావు.
+  hi: हाँ, बिल्कुल ऐसे ही। तुमने त्योहार की बातें अच्छे से याद रखीं।
 KIND retry
-  en: Good try! Let's look at it again, slowly.
-  te: మంచి ప్రయత్నం! మళ్ళీ నెమ్మదిగా చూద్దాం.
-  hi: अच्छी कोशिश! चलो, फिर से धीरे-धीरे देखें।
+  en: Almost. Look at the pictures once more, slowly. What do you see?
+  te: దాదాపు వచ్చింది. బొమ్మలు మళ్ళీ నెమ్మదిగా చూడు. ఏం కనిపిస్తోంది?
+  hi: लगभग सही। तस्वीरें फिर से धीरे-धीरे देखो। क्या दिख रहा है?
 
 == LESSON 01: What is Varalakshmi Vratam? ==
 SAY l1-what
@@ -94,9 +94,9 @@ ITEM kheer
   accept-hi: खीर, पायसम, मीठा, kheer, payasam
 ITEM pulihora
   image: pulihora
-  en: This is pulihora, tangy yellow rice made with tamarind. Yum!
-  te: ఇది పులిహోర, చింతపండుతో చేసే పుల్లటి పసుపు అన్నం. భలే రుచి!
-  hi: यह पुलिहोरा है, इमली से बने खट्टे पीले चावल। स्वादिष्ट!
+  en: This is pulihora, tangy yellow rice made with tamarind. The smell fills the whole kitchen.
+  te: ఇది పులిహోర, చింతపండుతో చేసే పుల్లటి పసుపు అన్నం. వంటింట్లో ఘుమఘుమ వాసన వస్తుంది.
+  hi: यह पुलिहोरा है, इमली से बने खट्टे पीले चावल। इसकी खुशबू पूरी रसोई में फैल जाती है।
   accept-en: pulihora, tamarind rice, puliyogare, puliyodarai, yellow rice, rice
   accept-te: పులిహోర, చింతపండు పులిహోర, pulihora
   accept-hi: पुलिहोरा, इमली चावल, इमली वाले चावल, pulihora
@@ -123,15 +123,15 @@ ASK l1-name [name-it]
   hi: यह क्या है? यह इमली से बने खट्टे चावल हैं।
   answer: pulihora
 ASK l1-which [which-one]
-  en: Which one is the kalasham dressed as Goddess Lakshmi? Show me!
-  te: లక్ష్మీదేవిలా అలంకరించిన కలశం ఏది? చూపించు!
-  hi: लक्ष्मी माता की तरह सजा कलश कौन-सा है? दिखाओ!
+  en: Surya is hunting for the kalasham dressed as Goddess Lakshmi. Can you point to it?
+  te: సూర్య లక్ష్మీదేవిలా అలంకరించిన కలశం వెతుకుతున్నాడు. నువ్వు చూపించగలవా?
+  hi: सूर्या लक्ष्मी माता की तरह सजा कलश ढूँढ रहा है। तुम दिखाओ।
   answer: varalakshmi-kalasham
   options: rangoli, varalakshmi-kalasham, kheer
 ASK l1-tos [true-or-silly]
-  en: Varalakshmi Vratam is done on a Friday. True, or silly?
-  te: వరలక్ష్మీ వ్రతం శుక్రవారం చేస్తారు. నిజమా, లేక సిల్లీనా?
-  hi: वरलक्ष्मी व्रत शुक्रवार को किया जाता है। सच है या सिल्ली बात?
+  en: Surya says Varalakshmi Vratam is done on a Friday. True, or silly?
+  te: వరలక్ష్మీ వ్రతం శుక్రవారం చేస్తారని సూర్య అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि वरलक्ष्मी व्रत शुक्रवार को किया जाता है। सच है या सिल्ली बात?
   answer: true
 
 == LESSON 02: What we do at home ==
@@ -156,9 +156,9 @@ SAY l2-tamboolam
   te: సాయంత్రం పక్కింటి వాళ్ళని ఇంటికి పిలుస్తారు. ప్రతి ఒక్కరికీ నవ్వుతూ తాంబూలం ఇస్తారు: తమలపాకులు, పండ్లు, పసుపు, కుంకుమ.
   hi: शाम को पड़ोसियों को घर बुलाया जाता है। हर किसी को मुस्कुराकर ताम्बूलम दिया जाता है: पान के पत्ते, फल, हल्दी और कुमकुम।
 ASK l2-talk [talk-time]
-  en: How would you like to help at home on Varalakshmi Vratam? Tell me!
-  te: వరలక్ష్మీ వ్రతం రోజు ఇంట్లో నువ్వు ఏ పనిలో సాయం చేయాలనుకుంటున్నావు? చెప్పు!
-  hi: वरलक्ष्मी व्रत के दिन घर में किस काम में मदद करना तुम्हें अच्छा लगेगा? बताओ!
+  en: If your home does Varalakshmi Vratam, what job would you like to help with? Flowers, rangoli, or something else?
+  te: మీ ఇంట్లో వరలక్ష్మీ వ్రతం చేస్తే, నువ్వు ఏ పనిలో సాయం చేస్తావు? పూలా, ముగ్గా, లేక ఇంకేదైనానా?
+  hi: अगर तुम्हारे घर में वरलक्ष्मी व्रत होता है, तो किस काम में मदद करना तुम्हें अच्छा लगेगा? फूल, रंगोली या कुछ और? बताओ।
   ideas: drawing rangoli, picking or stringing flowers, putting fruit on the plate, giving tamboolam, welcoming neighbours, tidying up after the puja; any helping idea is a good answer; ask why they chose it
 ASK l2-tos [true-or-silly]
   en: On Varalakshmi Vratam, we invite neighbours and give them tamboolam. True, or silly?
@@ -273,7 +273,7 @@ ASK r-tos [true-or-silly]
   hi: वरलक्ष्मी व्रत के दिन कलश को बाघ की तरह सजाते हैं। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
-  en: What do you like most about Varalakshmi Vratam? Tell me!
-  te: వరలక్ష్మీ వ్రతంలో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు!
-  hi: वरलक्ष्मी व्रत की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ!
+  en: Think of the pulihora, the flowers, the rangoli. Which part of Varalakshmi Vratam do you like most?
+  te: పులిహోర, పూలు, ముగ్గు గుర్తు తెచ్చుకో. వరలక్ష్మీ వ్రతంలో నీకు ఏది ఎక్కువ ఇష్టం?
+  hi: पुलिहोरा, फूल, रंगोली को याद करो। वरलक्ष्मी व्रत की कौन-सी बात तुम्हें सबसे अच्छी लगती है?
   ideas: the decorated kalasham, rangoli, flowers, the yellow thread, payasam, pulihora, giving tamboolam, visiting neighbours; any answer is a good answer
