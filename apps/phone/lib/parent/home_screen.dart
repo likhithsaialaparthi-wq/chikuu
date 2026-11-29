@@ -103,7 +103,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     Flexible(
                         child: FittedBox(
                             fit: BoxFit.scaleDown,
-                            child: Text('SURYA IS READY TO PLAY', style: labelStyle(color: C.green)))),
+                            child: Text('${app.leadName.toUpperCase()} IS READY TO PLAY', style: labelStyle(color: C.green)))),
                   ]),
                   const SizedBox(height: 4),
                   FittedBox(fit: BoxFit.scaleDown, child: Text('Good evening!', style: headStyle(size: 26))),

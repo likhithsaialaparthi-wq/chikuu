@@ -41,12 +41,16 @@ class LibraryImages {
       final st = await db?.imageState(rel);
       if (st != null && st.status == 1 && DateTime.now().millisecondsSinceEpoch - st.checkedAt < retryAfter.inMilliseconds) return null;
       final res = await client.get(b.resolve(rel)).timeout(const Duration(seconds: 10));
-      if (res.statusCode != 200 || res.bodyBytes.isEmpty) {
+      final type = res.headers['content-type'] ?? '';
+      if (res.statusCode != 200 || res.bodyBytes.isEmpty || !type.startsWith('image/')) {
         if (res.statusCode == 404) await db?.setImageState(rel, _kind(rel), 1, null);
         return null;
       }
       await f.parent.create(recursive: true);
-      await f.writeAsBytes(res.bodyBytes, flush: true);
+      // Write then rename, so a cut-off write never leaves a half file behind.
+      final tmp = File('${f.path}.part');
+      await tmp.writeAsBytes(res.bodyBytes, flush: true);
+      await tmp.rename(f.path);
       await db?.setImageState(rel, _kind(rel), 0, f.path);
       return f;
     } catch (_) {

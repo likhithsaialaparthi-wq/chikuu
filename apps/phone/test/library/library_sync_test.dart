@@ -107,4 +107,41 @@ void main() {
     expect(core.characters.friends.length, 2);
     expect(await store.topics(), isEmpty);
   });
+
+  test('a core pack with a good hash that does not parse keeps old data', () async {
+    await sync().sync();
+    final before = await db.packHashes();
+    final m = changed('bbbbbbbbbbbbbbbb');
+    final core = (jsonDecode(lib.coreBody) as Map)..['words'] = [{'categories': []}]; // word with no id
+    final bytes = utf8.encode(jsonEncode(core));
+    final h = sha256.convert(bytes).toString();
+    m['core'] = {'url': 'packs/core-${h.substring(0, 12)}.json', 'sha256': h, 'size': bytes.length};
+    lib.files['packs/core-${h.substring(0, 12)}.json'] = bytes;
+    lib.setManifest(m);
+    expect(await sync().sync(), SyncResult.failed);
+    expect(await db.packHashes(), before);
+  });
+
+  test('a stored core that does not parse falls back to the bundled core', () async {
+    await db.customStatement("INSERT INTO packs VALUES ('core', 'x', 1, 'u', '{\"words\": [{}]}')");
+    final store = LibraryStore(db, () async => lib.coreBody);
+    final core = await store.core();
+    expect(store.usingBundledCore, isTrue);
+    expect(core.words, isNotEmpty);
+  });
+
+  test('stored etag is sent; 304 is up to date with no downloads', () async {
+    await sync().sync();
+    final etag = await db.meta('etag');
+    expect(etag, isNotNull);
+    lib.notModifiedEtag = etag;
+    lib.requests.clear();
+    expect(await sync().sync(), SyncResult.upToDate);
+    expect(lib.requests, ['manifest.json']);
+  });
+
+  test('a future format with a changed shape says appTooOld, not failed', () async {
+    lib.setManifest({'format': 2, 'minApp': 2, 'core': 'something new'});
+    expect(await sync().sync(), SyncResult.appTooOld);
+  });
 }

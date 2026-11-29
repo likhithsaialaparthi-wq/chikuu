@@ -54,8 +54,11 @@ class LibrarySync {
         .timeout(timeout);
     if (res.statusCode == 304) return SyncResult.upToDate;
     if (res.statusCode != 200) throw HttpException('manifest: HTTP ${res.statusCode}');
-    final manifest = Manifest.fromJson((jsonDecode(utf8.decode(res.bodyBytes)) as Map).cast());
-    if (!manifest.readable) return SyncResult.appTooOld;
+    final raw = (jsonDecode(utf8.decode(res.bodyBytes)) as Map).cast<String, Object?>();
+    // Version check on the raw map first: a newer format may change other shapes.
+    int v(String k) => raw[k] is num ? (raw[k] as num).toInt() : 1;
+    if (v('format') > kLibraryReader || v('minApp') > kLibraryReader) return SyncResult.appTooOld;
+    final manifest = Manifest.fromJson(raw);
 
     final stored = await db.packHashes();
     final wanted = <String, LibPackRef>{'core': manifest.core, for (final t in manifest.topics) t.id: t.pack};
@@ -71,7 +74,7 @@ class LibrarySync {
     final fresh = <String, String>{};
     for (final e in wanted.entries) {
       if (stored[e.key] == e.value.sha256) continue;
-      fresh[e.key] = await _fetchPack(e.value);
+      fresh[e.key] = await _fetchPack(e.value, isCore: e.key == 'core');
     }
     final core = fresh['core'] ?? await db.packBody('core');
     final registry = core == null ? null : (jsonDecode(core) as Map)['characters'];
@@ -121,7 +124,7 @@ class LibrarySync {
     return SyncResult.updated;
   }
 
-  Future<String> _fetchPack(LibPackRef ref) async {
+  Future<String> _fetchPack(LibPackRef ref, {required bool isCore}) async {
     final res = await client.get(base.resolve(ref.url)).timeout(timeout);
     if (res.statusCode != 200) throw HttpException('${ref.url}: HTTP ${res.statusCode}');
     final bytes = res.bodyBytes;
@@ -129,7 +132,9 @@ class LibrarySync {
     final h = sha256.convert(bytes).toString();
     if (h != ref.sha256) throw FormatException('${ref.url}: sha256 mismatch');
     final body = utf8.decode(bytes);
-    jsonDecode(body); // must parse before it is stored
+    // Must parse into the app's models before it is stored (step 6: a parse failure rolls back).
+    final j = (jsonDecode(body) as Map).cast<String, Object?>();
+    isCore ? CorePack.fromJson(j) : TopicPack.fromJson(j);
     return body;
   }
 }

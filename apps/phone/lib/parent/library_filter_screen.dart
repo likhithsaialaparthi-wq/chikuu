@@ -2,6 +2,7 @@
 // Saved on this phone only; never sent anywhere.
 import 'package:flutter/material.dart';
 
+import '../app/content.dart';
 import '../app/controller.dart';
 import '../app/theme.dart';
 import '../library/models.dart';
@@ -17,6 +18,8 @@ class LibraryFilterScreen extends StatefulWidget {
 
 class _LibraryFilterScreenState extends State<LibraryFilterScreen> {
   late final Future<List<TopicTags>> _topics = widget.app.allTopics();
+  late final Future<List<String>> _langs = widget.app.content.store?.languages() ?? Future.value(const <String>[]);
+  late final Future<DateTime?> _fetched = widget.app.content.store?.fetchedAt() ?? Future.value(null);
 
   ParentFilter get f => widget.app.filter;
   void _set(ParentFilter n) {
@@ -85,8 +88,45 @@ class _LibraryFilterScreenState extends State<LibraryFilterScreen> {
                 onChanged: (_) => _set(f.copyWith(offAreas: _toggle(f.offAreas, a))),
               ),
             const SizedBox(height: 12),
-            Text('Language: topics show in ${lang.toUpperCase()} (the language chosen on the home screen) when the whole topic is in it.',
+            _head('Language'),
+            Text('Topics show only in languages the whole topic is written in. This is also the play language on the home screen.',
                 style: bodyStyle(size: 13, color: C.pMute)),
+            FutureBuilder<List<String>>(
+              future: _langs,
+              builder: (context, ls) => Wrap(spacing: 8, children: [
+                for (final l in (ls.data == null || ls.data!.isEmpty) ? [lang] : ls.data!)
+                  ChoiceChip(
+                    key: Key('lang-$l'),
+                    label: Text(langNames[l] ?? l.toUpperCase()),
+                    selected: l == lang,
+                    onSelected: (_) => setState(() {
+                      widget.app.prefs.lang = l;
+                      widget.app.refresh();
+                    }),
+                  ),
+              ]),
+            ),
+            if (f.offTopics.isNotEmpty) ...[
+              const SizedBox(height: 12),
+              _head('Hidden topics'),
+              for (final id in f.offTopics)
+                SwitchListTile(
+                  key: Key('topic-$id'),
+                  contentPadding: EdgeInsets.zero,
+                  title: Text(topics.where((t) => t.id == id).map((t) => t.titleFor(lang)).firstOrNull ?? id, style: bodyStyle()),
+                  value: false,
+                  onChanged: (_) => _set(f.copyWith(offTopics: _toggle(f.offTopics, id))),
+                ),
+            ],
+            FutureBuilder<DateTime?>(
+              future: _fetched,
+              builder: (context, d) => d.data == null
+                  ? const SizedBox.shrink()
+                  : Padding(
+                      padding: const EdgeInsets.only(top: 12),
+                      child: Text('Last updated: ${_when(d.data!)}', style: bodyStyle(size: 13, color: C.pMute)),
+                    ),
+            ),
             const SizedBox(height: 16),
             ListenableBuilder(
               listenable: widget.app,
@@ -102,6 +142,12 @@ class _LibraryFilterScreenState extends State<LibraryFilterScreen> {
   }
 
   Widget _head(String t) => Padding(padding: const EdgeInsets.only(top: 8, bottom: 4), child: Text(t, style: headStyle(size: 16)));
+
+  static String _when(DateTime t) {
+    final l = t.toLocal();
+    String two(int n) => n.toString().padLeft(2, '0');
+    return '${l.day}/${l.month}/${l.year} ${two(l.hour)}:${two(l.minute)}';
+  }
 
   static String _nice(String s) => s.isEmpty ? s : s[0].toUpperCase() + s.substring(1);
 }

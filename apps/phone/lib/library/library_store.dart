@@ -24,13 +24,13 @@ class LibraryStore {
   bool usingBundledCore = false;
 
   Future<CorePack> core() async {
-    String? body;
+    CorePack? pack;
     try {
-      body = await db?.packBody('core');
-    } catch (_) {}
-    usingBundledCore = body == null;
-    body ??= await bundledCore();
-    var pack = CorePack.fromJson((jsonDecode(body) as Map).cast());
+      final body = await db?.packBody('core');
+      if (body != null) pack = CorePack.fromJson((jsonDecode(body) as Map).cast());
+    } catch (_) {} // unreadable stored core: use the bundled one
+    usingBundledCore = pack == null;
+    pack ??= CorePack.fromJson((jsonDecode(await bundledCore()) as Map).cast());
     if (pack.characters.isEmpty && bundledCharacters != null) {
       pack = CorePack(pack.words, pack.categories, pack.lines, FriendRegistry.fromJson(jsonDecode(await bundledCharacters!())));
     }
@@ -51,6 +51,12 @@ class LibraryStore {
     } catch (_) {
       return null;
     }
+  }
+
+  /// Languages the library offers (manifest `languages`).
+  Future<List<String>> languages() async {
+    final s = await _meta('languages');
+    return s == null ? const [] : strList(jsonDecode(s));
   }
 
   Future<Map<String, String>> imageUrls() async {

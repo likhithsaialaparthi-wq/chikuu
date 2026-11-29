@@ -26,6 +26,7 @@ class FakeLibrary {
   final List<String> requests = [];
   bool down = false;
   String? failOn; // a path that fails with a network error
+  String? notModifiedEtag; // manifest answers 304 when If-None-Match equals this
 
   FakeLibrary() {
     setManifest(trimmedManifest());
@@ -44,6 +45,9 @@ class FakeLibrary {
         final rel = req.url.path.replaceFirst('/library/', '');
         requests.add(rel);
         if (down || rel == failOn) throw const SocketException('offline');
+        if (rel == 'manifest.json' && notModifiedEtag != null && req.headers['If-None-Match'] == notModifiedEtag) {
+          return http.Response('', 304);
+        }
         final b = files[rel];
         if (b == null) return http.Response('', 404);
         return http.Response.bytes(b, 200, headers: {'etag': '"${b.length}-${Object.hashAll(b)}"'});

@@ -104,7 +104,20 @@ class TopicScreen extends StatelessWidget {
     final lang = app.prefs.lang;
     return Scaffold(
       backgroundColor: C.pBg,
-      appBar: AppBar(backgroundColor: C.pBg, title: Text(topic.titleFor(lang), style: headStyle(size: 18))),
+      appBar: AppBar(backgroundColor: C.pBg, title: Text(topic.titleFor(lang), style: headStyle(size: 18)), actions: [
+        ListenableBuilder(
+          listenable: app,
+          builder: (context, _) {
+            final hidden = app.filter.offTopics.contains(topic.id);
+            return TextButton(
+              key: const Key('topic-hide'),
+              onPressed: () => app.setFilter(app.filter.copyWith(
+                  offTopics: hidden ? ({...app.filter.offTopics}..remove(topic.id)) : {...app.filter.offTopics, topic.id})),
+              child: Text(hidden ? 'Show this topic' : 'Hide this topic'),
+            );
+          },
+        ),
+      ]),
       body: FutureBuilder<TopicPack?>(
         future: app.content.store?.topicPack(topic.id),
         builder: (context, snap) {

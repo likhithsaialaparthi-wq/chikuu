@@ -77,16 +77,21 @@ class AppController extends ChangeNotifier implements SessionPorts {
     if (s == null || store == null || syncing) return lastSync;
     syncing = true;
     notifyListeners();
-    final r = await s.sync();
-    lastSync = r;
-    if (r == SyncResult.updated) {
-      store.clearCache();
-      content = await Content.load(store);
-      link.sendFriends();
+    try {
+      final r = await s.sync();
+      lastSync = r;
+      if (r == SyncResult.updated) {
+        store.clearCache();
+        content = await Content.load(store);
+        link.sendFriends();
+      }
+    } catch (_) {
+      lastSync = SyncResult.failed; // keep the content already loaded
+    } finally {
+      syncing = false;
+      notifyListeners();
     }
-    syncing = false;
-    notifyListeners();
-    return r;
+    return lastSync;
   }
 
   /// Saved filter, else the child's age band from the profile.
