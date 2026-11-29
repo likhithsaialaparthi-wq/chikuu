@@ -76,8 +76,8 @@ PAGE 06
 PAGE 07
   image: monkey-king-bridge-p07
   en: "Walk across my back, quickly and gently!" Pit-pat, pit-pat, one by one, every monkey crossed the river, big ones, small ones and baby monkeys holding on to their mothers.
-  te: "నా వీపు మీదుగా నెమ్మదిగా, త్వరగా దాటండి!" టప్ టప్, ఒక్కొక్కటిగా కోతులన్నీ నది దాటాయి. పెద్ద కోతులు, చిన్న కోతులు, అమ్మని పట్టుకున్న బుజ్జి కోతి పిల్లలు కూడా.
-  hi: "मेरी पीठ पर से जल्दी और धीरे-धीरे पार करो!" पट-पट, एक-एक करके सारे बंदर नदी पार कर गए, बड़े बंदर, छोटे बंदर, और माँ से चिपके नन्हे बच्चे भी।
+  te: "నా వీపు మీదుగా త్వరగా, జాగ్రత్తగా దాటండి!" టప్ టప్, ఒక్కొక్కటిగా కోతులన్నీ నది దాటాయి. పెద్ద కోతులు, చిన్న కోతులు, అమ్మని పట్టుకున్న బుజ్జి కోతి పిల్లలు కూడా.
+  hi: "मेरी पीठ पर से जल्दी पर संभलकर पार करो!" पट-पट, एक-एक करके सारे बंदर नदी पार कर गए, बड़े बंदर, छोटे बंदर, और माँ से चिपके नन्हे बच्चे भी।
 PAGE 08
   image: monkey-king-bridge-p08
   en: Now the monkey king was so tired. His arms ached and he could not hold on any more. The human king had seen everything. "Catch him gently!" His men held out a soft cloth and brought him safely down.
