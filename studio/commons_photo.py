@@ -29,7 +29,7 @@ SIZES = {"card": (1024, 1024), "letter": (1024, 1024)}  # anything else: 1920x10
 OK_LICENCE = re.compile(r"^(CC0|Public domain|PD\b|PDM|CC BY(-SA)? \d(\.\d)?( \w+)?$)", re.I)
 
 
-GAP = 1.5  # seconds between requests, shared by every helper process (several agents run at once)
+GAP = 2.5  # seconds between requests, shared by every helper process (several agents run at once)
 _STAMP = OUT / ".last-request"
 
 
