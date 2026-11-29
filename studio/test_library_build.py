@@ -189,10 +189,34 @@ class LibraryBuild(unittest.TestCase):
         self.assertEqual(tts_build.voice_for(v, "surya", "te"), "kavitha_te_conversation")
         self.assertEqual(tts_build.voice_for(v, "vennela", "kn"), "aarti_hi_customer")
         self.assertIsNone(tts_build.voice_for(v, "vennela", "en"))  # not listed: backend default
+        self.assertEqual(tts_build.prosody_for(v, "vennela"), {"pitch": 0.2, "pace": 0.85, "loudness": 1.1})
+
+    def test_tts_sends_friend_prosody_and_rerenders_on_change(self):
+        import tts_build
+        sent = []
+
+        class Resp:
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+            def read(self): return b"RIFF"
+
+        def fake_urlopen(req, timeout=0):
+            sent.append(json.loads(req.data.decode("utf-8")))
+            return Resp()
+
+        p = tts_build.prosody_for(tts_build.load_voices(), "vennela")
+        with mock.patch.object(tts_build.urllib.request, "urlopen", fake_urlopen):
+            tts_build.tts("http://x", "t", "హాయ్", "te", "aarti_hi_customer", p)
+        self.assertEqual(sent[0], {"text": "హాయ్", "lang": "te-IN", "sampleRate": 24000, "pitch": 0.2, "pace": 0.85,
+                                   "loudness": 1.1, "speaker": "aarti_hi_customer"})
+        line = {"text": "హాయ్"}
+        h = tts_build.line_hash(line, "te", "aarti_hi_customer", p)
+        self.assertNotEqual(h, tts_build.line_hash(line, "te", "aarti_hi_customer", {**p, "pitch": 0.1}))
+        self.assertEqual(tts_build.line_hash(line, "te", "x", {}), tts_build.line_hash(line, "te", "x"))
 
     def test_bad_voice_stops_build(self):
         reg = json.loads((lb.CONTENT / "characters.json").read_text(encoding="utf-8"))
-        cases = [("pitch", 0.6), ("pace", 0.4), ("loudness", 3.5), ("pitch", "0.2"), ("speakers", {}),
+        cases = [("pitch", 0.6), ("pace", 0.4), ("loudness", 2.6), ("loudness", 0.05), ("pitch", "0.2"), ("speakers", {}),
                  ("speakers", {"ta": "x_ta"})]
         for key, bad in cases:
             r = json.loads(json.dumps(reg))

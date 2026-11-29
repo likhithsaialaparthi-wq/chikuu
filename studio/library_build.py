@@ -271,8 +271,8 @@ def load_friends() -> Friends:
     return Friends(reg)
 
 
-# Sarvam bulbul limits for the voice settings in characters.json (LIBRARY-API.md section 9).
-VOICE_RANGES = {"pitch": (-0.5, 0.5), "pace": (0.5, 2.0), "loudness": (0.3, 3.0)}
+# Sarvam bulbul limits (docs.sarvam.ai, checked 29 Nov) for the voice settings in characters.json (LIBRARY-API.md section 9).
+VOICE_RANGES = {"pitch": (-0.5, 0.5), "pace": (0.5, 2.0), "loudness": (0.1, 2.5)}
 
 
 def check_voice(f: dict) -> None:

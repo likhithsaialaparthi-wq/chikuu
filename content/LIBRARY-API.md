@@ -116,7 +116,7 @@ Each friend also has a `voice` (in the core pack's `characters`, like the rest o
 | `voice.speakers` | `{lang: Sarvam speaker id}`, e.g. `{"te": "kavitha_te_conversation"}`. A language not listed uses the backend default. |
 | `voice.pitch` | -0.5 to 0.5 (Sarvam's limit) |
 | `voice.pace` | 0.5 to 2.0 |
-| `voice.loudness` | 0.3 to 3.0 |
+| `voice.loudness` | 0.1 to 2.5 |
 
 `characters.voice_model` (`bulbul:v4-flash`) and `characters.voice_sample_rate` (24000) apply to every friend. `characters.voice_after` is for the audio build, not the app: lesson clips are played 15% slower (`lesson_stretch` 1.15, same pitch); a word said slowly after a hint is made at normal speed and then stretched by `slow_word_stretch` (1.4); the `.vis` lip-sync track is made after the stretch. A line is voiced by the friend who speaks it (its role), and a topic by its `host`. The build checks the ranges.
 Known: Surya is gender `m`, but his three voices are female; his te/hi verb forms follow `m` (left for the native-speaker review).

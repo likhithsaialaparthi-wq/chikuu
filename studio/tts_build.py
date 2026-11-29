@@ -15,7 +15,7 @@ text and says clearly that audio is missing.
 Run:  python studio/tts_build.py [--lang te hi kn] [--backend http://127.0.0.1:8787] [--force] [--text-only]
 Voices: content/characters.json friends[].voice (speakers per language, pitch, pace, loudness). A line is spoken by the
 friend in its role; a topic line by the topic's HOST (voice_for). A language a friend has no speaker for uses the
-backend default. Only the speaker is sent today: the backend's /dev/tts does not take pitch/pace/loudness yet.
+backend default. The friend's pitch, pace and loudness are sent too, and are part of the cache key.
 """
 from __future__ import annotations
 
@@ -55,6 +55,12 @@ def voice_for(voices: dict[str, dict], friend: str | None, lang: str) -> str | N
     return (voices.get(friend or "") or {}).get("speakers", {}).get(lang)
 
 
+def prosody_for(voices: dict[str, dict], friend: str | None) -> dict:
+    """The friend's pitch / pace / loudness for POST /dev/tts (only the ones set)."""
+    v = voices.get(friend or "") or {}
+    return {k: v[k] for k in ("pitch", "pace", "loudness") if k in v}
+
+
 def read_token() -> str | None:
     if not ENV_FILE.exists():
         return None
@@ -91,8 +97,8 @@ def backend_status(url: str) -> tuple[bool, str]:
     return True, "backend ok"
 
 
-def tts(url: str, token: str, text: str, lang: str, speaker: str | None) -> bytes:
-    body = {"text": text, "lang": LANG_CODES[lang], "sampleRate": SAMPLE_RATE}
+def tts(url: str, token: str, text: str, lang: str, speaker: str | None, prosody: dict | None = None) -> bytes:
+    body = {"text": text, "lang": LANG_CODES[lang], "sampleRate": SAMPLE_RATE, **(prosody or {})}
     if speaker:
         body["speaker"] = speaker
     data = json.dumps(body, ensure_ascii=False).encode("utf-8")
@@ -153,8 +159,11 @@ def vis_from_text(text: str) -> dict:
     return {"durMs": dur, "v": pairs, "env": visemes.env_from_track(pairs, dur, STEP_MS), "src": "text"}
 
 
-def line_hash(line: dict, lang: str, speaker: str | None) -> str:
-    key = json.dumps([CACHE_TAG, LANG_CODES[lang], SAMPLE_RATE, speaker, line["text"]], ensure_ascii=False)
+def line_hash(line: dict, lang: str, speaker: str | None, prosody: dict | None = None) -> str:
+    key = [CACHE_TAG, LANG_CODES[lang], SAMPLE_RATE, speaker, line["text"]]
+    if prosody:  # left out when empty, so lines without settings keep their old hash
+        key.append(sorted(prosody.items()))
+    key = json.dumps(key, ensure_ascii=False)
     return hashlib.sha256(key.encode("utf-8")).hexdigest()
 
 
@@ -170,11 +179,12 @@ def build_lang(lang: str, args, audio_ok: bool, token: str | None) -> dict:
     for ln in lines:
         wav = out_dir / f"{ln['id']}.wav"
         speaker = voice_for(voices, ln["role"], lang)
-        h = line_hash(ln, lang, speaker)
+        prosody = prosody_for(voices, ln["role"])
+        h = line_hash(ln, lang, speaker, prosody)
         fresh = wav.exists() and cache.get(ln["id"]) == h and not args.force
         if not fresh and audio_ok:
             try:
-                wav.write_bytes(tts(args.backend, token, ln["text"], lang, speaker))
+                wav.write_bytes(tts(args.backend, token, ln["text"], lang, speaker, prosody))
                 cache[ln["id"]] = h
                 stats["rendered"] += 1
                 fresh = True
