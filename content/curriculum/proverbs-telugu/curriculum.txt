@@ -1,0 +1,227 @@
+# Chikuu curriculum. Format: ../README.txt
+ID: proverbs-telugu
+TITLE-EN: Telugu sayings (sametalu)
+AGES: 7-8
+AREA: language
+MONTHS: all
+DAY: sat
+TRADITION: all
+REGION: all
+HOST: surya
+LANG: te
+GOAL: The child learns eight well-known kind Telugu sametalu, hears a tiny story for each, talks about when to use it, and finishes the saying from memory.
+ACTIVITIES: talk-time finish-it
+TEACHER NOTES:
+  - LANG: te. The whole topic is in Telugu only. The Hindi sayings are in proverbs-hindi.
+  - Traditional folk sayings with no author: కలిసి ఉంటే కలదు సుఖం, కృషితో నాస్తి దుర్భిక్షం, నిదానమే ప్రధానం, ఆలస్యం అమృతం విషం, గోరంత దీపం కొండంత వెలుగు, నోరు మంచిదైతే ఊరు మంచిది, ఆరోగ్యమే మహాభాగ్యం, and సాధనమున పనులు సమకూరు ధరలోన (a line from a Vemana poem, used everywhere as a saying).
+  - ఆలస్యం అమృతం విషం: explain it as "a good thing done too late loses its sweetness". Nobody is poisoned.
+  - Only kind, useful sayings were chosen. Sayings that mock people, castes, women or bodies are left out on purpose.
+  - One saying per lesson, with a tiny story and a picture.
+  - Finish-it: accept the ending in the script or in roman letters. Big words are new; praise any try that is close.
+  - Talk-time: any sensible situation is fine. Ages 7-8 enjoy giving their own example from home or school.
+
+== LESSON 00: Hello wise sayings ==
+SAY intro
+  te: తాతయ్య, అమ్మమ్మకి చిన్న చిన్న సామెతలు చాలా తెలుసు. ఎనిమిది తెలుగు సామెతలు కలిసి నేర్చుకుందాం.
+KIND cheer
+  te: చివరి మాట నీకు తెలుసు. వెన్నెల నవ్వుతోంది.
+KIND retry
+  te: దాదాపు వచ్చింది. సామెత ఏం చెప్తోందో ఆలోచించి, చివరి మాట మళ్ళీ చెప్పు.
+
+== LESSON 01: Together we are strong ==
+SAY l1-intro
+  te: కలిసి ఉంటే పని తేలికవుతుంది. అదే చెప్పే ఒక సామెత విను.
+SAY kalisi-say
+  te: కలిసి ఉంటే కలదు సుఖం.
+SAY kalisi-st1
+  te: రవి, వాళ్ళ అక్క సీత జామకాయలు కోయాలనుకున్నారు. కానీ కొమ్మ చాలా ఎత్తులో ఉంది.
+SAY kalisi-st2
+  te: సీత బుట్ట పట్టుకుంది, రవి పొడవాటి కర్రతో కొమ్మను మెల్లగా కిందికి వంచాడు.
+SAY kalisi-st3
+  te: కాసేపట్లో బుట్ట నిండింది. ఉప్పు కారంతో అందరికీ జామకాయలు పంచారు. కలిసి ఉంటే కలదు సుఖం!
+ITEM prov-guava-basket
+  image: prov-guava-basket
+  te: కలిసి కోసిన జామకాయల బుట్ట.
+  accept-te: జామకాయ, జామకాయలు, జామ, బుట్ట, jamakaya, butta, guava
+ASK kalisi-talk [talk-time]
+  te: "కలిసి ఉంటే కలదు సుఖం" అని ఇంట్లో, బడిలో ఎక్కడ చెప్పొచ్చు?
+  ideas: the family cleans the house together; friends play a team game; everyone cooks a festival meal together; ఇల్లంతా కలిసి సర్దడం; స్నేహితులతో జట్టుగా ఆడడం
+ASK kalisi-fin [finish-it]
+  te: సామెత పూర్తి చెయ్యి: కలిసి ఉంటే కలదు...?
+  answer: sukham
+  accept-te: సుఖం, sukham
+
+== LESSON 02: Hard work ==
+SAY l2-intro
+  te: రోజూ కొంచెం కొంచెం పని చేస్తే అది పెద్దదవుతుంది. దాని గురించి ఒక సామెత.
+SAY krushi-say
+  te: కృషితో నాస్తి దుర్భిక్షం.
+SAY krushi-st1
+  te: లక్ష్మి ఒక కుండీలో టమాటా విత్తనాలు నాటింది.
+SAY krushi-st2
+  te: రోజూ పొద్దున నీళ్ళు పోసింది, కలుపు మొక్కలు పీకేసింది.
+SAY krushi-st3
+  te: కొన్ని వారాల తర్వాత ఎర్రని టమాటాలు కాశాయి! ఇంట్లో అందరూ టమాటా పప్పు తిన్నారు. కృషితో నాస్తి దుర్భిక్షం!
+ITEM prov-tomato-pot
+  image: prov-tomato-pot
+  te: కుండీలో ఎర్రని టమాటాలతో మొక్క.
+  accept-te: టమాటా, టమాటాలు, మొక్క, కుండీ, tomato
+ASK krushi-talk [talk-time]
+  te: "కృషితో నాస్తి దుర్భిక్షం" అని ఎప్పుడు చెప్పొచ్చు?
+  ideas: a farmer works in the field every day; reading a little every day; growing plants at home; రైతు రోజూ పొలంలో పని చేయడం; రోజూ కొంచెం చదవడం
+ASK krushi-fin [finish-it]
+  te: సామెత పూర్తి చెయ్యి: కృషితో నాస్తి...?
+  answer: durbhiksham
+  accept-te: దుర్భిక్షం, durbhiksham
+
+== LESSON 03: Slow and careful ==
+SAY l3-intro
+  te: నిండు గ్లాసు పట్టుకుంటే మెల్లగా నడుస్తాం కదా. తొందరపడకపోవడం గురించి ఒక సామెత.
+SAY nidanam-say
+  te: నిదానమే ప్రధానం.
+SAY nidanam-st1
+  te: అతిథులకు మజ్జిగ గ్లాసులు తెమ్మని నానమ్మ లలితకి చెప్పింది.
+SAY nidanam-st2
+  te: లలితకి పరిగెత్తాలనిపించింది, కానీ రెండు చేతులతో పళ్ళెం పట్టుకుని మెల్లగా నడిచింది.
+SAY nidanam-st3
+  te: ఒక్క చుక్క కూడా ఒలకలేదు! నానమ్మ నవ్వింది: "నిదానమే ప్రధానం!"
+ITEM prov-buttermilk-tray
+  image: prov-buttermilk-tray
+  te: మజ్జిగ గ్లాసులు ఉన్న పళ్ళెం.
+  accept-te: మజ్జిగ, గ్లాసులు, గ్లాసు, పళ్ళెం, majjiga
+ASK nidanam-talk [talk-time]
+  te: "నిదానమే ప్రధానం" అని ఇలా ఎప్పుడైనా జరిగిందా? ఎప్పుడో చెప్పు.
+  ideas: carrying hot tea or a full glass; crossing the road; pouring water into a bottle; colouring inside the lines; వేడి టీ తీసుకెళ్ళేటప్పుడు; రోడ్డు దాటేటప్పుడు
+ASK nidanam-fin [finish-it]
+  te: సామెత పూర్తి చెయ్యి: నిదానమే...?
+  answer: pradhanam
+  accept-te: ప్రధానం, pradhanam
+
+== LESSON 04: On time ==
+SAY l4-intro
+  te: స్కూల్ బస్సు ఎవరి కోసం ఆగదు కదా. సమయానికి పని చేయడం గురించి ఒక సామెత.
+SAY aalasyam-say
+  te: ఆలస్యం అమృతం విషం.
+SAY aalasyam-st1
+  te: నల్లని మబ్బులు కమ్ముకున్నాయి. "తేజా, తీగ మీది బట్టలు లోపలికి తీసుకురా" అంది అమ్మ.
+SAY aalasyam-st2
+  te: "ఒక్క నిమిషం" అన్నాడు తేజ, ఆడుతూనే ఉన్నాడు. అంతలో వాన కురిసింది, బట్టలు తడిసిపోయాయి.
+SAY aalasyam-st3
+  te: తర్వాతి సారి తేజ వెంటనే పరిగెత్తి సాయం చేశాడు. పని సమయానికే చెయ్యాలి!
+ITEM prov-clothes-line
+  image: prov-clothes-line
+  te: నల్లని మబ్బుల కింద తీగ మీద ఆరుతున్న బట్టలు.
+  accept-te: బట్టలు, మబ్బులు, వాన, battalu
+ASK aalasyam-talk [talk-time]
+  te: "ఆలస్యం అమృతం విషం" అని ఇంట్లో, బడిలో ఎక్కడ చెప్పొచ్చు?
+  ideas: getting ready for the school bus; watering a thirsty plant; finishing homework before bedtime; స్కూల్ బస్సుకు సమయానికి సిద్ధం కావడం; మొక్కకు నీళ్ళు పోయడం
+ASK aalasyam-fin [finish-it]
+  te: సామెత పూర్తి చెయ్యి: ఆలస్యం అమృతం...?
+  answer: visham
+  accept-te: విషం, visham
+
+== LESSON 05: Small things grow big ==
+SAY l5-intro
+  te: చిన్న దీపం చిన్నదే, కానీ పెద్ద పని చేస్తుంది. ఒక సామెత విను.
+SAY deepam-say
+  te: గోరంత దీపం కొండంత వెలుగు.
+SAY deepam-st1
+  te: ఒక రాత్రి కరెంటు పోయింది, ఇల్లంతా చీకటి.
+SAY deepam-st2
+  te: అను, అమ్మ కలిసి ఒక చిన్న దీపం వెలిగించారు.
+SAY deepam-st3
+  te: గది అంతా వెలుగు నిండింది, నానమ్మకు కళ్ళజోడు దొరికింది! గోరంత దీపం కొండంత వెలుగు!
+ITEM prov-diya
+  image: diya
+  te: చిన్న మట్టి దీపం, ప్రమిద.
+  accept-te: దీపం, ప్రమిద, deepam, diya
+ASK deepam-talk [talk-time]
+  te: "గోరంత దీపం కొండంత వెలుగు" అని ఎప్పుడు చెప్పొచ్చు?
+  ideas: one kind word cheers up a sad friend; a small help makes a big job easy; one smile makes the whole family happy; ఒక మంచి మాట స్నేహితుడిని సంతోషపెట్టడం; చిన్న సాయం పెద్ద పనిని సులువు చేయడం
+ASK deepam-fin [finish-it]
+  te: సామెత పూర్తి చెయ్యి: గోరంత దీపం...?
+  answer: kondantha velugu
+  accept-te: కొండంత వెలుగు, వెలుగు, kondantha velugu
+
+== LESSON 06: Kind words, kind deeds ==
+SAY l6-intro
+  te: మంచి మాటకు డబ్బు అక్కర్లేదు. మంచి మాట గురించి ఒక సామెత.
+SAY noru-say
+  te: నోరు మంచిదైతే ఊరు మంచిది.
+SAY noru-st1
+  te: శ్రావ్య తరగతిలో ఫాతిమా అనే కొత్త అమ్మాయి చేరింది. బిడియంగా ఒంటరిగా కూర్చుంది.
+SAY noru-st2
+  te: శ్రావ్య నవ్వుతూ, "హలో! రా, నా పక్కన కూర్చో. నా క్రేయాన్లు కలిసి వాడుకుందామా?" అంది.
+SAY noru-st3
+  te: కాసేపట్లోనే తరగతి అంతా ఫాతిమాకు స్నేహితులయ్యారు. నోరు మంచిదైతే ఊరు మంచిది!
+ITEM prov-share-crayons
+  image: prov-share-crayons
+  te: క్రేయాన్లు పంచుకుంటూ నవ్వుతున్న ఇద్దరు అమ్మాయిలు.
+  accept-te: స్నేహితులు, క్రేయాన్లు, snehitulu, friends
+ASK noru-talk [talk-time]
+  te: "నోరు మంచిదైతే ఊరు మంచిది" అని ఇలా ఎప్పుడైనా జరిగిందా? ఎప్పుడో చెప్పు.
+  ideas: saying please and thank you at a shop; welcoming a new child at school; speaking softly to a neighbour; దుకాణంలో దయచేసి, థాంక్యూ చెప్పడం; కొత్త పిల్లలను పలకరించడం
+ASK noru-fin [finish-it]
+  te: సామెత పూర్తి చెయ్యి: నోరు మంచిదైతే...?
+  answer: ooru manchidi
+  accept-te: ఊరు మంచిది, ఊరు మంచిదవుతుంది, ఊరు, ooru manchidi
+
+== LESSON 07: Healthy and happy ==
+SAY l7-intro
+  te: బొమ్మల కన్నా, మిఠాయిల కన్నా ఆరోగ్యమే పెద్ద సంపద అని చెప్పే ఒక సామెత.
+SAY arogyam-say
+  te: ఆరోగ్యమే మహాభాగ్యం.
+SAY arogyam-st1
+  te: వంశీకి చిప్స్ అంటే చాలా ఇష్టం, రోజూ కావాలని అడిగేవాడు.
+SAY arogyam-st2
+  te: "ఈ వారం పళ్ళు తిందాం, బయట ఆడుకుందాం, తొందరగా పడుకుందాం" అంది నానమ్మ.
+SAY arogyam-st3
+  te: ఆదివారానికి వంశీకి ఎంతో హుషారుగా, బలంగా అనిపించింది! ఆరోగ్యమే మహాభాగ్యం!
+ITEM prov-fruit-plate
+  image: prov-fruit-plate
+  te: తాజా పళ్ళ పళ్ళెం: అరటి, జామ, బొప్పాయి, ద్రాక్ష.
+  accept-te: పళ్ళు, పండ్లు, పండు, అరటి, జామ, pallu, pandlu
+ASK arogyam-talk [talk-time]
+  te: "ఆరోగ్యమే మహాభాగ్యం" అని ఇంట్లో, బడిలో ఎక్కడ చెప్పొచ్చు?
+  ideas: choosing fruit instead of too many sweets; playing outside every day; sleeping on time; drinking enough water; స్వీట్లకు బదులు పండు తినడం; సమయానికి నిద్రపోవడం
+ASK arogyam-fin [finish-it]
+  te: సామెత పూర్తి చెయ్యి: ఆరోగ్యమే...?
+  answer: mahabhagyam
+  accept-te: మహాభాగ్యం, mahabhagyam
+
+== LESSON 08: Keep trying ==
+SAY l8-intro
+  te: మొదటి ముగ్గు వంకరగా వస్తుంది, పదో ముగ్గు ముచ్చటగా ఉంటుంది. సాధన గురించి ఒక సామెత.
+SAY sadhana-say
+  te: సాధనమున పనులు సమకూరు ధరలోన.
+SAY sadhana-st1
+  te: హరిణికి అమ్మలా పెద్ద ముగ్గు వెయ్యాలని ఉంది.
+SAY sadhana-st2
+  te: మొదట గీతలు వంకరగా వచ్చాయి. అందుకే రోజూ పొద్దున వాకిట్లో సాధన చేసింది.
+SAY sadhana-st3
+  te: సంక్రాంతికి అందమైన పెద్ద ముగ్గు వేసింది! సాధనమున పనులు సమకూరు ధరలోన!
+ITEM prov-muggu
+  image: prov-muggu
+  te: వాకిట్లో అందమైన ముగ్గు.
+  accept-te: ముగ్గు, రంగోలి, muggu, rangoli
+ASK sadhana-talk [talk-time]
+  te: "సాధనమున పనులు సమకూరు ధరలోన" అని ఎప్పుడు చెప్పొచ్చు?
+  ideas: learning to write neatly; practising a song or a dance; learning to swim or skip a rope; అందంగా రాయడం నేర్చుకోవడం; పాట సాధన; తాడు ఆట నేర్చుకోవడం
+ASK sadhana-fin [finish-it]
+  te: సామెత పూర్తి చెయ్యి: సాధనమున పనులు...?
+  answer: samakuru dharalona
+  accept-te: సమకూరు ధరలోన, సమకూరు, samakuru dharalona
+
+== REVIEW: Wise sayings ==
+SAY review-intro
+  te: మొదటి సగం నేను చెప్తా, రెండో సగం నువ్వు చెప్పు. ఏ సామెతలు గుర్తున్నాయో చూద్దాం.
+ASK r-kalisi [finish-it]
+  te: కలిసి ఉంటే కలదు...?
+  answer: sukham
+  accept-te: సుఖం, sukham
+ASK r-deepam [finish-it]
+  te: గోరంత దీపం...?
+  answer: kondantha velugu
+  accept-te: కొండంత వెలుగు, వెలుగు, kondantha velugu
+SAY review-bye
+  te: రెండు సామెతలు నువ్వే పూర్తి చేశావు. ఈ వారం ఇంట్లో ఒకటి వాడి, తాతయ్యకో అమ్మమ్మకో అర్థం చెప్పు.
