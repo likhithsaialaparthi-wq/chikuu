@@ -23,7 +23,7 @@ Widget activityScreen(AppController app, KidActivity a) => switch (a) {
 
 double _cardHeight(BuildContext context) {
   final s = MediaQuery.sizeOf(context);
-  return min(s.width * 0.7, s.height * 0.3);
+  return min(s.width * 0.7, s.height * 0.24);
 }
 
 Widget _loading(AsyncSnapshot<Object?> snap) => Center(
@@ -444,7 +444,7 @@ class _DrawScreenState extends State<DrawScreen> {
         app: widget.app,
         activity: KidActivity.creativity,
         moods: _moods,
-        friendHeight: 120,
+        friendShare: 0.26,
         child: Padding(
           padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
           child: Column(children: [

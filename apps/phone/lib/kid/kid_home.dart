@@ -148,9 +148,10 @@ class KidActivityFrame extends StatelessWidget {
   final KidActivity activity;
   final FriendMoods moods;
   final Widget child;
-  final double friendHeight;
+  /// Share of the screen height for the 3D friend (big: the friend is the star of the screen).
+  final double friendShare;
   const KidActivityFrame(
-      {super.key, required this.app, required this.activity, required this.moods, required this.child, this.friendHeight = 170});
+      {super.key, required this.app, required this.activity, required this.moods, required this.child, this.friendShare = 0.36});
 
   @override
   Widget build(BuildContext context) {
@@ -174,15 +175,17 @@ class KidActivityFrame extends StatelessWidget {
             ]),
           ),
         ),
-        Expanded(child: child),
+        // the friend on top, big; the question or activity below it
         SizedBox(
-          height: friendHeight,
+          height: MediaQuery.sizeOf(context).height * friendShare,
           child: Stack(children: [
             Positioned.fill(child: Friend3dView(friendId: friend, moods: moods)),
             if (name.isNotEmpty)
               Positioned(left: 12, bottom: 8, child: StatusPill(name, fg: C.pInk, bg: C.biscuit)),
           ]),
         ),
+        const SizedBox(height: 12),
+        Expanded(child: child),
       ]),
     );
   }
