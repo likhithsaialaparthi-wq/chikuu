@@ -22,17 +22,17 @@ TEACHER NOTES:
 
 == LESSON 00: Hello rhymes ==
 SAY intro
-  en: Let us sing English rhymes! Listen, sing with me, and say the last word.
-  te: ఇంగ్లీష్ రైమ్స్ పాడుకుందాం! విను, నాతో పాడు, చివరి మాట చెప్పు.
-  hi: चलो अंग्रेज़ी कविताएँ गाएँ! सुनो, मेरे साथ गाओ, और आख़िरी शब्द बोलो।
+  en: Rhyme time. Listen first, then sing along, and catch the last word.
+  te: రైమ్స్ టైమ్. ముందు విను, తర్వాత నాతో పాడు, చివరి మాట పట్టుకో.
+  hi: कविता का समय। पहले सुनो, फिर मेरे साथ गाओ, और आख़िरी शब्द पकड़ो।
 KIND cheer
-  en: Lovely singing! Akka and Tammudu are clapping for you!
-  te: చాలా బాగా పాడావు! అక్క, తమ్ముడు నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: बहुत सुंदर गाया! अक्का और तम्मुडु तुम्हारे लिए ताली बजा रहे हैं!
+  en: You sang right to the last word. Vennela is tapping along, and Surya is humming.
+  te: చివరి మాట వరకు పాడావు. వెన్నెల తాళం వేస్తోంది, సూర్య హమ్ చేస్తున్నాడు.
+  hi: आख़िरी शब्द तक गाया तुमने। वेन्नेला ताल दे रही है, और सूर्या गुनगुना रहा है।
 KIND retry
-  en: Nice try! Let us sing that line once more, together.
-  te: మంచి ప్రయత్నం! ఆ లైన్ మళ్ళీ కలిసి పాడదాం.
-  hi: अच्छी कोशिश! चलो वह पंक्ति एक बार और साथ में गाएँ।
+  en: Close. Listen to how the line ends, then sing it with me.
+  te: దాదాపు వచ్చింది. లైన్ ఎలా ముగుస్తుందో విను, నాతో పాడు.
+  hi: लगभग हो गया। सुनो, पंक्ति कैसे ख़त्म होती है, फिर मेरे साथ गाओ।
 
 == LESSON 01: Twinkle, Twinkle, Little Star ==
 SAY twinkle-1
@@ -54,9 +54,9 @@ SAY twinkle-4
   hi: आसमान में हीरे जैसे चमकते हो।
 ITEM star
   image: star
-  en: Star! A star shines in the night sky.
-  te: నక్షత్రం! రాత్రి ఆకాశంలో నక్షత్రం మెరుస్తుంది.
-  hi: तारा! रात के आसमान में तारा चमकता है।
+  en: Star. Tonight, look up and find one that twinkles.
+  te: నక్షత్రం. ఈ రాత్రి పైకి చూసి, మెరిసేది ఒకటి వెతుకు.
+  hi: तारा। आज रात ऊपर देखो और टिमटिमाता तारा ढूँढो।
   accept-en: star, little star
   accept-te: స్టార్, నక్షత్రం, చుక్క, star
   accept-hi: स्टार, तारा, star, tara
@@ -91,9 +91,9 @@ SAY baa-4
   hi: और एक गली में रहने वाले छोटे बच्चे के लिए।
 ITEM sheep
   image: sheep
-  en: Sheep! A sheep gives us soft wool.
-  te: గొర్రె! గొర్రె మనకు మెత్తని ఉన్ని ఇస్తుంది.
-  hi: भेड़! भेड़ हमें नरम ऊन देती है।
+  en: Sheep. Its wool becomes a warm sweater for cold days.
+  te: గొర్రె. దాని ఉన్నితో చలి రోజులకి వెచ్చని స్వెటర్ తయారవుతుంది.
+  hi: भेड़। उसकी ऊन से सर्दी के दिनों के लिए गरम स्वेटर बनता है।
   accept-en: sheep, black sheep
   accept-te: గొర్రె, షీప్, gorre, sheep
   accept-hi: भेड़, शीप, bhed, sheep
@@ -123,14 +123,14 @@ SAY humpty-4
   te: అందరూ ప్రయత్నించారు, కానీ మళ్ళీ పైకి కూర్చోబెట్టలేకపోయారు.
   hi: सबने बहुत कोशिश की, पर उसे फिर से ठीक नहीं बिठा पाए।
 SAY humpty-meaning
-  en: Humpty fell, and everyone came running to help. Friends always try to help!
-  te: హంప్టీ పడ్డాడు, అందరూ పరుగెత్తుకుంటూ సాయం చేయడానికి వచ్చారు. స్నేహితులు ఎప్పుడూ సాయం చేస్తారు!
-  hi: हम्प्टी गिरा, तो सब दौड़कर मदद करने आए। दोस्त हमेशा मदद करते हैं!
+  en: Humpty fell, and everyone ran to help. That is what friends do.
+  te: హంప్టీ పడ్డాడు, అందరూ సాయానికి పరుగెత్తారు. స్నేహితులు అలాగే చేస్తారు.
+  hi: हम्प्टी गिरा, तो सब मदद के लिए दौड़े। दोस्त ऐसे ही होते हैं।
 ITEM egg
   image: egg
-  en: Egg! Humpty Dumpty looks like a big egg.
-  te: గుడ్డు! హంప్టీ డంప్టీ పెద్ద గుడ్డులా ఉంటాడు.
-  hi: अंडा! हम्प्टी डम्प्टी एक बड़े अंडे जैसा दिखता है।
+  en: Egg. Humpty looks round and smooth, just like an egg.
+  te: గుడ్డు. హంప్టీ గుండ్రంగా నున్నగా, గుడ్డులానే ఉంటాడు.
+  hi: अंडा। हम्प्टी गोल और चिकना है, बिल्कुल अंडे जैसा।
   accept-en: egg
   accept-te: గుడ్డు, ఎగ్, guddu, egg
   accept-hi: अंडा, एग, anda, egg
@@ -157,9 +157,9 @@ SAY rain-3
   hi: छोटे बच्चे खेलना चाहते हैं।
 ITEM rain
   image: rain
-  en: Rain! Rain falls from the clouds.
-  te: వాన! మబ్బుల నుంచి వాన పడుతుంది.
-  hi: बारिश! बादलों से बारिश गिरती है।
+  en: Rain. Listen, can you hear it drumming on the roof?
+  te: వాన. విను, పైకప్పు మీద టపటప వినిపిస్తోందా?
+  hi: बारिश। सुनो, छत पर टप-टप सुनाई दे रही है?
   accept-en: rain
   accept-te: వాన, వర్షం, రెయిన్, vaana, rain
   accept-hi: बारिश, बरसात, रेन, baarish, rain
@@ -190,9 +190,9 @@ SAY johny-4
   hi: मुँह खोलो! हा हा हा! मुँह में चीनी दिख गई!
 ITEM sugar
   image: sugar
-  en: Sugar! Sugar is sweet.
-  te: చక్కెర! చక్కెర తియ్యగా ఉంటుంది.
-  hi: चीनी! चीनी मीठी होती है।
+  en: Sugar. One tiny spoon makes the whole glass of milk sweet.
+  te: చక్కెర. ఒక్క చిన్న చెంచాతో గ్లాసు పాలన్నీ తియ్యగా అవుతాయి.
+  hi: चीनी। एक छोटा चम्मच पूरे गिलास दूध को मीठा कर देता है।
   accept-en: sugar
   accept-te: చక్కెర, పంచదార, షుగర్, chakkera, sugar
   accept-hi: चीनी, शक्कर, शुगर, cheeni, sugar
@@ -231,9 +231,9 @@ SAY hickory-5
   hi: हिकरी डिकरी डॉक! फिर वही मज़ेदार शब्द।
 ITEM clock
   image: clock
-  en: Clock! A clock tells us the time.
-  te: గడియారం! గడియారం సమయం చెప్తుంది.
-  hi: घड़ी! घड़ी हमें समय बताती है।
+  en: Clock. Tick, tock. It tells Thatha when it is time for tea.
+  te: గడియారం. టిక్ టిక్. తాతయ్యకి టీ టైమ్ ఎప్పుడో అది చెప్తుంది.
+  hi: घड़ी। टिक-टिक। दादा जी को चाय का समय कब है, यह बताती है।
   accept-en: clock
   accept-te: గడియారం, క్లాక్, gadiyaram, clock
   accept-hi: घड़ी, क्लॉक, ghadi, clock
@@ -264,9 +264,9 @@ SAY row-4
   hi: सब कुछ एक सुंदर सपने जैसा है।
 ITEM boat
   image: boat
-  en: Boat! A boat goes on water.
-  te: పడవ! పడవ నీళ్ళ మీద వెళ్తుంది.
-  hi: नाव! नाव पानी पर चलती है।
+  en: Boat. Paper boats float in rain puddles, too.
+  te: పడవ. వాన నీటి గుంటల్లో కాగితం పడవలు కూడా తేలుతాయి.
+  hi: नाव। बारिश के गड्ढों में काग़ज़ की नावें भी तैरती हैं।
   accept-en: boat
   accept-te: పడవ, బోట్, padava, boat
   accept-hi: नाव, बोट, naav, boat
@@ -305,9 +305,9 @@ SAY farm-5
   hi: मैकडॉनल्ड दादा का एक खेत था!
 ITEM cow
   image: cow
-  en: Cow! A cow says moo.
-  te: ఆవు! ఆవు అంబా అంటుంది.
-  hi: गाय! गाय मू करती है।
+  en: Cow. Her milk goes into Ammamma's morning tea.
+  te: ఆవు. దాని పాలు అమ్మమ్మ ఉదయం టీలో పడతాయి.
+  hi: गाय। उसका दूध नानी की सुबह की चाय में जाता है।
   accept-en: cow
   accept-te: ఆవు, కౌ, aavu, cow
   accept-hi: गाय, काउ, gaay, cow
@@ -338,9 +338,9 @@ SAY head-4
   hi: सिर, कंधे, घुटने, पैर की उँगलियाँ! बढ़िया खेला!
 ITEM head
   image: head
-  en: Head! Touch your head.
-  te: తల! నీ తలను తాకు.
-  hi: सिर! अपना सिर छुओ।
+  en: Head. Pat it gently, pat, pat.
+  te: తల. మెల్లగా తట్టు, టప్, టప్.
+  hi: सिर। हल्के से थपथपाओ, थप-थप।
   accept-en: head
   accept-te: తల, హెడ్, tala, head
   accept-hi: सिर, हेड, sir, head
@@ -371,9 +371,9 @@ SAY buns-3
   hi: गरम गरम बन!
 ITEM hot-cross-bun
   image: hot-cross-bun
-  en: Bun! A soft round bread.
-  te: బన్ను! మెత్తని గుండ్రని రొట్టె.
-  hi: बन! नरम गोल रोटी जैसा।
+  en: Bun. Soft and round, warm from the bakery.
+  te: బన్ను. మెత్తగా గుండ్రంగా, బేకరీ నుంచి వేడి వేడిగా.
+  hi: बन। नरम और गोल, बेकरी से गरमागरम।
   accept-en: bun, buns, hot cross buns
   accept-te: బన్ను, బన్, bannu, bun, buns
   accept-hi: बन, पाव, ban, bun, buns
