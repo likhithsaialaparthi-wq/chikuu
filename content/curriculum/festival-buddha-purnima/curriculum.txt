@@ -158,7 +158,7 @@ SAY l2-breathe
 ASK l2-talk [talk-time]
   en: How can you be kind to a bird or an animal today? Tell me one way.
   te: ఈ రోజు పక్షికి లేదా జంతువుకి నువ్వు ఎలా దయ చూపించగలవు? ఒక్క మార్గం చెప్పు.
-  hi: आज तुम किसी पक्षी या जानवर के साथ कैसे दया दिखा सकते हो? एक तरीका बताओ।
+  hi: आज किसी पक्षी या जानवर के साथ दया कैसे दिखाएँ? एक तरीका बताओ।
   ideas: put out water for birds; feed a street dog with a grown-up; stroke a pet gently; never throw stones; let ants walk by; speak softly to animals; tell a grown-up about a hurt animal; every kind idea is a good answer
 ASK l2-plan [plan-it]
   en: Time to sit quietly, like the Buddha. We sit still, close our eyes and take three slow breaths. What comes first?
@@ -273,9 +273,9 @@ ASK r-which [which-one]
   answer: bodhi-tree
   options: diya, bodhi-tree, lotus
 ASK r-tos [true-or-silly]
-  en: Tammudu says that on Buddha Purnima we are rough with animals. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, బుద్ధ పూర్ణిమ రోజు జంతువులతో మొరటుగా ఉంటామని. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि बुद्ध पूर्णिमा पर हम जानवरों से रूखेपन से पेश आते हैं। सच है या सिल्ली बात?
+  en: Surya says that on Buddha Purnima we are rough with animals. True, or silly?
+  te: సూర్య అంటున్నాడు, బుద్ధ పూర్ణిమ రోజు జంతువులతో మొరటుగా ఉంటామని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि बुद्ध पूर्णिमा पर हम जानवरों से रूखेपन से पेश आते हैं। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
   en: Let us take three slow breaths together: in... and out. How do you feel now? Tell me. Try it again at bedtime.

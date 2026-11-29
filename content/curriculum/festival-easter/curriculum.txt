@@ -252,9 +252,9 @@ ASK r-which [which-one]
   answer: seed
   options: easter-candle, easter-lily, seed
 ASK r-tos [true-or-silly]
-  en: Tammudu says Easter eggs grow on trees like mangoes. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, ఈస్టర్ గుడ్లు మామిడి పండ్లలా చెట్లకి కాస్తాయట. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है, ईस्टर के अंडे आम की तरह पेड़ पर उगते हैं। सच है या सिल्ली बात?
+  en: Surya says Easter eggs grow on trees like mangoes. True, or silly?
+  te: సూర్య అంటున్నాడు, ఈస్టర్ గుడ్లు మామిడి పండ్లలా చెట్లకి కాస్తాయట. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है, ईस्टर के अंडे आम की तरह पेड़ पर उगते हैं। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
   en: Pick one person for a hug and a "Happy Easter". Who is it? Tell me!

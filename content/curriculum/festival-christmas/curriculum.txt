@@ -255,12 +255,12 @@ ASK r-which [which-one]
   answer: christmas-cake
   options: santa-claus, christmas-cake, church
 ASK r-tos [true-or-silly]
-  en: Tammudu says Christmas comes in the hot summer, in May. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, క్రిస్మస్ మే నెలలో, ఎండాకాలంలో వస్తుందని. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि क्रिसमस मई में, गरम गर्मियों में आता है। सच है या सिल्ली बात?
+  en: Surya says Christmas comes in the hot summer, in May. True, or silly?
+  te: సూర్య అంటున్నాడు, క్రిస్మస్ మే నెలలో, ఎండాకాలంలో వస్తుందని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि क्रिसमस मई में, गरम गर्मियों में आता है। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
   en: Who would you like to say "Merry Christmas" to? Tell me. You could say it to a neighbour tomorrow.
   te: ఎవరికి "మెర్రీ క్రిస్మస్" చెప్పాలని నీకు అనిపిస్తుంది? చెప్పు. రేపు పక్కింటి వాళ్ళకి చెప్పొచ్చు.
-  hi: तुम्हारा मन किसे "मेरी क्रिसमस" कहने का है? बताओ। कल किसी पड़ोसी से कह सकते हो।
+  hi: तुम्हारा मन किसे "मेरी क्रिसमस" कहने का है? बताओ। कल किसी पड़ोसी से भी बोलना।
   ideas: Christian friends, classmates, neighbours, teachers, family, grandparents; wishing friends on their festival is a kind thing to do

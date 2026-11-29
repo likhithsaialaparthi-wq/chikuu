@@ -157,9 +157,9 @@ ASK l2-cs [chikuu-says]
   te: చిక్కు చెబుతోంది: ఎగురు, ఎగురు, ఎగురు. ఇప్పుడు ఉన్న చోటే నడువు.
   hi: चिक्कू कहता है: कूदो, कूदो, कूदो। अब अपनी जगह पर चलो।
 ASK l2-tos [true-or-silly]
-  en: Tammudu says we walk with our hands. True, or silly?
-  te: మనం చేతులతో నడుస్తాం అని తమ్ముడు అంటున్నాడు. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि हम हाथों से चलते हैं। सच है या सिल्ली बात?
+  en: Surya says we walk with our hands. True, or silly?
+  te: మనం చేతులతో నడుస్తాం అని సూర్య అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि हम हाथों से चलते हैं। सच है या सिल्ली बात?
   answer: silly
 
 == LESSON 03: Clap, sing, dance, laugh, cry ==
@@ -279,9 +279,9 @@ ASK l4-which [which-one]
   answer: read
   options: read, write, open
 ASK l4-tos [true-or-silly]
-  en: Tammudu says we read a book with our feet. True, or silly?
-  te: మనం కాళ్ళతో పుస్తకం చదువుతాం అని తమ్ముడు అంటున్నాడు. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि हम पैरों से किताब पढ़ते हैं। सच है या सिल्ली बात?
+  en: Surya says we read a book with our feet. True, or silly?
+  te: మనం కాళ్ళతో పుస్తకం చదువుతాం అని సూర్య అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि हम पैरों से किताब पढ़ते हैं। सच है या सिल्ली बात?
   answer: silly
 ASK l4-cs [chikuu-says]
   en: Chikuu says: open your hands wide. Now close them.
@@ -384,9 +384,9 @@ ASK l6-which [which-one]
   answer: brush
   options: wash, brush, cook
 ASK l6-tos [true-or-silly]
-  en: Tammudu says we brush our teeth with a broom. True, or silly?
-  te: చీపురుతో పళ్ళు తోముతాం అని తమ్ముడు అంటున్నాడు. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि हम झाड़ू से दाँत साफ़ करते हैं। सच है या सिल्ली बात?
+  en: Surya says we brush our teeth with a broom. True, or silly?
+  te: చీపురుతో పళ్ళు తోముతాం అని సూర్య అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि हम झाड़ू से दाँत साफ़ करते हैं। सच है या सिल्ली बात?
   answer: silly
 ASK l6-cs [chikuu-says]
   en: Chikuu says: pretend to sweep. Now pretend to cook.

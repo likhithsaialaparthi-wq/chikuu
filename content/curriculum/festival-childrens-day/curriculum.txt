@@ -25,9 +25,9 @@ SAY intro
   te: ఈ రోజు పిల్లల కోసమే చేసిన రోజు. అవును, నీ కోసమే. దాన్ని బాలల దినోత్సవం అంటారు. ఎందుకో తెలుసుకుందామా?
   hi: आज का दिन सिर्फ़ बच्चों के लिए बना है। हाँ, तुम्हारे लिए। इसे बाल दिवस कहते हैं। चलो, जानें क्यों?
 KIND cheer
-  en: You remembered even the small things. Akka is smiling.
-  te: చిన్న విషయాలు కూడా గుర్తు పెట్టుకున్నావు. అక్క నవ్వుతోంది.
-  hi: तुम्हें छोटी बातें भी याद रहीं। अक्का मुस्कुरा रही है।
+  en: You remembered even the small things. Vennela is smiling.
+  te: చిన్న విషయాలు కూడా గుర్తు పెట్టుకున్నావు. వెన్నెల నవ్వుతోంది.
+  hi: तुम्हें छोटी बातें भी याद रहीं। वेन्नेला मुस्कुरा रही है।
 KIND retry
   en: Almost there. Look at the picture again. What is the first thing you see?
   te: దాదాపు వచ్చేసింది. బొమ్మని మళ్ళీ చూడు. మొదట ఏం కనిపిస్తోంది?
@@ -263,9 +263,9 @@ ASK r-which [which-one]
   answer: playground
   options: playground, rose, school
 ASK r-tos [true-or-silly]
-  en: Tammudu says only grown-ups have the right to play. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, ఆడుకునే హక్కు పెద్దవాళ్ళకు మాత్రమే ఉందని. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि खेलने का हक़ सिर्फ़ बड़ों को है। सच है या सिल्ली बात?
+  en: Surya says only grown-ups have the right to play. True, or silly?
+  te: సూర్య అంటున్నాడు, ఆడుకునే హక్కు పెద్దవాళ్ళకు మాత్రమే ఉందని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि खेलने का हक़ सिर्फ़ बड़ों को है। सच है या सिल्ली बात?
   answer: silly
 ASK r-tos2 [true-or-silly]
   en: Chacha Nehru loved children and roses. True, or silly?

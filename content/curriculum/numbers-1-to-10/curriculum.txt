@@ -362,7 +362,7 @@ ASK l8-life [show-and-find]
 SAY l9-intro
   en: Almost at the top: number nine. Look at the TV.
   te: లెక్క చివరికి దగ్గరలో: నంబర్ తొమ్మిది. టీవీ చూడు.
-  hi: लगभग ऊपर पहुँच गए: नंबर नौ। टीवी देखो।
+  hi: बस थोड़ा सा बाकी: नंबर नौ। टीवी देखो।
 ITEM n9
   image: number-9
   en: Nine! Say it with me: nine!

@@ -43,9 +43,9 @@ KIND retry2
 
 == LESSON 01: Happy, sad, angry ==
 SAY l1-intro
-  en: Every feeling is okay. Even Akka has them, and so does Thatha.
-  te: ఏ భావం వచ్చినా పర్వాలేదు. అక్కకి, తాతయ్యకి కూడా వస్తాయి.
-  hi: हर भावना ठीक है। अक्का को भी आती हैं, दादाजी को भी।
+  en: Every feeling is okay. Even Vennela has them, and so does Thatha.
+  te: ఏ భావం వచ్చినా పర్వాలేదు. వెన్నెలకి, తాతయ్యకి కూడా వస్తాయి.
+  hi: हर भावना ठीक है। वेन्नेला को भी आती हैं, दादाजी को भी।
 ITEM feeling-happy
   image: feeling-happy
   en: Surya is happy. See his big smile!
@@ -98,9 +98,9 @@ SAY l2-intro
   hi: आज तीन नई भावनाएँ। हर चेहरा ध्यान से देखो। क्या दिखा?
 ITEM feeling-scared
   image: feeling-scared
-  en: Tammudu is scared. The thunder went boom!
-  te: తమ్ముడికి భయం వేసింది. ఉరుము గట్టిగా ఉరిమింది!
-  hi: तम्मुडु डर गया। बादल ज़ोर से गरजे!
+  en: Surya is scared. The thunder went boom!
+  te: సూర్యకి భయం వేసింది. ఉరుము గట్టిగా ఉరిమింది!
+  hi: सूर्या डर गया। बादल ज़ोर से गरजे!
   accept-en: scared, afraid, frightened, fear
   accept-te: భయం, భయంగా, bhayam, scared
   accept-hi: डर, डरा, डर गया, dar, scared
@@ -114,17 +114,17 @@ ITEM feeling-surprised
   accept-hi: हैरान, आश्चर्य, अचंभा, hairaan, surprised
 ITEM feeling-excited
   image: feeling-excited
-  en: Tammudu is excited. Today is the fair!
-  te: తమ్ముడు ఉత్సాహంగా ఉన్నాడు. ఈరోజు జాతర!
-  hi: तम्मुडु बहुत जोश में है। आज मेला है!
+  en: Surya is excited. Today is the fair!
+  te: సూర్య ఉత్సాహంగా ఉన్నాడు. ఈరోజు జాతర!
+  hi: सूर्या बहुत जोश में है। आज मेला है!
   accept-en: excited, so happy
   accept-te: ఉత్సాహం, ఉత్సాహంగా, utsaham, excited
   accept-hi: उत्साहित, जोश, उत्साह, josh, excited
 ASK l2-face1 [feelings-face]
   image: feeling-scared
-  en: How does Tammudu feel?
-  te: తమ్ముడికి ఎలా అనిపిస్తోంది?
-  hi: तम्मुडु को कैसा लग रहा है?
+  en: How does Surya feel?
+  te: సూర్యకి ఎలా అనిపిస్తోంది?
+  hi: सूर्या को कैसा लग रहा है?
   answer: feeling-scared
   options: feeling-surprised, feeling-scared, feeling-happy
 ASK l2-face2 [feelings-face]
@@ -136,9 +136,9 @@ ASK l2-face2 [feelings-face]
   options: feeling-excited, feeling-sad, feeling-surprised
 ASK l2-face3 [feelings-face]
   image: feeling-excited
-  en: How does Tammudu feel?
-  te: తమ్ముడికి ఎలా అనిపిస్తోంది?
-  hi: तम्मुडु को कैसा लग रहा है?
+  en: How does Surya feel?
+  te: సూర్యకి ఎలా అనిపిస్తోంది?
+  hi: सूर्या को कैसा लग रहा है?
   answer: feeling-excited
   options: feeling-excited, feeling-scared, feeling-angry
 ASK l2-if [what-would-you-do]
@@ -171,17 +171,17 @@ ITEM feeling-proud
   accept-hi: गर्व, garv, proud
 ITEM feeling-worried
   image: feeling-worried
-  en: Tammudu feels worried. Where is his toy?
-  te: తమ్ముడికి దిగులుగా ఉంది. బొమ్మ ఎక్కడ?
-  hi: तम्मुडु को चिंता है। उसका खिलौना कहाँ है?
+  en: Surya feels worried. Where is his toy?
+  te: సూర్యకి దిగులుగా ఉంది. బొమ్మ ఎక్కడ?
+  hi: सूर्या को चिंता है। उसका खिलौना कहाँ है?
   accept-en: worried, upset, nervous
   accept-te: దిగులు, దిగులుగా, బెంగ, digulu, worried
   accept-hi: चिंता, परेशान, chinta, worried
 ITEM feeling-calm
   image: feeling-calm
-  en: Akka feels calm. She breathes slowly.
-  te: అక్క ప్రశాంతంగా ఉంది. మెల్లగా ఊపిరి తీసుకుంటోంది.
-  hi: अक्का शांत है। वह धीरे-धीरे साँस ले रही है।
+  en: Vennela feels calm. She breathes slowly.
+  te: వెన్నెల ప్రశాంతంగా ఉంది. మెల్లగా ఊపిరి తీసుకుంటోంది.
+  hi: वेन्नेला शांत है। वह धीरे-धीरे साँस ले रही है।
   accept-en: calm, peaceful, relaxed
   accept-te: ప్రశాంతం, ప్రశాంతంగా, prashantam, calm
   accept-hi: शांत, shaant, calm
@@ -194,9 +194,9 @@ ASK l3-face1 [feelings-face]
   options: feeling-proud, feeling-shy, feeling-calm
 ASK l3-face2 [feelings-face]
   image: feeling-worried
-  en: How does Tammudu feel?
-  te: తమ్ముడికి ఎలా అనిపిస్తోంది?
-  hi: तम्मुडु को कैसा लग रहा है?
+  en: How does Surya feel?
+  te: సూర్యకి ఎలా అనిపిస్తోంది?
+  hi: सूर्या को कैसा लग रहा है?
   answer: feeling-worried
   options: feeling-worried, feeling-happy, feeling-calm
 ASK l3-if [what-would-you-do]
@@ -362,9 +362,9 @@ ASK r-face2 [feelings-face]
   options: feeling-proud, feeling-scared, feeling-shy
 ASK r-face3 [feelings-face]
   image: feeling-calm
-  en: How does Akka feel?
-  te: అక్కకి ఎలా అనిపిస్తోంది?
-  hi: अक्का को कैसा लग रहा है?
+  en: How does Vennela feel?
+  te: వెన్నెలకి ఎలా అనిపిస్తోంది?
+  hi: वेन्नेला को कैसा लग रहा है?
   answer: feeling-calm
   options: feeling-angry, feeling-calm, feeling-excited
 ASK r-if [what-would-you-do]

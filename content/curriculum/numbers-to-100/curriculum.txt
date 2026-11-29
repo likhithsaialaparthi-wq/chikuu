@@ -463,7 +463,7 @@ ASK l8-big2 [more-or-less]
 SAY r-intro
   en: Last round. Show me what you know about the big numbers.
   te: చివరి రౌండ్. పెద్ద సంఖ్యల గురించి నీకు తెలిసింది చూపించు.
-  hi: आख़िरी राउंड। बड़ी संख्याओं के बारे में जो जानते हो, दिखाओ।
+  hi: आख़िरी राउंड। बड़ी संख्याओं के बारे में जो पता है, दिखाओ।
 ITEM n62
   en: Sixty-two! Say it with me: sixty-two!
   te: అరవై రెండు! నాతో చెప్పు: అరవై రెండు!

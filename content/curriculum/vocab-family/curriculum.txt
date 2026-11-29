@@ -33,9 +33,9 @@ KIND cheer2
   te: నీ కుటుంబ వృక్షంలో ఇంకొకరు చేరారు.
   hi: तुम्हारे परिवार के पेड़ में एक और रिश्ता जुड़ गया।
 KIND cheer3
-  en: Vennela is smiling. Surya wants to know how you remembered that.
-  te: వెన్నెల నవ్వుతోంది. అది ఎలా గుర్తుపెట్టుకున్నావని సూర్య అడుగుతున్నాడు.
-  hi: वेन्नेला मुस्कुरा रही है। सूर्या पूछ रहा है, यह कैसे याद रखा?
+  en: Vennela is smiling. Surya wants to know who you will call first at home.
+  te: వెన్నెల నవ్వుతోంది. ఇంటికెళ్ళాక ముందు ఎవర్ని పిలుస్తావో సూర్య అడుగుతున్నాడు.
+  hi: वेन्नेला मुस्कुरा रही है। सूर्या पूछ रहा है, घर पर सबसे पहले किसे बुलाना है?
 KIND retry
   en: Almost. Listen to the first sound of the name, then say it with me.
   te: దాదాపు వచ్చేసింది. పేరులో మొదటి అక్షరం విను, తర్వాత నాతో చెప్పు.

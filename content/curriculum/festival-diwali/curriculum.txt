@@ -27,9 +27,9 @@ SAY intro
   te: ఈ రాత్రి బయటికి చూడు. త్వరలో ప్రతి గుమ్మం దగ్గర చిన్న దీపాలు మెరుస్తాయి. దీపావళి వస్తోంది.
   hi: आज रात बाहर देखो। जल्दी ही हर दरवाज़े पर छोटे दीये चमकेंगे। दीवाली आ रही है।
 KIND cheer
-  en: You remembered that well. Akka is nodding.
-  te: నీకు బాగా గుర్తుంది. అక్క తల ఊపుతోంది.
-  hi: तुम्हें अच्छे से याद है। अक्का सिर हिला रही हैं।
+  en: You remembered that well. Vennela is nodding.
+  te: నీకు బాగా గుర్తుంది. వెన్నెల తల ఊపుతోంది.
+  hi: तुम्हें अच्छे से याद है। वेन्नेला सिर हिला रही है।
 KIND retry
   en: Hmm, let us look at the picture again. What is shining in it?
   te: హ్మ్, బొమ్మ మళ్ళీ చూద్దాం. అందులో ఏం మెరుస్తోంది?
@@ -157,9 +157,9 @@ ASK l2-talk [talk-time]
   hi: पटाखे धमाका करें तो कुत्ता चारपाई के नीचे छिप जाता है। हम उसकी कैसे मदद करें?
   ideas: no loud crackers, only lamps, keep pets inside with someone calm, give water and food to street dogs, speak softly to scared animals, light crackers far from nests and animals; any kind idea is a good answer
 ASK l2-tos [true-or-silly]
-  en: Tammudu says children light big crackers all alone. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, పిల్లలు ఒంటరిగా పెద్ద టపాసులు కాలుస్తారట. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है, बच्चे अकेले बड़े पटाखे जलाते हैं। सच है या सिल्ली बात?
+  en: Surya says children light big crackers all alone. True, or silly?
+  te: సూర్య అంటున్నాడు, పిల్లలు ఒంటరిగా పెద్ద టపాసులు కాలుస్తారట. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है, बच्चे अकेले बड़े पटाखे जलाते हैं। सच है या सिल्ली बात?
   answer: silly
 
 == STORY: fest-diwali-satyabhama ==

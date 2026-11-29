@@ -283,9 +283,9 @@ ASK l5-nothing [story-sum]
   answer: n5
 ASK l5-empty [story-sum]
   image: addition-plate-0-plus-6
-  en: Tammudu ate every laddu, so the plate is empty. Then Amma puts on six. How many laddus now?
-  te: తమ్ముడు లడ్డూలన్నీ తినేశాడు, ప్లేటు ఖాళీ. అప్పుడు అమ్మ ఆరు లడ్డూలు పెట్టింది. ఇప్పుడు ఎన్ని లడ్డూలు ఉన్నాయి?
-  hi: तम्मुडु ने सारे लड्डू खा लिए, थाली खाली है। फिर अम्मा ने छह लड्डू रखे। अब कितने लड्डू हैं?
+  en: Surya ate every laddu, so the plate is empty. Then Amma puts on six. How many laddus now?
+  te: సూర్య లడ్డూలన్నీ తినేశాడు, ప్లేటు ఖాళీ. అప్పుడు అమ్మ ఆరు లడ్డూలు పెట్టింది. ఇప్పుడు ఎన్ని లడ్డూలు ఉన్నాయి?
+  hi: सूर्या ने सारे लड्डू खा लिए, थाली खाली है। फिर अम्मा ने छह लड्डू रखे। अब कितने लड्डू हैं?
   answer: n6
 ASK l5-which [which-one]
   en: Which number is eight plus zero? zero, eight or nine?

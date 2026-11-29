@@ -154,9 +154,9 @@ ASK l2-talk [talk-time]
   hi: गरम थाली तैयार है, उसे ले जाने का काम तुम्हारा है। किसके दरवाज़े पर दस्तक देनी है? बताओ!
   ideas: a neighbour, a friend, grandparents, the watchman, the helper at home, a new family on the street, someone who is alone; any kind answer is a good answer; ask what they would put on the plate
 ASK l2-tos [true-or-silly]
-  en: Tammudu says that on Bakrid we keep all the food and share none. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, బక్రీద్ రోజు ఆహారం అంతా మనమే ఉంచుకుంటాం, ఎవరికీ పంచం అని. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है, बक़रीद पर सारा खाना हम अपने पास रखते हैं, किसी को नहीं देते। सच है या सिल्ली बात?
+  en: Surya says that on Bakrid we keep all the food and share none. True, or silly?
+  te: సూర్య అంటున్నాడు, బక్రీద్ రోజు ఆహారం అంతా మనమే ఉంచుకుంటాం, ఎవరికీ పంచం అని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है, बक़रीद पर सारा खाना हम अपने पास रखते हैं, किसी को नहीं देते। सच है या सिल्ली बात?
   answer: silly
 
 == STORY: fest-bakrid-plates ==

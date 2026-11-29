@@ -118,9 +118,9 @@ ASK l1-match2 [match-it]
   answer: home-burrow
   options: home-burrow, home-kennel, home-hive
 ASK l1-tos [true-or-silly]
-  en: Tammudu says a lion lives in a nest. True, or silly?
-  te: సింహం గూడులో ఉంటుంది అని తమ్ముడు అంటున్నాడు. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि शेर घोंसले में रहता है। सच है या सिल्ली बात?
+  en: Surya says a lion lives in a nest. True, or silly?
+  te: సింహం గూడులో ఉంటుంది అని సూర్య అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि शेर घोंसले में रहता है। सच है या सिल्ली बात?
   answer: silly
 
 == LESSON 02: Who lives where, more homes ==
@@ -271,9 +271,9 @@ ASK l3-sort3 [sort-it]
   answer: eat-both
   options: eat-plants, eat-meat, eat-both
 ASK l3-tos [true-or-silly]
-  en: Tammudu says a rabbit eats meat. True, or silly?
-  te: కుందేలు మాంసం తింటుంది అని తమ్ముడు అంటున్నాడు. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि खरगोश माँस खाता है। सच है या सिल्ली बात?
+  en: Surya says a rabbit eats meat. True, or silly?
+  te: కుందేలు మాంసం తింటుంది అని సూర్య అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि खरगोश माँस खाता है। सच है या सिल्ली बात?
   answer: silly
 
 == LESSON 04: Favourite foods ==
@@ -424,9 +424,9 @@ ASK l5-which [which-one]
   answer: help-honey
   options: help-honey, help-eggs, help-wool
 ASK l5-tos [true-or-silly]
-  en: Tammudu says a cow gives us eggs. True, or silly?
-  te: ఆవు మనకు గుడ్లు ఇస్తుంది అని తమ్ముడు అంటున్నాడు. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि गाय हमें अंडे देती है। सच है या सिल्ली बात?
+  en: Surya says a cow gives us eggs. True, or silly?
+  te: ఆవు మనకు గుడ్లు ఇస్తుంది అని సూర్య అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि गाय हमें अंडे देती है। सच है या सिल्ली बात?
   answer: silly
 
 == LESSON 06: Being kind to animals ==

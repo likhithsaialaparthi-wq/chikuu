@@ -273,7 +273,7 @@ ASK r-tos [true-or-silly]
   hi: सद्दुला बतुकम्मा के दिन फूल झील पर तैरते हैं। सच है या सिल्ली बात?
   answer: yes
 ASK r-tos2 [true-or-silly]
-  en: Tammudu says we make a bathukamma out of stones. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, బతుకమ్మని రాళ్ళతో పేరుస్తాం అని. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि बतुकम्मा पत्थरों से बनाते हैं। सच है या सिल्ली बात?
+  en: Surya says we make a bathukamma out of stones. True, or silly?
+  te: సూర్య అంటున్నాడు, బతుకమ్మని రాళ్ళతో పేరుస్తాం అని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि बतुकम्मा पत्थरों से बनाते हैं। सच है या सिल्ली बात?
   answer: silly

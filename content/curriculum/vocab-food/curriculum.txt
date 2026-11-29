@@ -34,9 +34,9 @@ KIND cheer2
   te: నీ కంచంలో ఇంకో ఆహారం పేరు చేరింది.
   hi: तुम्हारी थाली में एक और खाने का नाम आ गया।
 KIND cheer3
-  en: Vennela is smiling. Surya wants to know how you remembered that.
-  te: వెన్నెల నవ్వుతోంది. అది ఎలా గుర్తుపెట్టుకున్నావని సూర్య అడుగుతున్నాడు.
-  hi: वेन्नेला मुस्कुरा रही है। सूर्या पूछ रहा है, यह कैसे याद रखा?
+  en: Vennela is smiling. Surya wonders which food you will ask Amma for.
+  te: వెన్నెల నవ్వుతోంది. అమ్మని ఏ తిండి అడుగుతావో సూర్య ఆలోచిస్తున్నాడు.
+  hi: वेन्नेला मुस्कुरा रही है। सूर्या सोच रहा है, अम्मा से कौन सा खाना माँगना है।
 KIND retry
   en: Almost. Listen to the first sound of the food, then say it with me.
   te: దాదాపు వచ్చేసింది. పేరులో మొదటి అక్షరం విను, తర్వాత నాతో చెప్పు.

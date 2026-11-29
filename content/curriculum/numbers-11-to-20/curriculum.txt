@@ -224,7 +224,7 @@ ASK l4-sum [story-sum]
 SAY l5-intro
   en: Last two: nineteen and twenty. Almost at two full tens.
   te: చివరి రెండు: పంతొమ్మిది, ఇరవై. రెండు పూర్తి పదులకి దగ్గరగా వచ్చాం.
-  hi: आख़िरी दो: उन्नीस और बीस। दो पूरे दस के पास पहुँच गए।
+  hi: आख़िरी दो: उन्नीस और बीस। दो पूरे दस अब बिल्कुल पास हैं।
 ITEM n19
   image: number-19
   en: Nineteen! Nineteen is ten and nine. Say it: nineteen!

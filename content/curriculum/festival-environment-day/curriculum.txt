@@ -129,9 +129,9 @@ ASK l2-talk [talk-time]
   hi: कल धरती की मदद के लिए हम कौन-सा एक छोटा काम कर सकते हैं? बताओ!
   ideas: plant a seed or a tree, water plants, turn off the tap, switch off fans and lights, carry a cloth bag, put rubbish in the dustbin, keep water for birds, be gentle with animals, walk or cycle; every answer is a good answer
 ASK l2-tos [true-or-silly]
-  en: Tammudu says we should leave the tap running all day. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, కొళాయి రోజంతా తెరిచే ఉంచాలట. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है, नल को पूरे दिन खुला छोड़ना चाहिए। सच है या सिल्ली बात?
+  en: Surya says we should leave the tap running all day. True, or silly?
+  te: సూర్య అంటున్నాడు, కొళాయి రోజంతా తెరిచే ఉంచాలట. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है, नल को पूरे दिन खुला छोड़ना चाहिए। सच है या सिल्ली बात?
   answer: silly
 
 == STORY: fest-environment-thimmakka ==

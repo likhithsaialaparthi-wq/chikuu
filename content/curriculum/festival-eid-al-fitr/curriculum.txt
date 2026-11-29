@@ -26,9 +26,9 @@ SAY intro
   te: అందరూ మిద్దె మీద నుంచి ఆకాశం వైపు చూస్తున్నారు. సన్నని కొత్త చంద్రుడు కనిపిస్తే ఈద్ దగ్గరలో ఉంది. నువ్వు చూడగలవా?
   hi: सब छत पर चढ़कर आसमान देख रहे हैं। पतला नया चाँद दिखे तो ईद पास है। क्या तुम्हें दिख रहा है?
 KIND cheer
-  en: Tammudu is clapping loudly. He wants to hear that answer again.
-  te: తమ్ముడు గట్టిగా చప్పట్లు కొడుతున్నాడు. ఆ జవాబు మళ్ళీ వినాలని ఉంది వాడికి.
-  hi: तम्मुडु ज़ोर से ताली बजा रहा है। वह यह जवाब फिर से सुनना चाहता है।
+  en: Surya is clapping loudly. He wants to hear that answer again.
+  te: సూర్య గట్టిగా చప్పట్లు కొడుతున్నాడు. ఆ జవాబు మళ్ళీ వినాలని ఉంది అతనికి.
+  hi: सूर्या ज़ोर से ताली बजा रहा है। वह यह जवाब फिर से सुनना चाहता है।
 KIND retry
   en: Hmm, let us look again. Think about Eid, and what you can see in it.
   te: హ్మ్, మళ్ళీ చూద్దాం. ఈద్ గురించి ఆలోచించి, అందులో ఏం కనిపిస్తోందో చెప్పు.
@@ -257,9 +257,9 @@ ASK r-which [which-one]
   answer: sheer-khurma
   options: mosque, sheer-khurma, crescent-moon
 ASK r-tos [true-or-silly]
-  en: Tammudu says that on Eid we keep all the sweets and never share. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, ఈద్ రోజు తీపి అంతా మనమే ఉంచుకుంటాం, ఎవరికీ పంచం అని. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है, ईद पर सारी मिठाई हम अपने पास रखते हैं, किसी को नहीं देते। सच है या सिल्ली बात?
+  en: Surya says that on Eid we keep all the sweets and never share. True, or silly?
+  te: సూర్య అంటున్నాడు, ఈద్ రోజు తీపి అంతా మనమే ఉంచుకుంటాం, ఎవరికీ పంచం అని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है, ईद पर सारी मिठाई हम अपने पास रखते हैं, किसी को नहीं देते। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
   en: Who would you like to say "Eid Mubarak" to first? Tell me, and say it to them at home too.

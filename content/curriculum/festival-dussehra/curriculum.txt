@@ -274,9 +274,9 @@ ASK r-which [which-one]
   answer: ayudha-puja
   options: durga-maa, ayudha-puja, jammi-leaves
 ASK r-tos [true-or-silly]
-  en: Tammudu says Durga Maa rides a tiny mouse. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, దుర్గమ్మ చిన్న ఎలుక మీద వెళ్తుందట. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है, दुर्गा माँ छोटे-से चूहे की सवारी करती हैं। सच है या सिल्ली बात?
+  en: Surya says Durga Maa rides a tiny mouse. True, or silly?
+  te: సూర్య అంటున్నాడు, దుర్గమ్మ చిన్న ఎలుక మీద వెళ్తుందట. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है, दुर्गा माँ छोटे-से चूहे की सवारी करती हैं। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
   en: Which part of Navaratri and Dasara do you like most? Tell Thatha about it at home.

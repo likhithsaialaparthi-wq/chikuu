@@ -264,7 +264,7 @@ ASK r-tos [true-or-silly]
   hi: सबको स्वस्थ रखने के लिए माता को धन्यवाद कहना ही बोनालु है। सच है या सिल्ली बात?
   answer: yes
 ASK r-tos2 [true-or-silly]
-  en: Tammudu says the bonam pot is filled with ice cream. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, బోనంలో ఐస్ క్రీమ్ నింపుతారని. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि बोनम में आइसक्रीम भरते हैं। सच है या सिल्ली बात?
+  en: Surya says the bonam pot is filled with ice cream. True, or silly?
+  te: సూర్య అంటున్నాడు, బోనంలో ఐస్ క్రీమ్ నింపుతారని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि बोनम में आइसक्रीम भरते हैं। सच है या सिल्ली बात?
   answer: silly

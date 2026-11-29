@@ -200,9 +200,9 @@ ASK r-which [which-one]
   answer: chhath-ghat
   options: thekua, chhath-ghat, sunrise
 ASK r-tos [true-or-silly]
-  en: Tammudu says that at Chhath, families thank the moon at midnight. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, ఛఠ్ పూజలో అర్ధరాత్రి చంద్రుడికి కృతజ్ఞతలు చెప్తారని. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि छठ पर आधी रात को चाँद को धन्यवाद कहते हैं। सच है या सिल्ली बात?
+  en: Surya says that at Chhath, families thank the moon at midnight. True, or silly?
+  te: సూర్య అంటున్నాడు, ఛఠ్ పూజలో అర్ధరాత్రి చంద్రుడికి కృతజ్ఞతలు చెప్తారని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि छठ पर आधी रात को चाँद को धन्यवाद कहते हैं। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
   en: What do you like most about Chhath Puja? Tell me. Next time you see the sun, say a small thank you.

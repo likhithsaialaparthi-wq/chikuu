@@ -28,7 +28,7 @@ IMAGE feeling-scared
   kind: card
   graphic: yes
   real: no
-  shows: Tammudu, one of Chikuu's friends, face and shoulders in Chikuu style: a little scared, wide eyes, hands near his face; gentle, not frightening; plain light background
+  shows: Surya, one of Chikuu's friends, face and shoulders in Chikuu style: a little scared, wide eyes, hands near his face; gentle, not frightening; plain light background
 
 IMAGE feeling-surprised
   kind: card
@@ -40,7 +40,7 @@ IMAGE feeling-excited
   kind: card
   graphic: yes
   real: no
-  shows: Tammudu, one of Chikuu's friends, face and shoulders in Chikuu style: excited, jumping with both arms up, a huge smile; plain light background
+  shows: Surya, one of Chikuu's friends, face and shoulders in Chikuu style: excited, jumping with both arms up, a huge smile; plain light background
 
 IMAGE feelings-scene-birthday
   kind: scene
@@ -64,13 +64,13 @@ IMAGE feeling-worried
   kind: card
   graphic: yes
   real: no
-  shows: Tammudu, one of Chikuu's friends, face and shoulders in Chikuu style: worried, eyebrows tilted, biting his lip, looking around for a lost toy; plain light background
+  shows: Surya, one of Chikuu's friends, face and shoulders in Chikuu style: worried, eyebrows tilted, biting his lip, looking around for a lost toy; plain light background
 
 IMAGE feeling-calm
   kind: card
   graphic: yes
   real: no
-  shows: Akka, one of Chikuu's friends, face and shoulders in Chikuu style: calm, eyes softly closed, gentle smile, sitting cross-legged and breathing slowly; plain light background
+  shows: Vennela, one of Chikuu's friends, face and shoulders in Chikuu style: calm, eyes softly closed, gentle smile, sitting cross-legged and breathing slowly; plain light background
 
 IMAGE feelings-scene-drawing
   kind: scene

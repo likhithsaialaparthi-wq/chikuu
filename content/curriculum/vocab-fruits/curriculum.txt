@@ -18,9 +18,9 @@ TEACHER NOTES:
 
 == LESSON 00: Hello friends ==
 SAY intro
-  en: Fruit day today. Akka has brought a full basket. Hungry?
-  te: ఈ రోజు పండ్ల రోజు. అక్క బుట్టెడు పండ్లు తెచ్చింది. ఆకలేస్తోందా?
-  hi: फलों का दिन! अक्का टोकरी भर फल लाई है। भूख लगी?
+  en: Fruit day today. Vennela has brought a full basket. Hungry?
+  te: ఈ రోజు పండ్ల రోజు. వెన్నెల బుట్టెడు పండ్లు తెచ్చింది. ఆకలేస్తోందా?
+  hi: फलों का दिन! वेन्नेला टोकरी भर फल लाई है। भूख लगी?
 KIND cheer
   en: You said every sound, nice and clear.
   te: ప్రతి అక్షరం చక్కగా, స్పష్టంగా చెప్పావు.
@@ -30,13 +30,13 @@ KIND cheer2
   te: నీ బుట్టలో ఇంకో పండు పేరు చేరింది. బుట్ట బరువెక్కుతోంది!
   hi: टोकरी में एक और फल का नाम। अब तो भारी हो गई!
 KIND cheer3
-  en: Vennela is smiling. Surya wants to know how you remembered that.
-  te: వెన్నెల నవ్వుతోంది. అది ఎలా గుర్తుపెట్టుకున్నావని సూర్య అడుగుతున్నాడు.
-  hi: वेन्नेला मुस्कुरा रही है। सूर्या पूछ रहा है, यह कैसे याद रखा?
+  en: Vennela peeks into your basket. Surya asks how you knew that fruit.
+  te: వెన్నెల నీ బుట్టలోకి తొంగి చూస్తోంది. ఆ పండు నీకెలా తెలుసని సూర్య అడుగుతున్నాడు.
+  hi: वेन्नेला तुम्हारी टोकरी में झाँक रही है। सूर्या पूछ रहा है, यह फल कैसे पहचाना?
 KIND retry
-  en: Almost there. Listen to the first sound, then say it with me.
-  te: దాదాపు వచ్చేసింది. మొదటి అక్షరం విను, తర్వాత నాతో చెప్పు.
-  hi: बस थोड़ा सा बाकी। पहला अक्षर सुनो, फिर मेरे साथ बोलो।
+  en: Close. Think of the first sound of the fruit, then say it with me.
+  te: దగ్గరకొచ్చావు. పండు పేరులో మొదటి శబ్దం గుర్తుచేసుకో, తర్వాత నాతో చెప్పు.
+  hi: क़रीब हो। फल के नाम की पहली आवाज़ याद करो, फिर मेरे साथ बोलो।
 KIND retry2
   en: Hmm, let us look again. What colour is it?
   te: హ్మ్, మళ్ళీ చూద్దాం. దాని రంగు ఏంటి?
@@ -101,9 +101,9 @@ ASK l1-lr [listen-repeat]
   hi: धीरे-धीरे बोलो: आम!
   answer: mango
 ASK l1-which [which-one]
-  en: Akka wants an apple for her lunch box. Which one is it?
-  te: అక్కకి లంచ్ బాక్స్‌లోకి ఆపిల్ కావాలి. అది ఏదో చూపించు.
-  hi: अक्का को टिफ़िन के लिए सेब चाहिए। कौन सा है, दिखाओ।
+  en: Vennela wants an apple for her lunch box. Which one is it?
+  te: వెన్నెలకి లంచ్ బాక్స్‌లోకి ఆపిల్ కావాలి. అది ఏదో చూపించు.
+  hi: वेन्नेला को टिफ़िन के लिए सेब चाहिए। कौन सा है, दिखाओ।
   answer: apple
   options: apple, mango, guava
 ASK l1-name [name-it]
@@ -112,9 +112,9 @@ ASK l1-name [name-it]
   hi: बंदरों को यह बहुत पसंद है। इसका नाम क्या है?
   answer: banana
 ASK l1-tos [true-or-silly]
-  en: Tammudu says a mango goes moo moo. True, or silly?
-  te: మామిడి పండు 'అంబా' అంటుందని తమ్ముడు అంటున్నాడు. నిజమా, సిల్లీనా?
-  hi: तम्मुडु बोला, आम 'मूँ मूँ' करता है। सच है या सिल्ली बात?
+  en: Surya says a mango goes moo moo. True, or silly?
+  te: మామిడి పండు 'అంబా' అంటుందని సూర్య అంటున్నాడు. నిజమా, సిల్లీనా?
+  hi: सूर्या बोला, आम 'मूँ मूँ' करता है। सच है या सिल्ली बात?
   answer: silly
 
 == LESSON 02: Papaya, watermelon, orange, pomegranate, coconut ==
@@ -362,9 +362,9 @@ ASK r-name [name-it]
   hi: तरबूज़ का भाई फिर से आ गया। इसका नाम क्या है?
   answer: muskmelon
 ASK r-sort [sort-it]
-  en: Spiky jackfruit. Tammudu says it is an animal. Fruit or animal?
-  te: ముళ్ళ పనస పండు జంతువు అని తమ్ముడు అంటున్నాడు. పండా, జంతువా?
-  hi: तम्मुडु कहता है, काँटेदार कटहल जानवर है। फल या जानवर?
+  en: Spiky jackfruit. Surya says it is an animal. Fruit or animal?
+  te: ముళ్ళ పనస పండు జంతువు అని సూర్య అంటున్నాడు. పండా, జంతువా?
+  hi: सूर्या कहता है, काँटेदार कटहल जानवर है। फल या जानवर?
   answer: fruit
   options: fruit, animal
 ASK r-odd [odd-one-out]

@@ -157,7 +157,7 @@ SAY l3-intro
 SAY l3-more
   en: Keep hopping, almost at the end. Twelve, fourteen, sixteen, eighteen, twenty.
   te: గెంతుతూనే ఉండు, దాదాపు చివరికి వచ్చాం. పన్నెండు, పద్నాలుగు, పదహారు, పద్దెనిమిది, ఇరవై.
-  hi: छलाँग लगाते रहो, लगभग पहुँच गए। बारह, चौदह, सोलह, अठारह, बीस।
+  hi: छलाँग लगाते रहो, बस थोड़ा सा बाकी। बारह, चौदह, सोलह, अठारह, बीस।
 ITEM n16
   image: number-16
   en: Sixteen! Say it with me: sixteen!

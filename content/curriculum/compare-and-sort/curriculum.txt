@@ -344,9 +344,9 @@ ASK l6-sort [sort-it]
   options: red-group, yellow-group
 ASK l6-sort2 [sort-it]
   image: banana
-  en: Tammudu peels a banana. Is it red or yellow?
-  te: తమ్ముడు అరటి పండు ఒలుస్తున్నాడు. అది ఎరుపా, పసుపా?
-  hi: तम्मुडु केला छील रहा है। वह लाल है या पीला?
+  en: Surya peels a banana. Is it red or yellow?
+  te: సూర్య అరటి పండు ఒలుస్తున్నాడు. అది ఎరుపా, పసుపా?
+  hi: सूर्या केला छील रहा है। वह लाल है या पीला?
   answer: yellow-group
   options: red-group, yellow-group
 ASK l6-sort3 [sort-it]
@@ -453,16 +453,16 @@ ASK l8-sort2 [sort-it]
   options: kind-fruit, kind-vegetable
 ASK l8-sort3 [sort-it]
   image: cow
-  en: Tammudu asks: is a cow a fruit or an animal?
-  te: తమ్ముడు అడుగుతున్నాడు: ఆవు పండా, జంతువా?
-  hi: तम्मुडु पूछ रहा है: गाय फल है या जानवर?
+  en: Surya asks: is a cow a fruit or an animal?
+  te: సూర్య అడుగుతున్నాడు: ఆవు పండా, జంతువా?
+  hi: सूर्या पूछ रहा है: गाय फल है या जानवर?
   answer: kind-animal
   options: kind-fruit, kind-animal
 ASK l8-sort4 [sort-it]
   image: brinjal
-  en: Tammudu says a brinjal is an animal. Vegetable or animal?
-  te: వంకాయ జంతువు అని తమ్ముడు అంటున్నాడు. కూరగాయా, జంతువా?
-  hi: तम्मुडु कहता है कि बैंगन जानवर है। सब्ज़ी है या जानवर?
+  en: Surya says a brinjal is an animal. Vegetable or animal?
+  te: వంకాయ జంతువు అని సూర్య అంటున్నాడు. కూరగాయా, జంతువా?
+  hi: सूर्या कहता है कि बैंगन जानवर है। सब्ज़ी है या जानवर?
   answer: kind-vegetable
   options: kind-vegetable, kind-animal
 
