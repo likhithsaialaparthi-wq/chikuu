@@ -13,7 +13,9 @@ chikuu/server/.env (CHIKUU_DEV_TOKEN) and never printed. Without them the script
 text and says clearly that audio is missing.
 
 Run:  python studio/tts_build.py [--lang te hi kn] [--backend http://127.0.0.1:8787] [--force] [--text-only]
-Optional voices: content/<lang>/voices.json {"akka": "<speaker id>", ...}; missing roles use the backend default.
+Voices: content/characters.json friends[].voice (speakers per language, pitch, pace, loudness). A line is spoken by the
+friend in its role; a topic line by the topic's HOST (voice_for). A language a friend has no speaker for uses the
+backend default. The friend's pitch, pace and loudness are sent too, and are part of the cache key.
 """
 from __future__ import annotations
 
@@ -40,6 +42,23 @@ LANG_CODES = {"te": "te-IN", "hi": "hi-IN", "kn": "kn-IN", "en": "en-IN"}
 SAMPLE_RATE = 24000
 STEP_MS = 20
 CACHE_TAG = "bulbul-v1"  # change to force a re-render of everything
+
+
+def load_voices() -> dict[str, dict]:
+    """Friend id -> voice block from content/characters.json."""
+    reg = json.loads((CONTENT / "characters.json").read_text(encoding="utf-8"))
+    return {f["id"]: f.get("voice") or {} for f in reg["friends"]}
+
+
+def voice_for(voices: dict[str, dict], friend: str | None, lang: str) -> str | None:
+    """The Sarvam speaker for a friend (a line's role, or a topic's HOST) in one language; None = backend default."""
+    return (voices.get(friend or "") or {}).get("speakers", {}).get(lang)
+
+
+def prosody_for(voices: dict[str, dict], friend: str | None) -> dict:
+    """The friend's pitch / pace / loudness for POST /dev/tts (only the ones set)."""
+    v = voices.get(friend or "") or {}
+    return {k: v[k] for k in ("pitch", "pace", "loudness") if k in v}
 
 
 def read_token() -> str | None:
@@ -78,8 +97,8 @@ def backend_status(url: str) -> tuple[bool, str]:
     return True, "backend ok"
 
 
-def tts(url: str, token: str, text: str, lang: str, speaker: str | None) -> bytes:
-    body = {"text": text, "lang": LANG_CODES[lang], "sampleRate": SAMPLE_RATE}
+def tts(url: str, token: str, text: str, lang: str, speaker: str | None, prosody: dict | None = None) -> bytes:
+    body = {"text": text, "lang": LANG_CODES[lang], "sampleRate": SAMPLE_RATE, **(prosody or {})}
     if speaker:
         body["speaker"] = speaker
     data = json.dumps(body, ensure_ascii=False).encode("utf-8")
@@ -140,8 +159,11 @@ def vis_from_text(text: str) -> dict:
     return {"durMs": dur, "v": pairs, "env": visemes.env_from_track(pairs, dur, STEP_MS), "src": "text"}
 
 
-def line_hash(line: dict, lang: str, speaker: str | None) -> str:
-    key = json.dumps([CACHE_TAG, LANG_CODES[lang], SAMPLE_RATE, speaker, line["text"]], ensure_ascii=False)
+def line_hash(line: dict, lang: str, speaker: str | None, prosody: dict | None = None) -> str:
+    key = [CACHE_TAG, LANG_CODES[lang], SAMPLE_RATE, speaker, line["text"]]
+    if prosody:  # left out when empty, so lines without settings keep their old hash
+        key.append(sorted(prosody.items()))
+    key = json.dumps(key, ensure_ascii=False)
     return hashlib.sha256(key.encode("utf-8")).hexdigest()
 
 
@@ -150,19 +172,19 @@ def build_lang(lang: str, args, audio_ok: bool, token: str | None) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
     cache_path = out_dir / "tts_cache.json"
     cache = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
-    voices_path = CONTENT / lang / "voices.json"
-    voices = json.loads(voices_path.read_text(encoding="utf-8")) if voices_path.exists() else {}
+    voices = load_voices()
     lines = expand_lines(lang)
     stats = {"lines": len(lines), "rendered": 0, "cached": 0, "missing": 0, "stale": 0, "failed": []}
     index = []
     for ln in lines:
         wav = out_dir / f"{ln['id']}.wav"
-        speaker = voices.get(ln["role"])
-        h = line_hash(ln, lang, speaker)
+        speaker = voice_for(voices, ln["role"], lang)
+        prosody = prosody_for(voices, ln["role"])
+        h = line_hash(ln, lang, speaker, prosody)
         fresh = wav.exists() and cache.get(ln["id"]) == h and not args.force
         if not fresh and audio_ok:
             try:
-                wav.write_bytes(tts(args.backend, token, ln["text"], lang, speaker))
+                wav.write_bytes(tts(args.backend, token, ln["text"], lang, speaker, prosody))
                 cache[ln["id"]] = h
                 stats["rendered"] += 1
                 fresh = True
