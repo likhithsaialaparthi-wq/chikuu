@@ -6,6 +6,9 @@ Google Fonts link is dropped (system fonts are used instead).
 
   python tools3d/make_app_3d.py <three_dir> [vennela_page]
 
+Plain GLB models (one textured mesh, e.g. the GPU-generated Akka in art/akka/3d/model/akka_gpu.glb)
+get a minimal 360 viewer of their own: see GLB_MODELS below.
+
 <three_dir> holds three@0.160.0 files at build/three.module.js and examples/jsm/... (download once
 from https://cdn.jsdelivr.net/npm/three@0.160.0/). The Vennela page defaults to docs/vennela-3d.html,
 or pass a path (e.g. a copy from the vennela-3d branch).
@@ -17,7 +20,85 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "apps" / "phone" / "assets" / "friends3d"
+# In the app only the turning 360 view shows: no title, text or buttons, full screen on the
+# stage's light background. Drag to turn, pinch to zoom; it keeps turning by itself.
+APP_CSS = """<style id="app-360">
+  html, body { margin:0 !important; padding:0 !important; height:100% !important; overflow:hidden !important;
+               background:#dbdbdb !important; }
+  main { padding:0 !important; margin:0 !important; max-width:none !important; }
+  main > h1, main > .sub, main > .controls, main > .note, #status { display:none !important; }
+  #stage { position:fixed !important; inset:0 !important; width:100vw !important; height:100vh !important;
+           max-height:none !important; aspect-ratio:auto !important; border:0 !important; border-radius:0 !important;
+           background:#dbdbdb !important; }
+</style>"""
+
 ADDONS = ["loaders/GLTFLoader.js", "controls/OrbitControls.js", "environments/RoomEnvironment.js", "utils/BufferGeometryUtils.js"]
+
+
+# id -> (GLB file, alt text). Each gets a minimal turning viewer (no rig, no fur).
+GLB_MODELS = {"akka": (ROOT / "art/akka/3d/model/akka_gpu.glb", "Elder sister")}
+
+GLB_PAGE = """<title>{name} 3D</title>
+<style>html,body{{margin:0;height:100%;overflow:hidden;background:#dbdbdb}}#stage{{position:fixed;inset:0;touch-action:none}}
+#stage canvas{{width:100%;height:100%;display:block}}</style>
+<div id="stage" aria-label="{name}, turning in 3D"></div>
+<script type="module">
+import * as THREE from 'three';
+import {{ GLTFLoader }} from 'three/addons/loaders/GLTFLoader.js';
+import {{ OrbitControls }} from 'three/addons/controls/OrbitControls.js';
+import {{ RoomEnvironment }} from 'three/addons/environments/RoomEnvironment.js';
+const stage = document.getElementById('stage');
+const renderer = new THREE.WebGLRenderer({{ antialias: true }});
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+stage.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xdbdbdb);
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+const camera = new THREE.PerspectiveCamera(30, 1, 0.01, 100);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true; controls.enablePan = false; controls.autoRotate = true; controls.autoRotateSpeed = 2.0;
+// soft round shadow under the feet
+const shadow = new THREE.Mesh(new THREE.CircleGeometry(1, 48), new THREE.MeshBasicMaterial({{ color: 0x000000, transparent: true, opacity: 0.12 }}));
+shadow.rotation.x = -Math.PI / 2; scene.add(shadow);
+new GLTFLoader().load('data:model/gltf-binary;base64,{glb}', (gltf) => {{
+  const model = gltf.scene; scene.add(model);
+  const box = new THREE.Box3().setFromObject(model), size = box.getSize(new THREE.Vector3()), centre = box.getCenter(new THREE.Vector3());
+  model.position.sub(centre); model.position.y += size.y / 2;              // stand on the floor
+  shadow.scale.setScalar(Math.max(size.x, size.z) * 0.45);
+  controls.target.set(0, size.y * 0.5, 0);
+  fitSize = size; fit();
+}});
+// Fit the whole model (height and width, any turn) in the view; again on every resize.
+let fitSize = null;
+function fit() {{
+  if (!fitSize) return;
+  const t = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+  const wide = Math.max(fitSize.x, fitSize.z);               // widest it gets while turning
+  const dist = Math.max(fitSize.y / (2 * t), wide / (2 * t * camera.aspect)) * 1.12;
+  camera.position.set(0, fitSize.y * 0.55, dist); camera.near = dist / 100; camera.far = dist * 10; camera.updateProjectionMatrix();
+  controls.minDistance = dist * 0.4; controls.maxDistance = dist * 2.5;
+}}
+function size() {{ const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); fit(); }}
+new ResizeObserver(size).observe(stage); size();
+// a touch pauses the turning; it starts again a few seconds later
+let resume; controls.addEventListener('start', () => {{ controls.autoRotate = false; clearTimeout(resume); }});
+controls.addEventListener('end', () => {{ resume = setTimeout(() => controls.autoRotate = true, 4000); }});
+renderer.setAnimationLoop(() => {{ controls.update(); renderer.render(scene, camera); }});
+</script>"""
+
+
+def build_glb(pid: str, glb: pathlib.Path, name: str, imap: str) -> None:
+    page = GLB_PAGE.format(name=name, glb=base64.b64encode(glb.read_bytes()).decode())
+    head = ('<!doctype html><html><head><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">'
+            '<!-- Built by tools3d/make_app_3d.py; three.js 0.160.0 (c) three.js authors, MIT licence. -->'
+            + imap + '</head><body>\n')
+    dest = OUT / f"{pid}.html"
+    dest.write_text(head + page + "\n</body></html>\n", encoding="utf-8", newline="\n")
+    print(f"{dest.relative_to(ROOT)}: {dest.stat().st_size // 1024} KB")
 
 
 def data_url(src: str) -> str:
@@ -48,7 +129,7 @@ def build(page: pathlib.Path, out_name: str, imap: str) -> None:
             '</head><body>\n')
     OUT.mkdir(parents=True, exist_ok=True)
     dest = OUT / out_name
-    dest.write_text(head + html + "\n</body></html>\n", encoding="utf-8", newline="\n")
+    dest.write_text(head + html + "\n" + APP_CSS + "\n</body></html>\n", encoding="utf-8", newline="\n")
     print(f"{dest.relative_to(ROOT)}: {dest.stat().st_size // 1024} KB")
 
 
@@ -60,3 +141,6 @@ if __name__ == "__main__":
     build(ROOT / "docs/surya-3d.html", "surya.html", imap)
     venn = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / "docs/vennela-3d.html"
     build(venn, "vennela.html", imap)
+    for pid, (glb, name) in GLB_MODELS.items():
+        if glb.exists():
+            build_glb(pid, glb, name, imap)

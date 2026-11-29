@@ -11,7 +11,11 @@ import '../app/theme.dart';
 const Map<String, String> kFriend3dPages = {
   'surya': 'assets/friends3d/surya.html',
   'vennela': 'assets/friends3d/vennela.html',
+  'akka': 'assets/friends3d/akka.html',
 };
+
+/// 3D prototypes of characters that are not in the friend registry (shown for review only).
+const Map<String, String> kPrototype3dNames = {'akka': 'Elder sister'};
 
 class Friends3dScreen extends StatefulWidget {
   final AppController app;
@@ -24,6 +28,8 @@ class _Friends3dScreenState extends State<Friends3dScreen> {
   late final List<({String id, String name})> _friends = [
     for (final f in widget.app.content.registry.friends)
       if (kFriend3dPages.containsKey(f.id)) (id: f.id, name: f.name('en')),
+    for (final p in kPrototype3dNames.entries)
+      if (kFriend3dPages.containsKey(p.key) && widget.app.content.registry.byId(p.key) == null) (id: p.key, name: p.value),
   ];
   late String? _shown = _friends.isEmpty ? null : _friends.first.id;
   WebViewController? _web;
