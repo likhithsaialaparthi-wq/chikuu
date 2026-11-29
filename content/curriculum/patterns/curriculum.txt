@@ -18,31 +18,31 @@ TEACHER NOTES:
 
 == LESSON 00: Hello ==
 SAY intro
-  en: Hello! A pattern repeats again and again. Let's find what comes next!
-  te: హలో! ప్యాటర్న్ అంటే మళ్ళీ మళ్ళీ వచ్చేది. తర్వాత ఏది వస్తుందో చెప్పు!
-  hi: नमस्ते! पैटर्न बार-बार दोहराता है। आगे क्या आएगा, बताओ!
+  en: Look at Ammamma's rangoli. The same flower comes again and again. That is a pattern. What comes next?
+  te: అమ్మమ్మ ముగ్గు చూడు. ఒకే పువ్వు మళ్ళీ మళ్ళీ వస్తోంది. అదే ప్యాటర్న్. తర్వాత ఏది వస్తుందో చెప్పు!
+  hi: नानी की रंगोली देखो। वही फूल बार-बार आता है। यही पैटर्न है। आगे क्या आएगा, बताओ!
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: You kept the pattern going without losing your place.
+  te: ప్యాటర్న్ మధ్యలో తప్పిపోకుండా కొనసాగించావు.
+  hi: तुमने पैटर्न बीच में रुके बिना आगे बढ़ाया।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Vennela is smiling. Surya wants to know how you spotted it.
+  te: వెన్నెల నవ్వుతోంది. నువ్వు ఎలా కనిపెట్టావో సూర్య అడుగుతున్నాడు.
+  hi: वेन्नेला मुस्कुरा रही है। सूर्या पूछ रहा है कि तुमने कैसे पहचाना।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost there. Say the pattern from the start, slowly, and listen for what repeats.
+  te: దాదాపు వచ్చేసింది. మొదటి నుంచి మెల్లగా చెప్పు, ఏది మళ్ళీ వస్తోందో విను.
+  hi: लगभग हो गया। शुरू से धीरे-धीरे बोलो और सुनो कि क्या दोहरा रहा है।
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: Hmm, let us tap along. One tap for each thing, then the next one shows up.
+  te: హ్మ్, చేత్తో తడుతూ చూద్దాం. ఒక్కోదానికి ఒక తట్టు, తర్వాతది తెలిసిపోతుంది.
+  hi: हम्म, चलो उँगली से थपथपाते हैं। हर चीज़ पर एक थपकी, फिर अगली पता चल जाएगी।
 
 == LESSON 01: AB patterns ==
 SAY l1-intro
-  en: Red, blue, red, blue. This is an AB pattern!
-  te: ఎరుపు, నీలం, ఎరుపు, నీలం. ఇది AB ప్యాటర్న్!
-  hi: लाल, नीला, लाल, नीला। यह AB पैटर्न है!
+  en: Red, blue, red, blue. Like Ammamma's beads, two colours take turns. That is an AB pattern.
+  te: ఎరుపు, నీలం, ఎరుపు, నీలం. అమ్మమ్మ పూసల్లా రెండు రంగులు వంతులు వేసుకుంటున్నాయి. ఇది AB ప్యాటర్న్.
+  hi: लाल, नीला, लाल, नीला। नानी की मालाओं की तरह दो रंग बारी-बारी आते हैं। यह AB पैटर्न है।
 ITEM ab-pattern
   image: patterns-ab-beads
   en: Two things repeat: red, blue, red, blue.
@@ -106,9 +106,9 @@ ASK l1-next3 [what-next]
 
 == LESSON 02: ABB patterns ==
 SAY l2-intro
-  en: Now an ABB pattern. One, then two the same. Apple, banana, banana!
-  te: ఇప్పుడు ABB ప్యాటర్న్. ఒకటి, తర్వాత రెండు ఒకేలా. ఆపిల్, అరటి, అరటి!
-  hi: अब ABB पैटर्न। एक, फिर दो एक जैसे। सेब, केला, केला!
+  en: Now a pattern with one, then two. Apple, banana, banana. That is ABB.
+  te: ఇప్పుడు ఒకటి, తర్వాత రెండు ఉన్న ప్యాటర్న్. ఆపిల్, అరటి, అరటి. ఇది ABB.
+  hi: अब एक, फिर दो वाला पैटर्न। सेब, केला, केला। यह ABB है।
 ITEM abb-pattern
   image: patterns-abb-fruits
   en: Apple, banana, banana, apple, banana, banana. See it repeat?
@@ -155,9 +155,9 @@ ASK l2-next3 [what-next]
 
 == LESSON 03: ABC patterns ==
 SAY l3-intro
-  en: Three things repeat: A, B, C. Mango, banana, apple!
-  te: మూడు వస్తువులు మళ్ళీ మళ్ళీ వస్తాయి: A, B, C. మామిడి, అరటి, ఆపిల్!
-  hi: तीन चीज़ें दोहराती हैं: A, B, C। आम, केला, सेब!
+  en: Fruit seller in the market lines up three fruits, again and again. Mango, banana, apple.
+  te: మార్కెట్లో పళ్ళ అమ్మే అతను మూడు పళ్ళని మళ్ళీ మళ్ళీ వరుసగా పెడతాడు. మామిడి, అరటి, ఆపిల్.
+  hi: बाज़ार में फल वाला तीन फल बार-बार सजाता है। आम, केला, सेब।
 ITEM abc-pattern
   image: patterns-abc-fruits
   en: Mango, banana, apple, mango, banana, apple. Three repeat!
@@ -204,9 +204,9 @@ ASK l3-next3 [what-next]
 
 == LESSON 04: Shape patterns ==
 SAY l4-intro
-  en: Shapes can make patterns too!
-  te: ఆకారాలతో కూడా ప్యాటర్న్ తయారవుతుంది!
-  hi: आकारों से भी पैटर्न बनता है!
+  en: Shapes can line up in a pattern too. Look at the row.
+  te: ఆకారాలు కూడా వరుసగా ప్యాటర్న్ చేస్తాయి. ఈ వరుస చూడు.
+  hi: आकार भी कतार में पैटर्न बनाते हैं। यह कतार देखो।
 ITEM shape-pattern
   image: patterns-shapes-row
   en: Circle, square, circle, square. The shapes repeat!
@@ -261,9 +261,9 @@ ASK l4-next3 [what-next]
 
 == LESSON 05: Clap and stomp patterns ==
 SAY l5-intro
-  en: Patterns can be sounds too. Clap, stomp, clap, stomp!
-  te: ప్యాటర్న్ శబ్దాలతో కూడా ఉంటుంది. చప్పట్లు, స్టాంప్, చప్పట్లు, స్టాంప్!
-  hi: पैटर्न आवाज़ों का भी होता है। ताली, स्टॉम्प, ताली, स्टॉम्प!
+  en: Our hands and feet can make a pattern. Clap, stomp, clap, stomp.
+  te: చేతులు, కాళ్ళతో కూడా ప్యాటర్న్ చేయొచ్చు. చప్పట్లు, స్టాంప్, చప్పట్లు, స్టాంప్.
+  hi: हाथ और पैर से भी पैटर्न बन सकता है। ताली, स्टॉम्प, ताली, स्टॉम्प।
 ITEM clap-stomp-pattern
   image: patterns-clap-stomp
   en: Clap, stomp, clap, stomp. A sound pattern!
@@ -289,9 +289,9 @@ ITEM stomp
   accept-te: స్టాంప్, కాలు కొట్టు, stomp
   accept-hi: स्टॉम्प, पैर पटको, stomp
 ASK l5-chant [chant]
-  en: Clap, stomp, clap, stomp! Do it with me!
-  te: చప్పట్లు, స్టాంప్, చప్పట్లు, స్టాంప్! నాతో కలిసి చెయ్యి!
-  hi: ताली, स्टॉम्प, ताली, स्टॉम्प! मेरे साथ करो!
+  en: Clap, stomp, clap, stomp. Keep the beat going with me.
+  te: చప్పట్లు, స్టాంప్, చప్పట్లు, స్టాంప్. నాతో కలిసి లయ కొనసాగించు.
+  hi: ताली, स्टॉम्प, ताली, स्टॉम्प। मेरे साथ लय बनाए रखो।
 ASK l5-next [what-next]
   en: Clap, stomp, clap, stomp, clap. What comes next?
   te: చప్పట్లు, స్టాంప్, చప్పట్లు, స్టాంప్, చప్పట్లు. తర్వాత ఏది?
@@ -307,9 +307,9 @@ ASK l5-next2 [what-next]
 
 == LESSON 06: Number patterns ==
 SAY l6-intro
-  en: Numbers make patterns too. Let's jump by two!
-  te: సంఖ్యలతో కూడా ప్యాటర్న్ ఉంటుంది. రెండేసి చొప్పున గెంతుదాం!
-  hi: संख्याओं का भी पैटर्न होता है। चलो दो-दो करके कूदें!
+  en: Numbers have patterns too. Hop two steps at a time, like jumping over puddles.
+  te: అంకెలకి కూడా ప్యాటర్న్ ఉంటుంది. నీటి గుంటలు దాటినట్టు రెండేసి అడుగులు గెంతుదాం.
+  hi: संख्याओं में भी पैटर्न होता है। पानी के गड्ढे फाँदने की तरह दो-दो कदम कूदें।
 ITEM counting-by-two
   image: patterns-number-line
   en: Two, four, six, eight, ten. We jump by two!
@@ -361,9 +361,9 @@ ASK l6-next3 [what-next]
 
 == LESSON 07: Patterns around us ==
 SAY l7-intro
-  en: Patterns are in rangoli, sarees and bangles!
-  te: ముగ్గులో, చీరలో, గాజులలో ప్యాటర్న్‌లు ఉంటాయి!
-  hi: रंगोली, साड़ी और चूड़ियों में पैटर्न होते हैं!
+  en: Look around the house. Rangoli, sarees and bangles all have patterns.
+  te: ఇంట్లో చుట్టూ చూడు. ముగ్గులో, చీరలో, గాజులలో ప్యాటర్న్‌లు ఉంటాయి.
+  hi: घर में चारों ओर देखो। रंगोली, साड़ी और चूड़ियों में पैटर्न होते हैं।
 ITEM rangoli
   image: rangoli
   en: Rangoli has a pattern. Flowers and dots repeat!
@@ -402,16 +402,16 @@ ASK l7-which [which-one]
   answer: bangles
   options: rangoli, bangles
 ASK l7-find [show-and-find]
-  en: Find a pattern at home or outside. Tell me what it is!
-  te: ఇంట్లో లేదా బయట ఒక ప్యాటర్న్ వెతుకు. అది ఏమిటో చెప్పు!
-  hi: घर में या बाहर कोई पैटर्न ढूँढो। बताओ वह क्या है!
+  en: Hunt for a pattern at home or outside, then tell me what you found.
+  te: ఇంట్లో లేదా బయట ఒక ప్యాటర్న్ వెతికి, ఏం దొరికిందో చెప్పు.
+  hi: घर में या बाहर कोई पैटर्न ढूँढो, फिर बताओ तुम्हें क्या मिला।
   ideas: floor tiles, curtain, saree, shirt stripes, fence, bricks, rangoli, bangles, టైల్స్, కర్టెన్, చీర, గాజులు, ముగ్గు, टाइल्स, परदा, साड़ी, चूड़ियाँ, रंगोली
 
 == REVIEW: What comes next? ==
 SAY review-intro
-  en: Let's finish all the patterns! Ready?
-  te: ప్యాటర్న్‌లన్నీ పూర్తి చేద్దాం! రెడీనా?
-  hi: चलो सारे पैटर्न पूरे करें! तैयार?
+  en: Last round. Let us finish every pattern we met. Ready?
+  te: చివరి రౌండ్. మనం చూసిన ప్యాటర్న్‌లన్నీ పూర్తి చేద్దాం. రెడీనా?
+  hi: आख़िरी राउंड। जितने पैटर्न देखे, सब पूरे करें। तैयार?
 ASK r-next [what-next]
   en: Green, yellow, green, yellow. What comes next?
   te: ఆకుపచ్చ, పసుపు, ఆకుపచ్చ, పసుపు. తర్వాత ఏది?
@@ -449,7 +449,7 @@ ASK r-next6 [what-next]
   answer: ten
   options: ten, five
 ASK r-find [show-and-find]
-  en: Make your own pattern with spoons and cups. Tell me what you made!
-  te: చెంచాలు, కప్పులతో నీ సొంత ప్యాటర్న్ చెయ్యి. ఏం చేశావో చెప్పు!
-  hi: चम्मच और कप से अपना पैटर्न बनाओ। बताओ तुमने क्या बनाया!
+  en: Set out spoons and cups in your own pattern. Then tell me how it goes.
+  te: చెంచాలు, కప్పులతో నీ సొంత ప్యాటర్న్ పెట్టు. తర్వాత అది ఎలా ఉందో చెప్పు.
+  hi: चम्मच और कप से अपना पैटर्न सजाओ। फिर बताओ वह कैसा है।
   ideas: spoon cup spoon cup, AB pattern, any repeating pattern, చెంచా కప్పు చెంచా కప్పు, चम्मच कप चम्मच कप

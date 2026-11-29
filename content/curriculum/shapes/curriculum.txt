@@ -19,25 +19,25 @@ TEACHER NOTES:
 
 == LESSON 00: Hello ==
 SAY intro
-  en: Hello! Today we find shapes. Round ones, pointy ones, and more!
-  te: హలో! ఈ రోజు ఆకారాలు వెతుకుదాం. గుండ్రంగా ఉన్నవి, మొనలు ఉన్నవి, ఇంకా చాలా!
-  hi: नमस्ते! आज हम आकार ढूँढेंगे। गोल वाले, कोने वाले, और भी बहुत!
+  en: Look at your plate, then at the window. Round ones, pointy ones, long ones. Let us find them.
+  te: నీ ప్లేటు చూడు, తర్వాత కిటికీ చూడు. గుండ్రనివి, మొనలవి, పొడవువి. వెతుకుదాం.
+  hi: अपनी थाली देखो, फिर खिड़की देखो। गोल, कोने वाले, लंबे। चलो ढूँढें।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: You looked closely and named that shape.
+  te: బాగా చూసి ఆ ఆకారం పేరు చెప్పావు.
+  hi: तुमने ध्यान से देखकर उस आकार का नाम बताया।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Surya is tracing that shape in the air. Vennela nods at you.
+  te: సూర్య గాల్లో ఆ ఆకారం గీస్తున్నాడు. వెన్నెల నీకేసి తల ఊపుతోంది.
+  hi: सूर्या हवा में वह आकार बना रहा है। वेन्नेला तुम्हारी तरफ़ सिर हिला रही है।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost there. Look at the corners and the sides, then say it with me.
+  te: దాదాపు వచ్చేసింది. మూలలు, భుజాలు చూసి నాతో కలిసి చెప్పు.
+  hi: लगभग हो गया। कोने और भुजाएँ देखो, फिर मेरे साथ बोलो।
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: Hmm, let us trace it with a finger. Does it go round, or have corners?
+  te: హ్మ్, వేలితో గీసి చూద్దాం. గుండ్రంగా తిరుగుతుందా, లేక మూలలు ఉన్నాయా?
+  hi: हम्म, चलो उँगली से बनाकर देखें। यह गोल घूमता है या इसमें कोने हैं?
 
 == LESSON 01: Circle and square ==
 SAY l1-intro
@@ -46,9 +46,9 @@ SAY l1-intro
   hi: गोला रोटी जैसा गोल होता है। वर्ग की चारों भुजाएँ बराबर होती हैं।
 ITEM circle
   image: shape-circle
-  en: This is a circle. Round and round!
-  te: ఇది గుండ్రం, సర్కిల్. గుండ్రంగా ఉంటుంది!
-  hi: यह गोला है, सर्कल। बिल्कुल गोल!
+  en: This is a circle. Run your finger round it. No corners at all.
+  te: ఇది గుండ్రం, సర్కిల్. వేలితో తిప్పి చూడు. మూలలే లేవు.
+  hi: यह गोला है, सर्कल। उँगली घुमाकर देखो। कोई कोना नहीं है।
   accept-en: circle, round
   accept-te: గుండ్రం, గుండ్రంగా, వృత్తం, సర్కిల్, gundram, circle
   accept-hi: गोला, गोल, वृत्त, सर्कल, gola, gol, circle
@@ -62,17 +62,17 @@ ITEM square
   accept-hi: वर्ग, चौकोर, स्क्वेयर, varg, chokor, square
 ITEM roti-circle
   image: roti
-  en: A roti is a circle. Round like the moon!
-  te: రోటీ సర్కిల్‌లా గుండ్రంగా ఉంటుంది. చందమామలా!
-  hi: रोटी गोल होती है, जैसे चाँद!
+  en: A roti is a circle, round like the moon.
+  te: రోటీ సర్కిల్‌లా గుండ్రంగా ఉంటుంది, చందమామలా.
+  hi: रोटी गोल होती है, चाँद की तरह।
   accept-en: roti, chapati
   accept-te: రోటీ, రొట్టె, చపాతీ, roti
   accept-hi: रोटी, चपाती, roti
 ITEM plate-circle
   image: plate
-  en: A plate is a circle too!
-  te: ప్లేటు కూడా సర్కిలే!
-  hi: थाली भी गोल है!
+  en: Your plate is a circle too.
+  te: నీ ప్లేటు కూడా సర్కిలే.
+  hi: तुम्हारी थाली भी गोल है।
   accept-en: plate
   accept-te: ప్లేటు, ప్లేట్, పళ్ళెం, plate
   accept-hi: थाली, प्लेट, thali, plate
@@ -119,17 +119,17 @@ ITEM rectangle
   accept-hi: आयत, रेक्टैंगल, aayat, rectangle
 ITEM samosa-triangle
   image: samosa
-  en: A samosa is a triangle. Yum!
-  te: సమోసా త్రిభుజంలా ఉంటుంది. యమ్!
-  hi: समोसा तिकोना होता है। यम!
+  en: A samosa is a triangle. Hot with chutney, please.
+  te: సమోసా త్రిభుజంలా ఉంటుంది. చట్నీతో వేడిగా కావాలి.
+  hi: समोसा तिकोना होता है। चटनी के साथ गरम-गरम।
   accept-en: samosa
   accept-te: సమోసా, samosa
   accept-hi: समोसा, samosa
 ITEM tv-rectangle
   image: tv
-  en: A TV is a rectangle.
-  te: టీవీ దీర్ఘచతురస్రంలా ఉంటుంది.
-  hi: टीवी आयत जैसा होता है।
+  en: The TV is a rectangle. Two long sides, two short.
+  te: టీవీ దీర్ఘచతురస్రంలా ఉంటుంది. రెండు పొడవు, రెండు పొట్టి భుజాలు.
+  hi: टीवी आयत जैसा होता है। दो लंबी, दो छोटी भुजाएँ।
   accept-en: tv, television
   accept-te: టీవీ, టివి, tv
   accept-hi: टीवी, टेलीविज़न, tv
@@ -260,9 +260,9 @@ ASK l4-spot [shape-spot]
 
 == LESSON 05: Shape hunt ==
 SAY l5-intro
-  en: Shapes hide in every home. Let's spot them!
-  te: ప్రతి ఇంట్లో ఆకారాలు దాక్కుని ఉన్నాయి. వెతుకుదాం!
-  hi: हर घर में आकार छिपे हैं। चलो ढूँढें!
+  en: Shapes hide in every home, under the bed and behind the door. Go on, spot them.
+  te: ప్రతి ఇంట్లో మంచం కింద, తలుపు వెనక ఆకారాలు దాక్కుని ఉన్నాయి. వెతికి పట్టుకో.
+  hi: हर घर में पलंग के नीचे और दरवाज़े के पीछे आकार छिपे हैं। चलो, पकड़ें।
 ITEM clock-circle
   image: clock
   en: A clock is a circle.
@@ -316,21 +316,21 @@ ASK l5-which [shape-spot]
   answer: clock-circle
   options: clock-circle, book-rectangle
 ASK l5-find [show-and-find]
-  en: Find something round at home. Tell me what it is!
-  te: ఇంట్లో గుండ్రంగా ఉన్నది ఏదైనా వెతుకు. అది ఏమిటో చెప్పు!
-  hi: घर में कोई गोल चीज़ ढूँढो। बताओ वह क्या है!
+  en: Find something round at home, maybe in the kitchen. Tell me what you found.
+  te: ఇంట్లో గుండ్రంగా ఉన్నది ఏదైనా వెతుకు, వంటగదిలో కూడా దొరకొచ్చు. ఏం దొరికిందో చెప్పు.
+  hi: घर में कोई गोल चीज़ ढूँढो, रसोई में भी मिल सकती है। बताओ तुम्हें क्या मिला।
   ideas: plate, roti, ball, clock, coin, bangle, wheel, bowl, గిన్నె, ప్లేటు, బంతి, గడియారం, బొట్టు, గాజు, थाली, गेंद, घड़ी, कटोरी, सिक्का, चूड़ी
 
 == LESSON 06: Ball and box shapes ==
 SAY l6-intro
-  en: Now shapes you can hold! A ball and a box.
-  te: ఇప్పుడు చేత్తో పట్టుకునే ఆకారాలు! బంతి, పెట్టె.
-  hi: अब हाथ में पकड़ने वाले आकार! गेंद और बक्सा।
+  en: Now shapes you can pick up. A cricket ball and a box.
+  te: ఇప్పుడు చేత్తో ఎత్తగలిగే ఆకారాలు. క్రికెట్ బంతి, పెట్టె.
+  hi: अब हाथ में उठाने वाले आकार। क्रिकेट की गेंद और एक बक्सा।
 ITEM sphere
   image: ball
-  en: A ball is a sphere. It rolls and rolls!
-  te: బంతి గోళం ఆకారంలో ఉంటుంది, స్ఫియర్. అది దొర్లుతుంది!
-  hi: गेंद का आकार स्फ़ीयर है। यह लुढ़कती है!
+  en: A ball is a sphere. Give it a push and it rolls and rolls.
+  te: బంతి గోళం ఆకారంలో ఉంటుంది, స్ఫియర్. తోస్తే దొర్లుకుంటూ వెళ్తుంది.
+  hi: गेंद का आकार स्फ़ीयर है। धक्का दो तो लुढ़कती ही जाती है।
   accept-en: sphere, ball
   accept-te: గోళం, గోళాకారం, స్ఫియర్, బంతి, golam, sphere, ball
   accept-hi: स्फ़ीयर, स्फीयर, गोलक, गेंद, sphere, ball
@@ -421,9 +421,9 @@ ASK l7-spot [shape-spot]
 
 == REVIEW: Shapes all around us ==
 SAY review-intro
-  en: Let's play with all our shapes! Ready?
-  te: మన ఆకారాలన్నిటితో ఆడదాం! రెడీనా?
-  hi: चलो सारे आकारों से खेलें! तैयार?
+  en: Last round. Let us name every shape we have met. Ready?
+  te: చివరి రౌండ్. చూసిన ఆకారాలన్నిటికీ పేర్లు చెబుదాం. రెడీనా?
+  hi: आख़िरी राउंड। जितने आकार देखे, सबके नाम बताएँ। तैयार?
 ASK r-which [which-one]
   en: Which one is the circle?
   te: సర్కిల్ ఏది?
@@ -464,7 +464,7 @@ ASK r-which3 [which-one]
   answer: sphere
   options: sphere, cube, cylinder, cone
 ASK r-find [show-and-find]
-  en: Find something shaped like a triangle or a rectangle. Tell me!
-  te: త్రిభుజం లేదా దీర్ఘచతురస్రం ఆకారంలో ఉన్నది వెతుకు. చెప్పు!
-  hi: त्रिभुज या आयत के आकार की कोई चीज़ ढूँढो। बताओ!
+  en: Hunt for a triangle or a rectangle at home, then tell me what you found.
+  te: ఇంట్లో త్రిభుజం లేదా దీర్ఘచతురస్రం ఆకారంలో ఉన్నది వెతికి, ఏం దొరికిందో చెప్పు.
+  hi: घर में त्रिभुज या आयत जैसी कोई चीज़ ढूँढो, फिर बताओ तुम्हें क्या मिला।
   ideas: book, door, window, TV, phone, samosa, roof, పుస్తకం, తలుపు, కిటికీ, టీవీ, फोन, दरवाज़ा, किताब, खिड़की, टीवी, समोसा

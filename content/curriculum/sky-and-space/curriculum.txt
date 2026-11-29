@@ -23,25 +23,25 @@ TEACHER NOTES:
 
 == LESSON 00: Hello, sky! ==
 SAY intro
-  en: Hello! Today we look up: the sun, the moon, stars and planets!
-  te: హలో! ఇవాళ ఆకాశం వైపు చూద్దాం: సూర్యుడు, చందమామ, నక్షత్రాలు, గ్రహాలు!
-  hi: नमस्ते! आज आसमान की तरफ़ देखेंगे: सूरज, चाँद, तारे और ग्रह!
+  en: Step outside and look up. Sun by day, moon and stars by night, and planets far away.
+  te: బయటికి వచ్చి పైకి చూడు. పగలు సూర్యుడు, రాత్రి చందమామ, నక్షత్రాలు, దూరంగా గ్రహాలు.
+  hi: बाहर आकर ऊपर देखो। दिन में सूरज, रात में चाँद और तारे, और दूर ग्रह।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: You looked up and found the right name.
+  te: పైకి చూసి సరైన పేరు చెప్పావు.
+  hi: तुमने ऊपर देखकर सही नाम बताया।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Vennela is looking at the sky again. Surya wants to hear that once more.
+  te: వెన్నెల మళ్ళీ ఆకాశం వైపు చూస్తోంది. అది ఇంకోసారి వినాలని సూర్య అంటున్నాడు.
+  hi: वेन्नेला फिर से आसमान की ओर देख रही है। सूर्या वह एक बार और सुनना चाहता है।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost there. Think of what you see up in the sky, then say it with me.
+  te: దాదాపు వచ్చేసింది. ఆకాశంలో ఏం కనిపిస్తుందో గుర్తు చేసుకుని నాతో చెప్పు.
+  hi: लगभग हो गया। सोचो आसमान में क्या दिखता है, फिर मेरे साथ बोलो।
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: Hmm, let us look at the sky picture again. Is it bright, dark, or far away?
+  te: హ్మ్, ఆకాశం బొమ్మని మళ్ళీ చూద్దాం. వెలుతురా, చీకటా, లేక దూరంగా ఉందా?
+  hi: हम्म, चलो आसमान की तस्वीर फिर देखें। उजाला है, अँधेरा है या कुछ बहुत दूर है?
 
 == LESSON 01: Day and night ==
 SAY l1-intro
@@ -140,9 +140,9 @@ ITEM sun-light
   accept-hi: रोशनी, उजाला, roshni, light
 ITEM sun-heat
   image: clothes-drying
-  en: The sun gives us heat. It warms us and dries our clothes.
-  te: సూర్యుడు మనకు వేడి ఇస్తాడు. బట్టలు ఆరతాయి.
-  hi: सूरज हमें गरमी देता है। कपड़े सूख जाते हैं।
+  en: The sun gives us heat. Amma's wet clothes dry on the line.
+  te: సూర్యుడు మనకు వేడి ఇస్తాడు. అమ్మ ఆరేసిన తడి బట్టలు ఆరతాయి.
+  hi: सूरज हमें गरमी देता है। माँ के धोए कपड़े रस्सी पर सूख जाते हैं।
   accept-en: heat, warm, warmth
   accept-te: వేడి, vedi, heat
   accept-hi: गरमी, garmi, heat
@@ -181,18 +181,18 @@ ASK l2-tos [true-or-silly]
 
 == LESSON 03: The moon ==
 SAY l3-intro
-  en: At night we see the moon. Its shape changes day by day!
-  te: రాత్రి చందమామ కనిపిస్తుంది. రోజురోజుకీ దాని ఆకారం మారుతుంది!
-  hi: रात को चाँद दिखता है। दिन-ब-दिन उसका आकार बदलता है!
+  en: Tonight, find the moon. Its shape changes day by day.
+  te: ఈ రాత్రి చందమామని వెతుకు. రోజురోజుకీ దాని ఆకారం మారుతుంది.
+  hi: आज रात चाँद को ढूँढो। दिन-ब-दिन उसका आकार बदलता है।
 SAY l3-light
   en: The moon has no light of its own. It shines with the sun's light.
   te: చందమామకు సొంత వెలుతురు లేదు. సూర్యుని వెలుతురుతో మెరుస్తుంది.
   hi: चाँद की अपनी रोशनी नहीं होती। वह सूरज की रोशनी से चमकता है।
 ITEM moon-full
   image: moon
-  en: Full moon! Round and bright. We say poornima.
-  te: నిండు చందమామ! గుండ్రంగా, ప్రకాశంగా. పౌర్ణమి అంటాం.
-  hi: पूरा चाँद! गोल और चमकीला। इसे पूर्णिमा कहते हैं।
+  en: Full moon. Round and bright like a big plate. We say poornima.
+  te: నిండు చందమామ. పెద్ద పళ్ళెంలా గుండ్రంగా, ప్రకాశంగా ఉంది. పౌర్ణమి అంటాం.
+  hi: पूरा चाँद। बड़ी थाली जैसा गोल और चमकीला। इसे पूर्णिमा कहते हैं।
   accept-en: full moon, poornima, purnima, pournami
   accept-te: నిండు చందమామ, పౌర్ణమి, pournami, poornima
   accept-hi: पूरा चाँद, पूर्णिमा, poornima, purnima
@@ -250,9 +250,9 @@ ASK l3-tos [true-or-silly]
 
 == LESSON 04: Stars ==
 SAY l4-intro
-  en: On a clear night the sky is full of stars. Twinkle, twinkle!
-  te: నిర్మలమైన రాత్రి ఆకాశం నిండా నక్షత్రాలు! మిణుకు మిణుకు!
-  hi: साफ़ रात में आसमान तारों से भरा होता है। टिमटिम!
+  en: On a clear night, the sky is full of stars. Twinkle, twinkle.
+  te: నిర్మలమైన రాత్రి ఆకాశం నిండా నక్షత్రాలు. మిణుకు మిణుకు.
+  hi: साफ़ रात में आसमान तारों से भरा होता है। टिमटिम।
 ITEM star-twinkle
   image: star
   en: Stars twinkle in the night sky. There are so many!
@@ -314,16 +314,16 @@ ASK l4-which [which-one]
   answer: constellation
   options: star-twinkle, constellation
 ASK l4-find [show-and-find]
-  en: Tonight look at the sky with a grown-up. Tell me what you see!
-  te: ఈ రాత్రి పెద్దవాళ్లతో కలిసి ఆకాశం చూడు. ఏం కనిపించిందో చెప్పు!
-  hi: आज रात किसी बड़े के साथ आसमान देखो। क्या दिखा, बताओ!
+  en: Tonight, sit outside with a grown-up and look up. Tell me what you see.
+  te: ఈ రాత్రి పెద్దవాళ్లతో బయట కూర్చుని పైకి చూడు. ఏం కనిపించిందో చెప్పు.
+  hi: आज रात किसी बड़े के साथ बाहर बैठकर ऊपर देखो। क्या दिखा, बताओ।
   ideas: stars, the moon, clouds, Saptarishi, a plane, a bright star; నక్షత్రాలు, చందమామ, మేఘాలు; तारे, चाँद, बादल
 
 == LESSON 05: Our planet family ==
 SAY l5-intro
-  en: Earth is a planet. Eight planets go round the sun!
-  te: భూమి ఒక గ్రహం. సూర్యుని చుట్టూ ఎనిమిది గ్రహాలు తిరుగుతాయి!
-  hi: पृथ्वी एक ग्रह है। सूरज के चारों ओर आठ ग्रह घूमते हैं!
+  en: Earth is a planet, and eight planets go round the sun.
+  te: భూమి ఒక గ్రహం, సూర్యుని చుట్టూ ఎనిమిది గ్రహాలు తిరుగుతాయి.
+  hi: पृथ्वी एक ग्रह है, और सूरज के चारों ओर आठ ग्रह घूमते हैं।
 ITEM planets-eight
   image: solar-system
   en: Eight planets go round the sun. Eight!
@@ -391,9 +391,9 @@ ASK l5-tos [true-or-silly]
 
 == LESSON 06: All eight planets ==
 SAY l6-intro
-  en: Let us say all eight names, near to far!
-  te: సూర్యునికి దగ్గర నుంచి దూరం వరకు ఎనిమిది గ్రహాల పేర్లు చెబుదాం!
-  hi: सूरज के पास से दूर तक आठों ग्रहों के नाम बोलें!
+  en: Say all eight names with me, from near to far.
+  te: సూర్యునికి దగ్గర నుంచి దూరం వరకు ఎనిమిది గ్రహాల పేర్లు నాతో చెప్పు.
+  hi: सूरज के पास से दूर तक आठों ग्रहों के नाम मेरे साथ बोलो।
 ITEM mercury
   image: planet-mercury
   en: Mercury is closest to the sun. It is small.
@@ -449,16 +449,16 @@ ASK l6-order [order-it]
   answer: mercury, earth, saturn
   options: saturn, mercury, earth
 ASK l6-talk [talk-time]
-  en: Which planet would you like to visit? Tell me why!
-  te: ఏ గ్రహానికి వెళ్లాలని ఉంది? ఎందుకో చెప్పు!
-  hi: तुम किस ग्रह पर जाना चाहोगे? क्यों, बताओ!
+  en: Which planet would you like to visit? Tell me why.
+  te: ఏ గ్రహానికి వెళ్లాలని ఉంది? ఎందుకో చెప్పు.
+  hi: तुम्हारा किस ग्रह पर जाने का मन है? क्यों, बताओ।
   ideas: any planet is a good answer: Saturn for the rings, Mars because it is red, Earth because home is here, Jupiter because it is big
 
 == LESSON 07: Rockets and astronauts ==
 SAY l7-intro
-  en: People build rockets to go up, up, up into space!
-  te: అంతరిక్షంలోకి వెళ్లడానికి మనుషులు రాకెట్లు తయారు చేస్తారు!
-  hi: लोग अंतरिक्ष में जाने के लिए रॉकेट बनाते हैं!
+  en: Rockets go up, up, up, past the clouds and into space.
+  te: రాకెట్లు మేఘాలను దాటి, పైకి పైకి అంతరిక్షంలోకి వెళ్తాయి.
+  hi: रॉकेट बादलों के पार, ऊपर, और ऊपर, अंतरिक्ष में जाते हैं।
 ITEM rocket
   image: rocket
   en: A rocket goes up very fast, with fire and smoke.
@@ -499,9 +499,9 @@ ITEM chandrayaan
   accept-te: చంద్రయాన్, చంద్రయాన్ 3, chandrayaan
   accept-hi: चंद्रयान, चंद्रयान 3, chandrayaan
 SAY l7-first
-  en: India was the first country to land there. Hooray for ISRO!
-  te: అక్కడ దిగిన మొదటి దేశం భారతదేశం. ఇస్రోకు జై!
-  hi: वहाँ उतरने वाला पहला देश भारत है। इसरो की जय!
+  en: India was the first country to land there. Hooray for ISRO.
+  te: అక్కడ దిగిన మొదటి దేశం భారతదేశం. ఇస్రోకు జై.
+  hi: वहाँ उतरने वाला पहला देश भारत है। इसरो की जय।
 ASK l7-name [name-it]
   image: rocket
   en: What is this? It goes up with fire and smoke!
@@ -520,16 +520,16 @@ ASK l7-tos [true-or-silly]
   hi: भारत का चंद्रयान चाँद तक गया। सच है या सिल्ली बात?
   answer: true
 ASK l7-talk [talk-time]
-  en: Would you like to be an astronaut? Where would you go?
-  te: నువ్వు వ్యోమగామి అవ్వాలనుకుంటున్నావా? ఎక్కడికి వెళ్తావు?
-  hi: क्या तुम अंतरिक्ष यात्री बनना चाहोगे? कहाँ जाओगे?
+  en: Would you like to be an astronaut? Where would you fly?
+  te: నువ్వు వ్యోమగామి అవ్వాలనుకుంటున్నావా? ఎక్కడికి ఎగిరి వెళ్తావు?
+  hi: क्या तुम्हारा अंतरिक्ष यात्री बनने का मन है? कहाँ उड़कर जाने का मन है?
   ideas: any kind answer: yes, to the Moon, to Mars, to see the stars; or no, I like it here on Earth
 
 == REVIEW: Sky and space ==
 SAY review-intro
-  en: Let us look at the whole sky again! Ready?
-  te: ఆకాశం అంతా మళ్ళీ చూద్దాం! రెడీనా?
-  hi: चलो पूरा आसमान फिर से देखें! तैयार?
+  en: One more look at the whole sky. Ready?
+  te: ఆకాశం అంతా ఇంకోసారి చూద్దాం. రెడీనా?
+  hi: पूरे आसमान पर एक नज़र और डालें। तैयार?
 ASK r-name [name-it]
   image: planet-saturn
   en: Which planet has rings?
@@ -560,7 +560,7 @@ ASK r-tos [true-or-silly]
   hi: सूरज एक तारा है। सच है या सिल्ली बात?
   answer: true
 ASK r-talk [talk-time]
-  en: What is your favourite thing in the sky? Tell me!
-  te: ఆకాశంలో నీకు ఇష్టమైనది ఏది? చెప్పు!
-  hi: आसमान में तुम्हें सबसे अच्छा क्या लगता है? बताओ!
+  en: What do you like best in the sky? Tell me.
+  te: ఆకాశంలో నీకు ఇష్టమైనది ఏది? చెప్పు.
+  hi: आसमान में तुम्हें सबसे अच्छा क्या लगता है? बताओ।
   ideas: the moon, the sun, stars, rockets, rainbow, clouds, planets, any kind answer

@@ -22,31 +22,31 @@ TEACHER NOTES:
 
 == LESSON 00: Hello sounds ==
 SAY intro
-  en: Let's play with sounds! We will listen, rhyme and clap.
-  te: శబ్దాలతో ఆడుకుందాం! విందాం, ప్రాసలు చెప్దాం, చప్పట్లు కొడదాం.
-  hi: चलो आवाज़ों से खेलें! सुनेंगे, तुक मिलाएँगे, ताली बजाएँगे।
+  en: Close your eyes and listen. Spoon on a plate, rain on the roof. Today we play with sounds.
+  te: కళ్ళు మూసుకుని విను. ప్లేటుపై చెంచా చప్పుడు, పైకప్పుపై వాన చప్పుడు. ఈ రోజు శబ్దాలతో ఆడుకుందాం.
+  hi: आँखें बंद करके सुनो। थाली पर चम्मच की आवाज़, छत पर बारिश की आवाज़। आज हम आवाज़ों से खेलेंगे।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: Your ears caught the very first sound.
+  te: నీ చెవులు మొదటి శబ్దాన్ని పట్టేశాయి.
+  hi: तुम्हारे कानों ने पहली आवाज़ पकड़ ली।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Vennela is clapping softly. Surya is saying that sound again and again.
+  te: వెన్నెల మెల్లగా చప్పట్లు కొడుతోంది. సూర్య ఆ శబ్దాన్ని మళ్ళీ మళ్ళీ చెబుతున్నాడు.
+  hi: वेन्नेला धीरे-धीरे ताली बजा रही है। सूर्या वही आवाज़ बार-बार बोल रहा है।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost there. Listen to the very start of the word, then say it with me.
+  te: దాదాపు వచ్చేసింది. పదం మొదట్లో వినిపించే శబ్దాన్ని విని, నాతో చెప్పు.
+  hi: लगभग हो गया। शब्द की शुरुआत की आवाज़ सुनो, फिर मेरे साथ बोलो।
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: Hmm, let us say the word slowly together. Stretch the first sound.
+  te: హ్మ్, పదాన్ని కలిసి మెల్లగా చెబుదాం. మొదటి శబ్దాన్ని సాగదీసి చెప్పు.
+  hi: हम्म, चलो शब्द को साथ में धीरे-धीरे बोलें। पहली आवाज़ को खींचकर बोलो।
 
 == LESSON 01: First sounds b and p ==
 SAY l1-intro
-  en: Every word starts with a sound. Listen to the very first sound!
-  te: ప్రతి పదం ఒక శబ్దంతో మొదలవుతుంది. మొదటి శబ్దం జాగ్రత్తగా విను!
-  hi: हर शब्द एक आवाज़ से शुरू होता है। पहली आवाज़ ध्यान से सुनो!
+  en: Every word begins with a sound, like a bus starting its engine. Listen to the very first one.
+  te: ప్రతి పదం ఒక శబ్దంతో మొదలవుతుంది, బస్సు ఇంజిన్ స్టార్ట్ అయినట్టు. మొదటి శబ్దాన్ని జాగ్రత్తగా విను.
+  hi: हर शब्द एक आवाज़ से शुरू होता है, जैसे बस का इंजन चालू होना। पहली आवाज़ ध्यान से सुनो।
 ITEM sound-b
   en: This is the sound b. Say it with me: b, b, b!
   te: ఇది 'బ' శబ్దం. నాతో చెప్పు: బ, బ, బ!
@@ -106,9 +106,9 @@ ASK l1-say [listen-repeat]
 
 == LESSON 02: First sounds k and t ==
 SAY l2-intro
-  en: Today two new sounds: k and t. Ready? Open your ears!
-  te: ఈ రోజు రెండు కొత్త శబ్దాలు: క, ట. రెడీనా? చెవులు తెరిచి విను!
-  hi: आज दो नई आवाज़ें: क और ट। तैयार? कान खोलकर सुनो!
+  en: Two new sounds today, k and t. Open your ears wide.
+  te: ఈ రోజు రెండు కొత్త శబ్దాలు, క, ట. చెవులు బాగా తెరిచి విను.
+  hi: आज दो नई आवाज़ें, क और ट। कान अच्छे से खोलकर सुनो।
 ITEM sound-k
   en: This is the sound k. Say it with me: k, k, k!
   te: ఇది 'క' శబ్దం. నాతో చెప్పు: క, క, క!
@@ -230,9 +230,9 @@ ASK l3-first2 [first-sound]
 
 == LESSON 04: Words that rhyme ==
 SAY l4-intro
-  en: Some words sound the same at the end. They rhyme! Listen.
-  te: కొన్ని పదాలు చివర ఒకేలా వినిపిస్తాయి. వాటిని ప్రాస అంటారు! విను.
-  hi: कुछ शब्द आख़िर में एक जैसे लगते हैं। इसे तुक कहते हैं! सुनो।
+  en: Some words sound the same at the end. We call that rhyming. Listen.
+  te: కొన్ని పదాలు చివర ఒకేలా వినిపిస్తాయి. వాటిని ప్రాస అంటారు. విను.
+  hi: कुछ शब्द आख़िर में एक जैसे लगते हैं। इसे तुक कहते हैं। सुनो।
 ITEM rhyme-1
   en: Cat, hat! Cat and hat sound the same at the end.
   te: అక్క, నక్క! 'అక్క', 'నక్క' చివర ఒకేలా వినిపిస్తాయి.
@@ -272,9 +272,9 @@ ASK l4-no [rhyme-pair]
 
 == LESSON 05: More rhymes ==
 SAY l5-intro
-  en: More rhyming words today! Listen to the ends of the words.
-  te: ఈ రోజు ఇంకా ప్రాస పదాలు! పదాల చివర జాగ్రత్తగా విను.
-  hi: आज और तुक वाले शब्द! शब्दों का आख़िरी हिस्सा ध्यान से सुनो।
+  en: More rhyming words. Listen to the last part of each word.
+  te: ఇంకా ప్రాస పదాలు. ప్రతి పదం చివరి భాగం విను.
+  hi: और तुक वाले शब्द। हर शब्द का आख़िरी हिस्सा ध्यान से सुनो।
 ITEM rhyme-4
   en: Sun, bun! Sun and bun sound the same at the end.
   te: బొమ్మ, కొమ్మ! 'బొమ్మ', 'కొమ్మ' చివర ఒకేలా వినిపిస్తాయి.
@@ -314,9 +314,9 @@ ASK l5-no [rhyme-pair]
 
 == LESSON 06: Clap the parts of a word ==
 SAY l6-intro
-  en: Words have parts. Let's clap one clap for each part!
-  te: పదాలకు ముక్కలు ఉంటాయి. ఒక్కో ముక్కకు ఒక చప్పట్టు కొడదాం!
-  hi: शब्दों के टुकड़े होते हैं। हर टुकड़े पर एक ताली बजाएँ!
+  en: Words are made of parts. One clap for each part, like beating a drum.
+  te: పదాలు ముక్కలుగా ఉంటాయి. ఒక్కో ముక్కకు ఒక చప్పట్టు, డోలు వాయించినట్టు.
+  hi: शब्द टुकड़ों से बने होते हैं। हर टुकड़े पर एक ताली, जैसे ढोल बजाना।
 ITEM clap-tea
   image: tea
   en: Clap with me: tea! That is one clap.
@@ -372,9 +372,9 @@ ASK l6-laddu [clap-syllables]
 
 == REVIEW: Sounds, rhymes and claps ==
 SAY review-intro
-  en: Let's play all our sound games together! Ready?
-  te: మన శబ్దాల ఆటలన్నీ కలిసి ఆడదాం! రెడీనా?
-  hi: चलो आवाज़ों के सारे खेल साथ में खेलें! तैयार?
+  en: Last round. Sounds, rhymes and claps, all together. Ready?
+  te: చివరి రౌండ్. శబ్దాలు, ప్రాసలు, చప్పట్లు, అన్నీ కలిపి. రెడీనా?
+  hi: आख़िरी राउंड। आवाज़ें, तुक और तालियाँ, सब एक साथ। तैयार?
 ASK r-first [first-sound]
   image: tv
   en: What sound does TV start with?
