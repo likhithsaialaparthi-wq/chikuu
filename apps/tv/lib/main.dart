@@ -86,11 +86,16 @@ class _TvHomeState extends State<_TvHome> {
   /// The child's language: the last caption language seen (kept across restarts).
   String _lang = 'en';
 
+  /// The TV app was opened before (first launch says "Namaste!").
+  bool _openedBefore = false;
+
   @override
   void initState() {
     super.initState();
     _hadPhone = widget.link.hasPhone;
     _lang = widget.link.prefs.getString('child_lang') ?? 'en';
+    _openedBefore = widget.link.prefs.getBool('opened_before') ?? false;
+    widget.link.prefs.setBool('opened_before', true);
     widget.link.addListener(_onLink);
     widget.stage.addListener(_onStage);
   }
@@ -169,6 +174,7 @@ class _TvHomeState extends State<_TvHome> {
           key: ValueKey(_splashGen),
           image: const AssetImage('assets/splash.webp'),
           lang: _lang,
+          welcomeBack: _openedBefore || _splashGen > 0,
           child: ListenableBuilder(
             listenable: Listenable.merge([widget.link, widget.stage]),
             builder: (context, _) {

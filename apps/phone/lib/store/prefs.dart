@@ -39,6 +39,10 @@ class Prefs {
   String get lang => _p.getString('lang') ?? 'te';
   set lang(String v) => _p.setString('lang', v);
 
+  // first open done (the start animation says "Welcome back!" after it)
+  bool get openedBefore => _p.getBool('opened_before') ?? false;
+  set openedBefore(bool v) => _p.setBool('opened_before', v);
+
   // library filter (ParentFilter json; phone only, never sent)
   String? get libraryFilter => _p.getString('library_filter');
   Future<void> setLibraryFilter(String v) => _p.setString('library_filter', v);

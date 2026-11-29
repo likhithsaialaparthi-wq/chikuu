@@ -34,15 +34,20 @@ Future<void> main() async {
   final content = await Content.load(store);
   final sync = db == null || AppConfig.libraryUrl.isEmpty ? null : LibrarySync(db, http.Client(), AppConfig.libraryUrl);
   LibraryImages.instance = LibraryImages(db: db, baseUrl: AppConfig.libraryUrl);
+  final welcomeBack = prefs.openedBefore;
+  prefs.openedBefore = true;
   final controller = AppController(prefs, content, sync: sync);
-  runApp(ChikuuPhone(controller: controller));
+  runApp(ChikuuPhone(controller: controller, welcomeBack: welcomeBack));
   // Never block start-up on the network: update after the first frame.
   WidgetsBinding.instance.addPostFrameCallback((_) => unawaited(controller.syncLibrary()));
 }
 
 class ChikuuPhone extends StatelessWidget {
   final AppController controller;
-  const ChikuuPhone({super.key, required this.controller});
+
+  /// The app was opened before: the start animation says "Welcome back!".
+  final bool welcomeBack;
+  const ChikuuPhone({super.key, required this.controller, this.welcomeBack = false});
 
   @override
   Widget build(BuildContext context) {
@@ -63,6 +68,7 @@ class ChikuuPhone extends StatelessWidget {
       home: SplashGate(
         image: const AssetImage('assets/splash.webp'),
         lang: controller.prefs.lang,
+        welcomeBack: welcomeBack,
         child: SessionShell(app: controller),
       ),
     );

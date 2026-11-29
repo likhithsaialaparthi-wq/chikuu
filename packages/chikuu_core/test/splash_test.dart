@@ -26,6 +26,18 @@ void main() {
     expect(splashTitle('kn'), 'ನಮಸ್ತೆ!');
     expect(splashTitle('en'), 'Namaste!');
     expect(splashTitle('ta'), 'Namaste!');
+    expect(splashTitle('en', welcomeBack: true), 'Welcome back!');
+    expect(splashTitle('te', welcomeBack: true), 'మళ్ళీ స్వాగతం!');
+    expect(splashTitle('ta', welcomeBack: true), 'Welcome back!');
+  });
+
+  testWidgets('welcome back title, and the picture is fully shown from the first frame', (t) async {
+    await t.pumpWidget(MaterialApp(home: SplashGate(image: _png, lang: 'en', welcomeBack: true, child: const SizedBox())));
+    final pic = t.widget<Opacity>(find.ancestor(of: find.byType(Image), matching: find.byType(Opacity)).first);
+    expect(pic.opacity, 1.0);
+    await t.pump(const Duration(milliseconds: 1500));
+    expect(find.text('Welcome back!'), findsOneWidget);
+    await t.pump(const Duration(seconds: 3));
   });
 
   testWidgets('plays once with no button, then shows the app by itself', (t) async {

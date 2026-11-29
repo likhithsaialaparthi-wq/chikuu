@@ -1,22 +1,32 @@
 // Start animation shared by the phone and the TV (no button).
-// Fade in from warm cream, a slow gentle zoom, soft sparkles, a "Namaste!"
-// title in the child's language drawn in the sky, then a soft fade that
-// reveals the app underneath. A tap skips it. With the device's
-// reduce-motion setting on: a simple fade only.
+// The picture shows straight away; a slow gentle zoom, soft sparkles, a
+// "Namaste!" (first open) or "Welcome back!" title in the child's language
+// drawn in the sky, then a soft fade that reveals the app underneath.
+// A tap skips it. With the device's reduce-motion setting on: no zoom or
+// sparkles, only the fades.
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 
 const kSplashCream = Color(0xFFFFF4E3);
 
-/// "Namaste!" in the child's language (falls back to English).
-String splashTitle(String lang) => const {
-      'te': 'నమస్తే!',
-      'hi': 'नमस्ते!',
-      'kn': 'ನಮಸ್ತೆ!',
-      'en': 'Namaste!',
-    }[lang] ??
-    'Namaste!';
+/// "Namaste!" (first open) or "Welcome back!" in the child's language (English fallback).
+/// The te/hi/kn texts still need a native speaker's check.
+String splashTitle(String lang, {bool welcomeBack = false}) => welcomeBack
+    ? const {
+          'te': 'మళ్ళీ స్వాగతం!',
+          'hi': 'फिर से स्वागत है!',
+          'kn': 'ಮರಳಿ ಸ್ವಾಗತ!',
+          'en': 'Welcome back!',
+        }[lang] ??
+        'Welcome back!'
+    : const {
+          'te': 'నమస్తే!',
+          'hi': 'नमस्ते!',
+          'kn': 'ನಮಸ್ತೆ!',
+          'en': 'Namaste!',
+        }[lang] ??
+        'Namaste!';
 
 /// Shows [child] with the splash on top until it has played once.
 class SplashGate extends StatefulWidget {
@@ -24,7 +34,10 @@ class SplashGate extends StatefulWidget {
   final ImageProvider image;
   final String lang;
   final Duration duration;
-  const SplashGate({super.key, required this.child, required this.image, required this.lang, this.duration = const Duration(milliseconds: 3200)});
+  const SplashGate({super.key, required this.child, required this.image, required this.lang, this.duration = const Duration(milliseconds: 3200), this.welcomeBack = false});
+
+  /// Title says "Welcome back!" instead of "Namaste!".
+  final bool welcomeBack;
 
   @override
   State<SplashGate> createState() => _SplashGateState();
@@ -38,7 +51,7 @@ class _SplashGateState extends State<SplashGate> {
     return Stack(fit: StackFit.expand, children: [
       widget.child,
       if (!_done)
-        Splash(image: widget.image, lang: widget.lang, duration: widget.duration, onDone: () => setState(() => _done = true)),
+        Splash(image: widget.image, lang: widget.lang, duration: widget.duration, welcomeBack: widget.welcomeBack, onDone: () => setState(() => _done = true)),
     ]);
   }
 }
@@ -48,7 +61,8 @@ class Splash extends StatefulWidget {
   final String lang;
   final Duration duration;
   final VoidCallback onDone;
-  const Splash({super.key, required this.image, required this.lang, required this.onDone, this.duration = const Duration(milliseconds: 3200)});
+  const Splash({super.key, required this.image, required this.lang, required this.onDone, this.duration = const Duration(milliseconds: 3200), this.welcomeBack = false});
+  final bool welcomeBack;
 
   @override
   State<Splash> createState() => _SplashState();
@@ -94,7 +108,7 @@ class _SplashState extends State<Splash> with SingleTickerProviderStateMixin {
         animation: _c,
         builder: (context, _) {
           final t = _c.value;
-          final fadeIn = Curves.easeOut.transform(_seg(t, 0, 0.2)); // cream -> picture
+          const fadeIn = 1.0; // the picture shows straight away (no fade from cream)
           final fadeOut = 1 - Curves.easeIn.transform(_seg(t, _outStart, 1)); // reveal the app
           final zoom = calm ? 1.0 : 1.0 + 0.06 * Curves.easeInOut.transform(t);
           final title = Curves.easeOut.transform(_seg(t, 0.25, 0.45));
@@ -120,7 +134,7 @@ class _SplashState extends State<Splash> with SingleTickerProviderStateMixin {
                     child: Transform.translate(
                       offset: Offset(0, calm ? 0 : 12 * (1 - title)),
                       child: Text(
-                        splashTitle(widget.lang),
+                        splashTitle(widget.lang, welcomeBack: widget.welcomeBack),
                         key: const Key('splash-title'),
                         textAlign: TextAlign.center,
                         style: TextStyle(
