@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-holi
 TITLE-EN: Holi, the festival of colours
-TITLE-TE: హోలీ, రంగుల పండుగ
-TITLE-HI: होली, रंगों का त्योहार
 AGES: 3-8
 AREA: festivals
 MONTHS: mar

@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-ambedkar-jayanti
 TITLE-EN: Ambedkar Jayanti, Babasaheb's birthday
-TITLE-TE: అంబేద్కర్ జయంతి, బాబాసాహెబ్ పుట్టినరోజు
-TITLE-HI: अंबेडकर जयंती, बाबासाहेब का जन्मदिन
 AGES: 5-8
 AREA: festivals
 MONTHS: apr

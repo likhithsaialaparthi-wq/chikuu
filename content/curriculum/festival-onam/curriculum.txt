@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-onam
 TITLE-EN: Onam, Kerala's harvest festival
-TITLE-TE: ఓణం, కేరళ పంటల పండుగ
-TITLE-HI: ओणम, केरल का फ़सल त्योहार
 AGES: 3-8
 AREA: festivals
 MONTHS: aug sep

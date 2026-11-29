@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-eid-al-fitr
 TITLE-EN: Eid al-Fitr, the sweet Eid after Ramzan
-TITLE-TE: రంజాన్, ఈద్ ఉల్ ఫితర్ పండుగ
-TITLE-HI: ईद-उल-फ़ित्र, रमज़ान के बाद की मीठी ईद
 AGES: 3-8
 AREA: festivals
 MONTHS: feb mar apr

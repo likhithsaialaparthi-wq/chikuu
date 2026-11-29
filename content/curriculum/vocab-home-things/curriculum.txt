@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: vocab-home-things
 TITLE-EN: Things at home
-TITLE-TE: ఇంట్లో వస్తువులు
-TITLE-HI: घर की चीज़ें
 AGES: 3-5
 AREA: language
 MONTHS: jun

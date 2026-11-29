@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-mothers-day
 TITLE-EN: Mother's Day, a thank-you day for amma and everyone who cares for us
-TITLE-TE: అమ్మల దినోత్సవం, అమ్మకి, మనల్ని చూసుకునే అందరికీ థాంక్యూ చెప్పే రోజు
-TITLE-HI: मदर्स डे / माँ का दिन, माँ और देखभाल करने वाले सबको धन्यवाद कहने का दिन
 AGES: 3-8
 AREA: festivals
 MONTHS: may

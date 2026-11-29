@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: shapes
 TITLE-EN: Shapes all around us
-TITLE-TE: మన చుట్టూ ఆకారాలు
-TITLE-HI: हमारे चारों ओर आकार
 AGES: 3-6
 AREA: numbers
 MONTHS: all

@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: riddles-telugu
 TITLE-EN: Telugu riddles
-TITLE-TE: పొడుపు కథలు
-TITLE-HI: तेलुगु पहेलियाँ
 AGES: 4-8
 AREA: thinking
 MONTHS: all
@@ -10,10 +8,11 @@ DAY: wed
 TRADITION: all
 REGION: all
 HOST: vennela
+LANG: te
 GOAL: The child listens to twenty Telugu riddles (podupu kathalu) about everyday things, from easy to harder, and guesses the answer from the clues.
 ACTIVITIES: riddle
 TEACHER NOTES:
-  - The te line holds the riddle in Telugu. The en and hi lines hold a simple translated clue, so a child who does not speak Telugu can still guess.
+  - LANG: te. The riddles and everything around them are in Telugu only.
   - Folk riddles (no author): the broom riddle (it walks all over the house and sits in the corner), the tongue riddle (thirty-two guards around one dancer), and the sari and coins riddle (sky and stars). The rest are simple riddles written for Chikuu on common folk ideas (one eye but cannot see, runs without legs, a white house with no door).
   - The matchbox riddle says clearly that only grown-ups use matches. Do not let the child play with a real matchbox.
   - Ages 4-5: give the extra clue (KIND retry) early and show the picture. Ages 6-8: let the child think, then ask how the clue fits the answer.
@@ -21,328 +20,182 @@ TEACHER NOTES:
 
 == LESSON 00: Hello riddles ==
 SAY intro
-  en: Podupu kathalu time. Hear the clue, then guess what it is.
   te: పొడుపు కథల టైమ్. ఆధారం విని, ఏంటో కనిపెట్టు.
-  hi: तेलुगु पहेलियों का समय। सुराग सुनकर बूझो कि वह क्या है।
 KIND cheer
-  en: Each clue fit, and you found it. Nicely thought.
   te: ప్రతి ఆధారం సరిపోయింది, నువ్వు కనిపెట్టావు. బాగా ఆలోచించావు.
-  hi: हर सुराग ठीक बैठा और तुमने पहचान लिया। बढ़िया सोचा।
 KIND retry
-  en: One more clue is coming. Close your eyes and picture it.
   te: ఇంకో ఆధారం వస్తోంది. కళ్ళు మూసుకుని ఊహించుకో.
-  hi: एक और सुराग आ रहा है। आँखें बंद करो और सोचो।
 KIND tell
-  en: Want me to tell you? Here it comes. It is...
   te: నేను చెప్పమంటావా? ఇదిగో, అది...
-  hi: बताऊँ क्या? यह लो, वह है...
 
 == LESSON 01: Easy riddles ==
 SAY l1-intro
-  en: Five easy riddles about breakfast, the sky and the rain. Ready?
   te: టిఫిన్, ఆకాశం, వాన గురించి ఐదు సులువైన పొడుపు కథలు. సిద్ధమా?
-  hi: नाश्ते, आसमान और बारिश की पाँच आसान पहेलियाँ। तैयार?
 ASK te-banana [riddle]
-  en: It wears a yellow coat. We take off the coat and eat what is inside. What is it?
   te: పసుపు రంగు చొక్కా వేసుకుంటుంది, చొక్కా తీసి లోపలిది తింటాం. ఏంటది?
-  hi: यह पीला कोट पहनता है। कोट उतारकर अंदर का हिस्सा खाते हैं। यह क्या है?
   answer: banana
 ITEM banana
   image: banana
-  en: A banana! Its yellow peel is the coat.
   te: అరటి పండు! దాని పసుపు తొక్కే ఆ చొక్కా.
-  hi: केला! इसका पीला छिलका ही कोट है।
-  accept-en: banana
   accept-te: అరటి పండు, అరటిపండు, అరటి, arati pandu, aratipandu, banana
-  accept-hi: केला, kela, banana
 ASK te-egg [riddle]
-  en: A white house with no door, and a yellow ball inside. What is it?
   te: తలుపులు లేని తెల్లని ఇల్లు, ఇంటి లోపల పసుపు బంతి. ఏంటది?
-  hi: बिना दरवाज़े का सफ़ेद घर, अंदर एक पीली गेंद। यह क्या है?
   answer: egg
 ITEM egg
   image: egg
-  en: An egg! The yellow ball inside is the yolk.
   te: గుడ్డు! లోపలి పసుపు బంతి పచ్చసొన.
-  hi: अंडा! अंदर की पीली गेंद ज़र्दी है।
-  accept-en: egg
   accept-te: గుడ్డు, కోడి గుడ్డు, guddu, kodi guddu, egg
-  accept-hi: अंडा, anda, egg
 ASK te-umbrella [riddle]
-  en: When the rain comes, it opens up. When the rain goes, it folds up. What is it?
   te: వాన వస్తే విచ్చుకుంటుంది, వాన పోతే ముడుచుకుంటుంది. ఏంటది?
-  hi: बारिश आए तो खुल जाता है, बारिश जाए तो सिमट जाता है। यह क्या है?
   answer: umbrella
 ITEM umbrella
   image: umbrella
-  en: An umbrella! It keeps us dry in the rain.
   te: గొడుగు! వానలో తడవకుండా కాపాడుతుంది.
-  hi: छाता! बारिश में हमें सूखा रखता है।
-  accept-en: umbrella
   accept-te: గొడుగు, godugu, umbrella
-  accept-hi: छाता, chhata, chata, umbrella
 ASK te-moon [riddle]
-  en: He comes at night and hides in the day. Some nights he is round, some nights only half. Who is he?
   te: రాత్రి వస్తాడు, పగలు దాక్కుంటాడు. ఒక రోజు గుండ్రంగా, ఒక రోజు సగం. ఎవరు?
-  hi: रात को आता है, दिन में छिप जाता है। कभी गोल, कभी आधा। कौन है?
   answer: moon
 ITEM moon
   image: moon
-  en: The moon! Chandamama shines at night.
   te: చందమామ! రాత్రి వెన్నెల ఇస్తాడు.
-  hi: चाँद! चंदा मामा रात को चमकता है।
-  accept-en: moon, chandamama
   accept-te: చందమామ, చంద్రుడు, జాబిల్లి, chandamama, chandrudu, jabilli, moon
-  accept-hi: चाँद, चंदा मामा, चंद्रमा, chand, chanda mama, chandrama, moon
 ASK te-coconut [riddle]
-  en: A hard shell outside, white inside, and sweet water in the middle. It grows on a tall tree. What is it?
   te: పైన గట్టి పెంకు, లోపల తెల్లని గుజ్జు, మధ్యలో తియ్యని నీళ్ళు. ఎత్తైన చెట్టు మీద ఉంటుంది. ఏంటది?
-  hi: बाहर सख़्त खोल, अंदर सफ़ेद, बीच में मीठा पानी। ऊँचे पेड़ पर लगता है। यह क्या है?
   answer: coconut
 ITEM coconut
   image: coconut
-  en: A coconut! It grows high up on the coconut tree.
   te: కొబ్బరికాయ! కొబ్బరి చెట్టు పైన కాస్తుంది.
-  hi: नारियल! यह नारियल के ऊँचे पेड़ पर लगता है।
-  accept-en: coconut
   accept-te: కొబ్బరికాయ, కొబ్బరి కాయ, కొబ్బరి, kobbarikaya, kobbari kaya, kobbari, coconut
-  accept-hi: नारियल, nariyal, coconut
 
 == LESSON 02: Riddles about us and our home ==
 SAY l2-intro
-  en: Now riddles from around the house, and from our own body.
   te: ఇప్పుడు ఇంట్లోని వస్తువులు, మన శరీరం గురించి పొడుపు కథలు.
-  hi: अब घर की चीज़ों और हमारे शरीर की पहेलियाँ।
 ASK te-eye [riddle]
-  en: Two little windows. They close at night and open in the morning. We see everything with them. What are they?
   te: రెండు చిన్న కిటికీలు. రాత్రి మూసుకుంటాయి, పొద్దున తెరుచుకుంటాయి. వాటితోనే అన్నీ చూస్తాం. ఏంటవి?
-  hi: दो छोटी खिड़कियाँ। रात को बंद, सुबह खुल जाती हैं। इनसे हम सब देखते हैं। ये क्या हैं?
   answer: eye
 ITEM eye
   image: eye
-  en: Our eyes! We open them to see the world.
   te: కళ్ళు! కళ్ళు తెరిచి లోకాన్ని చూస్తాం.
-  hi: आँखें! इन्हें खोलकर हम दुनिया देखते हैं।
-  accept-en: eyes, eye
   accept-te: కళ్ళు, కన్ను, kallu, kannu, eyes, eye
-  accept-hi: आँखें, आँख, aankhen, aankh, ankh, eyes, eye
 ASK te-tongue [riddle]
-  en: Thirty-two white guards stand in a ring, and one red dancer plays in the middle. What is it?
   te: ముప్పై రెండు మంది తెల్లని కాపలా వాళ్ళ మధ్య ఒక ఎర్రని పాప ఆడుకుంటుంది. ఏంటది?
-  hi: बत्तीस सफ़ेद पहरेदारों के बीच एक लाल गुड़िया खेलती है। यह क्या है?
   answer: tongue
 ITEM tongue
   image: tongue
-  en: The tongue! The teeth are the thirty-two guards.
   te: నాలుక! పళ్ళే ఆ ముప్పై రెండు మంది కాపలా వాళ్ళు.
-  hi: जीभ! दाँत ही वे बत्तीस पहरेदार हैं।
-  accept-en: tongue
   accept-te: నాలుక, naaluka, naluka, tongue
-  accept-hi: जीभ, jeebh, jibh, tongue
 ASK te-comb [riddle]
-  en: I have many teeth, but I never bite. I make your hair neat. What am I?
   te: నాకు చాలా పళ్ళు ఉన్నాయి, కానీ ఎవరినీ కొరకను. జుట్టు నున్నగా చేస్తాను. నేనెవరు?
-  hi: मेरे बहुत दाँत हैं, पर मैं काटती नहीं। बाल सुलझाती हूँ। मैं कौन हूँ?
   answer: comb
 ITEM comb
   image: comb
-  en: A comb! Its teeth help us comb our hair.
   te: దువ్వెన! దాని పళ్ళతో జుట్టు దువ్వుకుంటాం.
-  hi: कंघी! इसके दाँतों से हम बाल सँवारते हैं।
-  accept-en: comb
   accept-te: దువ్వెన, duvvena, comb
-  accept-hi: कंघी, kanghi, comb
 ASK te-broom [riddle]
-  en: It walks all over the house, then sits quietly in the corner. What is it?
   te: ఇల్లంతా తిరుగుతుంది, మూలన కూర్చుంటుంది. ఏంటది?
-  hi: पूरे घर में घूमती है, फिर कोने में चुपचाप बैठ जाती है। यह क्या है?
   answer: broom
 ITEM broom
   image: broom
-  en: A broom! It sweeps the whole house clean.
   te: చీపురు! ఇల్లంతా ఊడ్చి శుభ్రం చేస్తుంది.
-  hi: झाड़ू! यह पूरे घर को साफ़ करती है।
-  accept-en: broom
   accept-te: చీపురు, cheepuru, chipuru, broom
-  accept-hi: झाड़ू, jhadu, jharu, broom
 ASK te-onion [riddle]
-  en: Layer on layer on layer. When we cut it, it brings tears to our eyes. What is it?
   te: పొర మీద పొర మీద పొర. కోస్తే కళ్ళలో నీళ్ళు తెప్పిస్తుంది. ఏంటది?
-  hi: परत पर परत पर परत। काटें तो आँखों में पानी ला देता है। यह क्या है?
   answer: onion
 ITEM onion
   image: onion
-  en: An onion! Cutting it makes our eyes water.
   te: ఉల్లిపాయ! కోసేటప్పుడు కళ్ళలో నీళ్ళు వస్తాయి.
-  hi: प्याज़! इसे काटते समय आँखों में पानी आता है।
-  accept-en: onion
   accept-te: ఉల్లిపాయ, ఉల్లి, ullipaya, ulli, onion
-  accept-hi: प्याज़, प्याज, pyaz, pyaaz, onion
 
 == LESSON 03: Thinking riddles ==
 SAY l3-intro
-  en: Here the answer hides a little deeper. Think slowly.
   te: ఇక్కడ జవాబు కొంచెం లోతుగా దాక్కుంది. నెమ్మదిగా ఆలోచించు.
-  hi: यहाँ जवाब ज़रा गहरा छिपा है। धीरे-धीरे सोचो।
 ASK te-diya [riddle]
-  en: It drinks oil and gives us light. At Diwali, houses are full of them. What is it?
   te: నూనె తాగుతుంది, వెలుగు ఇస్తుంది. దీపావళికి ఇల్లంతా అవే. ఏంటది?
-  hi: तेल पीता है और रोशनी देता है। दिवाली पर घर भर में जगमगाता है। यह क्या है?
   answer: diya
 ITEM diya
   image: diya
-  en: A diya! A little clay lamp with a bright flame.
   te: దీపం! మట్టి ప్రమిదలో చిన్న వెలుగు.
-  hi: दीया! मिट्टी का छोटा दीपक, जिसकी लौ चमकती है।
-  accept-en: diya, lamp, oil lamp
   accept-te: దీపం, ప్రమిద, deepam, pramida, diya, lamp
-  accept-hi: दीया, दीपक, diya, deepak, lamp
 ASK te-fan [riddle]
-  en: It has wings but cannot fly. It goes round and round and gives us air. What is it?
   te: రెక్కలు ఉన్నాయి కానీ ఎగరదు. గిరగిరా తిరుగుతూ గాలి ఇస్తుంది. ఏంటది?
-  hi: पंख हैं पर उड़ता नहीं। गोल-गोल घूमकर हवा देता है। यह क्या है?
   answer: fan
 ITEM fan
   image: fan
-  en: A fan! Its wings are called blades.
   te: ఫ్యాన్! దాని రెక్కలు తిరిగి గాలి ఇస్తాయి.
-  hi: पंखा! इसके पंख घूमकर हवा देते हैं।
-  accept-en: fan, ceiling fan
   accept-te: ఫ్యాన్, పంకా, fan, panka
-  accept-hi: पंखा, pankha, fan
 ASK te-clock [riddle]
-  en: It walks without legs and says tick-tock without a mouth. It has two hands. What is it?
   te: కాళ్ళు లేకుండా నడుస్తుంది, నోరు లేకుండా టిక్ టిక్ అంటుంది. దానికి రెండు ముళ్ళు. ఏంటది?
-  hi: बिना पैर के चलती है, बिना मुँह के टिक-टिक बोलती है। इसकी दो सुइयाँ हैं। यह क्या है?
   answer: clock
 ITEM clock
   image: clock
-  en: A clock! Its two hands show us the time.
   te: గడియారం! దాని రెండు ముళ్ళు సమయం చూపిస్తాయి.
-  hi: घड़ी! इसकी दो सुइयाँ हमें समय बताती हैं।
-  accept-en: clock, watch
   accept-te: గడియారం, gadiyaram, clock, watch
-  accept-hi: घड़ी, ghadi, ghari, clock, watch
 ASK te-shadow [riddle]
-  en: Wherever I go, it comes with me. I try to catch it, but it never gets caught. In the dark it is gone. What is it?
   te: నేను ఎక్కడికి వెళ్ళినా నా వెంటే వస్తుంది. పట్టుకుందామంటే దొరకదు. చీకట్లో మాయమవుతుంది. ఏంటది?
-  hi: मैं जहाँ जाऊँ, वह मेरे साथ चले। पकड़ूँ तो पकड़ में न आए। अँधेरे में गायब हो जाए। यह क्या है?
   answer: shadow
 ITEM shadow
   image: shadow
-  en: Your shadow! The sun makes it on the ground.
   te: నీడ! ఎండలో నేల మీద కనిపిస్తుంది.
-  hi: परछाईं! धूप में यह ज़मीन पर दिखती है।
-  accept-en: shadow, my shadow
   accept-te: నీడ, needa, nida, shadow
-  accept-hi: परछाईं, परछाई, छाया, parchhai, parchhain, chhaya, shadow
 ASK te-salt [riddle]
-  en: It is born from water and melts away in water. Without it, food has no taste. What is it?
   te: నీళ్ళలో పుడుతుంది, నీళ్ళలోనే కరిగిపోతుంది. అది లేకపోతే కూరకు రుచి ఉండదు. ఏంటది?
-  hi: पानी से पैदा होता है, पानी में ही घुल जाता है। इसके बिना खाने में स्वाद नहीं। यह क्या है?
   answer: salt
 ITEM salt
   image: salt
-  en: Salt! It comes from sea water.
   te: ఉప్పు! సముద్రపు నీళ్ళ నుంచి వస్తుంది.
-  hi: नमक! यह समुद्र के पानी से बनता है।
-  accept-en: salt
   accept-te: ఉప్పు, uppu, salt
-  accept-hi: नमक, namak, salt
 
 == LESSON 04: Harder riddles ==
 SAY l4-intro
-  en: Last set, and the cleverest. Hold on to every clue.
   te: చివరి సెట్, అన్నిటికంటే తెలివైనవి. ప్రతి ఆధారం గుర్తుపెట్టుకో.
-  hi: आख़िरी सेट, सबसे चतुर पहेलियाँ। हर सुराग याद रखो।
 ASK te-needle [riddle]
-  en: It has one eye but cannot see. It holds a thread and stitches clothes. What is it?
   te: ఒక్క కన్ను ఉంది కానీ చూడలేదు. దారం పట్టుకుని బట్టలు కుడుతుంది. ఏంటది?
-  hi: एक आँख है पर देख नहीं पाती। धागा लेकर कपड़े सिलती है। यह क्या है?
   answer: needle
 ITEM needle
   image: needle
-  en: A needle! The thread goes through its eye.
   te: సూది! దాని కంటిలోంచి దారం వెళ్తుంది.
-  hi: सुई! धागा इसकी आँख में से निकलता है।
-  accept-en: needle
   accept-te: సూది, soodi, sudi, needle
-  accept-hi: सुई, sui, suee, needle
 ASK te-matchbox [riddle]
-  en: A small box full of little soldiers, all with red caps. Only grown-ups use it. What is it?
   te: చిన్న పెట్టెలో చాలా మంది సైనికులు, అందరికీ ఎర్రని టోపీలు. పెద్దవాళ్ళు మాత్రమే వాడతారు. ఏంటది?
-  hi: छोटे से डिब्बे में बहुत सारे सिपाही, सबके सिर पर लाल टोपी। इसे सिर्फ़ बड़े इस्तेमाल करते हैं। यह क्या है?
   answer: matchbox
 ITEM matchbox
   image: matchbox
-  en: A matchbox! The soldiers are the matchsticks. Only grown-ups use it.
   te: అగ్గిపెట్టె! అగ్గిపుల్లలే ఆ సైనికులు. పెద్దవాళ్ళు మాత్రమే వాడాలి.
-  hi: माचिस! तीलियाँ ही वे सिपाही हैं। इसे सिर्फ़ बड़े इस्तेमाल करें।
-  accept-en: matchbox, match box, matches
   accept-te: అగ్గిపెట్టె, అగ్గి పెట్టె, aggipette, aggi pette, matchbox
-  accept-hi: माचिस, माचिस की डिब्बी, machis, matchbox
 ASK te-star [riddle]
-  en: We cannot fold Mother's sari, and we cannot count Father's coins. At night the coins shine. What are the coins?
   te: అమ్మ చీర మడత పెట్టలేము, నాన్న డబ్బులు లెక్కపెట్టలేము. రాత్రి ఆ డబ్బులు మెరుస్తాయి. అవి ఏంటి?
-  hi: माँ की साड़ी तह नहीं होती, पिताजी के सिक्के गिने नहीं जाते। रात को वे सिक्के चमकते हैं। वे क्या हैं?
   answer: star
 ITEM star
   image: star
-  en: The stars! The sari is the sky, and the coins are the stars.
   te: నక్షత్రాలు! చీర ఆకాశం, డబ్బులు చుక్కలు.
-  hi: तारे! साड़ी आसमान है और सिक्के तारे हैं।
-  accept-en: stars, star
   accept-te: నక్షత్రాలు, నక్షత్రం, చుక్కలు, చుక్క, nakshatralu, nakshatram, chukkalu, stars, star
-  accept-hi: तारे, तारा, सितारे, tare, taare, tara, sitare, stars, star
 ASK te-letter [riddle]
-  en: Without legs it travels from town to town. Without a mouth it brings us words. What is it?
   te: కాళ్ళు లేకుండా ఊరూరు తిరుగుతుంది, నోరు లేకుండా మాటలు చెప్తుంది. ఏంటది?
-  hi: बिना पैर के शहर-शहर जाती है, बिना मुँह के बातें सुनाती है। यह क्या है?
   answer: post-letter
 ITEM post-letter
   image: post-letter
-  en: A letter! The postman carries it to our home.
   te: ఉత్తరం! పోస్ట్‌మ్యాన్ మన ఇంటికి తెస్తాడు.
-  hi: चिट्ठी! डाकिया इसे हमारे घर लाता है।
-  accept-en: letter, post, postcard
   accept-te: ఉత్తరం, జాబు, uttaram, utharam, jaabu, letter
-  accept-hi: चिट्ठी, पत्र, chitthi, chitti, patra, letter
 ASK te-river [riddle]
-  en: It has no legs but always runs. It starts in the hills and meets the sea. What is it?
   te: కాళ్ళు లేవు కానీ ఎప్పుడూ పరుగెడుతుంది. కొండల్లో పుట్టి సముద్రంలో కలుస్తుంది. ఏంటది?
-  hi: पैर नहीं, फिर भी हमेशा दौड़ती है। पहाड़ों से निकलकर समुद्र से मिलती है। यह क्या है?
   answer: river
 ITEM river
   image: river
-  en: A river! Like the Godavari and the Krishna.
   te: నది! గోదావరి, కృష్ణ లాంటి నది.
-  hi: नदी! गोदावरी और कृष्णा जैसी नदी।
-  accept-en: river
   accept-te: నది, ఏరు, nadi, eru, river
-  accept-hi: नदी, nadi, river
 
 == REVIEW: Riddles again ==
 SAY rev-intro
-  en: Four riddles are coming back. Do the answers pop up for you?
   te: నాలుగు పొడుపు కథలు తిరిగి వస్తున్నాయి. జవాబులు గుర్తొస్తున్నాయా?
-  hi: चार पहेलियाँ लौट रही हैं। जवाब याद आ रहे हैं?
 ASK rev-tongue [riddle]
-  en: Thirty-two white guards, one red dancer in the middle. What is it?
   te: ముప్పై రెండు మంది కాపలా వాళ్ళు, మధ్యలో ఒక ఎర్రని పాప. ఏంటది?
-  hi: बत्तीस सफ़ेद पहरेदार, बीच में एक लाल गुड़िया। यह क्या है?
   answer: tongue
 ASK rev-broom [riddle]
-  en: It walks all over the house and then sits in the corner. What is it?
   te: ఇల్లంతా తిరుగుతుంది, మూలన కూర్చుంటుంది. ఏంటది?
-  hi: पूरे घर में घूमती है, फिर कोने में बैठ जाती है। यह क्या है?
   answer: broom
 ASK rev-shadow [riddle]
-  en: It follows me everywhere, but nobody can catch it. What is it?
   te: నా వెంటే వస్తుంది, ఎవరికీ దొరకదు. ఏంటది?
-  hi: हर जगह मेरे साथ चलती है, पर कोई उसे पकड़ नहीं पाता। यह क्या है?
   answer: shadow
 ASK rev-star [riddle]
-  en: Father's coins that nobody can count, shining at night. What are they?
   te: ఎవరూ లెక్కపెట్టలేని నాన్న డబ్బులు, రాత్రి మెరుస్తాయి. అవి ఏంటి?
-  hi: पिताजी के सिक्के जिन्हें कोई गिन नहीं पाता, रात को चमकते हैं। वे क्या हैं?
   answer: star

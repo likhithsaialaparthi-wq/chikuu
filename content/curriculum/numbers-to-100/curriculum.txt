@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: numbers-to-100
 TITLE-EN: Numbers to 100
-TITLE-TE: వంద వరకు సంఖ్యలు
-TITLE-HI: सौ तक की संख्याएँ
 AGES: 6-7
 AREA: numbers
 MONTHS: all

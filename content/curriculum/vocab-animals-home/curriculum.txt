@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: vocab-animals-home
 TITLE-EN: Pets and farm animals
-TITLE-TE: పెంపుడు, పొలం జంతువులు
-TITLE-HI: पालतू और खेत के जानवर
 AGES: 3-5
 AREA: language
 MONTHS: jan

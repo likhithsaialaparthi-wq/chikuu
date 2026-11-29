@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: vocab-fruits
 TITLE-EN: Fruits we eat
-TITLE-TE: మనం తినే పండ్లు
-TITLE-HI: हम जो फल खाते हैं
 AGES: 3-6
 AREA: language
 MONTHS: may

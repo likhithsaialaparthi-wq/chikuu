@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-hindi-diwas
 TITLE-EN: Hindi Diwas, a day to enjoy Hindi
-TITLE-TE: హిందీ దివస్, హిందీ భాషని ఆనందించే రోజు
-TITLE-HI: हिंदी दिवस, हिंदी भाषा का आनंद लेने का दिन
 AGES: 3-8
 AREA: festivals
 MONTHS: sep

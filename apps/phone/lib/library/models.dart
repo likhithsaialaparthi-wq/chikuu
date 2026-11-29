@@ -34,6 +34,10 @@ class TopicTags {
   final String updated;
   final LibPackRef pack;
 
+  /// Set on a topic written in one language only (rhymes, riddles, alphabets,
+  /// stories): it is played in this language whatever the session language.
+  final String? lang;
+
   const TopicTags({
     required this.id,
     required this.title,
@@ -48,7 +52,11 @@ class TopicTags {
     this.entries = 0,
     this.updated = '',
     this.pack = const LibPackRef('', '', 0),
+    this.lang,
   });
+
+  /// The language to play this topic in for a session in [sessionLang].
+  String playLang(String sessionLang) => lang ?? sessionLang;
 
   String titleFor(String lang) => title[lang] ?? title['en'] ?? id;
 
@@ -69,6 +77,7 @@ class TopicTags {
       entries: _int(counts['entries']),
       updated: (j['updated'] as String?) ?? '',
       pack: j['url'] is String ? LibPackRef.fromJson(j) : const LibPackRef('', '', 0),
+      lang: j['lang'] is String && (j['lang'] as String).isNotEmpty ? j['lang'] as String : null,
     );
   }
 }
@@ -80,7 +89,10 @@ class Manifest {
   final Map<String, String> imageUrls;
   final LibPackRef core;
   final List<TopicTags> topics;
-  const Manifest(this.format, this.minApp, this.library, this.languages, this.imageUrls, this.core, this.topics);
+
+  /// Topic areas in display order; `name` is the English parent label.
+  final List<Area> areas;
+  const Manifest(this.format, this.minApp, this.library, this.languages, this.imageUrls, this.core, this.topics, [this.areas = const []]);
 
   factory Manifest.fromJson(Map<String, Object?> j) => Manifest(
         _int(j['format'], 1),
@@ -93,9 +105,21 @@ class Manifest {
           for (final t in (j['topics'] as List?) ?? const [])
             if (t is Map) TopicTags.fromJson(t.cast())
         ],
+        Area.listFromJson(j['areas']),
       );
 
   bool get readable => format <= kLibraryReader && minApp <= kLibraryReader;
+}
+
+class Area {
+  final String id, name;
+  const Area(this.id, this.name);
+  static List<Area> listFromJson(Object? o) => [
+        if (o is List)
+          for (final a in o)
+            if (a is Map && a['id'] is String) Area(a['id'] as String, (a['name'] as String?) ?? a['id'] as String)
+      ];
+  Map<String, String> toJson() => {'id': id, 'name': name};
 }
 
 class ImageRef {

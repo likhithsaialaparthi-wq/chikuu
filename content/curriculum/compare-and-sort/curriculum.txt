@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: compare-and-sort
 TITLE-EN: Compare and sort
-TITLE-TE: పోల్చి చూద్దాం, వేరు చేద్దాం
-TITLE-HI: तुलना करें और छाँटें
 AGES: 3-5
 AREA: numbers
 MONTHS: all

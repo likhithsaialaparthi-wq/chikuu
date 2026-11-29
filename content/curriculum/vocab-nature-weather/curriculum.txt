@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: vocab-nature-weather
 TITLE-EN: Nature and weather
-TITLE-TE: ప్రకృతి, వాతావరణం
-TITLE-HI: प्रकृति और मौसम
 AGES: 3-6
 AREA: language
 MONTHS: jun

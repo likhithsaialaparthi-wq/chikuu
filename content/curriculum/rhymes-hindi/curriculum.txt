@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: rhymes-hindi
 TITLE-EN: Hindi rhymes
-TITLE-TE: హిందీ పాటలు
-TITLE-HI: हिंदी बाल कविताएँ
 AGES: 3-6
 AREA: music
 MONTHS: all
@@ -10,13 +8,14 @@ DAY: sun
 TRADITION: all
 REGION: all
 HOST: surya
+LANG: hi
 GOAL: The child sings three old Hindi folk rhymes and five new Chikuu rhymes, knows what each one is about, and finishes the last word of a line.
 ACTIVITIES: sing-along chant finish-it listen-repeat chikuu-says
 TEACHER NOTES:
   - Traditional (public domain): Aalu Kachaalu (folk rhyme), Akkad Bakkad Bambe Bo (folk counting-out game rhyme), Ram Ji Ki Chidiya (an old folk saying, told here as a short chant about sharing). None has a known author.
   - ORIGINAL: yes. Lessons 04 to 08 (Talaab Ki Machhli, Haathi Dada, Nanhi Gauraiya, Gol Gol Chaand, Train Chali) are new rhymes written for Chikuu, with new simple tunes. They are not copies of any older rhyme.
   - Excluded on purpose: Machhli Jal Ki Rani Hai, Ek Mota Haathi, Choon Choon Karti Aayi Chidiya and Chanda Mama (authorship could not be confirmed, so we wrote our own rhymes on the same themes and did not copy or imitate their words); Lakdi Ki Kaathi, Chanda Mama Door Ke, Nani Teri Morni, Railgaadi and every other Hindi film song (authored film songs, under copyright).
-  - The hi line holds the real rhyme words; en and te hold a short meaning a friend says to explain the line. The TV shows the Hindi words (karaoke) while the recorded song (RECORD sing-...) plays.
+  - LANG: hi. Everything in this topic is in Hindi only, the rhymes and what the friend says around them. The TV shows the Hindi words (karaoke) while the recorded song (RECORD sing-...) plays.
   - Aalu Kachaalu: the brinjal gives a little push and Aalu cries, then Mummy gives a cuddle and he laughs. Keep it silly and warm.
   - Akkad Bakkad is a counting-out game: children sit in a circle and one child points to each friend on every word. The friend on the last word is "out" and runs to the middle. The "chor" is only a game word; say it with a smile.
   - Ram Ji Ki Chidiya: the farmer happily lets the birds eat from his field. Talk about sharing food with birds and friends.
@@ -24,367 +23,205 @@ TEACHER NOTES:
 
 == LESSON 00: Hello Hindi rhymes ==
 SAY intro
-  en: Rhyme time. Listen first, then sing with me, and catch the last word.
-  te: పాటల సమయం. ముందు విను, తర్వాత నాతో పాడు, చివరి మాట పట్టుకో.
   hi: कविता का समय। पहले सुनो, फिर मेरे साथ गाओ, और आख़िरी शब्द पकड़ लो।
 KIND cheer
-  en: Vennela is clapping in time with your song. Surya is swaying along.
-  te: నీ పాటకి తగ్గట్టు వెన్నెల చప్పట్లు కొడుతోంది. సూర్య ఊగుతున్నాడు.
   hi: वेन्नेला तुम्हारे गाने पर ताली बजा रही है। सूर्या साथ में झूम रहा है।
 KIND retry
-  en: Almost. Listen to how the line ends, then sing it with me.
-  te: దాదాపు వచ్చింది. ఆ లైన్ ఎలా ముగుస్తుందో విను, నాతో పాడు.
   hi: बस थोड़ा सा। सुनो पंक्ति कैसे ख़त्म होती है, फिर मेरे साथ गाओ।
 
 == LESSON 01: Aalu Kachaalu ==
 SAY aalu-1
   image: rhyme-hi-aalu
-  en: Little Potato, where did you go?
-  te: బంగాళాదుంప బాబూ, ఎక్కడికి వెళ్ళావు?
   hi: आलू कचालू बेटा कहाँ गए थे?
 SAY aalu-2
-  en: I was sleeping in a basket of brinjals.
-  te: వంకాయల బుట్టలో నిద్రపోతున్నాను.
   hi: बैंगन की टोकरी में सो रहे थे।
 SAY aalu-3
-  en: A brinjal gave a push, and I was crying.
-  te: వంకాయ తోసింది, అందుకే ఏడుస్తున్నాను.
   hi: बैंगन ने लात मारी, रो रहे थे।
 SAY aalu-4
-  en: Mummy gave a cuddle, and I was laughing!
-  te: అమ్మ ముద్దు చేసింది, ఇప్పుడు నవ్వుతున్నాను!
   hi: मम्मी ने प्यार किया, हँस रहे थे।
 SAY aalu-meaning
-  en: Silly little Potato slept in the brinjal basket. One cuddle from Mummy, and he was smiling again.
-  te: అల్లరి బంగాళాదుంప వంకాయల బుట్టలో నిద్రపోయింది. అమ్మ ఒక్క ముద్దుతో మళ్ళీ నవ్వింది.
   hi: नटखट आलू बैंगन की टोकरी में सो गया। मम्मी की एक झप्पी से वह फिर मुस्कुराया।
 ITEM potato
   image: potato
-  en: Potato! A potato grows under the ground.
-  te: బంగాళాదుంప! బంగాళాదుంప మట్టి కింద పెరుగుతుంది.
   hi: आलू! आलू ज़मीन के नीचे उगता है।
-  accept-en: potato, aloo
-  accept-te: బంగాళాదుంప, ఆలూ, పొటాటో, bangaladumpa, aloo, potato
   accept-hi: आलू, पोटैटो, aalu, aloo, potato
 ASK aalu-finish [finish-it]
   image: potato
-  en: Sing it in Hindi: Aalu kachaalu beta kahaan...?
-  te: ఆలూ కచాలూ బేటా కహా... ఏంటి? పాడు!
   hi: आलू कचालू बेटा कहाँ... क्या? गाओ!
   answer: गए थे
-  accept-en: gaye the, gaye
-  accept-te: గయే థే, gaye the
   accept-hi: गए थे, गये थे, gaye the
 ASK aalu-repeat [listen-repeat]
-  en: Listen and sing after me: Baingan ki tokri mein so rahe the!
-  te: విని నా తర్వాత పాడు: బైంగన్ కీ టోకరీ మే సో రహే థే!
   hi: सुनो और मेरे बाद गाओ: बैंगन की टोकरी में सो रहे थे!
 
 == LESSON 02: Akkad Bakkad ==
 SAY akkad-1
   image: rhyme-hi-akkad
-  en: Akkad bakkad bambe bo, fun words for counting.
-  te: అక్కడ్ బక్కడ్ బంబే బో, లెక్కపెట్టే సరదా మాటలు.
   hi: अक्कड़ बक्कड़ बम्बे बो,
 SAY akkad-2
-  en: Eighty, ninety, a full hundred!
-  te: ఎనభై, తొంభై, నిండు వంద!
   hi: अस्सी नब्बे पूरे सौ।
 SAY akkad-3
-  en: On the hundred, a thread got tied,
-  te: వందకి ఒక దారం కట్టారు,
   hi: सौ में लगा धागा,
 SAY akkad-4
-  en: And the thief in the game ran away!
-  te: ఆటలో దొంగ పరుగెత్తి పారిపోయాడు!
   hi: चोर निकल के भागा।
 SAY akkad-meaning
-  en: A counting game. Sit in a circle and point at one friend on each word. Whoever gets the last word runs to the middle.
-  te: ఇది లెక్కపెట్టే ఆట. గుండ్రంగా కూర్చుని ప్రతి మాటకి ఒక స్నేహితుడిని చూపించు. చివరి మాట ఎవరికి వస్తే వాళ్ళు మధ్యలోకి పరుగెత్తాలి.
   hi: यह गिनती का खेल है। गोल घेरे में बैठो और हर शब्द पर एक दोस्त की तरफ़ इशारा करो। आख़िरी शब्द जिस पर आए, वह बीच में दौड़े।
 ITEM number-100
   image: number-100
-  en: One hundred! Ten tens make one hundred.
-  te: వంద! పది పదులు కలిస్తే వంద.
   hi: सौ! दस दस मिलकर सौ बनते हैं।
-  accept-en: hundred, one hundred, 100
-  accept-te: వంద, నూరు, హండ్రెడ్, vanda, 100
   accept-hi: सौ, हंड्रेड, sau, 100
 ASK akkad-finish [finish-it]
   image: number-100
-  en: Sing it in Hindi: Assi, nabbe, poore...?
-  te: అస్సీ, నబ్బే, పూరే... ఏంటి? పాడు!
   hi: अस्सी, नब्बे, पूरे... क्या? गाओ!
   answer: number-100
 ASK akkad-point [chikuu-says]
-  en: Chikuu says: point to a new friend or toy on every word, akkad, bakkad, bambe, bo!
-  te: చికూ చెప్తోంది: ప్రతి మాటకి ఒక స్నేహితుడిని లేదా బొమ్మని చూపించు, అక్కడ్, బక్కడ్, బంబే, బో!
   hi: चिकू कहता है: हर शब्द पर एक नए दोस्त या खिलौने की तरफ़ इशारा करो, अक्कड़, बक्कड़, बम्बे, बो!
 
 == LESSON 03: Ram Ji Ki Chidiya ==
 SAY ramji-1
   image: rhyme-hi-ramji
-  en: The birds belong to God, the field belongs to God,
-  te: పిట్టలు దేవుడివి, పొలం కూడా దేవుడిదే,
   hi: राम जी की चिड़िया, राम जी का खेत,
 SAY ramji-2
-  en: Eat, little birds, eat till your tummy is full!
-  te: తినండి పిట్టలూ, కడుపు నిండా తినండి!
   hi: खा लो चिड़िया, भर भर पेट!
 SAY ramji-meaning
-  en: The farmer smiles and lets the birds eat grain from his field. There is enough for everyone, so we share. Share something today.
-  te: రైతు నవ్వుతూ పిట్టలను తన పొలంలో గింజలు తిననిస్తాడు. అందరికీ సరిపడా ఉంది, అందుకే పంచుకుంటాం. ఈ రోజు నువ్వూ ఎవరితోనైనా ఏదైనా పంచుకో.
   hi: किसान मुस्कुराकर चिड़ियों को अपने खेत का दाना खाने देता है। सबके लिए काफ़ी है, इसलिए हम बाँटते हैं। आज तुम भी किसी के साथ कुछ बाँटो।
 ITEM sparrow
   image: sparrow
-  en: Sparrow! A small brown bird that eats grain.
-  te: పిచ్చుక! గింజలు తినే చిన్న గోధుమ రంగు పిట్ట.
   hi: गौरैया! दाना खाने वाली छोटी भूरी चिड़िया।
-  accept-en: sparrow, bird
-  accept-te: పిచ్చుక, పిట్ట, స్పారో, pichchuka, sparrow
   accept-hi: चिड़िया, गौरैया, स्पैरो, chidiya, gauraiya, sparrow
 ASK ramji-finish [finish-it]
   image: sparrow
-  en: Sing it in Hindi: Ram ji ki chidiya, Ram ji ka...?
-  te: రామ్ జీ కీ చిడియా, రామ్ జీ కా... ఏంటి? పాడు!
   hi: राम जी की चिड़िया, राम जी का... क्या? गाओ!
   answer: खेत
-  accept-en: khet, field
-  accept-te: ఖేత్, khet
   accept-hi: खेत, khet
 ASK ramji-chant [listen-repeat]
-  en: Listen and chant after me: Kha lo chidiya, bhar bhar pet!
-  te: విని నా తర్వాత చెప్పు: ఖా లో చిడియా, భర్ భర్ పేట్!
   hi: सुनो और मेरे बाद बोलो: खा लो चिड़िया, भर भर पेट!
 
 == LESSON 04: Talaab Ki Machhli (Chikuu original) ==
 SAY machhli-1
   image: rhyme-hi-machhli
-  en: A little fish in the pond,
-  te: చెరువులో ఒక చిన్న చేప,
   hi: तालाब में छोटी मछली,
 SAY machhli-2
-  en: Splash, splash, splash, the fish swims.
-  te: చప్ చప్ చప్ అని చేప ఈదుతుంది.
   hi: छप छप छप तैरे मछली।
 SAY machhli-3
-  en: It goes up, it goes down,
-  te: పైకి వెళ్తుంది, కిందకి వెళ్తుంది,
   hi: ऊपर जाए, नीचे जाए,
 SAY machhli-4
-  en: It wags its tail and calls us to play!
-  te: తోక ఊపి మనల్ని ఆటకు పిలుస్తుంది!
   hi: पूँछ हिलाकर हमें बुलाए!
 ITEM fish
   image: fish
-  en: Fish! Flick, flick, a fish swims with its tail.
-  te: చేప! తోక ఊపుతూ చేప నీళ్ళలో ఈదుతుంది.
   hi: मछली! पूँछ हिलाकर मछली पानी में तैरती है।
-  accept-en: fish
-  accept-te: చేప, ఫిష్, chepa, fish
   accept-hi: मछली, फ़िश, फिश, machhli, fish
 ASK machhli-finish [finish-it]
   image: fish
-  en: Sing it in Hindi: Chhap chhap chhap taire...?
-  te: ఛప్ ఛప్ ఛప్ తైరే... ఏంటి? పాడు!
   hi: छप छप छप तैरे... क्या? गाओ!
   answer: fish
 ASK machhli-swim [chikuu-says]
-  en: Chikuu says: put your hands together and swim like a fish, up and down!
-  te: చికూ చెప్తోంది: చేతులు కలిపి చేపలా ఈదు, పైకి, కిందకి!
   hi: चिकू कहता है: हाथ जोड़कर मछली की तरह तैरो, ऊपर नीचे!
 
 == LESSON 05: Haathi Dada (Chikuu original) ==
 SAY haathi-1
   image: rhyme-hi-haathi
-  en: Grandpa Elephant is big and round,
-  te: ఏనుగు తాత పెద్దగా, బొద్దుగా ఉన్నాడు,
   hi: हाथी दादा भारी भरकम,
 SAY haathi-2
-  en: He walks along, thump, thump, thump.
-  te: ఢం ఢం ఢం అని నడుస్తాడు.
   hi: चलते हैं वो धम धम धम।
 SAY haathi-3
-  en: He lifts his trunk and sprays water,
-  te: తొండం ఎత్తి నీళ్ళు చల్లుతాడు,
   hi: सूँड उठाकर पानी फेंकें,
 SAY haathi-4
-  en: And the children laugh as they watch him!
-  te: పిల్లలు చూసి నవ్వుతారు!
   hi: बच्चे हँसकर उनको देखें!
 ITEM elephant
   image: elephant
-  en: Elephant! Its trunk is nose, hand and shower, all in one.
-  te: ఏనుగు! తొండం దానికి ముక్కు, చెయ్యి, షవర్, అన్నీ ఒకటే.
   hi: हाथी! सूँड उसकी नाक भी है, हाथ भी, और फ़व्वारा भी।
-  accept-en: elephant
-  accept-te: ఏనుగు, ఎలిఫెంట్, enugu, elephant
   accept-hi: हाथी, एलिफेंट, haathi, elephant
 ASK haathi-finish [finish-it]
   image: elephant
-  en: Sing it in Hindi: Chalte hain vo dham dham...?
-  te: చల్తే హైఁ వో ధమ్ ధమ్... ఏంటి? పాడు!
   hi: चलते हैं वो धम धम... क्या? गाओ!
   answer: धम
-  accept-en: dham
-  accept-te: ధమ్, dham
   accept-hi: धम, dham
 ASK haathi-walk [chikuu-says]
-  en: Chikuu says: walk slowly and heavily like an elephant, thump, thump!
-  te: చికూ చెప్తోంది: ఏనుగులా మెల్లగా, బరువుగా నడువు, ఢం ఢం!
   hi: चिकू कहता है: हाथी की तरह धीरे धीरे भारी क़दमों से चलो, धम धम!
 
 == LESSON 06: Nanhi Gauraiya (Chikuu original) ==
 SAY gauraiya-1
   image: rhyme-hi-gauraiya
-  en: A tiny sparrow goes hop, hop,
-  te: చిన్ని పిచ్చుక గెంతుతూ, గెంతుతూ,
   hi: नन्ही गौरैया फुदक फुदक,
 SAY gauraiya-2
-  en: Pecking grains, peck, peck.
-  te: గింజలు ఏరుకుంటుంది, టక్ టక్.
   hi: दाना चुगती ठुमक ठुमक।
 SAY gauraiya-3
-  en: She brings straw and builds a home,
-  te: గడ్డిపోచలు తెచ్చి గూడు కడుతుంది,
   hi: तिनका लाकर घर बनाती,
 SAY gauraiya-4
-  en: And wakes everyone early in the morning!
-  te: పొద్దున్నే అందరినీ నిద్ర లేపుతుంది!
   hi: सुबह सुबह सबको जगाती!
 ITEM nest
   image: nest
-  en: Nest! Straw by straw, a sparrow builds it.
-  te: గూడు! గడ్డిపోచ గడ్డిపోచ కలిపి పిచ్చుక కడుతుంది.
   hi: घोंसला! तिनका तिनका जोड़कर गौरैया इसे बनाती है।
-  accept-en: nest
-  accept-te: గూడు, నెస్ట్, goodu, nest
   accept-hi: घोंसला, नेस्ट, ghonsla, nest
 ASK gauraiya-finish [finish-it]
   image: nest
-  en: Sing it in Hindi: Tinka laakar ghar...?
-  te: తింకా లాకర్ ఘర్... ఏంటి? పాడు!
   hi: तिनका लाकर घर... क्या? गाओ!
   answer: बनाती
-  accept-en: banaati, banati
-  accept-te: బనాతీ, banaati
   accept-hi: बनाती, banaati
 ASK gauraiya-hop [chikuu-says]
-  en: Chikuu says: hop like a little sparrow, hop, hop, hop!
-  te: చికూ చెప్తోంది: చిన్ని పిచ్చుకలా గెంతు, గెంతు, గెంతు!
   hi: चिकू कहता है: नन्ही गौरैया की तरह फुदको, फुदक, फुदक!
 
 == LESSON 07: Gol Gol Chaand (Chikuu original) ==
 SAY chaand-1
   image: rhyme-hi-chaand
-  en: The round, round moon shines at night,
-  te: గుండ్రని చందమామ రాత్రి మెరుస్తుంది,
   hi: गोल गोल चाँद, चमके रात,
 SAY chaand-2
-  en: It chats with the stars.
-  te: నక్షత్రాలతో కబుర్లు చెప్తుంది.
   hi: तारों के संग करे बात।
 SAY chaand-3
-  en: It peeps in at the window and smiles,
-  te: కిటికీలోంచి తొంగి చూసి నవ్వుతుంది,
   hi: खिड़की से झाँके, मुस्काए,
 SAY chaand-4
-  en: And brings sweet sleep to everyone.
-  te: అందరికీ తియ్యని నిద్ర తెస్తుంది.
   hi: मीठी नींद सबको लाए।
 ITEM moon
   image: moon
-  en: Moon! Look out of the window tonight and find it.
-  te: చందమామ! ఈ రాత్రి కిటికీలోంచి చందమామని వెతుకు.
   hi: चाँद! आज रात खिड़की से चाँद को ढूँढना।
-  accept-en: moon
-  accept-te: చందమామ, జాబిల్లి, చంద్రుడు, మూన్, chandamama, moon
   accept-hi: चाँद, चंदा, चंद्रमा, मून, chaand, moon
 ASK chaand-finish [finish-it]
   image: moon
-  en: Sing it in Hindi: Gol gol chaand, chamke...?
-  te: గోల్ గోల్ చాంద్, చమ్కే... ఏంటి? పాడు!
   hi: गोल गोल चाँद, चमके... क्या? गाओ!
   answer: रात
-  accept-en: raat, night
-  accept-te: రాత్, raat
   accept-hi: रात, raat
 ASK chaand-circle [chikuu-says]
-  en: Chikuu says: draw a big round moon in the air with both arms.
-  te: చికూ చెప్తోంది: రెండు చేతులతో గాలిలో పెద్ద గుండ్రని చందమామ గీయి.
   hi: चिकू कहता है: दोनों बाँहों से हवा में एक बड़ा गोल चाँद बनाओ।
 
 == LESSON 08: Train Chali (Chikuu original) ==
 SAY train-1
   image: rhyme-hi-train
-  en: The train started, going toot, toot,
-  te: రైలు బయలుదేరింది, కూ కూ అంటూ,
   hi: ट्रेन चली, कू कू करती,
 SAY train-2
-  en: It runs on the track, clatter, clatter.
-  te: పట్టాల మీద దడ దడ వెళ్తుంది.
   hi: पटरी पर धड़ धड़ चलती।
 SAY train-3
-  en: All the coaches follow behind,
-  te: పెట్టెలన్నీ వెనకాలే వస్తాయి,
   hi: डिब्बे सारे पीछे आएँ,
 SAY train-4
-  en: And take us to Grandma's house!
-  te: మనల్ని అమ్మమ్మ ఇంటికి తీసుకెళ్తాయి!
   hi: नानी के घर हमें ले जाएँ!
 ITEM train
   image: train
-  en: Train! Coach after coach, all the way to Nani's village.
-  te: రైలు! పెట్టె వెనక పెట్టె, అమ్మమ్మ ఊరి దాకా.
   hi: ट्रेन! डिब्बे पर डिब्बे, नानी के गाँव तक।
-  accept-en: train
-  accept-te: రైలు, రైలు బండి, ట్రైన్, railu, train
   accept-hi: ट्रेन, रेल, train, rail
 ASK train-finish [finish-it]
   image: train
-  en: Sing it in Hindi: Patri par dhad dhad...?
-  te: పట్రీ పర్ ధడ్ ధడ్... ఏంటి? పాడు!
   hi: पटरी पर धड़ धड़... क्या? गाओ!
   answer: चलती
-  accept-en: chalti
-  accept-te: చల్తీ, chalti
   accept-hi: चलती, chalti
 ASK train-line [chikuu-says]
-  en: Chikuu says: hold the shoulders of the friend in front and be a train, toot, toot!
-  te: చికూ చెప్తోంది: ముందున్న స్నేహితుడి భుజాలు పట్టుకుని రైలులా నడువు, కూ కూ!
   hi: चिकू कहता है: आगे वाले दोस्त के कंधे पकड़ो और ट्रेन बनो, कू कू!
 
 == REVIEW: Finish the rhyme ==
 ASK rev-potato [finish-it]
   image: potato
-  en: Sing it in Hindi: Baingan ki tokri mein so rahe...?
-  te: బైంగన్ కీ టోకరీ మే సో రహే... ఏంటి? పాడు!
   hi: बैंगन की टोकरी में सो रहे... क्या? गाओ!
   answer: थे
-  accept-en: the
-  accept-te: థే, the
   accept-hi: थे, the
 ASK rev-hundred [finish-it]
   image: number-100
-  en: Sing it in Hindi: Akkad bakkad bambe bo, assi nabbe poore...?
-  te: అక్కడ్ బక్కడ్ బంబే బో, అస్సీ నబ్బే పూరే... ఏంటి? పాడు!
   hi: अक्कड़ बक्कड़ बम्बे बो, अस्सी नब्बे पूरे... क्या? गाओ!
   answer: number-100
 ASK rev-sparrow [finish-it]
   image: sparrow
-  en: Sing it in Hindi: Kha lo chidiya, bhar bhar...?
-  te: ఖా లో చిడియా, భర్ భర్... ఏంటి? పాడు!
   hi: खा लो चिड़िया, भर भर... क्या? गाओ!
   answer: पेट
-  accept-en: pet, tummy
-  accept-te: పేట్, pet
   accept-hi: पेट, pet
 ASK rev-train [finish-it]
   image: train
-  en: Sing it in Hindi: Train chali, koo koo...?
-  te: ట్రెయిన్ చలీ, కూ కూ... ఏంటి? పాడు!
   hi: ट्रेन चली, कू कू... क्या? गाओ!
   answer: करती
-  accept-en: karti
-  accept-te: కర్తీ, karti
   accept-hi: करती, karti

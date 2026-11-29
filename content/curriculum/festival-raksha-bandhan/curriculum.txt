@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-raksha-bandhan
 TITLE-EN: Raksha Bandhan: the festival of rakhi
-TITLE-TE: రాఖీ పండుగ: రక్షా బంధన్
-TITLE-HI: रक्षाबंधन: राखी का त्योहार
 AGES: 3-8
 AREA: festivals
 MONTHS: aug

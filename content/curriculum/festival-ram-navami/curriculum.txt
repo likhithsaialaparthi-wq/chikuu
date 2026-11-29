@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-ram-navami
 TITLE-EN: Sri Rama Navami, Rama's birthday
-TITLE-TE: శ్రీరామనవమి, రాముడి పుట్టినరోజు
-TITLE-HI: राम नवमी, राम जी का जन्मदिन
 AGES: 3-8
 AREA: festivals
 MONTHS: mar apr

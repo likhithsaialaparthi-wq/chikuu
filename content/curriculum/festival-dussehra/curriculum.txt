@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-dussehra
 TITLE-EN: Navaratri and Dussehra, nine nights and the day good wins
-TITLE-TE: దసరా నవరాత్రులు, మంచి గెలిచిన పండుగ
-TITLE-HI: नवरात्रि और दशहरा, नौ रातें और अच्छाई की जीत
 AGES: 3-8
 AREA: festivals
 MONTHS: sep oct

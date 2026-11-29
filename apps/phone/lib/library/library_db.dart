@@ -18,21 +18,31 @@ class LibraryDb extends GeneratedDatabase {
   Iterable<TableInfo<Table, dynamic>> get allTables => const [];
 
   @override
-  int get schemaVersion => 1;
+  int get schemaVersion => 2;
 
   @override
-  MigrationStrategy get migration => MigrationStrategy(onCreate: (m) async {
-        for (final s in _schema) {
-          await customStatement(s);
-        }
-      });
+  MigrationStrategy get migration => MigrationStrategy(
+        onCreate: (m) async {
+          for (final s in _schema) {
+            await customStatement(s);
+          }
+        },
+        onUpgrade: (m, from, to) async {
+          // v2: one-language topics (`lang`). Force the next sync to rewrite topics.
+          if (from < 2) {
+            await customStatement('ALTER TABLE topics ADD COLUMN lang TEXT');
+            await customStatement("DELETE FROM library_meta WHERE key IN ('library', 'etag')");
+          }
+        },
+      );
 
   static const _schema = [
     'CREATE TABLE library_meta (key TEXT PRIMARY KEY NOT NULL, value TEXT NOT NULL)',
     'CREATE TABLE packs (id TEXT PRIMARY KEY NOT NULL, sha256 TEXT NOT NULL, size INTEGER NOT NULL, url TEXT NOT NULL, body TEXT NOT NULL)',
     'CREATE TABLE topics (id TEXT PRIMARY KEY NOT NULL, title_json TEXT NOT NULL, ages_min INTEGER NOT NULL, ages_max INTEGER NOT NULL, '
         'area TEXT NOT NULL, day TEXT NOT NULL, months_json TEXT NOT NULL, tradition_json TEXT NOT NULL, region_json TEXT NOT NULL, '
-        'languages_json TEXT NOT NULL, entries INTEGER NOT NULL, updated TEXT NOT NULL, sha256 TEXT NOT NULL, size INTEGER NOT NULL, url TEXT NOT NULL)',
+        'languages_json TEXT NOT NULL, entries INTEGER NOT NULL, updated TEXT NOT NULL, sha256 TEXT NOT NULL, size INTEGER NOT NULL, url TEXT NOT NULL, '
+        'lang TEXT)',
     'CREATE TABLE characters (id TEXT PRIMARY KEY NOT NULL, gender TEXT NOT NULL, names_json TEXT NOT NULL, art_json TEXT NOT NULL, '
         'personality TEXT NOT NULL, role TEXT NOT NULL)',
     'CREATE TABLE image_cache (id TEXT PRIMARY KEY NOT NULL, kind TEXT NOT NULL, path TEXT, status INTEGER NOT NULL, checked_at INTEGER NOT NULL)',
@@ -74,6 +84,7 @@ class LibraryDb extends GeneratedDatabase {
           entries: r.read('entries'),
           updated: r.read('updated'),
           pack: LibPackRef(r.read('url'), r.read('sha256'), r.read('size')),
+          lang: r.readNullable<String>('lang'),
         )
     ];
   }

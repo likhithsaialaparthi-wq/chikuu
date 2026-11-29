@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-christmas
 TITLE-EN: Christmas, the birthday of baby Jesus
-TITLE-TE: క్రిస్మస్, బాల యేసు పుట్టినరోజు పండుగ
-TITLE-HI: क्रिसमस, बाल यीशु के जन्म का त्योहार
 AGES: 3-8
 AREA: festivals
 MONTHS: dec

@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-teachers-day
 TITLE-EN: Teachers' Day, a thank-you day for teachers
-TITLE-TE: ఉపాధ్యాయ దినోత్సవం, గురువులకి కృతజ్ఞతలు చెప్పే రోజు
-TITLE-HI: शिक्षक दिवस, शिक्षकों को धन्यवाद कहने का दिन
 AGES: 3-8
 AREA: festivals
 MONTHS: sep

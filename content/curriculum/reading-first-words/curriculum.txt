@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: reading-first-words
 TITLE-EN: Reading first words
-TITLE-TE: మొదటి పదాలు చదువుదాం
-TITLE-HI: पहले शब्द पढ़ें
 AGES: 6-8
 AREA: literacy
 MONTHS: all

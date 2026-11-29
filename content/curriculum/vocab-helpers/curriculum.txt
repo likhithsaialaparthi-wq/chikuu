@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: vocab-helpers
 TITLE-EN: People who help us
-TITLE-TE: మనకు సహాయం చేసేవారు
-TITLE-HI: हमारी मदद करने वाले लोग
 AGES: 4-6
 AREA: world
 MONTHS: jul

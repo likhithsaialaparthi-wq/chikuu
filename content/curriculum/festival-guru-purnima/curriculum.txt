@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-guru-purnima
 TITLE-EN: Guru Purnima, the full moon day to thank our teachers
-TITLE-TE: గురు పౌర్ణమి, గురువులకి కృతజ్ఞతలు చెప్పే పున్నమి రోజు
-TITLE-HI: गुरु पूर्णिमा, अपने गुरुओं को धन्यवाद कहने वाली पूनम
 AGES: 3-8
 AREA: festivals
 MONTHS: jun jul

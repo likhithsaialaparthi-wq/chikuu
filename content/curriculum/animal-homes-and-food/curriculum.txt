@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: animal-homes-and-food
 TITLE-EN: Animal homes and food
-TITLE-TE: జంతువుల ఇళ్ళు, ఆహారం
-TITLE-HI: जानवरों के घर और खाना
 AGES: 4-7
 AREA: world
 MONTHS: apr jul

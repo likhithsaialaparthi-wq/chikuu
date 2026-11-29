@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: multiplication-intro
 TITLE-EN: Multiplication: first steps
-TITLE-TE: గుణకారం: మొదటి అడుగులు
-TITLE-HI: गुणा: पहले कदम
 AGES: 7-8
 AREA: numbers
 MONTHS: all

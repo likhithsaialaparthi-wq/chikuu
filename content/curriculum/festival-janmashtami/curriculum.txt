@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-janmashtami
 TITLE-EN: Krishna Janmashtami, little Krishna's birthday
-TITLE-TE: కృష్ణాష్టమి, చిన్ని కృష్ణుడి పుట్టినరోజు
-TITLE-HI: जन्माष्टमी, नन्हे कान्हा का जन्मदिन
 AGES: 3-8
 AREA: festivals
 MONTHS: aug sep

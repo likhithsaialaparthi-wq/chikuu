@@ -26,22 +26,24 @@ library/images/real/<id>.webp         real photos
 | `images` | url templates: `graphic`, `real`, each with `{id}` (see section 4). |
 | `core` | `{url, sha256, size}` of the core pack. |
 | `topics[]` | one per curriculum folder (below). |
+| `areas` | `[{id, name}]` the topic categories in display order; `name` is the English parent-side label (`numbers` = "Numbers & Maths"). Show `name`, filter by `id`. |
 | `audio` | always `null`. Reserved. Ignore. |
 
-Each topic: `id`, `title {lang:text}`, `ages [min,max]`, `area`, `day`, `months [..]`, `tradition [..]`, `region [..]`,
+Each topic: `id`, `title {en:text}` (parent side is English only, so only `en`), `ages [min,max]`, `area`, `day`, `months [..]`, `tradition [..]`, `region [..]`,
 `languages [..]` (languages in which the WHOLE topic is playable), `counts {lessons, stories, entries, images}`,
 `updated` (YYYY-MM-DD, last commit date, may be empty), and the pack ref `url`, `sha256` (of the file bytes), `size` (bytes).
 `months`, `tradition` and `region` hold `"all"` or specific values.
 `host` (optional, added 29 Nov): the friend id (`surya` | `vennela`, from the registry) who voices the WHOLE topic, praise and retries included. The user's favourite friend does not change it (favourite = free chat only). Apps that do not know `host` ignore it; no format bump.
+`lang` (optional, added 29 Nov): `en` | `te` | `hi` | `kn` on a topic that belongs to one language (its rhymes, riddles, alphabet; every stories-* topic is `te`). Such a topic is written in that language ONLY, so `languages` is `[lang]`. Play it in `lang`, whatever the session language. No format bump.
 
 ## 3. Packs
 
-Topic pack: `format`, the same tags as the manifest topic (`id title ages area months day tradition region host languages`), plus
+Topic pack: `format`, the same tags as the manifest topic (`id title ages area months day tradition region host lang languages`), plus
 `goal` (adult note, plain names, not tokenized), `activities [ids]`, `teacherNotes [text]`, `images`, `blocks`.
 
 - `images`: `{imageId: {kind, graphic: bool, real: bool, shows}}`. `graphic`/`real` say which files are wanted. `shows` is the art brief.
 - `blocks[]`: in play order. `type` is `lesson` (`n`, `title`), `review` (`title`), `block` (`title`) or `story`.
-  Story blocks have `id`, `title {lang}`, `ages`, `value`, `source`, `context` (adult/model background, not shown to the child), `entries`.
+  Story blocks have `id`, `title {lang}` (`en` for the parent plus the language the child hears), `ages`, `value`, `source`, `context` (adult/model background, not shown to the child), `entries`.
 - `entries[]`: `{kind, id, activity?, ...}`. Kinds and fields:
   - `SAY`, `KIND`: `text {lang}`
   - `ITEM`: `text {lang}`, `image`, `accept {lang:[answers]}`
@@ -80,7 +82,7 @@ A missing image file (404) is normal while art is being made: show a placeholder
 
 - age: show a topic when the child's age range overlaps `ages` (child 4-5, topic 3-6: shown).
 - tradition: shown when the topic's `tradition` has `"all"` or any tradition the parent chose. Same for `region` (place).
-- language: offer a topic only in the languages its `languages` lists.
+- language: offer a topic only in the languages its `languages` lists. A `lang` topic is offered when the parent has its `lang` switched on (an English-rhymes topic shows in a Telugu session if English is on) and is played in `lang`.
 - choices: the parent can also switch topics or areas on or off by hand.
 - months: only the order of suggestions (topics matching the current month first). Never hides a topic.
 

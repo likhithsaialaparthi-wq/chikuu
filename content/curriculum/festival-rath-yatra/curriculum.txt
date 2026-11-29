@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-rath-yatra
 TITLE-EN: Rath Yatra, the festival of chariots
-TITLE-TE: రథయాత్ర, జగన్నాథుడి రథాల పండుగ
-TITLE-HI: रथ यात्रा, भगवान जगन्नाथ के रथों का त्योहार
 AGES: 3-8
 AREA: festivals
 MONTHS: jun jul

@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: vocab-school-things
 TITLE-EN: School things
-TITLE-TE: బడి వస్తువులు
-TITLE-HI: स्कूल की चीज़ें
 AGES: 4-6
 AREA: language
 MONTHS: jun

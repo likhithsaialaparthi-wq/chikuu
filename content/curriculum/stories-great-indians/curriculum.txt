@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: stories-great-indians
 TITLE-EN: Great Indians as children
-TITLE-TE: గొప్ప భారతీయుల చిన్ననాటి కథలు
-TITLE-HI: महान भारतीयों के बचपन की कहानियाँ
 AGES: 6-8
 AREA: stories
 MONTHS: aug nov
@@ -10,6 +8,7 @@ DAY: fri
 TRADITION: all
 REGION: all
 HOST: surya
+LANG: te
 GOAL: The child listens to eight true stories from the childhood of great Indians, says what each one loved or did, and links it to their own dreams, questions and hard work.
 ACTIVITIES: story-listen story-ask story-why story-talk
 TEACHER NOTES:
@@ -22,662 +21,376 @@ TEACHER NOTES:
 
 == LESSON 00: Story time ==
 SAY intro
-  en: Eight true stories, one for each Friday. Every great person was once a child like you, with a school bag and a head full of questions. Shall we meet them?
   te: ఎనిమిది నిజమైన కథలు, ఒక్కో శుక్రవారం ఒక్కోటి. ప్రతి గొప్ప మనిషీ ఒకప్పుడు నీలాగే చిన్నపిల్లే, బడి సంచీతో, బోలెడు ప్రశ్నలతో. కలుద్దామా వాళ్ళని?
-  hi: आठ सच्ची कहानियाँ, हर शुक्रवार एक। हर महान इंसान कभी तुम्हारी तरह बच्चा था, स्कूल बैग और ढेर सारे सवालों के साथ। मिलें उनसे?
 KIND cheer
-  en: You listened to the whole story. Great people learn just like that, by listening and wondering.
   te: కథ మొత్తం విన్నావు. గొప్పవాళ్ళు కూడా ఇలాగే వింటూ, ఆలోచిస్తూ నేర్చుకుంటారు.
-  hi: तुमने पूरी कहानी सुनी। महान लोग भी ऐसे ही सुनकर और सोचकर सीखते हैं।
 KIND retry
-  en: Hmm, let's look at the picture again. What is happening in it?
   te: హ్మ్, బొమ్మని మళ్ళీ చూద్దాం. అందులో ఏం జరుగుతోంది?
-  hi: हम्म, तस्वीर फिर से देखते हैं। इसमें क्या हो रहा है?
 
 == STORY: kalam-newspaper-boy ==
 TITLE-EN: Kalam, the Newspaper Boy
 TITLE-TE: పేపర్లు వేసిన పిల్లవాడు కలాం
-TITLE-HI: अख़बार बाँटने वाला कलाम
 AGES: 6-8
 VALUE: help your family, love learning, and let your dreams fly high
 SOURCE: A. P. J. Abdul Kalam, Wings of Fire (autobiography, 1999); Kalam's answers in the Children's Corner of the President of India website
 PAGE 01
   image: kalam-newspaper-boy-p01
-  en: Long ago, a boy named Abdul Kalam lived in Rameswaram, a little town by the sea in Tamil Nadu. His family did not have much money, but his home was full of love.
   te: చాలా ఏళ్ళ క్రితం, తమిళనాడులో సముద్రం పక్కనే ఉన్న రామేశ్వరం అనే చిన్న ఊరిలో అబ్దుల్ కలాం అనే అబ్బాయి ఉండేవాడు. వాళ్ళ దగ్గర డబ్బు ఎక్కువ లేదు, కానీ ఇల్లంతా ప్రేమతో నిండి ఉండేది.
-  hi: बहुत साल पहले, तमिलनाडु में समुद्र के किनारे बसे छोटे-से शहर रामेश्वरम में अब्दुल कलाम नाम का एक लड़का रहता था। उसके घर में पैसे कम थे, पर प्यार बहुत था।
 PAGE 02
   image: kalam-newspaper-boy-p02
-  en: To help his family, little Kalam sold newspapers. Early every morning, a train rushed past and bundles of papers came flying down. Thud! Kalam ran and caught them.
   te: కుటుంబానికి సాయం చేయడానికి చిన్నారి కలాం పేపర్లు అమ్మేవాడు. రోజూ పొద్దున్నే రైలు దూసుకెళ్తుంటే, పేపర్ కట్టలు కిందకి వచ్చి పడేవి. ధప్! కలాం పరుగెత్తి వాటిని పట్టుకునేవాడు.
-  hi: परिवार की मदद के लिए नन्हा कलाम अख़बार बेचता था। रोज़ सुबह-सुबह ट्रेन गुज़रती और अख़बारों के बंडल नीचे आ गिरते। धप! कलाम दौड़कर उन्हें पकड़ लेता।
 PAGE 03
   image: kalam-newspaper-boy-p03
-  en: He took the papers from house to house, and then he ran to school. Kalam loved to learn, and he asked his teachers lots of questions.
   te: పేపర్లు ఇంటింటికీ వేసి, తర్వాత బడికి పరుగెత్తేవాడు. కలాంకి చదువంటే చాలా ఇష్టం. టీచర్లని బోలెడు ప్రశ్నలు అడిగేవాడు.
-  hi: वह घर-घर अख़बार पहुँचाता, फिर दौड़कर स्कूल जाता। कलाम को पढ़ना बहुत अच्छा लगता था, और वह अपने टीचरों से ढेर सारे सवाल पूछता था।
 PAGE 04
   image: kalam-newspaper-boy-p04
-  en: One day his teacher, Sivasubramania Iyer, drew a bird on the board and explained how a bird flies. But many children did not understand.
   te: ఒక రోజు వాళ్ళ టీచర్ శివసుబ్రహ్మణ్య అయ్యర్ గారు బోర్డు మీద ఒక పక్షి బొమ్మ గీసి, పక్షి ఎలా ఎగురుతుందో చెప్పారు. కానీ చాలా మంది పిల్లలకి అర్థం కాలేదు.
-  hi: एक दिन उसके टीचर शिवसुब्रमण्य अय्यर जी ने बोर्ड पर एक चिड़िया बनाई और समझाया कि चिड़िया कैसे उड़ती है। पर बहुत से बच्चों को समझ नहीं आया।
 PAGE 05
   image: kalam-newspaper-boy-p05
-  en: So that evening, the teacher took the class to the seashore. Waves rolled in, and seabirds flapped their wings, turned their tails and glided across the sky. Now Kalam understood!
   te: అందుకే ఆ సాయంత్రం టీచర్ గారు పిల్లలందరినీ సముద్రం ఒడ్డుకి తీసుకెళ్ళారు. అలలు వస్తున్నాయి, సముద్ర పక్షులు రెక్కలు ఆడిస్తూ, తోక తిప్పుతూ, ఆకాశంలో తేలుతూ ఎగిరాయి. ఇప్పుడు కలాంకి బాగా అర్థమైంది!
-  hi: तो उस शाम टीचर जी पूरी क्लास को समुद्र के किनारे ले गए। लहरें आ रही थीं, और समुद्री पंछी पंख फड़फड़ाते, पूँछ घुमाते और आसमान में तैरते दिखे। अब कलाम को सब समझ आ गया!
 PAGE 06
   image: kalam-newspaper-boy-p06
-  en: That day Kalam decided, "I want to learn all about flying." He grew up to build rockets for India, and he became the President of our country.
   te: ఆ రోజే కలాం అనుకున్నాడు: "ఎగరడం గురించి అంతా నేర్చుకోవాలి." పెద్దయ్యాక ఆయన మన దేశం కోసం రాకెట్లు తయారు చేశారు, మన దేశానికి రాష్ట్రపతి కూడా అయ్యారు.
-  hi: उसी दिन कलाम ने ठान लिया, "मुझे उड़ने के बारे में सब कुछ सीखना है।" बड़े होकर उन्होंने भारत के लिए रॉकेट बनाए और वे हमारे देश के राष्ट्रपति भी बने।
 ASK kl-sell [story-ask]
-  en: What did little Kalam sell to help his family?
   te: కుటుంబానికి సాయం చేయడానికి చిన్నారి కలాం ఏం అమ్మేవాడు?
-  hi: परिवार की मदद के लिए नन्हा कलाम क्या बेचता था?
   answer: newspapers
-  accept-en: newspapers, newspaper, papers, paper, news paper, news papers
   accept-te: పేపర్లు, పేపర్, న్యూస్ పేపర్, వార్తాపత్రికలు, దినపత్రికలు, paperlu, paper
-  accept-hi: अख़बार, अखबार, पेपर, न्यूज़पेपर, समाचार पत्र, akhbaar, akhbar, paper
 ASK kl-shore [story-ask]
-  en: Where did the teacher take the children to watch the birds?
   te: పక్షుల్ని చూపించడానికి టీచర్ గారు పిల్లల్ని ఎక్కడికి తీసుకెళ్ళారు?
-  hi: पंछियों को दिखाने के लिए टीचर जी बच्चों को कहाँ ले गए?
   answer: seashore
-  accept-en: sea, seashore, sea shore, beach, the sea, the beach, seaside
   accept-te: సముద్రం, సముద్రం ఒడ్డు, సముద్ర తీరం, బీచ్, samudram, beach
-  accept-hi: समुद्र, समुद्र किनारे, समुद्र का किनारा, समंदर, बीच, samudra, samandar, beach
 ASK kl-why [story-why]
-  en: Why did watching real birds help Kalam understand flying better than the drawing? What would you like to learn by watching closely?
   te: బొమ్మ కన్నా నిజమైన పక్షుల్ని చూసినప్పుడు కలాంకి ఎగరడం ఎందుకు బాగా అర్థమైంది? నువ్వు దేన్ని దగ్గరగా చూసి నేర్చుకోవాలనుకుంటున్నావు? చెప్పు!
-  hi: तस्वीर से ज़्यादा, असली पंछियों को देखकर कलाम को उड़ना क्यों अच्छे से समझ आया? तुम्हारा मन किस चीज़ को ध्यान से देखकर सीखने का है? बताओ!
   ideas: seeing the real thing is clearer than a drawing; he saw the wings flap and the tails turn; learning outside is fun; asking questions helps; child's own ideas: ants carrying food, clouds moving, kites, fish swimming, seeds growing, butterflies
 CHILD-ASKS kl-ca-school
-  q-en: Did Kalam still go to school after selling papers?
   q-te: పేపర్లు అమ్మాక కూడా కలాం బడికి వెళ్ళేవాడా?
-  q-hi: अख़बार बेचने के बाद भी कलाम स्कूल जाता था?
-  a-en: Yes. He finished his newspaper round early in the morning, and then off he went to school. He worked hard and he studied hard, both.
   a-te: అవును. పొద్దున్నే పేపర్లు వేసేసి, తర్వాత బడికి వెళ్ళేవాడు. కష్టపడి పని చేశాడు, కష్టపడి చదువుకున్నాడు కూడా.
-  a-hi: हाँ। वह सुबह-सुबह अख़बार बाँटकर फिर स्कूल चल देता था। उसने मेहनत से काम भी किया और मेहनत से पढ़ाई भी।
 CHILD-ASKS kl-ca-president
-  q-en: What does a President do?
   q-te: రాష్ట్రపతి అంటే ఏం చేస్తారు?
-  q-hi: राष्ट्रपति क्या करते हैं?
-  a-en: The President is the head of our whole country, India. Kalam ji loved children so much that, as President, he met and talked with lakhs of students.
   a-te: రాష్ట్రపతి మన దేశం మొత్తానికి పెద్ద. కలాం గారికి పిల్లలంటే ఎంత ఇష్టమంటే, రాష్ట్రపతిగా ఉన్నప్పుడు లక్షల మంది విద్యార్థులని కలిసి మాట్లాడారు.
-  a-hi: राष्ट्रपति हमारे पूरे देश भारत के सबसे बड़े पद पर होते हैं। कलाम जी को बच्चे इतने प्यारे थे कि राष्ट्रपति रहते हुए वे लाखों विद्यार्थियों से मिले और बातें कीं।
 CHILD-ASKS kl-ca-now
-  q-en: Where is Kalam now?
   q-te: కలాం గారు ఇప్పుడు ఎక్కడ ఉన్నారు?
-  q-hi: कलाम जी अब कहाँ हैं?
-  a-en: Kalam ji lived a long and busy life. He passed away in 2015, when he was 83, on a day he was talking to students. We remember him every time we learn something new.
   a-te: కలాం గారు చాలా కాలం, ఎంతో పని చేస్తూ బతికారు. 2015లో, 83 ఏళ్ళ వయసులో, విద్యార్థులతో మాట్లాడుతున్న రోజే ఆయన కన్నుమూశారు. మనం కొత్తది ఏది నేర్చుకున్నా ఆయన్ని గుర్తు చేసుకుంటాం.
-  a-hi: कलाम जी ने लंबा और मेहनत भरा जीवन जिया। 2015 में, 83 साल की उम्र में, जिस दिन वे विद्यार्थियों से बात कर रहे थे, उसी दिन उनका देहांत हुआ। जब भी हम कुछ नया सीखते हैं, उन्हें याद करते हैं।
 CONTEXT: Dr A. P. J. Abdul Kalam (1931-2015) was born in Rameswaram, Tamil Nadu, in a family of modest means (his father owned boats). In Wings of Fire he tells how, as a boy during the Second World War, he helped his cousin Samsuddin, the town's newspaper agent: the train no longer stopped at Rameswaram, so bundles of papers were thrown from the moving train and young Kalam caught and delivered them; it was his first earning. His teacher Sivasubramania Iyer drew a bird on the board to explain flight, and when the class did not follow, took them to the Rameswaram seashore to watch seabirds; Kalam said this lesson made him choose a life of flight and rocketry (his recollections of his class at the time vary between sources, so do not give an age). He studied physics and aeronautical engineering, led India's SLV-3 rocket and missile programmes ("Missile Man of India"), received the Bharat Ratna (1997) and was the 11th President of India (2002-2007), famous for his love of children. He died on 27 July 2015 while giving a lecture to students in Shillong. Plain dialogue: "I want to learn all about flying" is our simple wording of the decision he describes; it is not a quotation. Value: helping the family, hard work, curiosity, learning by looking. Words to use: newspaper, train, teacher, seabird, wings, rocket, dream. Avoid: dwelling on poverty or the war; do not say children must work; say he helped his family before school. Use "passed away" gently and only if asked.
 
 == STORY: vivekananda-fearless ==
 TITLE-EN: Naren and the Champak Tree
 TITLE-TE: నరేన్, సంపెంగ చెట్టు
-TITLE-HI: नरेन और चंपा का पेड़
 AGES: 6-8
 VALUE: think for yourself, check what is true, and be brave
 SOURCE: The Life of Swami Vivekananda by his Eastern and Western Disciples (Advaita Ashrama); childhood accounts published by the Ramakrishna Math
 PAGE 01
   image: vivekananda-fearless-p01
-  en: Long ago in Kolkata, there lived a lively boy named Narendra. Everyone called him Naren. He was full of questions and full of fun.
   te: చాలా ఏళ్ళ క్రితం కోల్‌కతాలో నరేంద్ర అనే చురుకైన అబ్బాయి ఉండేవాడు. అందరూ అతన్ని "నరేన్" అని పిలిచేవాళ్ళు. అతని మనసు నిండా ప్రశ్నలే, సరదాలే.
-  hi: बहुत साल पहले कोलकाता में नरेंद्र नाम का एक चुलबुला लड़का रहता था। सब उसे "नरेन" बुलाते थे। उसके मन में ढेर सारे सवाल थे, और ढेर सारी मस्ती भी।
 PAGE 02
   image: vivekananda-fearless-p02
-  en: Naren and his friends loved to play on a big champak tree in a friend's yard. They climbed its branches and swung from them, laughing.
   te: నరేన్, అతని స్నేహితులు ఒక స్నేహితుడి ఇంటి పెరట్లో ఉన్న పెద్ద సంపెంగ చెట్టు మీద ఆడుకునేవాళ్ళు. దాని కొమ్మలు ఎక్కి, ఊగుతూ, నవ్వుతూ ఉండేవాళ్ళు.
-  hi: नरेन और उसके दोस्तों को एक दोस्त के आँगन में लगे बड़े चंपा के पेड़ पर खेलना बहुत पसंद था। वे उसकी डालियों पर चढ़ते, झूलते और खूब हँसते।
 PAGE 03
   image: vivekananda-fearless-p03
-  en: An old grandfather of the house wanted the children to stop climbing. So he said, "A ghost lives in this tree, and it does not like children who climb it!" The other children got scared and ran away.
   te: ఆ ఇంట్లో ఉండే ఒక తాతగారికి పిల్లలు చెట్టు ఎక్కడం నచ్చలేదు. అందుకే ఆయన "ఈ చెట్టు మీద ఒక దెయ్యం ఉంది, చెట్టు ఎక్కే పిల్లలంటే దానికి అస్సలు ఇష్టం ఉండదు!" అన్నారు. మిగతా పిల్లలు భయపడి పారిపోయారు.
-  hi: घर के एक बूढ़े दादाजी चाहते थे कि बच्चे पेड़ पर न चढ़ें। इसलिए उन्होंने कहा, "इस पेड़ पर एक भूत रहता है, और उसे पेड़ पर चढ़ने वाले बच्चे बिल्कुल पसंद नहीं!" बाकी बच्चे डरकर भाग गए।
 PAGE 04
   image: vivekananda-fearless-p04
-  en: But Naren thought, "Is this really true? Let me find out." Rustle, rustle, up he climbed again, and sat down on a branch.
   te: కానీ నరేన్ ఆలోచించాడు: "ఇది నిజమేనా? నేనే తెలుసుకుంటాను." గలగలమంటూ మళ్ళీ చెట్టు ఎక్కి, ఒక కొమ్మ మీద కూర్చున్నాడు.
-  hi: पर नरेन ने सोचा, "क्या यह बात सच है? मैं ख़ुद पता लगाऊँगा।" सरसर करता वह फिर से पेड़ पर चढ़ा और एक डाल पर बैठ गया।
 PAGE 05
   image: vivekananda-fearless-p05
-  en: A worried friend called out, "Naren, the ghost!" Naren laughed. "We have played here so many days and never met a ghost. If there was one, we would have met it long ago!"
   te: ఒక స్నేహితుడు కంగారుగా పిలిచాడు: "నరేన్, దెయ్యం!" నరేన్ నవ్వాడు. "ఇన్ని రోజులు ఇక్కడ ఆడుకున్నాం, ఒక్కసారి కూడా దెయ్యం కనిపించలేదు. ఉంటే ఎప్పుడో కనిపించేది కదా!"
-  hi: एक दोस्त ने घबराकर पुकारा, "नरेन, भूत!" नरेन हँस पड़ा। "हम इतने दिनों से यहाँ खेल रहे हैं, कभी कोई भूत नहीं मिला। अगर होता, तो कब का मिल जाता!"
 PAGE 06
   image: vivekananda-fearless-p06
-  en: Naren learned to think for himself and not to fear things that are not real. He grew up to be Swami Vivekananda, a great teacher who told young people everywhere, "Be brave and strong!"
   te: నరేన్ సొంతంగా ఆలోచించడం, లేనిదానికి భయపడకపోవడం నేర్చుకున్నాడు. పెద్దయ్యాక ఆయనే స్వామి వివేకానంద అయ్యారు. "ధైర్యంగా, బలంగా ఉండండి!" అని యువతకి చెప్పిన గొప్ప గురువు ఆయన.
-  hi: नरेन ने ख़ुद सोचना सीखा, और उन चीज़ों से न डरना जो असल में हैं ही नहीं। बड़े होकर वही स्वामी विवेकानंद बने, एक महान गुरु, जिन्होंने हर जगह के युवाओं से कहा, "निडर बनो, मज़बूत बनो!"
 ASK vv-tree [story-ask]
-  en: What kind of tree did Naren love to climb?
   te: నరేన్‌కి ఏ చెట్టు ఎక్కడం ఇష్టం?
-  hi: नरेन को किस पेड़ पर चढ़ना पसंद था?
   answer: champak
-  accept-en: champak, champa, champaka, champak tree, champa tree, flower tree
   accept-te: సంపెంగ, సంపెంగ చెట్టు, చంపక, sampenga, champak
-  accept-hi: चंपा, चंपक, चंपा का पेड़, champa, champak
 ASK vv-ran [story-ask]
-  en: What did the other children do when they heard about the ghost?
   te: దెయ్యం గురించి విన్నాక మిగతా పిల్లలు ఏం చేశారు?
-  hi: भूत की बात सुनकर बाकी बच्चों ने क्या किया?
   answer: ran away
-  accept-en: ran away, ran, they ran, got scared, were scared, scared, ran off
   accept-te: పారిపోయారు, భయపడ్డారు, పరిగెత్తారు, భయపడి పారిపోయారు, paaripoyaru, bhayapaddaru
-  accept-hi: भाग गए, डर गए, भागे, डरकर भाग गए, bhaag gaye, dar gaye
 ASK vv-why [story-why]
-  en: Why did Naren climb the tree again? When you hear something strange, how do you find out if it is really true?
   te: నరేన్ మళ్ళీ చెట్టు ఎందుకు ఎక్కాడు? ఏదైనా వింత మాట విన్నప్పుడు, అది నిజమో కాదో నువ్వు ఎలా తెలుసుకుంటావు? చెప్పు!
-  hi: नरेन फिर से पेड़ पर क्यों चढ़ा? जब तुम कोई अजीब बात सुनो, तो कैसे पता चले कि वह सच है या नहीं? बताओ!
   ideas: he wanted to check for himself; he did not believe something just because someone said it; he stayed calm and thought; ways to check: ask a grown-up at home, look carefully, read a book, ask a teacher, test it safely together
 CHILD-ASKS vv-ca-ghost
-  q-en: Was there really a ghost in the tree?
   q-te: ఆ చెట్టు మీద నిజంగా దెయ్యం ఉందా?
-  q-hi: क्या उस पेड़ पर सच में भूत था?
-  a-en: No ghost ever came! The grandfather told that story only to keep the children off the tree. If something ever scares you, tell a grown-up at home and find out together, just like Naren.
   a-te: ఒక్క దెయ్యం కూడా రాలేదు! పిల్లలు చెట్టు ఎక్కకూడదని తాతగారు ఆ కథ చెప్పారు, అంతే. నీకు ఎప్పుడైనా ఏదైనా భయం వేస్తే, ఇంట్లో పెద్దవాళ్ళకి చెప్పు. నరేన్ లాగా కలిసి తెలుసుకోండి.
-  a-hi: कोई भूत कभी नहीं आया! दादाजी ने वह कहानी सिर्फ़ इसलिए सुनाई थी ताकि बच्चे पेड़ पर न चढ़ें। अगर कभी किसी चीज़ से डर लगे, तो घर के किसी बड़े को बताओ, और नरेन की तरह साथ मिलकर पता लगाओ।
 CHILD-ASKS vv-ca-climb
-  q-en: Can I climb trees like Naren?
   q-te: నేను కూడా నరేన్ లాగా చెట్లు ఎక్కొచ్చా?
-  q-hi: क्या मैं भी नरेन की तरह पेड़ पर चढ़ूँ?
-  a-en: Only with a grown-up close by, and only on a low, strong branch. Being careful is brave too!
   a-te: పెద్దవాళ్ళు పక్కనే ఉన్నప్పుడు మాత్రమే, తక్కువ ఎత్తులో ఉన్న గట్టి కొమ్మ మీదకి మాత్రమే. జాగ్రత్తగా ఉండడం కూడా ధైర్యమే!
-  a-hi: सिर्फ़ तब, जब कोई बड़ा पास में हो, और सिर्फ़ नीची, मज़बूत डाल पर। सावधान रहना भी बहादुरी है!
 CHILD-ASKS vv-ca-swami
-  q-en: What does Swami mean?
   q-te: స్వామి అంటే ఏంటి?
-  q-hi: स्वामी का मतलब क्या है?
-  a-en: A Swami is a monk: a teacher who gives his whole life to learning, thinking and helping people. When Naren grew up, he became Swami Vivekananda.
   a-te: స్వామి అంటే సన్యాసి. జీవితమంతా నేర్చుకోవడానికి, ఆలోచించడానికి, అందరికీ సాయం చేయడానికి ఇచ్చేసే గురువు. నరేన్ పెద్దయ్యాక స్వామి వివేకానంద అయ్యారు.
-  a-hi: स्वामी यानी संन्यासी: ऐसे गुरु, जो अपना पूरा जीवन सीखने, सोचने और लोगों की मदद करने में लगा देते हैं। नरेन बड़े होकर स्वामी विवेकानंद बने।
 CONTEXT: Swami Vivekananda (Narendranath Datta, 1863-1902) was born in Kolkata (Calcutta). His biography by his disciples tells that as a boy he loved to climb and swing on a champak tree in a friend's house. An old man of the house, wanting to stop the boys, told them a brahmadaitya (a ghost) lived in the tree and would break the necks of those who climbed it. The other boys were frightened, but Naren climbed again and told a worried friend that if the story were true, his neck would have been broken long ago; he did not accept something only because someone said it. changed: we left out "break your neck" and say the ghost "does not like children who climb it"; the grandfather's reason (wanting the children to stop climbing) is from the accounts; the dialogue is our simple wording. He became a disciple of Sri Ramakrishna, spoke at the World's Parliament of Religions in Chicago in 1893, and founded the Ramakrishna Mission. His birthday, 12 January, is National Youth Day. Value: think for yourself, check what is true, courage without showing off. Words to use: curious, brave, check, find out, champak, monk. Avoid: frightening ghost details or saying ghosts are real; do not encourage risky climbing (always a grown-up nearby, low branches); avoid religious debate; keep the grandfather kind, not foolish.
 
 == STORY: sarojini-naidu-poems ==
 TITLE-EN: Sarojini's Poem
 TITLE-TE: సరోజిని కవిత
-TITLE-HI: सरोजिनी की कविता
 AGES: 6-8
 VALUE: love for words; let your ideas flow and keep creating
 SOURCE: Sarojini Naidu's own account of her childhood, quoted in Arthur Symons' introduction to The Golden Threshold (1905); Encyclopaedia Britannica
 PAGE 01
   image: sarojini-naidu-poems-p01
-  en: Long ago in Hyderabad, there lived a bright little girl named Sarojini. Her father was a scientist, and her mother wrote poems.
   te: చాలా ఏళ్ళ క్రితం హైదరాబాద్‌లో సరోజిని అనే చురుకైన చిన్నారి ఉండేది. వాళ్ళ నాన్నగారు ఒక సైంటిస్ట్, అమ్మగారు కవితలు రాసేవారు.
-  hi: बहुत साल पहले हैदराबाद में सरोजिनी नाम की एक होशियार बच्ची रहती थी। उसके पिताजी वैज्ञानिक थे, और माँ कविताएँ लिखती थीं।
 PAGE 02
   image: sarojini-naidu-poems-p02
-  en: One day, when she was eleven, Sarojini was trying to solve a hard maths sum. She tried and tried, but the answer just would not come.
   te: ఒక రోజు, పదకొండేళ్ళ వయసులో, సరోజిని ఒక కష్టమైన లెక్క చేస్తోంది. ఎంత ప్రయత్నించినా జవాబు రావడం లేదు.
-  hi: एक दिन, जब वह ग्यारह साल की थी, सरोजिनी गणित का एक मुश्किल सवाल हल कर रही थी। उसने बहुत कोशिश की, पर जवाब आ ही नहीं रहा था।
 PAGE 03
   image: sarojini-naidu-poems-p03
-  en: Then suddenly, instead of the answer, a whole poem came into her head. She picked up her pen and wrote it down, line by line. That was the start of her poems.
   te: అప్పుడు హఠాత్తుగా, జవాబుకి బదులు ఒక కవిత మొత్తం ఆమె మనసులోకి వచ్చేసింది. పెన్ను తీసుకుని, ఒక్కో లైనుగా రాసేసింది. అలా మొదలయ్యాయి ఆమె కవితలు.
-  hi: तभी अचानक, जवाब की जगह एक पूरी कविता उसके मन में आ गई। उसने पेन उठाया और लाइन-दर-लाइन लिख डाला। यहीं से उसकी कविताओं की शुरुआत हुई।
 PAGE 04
   image: sarojini-naidu-poems-p04
-  en: After that, she wrote and wrote. When she was thirteen, she wrote one very long poem, with thirteen hundred lines, in just six days!
   te: ఆ తర్వాత ఆమె రాస్తూనే ఉంది. పదమూడేళ్ళప్పుడు కేవలం ఆరు రోజుల్లో, పదమూడు వందల లైన్ల ఒక చాలా పొడవైన కవిత రాసింది!
-  hi: उसके बाद वह लिखती ही गई। तेरह साल की उम्र में उसने सिर्फ़ छह दिनों में तेरह सौ लाइनों की एक बहुत लंबी कविता लिख डाली!
 PAGE 05
   image: sarojini-naidu-poems-p05
-  en: Sarojini kept writing all her life: poems about the busy bazaars of Hyderabad, about festivals, birds and flowers.
   te: సరోజిని జీవితమంతా కవితలు రాస్తూనే ఉన్నారు: హైదరాబాద్ సందడి బజార్ల గురించి, పండగల గురించి, పక్షులు, పూల గురించి.
-  hi: सरोजिनी जीवन भर लिखती रहीं: हैदराबाद के चहल-पहल भरे बाज़ारों पर, त्योहारों पर, पंछियों और फूलों पर।
 PAGE 06
   image: sarojini-naidu-poems-p06
-  en: People called her the "Nightingale of India", because her poems sounded sweet like a bird's song. She also worked very hard for India's freedom.
   te: అందరూ ఆమెను "భారత కోకిల" అని పిలిచారు, ఎందుకంటే ఆమె కవితలు పక్షి పాటలా తియ్యగా ఉంటాయి. మన దేశ స్వాతంత్ర్యం కోసం కూడా ఆమె ఎంతో కష్టపడ్డారు.
-  hi: लोग उन्हें "भारत कोकिला" कहने लगे, क्योंकि उनकी कविताएँ किसी पंछी के गीत जैसी मीठी थीं। उन्होंने भारत की आज़ादी के लिए भी बहुत मेहनत की।
 ASK sn-sum [story-ask]
-  en: What was Sarojini trying to do when the poem came to her?
   te: కవిత మనసులోకి వచ్చినప్పుడు సరోజిని ఏం చేస్తోంది?
-  hi: जब कविता सरोजिनी के मन में आई, तब वह क्या कर रही थी?
   answer: a maths sum
-  accept-en: maths, math, a sum, sum, sums, maths sum, algebra, homework, solving a sum, doing maths
   accept-te: లెక్క, లెక్కలు, లెక్క చేస్తోంది, మ్యాథ్స్, హోంవర్క్, lekka, lekkalu, maths
-  accept-hi: गणित, सवाल, गणित का सवाल, मैथ्स, होमवर्क, ganit, sawaal, maths
 ASK sn-days [story-ask]
-  en: In how many days did she write the very long poem?
   te: ఆ పొడవైన కవితని ఆమె ఎన్ని రోజుల్లో రాసింది?
-  hi: वह बहुत लंबी कविता उसने कितने दिनों में लिखी?
   answer: six
-  accept-en: six, 6, six days, 6 days
   accept-te: ఆరు, ఆరు రోజులు, ఆరు రోజుల్లో, 6, aaru
-  accept-hi: छह, छः, छह दिन, छह दिनों में, 6, chhah, chhe
 ASK sn-why [story-why]
-  en: The sum would not come, but a poem did. If you wrote a poem right now, what would it be about? Say one line.
   te: లెక్క రాలేదు, కానీ కవిత వచ్చింది. నువ్వు ఇప్పుడు ఒక కవిత రాస్తే, దేని గురించి రాస్తావు? ఒక్క లైను చెప్పు.
-  hi: सवाल का जवाब नहीं आया, पर कविता आ गई। अगर तुम अभी एक कविता लिखो, तो वह किस बारे में होगी? एक लाइन बताओ।
   ideas: any topic is lovely: mother, rain, the moon, a cat, mangoes, a festival, a friend; any line the child says is a poem; why it came: her mind was full of words, she loved words and nature, sometimes when we rest from one hard thing a new idea comes
 CHILD-ASKS sn-ca-poem
-  q-en: What is a poem?
   q-te: కవిత అంటే ఏంటి?
-  q-hi: कविता क्या होती है?
-  a-en: A poem is words put together like a little song. Often the last words sound alike, like "moon" and "soon". You can make one too!
   a-te: కవిత అంటే చిన్న పాటలా కూర్చిన మాటలు. చాలాసార్లు చివరి మాటలు ఒకేలా వినిపిస్తాయి, "చందమామ రావే, జాబిల్లి రావే" లాగా. నువ్వు కూడా ఒకటి అల్లొచ్చు!
-  a-hi: कविता यानी शब्दों को एक छोटे गीत की तरह जोड़ना। अक्सर आख़िरी शब्द एक जैसे सुनाई देते हैं, जैसे "गाना" और "खाना"। तुम भी एक कविता बना लो!
 CHILD-ASKS sn-ca-study
-  q-en: Did she ever finish her sums?
   q-te: ఆమె లెక్కలు చేసిందా అసలు?
-  q-hi: क्या उसने कभी अपने सवाल पूरे किए?
-  a-en: She did! Sarojini studied very well. When she was only twelve, she passed a big exam that older students take.
   a-te: చేసింది! సరోజిని బాగా చదువుకుంది. పన్నెండేళ్ళకే, పెద్ద పిల్లలు రాసే ఒక పెద్ద పరీక్ష పాసయ్యింది.
-  a-hi: हाँ, किए! सरोजिनी पढ़ाई में बहुत अच्छी थी। सिर्फ़ बारह साल की उम्र में उसने वह बड़ी परीक्षा पास कर ली, जो बड़े विद्यार्थी देते हैं।
 CHILD-ASKS sn-ca-nightingale
-  q-en: What is a nightingale?
   q-te: నైటింగేల్ అంటే ఏంటి?
-  q-hi: नाइटिंगेल क्या होती है?
-  a-en: A nightingale is a small brown bird that sings very sweetly. Here in India, we have the koel, the kokila, with a sweet song too. That is why we call her Bharat Kokila.
   a-te: నైటింగేల్ ఒక చిన్న గోధుమ రంగు పక్షి, చాలా తియ్యగా పాడుతుంది. మన దగ్గర కోకిల కూడా అలాగే తియ్యగా కూస్తుంది కదా. అందుకే ఆమెను "భారత కోకిల" అంటాం.
-  a-hi: नाइटिंगेल एक छोटी भूरी चिड़िया है, जो बहुत मीठा गाती है। हमारे यहाँ कोयल भी ऐसे ही मीठा गाती है। इसीलिए हम उन्हें "भारत कोकिला" कहते हैं।
 CONTEXT: Sarojini Naidu (born Sarojini Chattopadhyay, 1879-1949) was born in Hyderabad. Her father, Aghorenath Chattopadhyay, was a scientist and educator; her mother, Varada Sundari Devi, wrote poems in Bengali. In her own account (quoted in the introduction to The Golden Threshold, 1905) she says that at eleven, while struggling with an algebra sum that would not come right, a whole poem came to her instead and she wrote it down; at thirteen she wrote a long poem of about 1300 lines in six days, in the style of Scott's "The Lady of the Lake". She passed the matriculation exam of Madras University at about twelve, then studied in England. She became a famous poet ("In the Bazaars of Hyderabad"), known as the Nightingale of India (Bharat Kokila), a leader in the freedom movement, the first Indian woman President of the Indian National Congress (1925) and the first woman Governor of an Indian state (United Provinces, 1947). Her birthday, 13 February, is National Women's Day in India. All dialogue-free; the wording is ours. Value: love for words and creating; when one thing is hard, a new idea may come. Words to use: poem, line, words, nightingale, kokila, write. Avoid: suggesting maths is bad or that she gave up on maths; her illness as a teenager; long poem quotations.
 
 == STORY: cv-raman-blue-sea ==
 TITLE-EN: Raman and the Blue Sea
 TITLE-TE: రామన్, నీలి సముద్రం
-TITLE-HI: रमन और नीला समुद्र
 AGES: 6-8
 VALUE: ask "why?", and check things for yourself
 SOURCE: C. V. Raman's Nobel lecture (nobelprize.org, 1930); Raman's letter "The colour of the sea", Nature, 1921; American Chemical Society, National Historic Chemical Landmark: the Raman Effect
 PAGE 01
   image: cv-raman-blue-sea-p01
-  en: Long ago, a boy named Raman grew up in Visakhapatnam, a city by the sea. His father taught science and maths, and their home was full of books. Raman loved to ask, "Why?"
   te: చాలా ఏళ్ళ క్రితం, రామన్ అనే అబ్బాయి సముద్రం ఒడ్డున ఉన్న విశాఖపట్నంలో పెరిగాడు. వాళ్ళ నాన్నగారు సైన్స్, లెక్కలు చెప్పేవారు. ఇల్లంతా పుస్తకాలే. "ఎందుకు?" అని అడగడం రామన్‌కి చాలా ఇష్టం.
-  hi: बहुत साल पहले, रमन नाम का एक लड़का समुद्र किनारे बसे शहर विशाखापट्टनम में बड़ा हुआ। उसके पिताजी विज्ञान और गणित पढ़ाते थे, और घर किताबों से भरा था। रमन को "क्यों?" पूछना बहुत पसंद था।
 PAGE 02
   image: cv-raman-blue-sea-p02
-  en: Raman grew up to be a scientist. In 1921, he travelled on a big ship across the sea, all the way to England and back.
   te: రామన్ పెద్దయ్యాక సైంటిస్ట్ అయ్యారు. 1921లో ఒక పెద్ద ఓడలో సముద్రం దాటి ఇంగ్లండ్ వెళ్ళి, తిరిగి వచ్చారు.
-  hi: रमन बड़े होकर वैज्ञानिक बने। 1921 में वे एक बड़े जहाज़ पर समुद्र पार करके इंग्लैंड गए, और वापस आए।
 PAGE 03
   image: cv-raman-blue-sea-p03
-  en: On the ship, he stood on the deck with the wind in his face and looked at the water. It was a deep, beautiful blue. "Why is the sea so blue?" he wondered.
   te: ఓడ మీద, గాలి ముఖానికి తగులుతుంటే, నిలబడి ఆయన నీళ్ళని చూశారు. సముద్రం ముదురు నీలంగా, ఎంతో అందంగా ఉంది. "సముద్రం ఇంత నీలంగా ఎందుకు ఉంది?" అని ఆలోచించారు.
-  hi: जहाज़ के डेक पर, चेहरे से हवा टकराती रही, और वे खड़े होकर पानी को देखते रहे। वह गहरा, सुंदर नीला था। "समुद्र इतना नीला क्यों है?" वे सोचने लगे।
 PAGE 04
   image: cv-raman-blue-sea-p04
-  en: Many people said, "The sea is blue because it shows the blue sky, like a mirror." But Raman wanted to check. He took out a small tool for looking at light, and looked at the sea through it.
   te: "సముద్రం అద్దంలా ఆకాశాన్ని చూపిస్తుంది, అందుకే నీలంగా ఉంది" అని చాలా మంది అనేవాళ్ళు. కానీ రామన్ స్వయంగా చూడాలనుకున్నారు. వెలుతురుని చూసే ఒక చిన్న పరికరం తీసి, దానిలోంచి సముద్రాన్ని చూశారు.
-  hi: बहुत लोग कहते थे, "समुद्र शीशे की तरह आसमान दिखाता है, इसलिए नीला है।" पर रमन ख़ुद जाँचना चाहते थे। उन्होंने रोशनी देखने का एक छोटा-सा यंत्र निकाला और उससे समुद्र को देखा।
 PAGE 05
   image: cv-raman-blue-sea-p05
-  en: Even when he blocked out the sky's shine on the water, the sea stayed blue! Raman found that the water itself spreads the sunlight around and sends out blue light.
   te: నీళ్ళ మీద పడే ఆకాశపు మెరుపుని ఆపేసినా, సముద్రం నీలంగానే ఉంది! నీళ్ళే సూర్యకాంతిని చెదరగొట్టి నీలి రంగుని పంపిస్తాయని రామన్ కనుక్కున్నారు.
-  hi: पानी पर आसमान की चमक रोक देने पर भी समुद्र नीला ही रहा! रमन ने पता लगाया कि पानी ख़ुद सूरज की रोशनी को बिखेरता है और नीली रोशनी भेजता है।
 PAGE 06
   image: cv-raman-blue-sea-p06
-  en: Raman kept studying light. In 1928, he found a new secret of light, which the whole world calls the Raman Effect. In 1930, he won the Nobel Prize!
   te: రామన్ వెలుతురు గురించి పరిశోధన చేస్తూనే ఉన్నారు. 1928లో వెలుతురు గురించి ఒక కొత్త రహస్యం కనుక్కున్నారు. ప్రపంచమంతా దాన్ని "రామన్ ఎఫెక్ట్" అంటుంది. 1930లో ఆయనకి నోబెల్ బహుమతి వచ్చింది!
-  hi: रमन रोशनी के बारे में खोज करते रहे। 1928 में उन्होंने रोशनी का एक नया राज़ खोजा, जिसे पूरी दुनिया "रमन इफ़ेक्ट" कहती है। 1930 में उन्हें नोबेल पुरस्कार मिला!
 ASK cr-colour [story-ask]
-  en: What colour was the sea that Raman saw?
   te: రామన్ చూసిన సముద్రం ఏ రంగులో ఉంది?
-  hi: रमन ने जो समुद्र देखा, वह किस रंग का था?
   answer: blue
-  accept-en: blue, deep blue, dark blue, bright blue
   accept-te: నీలం, నీలి రంగు, నీలంగా, ముదురు నీలం, neelam, blue
-  accept-hi: नीला, नीले, गहरा नीला, नीले रंग का, neela, blue
 ASK cr-ship [story-ask]
-  en: Where was Raman when he wondered about the blue sea?
   te: నీలి సముద్రం గురించి ఆలోచించినప్పుడు రామన్ ఎక్కడ ఉన్నారు?
-  hi: नीले समुद्र के बारे में सोचते समय रमन कहाँ थे?
   answer: on a ship
-  accept-en: ship, on a ship, on the ship, boat, on a boat, deck, at sea
   accept-te: ఓడ, ఓడలో, ఓడ మీద, షిప్, పడవ, oda, ship
-  accept-hi: जहाज़, जहाज, जहाज़ पर, जहाज पर, पानी का जहाज़, नाव, jahaz, ship
 ASK cr-why [story-why]
-  en: Raman did not just believe what others said; he checked it himself. What do you see every day that makes you wonder "Why?"
   te: ఇతరులు చెప్పింది రామన్ అలాగే నమ్మేయలేదు, స్వయంగా చూసి తెలుసుకున్నారు. నువ్వు రోజూ చూసే వాటిలో దేన్ని చూసి "ఎందుకు?" అనిపిస్తుంది? చెప్పు!
-  hi: रमन ने दूसरों की बात बस मान नहीं ली, ख़ुद जाँच की। रोज़ की कौन-सी चीज़ देखकर तुम्हारे मन में "क्यों?" आता है? बताओ!
   ideas: why the sky is blue, why the moon changes shape, why leaves are green, why ice melts, why we have shadows, why rain falls; checking is good; asking questions is how scientists start; any wondering question is welcome
 CHILD-ASKS cr-ca-sky
-  q-en: Why is the sky blue?
   q-te: ఆకాశం నీలంగా ఎందుకు ఉంటుంది?
-  q-hi: आसमान नीला क्यों होता है?
-  a-en: Sunlight has all the colours hiding inside it. The air spreads the blue part all over the sky, more than the other colours. So the sky looks blue!
   a-te: సూర్యకాంతిలో అన్ని రంగులూ దాక్కుని ఉంటాయి. గాలి వేరే రంగుల కన్నా నీలి రంగుని ఎక్కువగా ఆకాశమంతా చెదరగొడుతుంది. అందుకే ఆకాశం నీలంగా కనిపిస్తుంది!
-  a-hi: सूरज की रोशनी में सारे रंग छिपे होते हैं। हवा बाकी रंगों से ज़्यादा नीले रंग को पूरे आसमान में बिखेर देती है। इसीलिए आसमान नीला दिखता है!
 CHILD-ASKS cr-ca-glass
-  q-en: Is the water in my glass blue too?
   q-te: నా గ్లాసులో నీళ్ళు కూడా నీలంగా ఉంటాయా?
-  q-hi: क्या मेरे गिलास का पानी भी नीला है?
-  a-en: A glass of water looks clear, because there is so little water. Only lots and lots of deep water, like the sea, shows its blue. Next time you fill a glass, look at the water closely.
   a-te: గ్లాసులో నీళ్ళు కొంచెమే ఉంటాయి కదా, అందుకే తెల్లగా, స్వచ్ఛంగా కనిపిస్తాయి. సముద్రం లాగా బోలెడు లోతైన నీళ్ళు ఉంటేనే నీలి రంగు కనిపిస్తుంది. ఈసారి గ్లాసు నింపినప్పుడు, నీళ్ళని బాగా చూడు.
-  a-hi: गिलास में पानी थोड़ा-सा होता है, इसलिए वह साफ़ दिखता है। समुद्र जैसा ढेर सारा गहरा पानी हो, तभी उसका नीला रंग दिखता है। अगली बार गिलास भरो, तो पानी को ध्यान से देखना।
 CHILD-ASKS cr-ca-nobel
-  q-en: What is the Nobel Prize?
   q-te: నోబెల్ బహుమతి అంటే ఏంటి?
-  q-hi: नोबेल पुरस्कार क्या है?
-  a-en: It is one of the biggest prizes in the world, given for great discoveries. Raman was the first person from Asia to win it for science.
   a-te: గొప్ప కనుగొనుకలకి ఇచ్చే, ప్రపంచంలోనే అతి పెద్ద బహుమతుల్లో ఇది ఒకటి. సైన్స్‌లో ఈ బహుమతి గెలుచుకున్న మొదటి ఆసియా వ్యక్తి రామన్ గారే.
-  a-hi: यह दुनिया के सबसे बड़े पुरस्कारों में से एक है, जो बड़ी खोजों के लिए मिलता है। विज्ञान में यह पुरस्कार जीतने वाले एशिया के पहले इंसान रमन जी थे।
 CONTEXT: Sir C. V. Raman (Chandrasekhara Venkata Raman, 1888-1970) was born near Tiruchirappalli, Tamil Nadu; in 1892 his family moved to Visakhapatnam, where his father became a lecturer in physics and mathematics at Mrs A. V. N. College, and Raman grew up and went to school there. In 1921 he sailed to England for a congress; on the sea voyage (on the SS Narkunda, in the Mediterranean) he wondered at the deep blue of the sea. Using a small Nicol prism (a tool that blocks reflected, polarised light) he cut out the sky's reflection on the water and saw the blue remained; he argued that the blue comes from light scattered by the water molecules themselves, and wrote "The colour of the sea" in Nature (November 1921). This led to years of work on light scattering, and on 28 February 1928 he and K. S. Krishnan observed the new effect named after him, the Raman Effect; India celebrates 28 February as National Science Day. He won the Nobel Prize in Physics in 1930, the first Asian to win a Nobel Prize in a science, and received the Bharat Ratna in 1954. "Why is the sea so blue?" is our simple wording of his question, not a quotation. Value: curiosity; check ideas yourself instead of just accepting them. Words to use: why, light, blue, ship, scientist, discover, check. Avoid: technical terms beyond "light spreads out (scatters)"; do not call the people who believed the mirror idea silly (even great scientists believed it).
 
 == STORY: kalpana-chawla-dreams ==
 TITLE-EN: Kalpana Reaches for the Stars
 TITLE-TE: నక్షత్రాలను అందుకున్న కల్పన
-TITLE-HI: कल्पना पहुँची सितारों तक
 AGES: 6-8
 VALUE: dream big, study hard, and keep going
 SOURCE: NASA astronaut biography of Kalpana Chawla (nasa.gov); Smithsonian National Air and Space Museum
 PAGE 01
   image: kalpana-chawla-dreams-p01
-  en: In Karnal, a town in Haryana, there lived a little girl named Kalpana. She loved to look up at the big, wide sky.
   te: హర్యానాలోని కర్నాల్ అనే ఊరిలో కల్పన అనే చిన్నారి ఉండేది. పెద్ద ఆకాశం వైపు తలెత్తి చూడడం ఆమెకి చాలా ఇష్టం.
-  hi: हरियाणा के करनाल शहर में कल्पना नाम की एक छोटी लड़की रहती थी। उसे बड़े, खुले आसमान को निहारना बहुत अच्छा लगता था।
 PAGE 02
   image: kalpana-chawla-dreams-p02
-  en: Near her town was a flying club. When small aeroplanes buzzed overhead, Kalpana ran outside and shaded her eyes to watch them. She dreamed, "One day, I will fly too!"
   te: వాళ్ళ ఊరి దగ్గర ఒక ఫ్లయింగ్ క్లబ్ ఉండేది. చిన్న విమానాలు పైన రొద చేస్తూ ఎగురుతుంటే, కల్పన బయటికి పరుగెత్తి, కళ్ళ మీద చెయ్యి అడ్డం పెట్టుకుని చూసేది. "ఏదో ఒక రోజు నేను కూడా ఎగురుతాను!" అని కలలు కనేది.
-  hi: उसके शहर के पास एक फ़्लाइंग क्लब था। जब छोटे हवाई जहाज़ गूँजते हुए ऊपर से उड़ते, कल्पना दौड़कर बाहर आती और आँखों पर हाथ रखकर उन्हें देखती। वह सपना देखती, "एक दिन मैं भी उड़ूँगी!"
 PAGE 03
   image: kalpana-chawla-dreams-p03
-  en: Kalpana read every book about aeroplanes she could find. She worked hard at school, and later studied how to build aeroplanes, in Chandigarh.
   te: విమానాల గురించి దొరికిన ప్రతి పుస్తకం కల్పన చదివేది. బడిలో కష్టపడి చదివింది. తర్వాత చండీగఢ్‌లో విమానాలు ఎలా తయారు చేయాలో చదువుకుంది.
-  hi: कल्पना को हवाई जहाज़ों की जो भी किताब मिलती, वह पढ़ डालती। उसने स्कूल में ख़ूब मेहनत की, और फिर चंडीगढ़ में हवाई जहाज़ बनाने की पढ़ाई की।
 PAGE 04
   image: kalpana-chawla-dreams-p04
-  en: Then she went far away to America to learn even more. She became a scientist, and she learned to fly planes herself.
   te: ఇంకా నేర్చుకోవడానికి దూరంగా అమెరికా వెళ్ళారు. సైంటిస్ట్ అయ్యారు, స్వయంగా విమానాలు నడపడం కూడా నేర్చుకున్నారు.
-  hi: फिर और सीखने के लिए वे दूर अमेरिका गईं। वे वैज्ञानिक बनीं, और ख़ुद हवाई जहाज़ उड़ाना भी सीखा।
 PAGE 05
   image: kalpana-chawla-dreams-p05
-  en: Then NASA chose her to be an astronaut! In 1997, she flew into space on the space shuttle Columbia. She was the first woman born in India to go to space.
   te: తర్వాత నాసా ఆమెను వ్యోమగామిగా ఎంచుకుంది! 1997లో కొలంబియా స్పేస్ షటిల్‌లో ఆమె అంతరిక్షానికి ఎగిరారు. భారతదేశంలో పుట్టి అంతరిక్షానికి వెళ్ళిన మొదటి మహిళ ఆమే.
-  hi: फिर नासा ने उन्हें अंतरिक्ष यात्री चुना! 1997 में वे कोलंबिया स्पेस शटल से अंतरिक्ष में गईं। भारत में जन्मी, अंतरिक्ष जाने वाली वे पहली महिला थीं।
 PAGE 06
   image: kalpana-chawla-dreams-p06
-  en: From space, Kalpana looked down at the Earth, round and blue and beautiful. The little girl from Karnal who watched aeroplanes was now flying among the stars!
   te: అంతరిక్షం నుంచి కల్పన భూమిని చూశారు: గుండ్రంగా, నీలంగా, ఎంతో అందంగా ఉంది. విమానాలని చూస్తూ పెరిగిన కర్నాల్ చిన్నారి, ఇప్పుడు నక్షత్రాల మధ్య ఎగురుతోంది!
-  hi: अंतरिक्ष से कल्पना ने धरती को देखा: गोल, नीली और बहुत सुंदर। हवाई जहाज़ों को निहारने वाली करनाल की वह नन्ही लड़की अब सितारों के बीच उड़ रही थी!
 ASK kc-watch [story-ask]
-  en: What did little Kalpana love to watch in the sky?
   te: చిన్నారి కల్పన ఆకాశంలో వేటిని చూడడానికి ఇష్టపడేది?
-  hi: नन्ही कल्पना को आसमान में क्या देखना पसंद था?
   answer: aeroplanes
-  accept-en: aeroplanes, aeroplane, planes, plane, airplanes, airplane, flying planes, jets
   accept-te: విమానాలు, విమానం, ఏరోప్లేన్, ఏరోప్లేన్లు, vimaanaalu, vimanam, plane
-  accept-hi: हवाई जहाज़, हवाई जहाज, जहाज़, प्लेन, विमान, havai jahaz, plane
 ASK kc-job [story-ask]
-  en: What did Kalpana become when she grew up?
   te: కల్పన పెద్దయ్యాక ఏం అయ్యారు?
-  hi: कल्पना बड़ी होकर क्या बनीं?
   answer: astronaut
-  accept-en: astronaut, an astronaut, space traveller, space traveler, spacewoman, scientist, pilot
   accept-te: వ్యోమగామి, ఆస్ట్రోనాట్, అంతరిక్ష యాత్రికురాలు, సైంటిస్ట్, vyomagaami, astronaut
-  accept-hi: अंतरिक्ष यात्री, एस्ट्रोनॉट, वैज्ञानिक, पायलट, antariksh yatri, astronaut
 ASK kc-why [story-why]
-  en: Kalpana dreamed of flying, and she worked hard to get there. What is your big dream? What is one small step you can take toward it?
   te: కల్పన ఎగరాలని కలలు కన్నారు, అక్కడికి చేరడానికి కష్టపడ్డారు. నీ పెద్ద కల ఏంటి? దాని వైపు ఒక చిన్న అడుగు ఏం వేయొచ్చు? చెప్పు!
-  hi: कल्पना ने उड़ने का सपना देखा और वहाँ तक पहुँचने के लिए मेहनत की। तुम्हारा बड़ा सपना क्या है? उसकी तरफ़ पहला छोटा-सा क़दम क्या होगा? बताओ!
   ideas: any dream is welcome: doctor, cricketer, teacher, pilot, artist, farmer, astronaut; small steps: read books about it, practise every day, ask questions, watch and learn, help at home; why Kalpana reached space: she never stopped dreaming, she read and studied hard, she did not give up
 CHILD-ASKS kc-ca-now
-  q-en: Where is Kalpana now?
   q-te: కల్పన గారు ఇప్పుడు ఎక్కడ ఉన్నారు?
-  q-hi: कल्पना जी अब कहाँ हैं?
-  a-en: Kalpana went to space twice. In 2003, on her way home from her second trip, her spaceship had an accident, and she and her team died. It is sad, and it is okay to feel sad. Her dream lives on: many children study science because of her.
   a-te: కల్పన గారు రెండుసార్లు అంతరిక్షానికి వెళ్ళారు. 2003లో, రెండో యాత్ర నుంచి తిరిగి వస్తుంటే వాళ్ళ అంతరిక్ష నౌకకి ప్రమాదం జరిగింది. ఆమె, ఆమెతో ఉన్నవాళ్ళు చనిపోయారు. ఇది బాధగా ఉంటుంది, బాధపడడం సహజమే. కానీ ఆమె కల ఇంకా బతికే ఉంది: ఆమెని చూసి ఎంతో మంది పిల్లలు సైన్స్ చదువుతున్నారు.
-  a-hi: कल्पना जी दो बार अंतरिक्ष गईं। 2003 में, दूसरी यात्रा से लौटते समय उनके अंतरिक्ष यान के साथ हादसा हुआ, और वे और उनके साथी नहीं रहे। यह दुख की बात है, और दुखी होना ठीक है। पर उनका सपना आज भी ज़िंदा है: उन्हें देखकर बहुत से बच्चे विज्ञान पढ़ते हैं।
 CHILD-ASKS kc-ca-space
-  q-en: What is space like?
   q-te: అంతరిక్షం ఎలా ఉంటుంది?
-  q-hi: अंतरिक्ष कैसा होता है?
-  a-en: Space is the huge, dark place far above the sky, where the Sun, the Moon and the stars are. There is no air there, so astronauts wear special suits. And everything floats!
   a-te: అంతరిక్షం అంటే ఆకాశం దాటి, సూర్యుడు, చంద్రుడు, నక్షత్రాలు ఉండే చాలా పెద్ద, చీకటి ప్రదేశం. అక్కడ గాలి ఉండదు, అందుకే వ్యోమగాములు ప్రత్యేకమైన డ్రెస్ వేసుకుంటారు. అక్కడ అన్నీ తేలుతూ ఉంటాయి!
-  a-hi: अंतरिक्ष आसमान से भी बहुत ऊपर एक बड़ी, अँधेरी जगह है, जहाँ सूरज, चाँद और तारे हैं। वहाँ हवा नहीं होती, इसलिए अंतरिक्ष यात्री ख़ास सूट पहनते हैं। और वहाँ सब कुछ तैरता है!
 CHILD-ASKS kc-ca-girls
-  q-en: Can girls be astronauts?
   q-te: అమ్మాయిలు కూడా వ్యోమగాములు అవ్వొచ్చా?
-  q-hi: क्या लड़कियाँ भी अंतरिक्ष यात्री बनती हैं?
-  a-en: Yes! Kalpana was one, and Sunita Williams is another. Girls and boys can both fly to space if they study and train hard.
   a-te: అవును! కల్పన గారు అయ్యారు, సునీతా విలియమ్స్ గారు కూడా. బాగా చదివి, శిక్షణ పొందితే అమ్మాయిలైనా, అబ్బాయిలైనా అంతరిక్షానికి వెళ్ళొచ్చు.
-  a-hi: हाँ! कल्पना जी बनीं, और सुनीता विलियम्स जी भी। लड़की हो या लड़का, ख़ूब पढ़ाई और ट्रेनिंग करके कोई भी अंतरिक्ष तक जा पहुँचता है।
 CONTEXT: Kalpana Chawla (1962-2003; NASA gives 17 March 1962, some sources differ) grew up in Karnal, Haryana, the youngest of four children. As a child she was fascinated by the planes of the Karnal Aviation (flying) Club and read aviation books and magazines; accounts mention her father arranged a short glider ride. She studied aeronautical engineering at Punjab Engineering College, Chandigarh (1982), then a master's (University of Texas at Arlington) and a PhD (University of Colorado) in aerospace engineering in the USA, worked as a NASA researcher and held pilot licences. NASA selected her as an astronaut in 1994. On STS-87 (Columbia, 19 November to 5 December 1997) she became the first India-born woman in space, a mission specialist and robotic-arm operator. On 1 February 2003, at the end of her second mission, STS-107, the space shuttle Columbia broke up while returning to Earth and all seven crew members died. Do NOT mention her death in the story or questions; only if the child asks "Where is she now?" or similar, use kc-ca-now, calmly and briefly, then turn gently to how her dream inspires children; say a grown-up at home can talk more about it. Never describe the accident in detail. "One day, I will fly too!" is our simple wording of her childhood dream, not a quotation. Value: dream big, study and practise, keep going. Words to use: dream, aeroplane, sky, astronaut, space, stars, study. Avoid: details of the accident, fear of flying or space, any suggestion that dreams are dangerous.
 
 == STORY: savitribai-phule-school ==
 TITLE-EN: Savitribai's Extra Saree
 TITLE-TE: సావిత్రిబాయి అదనపు చీర
-TITLE-HI: सावित्रीबाई की एक और साड़ी
 AGES: 6-8
 VALUE: every child, girls too, has the right to learn; courage and calm in the face of unkindness
 SOURCE: Biographies of Savitribai Phule (Government of Maharashtra; Encyclopaedia Britannica; Google Arts and Culture exhibit on Savitribai Phule)
 PAGE 01
   image: savitribai-phule-school-p01
-  en: Nearly two hundred years ago, in a village in Maharashtra, there lived a girl named Savitribai. In those days, most girls were not allowed to go to school.
   te: దాదాపు రెండు వందల ఏళ్ళ క్రితం మహారాష్ట్రలోని ఒక పల్లెలో సావిత్రిబాయి అనే అమ్మాయి ఉండేది. ఆ రోజుల్లో చాలా మంది అమ్మాయిల్ని బడికి పంపేవాళ్ళు కాదు.
-  hi: लगभग दो सौ साल पहले, महाराष्ट्र के एक गाँव में सावित्रीबाई नाम की एक लड़की रहती थी। उन दिनों ज़्यादातर लड़कियों को स्कूल जाने नहीं दिया जाता था।
 PAGE 02
   image: savitribai-phule-school-p02
-  en: When she was still very young, Savitribai married Jyotirao Phule. Jyotirao believed that girls must learn too, so he taught her to read and write at home.
   te: చాలా చిన్న వయసులోనే సావిత్రిబాయికి జ్యోతిరావు ఫూలే గారితో పెళ్ళి అయ్యింది. అమ్మాయిలు కూడా చదువుకోవాలని జ్యోతిరావు గారు నమ్మారు. అందుకే ఇంట్లోనే ఆమెకి చదవడం, రాయడం నేర్పించారు.
-  hi: बहुत छोटी उम्र में ही सावित्रीबाई की शादी ज्योतिराव फुले जी से हुई। ज्योतिराव जी मानते थे कि लड़कियों को भी पढ़ना चाहिए, इसलिए उन्होंने घर पर ही उन्हें पढ़ना-लिखना सिखाया।
 PAGE 03
   image: savitribai-phule-school-p03
-  en: Savitribai loved learning, and she trained to become a teacher. In 1848, she and Jyotirao opened a school for girls in Pune.
   te: సావిత్రిబాయికి చదువంటే ఎంతో ఇష్టం. టీచర్ అవ్వడానికి శిక్షణ తీసుకున్నారు. 1848లో ఆమె, జ్యోతిరావు గారు కలిసి పుణేలో అమ్మాయిల కోసం ఒక బడి తెరిచారు.
-  hi: सावित्रीबाई को पढ़ना बहुत प्यारा था, और उन्होंने टीचर बनने की ट्रेनिंग ली। 1848 में उन्होंने और ज्योतिराव जी ने पुणे में लड़कियों के लिए एक स्कूल खोला।
 PAGE 04
   image: savitribai-phule-school-p04
-  en: Not everyone was happy about it. On her way to school, some people shouted at her and threw mud at her. But Savitribai did not stop.
   te: ఇది అందరికీ నచ్చలేదు. ఆమె బడికి వెళ్ళే దారిలో కొంత మంది అరిచేవాళ్ళు, ఆమె మీద బురద విసిరేవాళ్ళు. అయినా సావిత్రిబాయి ఆగలేదు.
-  hi: यह सबको अच्छा नहीं लगा। स्कूल जाते समय कुछ लोग उन पर चिल्लाते और उन पर कीचड़ फेंकते। फिर भी सावित्रीबाई रुकीं नहीं।
 PAGE 05
   image: savitribai-phule-school-p05
-  en: She had a calm, clever plan. In her bag she carried an extra saree. At school she changed into the clean one, and taught the girls with a smile.
   te: ఆమె దగ్గర ఒక ప్రశాంతమైన, తెలివైన ఉపాయం ఉంది. సంచిలో ఇంకో చీర పెట్టుకుని వెళ్ళేవారు. బడిలో శుభ్రమైన చీర కట్టుకుని, చిరునవ్వుతో అమ్మాయిలకి పాఠాలు చెప్పేవారు.
-  hi: उनके पास एक शांत, समझदारी भरा उपाय था। थैले में वे एक और साड़ी रखकर ले जातीं। स्कूल में साफ़ साड़ी पहनतीं, और मुस्कुराते हुए लड़कियों को पढ़ातीं।
 PAGE 06
   image: savitribai-phule-school-p06
-  en: Savitribai and Jyotirao opened many more schools. Many people call her India's first woman teacher. Today, crores of girls go to school, thanks to brave people like her.
   te: సావిత్రిబాయి, జ్యోతిరావు గారు ఇంకా ఎన్నో బడులు తెరిచారు. చాలా మంది ఆమెను భారతదేశపు మొదటి మహిళా టీచర్ అంటారు. ఈ రోజు కోట్ల మంది అమ్మాయిలు బడికి వెళ్తున్నారంటే, ఆమె లాంటి ధైర్యవంతుల వల్లే.
-  hi: सावित्रीबाई और ज्योतिराव जी ने और भी कई स्कूल खोले। बहुत से लोग उन्हें भारत की पहली महिला शिक्षिका कहते हैं। आज करोड़ों लड़कियाँ स्कूल जाती हैं, उनके जैसे बहादुर लोगों की वजह से।
 ASK sp-saree [story-ask]
-  en: What extra thing did Savitribai carry in her bag?
   te: సావిత్రిబాయి తన సంచిలో అదనంగా ఏం తీసుకెళ్ళేవారు?
-  hi: सावित्रीबाई अपने थैले में और क्या लेकर जाती थीं?
   answer: saree
-  accept-en: saree, sari, an extra saree, extra sari, clothes, dress, another saree
   accept-te: చీర, ఇంకో చీర, అదనపు చీర, బట్టలు, cheera, saree
-  accept-hi: साड़ी, एक और साड़ी, दूसरी साड़ी, कपड़े, saadi, saree, sari
 ASK sp-girls [story-ask]
-  en: Who was Savitribai's school for?
   te: సావిత్రిబాయి బడి ఎవరి కోసం?
-  hi: सावित्रीबाई का स्कूल किनके लिए था?
   answer: girls
-  accept-en: girls, for girls, girl, little girls, the girls, children
   accept-te: అమ్మాయిలు, ఆడపిల్లలు, అమ్మాయిల కోసం, ఆడపిల్లల కోసం, ammaayilu, aadapillalu
-  accept-hi: लड़कियाँ, लड़कियों के लिए, लड़कियां, बच्चियाँ, ladkiyan, ladkiyon
 ASK sp-why [story-why]
-  en: Why did Savitribai keep going to school, even when people were unkind to her?
   te: మనుషులు అంత చెడ్డగా ప్రవర్తించినా, సావిత్రిబాయి బడికి వెళ్ళడం ఎందుకు ఆపలేదు? నీకేమనిపిస్తుంది? చెప్పు!
-  hi: लोगों के बुरा बर्ताव करने पर भी सावित्रीबाई ने स्कूल जाना क्यों नहीं छोड़ा? तुम्हें क्या लगता है? बताओ!
   ideas: she believed every girl should learn; she loved teaching; the girls were waiting for her; she was brave and calm; she wanted to change things for everyone; she did not let unkind people stop a good thing
 CHILD-ASKS sp-ca-mud
-  q-en: Why did people throw mud at her?
   q-te: ఆమె మీద బురద ఎందుకు విసిరారు?
-  q-hi: लोगों ने उन पर कीचड़ क्यों फेंका?
-  a-en: Long ago, some people believed girls should not study, and they did not like new ideas. Savitribai stayed calm and kept teaching, and slowly, people changed their minds.
   a-te: అప్పట్లో అమ్మాయిలు చదువుకోకూడదని కొంత మంది అనుకునేవాళ్ళు, కొత్త ఆలోచనలు వాళ్ళకి నచ్చేవి కావు. సావిత్రిబాయి ప్రశాంతంగా పాఠాలు చెప్తూనే ఉన్నారు. నెమ్మదిగా మనుషుల ఆలోచన మారింది.
-  a-hi: बहुत पहले कुछ लोग मानते थे कि लड़कियों को नहीं पढ़ना चाहिए, और उन्हें नई बातें पसंद नहीं थीं। सावित्रीबाई शांत रहीं और पढ़ाती रहीं, और धीरे-धीरे लोगों की सोच बदल गई।
 CHILD-ASKS sp-ca-teach
-  q-en: What did she teach the girls?
   q-te: ఆమె అమ్మాయిలకి ఏం నేర్పించారు?
-  q-hi: उन्होंने लड़कियों को क्या सिखाया?
-  a-en: Reading, writing and maths, just like your school! She also wrote poems, to tell everyone how important it is to learn.
   a-te: చదవడం, రాయడం, లెక్కలు, మీ బడిలో లాగానే! చదువు ఎంత ముఖ్యమో అందరికీ చెప్పడానికి ఆమె కవితలు కూడా రాశారు.
-  a-hi: पढ़ना, लिखना और गणित, बिल्कुल तुम्हारे स्कूल की तरह! उन्होंने कविताएँ भी लिखीं, ताकि सबको पता चले कि पढ़ाई कितनी ज़रूरी है।
 CHILD-ASKS sp-ca-girls
-  q-en: Why couldn't girls go to school back then?
   q-te: అప్పట్లో అమ్మాయిలు బడికి ఎందుకు వెళ్ళలేదు?
-  q-hi: उस समय लड़कियाँ स्कूल क्यों नहीं जाती थीं?
-  a-en: In those days, many people thought only boys needed to study. Savitribai knew that every child, girl or boy, can learn and should learn.
   a-te: ఆ రోజుల్లో చదువు అబ్బాయిలకే అని చాలా మంది అనుకునేవాళ్ళు. అమ్మాయి అయినా, అబ్బాయి అయినా, ప్రతి పిల్లా చదువుకోవాలని సావిత్రిబాయికి తెలుసు.
-  a-hi: उन दिनों बहुत लोग सोचते थे कि पढ़ाई सिर्फ़ लड़कों के लिए है। सावित्रीबाई जानती थीं कि हर बच्चे को, चाहे लड़की हो या लड़का, पढ़ना चाहिए।
 CONTEXT: Savitribai Phule (1831-1897) was born in Naigaon, Satara district, Maharashtra. She was married as a child (at about nine) to Jyotirao Phule, who taught her to read and write at home; she later completed teacher training (about 1847). On 1 January 1848, she and Jyotirao, with Sagunabai, opened a school for girls at Bhide Wada in Pune, one of the first schools for girls run by Indians; she is widely called India's first woman teacher. Historians record that orthodox opponents abused her on the way to school and threw mud, stones and cow dung at her, and that she carried an extra saree to change into at school. The Phules opened many more schools (including for children of oppressed castes), and Savitribai also wrote poetry (Kavya Phule, 1854) and cared for the sick; she died in 1897 while nursing plague patients (do not bring this up). Her birthday, 3 January, is celebrated in Maharashtra as Balika Din (Girls' Day). The story uses no invented dialogue. Value: every child has the right to learn; courage and calm when people are unkind. Words to use: school, teacher, brave, calm, girls, learn, saree. Avoid: caste names and blaming any community (say "some people"); child marriage details (say "very young"); stones and dung (we say mud); her death.
 
 == STORY: vidyasagar-milestones ==
 TITLE-EN: Ishwar and the Milestones
 TITLE-TE: ఈశ్వర్, మైలురాళ్ళు
-TITLE-HI: ईश्वर और मील के पत्थर
 AGES: 6-8
 VALUE: learning is everywhere for a curious mind
 SOURCE: Biographies of Ishwar Chandra Vidyasagar (Banglapedia; Encyclopaedia Britannica); the milestone story is part of Bengal's well-known memory of his childhood
 PAGE 01
   image: vidyasagar-milestones-p01
-  en: About two hundred years ago, in a village called Birsingha in Bengal, there lived a little boy named Ishwar Chandra. His family was poor, but Ishwar was very sharp.
   te: సుమారు రెండు వందల ఏళ్ళ క్రితం, బెంగాల్‌లోని బీర్‌సింగ అనే పల్లెలో ఈశ్వర్ చంద్ర అనే చిన్న అబ్బాయి ఉండేవాడు. వాళ్ళ కుటుంబం పేదది, కానీ ఈశ్వర్ చాలా తెలివైనవాడు.
-  hi: लगभग दो सौ साल पहले, बंगाल के बीरसिंहा नाम के गाँव में ईश्वर चंद्र नाम का एक छोटा लड़का रहता था। उसका परिवार ग़रीब था, पर ईश्वर बहुत तेज़ था।
 PAGE 02
   image: vidyasagar-milestones-p02
-  en: When he was about eight, his father took him to the big city of Kolkata to study. There were no trains or buses, so they walked, for days and days!
   te: సుమారు ఎనిమిదేళ్ళప్పుడు, చదువుకోవడానికి వాళ్ళ నాన్నగారు అతన్ని పెద్ద నగరం కోల్‌కతాకి తీసుకెళ్ళారు. అప్పుడు రైళ్ళు, బస్సులు లేవు. అందుకే రోజుల తరబడి నడుచుకుంటూ వెళ్ళారు!
-  hi: जब वह क़रीब आठ साल का था, पिताजी उसे पढ़ाई के लिए बड़े शहर कोलकाता ले गए। तब न ट्रेन थी, न बस, इसलिए वे कई दिनों तक पैदल चलते रहे!
 PAGE 03
   image: vidyasagar-milestones-p03
-  en: By the side of the road stood small stones called milestones. Each one had an English number on it, telling how far it was to the city.
   te: దారి పక్కన మైలురాళ్ళు అనే చిన్న రాళ్ళు ఉన్నాయి. ఒక్కో రాయి మీద ఇంగ్లీష్ అంకె ఉంది. నగరం ఇంకా ఎంత దూరమో అది చెప్తుంది.
-  hi: सड़क के किनारे मील के पत्थर नाम के छोटे पत्थर लगे थे। हर पत्थर पर एक अंग्रेज़ी अंक लिखा था, जो बताता था कि शहर कितना दूर है।
 PAGE 04
   image: vidyasagar-milestones-p04
-  en: At every stone, Ishwar stopped, looked closely and asked his father, "What does this number say?" Stone by stone, he learned to read the English numbers, all on the way!
   te: ప్రతి రాయి దగ్గరా ఈశ్వర్ ఆగి, దగ్గరగా చూసి, "ఈ అంకె ఏం చెప్తోంది నాన్నా?" అని అడిగాడు. ఒక్కో రాయి చూస్తూ, దారిలోనే ఇంగ్లీష్ అంకెలు చదవడం నేర్చేసుకున్నాడు!
-  hi: हर पत्थर के पास ईश्वर रुकता, ध्यान से देखता और पिताजी से पूछता, "यह अंक क्या कह रहा है?" पत्थर-दर-पत्थर, रास्ते में ही उसने अंग्रेज़ी अंक पढ़ना सीख लिया!
 PAGE 05
   image: vidyasagar-milestones-p05
-  en: When they reached Kolkata, his father was amazed. Little Ishwar could already read the English numbers, and nobody had given him a single book!
   te: కోల్‌కతా చేరేసరికి నాన్నగారు ఆశ్చర్యపోయారు. ఒక్క పుస్తకం కూడా లేకుండానే, చిన్నారి ఈశ్వర్ ఇంగ్లీష్ అంకెలు చదివేస్తున్నాడు!
-  hi: कोलकाता पहुँचकर पिताजी हैरान रह गए। बिना एक भी किताब के, नन्हा ईश्वर अंग्रेज़ी अंक पढ़ने लगा था!
 PAGE 06
   image: vidyasagar-milestones-p06
-  en: Ishwar grew up to be a great teacher and scholar. People called him "Vidyasagar", the ocean of learning. He wrote a little book that Bengali children still use to learn their letters.
   te: ఈశ్వర్ పెద్దయ్యాక గొప్ప గురువు, పండితుడు అయ్యారు. అందరూ ఆయన్ని "విద్యాసాగర్" అన్నారు, అంటే చదువుల సముద్రం. బెంగాలీ పిల్లలు ఇప్పటికీ అక్షరాలు నేర్చుకునే ఒక చిన్న పుస్తకం ఆయనే రాశారు.
-  hi: ईश्वर बड़े होकर महान शिक्षक और विद्वान बने। लोग उन्हें "विद्यासागर" कहने लगे, यानी विद्या का सागर। उन्होंने एक छोटी किताब लिखी, जिससे बंगाली बच्चे आज भी अक्षर सीखते हैं।
 ASK vd-stones [story-ask]
-  en: What did Ishwar read on the roadside to learn numbers?
   te: అంకెలు నేర్చుకోవడానికి ఈశ్వర్ దారి పక్కన వేటిని చదివాడు?
-  hi: अंक सीखने के लिए ईश्वर ने सड़क किनारे क्या पढ़ा?
   answer: milestones
-  accept-en: milestones, milestone, stones, the stones, road stones, numbers on stones, mile stones
   accept-te: మైలురాళ్ళు, మైలురాయి, మైలు రాళ్ళు, రాళ్ళు, రాళ్లు, milestone, rallu
-  accept-hi: मील के पत्थर, मील का पत्थर, पत्थर, पत्थरों पर अंक, milestone, patthar
 ASK vd-city [story-ask]
-  en: Which big city were Ishwar and his father walking to?
   te: ఈశ్వర్, వాళ్ళ నాన్నగారు ఏ పెద్ద నగరానికి నడుచుకుంటూ వెళ్ళారు?
-  hi: ईश्वर और उसके पिताजी किस बड़े शहर की तरफ़ पैदल जा रहे थे?
   answer: Kolkata
-  accept-en: Kolkata, Calcutta, Kolkatta, Kalkatta
   accept-te: కోల్‌కతా, కోల్కతా, కలకత్తా, kolkata, kalakatta
-  accept-hi: कोलकाता, कलकत्ता, kolkata, calcutta
 ASK vd-why [story-why]
-  en: Ishwar learned numbers without any book, just by looking and asking. What could you learn on a walk outside?
   te: ఈశ్వర్ ఒక్క పుస్తకం లేకుండా, చూసి, అడిగి అంకెలు నేర్చుకున్నాడు. నువ్వు బయట నడిచేటప్పుడు ఏం నేర్చుకోవచ్చు? చెప్పు!
-  hi: ईश्वर ने बिना किताब के, बस देखकर और पूछकर अंक सीख लिए। बाहर घूमते हुए क्या-क्या सीखा जा सकता है? बताओ!
   ideas: he looked carefully and asked questions; learning is everywhere; on a walk: bus numbers, house numbers, number plates, shop boards, letters on signs, names of trees and birds, counting steps, colours of flowers
 CHILD-ASKS vd-ca-milestone
-  q-en: What is a milestone?
   q-te: మైలురాయి అంటే ఏంటి?
-  q-hi: मील का पत्थर क्या होता है?
-  a-en: A milestone is a small stone at the side of a road that tells how far the next town is. Next time you go on a highway, look out for one!
   a-te: మైలురాయి అంటే దారి పక్కన ఉండే చిన్న రాయి. తర్వాతి ఊరు ఎంత దూరమో అది చెప్తుంది. ఈసారి హైవే మీద వెళ్ళినప్పుడు ఒకటి వెతికి చూడు!
-  a-hi: मील का पत्थर सड़क किनारे लगा एक छोटा पत्थर होता है, जो बताता है कि अगला शहर कितना दूर है। अगली बार हाईवे पर जाओ, तो एक ढूँढकर देखो!
 CHILD-ASKS vd-ca-walk
-  q-en: Why didn't they take a bus?
   q-te: వాళ్ళు బస్సులో ఎందుకు వెళ్ళలేదు?
-  q-hi: वे बस से क्यों नहीं गए?
-  a-en: Back then there were no buses or trains at all! People walked, or rode in bullock carts or on boats. Walking for days was normal.
   a-te: అప్పట్లో బస్సులు, రైళ్ళు అసలు ఉండేవి కావు! మనుషులు నడిచేవాళ్ళు, లేదా ఎడ్ల బండిలో, పడవలో వెళ్ళేవాళ్ళు. రోజుల తరబడి నడవడం మామూలే.
-  a-hi: उस समय बस या ट्रेन होती ही नहीं थी! लोग पैदल चलते, या बैलगाड़ी और नाव से जाते। कई दिन पैदल चलना आम बात थी।
 CHILD-ASKS vd-ca-name
-  q-en: What does Vidyasagar mean?
   q-te: విద్యాసాగర్ అంటే అర్థం ఏంటి?
-  q-hi: विद्यासागर का मतलब क्या है?
-  a-en: Vidya means learning, and sagar means ocean. So Vidyasagar means "ocean of learning", because he knew so much!
   a-te: విద్య అంటే చదువు, సాగరం అంటే సముద్రం. విద్యాసాగర్ అంటే "చదువుల సముద్రం". ఆయనకి అంత ఎక్కువ తెలుసు మరి!
-  a-hi: विद्या यानी ज्ञान, और सागर यानी समुद्र। तो विद्यासागर का मतलब है "ज्ञान का समुद्र", क्योंकि उन्हें इतना कुछ आता था!
 CONTEXT: Ishwar Chandra Vidyasagar (born Ishwar Chandra Bandyopadhyay, 1820-1891) was born in Birsingha village, Midnapore district, Bengal, to a poor family. As a small boy (sources give ages from six to nine, around 1828) his father Thakurdas took him on foot to Calcutta (Kolkata) to study. The well-known story, repeated in biographies and part of Bengal's public memory, is that on the way he learned the English numerals from the milestones by the road; we keep it simple and do not claim exact details (which numbers, his age). He studied at Sanskrit College, Calcutta, and received the title "Vidyasagar" (ocean of learning) in 1839. He became a great teacher, reformer and writer: his Bengali primer Barnaparichay (1855) is still used to teach children the Bengali alphabet; he worked for girls' schools and for the Widow Remarriage Act of 1856 (no need to mention). Other legends (studying under street lamps) are not in this story. Dialogue is not quoted; the father's amazement is the usual telling. Value: learning is everywhere; curiosity and careful looking. Words to use: milestone, number, road, walk, father, learn, ocean of learning. Avoid: widow remarriage and other adult reform topics; hardship details; exact ages as facts.
 
 == STORY: ramanujan-numbers ==
 TITLE-EN: Ramanujan, the Boy Who Loved Numbers
 TITLE-TE: అంకెల్ని ప్రేమించిన రామానుజన్
-TITLE-HI: संख्याओं से प्यार करने वाला रामानुजन
 AGES: 6-8
 VALUE: love what you learn, practise a lot, and share your ideas
 SOURCE: MacTutor History of Mathematics, biography of Srinivasa Ramanujan (University of St Andrews); Encyclopaedia Britannica; Robert Kanigel, The Man Who Knew Infinity (1991)
 PAGE 01
   image: ramanujan-numbers-p01
-  en: Long ago, in the temple town of Kumbakonam in Tamil Nadu, there lived a boy named Ramanujan. He loved numbers more than anything else.
   te: చాలా ఏళ్ళ క్రితం, తమిళనాడులోని గుడుల ఊరు కుంభకోణంలో రామానుజన్ అనే అబ్బాయి ఉండేవాడు. అతనికి అన్నిటికన్నా అంకెలంటేనే ఎక్కువ ఇష్టం.
-  hi: बहुत साल पहले, तमिलनाडु के मंदिरों वाले शहर कुंभकोणम में रामानुजन नाम का एक लड़का रहता था। उसे सबसे ज़्यादा प्यार संख्याओं से था।
 PAGE 02
   image: ramanujan-numbers-p02
-  en: Paper cost a lot, so Ramanujan did his sums on a slate. Scratch, scratch, he wrote. Swish, he wiped it clean. Then he wrote again, over and over.
   te: అప్పట్లో కాగితం ఖరీదు. అందుకే రామానుజన్ పలక మీద లెక్కలు చేసేవాడు. గీ గీ మని రాసేవాడు, తుడిచేసేవాడు, మళ్ళీ రాసేవాడు, అలా మళ్ళీ మళ్ళీ.
-  hi: काग़ज़ महँगा था, इसलिए रामानुजन स्लेट पर सवाल हल करता था। खट-खट लिखता, सटासट मिटाता, फिर लिखता, बार-बार।
 PAGE 03
   image: ramanujan-numbers-p03
-  en: When he was about fifteen, he found a thick maths book full of rules about numbers. He tried to work out every single one by himself!
   te: సుమారు పదిహేనేళ్ళప్పుడు, అంకెల సూత్రాలతో నిండిన ఒక లావుపాటి లెక్కల పుస్తకం అతనికి దొరికింది. అందులో ప్రతి ఒక్కటీ తనంతట తానే చేసి చూశాడు!
-  hi: क़रीब पंद्रह साल की उम्र में उसे गणित की एक मोटी किताब मिली, जो संख्याओं के नियमों से भरी थी। उसने हर एक नियम ख़ुद हल करके देखा!
 PAGE 04
   image: ramanujan-numbers-p04
-  en: Ramanujan filled notebook after notebook with his own ideas about numbers. Some ideas were so new that nobody in the world had thought of them before.
   te: రామానుజన్ అంకెల గురించి తన సొంత ఆలోచనలతో ఒకదాని తర్వాత ఒకటి నోట్‌బుక్కులు నింపేశాడు. వాటిలో కొన్ని ఆలోచనలు ఎంత కొత్తవంటే, ప్రపంచంలో ఎవరూ అంతకు ముందు ఆలోచించలేదు.
-  hi: रामानुजन ने संख्याओं पर अपने विचारों से एक के बाद एक कई कॉपियाँ भर दीं। कुछ विचार इतने नए थे कि दुनिया में पहले किसी ने सोचे ही नहीं थे।
 PAGE 05
   image: ramanujan-numbers-p05
-  en: He sent his ideas in a letter to a famous maths teacher in England, G. H. Hardy. Hardy was amazed, and invited Ramanujan to come and work with him.
   te: తన ఆలోచనల్ని ఒక ఉత్తరంలో రాసి, ఇంగ్లండ్‌లో ఉండే ప్రసిద్ధ లెక్కల ప్రొఫెసర్ జి. హెచ్. హార్డీ గారికి పంపించాడు. హార్డీ గారు ఆశ్చర్యపోయి, తనతో కలిసి పని చేయడానికి రామానుజన్‌ని పిలిపించారు.
-  hi: उसने अपने विचार एक चिट्ठी में लिखकर इंग्लैंड के मशहूर गणित के प्रोफ़ेसर जी. एच. हार्डी को भेजे। हार्डी हैरान रह गए, और रामानुजन को अपने साथ काम करने बुला लिया।
 PAGE 06
   image: ramanujan-numbers-p06
-  en: Today the whole world remembers Ramanujan as one of the greatest mathematicians ever. In India, we celebrate his birthday, 22 December, as National Mathematics Day!
   te: ఈ రోజు ప్రపంచమంతా రామానుజన్‌ని ఎప్పటికీ గొప్ప గణిత శాస్త్రవేత్తల్లో ఒకరిగా గుర్తు చేసుకుంటుంది. మన దేశంలో ఆయన పుట్టినరోజు, డిసెంబర్ 22ని, జాతీయ గణిత దినోత్సవంగా జరుపుకుంటాం!
-  hi: आज पूरी दुनिया रामानुजन को अब तक के सबसे महान गणितज्ञों में से एक मानती है। भारत में हम उनका जन्मदिन, 22 दिसंबर, राष्ट्रीय गणित दिवस के रूप में मनाते हैं!
 ASK rm-slate [story-ask]
-  en: Paper cost a lot. So what did Ramanujan do his sums on?
   te: కాగితం ఖరీదు కదా. మరి రామానుజన్ దేని మీద లెక్కలు చేసేవాడు?
-  hi: काग़ज़ महँगा था। तो रामानुजन किस पर सवाल हल करता था?
   answer: slate
-  accept-en: slate, a slate, on a slate, blackboard, board, chalkboard
   accept-te: పలక, పలక మీద, స్లేట్, palaka, slate
-  accept-hi: स्लेट, स्लेट पर, पट्टी, तख्ती, slate
 ASK rm-love [story-ask]
-  en: What did Ramanujan love more than anything else?
   te: రామానుజన్‌కి అన్నిటికన్నా ఏది ఎక్కువ ఇష్టం?
-  hi: रामानुजन को सबसे ज़्यादा किससे प्यार था?
   answer: numbers
-  accept-en: numbers, maths, math, sums, mathematics, counting
   accept-te: అంకెలు, సంఖ్యలు, లెక్కలు, గణితం, ankelu, lekkalu, numbers, maths
-  accept-hi: संख्याएँ, संख्या, अंक, गणित, नंबर, sankhya, ganit, numbers, maths
 ASK rm-why [story-why]
-  en: Ramanujan practised on his slate again and again. What do you love to practise? How does practice help you?
   te: రామానుజన్ పలక మీద మళ్ళీ మళ్ళీ సాధన చేశాడు. నీకు దేన్ని సాధన చేయడం ఇష్టం? సాధన వల్ల ఏం లాభం? చెప్పు!
-  hi: रामानुजन ने स्लेट पर बार-बार अभ्यास किया। तुम्हें किस चीज़ का अभ्यास करना अच्छा लगता है? अभ्यास से क्या फ़ायदा होता है? बताओ!
   ideas: any practice is great: drawing, writing letters, counting, cycling, singing, dancing, cricket, reading; practice makes things easier, faster and more fun; you remember better; you get new ideas, like Ramanujan
 CHILD-ASKS rm-ca-1729
-  q-en: Did Ramanujan have a favourite number?
   q-te: రామానుజన్‌కి ఇష్టమైన అంకె ఏదైనా ఉందా?
-  q-hi: क्या रामानुजन का कोई पसंदीदा नंबर था?
-  a-en: There is a famous one: 1729! Hardy once came in a taxi with that number and thought it was a dull number. Ramanujan smiled and said it was very interesting, because it can be made in two special ways that no smaller number can.
   a-te: ఒక ప్రసిద్ధ అంకె ఉంది: 1729! ఒకసారి హార్డీ గారు ఆ నంబర్ ఉన్న టాక్సీలో వచ్చి, "ఇది మామూలు అంకె" అనుకున్నారు. రామానుజన్ నవ్వి, "ఇది చాలా ప్రత్యేకమైనది" అన్నారు. దానికన్నా చిన్న ఏ అంకెకీ లేని రెండు ప్రత్యేక పద్ధతుల్లో దాన్ని తయారు చేయొచ్చు!
-  a-hi: एक मशहूर नंबर है: 1729! एक बार हार्डी उस नंबर वाली टैक्सी में आए और सोचा कि यह तो मामूली नंबर है। रामानुजन ने मुस्कुराकर कहा कि यह बहुत ख़ास है, क्योंकि इसे दो ख़ास तरीक़ों से बनाया जाता है, जो इससे छोटे किसी नंबर के साथ नहीं होता।
 CHILD-ASKS rm-ca-slate
-  q-en: What is a slate?
   q-te: పలక అంటే ఏంటి?
-  q-hi: स्लेट क्या होती है?
-  a-en: A slate is a small, flat, dark board. You write on it with chalk or a slate pencil, then wipe it clean and use it again. Many children in India still learn on slates!
   a-te: పలక ఒక చిన్న, నల్లటి, చదునైన బోర్డు. బలపంతో రాసి, తుడిచేసి, మళ్ళీ మళ్ళీ వాడుకోవచ్చు. మన దేశంలో ఇప్పటికీ చాలా మంది పిల్లలు పలక మీదే నేర్చుకుంటారు!
-  a-hi: स्लेट एक छोटी, चपटी, काली पट्टी होती है। उस पर चॉक या स्लेट-पेंसिल से लिखते हैं, फिर मिटाकर दोबारा इस्तेमाल करते हैं। भारत में आज भी बहुत से बच्चे स्लेट पर सीखते हैं!
 CHILD-ASKS rm-ca-mathematician
-  q-en: What does a mathematician do?
   q-te: గణిత శాస్త్రవేత్త ఏం చేస్తారు?
-  q-hi: गणितज्ञ क्या करते हैं?
-  a-en: A mathematician plays with numbers, shapes and patterns, and finds new rules about them. Their ideas help build bridges, phones and even rockets!
   a-te: గణిత శాస్త్రవేత్తలు అంకెలు, ఆకారాలు, ప్యాటర్న్‌లతో ఆడుకుంటూ వాటి గురించి కొత్త సూత్రాలు కనుక్కుంటారు. వాళ్ళ ఆలోచనలతోనే వంతెనలు, ఫోన్లు, రాకెట్లు కూడా తయారవుతాయి!
-  a-hi: गणितज्ञ संख्याओं, आकारों और पैटर्न से खेलते हैं, और उनके बारे में नए नियम खोजते हैं। उनके विचारों से पुल, फ़ोन और रॉकेट तक बनते हैं!
 CONTEXT: Srinivasa Ramanujan (1887-1920) was born on 22 December 1887 in Erode and grew up in Kumbakonam, Tamil Nadu, where he attended Town High School. His family had little money; he did most of his working on a slate (paper was costly) and wrote only the results in notebooks; the slate habit is from his biographers. At about fifteen (sources differ slightly) he got G. S. Carr's "A Synopsis of Elementary Results in Pure and Applied Mathematics", a book of about 5000 results without proofs, and worked through them himself. He filled notebooks with original results. In 1913 he wrote to G. H. Hardy at Trinity College, Cambridge; Hardy invited him, and he worked in Cambridge from 1914 to 1919, becoming a Fellow of the Royal Society (1918). The 1729 story: Hardy visited him in a taxi numbered 1729 and called it dull; Ramanujan said it is the smallest number expressible as a sum of two cubes in two different ways (1^3+12^3 and 9^3+10^3); for children say only "two special ways". His birthday, 22 December, has been National Mathematics Day since 2012. He fell ill and died in 1920 at the age of 32; do not bring this up; if asked, say gently that he was ill and died young, and the world still uses his ideas. He struggled in college exams in other subjects because he spent all his time on maths; avoid the words for exam results. No invented dialogue is quoted. Value: love of learning, practice, sharing ideas. Words to use: numbers, slate, sums, notebook, practise, mathematician. Avoid: illness and death unless asked; poverty details; comparing the child's maths with Ramanujan's.
