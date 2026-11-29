@@ -3,7 +3,11 @@
 import 'dart:convert';
 import 'dart:math';
 
+import 'package:crypto/crypto.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+
+/// A parent who can open the parent space: a name and a hashed 4-digit PIN.
+typedef ParentProfile = ({String name, String pinHash});
 
 class Prefs {
   final SharedPreferences _p;
@@ -68,6 +72,41 @@ class Prefs {
   // word progress: needs-practice ids per language
   List<String> needsPractice(String lang) => _p.getStringList('np_$lang') ?? const [];
   Future<void> setNeedsPractice(String lang, List<String> ids) => _p.setStringList('np_$lang', ids);
+
+  // parent profiles (PIN lock for the parent space; phone only, never sent)
+  List<ParentProfile> get parentProfiles {
+    final raw = _p.getString('parent_profiles');
+    if (raw == null) return const [];
+    try {
+      return [
+        for (final e in jsonDecode(raw) as List)
+          if (e is Map && e['name'] is String && e['pin'] is String) (name: e['name'] as String, pinHash: e['pin'] as String)
+      ];
+    } catch (_) {
+      return const [];
+    }
+  }
+
+  /// Adds the parent, or replaces the PIN of the parent with the same name.
+  Future<void> saveParentProfile(String name, String pin) {
+    final list = [
+      for (final p in parentProfiles)
+        if (p.name != name) p,
+      (name: name, pinHash: hashPin(pin)),
+    ];
+    return _p.setString('parent_profiles', jsonEncode([for (final p in list) {'name': p.name, 'pin': p.pinHash}]));
+  }
+
+  bool checkPin(String name, String pin) => parentProfiles.any((p) => p.name == name && p.pinHash == hashPin(pin));
+
+  /// One-way hash of a PIN (the PIN itself is never stored).
+  static String hashPin(String pin) => sha256.convert(utf8.encode('chikuu-parent-pin:$pin')).toString();
+
+  // parent switches (stored only; nothing calls a live voice service)
+  bool get aiVoiceOn => _p.getBool('ai_voice_on') ?? false;
+  set aiVoiceOn(bool v) => _p.setBool('ai_voice_on', v);
+  bool get useTv => _p.getBool('use_tv') ?? true;
+  set useTv(bool v) => _p.setBool('use_tv', v);
 
   Future<void> deleteEverything() => _p.clear();
 }

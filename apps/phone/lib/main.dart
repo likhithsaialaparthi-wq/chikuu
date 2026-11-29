@@ -15,8 +15,8 @@ import 'library/library_image.dart';
 import 'library/library_store.dart';
 import 'library/library_sync.dart';
 import 'parent/consent_screen.dart';
-import 'parent/home_screen.dart';
 import 'parent/pairing_screen.dart';
+import 'parent/parent_entry.dart';
 import 'parent/plan_screen.dart';
 import 'parent/summary_screen.dart';
 import 'store/prefs.dart';
@@ -92,7 +92,7 @@ class SessionShell extends StatelessWidget {
           final Widget page = switch (v.state) {
             SState.idle => v.report != null && _showSummary
                 ? SummaryScreen(app: app, report: v.report!, onDone: () => _showSummary = false)
-                : HomeScreen(app: app),
+                : ParentEntry(app: app),
             SState.consent => ConsentScreen(app: app),
             SState.plan => PlanScreen(app: app),
             SState.connecting => PairingScreen(app: app, view: v),

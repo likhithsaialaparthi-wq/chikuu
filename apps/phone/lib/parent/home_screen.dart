@@ -12,7 +12,10 @@ import 'vocabulary_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   final AppController app;
-  const HomeScreen({super.key, required this.app});
+
+  /// Shown instead of the Chikuu header when this screen is opened as a page (Settings > General).
+  final String? title;
+  const HomeScreen({super.key, required this.app, this.title});
   @override
   State<HomeScreen> createState() => _HomeScreenState();
 }
@@ -36,7 +39,7 @@ class _HomeScreenState extends State<HomeScreen> {
       appBar: AppBar(
         toolbarHeight: 72,
         titleSpacing: 20,
-        title: Row(children: [
+        title: widget.title != null ? Text(widget.title!, style: headStyle(size: 20)) : Row(children: [
           Container(
             width: 48,
             height: 48,
