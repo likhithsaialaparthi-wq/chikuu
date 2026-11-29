@@ -1,7 +1,7 @@
 # App-side library spec (for the Flutter session)
 
 Files and rules: `content/LIBRARY-API.md` (read it first). This file lists the exact app changes. Scope: text, pictures, screen data.
-Audio / voice / talk is a separate interface owned elsewhere; do not touch it here and ignore `manifest.audio` (null) and per-word `audio` ids.
+Audio / voice / talk is a separate interface owned elsewhere; do not touch it here and ignore `manifest.audio` (null) (the core pack carries no audio ids).
 
 ## 1. Where it hooks in today
 

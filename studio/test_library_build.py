@@ -124,7 +124,8 @@ class LibraryBuild(unittest.TestCase):
 
     def test_core_pack(self):
         core = self.pack(self.manifest["core"])
-        self.assertEqual(core["words"], json.loads((lb.CONTENT / "words.json").read_text(encoding="utf-8")))
+        self.assertEqual(core["words"], lb.drop_audio(json.loads((lb.CONTENT / "words.json").read_text(encoding="utf-8"))))
+        self.assertNotIn('"audio"', json.dumps(core))  # audio is a separate interface
         self.assertIn("categories", core["categories"])
         self.assertTrue({"te", "hi"} <= set(core["lines"]))
 

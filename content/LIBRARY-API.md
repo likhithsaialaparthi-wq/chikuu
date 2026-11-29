@@ -52,7 +52,7 @@ Topic pack: `format`, the same tags as the manifest topic (`id title ages area m
 
 Core pack: `format`, `words` (the words.json list), `categories` (the categories.json object, `{"categories":[..]}`),
 `lines {lang: {lang, lines:[{id, lang, role, tags, text}]}}` (friend lines; `role` is a friend id or a character role), and `characters`
-(the friend registry, section 9). words.json entries still carry their own per-language `audio` ids; ignore them in this interface.
+(the friend registry, section 9). The builder strips every `audio` field from words.json and lines.json, so the core pack has no audio ids.
 
 ## 4. Image urls: one rule
 

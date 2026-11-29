@@ -326,15 +326,24 @@ def core_pack(friends: Friends) -> dict:
         lg = p.parent.name
         if isinstance(doc, dict) and isinstance(doc.get("lines"), list):
             doc = {**doc, "lines": [friends.line(x, lg) for x in doc["lines"]]}
-        lines[lg] = doc
+        lines[lg] = drop_audio(doc)
     return {
         "format": FORMAT,
-        "words": json.loads((CONTENT / "words.json").read_text(encoding="utf-8")),
+        "words": drop_audio(json.loads((CONTENT / "words.json").read_text(encoding="utf-8"))),
         "categories": json.loads((CONTENT / "categories.json").read_text(encoding="utf-8")),
         "lines": lines,
         "characters": friends.registry,
     }
 
+
+
+def drop_audio(obj):
+    """Remove every "audio" key (audio is a separate interface; content/LIBRARY-API.md)."""
+    if isinstance(obj, dict):
+        return {k: drop_audio(v) for k, v in obj.items() if k != "audio"}
+    if isinstance(obj, list):
+        return [drop_audio(v) for v in obj]
+    return obj
 
 # ---------- output ----------
 
