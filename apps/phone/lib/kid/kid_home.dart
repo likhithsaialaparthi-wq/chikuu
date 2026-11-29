@@ -1,7 +1,9 @@
 // The kid side: greeting ("Hello, <child>!", the lead friend, Start), the menu
 // of six activities, and the frame every activity screen shares (wavy title
-// band, content, the activity's 3D friend at the bottom). Text and taps only:
-// no voice, no AI. No way from here to the parent screens.
+// band, the activity's 3D friend on top with a speech bubble, then the content).
+// No AI and no speech recognition: the child can hold the friend's talk button
+// and hear it said back in a funny voice, on the phone only. No way from here
+// to the parent screens.
 import 'package:flutter/material.dart';
 
 import '../app/controller.dart';
@@ -69,7 +71,7 @@ class KidGreetingScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 12),
-            Expanded(child: lead == null ? const SizedBox.shrink() : Friend3dView(friendId: lead)),
+            Expanded(child: lead == null ? const SizedBox.shrink() : Friend3dView(friendId: lead, talk: true)),
             Padding(
               padding: const EdgeInsets.fromLTRB(24, 12, 24, 24),
               child: BigButton(
@@ -228,7 +230,7 @@ class KidActivityFrame extends StatelessWidget {
                       top: 0,
                       bottom: 0,
                       width: friendW,
-                      child: Friend3dView(friendId: friend, moods: moods),
+                      child: Friend3dView(friendId: friend, moods: moods, talk: true),
                     ),
                     if (talking)
                       Positioned(

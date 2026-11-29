@@ -301,5 +301,19 @@ void main() {
     await t.tap(find.byKey(const Key('friend3d-akka')));
     await t.pumpAndSettle();
     expect(_friendsAsked.last, 'akka');
+    // the review screen keeps its own listening, without the kid talk button
+    expect(t.widget<Friend3dView>(find.byType(Friend3dView)).talk, isFalse);
+  });
+
+  testWidgets('kid friends carry the hold-to-talk button (greeting and every activity)', (t) async {
+    await _pump(t);
+    await _tap(t, find.byKey(const Key('login-kid')));
+    expect(t.widget<Friend3dView>(find.byType(Friend3dView)).talk, isTrue);
+    // every activity uses the same frame; one is enough
+    await _tap(t, find.byKey(const Key('kid-start')));
+    await _tap(t, find.byKey(const Key('kid-activity-stories')));
+    await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
+    await t.pumpAndSettle();
+    expect(t.widget<Friend3dView>(find.byType(Friend3dView)).talk, isTrue);
   });
 }

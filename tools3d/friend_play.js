@@ -7,6 +7,7 @@
 //  fast swipe            -> a full spin                     + a "whoosh"
 //  nobody touches 25 s   -> sleepy                          + soft snores; a touch wakes them with a yawn
 //  the child speaks      -> the friend listens, then says it back in a higher, faster voice
+//  talk button (kid app) -> hold the round mic button, speak, let go: the friend says it back
 //
 // Every sound is made here with Web Audio (no sound files). Voice stays on the phone: no network,
 // no AI, nothing saved. Audio starts after the first touch (browsers need a gesture for sound).
@@ -160,7 +161,10 @@
   }, { passive: true });
 
   // ---- repeat after me ----
+  // Two ways: the friend listens by itself after the first touch (review screen), or, once the app
+  // shows the talk button (window.chikuuShowTalk), only while the child holds that button.
   let micStarted = false, listening = false, playing = false;
+  let pushMode = false, holding = false, held = [];
   async function startMic() {
     if (micStarted || !audio()) return;
     micStarted = true;
@@ -173,6 +177,7 @@
       let chunks = [], loud = 0, quietSince = 0, startAt = 0;
       const ON = 0.035, OFF = 0.018, MAX_S = 6;
       proc.onaudioprocess = (ev) => {
+        if (pushMode) { if (holding) held.push(new Float32Array(ev.inputBuffer.getChannelData(0))); return; }
         const now = ctx.currentTime;
         if (playing || now < quietUntil) { if (!listening) loud = 0; return; } // not our own sounds
         const x = ev.inputBuffer.getChannelData(0);
@@ -191,9 +196,52 @@
         }
       };
     } catch (err) {
-      // no microphone: touch play and sounds still work
+      micStarted = false; // no microphone (or not allowed): touch play and sounds still work
+      if (talkBtn) talkBtn.classList.add('off');
     }
   }
+
+  // ---- the talk button: hold, speak, let go ----
+  let talkBtn = null;
+  window.chikuuShowTalk = function () {
+    if (talkBtn) return;
+    pushMode = true;
+    const css = document.createElement('style');
+    css.textContent = '#chikuu-talk{position:fixed;right:14px;bottom:14px;width:68px;height:68px;border-radius:50%;' +
+      'border:0;background:#e8892b;box-shadow:0 4px 0 #c96e1a;display:flex;align-items:center;justify-content:center;' +
+      'touch-action:none;z-index:9;-webkit-tap-highlight-color:transparent}' +
+      '#chikuu-talk svg{width:34px;height:34px}' +
+      '#chikuu-talk.on{transform:scale(1.12);box-shadow:0 0 0 10px rgba(232,137,43,.28)}' +
+      '#chikuu-talk.off{background:#c9bfb2;box-shadow:none}';
+    document.head.appendChild(css);
+    talkBtn = document.createElement('button');
+    talkBtn.id = 'chikuu-talk';
+    talkBtn.setAttribute('aria-label', 'Hold to talk');
+    talkBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">' +
+      '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
+    document.body.appendChild(talkBtn);
+    const press = (e) => {
+      e.preventDefault(); e.stopPropagation();
+      if (playing) return;
+      audio(); startMic(); poked();
+      holding = true; held = [];
+      talkBtn.classList.add('on');
+      mood(window.chikuuMood ? 'calm' : 'neutral');
+    };
+    const release = (e) => {
+      e.preventDefault(); e.stopPropagation();
+      if (!holding) return;
+      holding = false;
+      talkBtn.classList.remove('on');
+      const n = held.reduce((a, c) => a + c.length, 0);
+      if (ctx && n > ctx.sampleRate * 0.3) sayBack(held); // said something: say it back
+      held = [];
+    };
+    talkBtn.addEventListener('pointerdown', press);
+    talkBtn.addEventListener('pointerup', release);
+    talkBtn.addEventListener('pointercancel', release);
+    talkBtn.addEventListener('pointerleave', release);
+  };
   function sayBack(chunks) {
     const n = chunks.reduce((a, c) => a + c.length, 0);
     const buf = ctx.createBuffer(1, n, ctx.sampleRate);
@@ -207,6 +255,7 @@
     playing = true;
     talkFor(buf.duration / 1.45 + 0.2);
     src.onended = () => { setTimeout(() => { playing = false; }, 300); };
+    quietUntil = Math.max(quietUntil, ctx.currentTime + buf.duration / 1.45 + 0.5);
     src.start();
   }
 })();

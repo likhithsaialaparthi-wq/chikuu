@@ -41,10 +41,13 @@ class Friend3dView extends StatefulWidget {
   final FriendMoods? moods;
 
   /// The parent review screen lets the page use the microphone (after Android allows it).
-  /// The kid side has no voice, so it denies every permission.
   final bool allowMic;
 
-  const Friend3dView({super.key, required this.friendId, this.moods, this.allowMic = false});
+  /// Kid side: a round "hold to talk" button on the friend. The child holds it, speaks, lets go,
+  /// and the friend says it back in a funny voice. All on the phone: nothing recorded is kept or sent.
+  final bool talk;
+
+  const Friend3dView({super.key, required this.friendId, this.moods, this.allowMic = false, this.talk = false});
 
   /// Test seam: when set, built instead of the WebView.
   static Widget Function(BuildContext context, String friendId)? debugBuilder;
@@ -95,13 +98,19 @@ class _Friend3dViewState extends State<Friend3dView> {
         final onlyMic = r.types.every((t) => t == WebViewPermissionResourceType.microphone);
         if (onlyMic && widget.allowMic && _micOk) {
           r.grant();
+        } else if (onlyMic && widget.talk) {
+          // first hold of the talk button: Android asks once, then the page may listen
+          AudioRecorder().hasPermission().then((ok) => ok ? r.grant() : r.deny()).catchError((_) => r.deny());
         } else {
           r.deny();
         }
       },
     )
       ..setJavaScriptMode(JavaScriptMode.unrestricted)
-      ..setBackgroundColor(C.pBg);
+      ..setBackgroundColor(C.pBg)
+      ..setNavigationDelegate(NavigationDelegate(onPageFinished: (_) {
+        if (widget.talk) _web?.runJavaScript('window.chikuuShowTalk && window.chikuuShowTalk()');
+      }));
     c.loadFlutterAsset(page);
   }
 
