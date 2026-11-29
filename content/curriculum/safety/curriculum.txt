@@ -21,31 +21,31 @@ TEACHER NOTES:
 
 == LESSON 00: Hello ==
 SAY intro
-  en: Safety rules keep us happy and well. Let's learn them!
-  te: జాగ్రత్తలు మనల్ని సంతోషంగా, క్షేమంగా ఉంచుతాయి. నేర్చుకుందాం!
-  hi: सुरक्षा के नियम हमें खुश और ठीक रखते हैं। चलो सीखें!
+  en: Safety rules help us stay happy and well. Let us look at a few, one by one.
+  te: జాగ్రత్తలు మనల్ని సంతోషంగా, క్షేమంగా ఉంచుతాయి. ఒక్కొక్కటి చూద్దాం.
+  hi: सुरक्षा के नियम हमें खुश और ठीक रखते हैं। एक-एक करके देखें।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: You said the rule in your own words. That is just right.
+  te: నియమాన్ని నీ మాటల్లో చెప్పావు. సరిగ్గా అదే.
+  hi: तुमने नियम अपने शब्दों में बताया। बिल्कुल ऐसे ही।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Vennela nods. Surya says he will remember that rule too.
+  te: వెన్నెల తల ఊపింది. ఆ నియమం తనూ గుర్తుపెట్టుకుంటానని సూర్య అంటున్నాడు.
+  hi: वेन्नेला ने सिर हिलाया। सूर्या कह रहा है कि वह भी यह नियम याद रखेगा।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost. Listen to what we do first, then say it with me.
+  te: దాదాపు వచ్చింది. ముందు ఏం చేస్తామో విను, నాతో కలిసి చెప్పు.
+  hi: लगभग। पहले हम क्या करते हैं, यह सुनो, फिर मेरे साथ बोलो।
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: Hmm, let us go slowly, one step at a time, together.
+  te: హ్మ్, మెల్లగా, ఒక్కో అడుగు కలిసి వేద్దాం.
+  hi: हम्म, धीरे-धीरे, एक-एक कदम साथ चलते हैं।
 
 == LESSON 01: Walking on the road ==
 SAY l1-intro
-  en: Roads are busy. Smart walkers know the rules!
-  te: రోడ్ల మీద బండ్లు ఎక్కువ. తెలివైనవాళ్ళకు రూల్స్ తెలుసు!
-  hi: सड़कों पर बहुत गाड़ियाँ हैं। समझदार लोग नियम जानते हैं!
+  en: Roads are busy with buses, autos and bikes. We walk with care.
+  te: రోడ్డు మీద బస్సులు, ఆటోలు, బైక్‌లు తిరుగుతాయి. మనం జాగ్రత్తగా నడుస్తాం.
+  hi: सड़क पर बसें, ऑटो और बाइकें चलती हैं। हम ध्यान से चलते हैं।
 ITEM safety-safe
   en: Safe! That keeps us happy and well.
   te: సేఫ్! అది మనల్ని క్షేమంగా ఉంచుతుంది.
@@ -114,9 +114,9 @@ ASK l1-tos [true-or-silly]
 
 == LESSON 02: Lights, belts and helmets ==
 SAY l2-intro
-  en: Traffic lights talk with colours. Let's listen!
-  te: ట్రాఫిక్ లైట్లు రంగులతో మాట్లాడతాయి. విందాం!
-  hi: ट्रैफ़िक लाइट रंगों से बात करती है। चलो सुनें!
+  en: At the signal, the lights talk in colours. Let us listen.
+  te: సిగ్నల్ దగ్గర లైట్లు రంగులతో మాట్లాడతాయి. విందాం.
+  hi: सिग्नल पर बत्तियाँ रंगों से बात करती हैं। चलो सुनें।
 ITEM safety-red
   image: traffic-light
   en: Red light means stop.
@@ -185,9 +185,9 @@ ASK l2-sort [sort-it]
 
 == LESSON 03: Safe at home ==
 SAY l3-intro
-  en: Home is a happy place. A few things need care.
-  te: ఇల్లు సంతోషాల చోటు. కొన్నిటి దగ్గర జాగ్రత్త కావాలి.
-  hi: घर खुशी की जगह है। कुछ चीज़ों से ध्यान रखना है।
+  en: Home is a cosy, happy place.
+  te: ఇల్లు హాయిగా, సంతోషంగా ఉండే చోటు.
+  hi: घर प्यारी, खुशी भरी जगह है।
 ITEM safety-stove
   image: safety-stove
   en: The stove is hot. Stand back while grown-ups cook.
@@ -247,9 +247,9 @@ ASK l3-wwyd [what-would-you-do]
   hi: मिठाई जैसी दिखने वाली गोलियाँ मिलीं। तब क्या करना चाहिए?
   ideas: do not eat them; give them to amma or nanna; tell a grown-up; leave them and call a grown-up
 KIND l3-wwyd-reply
-  en: Very smart! Give them to a grown-up. Medicine comes only from grown-ups.
-  te: చాలా తెలివి! పెద్దవాళ్ళకు ఇచ్చెయ్. మందులు పెద్దవాళ్ళే ఇస్తారు.
-  hi: बहुत समझदारी! बड़ों को दे दो। दवाई सिर्फ़ बड़े देते हैं।
+  en: Yes. Give them to a grown-up. Medicine comes only from grown-ups.
+  te: అవును. పెద్దవాళ్ళకు ఇచ్చెయ్. మందులు పెద్దవాళ్ళే ఇస్తారు.
+  hi: हाँ, बड़ों को दे दो। दवाई सिर्फ़ बड़े देते हैं।
 ASK l3-tos [true-or-silly]
   en: Hot things can hurt, so we keep away. True, or silly?
   te: వేడి వస్తువులు కాలుస్తాయి, అందుకే దూరంగా ఉంటాం. నిజమా, లేక సిల్లీనా?
@@ -258,9 +258,9 @@ ASK l3-tos [true-or-silly]
 
 == LESSON 04: Water and fire ==
 SAY l4-intro
-  en: Water is fun, and fire gives light. Both need care!
-  te: నీళ్ళు సరదా, నిప్పు వెలుగు ఇస్తుంది. రెండింటి దగ్గరా జాగ్రత్త!
-  hi: पानी मज़ेदार है, आग रोशनी देती है। दोनों से ध्यान रखो!
+  en: Water is cool on a hot day, and a diya gives light. Grown-ups stay near both.
+  te: ఎండలో నీళ్ళు చల్లగా ఉంటాయి, దీపం వెలుగు ఇస్తుంది. రెండింటి దగ్గరా పెద్దవాళ్ళు ఉండాలి.
+  hi: गर्मी में पानी ठंडा लगता है, दीया रोशनी देता है। दोनों के पास बड़े साथ रहें।
 ITEM safety-swim
   image: safety-swim
   en: We go in water only with a grown-up.
@@ -312,9 +312,9 @@ ASK l4-wwyd [what-would-you-do]
   hi: रसोई से धुआँ आ रहा है। तब क्या करना चाहिए?
   ideas: go out; call amma or nanna; call a grown-up loudly; tell a neighbour
 KIND l4-wwyd-reply
-  en: Yes! Go out and call a grown-up, fast.
-  te: అవును! బయటకు వెళ్ళి, త్వరగా పెద్దవాళ్ళని పిలువు.
-  hi: हाँ! बाहर जाओ और जल्दी बड़ों को बुलाओ।
+  en: Yes. Go out and call a grown-up, fast.
+  te: అవును. బయటకు వెళ్ళి, త్వరగా పెద్దవాళ్ళని పిలువు.
+  hi: हाँ। बाहर जाओ और जल्दी बड़ों को बुलाओ।
 ASK l4-tos [true-or-silly]
   en: Matchboxes are toys for children. True, or silly?
   te: అగ్గిపెట్టెలు పిల్లల ఆటబొమ్మలు. నిజమా, లేక సిల్లీనా?
@@ -330,9 +330,9 @@ ASK l4-sort2 [sort-it]
 
 == LESSON 05: Numbers that help ==
 SAY l5-intro
-  en: Some phone numbers bring help fast!
-  te: కొన్ని ఫోన్ నంబర్లు త్వరగా సాయం తెస్తాయి!
-  hi: कुछ फ़ोन नंबर जल्दी मदद लाते हैं!
+  en: Some phone numbers bring help quickly. Let us meet them.
+  te: కొన్ని ఫోన్ నంబర్లు త్వరగా సాయం తెస్తాయి. వాటిని పరిచయం చేసుకుందాం.
+  hi: कुछ फ़ोन नंबर जल्दी मदद लाते हैं। इनसे मिलते हैं।
 ITEM safety-112
   image: safety-number-112
   en: 112 helps in every emergency. Police, fire, ambulance!
@@ -378,9 +378,9 @@ SAY l5-real
   te: నిజంగా ఆపద వచ్చినప్పుడే ఈ నంబర్లకు ఫోన్ చేస్తాం.
   hi: ये नंबर सिर्फ़ असली मुसीबत में मिलाते हैं।
 SAY l5-practise
-  en: Today, practise amma or nanna's number with them.
-  te: ఈరోజు అమ్మ లేదా నాన్న నంబర్ వాళ్ళతో కలిసి నేర్చుకో.
-  hi: आज मम्मी या पापा के साथ उनका नंबर याद करो।
+  en: Today, sit with amma or nanna and say their number together.
+  te: ఈరోజు అమ్మ లేదా నాన్న పక్కన కూర్చుని, వాళ్ళ నంబర్ కలిసి చెప్పు.
+  hi: आज मम्मी या पापा के पास बैठो और उनका नंबर साथ में बोलो।
 ASK l5-which [which-one]
   en: Which number helps in every emergency?
   te: ఏ నంబర్ అన్ని ఆపదల్లో సాయం చేస్తుంది?
@@ -401,9 +401,9 @@ ASK l5-tos [true-or-silly]
 
 == LESSON 06: People we don't know ==
 SAY l6-intro
-  en: We stay with our own grown-ups. Here is how!
-  te: మనం మన పెద్దవాళ్ళ దగ్గరే ఉంటాం. ఎలాగో చూద్దాం!
-  hi: हम अपने बड़ों के पास ही रहते हैं। देखो कैसे!
+  en: In the park or the market, we stay with our own grown-ups. Here is how.
+  te: పార్కులో, మార్కెట్‌లో మనం మన పెద్దవాళ్ళ దగ్గరే ఉంటాం. ఎలాగో చూద్దాం.
+  hi: पार्क और बाज़ार में हम अपने बड़ों के पास ही रहते हैं। देखो कैसे।
 ITEM safety-stranger-no
   image: safety-stranger
   en: Someone we don't know says 'come with me'? We say no.
@@ -441,9 +441,9 @@ ASK l6-wwyd [what-would-you-do]
   hi: पार्क में कोई अनजान चॉकलेट दे रहा है। कहता है, 'मेरे साथ चलो।' तब क्या करना चाहिए?
   ideas: say no; do not go; run to amma or nanna; stay with my grown-up; tell amma or the teacher
 KIND l6-wwyd-reply
-  en: Well done! Say no, go to your grown-up, and tell.
-  te: శభాష్! వద్దు అను, మీ వాళ్ళ దగ్గరికి వెళ్ళు, చెప్పు.
-  hi: शाबाश! 'नहीं' बोलो, अपने बड़ों के पास जाओ, और बताओ।
+  en: Yes. Say no, go to your grown-up, and tell.
+  te: అవును. వద్దు అను, మీ వాళ్ళ దగ్గరికి వెళ్ళు, చెప్పు.
+  hi: हाँ। 'नहीं' बोलो, अपने बड़ों के पास जाओ, और बताओ।
 ASK l6-sort [sort-it]
   en: Going somewhere with a person you don't know. Safe, or not safe?
   te: తెలియనివాళ్ళతో ఎక్కడికైనా వెళ్ళడం. సేఫా, కాదా?
@@ -465,9 +465,9 @@ ASK l6-tos [true-or-silly]
 
 == LESSON 07: In a big crowd ==
 SAY l7-intro
-  en: Fairs and markets are busy. Here's a smart plan!
-  te: జాతరలు, మార్కెట్లు రద్దీగా ఉంటాయి. ఒక తెలివైన ప్లాన్!
-  hi: मेले और बाज़ार में भीड़ होती है। एक समझदार प्लान!
+  en: Fairs and markets are full of people. A little plan helps.
+  te: జాతరలు, మార్కెట్లలో చాలా మంది ఉంటారు. ఒక చిన్న ప్లాన్ ఉంటే హాయి.
+  hi: मेले और बाज़ार में बहुत लोग होते हैं। एक छोटा प्लान काम आता है।
 ITEM safety-lost-stay
   image: safety-lost
   en: Can't see your grown-up? Stay where you are.
@@ -502,9 +502,9 @@ ASK l7-wwyd [what-would-you-do]
   hi: बड़े मेले में मम्मी नहीं दिख रहीं। तब क्या करना चाहिए?
   ideas: stay where I am; ask a police officer; ask a mother with children; tell my name and amma's number
 KIND l7-wwyd-reply
-  en: Good thinking! Stay there and ask a police officer for help.
-  te: మంచి ఆలోచన! అక్కడే ఉండి, పోలీసుని సాయం అడుగు.
-  hi: अच्छा सोचा! वहीं रुको और पुलिस वाले से मदद माँगो।
+  en: That is a calm plan. Stay there and ask a police officer for help.
+  te: ప్రశాంతమైన ప్లాన్. అక్కడే ఉండి, పోలీసుని సాయం అడుగు.
+  hi: यह शांत तरीका है। वहीं रुको और पुलिस वाले से मदद माँगो।
 ASK l7-sort [sort-it]
   en: Walking away alone to look for amma. Safe, or not safe?
   te: అమ్మని వెతకడానికి ఒంటరిగా దూరంగా వెళ్ళడం. సేఫా, కాదా?
@@ -520,9 +520,9 @@ ASK l7-tos [true-or-silly]
 
 == LESSON 08: My body is mine ==
 SAY l8-intro
-  en: Let's learn some caring rules about our body.
-  te: మన శరీరం గురించి కొన్ని జాగ్రత్తలు నేర్చుకుందాం.
-  hi: चलो अपने शरीर के बारे में कुछ प्यारे नियम सीखें।
+  en: Now, a few kind, caring rules about our body. It is nice to listen sitting close to a grown-up.
+  te: ఇప్పుడు మన శరీరం గురించి కొన్ని ప్రేమగా చూసుకునే నియమాలు. పెద్దవాళ్ళ పక్కన కూర్చుని వినడం బాగుంటుంది.
+  hi: अब अपने शरीर के बारे में कुछ प्यारे नियम। किसी बड़े के पास बैठकर सुनना अच्छा रहेगा।
 ITEM safety-body-mine
   image: safety-body-mine
   en: Your body belongs to you.
@@ -574,7 +574,7 @@ ASK l8-wwyd [what-would-you-do]
   image: safety-body-tell
   en: Someone's touch makes you feel uncomfortable. What can you do?
   te: ఎవరి స్పర్శైనా ఇబ్బందిగా అనిపిస్తే, నువ్వు ఏం చేయొచ్చు?
-  hi: किसी का छूना बुरा लगे, तो क्या कर सकते हैं? बताओ!
+  hi: किसी का छूना बुरा लगे, तो क्या करें? बताओ।
   ideas: say no; go away; tell amma, nanna, a teacher or another trusted grown-up; keep telling until someone helps
 KIND l8-wwyd-reply
   en: Yes. Say no, go away, and tell. You did nothing bad.
@@ -593,9 +593,9 @@ SAY l8-outro
 
 == REVIEW: Safety stars ==
 SAY review-intro
-  en: You are a safety star! Let's play!
-  te: నువ్వు సేఫ్టీ స్టార్! ఆడదాం!
-  hi: तुम सेफ़्टी स्टार हो! चलो खेलें!
+  en: Time to see what you remember about roads, home and water. Ready?
+  te: రోడ్డు, ఇల్లు, నీళ్ళ గురించి నీకు ఏం గుర్తుందో చూద్దాం. సిద్ధమా?
+  hi: सड़क, घर और पानी के बारे में क्या याद है, चलो देखें। तैयार?
 ASK r-which [which-one]
   en: Which light says stop?
   te: ఏ లైట్ ఆగు అంటుంది?
@@ -632,10 +632,10 @@ ASK r-wwyd [what-would-you-do]
   hi: दोस्त अकेले तालाब के पास जाना चाहता है। तब क्या करना चाहिए?
   ideas: tell them to wait; call a grown-up; tell amma or the teacher; play somewhere else together
 KIND r-wwyd-reply
-  en: Good friend! Call a grown-up. We go near water only with them.
-  te: మంచి ఫ్రెండ్! పెద్దవాళ్ళని పిలువు. నీళ్ళ దగ్గరికి వాళ్ళతోనే వెళ్తాం.
-  hi: अच्छे दोस्त! बड़ों को बुलाओ। पानी के पास बड़ों के साथ ही जाते हैं।
+  en: That is a caring friend. Call a grown-up. We go near water only with them.
+  te: శ్రద్ధ ఉన్న ఫ్రెండ్. పెద్దవాళ్ళని పిలువు. నీళ్ళ దగ్గరికి వాళ్ళతోనే వెళ్తాం.
+  hi: यह परवाह करने वाला दोस्त है। बड़ों को बुलाओ। पानी के पास बड़ों के साथ ही जाते हैं।
 SAY review-outro
-  en: Remember: when unsure, ask a trusted grown-up!
-  te: గుర్తుంచుకో: అనుమానం వస్తే, నమ్మకమైన పెద్దవాళ్ళని అడుగు!
-  hi: याद रखो: पक्का न हो, तो भरोसे वाले बड़ों से पूछो!
+  en: When you are unsure, ask a trusted grown-up. Today, tell amma one rule you remember.
+  te: అనుమానం వస్తే నమ్మకమైన పెద్దవాళ్ళని అడుగు. ఈరోజు నీకు గుర్తున్న ఒక జాగ్రత్త అమ్మకి చెప్పు.
+  hi: पक्का न हो, तो भरोसे वाले बड़ों से पूछो। आज मम्मी को एक नियम बताओ जो याद है।

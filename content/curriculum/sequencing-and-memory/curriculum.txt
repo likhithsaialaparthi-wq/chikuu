@@ -20,31 +20,31 @@ TEACHER NOTES:
 
 == LESSON 00: First, next, last ==
 SAY intro
-  en: Hello! Today we put pictures in order. First, next, last!
-  te: హలో! ఈరోజు బొమ్మలను వరుసలో పెడదాం. మొదట, తర్వాత, చివర!
-  hi: नमस्ते! आज हम तस्वीरें क्रम में लगाएँगे। पहले, फिर, आखिर में!
+  en: The pictures are mixed up today. We will put them in order: first, next, last.
+  te: ఈరోజు బొమ్మలు కలగలిసిపోయాయి. వాటిని వరుసలో పెడదాం: మొదట, తర్వాత, చివర.
+  hi: आज तस्वीरें गड़बड़ हो गई हैं। उन्हें क्रम में लगाएँगे: पहले, फिर, आखिर में।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: You spotted the right step. That is the right order.
+  te: సరైన అడుగు కనిపెట్టావు. అదే సరైన వరుస.
+  hi: तुमने सही कदम पहचान लिया। यही सही क्रम है।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Surya would have mixed that up. Vennela is smiling at you.
+  te: సూర్య అయితే ఇది కలిపేసేవాడు. వెన్నెల నీ వైపు నవ్వుతోంది.
+  hi: सूर्या तो इसे गड़बड़ कर देता। वेन्नेला तुम्हें देखकर मुस्कुरा रही है।
 KIND retry
-  en: Nice try! Look at the pictures again.
-  te: మంచి ప్రయత్నం! బొమ్మలు మళ్ళీ చూడు.
-  hi: अच्छी कोशिश! तस्वीरें फिर से देखो।
+  en: Look again, one picture at a time. What happens before this one?
+  te: మళ్ళీ చూడు, ఒక్కో బొమ్మ. దీనికి ముందు ఏం జరుగుతుంది?
+  hi: फिर देखो, एक-एक तस्वीर। इससे पहले क्या होता है?
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: Hmm, let us do it together. Say it with me: first, next, last.
+  te: హ్మ్, కలిసి చేద్దాం. నాతో చెప్పు: మొదట, తర్వాత, చివర.
+  hi: हम्म, साथ में करते हैं। मेरे साथ बोलो: पहले, फिर, आखिर में।
 
 == LESSON 01: Seed to tree ==
 SAY l1-intro
-  en: A tree grows slowly. Let us see how!
-  te: చెట్టు మెల్లగా పెరుగుతుంది. ఎలాగో చూద్దాం!
-  hi: पेड़ धीरे-धीरे बड़ा होता है। चलो देखें कैसे!
+  en: A tiny seed in the soil, a big tree one day. How does it happen?
+  te: మట్టిలో చిన్న విత్తనం, ఒకరోజు పెద్ద చెట్టు. ఎలా అవుతుందో చూద్దాం.
+  hi: मिट्टी में एक छोटा बीज, एक दिन बड़ा पेड़। यह कैसे होता है?
 ITEM seed-1
   image: sequencing-and-memory-seed-1
   en: First, we put a seed in the soil.
@@ -98,9 +98,9 @@ ASK l1-next [order-it]
 
 == LESSON 02: Making tea ==
 SAY l2-intro
-  en: Amma is making tea. Let us watch her!
-  te: అమ్మ టీ చేస్తోంది. చూద్దాం రా!
-  hi: माँ चाय बना रही हैं। चलो देखते हैं!
+  en: The kitchen smells of tea. Amma is making it. Let us watch from here.
+  te: వంటింట్లో టీ వాసన వస్తోంది. అమ్మ చేస్తోంది. ఇక్కడినుంచి చూద్దాం.
+  hi: रसोई में चाय की ख़ुशबू है। माँ बना रही हैं। यहीं से देखते हैं।
 ITEM tea-1
   image: sequencing-and-memory-tea-1
   en: First, Amma boils water with tea leaves.
@@ -146,9 +146,9 @@ ASK l2-last [order-it]
 
 == LESSON 03: Getting ready for school ==
 SAY l3-intro
-  en: Good morning! Let us get ready for school.
-  te: శుభోదయం! బడికి తయారవుదాం.
-  hi: सुप्रभात! चलो स्कूल के लिए तैयार हों।
+  en: Morning light is here, and the school bag is waiting. Let us get ready.
+  te: పొద్దున ఎండ వచ్చింది, స్కూల్ బ్యాగ్ ఎదురు చూస్తోంది. తయారవుదాం.
+  hi: सुबह की धूप आ गई, स्कूल का बस्ता इंतज़ार कर रहा है। चलो तैयार हों।
 ITEM school-1
   image: sequencing-and-memory-school-1
   en: First, we wake up and stretch.
@@ -202,9 +202,9 @@ ASK l3-last [plan-it]
 
 == LESSON 04: Making a roti ==
 SAY l4-intro
-  en: Nanna is making rotis. Yum!
-  te: నాన్న చపాతీలు చేస్తున్నారు. యమ్మీ!
-  hi: पापा रोटियाँ बना रहे हैं। वाह!
+  en: Nanna is making rotis, and the kitchen smells warm. We watch from a safe distance.
+  te: నాన్న చపాతీలు చేస్తున్నారు, వంటిల్లు ఘుమఘుమలాడుతోంది. దూరం నుంచి చూద్దాం.
+  hi: पापा रोटियाँ बना रहे हैं, रसोई महक रही है। हम दूर से देखते हैं।
 ITEM roti-1
   image: sequencing-and-memory-roti-1
   en: First, make a soft ball of dough.
@@ -314,9 +314,9 @@ ASK l5-last [order-it]
 
 == LESSON 06: A sandcastle ==
 SAY l6-intro
-  en: We are at the beach! Let us make a sandcastle.
-  te: మనం సముద్రం ఒడ్డున ఉన్నాం! ఇసుక కోట కడదాం.
-  hi: हम समुद्र किनारे हैं! चलो रेत का महल बनाएँ।
+  en: Wet sand, a bucket, and waves nearby. Let us build a sandcastle.
+  te: తడి ఇసుక, బకెట్, పక్కనే అలలు. ఇసుక కోట కడదాం.
+  hi: गीली रेत, बाल्टी, और पास में लहरें। चलो रेत का महल बनाएँ।
 ITEM sand-1
   image: sequencing-and-memory-sand-1
   en: First, fill the bucket with wet sand.
@@ -370,9 +370,9 @@ ASK l6-last [order-it]
 
 == LESSON 07: Memory game ==
 SAY l7-intro
-  en: Look at the pictures. Remember them! One will hide.
-  te: బొమ్మలు చూడు. గుర్తు పెట్టుకో! ఒకటి దాక్కుంటుంది.
-  hi: तस्वीरें देखो। याद रखो! एक छिप जाएगी।
+  en: Look closely and remember. One of them will slip away.
+  te: బాగా చూసి గుర్తుపెట్టుకో. ఒకటి జారుకుంటుంది.
+  hi: ध्यान से देखो और याद रखो। एक खिसक जाएगी।
 ITEM ball
   image: ball
   en: This is a ball.
@@ -434,9 +434,9 @@ ASK l7-mem3 [memory-game]
 
 == LESSON 08: What happens next? ==
 SAY l8-intro
-  en: Look at the picture. What will happen next?
-  te: బొమ్మ చూడు. తర్వాత ఏమవుతుంది?
-  hi: तस्वीर देखो। आगे क्या होगा?
+  en: Every story has a next part. Look at the picture and guess it.
+  te: ప్రతి కథకీ తర్వాతి భాగం ఉంటుంది. బొమ్మ చూసి ఊహించు.
+  hi: हर कहानी का एक अगला हिस्सा होता है। तस्वीर देखो और सोचो।
 ITEM rain-2
   image: sequencing-and-memory-rain-2
   en: It rains! Open the umbrella!
@@ -482,9 +482,9 @@ ASK l8-kite [order-it]
 
 == REVIEW: First, next, last ==
 SAY r-intro
-  en: Let us play all our games once more!
-  te: మన ఆటలన్నీ మళ్ళీ ఒకసారి ఆడదాం!
-  hi: चलो, सारे खेल एक बार फिर खेलते हैं!
+  en: Seeds, chicks, school mornings and hidden pictures are back. Ready?
+  te: విత్తనం, కోడిపిల్ల, బడి పొద్దున, దాక్కునే బొమ్మలు మళ్ళీ వచ్చాయి. సిద్ధమా?
+  hi: बीज, चूज़ा, स्कूल की सुबह और छिपती तस्वीरें फिर आ गई हैं। तैयार?
 ASK r-seed [order-it]
   en: Seed to tree. What comes first?
   te: విత్తనం నుంచి చెట్టు. మొదట ఏది?
@@ -512,5 +512,5 @@ ASK r-mem [memory-game]
 ASK r-talk [talk-time]
   en: Tell me: what do you do first in the morning?
   te: చెప్పు, పొద్దున నువ్వు మొదట ఏం చేస్తావు?
-  hi: बताओ, सुबह तुम सबसे पहले क्या करते हो?
+  hi: बताओ, सुबह तुम्हारा सबसे पहला काम क्या होता है?
   ideas: wake up, brush teeth, drink milk, say good morning to Amma; the friend then asks what comes next
