@@ -36,15 +36,15 @@ SAY vowels
   te: ముందు అచ్చులు, కన్నడలో స్వరగళు: అ, ఆ, ఇ, ఈ... ప్రతి వారం ఒక్కటి!
   hi: पहले स्वर आते हैं, कन्नड़ में स्वरगळु: अ, आ, इ, ई... हर हफ़्ते एक!
 KIND cheer-00
-  en: Super! You said it so well!
+  en: You said that letter so clearly.
   kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छे से बताया!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
 KIND retry-00
-  en: Nice try! Listen once more and say it with me.
+  en: Almost there. Listen to the letter sound, then say it with me.
   kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
 
 == LESSON 01: ಅ ==
 SAY start-01
@@ -98,15 +98,15 @@ ASK a-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'అ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'अ' बनाओ!
 KIND cheer-01
-  en: Wow, that's it! Clap clap!
+  en: That is the one. Clap clap for you.
   kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
-  te: వావ్, అదే! చప్పట్లు!
-  hi: वाह, बिल्कुल ठीक! ताली बजाओ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
 KIND retry-01
-  en: Almost! Let's say it together, slowly.
+  en: So close. Let us say it together, nice and slow.
   kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
-  te: దాదాపు వచ్చేసింది! మెల్లగా కలిసి చెప్దాం.
-  hi: बस थोड़ा सा! चलो, धीरे-धीरे साथ में बोलते हैं।
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
 
 == LESSON 02: ಆ ==
 SAY start-02
@@ -160,15 +160,15 @@ ASK aa-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఆ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'आ' बनाओ!
 KIND cheer-02
-  en: Hooray! Give me a high five!
+  en: High five! Another Kannada letter is yours.
   kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
-  te: హుర్రే! హై ఫైవ్ ఇవ్వు!
-  hi: हुर्रे! हाई फ़ाइव दो!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
 KIND retry-02
-  en: Good thinking! Let's listen one more time.
+  en: Good thinking. Let us listen to the letter once more.
   kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
-  te: బాగా ఆలోచించావు! ఇంకొక్కసారి విందాం.
-  hi: अच्छा सोचा! चलो, एक बार और सुनते हैं।
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
 
 == LESSON 03: ಇ ==
 SAY start-03
@@ -222,15 +222,15 @@ ASK i-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఇ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'इ' बनाओ!
 KIND cheer-03
-  en: Lovely! I am so happy!
+  en: Lovely. Your letters make me so happy.
   kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
-  te: భలే! నాకు చాలా సంతోషంగా ఉంది!
-  hi: बहुत प्यारा! मुझे बहुत खुशी हुई!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
 KIND retry-03
-  en: Nice try! Listen once more and say it with me.
+  en: Almost there. Listen to the letter sound, then say it with me.
   kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
 
 == LESSON 04: ಈ ==
 SAY start-04
@@ -284,15 +284,15 @@ ASK ii-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఈ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'ई' बनाओ!
 KIND cheer-04
-  en: Super! You said it so well!
+  en: You said that letter so clearly.
   kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छे से बताया!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
 KIND retry-04
-  en: Almost! Let's say it together, slowly.
+  en: So close. Let us say it together, nice and slow.
   kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
-  te: దాదాపు వచ్చేసింది! మెల్లగా కలిసి చెప్దాం.
-  hi: बस थोड़ा सा! चलो, धीरे-धीरे साथ में बोलते हैं।
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
 
 == REVIEW: ಅ to ಈ ==
 SAY review-intro-r1
@@ -325,15 +325,15 @@ ASK review-ii [letter-picture]
   hi: कन्नड़ में ई से...?
   answer: onion
 KIND cheer-r1
-  en: Wow, that's it! Clap clap!
+  en: That is the one. Clap clap for you.
   kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
-  te: వావ్, అదే! చప్పట్లు!
-  hi: वाह, बिल्कुल ठीक! ताली बजाओ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
 KIND retry-r1
-  en: Good thinking! Let's listen one more time.
+  en: Good thinking. Let us listen to the letter once more.
   kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
-  te: బాగా ఆలోచించావు! ఇంకొక్కసారి విందాం.
-  hi: अच्छा सोचा! चलो, एक बार और सुनते हैं।
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
 
 == LESSON 05: ಉ ==
 SAY start-05
@@ -387,15 +387,15 @@ ASK u-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఉ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'उ' बनाओ!
 KIND cheer-05
-  en: Hooray! Give me a high five!
+  en: High five! Another Kannada letter is yours.
   kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
-  te: హుర్రే! హై ఫైవ్ ఇవ్వు!
-  hi: हुर्रे! हाई फ़ाइव दो!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
 KIND retry-05
-  en: Nice try! Listen once more and say it with me.
+  en: Almost there. Listen to the letter sound, then say it with me.
   kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
 
 == LESSON 06: ಊ ==
 SAY start-06
@@ -449,15 +449,15 @@ ASK uu-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఊ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'ऊ' बनाओ!
 KIND cheer-06
-  en: Lovely! I am so happy!
+  en: Lovely. Your letters make me so happy.
   kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
-  te: భలే! నాకు చాలా సంతోషంగా ఉంది!
-  hi: बहुत प्यारा! मुझे बहुत खुशी हुई!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
 KIND retry-06
-  en: Almost! Let's say it together, slowly.
+  en: So close. Let us say it together, nice and slow.
   kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
-  te: దాదాపు వచ్చేసింది! మెల్లగా కలిసి చెప్దాం.
-  hi: बस थोड़ा सा! चलो, धीरे-धीरे साथ में बोलते हैं।
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
 
 == LESSON 07: ಋ ==
 SAY start-07
@@ -511,15 +511,15 @@ ASK ru-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఋ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'ऋ' बनाओ!
 KIND cheer-07
-  en: Super! You said it so well!
+  en: You said that letter so clearly.
   kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छे से बताया!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
 KIND retry-07
-  en: Good thinking! Let's listen one more time.
+  en: Good thinking. Let us listen to the letter once more.
   kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
-  te: బాగా ఆలోచించావు! ఇంకొక్కసారి విందాం.
-  hi: अच्छा सोचा! चलो, एक बार और सुनते हैं।
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
 
 == LESSON 08: ಎ ==
 SAY start-08
@@ -573,15 +573,15 @@ ASK e-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఎ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'छोटा ए' बनाओ!
 KIND cheer-08
-  en: Wow, that's it! Clap clap!
+  en: That is the one. Clap clap for you.
   kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
-  te: వావ్, అదే! చప్పట్లు!
-  hi: वाह, बिल्कुल ठीक! ताली बजाओ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
 KIND retry-08
-  en: Nice try! Listen once more and say it with me.
+  en: Almost there. Listen to the letter sound, then say it with me.
   kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
 
 == LESSON 09: ಏ ==
 SAY start-09
@@ -635,15 +635,15 @@ ASK ee-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఏ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'लंबा ए' बनाओ!
 KIND cheer-09
-  en: Hooray! Give me a high five!
+  en: High five! Another Kannada letter is yours.
   kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
-  te: హుర్రే! హై ఫైవ్ ఇవ్వు!
-  hi: हुर्रे! हाई फ़ाइव दो!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
 KIND retry-09
-  en: Almost! Let's say it together, slowly.
+  en: So close. Let us say it together, nice and slow.
   kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
-  te: దాదాపు వచ్చేసింది! మెల్లగా కలిసి చెప్దాం.
-  hi: बस थोड़ा सा! चलो, धीरे-धीरे साथ में बोलते हैं।
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
 
 == REVIEW: ಉ to ಏ ==
 SAY review-intro-r2
@@ -682,15 +682,15 @@ ASK review-ee [letter-picture]
   hi: कन्नड़ में ए से...?
   answer: ladder
 KIND cheer-r2
-  en: Lovely! I am so happy!
+  en: Lovely. Your letters make me so happy.
   kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
-  te: భలే! నాకు చాలా సంతోషంగా ఉంది!
-  hi: बहुत प्यारा! मुझे बहुत खुशी हुई!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
 KIND retry-r2
-  en: Good thinking! Let's listen one more time.
+  en: Good thinking. Let us listen to the letter once more.
   kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
-  te: బాగా ఆలోచించావు! ఇంకొక్కసారి విందాం.
-  hi: अच्छा सोचा! चलो, एक बार और सुनते हैं।
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
 
 == LESSON 10: ಐ ==
 SAY start-10
@@ -744,15 +744,15 @@ ASK ai-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఐ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'ऐ' बनाओ!
 KIND cheer-10
-  en: Super! You said it so well!
+  en: You said that letter so clearly.
   kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छे से बताया!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
 KIND retry-10
-  en: Nice try! Listen once more and say it with me.
+  en: Almost there. Listen to the letter sound, then say it with me.
   kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
 
 == LESSON 11: ಒ ==
 SAY start-11
@@ -806,15 +806,15 @@ ASK o-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఒ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'छोटा ओ' बनाओ!
 KIND cheer-11
-  en: Wow, that's it! Clap clap!
+  en: That is the one. Clap clap for you.
   kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
-  te: వావ్, అదే! చప్పట్లు!
-  hi: वाह, बिल्कुल ठीक! ताली बजाओ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
 KIND retry-11
-  en: Almost! Let's say it together, slowly.
+  en: So close. Let us say it together, nice and slow.
   kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
-  te: దాదాపు వచ్చేసింది! మెల్లగా కలిసి చెప్దాం.
-  hi: बस थोड़ा सा! चलो, धीरे-धीरे साथ में बोलते हैं।
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
 
 == LESSON 12: ಓ ==
 SAY start-12
@@ -868,15 +868,15 @@ ASK oo-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఓ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'लंबा ओ' बनाओ!
 KIND cheer-12
-  en: Hooray! Give me a high five!
+  en: High five! Another Kannada letter is yours.
   kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
-  te: హుర్రే! హై ఫైవ్ ఇవ్వు!
-  hi: हुर्रे! हाई फ़ाइव दो!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
 KIND retry-12
-  en: Good thinking! Let's listen one more time.
+  en: Good thinking. Let us listen to the letter once more.
   kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
-  te: బాగా ఆలోచించావు! ఇంకొక్కసారి విందాం.
-  hi: अच्छा सोचा! चलो, एक बार और सुनते हैं।
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
 
 == LESSON 13: ಔ ==
 SAY start-13
@@ -930,15 +930,15 @@ ASK au-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఔ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'औ' बनाओ!
 KIND cheer-13
-  en: Lovely! I am so happy!
+  en: Lovely. Your letters make me so happy.
   kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
-  te: భలే! నాకు చాలా సంతోషంగా ఉంది!
-  hi: बहुत प्यारा! मुझे बहुत खुशी हुई!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
 KIND retry-13
-  en: Nice try! Listen once more and say it with me.
+  en: Almost there. Listen to the letter sound, then say it with me.
   kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
 
 == LESSON 14: ಅಂ ಅಃ ==
 SAY start-14
@@ -1020,15 +1020,15 @@ ASK ah-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'అః' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'अः' बनाओ!
 KIND cheer-14
-  en: Super! You said it so well!
+  en: You said that letter so clearly.
   kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छे से बताया!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
 KIND retry-14
-  en: Almost! Let's say it together, slowly.
+  en: So close. Let us say it together, nice and slow.
   kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
-  te: దాదాపు వచ్చేసింది! మెల్లగా కలిసి చెప్దాం.
-  hi: बस थोड़ा सा! चलो, धीरे-धीरे साथ में बोलते हैं।
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
 
 == REVIEW: ಐ to ಅಃ ==
 SAY review-intro-r3
@@ -1067,15 +1067,15 @@ ASK review-am [letter-picture]
   hi: कन्नड़ में अं से...?
   answer: shop
 KIND cheer-r3
-  en: Wow, that's it! Clap clap!
+  en: That is the one. Clap clap for you.
   kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
-  te: వావ్, అదే! చప్పట్లు!
-  hi: वाह, बिल्कुल ठीक! ताली बजाओ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
 KIND retry-r3
-  en: Good thinking! Let's listen one more time.
+  en: Good thinking. Let us listen to the letter once more.
   kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
-  te: బాగా ఆలోచించావు! ఇంకొక్కసారి విందాం.
-  hi: अच्छा सोचा! चलो, एक बार और सुनते हैं।
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
 
 == LESSON 15: ಕ ==
 SAY consonants
@@ -1134,15 +1134,15 @@ ASK ka-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'క' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'क' बनाओ!
 KIND cheer-15
-  en: Hooray! Give me a high five!
+  en: High five! Another Kannada letter is yours.
   kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
-  te: హుర్రే! హై ఫైవ్ ఇవ్వు!
-  hi: हुर्रे! हाई फ़ाइव दो!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
 KIND retry-15
-  en: Nice try! Listen once more and say it with me.
+  en: Almost there. Listen to the letter sound, then say it with me.
   kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
 
 == LESSON 16: ಗ ==
 SAY start-16
@@ -1196,15 +1196,15 @@ ASK ga-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'గ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'ग' बनाओ!
 KIND cheer-16
-  en: Lovely! I am so happy!
+  en: Lovely. Your letters make me so happy.
   kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
-  te: భలే! నాకు చాలా సంతోషంగా ఉంది!
-  hi: बहुत प्यारा! मुझे बहुत खुशी हुई!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
 KIND retry-16
-  en: Almost! Let's say it together, slowly.
+  en: So close. Let us say it together, nice and slow.
   kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
-  te: దాదాపు వచ్చేసింది! మెల్లగా కలిసి చెప్దాం.
-  hi: बस थोड़ा सा! चलो, धीरे-धीरे साथ में बोलते हैं।
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
 
 == LESSON 17: ಚ ==
 SAY start-17
@@ -1258,15 +1258,15 @@ ASK cha-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'చ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'च' बनाओ!
 KIND cheer-17
-  en: Super! You said it so well!
+  en: You said that letter so clearly.
   kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छे से बताया!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
 KIND retry-17
-  en: Good thinking! Let's listen one more time.
+  en: Good thinking. Let us listen to the letter once more.
   kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
-  te: బాగా ఆలోచించావు! ఇంకొక్కసారి విందాం.
-  hi: अच्छा सोचा! चलो, एक बार और सुनते हैं।
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
 
 == LESSON 18: ಜ ==
 SAY start-18
@@ -1320,15 +1320,15 @@ ASK ja-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'జ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'ज' बनाओ!
 KIND cheer-18
-  en: Wow, that's it! Clap clap!
+  en: That is the one. Clap clap for you.
   kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
-  te: వావ్, అదే! చప్పట్లు!
-  hi: वाह, बिल्कुल ठीक! ताली बजाओ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
 KIND retry-18
-  en: Nice try! Listen once more and say it with me.
+  en: Almost there. Listen to the letter sound, then say it with me.
   kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
 
 == REVIEW: ಕ to ಜ ==
 SAY review-intro-r4
@@ -1361,15 +1361,15 @@ ASK review-ja [letter-picture]
   hi: कन्नड़ में ज से...?
   answer: braid
 KIND cheer-r4
-  en: Hooray! Give me a high five!
+  en: High five! Another Kannada letter is yours.
   kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
-  te: హుర్రే! హై ఫైవ్ ఇవ్వు!
-  hi: हुर्रे! हाई फ़ाइव दो!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
 KIND retry-r4
-  en: Almost! Let's say it together, slowly.
+  en: So close. Let us say it together, nice and slow.
   kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
-  te: దాదాపు వచ్చేసింది! మెల్లగా కలిసి చెప్దాం.
-  hi: बस थोड़ा सा! चलो, धीरे-धीरे साथ में बोलते हैं।
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
 
 == LESSON 19: ಖ ಘ ==
 SAY start-19
@@ -1468,15 +1468,15 @@ ASK gha-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఘ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'घ' बनाओ!
 KIND cheer-19
-  en: Lovely! I am so happy!
+  en: Lovely. Your letters make me so happy.
   kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
-  te: భలే! నాకు చాలా సంతోషంగా ఉంది!
-  hi: बहुत प्यारा! मुझे बहुत खुशी हुई!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
 KIND retry-19
-  en: Good thinking! Let's listen one more time.
+  en: Good thinking. Let us listen to the letter once more.
   kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
-  te: బాగా ఆలోచించావు! ఇంకొక్కసారి విందాం.
-  hi: अच्छा सोचा! चलो, एक बार और सुनते हैं।
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
 
 == LESSON 20: ಛ ಝ ==
 SAY start-20
@@ -1575,15 +1575,15 @@ ASK jha-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఝ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'झ' बनाओ!
 KIND cheer-20
-  en: Super! You said it so well!
+  en: You said that letter so clearly.
   kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छे से बताया!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
 KIND retry-20
-  en: Nice try! Listen once more and say it with me.
+  en: Almost there. Listen to the letter sound, then say it with me.
   kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
 
 == LESSON 21: ಟ ಡ ಣ ==
 SAY start-21
@@ -1720,15 +1720,15 @@ ASK nna-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ణ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'ण' बनाओ!
 KIND cheer-21
-  en: Wow, that's it! Clap clap!
+  en: That is the one. Clap clap for you.
   kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
-  te: వావ్, అదే! చప్పట్లు!
-  hi: वाह, बिल्कुल ठीक! ताली बजाओ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
 KIND retry-21
-  en: Almost! Let's say it together, slowly.
+  en: So close. Let us say it together, nice and slow.
   kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
-  te: దాదాపు వచ్చేసింది! మెల్లగా కలిసి చెప్దాం.
-  hi: बस थोड़ा सा! चलो, धीरे-धीरे साथ में बोलते हैं।
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
 
 == REVIEW: ಖ to ಣ ==
 SAY review-intro-r5
@@ -1773,15 +1773,15 @@ ASK review-dda [letter-picture]
   hi: कन्नड़ में ड से...?
   answer: box
 KIND cheer-r5
-  en: Hooray! Give me a high five!
+  en: High five! Another Kannada letter is yours.
   kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
-  te: హుర్రే! హై ఫైవ్ ఇవ్వు!
-  hi: हुर्रे! हाई फ़ाइव दो!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
 KIND retry-r5
-  en: Good thinking! Let's listen one more time.
+  en: Good thinking. Let us listen to the letter once more.
   kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
-  te: బాగా ఆలోచించావు! ఇంకొక్కసారి విందాం.
-  hi: अच्छा सोचा! चलो, एक बार और सुनते हैं।
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
 
 == LESSON 22: ತ ಥ ==
 SAY start-22
@@ -1873,15 +1873,15 @@ ASK tha-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'థ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'थ' बनाओ!
 KIND cheer-22
-  en: Lovely! I am so happy!
+  en: Lovely. Your letters make me so happy.
   kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
-  te: భలే! నాకు చాలా సంతోషంగా ఉంది!
-  hi: बहुत प्यारा! मुझे बहुत खुशी हुई!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
 KIND retry-22
-  en: Nice try! Listen once more and say it with me.
+  en: Almost there. Listen to the letter sound, then say it with me.
   kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
 
 == LESSON 23: ದ ಧ ನ ==
 SAY start-23
@@ -2025,15 +2025,15 @@ ASK na-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'న' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'न' बनाओ!
 KIND cheer-23
-  en: Super! You said it so well!
+  en: You said that letter so clearly.
   kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छे से बताया!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
 KIND retry-23
-  en: Almost! Let's say it together, slowly.
+  en: So close. Let us say it together, nice and slow.
   kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
-  te: దాదాపు వచ్చేసింది! మెల్లగా కలిసి చెప్దాం.
-  hi: बस थोड़ा सा! चलो, धीरे-धीरे साथ में बोलते हैं।
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
 
 == LESSON 24: ಪ ಫ ==
 SAY start-24
@@ -2132,15 +2132,15 @@ ASK pha-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ఫ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'फ' बनाओ!
 KIND cheer-24
-  en: Wow, that's it! Clap clap!
+  en: That is the one. Clap clap for you.
   kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
-  te: వావ్, అదే! చప్పట్లు!
-  hi: वाह, बिल्कुल ठीक! ताली बजाओ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
 KIND retry-24
-  en: Good thinking! Let's listen one more time.
+  en: Good thinking. Let us listen to the letter once more.
   kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
-  te: బాగా ఆలోచించావు! ఇంకొక్కసారి విందాం.
-  hi: अच्छा सोचा! चलो, एक बार और सुनते हैं।
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
 
 == REVIEW: ತ to ಫ ==
 SAY review-intro-r6
@@ -2185,15 +2185,15 @@ ASK review-pha [letter-picture]
   hi: कन्नड़ में फ से...?
   answer: fruit-basket
 KIND cheer-r6
-  en: Hooray! Give me a high five!
+  en: High five! Another Kannada letter is yours.
   kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
-  te: హుర్రే! హై ఫైవ్ ఇవ్వు!
-  hi: हुर्रे! हाई फ़ाइव दो!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
 KIND retry-r6
-  en: Nice try! Listen once more and say it with me.
+  en: Almost there. Listen to the letter sound, then say it with me.
   kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
 
 == LESSON 25: ಬ ಭ ಮ ==
 SAY start-25
@@ -2337,15 +2337,15 @@ ASK ma-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'మ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'म' बनाओ!
 KIND cheer-25
-  en: Lovely! I am so happy!
+  en: Lovely. Your letters make me so happy.
   kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
-  te: భలే! నాకు చాలా సంతోషంగా ఉంది!
-  hi: बहुत प्यारा! मुझे बहुत खुशी हुई!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
 KIND retry-25
-  en: Almost! Let's say it together, slowly.
+  en: So close. Let us say it together, nice and slow.
   kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
-  te: దాదాపు వచ్చేసింది! మెల్లగా కలిసి చెప్దాం.
-  hi: बस थोड़ा सा! चलो, धीरे-धीरे साथ में बोलते हैं।
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
 
 == LESSON 26: ಯ ರ ==
 SAY start-26
@@ -2444,15 +2444,15 @@ ASK ra-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ర' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'र' बनाओ!
 KIND cheer-26
-  en: Super! You said it so well!
+  en: You said that letter so clearly.
   kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छे से बताया!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
 KIND retry-26
-  en: Good thinking! Let's listen one more time.
+  en: Good thinking. Let us listen to the letter once more.
   kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
-  te: బాగా ఆలోచించావు! ఇంకొక్కసారి విందాం.
-  hi: अच्छा सोचा! चलो, एक बार और सुनते हैं।
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
 
 == LESSON 27: ಲ ವ ==
 SAY start-27
@@ -2551,15 +2551,15 @@ ASK va-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'వ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'व' बनाओ!
 KIND cheer-27
-  en: Wow, that's it! Clap clap!
+  en: That is the one. Clap clap for you.
   kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
-  te: వావ్, అదే! చప్పట్లు!
-  hi: वाह, बिल्कुल ठीक! ताली बजाओ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
 KIND retry-27
-  en: Nice try! Listen once more and say it with me.
+  en: Almost there. Listen to the letter sound, then say it with me.
   kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
 
 == REVIEW: ಬ to ವ ==
 SAY review-intro-r7
@@ -2610,15 +2610,15 @@ ASK review-va [letter-picture]
   hi: कन्नड़ में व से...?
   answer: vada
 KIND cheer-r7
-  en: Hooray! Give me a high five!
+  en: High five! Another Kannada letter is yours.
   kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
-  te: హుర్రే! హై ఫైవ్ ఇవ్వు!
-  hi: हुर्रे! हाई फ़ाइव दो!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
 KIND retry-r7
-  en: Almost! Let's say it together, slowly.
+  en: So close. Let us say it together, nice and slow.
   kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
-  te: దాదాపు వచ్చేసింది! మెల్లగా కలిసి చెప్దాం.
-  hi: बस थोड़ा सा! चलो, धीरे-धीरे साथ में बोलते हैं।
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
 
 == LESSON 28: ಶ ಷ ಸ ==
 SAY start-28
@@ -2755,15 +2755,15 @@ ASK sa-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'స' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'स' बनाओ!
 KIND cheer-28
-  en: Lovely! I am so happy!
+  en: Lovely. Your letters make me so happy.
   kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
-  te: భలే! నాకు చాలా సంతోషంగా ఉంది!
-  hi: बहुत प्यारा! मुझे बहुत खुशी हुई!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
 KIND retry-28
-  en: Good thinking! Let's listen one more time.
+  en: Good thinking. Let us listen to the letter once more.
   kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
-  te: బాగా ఆలోచించావు! ఇంకొక్కసారి విందాం.
-  hi: अच्छा सोचा! चलो, एक बार और सुनते हैं।
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
 
 == LESSON 29: ಹ ಳ ==
 SAY start-29
@@ -2855,15 +2855,15 @@ ASK lla-trace [trace-it]
   te: ఇప్పుడు ఫోన్ మీద నీ వేలితో 'ళ' రాయి!
   hi: अब फ़ोन पर अपनी उँगली से 'ळ' बनाओ!
 KIND cheer-29
-  en: Super! You said it so well!
+  en: You said that letter so clearly.
   kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छे से बताया!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
 KIND retry-29
-  en: Nice try! Listen once more and say it with me.
+  en: Almost there. Listen to the letter sound, then say it with me.
   kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
 
 == REVIEW: ಶ to ಳ ==
 SAY review-intro-r8
@@ -2890,15 +2890,15 @@ ASK review-ha [letter-picture]
   hi: कन्नड़ में ह से...?
   answer: tooth
 KIND cheer-r8
-  en: Wow, that's it! Clap clap!
+  en: That is the one. Clap clap for you.
   kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
-  te: వావ్, అదే! చప్పట్లు!
-  hi: वाह, बिल्कुल ठीक! ताली बजाओ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
 KIND retry-r8
-  en: Almost! Let's say it together, slowly.
+  en: So close. Let us say it together, nice and slow.
   kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
-  te: దాదాపు వచ్చేసింది! మెల్లగా కలిసి చెప్దాం.
-  hi: बस थोड़ा सा! चलो, धीरे-धीरे साथ में बोलते हैं।
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
 
 == LESSON 30: ಕ ಕಾ ಕಿ ಕೀ ==
 SAY start-30
@@ -3013,15 +3013,15 @@ ASK which-30 [which-one]
   answer: kn-letter-kaa
   options: kn-letter-kaa, kn-letter-ki, kn-letter-kii
 KIND cheer-30
-  en: Hooray! Give me a high five!
+  en: High five! Another Kannada letter is yours.
   kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
-  te: హుర్రే! హై ఫైవ్ ఇవ్వు!
-  hi: हुर्रे! हाई फ़ाइव दो!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
 KIND retry-30
-  en: Good thinking! Let's listen one more time.
+  en: Good thinking. Let us listen to the letter once more.
   kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
-  te: బాగా ఆలోచించావు! ఇంకొక్కసారి విందాం.
-  hi: अच्छा सोचा! चलो, एक बार और सुनते हैं।
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
 
 == LESSON 31: ಕ ಕು ಕೂ ಕೃ ==
 SAY start-31
@@ -3136,15 +3136,15 @@ ASK which-31 [which-one]
   answer: kn-letter-ku
   options: kn-letter-ku, kn-letter-kuu, kn-letter-kru
 KIND cheer-31
-  en: Lovely! I am so happy!
+  en: Lovely. Your letters make me so happy.
   kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
-  te: భలే! నాకు చాలా సంతోషంగా ఉంది!
-  hi: बहुत प्यारा! मुझे बहुत खुशी हुई!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
 KIND retry-31
-  en: Nice try! Listen once more and say it with me.
+  en: Almost there. Listen to the letter sound, then say it with me.
   kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
 
 == LESSON 32: ಕ ಕೆ ಕೇ ಕೈ ==
 SAY start-32
@@ -3242,15 +3242,15 @@ ASK which-32 [which-one]
   answer: kn-letter-ke
   options: kn-letter-ke, kn-letter-kee, kn-letter-kai
 KIND cheer-32
-  en: Super! You said it so well!
+  en: You said that letter so clearly.
   kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छे से बताया!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
 KIND retry-32
-  en: Almost! Let's say it together, slowly.
+  en: So close. Let us say it together, nice and slow.
   kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
-  te: దాదాపు వచ్చేసింది! మెల్లగా కలిసి చెప్దాం.
-  hi: बस थोड़ा सा! चलो, धीरे-धीरे साथ में बोलते हैं।
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
 
 == LESSON 33: ಕ ಕೊ ಕೋ ಕೌ ==
 SAY start-33
@@ -3365,15 +3365,15 @@ ASK which-33 [which-one]
   answer: kn-letter-ko
   options: kn-letter-ko, kn-letter-koo, kn-letter-kau
 KIND cheer-33
-  en: Wow, that's it! Clap clap!
+  en: That is the one. Clap clap for you.
   kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
-  te: వావ్, అదే! చప్పట్లు!
-  hi: वाह, बिल्कुल ठीक! ताली बजाओ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
 KIND retry-33
-  en: Good thinking! Let's listen one more time.
+  en: Good thinking. Let us listen to the letter once more.
   kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
-  te: బాగా ఆలోచించావు! ఇంకొక్కసారి విందాం.
-  hi: अच्छा सोचा! चलो, एक बार और सुनते हैं।
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
 
 == LESSON 34: ಕ ಕಂ ಕಃ ==
 SAY start-34
@@ -3438,15 +3438,15 @@ ASK which-34 [which-one]
   answer: kn-letter-kam
   options: kn-letter-kam, kn-letter-kah, kn-letter-ka
 KIND cheer-34
-  en: Hooray! Give me a high five!
+  en: High five! Another Kannada letter is yours.
   kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
-  te: హుర్రే! హై ఫైవ్ ఇవ్వు!
-  hi: हुर्रे! हाई फ़ाइव दो!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
 KIND retry-34
-  en: Nice try! Listen once more and say it with me.
+  en: Almost there. Listen to the letter sound, then say it with me.
   kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
 
 == REVIEW: ಕ ಕಾ ಕಿ ... ಕಃ ==
 SAY review-intro-r9
@@ -3527,15 +3527,15 @@ ASK review-kam [letter-picture]
   hi: कन्नड़ में कं से...?
   answer: pillar
 KIND cheer-r9
-  en: Lovely! I am so happy!
+  en: Lovely. Your letters make me so happy.
   kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
-  te: భలే! నాకు చాలా సంతోషంగా ఉంది!
-  hi: बहुत प्यारा! मुझे बहुत खुशी हुई!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
 KIND retry-r9
-  en: Almost! Let's say it together, slowly.
+  en: So close. Let us say it together, nice and slow.
   kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
-  te: దాదాపు వచ్చేసింది! మెల్లగా కలిసి చెప్దాం.
-  hi: बस थोड़ा सा! चलो, धीरे-धीरे साथ में बोलते हैं।
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
 
 == LESSON 35: Home words ==
 SAY start-35
@@ -3608,15 +3608,15 @@ ASK word-neeru-say [listen-repeat]
   hi: मेरे साथ बोलो: नीरु, नीरु!
   answer: word-neeru
 KIND cheer-35
-  en: Super! You said it so well!
+  en: You said that letter so clearly.
   kn: ಸೂಪರ್! ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छे से बताया!
+  te: ఆ అక్షరం చాలా స్పష్టంగా చెప్పావు.
+  hi: तुमने वह अक्षर बहुत साफ़ बोला।
 KIND retry-35
-  en: Good thinking! Let's listen one more time.
+  en: Good thinking. Let us listen to the letter once more.
   kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
-  te: బాగా ఆలోచించావు! ఇంకొక్కసారి విందాం.
-  hi: अच्छा सोचा! चलो, एक बार और सुनते हैं।
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
 
 == LESSON 36: Animal words ==
 SAY start-36
@@ -3689,15 +3689,15 @@ ASK word-koti-say [listen-repeat]
   hi: मेरे साथ बोलो: कोति, कोति!
   answer: word-koti
 KIND cheer-36
-  en: Wow, that's it! Clap clap!
+  en: That is the one. Clap clap for you.
   kn: ವಾವ್, ಅದೇ! ಚಪ್ಪಾಳೆ!
-  te: వావ్, అదే! చప్పట్లు!
-  hi: वाह, बिल्कुल ठीक! ताली बजाओ!
+  te: అదే ఆ అక్షరం. నీకు చప్పట్లు.
+  hi: यही है वह अक्षर। तुम्हारे लिए ताली।
 KIND retry-36
-  en: Nice try! Listen once more and say it with me.
+  en: Almost there. Listen to the letter sound, then say it with me.
   kn: ಒಳ್ಳೆ ಪ್ರಯತ್ನ! ಇನ್ನೊಂದು ಸಲ ಕೇಳು, ನನ್ನ ಜೊತೆ ಹೇಳು.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  te: దాదాపు వచ్చింది. అక్షరం శబ్దం విని, నాతో చెప్పు.
+  hi: लगभग सही। अक्षर की आवाज़ सुनो, फिर मेरे साथ बोलो।
 
 == LESSON 37: Play words ==
 SAY start-37
@@ -3770,15 +3770,15 @@ ASK word-soorya-say [listen-repeat]
   hi: मेरे साथ बोलो: सूर्या, सूर्या!
   answer: word-soorya
 KIND cheer-37
-  en: Hooray! Give me a high five!
+  en: High five! Another Kannada letter is yours.
   kn: ಹುರ್ರೇ! ಹೈ ಫೈವ್ ಕೊಡು!
-  te: హుర్రే! హై ఫైవ్ ఇవ్వు!
-  hi: हुर्रे! हाई फ़ाइव दो!
+  te: హై ఫైవ్! ఇంకో కన్నడ అక్షరం నీదే.
+  hi: हाई फ़ाइव! एक और कन्नड़ अक्षर तुम्हारा हुआ।
 KIND retry-37
-  en: Almost! Let's say it together, slowly.
+  en: So close. Let us say it together, nice and slow.
   kn: ಇನ್ನೇನು ಬಂತು! ನಿಧಾನವಾಗಿ ಒಟ್ಟಿಗೆ ಹೇಳೋಣ.
-  te: దాదాపు వచ్చేసింది! మెల్లగా కలిసి చెప్దాం.
-  hi: बस थोड़ा सा! चलो, धीरे-धीरे साथ में बोलते हैं।
+  te: చాలా దగ్గరగా వచ్చావు. కలిసి నెమ్మదిగా చెప్దాం.
+  hi: बहुत पास हो। साथ में आराम से बोलते हैं।
 
 == REVIEW: Reading words ==
 SAY review-intro-r10
@@ -3859,15 +3859,15 @@ ASK review-word-soorya [read-aloud]
   hi: टीवी पर शब्द देखो। ज़ोर से पढ़ो!
   answer: word-soorya
 KIND cheer-r10
-  en: Lovely! I am so happy!
+  en: Lovely. Your letters make me so happy.
   kn: ಭೇಷ್! ನನಗೆ ತುಂಬಾ ಖುಷಿ ಆಯ್ತು!
-  te: భలే! నాకు చాలా సంతోషంగా ఉంది!
-  hi: बहुत प्यारा! मुझे बहुत खुशी हुई!
+  te: చాలా బాగుంది. నీ అక్షరాలు చూసి నాకు చాలా సంతోషం.
+  hi: बहुत बढ़िया। तुम्हारे अक्षर देखकर मुझे बहुत खुशी हुई।
 KIND retry-r10
-  en: Good thinking! Let's listen one more time.
+  en: Good thinking. Let us listen to the letter once more.
   kn: ಚೆನ್ನಾಗಿ ಯೋಚಿಸಿದೆ! ಇನ್ನೊಂದು ಸಲ ಕೇಳೋಣ.
-  te: బాగా ఆలోచించావు! ఇంకొక్కసారి విందాం.
-  hi: अच्छा सोचा! चलो, एक बार और सुनते हैं।
+  te: బాగా ఆలోచించావు. అక్షరాన్ని ఇంకోసారి వినిపిద్దాం.
+  hi: अच्छा सोचा। अक्षर को एक बार और सुनते हैं।
 SAY goodbye
   en: You know the Kannada letters now! I am so proud of you!
   kn: ಈಗ ನಿನಗೆ ಕನ್ನಡ ಅಕ್ಷರಗಳು ಗೊತ್ತು! ನನಗೆ ತುಂಬಾ ಹೆಮ್ಮೆ ಆಗ್ತಿದೆ!

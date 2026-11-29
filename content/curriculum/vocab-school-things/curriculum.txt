@@ -22,29 +22,29 @@ TEACHER NOTES:
 
 == LESSON 00: Hello friends ==
 SAY intro
-  en: Today we talk about school! Teacher, book, pencil, bag and more!
-  te: ఈ రోజు బడి గురించి మాట్లాడుకుందాం! టీచర్, పుస్తకం, పెన్సిల్, బ్యాగ్ ఇంకా ఎన్నో!
-  hi: आज हम स्कूल की बातें करेंगे! टीचर, किताब, पेंसिल, बस्ता और बहुत कुछ!
+  en: The school bell is ringing. Teacher, book, pencil and bag are waiting.
+  te: బడి గంట మోగింది. టీచర్, పుస్తకం, పెన్సిల్, బ్యాగ్ మనకోసం ఎదురుచూస్తున్నాయి.
+  hi: स्कूल की घंटी बज गई। टीचर, किताब, पेंसिल और बस्ता इंतज़ार कर रहे हैं।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: Clear as the school bell. That was nicely said.
+  te: బడి గంటలా స్పష్టంగా ఉంది. చక్కగా చెప్పావు.
+  hi: स्कूल की घंटी जैसी साफ़ आवाज़ थी। बहुत अच्छे से कहा।
 KIND cheer2
-  en: Yay! You know so many words!
-  te: హుర్రే! నీకు ఎన్ని పదాలు తెలుసో!
-  hi: वाह! तुम्हें कितने सारे शब्द आते हैं!
+  en: One more word goes into your school bag. It is filling up!
+  te: నీ స్కూల్ బ్యాగ్‌లో ఇంకో పదం చేరింది. బ్యాగ్ నిండిపోతోంది!
+  hi: तुम्हारे बस्ते में एक और शब्द आ गया। बस्ता भरता जा रहा है!
 KIND cheer3
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Vennela nods. Surya wants to say it just like you did.
+  te: వెన్నెల తల ఊపుతోంది. సూర్య కూడా నీలాగే చెప్పాలనుకుంటున్నాడు.
+  hi: वेन्नेला सिर हिला रही है। सूर्या भी तुम्हारी तरह बोलना चाहता है।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Close. Listen to how the word begins, then say it with me.
+  te: దగ్గరగా వచ్చావు. పదం ఎలా మొదలవుతుందో విను, నాతో కలిసి చెప్పు.
+  hi: बस, थोड़ा सा बाकी। शब्द कैसे शुरू होता है, सुनो, फिर मेरे साथ बोलो।
 KIND retry2
-  en: That is okay! Let us look at the picture together.
-  te: పర్వాలేదు! కలిసి బొమ్మ చూద్దాం.
-  hi: कोई बात नहीं! चलो साथ में तस्वीर देखते हैं।
+  en: Hmm, look at the picture again. What do you see?
+  te: హ్మ్, బొమ్మను మళ్ళీ చూడు. నీకు ఏం కనిపిస్తోంది?
+  hi: हम्म, तस्वीर फिर से देखो। तुम्हें क्या दिख रहा है?
 
 == LESSON 01: School, classroom, teacher, blackboard, bench ==
 SAY l1-intro
@@ -69,25 +69,25 @@ ITEM classroom
   accept-hi: क्लासरूम, कक्षा, क्लास, कमरा, kaksha, classroom
 ITEM teacher
   image: teacher
-  en: This is a teacher. Say it with me: teacher!
-  te: ఇది టీచర్. నాతో కలిసి చెప్పు: టీచర్!
-  hi: यह टीचर है। मेरे साथ बोलो: टीचर!
+  en: Our teacher reads us stories. Say it with me: teacher!
+  te: టీచర్ మనకు కథలు చదివి వినిపిస్తారు. నాతో కలిసి చెప్పు: టీచర్!
+  hi: टीचर हमें कहानियाँ पढ़कर सुनाते हैं। मेरे साथ बोलो: टीचर!
   accept-en: teacher, madam, sir
   accept-te: టీచర్, ఉపాధ్యాయురాలు, మేడం, సార్, teacher
   accept-hi: टीचर, शिक्षक, शिक्षिका, अध्यापक, मैडम, सर, teacher
 ITEM blackboard
   image: blackboard
-  en: This is a blackboard. Say it with me: blackboard!
-  te: ఇది బ్లాక్‌బోర్డ్. నాతో కలిసి చెప్పు: బ్లాక్‌బోర్డ్!
-  hi: यह ब्लैकबोर्ड है। मेरे साथ बोलो: ब्लैकबोर्ड!
+  en: This is a blackboard. We read the white letters on it. Say: blackboard!
+  te: ఇది బ్లాక్‌బోర్డ్. దీని మీద తెల్ల అక్షరాలు చదువుతాం. చెప్పు: బ్లాక్‌బోర్డ్!
+  hi: यह ब्लैकबोर्ड है। इस पर सफ़ेद अक्षर पढ़ते हैं। बोलो: ब्लैकबोर्ड!
   accept-en: blackboard, board
   accept-te: బ్లాక్‌బోర్డ్, బ్లాక్ బోర్డ్, బోర్డు, నల్ల బల్ల, blackboard
   accept-hi: ब्लैकबोर्ड, ब्लैक बोर्ड, बोर्ड, तख्ता, blackboard
 ITEM bench
   image: bench
-  en: This is a bench. Say it with me: bench!
-  te: ఇది బెంచీ. నాతో కలిసి చెప్పు: బెంచీ!
-  hi: यह बेंच है। मेरे साथ बोलो: बेंच!
+  en: This is a bench. Friends sit close together on it. Say: bench!
+  te: ఇది బెంచీ. స్నేహితులు దీని మీద దగ్గర దగ్గరగా కూర్చుంటారు. చెప్పు: బెంచీ!
+  hi: यह बेंच है। दोस्त इस पर पास-पास बैठते हैं। बोलो: बेंच!
   accept-en: bench, benches
   accept-te: బెంచీ, బెంచి, బెంచ్, benchi, bench
   accept-hi: बेंच, बेन्च, bench
@@ -161,7 +161,7 @@ ITEM pencil
   accept-hi: पेंसिल, पेन्सिल, pencil
 ITEM eraser
   image: eraser
-  en: This is a eraser. Say it with me: eraser!
+  en: This is an eraser. Say it with me: eraser!
   te: ఇది రబ్బరు. నాతో కలిసి చెప్పు: రబ్బరు!
   hi: यह रबर है। मेरे साथ बोलो: रबर!
   accept-en: eraser, rubber
@@ -208,9 +208,9 @@ ASK l2-sort [sort-it]
   options: school-bag, kitchen
 ASK l2-odd [odd-one-out]
   image: school-things-odd-2
-  en: Which one is different from the others?
-  te: ఇందులో ఏది వేరుగా ఉంది?
-  hi: इनमें कौन अलग है?
+  en: Look at all of them. Which one is different?
+  te: అన్నీ చూడు. ఏది వేరుగా ఉంది?
+  hi: सब देखो। कौन अलग है?
   answer: ball
   options: book, notebook, pencil, ball
 
@@ -253,7 +253,7 @@ ITEM slate
   accept-hi: स्लेट, पट्टी, slate
 ITEM chalk
   image: chalk
-  en: This is a chalk. Say it with me: chalk!
+  en: This is a piece of chalk. Say it with me: chalk!
   te: ఇది బలపం. నాతో కలిసి చెప్పు: బలపం!
   hi: यह चॉक है। मेरे साथ बोलो: चॉक!
   accept-en: chalk, chalk piece
@@ -302,9 +302,9 @@ SAY l4-intro
   hi: आज के शब्द: बस्ता, पानी की बोतल, टिफ़िन, घंटी, खेल का मैदान।
 ITEM school-bag
   image: school-bag
-  en: This is a school bag. Say it with me: school bag!
-  te: ఇది స్కూల్ బ్యాగ్. నాతో కలిసి చెప్పు: స్కూల్ బ్యాగ్!
-  hi: यह बस्ता है। मेरे साथ बोलो: बस्ता!
+  en: This is a school bag. Books, tiffin and bottle all go inside. Say: school bag!
+  te: ఇది స్కూల్ బ్యాగ్. పుస్తకాలు, టిఫిన్, బాటిల్ అన్నీ దీనిలో పడతాయి. చెప్పు: స్కూల్ బ్యాగ్!
+  hi: यह बस्ता है। किताबें, टिफ़िन, बोतल सब इसमें आते हैं। बोलो: बस्ता!
   accept-en: school bag, bag
   accept-te: స్కూల్ బ్యాగ్, బ్యాగ్, బ్యాగు, school bag, bag
   accept-hi: बस्ता, स्कूल बैग, बैग, basta, bag, school bag
@@ -326,17 +326,17 @@ ITEM tiffin-box
   accept-hi: टिफ़िन, टिफिन, टिफ़िन बॉक्स, लंच बॉक्स, डिब्बा, tiffin
 ITEM bell
   image: bell
-  en: This is a bell. Say it with me: bell!
-  te: ఇది గంట. నాతో కలిసి చెప్పు: గంట!
-  hi: यह घंटी है। मेरे साथ बोलो: घंटी!
+  en: Listen: ting ting ting. This is a bell. Say: bell!
+  te: విను: టంగ్ టంగ్ టంగ్. ఇది గంట. చెప్పు: గంట!
+  hi: सुनो: टन टन टन। यह घंटी है। बोलो: घंटी!
   accept-en: bell, school bell
   accept-te: గంట, బెల్, బెల్లు, ganta, bell
   accept-hi: घंटी, बेल, ghanti, bell
 ITEM playground
   image: playground
-  en: This is the playground. Say it with me: playground!
-  te: ఇది ఆటస్థలం. నాతో కలిసి చెప్పు: ఆటస్థలం!
-  hi: यह खेल का मैदान है। मेरे साथ बोलो: खेल का मैदान!
+  en: This is the playground. We run and shout here. Say: playground!
+  te: ఇది ఆటస్థలం. ఇక్కడ పరిగెత్తుతాం, కేరింతలు కొడతాం. చెప్పు: ఆటస్థలం!
+  hi: यह खेल का मैदान है। यहाँ हम दौड़ते और खिलखिलाते हैं। बोलो: खेल का मैदान!
   accept-en: playground, ground
   accept-te: ఆటస్థలం, ఆట స్థలం, గ్రౌండ్, మైదానం, playground, ground
   accept-hi: खेल का मैदान, मैदान, ग्राउंड, playground, ground
@@ -367,9 +367,9 @@ ASK l4-which [which-one]
   accept-hi: टिफ़िन, टिफिन, टिफ़िन बॉक्स, लंच बॉक्स, डिब्बा, tiffin
 ASK l4-pack1 [sort-it]
   image: notebook
-  en: Pack your school bag! Does a notebook go in the bag or in the kitchen?
-  te: స్కూల్ బ్యాగ్ సర్దుదాం! నోట్‌బుక్ బ్యాగ్‌లోకా, వంటగదిలోకా?
-  hi: बस्ता लगाओ! कॉपी बस्ते में जाती है या रसोई में?
+  en: Time to pack the school bag. Does a notebook go in the bag or in the kitchen?
+  te: స్కూల్ బ్యాగ్ సర్దే వేళయింది. నోట్‌బుక్ బ్యాగ్‌లోకా, వంటగదిలోకా?
+  hi: बस्ता लगाने का समय है। कॉपी बस्ते में जाती है या रसोई में?
   answer: school-bag
   options: school-bag, kitchen
   accept-en: school bag, bag
@@ -385,9 +385,9 @@ ASK l4-pack2 [sort-it]
 
 == LESSON 05: Prayer, class, lunch, play ==
 SAY l5-intro
-  en: Today we talk about our school day: prayer, class, lunch and play.
-  te: ఈ రోజు మన బడి రోజు గురించి: ప్రార్థన, క్లాసు, లంచ్, ఆట.
-  hi: आज स्कूल के दिन की बातें: प्रार्थना, क्लास, लंच, खेल।
+  en: A school day has four parts: prayer, class, lunch and play.
+  te: బడి రోజులో నాలుగు భాగాలు: ప్రార్థన, క్లాసు, లంచ్, ఆట.
+  hi: स्कूल के दिन के चार हिस्से: प्रार्थना, क्लास, लंच, खेल।
 ITEM school-prayer
   image: school-prayer
   en: In the morning we stand and say a prayer together. Say: prayer!
@@ -458,9 +458,9 @@ ASK l5-fn [talk-time]
 
 == REVIEW: Let's play with all our words ==
 SAY review-intro
-  en: Let us play with all our school words!
-  te: మనకు తెలిసిన బడి మాటలతో ఆడుకుందాం!
-  hi: चलो अपने जाने हुए स्कूल के शब्दों के साथ खेलते हैं!
+  en: School words, all in one bag. Ready to play?
+  te: బడి మాటలన్నీ ఒకే బ్యాగ్‌లో ఉన్నాయి. ఆడుకుందామా?
+  hi: स्कूल के सारे शब्द एक ही बस्ते में हैं। खेलें?
 ASK r-which [which-one]
   en: Where is the book? Show me!
   te: పుస్తకం ఏది? చూపించు!
@@ -486,16 +486,16 @@ ASK r-sort [sort-it]
   options: school-bag, kitchen
 ASK r-odd [odd-one-out]
   image: school-things-odd-review
-  en: Which one is different from the others?
-  te: ఇందులో ఏది వేరుగా ఉంది?
-  hi: इनमें कौन अलग है?
+  en: Look closely. Which one does not match the others?
+  te: జాగ్రత్తగా చూడు. ఏది మిగతావాటితో కలవదు?
+  hi: ध्यान से देखो। कौन बाकियों से मेल नहीं खाता?
   answer: cow
   options: pencil, eraser, pen, cow
 ASK r-pack [sort-it]
   image: tiffin-box
-  en: Pack your school bag! Does the tiffin box go in the bag or in the kitchen?
-  te: స్కూల్ బ్యాగ్ సర్దుదాం! టిఫిన్ బాక్స్ బ్యాగ్‌లోకా, వంటగదిలోకా?
-  hi: बस्ता लगाओ! टिफ़िन बस्ते में जाता है या रसोई में?
+  en: Lunch is ready. Does the tiffin box go in the bag or in the kitchen?
+  te: లంచ్ రెడీ అయింది. టిఫిన్ బాక్స్ బ్యాగ్‌లోకా, వంటగదిలోకా?
+  hi: लंच तैयार है। टिफ़िन बस्ते में जाता है या रसोई में?
   answer: school-bag
   options: school-bag, kitchen
   accept-en: school bag, bag
@@ -515,9 +515,9 @@ ASK r-silly [true-or-silly]
   hi: हम अपना बस्ता टिफ़िन के अंदर रखते हैं! सच है या सिल्ली बात?
   answer: silly
 ASK r-find [show-and-find]
-  en: Find a pencil, a book or a crayon at home. Tell me what you found!
-  te: ఇంట్లో పెన్సిల్, పుస్తకం లేదా క్రేయాన్ వెతుకు. ఏది దొరికిందో చెప్పు!
-  hi: घर में पेंसिल, किताब या क्रेयॉन ढूँढो। बताओ कि क्या मिला!
+  en: Hunt around the house for a pencil, a book or a crayon. What did you find?
+  te: ఇల్లంతా వెతుకు, పెన్సిల్, పుస్తకం లేదా క్రేయాన్ దొరుకుతుందేమో. ఏం దొరికింది?
+  hi: घर में ढूँढो, पेंसिल, किताब या क्रेयॉन मिल जाए। क्या मिला?
   ideas: pencil, book, crayon, pen, notebook; any one of them or another school thing; friend says well done and what we do with it
 ASK r-talk [talk-time]
   en: What do you like best at school? Tell me!
@@ -525,6 +525,6 @@ ASK r-talk [talk-time]
   hi: स्कूल में तुम्हें सबसे ज़्यादा क्या पसंद है? बताओ!
   ideas: playing, friends, teacher, drawing, lunch, stories, anything; friend says it sounds lovely and asks one more question
 SAY review-outro
-  en: You know so much about school! Have a happy school day.
-  te: నీకు బడి గురించి ఎంత తెలుసో! హాయిగా బడికి వెళ్ళు.
-  hi: तुम्हें स्कूल के बारे में कितना कुछ आता है! स्कूल का दिन मज़ेदार रहे।
+  en: Next time you pack your bag, say each thing's name as it goes in. Happy school day.
+  te: బ్యాగ్ సర్దేటప్పుడు ప్రతి వస్తువు పేరు చెప్పు. బడి రోజు హాయిగా గడవాలి.
+  hi: बस्ता लगाते समय हर चीज़ का नाम बोलना। स्कूल का दिन मज़ेदार रहे।

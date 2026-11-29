@@ -18,29 +18,29 @@ TEACHER NOTES:
 
 == LESSON 00: Hello friends ==
 SAY intro
-  en: Today we play with vegetables! Let us go to the market!
-  te: ఈ రోజు కూరగాయలతో ఆడుకుందాం! మార్కెట్‌కి వెళ్దాం!
-  hi: आज हम सब्ज़ियों के साथ खेलेंगे! चलो बाज़ार चलें!
+  en: Off to the vegetable market. Bring a big bag!
+  te: కూరగాయల మార్కెట్‌కి వెళ్దాం. పెద్ద సంచి తీసుకో!
+  hi: सब्ज़ी बाज़ार चलें। बड़ा झोला साथ ले लो!
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: That name came out fresh and crisp.
+  te: ఆ పేరు తాజాగా, స్పష్టంగా వచ్చింది.
+  hi: यह नाम एकदम ताज़ा और साफ़ निकला।
 KIND cheer2
-  en: Yay! You know so many words!
-  te: హుర్రే! నీకు ఎన్ని పదాలు తెలుసో!
-  hi: वाह! तुम्हें कितने सारे शब्द आते हैं!
+  en: Another vegetable in the bag. The seller is smiling.
+  te: సంచిలో ఇంకో కూరగాయ పడింది. కూరగాయలవాడు నవ్వుతున్నాడు.
+  hi: झोले में एक और सब्ज़ी आ गई। सब्ज़ी वाले भैया मुस्कुरा रहे हैं।
 KIND cheer3
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Surya counts the vegetables in the bag. Vennela says you know them well.
+  te: సూర్య సంచిలో కూరగాయలు లెక్కపెడుతున్నాడు. నీకు అవన్నీ బాగా తెలుసని వెన్నెల అంటోంది.
+  hi: सूर्या झोले की सब्ज़ियाँ गिन रहा है। वेन्नेला कहती है, तुम्हें ये अच्छी तरह आती हैं।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: So close. Say the first sound slowly, then the whole name.
+  te: దాదాపు వచ్చింది. మొదటి శబ్దం మెల్లగా చెప్పు, తర్వాత పూర్తి పేరు.
+  hi: बस, थोड़ा सा बाकी। पहली आवाज़ धीरे बोलो, फिर पूरा नाम।
 KIND retry2
-  en: That is okay! Let us look at the picture together.
-  te: పర్వాలేదు! కలిసి బొమ్మ చూద్దాం.
-  hi: कोई बात नहीं! चलो साथ में तस्वीर देखते हैं।
+  en: Hmm, look at the colour and shape. Have you seen it in your kitchen?
+  te: హ్మ్, రంగు, ఆకారం చూడు. నీ వంటగదిలో చూశావా?
+  hi: हम्म, रंग और आकार देखो। रसोई में कभी दिखी है?
 
 == LESSON 01: Tomato, potato, onion, brinjal, ladies finger ==
 SAY l1-intro
@@ -49,9 +49,9 @@ SAY l1-intro
   hi: आज के शब्द: टमाटर, आलू, प्याज़, बैंगन, भिंडी।
 ITEM tomato
   image: tomato
-  en: This is a tomato. Say it with me: tomato!
-  te: ఇది టమాటా. నాతో కలిసి చెప్పు: టమాటా!
-  hi: यह टमाटर है। मेरे साथ बोलो: टमाटर!
+  en: Red, round and juicy. This is a tomato. Say it with me: tomato!
+  te: ఎర్రగా, గుండ్రంగా, రసంగా. ఇది టమాటా. నాతో కలిసి చెప్పు: టమాటా!
+  hi: लाल, गोल और रसीला। यह टमाटर है। मेरे साथ बोलो: टमाटर!
   accept-en: tomato, tomatoes
   accept-te: టమాటా, టొమాటో, tamata, tomato
   accept-hi: टमाटर, टोमेटो, tamatar, tomato
@@ -81,9 +81,9 @@ ITEM brinjal
   accept-hi: बैंगन, brinjal, baingan
 ITEM ladies-finger
   image: ladies-finger
-  en: This is a ladies finger. Say it with me: ladies finger!
-  te: ఇది బెండకాయ. నాతో కలిసి చెప్పు: బెండకాయ!
-  hi: यह भिंडी है। मेरे साथ बोलो: भिंडी!
+  en: This is a ladies finger. Long and green. Say: ladies finger!
+  te: ఇది బెండకాయ. పొడవుగా, ఆకుపచ్చగా ఉంటుంది. చెప్పు: బెండకాయ!
+  hi: यह भिंडी है। लंबी और हरी। बोलो: भिंडी!
   accept-en: ladies finger, lady finger, okra, ladyfinger
   accept-te: బెండకాయ, బెండ, ఓక్రా, bendakaya, ladies finger
   accept-hi: भिंडी, ओकरा, bhindi, ladies finger
@@ -140,9 +140,9 @@ ITEM cabbage
   accept-hi: पत्ता गोभी, पत्तागोभी, बंदगोभी, cabbage, patta gobhi
 ITEM cauliflower
   image: cauliflower
-  en: This is a cauliflower. Say it with me: cauliflower!
-  te: ఇది కాలీఫ్లవర్. నాతో కలిసి చెప్పు: కాలీఫ్లవర్!
-  hi: यह फूल गोभी है। मेरे साथ बोलो: फूल गोभी!
+  en: This is a cauliflower. It looks like a white flower. Say: cauliflower!
+  te: ఇది కాలీఫ్లవర్. తెల్లని పువ్వులా ఉంటుంది. చెప్పు: కాలీఫ్లవర్!
+  hi: यह फूल गोभी है। सफ़ेद फूल जैसी लगती है। बोलो: फूल गोभी!
   accept-en: cauliflower
   accept-te: కాలీఫ్లవర్, కాలిఫ్లవర్, cauliflower
   accept-hi: फूल गोभी, फूलगोभी, फ्लॉवर, phool gobhi, cauliflower
@@ -216,17 +216,17 @@ ITEM pumpkin
   accept-hi: कद्दू, कद्दु, kaddu, pumpkin
 ITEM bitter-gourd
   image: bitter-gourd
-  en: This is a bitter gourd. Say it with me: bitter gourd!
-  te: ఇది కాకరకాయ. నాతో కలిసి చెప్పు: కాకరకాయ!
-  hi: यह करेला है। मेरे साथ बोलो: करेला!
+  en: This is a bitter gourd. It tastes bitter. Say: bitter gourd!
+  te: ఇది కాకరకాయ. చేదుగా ఉంటుంది. చెప్పు: కాకరకాయ!
+  hi: यह करेला है। यह कड़वा होता है। बोलो: करेला!
   accept-en: bitter gourd, bitter melon, bittergourd
   accept-te: కాకరకాయ, కాకర, kakarakaya, bitter gourd
   accept-hi: करेला, karela, bitter gourd
 ITEM drumstick
   image: drumstick
-  en: This is a drumstick. Say it with me: drumstick!
-  te: ఇది మునగకాయ. నాతో కలిసి చెప్పు: మునగకాయ!
-  hi: यह सहजन है। मेरे साथ बोलो: सहजन!
+  en: This is a drumstick. Amma puts it in sambar. Say: drumstick!
+  te: ఇది మునగకాయ. అమ్మ దీన్ని సాంబారులో వేస్తుంది. చెప్పు: మునగకాయ!
+  hi: यह सहजन है। माँ इसे सांभर में डालती हैं। बोलो: सहजन!
   accept-en: drumstick, drumsticks, moringa
   accept-te: మునగకాయ, మునక్కాయ, మునగ, munakkaya, drumstick
   accept-hi: सहजन, सहजन की फली, sahjan, drumstick
@@ -259,9 +259,9 @@ ASK l3-which [which-one]
   options: bitter-gourd, cucumber, spinach
 ASK l3-odd [odd-one-out]
   image: vegetables-odd-3
-  en: Which one is different from the others?
-  te: ఇందులో ఏది వేరుగా ఉంది?
-  hi: इनमें कौन अलग है?
+  en: Which one does not belong with the rest?
+  te: ఏది మిగతావాటితో చేరదు?
+  hi: कौन बाकी के साथ नहीं जमता?
   answer: dog
   options: cucumber, pumpkin, bitter-gourd, dog
 ASK l3-tos [true-or-silly]
@@ -309,9 +309,9 @@ ITEM beetroot
   accept-hi: चुकंदर, बीटरूट, chukandar, beetroot
 ITEM corn
   image: corn
-  en: This is corn. Say it with me: corn!
-  te: ఇది మొక్కజొన్న. నాతో కలిసి చెప్పు: మొక్కజొన్న!
-  hi: यह मक्का है। मेरे साथ बोलो: मक्का!
+  en: This is corn. Roasted in the rain, it smells so good. Say: corn!
+  te: ఇది మొక్కజొన్న. వానలో కాల్చిన కంకి ఎంత రుచి! చెప్పు: మొక్కజొన్న!
+  hi: यह मक्का है। बारिश में भुना भुट्टा कितना स्वादिष्ट! बोलो: मक्का!
   accept-en: corn, sweet corn, maize
   accept-te: మొక్కజొన్న, మొక్కజొన్న కంకి, కార్న్, mokkajonna, corn
   accept-hi: मक्का, भुट्टा, कॉर्न, makka, bhutta, corn
@@ -335,9 +335,9 @@ ASK l4-which [which-one]
   answer: radish
   options: radish, chilli, corn
 ASK l4-find [show-and-find]
-  en: Find a vegetable in your kitchen and tell me its name!
-  te: నీ వంటగదిలో ఒక కూరగాయ వెతికి, దాని పేరు చెప్పు!
-  hi: रसोई में एक सब्ज़ी ढूँढो और मुझे उसका नाम बताओ!
+  en: Walk to the kitchen. Pick one vegetable and tell me its name.
+  te: వంటగదికి వెళ్ళు. ఒక కూరగాయ తీసుకుని దాని పేరు చెప్పు.
+  hi: रसोई में जाओ। एक सब्ज़ी उठाओ और उसका नाम बताओ।
   ideas: any vegetable name in English, Telugu or Hindi, such as onion, potato, tomato
 ASK l4-tos [true-or-silly]
   en: Corn has many yellow seeds on a cob. True, or silly?
@@ -347,9 +347,9 @@ ASK l4-tos [true-or-silly]
 
 == REVIEW: Let's play with all our words ==
 SAY review-intro
-  en: Let us play with all the vegetables we know!
-  te: మనకు తెలిసిన అన్ని కూరగాయలతో ఆడుకుందాం!
-  hi: चलो अपनी जानी हुई सभी सब्ज़ियों के साथ खेलते हैं!
+  en: The market bag is full again. Let us play with every vegetable.
+  te: మార్కెట్ సంచి మళ్ళీ నిండింది. ప్రతి కూరగాయతో ఆడుకుందాం.
+  hi: बाज़ार का झोला फिर भर गया। हर सब्ज़ी के साथ खेलें।
 ASK r-which [which-one]
   en: Where is the carrot? Show me!
   te: క్యారెట్ ఏది? చూపించు!
@@ -369,9 +369,9 @@ ASK r-sort [sort-it]
   options: vegetable, animal
 ASK r-odd [odd-one-out]
   image: vegetables-odd-review
-  en: Which one is different from the others?
-  te: ఇందులో ఏది వేరుగా ఉంది?
-  hi: इनमें कौन अलग है?
+  en: Check each one. Which is the odd one?
+  te: ఒక్కొక్కటీ చూడు. ఏది వేరుగా ఉంది?
+  hi: एक-एक करके देखो। कौन अलग है?
   answer: dog
   options: carrot, onion, radish, dog
 ASK r-tos [true-or-silly]
@@ -380,9 +380,9 @@ ASK r-tos [true-or-silly]
   hi: गाजर और प्याज़ दुकान की छत के नीचे उगते हैं! सच है या सिल्ली बात?
   answer: silly
 ASK r-find [show-and-find]
-  en: Find a vegetable in your kitchen and tell me its name!
-  te: నీ వంటగదిలో ఒక కూరగాయ వెతికి, దాని పేరు చెప్పు!
-  hi: रसोई में एक सब्ज़ी ढूँढो और मुझे उसका नाम बताओ!
+  en: Peek into the fridge or the vegetable basket. Which vegetable did you find?
+  te: ఫ్రిజ్‌లో లేదా కూరగాయల బుట్టలో చూడు. ఏ కూరగాయ దొరికింది?
+  hi: फ्रिज या सब्ज़ी की टोकरी में देखो। कौन सी सब्ज़ी मिली?
   ideas: any vegetable name in English, Telugu or Hindi, such as onion, potato, tomato
 ASK r-talk [talk-time]
   en: What vegetable do you like to eat? Tell me!
@@ -390,6 +390,6 @@ ASK r-talk [talk-time]
   hi: तुम्हें कौन सी सब्ज़ी खाना पसंद है? बताओ!
   ideas: any vegetable; friend says that vegetable is yummy and asks how amma cooks it
 SAY review-outro
-  en: You know so many vegetables! Help amma in the kitchen today.
-  te: నీకు ఎన్ని కూరగాయలు తెలుసో! ఈ రోజు వంటగదిలో అమ్మకు సాయం చెయ్యి.
-  hi: तुम्हें कितनी सारी सब्ज़ियाँ आती हैं! आज रसोई में माँ की मदद करो।
+  en: At dinner, name every vegetable on your plate. Then eat up.
+  te: రాత్రి భోజనంలో నీ కంచంలో ఉన్న ప్రతి కూరగాయ పేరు చెప్పు.
+  hi: खाने के समय थाली की हर सब्ज़ी का नाम बताओ।

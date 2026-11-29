@@ -19,31 +19,31 @@ TEACHER NOTES:
 
 == LESSON 00: Hello friends ==
 SAY intro
-  en: Today we learn about water and air. We need both every day!
-  te: ఈ రోజు నీళ్ళు, గాలి గురించి తెలుసుకుందాం. రెండూ మనకు రోజూ కావాలి!
-  hi: आज हम पानी और हवा के बारे में जानेंगे। दोनों हमें रोज़ चाहिए!
+  en: A glass of water, a breath of air. We need both every day.
+  te: ఒక గ్లాసు నీళ్ళు, ఒక ఊపిరి గాలి. రెండూ మనకు రోజూ కావాలి.
+  hi: एक गिलास पानी, एक साँस हवा। दोनों हमें रोज़ चाहिए।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: Clear as clean water. Every word came through.
+  te: శుభ్రమైన నీళ్ళలా తేటగా ఉంది. ప్రతి మాట వినిపించింది.
+  hi: साफ़ पानी जैसी साफ़ आवाज़। हर शब्द सुनाई दिया।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Surya asks how you know so much about water. Vennela is smiling.
+  te: నీళ్ళ గురించి నీకు ఇంత ఎలా తెలుసని సూర్య అడుగుతున్నాడు. వెన్నెల నవ్వుతోంది.
+  hi: सूर्या पूछ रहा है, पानी के बारे में इतना कैसे पता? वेन्नेला मुस्कुरा रही है।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Nearly there. Say the word slowly, one sound at a time.
+  te: దాదాపు వచ్చింది. పదాన్ని మెల్లగా, ఒక్కో శబ్దంగా చెప్పు.
+  hi: बस, थोड़ा सा बाकी। शब्द धीरे-धीरे बोलो, एक-एक आवाज़ के साथ।
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: Hmm, let us think again. Close your eyes and picture it.
+  te: హ్మ్, మళ్ళీ ఆలోచిద్దాం. కళ్ళు మూసుకుని ఊహించుకో.
+  hi: हम्म, फिर से सोचते हैं। आँखें बंद करो और कल्पना करो।
 
 == LESSON 01: Uses of water ==
 SAY l1-intro
-  en: Today: how we use water.
-  te: ఈ రోజు: నీళ్ళను మనం ఎలా వాడతామో చూద్దాం.
-  hi: आज: हम पानी का कैसे उपयोग करते हैं।
+  en: From morning to night, water is busy. How do we use it?
+  te: ఉదయం నుంచి రాత్రి వరకు నీళ్ళకు పని ఉంటుంది. మనం వాటిని ఎలా వాడతాం?
+  hi: सुबह से रात तक पानी काम आता है। हम उसे कैसे इस्तेमाल करते हैं?
 ITEM use-drink
   image: use-drink
   en: We drink water when we are thirsty. Say: drink!
@@ -123,9 +123,9 @@ ASK l1-tos [true-or-silly]
 
 == LESSON 02: Where water comes from ==
 SAY l2-intro
-  en: Today: where our water comes from.
-  te: ఈ రోజు: మన నీళ్ళు ఎక్కడి నుంచి వస్తాయో చూద్దాం.
-  hi: आज: हमारा पानी कहाँ से आता है।
+  en: Water in the tap, water in the well. Where does it come from?
+  te: కుళాయిలో నీళ్ళు, బావిలో నీళ్ళు. అవి ఎక్కడి నుంచి వస్తాయి?
+  hi: नल में पानी, कुएँ में पानी। यह सब कहाँ से आता है?
 ITEM src-rain
   image: rain
   en: Rain brings water from the clouds. Say: rain!
@@ -197,9 +197,9 @@ ASK l2-tos [true-or-silly]
 
 == LESSON 03: Saving water ==
 SAY l3-intro
-  en: Today: how we save water.
-  te: ఈ రోజు: నీళ్ళను ఎలా ఆదా చేయాలో చూద్దాం.
-  hi: आज: पानी कैसे बचाएँ।
+  en: Water is precious in summer. How can we save it?
+  te: ఎండాకాలంలో నీళ్ళు చాలా విలువైనవి. వాటిని ఎలా ఆదా చేద్దాం?
+  hi: गर्मी में पानी बहुत कीमती होता है। हम इसे कैसे बचाएँ?
 ITEM save-tap
   image: close-tap
   en: Close the tap when you brush your teeth. Say: close the tap!
@@ -267,9 +267,9 @@ ASK l3-talk [talk-time]
 
 == LESSON 04: Clean and dirty water ==
 SAY l4-intro
-  en: Today: clean water and dirty water.
-  te: ఈ రోజు: శుభ్రమైన నీళ్ళు, మురికి నీళ్ళు.
-  hi: आज: साफ़ पानी और गंदा पानी।
+  en: Some water is clear, some is muddy. How do we tell?
+  te: కొన్ని నీళ్ళు తేటగా, కొన్ని బురదగా ఉంటాయి. తేడా ఎలా తెలుస్తుంది?
+  hi: कुछ पानी साफ़ होता है, कुछ गंदा। फ़र्क कैसे पहचानें?
 ITEM clean-water
   image: water
   en: This water is clear and clean. It is good to drink. Say: clean water!
@@ -346,9 +346,9 @@ ASK l4-tos [true-or-silly]
 
 == LESSON 05: Floating and sinking ==
 SAY l5-intro
-  en: Today: what floats and what sinks.
-  te: ఈ రోజు: ఏది తేలుతుంది, ఏది మునుగుతుంది.
-  hi: आज: क्या तैरता है और क्या डूबता है।
+  en: Drop a leaf, drop a stone. Which one stays on top?
+  te: ఆకు వేద్దాం, రాయి వేద్దాం. ఏది పైన ఉంటుంది?
+  hi: पत्ती डालें, पत्थर डालें। कौन ऊपर रहता है?
 ITEM fs-float
   image: float-leaf-bowl
   en: Some things float. They stay on top of the water. Say: float!
@@ -413,16 +413,16 @@ ASK l5-tos [true-or-silly]
   hi: पत्थर पानी के ऊपर तैरता है! सच है या सिल्ली बात?
   answer: silly
 ASK l5-find [show-and-find]
-  en: Take a bowl of water. Try a leaf, a spoon and a coin. Tell me what floats!
-  te: ఒక గిన్నెలో నీళ్ళు తీసుకో. ఆకు, చెంచా, నాణెం వేసి చూడు. ఏది తేలిందో చెప్పు!
-  hi: एक कटोरे में पानी लो। पत्ती, चम्मच और सिक्का डालकर देखो। क्या तैरा, बताओ!
+  en: Ask a grown-up to sit nearby. Fill a bowl with water. Drop in a leaf, a spoon and a coin. What floats?
+  te: దగ్గర పెద్దవాళ్ళను కూర్చోమను. గిన్నె నిండా నీళ్ళు పోయి. ఆకు, చెంచా, నాణెం వేసి చూడు. ఏది తేలుతోంది?
+  hi: किसी बड़े को पास बैठने को कहो। कटोरे में पानी भरो। पत्ती, चम्मच और सिक्का डालो। क्या तैरता है?
   ideas: leaf floats; spoon and coin sink; cork, feather, plastic float; ఆకు తేలింది, చెంచా నాణెం మునిగాయి; पत्ती तैरी, चम्मच और सिक्का डूबे
 
 == LESSON 06: Air is all around ==
 SAY l6-intro
-  en: Today: air is everywhere.
-  te: ఈ రోజు: గాలి అన్ని చోట్లా ఉంటుంది.
-  hi: आज: हवा हर जगह है।
+  en: Close your eyes and feel the breeze. Air is everywhere.
+  te: కళ్ళు మూసుకుని గాలి తగులుతోందో చూడు. గాలి అన్ని చోట్లా ఉంది.
+  hi: आँखें बंद करो और हवा महसूस करो। हवा हर जगह है।
 ITEM air-all
   image: blow-hand
   en: Air is all around us. We cannot see it. Say: air!
@@ -489,9 +489,9 @@ ASK l6-find [show-and-find]
 
 == LESSON 07: Clean air ==
 SAY l7-intro
-  en: Today: how we keep air clean.
-  te: ఈ రోజు: గాలిని శుభ్రంగా ఎలా ఉంచాలో చూద్దాం.
-  hi: आज: हवा को साफ़ कैसे रखें।
+  en: Fresh air feels good after the rain. How do we keep air clean?
+  te: వాన తర్వాత తాజా గాలి హాయిగా ఉంటుంది. గాలిని శుభ్రంగా ఎలా ఉంచుదాం?
+  hi: बारिश के बाद ताज़ी हवा अच्छी लगती है। हवा को साफ़ कैसे रखें?
 ITEM cl-trees
   image: tree
   en: Trees give us fresh, clean air. Say: trees!
@@ -557,9 +557,9 @@ ASK l7-talk [talk-time]
 
 == REVIEW: Water and air ==
 SAY review-intro
-  en: Let us play with water and air!
-  te: నీళ్ళు, గాలితో ఆడుకుందాం!
-  hi: चलो पानी और हवा के साथ खेलते हैं!
+  en: A bowl of water, a kite in the wind. Let us play with both.
+  te: గిన్నెలో నీళ్ళు, గాలిలో గాలిపటం. రెండింటితో ఆడుకుందాం.
+  hi: कटोरे में पानी, हवा में पतंग। दोनों के साथ खेलते हैं।
 ASK r-which [which-one]
   en: Which one brings water from the clouds?
   te: మేఘాల నుంచి నీళ్ళు తెచ్చేది ఏది?
@@ -593,9 +593,9 @@ ASK r-tos [true-or-silly]
   hi: दाँत साफ़ करते समय हम नल बंद करते हैं। सच है या सिल्ली बात?
   answer: true
 ASK r-find [show-and-find]
-  en: Find a place at home where we can save water. Tell me!
-  te: ఇంట్లో నీళ్ళను ఆదా చేయగల ఒక చోటు వెతుకు. చెప్పు!
-  hi: घर में एक ऐसी जगह ढूँढो जहाँ हम पानी बचा सकते हैं। बताओ!
+  en: Look around the kitchen and bathroom. Where can we save water?
+  te: వంటగది, స్నానాల గదిలో చూడు. నీళ్ళు ఎక్కడ ఆదా చేయవచ్చు?
+  hi: रसोई और बाथरूम में देखो। पानी कहाँ बचा सकते हैं?
   ideas: tap, bucket, bathroom, kitchen sink, garden; కుళాయి, బకెట్, వంటగది; नल, बाल्टी, रसोई
 ASK r-talk [talk-time]
   en: How will you keep our air clean? Tell me!
@@ -603,6 +603,6 @@ ASK r-talk [talk-time]
   hi: हम अपनी हवा को साफ़ रखने के लिए क्या करें? बताओ!
   ideas: plant a tree, walk or cycle, do not burn rubbish; చెట్టు నాటడం, నడవడం; पेड़ लगाना, पैदल चलना
 SAY review-outro
-  en: You know so much about water and air! Close the tap fully today.
-  te: నీళ్ళు, గాలి గురించి నీకు ఎంత తెలుసో! ఈ రోజు కుళాయిని పూర్తిగా కట్టేయి.
-  hi: तुम्हें पानी और हवा के बारे में कितना कुछ आता है! आज नल पूरी तरह बंद करो।
+  en: After washing your hands today, close the tap tight. No more drip, drip.
+  te: ఈ రోజు చేతులు కడుక్కున్నాక కుళాయిని గట్టిగా కట్టేయి. చుక్కలు ఆగిపోతాయి.
+  hi: आज हाथ धोने के बाद नल अच्छे से बंद करना। टप-टप बंद।

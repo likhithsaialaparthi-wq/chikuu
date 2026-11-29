@@ -21,29 +21,29 @@ TEACHER NOTES:
 
 == LESSON 00: Hello friends ==
 SAY intro
-  en: Today we talk about vehicles! Cycle, bus, train, aeroplane and more!
-  te: ఈ రోజు వాహనాల గురించి మాట్లాడుకుందాం! సైకిల్, బస్సు, రైలు, విమానం ఇంకా ఎన్నో!
-  hi: आज हम गाड़ियों की बातें करेंगे! साइकिल, बस, रेलगाड़ी, हवाई जहाज़ और बहुत कुछ!
+  en: Listen, a horn! The road is full of vehicles today.
+  te: విను, హారన్ శబ్దం! ఈ రోజు రోడ్డు నిండా వాహనాలే.
+  hi: हॉर्न की आवाज़ आ रही है। आज सड़क पर गाड़ियाँ ही गाड़ियाँ हैं।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: Loud and clear, like a horn at the crossing.
+  te: చౌరస్తాలో హారన్‌లా స్పష్టంగా చెప్పావు.
+  hi: चौराहे के हॉर्न जैसी साफ़ आवाज़।
 KIND cheer2
-  en: Yay! You know so many words!
-  te: హుర్రే! నీకు ఎన్ని పదాలు తెలుసో!
-  hi: वाह! तुम्हें कितने सारे शब्द आते हैं!
+  en: One more vehicle parked in your garage. There is room for more.
+  te: నీ గ్యారేజీలో ఇంకో వాహనం చేరింది. ఇంకా చోటుంది.
+  hi: तुम्हारे गैराज में एक और गाड़ी आ गई। अभी जगह बाकी है।
 KIND cheer3
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Surya points down the road. Vennela says you know your vehicles.
+  te: సూర్య రోడ్డు వైపు చూపిస్తున్నాడు. నీకు వాహనాలన్నీ తెలుసని వెన్నెల అంటోంది.
+  hi: सूर्या सड़क की तरफ़ इशारा कर रहा है। वेन्नेला कहती है, तुम्हें सारी गाड़ियाँ पहचाननी आती हैं।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Nearly. Listen how the name starts, then say it with me.
+  te: దాదాపుగా. పేరు ఎలా మొదలవుతుందో విను, నాతో చెప్పు.
+  hi: बस, थोड़ा सा बाकी। नाम कैसे शुरू होता है, सुनो, फिर मेरे साथ बोलो।
 KIND retry2
-  en: That is okay! Let us look at the picture together.
-  te: పర్వాలేదు! కలిసి బొమ్మ చూద్దాం.
-  hi: कोई बात नहीं! चलो साथ में तस्वीर देखते हैं।
+  en: Hmm, look at the picture again. What can you see on it?
+  te: హ్మ్, బొమ్మను మళ్ళీ చూడు. దాని మీద ఏం కనిపిస్తోంది?
+  hi: हम्म, तस्वीर फिर से देखो। उसमें क्या-क्या दिखता है?
 
 == LESSON 01: Cycle, scooter, bike, car ==
 SAY l1-intro
@@ -150,9 +150,9 @@ SAY l2-intro
 ITEM auto
   image: auto
   sound: auto-sound
-  en: This is an auto. Say it with me: auto!
-  te: ఇది ఆటో. నాతో కలిసి చెప్పు: ఆటో!
-  hi: यह ऑटो है। मेरे साथ बोलो: ऑटो!
+  en: This is an auto. It zips through the busy lane. Say: auto!
+  te: ఇది ఆటో. రద్దీ వీధిలో దూసుకెళ్తుంది. చెప్పు: ఆటో!
+  hi: यह ऑटो है। भीड़ वाली गली में फट से निकल जाता है। बोलो: ऑटो!
   accept-en: auto, auto rickshaw, rickshaw
   accept-te: ఆటో, ఆటోరిక్షా, auto
   accept-hi: ऑटो, आटो, ऑटो रिक्शा, रिक्शा, auto
@@ -189,9 +189,9 @@ SAY lorry-says
 ITEM tractor
   image: tractor
   sound: tractor-sound
-  en: This is a tractor. Say it with me: tractor!
-  te: ఇది ట్రాక్టర్. నాతో కలిసి చెప్పు: ట్రాక్టర్!
-  hi: यह ट्रैक्टर है। मेरे साथ बोलो: ट्रैक्टर!
+  en: This is a tractor. Big back wheels, muddy fields. Say: tractor!
+  te: ఇది ట్రాక్టర్. పెద్ద వెనక చక్రాలు, బురద పొలాలు. చెప్పు: ట్రాక్టర్!
+  hi: यह ट्रैक्टर है। बड़े पिछले पहिए, खेत की मिट्टी। बोलो: ट्रैक्टर!
   accept-en: tractor
   accept-te: ట్రాక్టర్, ట్రాక్టరు, tractor
   accept-hi: ट्रैक्टर, ट्रेक्टर, tractor
@@ -226,9 +226,9 @@ ASK l2-which [which-one]
   accept-hi: ट्रक, लॉरी, truck, lorry
 ASK l2-odd [odd-one-out]
   image: vehicles-odd-2
-  en: Which one is different from the others?
-  te: ఇందులో ఏది వేరుగా ఉంది?
-  hi: इनमें कौन अलग है?
+  en: Look at all of them. Which one is not like the rest?
+  te: అన్నీ చూడు. ఏది మిగతావాటిలా కాదు?
+  hi: सब देखो। कौन बाकियों जैसा नहीं है?
   answer: aeroplane
   options: auto, bus, lorry, aeroplane
 ASK l2-tos [true-or-silly]
@@ -258,9 +258,9 @@ SAY train-says
 ITEM aeroplane
   image: aeroplane
   sound: aeroplane-sound
-  en: This is an aeroplane. Say it with me: aeroplane!
-  te: ఇది విమానం. నాతో కలిసి చెప్పు: విమానం!
-  hi: यह हवाई जहाज़ है। मेरे साथ बोलो: हवाई जहाज़!
+  en: This is an aeroplane. Look up, so high! Say: aeroplane!
+  te: ఇది విమానం. పైకి చూడు, ఎంత ఎత్తులో! చెప్పు: విమానం!
+  hi: यह हवाई जहाज़ है। ऊपर देखो, कितनी ऊँचाई पर! बोलो: हवाई जहाज़!
   accept-en: aeroplane, airplane, plane
   accept-te: విమానం, విమానము, ఫ్లైట్, aeroplane
   accept-hi: हवाई जहाज़, हवाई जहाज, जहाज़, प्लेन, plane
@@ -284,9 +284,9 @@ SAY boat-says
 ITEM ship
   image: ship
   sound: ship-sound
-  en: This is a ship. Say it with me: ship!
-  te: ఇది ఓడ. నాతో కలిసి చెప్పు: ఓడ!
-  hi: यह जहाज़ है। मेरे साथ बोलो: जहाज़!
+  en: This is a ship. It is much bigger than a boat. Say: ship!
+  te: ఇది ఓడ. పడవ కన్నా చాలా పెద్దది. చెప్పు: ఓడ!
+  hi: यह जहाज़ है। नाव से बहुत बड़ा। बोलो: जहाज़!
   accept-en: ship, ships
   accept-te: ఓడ, షిప్, ship
   accept-hi: जहाज़, जहाज, शिप, ship
@@ -430,9 +430,9 @@ ASK l4-fire [which-one]
 
 == LESSON 05: Road safety ==
 SAY l5-intro
-  en: Today we learn how to stay safe near the road.
-  te: ఈ రోజు రోడ్డు దగ్గర ఎలా జాగ్రత్తగా ఉండాలో నేర్చుకుందాం.
-  hi: आज हम सीखेंगे कि सड़क के पास कैसे सुरक्षित रहते हैं।
+  en: Roads are busy. Here is how we stay safe near them.
+  te: రోడ్లు రద్దీగా ఉంటాయి. వాటి దగ్గర ఎలా జాగ్రత్తగా ఉండాలో చూద్దాం.
+  hi: सड़कें व्यस्त होती हैं। उनके पास कैसे सुरक्षित रहें, देखते हैं।
 ITEM helmet
   image: helmet
   en: A helmet keeps our head safe. Say: helmet!
@@ -507,9 +507,9 @@ ASK l5-tos [true-or-silly]
 
 == REVIEW: Let's play with all our words ==
 SAY review-intro
-  en: Let us play with all our vehicle words!
-  te: మనకు తెలిసిన వాహనాల పేర్లతో ఆడుకుందాం!
-  hi: चलो अपने जाने हुए गाड़ियों के शब्दों के साथ खेलते हैं!
+  en: Engines on! Let us play with all our vehicle words.
+  te: ఇంజిన్లు స్టార్ట్! వాహనాల పేర్లతో ఆడుకుందాం.
+  hi: इंजन चालू! चलो गाड़ियों के नामों से खेलते हैं।
 ASK r-which [which-one]
   en: Where is the auto? Show me!
   te: ఆటో ఏది? చూపించు!
@@ -535,9 +535,9 @@ ASK r-sort [sort-it]
   options: rail, road
 ASK r-odd [odd-one-out]
   image: vehicles-odd-review
-  en: Which one is different from the others?
-  te: ఇందులో ఏది వేరుగా ఉంది?
-  hi: इनमें कौन अलग है?
+  en: Take a close look. Which one is the odd one out?
+  te: బాగా చూడు. ఏది వేరుగా ఉంది?
+  hi: ध्यान से देखो। कौन अलग है?
   answer: boat
   options: cycle, bus, car, boat
 ASK r-tos [true-or-silly]
@@ -564,16 +564,16 @@ ASK r-red [finish-it]
   accept-te: ఆగుతాం, ఆగు, stop
   accept-hi: रुकते हैं, रुको, रुकना, stop
 ASK r-find [show-and-find]
-  en: Look from the window or in a book. Find a vehicle and tell me what it is!
-  te: కిటికీ నుంచి లేదా పుస్తకంలో చూడు. ఒక వాహనం వెతికి, అదేమిటో చెప్పు!
-  hi: खिड़की से या किताब में देखो। एक गाड़ी ढूँढो और बताओ कि वह क्या है!
+  en: Sit by the window or open a book. Which vehicle can you spot?
+  te: కిటికీ దగ్గర కూర్చో లేదా పుస్తకం తెరువు. ఏ వాహనం కనిపిస్తోంది?
+  hi: खिड़की के पास बैठो या किताब खोलो। कौन सी गाड़ी दिखती है?
   ideas: any vehicle: bus, car, auto, cycle, bike, lorry, train, aeroplane; friend says what a good eye and asks where it goes
 ASK r-talk [talk-time]
   en: How do you go to school or to the market? Tell me!
   te: నువ్వు స్కూలుకు లేదా మార్కెట్‌కు ఎలా వెళ్తావు? చెప్పు!
-  hi: तुम स्कूल या बाज़ार कैसे जाते हो? बताओ!
+  hi: स्कूल या बाज़ार कैसे जाना होता है? बताओ!
   ideas: walk, cycle, bus, auto, car, bike, with a grown-up; friend says that sounds lovely and asks what the child sees on the way
 SAY review-outro
-  en: You know so many vehicles! Next time, spot one and say its name. Stay safe!
-  te: నీకు ఎన్ని వాహనాలు తెలుసో! ఈసారి ఒకటి చూసి దాని పేరు చెప్పు. జాగ్రత్తగా ఉండు!
-  hi: तुम्हें कितनी सारी गाड़ियाँ आती हैं! अगली बार एक देखकर उसका नाम बताओ। सावधान रहना!
+  en: Next time you are out, spot a vehicle and say its name. Hold a grown-up's hand!
+  te: బయటికి వెళ్ళినప్పుడు ఒక వాహనం చూసి దాని పేరు చెప్పు. పెద్దవాళ్ళ చెయ్యి పట్టుకో.
+  hi: बाहर जाओ तो एक गाड़ी देखकर उसका नाम बताओ। बड़ों का हाथ पकड़े रहना।
