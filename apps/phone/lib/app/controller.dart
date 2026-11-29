@@ -7,6 +7,7 @@ import 'package:chikuu_core/chikuu_core.dart';
 import 'package:flutter/foundation.dart';
 
 import '../config.dart';
+import '../link/tv_finder.dart';
 import '../link/tv_link.dart';
 import '../speech/sarvam.dart';
 import '../speech/voice_out.dart';
@@ -40,8 +41,8 @@ class AppController extends ChangeNotifier implements SessionPorts {
   SyncResult? lastSync;
   bool syncing = false;
 
-  AppController(this.prefs, this.content, {this.sync}) : filter = _initialFilter(prefs) {
-    link = TvLink(prefs);
+  AppController(this.prefs, this.content, {this.sync, TvFinder? finder}) : filter = _initialFilter(prefs) {
+    link = TvLink(prefs, finder: finder);
     link.registry = () => content.registry;
     voice = VoiceOut(sendTv: link.send, tvNowMs: () => link.tvNowMs);
     childSpeech = AppConfig.hasBackend

@@ -8,6 +8,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'discovery_responder.dart';
 import 'link_server.dart';
 import 'pairing_view.dart';
 import 'stage/friend_3d_view.dart';
@@ -46,6 +47,7 @@ Future<void> main() async {
   final friend = FriendRegistryRenderer(artAssets: art, builtIn: const {Surya2D.id: Surya2D()});
   final stage = StageModel(registry: registry);
   final link = LinkServer(stage, prefs);
+  await holdMulticastLock(); // so broadcast finds from the phone get through
   await link.start();
   if (link.pairing.hasTokens) stage.setScene(SceneName.waiting);
   Watchdog(link, stage).start();

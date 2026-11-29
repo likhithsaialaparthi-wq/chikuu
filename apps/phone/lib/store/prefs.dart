@@ -56,15 +56,19 @@ class Prefs {
   int? get tvPort => _p.getInt('tv_port');
   String? get tvToken => _p.getString('tv_token');
   String? get tvName => _p.getString('tv_name');
-  Future<void> saveTv({required String host, required int port}) async {
+
+  /// The TV's stable id from discovery: finds it again when its address or port changes.
+  String? get tvId => _p.getString('tv_id');
+  Future<void> saveTv({required String host, required int port, String? id}) async {
     await _p.setString('tv_host', host);
     await _p.setInt('tv_port', port);
+    if (id != null) await _p.setString('tv_id', id);
   }
 
   Future<void> setTvToken(String? t) => t == null ? _p.remove('tv_token') : _p.setString('tv_token', t);
   Future<void> setTvName(String n) => _p.setString('tv_name', n);
   Future<void> forgetTv() async {
-    for (final k in ['tv_host', 'tv_port', 'tv_token', 'tv_name']) {
+    for (final k in ['tv_host', 'tv_port', 'tv_token', 'tv_name', 'tv_id']) {
       await _p.remove(k);
     }
   }

@@ -243,7 +243,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   Text(
                     switch (link.status) {
                       LinkStatus.ready => link.tvName ?? 'TV connected',
-                      LinkStatus.connecting => 'Connecting to ${link.address}…',
+                      LinkStatus.connecting => 'Connecting to ${link.tvName ?? 'your TV'}…',
                       LinkStatus.needsCode => 'TV is asking for its code',
                       LinkStatus.off => p.tvHost == null ? 'No TV paired yet' : 'TV not connected',
                     },

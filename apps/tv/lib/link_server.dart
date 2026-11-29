@@ -1,7 +1,8 @@
 // TV side of the link (LLD 3.1, 2.3): WebSocket server on port 47800 at /ws,
 // pairing code and tokens, heartbeat, clock replies, packet routing to the
-// stage. (NSD registration and the Wi-Fi low-latency lock are not built yet:
-// the TV shows its IP:port in large text for the phone to type.)
+// stage. The phone finds the TV by UDP discovery (discovery_responder.dart),
+// which answers with this server's current port. (The Wi-Fi low-latency lock
+// is not built yet.)
 import 'dart:async';
 import 'dart:io';
 import 'dart:math';
@@ -10,6 +11,7 @@ import 'package:chikuu_core/chikuu_core.dart';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'discovery_responder.dart';
 import 'stage/stage_model.dart';
 
 class LinkServer extends ChangeNotifier {
@@ -18,7 +20,11 @@ class LinkServer extends ChangeNotifier {
   late final PairingManager pairing;
   late final String tvId;
   final String bootId;
-  String tvName = 'Living room TV';
+  /// Shown on the pairing screen and in the phone's list of found TVs.
+  late String tvName = tvShortName;
+
+  /// Answers the phone's find messages (UDP [discoveryPort]).
+  late final DiscoveryResponder discovery;
 
   HttpServer? _server;
   int port = 0;
@@ -35,9 +41,10 @@ class LinkServer extends ChangeNotifier {
   /// Any packet from the phone (for the watchdog).
   void Function()? onPacket;
 
-  LinkServer(this.stage, this.prefs) : bootId = _hex(8) {
+  LinkServer(this.stage, this.prefs, {int discoveryUdpPort = discoveryPort}) : bootId = _hex(8) {
     tvId = prefs.getString('tv_id') ?? _hex(8);
     prefs.setString('tv_id', tvId);
+    discovery = DiscoveryResponder(id: () => tvId, name: () => tvName, port: () => port, bindPort: discoveryUdpPort);
     pairing = PairingManager(
       nowMs: () => stage.nowMs,
       tokens: prefs.getStringList('tokens') ?? const [],
@@ -60,6 +67,7 @@ class LinkServer extends ChangeNotifier {
     }
     port = _server!.port;
     _server!.listen(_onRequest);
+    await discovery.start();
     await refreshAddresses();
     _beat = Timer.periodic(const Duration(seconds: 1), (_) {
       _send(const Beat());
@@ -233,6 +241,7 @@ class LinkServer extends ChangeNotifier {
     _dropPhone(silent: true);
     _beat?.cancel();
     _server?.close(force: true);
+    discovery.close();
     super.dispose();
   }
 }

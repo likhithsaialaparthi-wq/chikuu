@@ -1,6 +1,8 @@
-// Phone side of the TV link (LLD 2.3, 3.2, 4.1): connect by typed IP:port,
-// hello/pair, heartbeat, clock burst, reconnect. (NSD discovery is not built
-// yet: the parent types the IP:port the TV shows.)
+// Phone side of the TV link (LLD 2.3, 3.2, 4.1): connect to a TV found on the
+// Wi-Fi (tv_finder.dart), hello/pair, heartbeat, clock burst, reconnect. The
+// TV's id is saved: when its address or port changes (the TV falls back to
+// any free port when 47800 is busy), discovery finds it again by id and the
+// saved token reconnects without a new code.
 import 'dart:async';
 import 'dart:io';
 
@@ -8,18 +10,23 @@ import 'package:chikuu_core/chikuu_core.dart';
 import 'package:flutter/foundation.dart';
 
 import '../store/prefs.dart';
+import 'tv_finder.dart';
 
 enum LinkStatus { off, connecting, needsCode, ready }
 
 class TvLink extends ChangeNotifier {
   final Prefs prefs;
+  final TvFinder finder;
   final Stopwatch _clock = Stopwatch()..start(); // monotonic ms since launch
-  TvLink(this.prefs);
+  TvLink(this.prefs, {TvFinder? finder}) : finder = finder ?? UdpTvFinder();
 
   LinkStatus status = LinkStatus.off;
   String? error;
   PairFail? lastPairFail;
   String? tvName;
+
+  /// Stable id of the TV we connect to (from discovery; saved in prefs).
+  String? tvId;
   final ClockSync sync = ClockSync();
 
   /// Link up/down (packs ready). The app maps this to the machine's flag.
@@ -32,6 +39,7 @@ class TvLink extends ChangeNotifier {
   WebSocket? _ws;
   Codec _codec = Codec();
   Timer? _beat, _retry, _clockRefresh;
+  StreamSubscription<List<FoundTv>>? _refind;
   int _lastRxMs = 0;
   String? _bootId;
   bool _want = false;
@@ -43,22 +51,67 @@ class TvLink extends ChangeNotifier {
   /// TV clock now (phone monotonic + offset).
   int get tvNowMs => nowMs + sync.offsetMs;
   bool get isReady => status == LinkStatus.ready;
-  String get address => _host == null ? '' : '$_host:$_port';
 
-  Future<void> connect(String host, int port) async {
+  /// Connects to a TV the parent chose from the found list.
+  Future<void> connectTo(FoundTv tv) async {
+    tvName = tv.name;
+    await prefs.setTvName(tv.name);
+    await connect(tv.host, tv.port, id: tv.id);
+  }
+
+  Future<void> connect(String host, int port, {String? id}) async {
     _host = host.trim();
     _port = port;
+    tvId = id;
     _want = true;
-    await prefs.saveTv(host: _host!, port: port);
+    await prefs.saveTv(host: _host!, port: port, id: id);
     _retry?.cancel();
+    _stopRefind();
     await _open();
   }
 
-  /// Reconnect to the last TV if we have one.
+  /// Reconnect to the last TV if we have one (its saved token skips the code).
   Future<void> resume() async {
     final h = prefs.tvHost;
     if (h == null) return;
-    await connect(h, prefs.tvPort ?? 47800);
+    tvName ??= prefs.tvName;
+    await connect(h, prefs.tvPort ?? 47800, id: prefs.tvId);
+  }
+
+  /// The saved address failed: look for the TV with the saved id and connect
+  /// to wherever it is now. Not found: try again a little later.
+  void _findAgain() {
+    final id = tvId;
+    if (id == null || !_want) return;
+    _stopRefind();
+    _refind = finder.scan().listen((list) {
+      for (final tv in list) {
+        if (tv.id != id) continue;
+        _stopRefind();
+        final moved = tv.host != _host || tv.port != _port;
+        _host = tv.host;
+        _port = tv.port;
+        unawaited(prefs.saveTv(host: tv.host, port: tv.port, id: id));
+        _retry?.cancel();
+        // same place as before: the TV is there but not ready yet, so wait a little
+        if (moved) {
+          _open();
+        } else {
+          _retry = Timer(const Duration(seconds: 2), _open);
+        }
+        return;
+      }
+    }, onDone: () {
+      _refind = null;
+      if (!_want) return;
+      _retry?.cancel();
+      _retry = Timer(const Duration(seconds: 3), _open);
+    });
+  }
+
+  void _stopRefind() {
+    _refind?.cancel();
+    _refind = null;
   }
 
   Future<void> _open() async {
@@ -78,8 +131,14 @@ class TvLink extends ChangeNotifier {
         if (nowMs - _lastRxMs > 3000) _lost(); // 3 missed beats
       });
     } catch (e) {
-      error = 'Could not reach the TV at $_host:$_port';
-      _lost();
+      error = 'Could not reach ${tvName ?? 'the TV'}';
+      if (tvId != null && _want) {
+        _closeSocket();
+        notifyListeners();
+        _findAgain(); // moved to a new address or port?
+      } else {
+        _lost();
+      }
     }
   }
 
@@ -191,12 +250,14 @@ class TvLink extends ChangeNotifier {
     _send(const Unpair());
     _want = false;
     _retry?.cancel();
+    _stopRefind();
     await Future<void>.delayed(const Duration(milliseconds: 200));
     final wasReady = status == LinkStatus.ready;
     _closeSocket();
     status = LinkStatus.off;
     await prefs.forgetTv();
     tvName = null;
+    tvId = null;
     notifyListeners();
     if (wasReady) onLinked?.call(false);
   }
@@ -204,6 +265,7 @@ class TvLink extends ChangeNotifier {
   void disconnect() {
     _want = false;
     _retry?.cancel();
+    _stopRefind();
     _lost();
   }
 }

@@ -9,6 +9,7 @@ export 'match/match.dart';
 export 'match/phonetic_key.dart';
 export 'match/translit.dart';
 export 'protocol/codec.dart';
+export 'protocol/discovery.dart';
 export 'protocol/packets.dart';
 export 'session/session_machine.dart';
 export 'session/turn_logic.dart';

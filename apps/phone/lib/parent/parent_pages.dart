@@ -11,6 +11,7 @@ import 'library_filter_screen.dart';
 import 'library_screen.dart';
 import 'parent_areas.dart';
 import 'parent_entry.dart';
+import 'tv_picker.dart';
 
 class TileSpec {
   final String label;
@@ -360,7 +361,9 @@ class TvScreen extends StatelessWidget {
                 ),
               ],
               const SizedBox(height: 12),
-              _infoCard('To pair a TV, go Home and tap Start TV Session.'),
+              Text('Choose a TV', style: headStyle(size: 18)),
+              const SizedBox(height: 8),
+              TvPicker(link: link),
               const SizedBox(height: 16),
               OutlinedButton.icon(
                 onPressed: paired ? () => _forget(context) : null,

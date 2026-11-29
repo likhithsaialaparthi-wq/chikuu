@@ -1,5 +1,6 @@
-// Pairing view (LLD 3.1): the 4-digit code and the IP:port in large text.
-// No QR code (the phone has no camera use).
+// Pairing view (LLD 3.1): this TV's name and the 4-digit code in large text.
+// The phone finds the TV on the Wi-Fi by itself (discovery_responder.dart), so
+// no address is shown. No QR code (the phone has no camera use).
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -28,7 +29,6 @@ class _PairingViewState extends State<PairingView> {
   @override
   Widget build(BuildContext context) {
     final l = widget.link;
-    final addr = l.addresses.isEmpty ? 'No Wi-Fi address' : '${l.addresses.first}:${l.port}';
     final cooldown = l.pairing.cooldownLeftSec;
     final k = tvScale(context);
     return Container(
@@ -42,13 +42,19 @@ class _PairingViewState extends State<PairingView> {
             child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text('నమస్తే! నేను సూర్య.', style: headStyle(size: 52, scale: k)),
               SizedBox(height: 12 * k),
-              Text('On the phone, open Chikuu and type:', style: bodyStyle(size: 34, scale: k)),
+              SizedBox(height: 8 * k),
+              Text(l.tvName,
+                  key: const Key('tv-name'),
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: headStyle(size: 64, scale: k, weight: FontWeight.w900, color: C.orangeDeep)),
               SizedBox(height: 16 * k),
-              Text(addr, style: headStyle(size: 68, scale: k, weight: FontWeight.w900, color: C.orangeDeep)),
-              SizedBox(height: 24 * k),
+              Text('On the phone, open Chikuu → Devices → TVs (or Start TV Session) and choose this TV.',
+                  style: bodyStyle(size: 34, scale: k)),
+              SizedBox(height: 20 * k),
               if (l.showCode || !l.pairing.hasTokens) ...[
-                Text('Then this code:', style: bodyStyle(size: 34, scale: k)),
-                SizedBox(height: 8 * k),
+                Text('Then type this code:', style: bodyStyle(size: 34, scale: k)),
+                SizedBox(height: 12 * k),
                 cooldown > 0
                     ? Text('Wait $cooldown s for a new code', style: headStyle(size: 48, scale: k, color: C.pAmber))
                     : Row(children: [
