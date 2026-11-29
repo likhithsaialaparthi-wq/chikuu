@@ -10,10 +10,12 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'link_server.dart';
 import 'pairing_view.dart';
+import 'stage/friend_3d_view.dart';
 import 'stage/friend_registry_renderer.dart';
 import 'stage/stage.dart';
 import 'stage/stage_model.dart';
 import 'stage/surya_2d.dart';
+import 'ui/tv_theme.dart';
 import 'watchdog.dart';
 
 Future<void> main() async {
@@ -33,9 +35,13 @@ Future<void> main() async {
     registry = FriendRegistry.fromJson(jsonDecode(await rootBundle.loadString('assets/library/characters.json')));
   } catch (_) {}
   var art = <String>{};
+  // Friends drawn in 3D: those whose page is bundled (the rest fall back to 2D).
+  var pages3d = <String>{};
   try {
     final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
-    art = {for (final a in manifest.listAssets()) if (a.startsWith('assets/friends/')) a};
+    final assets = manifest.listAssets().toSet();
+    art = {for (final a in assets) if (a.startsWith('assets/friends/')) a};
+    pages3d = {for (final e in kFriend3dPages.entries) if (assets.contains(e.value)) e.key};
   } catch (_) {}
   final friend = FriendRegistryRenderer(artAssets: art, builtIn: const {Surya2D.id: Surya2D()});
   final stage = StageModel(registry: registry);
@@ -43,7 +49,7 @@ Future<void> main() async {
   await link.start();
   if (link.pairing.hasTokens) stage.setScene(SceneName.waiting);
   Watchdog(link, stage).start();
-  runApp(ChikuuTv(link: link, stage: stage, words: words, friend: friend));
+  runApp(ChikuuTv(link: link, stage: stage, words: words, friend: friend, pages3d: pages3d));
 }
 
 class ChikuuTv extends StatelessWidget {
@@ -51,15 +57,17 @@ class ChikuuTv extends StatelessWidget {
   final StageModel stage;
   final Map<String, Word> words;
   final FriendRenderer friend;
-  const ChikuuTv({super.key, required this.link, required this.stage, required this.words, required this.friend});
+  final Set<String> pages3d;
+  const ChikuuTv(
+      {super.key, required this.link, required this.stage, required this.words, required this.friend, this.pages3d = const {}});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Chikuu TV',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(useMaterial3: true, colorSchemeSeed: const Color(0xFFFF8A1F)),
-      home: _TvHome(link: link, stage: stage, words: words, friend: friend),
+      theme: tvTheme(),
+      home: _TvHome(link: link, stage: stage, words: words, friend: friend, pages3d: pages3d),
     );
   }
 }
@@ -69,9 +77,12 @@ class _TvHome extends StatefulWidget {
   final StageModel stage;
   final Map<String, Word> words;
 
-  /// Swap this for a 3D renderer later (see stage/stage.dart).
+  /// Draws friends without a 3D page (see stage/stage.dart).
   final FriendRenderer friend;
-  const _TvHome({required this.link, required this.stage, required this.words, required this.friend});
+
+  /// Friend ids with a bundled 3D page.
+  final Set<String> pages3d;
+  const _TvHome({required this.link, required this.stage, required this.words, required this.friend, required this.pages3d});
   @override
   State<_TvHome> createState() => _TvHomeState();
 }
@@ -164,7 +175,7 @@ class _TvHomeState extends State<_TvHome> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.black,
+      backgroundColor: C.pBg,
       body: Focus(
         focusNode: _focus,
         autofocus: true,
@@ -180,7 +191,12 @@ class _TvHomeState extends State<_TvHome> {
             builder: (context, _) {
               final showPairing = widget.stage.scene == SceneName.pairing || (widget.link.showCode && !widget.link.hasPhone);
               if (showPairing) return PairingView(link: widget.link);
-              return Stage(model: widget.stage, friend: widget.friend, words: widget.words, onTap: widget.link.sendTap);
+              return Stage(
+                  model: widget.stage,
+                  friend: widget.friend,
+                  words: widget.words,
+                  onTap: widget.link.sendTap,
+                  pages3d: widget.pages3d);
             },
           ),
         ),

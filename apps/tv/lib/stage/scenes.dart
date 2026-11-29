@@ -1,8 +1,13 @@
-// TV scenes (LLD 17): tv-room/card, two-choice, waiting, summary, goodnight.
+// TV scenes (LLD 17): tv-room/card, two-choice, waiting, summary, goodnight,
+// in the phone kid side's look: cream screen, wavy title band, the friend on
+// the left (drawn by FriendLayer, see stage.dart), a speech bubble with what
+// the friend says and the cards on the right.
 import 'package:chikuu_core/chikuu_core.dart';
 import 'package:flutter/material.dart';
 
+import '../ui/tv_theme.dart';
 import 'stage.dart';
+import 'stage_layout.dart';
 import 'stage_model.dart';
 
 const _emoji = {
@@ -10,32 +15,59 @@ const _emoji = {
   'elephant': '🐘', 'cat': '🐱', 'dog': '🐶', 'cow': '🐄', 'bird': '🐦', 'fish': '🐟', 'monkey': '🐒',
 };
 
-const _ink = Color(0xFF2B1B4A);
-
 String _wordText(Map<String, Word> words, String id, String? lang) {
   final w = words[id];
   if (w == null) return id;
   return w.displayFor(lang ?? 'te');
 }
 
-class _Room extends StatelessWidget {
+String? _langOf(StageModel m) => m.caption?.lang;
+
+/// Soft wave along the bottom of the title band (as on the phone).
+class _WaveClipper extends CustomClipper<Path> {
+  @override
+  Path getClip(Size s) => Path()
+    ..lineTo(0, s.height * 0.88)
+    ..quadraticBezierTo(s.width * 0.25, s.height, s.width * 0.5, s.height * 0.91)
+    ..quadraticBezierTo(s.width * 0.75, s.height * 0.81, s.width, s.height * 0.93)
+    ..lineTo(s.width, 0)
+    ..close();
+  @override
+  bool shouldReclip(covariant CustomClipper<Path> old) => false;
+}
+
+/// The cream screen with the wavy orange title band across the top.
+class _Cream extends StatelessWidget {
+  final StageLayout layout;
   final Widget child;
-  final bool dim;
-  const _Room({required this.child, this.dim = false});
+  final List<Widget> trailing;
+  const _Cream({required this.layout, required this.child, this.trailing = const []});
   @override
   Widget build(BuildContext context) {
-    return Container(
-      decoration: BoxDecoration(
-        gradient: LinearGradient(
-          begin: Alignment.topCenter,
-          end: Alignment.bottomCenter,
-          colors: dim
-              ? const [Color(0xFF141B3A), Color(0xFF0B0F24)]
-              : const [Color(0xFFFFE9B8), Color(0xFFFFD27A), Color(0xFFE8A85C)],
-          stops: dim ? null : const [0, 0.72, 1],
+    final l = layout;
+    return ColoredBox(
+      color: C.pBg,
+      child: Stack(children: [
+        Positioned(
+          left: 0,
+          right: 0,
+          top: 0,
+          height: l.band,
+          child: ClipPath(
+            clipper: _WaveClipper(),
+            child: Container(
+              color: C.orange,
+              padding: EdgeInsets.fromLTRB(l.pad, 0, l.pad, l.band * 0.16),
+              child: Row(children: [
+                // No lesson title reaches the TV (no such packet), so the band names the app.
+                Expanded(child: Text('Chikuu', maxLines: 1, style: headStyle(size: 64, scale: l.s, color: C.pCard))),
+                ...trailing,
+              ]),
+            ),
+          ),
         ),
-      ),
-      child: child,
+        Positioned.fill(child: child),
+      ]),
     );
   }
 }
@@ -54,34 +86,28 @@ class WordCardTv extends StatelessWidget {
     return AnimatedContainer(
       duration: const Duration(milliseconds: 200),
       width: size,
-      padding: const EdgeInsets.all(20),
-      decoration: BoxDecoration(
-        color: Colors.white,
-        borderRadius: BorderRadius.circular(36),
-        border: Border.all(color: focus ? const Color(0xFF3BB273) : const Color(0xFFFF8A1F), width: focus ? 14 : 8),
-        boxShadow: const [BoxShadow(color: Color(0x33000000), blurRadius: 30, offset: Offset(0, 10))],
+      padding: EdgeInsets.all(size * 0.06),
+      decoration: cardBox(
+        radius: size * 0.1,
+        line: focus ? C.orange : C.pLine,
+        lineWidth: focus ? size * 0.03 : size * 0.012,
       ),
       child: Column(mainAxisSize: MainAxisSize.min, children: [
-        Text(_emoji[id] ?? '⭐', style: TextStyle(fontSize: size * 0.42)),
-        const SizedBox(height: 8),
+        Text(_emoji[id] ?? '⭐', style: TextStyle(fontSize: size * 0.40)),
+        SizedBox(height: size * 0.02),
         FittedBox(
           child: Text(_wordText(words, id, lang),
-              style: TextStyle(
-                fontSize: size * 0.17,
-                fontWeight: FontWeight.w800,
-                color: speaking ? const Color(0xFFFF8A1F) : _ink, // highlighted while spoken
-              )),
+              // highlighted while spoken
+              style: headStyle(size: size * 0.15, color: speaking ? C.orange : C.pInk)),
         ),
       ]),
     );
   }
 }
 
-String? _langOf(StageModel m) => m.caption?.lang;
-
 /// Every friend on stage ([StageModel.actors]) side by side in fixed slots;
 /// the speaker is drawn last (in front) and full size, the others a little
-/// smaller beside it.
+/// smaller beside it. Used when the stage has no 3D friends.
 class FriendGroup extends StatelessWidget {
   final StageModel model;
   final FriendRenderer friend;
@@ -124,208 +150,286 @@ String _names(StageModel m) {
   return '${n.sublist(0, n.length - 1).join(', ')} and ${n.last}';
 }
 
-class _Caption extends StatelessWidget {
-  final StageModel model;
-  const _Caption({required this.model});
+/// A white speech bubble with a tail on its left, pointing at the friend.
+/// Longer text gets smaller type and scrolls inside the bubble.
+class SpeechBubble extends StatelessWidget {
+  final String text;
+  final double scale;
+  const SpeechBubble(this.text, {super.key, this.scale = 1});
+
   @override
   Widget build(BuildContext context) {
-    final c = model.caption;
-    final speaking = model.mouthTimeMs() != null;
-    return AnimatedOpacity(
-      opacity: c != null && speaking ? 1 : 0.0,
-      duration: const Duration(milliseconds: 200),
-      child: Container(
-        margin: const EdgeInsets.only(bottom: 36),
-        padding: const EdgeInsets.symmetric(horizontal: 36, vertical: 14),
-        decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.88), borderRadius: BorderRadius.circular(40)),
-        child: Text(c == null ? '' : model.registry.render(c.text, c.lang), style: const TextStyle(fontSize: 40, fontWeight: FontWeight.w700, color: _ink)),
+    final n = text.length;
+    final size = n <= 40 ? 56.0 : (n <= 90 ? 46.0 : 38.0);
+    final s = scale;
+    return CustomPaint(
+      painter: _BubblePainter(s),
+      child: Padding(
+        padding: EdgeInsets.fromLTRB(56 * s, 24 * s, 36 * s, 24 * s),
+        child: SingleChildScrollView(child: Text(text, style: headStyle(size: size, scale: s))),
       ),
     );
   }
 }
 
+class _BubblePainter extends CustomPainter {
+  final double s;
+  _BubblePainter(this.s);
+  @override
+  void paint(Canvas canvas, Size size) {
+    final tail = 26 * s, r = 44 * s;
+    final body = RRect.fromLTRBR(tail, 0, size.width, size.height, Radius.circular(r));
+    final mid = size.height * 0.55;
+    final path = Path()
+      ..addRRect(body)
+      ..moveTo(tail + 1, mid - 22 * s)
+      ..lineTo(0, mid + 12 * s)
+      ..lineTo(tail + 1, mid + 12 * s)
+      ..close();
+    canvas.drawShadow(path, C.shadow, 8 * s, false);
+    canvas.drawPath(path, Paint()..color = C.pCard);
+    canvas.drawRRect(
+      body,
+      Paint()
+        ..color = C.pLine
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 4 * s,
+    );
+  }
+
+  @override
+  bool shouldRepaint(_BubblePainter old) => old.s != s;
+}
+
+/// The right side of a lesson scene: what the friend says on top, [child] below.
+class _LessonRight extends StatelessWidget {
+  final StageModel model;
+  final StageLayout layout;
+  final Widget child;
+  const _LessonRight({required this.model, required this.layout, required this.child});
+  @override
+  Widget build(BuildContext context) {
+    final r = layout.right;
+    final c = model.caption;
+    final say = c == null || model.paused ? '' : model.registry.render(c.text, c.lang);
+    return Stack(children: [
+      Positioned.fromRect(
+        rect: r,
+        child: Column(children: [
+          SizedBox(
+            height: r.height * 0.32,
+            child: Align(
+              alignment: Alignment.centerLeft,
+              child: AnimatedOpacity(
+                opacity: say.isEmpty ? 0 : 1,
+                duration: const Duration(milliseconds: 200),
+                child: say.isEmpty ? const SizedBox.shrink() : SpeechBubble(say, key: const ValueKey('speech-bubble'), scale: layout.s),
+              ),
+            ),
+          ),
+          SizedBox(height: layout.pad / 2),
+          Expanded(child: child),
+        ]),
+      ),
+    ]);
+  }
+}
+
 class RoomScene extends StatelessWidget {
   final StageModel model;
-  final FriendRenderer friend;
   final Map<String, Word> words;
-  const RoomScene({super.key, required this.model, required this.friend, required this.words});
+  final StageLayout layout;
+  const RoomScene({super.key, required this.model, required this.words, required this.layout});
 
   @override
   Widget build(BuildContext context) {
     final card = model.cardShow;
-    return _Room(
-      child: Stack(children: [
-        Positioned(
-          left: 0,
-          right: card == null ? 0 : null,
-          width: card == null ? null : MediaQuery.of(context).size.width * 0.5,
-          top: 40,
-          bottom: 60,
-          child: FriendGroup(model: model, friend: friend),
-        ),
-        if (card != null)
-          Positioned(
-            right: 80,
-            top: 0,
-            bottom: 0,
-            child: Center(
-              child: TweenAnimationBuilder<double>(
-                key: ValueKey(card),
-                tween: Tween(begin: 0.6, end: 1),
-                duration: const Duration(milliseconds: 380),
-                curve: Curves.elasticOut,
-                builder: (_, s, child) => Transform.scale(scale: s, child: child),
-                child: WordCardTv(words: words, id: card, lang: _langOf(model), speaking: model.mouthTimeMs() != null),
-              ),
-            ),
-          ),
-        if (model.listening)
-          Positioned(
-            left: 60,
-            top: 40,
-            child: _ListeningBadge(level: model.level),
-          ),
-        if (model.paused)
-          const Positioned(
-            right: 50,
-            top: 40,
-            child: Icon(Icons.pause_circle, size: 90, color: Colors.white),
-          ),
-        Align(alignment: Alignment.bottomCenter, child: _Caption(model: model)),
-      ]),
+    final s = layout.s;
+    return _Cream(
+      layout: layout,
+      trailing: [
+        if (model.listening) _ListeningBadge(level: model.level, scale: s),
+        if (model.paused) Padding(padding: EdgeInsets.only(left: 24 * s), child: Icon(Icons.pause_circle, size: 90 * s, color: C.pCard)),
+      ],
+      child: _LessonRight(
+        model: model,
+        layout: layout,
+        child: card == null
+            ? const SizedBox.shrink()
+            : LayoutBuilder(builder: (context, c) {
+                final size = (c.maxWidth * 0.7).clamp(0.0, c.maxHeight / 0.82);
+                return Center(
+                  child: FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: TweenAnimationBuilder<double>(
+                      key: ValueKey(card),
+                      tween: Tween(begin: 0.6, end: 1),
+                      duration: const Duration(milliseconds: 380),
+                      curve: Curves.elasticOut,
+                      builder: (_, k, child) => Transform.scale(scale: k, child: child),
+                      child: WordCardTv(
+                          words: words, id: card, lang: _langOf(model), speaking: model.mouthTimeMs() != null, size: size),
+                    ),
+                  ),
+                );
+              }),
+      ),
     );
   }
 }
 
 class _ListeningBadge extends StatelessWidget {
   final double level;
-  const _ListeningBadge({required this.level});
+  final double scale;
+  const _ListeningBadge({required this.level, required this.scale});
   @override
-  Widget build(BuildContext context) => Container(
-        padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
-        decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(40)),
-        child: Row(mainAxisSize: MainAxisSize.min, children: [
-          const Icon(Icons.hearing, size: 40, color: Color(0xFF7B5CFF)),
-          const SizedBox(width: 12),
-          for (var i = 0; i < 5; i++)
-            AnimatedContainer(
-              duration: const Duration(milliseconds: 80),
-              width: 10,
-              height: 12 + 40 * (level * (1 - (i - 2).abs() * 0.25)).clamp(0.0, 1.0),
-              margin: const EdgeInsets.symmetric(horizontal: 3),
-              decoration: BoxDecoration(color: const Color(0xFF7B5CFF), borderRadius: BorderRadius.circular(5)),
-            ),
-        ]),
-      );
+  Widget build(BuildContext context) {
+    final s = scale;
+    return Container(
+      padding: EdgeInsets.symmetric(horizontal: 24 * s, vertical: 12 * s),
+      decoration: BoxDecoration(color: C.pCard, borderRadius: BorderRadius.circular(40 * s)),
+      child: Row(mainAxisSize: MainAxisSize.min, children: [
+        Icon(Icons.hearing, size: 40 * s, color: C.grape),
+        SizedBox(width: 12 * s),
+        for (var i = 0; i < 5; i++)
+          AnimatedContainer(
+            duration: const Duration(milliseconds: 80),
+            width: 10 * s,
+            height: (12 + 40 * (level * (1 - (i - 2).abs() * 0.25)).clamp(0.0, 1.0)) * s,
+            margin: EdgeInsets.symmetric(horizontal: 3 * s),
+            decoration: BoxDecoration(color: C.grape, borderRadius: BorderRadius.circular(5 * s)),
+          ),
+      ]),
+    );
+  }
 }
 
 class TwoChoiceScene extends StatelessWidget {
   final StageModel model;
-  final FriendRenderer friend;
   final Map<String, Word> words;
   final void Function(String) onTap;
-  const TwoChoiceScene({super.key, required this.model, required this.friend, required this.words, required this.onTap});
+  final StageLayout layout;
+  const TwoChoiceScene({super.key, required this.model, required this.words, required this.onTap, required this.layout});
 
   @override
   Widget build(BuildContext context) {
     final ch = model.choices ?? const [];
-    return _Room(
-      child: Stack(children: [
-        Positioned(left: 0, top: 120, bottom: 60, width: MediaQuery.of(context).size.width * 0.3,
-            child: FriendGroup(model: model, friend: friend)),
-        Positioned.fill(
-          left: MediaQuery.of(context).size.width * 0.28,
-          child: Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [
-            for (var i = 0; i < ch.length; i++)
-              GestureDetector(
-                onTap: () => onTap(ch[i]),
-                child: WordCardTv(words: words, id: ch[i], lang: _langOf(model), focus: i == model.choiceFocus, size: 340),
-              ),
-          ]),
-        ),
-        Align(alignment: Alignment.bottomCenter, child: _Caption(model: model)),
-      ]),
+    return _Cream(
+      layout: layout,
+      child: _LessonRight(
+        model: model,
+        layout: layout,
+        child: ch.isEmpty
+            ? const SizedBox.shrink()
+            : LayoutBuilder(builder: (context, c) {
+                final gap = layout.pad;
+                final col = (c.maxWidth - gap * (ch.length - 1)) / ch.length;
+                final size = (col * 0.92).clamp(0.0, c.maxHeight / 0.82);
+                return Row(children: [
+                  for (var i = 0; i < ch.length; i++) ...[
+                    if (i > 0) SizedBox(width: gap),
+                    Expanded(
+                      child: Center(
+                        child: FittedBox(
+                          fit: BoxFit.scaleDown,
+                          child: GestureDetector(
+                            onTap: () => onTap(ch[i]),
+                            child: WordCardTv(words: words, id: ch[i], lang: _langOf(model), focus: i == model.choiceFocus, size: size),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ],
+                ]);
+              }),
+      ),
     );
   }
 }
 
 class WaitingScene extends StatelessWidget {
   final StageModel model;
-  final FriendRenderer friend;
-  const WaitingScene({super.key, required this.model, required this.friend});
+  final StageLayout layout;
+  const WaitingScene({super.key, required this.model, required this.layout});
   @override
-  Widget build(BuildContext context) => _Room(
-        child: Column(children: [
-          Expanded(child: Padding(padding: const EdgeInsets.only(top: 40), child: FriendGroup(model: model, friend: friend))),
-          Padding(
-            padding: const EdgeInsets.only(bottom: 50),
+  Widget build(BuildContext context) => _Cream(
+        layout: layout,
+        child: Align(
+          alignment: Alignment.bottomCenter,
+          child: Padding(
+            padding: EdgeInsets.fromLTRB(layout.pad, 0, layout.pad, 44 * layout.s),
             child: Text(
                 model.actors.isEmpty
                     ? 'Waiting for the phone…'
                     : '${_names(model)} ${model.actors.length > 1 ? 'are' : 'is'} waiting for the phone…',
-                style: const TextStyle(fontSize: 44, fontWeight: FontWeight.w700, color: _ink)),
+                textAlign: TextAlign.center,
+                maxLines: 2,
+                style: headStyle(size: 48, scale: layout.s)),
           ),
-        ]),
+        ),
       );
 }
 
 class SummaryScene extends StatelessWidget {
   final StageModel model;
-  final FriendRenderer friend;
   final Map<String, Word> words;
-  const SummaryScene({super.key, required this.model, required this.friend, required this.words});
+  final StageLayout layout;
+  const SummaryScene({super.key, required this.model, required this.words, required this.layout});
   @override
-  Widget build(BuildContext context) => _Room(
-        child: Row(children: [
-          Expanded(flex: 2, child: Padding(padding: const EdgeInsets.all(40), child: FriendGroup(model: model, friend: friend))),
-          Expanded(
-            flex: 3,
-            child: Center(
+  Widget build(BuildContext context) {
+    final r = layout.right;
+    final s = layout.s;
+    return _Cream(
+      layout: layout,
+      child: Stack(children: [
+        Positioned.fromRect(
+          rect: r,
+          child: Center(
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
               child: Container(
-                padding: const EdgeInsets.all(32),
-                decoration: BoxDecoration(color: const Color(0xFF2E5E4E), borderRadius: BorderRadius.circular(24),
-                    border: Border.all(color: const Color(0xFF8B5A2B), width: 16)),
+                width: r.width,
+                padding: EdgeInsets.all(40 * s),
+                decoration: cardBox(radius: 44 * s, lineWidth: 4 * s),
                 child: Column(mainAxisSize: MainAxisSize.min, children: [
-                  const Text('⭐ Well done! ⭐', style: TextStyle(fontSize: 52, color: Colors.white, fontWeight: FontWeight.w800)),
-                  const SizedBox(height: 20),
-                  Wrap(spacing: 16, runSpacing: 16, children: [
+                  Text('⭐ Well done! ⭐', textAlign: TextAlign.center, style: headStyle(size: 68, scale: s, color: C.green)),
+                  SizedBox(height: 24 * s),
+                  Wrap(spacing: 28 * s, runSpacing: 20 * s, alignment: WrapAlignment.center, children: [
                     for (final id in model.shownCards)
-                      Column(children: [
-                        Text(_emoji[id] ?? '⭐', style: const TextStyle(fontSize: 80)),
-                        Text(_wordText(words, id, _langOf(model)), style: const TextStyle(fontSize: 30, color: Colors.white)),
+                      Column(mainAxisSize: MainAxisSize.min, children: [
+                        Text(_emoji[id] ?? '⭐', style: TextStyle(fontSize: 96 * s)),
+                        Text(_wordText(words, id, _langOf(model)), style: headStyle(size: 36, scale: s)),
                       ]),
                   ]),
                 ]),
               ),
             ),
           ),
-        ]),
-      );
+        ),
+      ]),
+    );
+  }
 }
 
 class GoodnightScene extends StatelessWidget {
   final StageModel model;
-  final FriendRenderer friend;
-  const GoodnightScene({super.key, required this.model, required this.friend});
+  final StageLayout layout;
+  const GoodnightScene({super.key, required this.model, required this.layout});
   @override
-  Widget build(BuildContext context) => _Room(
-        dim: true,
+  Widget build(BuildContext context) => ColoredBox(
+        color: C.pInk,
         child: Stack(children: [
           for (final p in const [Offset(0.1, 0.1), Offset(0.3, 0.2), Offset(0.7, 0.08), Offset(0.85, 0.25), Offset(0.55, 0.15)])
             Positioned(
-              left: MediaQuery.of(context).size.width * p.dx,
-              top: MediaQuery.of(context).size.height * p.dy,
-              child: const Text('✦', style: TextStyle(fontSize: 34, color: Color(0xFFFFF3B0))),
+              left: layout.w * p.dx,
+              top: layout.h * p.dy,
+              child: Text('✦', style: TextStyle(fontSize: 40 * layout.s, color: C.sun)),
             ),
-          Positioned.fill(
-            top: 80,
-            child: Opacity(opacity: 0.85, child: FriendGroup(model: model, friend: friend)),
-          ),
-          const Align(
+          Align(
             alignment: Alignment.bottomCenter,
             child: Padding(
-              padding: EdgeInsets.only(bottom: 40),
-              child: Text('శుభరాత్రి · शुभ रात्रि · Good night', style: TextStyle(fontSize: 40, color: Color(0xFFFFF3B0))),
+              padding: EdgeInsets.only(bottom: 44 * layout.s),
+              child: Text('శుభరాత్రి · शुभ रात्रि · Good night', style: headStyle(size: 48, scale: layout.s, color: C.pBg)),
             ),
           ),
         ]),

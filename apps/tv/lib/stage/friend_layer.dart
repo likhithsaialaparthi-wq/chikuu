@@ -1,0 +1,179 @@
+// The friend on the stage. With 3D pages: the speaking friend (the cue's
+// actor, else the lead) stands big in a WebView with a name tag; at most two
+// friends' WebViews stay alive (the other one Offstage) so switching speakers
+// does not reload a page. Stage reacts, pauses and goodnight set the friend's
+// mood, and a spoken cue makes the friend talk for its length. Without 3D
+// pages (or for a friend with no page) the 2D renderer draws as before.
+import 'dart:async';
+
+import 'package:chikuu_core/chikuu_core.dart';
+import 'package:flutter/material.dart';
+
+import '../ui/tv_theme.dart';
+import 'friend_3d_view.dart';
+import 'scenes.dart';
+import 'stage.dart';
+import 'stage_layout.dart';
+import 'stage_model.dart';
+
+/// Key of the 3D view for friend [id] (used by tests).
+ValueKey<String> friend3dKey(String id) => ValueKey('friend3d-$id');
+
+class FriendLayer extends StatefulWidget {
+  final StageModel model;
+  final FriendRenderer friend;
+
+  /// Friend ids that have a bundled 3D page; empty = 2D stage.
+  final Set<String> pages3d;
+  final StageLayout layout;
+  const FriendLayer({super.key, required this.model, required this.friend, required this.pages3d, required this.layout});
+
+  @override
+  State<FriendLayer> createState() => _FriendLayerState();
+}
+
+class _FriendLayerState extends State<FriendLayer> {
+  /// Friends whose WebView is alive, in the order they were first shown (at most two).
+  final List<String> _kept = [];
+  String? _lastShown;
+  final Map<String, FriendMoods> _moods = {};
+
+  ReactEvent? _seenReact;
+  String _base = 'neutral';
+  Timer? _calm;
+  Timer? _talkTimer;
+  String? _talkKey;
+
+  StageModel get _m => widget.model;
+
+  @override
+  void initState() {
+    super.initState();
+    _seenReact = _m.react;
+    _base = _baseMood();
+    _m.addListener(_onModel);
+    _scheduleTalk();
+  }
+
+  @override
+  void didUpdateWidget(FriendLayer old) {
+    super.didUpdateWidget(old);
+    if (old.model != widget.model) {
+      old.model.removeListener(_onModel);
+      widget.model.addListener(_onModel);
+    }
+  }
+
+  @override
+  void dispose() {
+    _m.removeListener(_onModel);
+    _calm?.cancel();
+    _talkTimer?.cancel();
+    super.dispose();
+  }
+
+  /// The friend drawn in 3D now, or null.
+  String? get _shown {
+    final s = _m.speaker;
+    return s != null && widget.pages3d.contains(s) ? s : null;
+  }
+
+  FriendMoods _moodsFor(String id) => _moods.putIfAbsent(id, () => FriendMoods()..last = _base);
+
+  String _baseMood() => _m.paused || _m.scene == SceneName.goodnight ? 'sleepy' : 'neutral';
+
+  void _onModel() {
+    if (widget.pages3d.isEmpty) return;
+    final base = _baseMood();
+    if (base != _base) {
+      _base = base;
+      _calm?.cancel();
+      for (final id in _kept) {
+        _moodsFor(id).play(base);
+      }
+    }
+    final r = _m.react;
+    if (r != null && !identical(r, _seenReact)) {
+      _seenReact = r;
+      final mood = moodForReact(r.kind);
+      final who = _shown;
+      if (mood != null && who != null && _base != 'sleepy') {
+        _moodsFor(who).play(mood);
+        _calm?.cancel();
+        _calm = Timer(const Duration(milliseconds: 2400), () => _moodsFor(who).play(_base));
+      }
+    }
+    _scheduleTalk();
+  }
+
+  /// Talks once per cue (again when cue.started moves its start), for the cue's length.
+  void _scheduleTalk() {
+    if (widget.pages3d.isEmpty) return;
+    final c = _m.cue;
+    if (c == null || _m.paused || c.done) {
+      _talkTimer?.cancel();
+      _talkKey = null;
+      return;
+    }
+    final key = '${c.cueId}@${c.at}';
+    if (key == _talkKey) return;
+    _talkKey = key;
+    _talkTimer?.cancel();
+    final wait = c.at - _m.nowMs;
+    final ms = c.durMs > 0 ? c.durMs - (wait < 0 ? -wait : 0) : 3000;
+    if (ms <= 0) return;
+    void go() {
+      final who = _shown;
+      if (who != null) _moodsFor(who).talk(ms / 1000);
+    }
+
+    if (wait <= 0) {
+      go();
+    } else {
+      _talkTimer = Timer(Duration(milliseconds: wait), go);
+    }
+  }
+
+  String _name(String id) => _m.registry.byId(id)?.name(_m.lang) ?? kPrototype3dNames[id] ?? '';
+
+  @override
+  Widget build(BuildContext context) {
+    final l = widget.layout;
+    Widget child;
+    if (widget.pages3d.isEmpty) {
+      child = FriendGroup(model: _m, friend: widget.friend);
+    } else {
+      final shown = _shown;
+      if (shown != null && !_kept.contains(shown)) {
+        if (_kept.length >= 2) _kept.remove(_kept.firstWhere((id) => id != _lastShown));
+        _kept.add(shown);
+      }
+      if (shown != null) _lastShown = shown;
+      final speaker = _m.speaker;
+      final name = shown == null ? '' : _name(shown);
+      child = Stack(fit: StackFit.expand, children: [
+        for (final id in _kept)
+          Offstage(
+            offstage: id != shown,
+            child: Friend3dView(key: friend3dKey(id), friendId: id, moods: _moodsFor(id)),
+          ),
+        if (shown == null && speaker != null) widget.friend.build(context, _m, speaker),
+        if (name.isNotEmpty && l.scene != SceneName.goodnight)
+          Align(
+            alignment: l.isLesson ? Alignment.bottomLeft : Alignment.bottomCenter,
+            child: StatusPill(name, key: const ValueKey('friend-name'), scale: l.s),
+          ),
+      ]);
+    }
+    if (l.scene == SceneName.goodnight) {
+      // a cream window in the night, so the friend's page is not a bright box
+      child = Container(
+        decoration: BoxDecoration(color: C.pBg, borderRadius: BorderRadius.circular(l.friend.shortestSide / 2)),
+        clipBehavior: Clip.antiAlias,
+        padding: EdgeInsets.all(l.friend.shortestSide * 0.06),
+        child: child,
+      );
+    }
+    return child;
+  }
+}
