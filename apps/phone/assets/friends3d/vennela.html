@@ -578,18 +578,18 @@ renderer.setAnimationLoop(() => {
            background:#dbdbdb !important; }
 </style>
 <script>
-// Touch play and repeat-after-me for the in-app 3D friends (added to every page by
+// Touch play, sounds and repeat-after-me for the in-app 3D friends (added to every page by
 // tools3d/make_app_3d.py). Our own design in the style of virtual-pet apps.
 //
-//  tap high (head)       -> hello (a happy wave)
-//  tap low (tummy)       -> surprised (a little jump)
-//  rub back and forth    -> cheer (giggles); dragging turns the friend (it faces front otherwise)
-//  fast swipe            -> a full spin
-//  nobody touches 25 s   -> sleepy; the next touch wakes the friend with a hello
+//  tap high (head)       -> hello (a happy wave)            + a bright "pop-ding"
+//  tap low (tummy)       -> surprised (a little jump)       + a springy "boing"
+//  rub back and forth    -> cheer (giggles)                 + a giggle
+//  fast swipe            -> a full spin                     + a "whoosh"
+//  nobody touches 25 s   -> sleepy                          + soft snores; a touch wakes them with a yawn
 //  the child speaks      -> the friend listens, then says it back in a higher, faster voice
 //
-// Voice stays on the phone: no network, no AI, nothing saved. The microphone is opened after
-// the first touch (browsers need a gesture to start audio).
+// Every sound is made here with Web Audio (no sound files). Voice stays on the phone: no network,
+// no AI, nothing saved. Audio starts after the first touch (browsers need a gesture for sound).
 (function () {
   'use strict';
   const stage = document.getElementById('stage') || document.body;
@@ -627,12 +627,79 @@ renderer.setAnimationLoop(() => {
     front.click();
   })(0);
 
-  // ---- sleep when left alone ----
-  let asleep = false, idleTimer = 0;
+  // ---- audio: one context, made on the first touch ----
+  let ctx = null, master = null;
+  let quietUntil = 0; // the microphone ignores our own sounds until this time
+  function audio() {
+    if (!ctx) {
+      try {
+        ctx = new (window.AudioContext || window.webkitAudioContext)();
+        master = ctx.createGain(); master.gain.value = 0.7; master.connect(ctx.destination);
+      } catch (e) { ctx = null; }
+    }
+    if (ctx && ctx.state === 'suspended') ctx.resume();
+    return ctx;
+  }
+  function tone(type, f0, f1, t, dur, vol) {
+    const o = ctx.createOscillator(), g = ctx.createGain();
+    o.type = type;
+    o.frequency.setValueAtTime(f0, t);
+    o.frequency.exponentialRampToValueAtTime(Math.max(20, f1), t + dur);
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(vol, t + 0.01);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    o.connect(g); g.connect(master); o.start(t); o.stop(t + dur + 0.02);
+  }
+  function noise(t, dur, f0, f1, q, vol) {
+    const n = Math.ceil(ctx.sampleRate * dur), buf = ctx.createBuffer(1, n, ctx.sampleRate), d = buf.getChannelData(0);
+    for (let i = 0; i < n; i++) d[i] = Math.random() * 2 - 1;
+    const src = ctx.createBufferSource(), bp = ctx.createBiquadFilter(), g = ctx.createGain();
+    src.buffer = buf; bp.type = 'bandpass'; bp.Q.value = q;
+    bp.frequency.setValueAtTime(f0, t); bp.frequency.exponentialRampToValueAtTime(f1, t + dur);
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + dur * 0.3); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    src.connect(bp); bp.connect(g); g.connect(master); src.start(t); src.stop(t + dur + 0.02);
+  }
+  function sfx(name) {
+    if (!audio()) return;
+    const t = ctx.currentTime + 0.01;
+    let len = 0.5;
+    if (name === 'pop') {            // tap on the head: a pop, then a little two-note ding
+      tone('sine', 900, 300, t, 0.08, 0.5);
+      tone('triangle', 1320, 1320, t + 0.07, 0.18, 0.25); tone('triangle', 1760, 1760, t + 0.16, 0.25, 0.22);
+      len = 0.5;
+    } else if (name === 'boing') {   // tummy poke: a springy wobble
+      const o = ctx.createOscillator(), g = ctx.createGain(), lfo = ctx.createOscillator(), lg = ctx.createGain();
+      o.type = 'sine'; o.frequency.setValueAtTime(180, t); o.frequency.exponentialRampToValueAtTime(420, t + 0.12); o.frequency.exponentialRampToValueAtTime(260, t + 0.5);
+      lfo.frequency.value = 14; lg.gain.value = 40; lfo.connect(lg); lg.connect(o.frequency);
+      g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.5, t + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.55);
+      o.connect(g); g.connect(master); o.start(t); lfo.start(t); o.stop(t + 0.6); lfo.stop(t + 0.6);
+      len = 0.6;
+    } else if (name === 'giggle') {  // tickle: quick bouncing "hee-hee-hee"
+      for (let i = 0; i < 7; i++) {
+        const s = t + i * 0.11, f = 700 + 120 * Math.sin(i * 1.7) + (i % 2 ? 90 : 0);
+        tone('triangle', f * 1.15, f * 0.85, s, 0.09, 0.28);
+      }
+      len = 0.85;
+    } else if (name === 'whoosh') {  // spin
+      noise(t, 0.55, 300, 3000, 1.2, 0.5);
+      len = 0.6;
+    } else if (name === 'snore') {   // asleep: a soft, low breath
+      noise(t, 1.1, 180, 120, 3, 0.25); tone('sine', 90, 70, t, 1.1, 0.08);
+      len = 1.2;
+    } else if (name === 'yawn') {    // waking up
+      tone('sine', 300, 520, t, 0.45, 0.18); tone('sine', 520, 260, t + 0.45, 0.6, 0.15);
+      len = 1.1;
+    }
+    quietUntil = Math.max(quietUntil, ctx.currentTime + len + 0.25);
+  }
+
+  // ---- sleep when left alone (soft snores while asleep) ----
+  let asleep = false, idleTimer = 0, snoreTimer = 0;
+  function snoreLoop() { if (!asleep) return; sfx('snore'); snoreTimer = setTimeout(snoreLoop, 2600); }
   function poked() {
     clearTimeout(idleTimer);
-    idleTimer = setTimeout(() => { asleep = true; mood('sleepy'); }, 25000);
-    if (asleep) { asleep = false; moodThenCalm('hello', 2500); return true; }
+    idleTimer = setTimeout(() => { asleep = true; mood('sleepy'); if (ctx) snoreLoop(); }, 25000);
+    if (asleep) { asleep = false; clearTimeout(snoreTimer); sfx('yawn'); moodThenCalm('hello', 2500); return true; }
     return false;
   }
   poked();
@@ -640,6 +707,7 @@ renderer.setAnimationLoop(() => {
   // ---- gestures ----
   let down = null, path = [];
   stage.addEventListener('pointerdown', (e) => {
+    audio();
     startMic();
     down = { x: e.clientX, y: e.clientY, t: performance.now() };
     path = [{ x: e.clientX, t: down.t }];
@@ -661,21 +729,22 @@ renderer.setAnimationLoop(() => {
     }
     down = null;
     if (woke) return;
-    if (turns >= 3) { moodThenCalm('cheer', 3000); return; }
-    if (dist > stage.clientWidth * 0.35 && dt < 350) { spin(); return; }
+    if (turns >= 3) { sfx('giggle'); moodThenCalm('cheer', 3000); return; }
+    if (dist > stage.clientWidth * 0.35 && dt < 350) { sfx('whoosh'); spin(); return; }
     if (dist < 12 && dt < 400) {
       const r = stage.getBoundingClientRect();
       const high = (e.clientY - r.top) / r.height < 0.45;
+      sfx(high ? 'pop' : 'boing');
       moodThenCalm(high ? 'hello' : 'surprised', 2200);
     }
   }, { passive: true });
 
   // ---- repeat after me ----
-  let ctx = null, listening = false, playing = false;
+  let micStarted = false, listening = false, playing = false;
   async function startMic() {
-    if (ctx) { if (ctx.state === 'suspended') ctx.resume(); return; }
+    if (micStarted || !audio()) return;
+    micStarted = true;
     try {
-      ctx = new (window.AudioContext || window.webkitAudioContext)();
       const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
       const src = ctx.createMediaStreamSource(stream);
       const proc = ctx.createScriptProcessor(2048, 1, 1);
@@ -684,10 +753,11 @@ renderer.setAnimationLoop(() => {
       let chunks = [], loud = 0, quietSince = 0, startAt = 0;
       const ON = 0.035, OFF = 0.018, MAX_S = 6;
       proc.onaudioprocess = (ev) => {
-        if (playing) return;
+        const now = ctx.currentTime;
+        if (playing || now < quietUntil) { if (!listening) loud = 0; return; } // not our own sounds
         const x = ev.inputBuffer.getChannelData(0);
         let s = 0; for (let i = 0; i < x.length; i++) s += x[i] * x[i];
-        const rms = Math.sqrt(s / x.length), now = ctx.currentTime;
+        const rms = Math.sqrt(s / x.length);
         if (!listening) {
           if (rms > ON) { loud++; if (loud >= 2) { listening = true; chunks = []; startAt = now; quietSince = 0; poked(); mood('neutral'); } }
           else loud = 0;
@@ -701,7 +771,7 @@ renderer.setAnimationLoop(() => {
         }
       };
     } catch (err) {
-      ctx = ctx || { state: 'closed', resume() {} }; // no microphone: touch play still works
+      // no microphone: touch play and sounds still work
     }
   }
   function sayBack(chunks) {
