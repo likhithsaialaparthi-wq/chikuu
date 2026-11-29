@@ -14,6 +14,10 @@ class ParentFilter {
   /// Topic ids and areas switched off by hand.
   final Set<String> offTopics, offAreas;
 
+  /// Extra languages the parent has switched on. A one-language topic
+  /// (`lang`) is offered when its language is the session language or is on here.
+  final Set<String> langs;
+
   const ParentFilter({
     this.ageMin = 3,
     this.ageMax = 8,
@@ -21,6 +25,7 @@ class ParentFilter {
     this.regions = const {},
     this.offTopics = const {},
     this.offAreas = const {},
+    this.langs = const {},
   });
 
   static bool _tagMatch(List<String> tags, Set<String> chosen) =>
@@ -32,7 +37,7 @@ class ParentFilter {
       t.agesMax >= ageMin &&
       _tagMatch(t.tradition, traditions) &&
       _tagMatch(t.region, regions) &&
-      t.languages.contains(lang) &&
+      (t.languages.contains(lang) || (t.lang != null && (t.lang == lang || langs.contains(t.lang)))) &&
       !offTopics.contains(t.id) &&
       !offAreas.contains(t.area);
 
@@ -43,14 +48,15 @@ class ParentFilter {
     int rank(TopicTags t) => t.months.contains(key) ? 0 : 1;
     out.sort((a, b) {
       final r = rank(a).compareTo(rank(b));
-      return r != 0 ? r : a.titleFor(lang).compareTo(b.titleFor(lang));
+      return r != 0 ? r : a.titleFor('en').compareTo(b.titleFor('en')); // parent side is English
     });
     return out;
   }
 
   static const _months = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
 
-  ParentFilter copyWith({int? ageMin, int? ageMax, Set<String>? traditions, Set<String>? regions, Set<String>? offTopics, Set<String>? offAreas}) =>
+  ParentFilter copyWith(
+          {int? ageMin, int? ageMax, Set<String>? traditions, Set<String>? regions, Set<String>? offTopics, Set<String>? offAreas, Set<String>? langs}) =>
       ParentFilter(
         ageMin: ageMin ?? this.ageMin,
         ageMax: ageMax ?? this.ageMax,
@@ -58,6 +64,7 @@ class ParentFilter {
         regions: regions ?? this.regions,
         offTopics: offTopics ?? this.offTopics,
         offAreas: offAreas ?? this.offAreas,
+        langs: langs ?? this.langs,
       );
 
   String encode() => jsonEncode({
@@ -67,6 +74,7 @@ class ParentFilter {
         'regions': regions.toList(),
         'offTopics': offTopics.toList(),
         'offAreas': offAreas.toList(),
+        'langs': langs.toList(),
       });
 
   static ParentFilter decode(String? s) {
@@ -80,12 +88,16 @@ class ParentFilter {
         regions: strList(j['regions']).toSet(),
         offTopics: strList(j['offTopics']).toSet(),
         offAreas: strList(j['offAreas']).toSet(),
+        langs: strList(j['langs']).toSet(),
       );
     } catch (_) {
       return const ParentFilter();
     }
   }
 }
+
+/// English names of library languages for parent screens (parent side is English only).
+const Map<String, String> kLangNamesEn = {'en': 'English', 'te': 'Telugu', 'hi': 'Hindi', 'kn': 'Kannada'};
 
 /// Distinct non-"all" values of a tag across topics, for the filter chips.
 List<String> tagValues(List<TopicTags> topics, List<String> Function(TopicTags) f) =>

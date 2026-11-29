@@ -95,10 +95,11 @@ class LibrarySync {
       await db.customStatement('DELETE FROM topics');
       for (final t in manifest.topics) {
         await db.customStatement(
-          'INSERT INTO topics VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+          'INSERT INTO topics (id, title_json, ages_min, ages_max, area, day, months_json, tradition_json, region_json, '
+          'languages_json, entries, updated, sha256, size, url, lang) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
           [
             t.id, jsonEncode(t.title), t.agesMin, t.agesMax, t.area, t.day, jsonEncode(t.months), jsonEncode(t.tradition),
-            jsonEncode(t.region), jsonEncode(t.languages), t.entries, t.updated, t.pack.sha256, t.pack.size, t.pack.url,
+            jsonEncode(t.region), jsonEncode(t.languages), t.entries, t.updated, t.pack.sha256, t.pack.size, t.pack.url, t.lang,
           ],
         );
       }
@@ -117,6 +118,7 @@ class LibrarySync {
         'minApp': '${manifest.minApp}',
         'languages': jsonEncode(manifest.languages),
         'images': jsonEncode(manifest.imageUrls),
+        'areas': jsonEncode([for (final a in manifest.areas) a.toJson()]),
         'etag': ?newEtag,
         'fetchedAt': DateTime.now().toIso8601String(),
       };

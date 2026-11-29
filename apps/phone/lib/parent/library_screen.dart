@@ -7,6 +7,7 @@ import '../app/theme.dart';
 import '../library/library_image.dart';
 import '../library/library_sync.dart';
 import '../library/models.dart';
+import '../library/parent_filter.dart';
 import 'library_filter_screen.dart';
 
 String syncLabel(AppController app) {
@@ -45,14 +46,16 @@ class LibraryScreen extends StatelessWidget {
               ),
             ],
           ),
-          body: FutureBuilder<(List<TopicTags>, int)>(
+          body: FutureBuilder<(List<TopicTags>, int, Map<String, String>)>(
             future: () async {
               final all = await app.allTopics();
-              return (app.filter.apply(all, lang, DateTime.now().month), all.length);
+              final areas = {for (final a in await app.content.store?.areas() ?? const <Area>[]) a.id: a.name};
+              return (app.filter.apply(all, lang, DateTime.now().month), all.length, areas);
             }(),
             builder: (context, snap) {
               final topics = snap.data?.$1 ?? const <TopicTags>[];
               final total = snap.data?.$2 ?? 0;
+              final areaNames = snap.data?.$3 ?? const <String, String>{};
               return ListView(padding: const EdgeInsets.all(16), children: [
                 Row(children: [
                   Expanded(child: Text(syncLabel(app), style: bodyStyle(size: 13, color: C.pMute))),
@@ -77,8 +80,14 @@ class LibraryScreen extends StatelessWidget {
                     elevation: 0,
                     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16), side: const BorderSide(color: C.pLine)),
                     child: ListTile(
-                      title: Text(t.titleFor(lang), style: headStyle(size: 16)),
-                      subtitle: Text('Ages ${t.agesMin}-${t.agesMax} • ${t.area}', style: bodyStyle(size: 13, color: C.pMute)),
+                      title: Text(t.titleFor('en'), style: headStyle(size: 16)),
+                      subtitle: Text(
+                          [
+                            'Ages ${t.agesMin}-${t.agesMax}',
+                            areaNames[t.area] ?? t.area,
+                            if (t.lang != null) '${kLangNamesEn[t.lang] ?? t.lang} only',
+                          ].join(' • '),
+                          style: bodyStyle(size: 13, color: C.pMute)),
                       trailing: const Icon(Icons.chevron_right),
                       onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => TopicScreen(app: app, topic: t))),
                     ),
@@ -101,10 +110,11 @@ class TopicScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final lang = app.prefs.lang;
+    // The child's text plays in the topic's own language when it has one (LANG topics).
+    final lang = topic.playLang(app.prefs.lang);
     return Scaffold(
       backgroundColor: C.pBg,
-      appBar: AppBar(backgroundColor: C.pBg, title: Text(topic.titleFor(lang), style: headStyle(size: 18)), actions: [
+      appBar: AppBar(backgroundColor: C.pBg, title: Text(topic.titleFor('en'), style: headStyle(size: 18)), actions: [
         ListenableBuilder(
           listenable: app,
           builder: (context, _) {
@@ -130,7 +140,10 @@ class TopicScreen extends StatelessWidget {
             Text(p.goal, style: bodyStyle(size: 13, color: C.pMute)),
             for (final b in p.blocks) ...[
               const SizedBox(height: 18),
-              Text(app.renderText(b.titleFor(lang), lang), style: headStyle(size: 17)),
+              // Block titles are parent-side (English); a story's child-language title is shown under it.
+              Text(app.renderText(b.titleFor('en'), 'en'), style: headStyle(size: 17)),
+              if (b.storyTitle?[lang] != null && lang != 'en')
+                Text(app.renderText(b.storyTitle![lang]!, lang), style: bodyStyle(size: 15, color: C.pMute)),
               for (final e in b.entries) _entry(e, p, urls, lang),
             ],
           ]);

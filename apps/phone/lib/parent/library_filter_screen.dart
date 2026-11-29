@@ -2,7 +2,6 @@
 // Saved on this phone only; never sent anywhere.
 import 'package:flutter/material.dart';
 
-import '../app/content.dart';
 import '../app/controller.dart';
 import '../app/theme.dart';
 import '../library/models.dart';
@@ -19,6 +18,7 @@ class LibraryFilterScreen extends StatefulWidget {
 class _LibraryFilterScreenState extends State<LibraryFilterScreen> {
   late final Future<List<TopicTags>> _topics = widget.app.allTopics();
   late final Future<List<String>> _langs = widget.app.content.store?.languages() ?? Future.value(const <String>[]);
+  late final Future<List<Area>> _areas = widget.app.content.store?.areas() ?? Future.value(const <Area>[]);
   late final Future<DateTime?> _fetched = widget.app.content.store?.fetchedAt() ?? Future.value(null);
 
   ParentFilter get f => widget.app.filter;
@@ -40,7 +40,7 @@ class _LibraryFilterScreenState extends State<LibraryFilterScreen> {
           final topics = snap.data ?? const <TopicTags>[];
           final traditions = tagValues(topics, (t) => t.tradition);
           final regions = tagValues(topics, (t) => t.region);
-          final areas = ({for (final t in topics) t.area}..remove('')).toList()..sort();
+          final present = {for (final t in topics) t.area}..remove('');
           final lang = widget.app.prefs.lang;
           final shown = f.apply(topics, lang, DateTime.now().month).length;
           return ListView(padding: const EdgeInsets.all(16), children: [
@@ -79,30 +79,60 @@ class _LibraryFilterScreenState extends State<LibraryFilterScreen> {
             ]),
             const SizedBox(height: 12),
             _head('Areas'),
-            for (final a in areas)
-              SwitchListTile(
-                key: Key('area-$a'),
-                contentPadding: EdgeInsets.zero,
-                title: Text(_nice(a), style: bodyStyle()),
-                value: !f.offAreas.contains(a),
-                onChanged: (_) => _set(f.copyWith(offAreas: _toggle(f.offAreas, a))),
-              ),
+            FutureBuilder<List<Area>>(
+              future: _areas,
+              builder: (context, as) {
+                // Manifest order and names; any area the manifest does not list goes last by id.
+                final listed = [
+                  for (final a in as.data ?? const <Area>[])
+                    if (present.contains(a.id)) a
+                ];
+                final rest = [
+                  for (final id in present.toList()..sort())
+                    if (!listed.any((a) => a.id == id)) Area(id, _nice(id))
+                ];
+                return Column(children: [
+                  for (final a in [...listed, ...rest])
+                    SwitchListTile(
+                      key: Key('area-${a.id}'),
+                      contentPadding: EdgeInsets.zero,
+                      title: Text(a.name, style: bodyStyle()),
+                      value: !f.offAreas.contains(a.id),
+                      onChanged: (_) => _set(f.copyWith(offAreas: _toggle(f.offAreas, a.id))),
+                    ),
+                ]);
+              },
+            ),
             const SizedBox(height: 12),
-            _head('Language'),
-            Text('Topics show only in languages the whole topic is written in. This is also the play language on the home screen.',
-                style: bodyStyle(size: 13, color: C.pMute)),
+            _head('Play language'),
+            Text('The language your child plays in (same as on the home screen).', style: bodyStyle(size: 13, color: C.pMute)),
             FutureBuilder<List<String>>(
               future: _langs,
               builder: (context, ls) => Wrap(spacing: 8, children: [
                 for (final l in (ls.data == null || ls.data!.isEmpty) ? [lang] : ls.data!)
                   ChoiceChip(
                     key: Key('lang-$l'),
-                    label: Text(langNames[l] ?? l.toUpperCase()),
+                    label: Text(kLangNamesEn[l] ?? l.toUpperCase()),
                     selected: l == lang,
                     onSelected: (_) => setState(() {
                       widget.app.prefs.lang = l;
                       widget.app.refresh();
                     }),
+                  ),
+              ]),
+            ),
+            const SizedBox(height: 8),
+            _head('Also offer songs, riddles, alphabets and stories in'),
+            Text('These topics are written in one language and always play in it.', style: bodyStyle(size: 13, color: C.pMute)),
+            FutureBuilder<List<String>>(
+              future: _langs,
+              builder: (context, ls) => Wrap(spacing: 8, children: [
+                for (final l in (ls.data ?? const <String>[]).where((l) => l != lang))
+                  FilterChip(
+                    key: Key('also-$l'),
+                    label: Text(kLangNamesEn[l] ?? l.toUpperCase()),
+                    selected: f.langs.contains(l),
+                    onSelected: (_) => _set(f.copyWith(langs: _toggle(f.langs, l))),
                   ),
               ]),
             ),
@@ -113,7 +143,7 @@ class _LibraryFilterScreenState extends State<LibraryFilterScreen> {
                 SwitchListTile(
                   key: Key('topic-$id'),
                   contentPadding: EdgeInsets.zero,
-                  title: Text(topics.where((t) => t.id == id).map((t) => t.titleFor(lang)).firstOrNull ?? id, style: bodyStyle()),
+                  title: Text(topics.where((t) => t.id == id).map((t) => t.titleFor('en')).firstOrNull ?? id, style: bodyStyle()),
                   value: false,
                   onChanged: (_) => _set(f.copyWith(offTopics: _toggle(f.offTopics, id))),
                 ),

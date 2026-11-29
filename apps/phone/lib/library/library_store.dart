@@ -59,6 +59,12 @@ class LibraryStore {
     return s == null ? const [] : strList(jsonDecode(s));
   }
 
+  /// Topic areas in display order (manifest `areas`); empty before the first sync.
+  Future<List<Area>> areas() async {
+    final s = await _meta('areas');
+    return s == null ? const [] : Area.listFromJson(jsonDecode(s));
+  }
+
   Future<Map<String, String>> imageUrls() async {
     final s = await _meta('images');
     return s == null ? const {} : strMap(jsonDecode(s));
