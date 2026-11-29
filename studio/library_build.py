@@ -267,7 +267,26 @@ def load_friends() -> Friends:
             raise BuildError(f"characters.json: friend id '{f['id']}' must be lowercase letters and not {RESERVED_TOKENS}")
         if f.get("gender") not in ("m", "f") or not all(f["names"].get(lg) for lg in ("en", "te", "hi")):
             raise BuildError(f"characters.json: friend '{f['id']}' needs gender m/f and names en, te, hi")
+        check_voice(f)
     return Friends(reg)
+
+
+# Sarvam bulbul limits for the voice settings in characters.json (LIBRARY-API.md section 9).
+VOICE_RANGES = {"pitch": (-0.5, 0.5), "pace": (0.5, 2.0), "loudness": (0.3, 3.0)}
+
+
+def check_voice(f: dict) -> None:
+    v = f.get("voice")
+    where = f"characters.json: friend '{f['id']}' voice"
+    if not isinstance(v, dict) or not isinstance(v.get("speakers"), dict) or not v["speakers"]:
+        raise BuildError(f"{where}: needs speakers {{lang: Sarvam speaker id}}, pitch, pace, loudness")
+    for lg, spk in v["speakers"].items():
+        if lg not in LANGS or not isinstance(spk, str) or not re.fullmatch(r"[a-z0-9_]+", spk):
+            raise BuildError(f"{where}: speakers.{lg} must be a language in {LANGS} with a speaker id like kavitha_te_conversation")
+    for k, (lo, hi) in VOICE_RANGES.items():
+        x = v.get(k)
+        if isinstance(x, bool) or not isinstance(x, (int, float)) or not lo <= x <= hi:
+            raise BuildError(f"{where}: {k} must be a number from {lo} to {hi} (Sarvam's limit), got {x!r}")
 
 
 RESERVED_TOKENS = {"word", "w", "learned", "practice"}  # placeholders the app already fills

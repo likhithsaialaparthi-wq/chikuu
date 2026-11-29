@@ -13,7 +13,9 @@ chikuu/server/.env (CHIKUU_DEV_TOKEN) and never printed. Without them the script
 text and says clearly that audio is missing.
 
 Run:  python studio/tts_build.py [--lang te hi kn] [--backend http://127.0.0.1:8787] [--force] [--text-only]
-Optional voices: content/<lang>/voices.json {"akka": "<speaker id>", ...}; missing roles use the backend default.
+Voices: content/characters.json friends[].voice (speakers per language, pitch, pace, loudness). A line is spoken by the
+friend in its role; a topic line by the topic's HOST (voice_for). A language a friend has no speaker for uses the
+backend default. Only the speaker is sent today: the backend's /dev/tts does not take pitch/pace/loudness yet.
 """
 from __future__ import annotations
 
@@ -40,6 +42,17 @@ LANG_CODES = {"te": "te-IN", "hi": "hi-IN", "kn": "kn-IN", "en": "en-IN"}
 SAMPLE_RATE = 24000
 STEP_MS = 20
 CACHE_TAG = "bulbul-v1"  # change to force a re-render of everything
+
+
+def load_voices() -> dict[str, dict]:
+    """Friend id -> voice block from content/characters.json."""
+    reg = json.loads((CONTENT / "characters.json").read_text(encoding="utf-8"))
+    return {f["id"]: f.get("voice") or {} for f in reg["friends"]}
+
+
+def voice_for(voices: dict[str, dict], friend: str | None, lang: str) -> str | None:
+    """The Sarvam speaker for a friend (a line's role, or a topic's HOST) in one language; None = backend default."""
+    return (voices.get(friend or "") or {}).get("speakers", {}).get(lang)
 
 
 def read_token() -> str | None:
@@ -150,14 +163,13 @@ def build_lang(lang: str, args, audio_ok: bool, token: str | None) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
     cache_path = out_dir / "tts_cache.json"
     cache = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
-    voices_path = CONTENT / lang / "voices.json"
-    voices = json.loads(voices_path.read_text(encoding="utf-8")) if voices_path.exists() else {}
+    voices = load_voices()
     lines = expand_lines(lang)
     stats = {"lines": len(lines), "rendered": 0, "cached": 0, "missing": 0, "stale": 0, "failed": []}
     index = []
     for ln in lines:
         wav = out_dir / f"{ln['id']}.wav"
-        speaker = voices.get(ln["role"])
+        speaker = voice_for(voices, ln["role"], lang)
         h = line_hash(ln, lang, speaker)
         fresh = wav.exists() and cache.get(ln["id"]) == h and not args.force
         if not fresh and audio_ok:

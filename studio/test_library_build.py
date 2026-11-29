@@ -176,6 +176,36 @@ class LibraryBuild(unittest.TestCase):
         self.assertIn("categories", core["categories"])
         self.assertTrue({"te", "hi"} <= set(core["lines"]))
 
+    def test_core_pack_carries_friend_voices(self):
+        friends = {f["id"]: f for f in self.pack(self.manifest["core"])["characters"]["friends"]}
+        self.assertEqual(friends["surya"]["voice"], {
+            "speakers": {"te": "kavitha_te_conversation", "kn": "chaitra_kn_conversation", "hi": "simran_hi_assistant"},
+            "pitch": 0, "pace": 1.0, "loudness": 1.0})
+        self.assertEqual(friends["vennela"]["voice"], {
+            "speakers": {"te": "aarti_hi_customer", "kn": "aarti_hi_customer", "hi": "aarti_hi_customer"},
+            "pitch": 0.2, "pace": 0.85, "loudness": 1.1})
+        import tts_build  # the audio build voices each line with its friend's speaker
+        v = tts_build.load_voices()
+        self.assertEqual(tts_build.voice_for(v, "surya", "te"), "kavitha_te_conversation")
+        self.assertEqual(tts_build.voice_for(v, "vennela", "kn"), "aarti_hi_customer")
+        self.assertIsNone(tts_build.voice_for(v, "vennela", "en"))  # not listed: backend default
+
+    def test_bad_voice_stops_build(self):
+        reg = json.loads((lb.CONTENT / "characters.json").read_text(encoding="utf-8"))
+        cases = [("pitch", 0.6), ("pace", 0.4), ("loudness", 3.5), ("pitch", "0.2"), ("speakers", {}),
+                 ("speakers", {"ta": "x_ta"})]
+        for key, bad in cases:
+            r = json.loads(json.dumps(reg))
+            r["friends"][1]["voice"][key] = bad
+            with mock.patch.object(Path, "read_text", return_value=json.dumps(r)):
+                with self.assertRaises(lb.BuildError, msg=f"{key}={bad!r}"):
+                    lb.load_friends()
+        r = json.loads(json.dumps(reg))
+        del r["friends"][0]["voice"]
+        with mock.patch.object(Path, "read_text", return_value=json.dumps(r)):
+            with self.assertRaises(lb.BuildError):
+                lb.load_friends()
+
     def test_check_failure_stops_build(self):
         target = Path(self._tmp.name) / "d"
         with mock.patch.object(lb, "run_check", return_value=(1, "FAIL: something")):
