@@ -13,8 +13,12 @@ import 'stage_model.dart';
 
 class Surya2D extends FriendRenderer {
   const Surya2D();
+
+  /// The registry id these drawings belong to (used until final art exists).
+  static const id = 'surya';
+
   @override
-  Widget build(BuildContext context, StageModel model, String actor) => _SuryaView(model: model);
+  Widget build(BuildContext context, StageModel model, String actor) => _SuryaView(model: model, actor: actor);
 }
 
 /// Mouth position in the cut-out image (fractions of width/height), measured
@@ -24,7 +28,8 @@ const _aspect = 441 / 640;
 
 class _SuryaView extends StatefulWidget {
   final StageModel model;
-  const _SuryaView({required this.model});
+  final String actor;
+  const _SuryaView({required this.model, required this.actor});
   @override
   State<_SuryaView> createState() => _SuryaViewState();
 }
@@ -59,7 +64,7 @@ class _SuryaViewState extends State<_SuryaView> with SingleTickerProviderStateMi
   }
 
   double _mouthTarget() {
-    final m = widget.model.mouthTimeMs();
+    final m = widget.model.mouthTimeFor(widget.actor);
     if (m == null) return 0;
     // syllable rhythm ~ 5 per second with variation; loudness-like envelope
     final s = (sin(m / 1000 * 2 * pi * 4.7) + 1) / 2;
@@ -73,7 +78,7 @@ class _SuryaViewState extends State<_SuryaView> with SingleTickerProviderStateMi
     if (m.scene == SceneName.goodnight) return 'eyesclosed';
     if (r != null && now - r.atMs < 1400 && (r.kind == ReactKind.cheer || r.kind == ReactKind.giggle)) return 'cheer';
     final cue = m.cue;
-    if (cue != null && m.mouthTimeMs() != null) {
+    if (cue != null && m.mouthTimeFor(widget.actor) != null) {
       if (cue.pose == 'cheer') return 'cheer';
       if (cue.pose == 'wave') return 'wave';
       return 'idle';

@@ -26,8 +26,16 @@ class StageModel extends ChangeNotifier {
   final Stopwatch clock = Stopwatch()..start();
   int get nowMs => clock.elapsedMilliseconds;
 
+  StageModel({this.registry = const FriendRegistry([])});
+
+  /// The friends (names, art). Starts as the bundled `characters.json`; the
+  /// phone replaces it with a `friends` packet after pairing ([setRegistry]).
+  FriendRegistry registry;
+
   String scene = SceneName.pairing;
-  List<String> cast = const ['surya'];
+
+  /// The cast as the phone sent it. What the stage draws is [actors].
+  List<String> cast = const [];
   String? look;
   String? cardShow;
   String cardMode = 'one';
@@ -103,6 +111,65 @@ class StageModel extends ChangeNotifier {
         return;
     }
     notifyListeners();
+  }
+
+  /// A `friends` packet from the phone. An empty list keeps the current
+  /// (bundled) registry.
+  void setRegistry(FriendRegistry r) {
+    if (r.isEmpty) return;
+    registry = r;
+    notifyListeners();
+  }
+
+  /// Friend ids on stage, in registry order. A cast naming two or more known
+  /// friends is used as given; otherwise (the usual one-friend cast) every
+  /// registry friend is shown.
+  List<String> get actors {
+    final known = [for (final id in cast) if (registry.byId(id) != null) id];
+    if (known.length >= 2) return known;
+    if (registry.isEmpty) return cast;
+    return [for (final f in registry.friends) f.id];
+  }
+
+  /// Who is talking (drawn in front): the cue's actor when it is on stage,
+  /// else the registry lead.
+  String? get speaker {
+    final a = actors;
+    final c = cue?.actor;
+    if (c != null && a.contains(c)) return c;
+    final lead = registry.lead?.id;
+    if (lead != null && a.contains(lead)) return lead;
+    return a.isEmpty ? null : a.first;
+  }
+
+  /// Language for names and captions on screen.
+  String get lang => caption?.lang ?? 'en';
+
+  /// [mouthTimeMs] for [actor] only when it is the speaker.
+  double? mouthTimeFor(String actor) => actor == speaker ? mouthTimeMs() : null;
+
+  /// Art pose keys in `characters.json`.
+  static const poseKeys = {'neutral', 'happy', 'thinking', 'surprised', 'cheer', 'wave', 'sleep'};
+
+  /// The art pose key for [actor] now; `neutral` when nothing applies.
+  String poseFor(String actor) {
+    if (scene == SceneName.goodnight) return 'sleep';
+    final r = react;
+    if (r != null && nowMs - r.atMs < 1400) {
+      switch (r.kind) {
+        case ReactKind.cheer || ReactKind.giggle:
+          return 'cheer';
+        case ReactKind.think:
+          return 'thinking';
+        case ReactKind.gasp:
+          return 'surprised';
+        case ReactKind.nod:
+          return 'happy';
+      }
+    }
+    final p = cue?.pose;
+    if (p != null && mouthTimeFor(actor) != null && poseKeys.contains(p)) return p;
+    return 'neutral';
   }
 
   void _showCard(String id) {

@@ -163,6 +163,8 @@ class LinkServer extends ChangeNotifier {
       case PacksNeed():
         // demo: packs are built into the APK; nothing to fetch
         _send(PacksReady(p.packs));
+      case Friends():
+        stage.setRegistry(p.registry);
       default:
         if (p is Scene && p.scene == SceneName.tvRoom && stage.scene != SceneName.tvRoom) {
           if (stage.scene == SceneName.waiting || stage.scene == SceneName.pairing || stage.scene == SceneName.goodnight) {

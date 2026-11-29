@@ -1,0 +1,54 @@
+{
+ "format": 1,
+ "note": "The friends. Pack text says {surya} / {vennela}; the app shows names[lang]. Renaming or redrawing a friend = edit this file (+ art files) and rebuild the library; no curriculum edits. A new friend in a slot must keep that slot's gender, or the te/hi text needs a native review (verb and adjective agreement). Rules: content/LIBRARY-API.md section 6. not_friend_phrases and deity_adjacent keep a god or sun use of a name as plain text; a new friend adds its own.",
+ "friends": [
+  {
+   "id": "surya",
+   "gender": "m",
+   "names": {"en": "Surya", "te": "సూర్య", "hi": "सूर्या", "kn": "ಸೂರ್ಯ"},
+   "personality": "curious, playful, jokes and laughs, asks lots of questions",
+   "role": "the playful friend who tries things first and sometimes gets them funny",
+   "art": {
+    "neutral": "friend-surya-neutral",
+    "happy": "friend-surya-happy",
+    "thinking": "friend-surya-thinking",
+    "surprised": "friend-surya-surprised",
+    "cheer": "friend-surya-cheer",
+    "wave": "friend-surya-wave",
+    "sleep": "friend-surya-sleep"
+   }
+  },
+  {
+   "id": "vennela",
+   "gender": "f",
+   "names": {"en": "Vennela", "te": "వెన్నెల", "hi": "वेन्नेला", "kn": "ವೆನ್ನೆಲ"},
+   "personality": "calm, warm, patient, explains gently",
+   "role": "the calm friend who explains and encourages",
+   "art": {
+    "neutral": "friend-vennela-neutral",
+    "happy": "friend-vennela-happy",
+    "thinking": "friend-vennela-thinking",
+    "surprised": "friend-vennela-surprised",
+    "cheer": "friend-vennela-cheer",
+    "wave": "friend-vennela-wave",
+    "sleep": "friend-vennela-sleep"
+   }
+  }
+ ],
+ "suffixes": {
+  "te": ["కి", "కు", "ని", "తో", "తోనే", "కే", "దే", "ది", "లా", "నే", "లో", "గారు"],
+  "hi": [],
+  "kn": ["ಗೆ", "ನ", "ನನ್ನು", "ಜೊತೆ"],
+  "en": ["'s"]
+ },
+ "not_friend_phrases": {
+  "en": ["Surya Namaskar", "Surya Dev", "Surya Devta", "Surya Bhagwan", "Sun God, Surya", "Sun God Surya", "Lord Surya"],
+  "te": ["సూర్య భగవాన", "సూర్య దేవ", "సూర్య నమస్కార"],
+  "hi": ["सूर्य देव", "सूर्य भगवान", "सूर्य नमस्कार"]
+ },
+ "deity_adjacent": {
+  "en": {"before": ["Sun God", "Lord"], "after": ["God", "Dev", "Devta", "Bhagwan", "Namaskar"]},
+  "te": {"before": [], "after": ["భగవాన", "దేవ", "నమస్కార"]},
+  "hi": {"before": [], "after": ["देव", "भगवान", "नमस्कार"]}
+ }
+}

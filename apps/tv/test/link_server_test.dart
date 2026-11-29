@@ -107,6 +107,40 @@ void main() {
     link.dispose();
   });
 
+  test('a friends packet after pairing replaces the registry', () async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await SharedPreferences.getInstance();
+    final bundled = FriendRegistry.fromJson({
+      'friends': [
+        {'id': 'surya', 'names': {'en': 'Surya'}},
+      ]
+    });
+    final stage = StageModel(registry: bundled);
+    var notified = 0;
+    stage.addListener(() => notified++);
+    final link = LinkServer(stage, prefs);
+    await link.start();
+    final c = await Client.connect(link.port);
+    c.send(const Hello(phoneId: 'p2'));
+    expect(await c.next(), isA<PairRequired>());
+    c.send(Pair(link.pairing.code));
+    expect(await c.next(), isA<PairOk>());
+    expect(await c.next(), isA<Welcome>());
+    expect(stage.registry.byId('tara'), isNull);
+
+    notified = 0;
+    c.send(const Friends(FriendRegistry([
+      Friend(id: 'surya', names: {'en': 'Surya'}),
+      Friend(id: 'tara', names: {'en': 'Tara'}),
+    ])));
+    await Future<void>.delayed(const Duration(milliseconds: 200));
+    expect(stage.registry.byId('tara')?.name('en'), 'Tara');
+    expect(stage.actors, ['surya', 'tara']);
+    expect(notified, greaterThan(0));
+    await c.ws.close();
+    link.dispose();
+  });
+
   test('stage packets before pairing are ignored', () async {
     SharedPreferences.setMockInitialValues({});
     final prefs = await SharedPreferences.getInstance();
@@ -118,8 +152,10 @@ void main() {
     expect(await c.next(), isA<PairRequired>());
     c.send(const Scene(SceneName.goodnight));
     c.send(const ClockPing(1));
+    c.send(const Friends(FriendRegistry([Friend(id: 'tara', names: {'en': 'Tara'})])));
     await Future<void>.delayed(const Duration(milliseconds: 200));
     expect(stage.scene, SceneName.pairing);
+    expect(stage.registry.isEmpty, isTrue);
     await c.ws.close();
     link.dispose();
   });
