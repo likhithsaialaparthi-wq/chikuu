@@ -9,6 +9,7 @@ MONTHS: apr
 DAY: fri
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child can say who Babasaheb Ambedkar was (he loved books, studied hard, became a great lawyer and led the writing of our Constitution), tell the gentle story of little Bhim who kept learning, and say what equality means at play and at school.
 ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
 TEACHER NOTES:

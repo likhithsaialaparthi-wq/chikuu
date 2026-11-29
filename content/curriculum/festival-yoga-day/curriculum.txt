@@ -9,6 +9,7 @@ MONTHS: jun
 DAY: fri
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child can say that the International Day of Yoga is on 21 June, name and show two or three simple poses, breathe slowly in and out, and tell that yoga helps a healthy body and a calm mind.
 ACTIVITIES: name-it which-one true-or-silly talk-time
 TEACHER NOTES:

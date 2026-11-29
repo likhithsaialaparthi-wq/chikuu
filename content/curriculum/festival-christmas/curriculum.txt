@@ -9,6 +9,7 @@ MONTHS: dec
 DAY: fri
 TRADITION: christian
 REGION: all
+HOST: vennela
 GOAL: The child can say that at Christmas, on 25 December, Christians celebrate the birth of Jesus, name Christmas things (the church, the Christmas star, the crib, the Christmas tree, plum cake and kulkuls, gifts, Santa Claus), and tell the gentle story of baby Jesus born in Bethlehem.
 ACTIVITIES: name-it which-one true-or-silly talk-time plan-it story-listen story-ask story-why story-talk
 TEACHER NOTES:

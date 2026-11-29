@@ -9,6 +9,7 @@ MONTHS: jan
 DAY: fri
 TRADITION: hindu
 REGION: telangana andhra
+HOST: surya
 GOAL: The child can name the three days of Sankranti, say what families do on each day, and say why we thank the sun, the farmers and the cows.
 ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
 TEACHER NOTES:

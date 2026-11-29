@@ -9,6 +9,7 @@ MONTHS: may
 DAY: mon
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child names 16 vehicles in English, Telugu or Hindi, knows their sounds, knows where they go (road, rail, water, sky) and says simple road-safety rules.
 ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out finish-it show-and-find
 TEACHER NOTES:

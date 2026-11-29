@@ -9,6 +9,7 @@ MONTHS: mar apr
 DAY: fri
 TRADITION: jain
 REGION: all
+HOST: vennela
 GOAL: The child can say whose birthday Mahavir Jayanti is, name its things (the Jain temple, the rath yatra, sharing, simple food), say what ahimsa means, and tell the gentle story of Mahavira and the snake Chandkaushik.
 ACTIVITIES: name-it which-one true-or-silly talk-time plan-it story-listen story-ask story-why story-talk
 TEACHER NOTES:

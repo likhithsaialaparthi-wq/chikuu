@@ -9,6 +9,7 @@ MONTHS: all
 DAY: fri
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child listens to six folk tales told by grandparents in Telugu and Hindi homes, joins in the repeating lines, answers simple questions and talks about clever ideas, never giving up and being kind.
 ACTIVITIES: story-listen story-ask story-why story-choice story-talk
 TEACHER NOTES:

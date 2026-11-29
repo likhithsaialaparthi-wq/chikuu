@@ -9,6 +9,7 @@ MONTHS: dec jan
 DAY: fri
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child can say that the new year starts on 1 January, that we wish Happy New Year, that we put up a new calendar, and can make one small promise for the year, like "I will drink water".
 ACTIVITIES: name-it which-one true-or-silly talk-time
 TEACHER NOTES:

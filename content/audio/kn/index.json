@@ -1,7 +1,7 @@
 [
 {
 "id": "kn.greet.akka",
-"role": "akka",
+"role": "vennela",
 "text": "ಹಾಯ್ ಪುಟಾಣಿ! ನಾನು ಅಕ್ಕ. ನಾವು ಜೊತೆಯಾಗಿ ಆಟ ಆಡೋಣವಾ?",
 "durMs": 5000,
 "audio": false,
@@ -9,7 +9,7 @@
 },
 {
 "id": "kn.greet.tammudu",
-"role": "tammudu",
+"role": "surya",
 "text": "ಹಲೋ ಪುಟಾಣಿ! ನಾನು ತಮ್ಮ. ಬಾ, ಆಟ ಆಡೋಣ!",
 "durMs": 4225,
 "audio": false,
@@ -33,7 +33,7 @@
 },
 {
 "id": "kn.rar.intro",
-"role": "tammudu",
+"role": "surya",
 "text": "ಈಗ ಒಂದು ಆಟ! ನಾನು ಹೇಳ್ತೀನಿ, ನೀನು ನನ್ನ ಹಿಂದೆ ಹೇಳು.",
 "durMs": 5020,
 "audio": false,
@@ -41,7 +41,7 @@
 },
 {
 "id": "kn.rar.prompt.mango",
-"role": "tammudu",
+"role": "surya",
 "text": "ಮಾವಿನ ಹಣ್ಣು… ಮಾವಿನ ಹಣ್ಣು… ಈಗ ನೀನು ಹೇಳು!",
 "durMs": 4230,
 "audio": false,
@@ -50,7 +50,7 @@
 },
 {
 "id": "kn.rar.prompt.banana",
-"role": "tammudu",
+"role": "surya",
 "text": "ಬಾಳೆ ಹಣ್ಣು… ಬಾಳೆ ಹಣ್ಣು… ಈಗ ನೀನು ಹೇಳು!",
 "durMs": 3890,
 "audio": false,
@@ -59,7 +59,7 @@
 },
 {
 "id": "kn.rar.prompt.apple",
-"role": "tammudu",
+"role": "surya",
 "text": "ಸೇಬು… ಸೇಬು… ಈಗ ನೀನು ಹೇಳು!",
 "durMs": 2840,
 "audio": false,
@@ -68,7 +68,7 @@
 },
 {
 "id": "kn.rar.prompt.grapes",
-"role": "tammudu",
+"role": "surya",
 "text": "ದ್ರಾಕ್ಷಿ… ದ್ರಾಕ್ಷಿ… ಈಗ ನೀನು ಹೇಳು!",
 "durMs": 3220,
 "audio": false,
@@ -77,7 +77,7 @@
 },
 {
 "id": "kn.rar.prompt.guava",
-"role": "tammudu",
+"role": "surya",
 "text": "ಸೀಬೆ ಹಣ್ಣು… ಸೀಬೆ ಹಣ್ಣು… ಈಗ ನೀನು ಹೇಳು!",
 "durMs": 3890,
 "audio": false,
@@ -86,7 +86,7 @@
 },
 {
 "id": "kn.rar.prompt.elephant",
-"role": "tammudu",
+"role": "surya",
 "text": "ಆನೆ… ಆನೆ… ಈಗ ನೀನು ಹೇಳು!",
 "durMs": 2840,
 "audio": false,
@@ -95,7 +95,7 @@
 },
 {
 "id": "kn.rar.prompt.cat",
-"role": "tammudu",
+"role": "surya",
 "text": "ಬೆಕ್ಕು… ಬೆಕ್ಕು… ಈಗ ನೀನು ಹೇಳು!",
 "durMs": 3030,
 "audio": false,
@@ -104,7 +104,7 @@
 },
 {
 "id": "kn.rar.prompt.dog",
-"role": "tammudu",
+"role": "surya",
 "text": "ನಾಯಿ… ನಾಯಿ… ಈಗ ನೀನು ಹೇಳು!",
 "durMs": 2840,
 "audio": false,
@@ -113,7 +113,7 @@
 },
 {
 "id": "kn.rar.prompt.cow",
-"role": "tammudu",
+"role": "surya",
 "text": "ಹಸು… ಹಸು… ಈಗ ನೀನು ಹೇಳು!",
 "durMs": 2840,
 "audio": false,
@@ -122,7 +122,7 @@
 },
 {
 "id": "kn.rar.prompt.bird",
-"role": "tammudu",
+"role": "surya",
 "text": "ಹಕ್ಕಿ… ಹಕ್ಕಿ… ಈಗ ನೀನು ಹೇಳು!",
 "durMs": 3030,
 "audio": false,
@@ -131,7 +131,7 @@
 },
 {
 "id": "kn.rar.prompt.fish",
-"role": "tammudu",
+"role": "surya",
 "text": "ಮೀನು… ಮೀನು… ಈಗ ನೀನು ಹೇಳು!",
 "durMs": 2840,
 "audio": false,
@@ -140,7 +140,7 @@
 },
 {
 "id": "kn.rar.prompt.monkey",
-"role": "tammudu",
+"role": "surya",
 "text": "ಕೋತಿ… ಕೋತಿ… ಈಗ ನೀನು ಹೇಳು!",
 "durMs": 2840,
 "audio": false,
@@ -149,7 +149,7 @@
 },
 {
 "id": "kn.rar.short.mango",
-"role": "tammudu",
+"role": "surya",
 "text": "ಮಾವಿನ ಹಣ್ಣು… ನೀನು ಹೇಳು!",
 "durMs": 2415,
 "audio": false,
@@ -158,7 +158,7 @@
 },
 {
 "id": "kn.rar.short.banana",
-"role": "tammudu",
+"role": "surya",
 "text": "ಬಾಳೆ ಹಣ್ಣು… ನೀನು ಹೇಳು!",
 "durMs": 2245,
 "audio": false,
@@ -167,7 +167,7 @@
 },
 {
 "id": "kn.rar.short.apple",
-"role": "tammudu",
+"role": "surya",
 "text": "ಸೇಬು… ನೀನು ಹೇಳು!",
 "durMs": 1720,
 "audio": false,
@@ -176,7 +176,7 @@
 },
 {
 "id": "kn.rar.short.grapes",
-"role": "tammudu",
+"role": "surya",
 "text": "ದ್ರಾಕ್ಷಿ… ನೀನು ಹೇಳು!",
 "durMs": 1910,
 "audio": false,
@@ -185,7 +185,7 @@
 },
 {
 "id": "kn.rar.short.guava",
-"role": "tammudu",
+"role": "surya",
 "text": "ಸೀಬೆ ಹಣ್ಣು… ನೀನು ಹೇಳು!",
 "durMs": 2245,
 "audio": false,
@@ -194,7 +194,7 @@
 },
 {
 "id": "kn.rar.short.elephant",
-"role": "tammudu",
+"role": "surya",
 "text": "ಆನೆ… ನೀನು ಹೇಳು!",
 "durMs": 1720,
 "audio": false,
@@ -203,7 +203,7 @@
 },
 {
 "id": "kn.rar.short.cat",
-"role": "tammudu",
+"role": "surya",
 "text": "ಬೆಕ್ಕು… ನೀನು ಹೇಳು!",
 "durMs": 1815,
 "audio": false,
@@ -212,7 +212,7 @@
 },
 {
 "id": "kn.rar.short.dog",
-"role": "tammudu",
+"role": "surya",
 "text": "ನಾಯಿ… ನೀನು ಹೇಳು!",
 "durMs": 1720,
 "audio": false,
@@ -221,7 +221,7 @@
 },
 {
 "id": "kn.rar.short.cow",
-"role": "tammudu",
+"role": "surya",
 "text": "ಹಸು… ನೀನು ಹೇಳು!",
 "durMs": 1720,
 "audio": false,
@@ -230,7 +230,7 @@
 },
 {
 "id": "kn.rar.short.bird",
-"role": "tammudu",
+"role": "surya",
 "text": "ಹಕ್ಕಿ… ನೀನು ಹೇಳು!",
 "durMs": 1815,
 "audio": false,
@@ -239,7 +239,7 @@
 },
 {
 "id": "kn.rar.short.fish",
-"role": "tammudu",
+"role": "surya",
 "text": "ಮೀನು… ನೀನು ಹೇಳು!",
 "durMs": 1720,
 "audio": false,
@@ -248,7 +248,7 @@
 },
 {
 "id": "kn.rar.short.monkey",
-"role": "tammudu",
+"role": "surya",
 "text": "ಕೋತಿ… ನೀನು ಹೇಳು!",
 "durMs": 1720,
 "audio": false,
@@ -473,7 +473,7 @@
 },
 {
 "id": "kn.rar.confirm.mango",
-"role": "tammudu",
+"role": "surya",
 "text": "ನೀನು ಮಾವಿನ ಹಣ್ಣು ಅಂದ್ಯಾ?",
 "durMs": 2300,
 "audio": false,
@@ -482,7 +482,7 @@
 },
 {
 "id": "kn.rar.confirm.banana",
-"role": "tammudu",
+"role": "surya",
 "text": "ನೀನು ಬಾಳೆ ಹಣ್ಣು ಅಂದ್ಯಾ?",
 "durMs": 2130,
 "audio": false,
@@ -491,7 +491,7 @@
 },
 {
 "id": "kn.rar.confirm.apple",
-"role": "tammudu",
+"role": "surya",
 "text": "ನೀನು ಸೇಬು ಅಂದ್ಯಾ?",
 "durMs": 1605,
 "audio": false,
@@ -500,7 +500,7 @@
 },
 {
 "id": "kn.rar.confirm.grapes",
-"role": "tammudu",
+"role": "surya",
 "text": "ನೀನು ದ್ರಾಕ್ಷಿ ಅಂದ್ಯಾ?",
 "durMs": 1795,
 "audio": false,
@@ -509,7 +509,7 @@
 },
 {
 "id": "kn.rar.confirm.guava",
-"role": "tammudu",
+"role": "surya",
 "text": "ನೀನು ಸೀಬೆ ಹಣ್ಣು ಅಂದ್ಯಾ?",
 "durMs": 2130,
 "audio": false,
@@ -518,7 +518,7 @@
 },
 {
 "id": "kn.rar.confirm.elephant",
-"role": "tammudu",
+"role": "surya",
 "text": "ನೀನು ಆನೆ ಅಂದ್ಯಾ?",
 "durMs": 1605,
 "audio": false,
@@ -527,7 +527,7 @@
 },
 {
 "id": "kn.rar.confirm.cat",
-"role": "tammudu",
+"role": "surya",
 "text": "ನೀನು ಬೆಕ್ಕು ಅಂದ್ಯಾ?",
 "durMs": 1700,
 "audio": false,
@@ -536,7 +536,7 @@
 },
 {
 "id": "kn.rar.confirm.dog",
-"role": "tammudu",
+"role": "surya",
 "text": "ನೀನು ನಾಯಿ ಅಂದ್ಯಾ?",
 "durMs": 1605,
 "audio": false,
@@ -545,7 +545,7 @@
 },
 {
 "id": "kn.rar.confirm.cow",
-"role": "tammudu",
+"role": "surya",
 "text": "ನೀನು ಹಸು ಅಂದ್ಯಾ?",
 "durMs": 1605,
 "audio": false,
@@ -554,7 +554,7 @@
 },
 {
 "id": "kn.rar.confirm.bird",
-"role": "tammudu",
+"role": "surya",
 "text": "ನೀನು ಹಕ್ಕಿ ಅಂದ್ಯಾ?",
 "durMs": 1700,
 "audio": false,
@@ -563,7 +563,7 @@
 },
 {
 "id": "kn.rar.confirm.fish",
-"role": "tammudu",
+"role": "surya",
 "text": "ನೀನು ಮೀನು ಅಂದ್ಯಾ?",
 "durMs": 1605,
 "audio": false,
@@ -572,7 +572,7 @@
 },
 {
 "id": "kn.rar.confirm.monkey",
-"role": "tammudu",
+"role": "surya",
 "text": "ನೀನು ಕೋತಿ ಅಂದ್ಯಾ?",
 "durMs": 1605,
 "audio": false,
@@ -581,7 +581,7 @@
 },
 {
 "id": "kn.rar.choice.mango",
-"role": "tammudu",
+"role": "surya",
 "text": "ಮಾವಿನ ಹಣ್ಣು ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
 "durMs": 3375,
 "audio": false,
@@ -590,7 +590,7 @@
 },
 {
 "id": "kn.rar.choice.banana",
-"role": "tammudu",
+"role": "surya",
 "text": "ಬಾಳೆ ಹಣ್ಣು ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
 "durMs": 3205,
 "audio": false,
@@ -599,7 +599,7 @@
 },
 {
 "id": "kn.rar.choice.apple",
-"role": "tammudu",
+"role": "surya",
 "text": "ಸೇಬು ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
 "durMs": 2680,
 "audio": false,
@@ -608,7 +608,7 @@
 },
 {
 "id": "kn.rar.choice.grapes",
-"role": "tammudu",
+"role": "surya",
 "text": "ದ್ರಾಕ್ಷಿ ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
 "durMs": 2870,
 "audio": false,
@@ -617,7 +617,7 @@
 },
 {
 "id": "kn.rar.choice.guava",
-"role": "tammudu",
+"role": "surya",
 "text": "ಸೀಬೆ ಹಣ್ಣು ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
 "durMs": 3205,
 "audio": false,
@@ -626,7 +626,7 @@
 },
 {
 "id": "kn.rar.choice.elephant",
-"role": "tammudu",
+"role": "surya",
 "text": "ಆನೆ ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
 "durMs": 2680,
 "audio": false,
@@ -635,7 +635,7 @@
 },
 {
 "id": "kn.rar.choice.cat",
-"role": "tammudu",
+"role": "surya",
 "text": "ಬೆಕ್ಕು ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
 "durMs": 2775,
 "audio": false,
@@ -644,7 +644,7 @@
 },
 {
 "id": "kn.rar.choice.dog",
-"role": "tammudu",
+"role": "surya",
 "text": "ನಾಯಿ ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
 "durMs": 2680,
 "audio": false,
@@ -653,7 +653,7 @@
 },
 {
 "id": "kn.rar.choice.cow",
-"role": "tammudu",
+"role": "surya",
 "text": "ಹಸು ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
 "durMs": 2680,
 "audio": false,
@@ -662,7 +662,7 @@
 },
 {
 "id": "kn.rar.choice.bird",
-"role": "tammudu",
+"role": "surya",
 "text": "ಹಕ್ಕಿ ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
 "durMs": 2775,
 "audio": false,
@@ -671,7 +671,7 @@
 },
 {
 "id": "kn.rar.choice.fish",
-"role": "tammudu",
+"role": "surya",
 "text": "ಮೀನು ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
 "durMs": 2680,
 "audio": false,
@@ -680,7 +680,7 @@
 },
 {
 "id": "kn.rar.choice.monkey",
-"role": "tammudu",
+"role": "surya",
 "text": "ಕೋತಿ ಯಾವುದು? ಅದನ್ನ ಮುಟ್ಟು!",
 "durMs": 2680,
 "audio": false,
@@ -689,7 +689,7 @@
 },
 {
 "id": "kn.word.mango",
-"role": "akka",
+"role": "vennela",
 "text": "ಮಾವಿನ ಹಣ್ಣು",
 "durMs": 1035,
 "audio": false,
@@ -698,7 +698,7 @@
 },
 {
 "id": "kn.word.banana",
-"role": "akka",
+"role": "vennela",
 "text": "ಬಾಳೆ ಹಣ್ಣು",
 "durMs": 865,
 "audio": false,
@@ -707,7 +707,7 @@
 },
 {
 "id": "kn.word.apple",
-"role": "akka",
+"role": "vennela",
 "text": "ಸೇಬು",
 "durMs": 340,
 "audio": false,
@@ -716,7 +716,7 @@
 },
 {
 "id": "kn.word.grapes",
-"role": "akka",
+"role": "vennela",
 "text": "ದ್ರಾಕ್ಷಿ",
 "durMs": 530,
 "audio": false,
@@ -725,7 +725,7 @@
 },
 {
 "id": "kn.word.guava",
-"role": "akka",
+"role": "vennela",
 "text": "ಸೀಬೆ ಹಣ್ಣು",
 "durMs": 865,
 "audio": false,
@@ -734,7 +734,7 @@
 },
 {
 "id": "kn.word.elephant",
-"role": "akka",
+"role": "vennela",
 "text": "ಆನೆ",
 "durMs": 340,
 "audio": false,
@@ -743,7 +743,7 @@
 },
 {
 "id": "kn.word.cat",
-"role": "akka",
+"role": "vennela",
 "text": "ಬೆಕ್ಕು",
 "durMs": 435,
 "audio": false,
@@ -752,7 +752,7 @@
 },
 {
 "id": "kn.word.dog",
-"role": "akka",
+"role": "vennela",
 "text": "ನಾಯಿ",
 "durMs": 340,
 "audio": false,
@@ -761,7 +761,7 @@
 },
 {
 "id": "kn.word.cow",
-"role": "akka",
+"role": "vennela",
 "text": "ಹಸು",
 "durMs": 340,
 "audio": false,
@@ -770,7 +770,7 @@
 },
 {
 "id": "kn.word.bird",
-"role": "akka",
+"role": "vennela",
 "text": "ಹಕ್ಕಿ",
 "durMs": 435,
 "audio": false,
@@ -779,7 +779,7 @@
 },
 {
 "id": "kn.word.fish",
-"role": "akka",
+"role": "vennela",
 "text": "ಮೀನು",
 "durMs": 340,
 "audio": false,
@@ -788,7 +788,7 @@
 },
 {
 "id": "kn.word.monkey",
-"role": "akka",
+"role": "vennela",
 "text": "ಕೋತಿ",
 "durMs": 340,
 "audio": false,
@@ -821,7 +821,7 @@
 },
 {
 "id": "kn.cheer.4",
-"role": "tammudu",
+"role": "surya",
 "text": "ಸಖತ್ತಾಗಿದೆ ಪುಟಾಣಿ!",
 "durMs": 1805,
 "audio": false,
@@ -829,7 +829,7 @@
 },
 {
 "id": "kn.nohear",
-"role": "tammudu",
+"role": "surya",
 "text": "ನನಗೆ ಕೇಳಿಸಲಿಲ್ಲ. ಇನ್ನೊಂದ್ಸಲ ಹೇಳ್ತೀಯಾ?",
 "durMs": 3770,
 "audio": false,
@@ -845,7 +845,7 @@
 },
 {
 "id": "kn.skip.offer",
-"role": "tammudu",
+"role": "surya",
 "text": "ಬೇಕಾದ್ರೆ ಮುಂದಿನದಕ್ಕೆ ಹೋಗೋಣವಾ?",
 "durMs": 2720,
 "audio": false,
@@ -861,7 +861,7 @@
 },
 {
 "id": "kn.sum.learned",
-"role": "akka",
+"role": "vennela",
 "text": "ಇವತ್ತು ನೀನು ಕಲಿತ ಪದಗಳು…",
 "durMs": 2665,
 "audio": false,
@@ -869,7 +869,7 @@
 },
 {
 "id": "kn.sum.learned_none",
-"role": "akka",
+"role": "vennela",
 "text": "ಇವತ್ತು ನಾವು ತುಂಬಾ ಚೆನ್ನಾಗಿ ಆಟ ಆಡಿದ್ವಿ!",
 "durMs": 3595,
 "audio": false,
@@ -877,7 +877,7 @@
 },
 {
 "id": "kn.sum.practise",
-"role": "akka",
+"role": "vennela",
 "text": "ಇವನ್ನ ಜೊತೆಯಾಗಿ ಮತ್ತೆ ಹೇಳೋಣ…",
 "durMs": 2760,
 "audio": false,
@@ -885,7 +885,7 @@
 },
 {
 "id": "kn.sum.practise_none",
-"role": "akka",
+"role": "vennela",
 "text": "ಎಲ್ಲಾ ಪದಗಳನ್ನೂ ತುಂಬಾ ಚೆನ್ನಾಗಿ ಹೇಳಿದೆ!",
 "durMs": 3505,
 "audio": false,
@@ -893,7 +893,7 @@
 },
 {
 "id": "kn.sum.together",
-"role": "akka",
+"role": "vennela",
 "text": "ಮನೆಯಲ್ಲಿ ಎಲ್ಲರ ಜೊತೆ ಸೇರಿ!",
 "durMs": 2590,
 "audio": false,
@@ -901,7 +901,7 @@
 },
 {
 "id": "kn.sum.end",
-"role": "akka",
+"role": "vennela",
 "text": "ನಾಳೆ ಮತ್ತೆ ಆಟ ಆಡೋಣ!",
 "durMs": 2155,
 "audio": false,

@@ -9,6 +9,7 @@ MONTHS: aug nov
 DAY: fri
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child listens to eight true stories from the childhood of great Indians, says what each one loved or did, and links it to their own dreams, questions and hard work.
 ACTIVITIES: story-listen story-ask story-why story-talk
 TEACHER NOTES:

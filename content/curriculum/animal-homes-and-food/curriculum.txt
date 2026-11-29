@@ -9,6 +9,7 @@ MONTHS: apr jul
 DAY: wed
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child says where ten animals live, what plant eaters and meat eaters eat, which animals help us, and how to be kind to animals.
 ACTIVITIES: name-it which-one match-it sort-it true-or-silly show-and-find talk-time
 TEACHER NOTES:

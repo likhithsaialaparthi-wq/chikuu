@@ -9,6 +9,7 @@ MONTHS: mar apr
 DAY: fri
 TRADITION: hindu
 REGION: telangana andhra
+HOST: surya
 GOAL: The child can name Ugadi things (mango-leaf toranam, Ugadi pachadi and its six tastes, neem flowers, jaggery), say what families do on Ugadi, and tell why the pachadi has six tastes.
 ACTIVITIES: name-it which-one true-or-silly talk-time plan-it story-listen story-ask story-why story-talk
 TEACHER NOTES:

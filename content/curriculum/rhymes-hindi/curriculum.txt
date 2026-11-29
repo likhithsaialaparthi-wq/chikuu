@@ -9,6 +9,7 @@ MONTHS: all
 DAY: sun
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child sings three old Hindi folk rhymes and five new Chikuu rhymes, knows what each one is about, and finishes the last word of a line.
 ACTIVITIES: sing-along chant finish-it listen-repeat chikuu-says
 TEACHER NOTES:

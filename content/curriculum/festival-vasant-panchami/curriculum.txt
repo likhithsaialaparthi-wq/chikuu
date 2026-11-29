@@ -9,6 +9,7 @@ MONTHS: jan feb
 DAY: fri
 TRADITION: hindu
 REGION: all
+HOST: surya
 GOAL: The child can say that Vasant Panchami welcomes spring, name Saraswati as the goddess of learning and music with her veena, book and swan, and say what families do on the day.
 ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
 TEACHER NOTES:

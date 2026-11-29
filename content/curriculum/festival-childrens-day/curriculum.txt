@@ -9,6 +9,7 @@ MONTHS: nov
 DAY: fri
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child can say that Children's Day is on 14 November, the birthday of Jawaharlal Nehru (Chacha Nehru), India's first Prime Minister, who loved children and roses, and that every child has the right to learn, play and be safe.
 ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
 TEACHER NOTES:

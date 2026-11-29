@@ -9,6 +9,7 @@ MONTHS: all
 DAY: tue
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child says 11 to 20, knows that each is ten and some ones, counts things up to 20 and counts backwards from 10.
 ACTIVITIES: count-it more-or-less what-next story-sum chikuu-says
 TEACHER NOTES:

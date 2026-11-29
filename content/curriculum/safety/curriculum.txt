@@ -9,6 +9,7 @@ MONTHS: all
 DAY: sat
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child knows calm, simple safety rules for the road, home, water, fire, strangers, crowds and their own body, and knows to tell a trusted grown-up.
 ACTIVITIES: what-would-you-do true-or-silly which-one sort-it
 TEACHER NOTES:

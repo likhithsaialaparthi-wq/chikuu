@@ -9,6 +9,7 @@ MONTHS: jun
 DAY: mon
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child names 20 birds, insects and small creatures in English, Telugu or Hindi.
 ACTIVITIES: listen-repeat name-it which-one sort-it true-or-silly odd-one-out show-and-find talk-time
 TEACHER NOTES:

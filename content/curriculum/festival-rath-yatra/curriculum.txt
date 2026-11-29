@@ -9,6 +9,7 @@ MONTHS: jun jul
 DAY: fri
 TRADITION: hindu
 REGION: all
+HOST: surya
 GOAL: The child can name Rath Yatra things (the three chariots, Lord Jagannath with Balabhadra and Subhadra, the ropes, the big wheels, the king sweeping the path), tell a gentle family story about chhera pahanra, and say that everyone can pull the chariot because all are equal before God.
 ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
 TEACHER NOTES:

@@ -9,6 +9,7 @@ MONTHS: mar
 DAY: fri
 TRADITION: hindu
 REGION: all
+HOST: surya
 GOAL: The child can name Holi things (gulal, pichkari, gujiya, the Holika fire), tell the gentle story of Prahlad, and say how to play Holi safely and kindly.
 ACTIVITIES: name-it which-one true-or-silly talk-time plan-it story-listen story-ask story-why story-talk
 TEACHER NOTES:

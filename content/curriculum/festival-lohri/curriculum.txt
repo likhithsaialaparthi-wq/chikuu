@@ -9,6 +9,7 @@ MONTHS: jan
 DAY: fri
 TRADITION: sikh hindu
 REGION: north
+HOST: vennela
 GOAL: The child can name the Lohri bonfire and the Lohri foods, say what families do on Lohri, and tell how kind Dulla Bhatti helped Sundri and Mundri.
 ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
 TEACHER NOTES:

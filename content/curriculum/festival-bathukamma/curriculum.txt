@@ -9,6 +9,7 @@ MONTHS: sep oct
 DAY: fri
 TRADITION: hindu
 REGION: telangana
+HOST: vennela
 GOAL: The child can say what a bathukamma is, name some of its flowers (tangedu, gunuka, marigold, chamanti, lotus), and say that families sing around it and float it in a lake on Saddula Bathukamma.
 ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
 TEACHER NOTES:

@@ -9,6 +9,7 @@ MONTHS: aug sep
 DAY: fri
 TRADITION: hindu
 REGION: all
+HOST: surya
 GOAL: The child can name Onam things (the pookalam flower carpet, the Onam sadya on a banana leaf, payasam, the snake-boat race, the Thiruvathira dance, the swing, kasavu clothes), tell the gentle story of King Mahabali and Vamana, and say how families in Kerala celebrate.
 ACTIVITIES: name-it which-one true-or-silly talk-time story-listen story-ask story-why story-talk
 TEACHER NOTES:

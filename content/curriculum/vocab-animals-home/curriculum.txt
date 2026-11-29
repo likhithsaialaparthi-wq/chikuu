@@ -9,6 +9,7 @@ MONTHS: jan
 DAY: mon
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child names 15 pets and farm animals, knows their sounds, and matches mothers with babies.
 ACTIVITIES: listen-repeat name-it which-one finish-it sort-it true-or-silly odd-one-out match-it show-and-find talk-time
 TEACHER NOTES:

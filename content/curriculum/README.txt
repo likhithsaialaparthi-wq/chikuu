@@ -36,6 +36,10 @@ Header (top of the file, one per line):
   DAY: thu                                weekday slot from the year plan (mon..sun, or: any)
   TRADITION: all                          all | hindu | muslim | christian | sikh | buddhist | jain
   REGION: all                             all | telangana | andhra | north
+  HOST: vennela                           optional: the one friend (id from content/characters.json)
+                                          who voices the whole topic, praise and retries included.
+                                          Prefer the friend the lines do NOT name, so the host never
+                                          says their own name.
   GOAL: One plain sentence: what the child can do after this curriculum.
   ACTIVITIES: listen-repeat name-it which-one first-sound      ids from ACTIVITIES.txt
   TEACHER NOTES:

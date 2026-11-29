@@ -32,10 +32,11 @@ Each topic: `id`, `title {lang:text}`, `ages [min,max]`, `area`, `day`, `months 
 `languages [..]` (languages in which the WHOLE topic is playable), `counts {lessons, stories, entries, images}`,
 `updated` (YYYY-MM-DD, last commit date, may be empty), and the pack ref `url`, `sha256` (of the file bytes), `size` (bytes).
 `months`, `tradition` and `region` hold `"all"` or specific values.
+`host` (optional, added 29 Nov): the friend id (`surya` | `vennela`, from the registry) who voices the WHOLE topic, praise and retries included. The user's favourite friend does not change it (favourite = free chat only). Apps that do not know `host` ignore it; no format bump.
 
 ## 3. Packs
 
-Topic pack: `format`, the same tags as the manifest topic (`id title ages area months day tradition region languages`), plus
+Topic pack: `format`, the same tags as the manifest topic (`id title ages area months day tradition region host languages`), plus
 `goal` (adult note, plain names, not tokenized), `activities [ids]`, `teacherNotes [text]`, `images`, `blocks`.
 
 - `images`: `{imageId: {kind, graphic: bool, real: bool, shows}}`. `graphic`/`real` say which files are wanted. `shows` is the art brief.

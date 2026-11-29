@@ -9,6 +9,7 @@ MONTHS: jan
 DAY: fri
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child can say that Republic Day is on 26 January, that it celebrates our Constitution, the rule book for everyone, and name the flag, the parade and the tableaux.
 ACTIVITIES: name-it which-one true-or-silly talk-time show-and-find story-listen story-ask story-why story-talk
 TEACHER NOTES:

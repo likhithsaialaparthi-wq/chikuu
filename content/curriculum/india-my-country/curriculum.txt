@@ -9,6 +9,7 @@ MONTHS: jan aug
 DAY: fri
 TRADITION: all
 REGION: all
+HOST: surya
 GOAL: The child knows the tricolour and the Ashoka chakra, our national symbols and days, that India has many states, languages, foods and clothes, three big rivers and the Himalayas, and that we respect everyone equally.
 ACTIVITIES: name-it which-one match-it sort-it order-it true-or-silly show-and-find talk-time
 TEACHER NOTES:

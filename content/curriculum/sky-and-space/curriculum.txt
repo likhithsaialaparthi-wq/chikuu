@@ -9,6 +9,7 @@ MONTHS: dec jan
 DAY: wed
 TRADITION: all
 REGION: all
+HOST: vennela
 GOAL: The child tells day from night and why it happens, knows the sun, the moon's shapes, stars, the Saptarishi, the eight planets, and what rockets, astronauts and ISRO do.
 ACTIVITIES: name-it which-one match-it sort-it order-it true-or-silly show-and-find talk-time
 TEACHER NOTES:
