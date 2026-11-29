@@ -159,10 +159,17 @@ def get(pid: str, kind: str, title: str, batch: str = "0") -> None:
         sys.exit(f"too small: {im.size}")
     OUT.mkdir(parents=True, exist_ok=True)
     dest = OUT / f"{pid}.webp"
-    _crop(im, size).save(dest, "WEBP", quality=82)
+    out = _crop(im, size)
+    out.save(dest, "WEBP", quality=82)
+    prev = OUT / ".preview" / f"{pid}.jpg"  # small copy for checking by eye (cheap to open)
+    prev.parent.mkdir(exist_ok=True)
+    small = out.copy()
+    small.thumbnail((384, 384))
+    small.save(prev, "JPEG", quality=80)
     _credit(batch, {"id": pid, "title": r["title"], "page": r["page"], "author": r["author"],
                     "licence": r["licence"], "licenceUrl": r["licenceUrl"]})
     print(f"saved {dest.relative_to(ROOT)} ({size[0]}x{size[1]}) {r['licence']} by {r['author'][:60]}")
+    print(f"preview: {prev}")
 
 
 def skip(pid: str, reason: str, batch: str = "0") -> None:
