@@ -25,18 +25,18 @@ AGES: 4-7
 VALUE: quick thinking; stay calm and use your head when you are in trouble
 SOURCE: Panchatantra, Book 4 (Labdhapranasam), frame story
 KIND cheer
-  en: Wonderful! You were listening so well!
-  te: అద్భుతం! ఎంత బాగా విన్నావు!
-  hi: वाह! तुमने कितने ध्यान से सुना!
+  en: You caught every little detail of that story. Surya is checking if he missed something.
+  te: ఆ కథలో ప్రతి చిన్న విషయం నువ్వు పట్టుకున్నావు. తనకేమైనా మిస్ అయిందేమో అని సూర్య చూసుకుంటున్నాడు.
+  hi: तुमने कहानी की हर छोटी बात पकड़ ली। सूर्या देख रहा है कि उससे कुछ छूट तो नहीं गया।
 KIND retry
-  en: Good try! Let's look at the picture again and think together.
-  te: మంచి ప్రయత్నం! బొమ్మని ఇంకోసారి చూసి, కలిసి ఆలోచిద్దాం.
-  hi: अच्छी कोशिश! चलो, तस्वीर फिर से देखें और साथ में सोचें।
+  en: Hmm, let us go back into the story. Who was there, and what happened?
+  te: హ్మ్, కథలోకి మళ్ళీ వెళ్దాం. అక్కడ ఎవరు ఉన్నారు, ఏం జరిగింది?
+  hi: हम्म, चलो कहानी में वापस चलते हैं। वहाँ कौन था, और क्या हुआ?
 PAGE 01
   image: monkey-and-crocodile-p01
-  en: By a wide river stood a big jamun tree. A happy monkey lived in it and ate sweet jamuns all day.
-  te: ఒక పెద్ద నది ఒడ్డున ఒక నేరేడు చెట్టు ఉండేది. ఆ చెట్టు మీద ఒక సంతోషమైన కోతి ఉండేది. అది రోజంతా తియ్యటి నేరేడు పండ్లు తినేది.
-  hi: एक बड़ी नदी के किनारे जामुन का एक बड़ा पेड़ था। उस पर एक खुशमिज़ाज बंदर रहता था। वह दिन भर मीठे जामुन खाता था।
+  en: By a wide river stood a big jamun tree. A happy monkey lived in it and ate sweet jamuns all day. Plop, plop, the ripe ones fell in the water.
+  te: ఒక పెద్ద నది ఒడ్డున ఒక నేరేడు చెట్టు ఉండేది. ఆ చెట్టు మీద ఒక సంతోషమైన కోతి ఉండేది. అది రోజంతా తియ్యటి నేరేడు పండ్లు తినేది. పండినవి టప్ టప్ మని నీళ్ళలో పడేవి.
+  hi: एक बड़ी नदी के किनारे जामुन का एक बड़ा पेड़ था। उस पर एक खुशमिज़ाज बंदर रहता था। वह दिन भर मीठे जामुन खाता था। पके जामुन टप-टप पानी में गिरते थे।
 PAGE 02
   image: monkey-and-crocodile-p02
   en: One day a crocodile swam up to the tree. The monkey threw him some jamuns. "Have some, friend!" Soon they were best friends.
@@ -149,9 +149,9 @@ PAGE 01
   hi: एक तालाब में एक कछुआ रहता था। उसे बातें करना बहुत पसंद था, दिन भर बोलता ही रहता! दो प्यारे हंस उसके पक्के दोस्त थे।
 PAGE 02
   image: talkative-tortoise-p02
-  en: Then no rain came for a long time. The lake became smaller and smaller. "We must go to a big lake far away," said the swans.
-  te: చాలా రోజులు వాన పడలేదు. చెరువు ఎండిపోతూ చిన్నదైపోయింది. "దూరంగా ఉన్న పెద్ద చెరువుకి వెళ్ళాలి," అన్నాయి హంసలు.
-  hi: फिर बहुत दिनों तक बारिश नहीं हुई। तालाब सूखकर छोटा होता गया। हंस बोले, "हमें दूर वाले बड़े तालाब में जाना होगा।"
+  en: Then no rain came for a long time. The lake became smaller and smaller, and the mud cracked in the sun. "We must go to a big lake far away," said the swans.
+  te: చాలా రోజులు వాన పడలేదు. చెరువు ఎండిపోతూ చిన్నదైపోయింది, బురద ఎండకి పగుళ్ళు పడ్డాయి. "దూరంగా ఉన్న పెద్ద చెరువుకి వెళ్ళాలి," అన్నాయి హంసలు.
+  hi: फिर बहुत दिनों तक बारिश नहीं हुई। तालाब सूखकर छोटा होता गया और धूप में कीचड़ में दरारें पड़ गईं। हंस बोले, "हमें दूर वाले बड़े तालाब में जाना होगा।"
 PAGE 03
   image: talkative-tortoise-p03
   en: "But I can't fly!" said the tortoise sadly. The swans had an idea. "Hold this stick tight in your mouth. We will hold the two ends and fly."
@@ -174,9 +174,9 @@ ASK tt-choice [story-choice]
   options: quiet, answer
 PAGE 06
   image: talkative-tortoise-p06
-  en: The tortoise just had to answer. He opened his mouth: "What's so funny?" And down he fell!
-  te: తాబేలు జవాబు చెప్పకుండా ఉండలేకపోయింది. "ఏంటి అంత నవ్వు?" అంటూ నోరు తెరిచింది. అంతే, కిందకి జారి పడిపోయింది!
-  hi: कछुए से रहा नहीं गया। उसने मुँह खोला, "इसमें हँसने की क्या बात है?" और वह नीचे गिर पड़ा!
+  en: The tortoise just had to answer. He opened his mouth: "What's so funny?" And down he fell, down, down!
+  te: తాబేలు జవాబు చెప్పకుండా ఉండలేకపోయింది. "ఏంటి అంత నవ్వు?" అంటూ నోరు తెరిచింది. అంతే, కిందకి, కిందకి జారి పడిపోయింది!
+  hi: कछुए से रहा नहीं गया। उसने मुँह खोला, "इसमें हँसने की क्या बात है?" और वह नीचे, नीचे गिरता चला गया!
 PAGE 07
   image: talkative-tortoise-p07
   en: Splash! He landed in a little pond. He was not hurt, but he was very surprised. The swans flew down to their friend.
@@ -272,9 +272,9 @@ PAGE 05
   hi: सियार अकड़कर बोला, "मैं आसमान से भेजा गया खास राजा हूँ! तुम सब मेरी बात मानोगे।" जानवरों ने यकीन कर लिया और सिर झुकाया।
 PAGE 06
   image: blue-jackal-p06
-  en: He sat on a throne of leaves and pretended all day. But he was not happy inside. He always had to hide who he really was.
-  te: ఆకుల సింహాసనం మీద కూర్చుని రోజంతా నటించేది. కానీ దాని మనసులో సంతోషం లేదు. తను నిజంగా ఎవరో ఎప్పుడూ దాచిపెట్టాల్సి వచ్చేది.
-  hi: वह पत्तों के सिंहासन पर बैठकर दिन भर नाटक करता। पर अंदर से वह खुश नहीं था। उसे हमेशा छिपाना पड़ता था कि वह असल में कौन है।
+  en: He sat on a throne of leaves and pretended all day. But he was not happy inside. He always had to hide who he really was, even his own howl.
+  te: ఆకుల సింహాసనం మీద కూర్చుని రోజంతా నటించేది. కానీ దాని మనసులో సంతోషం లేదు. తను నిజంగా ఎవరో ఎప్పుడూ దాచిపెట్టాల్సి వచ్చేది, తన ఊళని కూడా.
+  hi: वह पत्तों के सिंहासन पर बैठकर दिन भर नाटक करता। पर अंदर से वह खुश नहीं था। उसे हमेशा छिपाना पड़ता था कि वह असल में कौन है, अपनी हुआँ-हुआँ भी।
 ASK bj-choice [story-choice]
   en: The blue jackal is tired of pretending. What should he do: keep pretending to be a king, or tell everyone the truth?
   te: నీలి నక్కకి నటించి నటించి అలసట వచ్చింది. అది ఏం చేయాలి? రాజులాగా నటిస్తూనే ఉండాలా, లేక అందరికీ నిజం చెప్పేయాలా?
@@ -428,9 +428,9 @@ CHILD-ASKS lh-ca-reflection
   q-en: What is a reflection?
   q-te: ప్రతిబింబం అంటే ఏంటి?
   q-hi: परछाईं क्या होती है?
-  a-en: When you look into a mirror or very still water, you see yourself looking back. That picture of you is your reflection. Try it in a bucket of water or a shiny steel plate!
-  a-te: అద్దంలో గానీ, కదలని నీళ్ళలో గానీ చూస్తే నువ్వే కనిపిస్తావు కదా. అదే ప్రతిబింబం. ఒక బకెట్ నీళ్ళలోనో, మెరిసే స్టీల్ ప్లేట్‌లోనో చూడు!
-  a-hi: आईने में या एकदम शांत पानी में देखो, तो अपना ही चेहरा दिखता है। वही तुम्हारी परछाईं है, जिसे प्रतिबिंब भी कहते हैं। बाल्टी के पानी में या चमकती स्टील की थाली में देखकर आज़माओ!
+  a-en: When you look into a mirror or very still water, you see yourself looking back. That picture of you is your reflection. Try it today in a bucket of water or a shiny steel plate.
+  a-te: అద్దంలో గానీ, కదలని నీళ్ళలో గానీ చూస్తే నువ్వే కనిపిస్తావు కదా. అదే ప్రతిబింబం. ఈ రోజే ఒక బకెట్ నీళ్ళలోనో, మెరిసే స్టీల్ ప్లేట్‌లోనో చూడు.
+  a-hi: आईने में या एकदम शांत पानी में देखो, तो अपना ही चेहरा दिखता है। वही तुम्हारी परछाईं है, जिसे प्रतिबिंब भी कहते हैं। आज बाल्टी के पानी में या चमकती स्टील की थाली में देखकर आज़माओ।
 CHILD-ASKS lh-ca-where
   q-en: Where did the lion go?
   q-te: సింహం ఎక్కడికి వెళ్ళింది?

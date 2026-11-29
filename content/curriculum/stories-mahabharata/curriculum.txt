@@ -21,17 +21,17 @@ TEACHER NOTES:
 
 == LESSON 00: Story time ==
 SAY intro
-  en: Come, sit close! Today Akka will tell you a story from the Mahabharata, the story of the five Pandava brothers and their friends.
-  te: రా, దగ్గరగా కూర్చో! ఈ రోజు అక్క నీకు మహాభారతం నుండి ఒక కథ చెప్తుంది. పాండవులు ఐదుగురు అన్నదమ్ములు, వాళ్ళ వాళ్ళ కథ.
-  hi: आओ, पास बैठो! आज दीदी तुम्हें महाभारत से एक कहानी सुनाएगी, पाँच पांडव भाइयों और उनके अपनों की कहानी।
+  en: Come, sit close. Vennela has a story from the Mahabharata for you, about the five Pandava brothers and the people they loved.
+  te: రా, దగ్గరగా కూర్చో. వెన్నెల నీకు మహాభారతం నుండి ఒక కథ చెప్తుంది. పాండవులు ఐదుగురు అన్నదమ్ములు, వాళ్ళ అయినవాళ్ళ కథ.
+  hi: आओ, पास बैठो। वेन्नेला तुम्हें महाभारत की एक कहानी सुनाएगी, पाँच पांडव भाइयों और उनके अपनों की कहानी।
 KIND cheer
-  en: Wonderful! You thought about it so well!
-  te: అద్భుతం! చాలా బాగా ఆలోచించి చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा सोचकर बताया!
+  en: Vennela is nodding slowly. Surya wants to hear how you thought of that.
+  te: వెన్నెల మెల్లగా తల ఊపుతోంది. నువ్వు అది ఎలా ఆలోచించావో సూర్య వినాలనుకుంటున్నాడు.
+  hi: वेन्नेला धीरे-धीरे सिर हिला रही है। सूर्या सुनना चाहता है कि तुमने यह कैसे सोचा।
 KIND retry
-  en: Good try! Let's look at the picture again and think together.
-  te: మంచి ప్రయత్నం! మళ్ళీ బొమ్మ చూసి, కలిసి ఆలోచిద్దాం.
-  hi: अच्छी कोशिश! चलो, तस्वीर फिर से देखें और साथ में सोचें।
+  en: Hmm, look at the picture once more. What is happening there? Tell me what you see.
+  te: హ్మ్, బొమ్మని ఇంకోసారి చూడు. అక్కడ ఏం జరుగుతోంది? నీకు ఏం కనిపిస్తోందో చెప్పు.
+  hi: हम्म, तस्वीर को एक बार और देखो। वहाँ क्या हो रहा है? बताओ, तुम्हें क्या दिख रहा है।
 
 == STORY: arjuna-birds-eye ==
 TITLE-EN: Arjuna and the bird's eye
@@ -47,9 +47,9 @@ PAGE 01
   hi: बहुत समय पहले, हस्तिनापुर में बहुत-से छोटे राजकुमार गुरु द्रोणाचार्य से तीर-कमान चलाना सीखते थे। उनमें पाँच पांडव भाई भी थे।
 PAGE 02
   image: arjuna-birds-eye-p02
-  en: One day, Guru Drona put a small wooden bird high up in a tree. "Today is a test," he said. "Aim at the eye of that bird."
-  te: ఒక రోజు, ద్రోణాచార్యులు ఒక చిన్న చెక్క పక్షిని ఎత్తైన చెట్టు కొమ్మ మీద పెట్టారు. "ఈ రోజు మీకు పరీక్ష. ఆ పక్షి కంటికి గురి పెట్టండి," అన్నారు.
-  hi: एक दिन गुरु द्रोण ने लकड़ी की एक छोटी-सी चिड़िया पेड़ की ऊँची डाल पर रख दी। वे बोले, "आज तुम्हारी परीक्षा है। उस चिड़िया की आँख पर निशाना लगाओ।"
+  en: One morning, Guru Drona put a small wooden bird high on a branch. The leaves rustled. "Today is a test," he said. "Aim at the eye of that bird."
+  te: ఒక రోజు ఉదయం, ద్రోణాచార్యులు ఒక చిన్న చెక్క పక్షిని ఎత్తైన కొమ్మ మీద పెట్టారు. ఆకులు గలగల్లాడాయి. "ఈ రోజు మీకు పరీక్ష. ఆ పక్షి కంటికి గురి పెట్టండి," అన్నారు.
+  hi: एक दिन सुबह गुरु द्रोण ने लकड़ी की एक छोटी-सी चिड़िया पेड़ की ऊँची डाल पर रख दी। पत्ते सरसराए। वे बोले, "आज तुम्हारी परीक्षा है। उस चिड़िया की आँख पर निशाना लगाओ।"
 PAGE 03
   image: arjuna-birds-eye-p03
   en: First came Yudhishthira, the eldest. "What do you see?" asked the guru. "I see the tree, the leaves, the bird, my brothers and you, Guruji." "Put your bow down and stand aside for now," said Drona.
@@ -62,9 +62,9 @@ PAGE 04
   hi: फिर एक-एक करके बाकी राजकुमार आए। किसी को आसमान दिखा, किसी को डालियाँ, किसी को चिड़िया और बादल। हर बार द्रोण ने कहा, "अभी रुको।"
 PAGE 05
   image: arjuna-birds-eye-p05
-  en: Then came Arjuna. He lifted his bow and looked up, very, very still. "Arjuna, what do you see?" "Only the bird's eye, Guruji."
-  te: అప్పుడు అర్జునుడు వచ్చాడు. విల్లు ఎత్తి, కొంచెం కూడా కదలకుండా పైకి చూశాడు. "అర్జునా, నీకు ఏం కనిపిస్తోంది?" "పక్షి కన్ను మాత్రమే గురువుగారూ."
-  hi: फिर अर्जुन आए। उन्होंने धनुष उठाया और बिल्कुल स्थिर होकर ऊपर देखा। "अर्जुन, तुम्हें क्या दिख रहा है?" "गुरु जी, सिर्फ़ चिड़िया की आँख।"
+  en: Then came Arjuna. He lifted his bow and looked up, very, very still. The whole field went quiet. "Arjuna, what do you see?" "Only the bird's eye, Guruji."
+  te: అప్పుడు అర్జునుడు వచ్చాడు. విల్లు ఎత్తి, కొంచెం కూడా కదలకుండా పైకి చూశాడు. మైదానం అంతా నిశ్శబ్దం అయిపోయింది. "అర్జునా, నీకు ఏం కనిపిస్తోంది?" "పక్షి కన్ను మాత్రమే గురువుగారూ."
+  hi: फिर अर्जुन आए। उन्होंने धनुष उठाया और बिल्कुल स्थिर होकर ऊपर देखा। पूरा मैदान शांत हो गया। "अर्जुन, तुम्हें क्या दिख रहा है?" "गुरु जी, सिर्फ़ चिड़िया की आँख।"
 PAGE 06
   image: arjuna-birds-eye-p06
   en: "Can you see the tree? The leaves? Me?" asked Drona. "I see nothing else, Guruji. Only the eye."
@@ -72,9 +72,9 @@ PAGE 06
   hi: द्रोण ने पूछा, "क्या तुम्हें पेड़ दिख रहा है? पत्ते? मैं?" "और कुछ नहीं दिख रहा, गुरु जी। बस वह आँख।"
 PAGE 07
   image: arjuna-birds-eye-p07
-  en: Drona smiled. "Now let the arrow go!" Arjuna's arrow flew straight and touched the wooden bird's eye. Drona hugged him and said, "When you give one thing your whole mind, you can do it well."
-  te: ద్రోణాచార్యులు చిరునవ్వు నవ్వి, "ఇప్పుడు బాణం వదులు!" అన్నారు. అర్జునుడి బాణం సూటిగా వెళ్ళి చెక్క పక్షి కంటికి తగిలింది. గురువుగారు అతన్ని హత్తుకుని, "ఒక్క పని మీద పూర్తి మనసు పెడితే, అది చక్కగా చేయగలం," అన్నారు.
-  hi: द्रोण मुस्कुराए, "अब तीर छोड़ो!" अर्जुन का तीर सीधा जाकर लकड़ी की चिड़िया की आँख पर लगा। गुरु जी ने उन्हें गले लगाया और कहा, "जब हम पूरा मन एक ही काम में लगाते हैं, तो वह काम अच्छे से होता है।"
+  en: Drona smiled. "Now let the arrow go!" Twang! Arjuna's arrow flew straight and touched the wooden bird's eye. Drona hugged him and said, "When you give one thing your whole mind, you can do it well."
+  te: ద్రోణాచార్యులు చిరునవ్వు నవ్వి, "ఇప్పుడు బాణం వదులు!" అన్నారు. ఠంగ్! అర్జునుడి బాణం సూటిగా వెళ్ళి చెక్క పక్షి కంటికి తగిలింది. గురువుగారు అతన్ని హత్తుకుని, "ఒక్క పని మీద పూర్తి మనసు పెడితే, అది చక్కగా చేయగలం," అన్నారు.
+  hi: द्रोण मुस्कुराए, "अब तीर छोड़ो!" टन! अर्जुन का तीर सीधा जाकर लकड़ी की चिड़िया की आँख पर लगा। गुरु जी ने उन्हें गले लगाया और कहा, "जब हम पूरा मन एक ही काम में लगाते हैं, तो वह काम अच्छे से होता है।"
 ASK ab-see [story-ask]
   en: When Arjuna looked up at the tree, what was the only thing he saw?
   te: అర్జునుడు చెట్టు వైపు చూసినప్పుడు, అతనికి కనిపించింది ఒక్కటే. అది ఏంటి?
@@ -121,9 +121,9 @@ CHILD-ASKS ab-q-focus
   q-en: How do I focus like Arjuna?
   q-te: నేను అర్జునుడిలా దృష్టి ఎలా పెట్టాలి?
   q-hi: मैं अर्जुन की तरह ध्यान कैसे लगाऊँ?
-  a-en: Try this: choose one small thing, like a spot on the wall. Take a slow breath and look only at it while Akka counts to five. The more you practise, the stronger your focus grows!
-  a-te: ఇలా చేసి చూడు: గోడ మీద ఒక చిన్న చుక్కని ఎంచుకో. మెల్లగా గాలి పీల్చి, అక్క ఐదు దాకా లెక్కపెట్టే వరకు దాన్నే చూడు. ఎంత సాధన చేస్తే, నీ దృష్టి అంత బలంగా అవుతుంది!
-  a-hi: ऐसे करके देखो: दीवार पर एक छोटा-सा निशान चुनो। धीरे से साँस लो, और जब तक दीदी पाँच तक गिने, बस उसी को देखते रहो। जितना ज़्यादा अभ्यास होगा, ध्यान उतना ही मज़बूत होगा!
+  a-en: Try this: choose one small thing, like a spot on the wall. Take a slow breath and look only at it while Vennela counts to five. Do it again tomorrow, and your focus grows stronger.
+  a-te: ఇలా చేసి చూడు: గోడ మీద ఒక చిన్న చుక్కని ఎంచుకో. మెల్లగా గాలి పీల్చి, వెన్నెల ఐదు దాకా లెక్కపెట్టే వరకు దాన్నే చూడు. రేపు కూడా చేయి, నీ దృష్టి ఇంకా బలంగా అవుతుంది.
+  a-hi: ऐसे करके देखो: दीवार पर एक छोटा-सा निशान चुनो। धीरे से साँस लो, और जब तक वेन्नेला पाँच तक गिने, बस उसी को देखते रहो। कल फिर करना, ध्यान और मज़बूत होगा।
 CHILD-ASKS ab-q-bow
   q-en: What is a bow and arrow?
   q-te: విల్లు, బాణం అంటే ఏంటి?
@@ -164,9 +164,9 @@ PAGE 04
   hi: भीम ज़ोर से बोले, "ऐ बंदर, अपनी पूँछ हटाओ! मुझे जल्दी है।" बूढ़े बंदर ने धीरे से आँखें खोलीं। "बेटा, मैं बहुत बूढ़ा हूँ, हिल नहीं पाता। तुम ही मेरी पूँछ उठाकर एक तरफ़ कर दो और चले जाओ।"
 PAGE 05
   image: bhima-and-old-monkey-p05
-  en: Bhima laughed and pulled the tail with one hand. It did not move. He used both hands. He pushed and pulled until he was hot and tired. The tail did not move even a little bit!
-  te: భీముడు నవ్వి, ఒక్క చేత్తో తోకని లాగాడు. అది కదల్లేదు. రెండు చేతులతో లాగాడు. చెమటలు పట్టేదాకా తోశాడు, లాగాడు. ఆ తోక కొంచెం కూడా కదల్లేదు!
-  hi: भीम हँसे और एक हाथ से पूँछ खींची। पूँछ नहीं हिली। फिर दोनों हाथ लगाए। धक्का दिया, खींचा, यहाँ तक कि पसीने से भीग गए। पूँछ ज़रा-सी भी नहीं हिली!
+  en: Bhima laughed and pulled the tail with one hand. It did not move. He used both hands. Huff, puff, he pushed and pulled until he was hot and tired. The tail did not move even a little bit!
+  te: భీముడు నవ్వి, ఒక్క చేత్తో తోకని లాగాడు. అది కదల్లేదు. రెండు చేతులతో లాగాడు. ఉఫ్, ఉఫ్ అంటూ చెమటలు పట్టేదాకా తోశాడు, లాగాడు. ఆ తోక కొంచెం కూడా కదల్లేదు!
+  hi: भीम हँसे और एक हाथ से पूँछ खींची। पूँछ नहीं हिली। फिर दोनों हाथ लगाए। फूँ-फूँ करते धक्का दिया, खींचा, यहाँ तक कि पसीने से भीग गए। पूँछ ज़रा-सी भी नहीं हिली!
 PAGE 06
   image: bhima-and-old-monkey-p06
   en: Bhima folded his hands. "Respected one, who are you? You must be someone very great." The monkey smiled. "I am Hanuman, son of Vayu, the wind god. You are Vayu's son too, so you are my little brother!"
@@ -251,9 +251,9 @@ VALUE: thinking before acting; wisdom; fairness
 SOURCE: Mahabharata, Vana Parva (Yaksha Prashna)
 PAGE 01
   image: yaksha-questions-p01
-  en: One hot day in the forest, the five Pandava brothers were very, very thirsty. Nakula climbed a tall tree and saw a clear lake not far away.
-  te: ఒక రోజు అడవిలో బాగా ఎండగా ఉంది. పాండవులు ఐదుగురికీ చాలా దాహం వేసింది. నకులుడు ఒక ఎత్తైన చెట్టు ఎక్కి చూస్తే, దగ్గర్లోనే ఒక స్వచ్ఛమైన సరస్సు కనిపించింది.
-  hi: एक दिन जंगल में बहुत गर्मी थी। पाँचों पांडव भाइयों को बहुत ज़ोर की प्यास लगी। नकुल ने एक ऊँचे पेड़ पर चढ़कर देखा, तो पास ही एक साफ़ झील दिखी।
+  en: One hot noon in the forest, the five Pandava brothers were very, very thirsty. Not a leaf moved. Nakula climbed a tall tree and saw a clear lake not far away.
+  te: ఒక రోజు మధ్యాహ్నం అడవిలో బాగా ఎండగా ఉంది. పాండవులు ఐదుగురికీ చాలా దాహం వేసింది. ఆకు కూడా కదలట్లేదు. నకులుడు ఒక ఎత్తైన చెట్టు ఎక్కి చూస్తే, దగ్గర్లోనే ఒక స్వచ్ఛమైన సరస్సు కనిపించింది.
+  hi: एक दोपहर जंगल में बहुत गर्मी थी। पाँचों पांडव भाइयों को बहुत ज़ोर की प्यास लगी। पत्ता तक नहीं हिल रहा था। नकुल ने एक ऊँचे पेड़ पर चढ़कर देखा, तो पास ही एक साफ़ झील दिखी।
 PAGE 02
   image: yaksha-questions-p02
   en: Nakula ran to the lake. A voice spoke: "This lake is mine. Answer my questions first, then drink." But Nakula was too thirsty to listen. He drank, and fell into a deep sleep.
@@ -368,9 +368,9 @@ PAGE 02
   hi: उन्होंने सूर्य देव से प्रार्थना की। सूर्य देव प्रसन्न हुए और उन्हें एक चमकता हुआ बर्तन दिया। "जब तक द्रौपदी खाना न खा लें, यह बर्तन हर दिन सबको भोजन देगा।"
 PAGE 03
   image: draupadi-akshaya-patra-p03
-  en: It was called the Akshaya Patra, the pot that never runs out. Every day Draupadi served rice, dal and vegetables to all the guests. Only when everyone had eaten did she eat last.
-  te: దాని పేరు అక్షయ పాత్ర, అంటే ఎప్పటికీ తరగని పాత్ర. రోజూ ద్రౌపది అతిథులందరికీ అన్నం, పప్పు, కూరలు వడ్డించేది. అందరూ తిన్నాకే, చివర్లో తను తినేది.
-  hi: उसका नाम था अक्षय पात्र, यानी कभी ख़ाली न होने वाला बर्तन। हर दिन द्रौपदी सब मेहमानों को चावल, दाल और सब्ज़ी परोसतीं। सबके खा लेने के बाद ही, सबसे आख़िर में वे ख़ुद खातीं।
+  en: It was called the Akshaya Patra, the pot that never runs out. Every day Draupadi served hot rice, dal and vegetables to all the guests. Only when everyone had eaten did she eat last.
+  te: దాని పేరు అక్షయ పాత్ర, అంటే ఎప్పటికీ తరగని పాత్ర. రోజూ ద్రౌపది అతిథులందరికీ వేడి వేడి అన్నం, పప్పు, కూరలు వడ్డించేది. అందరూ తిన్నాకే, చివర్లో తను తినేది.
+  hi: उसका नाम था अक्षय पात्र, यानी कभी ख़ाली न होने वाला बर्तन। हर दिन द्रौपदी सब मेहमानों को गरमागरम चावल, दाल और सब्ज़ी परोसतीं। सबके खा लेने के बाद ही, सबसे आख़िर में वे ख़ुद खातीं।
 PAGE 04
   image: draupadi-akshaya-patra-p04
   en: One afternoon, after Draupadi had eaten and washed the pot, the great sage Durvasa arrived with many, many students. "We are hungry," he said. "We will bathe in the river and come back to eat."
@@ -442,9 +442,9 @@ CHILD-ASKS ap-q-mypot
   q-en: Can our pot at home be an Akshaya Patra?
   q-te: మా ఇంట్లో గిన్నె కూడా అక్షయ పాత్ర అవుతుందా?
   q-hi: क्या हमारे घर का बर्तन भी अक्षय पात्र बन सकता है?
-  a-en: The magic pot is only in the story. But here is a secret: when a family shares and says thank you for every meal, there always seems to be enough for one more friend!
-  a-te: మాయా పాత్ర కథలోనే ఉంటుంది. కానీ ఒక రహస్యం చెప్తా విను: కుటుంబం అంతా పంచుకుని తింటూ, ప్రతి భోజనానికీ దేవుడికి థాంక్స్ చెప్తే, ఇంకో ఫ్రెండ్‌కి కూడా ఎప్పుడూ సరిపోతుంది!
-  a-hi: जादुई बर्तन तो सिर्फ़ कहानी में है। पर एक राज़ की बात सुनो: जब परिवार मिल-बाँटकर खाता है और हर खाने के लिए धन्यवाद कहता है, तो एक और दोस्त के लिए भी हमेशा खाना निकल ही आता है!
+  a-en: The magic pot is only in the story. But here is a secret: when a family shares and says thank you for every meal, there seems to be enough for one more friend. Try it at dinner today.
+  a-te: మాయా పాత్ర కథలోనే ఉంటుంది. కానీ ఒక రహస్యం చెప్తా విను: కుటుంబం అంతా పంచుకుని తింటూ, ప్రతి భోజనానికీ దేవుడికి థాంక్స్ చెప్తే, ఇంకో ఫ్రెండ్‌కి కూడా సరిపోతుంది. ఈ రోజు రాత్రి భోజనంలో ప్రయత్నించి చూడు.
+  a-hi: जादुई बर्तन तो सिर्फ़ कहानी में है। पर एक राज़ की बात सुनो: जब परिवार मिल-बाँटकर खाता है और हर खाने के लिए धन्यवाद कहता है, तो एक और दोस्त के लिए भी खाना निकल ही आता है। आज रात खाने पर करके देखो।
 CHILD-ASKS ap-q-last
   q-en: Why did the pot stop after Draupadi ate?
   q-te: ద్రౌపది తిన్న తర్వాత పాత్ర ఎందుకు ఆగిపోయింది?
