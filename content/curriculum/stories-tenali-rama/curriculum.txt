@@ -20,17 +20,17 @@ TEACHER NOTES:
 
 == LESSON 00: Story time ==
 SAY intro
-  en: Story time! Today we meet Tenali Rama, the clever poet in the court of King Krishnadevaraya. When there is a problem, Tenali does not cry or shout. He thinks! Let's think with him.
-  te: కథల సమయం! ఈ రోజు మనం తెనాలి రామకృష్ణుడిని కలుద్దాం. ఆయన శ్రీకృష్ణదేవరాయల సభలో ఉండే తెలివైన కవి. ఏదైనా సమస్య వస్తే తెనాలి ఏడవడు, అరవడు. ఆలోచిస్తాడు! మనమూ ఆయనతో కలిసి ఆలోచిద్దాం.
-  hi: कहानी का समय! आज हम मिलेंगे तेनालीराम से। वे राजा कृष्णदेव राय के दरबार के चतुर कवि थे। कोई मुश्किल आए, तो तेनालीराम न रोते, न चिल्लाते। वे सोचते हैं! चलो, हम भी उनके साथ सोचें।
+  en: Come, sit down. Today Surya and Vennela have a Tenali Rama story for you. Tenali is the clever poet in King Krishnadevaraya's court. When there is a problem, he does not shout. He thinks.
+  te: రా, కూర్చో. ఈ రోజు సూర్య, వెన్నెల నీకు ఒక తెనాలి రామకృష్ణుడి కథ చెప్తారు. తెనాలి కృష్ణదేవరాయల కొలువులో ఉండే తెలివైన కవి. సమస్య వస్తే అతను అరవడు. ఆలోచిస్తాడు.
+  hi: आओ, बैठो। आज सूर्या और वेन्नेला तुम्हें तेनालीराम की एक कहानी सुनाएँगे। तेनालीराम राजा कृष्णदेवराय के दरबार के समझदार कवि हैं। कोई मुश्किल आए तो वे चिल्लाते नहीं। वे सोचते हैं।
 KIND cheer
-  en: Wonderful thinking! Tenali would be proud of you!
-  te: అద్భుతంగా ఆలోచించావు! తెనాలి కూడా నిన్ను చూసి మెచ్చుకుంటాడు!
-  hi: वाह, क्या सोच है! तेनालीराम भी तुम्हें शाबाशी देते!
+  en: You worked it out like Tenali, one step at a time. Surya is still thinking about your answer.
+  te: నువ్వు తెనాలిలాగే ఒక్కో అడుగు ఆలోచించి చెప్పావు. సూర్య ఇంకా నీ జవాబు గురించే ఆలోచిస్తున్నాడు.
+  hi: तुमने तेनालीराम की तरह एक-एक कदम सोचकर बताया। सूर्या अब भी तुम्हारे जवाब के बारे में सोच रहा है।
 KIND retry
-  en: Good try! Let's look at the picture again and think together, like Tenali.
-  te: మంచి ప్రయత్నం! బొమ్మని ఇంకోసారి చూసి, తెనాలి లాగా కలిసి ఆలోచిద్దాం.
-  hi: अच्छी कोशिश! चलो, तस्वीर फिर से देखें और तेनालीराम की तरह साथ में सोचें।
+  en: Hmm, let us slow down like Tenali. Look at the picture. What is the clue?
+  te: హ్మ్, తెనాలిలాగే నెమ్మదిగా చూద్దాం. బొమ్మ చూడు. క్లూ ఏంటి?
+  hi: हम्म, तेनालीराम की तरह धीरे-धीरे देखते हैं। तस्वीर देखो। इशारा क्या है?
 
 == STORY: tenali-thieves-and-the-well ==
 TITLE-EN: Tenali and the Thieves at the Well
@@ -41,9 +41,9 @@ VALUE: stay calm and use your head; a clever idea can turn a problem into help
 SOURCE: Telugu folk tale of Tenali Ramakrishna (16th century court of Krishnadevaraya)
 PAGE 01
   image: tenali-thieves-and-the-well-p01
-  en: One hot summer, no rain fell in Vijayanagara. Tenali Rama's garden was dry and brown. "Who will pull up so much water from the well?" he sighed.
-  te: ఒక ఎండాకాలం విజయనగరంలో వానలే పడలేదు. తెనాలి రామకృష్ణుడి తోట ఎండిపోయింది. "బావిలోంచి ఇన్ని నీళ్ళు ఎవరు తోడతారు?" అని ఆయన నిట్టూర్చాడు.
-  hi: एक गरम गर्मी में विजयनगर में बारिश ही नहीं हुई। तेनालीराम का बगीचा सूखकर भूरा हो गया। "कुएँ से इतना पानी कौन खींचेगा?" उन्होंने आह भरी।
+  en: One hot summer, no rain fell in Vijayanagara. The ground cracked and the leaves turned brown. Tenali Rama looked at his dry garden. "Who will pull up so much water from the well?" he sighed.
+  te: ఒక వేసవిలో విజయనగరంలో వాన కురవలేదు. నేల నెర్రెలిచ్చింది, ఆకులు గోధుమ రంగులోకి మారాయి. తెనాలి రామకృష్ణుడు తన ఎండిపోయిన తోటని చూశాడు. "ఇంత నీళ్ళు బావిలోంచి ఎవరు తోడుతారు?" అని నిట్టూర్చాడు.
+  hi: एक गरम गर्मी में विजयनगर में बारिश नहीं हुई। ज़मीन में दरारें पड़ गईं और पत्ते भूरे हो गए। तेनालीराम ने अपना सूखा बगीचा देखा। उन्होंने आह भरी, "इतना पानी कुएँ से कौन खींचेगा?"
 PAGE 02
   image: tenali-thieves-and-the-well-p02
   en: That night, Tenali saw two thieves hiding behind the bushes near his house. They were waiting for everyone to sleep.
@@ -66,9 +66,9 @@ PAGE 04
   hi: चोरों ने हर बात सुन ली। संदूक तक पहुँचने के लिए वे रात भर बाल्टी पर बाल्टी पानी खींचते रहे, और सारा पानी बगीचे में उड़ेलते रहे।
 PAGE 05
   image: tenali-thieves-and-the-well-p05
-  en: By morning the well was nearly empty, and the thieves were very tired. At last they pulled up the box and opened it. Only stones!
-  te: తెల్లవారేసరికి బావి దాదాపు ఖాళీ అయిపోయింది. దొంగలు బాగా అలసిపోయారు. చివరికి పెట్టె పైకి లాగి తెరిచారు. లోపల రాళ్ళే!
-  hi: सुबह तक कुआँ लगभग खाली हो गया, और चोर बहुत थक गए। आख़िर उन्होंने संदूक ऊपर खींचकर खोला। अंदर सिर्फ़ पत्थर!
+  en: By morning the well was nearly empty, and the thieves were very tired. Creak, creak, the last bucket came up with the box. They opened it. Only stones!
+  te: తెల్లారేసరికి బావి దాదాపు ఖాళీ అయింది, దొంగలు బాగా అలిసిపోయారు. కీచ్ కీచ్ మంటూ చివరి బకెట్‌తో పెట్టె పైకి వచ్చింది. తెరిచి చూశారు. రాళ్ళు మాత్రమే!
+  hi: सुबह तक कुआँ लगभग खाली हो गया, और चोर बहुत थक गए। चरर-चरर करती आखिरी बाल्टी के साथ संदूक ऊपर आया। उन्होंने खोला। बस पत्थर ही पत्थर!
 PAGE 06
   image: tenali-thieves-and-the-well-p06
   en: Tenali opened his door. "Thank you, friends, for watering my whole garden! You must be tired. Go home and rest." The thieves felt so silly that they ran off and never came back.
@@ -144,9 +144,9 @@ PAGE 01
   hi: एक दिन दूर देश का एक व्यापारी राजा कृष्णदेव राय के दरबार में आया। उसने तीन गुड़िया सामने रखीं। "ये एक जैसी दिखती हैं, पर इनमें एक सबसे अच्छी है। कौन बताएगा कि कौन-सी?"
 PAGE 02
   image: tenali-three-dolls-p02
-  en: The ministers turned the dolls round and round. Same face, same clothes, same size. Nobody could tell them apart.
-  te: మంత్రులు బొమ్మల్ని అటూ ఇటూ తిప్పి చూశారు. అదే ముఖం, అవే బట్టలు, అదే సైజు. ఎవరూ తేడా కనిపెట్టలేకపోయారు.
-  hi: मंत्रियों ने गुड़ियों को घुमा-घुमाकर देखा। वही चेहरा, वही कपड़े, वही नाप। कोई फ़र्क़ नहीं बता पाया।
+  en: The ministers turned the dolls round and round, held them up to the light, and tapped them. Same face, same clothes, same size. Nobody could tell them apart.
+  te: మంత్రులు బొమ్మలను అటూ ఇటూ తిప్పి చూశారు, వెలుగులో పట్టుకుని చూశారు, వేలితో తట్టి చూశారు. ఒకే ముఖం, ఒకే బట్టలు, ఒకే సైజు. ఏది ఏదో ఎవరూ చెప్పలేకపోయారు.
+  hi: मंत्रियों ने गुड़ियों को घुमा-घुमाकर देखा, रोशनी में पकड़कर देखा, और उँगली से थपथपाया। वही चेहरा, वही कपड़े, वही आकार। कोई उन्हें अलग नहीं कर सका।
 PAGE 03
   image: tenali-three-dolls-p03
   en: Tenali Rama looked very, very closely. In the ear of each doll, he found a tiny hole.
@@ -237,9 +237,9 @@ VALUE: think before you trust; see the thing before you pay
 SOURCE: Telugu folk tale of Tenali Ramakrishna (16th century court of Krishnadevaraya)
 PAGE 01
   image: tenali-list-of-fools-p01
-  en: King Krishnadevaraya loved fine horses. One day a merchant from a faraway land came. "I sell the best horses in the world! Give me gold now, and I will bring you a hundred."
-  te: శ్రీకృష్ణదేవరాయలకి మంచి గుర్రాలంటే చాలా ఇష్టం. ఒక రోజు దూర దేశం నుంచి ఒక వ్యాపారి వచ్చాడు. "ప్రపంచంలోనే మంచి గుర్రాలు నా దగ్గర ఉన్నాయి! ఇప్పుడు బంగారం ఇవ్వండి, వంద గుర్రాలు తెచ్చిస్తాను."
-  hi: राजा कृष्णदेव राय को अच्छे घोड़े बहुत पसंद थे। एक दिन दूर देश से एक व्यापारी आया। "दुनिया के सबसे अच्छे घोड़े मेरे पास हैं! अभी सोना दीजिए, मैं सौ घोड़े ले आऊँगा।"
+  en: King Krishnadevaraya loved fine horses. One day a merchant came from a faraway land. "I sell the best horses in the world! Give me gold now, and I will bring you a hundred."
+  te: కృష్ణదేవరాయలకి మంచి గుర్రాలంటే చాలా ఇష్టం. ఒక రోజు ఎక్కడో దూరం నుంచి ఒక వ్యాపారి వచ్చాడు. "ప్రపంచంలో అన్నిటికంటే మంచి గుర్రాలు నావే! ఇప్పుడే బంగారం ఇవ్వండి, వంద గుర్రాలు తెచ్చి ఇస్తాను."
+  hi: राजा कृष्णदेवराय को अच्छे घोड़े बहुत पसंद थे। एक दिन दूर देश से एक व्यापारी आया। "दुनिया के सबसे अच्छे घोड़े मेरे पास हैं! अभी सोना दीजिए, मैं सौ घोड़े लाकर दूँगा।"
 PAGE 02
   image: tenali-list-of-fools-p02
   en: The king was so happy that he gave the merchant a big bag of gold. The merchant went away. Days passed, then weeks. No horses came.
@@ -330,9 +330,9 @@ VALUE: no person is lucky or unlucky; be fair and stand up for someone who is bl
 SOURCE: Telugu folk tale of Tenali Ramakrishna (16th century court of Krishnadevaraya)
 PAGE 01
   image: tenali-unlucky-face-p01
-  en: In Vijayanagara lived a poor, kind man called Ramayya. People said, "If you see Ramayya's face first in the morning, your whole day goes badly!" Ramayya felt very sad.
-  te: విజయనగరంలో రామయ్య అనే ఒక పేద, మంచి మనిషి ఉండేవాడు. "పొద్దున్నే మొదట రామయ్య ముఖం చూస్తే రోజంతా ఏదీ సరిగ్గా జరగదు!" అని జనం అనేవాళ్ళు. రామయ్యకి చాలా బాధగా ఉండేది.
-  hi: विजयनगर में रामय्या नाम का एक गरीब, भला आदमी रहता था। लोग कहते, "सुबह-सुबह सबसे पहले रामय्या का मुँह देख लो, तो पूरा दिन बिगड़ जाता है!" रामय्या को बहुत दुख होता।
+  en: In Vijayanagara lived a poor, kind man called Ramayya. People whispered, "If you see Ramayya's face first in the morning, your whole day goes badly!" Ramayya heard it, and his heart felt heavy.
+  te: విజయనగరంలో రామయ్య అనే పేదవాడు, మంచివాడు ఉండేవాడు. "పొద్దున్నే రామయ్య ముఖం ముందు చూస్తే రోజంతా చెడిపోతుంది!" అని ప్రజలు గుసగుసలాడేవాళ్ళు. రామయ్య అది విని మనసులో చాలా బాధపడ్డాడు.
+  hi: विजयनगर में रामय्या नाम का एक गरीब, भला आदमी रहता था। लोग फुसफुसाते, "सुबह सबसे पहले रामय्या का चेहरा देख लो तो पूरा दिन बिगड़ जाता है!" रामय्या ने यह सुना और उसका मन भारी हो गया।
 PAGE 02
   image: tenali-unlucky-face-p02
   en: The king heard this and wanted to check. He asked Ramayya to sleep in the palace. In the morning, the first face the king saw was Ramayya's.
@@ -428,9 +428,9 @@ VALUE: dreams are not real; find a kind way to help someone see the truth
 SOURCE: Telugu folk tale of Tenali Ramakrishna (16th century court of Krishnadevaraya)
 PAGE 01
   image: tenali-dream-palace-p01
-  en: One morning King Krishnadevaraya woke up smiling. "Last night I dreamed of a magic palace floating in the sky, shining in a thousand colours!"
-  te: ఒక పొద్దున్న శ్రీకృష్ణదేవరాయలు నవ్వుతూ నిద్రలేచారు. "రాత్రి నాకు ఒక కల వచ్చింది. ఆకాశంలో తేలుతూ, వెయ్యి రంగుల్లో మెరిసే ఒక మాయా మేడ!"
-  hi: एक सुबह राजा कृष्णदेव राय मुस्कुराते हुए जागे। "कल रात मैंने सपने में एक जादुई महल देखा, जो आसमान में तैर रहा था और हज़ार रंगों में चमक रहा था!"
+  en: One morning King Krishnadevaraya woke up smiling. "Last night I dreamed of a magic palace floating in the sky, shining in a thousand colours!" His eyes were still full of the dream.
+  te: ఒక ఉదయం కృష్ణదేవరాయలు నవ్వుతూ నిద్ర లేచాడు. "నిన్న రాత్రి ఆకాశంలో తేలుతున్న ఒక మాయా మేడ కలలో కనిపించింది, వెయ్యి రంగులతో మెరిసిపోతోంది!" ఆయన కళ్ళలో ఇంకా ఆ కల మిగిలే ఉంది.
+  hi: एक सुबह राजा कृष्णदेवराय मुस्कुराते हुए जागे। "कल रात मैंने सपना देखा, आसमान में तैरता एक जादुई महल, हज़ार रंगों में चमकता हुआ!" उनकी आँखों में अब भी वही सपना था।
 PAGE 02
   image: tenali-dream-palace-p02
   en: The king told the court, "Whoever builds me that palace will get a big prize of gold!" The ministers looked at one another. How can anyone build a dream?
@@ -521,9 +521,9 @@ VALUE: think about where things come from; a puzzling question can have a clever
 SOURCE: Telugu folk tale of Tenali Ramakrishna (16th century court of Krishnadevaraya)
 PAGE 01
   image: tenali-rasgulla-root-p01
-  en: A guest from a faraway land came to visit King Krishnadevaraya. The king gave him a grand feast, with soft, sweet rasgullas at the end.
-  te: దూర దేశం నుంచి ఒక అతిథి శ్రీకృష్ణదేవరాయల్ని చూడడానికి వచ్చాడు. రాజు గారు ఆయనకి గొప్ప విందు ఇచ్చారు. చివర్లో మెత్తటి, తియ్యటి రసగుల్లాలు వడ్డించారు.
-  hi: दूर देश से एक मेहमान राजा कृष्णदेव राय से मिलने आया। राजा ने उसे शानदार दावत दी, और आख़िर में नरम, मीठे रसगुल्ले परोसे।
+  en: A guest from a faraway land came to visit King Krishnadevaraya. The king gave him a grand feast. At the end came soft, sweet rasgullas, floating in syrup.
+  te: ఎక్కడో దూర దేశం నుంచి ఒక అతిథి కృష్ణదేవరాయలను చూడటానికి వచ్చాడు. రాజు గొప్ప విందు పెట్టించాడు. చివర్లో పాకంలో తేలుతున్న మెత్తటి, తియ్యటి రసగుల్లాలు వచ్చాయి.
+  hi: दूर देश से एक मेहमान राजा कृष्णदेवराय से मिलने आया। राजा ने उसे शानदार दावत दी। आखिर में चाशनी में तैरते नरम, मीठे रसगुल्ले आए।
 PAGE 02
   image: tenali-rasgulla-root-p02
   en: The guest loved them. Then he said, "Now I would like to see the root of the rasgulla!" Everyone was puzzled. Do sweets have roots?

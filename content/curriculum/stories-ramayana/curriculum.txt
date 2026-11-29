@@ -20,17 +20,17 @@ TEACHER NOTES:
 
 == LESSON 00: Story time ==
 SAY intro
-  en: Come, sit close! Today Akka will tell you a story from the Ramayana, the story of Rama and Sita.
-  te: రా, దగ్గరగా కూర్చో! ఈ రోజు అక్క నీకు రామాయణం నుండి ఒక కథ చెప్తుంది. రాముడు, సీతమ్మల కథ.
-  hi: आओ, पास बैठो! आज दीदी तुम्हें रामायण से एक कहानी सुनाएगी, राम और सीता माँ की कहानी।
+  en: Come, sit close. Vennela will tell a story from the Ramayana, about Rama and Sita. Shall we listen?
+  te: రా, దగ్గరగా కూర్చో. వెన్నెల రామాయణం నుండి రాముడు, సీతమ్మల కథ చెప్తుంది. వినేద్దామా?
+  hi: आओ, पास बैठो। वेन्नेला रामायण से राम और सीता माँ की कहानी सुनाएगी। चलो, सुनते हैं।
 KIND cheer
-  en: Wonderful! You thought about it so well!
-  te: అద్భుతం! చాలా బాగా ఆలోచించి చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा सोचकर बताया!
+  en: You remembered what the story taught. Vennela nods, and Surya wants to hear it once more.
+  te: కథ నేర్పిన మంచి మాట నీకు గుర్తుంది. వెన్నెల తల ఊపింది, సూర్య మళ్ళీ వినాలి అంటున్నాడు.
+  hi: कहानी की अच्छी बात तुम्हें याद है। वेन्नेला ने सिर हिलाया, और सूर्या फिर से सुनना चाहता है।
 KIND retry
-  en: Good try! Let's look at the picture again and think together.
-  te: మంచి ప్రయత్నం! మళ్ళీ బొమ్మ చూసి, కలిసి ఆలోచిద్దాం.
-  hi: अच्छी कोशिश! चलो, तस्वीर फिर से देखें और साथ में सोचें।
+  en: Almost. Look at the picture again and remember what Rama or Sita did.
+  te: దాదాపు వచ్చింది. బొమ్మ మళ్ళీ చూసి, రాముడు, సీతమ్మ ఏం చేశారో గుర్తు చేసుకో.
+  hi: बस, थोड़ा सा बाकी। तस्वीर फिर से देखो और याद करो कि राम और सीता माँ ने क्या किया।
 
 == STORY: young-rama-gurukul ==
 TITLE-EN: Rama goes to school
@@ -46,9 +46,9 @@ PAGE 01
   hi: बहुत समय पहले, अयोध्या में राजा दशरथ के चार छोटे बेटे थे: राम, लक्ष्मण, भरत और शत्रुघ्न। चारों भाई एक-दूसरे से बहुत प्यार करते थे।
 PAGE 02
   image: young-rama-gurukul-p02
-  en: When they grew a little bigger, they went to learn at the ashram of Guru Vasishtha. It was a quiet place with tall trees, cows and little huts.
-  te: కొంచెం పెద్దయ్యాక, వాళ్ళు వసిష్ఠ గురువుగారి ఆశ్రమానికి చదువుకోవడానికి వెళ్ళారు. అక్కడ పెద్ద పెద్ద చెట్లు, ఆవులు, చిన్న చిన్న గుడిసెలు ఉండేవి. చాలా ప్రశాంతంగా ఉండేది.
-  hi: थोड़ा बड़े होने पर वे गुरु वशिष्ठ के आश्रम में पढ़ने गए। वहाँ ऊँचे-ऊँचे पेड़, गाएँ और छोटी-छोटी कुटियाएँ थीं। बड़ी शांत जगह थी।
+  en: When they grew a little bigger, they went to learn at Guru Vasishtha's ashram. Tall trees, cows with soft bells, little huts, and mornings so quiet you could hear the birds.
+  te: కొంచెం పెద్దయ్యాక, వాళ్ళు వసిష్ఠ గురువుగారి ఆశ్రమానికి చదువుకోవడానికి వెళ్ళారు. పెద్ద పెద్ద చెట్లు, మెడలో చిన్న గంటలున్న ఆవులు, చిన్న గుడిసెలు. పక్షుల కిలకిలలు వినిపించేంత ప్రశాంతంగా ఉండేది.
+  hi: थोड़ा बड़े होने पर वे गुरु वशिष्ठ के आश्रम में पढ़ने गए। ऊँचे-ऊँचे पेड़, गले में छोटी घंटी वाली गाएँ और छोटी-छोटी कुटियाएँ। इतनी शांति कि चिड़ियों की चहचहाहट सुनाई देती थी।
 PAGE 03
   image: young-rama-gurukul-p03
   en: Every morning the brothers woke up early and folded their hands to greet their guru. When he spoke, they listened carefully, without talking in between.
@@ -61,9 +61,9 @@ PAGE 04
   hi: आश्रम में राजकुमार हों या दूसरे बच्चे, सब एक जैसा काम करते थे। सब मिलकर पानी भरते, आँगन बुहारते और गायों को चारा खिलाते।
 PAGE 05
   image: young-rama-gurukul-p05
-  en: One day, a boy at the ashram dropped his fruits in the mud. Rama quietly gave him half of his own fruits. "Come, let's eat together," he said.
-  te: ఒక రోజు, ఆశ్రమంలో ఒక అబ్బాయి పండ్లు బురదలో పడిపోయాయి. రాముడు మెల్లగా తన పండ్లలో సగం అతనికి ఇచ్చాడు. "రా, కలిసి తిందాం," అన్నాడు.
-  hi: एक दिन आश्रम के एक लड़के के फल कीचड़ में गिर गए। राम ने चुपचाप अपने आधे फल उसे दे दिए और कहा, "आओ, साथ में खाते हैं।"
+  en: One day, a boy at the ashram dropped his fruits. Plop, into the mud! Rama quietly gave him half of his own fruits. "Come, let's eat together," he said.
+  te: ఒక రోజు, ఆశ్రమంలో ఒక అబ్బాయి పండ్లు బురదలో టప్ మని పడిపోయాయి. రాముడు మెల్లగా తన పండ్లలో సగం అతనికి ఇచ్చాడు. "రా, కలిసి తిందాం," అన్నాడు.
+  hi: एक दिन आश्रम के एक लड़के के फल छपाक से कीचड़ में गिर गए। राम ने चुपचाप अपने आधे फल उसे दे दिए और कहा, "आओ, साथ में खाते हैं।"
 PAGE 06
   image: young-rama-gurukul-p06
   en: Later, the sage Vishwamitra took Rama and Lakshmana to his forest ashram. He taught them many new things, and the two brothers kept watch so the sages could pray in peace.
@@ -163,9 +163,9 @@ PAGE 04
   hi: उस समय भरत दूर अपने नाना जी के घर थे। लौटकर जब उन्होंने सब सुना, तो बहुत दुखी हुए। बोले, "यह राज्य मेरे बड़े भाई राम का है, मेरा नहीं!"
 PAGE 05
   image: bharata-and-the-sandals-p05
-  en: Bharata walked all the way to the forest of Chitrakoot to bring Rama home. When the brothers saw each other, they hugged for a long, long time.
-  te: రాముణ్ణి ఇంటికి తీసుకురావడానికి భరతుడు చిత్రకూటం అడవి దాకా నడిచి వెళ్ళాడు. అన్నదమ్ములు ఒకరినొకరు చూసుకోగానే, చాలాసేపు గట్టిగా కౌగిలించుకున్నారు.
-  hi: राम को घर वापस लाने के लिए भरत पैदल चलकर चित्रकूट के जंगल तक गए। दोनों भाइयों ने एक-दूसरे को देखा, तो बड़ी देर तक गले मिलते रहे।
+  en: Bharata walked all the way to the forest of Chitrakoot to bring Rama home, with dust on his feet and love in his heart. When the brothers saw each other, they hugged for a long, long time.
+  te: రాముణ్ణి ఇంటికి తీసుకురావడానికి భరతుడు చిత్రకూటం అడవి దాకా నడిచి వెళ్ళాడు, కాళ్ళ మీద దుమ్ము, గుండె నిండా ప్రేమ. అన్నదమ్ములు ఒకరినొకరు చూసుకోగానే, చాలాసేపు గట్టిగా కౌగిలించుకున్నారు.
+  hi: राम को घर वापस लाने के लिए भरत पैदल चलकर चित्रकूट के जंगल तक गए, पैरों में धूल और दिल में प्यार लिए। दोनों भाइयों ने एक-दूसरे को देखा, तो बड़ी देर तक गले मिलते रहे।
 PAGE 06
   image: bharata-and-the-sandals-p06
   en: "Please come home and be king," said Bharata. Rama said gently, "I must keep our father's word. I will come back after fourteen years."
@@ -178,9 +178,9 @@ PAGE 07
   hi: भरत बोले, "तो मुझे अपनी खड़ाऊँ दे दीजिए।" राम ने अपनी लकड़ी की खड़ाऊँ दे दीं, और भरत उन्हें बड़े प्यार से सिर पर रखकर अयोध्या ले गए।
 PAGE 08
   image: bharata-and-the-sandals-p08
-  en: Bharata put Rama's sandals on the throne. He did not sit on it himself. He looked after the kingdom for Rama, lived simply, and waited every day for his brother to come home.
-  te: భరతుడు రాముడి పాదుకలను సింహాసనం మీద పెట్టాడు. తను మాత్రం దాని మీద కూర్చోలేదు. రాముడి తరఫున రాజ్యాన్ని చూసుకుంటూ, సాదాసీదాగా ఉంటూ, అన్నయ్య కోసం రోజూ ఎదురుచూశాడు.
-  hi: भरत ने राम की खड़ाऊँ सिंहासन पर रख दीं। खुद उस पर नहीं बैठे। वे राम की तरफ़ से राज्य सँभालते रहे, सादगी से रहे, और रोज़ अपने भाई के लौटने का इंतज़ार करते रहे।
+  en: Bharata put Rama's sandals on the throne. He did not sit on it himself. Every morning he bowed to the sandals, looked after the kingdom for Rama, lived simply, and waited for his brother.
+  te: భరతుడు రాముడి పాదుకలను సింహాసనం మీద పెట్టాడు. తను మాత్రం దాని మీద కూర్చోలేదు. రోజూ పొద్దున్నే ఆ పాదుకలకు నమస్కరించి, రాముడి తరఫున రాజ్యాన్ని చూసుకుంటూ, సాదాసీదాగా ఉంటూ, అన్నయ్య కోసం ఎదురుచూశాడు.
+  hi: भरत ने राम की खड़ाऊँ सिंहासन पर रख दीं। खुद उस पर नहीं बैठे। रोज़ सुबह वे खड़ाऊँ को प्रणाम करते, राम की तरफ़ से राज्य सँभालते, सादगी से रहते, और अपने भाई के लौटने का इंतज़ार करते।
 ASK bs-what [story-ask]
   en: What did Bharata take home from Rama?
   te: భరతుడు రాముడి దగ్గర నుండి ఏం తీసుకెళ్ళాడు?
@@ -442,9 +442,9 @@ VALUE: believing in yourself; good friends remind us of our strength
 SOURCE: Valmiki Ramayana, end of Kishkindha Kanda and start of Sundara Kanda
 PAGE 01
   image: hanuman-leap-p01
-  en: Rama's monkey friends were searching for Sita. They came to the very edge of the land and saw the sea, so big and so wide. "Sita is in Lanka, across this sea. How will we get there?"
-  te: రాముడి వానర స్నేహితులు సీతమ్మను వెతుకుతున్నారు. నేల చివరికి వచ్చి చూస్తే, ఎదురుగా పెద్ద, వెడల్పాటి సముద్రం. "సీతమ్మ ఈ సముద్రం అవతల లంకలో ఉంది. అక్కడికి ఎలా వెళ్ళాలి?"
-  hi: राम के वानर दोस्त सीता माँ को ढूँढ रहे थे। वे धरती के बिल्कुल किनारे पहुँचे और देखा, सामने बहुत बड़ा, चौड़ा समंदर। "सीता माँ इस समंदर के उस पार लंका में हैं। वहाँ कैसे पहुँचें?"
+  en: Rama's monkey friends were searching for Sita. They came to the very edge of the land, and there was the sea, so big and so wide, with waves going splash, splash. "Sita is in Lanka, across this sea. How will we get there?"
+  te: రాముడి వానర స్నేహితులు సీతమ్మను వెతుకుతున్నారు. నేల చివరికి వచ్చి చూస్తే, ఎదురుగా పెద్ద, వెడల్పాటి సముద్రం, అలలు చప్పుడు చేస్తూ ఎగసిపడుతున్నాయి. "సీతమ్మ ఈ సముద్రం అవతల లంకలో ఉంది. అక్కడికి ఎలా వెళ్ళాలి?"
+  hi: राम के वानर दोस्त सीता माँ को ढूँढ रहे थे। वे धरती के बिल्कुल किनारे पहुँचे, और सामने था बहुत बड़ा, चौड़ा समंदर, लहरें छपछप करती हुईं। "सीता माँ इस समंदर के उस पार लंका में हैं। वहाँ कैसे पहुँचें?"
 PAGE 02
   image: hanuman-leap-p02
   en: One by one, the monkeys said how far they could jump. "I can jump only a little way." "I can go far, but not that far!" Everyone looked worried.
@@ -554,9 +554,9 @@ PAGE 01
   hi: राम बड़े नीले समंदर के किनारे खड़े थे। सीता माँ बहुत दूर, लंका नाम के द्वीप पर थीं। राम ने कहा, "हम समंदर पर एक पुल बनाएँगे।"
 PAGE 02
   image: squirrel-bridge-p02
-  en: The monkeys and bears got to work. They carried big, big rocks and wrote Rama's name on each one. And look! The rocks floated on the water!
-  te: కోతులు, ఎలుగుబంట్లు పనిలోకి దిగాయి. పెద్ద పెద్ద బండరాళ్ళు మోసుకొచ్చి, ఒక్కో రాయి మీద "రామ" అని రాశాయి. చూడు! ఆ రాళ్ళు నీళ్ళ మీద తేలాయి!
-  hi: बंदर और भालू काम में जुट गए। वे बड़े-बड़े पत्थर उठाकर लाए और हर पत्थर पर राम का नाम लिखा। और देखो! पत्थर पानी पर तैरने लगे!
+  en: The monkeys and bears got to work. Thud, thud, they carried big, big rocks and wrote Rama's name on each one. And look! The rocks floated on the water!
+  te: కోతులు, ఎలుగుబంట్లు పనిలోకి దిగాయి. ధబ్ ధబ్ మని పెద్ద పెద్ద బండరాళ్ళు మోసుకొచ్చి, ఒక్కో రాయి మీద "రామ" అని రాశాయి. చూడు! ఆ రాళ్ళు నీళ్ళ మీద తేలాయి!
+  hi: बंदर और भालू काम में जुट गए। धम-धम करते हुए बड़े-बड़े पत्थर उठाकर लाए और हर पत्थर पर राम का नाम लिखा। और देखो! पत्थर पानी पर तैरने लगे!
 PAGE 03
   image: squirrel-bridge-p03
   en: A tiny squirrel was watching from a coconut tree. "Everyone is helping Rama," she thought. "I want to help too! But I am so small."
@@ -676,9 +676,9 @@ PAGE 04
   hi: वह बिना चाँद वाली अँधेरी रात थी। लोगों ने कहा, "चलो दीये जलाएँ, ताकि राम को घर का रास्ता दिखे!"
 PAGE 05
   image: rama-comes-home-p05
-  en: Every house lit rows and rows of little clay lamps. The whole city sparkled like the stars in the sky.
-  te: ప్రతి ఇంట్లో వరుసలు వరుసలుగా చిన్న మట్టి దీపాలు వెలిగించారు. నగరమంతా ఆకాశంలో నక్షత్రాల్లా మెరిసిపోయింది.
-  hi: हर घर में मिट्टी के छोटे-छोटे दीयों की कतारें जल उठीं। पूरा शहर आसमान के तारों की तरह जगमगा उठा।
+  en: Every house lit rows and rows of little clay lamps. Flame after tiny flame, the whole city sparkled like the stars in the sky.
+  te: ప్రతి ఇంట్లో వరుసలు వరుసలుగా చిన్న మట్టి దీపాలు వెలిగించారు. ఒక్కో చిన్న జ్యోతి వెలుగుతుంటే, నగరమంతా ఆకాశంలో నక్షత్రాల్లా మెరిసిపోయింది.
+  hi: हर घर में मिट्टी के छोटे-छोटे दीयों की कतारें जल उठीं। एक-एक नन्ही लौ जली, और पूरा शहर आसमान के तारों की तरह जगमगा उठा।
 PAGE 06
   image: rama-comes-home-p06
   en: Bharata put the sandals back on Rama's feet. Rama became king, with Sita by his side, and everyone in Ayodhya was full of joy.
