@@ -82,7 +82,11 @@ class _SplashState extends State<Splash> with SingleTickerProviderStateMixin {
   @override
   Widget build(BuildContext context) {
     final calm = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
-    return GestureDetector(
+    // Its own Material: the splash sits above the app's Scaffold, and text with no
+    // Material ancestor is drawn with Flutter's yellow "missing style" underline.
+    return Material(
+      type: MaterialType.transparency,
+      child: GestureDetector(
       key: const Key('splash'),
       behavior: HitTestBehavior.opaque,
       onTap: _skip,
@@ -133,6 +137,7 @@ class _SplashState extends State<Splash> with SingleTickerProviderStateMixin {
             ),
           );
         },
+      ),
       ),
     );
   }

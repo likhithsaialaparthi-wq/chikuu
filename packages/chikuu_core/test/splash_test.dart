@@ -59,4 +59,14 @@ void main() {
     await t.pump();
     expect(find.byKey(const Key('splash')), findsNothing);
   });
+
+  testWidgets('the title has a Material ancestor (no yellow debug underline)', (t) async {
+    await t.pumpWidget(MaterialApp(home: SplashGate(image: _png, lang: 'en', child: const SizedBox())));
+    await t.pump(const Duration(milliseconds: 1500));
+    final title = find.byKey(const Key('splash-title'));
+    expect(find.ancestor(of: title, matching: find.byType(Material)), findsWidgets);
+    final style = DefaultTextStyle.of(t.element(title)).style;
+    expect(style.decoration, isNot(TextDecoration.underline));
+    await t.pump(const Duration(seconds: 3));
+  });
 }
