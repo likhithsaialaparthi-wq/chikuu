@@ -19,17 +19,17 @@ TEACHER NOTES:
 
 == LESSON 00: Story time ==
 SAY intro
-  en: Come, sit close! Today Akka will tell you a story that children all over the world love. It happens in a village just like ours. Listen, and think with me!
-  te: రా, దగ్గరగా కూర్చో! ఈ రోజు అక్క నీకు ప్రపంచమంతా పిల్లలు ఇష్టపడే ఒక కథ చెప్తుంది. ఇది మన ఊరి లాంటి ఒక ఊరిలో జరిగిన కథ. బాగా విను, నాతో కలిసి ఆలోచించు!
-  hi: आओ, पास बैठो! आज दीदी तुम्हें एक ऐसी कहानी सुनाएगी जो दुनिया भर के बच्चों को पसंद है। यह हमारे जैसे ही एक गाँव की कहानी है। ध्यान से सुनो, और मेरे साथ सोचो!
+  en: Come, sit close. Vennela has a story from far away, and it feels just like our village. Listen, and think along with me.
+  te: రా, దగ్గరగా కూర్చో. వెన్నెల దగ్గర ఒక దూరపు కథ ఉంది, అచ్చం మన ఊరి కథలాగే ఉంటుంది. విను, నాతో కలిసి ఆలోచించు.
+  hi: आओ, पास बैठो। वेन्नेला के पास दूर देश की एक कहानी है, बिल्कुल हमारे गाँव जैसी। सुनो, और मेरे साथ सोचो।
 KIND cheer
-  en: Wonderful! You listened and thought so well!
-  te: అద్భుతం! ఎంత బాగా విని, ఆలోచించి చెప్పావు!
-  hi: वाह! तुमने कितने ध्यान से सुना और सोचकर बताया!
+  en: You kept the story in your head, and you thought about it too.
+  te: కథని బాగా గుర్తుపెట్టుకున్నావు, ఆలోచించి కూడా చెప్పావు.
+  hi: तुमने कहानी याद रखी, और सोचकर भी बताया।
 KIND retry
-  en: Good try! Let's look at the picture again and think together.
-  te: మంచి ప్రయత్నం! బొమ్మని ఇంకోసారి చూసి, కలిసి ఆలోచిద్దాం.
-  hi: अच्छी कोशिश! चलो, तस्वीर फिर से देखें और साथ में सोचें।
+  en: Hmm, think about what happened first in the story. Look at the picture again.
+  te: హ్మ్, కథలో ముందు ఏం జరిగిందో గుర్తు చేసుకో. బొమ్మని మళ్ళీ చూడు.
+  hi: हम्म, कहानी में पहले क्या हुआ था, याद करो। तस्वीर को फिर से देखो।
 
 == STORY: thirsty-crow ==
 TITLE-EN: The Thirsty Crow
@@ -40,9 +40,9 @@ VALUE: think when there is a problem; patience, one small step at a time
 SOURCE: Aesop's fables (The Crow and the Pitcher), Indian school retelling
 PAGE 01
   image: thirsty-crow-p01
-  en: It was a hot summer day in a little village. A crow sat on a neem tree. He was very, very thirsty.
-  te: ఒక చిన్న ఊరిలో బాగా ఎండగా ఉన్న వేసవి రోజు. ఒక వేప చెట్టు మీద ఒక కాకి కూర్చుంది. దానికి చాలా చాలా దాహం వేసింది.
-  hi: एक छोटे-से गाँव में गर्मी का दिन था। नीम के पेड़ पर एक कौआ बैठा था। उसे बहुत, बहुत प्यास लगी थी।
+  en: It was a hot summer day in a little village. The sun was blazing. A crow sat on a neem tree, very, very thirsty.
+  te: ఒక చిన్న ఊరిలో వేసవి రోజు. ఎండ మండిపోతోంది. వేప చెట్టు మీద కూర్చున్న కాకికి చాలా చాలా దాహం వేసింది.
+  hi: छोटे-से गाँव में गर्मी का दिन था। धूप तेज़ जल रही थी। नीम के पेड़ पर बैठे कौए को बहुत, बहुत प्यास लगी थी।
 PAGE 02
   image: thirsty-crow-p02
   en: The crow flew here and there, looking for water. The pond was dry. The tap was dry too. "Caw, caw! Where is the water?"
@@ -334,9 +334,9 @@ VALUE: plan ahead; work first and play too; share with those in need
 SOURCE: Aesop's fables (The Ant and the Grasshopper), Indian school retelling
 PAGE 01
   image: ant-and-grasshopper-p01
-  en: It was summer in the village fields. A team of little ants worked all day, carrying grains of rice and seeds to their home under the ground.
-  te: వేసవి కాలం. ఊరి పొలాల్లో చిన్న చిన్న చీమలు రోజంతా పని చేసేవి. బియ్యం గింజలు, విత్తనాలు మోసుకుంటూ నేల లోపల ఉన్న తమ ఇంటికి తీసుకెళ్ళేవి.
-  hi: गाँव के खेतों में गर्मी के दिन थे। छोटी-छोटी चींटियाँ दिन भर काम करतीं। चावल के दाने और बीज उठाकर ज़मीन के नीचे अपने घर ले जातीं।
+  en: Summer in the village fields. Left, right, left, little ants marched all day, carrying rice grains and seeds down to their home under the ground.
+  te: ఊరి పొలాల్లో వేసవి. ఒకటి, రెండు, ఒకటి, రెండు అంటూ చిన్న చీమలు రోజంతా బియ్యం గింజలు, విత్తనాలు మోసుకుంటూ నేల లోపల ఉన్న తమ ఇంటికి వెళ్ళేవి.
+  hi: गाँव के खेतों में गर्मी थी। चींटियाँ कतार बनाकर दिन भर चलतीं, चावल के दाने और बीज उठाकर ज़मीन के नीचे अपने घर ले जातीं।
 PAGE 02
   image: ant-and-grasshopper-p02
   en: A green grasshopper sat on a leaf, singing and jumping. "Why work so hard? Come and play with me!"
@@ -432,9 +432,9 @@ VALUE: always tell the truth; never joke about danger
 SOURCE: Aesop's fables (The Boy Who Cried Wolf), Indian school retelling
 PAGE 01
   image: boy-who-cried-wolf-p01
-  en: In a village near the hills lived a boy named Gopi. Every day he took the village sheep up the hill to eat green grass.
-  te: కొండల దగ్గర ఉన్న ఒక ఊరిలో గోపి అనే అబ్బాయి ఉండేవాడు. రోజూ ఊరి గొర్రెలను పచ్చటి గడ్డి మేయడానికి కొండ మీదికి తీసుకెళ్ళేవాడు.
-  hi: पहाड़ियों के पास एक गाँव में गोपी नाम का एक लड़का रहता था। वह रोज़ गाँव की भेड़ों को हरी घास चराने पहाड़ी पर ले जाता था।
+  en: In a village near the hills lived a boy named Gopi. Every morning, tinkle, tinkle, went the sheep bells, as he took the sheep up the hill for green grass.
+  te: కొండల దగ్గర ఊరిలో గోపి అనే అబ్బాయి ఉండేవాడు. ప్రతి ఉదయం గంటలు గణగణ మోగుతుండగా, గొర్రెలని పచ్చగడ్డి కోసం కొండ మీదికి తీసుకెళ్ళేవాడు.
+  hi: पहाड़ियों के पास एक गाँव में गोपी नाम का लड़का रहता था। हर सुबह भेड़ों की घंटियाँ टन-टन बजतीं, और वह उन्हें हरी घास चराने पहाड़ी पर ले जाता।
 PAGE 02
   image: boy-who-cried-wolf-p02
   en: One day Gopi felt bored. He thought of a joke. He shouted, "Wolf! Wolf! A wolf is coming!"
@@ -535,9 +535,9 @@ VALUE: be honest about your feelings; do not pretend you did not want something
 SOURCE: Aesop's fables (The Fox and the Grapes), Indian school retelling
 PAGE 01
   image: fox-and-grapes-p01
-  en: One hot afternoon, a hungry fox walked past a farmer's garden at the edge of the village.
-  te: ఒక ఎండ మధ్యాహ్నం, ఆకలిగా ఉన్న ఒక నక్క ఊరి చివర ఉన్న ఒక రైతు తోట పక్కనుంచి వెళ్తోంది.
-  hi: एक गरम दोपहर, एक भूखी लोमड़ी गाँव के किनारे एक किसान के बगीचे के पास से गुज़र रही थी।
+  en: One hot afternoon, a hungry fox walked past a farmer's garden at the edge of the village. Her tummy was rumbling.
+  te: ఒక ఎండ మధ్యాహ్నం, ఆకలిగా ఉన్న ఒక నక్క ఊరి చివర రైతు తోట పక్కనుంచి వెళ్తోంది. దాని కడుపులో గురగురలాడుతోంది.
+  hi: एक गरम दोपहर, एक भूखी लोमड़ी गाँव के किनारे किसान के बगीचे के पास से गुज़र रही थी। उसके पेट में गुड़गुड़ हो रही थी।
 PAGE 02
   image: fox-and-grapes-p02
   en: High up on a wooden frame hung bunches of purple grapes, round and juicy. "Yum! Those look so sweet!" said the fox.
@@ -658,9 +658,9 @@ PAGE 04
   hi: पर किसान ने शॉल को और कसकर पकड़ लिया। "उफ़, कितनी ठंड!" आखिर में हवा थक गई और रुक गई।
 PAGE 05
   image: north-wind-and-sun-p05
-  en: Now it was the Sun's turn. The Sun did not push at all. He just smiled and shone, warm and gentle.
-  te: ఇప్పుడు సూర్యుడి వంతు. సూర్యుడు అస్సలు బలవంతం చేయలేదు. చిరునవ్వుతో వెచ్చగా, మెల్లగా ప్రకాశించాడు.
-  hi: अब सूरज की बारी थी। सूरज ने कोई ज़ोर नहीं लगाया। वह बस मुस्कुराया और प्यार से गुनगुनी धूप फैलाता रहा।
+  en: Now it was the Sun's turn. He did not push at all. He just smiled and shone, soft and warm, like morning sun on the veranda.
+  te: ఇప్పుడు సూర్యుడి వంతు. సూర్యుడు అస్సలు బలవంతం చేయలేదు. వరండా మీద పడే పొద్దుటి ఎండలా, చిరునవ్వుతో వెచ్చగా, మెల్లగా ప్రకాశించాడు.
+  hi: अब सूरज की बारी थी। सूरज ने कोई ज़ोर नहीं लगाया। वह बस मुस्कुराया, और बरामदे में उतरती सुबह की धूप जैसी गुनगुनी रोशनी फैलाता रहा।
 PAGE 06
   image: north-wind-and-sun-p06
   en: The farmer felt warm and cosy. "Ah, what a lovely day!" He took off his shawl, folded it, and sat down under a tree.

@@ -20,17 +20,17 @@ TEACHER NOTES:
 
 == LESSON 00: Story time ==
 SAY intro
-  en: Story time! Long, long ago, Emperor Akbar ruled from a grand court. His cleverest minister was Birbal. Whenever there was a tricky puzzle, Birbal smiled and thought. Let's think with him!
-  te: కథల సమయం! చాలా చాలా ఏళ్ళ క్రితం అక్బర్ చక్రవర్తి ఒక పెద్ద సభలో రాజ్యం చేసేవాడు. ఆయన మంత్రులలో అందరికంటే తెలివైనవాడు బీర్బల్. ఏదైనా చిక్కు ప్రశ్న వస్తే బీర్బల్ నవ్వుతూ ఆలోచించేవాడు. మనమూ ఆయనతో కలిసి ఆలోచిద్దాం!
-  hi: कहानी का समय! बहुत पहले बादशाह अकबर का एक बड़ा दरबार था। उनके सबसे चतुर मंत्री थे बीरबल। जब भी कोई मुश्किल पहेली आती, बीरबल मुस्कुराते और सोचते। चलो, हम भी उनके साथ सोचें!
+  en: Story time. Long, long ago, Emperor Akbar held court in a grand hall. When a tricky puzzle came, his minister Birbal would smile and think. Think along with him.
+  te: కథల సమయం. చాలా చాలా ఏళ్ళ క్రితం అక్బర్ చక్రవర్తి ఒక పెద్ద సభలో కూర్చునేవాడు. చిక్కు ప్రశ్న వస్తే ఆయన మంత్రి బీర్బల్ నవ్వుతూ ఆలోచించేవాడు. నువ్వూ ఆయనతో కలిసి ఆలోచించు.
+  hi: कहानी का समय। बहुत पहले बादशाह अकबर एक बड़े दरबार में बैठा करते थे। जब कोई मुश्किल पहेली आती, उनके मंत्री बीरबल मुस्कुराते और सोचते। तुम भी उनके साथ सोचो।
 KIND cheer
-  en: What a clever thought! Birbal would give you a big smile!
-  te: ఎంత తెలివైన ఆలోచన! బీర్బల్ కూడా నిన్ను చూసి నవ్వుతూ మెచ్చుకుంటాడు!
-  hi: वाह, क्या चतुर सोच है! बीरबल भी तुम्हें देखकर मुस्कुरा देते!
+  en: You thought it through step by step, just like Birbal.
+  te: బీర్బల్ లాగే నువ్వూ ఒక్కో అడుగు ఆలోచించి చెప్పావు.
+  hi: बीरबल की तरह तुमने भी एक-एक बात सोचकर बताया।
 KIND retry
-  en: Good try! Let's look at the picture again and think together, like Birbal.
-  te: మంచి ప్రయత్నం! బొమ్మని ఇంకోసారి చూసి, బీర్బల్ లాగా కలిసి ఆలోచిద్దాం.
-  hi: अच्छी कोशिश! चलो, तस्वीर फिर से देखें और बीरबल की तरह साथ में सोचें।
+  en: Hmm, not quite. Look at the picture again. What would Birbal notice first?
+  te: హ్మ్, ఇంకొంచెం. బొమ్మని మళ్ళీ చూడు. బీర్బల్ మొదట ఏం గమనిస్తాడు?
+  hi: हम्म, लगभग। तस्वीर फिर से देखो। बीरबल सबसे पहले क्या देखते?
 
 == STORY: birbal-count-the-crows ==
 TITLE-EN: How Many Crows?
@@ -46,9 +46,9 @@ PAGE 01
   hi: बादशाह अकबर को पहेलियाँ बहुत पसंद थीं। वे हर दिन अपने चतुर मंत्री बीरबल को एक नई पहेली देते थे।
 PAGE 02
   image: birbal-count-the-crows-p02
-  en: One morning they walked in the palace garden. The sky was full of crows. Caw, caw, caw!
-  te: ఒక రోజు పొద్దున ఇద్దరూ రాజభవనం తోటలో నడుస్తున్నారు. ఆకాశం నిండా కాకులు. కావ్, కావ్, కావ్!
-  hi: एक सुबह दोनों महल के बाग़ में टहल रहे थे। आसमान कौओं से भरा था। काँव, काँव, काँव!
+  en: One morning they walked in the palace garden. Flap, flap, the sky was full of crows. Caw, caw, caw!
+  te: ఒక రోజు పొద్దున ఇద్దరూ రాజభవనం తోటలో నడుస్తున్నారు. రెక్కలు టపటపమంటూ ఆకాశం నిండా కాకులు. కావ్, కావ్, కావ్!
+  hi: एक सुबह दोनों महल के बाग़ में टहल रहे थे। फड़-फड़ करते आसमान कौओं से भर गया। काँव, काँव, काँव!
 PAGE 03
   image: birbal-count-the-crows-p03
   en: Akbar smiled. "Birbal, tell me. How many crows are there in our whole city?"
@@ -140,9 +140,9 @@ VALUE: fairness; a promise must be kept; show the truth gently instead of arguin
 SOURCE: Akbar-Birbal tales, North Indian oral tradition (16th century Mughal court)
 PAGE 01
   image: birbal-khichdi-p01
-  en: It was a very cold winter. Akbar said, "Whoever can stand in the cold lake all night will get a big reward!"
-  te: అది చాలా చలికాలం. అక్బర్ అన్నాడు: "రాత్రంతా చల్లటి చెరువు నీళ్ళలో నిలబడగలిగిన వాళ్ళకి పెద్ద బహుమతి ఇస్తాను!"
-  hi: बहुत ठंडी सर्दी थी। अकबर ने कहा, "जो पूरी रात ठंडे तालाब में खड़ा रह सके, उसे बड़ा इनाम मिलेगा!"
+  en: It was a very cold winter. Everyone sat wrapped in blankets. Akbar said, "Whoever can stand in the cold lake all night will get a big reward!"
+  te: అది చాలా చలికాలం. అందరూ రగ్గులు కప్పుకుని కూర్చున్నారు. అక్బర్ అన్నాడు: "రాత్రంతా చల్లటి చెరువు నీళ్ళలో నిలబడగలిగిన వాళ్ళకి పెద్ద బహుమతి ఇస్తాను!"
+  hi: बहुत ठंडी सर्दी थी। सब कंबल ओढ़े बैठे थे। अकबर ने कहा, "जो पूरी रात ठंडे तालाब में खड़ा रह सके, उसे बड़ा इनाम मिलेगा!"
 PAGE 02
   image: birbal-khichdi-p02
   en: A poor man needed money for his family. He stood in the lake all night. To feel brave, he kept looking at a tiny lamp, far away in a palace window.
@@ -160,9 +160,9 @@ PAGE 04
   hi: बीरबल ने यह सुना। अगले दिन वे दरबार नहीं आए। बुलाने गया दूत लौटकर बोला, "बीरबल खिचड़ी पका रहे हैं। पकते ही आएँगे।"
 PAGE 05
   image: birbal-khichdi-p05
-  en: Hours went by. At last Akbar went to Birbal's house himself. The pot of khichdi hung high up on a tall pole. The little fire was far below, on the ground!
-  te: గంటలు గడిచాయి. చివరికి అక్బర్ స్వయంగా బీర్బల్ ఇంటికి వెళ్ళాడు. కిచిడీ కుండ ఒక పొడవాటి కర్ర మీద చాలా పైన వేలాడుతోంది. చిన్న మంట ఎక్కడో కింద, నేల మీద ఉంది!
-  hi: घंटों बीत गए। आख़िर अकबर ख़ुद बीरबल के घर गए। खिचड़ी की हांडी एक लंबे बाँस पर बहुत ऊपर लटकी थी। छोटी-सी आग बहुत नीचे, ज़मीन पर जल रही थी!
+  en: Hours went by. At last Akbar went to Birbal's house himself. The pot of khichdi hung high up on a tall pole, and the little fire flickered far below on the ground.
+  te: గంటలు గడిచాయి. చివరికి అక్బర్ స్వయంగా బీర్బల్ ఇంటికి వెళ్ళాడు. కిచిడీ కుండ ఒక పొడవాటి కర్ర మీద చాలా పైన వేలాడుతోంది. చిన్న మంట ఎక్కడో కింద, నేల మీద మిణుకుమిణుకుమంటోంది.
+  hi: घंटों बीत गए। आख़िर अकबर ख़ुद बीरबल के घर गए। खिचड़ी की हांडी एक लंबे बाँस पर बहुत ऊपर लटकी थी, और छोटी-सी आग बहुत नीचे ज़मीन पर टिमटिमा रही थी।
 ASK kh-choice [story-choice]
   en: Akbar said, "How can it cook, so far from the fire?" What would you say, if you were Birbal? Remind him of the lamp, or just say "please wait"?
   te: అక్బర్ అన్నాడు: "మంటకి అంత దూరంలో ఎలా ఉడుకుతుంది?" నువ్వు బీర్బల్ అయితే ఏం చెప్తావు? దీపం సంగతి గుర్తు చేస్తావా, లేక "కొంచెం ఆగండి" అంటావా?
@@ -239,9 +239,9 @@ VALUE: to grow bigger, grow yourself; you never need to make others smaller
 SOURCE: Akbar-Birbal tales, North Indian oral tradition (16th century Mughal court)
 PAGE 01
   image: birbal-shorter-line-p01
-  en: One day Akbar took a piece of chalk and drew a straight line on the floor of his court.
-  te: ఒక రోజు అక్బర్ ఒక సుద్దముక్క తీసుకుని, సభలో నేల మీద ఒక తిన్నటి గీత గీశాడు.
-  hi: एक दिन अकबर ने खड़िया का एक टुकड़ा लिया और दरबार के फ़र्श पर एक सीधी लकीर खींची।
+  en: One day Akbar took a piece of chalk. Scritch, scratch, he drew a straight line on the floor of his court.
+  te: ఒక రోజు అక్బర్ ఒక సుద్దముక్క తీసుకున్నాడు. కరకర మంటూ సభలో నేల మీద ఒక తిన్నటి గీత గీశాడు.
+  hi: एक दिन अकबर ने खड़िया का एक टुकड़ा लिया। घिस-घिस करके उन्होंने दरबार के फ़र्श पर एक सीधी लकीर खींची।
 PAGE 02
   image: birbal-shorter-line-p02
   en: "Who can make this line shorter," he asked, "without rubbing out even a tiny bit of it?"
@@ -437,9 +437,9 @@ VALUE: real care shows; the truth comes out when we see who truly cares
 SOURCE: Akbar-Birbal tales, North Indian oral tradition (16th century Mughal court)
 PAGE 01
   image: birbal-mango-tree-p01
-  en: Between two houses stood a big mango tree, full of sweet mangoes. Two neighbours, Kishan and Madhav, both said, "This tree is mine!"
-  te: రెండు ఇళ్ళ మధ్య తియ్యటి పండ్లతో నిండిన ఒక పెద్ద మామిడి చెట్టు ఉండేది. పక్కపక్క ఇళ్ళ కిషన్, మాధవ్ ఇద్దరూ "ఈ చెట్టు నాదే!" అన్నారు.
-  hi: दो घरों के बीच मीठे आमों से लदा एक बड़ा आम का पेड़ था। दो पड़ोसी, किशन और माधव, दोनों कहते, "यह पेड़ मेरा है!"
+  en: Between two houses stood a big mango tree, bent low with ripe, yellow mangoes. Two neighbours, Kishan and Madhav, both said, "This tree is mine!"
+  te: రెండు ఇళ్ళ మధ్య పండిన పసుపు రంగు మామిడి పండ్లతో వంగిపోయిన ఒక పెద్ద మామిడి చెట్టు ఉండేది. పక్కపక్క ఇళ్ళ కిషన్, మాధవ్ ఇద్దరూ "ఈ చెట్టు నాదే!" అన్నారు.
+  hi: दो घरों के बीच पके, पीले आमों से झुका एक बड़ा आम का पेड़ था। दो पड़ोसी, किशन और माधव, दोनों कहते, "यह पेड़ मेरा है!"
 PAGE 02
   image: birbal-mango-tree-p02
   en: They came to Akbar's court. Nobody had seen who planted the tree long ago. Akbar asked, "Birbal, how will we know the real owner?"
@@ -457,9 +457,9 @@ PAGE 03
   hi: "आज रात घर जाओ," बीरबल बोले। उस शाम उन्होंने दोनों घरों में एक-एक सहायक को एक ही संदेश के साथ भेजा: "जल्दी चलो! कोई आम के पेड़ पर चढ़कर डालियाँ तोड़ रहा है!"
 PAGE 04
   image: birbal-mango-tree-p04
-  en: Kishan was eating his dinner. He yawned. "It's late. I will see it in the morning," and he went on eating.
-  te: కిషన్ భోజనం చేస్తున్నాడు. ఆవులించాడు. "ఇప్పుడు ఆలస్యం అయింది. పొద్దున చూస్తాలే," అని తింటూనే ఉన్నాడు.
-  hi: किशन खाना खा रहा था। उसने जम्हाई ली। "अब बहुत देर हो गई। सुबह देख लूँगा," और खाता रहा।
+  en: Kishan was eating his dinner. He yawned and scooped up more rice. "It's late. I will see it in the morning," and he went on eating.
+  te: కిషన్ భోజనం చేస్తున్నాడు. ఆవులించి, ఇంకొంచెం అన్నం కలుపుకున్నాడు. "ఇప్పుడు ఆలస్యం అయింది. పొద్దున చూస్తాలే," అని తింటూనే ఉన్నాడు.
+  hi: किशन खाना खा रहा था। उसने जम्हाई ली और थाली में और चावल ले लिए। "अब बहुत देर हो गई। सुबह देख लूँगा," और खाता रहा।
 PAGE 05
   image: birbal-mango-tree-p05
   en: Madhav jumped up and ran out with a lamp. "My tree! I have watered it every day since it was tiny!" He found the tree safe and hugged its trunk.
