@@ -5,7 +5,6 @@ import 'package:flutter/material.dart';
 
 import '../app/controller.dart';
 import '../app/theme.dart';
-import '../config.dart';
 import 'friends_3d_screen.dart';
 import 'home_screen.dart';
 import 'library_filter_screen.dart';
@@ -190,18 +189,6 @@ class _HomeTab extends StatelessWidget {
       Text('${app.leadName} and friends are ready when you are.', style: bodyStyle(size: 15, color: C.pMute)),
       const SizedBox(height: 16),
       const AspectRatio(aspectRatio: 1, child: FriendsPicture(radius: 28)),
-      if (!AppConfig.hasBackend) ...[
-        const SizedBox(height: 16),
-        Container(
-          padding: const EdgeInsets.all(16),
-          decoration: cardBox(color: C.pAmberSoft, radius: 20, shadow: false),
-          child: Text(
-            'Practice mode: no backend address was built in, so the child\'s words are typed on the phone. '
-            'Build with --dart-define=BACKEND_URL=… and BACKEND_TOKEN=… for real speech.',
-            style: bodyStyle(size: 14, color: C.pAmber),
-          ),
-        ),
-      ],
       const SizedBox(height: 20),
       BigButton(
         label: 'Start TV Session',
