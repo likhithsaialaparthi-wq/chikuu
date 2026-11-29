@@ -5,6 +5,7 @@ import { HttpError, sendError, sendJson } from './http.mjs';
 import { handlePlan } from './plan.mjs';
 import { devStt, devTranslit, devTts } from './dev_routes.mjs';
 import { attachSttProxy } from './stt_proxy.mjs';
+import { serveLibrary } from './library.mjs';
 import { log } from './log.mjs';
 
 export const VERSION = '0.1.0';
@@ -41,6 +42,11 @@ export function createApp({ config, anthropic = null }) {
     const key = `${req.method} ${url.pathname}`;
     let status = 200;
     try {
+      // The content library is public static files (no child data), like the S3/CDN copy it becomes later.
+      if ((req.method === 'GET' || req.method === 'HEAD') && url.pathname.startsWith('/library/')) {
+        await serveLibrary(req, res, url, config.libraryDir);
+        return;
+      }
       const handler = routes.get(key);
       if (!handler) throw new HttpError(404, 'not_found', `No route for ${key}`);
       if (!PUBLIC.has(key)) limiter.hit(checkAuth(req, config));

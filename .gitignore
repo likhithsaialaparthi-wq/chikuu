@@ -6,3 +6,4 @@ node_modules/
 *-result.json
 test/fixtures/wav/
 hf_token.txt
+library/
