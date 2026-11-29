@@ -22,17 +22,17 @@ TEACHER NOTES:
 
 == LESSON 00: Karthika Deepam is coming ==
 SAY intro
-  en: The month of lamps is here! It is called Karthika, and homes glow with little lights. Let's learn about it!
-  te: దీపాల మాసం వచ్చింది! దాని పేరు కార్తీక మాసం. ఇళ్ళన్నీ చిన్న చిన్న దీపాలతో మెరుస్తాయి. దాని గురించి తెలుసుకుందాం!
-  hi: दीयों का महीना आ गया! इसका नाम है कार्तिक, और घर छोटे-छोटे दीयों से जगमगाते हैं। चलो, इसके बारे में जानें!
+  en: Evenings are getting cool, and little lamps glow at every door. This is the month of Karthika.
+  te: సాయంత్రాలు చల్లగా ఉన్నాయి, ప్రతి గుమ్మం దగ్గర చిన్న దీపాలు మెరుస్తున్నాయి. ఇది కార్తీక మాసం.
+  hi: शामें ठंडी हो रही हैं, और हर दरवाज़े पर छोटे दीये जगमगा रहे हैं। यह कार्तिक का महीना है।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: That is right. The little diya seems to glow brighter.
+  te: అవును, సరిగ్గా చెప్పావు. చిన్న దీపం ఇంకా ప్రకాశంగా వెలుగుతోంది.
+  hi: हाँ, ठीक बताया। छोटा दीया और चमकने लगा।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, let us look at the picture again. Is there a flame, water or the sky?
+  te: హ్మ్, బొమ్మని మళ్ళీ చూద్దాం. అందులో మంట ఉందా, నీళ్ళు ఉన్నాయా, ఆకాశం ఉందా?
+  hi: हम्म, तस्वीर फिर से देखते हैं। उसमें लौ है, पानी है या आसमान?
 
 == LESSON 01: What is Karthika Deepam? ==
 SAY l1-what
@@ -106,15 +106,15 @@ ASK l1-name [name-it]
   hi: पत्ते पर रखा, पानी पर तैरता यह छोटा दीया क्या है?
   answer: karthika-floating-lamp
 ASK l1-which [which-one]
-  en: Which one is the full moon of Karthika Pournami? Show me!
-  te: కార్తీక పౌర్ణమి చంద్రుడు ఏది? చూపించు!
-  hi: कार्तिक पूर्णिमा का पूरा चाँद कौन-सा है? दिखाओ!
+  en: Look up at the night sky. Which one is the full moon? Show me!
+  te: రాత్రి ఆకాశం వైపు చూడు. పౌర్ణమి చంద్రుడు ఏది? చూపించు!
+  hi: रात के आसमान की ओर देखो। पूरा चाँद कौन-सा है? दिखाओ!
   answer: moon
   options: temple, moon, karthika-diya-rows
 ASK l1-tos [true-or-silly]
-  en: In the Karthika month, families light lamps every evening. True, or silly?
-  te: కార్తీక మాసంలో కుటుంబాలు ప్రతి సాయంత్రం దీపాలు వెలిగిస్తాయి. నిజమా, లేక సిల్లీనా?
-  hi: कार्तिक महीने में परिवार हर शाम दीये जलाते हैं। सच है या सिल्ली बात?
+  en: Tammudu says that in the Karthika month, families light lamps every evening. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, కార్తీక మాసంలో కుటుంబాలు ప్రతి సాయంత్రం దీపాలు వెలిగిస్తాయి. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि कार्तिक महीने में परिवार हर शाम दीये जलाते हैं। सच है या सिल्ली बात?
   answer: true
 
 == LESSON 02: What we do at home ==
@@ -245,18 +245,18 @@ ASK r-name [name-it]
   hi: पहाड़ी की चोटी पर यह बड़ा दीपक क्या है?
   answer: arunachala-deepam
 ASK r-which [which-one]
-  en: Which one shows rows of diyas at the door? Show me!
-  te: గుమ్మం దగ్గర వరుస దీపాలు ఉన్న బొమ్మ ఏది? చూపించు!
-  hi: दरवाज़े पर दीयों की कतार वाली तस्वीर कौन-सी है? दिखाओ!
+  en: Surya is looking for the door with rows of diyas. Which picture is it?
+  te: సూర్య దీపాల వరుస ఉన్న గుమ్మం కోసం వెతుకుతున్నాడు. అది ఏ బొమ్మ?
+  hi: सूर्या दीयों की कतार वाला दरवाज़ा ढूँढ रहा है। वह कौन-सी तस्वीर है?
   answer: karthika-diya-rows
   options: moon, karthika-diya-rows, karthika-floating-lamp
 ASK r-tos [true-or-silly]
-  en: In the story, Brahma and Vishnu found the end of the pillar of light. True, or silly?
-  te: కథలో బ్రహ్మ, విష్ణువు వెలుగు స్తంభం చివర కనుక్కున్నారు. నిజమా, లేక సిల్లీనా?
-  hi: कहानी में ब्रह्मा जी और विष्णु जी ने रोशनी के खंभे का अंत ढूँढ लिया। सच है या सिल्ली बात?
+  en: Tammudu says Brahma and Vishnu found the end of the pillar of light. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, బ్రహ్మ, విష్ణువు వెలుగు స్తంభం చివర కనుక్కున్నారని. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि ब्रह्मा जी और विष्णु जी को रोशनी के खंभे का अंत मिल गया। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
-  en: What do you like most about Karthika Deepam? Tell me!
-  te: కార్తీక దీపంలో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు!
-  hi: कार्तिक दीपम की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ!
+  en: Tell me what you like most about Karthika Deepam. This evening, watch a diya glow from a safe place.
+  te: కార్తీక దీపంలో నీకు ఏది ఎక్కువ ఇష్టమో చెప్పు. ఈ సాయంత్రం దూరంగా ఉండి ఒక దీపం మెరవడం చూడు.
+  hi: कार्तिक दीपम की कौन-सी बात तुम्हें सबसे अच्छी लगती है, बताओ। आज शाम सुरक्षित जगह से एक दीये की रोशनी देखो।
   ideas: the rows of lamps, the floating lamps, the full moon, the muggulu, going to the temple, the story of the light, the hill lamp; any answer is a good answer

@@ -22,17 +22,17 @@ TEACHER NOTES:
 
 == LESSON 00: Milad-un-Nabi is coming ==
 SAY intro
-  en: Look at the green flags and twinkling lights! Today we learn about Milad-un-Nabi, a day of prayers and kindness.
-  te: ఆకుపచ్చ జెండాలు, మెరిసే దీపాలు చూడు! ఈరోజు మిలాద్ ఉన్ నబీ గురించి తెలుసుకుందాం. ఇది ప్రార్థనలు, మంచితనం రోజు.
-  hi: हरे झंडे और जगमगाती रोशनी देखो! आज हम मिलाद-उन-नबी के बारे में जानेंगे, नमाज़ और नेकी का दिन।
+  en: Green flags on the street, little lights on every balcony. Milad-un-Nabi is a day of prayers and kindness.
+  te: వీధిలో ఆకుపచ్చ జెండాలు, ప్రతి బాల్కనీలో చిన్న దీపాలు. మిలాద్ ఉన్ నబీ ప్రార్థనలు, మంచితనం రోజు.
+  hi: गली में हरे झंडे, हर बालकनी पर छोटी बत्तियाँ। मिलाद-उन-नबी नमाज़ और नेकी का दिन है।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! बहुत अच्छा बताया!
+  en: You named it just right. Kind words for a kind day.
+  te: సరిగ్గా చెప్పావు. మంచి రోజుకి మంచి మాటలు.
+  hi: तुमने ठीक बताया। नेक दिन के लिए नेक बातें।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Almost. Look at the picture once more. What do you see first?
+  te: దాదాపు వచ్చింది. బొమ్మని ఇంకోసారి చూడు. ముందు ఏం కనిపిస్తోంది?
+  hi: लगभग। तस्वीर एक बार फिर देखो। सबसे पहले क्या दिखता है?
 
 == LESSON 01: What is Milad-un-Nabi? ==
 SAY l1-what
@@ -89,9 +89,9 @@ ITEM milad-sweets
   accept-hi: मिठाई, मिठाइयाँ, लड्डू, खाना, mithai, laddoo
 ITEM cat-water-bowl
   image: cat-water-bowl
-  en: A thirsty cat is drinking from a bowl of water. Caring for animals is a kind thing to do.
-  te: దాహంతో ఉన్న పిల్లి గిన్నెలోని నీళ్ళు తాగుతోంది. జంతువుల్ని చూసుకోవడం మంచి పని.
-  hi: एक प्यासी बिल्ली कटोरे से पानी पी रही है। जानवरों का ख़याल रखना नेकी का काम है।
+  en: A thirsty cat is drinking from a bowl of water, lap, lap, lap. Caring for animals is a kind thing to do.
+  te: దాహంతో ఉన్న పిల్లి గిన్నెలోని నీళ్ళు గబగబా తాగుతోంది. జంతువుల్ని చూసుకోవడం మంచి పని.
+  hi: एक प्यासी बिल्ली कटोरे से चप-चप पानी पी रही है। जानवरों का ख़याल रखना नेकी का काम है।
   accept-en: cat, water, water bowl, bowl, kitten, thirsty cat
   accept-te: పిల్లి, నీళ్ళు, నీళ్ళ గిన్నె, గిన్నె, pilli, neellu
   accept-hi: बिल्ली, पानी, पानी का कटोरा, कटोरा, billi, paani
@@ -110,9 +110,9 @@ ASK l1-name [name-it]
   hi: ये क्या हैं? मिलाद-उन-नबी पर कुछ गलियाँ इनसे सजाई जाती हैं।
   answer: milad-green-flags
 ASK l1-which [which-one]
-  en: Which one shows caring for an animal? Show me!
-  te: జంతువుని చూసుకోవడం ఏ బొమ్మలో ఉంది? చూపించు!
-  hi: किस तस्वीर में जानवर का ख़याल रखा जा रहा है? दिखाओ!
+  en: Which picture shows someone caring for an animal? Point to it.
+  te: జంతువుని చూసుకుంటున్న బొమ్మ ఏది? చూపించు.
+  hi: जानवर का ख़याल रखते हुए कौन-सी तस्वीर है? दिखाओ।
   answer: cat-water-bowl
   options: milad-lights, cat-water-bowl, mosque
 ASK l1-tos [true-or-silly]
@@ -127,7 +127,7 @@ SAY l2-pray
   te: ఈ రోజు చాలా కుటుంబాలు ఇంట్లో గానీ, మసీదులో గానీ నమాజ్ చేస్తారు. కొందరు సాయంత్రం సమావేశానికి వెళ్తారు.
   hi: इस दिन बहुत से परिवार घर पर या मस्जिद में नमाज़ पढ़ते हैं। कुछ लोग शाम को महफ़िल में जाते हैं।
 SAY l2-decorate
-  en: In some places, streets are full of green flags and homes shine with little lights. Some towns have a happy walk together.
+  en: In some places, streets are full of green flags and homes shine with little lights. In some towns, people walk together in a procession.
   te: కొన్ని చోట్ల వీధులన్నీ ఆకుపచ్చ జెండాలతో నిండిపోతాయి, ఇళ్ళు చిన్న దీపాలతో మెరుస్తాయి. కొన్ని ఊళ్ళలో అందరూ కలిసి ఊరేగింపుగా నడుస్తారు.
   hi: कुछ जगहों पर गलियाँ हरे झंडों से भर जाती हैं और घर छोटी बत्तियों से चमकते हैं। कुछ शहरों में लोग मिलकर जुलूस निकालते हैं।
 SAY l2-share
@@ -139,9 +139,9 @@ SAY l2-kind
   te: అన్నిటికంటే ముఖ్యంగా, ఇది ఇంకా దయగా ఉండే రోజు: నిజం చెప్పటం, దాహంతో ఉన్న జంతువుకి నీళ్ళు ఇవ్వటం, పొరుగువాళ్ళకి సాయం చేయటం.
   hi: सबसे बढ़कर, यह और ज़्यादा नेक बनने का दिन है: सच बोलना, प्यासे जानवर को पानी देना, और पड़ोसी की मदद करना।
 ASK l2-talk [talk-time]
-  en: What is one kind thing you would like to do for an animal or a neighbour? Tell me!
-  te: జంతువుకో, పొరుగువాళ్ళకో నువ్వు చేయాలనుకునే ఒక మంచి పని ఏమిటి? చెప్పు!
-  hi: किसी जानवर या पड़ोसी के लिए तुम्हें कौन-सा एक अच्छा काम करना अच्छा लगेगा? बताओ!
+  en: Think of an animal or a neighbour near your home. What is one kind thing you could do for them?
+  te: మీ ఇంటి దగ్గర ఉండే ఒక జంతువునో, పొరుగువాళ్ళనో ఆలోచించు. వాళ్ళకోసం ఏ ఒక్క మంచి పని చేయగలవు?
+  hi: अपने घर के पास के किसी जानवर या पड़ोसी के बारे में सोचो। उनके लिए एक अच्छा काम क्या होगा? बताओ।
   ideas: put out water for birds or a cat, feed a street dog with a grown-up, carry a bag for a grandparent, share a sweet, say thank you, tell the truth, smile and say hello; any kind answer is a good answer; ask how it would make the other one feel
 ASK l2-tos [true-or-silly]
   en: Being kind means only being kind to people, never to animals. True, or silly?
@@ -178,7 +178,7 @@ PAGE 04
   hi: घर लौटते हुए इनाया ने गेट के पास एक छोटी बिल्ली देखी। वह एक खाली डिब्बा चाट रही थी। "नानी, बिल्ली को प्यास लगी है!"
 PAGE 05
   image: fest-milad-kindness-p05
-  en: Inaya filled a bowl with clean water and set it down gently. The cat lapped and lapped, then purred. "You are welcome, little cat!"
+  en: Inaya filled a bowl with clean water and set it down gently. The cat lapped and lapped, then purred. "Drink up, little cat!"
   te: ఇనాయా ఒక గిన్నెలో మంచి నీళ్ళు నింపి మెల్లగా కింద పెట్టింది. పిల్లి గబగబా తాగి, గుర్రుమంది. "తాగు, చిట్టి పిల్లీ!"
   hi: इनाया ने एक कटोरे में साफ़ पानी भरा और धीरे से नीचे रखा। बिल्ली चप-चप करके पीती रही, फिर घुरघुराई। "पियो, छोटी बिल्ली!"
 PAGE 06
@@ -245,9 +245,9 @@ ASK r-name [name-it]
   hi: ये क्या हैं? ये रात को घरों और मस्जिदों को जगमगाती हैं।
   answer: milad-lights
 ASK r-which [which-one]
-  en: Which one shows helping a neighbour? Show me!
-  te: పొరుగువాళ్ళకి సాయం చేయడం ఏ బొమ్మలో ఉంది? చూపించు!
-  hi: किस तस्वीर में पड़ोसी की मदद हो रही है? दिखाओ!
+  en: Which picture shows someone helping a neighbour? Point to it.
+  te: పొరుగువాళ్ళకి సాయం చేస్తున్న బొమ్మ ఏది? చూపించు.
+  hi: पड़ोसी की मदद करते हुए कौन-सी तस्वीर है? दिखाओ।
   answer: helping-elder
   options: milad-sweets, helping-elder, milad-green-flags
 ASK r-tos [true-or-silly]
@@ -256,7 +256,7 @@ ASK r-tos [true-or-silly]
   hi: मिलाद-उन-नबी पर परिवार पड़ोसियों के साथ खाना और मिठाई बाँटते हैं। सच है या सिल्ली बात?
   answer: true
 ASK r-talk [talk-time]
-  en: Inaya gave water to a cat. Which animal near your home would you like to help? Tell me!
-  te: ఇనాయా పిల్లికి నీళ్ళు ఇచ్చింది. మీ ఇంటి దగ్గర ఏ జంతువుకి సాయం చేయాలనుకుంటున్నావు? చెప్పు!
-  hi: इनाया ने बिल्ली को पानी दिया। तुम्हारे घर के पास किस जानवर की मदद करना तुम्हें अच्छा लगेगा? बताओ!
+  en: Inaya filled a bowl for a cat. Is there an animal near your home that needs water or food? Tell me.
+  te: ఇనాయా పిల్లికి గిన్నె నిండా నీళ్ళు పెట్టింది. మీ ఇంటి దగ్గర నీళ్ళో, తిండో కావాల్సిన జంతువు ఉందా? చెప్పు.
+  hi: इनाया ने बिल्ली के लिए कटोरा भरा। तुम्हारे घर के पास कोई जानवर है जिसे पानी या खाना चाहिए? बताओ।
   ideas: a cat, a street dog, birds, squirrels, a cow, ants; give water in summer, keep a bowl clean, be gentle, ask a grown-up before going near a street animal; any kind answer is a good answer

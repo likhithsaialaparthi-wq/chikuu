@@ -22,17 +22,17 @@ TEACHER NOTES:
 
 == LESSON 00: Shivaratri is coming ==
 SAY intro
-  en: Look at the little lamps glowing in the dark! Maha Shivaratri, the big night of Shiva, is coming. Let's learn about it together!
-  te: చీకట్లో మెరుస్తున్న చిన్న దీపాలు చూడు! శివుడి పెద్ద రాత్రి, మహాశివరాత్రి వస్తోంది. కలిసి తెలుసుకుందాం!
-  hi: देखो, अँधेरे में छोटे-छोटे दीये चमक रहे हैं! भगवान शिव की बड़ी रात, महाशिवरात्रि, आ रही है। चलो, साथ में इसके बारे में जानें!
+  en: Look at the little lamps glowing in the dark. Maha Shivaratri, the big night of Shiva, is coming.
+  te: చీకట్లో మెరుస్తున్న చిన్న దీపాలు చూడు. శివుడి పెద్ద రాత్రి, మహాశివరాత్రి వస్తోంది.
+  hi: देखो, अँधेरे में छोटे-छोटे दीये चमक रहे हैं। भगवान शिव की बड़ी रात, महाशिवरात्रि, आ रही है।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! बहुत अच्छा बताया!
+  en: Yes, you remembered. You said it softly and clearly, like a prayer.
+  te: అవును, నీకు గుర్తుంది. ప్రార్థనలా మెల్లగా, స్పష్టంగా చెప్పావు.
+  hi: हाँ, तुम्हें याद रहा। प्रार्थना की तरह धीरे और साफ़ बताया।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, let us look again. Say one thing you see, and we will start from there.
+  te: హ్మ్, మళ్ళీ చూద్దాం. నీకు కనిపించేది ఒకటి చెప్పు, అక్కడినుంచి మొదలుపెడదాం.
+  hi: हम्म, फिर से देखते हैं। जो एक चीज़ दिखे वह बताओ, वहीं से शुरू करेंगे।
 
 == LESSON 01: What is Maha Shivaratri? ==
 SAY l1-what
@@ -116,9 +116,9 @@ ITEM fruit-basket
   accept-te: పండ్లు, పళ్ళు, పండ్ల బుట్ట, బుట్ట, pandlu, pallu
   accept-hi: फल, फलों की टोकरी, टोकरी, phal, fal
 ASK l1-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: Bells ring and lamps glow inside. What is this?
+  te: లోపల గంటలు మోగుతున్నాయి, దీపాలు వెలుగుతున్నాయి. ఇది ఏమిటి?
+  hi: अंदर घंटियाँ बज रही हैं और दीये जल रहे हैं। यह क्या है?
   answer: temple
 ASK l1-which [which-one]
   en: Where are the bilva leaves, the three little leaves for Shiva? Show me!
@@ -127,9 +127,9 @@ ASK l1-which [which-one]
   answer: bilva-leaves
   options: bilva-leaves, milk, diya
 ASK l1-tos [true-or-silly]
-  en: On Shivaratri, many grown-ups stay awake all night. True, or silly?
-  te: శివరాత్రికి చాలా మంది పెద్దవాళ్ళు రాత్రంతా మేలుకుంటారు. నిజమా, లేక సిల్లీనా?
-  hi: शिवरात्रि पर बहुत से बड़े लोग पूरी रात जागते हैं। सच है या सिल्ली बात?
+  en: Surya says that on Shivaratri, many grown-ups stay awake all night. True, or silly?
+  te: సూర్య అంటున్నాడు, శివరాత్రికి చాలా మంది పెద్దవాళ్ళు రాత్రంతా మేలుకుంటారని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि शिवरात्रि पर बहुत से बड़े लोग पूरी रात जागते हैं। सच है या सिल्ली बात?
   answer: yes
 
 == LESSON 02: What we do ==
@@ -253,14 +253,14 @@ A gentle retelling of the Shiva Purana story told for Maha Shivaratri. A hunter 
 
 == REVIEW: Shivaratri fun ==
 ASK r-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: It is white, and grown-ups pour it slowly over the Shiva linga. What is this?
+  te: ఇది తెల్లగా ఉంటుంది, పెద్దవాళ్ళు శివలింగం మీద మెల్లగా పోస్తారు. ఇది ఏమిటి?
+  hi: यह सफ़ेद होता है, और बड़े लोग इसे शिवलिंग पर धीरे से चढ़ाते हैं। यह क्या है?
   answer: milk
 ASK r-which [which-one]
-  en: Where is the Shiva linga? Show me!
-  te: శివలింగం ఏది? చూపించు!
-  hi: शिवलिंग कहाँ है? दिखाओ!
+  en: Vennela is looking for the Shiva linga. Where is it? Show me!
+  te: వెన్నెల శివలింగం కోసం వెతుకుతోంది. అది ఏది? చూపించు!
+  hi: वेन्नेला शिवलिंग ढूँढ रही है। वह कहाँ है? दिखाओ!
   answer: shiva-linga
   options: shiva-linga, fruit-basket, diya
 ASK r-tos [true-or-silly]
@@ -269,7 +269,7 @@ ASK r-tos [true-or-silly]
   hi: शिवरात्रि पर हम भगवान शिव को बेलपत्र चढ़ाते हैं। सच है या सिल्ली बात?
   answer: yes
 ASK r-tos2 [true-or-silly]
-  en: In the story, the hunter fell fast asleep and snored all night. True, or silly?
-  te: కథలో వేటగాడు రాత్రంతా గుర్రు పెట్టి నిద్రపోయాడు. నిజమా, లేక సిల్లీనా?
-  hi: कहानी में शिकारी पूरी रात खर्राटे लेकर सोता रहा। सच है या सिल्ली बात?
+  en: Tammudu says that in the story, the hunter fell fast asleep and snored all night. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, కథలో వేటగాడు రాత్రంతా గుర్రు పెట్టి నిద్రపోయాడని. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि कहानी में शिकारी पूरी रात खर्राटे लेकर सोता रहा। सच है या सिल्ली बात?
   answer: silly

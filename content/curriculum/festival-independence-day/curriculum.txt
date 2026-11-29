@@ -21,17 +21,17 @@ TEACHER NOTES:
 
 == LESSON 00: Independence Day is coming ==
 SAY intro
-  en: Look, our tiranga is waving in the wind! Independence Day is here. Let's learn about it together!
-  te: చూడు, మన మువ్వన్నెల జెండా గాలిలో రెపరెపలాడుతోంది! స్వాతంత్ర్య దినోత్సవం వచ్చేసింది. కలిసి తెలుసుకుందాం!
-  hi: देखो, हमारा तिरंगा हवा में लहरा रहा है! स्वतंत्रता दिवस आ गया। चलो, साथ में इसके बारे में जानें!
+  en: Look, our tiranga is waving in the wind. Independence Day is here, the day our country became free.
+  te: చూడు, మన మువ్వన్నెల జెండా గాలిలో రెపరెపలాడుతోంది. స్వాతంత్ర్య దినోత్సవం వచ్చేసింది, మన దేశానికి స్వేచ్ఛ వచ్చిన రోజు.
+  hi: देखो, हमारा तिरंगा हवा में लहरा रहा है। स्वतंत्रता दिवस आ गया, हमारे देश की आज़ादी का दिन।
 KIND cheer
-  en: Super! You know it so well!
-  te: సూపర్! నీకు చాలా బాగా తెలుసు!
-  hi: बहुत बढ़िया! तुम्हें तो सब पता है!
+  en: Yes, you remembered. Vennela is smiling.
+  te: అవును, నీకు గుర్తుంది. వెన్నెల నవ్వుతోంది.
+  hi: हाँ, तुम्हें याद रहा। वेन्नेला मुस्कुरा रही है।
 KIND retry
-  en: Nice try! Let's look at the picture once more, together.
-  te: మంచి ప్రయత్నం! కలిసి ఇంకోసారి బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर एक बार और देखें।
+  en: Hmm, let us look at the picture again. What do you see first?
+  te: హ్మ్, బొమ్మని మళ్ళీ చూద్దాం. ముందు నీకు ఏం కనిపిస్తోంది?
+  hi: हम्म, तस्वीर फिर से देखते हैं। सबसे पहले तुम्हें क्या दिखता है?
 
 == LESSON 01: What is Independence Day? ==
 SAY l1-what
@@ -107,20 +107,20 @@ ITEM songs
   accept-te: పాట, పాటలు, పాడటం, దేశభక్తి పాట, paata, song
   accept-hi: गाना, गीत, गाते बच्चे, देशभक्ति गीत, gaana, geet, song
 ASK l1-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: Look at the red stone walls. What place is this?
+  te: ఎర్రటి రాతి గోడలు చూడు. ఇది ఏ ప్రదేశం?
+  hi: लाल पत्थर की दीवारें देखो। यह कौन-सी जगह है?
   answer: red-fort
 ASK l1-which [which-one]
-  en: Where is the kite? Show me!
-  te: గాలిపటం ఏది? చూపించు!
-  hi: पतंग कहाँ है? दिखाओ!
+  en: Surya is looking for the kite. Show him where it is!
+  te: సూర్య గాలిపటం వెతుకుతున్నాడు. అది ఎక్కడ ఉందో చూపించు!
+  hi: सूर्या पतंग ढूँढ रहा है। उसे दिखाओ, वह कहाँ है!
   answer: kite
   options: kite, laddu, paper-flag
 ASK l1-tos [true-or-silly]
-  en: India became free on 15 August 1947. True, or silly?
-  te: 1947 ఆగస్టు 15న భారతదేశానికి స్వాతంత్ర్యం వచ్చింది. నిజమా, లేక సిల్లీనా?
-  hi: 15 अगस्त 1947 को भारत आज़ाद हुआ। सच है या सिल्ली बात?
+  en: Tammudu says India became free on 15 August 1947. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, 1947 ఆగస్టు 15న భారతదేశానికి స్వాతంత్ర్యం వచ్చింది. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि 15 अगस्त 1947 को भारत आज़ाद हुआ। सच है या सिल्ली बात?
   answer: yes
 
 == LESSON 02: What we do on Independence Day ==
@@ -133,13 +133,13 @@ SAY l2-still
   te: జెండా ఎగిరేటప్పుడు, జాతీయ గీతం వినిపించేటప్పుడు మనం కదలకుండా నిటారుగా నిలబడతాం. అలా మన దేశానికి కృతజ్ఞత చెప్తాం.
   hi: जब झंडा ऊपर जाता है और राष्ट्रगान बजता है, तब हम बिना हिले सीधे खड़े रहते हैं। ऐसे हम अपने देश को धन्यवाद कहते हैं।
 SAY l2-tv
-  en: On TV, we can watch the Prime Minister hoist the flag at the Red Fort and speak to everyone in India.
-  te: టీవీలో ప్రధానమంత్రి ఎర్రకోట మీద జెండా ఎగరేయడం, దేశ ప్రజలందరితో మాట్లాడటం చూడొచ్చు.
-  hi: टीवी पर हम प्रधानमंत्री को लाल क़िले पर झंडा फहराते और पूरे भारत से बात करते देखते हैं।
+  en: Switch on the TV in the morning. We can watch the Prime Minister hoist the flag at the Red Fort and speak to all of India.
+  te: పొద్దున్నే టీవీ పెడితే ప్రధానమంత్రి ఎర్రకోట మీద జెండా ఎగరేయడం, దేశ ప్రజలందరితో మాట్లాడటం చూడొచ్చు.
+  hi: सुबह टीवी चलाओ, तो हम प्रधानमंत्री को लाल क़िले पर झंडा फहराते और पूरे भारत से बात करते देख सकते हैं।
 SAY l2-songs
-  en: Then we sing happy songs about India, share sweets, and some children dress up as freedom fighters.
-  te: తర్వాత భారతదేశం గురించి సంతోషంగా పాటలు పాడతాం, మిఠాయిలు పంచుకుంటాం. కొంతమంది పిల్లలు స్వాతంత్ర్య సమరయోధుల్లా వేషం వేసుకుంటారు.
-  hi: फिर हम भारत के खुशी भरे गीत गाते हैं, मिठाई बाँटते हैं, और कुछ बच्चे स्वतंत्रता सेनानियों की तरह तैयार होते हैं।
+  en: Then we sing songs about India and share sweets. Some children dress up as freedom fighters and stand very proud.
+  te: తర్వాత భారతదేశం గురించి పాటలు పాడతాం, మిఠాయిలు పంచుకుంటాం. కొంతమంది పిల్లలు స్వాతంత్ర్య సమరయోధుల్లా వేషం వేసుకుని గర్వంగా నిలబడతారు.
+  hi: फिर हम भारत के गीत गाते हैं और मिठाई बाँटते हैं। कुछ बच्चे स्वतंत्रता सेनानियों की तरह तैयार होकर बड़े गर्व से खड़े होते हैं।
 SAY l2-kites
   en: In some cities, families go up to their rooftops and fly colourful kites, some in saffron, white and green!
   te: కొన్ని నగరాల్లో కుటుంబాలు డాబా మీదికి వెళ్ళి రంగురంగుల గాలిపటాలు ఎగరేస్తాయి, కొన్ని కాషాయం, తెలుపు, ఆకుపచ్చ రంగుల్లో!
@@ -149,9 +149,9 @@ SAY l2-flagcare
   te: పండుగ అయ్యాక నీ కాగితం జెండాని ఇంట్లో జాగ్రత్తగా దాచుకో. మన జెండా ఎప్పుడూ నేల మీద గానీ, చెత్తబుట్టలో గానీ పడకూడదు.
   hi: दिन पूरा होने पर अपना कागज़ का झंडा घर में संभालकर रखो। हमारा झंडा कभी ज़मीन पर या कूड़ेदान में नहीं जाता।
 ASK l2-talk [talk-time]
-  en: What do you like best on Independence Day: the flag, the songs, the kites or the sweets? Tell me!
-  te: స్వాతంత్ర్య దినోత్సవం రోజు నీకు ఏది బాగా నచ్చుతుంది: జెండా, పాటలు, గాలిపటాలు, లేక మిఠాయిలు? నాకు చెప్పు!
-  hi: स्वतंत्रता दिवस पर तुम्हें सबसे अच्छा क्या लगता है: झंडा, गीत, पतंगें या मिठाई? मुझे बताओ!
+  en: Akka loves watching the flag go up. What do you like best: the flag, the songs, the kites or the sweets?
+  te: అక్కకి జెండా పైకి వెళ్ళడం చూడటం చాలా ఇష్టం. నీకు ఏది బాగా నచ్చుతుంది: జెండా, పాటలు, గాలిపటాలు, లేక మిఠాయిలు?
+  hi: अक्का को झंडा ऊपर जाते देखना बहुत अच्छा लगता है। तुम्हें सबसे अच्छा क्या लगता है: झंडा, गीत, पतंगें या मिठाई?
   ideas: the flag going up, saluting, singing the anthem, Saare Jahan Se Achha, the Red Fort on TV, kites on the roof, laddus at school, waving a paper flag, dressing up as a freedom fighter, a holiday with family; any answer is welcome, and "I have not seen it yet" is fine too
 ASK l2-find [show-and-find]
   en: The wheel in our flag is round. Find something round at home and show me!
@@ -210,9 +210,9 @@ ASK s-where [story-ask]
   accept-te: ఆంధ్రప్రదేశ్, ఆంధ్ర, మచిలీపట్నం, andhra pradesh, andhra
   accept-hi: आंध्र प्रदेश, आंध्र, मछलीपट्टनम, andhra pradesh, andhra
 ASK s-colours [story-ask]
-  en: What are the three colours of our flag?
-  te: మన జెండాలో ఉన్న మూడు రంగులు ఏవి?
-  hi: हमारे झंडे के तीन रंग कौन-से हैं?
+  en: Close your eyes and picture the tiranga. What are its three colours?
+  te: కళ్ళు మూసుకుని మన జెండాని ఊహించుకో. అందులో మూడు రంగులు ఏవి?
+  hi: आँखें बंद करके तिरंगे को सोचो। उसके तीन रंग कौन-से हैं?
   answer: saffron, white and green
   accept-en: saffron white green, saffron white and green, orange white green, saffron, white, green
   accept-te: కాషాయం తెలుపు ఆకుపచ్చ, కాషాయం, తెలుపు, ఆకుపచ్చ, ఆరెంజ్, kashayam, saffron
@@ -248,14 +248,14 @@ Pingali Venkayya was from Bhatlapenumarru, near Machilipatnam, in today's Andhra
 
 == REVIEW: Independence Day fun ==
 ASK r-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: It flies on a string above the rooftops. What is this?
+  te: ఇది దారం చివర డాబాల మీద ఎగురుతుంది. ఇది ఏమిటి?
+  hi: यह डोर के सहारे छतों के ऊपर उड़ता है। यह क्या है?
   answer: kite
 ASK r-which [which-one]
-  en: Where is the little paper flag? Show me!
-  te: చిన్న కాగితం జెండా ఎక్కడ? చూపించు!
-  hi: कागज़ का छोटा झंडा कहाँ है? दिखाओ!
+  en: Vennela wants to wave a flag. Which one is the little paper flag?
+  te: వెన్నెల జెండా ఊపాలనుకుంటోంది. చిన్న కాగితం జెండా ఏది?
+  hi: वेन्नेला झंडा लहराना चाहती है। कागज़ का छोटा झंडा कौन-सा है?
   answer: paper-flag
   options: paper-flag, laddu, red-fort
 ASK r-tos [true-or-silly]

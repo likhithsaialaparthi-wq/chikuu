@@ -21,17 +21,17 @@ TEACHER NOTES:
 
 == LESSON 00: The new year is coming ==
 SAY intro
-  en: A new year is coming! One year ends and a new one begins. Let's learn about it!
-  te: కొత్త సంవత్సరం వస్తోంది! ఒక ఏడాది ముగిసి కొత్తది మొదలవుతుంది. దాని గురించి తెలుసుకుందాం!
-  hi: नया साल आने वाला है! एक साल पूरा होता है और नया शुरू होता है। चलो, इसके बारे में जानें!
+  en: The old calendar is almost finished. A new year is about to begin. Shall we see how people welcome it?
+  te: పాత క్యాలెండర్ దాదాపు అయిపోయింది. కొత్త ఏడాది మొదలవబోతోంది. అందరూ ఎలా స్వాగతిస్తారో చూద్దామా?
+  hi: पुराना कैलेंडर लगभग पूरा हो गया। नया साल शुरू होने वाला है। देखें, लोग उसका स्वागत कैसे करते हैं?
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: That is a good start for the year. You got it.
+  te: ఏడాదికి మంచి మొదలు. నువ్వు సరిగ్గా పట్టేశావు.
+  hi: साल की अच्छी शुरुआत। तुमने सही पकड़ा।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Look at the picture again. Do you see a number, a month or a message?
+  te: బొమ్మని మళ్ళీ చూడు. ఏదైనా అంకె, నెల, లేదా సందేశం కనిపిస్తోందా?
+  hi: तस्वीर फिर से देखो। कोई अंक, महीना या संदेश दिखता है?
 
 == LESSON 01: What is the new year? ==
 SAY l1-when
@@ -97,9 +97,9 @@ ASK l1-name [name-it]
   hi: यह क्या है? इसमें बारह महीने हैं।
   answer: calendar-year
 ASK l1-which [which-one]
-  en: Which one shows 12 o'clock, when the new year begins? Show me!
-  te: కొత్త ఏడాది మొదలయ్యే 12 గంటలు చూపించే బొమ్మ ఏది? చూపించు!
-  hi: नया साल शुरू होने वाले 12 बजे किस तस्वीर में हैं? दिखाओ!
+  en: At midnight the new year begins. Point to the picture with 12 o'clock.
+  te: అర్ధరాత్రి కొత్త ఏడాది మొదలవుతుంది. 12 గంటల బొమ్మని చూపించు.
+  hi: आधी रात को नया साल शुरू होता है। 12 बजे वाली तस्वीर दिखाओ।
   answer: clock-12-00
   options: calendar-year, clock-12-00, new-year-card
 
@@ -109,21 +109,21 @@ SAY l2-wish
   te: హత్తుకుని హ్యాపీ న్యూ ఇయర్ అంటాం! తీపి పంచుకుని అందరికీ శుభాకాంక్షలు చెబుతాం.
   hi: हम गले मिलते हैं और कहते हैं, नए साल की शुभकामनाएँ! मिठाई बाँटते हैं और सबको शुभकामनाएँ देते हैं।
 SAY l2-calendar
-  en: We take down the old calendar and put up a new one.
-  te: పాత క్యాలెండర్ తీసి కొత్త క్యాలెండర్ పెడతాం.
-  hi: हम पुराना कैलेंडर उतारते हैं और नया कैलेंडर लगाते हैं।
+  en: We take down the old calendar and put up a new one. Fresh pages, fresh months.
+  te: పాత క్యాలెండర్ తీసి కొత్త క్యాలెండర్ పెడతాం. కొత్త పేజీలు, కొత్త నెలలు.
+  hi: हम पुराना कैलेंडर उतारते हैं और नया कैलेंडर लगाते हैं। नए पन्ने, नए महीने।
 SAY l2-promise
   en: Many people make a small promise for the year. It is small and kind.
   te: చాలా మంది ఏడాదికి ఒక చిన్న ప్రమాణం చేస్తారు. అది చిన్నదీ, మంచిదీ అయి ఉంటుంది.
   hi: बहुत-से लोग साल के लिए एक छोटा वादा करते हैं। वह छोटा और प्यारा होता है।
 SAY l2-ideas
-  en: A promise can be: I will drink water. I will help at home. I will read a book.
-  te: ప్రమాణం ఇలా ఉండవచ్చు: నేను నీళ్ళు తాగుతాను. ఇంట్లో సాయం చేస్తాను. ఒక పుస్తకం చదువుతాను.
-  hi: वादा ऐसा हो सकता है: रोज़ पानी पीना, घर में मदद करना, एक किताब पढ़ना।
+  en: A promise can be: I will drink water. I will help at home. I will read a book. Tell yours to someone at home today.
+  te: ప్రమాణం ఇలా ఉండవచ్చు: నేను నీళ్ళు తాగుతాను. ఇంట్లో సాయం చేస్తాను. ఒక పుస్తకం చదువుతాను. నీ ప్రమాణం ఈరోజే ఇంట్లో ఎవరికైనా చెప్పు.
+  hi: वादा ऐसा हो सकता है: रोज़ पानी पीना, घर में मदद करना, एक किताब पढ़ना। अपना वादा आज घर में किसी को बताओ।
 ASK l2-talk [talk-time]
-  en: What small promise will you make this year? Tell me!
-  te: ఈ ఏడాది నువ్వు ఏ చిన్న ప్రమాణం చేస్తావు? చెప్పు!
-  hi: इस साल का तुम्हारा छोटा वादा क्या है? बताओ!
+  en: Pick one tiny promise for this year. Water, helping, a book, or your own. What is it?
+  te: ఈ ఏడాదికి ఒక చిన్న ప్రమాణం ఎంచుకో. నీళ్ళు, సాయం, పుస్తకం, లేదా నీ సొంతం. ఏది?
+  hi: इस साल के लिए एक छोटा-सा वादा चुनो। पानी, मदद, किताब, या अपना कोई। कौन-सा?
   ideas: I will drink water; I will help at home; I will read a book; I will share my toys; I will brush my teeth; any small kind promise is a good answer
 ASK l2-tos [true-or-silly]
   en: We put up a new calendar for the new year. True, or silly?
@@ -134,14 +134,14 @@ ASK l2-tos [true-or-silly]
 == REVIEW: New Year ==
 ASK r-name [name-it]
   image: new-year-card
-  en: What is this? We give it to say Happy New Year.
-  te: ఇది ఏమిటి? హ్యాపీ న్యూ ఇయర్ చెప్పడానికి దీన్ని ఇస్తాం.
-  hi: यह क्या है? नए साल की शुभकामनाएँ देने के लिए हम इसे देते हैं।
+  en: What is this? Someone writes a wish inside and gives it to you.
+  te: ఇది ఏమిటి? లోపల శుభాకాంక్షలు రాసి ఎవరికైనా ఇస్తారు.
+  hi: यह क्या है? इसमें शुभकामना लिखकर किसी को दिया जाता है।
   answer: new-year-card
 ASK r-which [which-one]
-  en: Which one shows a small promise, helping at home? Show me!
-  te: ఇంట్లో సాయం చేసే చిన్న ప్రమాణం చూపించే బొమ్మ ఏది? చూపించు!
-  hi: घर में मदद करने वाला छोटा वादा किस तस्वीर में है? दिखाओ!
+  en: Point to the promise that is about helping at home.
+  te: ఇంట్లో సాయం చేసే ప్రమాణం ఉన్న బొమ్మని చూపించు.
+  hi: घर में मदद वाले वादे की तस्वीर दिखाओ।
   answer: helping-elder
   options: water, helping-elder, clock-12-00
 ASK r-tos [true-or-silly]

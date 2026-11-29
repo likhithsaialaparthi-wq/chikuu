@@ -22,17 +22,17 @@ TEACHER NOTES:
 
 == LESSON 00: Mahavir Jayanti is coming ==
 SAY intro
-  en: A special birthday is coming! Mahavir Jayanti is the birthday of Bhagwan Mahavira. Let's learn about it!
-  te: ఒక ప్రత్యేకమైన పుట్టినరోజు వస్తోంది! మహావీర్ జయంతి భగవాన్ మహావీరుడి పుట్టినరోజు. దాని గురించి తెలుసుకుందాం!
-  hi: एक खास जन्मदिन आ रहा है! महावीर जयंती भगवान महावीर का जन्मदिन है। चलो, इसके बारे में जानें!
+  en: A special birthday is coming. Mahavir Jayanti is the birthday of Bhagwan Mahavira, the gentle teacher.
+  te: ఒక ప్రత్యేకమైన పుట్టినరోజు వస్తోంది. మహావీర్ జయంతి సౌమ్యమైన గురువు భగవాన్ మహావీరుడి పుట్టినరోజు.
+  hi: एक खास जन्मदिन आ रहा है। महावीर जयंती शांत गुरु भगवान महावीर का जन्मदिन है।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: Yes, you remembered. A gentle answer, in Bhagwan Mahavira's way.
+  te: అవును, నీకు గుర్తుంది. భగవాన్ మహావీరుడి దారిలో మెత్తని జవాబు.
+  hi: हाँ, तुम्हें याद रहा। भगवान महावीर की राह जैसा शांत जवाब।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, let us look again, slowly and gently. What do you see?
+  te: హ్మ్, మెల్లగా మళ్ళీ చూద్దాం. నీకు ఏం కనిపిస్తోంది?
+  hi: हम्म, धीरे से फिर देखते हैं। तुम्हें क्या दिखता है?
 
 == LESSON 01: What is Mahavir Jayanti? ==
 SAY l1-what
@@ -106,9 +106,9 @@ ASK l1-name [name-it]
   hi: यह छोटा-सा दोस्त कौन है? हम इसके साथ प्यार से रहते हैं।
   answer: ant
 ASK l1-which [which-one]
-  en: Which one is a Jain temple? Show me!
-  te: జైన దేవాలయం ఏది? చూపించు!
-  hi: जैन मंदिर कौन-सा है? दिखाओ!
+  en: Surya wants to visit a Jain temple. Which one is it? Show me!
+  te: సూర్య జైన దేవాలయానికి వెళ్ళాలనుకుంటున్నాడు. అది ఏది? చూపించు!
+  hi: सूर्या जैन मंदिर जाना चाहता है। वह कौन-सा है? दिखाओ!
   answer: jain-temple
   options: ant, jain-temple, mahavir-rath-yatra
 ASK l1-tos [true-or-silly]
@@ -253,12 +253,12 @@ ASK r-which [which-one]
   answer: mahavir-giving
   options: jain-simple-meal, mahavir-giving, jain-temple
 ASK r-tos [true-or-silly]
-  en: Ahimsa means we step on ants for fun. True, or silly?
-  te: అహింస అంటే సరదాకి చీమల మీద కాలు వేయడం. నిజమా, లేక సిల్లీనా?
-  hi: अहिंसा का मतलब है मज़े के लिए चींटियों पर पैर रखना। सच है या सिल्ली बात?
+  en: Tammudu says ahimsa means we step on ants for fun. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, అహింస అంటే సరదాకి చీమల మీద కాలు వేయడమని. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि अहिंसा का मतलब है मज़े के लिए चींटियों पर पैर रखना। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
-  en: Mahavira was calm when the snake was angry. When do you feel calm? Tell me!
-  te: పాముకి కోపం వచ్చినా మహావీరుడు ప్రశాంతంగా ఉన్నారు. నీకు ఎప్పుడు ప్రశాంతంగా అనిపిస్తుంది? చెప్పు!
-  hi: साँप गुस्से में था, पर महावीर शांत रहे। तुम्हें कब शांति महसूस होती है? बताओ!
+  en: Mahavira was calm when the snake was angry. When do you feel calm? Tell me. Today, be gentle with one tiny creature.
+  te: పాముకి కోపం వచ్చినా మహావీరుడు ప్రశాంతంగా ఉన్నారు. నీకు ఎప్పుడు ప్రశాంతంగా అనిపిస్తుంది? చెప్పు. ఈ రోజు ఒక చిన్న ప్రాణితో మెత్తగా ఉండు.
+  hi: साँप गुस्से में था, पर महावीर शांत रहे। तुम्हें कब शांति महसूस होती है? बताओ। आज किसी एक छोटे जीव के साथ प्यार से रहो।
   ideas: with Amma or Nanna; at bedtime; taking slow deep breaths; in a garden; praying; hearing a song; when someone hugs me; counting to five when cross; any answer is a good answer

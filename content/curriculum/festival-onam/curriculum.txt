@@ -21,17 +21,17 @@ TEACHER NOTES:
 
 == LESSON 00: Onam is coming ==
 SAY intro
-  en: A happy flower festival is coming! Onam is the harvest festival of Kerala. Let's learn about it!
-  te: పూల పండుగ వస్తోంది! ఓణం కేరళ పంటల పండుగ. దాని గురించి తెలుసుకుందాం!
-  hi: फूलों वाला खुशियों का त्योहार आ रहा है! ओणम केरल का फ़सल त्योहार है। चलो, इसके बारे में जानें!
+  en: Flowers on the floor, a feast on a banana leaf. Onam is coming, the harvest festival of Kerala.
+  te: నేల మీద పూలు, అరటి ఆకు మీద విందు. కేరళ పంటల పండుగ ఓణం వస్తోంది.
+  hi: ज़मीन पर फूल, केले के पत्ते पर दावत। केरल का फ़सल त्योहार ओणम आ रहा है।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: Another ring of petals for our pookalam. You got it.
+  te: మన పూక్కళానికి ఇంకో వరుస పూలు. సరిగ్గా చెప్పావు.
+  hi: हमारे पूकलम में फूलों का एक और घेरा जुड़ गया। सही बताया।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, look at the colours in the picture. Where do we see these at Onam?
+  te: హుమ్, బొమ్మలోని రంగులు చూడు. ఓణంలో ఇవి ఎక్కడ కనిపిస్తాయి?
+  hi: हम्म, तस्वीर के रंग देखो। ओणम में ये कहाँ दिखते हैं?
 
 == LESSON 01: What is Onam? ==
 SAY l1-what
@@ -113,9 +113,9 @@ ASK l1-name [name-it]
   hi: यह क्या है? यह फूलों की पंखुड़ियों से बना गोल कालीन है।
   answer: pookalam
 ASK l1-which [which-one]
-  en: Which one is the snake-boat race? Show me!
-  te: పాము పడవల పోటీ ఏది? చూపించు!
-  hi: साँप-नाव की दौड़ कौन-सी है? दिखाओ!
+  en: Long boats, many rowers, all singing. Point to the snake-boat race.
+  te: పొడవైన పడవలు, చాలా మంది తెడ్లు వేస్తూ పాడుతున్నారు. పాము పడవల పోటీని చూపించు.
+  hi: लंबी नावें, बहुत सारे लोग चप्पू चलाते और गाते हुए। साँप-नाव की दौड़ दिखाओ।
   answer: vallam-kali
   options: onam-sadya, vallam-kali, swing
 ASK l1-tos [true-or-silly]
@@ -146,9 +146,9 @@ SAY l2-play
   te: ఆడవాళ్ళు గుండ్రంగా తిరువాతిర ఆడతారు, పిల్లలు ఉయ్యాల ఊగుతారు, స్నేహితులు భోజనం, ఆటలు పంచుకుంటారు.
   hi: महिलाएँ गोल घेरे में तिरुवातिरा नाचती हैं, बच्चे झूला झूलते हैं, और दोस्त खाना और खेल बाँटते हैं।
 ASK l2-talk [talk-time]
-  en: If you made a pookalam, which colours of flowers would you use? Tell me!
-  te: నువ్వు పూక్కళం వేస్తే, ఏ రంగుల పూలు వాడతావు? చెప్పు!
-  hi: अगर तुम पूकलम बनाओ, तो किन रंगों के फूल लोगे? बताओ!
+  en: Imagine your own pookalam at the door. Which flowers go in the middle, and which on the edge? Tell me.
+  te: ఇంటి ముందు నీ సొంత పూక్కళం ఊహించు. మధ్యలో ఏ పూలు, చివర్లో ఏ పూలు? చెప్పు.
+  hi: दरवाज़े पर अपना पूकलम सोचो। बीच में कौन-से फूल, और किनारे पर कौन-से? बताओ।
   ideas: yellow, orange, red, white, pink, purple; marigold, jasmine, rose, hibiscus, leaves for green; a star or a circle shape; any colour is a good answer; ask why they like that colour
 ASK l2-tos [true-or-silly]
   en: The Onam sadya is served on a banana leaf. True, or silly?
@@ -247,14 +247,14 @@ changed: in the Bhagavata Purana, Vamana places his third step on Mahabali's hea
 == REVIEW: Onam ==
 ASK r-name [name-it]
   image: payasam
-  en: What is this sweet pudding at the end of the sadya called?
-  te: సద్య చివర్లో వచ్చే ఈ తియ్యటి వంటకాన్ని ఏమంటారు?
-  hi: सद्या के आख़िर में आने वाली इस मीठी खीर को क्या कहते हैं?
+  en: The last sweet taste of the sadya. What is it called?
+  te: సద్యలో చివరి తీపి రుచి. దీని పేరేమిటి?
+  hi: सद्या का आख़िरी मीठा स्वाद। इसका नाम क्या है?
   answer: payasam
 ASK r-which [which-one]
-  en: Which one is the Thiruvathira dance? Show me!
-  te: తిరువాతిర నృత్యం ఏది? చూపించు!
-  hi: तिरुवातिरा नृत्य कौन-सा है? दिखाओ!
+  en: Round and round, clapping and singing. Which picture is the Thiruvathira dance?
+  te: గుండ్రంగా తిరుగుతూ, చప్పట్లు కొడుతూ, పాడుతూ. తిరువాతిర నృత్యం ఏ బొమ్మలో ఉంది?
+  hi: गोल-गोल घूमते, ताली बजाते, गाते हुए। तिरुवातिरा नृत्य किस तस्वीर में है?
   answer: thiruvathira
   options: kasavu, thiruvathira, pookalam
 ASK r-tos [true-or-silly]
@@ -263,7 +263,7 @@ ASK r-tos [true-or-silly]
   hi: पूकलम ईंटों और पत्थरों से बनता है। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
-  en: What do you like most about Onam? Tell me!
-  te: ఓణంలో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు!
-  hi: ओणम की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ!
+  en: Which part of Onam would you most like to see: the flowers, the feast, the boats or the dance? Tell me.
+  te: ఓణంలో నీకు ఏది చూడాలని ఎక్కువ ఉంది: పూలు, విందు, పడవలు, లేక నృత్యం? చెప్పు.
+  hi: ओणम में तुम्हें सबसे ज़्यादा क्या देखना अच्छा लगेगा: फूल, दावत, नावें या नृत्य? बताओ।
   ideas: the pookalam, the sadya, payasam, the boat races, the swings, the dance, new clothes, King Mahabali's visit; any answer is a good answer

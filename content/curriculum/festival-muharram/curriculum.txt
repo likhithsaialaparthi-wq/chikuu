@@ -22,17 +22,17 @@ TEACHER NOTES:
 
 == LESSON 00: Muharram is coming ==
 SAY intro
-  en: A new month is coming, Muharram. It is the first month of the Islamic year. Let's learn about it, calmly and kindly.
-  te: మొహర్రం అనే కొత్త నెల వస్తోంది. ఇది ఇస్లామిక్ సంవత్సరంలో మొదటి నెల. దాని గురించి ప్రశాంతంగా, ప్రేమగా తెలుసుకుందాం.
-  hi: एक नया महीना आने वाला है, मुहर्रम। यह इस्लामी साल का पहला महीना है। चलो, इसके बारे में शांति और प्यार से जानें।
+  en: The first month of the Islamic year is coming, Muharram. We will talk about it slowly and kindly.
+  te: ఇస్లామిక్ సంవత్సరంలో మొదటి నెల, మొహర్రం, వస్తోంది. దాని గురించి నెమ్మదిగా, ప్రేమగా మాట్లాడుకుందాం.
+  hi: इस्लामी साल का पहला महीना, मुहर्रम, आने वाला है। इसके बारे में धीरे-धीरे और प्यार से बात करें।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: Yes, that is right. Thank you for saying it so thoughtfully.
+  te: అవును, సరైనదే. ఆలోచించి చెప్పావు, థాంక్యూ.
+  hi: हाँ, ठीक है। सोचकर बताया, शुक्रिया।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Let us look again, slowly. Take your time. What do you see?
+  te: మళ్ళీ చూద్దాం, నెమ్మదిగా. తొందర లేదు. ఏం కనిపిస్తోంది?
+  hi: फिर देखें, धीरे-धीरे। जल्दी नहीं है। क्या दिख रहा है?
 
 == LESSON 01: What is Muharram? ==
 SAY l1-what
@@ -94,17 +94,17 @@ ASK l1-name [name-it]
   hi: यह क्या है? इसे देखकर मुहर्रम का महीना शुरू होता है।
   answer: crescent-moon
 ASK l1-which [which-one]
-  en: Which one shows a sabeel, where people share water with everyone? Show me!
-  te: అందరికీ నీళ్ళు పంచే సబీల్ బొమ్మ ఏది? చూపించు!
-  hi: किस तस्वीर में सबील है, जहाँ सबको पानी पिलाया जाता है? दिखाओ!
+  en: Where do people share water with everyone? Point to that picture.
+  te: అందరికీ నీళ్ళు పంచే చోటు ఏ బొమ్మలో ఉంది? చూపించు.
+  hi: जहाँ सबको पानी पिलाया जाता है, वह जगह किस तस्वीर में है? दिखाओ।
   answer: sabeel-stall
   options: mosque, sabeel-stall, crescent-moon
 
 == LESSON 02: What we do ==
 SAY l2-share
-  en: In Muharram, many people set up a sabeel. They give water and sherbet to everyone, rich or poor, known or unknown.
-  te: మొహర్రంలో చాలా మంది సబీల్ పెడతారు. ధనవంతులైనా, పేదవాళ్ళైనా, తెలిసినవాళ్ళైనా, తెలియనివాళ్ళైనా, అందరికీ నీళ్ళు, షర్బత్ ఇస్తారు.
-  hi: मुहर्रम में बहुत-से लोग सबील लगाते हैं। वे अमीर-गरीब, जाने-अनजाने, सबको पानी और शरबत देते हैं।
+  en: In Muharram, many people set up a sabeel. They give water and sherbet to everyone, rich or poor, known or unknown. At home, a glass of water for a guest is a small kindness too.
+  te: మొహర్రంలో చాలా మంది సబీల్ పెడతారు. ధనవంతులైనా, పేదవాళ్ళైనా, తెలిసినవాళ్ళైనా, తెలియనివాళ్ళైనా, అందరికీ నీళ్ళు, షర్బత్ ఇస్తారు. ఇంటికి వచ్చిన అతిథికి ఒక గ్లాసు నీళ్ళు ఇవ్వడం కూడా చిన్న దయ.
+  hi: मुहर्रम में बहुत-से लोग सबील लगाते हैं। वे अमीर-गरीब, जाने-अनजाने, सबको पानी और शरबत देते हैं। घर आए मेहमान को एक गिलास पानी देना भी एक छोटी-सी नेकी है।
 SAY l2-remember
   en: Families gather quietly to listen to stories about Imam Hussain and his kindness and courage. Some people take part in calm processions.
   te: కుటుంబాలు ప్రశాంతంగా కలిసి కూర్చుని ఇమామ్ హుస్సేన్ మంచితనం, ధైర్యం గురించిన కథలు వింటాయి. కొందరు ఊరేగింపులో పాల్గొంటారు.
@@ -114,9 +114,9 @@ SAY l2-fast
   te: పదో రోజుని ఆషూరా అంటారు. ఆ రోజు చాలా మంది ముస్లింలు ఉపవాసం ఉండి ప్రార్థన చేస్తారు. ప్రతి కుటుంబం తనదైన పద్ధతిలో గుర్తు చేసుకుంటుంది.
   hi: दसवें दिन को आशूरा कहते हैं। उस दिन बहुत-से मुसलमान रोज़ा रखते हैं और दुआ करते हैं। हर परिवार अपने तरीके से याद करता है।
 ASK l2-talk [talk-time]
-  en: How do you help someone who is thirsty or tired? Tell me!
-  te: దాహంగా గానీ, అలసటగా గానీ ఉన్న వాళ్ళకి నువ్వు ఎలా సాయం చేస్తావు? చెప్పు!
-  hi: किसी को प्यास लगी हो या कोई थका हो, तो उसकी मदद कैसे करें? बताओ!
+  en: Someone near you is thirsty or tired. What could you do to help? Tell me.
+  te: నీ దగ్గర ఎవరో దాహంగా, అలసటగా ఉన్నారు. నువ్వు ఎలా సాయం చేస్తావు? చెప్పు.
+  hi: पास में कोई प्यासा या थका हुआ है। उसकी मदद कैसे करें? बताओ।
   ideas: give a glass of water, share a drink or a snack, offer a seat, carry a bag, fill a bowl of water for birds and animals; standing up for a friend is kind too; every answer is a good answer
 ASK l2-tos [true-or-silly]
   en: In Muharram, people share water and sherbet with everyone. True, or silly?
@@ -127,14 +127,14 @@ ASK l2-tos [true-or-silly]
 == REVIEW: Muharram ==
 ASK r-name [name-it]
   image: sherbet-glass
-  en: What is this cool, sweet drink? People share it in Muharram.
-  te: ఈ చల్లని, తియ్యని పానీయం ఏమిటి? మొహర్రంలో దీన్ని అందరికీ పంచుతారు.
-  hi: यह ठंडा, मीठा पेय क्या है? मुहर्रम में इसे सबके साथ बाँटते हैं।
+  en: A cool, sweet drink, shared at the sabeel. What is it called?
+  te: చల్లని, తియ్యని పానీయం, సబీల్‌లో అందరికీ పంచుతారు. దీని పేరేమిటి?
+  hi: ठंडा, मीठा पेय, जो सबील पर सबको बाँटा जाता है। इसका नाम क्या है?
   answer: sherbet-glass
 ASK r-which [which-one]
-  en: Which one is a mosque? Show me!
-  te: మసీదు ఏది? చూపించు!
-  hi: मस्जिद कौन-सी है? दिखाओ!
+  en: Find the mosque, where people gather to pray and listen to stories.
+  te: ప్రార్థన చేయడానికి, కథలు వినడానికి కలిసే మసీదు ఏది? చూపించు.
+  hi: जहाँ लोग दुआ करने और कहानियाँ सुनने इकट्ठा होते हैं, वह मस्जिद कौन-सी है? दिखाओ।
   answer: mosque
   options: water, mosque, sherbet-glass
 ASK r-tos [true-or-silly]

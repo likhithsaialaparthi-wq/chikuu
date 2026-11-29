@@ -22,17 +22,17 @@ TEACHER NOTES:
 
 == LESSON 00: Lohri is coming ==
 SAY intro
-  en: Listen to the dhol! Dhum, dhum! Lohri is coming, the warm bonfire festival. Let's learn about it together!
-  te: ఢోల్ చప్పుడు విను! ఢమ ఢమ! చలికాలపు మంటల పండుగ లోహ్రి వచ్చేసింది. కలిసి తెలుసుకుందాం!
-  hi: ढोल की आवाज़ सुनो! ढम, ढम! सर्दियों में अलाव का त्योहार, लोहड़ी आ गई। चलो, साथ में इसके बारे में जानें!
+  en: Listen to the dhol! Dhum, dhum! Lohri is coming, the festival of the warm bonfire. Wear your sweater!
+  te: ఢోల్ చప్పుడు విను! ఢమ ఢమ! చలికాలపు మంటల పండుగ లోహ్రి వచ్చేసింది. స్వెటర్ వేసుకో!
+  hi: ढोल की आवाज़ सुनो! ढम, ढम! सर्दियों में अलाव का त्योहार, लोहड़ी आ गई। स्वेटर पहन लो!
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: Yes, you got it. Even the dhol goes dhum!
+  te: అవును, నీకు తెలిసింది. ఢోల్ కూడా ఢమ అంటోంది!
+  hi: हाँ, तुम्हें याद रहा। ढोल भी ढम-ढम बोल उठा!
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, let us look again. Is it something we eat, play or sit around?
+  te: హ్మ్, మళ్ళీ చూద్దాం. ఇది తినేదా, వాయించేదా, లేక చుట్టూ కూర్చునేదా?
+  hi: हम्म, फिर से देखते हैं। यह खाने की चीज़ है, बजाने की या आसपास बैठने की?
 
 == LESSON 01: What is Lohri? ==
 SAY l1-what
@@ -116,14 +116,14 @@ ITEM first-lohri
   accept-te: పాపాయి, బుజ్జాయి, బేబీ, పాప, బాబు, మొదటి లోహ్రి, papayi, baby
   accept-hi: बच्चा, नन्हा बच्चा, बेबी, पहली लोहड़ी, bachcha, baby
 ASK l1-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: Pop, pop, pop! What is this?
+  te: పట్, పట్, పట్! ఇది ఏమిటి?
+  hi: पॉप, पॉप, पॉप! यह क्या है?
   answer: popcorn
 ASK l1-which [which-one]
-  en: Where is the dhol, the big drum? Show me!
-  te: పెద్ద డోలు, ఢోల్ ఏది? చూపించు!
-  hi: बड़ा ड्रम, ढोल, कहाँ है? दिखाओ!
+  en: Tammudu wants to play the big drum. Where is the dhol? Show me!
+  te: తమ్ముడు పెద్ద డోలు వాయించాలనుకుంటున్నాడు. ఢోల్ ఏది? చూపించు!
+  hi: तम्मुडु बड़ा ढोल बजाना चाहता है। ढोल कहाँ है? दिखाओ!
   answer: dhol
   options: dhol, gajak, lohri-bonfire
 ASK l1-tos [true-or-silly]
@@ -257,20 +257,20 @@ Long ago, in Emperor Akbar's time, Dulla Bhatti lived in Punjab and was known fo
 
 == REVIEW: Lohri fun ==
 ASK r-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: A flat, crunchy sweet with sesame and jaggery. What is this?
+  te: నువ్వులు, బెల్లంతో చేసిన పలుచటి కరకర మిఠాయి. ఇది ఏమిటి?
+  hi: तिल और गुड़ की पतली, कुरकुरी मिठाई। यह क्या है?
   answer: gajak
 ASK r-which [which-one]
-  en: Where are the peanuts? Show me!
-  te: పల్లీలు ఎక్కడ ఉన్నాయి? చూపించు!
-  hi: मूँगफली कहाँ है? दिखाओ!
+  en: Vennela wants something warm and crunchy. Where are the peanuts? Show me!
+  te: వెన్నెలకి వేడి వేడిగా కరకరలాడేవి కావాలి. పల్లీలు ఏవి? చూపించు!
+  hi: वेन्नेला को कुछ गरम और कुरकुरा चाहिए। मूँगफली कहाँ है? दिखाओ!
   answer: peanuts
   options: peanuts, dhol, popcorn
 ASK r-tos [true-or-silly]
-  en: Children light the Lohri fire all by themselves. True, or silly?
-  te: లోహ్రి మంటని పిల్లలే ఒంటరిగా వెలిగిస్తారు. నిజమా, లేక సిల్లీనా?
-  hi: लोहड़ी की आग बच्चे अकेले ही जलाते हैं। सच है या सिल्ली बात?
+  en: Surya says children light the Lohri fire all by themselves. True, or silly?
+  te: సూర్య అంటున్నాడు, లోహ్రి మంటని పిల్లలే ఒంటరిగా వెలిగిస్తారని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि लोहड़ी की आग बच्चे अकेले ही जलाते हैं। सच है या सिल्ली बात?
   answer: silly
 ASK r-tos2 [true-or-silly]
   en: A baby's first Lohri is a happy party for the whole family. True, or silly?

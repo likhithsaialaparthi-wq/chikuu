@@ -24,17 +24,17 @@ TEACHER NOTES:
 
 == LESSON 00: Janmashtami is coming ==
 SAY intro
-  en: A very special birthday is coming! Janmashtami is little Krishna's birthday. Let's learn about it!
-  te: ఒక చాలా ప్రత్యేకమైన పుట్టినరోజు వస్తోంది! కృష్ణాష్టమి చిన్ని కృష్ణుడి పుట్టినరోజు. దాని గురించి తెలుసుకుందాం!
-  hi: एक बहुत खास जन्मदिन आ रहा है! जन्माष्टमी नन्हे कान्हा का जन्मदिन है। चलो, इसके बारे में जानें!
+  en: Can you smell butter and sweets? Janmashtami is little Krishna's birthday.
+  te: వెన్న, మిఠాయిల వాసన వస్తోందా? కృష్ణాష్టమి చిన్ని కృష్ణుడి పుట్టినరోజు.
+  hi: माखन और मिठाई की खुशबू आ रही है? जन्माष्टमी नन्हे कान्हा का जन्मदिन है।
 KIND cheer
-  en: Super! You said it beautifully!
-  te: సూపర్! చాలా అందంగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत सुंदर बताया!
+  en: Yes, you said it just right. Little Krishna would smile.
+  te: అవును, సరిగ్గా చెప్పావు. చిన్ని కృష్ణుడు నవ్వుతాడు.
+  hi: हाँ, बिल्कुल ठीक बताया। नन्हे कान्हा मुस्कुराएँगे।
 KIND retry
-  en: Nice try! Let's look at the picture once more together.
-  te: మంచి ప్రయత్నం! కలిసి ఇంకోసారి బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर एक बार और देखें।
+  en: Hmm, let us look again. What can you see in the picture?
+  te: హ్మ్, మళ్ళీ చూద్దాం. బొమ్మలో నీకు ఏం కనిపిస్తోంది?
+  hi: हम्म, फिर से देखते हैं। तस्वीर में तुम्हें क्या दिखता है?
 
 == LESSON 01: What is Janmashtami? ==
 SAY l1-what
@@ -124,15 +124,15 @@ ASK l1-name [name-it]
   hi: यह क्या है? नन्हे कान्हा को यह बहुत पसंद था!
   answer: white-butter
 ASK l1-which [which-one]
-  en: Which one shows the little footprints? Show me!
-  te: చిన్ని పాదాలు ఏ బొమ్మలో ఉన్నాయి? చూపించు!
-  hi: नन्हे पैरों के निशान कौन-सी तस्वीर में हैं? दिखाओ!
+  en: Tammudu cannot find the little footprints. Show him which one!
+  te: తమ్ముడికి చిన్ని పాదాలు కనిపించట్లేదు. అవి ఏ బొమ్మలో ఉన్నాయో చూపించు!
+  hi: तम्मुडु को नन्हे पैरों के निशान नहीं मिल रहे। दिखाओ, वे कौन-सी तस्वीर में हैं!
   answer: krishna-footprints
   options: laddu, krishna-footprints, curd
 ASK l1-tos [true-or-silly]
-  en: Krishna was born in the middle of the night. True, or silly?
-  te: కృష్ణుడు అర్ధరాత్రి పుట్టాడు. నిజమా, లేక సిల్లీనా?
-  hi: कान्हा का जन्म आधी रात को हुआ था। सच है या सिल्ली बात?
+  en: Tammudu says Krishna was born in the middle of the night. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, కృష్ణుడు అర్ధరాత్రి పుట్టాడు. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि कान्हा का जन्म आधी रात को हुआ था। सच है या सिल्ली बात?
   answer: true
 
 == LESSON 02: What we do at home ==
@@ -157,14 +157,14 @@ SAY l2-utti
   te: కృష్ణాష్టమి రోజు లేదా మర్నాడు పెద్దవాళ్ళు జాగ్రత్తగా ఒకరి మీద ఒకరు నిలబడి ఎత్తులో ఉన్న ఉట్టిని కొడతారు. దీన్నే ఉట్టి కొట్టడం అంటారు. చిన్న పిల్లలు దూరం నుండి చూసి చప్పట్లు కొడతారు.
   hi: जन्माष्टमी के दिन या अगले दिन बड़े लोग सावधानी से एक-दूसरे पर चढ़कर ऊँची मटकी फोड़ते हैं। इसे दही हांडी कहते हैं। छोटे बच्चे सुरक्षित जगह से देखते हैं और ताली बजाते हैं।
 ASK l2-talk [talk-time]
-  en: On Krishna's birthday, who would you like to dress up as? Tell me!
-  te: కృష్ణుడి పుట్టినరోజున నువ్వు ఎవరిలా వేషం వేసుకోవాలనుకుంటున్నావు? చెప్పు!
-  hi: कान्हा के जन्मदिन पर तुम्हें क्या बनना अच्छा लगेगा? बताओ!
+  en: Dress-up time. Krishna, Radha, a cow or a peacock? Who would you like to be?
+  te: వేషాల సమయం. కృష్ణుడా, రాధా, ఆవా, నెమలా? నువ్వు ఎవరిలా అవుతావు?
+  hi: सजने का समय है। कान्हा, राधा, गाय या मोर? तुम्हें क्या बनना अच्छा लगेगा?
   ideas: Krishna, Radha, Yashoda, a cowherd friend, a cow, a peacock; any answer is a good answer; ask what they would wear or carry
 ASK l2-tos [true-or-silly]
-  en: Little children climb up high to break the pot. True, or silly?
-  te: చిన్న పిల్లలు ఉట్టి కొట్టడానికి ఎత్తుకు ఎక్కుతారు. నిజమా, లేక సిల్లీనా?
-  hi: छोटे बच्चे मटकी फोड़ने के लिए ऊपर चढ़ते हैं। सच है या सिल्ली बात?
+  en: Tammudu says little children climb up high to break the pot. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, చిన్న పిల్లలు ఉట్టి కొట్టడానికి ఎత్తుకు ఎక్కుతారని. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि छोटे बच्चे मटकी फोड़ने के लिए ऊपर चढ़ते हैं। सच है या सिल्ली बात?
   answer: silly
 
 == STORY: fest-janmashtami-birth ==
@@ -263,9 +263,9 @@ ASK r-name [name-it]
   hi: इन चपटे चावलों को क्या कहते हैं?
   answer: atukulu
 ASK r-which [which-one]
-  en: Which one is the cradle with baby Krishna? Show me!
-  te: చిన్ని కృష్ణుడు ఉన్న ఉయ్యాల ఏది? చూపించు!
-  hi: नन्हे कान्हा वाला पालना कौन-सा है? दिखाओ!
+  en: Vennela wants to rock baby Krishna. Which one is the cradle? Show me!
+  te: వెన్నెల చిన్ని కృష్ణుడిని ఊపాలనుకుంటోంది. ఉయ్యాల ఏదో చూపించు!
+  hi: वेन्नेला नन्हे कान्हा को झुलाना चाहती है। पालना कौन-सा है? दिखाओ!
   answer: krishna-cradle
   options: uttiyadi, krishna-cradle, white-butter
 ASK r-tos [true-or-silly]
@@ -274,7 +274,7 @@ ASK r-tos [true-or-silly]
   hi: जन्माष्टमी पर हम दरवाज़े से पूजा घर तक नन्हे पैरों के निशान बनाते हैं। सच है या सिल्ली बात?
   answer: true
 ASK r-talk [talk-time]
-  en: What do you like most about Janmashtami? Tell me!
-  te: కృష్ణాష్టమిలో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు!
-  hi: जन्माष्टमी की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ!
+  en: What do you like most about Janmashtami? Tell me, then tell someone at home too.
+  te: కృష్ణాష్టమిలో నీకు ఏది ఎక్కువ ఇష్టం? నాకు చెప్పు, ఇంట్లో వాళ్ళకీ చెప్పు.
+  hi: जन्माष्टमी की कौन-सी बात तुम्हें सबसे अच्छी लगती है? मुझे बताओ, घर में भी किसी को बताओ।
   ideas: the little footprints, dressing up as Krishna or Radha, the cradle, butter and laddus, watching uttiyadi, the bhajans, the story of the river; any answer is a good answer

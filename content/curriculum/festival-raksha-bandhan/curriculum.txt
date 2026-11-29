@@ -21,17 +21,17 @@ TEACHER NOTES:
 
 == LESSON 00: Raksha Bandhan is coming ==
 SAY intro
-  en: Look at these bright, pretty threads! Raksha Bandhan is here. Let's learn about it together!
-  te: చూడు, ఎంత అందమైన రంగురంగుల దారాలో! రాఖీ పండుగ వచ్చేసింది. కలిసి తెలుసుకుందాం!
-  hi: देखो, कितने सुंदर, रंग-बिरंगे धागे! रक्षाबंधन आ गया। चलो, साथ में इसके बारे में जानें!
+  en: Bright threads, a little lamp, sweets on a plate. Raksha Bandhan is here.
+  te: రంగురంగుల దారాలు, చిన్న దీపం, పళ్ళెంలో మిఠాయిలు. రాఖీ పండుగ వచ్చేసింది.
+  hi: रंग-बिरंगे धागे, छोटा दीया, थाली में मिठाई। रक्षाबंधन आ गया।
 KIND cheer
-  en: Lovely! You said it so well!
-  te: భలే! చాలా బాగా చెప్పావు!
-  hi: बहुत प्यारा! तुमने बहुत अच्छा बताया!
+  en: You said it carefully, like a rakhi tied gently.
+  te: రాఖీని మెల్లగా కట్టినట్టు, జాగ్రత్తగా చెప్పావు.
+  hi: राखी को धीरे से बाँधने की तरह, तुमने ध्यान से बताया।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Look at the picture once more. Is it something we wear, eat, or give?
+  te: బొమ్మని ఇంకోసారి చూడు. ఇది మనం కట్టుకునేదా, తినేదా, ఇచ్చేదా?
+  hi: तस्वीर एक बार और देखो। यह पहनने की चीज़ है, खाने की, या देने की?
 
 == LESSON 01: What is Raksha Bandhan? ==
 SAY l1-what
@@ -107,14 +107,14 @@ ITEM gift
   accept-te: బహుమతి, కానుక, గిఫ్ట్, gift, bahumathi
   accept-hi: तोहफ़ा, तोहफा, उपहार, गिफ़्ट, tohfa, gift
 ASK l1-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: What is this? It is tied around the wrist.
+  te: ఇది ఏమిటి? దీన్ని మణికట్టుకి కడతారు.
+  hi: यह क्या है? इसे कलाई पर बाँधा जाता है।
   answer: rakhi
 ASK l1-which [which-one]
-  en: Where is the gift? Show me!
-  te: బహుమతి ఏది? చూపించు!
-  hi: तोहफ़ा कहाँ है? दिखाओ!
+  en: Find the gift, the one with the ribbon.
+  te: రిబ్బన్ ఉన్న బహుమతి ఏదో చూపించు.
+  hi: रिबन वाला तोहफ़ा कहाँ है? दिखाओ।
   answer: gift
   options: gift, diya, laddu
 ASK l1-tos [true-or-silly]
@@ -145,14 +145,14 @@ SAY l2-make
   te: పిల్లలు రంగు దారం, కొన్ని పూసలు, బోలెడంత ప్రేమతో సొంతంగా రాఖీ తయారు చేయొచ్చు. చిన్న రాఖీ కూడా అంతే ప్రత్యేకం.
   hi: बच्चे रंगीन धागे, कुछ मोतियों और ढेर सारे प्यार से अपनी राखी खुद बना लेते हैं। सादी राखी भी उतनी ही खास होती है।
 ASK l2-talk [talk-time]
-  en: Who would you like to tie a rakhi to this year? Tell me!
-  te: ఈ సంవత్సరం నువ్వు ఎవరికి రాఖీ కట్టాలనుకుంటున్నావు? నాకు చెప్పు!
-  hi: इस साल तुम्हें किसे राखी बाँधना अच्छा लगेगा? मुझे बताओ!
+  en: Think of someone special to you. Who would you tie a rakhi to, or get one from? Tell me.
+  te: నీకు ప్రత్యేకమైన ఒకరిని ఆలోచించు. ఎవరికి రాఖీ కట్టాలనిపిస్తుంది, లేదా ఎవరి దగ్గర కట్టించుకోవాలనిపిస్తుంది? చెప్పు.
+  hi: अपने किसी खास को सोचो। किसे राखी बाँधना या किससे बँधवाना अच्छा लगेगा? बताओ।
   ideas: a brother, a sister, a cousin, a baby in the family, a friend, a grandparent, a parent; or who they would like to get a rakhi from; making a rakhi at home; sending one by post; any answer is welcome, and "I do not know yet" is fine too
 ASK l2-find [show-and-find]
-  en: Let's make a rakhi! Find a thread, a ribbon or a bead at home and show me!
-  te: రాఖీ తయారు చేద్దాం! ఇంట్లో ఒక దారం గానీ, రిబ్బన్ గానీ, పూస గానీ వెతికి చూపించు!
-  hi: चलो, राखी बनाएँ! घर में कोई धागा, रिबन या मोती ढूँढो और मुझे दिखाओ!
+  en: A rakhi starts with a thread. Find a thread, a ribbon or a bead at home and show me.
+  te: రాఖీ ఒక దారంతో మొదలవుతుంది. ఇంట్లో దారం, రిబ్బన్ లేదా పూస వెతికి చూపించు.
+  hi: राखी एक धागे से शुरू होती है। घर में धागा, रिबन या मोती ढूँढो और मुझे दिखाओ।
   ideas: a piece of thread or wool, a ribbon, a bead, a button, a small paper flower, a bit of shiny paper; one thing found is a good answer
 
 == STORY: fest-raksha-bandhan-krishna-draupadi ==
@@ -249,9 +249,9 @@ ASK r-name [name-it]
   hi: यह क्या है?
   answer: rakhi-thali
 ASK r-which [which-one]
-  en: Where is the tilak? Show me!
-  te: బొట్టు ఎక్కడ? చూపించు!
-  hi: तिलक कहाँ है? दिखाओ!
+  en: Find the red dot on the forehead. Where is the tilak?
+  te: నుదుటి మీద ఎర్రటి బొట్టు ఏదో చూపించు. తిలకం ఎక్కడ?
+  hi: माथे पर लाल टीका ढूँढो। तिलक कहाँ है?
   answer: tilak
   options: tilak, rakhi, diya
 ASK r-tos [true-or-silly]
