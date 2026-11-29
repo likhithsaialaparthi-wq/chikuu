@@ -24,31 +24,31 @@ TEACHER NOTES:
 
 == LESSON 00: Hello, India! ==
 SAY intro
-  en: Hello! Today we learn about India, our beautiful country!
-  te: హలో! ఇవాళ మన అందమైన దేశం భారతదేశం గురించి నేర్చుకుందాం!
-  hi: नमस्ते! आज हम अपने सुंदर देश भारत के बारे में सीखेंगे!
+  en: Namaste! Pack your bag. We are going on a trip across India, our own country.
+  te: నమస్తే! బ్యాగ్ సర్దుకో. మనం మన దేశం భారతదేశమంతా ప్రయాణం వెళ్తున్నాం.
+  hi: नमस्ते! बैग तैयार करो। हम अपने देश भारत की सैर पर चल रहे हैं।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: Clear and proud, just like a flag in the wind.
+  te: గాలిలో రెపరెపలాడే జెండాలా, స్పష్టంగా, గర్వంగా చెప్పావు.
+  hi: हवा में लहराते झंडे जैसा, साफ़ और शान से बताया।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Surya and Vennela are looking at the map with you. They can tell you know your country.
+  te: సూర్య, వెన్నెల నీతో కలిసి పటం చూస్తున్నారు. నీకు మన దేశం బాగా తెలుసని వాళ్ళకి అర్థమైంది.
+  hi: सूर्या और वेन्नेला तुम्हारे साथ नक्शा देख रहे हैं। उन्हें दिख रहा है कि तुम्हें अपना देश अच्छे से पता है।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost there. Listen once more, think of the picture, and say it with me.
+  te: దాదాపు వచ్చింది. ఇంకోసారి విను, బొమ్మను గుర్తు తెచ్చుకుని నాతో చెప్పు.
+  hi: बस पास ही हो। एक बार और सुनो, तस्वीर याद करो और मेरे साथ बोलो।
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: No hurry. India is big, so let us go slowly, one step at a time.
+  te: తొందరేం లేదు. మన దేశం పెద్దది, మెల్లగా, ఒక్కొక్క అడుగు వేద్దాం.
+  hi: कोई जल्दी नहीं। भारत बड़ा है, चलो धीरे-धीरे, एक-एक कदम चलते हैं।
 
 == LESSON 01: Our flag ==
 SAY l1-intro
-  en: Our flag has three colours. It is called the Tiranga!
-  te: మన జెండాలో మూడు రంగులు ఉన్నాయి. దాన్ని మువ్వన్నెల జెండా అంటారు!
-  hi: हमारे झंडे में तीन रंग हैं। इसे तिरंगा कहते हैं!
+  en: Look up at the flag. Three colours, one above the other. We call it the Tiranga.
+  te: జెండా వైపు చూడు. మూడు రంగులు, ఒకదాని కింద ఒకటి. దాన్ని మువ్వన్నెల జెండా అంటారు.
+  hi: झंडे की तरफ़ देखो। तीन रंग, एक के नीचे एक। इसे तिरंगा कहते हैं।
 ITEM tiranga
   image: flag
   en: Our flag is the Tiranga, the tricolour.
@@ -115,9 +115,9 @@ ASK l1-find [show-and-find]
 
 == LESSON 02: National symbols ==
 SAY l2-intro
-  en: Every country has special symbols. India has them too!
-  te: ప్రతి దేశానికి ప్రత్యేక గుర్తులు ఉంటాయి. భారతదేశానికీ ఉన్నాయి!
-  hi: हर देश के अपने खास प्रतीक होते हैं। भारत के भी हैं!
+  en: A tiger, a peacock, a lotus: India has special symbols of its own. Let us meet them.
+  te: పులి, నెమలి, తామర: భారతదేశానికి సొంత ప్రత్యేక గుర్తులు ఉన్నాయి. వాటిని కలుద్దాం.
+  hi: बाघ, मोर, कमल: भारत के अपने खास प्रतीक हैं। चलो, इनसे मिलें।
 ITEM tiger
   image: tiger
   en: The tiger is our national animal.
@@ -159,9 +159,9 @@ ITEM mango
   accept-te: మామిడి, మామిడి పండు, mamidi, mango
   accept-hi: आम, aam, mango
 ASK l2-which [which-one]
-  en: Show me our national bird!
-  te: మన జాతీయ పక్షిని చూపించు!
-  hi: हमारा राष्ट्रीय पक्षी दिखाओ!
+  en: Show me our national bird, the one that dances in the rain.
+  te: వానలో నాట్యం చేసే మన జాతీయ పక్షిని చూపించు.
+  hi: बारिश में नाचने वाला हमारा राष्ट्रीय पक्षी दिखाओ।
   answer: peacock
   options: peacock, tiger, lotus
 ASK l2-name [name-it]
@@ -178,9 +178,9 @@ ASK l2-sort [sort-it]
   answer: animal
   options: animal, bird
 ASK l2-match [match-it]
-  en: Match it! Which one is our national flower?
-  te: జతచెయ్యి! మన జాతీయ పుష్పం ఏది?
-  hi: मिलाओ! हमारा राष्ट्रीय फूल कौन सा है?
+  en: Match it. Which one grows in a pond and is our national flower?
+  te: జతచెయ్యి. చెరువులో పూసే మన జాతీయ పుష్పం ఏది?
+  hi: मिलाओ। तालाब में खिलने वाला हमारा राष्ट्रीय फूल कौन सा है?
   answer: lotus
   options: mango, lotus, banyan
 
@@ -254,9 +254,9 @@ ASK l3-tos [true-or-silly]
 
 == LESSON 04: States and languages ==
 SAY l4-intro
-  en: India has many states. People speak many languages!
-  te: భారతదేశంలో ఎన్నో రాష్ట్రాలు ఉన్నాయి. ఎన్నో భాషలు మాట్లాడతారు!
-  hi: भारत में कई राज्य हैं। लोग कई भाषाएँ बोलते हैं!
+  en: Cross a state border and the words change. India has many states and many languages.
+  te: ఒక రాష్ట్రం దాటితే మాటలు మారతాయి. భారతదేశంలో ఎన్నో రాష్ట్రాలు, ఎన్నో భాషలు.
+  hi: एक राज्य पार करो तो बोली बदल जाती है। भारत में कई राज्य हैं, कई भाषाएँ हैं।
 ITEM states-many
   image: india-map
   en: India has 28 states. Each state is special.
@@ -319,16 +319,16 @@ ASK l4-tos [true-or-silly]
   hi: पूरे भारत में सिर्फ़ एक ही भाषा बोली जाती है। सच है या सिल्ली बात?
   answer: silly
 ASK l4-talk [talk-time]
-  en: Which language do you speak at home? Say hello in it!
-  te: ఇంట్లో నువ్వు ఏ భాష మాట్లాడతావు? అందులో హలో చెప్పు!
-  hi: घर में तुम कौन सी भाषा बोलते हो? उसमें हेलो बोलो!
+  en: Which language is spoken at your home? Say hello in it.
+  te: మీ ఇంట్లో ఏ భాష మాట్లాడతారు? అందులో హలో చెప్పు.
+  hi: घर में कौन सी भाषा बोली जाती है? उसमें हेलो बोलो।
   ideas: Telugu, Hindi, Urdu, Tamil, English or any language; any hello is a good answer: namaskaram, namaste, salaam, vanakkam
 
 == LESSON 05: Food and clothes ==
 SAY l5-intro
-  en: Every part of India has its own food and clothes. All are lovely!
-  te: భారతదేశంలో ప్రతి ప్రాంతానికి తన సొంత ఆహారం, బట్టలు ఉన్నాయి. అన్నీ చాలా బాగుంటాయి!
-  hi: भारत के हर इलाके का अपना खाना और अपने कपड़े हैं। सब बहुत सुंदर हैं!
+  en: Every part of India has its own food and clothes, and every one is lovely. Hungry yet?
+  te: భారతదేశంలో ప్రతి ప్రాంతానికి తన సొంత ఆహారం, బట్టలు ఉన్నాయి, అన్నీ చాలా బాగుంటాయి. ఆకలిగా ఉందా?
+  hi: भारत के हर इलाके का अपना खाना और अपने कपड़े हैं, और सब बहुत सुंदर हैं। भूख लगी है?
 ITEM food-dosa
   image: dosa
   en: Dosa and idli are loved in the South.
@@ -370,9 +370,9 @@ ITEM cloth-dhoti
   accept-te: ధోతీ, కుర్తా, dhoti, kurta
   accept-hi: धोती, कुर्ता, dhoti, kurta
 ASK l5-which [which-one]
-  en: Show me the dosa!
-  te: దోశను చూపించు!
-  hi: डोसा दिखाओ!
+  en: Show me the dosa, crisp and golden.
+  te: కరకరలాడే బంగారు రంగు దోశను చూపించు.
+  hi: कुरकुरा, सुनहरा डोसा दिखाओ।
   answer: food-dosa
   options: food-dosa, food-roti, food-dhokla
 ASK l5-sort [sort-it]
@@ -389,16 +389,16 @@ ASK l5-match [match-it]
   answer: food-dhokla
   options: food-dosa, food-dhokla, cloth-saree
 ASK l5-talk [talk-time]
-  en: What is your favourite food at home? What do you wear on festivals?
-  te: ఇంట్లో నీకు ఇష్టమైన ఆహారం ఏది? పండుగలకు ఏం వేసుకుంటావు?
-  hi: घर का तुम्हारा पसंदीदा खाना क्या है? त्योहार पर क्या पहनते हो?
+  en: What is your favourite food at home? And what do you like to wear on a festival day?
+  te: ఇంట్లో నీకు ఇష్టమైన ఆహారం ఏది? పండుగ రోజు ఏం వేసుకోవడం ఇష్టం?
+  hi: घर का तुम्हारा पसंदीदा खाना क्या है? त्योहार पर क्या पहनना तुम्हें अच्छा लगता है?
   ideas: any food and clothes: rice and pappu, biryani, roti, idli, dosa, sweets; new clothes, saree, lehenga, kurta, pattu langa
 
 == LESSON 06: Rivers and mountains ==
 SAY l6-intro
-  en: India has big rivers and tall mountains!
-  te: భారతదేశంలో పెద్ద నదులు, ఎత్తైన పర్వతాలు ఉన్నాయి!
-  hi: भारत में बड़ी नदियाँ और ऊँचे पहाड़ हैं!
+  en: Rivers that flow very far, and mountains that touch the clouds. India has both.
+  te: ఎంతో దూరం ప్రవహించే నదులు, మేఘాలను తాకే పర్వతాలు. భారతదేశంలో రెండూ ఉన్నాయి.
+  hi: बहुत दूर तक बहने वाली नदियाँ, और बादलों को छूते पहाड़। भारत में दोनों हैं।
 ITEM ganga
   image: rivers-map
   en: The Ganga starts in the Himalayas and flows far to the sea.
@@ -524,9 +524,9 @@ ASK l7-find [show-and-find]
 
 == REVIEW: India, my country ==
 SAY review-intro
-  en: Let us remember all about India! Ready?
-  te: భారతదేశం గురించి అన్నీ గుర్తు చేసుకుందాం! రెడీనా?
-  hi: चलो भारत के बारे में सब याद करें! तैयार?
+  en: Time for a quick trip back through India: flag, rivers, languages. Ready?
+  te: భారతదేశంలో ఒక చిన్న ప్రయాణం మళ్ళీ చేద్దాం: జెండా, నదులు, భాషలు. రెడీనా?
+  hi: भारत की एक छोटी सी सैर फिर से करें: झंडा, नदियाँ, भाषाएँ। तैयार?
 ASK r-order [order-it]
   en: Say the colours of our flag from the top.
   te: మన జెండా రంగులను పై నుంచి చెప్పు.
@@ -557,7 +557,7 @@ ASK r-tos [true-or-silly]
   hi: हिमालय भारत के दक्षिण में हैं। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
-  en: What do you love most about India? Tell me!
-  te: భారతదేశంలో నీకు ఎక్కువగా ఏది ఇష్టం? చెప్పు!
-  hi: भारत में तुम्हें सबसे ज़्यादा क्या पसंद है? बताओ!
+  en: Think of one thing in India that you love. Tell me what it is.
+  te: భారతదేశంలో నీకు నచ్చే ఒక్క విషయం ఆలోచించు. అదేంటో చెప్పు.
+  hi: भारत की कोई एक चीज़ सोचो, जो तुम्हें पसंद है। मुझे बताओ।
   ideas: any kind answer: food, festivals, flag, rivers, mountains, people, languages

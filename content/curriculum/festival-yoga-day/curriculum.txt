@@ -21,17 +21,17 @@ TEACHER NOTES:
 
 == LESSON 00: Yoga Day is coming ==
 SAY intro
-  en: A happy, healthy day is coming! On Yoga Day, people all over the world stretch, balance and breathe together. Let's learn about it!
-  te: ఒక సంతోషమైన, ఆరోగ్యమైన రోజు వస్తోంది! యోగా దినోత్సవం రోజు ప్రపంచమంతా కలిసి సాగదీస్తారు, బ్యాలెన్స్ చేస్తారు, నెమ్మదిగా ఊపిరి పీలుస్తారు. దాని గురించి తెలుసుకుందాం!
-  hi: एक खुशी भरा, सेहत भरा दिन आने वाला है! योग दिवस पर पूरी दुनिया के लोग साथ मिलकर खिंचाव करते हैं, संतुलन बनाते हैं और साँस लेते हैं। चलो, इसके बारे में जानें!
+  en: Roll out a mat and take off your shoes. Yoga Day is coming. People all over the world stretch, balance and breathe together.
+  te: చాప పరుచుకో, చెప్పులు తీసెయ్. యోగా దినోత్సవం వస్తోంది. ప్రపంచమంతా కలిసి సాగదీస్తారు, బ్యాలెన్స్ చేస్తారు, నెమ్మదిగా ఊపిరి పీలుస్తారు.
+  hi: चटाई बिछाओ, जूते उतारो। योग दिवस आने वाला है। पूरी दुनिया के लोग साथ मिलकर खिंचाव करते हैं, संतुलन बनाते हैं और साँस लेते हैं।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: A steady answer, like a tree standing on one foot.
+  te: ఒంటి కాలి మీద చెట్టు నిలబడినట్టు, స్థిరమైన జవాబు.
+  hi: एक पैर पर खड़े पेड़ की तरह, पक्का जवाब।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, look again at the body. Is it standing, sitting or lying down?
+  te: ఊ, శరీరం ఎలా ఉందో మళ్ళీ చూడు. నిలబడిందా, కూర్చుందా, పడుకుందా?
+  hi: हम्म, शरीर को फिर से देखो। खड़ा है, बैठा है या लेटा है?
 
 == LESSON 01: What is Yoga Day? ==
 SAY l1-what
@@ -121,14 +121,14 @@ SAY l2-gentle
   te: యోగాలో నెమ్మదిగా, మెల్లగా చేస్తాం. ఎక్కడైనా నొప్పిగా ఉంటే ఆపి, విశ్రాంతి తీసుకుంటాం. కొంచెం తూలినా పర్వాలేదు!
   hi: योग में हम धीरे-धीरे, आराम से चलते हैं। अगर कहीं दर्द हो, तो रुककर आराम करते हैं। थोड़ा डगमगाना भी ठीक है!
 ASK l2-talk [talk-time]
-  en: Which yoga pose do you like best? Show me and tell me!
-  te: నీకు ఏ యోగా ఆసనం బాగా ఇష్టం? చేసి చూపించు, చెప్పు!
-  hi: तुम्हें कौन-सा योग आसन सबसे अच्छा लगता है? करके दिखाओ और बताओ!
+  en: Pick your favourite yoga pose. Show it to me, then tell me its name.
+  te: నీకు ఇష్టమైన యోగా ఆసనం ఒకటి ఎంచుకో. చేసి చూపించి, దాని పేరు చెప్పు.
+  hi: अपना पसंदीदा योग आसन चुनो। करके दिखाओ, फिर उसका नाम बताओ।
   ideas: tree, mountain, butterfly, cobra, cat-cow, the resting pose; a pose named after an animal; doing yoga with amma, nanna or friends; how the body feels after; a wobble is fine, every try is a good try
 ASK l2-tos [true-or-silly]
-  en: In yoga, we breathe slowly and gently. True, or silly?
-  te: యోగాలో నెమ్మదిగా, మెల్లగా ఊపిరి పీలుస్తాం. నిజమా, లేక సిల్లీనా?
-  hi: योग में हम धीरे-धीरे, आराम से साँस लेते हैं। सच है या सिल्ली बात?
+  en: In yoga, we breathe slow and soft, like smelling a flower. True, or silly?
+  te: యోగాలో పువ్వు వాసన చూసినట్టు నెమ్మదిగా, మెల్లగా ఊపిరి పీలుస్తాం. నిజమా, లేక సిల్లీనా?
+  hi: योग में हम फूल सूँघने की तरह धीरे-धीरे साँस लेते हैं। सच है या सिल्ली बात?
   answer: true
 
 == REVIEW: Yoga Day ==
@@ -139,13 +139,13 @@ ASK r-name [name-it]
   hi: यह कौन-सा आसन है? हम ऊपर देखते साँप की तरह छाती उठाते हैं।
   answer: pose-cobra
 ASK r-which [which-one]
-  en: Which one shows people doing yoga together in a park? Show me!
-  te: పార్కులో అందరూ కలిసి యోగా చేస్తున్న బొమ్మ ఏది? చూపించు!
-  hi: किस तस्वीर में लोग पार्क में साथ मिलकर योग कर रहे हैं? दिखाओ!
+  en: Children and grown-ups, side by side. Which picture shows yoga in the park? Show me.
+  te: పిల్లలు, పెద్దవాళ్ళు పక్కపక్కనే. పార్కులో యోగా చేస్తున్న బొమ్మ ఏది? చూపించు.
+  hi: बच्चे और बड़े, साथ-साथ। पार्क में योग वाली तस्वीर कौन-सी है? दिखाओ।
   answer: yoga-park
   options: pose-rest, yoga-park, pose-mountain
 ASK r-tos [true-or-silly]
-  en: The International Day of Yoga is on 21 June. True, or silly?
-  te: యోగా దినోత్సవం జూన్ 21న వస్తుంది. నిజమా, లేక సిల్లీనా?
-  hi: योग दिवस 21 जून को होता है। सच है या सिल्ली बात?
+  en: Mark it on the calendar: Yoga Day is on 21 June. True, or silly?
+  te: క్యాలెండర్‌లో రాసుకో: యోగా దినోత్సవం జూన్ 21న. నిజమా, లేక సిల్లీనా?
+  hi: कैलेंडर में लिख लो: योग दिवस 21 जून को है। सच है या सिल्ली बात?
   answer: true

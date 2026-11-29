@@ -21,17 +21,17 @@ TEACHER NOTES:
 
 == LESSON 00: Spring is coming ==
 SAY intro
-  en: Look, yellow flowers everywhere! Spring is here, and so is Vasant Panchami. Let's learn about it together!
-  te: చూడు, ఎటు చూసినా పసుపు పూలే! వసంతం వచ్చింది, వసంత పంచమి వచ్చింది. కలిసి తెలుసుకుందాం!
-  hi: देखो, हर तरफ़ पीले फूल! बसंत आ गया, और बसंत पंचमी भी। चलो, साथ में इसके बारे में जानें!
+  en: Yellow flowers by the roadside today. Spring has come, and so has Vasant Panchami. Shall we find out about it?
+  te: రోడ్డు పక్కన పసుపు పూలు పూశాయి చూడు. వసంతం వచ్చింది, వసంత పంచమి కూడా వచ్చింది. దాని గురించి తెలుసుకుందామా?
+  hi: देखो, सड़क किनारे पीले फूल खिले हैं। बसंत आ गया, और बसंत पंचमी भी। चलो, इसके बारे में पता करें?
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! बहुत अच्छा बताया!
+  en: That answer was bright as a mustard flower.
+  te: ఆ జవాబు ఆవ పువ్వులా మెరిసింది.
+  hi: तुम्हारा जवाब सरसों के फूल जैसा चमका।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, look at the picture once more. Which colour do you see, white or yellow?
+  te: ఊ, బొమ్మను మళ్ళీ చూడు. ఏ రంగు కనిపిస్తోంది, తెలుపా, పసుపా?
+  hi: हम्म, तस्वीर फिर से देखो। कौन-सा रंग दिख रहा है, सफ़ेद या पीला?
 
 == LESSON 01: What is Vasant Panchami? ==
 SAY l1-what
@@ -115,9 +115,9 @@ ITEM sweet-yellow-rice
   accept-te: తియ్యని అన్నం, పసుపు అన్నం, కేసరి, కేసరి బాత్, అన్నం, kesari, annam
   accept-hi: मीठे चावल, पीले चावल, केसरिया भात, केसरी चावल, चावल, meethe chawal, kesari bhaat
 ASK l1-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: This big white bird glides near Saraswati. What is it called?
+  te: సరస్వతీ దేవి పక్కన తేలుతున్న ఈ పెద్ద తెల్ల పక్షి పేరేంటి?
+  hi: माँ सरस्वती के पास तैरते इस बड़े सफ़ेद पक्षी का नाम क्या है?
   answer: swan
 ASK l1-which [which-one]
   en: Where is the slate for the first letters? Show me!
@@ -153,9 +153,9 @@ SAY l2-kites
   te: పంజాబ్ లాంటి కొన్ని చోట్ల ఆకాశం నిండా పసుపు గాలిపటాలే! గాలిపటాలు తీగలకి దూరంగా, ఖాళీ మైదానంలో ఎగరేయాలి.
   hi: पंजाब जैसी कुछ जगहों पर आसमान पीली पतंगों से भर जाता है! पतंग खुले मैदान में, तारों से दूर उड़ाई जाती है।
 ASK l2-talk [talk-time]
-  en: What do you like to learn, sing or play? Tell me!
-  te: నీకు ఏం నేర్చుకోవడం, పాడటం, ఆడటం ఇష్టం? నాకు చెప్పు!
-  hi: तुम्हें क्या सीखना, गाना या खेलना अच्छा लगता है? मुझे बताओ!
+  en: Tell me one thing you like to learn, sing or play.
+  te: నీకు నేర్చుకోవడం, పాడటం, ఆడటంలో ఇష్టమైనది ఒకటి చెప్పు.
+  hi: सीखना, गाना या खेलना, तुम्हें जो अच्छा लगे, एक बात बताओ।
   ideas: letters, numbers, reading stories, drawing, singing a song, dancing, playing a drum or keyboard, a first letter written at home, wearing yellow, sweet rice, flying a kite with a grown-up; any learning or music the child enjoys is welcome, and "we do not celebrate it" is a fine answer too
 ASK l2-find [show-and-find]
   en: Find something yellow at home, like a flower, a banana or a yellow crayon. Tell me what you found!
@@ -222,9 +222,9 @@ ASK s-bird [story-ask]
   accept-te: హంస, తెల్ల హంస, hamsa
   accept-hi: हंस, सफ़ेद हंस, hans, hansa
 ASK s-why [story-why]
-  en: Why do you think words are a special gift?
-  te: మాటలు ఎందుకు గొప్ప కానుక అని నువ్వు అనుకుంటున్నావు?
-  hi: तुम्हें क्या लगता है, शब्द ख़ास उपहार क्यों हैं?
+  en: Imagine no words at all, not even Amma. Why are words a special gift?
+  te: అసలు మాటలే లేకపోతే, అమ్మా అని కూడా పిలవలేం. మాటలు ఎందుకు గొప్ప కానుక?
+  hi: सोचो, शब्द ही न होते, अम्मा भी न बोल पाते। शब्द ख़ास उपहार क्यों हैं?
   ideas: we can call Amma and friends; we can say what we feel or need; we can tell stories and sing songs; we can say thank you and sorry; we can learn and read books; without words the world was quiet
 CHILD-ASKS s-q-white
   q-en: Why does Saraswati wear white?
@@ -252,14 +252,14 @@ A gentle retelling of a widely told Hindu tradition. When Brahma made the world,
 
 == REVIEW: Vasant Panchami fun ==
 ASK r-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: Tiiing, tiiing! What is this instrument called?
+  te: టింగ్, టింగ్! ఈ వాయిద్యం పేరేంటి?
+  hi: टिंग, टिंग! इस बाजे का नाम क्या है?
   answer: veena
 ASK r-which [which-one]
-  en: Where are the yellow mustard flowers? Show me!
-  te: పసుపు ఆవ పూలు ఎక్కడ? చూపించు!
-  hi: पीले सरसों के फूल कहाँ हैं? दिखाओ!
+  en: Spring has painted a field yellow. Where are the mustard flowers? Show me.
+  te: వసంతం పొలాన్ని పసుపు రంగు వేసింది. ఆవ పూలు ఎక్కడ? చూపించు.
+  hi: बसंत ने खेत को पीला रंग दिया है। सरसों के फूल कहाँ हैं? दिखाओ।
   answer: mustard-flowers
   options: mustard-flowers, book, swan
 ASK r-tos [true-or-silly]

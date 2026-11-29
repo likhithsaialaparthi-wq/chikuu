@@ -22,25 +22,25 @@ TEACHER NOTES:
 
 == LESSON 00: Hello ==
 SAY intro
-  en: Today we learn magic words and happy habits!
-  te: ఈరోజు మ్యాజిక్ మాటలు, మంచి అలవాట్లు నేర్చుకుందాం!
-  hi: आज सीखेंगे जादुई शब्द और अच्छी आदतें!
+  en: Surya and Vennela have a secret: little words that work like magic. Want to hear it?
+  te: సూర్య, వెన్నెలకు ఒక రహస్యం తెలుసు: మ్యాజిక్ లాగా పనిచేసే చిన్న మాటలు. వింటావా?
+  hi: सूर्या और वेन्नेला को एक राज़ पता है: जादू जैसा असर करने वाले छोटे शब्द। सुनना है?
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: That was a lovely magic word. I can almost see everyone smiling.
+  te: ఎంత చక్కని మ్యాజిక్ మాట. అందరూ నవ్వడం నాకు కనిపిస్తోంది.
+  hi: कितना प्यारा जादुई शब्द। सबकी मुस्कान मुझे दिख रही है।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Vennela shared her carrot with Surya, just like you shared kind words.
+  te: వెన్నెల తన క్యారెట్‌ని సూర్యతో పంచుకుంది, నువ్వు మంచి మాటలు పంచుకున్నట్టే.
+  hi: वेन्नेला ने अपनी गाजर सूर्या के साथ बाँटी, जैसे तुमने अच्छे शब्द बाँटे।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost. Think of what a kind friend would say here. Say it with me.
+  te: దాదాపు వచ్చింది. ఇక్కడ ఒక మంచి ఫ్రెండ్ ఏం అంటారో ఆలోచించు. నాతో కలిసి చెప్పు.
+  hi: बस पास ही हो। सोचो, एक अच्छा दोस्त यहाँ क्या कहेगा। मेरे साथ बोलो।
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: No hurry. Even Surya forgets magic words sometimes. Let us say it slowly together.
+  te: తొందర లేదు. సూర్య కూడా ఒక్కోసారి మ్యాజిక్ మాటలు మర్చిపోతాడు. కలిసి మెల్లగా చెబుదాం.
+  hi: कोई जल्दी नहीं। सूर्या भी कभी-कभी जादुई शब्द भूल जाता है। चलो, साथ में धीरे-धीरे बोलें।
 
 == LESSON 01: Please and thank you ==
 SAY l1-intro
@@ -138,9 +138,9 @@ ASK l2-wwyd [what-would-you-do]
   hi: तुम्हारी गेंद से दोस्त की ब्लॉक वाली मीनार गिर गई। तब क्या करना चाहिए?
   ideas: say sorry; help build it again; ask if the friend is okay; build it together
 KIND l2-wwyd-reply
-  en: Lovely thinking! Say sorry, then build it again together.
-  te: చక్కని ఆలోచన! సారీ చెప్పి, కలిసి మళ్ళీ కట్టండి.
-  hi: बहुत अच्छा सोचा! सॉरी बोलो, फिर साथ में दोबारा बनाओ।
+  en: Sorry first, then two pairs of hands build the tower again.
+  te: ముందు సారీ, తర్వాత రెండు జతల చేతులు కలిసి గోపురాన్ని మళ్ళీ కడతాయి.
+  hi: पहले सॉरी, फिर दो जोड़ी हाथ मिलकर मीनार दोबारा बनाते हैं।
 ASK l2-tos [true-or-silly]
   en: We say excuse me to walk past people. True, or silly?
   te: ఎవరినైనా దాటి వెళ్ళేటప్పుడు ఎక్స్‌క్యూజ్ మీ అంటాం. నిజమా, లేక సిల్లీనా?
@@ -196,15 +196,15 @@ ASK l3-wwyd [what-would-you-do]
   hi: बस के लंबे सफ़र से नानी थक गई हैं। तब क्या कर सकते हैं? बताओ!
   ideas: bring water; give a chair; carry a small bag; say namaste; let her rest; press her hands
 KIND l3-wwyd-reply
-  en: So kind! A glass of water and a chair help a lot.
-  te: ఎంత మంచి మనసు! మంచినీళ్ళు, కుర్చీ చాలా సాయం చేస్తాయి.
-  hi: कितना प्यारा! पानी और कुर्सी से बहुत मदद होती है।
+  en: A cool glass of water and a chair, and Ammamma can rest.
+  te: చల్లని మంచినీళ్ళు, ఒక కుర్చీ ఉంటే అమ్మమ్మ హాయిగా విశ్రాంతి తీసుకుంటుంది.
+  hi: ठंडा पानी और एक कुर्सी हो, तो नानी आराम कर पाती हैं।
 
 == LESSON 04: Sharing, turns and waiting ==
 SAY l4-intro
-  en: Playing together is more fun. Let's share and take turns!
-  te: కలిసి ఆడితే ఇంకా సరదా. పంచుకుందాం, వంతులు వేసుకుందాం!
-  hi: साथ खेलने में ज़्यादा मज़ा है। चलो बाँटें और बारी-बारी खेलें!
+  en: One swing, one box of crayons. We share, and we take turns.
+  te: ఒక ఉయ్యాల, ఒక క్రేయాన్స్ పెట్టె. పంచుకుంటాం, వంతులు వేసుకుంటాం.
+  hi: एक झूला, एक क्रेयॉन का डिब्बा। हम बाँटते हैं और बारी लेते हैं।
 ITEM manners-share
   image: manners-share
   en: Sharing! I have two crayons. One is for you!
@@ -236,9 +236,9 @@ ASK l4-wwyd [what-would-you-do]
   hi: दोस्त के पास क्रेयॉन नहीं हैं। तुम्हारे पास बहुत हैं। तब क्या करना चाहिए?
   ideas: share some crayons; colour together; give a few; take turns with the colours
 KIND l4-wwyd-reply
-  en: Sharing is lovely! Now you both can colour.
-  te: పంచుకోవడం ఎంత బాగుందో! ఇప్పుడు ఇద్దరూ రంగులు వేయొచ్చు.
-  hi: बाँटना कितना अच्छा है! अब दोनों रंग भर सकते हैं।
+  en: Now two friends are colouring, side by side.
+  te: ఇప్పుడు ఇద్దరు ఫ్రెండ్స్ పక్కపక్కనే రంగులు వేస్తున్నారు.
+  hi: अब दो दोस्त साथ-साथ रंग भर रहे हैं।
 ASK l4-say [manners-say]
   image: manners-turns
   en: Your friend gives you a turn on the swing. What do you say?
@@ -300,15 +300,15 @@ ASK l5-wwyd [what-would-you-do]
   hi: टीचर कहानी सुना रही हैं। तुम्हें कुछ कहना है। तब क्या करना चाहिए?
   ideas: raise my hand; wait for my turn; wait till the story ends; ask after the story
 KIND l5-wwyd-reply
-  en: Good idea! Raise your hand and wait for your turn.
-  te: మంచి ఆలోచన! చేయి ఎత్తి, నీ వంతు కోసం ఆగు.
-  hi: अच्छा सोचा! हाथ उठाओ और अपनी बारी का इंतज़ार करो।
+  en: A raised hand tells teacher you are ready to talk. Then we wait for our turn.
+  te: చేయి ఎత్తితే టీచర్‌కి తెలుస్తుంది, నువ్వు చెప్పడానికి సిద్ధమని. తర్వాత మన వంతు కోసం ఆగుతాం.
+  hi: हाथ उठाने से टीचर को पता चलता है कि तुम बोलने को तैयार हो। फिर हम अपनी बारी का इंतज़ार करते हैं।
 
 == LESSON 06: Clean hands ==
 SAY l6-intro
-  en: We wash hands before eating and after the toilet.
-  te: తినే ముందు, టాయిలెట్ తర్వాత చేతులు కడుక్కుంటాం.
-  hi: खाने से पहले और टॉयलेट के बाद हाथ धोते हैं।
+  en: Soap and water have two jobs: before we eat, and after the toilet.
+  te: సబ్బు, నీళ్ళకు రెండు పనులు: తినే ముందు, టాయిలెట్ తర్వాత.
+  hi: साबुन और पानी के दो काम: खाने से पहले और टॉयलेट के बाद।
 ITEM habit-handwash-1
   image: habit-handwash-1
   en: Wet your hands with water.
@@ -416,9 +416,9 @@ ASK l7-cs [chikuu-says]
 
 == LESSON 08: Water, vegetables and play ==
 SAY l8-intro
-  en: Let's make our body strong!
-  te: మన శరీరాన్ని బలంగా చేద్దాం!
-  hi: चलो अपने शरीर को मज़बूत बनाएँ!
+  en: Water, vegetables and play: three friends of a strong body.
+  te: నీళ్ళు, కూరగాయలు, ఆట: బలమైన శరీరానికి ముగ్గురు ఫ్రెండ్స్.
+  hi: पानी, सब्ज़ियाँ और खेल: मज़बूत शरीर के तीन दोस्त।
 ITEM habit-water
   image: habit-drink-water
   en: Drink water many times a day.
@@ -449,9 +449,9 @@ ASK l8-wwyd [what-would-you-do]
   hi: बहुत खेल लिया। प्यास लगी है। तब क्या करना चाहिए?
   ideas: drink water; ask amma for water; drink from my water bottle
 KIND l8-wwyd-reply
-  en: Yes! Cool water is the best drink.
-  te: అవును! చల్లని మంచినీళ్ళే బెస్ట్.
-  hi: हाँ! ठंडा पानी सबसे अच्छा है।
+  en: Glug, glug. Cool water on a hot day tastes so good.
+  te: గటగటా. ఎండలో చల్లని నీళ్ళు ఎంత బాగుంటాయో.
+  hi: गटागट। गर्मी में ठंडा पानी कितना अच्छा लगता है।
 ASK l8-tos [true-or-silly]
   en: Carrots and spinach help us grow strong. True, or silly?
   te: క్యారెట్, పాలకూర మనల్ని బలంగా పెంచుతాయి. నిజమా, లేక సిల్లీనా?
@@ -503,9 +503,9 @@ ASK l9-wwyd [what-would-you-do]
   hi: खिलौने ज़मीन पर बिखरे हैं। खाने का समय हो गया। तब क्या करना चाहिए?
   ideas: put the toys in the box; tidy up; ask brother or sister to help; then eat dinner
 KIND l9-wwyd-reply
-  en: Super helper! Toys in the box, then dinner.
-  te: సూపర్ హెల్పర్! బొమ్మలు పెట్టెలోకి, తర్వాత భోజనం.
-  hi: सुपर हेल्पर! खिलौने डिब्बे में, फिर खाना।
+  en: Toys tucked in the box, floor clear. Now dinner can begin.
+  te: బొమ్మలు పెట్టెలో, నేల ఖాళీ. ఇప్పుడు భోజనం మొదలుపెట్టొచ్చు.
+  hi: खिलौने डिब्बे में, फ़र्श साफ़। अब खाना शुरू कर सकते हैं।
 ASK l9-tos [true-or-silly]
   en: Toys like to sleep on the floor all night! True, or silly?
   te: బొమ్మలకు రాత్రంతా నేల మీద పడుకోవడం ఇష్టం! నిజమా, లేక సిల్లీనా?
@@ -552,9 +552,9 @@ ASK l10-wwyd [what-would-you-do]
   hi: गर्मी में बाहर एक पिल्ला प्यासा है। तब क्या करना चाहिए?
   ideas: ask a grown-up; put water in a bowl with a grown-up; keep the bowl in the shade
 KIND l10-wwyd-reply
-  en: Kind heart! With a grown-up, put out a bowl of water.
-  te: మంచి మనసు! పెద్దవాళ్ళతో కలిసి ఒక గిన్నెలో నీళ్ళు పెట్టు.
-  hi: कितना प्यारा दिल! बड़ों के साथ एक कटोरी पानी रख दो।
+  en: A bowl of water, set out with a grown-up, makes a puppy very happy.
+  te: పెద్దవాళ్ళతో కలిసి గిన్నెలో నీళ్ళు పెడితే కుక్కపిల్ల చాలా సంతోషిస్తుంది.
+  hi: बड़ों के साथ कटोरी में पानी रखो, तो पिल्ला बहुत खुश होता है।
 ASK l10-tos [true-or-silly]
   en: Cats love it when we pull their tails! True, or silly?
   te: తోక లాగితే పిల్లులకు చాలా ఇష్టం! నిజమా, లేక సిల్లీనా?
@@ -573,9 +573,9 @@ ASK l10-cs [chikuu-says]
 
 == REVIEW: Magic words and happy habits ==
 SAY review-intro
-  en: Let's play with all our magic words and habits!
-  te: మన మ్యాజిక్ మాటలు, అలవాట్లతో ఆడదాం!
-  hi: चलो सारे जादुई शब्दों और आदतों से खेलें!
+  en: Sorry, thank you, wash, brush: let us play with everything we know.
+  te: సారీ, థాంక్యూ, చేతులు కడగడం, బ్రష్: మనకు తెలిసినవన్నీ ఆడుకుందాం.
+  hi: सॉरी, थैंक यू, हाथ धोना, ब्रश: जो भी सीखा है, उससे खेलें।
 ASK r-say [manners-say]
   en: Someone holds the door open for you. What do you say?
   te: ఎవరో నీ కోసం తలుపు తెరిచి పట్టుకున్నారు. ఏం చెప్పాలి?
@@ -604,10 +604,10 @@ ASK r-wwyd [what-would-you-do]
   hi: दोस्त अकेले उदास बैठे हैं। तब क्या करना चाहिए?
   ideas: sit with them; ask what happened; share a toy; invite them to play; tell the teacher
 KIND r-wwyd-reply
-  en: How kind! Sit with your friend and ask, 'Shall we play?'
-  te: ఎంత మంచిది! పక్కన కూర్చుని, 'ఆడుకుందామా?' అని అడుగు.
-  hi: कितना अच्छा! पास बैठो और पूछो, 'चलो खेलें?'
+  en: A friend sitting close can make a sad day softer. Ask, 'Shall we play?'
+  te: పక్కన ఒక ఫ్రెండ్ కూర్చుంటే, బాధ కొంచెం తగ్గుతుంది. 'ఆడుకుందామా?' అని అడుగు.
+  hi: पास बैठा दोस्त हो, तो उदासी थोड़ी हल्की हो जाती है। पूछो, 'चलो खेलें?'
 SAY review-outro
-  en: You know magic words and happy habits. Use them today!
-  te: నీకు మ్యాజిక్ మాటలు, మంచి అలవాట్లు తెలుసు. ఈరోజే వాడు!
-  hi: तुम्हें जादुई शब्द और अच्छी आदतें आती हैं। आज ही इस्तेमाल करो!
+  en: At home today, try one magic word on Amma. Watch her smile.
+  te: ఈరోజు ఇంట్లో అమ్మతో ఒక మ్యాజిక్ మాట అను. ఆమె నవ్వడం చూడు.
+  hi: आज घर पर मम्मी से एक जादुई शब्द बोलो। उनकी मुस्कान देखना।
