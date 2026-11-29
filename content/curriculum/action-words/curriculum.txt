@@ -21,25 +21,25 @@ TEACHER NOTES:
 
 == LESSON 00: Hello action words ==
 SAY intro
-  en: Let's learn action words! Eat, run, jump, sing and more!
-  te: పనుల పదాలు నేర్చుకుందాం! తినడం, పరిగెత్తడం, ఎగరడం, పాడడం!
-  hi: चलो काम वाले शब्द सीखें! खाना, दौड़ना, कूदना, गाना!
+  en: Action words today. Eat, run, jump, sing. Do each one with me.
+  te: ఈ రోజు పనుల పదాలు. తినడం, పరిగెత్తడం, ఎగరడం, పాడడం. నాతో కలిసి చేద్దాం.
+  hi: आज काम वाले शब्द। खाना, दौड़ना, कूदना, गाना। मेरे साथ करके देखो।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: You said every word nice and clear.
+  te: ప్రతి మాటా స్పష్టంగా చెప్పావు.
+  hi: तुमने हर शब्द साफ़ बोला।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Vennela is smiling. Surya wants to know how you remembered that.
+  te: వెన్నెల నవ్వుతోంది. నువ్వు ఎలా గుర్తుపెట్టుకున్నావో సూర్యకి తెలుసుకోవాలని ఉంది.
+  hi: वेन्नेला मुस्कुरा रही है। सूर्या जानना चाहता है कि तुम्हें कैसे याद रहा।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost there. Listen to the first sound, then say it with me.
+  te: దాదాపు వచ్చేసింది. మొదటి శబ్దం విను, తర్వాత నాతో చెప్పు.
+  hi: लगभग हो गया। पहली आवाज़ सुनो, फिर मेरे साथ बोलो।
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: Hmm, let us look at the picture again. What are the hands and feet doing?
+  te: హుమ్, బొమ్మ మళ్ళీ చూద్దాం. చేతులు, కాళ్ళు ఏం చేస్తున్నాయి?
+  hi: हम्म, तस्वीर फिर देखते हैं। हाथ-पैर क्या कर रहे हैं?
 
 == LESSON 01: Eat, drink, sleep, sit, stand ==
 SAY l1-intro
@@ -48,25 +48,25 @@ SAY l1-intro
   hi: हम जो काम करते हैं, उनके नाम होते हैं। देखो और बोलो!
 ITEM eat
   image: action-eat
-  en: She is eating. Say it with me: eating!
-  te: పాప అన్నం తింటోంది. నాతో చెప్పు: తింటోంది!
-  hi: लड़की खाना खा रही है। मेरे साथ बोलो: खा रही है!
+  en: She is eating rice with her hand. Mmm. Say it with me: eating!
+  te: పాప చేత్తో అన్నం తింటోంది. మ్మ్. నాతో చెప్పు: తింటోంది!
+  hi: लड़की हाथ से खाना खा रही है। मम्म। मेरे साथ बोलो: खा रही है!
   accept-en: eat, eating
   accept-te: తింటోంది, తింటున్నాడు, తిను, తినడం, tintondi, tintunnadu, tinu
   accept-hi: खा रही है, खा रहा है, खा, खाना, kha rahi hai, kha raha hai, khana
 ITEM drink
   image: action-drink
-  en: He is drinking water. Say it with me: drinking!
-  te: బాబు నీళ్ళు తాగుతున్నాడు. నాతో చెప్పు: తాగుతున్నాడు!
-  hi: लड़का पानी पी रहा है। मेरे साथ बोलो: पी रहा है!
+  en: He is drinking water. Glug, glug. Say it with me: drinking!
+  te: బాబు నీళ్ళు తాగుతున్నాడు. గటగట. నాతో చెప్పు: తాగుతున్నాడు!
+  hi: लड़का पानी पी रहा है। गट-गट। मेरे साथ बोलो: पी रहा है!
   accept-en: drink, drinking, drinking water
   accept-te: తాగుతోంది, తాగుతున్నాడు, తాగు, తాగడం, taagutundi, taagutunnadu, taagu
   accept-hi: पी रही है, पी रहा है, पी, पीना, pee rahi hai, pee raha hai, peena
 ITEM sleep
   image: action-sleep
-  en: She is sleeping. Shh! Say it softly: sleeping.
-  te: పాప నిద్రపోతోంది. ష్! మెల్లగా చెప్పు: నిద్రపోతోంది.
-  hi: लड़की सो रही है। श्श्! धीरे से बोलो: सो रही है।
+  en: She is sleeping. Shh. Say it softly: sleeping.
+  te: పాప నిద్రపోతోంది. ష్. మెల్లగా చెప్పు: నిద్రపోతోంది.
+  hi: लड़की सो रही है। श्श्। धीरे से बोलो: सो रही है।
   accept-en: sleep, sleeping
   accept-te: నిద్రపోతోంది, నిద్రపోతున్నాడు, నిద్ర, పడుకుంది, పడుకున్నాడు, nidrapotondi, nidra
   accept-hi: सो रही है, सो रहा है, सो, सोना, so rahi hai, so raha hai, sona
@@ -99,20 +99,20 @@ ASK l1-which [which-one]
   answer: sleep
   options: eat, sleep, stand
 ASK l1-cs [chikuu-says]
-  en: Chikuu says: sit down! Now stand up!
-  te: చిక్కు చెబుతోంది: కూర్చో! ఇప్పుడు లేచి నిలబడు!
-  hi: चिक्कू कहता है: बैठ जाओ! अब खड़े हो जाओ!
+  en: Chikuu says: sit down. Now stand up tall.
+  te: చిక్కు చెబుతోంది: కూర్చో. ఇప్పుడు లేచి నిలబడు.
+  hi: चिक्कू कहता है: बैठ जाओ। अब सीधे खड़े हो जाओ।
 
 == LESSON 02: Run, jump, walk, climb ==
 SAY l2-intro
-  en: Let's move our legs! Run, jump, walk and climb!
-  te: కాళ్ళు కదిలిద్దాం! పరిగెత్తడం, ఎగరడం, నడవడం, ఎక్కడం!
-  hi: चलो पैर चलाएँ! दौड़ना, कूदना, चलना, चढ़ना!
+  en: Legs wake up. Run, jump, walk and climb.
+  te: కాళ్ళు లేచాయి. పరిగెత్తడం, ఎగరడం, నడవడం, ఎక్కడం.
+  hi: पैर जाग गए। दौड़ना, कूदना, चलना, चढ़ना।
 ITEM run
   image: action-run
-  en: He is running. Say it with me: running!
-  te: బాబు పరిగెత్తుతున్నాడు. నాతో చెప్పు: పరిగెత్తుతున్నాడు!
-  hi: लड़का दौड़ रहा है। मेरे साथ बोलो: दौड़ रहा है!
+  en: He is running, fast as an auto. Say it with me: running!
+  te: బాబు ఆటో అంత వేగంగా పరిగెత్తుతున్నాడు. నాతో చెప్పు: పరిగెత్తుతున్నాడు!
+  hi: लड़का ऑटो जितना तेज़ दौड़ रहा है। मेरे साथ बोलो: दौड़ रहा है!
   accept-en: run, running
   accept-te: పరిగెత్తుతోంది, పరిగెత్తుతున్నాడు, పరిగెత్తు, పరుగు, parigettutondi, parigettutunnadu, parugu
   accept-hi: दौड़ रही है, दौड़ रहा है, दौड़, दौड़ना, daud rahi hai, daud raha hai, daudna
@@ -134,9 +134,9 @@ ITEM walk
   accept-hi: चल रही है, चल रहा है, चल, चलना, टहल, chal rahi hai, chal raha hai, chalna
 ITEM climb
   image: action-climb
-  en: She is climbing. Say it with me: climbing!
-  te: పాప ఎక్కుతోంది. నాతో చెప్పు: ఎక్కుతోంది!
-  hi: लड़की चढ़ रही है। मेरे साथ बोलो: चढ़ रही है!
+  en: She is climbing, one step at a time. Say it with me: climbing!
+  te: పాప ఒక్కో మెట్టు ఎక్కుతోంది. నాతో చెప్పు: ఎక్కుతోంది!
+  hi: लड़की एक-एक सीढ़ी चढ़ रही है। मेरे साथ बोलो: चढ़ रही है!
   accept-en: climb, climbing
   accept-te: ఎక్కుతోంది, ఎక్కుతున్నాడు, ఎక్కు, ఎక్కడం, ekkutondi, ekkutunnadu, ekku
   accept-hi: चढ़ रही है, चढ़ रहा है, चढ़, चढ़ना, chadh rahi hai, chadh raha hai, chadhna
@@ -153,25 +153,25 @@ ASK l2-which [which-one]
   answer: jump
   options: run, jump, walk
 ASK l2-cs [chikuu-says]
-  en: Chikuu says: jump, jump, jump! Now walk on the spot!
-  te: చిక్కు చెబుతోంది: ఎగురు, ఎగురు, ఎగురు! ఇప్పుడు ఉన్న చోటే నడువు!
-  hi: चिक्कू कहता है: कूदो, कूदो, कूदो! अब अपनी जगह पर चलो!
+  en: Chikuu says: jump, jump, jump. Now walk on the spot.
+  te: చిక్కు చెబుతోంది: ఎగురు, ఎగురు, ఎగురు. ఇప్పుడు ఉన్న చోటే నడువు.
+  hi: चिक्कू कहता है: कूदो, कूदो, कूदो। अब अपनी जगह पर चलो।
 ASK l2-tos [true-or-silly]
-  en: We walk with our hands! True, or silly?
-  te: మనం చేతులతో నడుస్తాం! నిజమా, లేక సిల్లీనా?
-  hi: हम हाथों से चलते हैं! सच है या सिल्ली बात?
+  en: Tammudu says we walk with our hands. True, or silly?
+  te: మనం చేతులతో నడుస్తాం అని తమ్ముడు అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि हम हाथों से चलते हैं। सच है या सिल्ली बात?
   answer: silly
 
 == LESSON 03: Clap, sing, dance, laugh, cry ==
 SAY l3-intro
-  en: Today: clap, sing, dance, laugh and cry. All feelings are okay!
-  te: ఈ రోజు చప్పట్లు, పాట, డాన్స్, నవ్వు, ఏడుపు. అన్నీ మామూలే!
-  hi: आज ताली, गाना, नाचना, हँसना और रोना। सब भावनाएँ ठीक हैं!
+  en: Clap, sing, dance, laugh, cry. Every feeling is okay.
+  te: చప్పట్లు, పాట, డాన్స్, నవ్వు, ఏడుపు. ఏ భావమైనా పర్వాలేదు.
+  hi: ताली, गाना, नाचना, हँसना, रोना। हर भावना ठीक है।
 ITEM clap
   image: action-clap
-  en: He is clapping. Say it with me: clapping!
-  te: బాబు చప్పట్లు కొడుతున్నాడు. నాతో చెప్పు: చప్పట్లు కొడుతున్నాడు!
-  hi: लड़का ताली बजा रहा है। मेरे साथ बोलो: ताली बजा रहा है!
+  en: He is clapping, clap clap clap. Say it with me: clapping!
+  te: బాబు చప్పట్లు కొడుతున్నాడు, చప్ చప్ చప్. నాతో చెప్పు: చప్పట్లు కొడుతున్నాడు!
+  hi: लड़का ताली बजा रहा है, ताली, ताली, ताली। मेरे साथ बोलो: ताली बजा रहा है!
   accept-en: clap, clapping
   accept-te: చప్పట్లు కొడుతోంది, చప్పట్లు కొడుతున్నాడు, చప్పట్లు, చప్పట్లు కొట్టు, chappatlu
   accept-hi: ताली बजा रही है, ताली बजा रहा है, ताली, ताली बजाना, taali, taali baja raha hai
@@ -185,9 +185,9 @@ ITEM sing
   accept-hi: गा रही है, गा रहा है, गा, गाना, gaa rahi hai, gaa raha hai, gaana
 ITEM dance
   image: action-dance
-  en: He is dancing. Say it with me: dancing!
-  te: బాబు డాన్స్ చేస్తున్నాడు. నాతో చెప్పు: డాన్స్ చేస్తున్నాడు!
-  hi: लड़का नाच रहा है। मेरे साथ बोलो: नाच रहा है!
+  en: He is dancing, like at a wedding. Say it with me: dancing!
+  te: బాబు పెళ్ళిలో లాగా డాన్స్ చేస్తున్నాడు. నాతో చెప్పు: డాన్స్ చేస్తున్నాడు!
+  hi: लड़का शादी की तरह नाच रहा है। मेरे साथ बोलो: नाच रहा है!
   accept-en: dance, dancing
   accept-te: డాన్స్ చేస్తోంది, డాన్స్ చేస్తున్నాడు, డాన్స్, నాట్యం, dance chestunnadu, natyam
   accept-hi: नाच रही है, नाच रहा है, नाच, नाचना, डांस, naach rahi hai, naach raha hai, dance
@@ -201,9 +201,9 @@ ITEM laugh
   accept-hi: हँस रही है, हँस रहा है, हँस, हँसना, हंस रही है, hans rahi hai, hans raha hai, hasna
 ITEM cry
   image: action-cry
-  en: He is crying. Crying is okay. A hug helps!
-  te: బాబు ఏడుస్తున్నాడు. ఏడవడం పర్వాలేదు. ఒక హగ్ ఇద్దాం!
-  hi: लड़का रो रहा है। रोना ठीक है। चलो उसे गले लगाएँ!
+  en: He is crying. Crying is okay. Let us give him a hug.
+  te: బాబు ఏడుస్తున్నాడు. ఏడవడం పర్వాలేదు. ఒక హగ్ ఇద్దాం.
+  hi: लड़का रो रहा है। रोना ठीक है। चलो उसे गले लगाएँ।
   accept-en: cry, crying
   accept-te: ఏడుస్తోంది, ఏడుస్తున్నాడు, ఏడుపు, ఏడవడం, edustondi, edustunnadu, edupu
   accept-hi: रो रही है, रो रहा है, रो, रोना, ro rahi hai, ro raha hai, rona
@@ -225,28 +225,28 @@ ASK l3-tos [true-or-silly]
   hi: खुश होने पर हम हँसते हैं। सच है या सिल्ली बात?
   answer: true
 ASK l3-cs [chikuu-says]
-  en: Chikuu says: clap your hands! Now dance!
-  te: చిక్కు చెబుతోంది: చప్పట్లు కొట్టు! ఇప్పుడు డాన్స్ చెయ్యి!
-  hi: चिक्कू कहता है: ताली बजाओ! अब नाचो!
+  en: Chikuu says: clap your hands. Now dance.
+  te: చిక్కు చెబుతోంది: చప్పట్లు కొట్టు. ఇప్పుడు డాన్స్ చెయ్యి.
+  hi: चिक्कू कहता है: ताली बजाओ। अब नाचो।
 
 == LESSON 04: Read, write, open, close ==
 SAY l4-intro
-  en: Books and doors! Read, write, open and close.
-  te: పుస్తకాలు, తలుపులు! చదవడం, రాయడం, తెరవడం, మూయడం.
-  hi: किताबें और दरवाज़े! पढ़ना, लिखना, खोलना, बंद करना।
+  en: Books and doors. Read, write, open and close.
+  te: పుస్తకాలు, తలుపులు. చదవడం, రాయడం, తెరవడం, మూయడం.
+  hi: किताबें और दरवाज़े। पढ़ना, लिखना, खोलना, बंद करना।
 ITEM read
   image: action-read
-  en: She is reading. Say it with me: reading!
-  te: పాప పుస్తకం చదువుతోంది. నాతో చెప్పు: చదువుతోంది!
-  hi: लड़की किताब पढ़ रही है। मेरे साथ बोलो: पढ़ रही है!
+  en: She is reading a storybook. Say it with me: reading!
+  te: పాప కథల పుస్తకం చదువుతోంది. నాతో చెప్పు: చదువుతోంది!
+  hi: लड़की कहानी की किताब पढ़ रही है। मेरे साथ बोलो: पढ़ रही है!
   accept-en: read, reading
   accept-te: చదువుతోంది, చదువుతున్నాడు, చదువు, chaduvutondi, chaduvutunnadu, chaduvu
   accept-hi: पढ़ रही है, पढ़ रहा है, पढ़, पढ़ना, padh rahi hai, padh raha hai, padhna
 ITEM write
   image: action-write
-  en: He is writing. Say it with me: writing!
-  te: బాబు రాస్తున్నాడు. నాతో చెప్పు: రాస్తున్నాడు!
-  hi: लड़का लिख रहा है। मेरे साथ बोलो: लिख रहा है!
+  en: He is writing with his pencil. Say it with me: writing!
+  te: బాబు పెన్సిల్‌తో రాస్తున్నాడు. నాతో చెప్పు: రాస్తున్నాడు!
+  hi: लड़का पेंसिल से लिख रहा है। मेरे साथ बोलो: लिख रहा है!
   accept-en: write, writing
   accept-te: రాస్తోంది, రాస్తున్నాడు, రాయి, రాయడం, raastondi, raastunnadu, raayi
   accept-hi: लिख रही है, लिख रहा है, लिख, लिखना, likh rahi hai, likh raha hai, likhna
@@ -279,25 +279,25 @@ ASK l4-which [which-one]
   answer: read
   options: read, write, open
 ASK l4-tos [true-or-silly]
-  en: We read a book with our feet! True, or silly?
-  te: మనం కాళ్ళతో పుస్తకం చదువుతాం! నిజమా, లేక సిల్లీనా?
-  hi: हम पैरों से किताब पढ़ते हैं! सच है या सिल्ली बात?
+  en: Tammudu says we read a book with our feet. True, or silly?
+  te: మనం కాళ్ళతో పుస్తకం చదువుతాం అని తమ్ముడు అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि हम पैरों से किताब पढ़ते हैं। सच है या सिल्ली बात?
   answer: silly
 ASK l4-cs [chikuu-says]
-  en: Chikuu says: open your hands wide! Now close them!
-  te: చిక్కు చెబుతోంది: చేతులు బాగా తెరువు! ఇప్పుడు మూసెయ్యి!
-  hi: चिक्कू कहता है: अपने हाथ खोलो! अब बंद करो!
+  en: Chikuu says: open your hands wide. Now close them.
+  te: చిక్కు చెబుతోంది: చేతులు బాగా తెరువు. ఇప్పుడు మూసెయ్యి.
+  hi: चिक्कू कहता है: अपने हाथ खोलो। अब बंद करो।
 
 == LESSON 05: Swim, throw, catch ==
 SAY l5-intro
-  en: Water and ball games! Swim, throw and catch.
-  te: నీళ్ళు, బంతి ఆటలు! ఈదడం, విసరడం, పట్టుకోవడం.
-  hi: पानी और गेंद के खेल! तैरना, फेंकना, पकड़ना।
+  en: Water and ball games. Swim, throw and catch.
+  te: నీళ్ళు, బంతి ఆటలు. ఈదడం, విసరడం, పట్టుకోవడం.
+  hi: पानी और गेंद के खेल। तैरना, फेंकना, पकड़ना।
 ITEM swim
   image: action-swim
-  en: He is swimming. Say it with me: swimming!
-  te: బాబు ఈదుతున్నాడు. నాతో చెప్పు: ఈదుతున్నాడు!
-  hi: लड़का तैर रहा है। मेरे साथ बोलो: तैर रहा है!
+  en: He is swimming, splash splash. Say it with me: swimming!
+  te: బాబు ఈదుతున్నాడు, చప్ చప్. నాతో చెప్పు: ఈదుతున్నాడు!
+  hi: लड़का तैर रहा है, छप-छप। मेरे साथ बोलो: तैर रहा है!
   accept-en: swim, swimming
   accept-te: ఈదుతోంది, ఈదుతున్నాడు, ఈత, ఈదు, eedutondi, eedutunnadu, eeta, swimming
   accept-hi: तैर रही है, तैर रहा है, तैर, तैरना, tair rahi hai, tair raha hai, tairna
@@ -330,44 +330,44 @@ ASK l5-which [which-one]
   answer: throw
   options: swim, throw, catch
 ASK l5-cs [chikuu-says]
-  en: Chikuu says: pretend to swim! Now pretend to throw a ball!
-  te: చిక్కు చెబుతోంది: ఈదుతున్నట్టు చెయ్యి! ఇప్పుడు బంతి విసురుతున్నట్టు చెయ్యి!
-  hi: चिक्कू कहता है: तैरने का नाटक करो! अब गेंद फेंकने का नाटक करो!
+  en: Chikuu says: pretend to swim. Now pretend to throw a ball.
+  te: చిక్కు చెబుతోంది: ఈదుతున్నట్టు చెయ్యి. ఇప్పుడు బంతి విసురుతున్నట్టు చెయ్యి.
+  hi: चिक्कू कहता है: तैरने का नाटक करो। अब गेंद फेंकने का नाटक करो।
 
 == LESSON 06: Wash, cook, sweep, brush ==
 SAY l6-intro
-  en: Let's help at home! Wash, cook, sweep and brush.
-  te: ఇంట్లో సాయం చేద్దాం! కడగడం, వంట, ఊడ్చడం, బ్రష్.
-  hi: चलो घर में मदद करें! धोना, खाना बनाना, झाड़ू, ब्रश।
+  en: Time to help at home. Wash, cook, sweep and brush.
+  te: ఇంట్లో సాయం చేసే టైమ్. కడగడం, వంట, ఊడ్చడం, బ్రష్.
+  hi: घर में मदद करने का समय। धोना, खाना बनाना, झाड़ू, ब्रश।
 ITEM wash
   image: action-wash
-  en: She is washing her hands. Say it with me: washing!
-  te: పాప చేతులు కడుగుతోంది. నాతో చెప్పు: కడుగుతోంది!
-  hi: लड़की हाथ धो रही है। मेरे साथ बोलो: धो रही है!
+  en: She is washing her hands before lunch. Say it with me: washing!
+  te: పాప భోజనం ముందు చేతులు కడుగుతోంది. నాతో చెప్పు: కడుగుతోంది!
+  hi: लड़की खाने से पहले हाथ धो रही है। मेरे साथ बोलो: धो रही है!
   accept-en: wash, washing, washing hands
   accept-te: కడుగుతోంది, కడుగుతున్నాడు, కడుగు, కడుక్కుంటోంది, kadugutondi, kadugutunnadu, kadugu
   accept-hi: धो रही है, धो रहा है, धो, धोना, dho rahi hai, dho raha hai, dhona
 ITEM cook
   image: action-cook
-  en: He is cooking. Say it with me: cooking!
-  te: బాబు వంట చేస్తున్నాడు. నాతో చెప్పు: వంట చేస్తున్నాడు!
-  hi: लड़का खाना बना रहा है। मेरे साथ बोलो: खाना बना रहा है!
+  en: He is cooking, like Ammamma. Say it with me: cooking!
+  te: బాబు అమ్మమ్మలా వంట చేస్తున్నాడు. నాతో చెప్పు: వంట చేస్తున్నాడు!
+  hi: लड़का नानी की तरह खाना बना रहा है। मेरे साथ बोलो: खाना बना रहा है!
   accept-en: cook, cooking
   accept-te: వంట చేస్తోంది, వంట చేస్తున్నాడు, వంట, vanta chestondi, vanta chestunnadu, vanta
   accept-hi: खाना बना रही है, खाना बना रहा है, खाना बना, बना रहा है, khana bana rahi hai, khana bana raha hai, cooking
 ITEM sweep
   image: action-sweep
-  en: He is sweeping. Say it with me: sweeping!
-  te: బాబు ఊడుస్తున్నాడు. నాతో చెప్పు: ఊడుస్తున్నాడు!
-  hi: लड़का झाड़ू लगा रहा है। मेरे साथ बोलो: झाड़ू लगा रहा है!
+  en: He is sweeping the floor. Swish, swish. Say it with me: sweeping!
+  te: బాబు నేల ఊడుస్తున్నాడు. షర్, షర్. నాతో చెప్పు: ఊడుస్తున్నాడు!
+  hi: लड़का फ़र्श पर झाड़ू लगा रहा है। सर्र, सर्र। मेरे साथ बोलो: झाड़ू लगा रहा है!
   accept-en: sweep, sweeping
   accept-te: ఊడుస్తోంది, ఊడుస్తున్నాడు, ఊడ్చు, చీపురు, oodustondi, oodustunnadu, oodchu
   accept-hi: झाड़ू लगा रही है, झाड़ू लगा रहा है, झाड़ू, झाड़ू लगाना, jhadu laga rahi hai, jhadu laga raha hai, jhadu
 ITEM brush
   image: action-brush
-  en: She is brushing her teeth. Say it with me: brushing!
-  te: పాప పళ్ళు తోముతోంది. నాతో చెప్పు: తోముతోంది!
-  hi: लड़की ब्रश कर रही है। मेरे साथ बोलो: ब्रश कर रही है!
+  en: She is brushing her teeth, morning time. Say it with me: brushing!
+  te: పాప ఉదయాన్నే పళ్ళు తోముతోంది. నాతో చెప్పు: తోముతోంది!
+  hi: लड़की सुबह-सुबह ब्रश कर रही है। मेरे साथ बोलो: ब्रश कर रही है!
   accept-en: brush, brushing, brushing teeth
   accept-te: తోముతోంది, తోముతున్నాడు, బ్రష్ చేస్తోంది, బ్రష్ చేస్తున్నాడు, బ్రష్, tomutondi, tomutunnadu, brush
   accept-hi: ब्रश कर रही है, ब्रश कर रहा है, ब्रश, दाँत साफ़, brush kar rahi hai, brush kar raha hai, brush
@@ -384,20 +384,20 @@ ASK l6-which [which-one]
   answer: brush
   options: wash, brush, cook
 ASK l6-tos [true-or-silly]
-  en: We brush our teeth with a broom! True, or silly?
-  te: మనం చీపురుతో పళ్ళు తోముతాం! నిజమా, లేక సిల్లీనా?
-  hi: हम झाड़ू से दाँत साफ़ करते हैं! सच है या सिल्ली बात?
+  en: Tammudu says we brush our teeth with a broom. True, or silly?
+  te: చీపురుతో పళ్ళు తోముతాం అని తమ్ముడు అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि हम झाड़ू से दाँत साफ़ करते हैं। सच है या सिल्ली बात?
   answer: silly
 ASK l6-cs [chikuu-says]
-  en: Chikuu says: pretend to sweep! Now pretend to cook!
-  te: చిక్కు చెబుతోంది: ఊడుస్తున్నట్టు చెయ్యి! ఇప్పుడు వంట చేస్తున్నట్టు చెయ్యి!
-  hi: चिक्कू कहता है: झाड़ू लगाने का नाटक करो! अब खाना बनाने का नाटक करो!
+  en: Chikuu says: pretend to sweep. Now pretend to cook.
+  te: చిక్కు చెబుతోంది: ఊడుస్తున్నట్టు చెయ్యి. ఇప్పుడు వంట చేస్తున్నట్టు చెయ్యి.
+  hi: चिक्कू कहता है: झाड़ू लगाने का नाटक करो। अब खाना बनाने का नाटक करो।
 
 == REVIEW: All our action words ==
 SAY review-intro
-  en: Let's play with all our action words! Ready?
-  te: మన పనుల పదాలన్నీ కలిసి ఆడదాం! రెడీనా?
-  hi: चलो सारे काम वाले शब्दों से खेलें! तैयार?
+  en: Last round. Eat, run, sing, wash, swim. Which ones do you remember?
+  te: ఆఖరి రౌండ్. తినడం, పరిగెత్తడం, పాడడం, కడగడం, ఈదడం. ఏవి గుర్తున్నాయి?
+  hi: आख़िरी राउंड। खाना, दौड़ना, गाना, धोना, तैरना। कौन-कौन से याद हैं?
 ASK r-name [name-it]
   image: action-run
   en: What is he doing?
@@ -424,11 +424,11 @@ ASK r-which [which-one]
   options: open, close, write
 ASK r-tos [true-or-silly]
   image: action-swim
-  en: We swim in water. True, or silly?
-  te: మనం నీళ్ళలో ఈదుతాం. నిజమా, లేక సిల్లీనా?
-  hi: हम पानी में तैरते हैं। सच है या सिल्ली बात?
+  en: We swim in water. True, or silly? Think of a pond.
+  te: మనం నీళ్ళలో ఈదుతాం. నిజమా, లేక సిల్లీనా? చెరువును గుర్తు చేసుకో.
+  hi: हम पानी में तैरते हैं। सच है या सिल्ली बात? तालाब के बारे में सोचो।
   answer: true
 ASK r-cs [chikuu-says]
-  en: Chikuu says: pretend to brush your teeth! Now laugh!
-  te: చిక్కు చెబుతోంది: పళ్ళు తోముతున్నట్టు చెయ్యి! ఇప్పుడు నవ్వు!
-  hi: चिक्कू कहता है: ब्रश करने का नाटक करो! अब हँसो!
+  en: Chikuu says: pretend to brush your teeth. Now laugh. Then do one action at home today.
+  te: చిక్కు చెబుతోంది: పళ్ళు తోముతున్నట్టు చెయ్యి. ఇప్పుడు నవ్వు. ఈ రోజు ఇంట్లో ఒక పని చేసి చూపించు.
+  hi: चिक्कू कहता है: ब्रश करने का नाटक करो। अब हँसो। आज घर में एक काम करके दिखाओ।

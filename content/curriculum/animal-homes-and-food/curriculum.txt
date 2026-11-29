@@ -19,36 +19,36 @@ TEACHER NOTES:
 
 == LESSON 00: Hello friends ==
 SAY intro
-  en: Today we meet animals, their homes and their food!
-  te: ఈ రోజు జంతువులను, వాటి ఇళ్ళను, వాటి ఆహారాన్ని తెలుసుకుందాం!
-  hi: आज हम जानवरों, उनके घरों और उनके खाने के बारे में जानेंगे!
+  en: Animals are waking up. Where do they live? What do they eat?
+  te: జంతువులు లేస్తున్నాయి. అవి ఎక్కడ ఉంటాయి? ఏం తింటాయి?
+  hi: जानवर जाग रहे हैं। वे कहाँ रहते हैं? क्या खाते हैं?
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: You said that word nice and clear.
+  te: ఆ మాట చక్కగా, స్పష్టంగా చెప్పావు.
+  hi: तुमने वो शब्द साफ़-साफ़ बोला।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Vennela nods slowly. Surya whispers, how did you know?
+  te: వెన్నెల మెల్లగా తల ఊపింది. ఎలా తెలుసు అని సూర్య చెవిలో అడుగుతున్నాడు.
+  hi: वेन्नेला ने धीरे से सिर हिलाया। सूर्या कान में पूछ रहा है, तुम्हें कैसे पता?
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost there. Look at the picture, then say it with me.
+  te: దాదాపు వచ్చేసింది. బొమ్మ చూసి, నాతో చెప్పు.
+  hi: लगभग हो गया। तस्वीर देखो, फिर मेरे साथ बोलो।
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: Hmm, let us look at the picture again. What can you see?
+  te: హుమ్, బొమ్మ మళ్ళీ చూద్దాం. ఏం కనిపిస్తోంది?
+  hi: हम्म, तस्वीर फिर देखते हैं। क्या दिख रहा है?
 
 == LESSON 01: Who lives where ==
 SAY l1-intro
-  en: Today: five animal homes.
-  te: ఈ రోజు: ఐదు జంతువుల ఇళ్ళు.
-  hi: आज: जानवरों के पाँच घर।
+  en: Birds, dogs, lions, bees, rabbits. Every one has a home.
+  te: పక్షులు, కుక్కలు, సింహాలు, తేనెటీగలు, కుందేళ్ళు. అన్నిటికీ ఇళ్ళు ఉన్నాయి.
+  hi: चिड़िया, कुत्ता, शेर, मधुमक्खी, खरगोश। सबका अपना घर है।
 ITEM home-nest
   image: nest
-  en: A bird lives in a nest. Say: nest!
-  te: పక్షి గూడులో ఉంటుంది. చెప్పు: గూడు!
-  hi: चिड़िया घोंसले में रहती है। बोलो: घोंसला!
+  en: A bird builds a nest in the neem tree. Say: nest!
+  te: పక్షి వేప చెట్టులో గూడు కడుతుంది. చెప్పు: గూడు!
+  hi: चिड़िया नीम के पेड़ पर घोंसला बनाती है। बोलो: घोंसला!
   accept-en: nest, bird nest
   accept-te: గూడు, పక్షి గూడు, goodu, nest
   accept-hi: घोंसला, घोसला, ghonsla, nest
@@ -70,9 +70,9 @@ ITEM home-den
   accept-hi: गुफ़ा, गुफा, gufa, den
 ITEM home-hive
   image: bee-hive
-  en: Bees live in a hive. Say: hive!
-  te: తేనెటీగలు తేనెతుట్టెలో ఉంటాయి. చెప్పు: తేనెతుట్టె!
-  hi: मधुमक्खियाँ छत्ते में रहती हैं। बोलो: छत्ता!
+  en: Bees live in a hive, buzz buzz. Say: hive!
+  te: తేనెటీగలు తేనెతుట్టెలో ఉంటాయి, జుమ్ జుమ్. చెప్పు: తేనెతుట్టె!
+  hi: मधुमक्खियाँ छत्ते में रहती हैं, भन-भन। बोलो: छत्ता!
   accept-en: hive, bee hive, beehive
   accept-te: తేనెతుట్టె, తుట్టె, thenetutte, hive
   accept-hi: छत्ता, मधुमक्खी का छत्ता, chhatta, hive
@@ -118,16 +118,16 @@ ASK l1-match2 [match-it]
   answer: home-burrow
   options: home-burrow, home-kennel, home-hive
 ASK l1-tos [true-or-silly]
-  en: A lion lives in a nest! True, or silly?
-  te: సింహం గూడులో ఉంటుంది! నిజమా, లేక సిల్లీనా?
-  hi: शेर घोंसले में रहता है! सच है या सिल्ली बात?
+  en: Tammudu says a lion lives in a nest. True, or silly?
+  te: సింహం గూడులో ఉంటుంది అని తమ్ముడు అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि शेर घोंसले में रहता है। सच है या सिल्ली बात?
   answer: silly
 
 == LESSON 02: Who lives where, more homes ==
 SAY l2-intro
-  en: Today: five more animal homes.
-  te: ఈ రోజు: ఇంకో ఐదు జంతువుల ఇళ్ళు.
-  hi: आज: जानवरों के और पाँच घर।
+  en: Five more homes. Some are very small.
+  te: ఇంకో ఐదు ఇళ్ళు. కొన్ని చాలా చిన్నవి.
+  hi: और पाँच घर। कुछ बहुत छोटे हैं।
 ITEM home-web
   image: spider-web
   en: A spider lives in its web. It makes the web itself. Say: web!
@@ -154,9 +154,9 @@ ITEM home-stable
   accept-hi: अस्तबल, घुड़साल, astabal, stable
 ITEM home-shed
   image: cow-shed
-  en: A cow lives in a cow shed. Say: cow shed!
-  te: ఆవు కొట్టంలో ఉంటుంది. చెప్పు: కొట్టం!
-  hi: गाय गौशाला में रहती है। बोलो: गौशाला!
+  en: Thatha's cow lives in a cow shed. Say: cow shed!
+  te: తాతయ్య ఆవు కొట్టంలో ఉంటుంది. చెప్పు: కొట్టం!
+  hi: दादाजी की गाय गौशाला में रहती है। बोलो: गौशाला!
   accept-en: cow shed, shed
   accept-te: కొట్టం, ఆవుల కొట్టం, kottam, shed
   accept-hi: गौशाला, गोशाला, goshala, shed
@@ -169,9 +169,9 @@ ITEM home-anthill
   accept-te: చీమల పుట్ట, పుట్ట, putta, anthill
   accept-hi: बाँबी, चींटी का घर, bambi, anthill
 SAY l2-fact
-  en: Some homes are made by animals. Some are made by us.
-  te: కొన్ని ఇళ్ళను జంతువులే కట్టుకుంటాయి. కొన్నింటిని మనం కడతాం.
-  hi: कुछ घर जानवर खुद बनाते हैं। कुछ घर हम बनाते हैं।
+  en: Some animals build their own homes. We build ours with bricks and cement.
+  te: కొన్ని జంతువులు తమ ఇళ్ళు తామే కట్టుకుంటాయి. మనం ఇటుకలతో, సిమెంటుతో కట్టుకుంటాం.
+  hi: कुछ जानवर अपना घर खुद बनाते हैं। हम ईंट और सीमेंट से बनाते हैं।
 ASK l2-name [name-it]
   image: spider-web
   en: What is this home called?
@@ -209,9 +209,9 @@ ASK l2-tos [true-or-silly]
 
 == LESSON 03: What animals eat ==
 SAY l3-intro
-  en: Today: plant eaters, meat eaters, and both.
-  te: ఈ రోజు: మొక్కలు తినేవి, మాంసం తినేవి, రెండూ తినేవి.
-  hi: आज: पौधे खाने वाले, माँस खाने वाले और दोनों खाने वाले।
+  en: Some animals eat plants. Some eat meat. Some eat both.
+  te: కొన్ని జంతువులు మొక్కలు తింటాయి. కొన్ని మాంసం తింటాయి. కొన్ని రెండూ తింటాయి.
+  hi: कुछ जानवर पौधे खाते हैं। कुछ माँस खाते हैं। कुछ दोनों खाते हैं।
 ITEM eat-plants
   image: plant-eaters
   en: A cow eats grass. Cows, goats and rabbits are plant eaters. Say: plant eaters!
@@ -237,9 +237,9 @@ ITEM eat-both
   accept-te: రెండూ, రెండు, rendu
   accept-hi: दोनों, दोनो, dono
 SAY l3-fact
-  en: Each animal eats the food that is right for it.
-  te: ప్రతి జంతువు తనకు సరిపడే ఆహారం తింటుంది.
-  hi: हर जानवर अपने लायक खाना खाता है।
+  en: Our dinner is not their dinner. Each animal eats what suits it.
+  te: మన భోజనం వాటి భోజనం కాదు. ప్రతి జంతువు తనకు సరిపడేది తింటుంది.
+  hi: हमारा खाना उनका खाना नहीं है। हर जानवर अपने लायक खाता है।
 ASK l3-sort [sort-it]
   image: cow
   en: Does a cow eat plants, meat, or both?
@@ -271,16 +271,16 @@ ASK l3-sort3 [sort-it]
   answer: eat-both
   options: eat-plants, eat-meat, eat-both
 ASK l3-tos [true-or-silly]
-  en: A rabbit eats meat! True, or silly?
-  te: కుందేలు మాంసం తింటుంది! నిజమా, లేక సిల్లీనా?
-  hi: खरगोश माँस खाता है! सच है या सिल्ली बात?
+  en: Tammudu says a rabbit eats meat. True, or silly?
+  te: కుందేలు మాంసం తింటుంది అని తమ్ముడు అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि खरगोश माँस खाता है। सच है या सिल्ली बात?
   answer: silly
 
 == LESSON 04: Favourite foods ==
 SAY l4-intro
-  en: Today: what some animals like to eat.
-  te: ఈ రోజు: కొన్ని జంతువులకు ఇష్టమైన తిండి.
-  hi: आज: कुछ जानवरों का पसंदीदा खाना।
+  en: Now, favourite foods. Goat, hen, bee, monkey.
+  te: ఇప్పుడు ఇష్టమైన తిండి. మేక, కోడి, తేనెటీగ, కోతి.
+  hi: अब पसंदीदा खाना। बकरी, मुर्गी, मधुमक्खी, बंदर।
 ITEM food-grass
   image: grass
   en: A goat eats grass and leaves. Say: grass!
@@ -314,9 +314,9 @@ ITEM food-fruit
   accept-te: పండ్లు, పండు, అరటిపండు, pandlu, fruits
   accept-hi: फल, फलों, केला, phal, fruits
 SAY l4-fact
-  en: We do not give animals sweets or spicy food.
-  te: జంతువులకు స్వీట్లు, కారం ఉన్నవి పెట్టం.
-  hi: हम जानवरों को मिठाई या मसालेदार खाना नहीं देते।
+  en: Our sweets and spicy snacks do not suit animals. We do not share them.
+  te: మన స్వీట్లు, కారం ఉన్న తిండి జంతువులకు సరిపడవు. వాటికి పెట్టం.
+  hi: हमारी मिठाई और मसालेदार चीज़ें जानवरों के लिए ठीक नहीं होतीं। हम उन्हें नहीं देते।
 ASK l4-name [name-it]
   image: hen-grains
   en: What does the hen eat?
@@ -354,9 +354,9 @@ ASK l4-tos [true-or-silly]
 
 == LESSON 05: Animals that help us ==
 SAY l5-intro
-  en: Today: animals that give us good things.
-  te: ఈ రోజు: మనకు మంచివి ఇచ్చే జంతువులు.
-  hi: आज: हमें अच्छी चीज़ें देने वाले जानवर।
+  en: Milk in the morning, an egg at lunch. Some animals give us these.
+  te: ఉదయం పాలు, మధ్యాహ్నం గుడ్డు. కొన్ని జంతువులు మనకు ఇవి ఇస్తాయి.
+  hi: सुबह दूध, दोपहर में अंडा। कुछ जानवर हमें ये देते हैं।
 ITEM help-milk
   image: milk
   en: The cow gives us milk. Say: milk!
@@ -390,9 +390,9 @@ ITEM help-wool
   accept-te: ఉన్ని, unni, wool
   accept-hi: ऊन, oon, wool
 SAY l5-fact
-  en: We say thank you to the animals that help us.
-  te: మనకు సాయం చేసే జంతువులకు ధన్యవాదాలు చెబుదాం.
-  hi: जो जानवर हमारी मदद करते हैं, उन्हें धन्यवाद कहते हैं।
+  en: Next time you drink milk, say thank you to the cow.
+  te: ఈసారి పాలు తాగినప్పుడు ఆవుకు ధన్యవాదాలు చెప్పు.
+  hi: अगली बार दूध पियो तो गाय को धन्यवाद कहना।
 ASK l5-match [match-it]
   image: hen
   en: What does the hen give us?
@@ -424,16 +424,16 @@ ASK l5-which [which-one]
   answer: help-honey
   options: help-honey, help-eggs, help-wool
 ASK l5-tos [true-or-silly]
-  en: A cow gives us eggs! True, or silly?
-  te: ఆవు మనకు గుడ్లు ఇస్తుంది! నిజమా, లేక సిల్లీనా?
-  hi: गाय हमें अंडे देती है! सच है या सिल्ली बात?
+  en: Tammudu says a cow gives us eggs. True, or silly?
+  te: ఆవు మనకు గుడ్లు ఇస్తుంది అని తమ్ముడు అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है कि गाय हमें अंडे देती है। सच है या सिल्ली बात?
   answer: silly
 
 == LESSON 06: Being kind to animals ==
 SAY l6-intro
-  en: Today: how we are kind to animals.
-  te: ఈ రోజు: జంతువులతో దయగా ఎలా ఉండాలో చూద్దాం.
-  hi: आज: जानवरों के साथ दयालु कैसे रहें।
+  en: Now, being kind. A hot day, a thirsty bird, a street dog.
+  te: ఇప్పుడు దయగా ఉండటం. ఎండ రోజు, దాహంతో పక్షి, వీధి కుక్క.
+  hi: अब दया की बात। गरम दिन, प्यासी चिड़िया, गली का कुत्ता।
 ITEM kind-water
   image: water-bowl
   en: In summer, put a bowl of water out for street animals. Say: water bowl!
@@ -467,9 +467,9 @@ ITEM kind-adult
   accept-te: పెద్దవాళ్ళు, పెద్దలు, peddavallu
   accept-hi: बड़े, बड़ों, bade
 SAY l6-fact
-  en: Animals feel thirsty and hungry like us. Let us be kind.
-  te: జంతువులకు కూడా మనలాగే దాహం, ఆకలి వేస్తాయి. దయగా ఉందాం.
-  hi: जानवरों को भी हमारी तरह प्यास और भूख लगती है। चलो दयालु बनें।
+  en: Animals get thirsty and hungry, just like us. A little water helps.
+  te: జంతువులకు కూడా మనలాగే దాహం, ఆకలి వేస్తాయి. కొంచెం నీళ్ళు చాలు.
+  hi: जानवरों को भी हमारी तरह प्यास और भूख लगती है। थोड़ा पानी बहुत है।
 ASK l6-which [which-one]
   en: What do we put out for birds in summer?
   te: వేసవిలో పక్షుల కోసం ఏం పెడతాం?
@@ -485,16 +485,16 @@ ASK l6-tos [true-or-silly]
   hi: चिड़ियों को कभी प्यास नहीं लगती! सच है या सिल्ली बात?
   answer: silly
 ASK l6-talk [talk-time]
-  en: A thirsty dog is near on a hot day. What should we do?
-  te: ఎండగా ఉన్న రోజు దగ్గరలో దాహంతో ఉన్న కుక్క ఉంది. మనం ఏం చేద్దాం?
-  hi: गरमी के दिन पास में एक प्यासा कुत्ता है। हमें क्या करना चाहिए?
+  en: It is a hot afternoon. A thirsty dog sits near our gate. What can we do?
+  te: మధ్యాహ్నం ఎండగా ఉంది. మన గేటు దగ్గర దాహంతో కుక్క కూర్చుంది. మనం ఏం చేయగలం?
+  hi: दोपहर की गरमी है। हमारे गेट के पास एक प्यासा कुत्ता बैठा है। हम क्या कर सकते हैं?
   ideas: put a bowl of water; ask a grown-up; do not scare it; నీళ్ళు పెడదాం; పెద్దవాళ్ళకు చెబుదాం; पानी रखें; बड़ों को बताएँ
 
 == REVIEW: Animal homes and food ==
 SAY review-intro
-  en: Let us play with homes and food of animals!
-  te: జంతువుల ఇళ్ళు, ఆహారంతో ఆడుకుందాం!
-  hi: चलो जानवरों के घर और खाने के साथ खेलते हैं!
+  en: Last round: homes and food. Listen carefully.
+  te: ఆఖరి రౌండ్: ఇళ్ళు, ఆహారం. బాగా విను.
+  hi: आख़िरी दौर: घर और खाना। ध्यान से सुनो।
 ASK r-match [match-it]
   en: Where does the bee live?
   te: తేనెటీగ ఎక్కడ ఉంటుంది?
@@ -547,6 +547,6 @@ ASK r-talk [talk-time]
   hi: तुम्हें किस जानवर का घर सबसे अच्छा लगता है? बताओ!
   ideas: any home: nest, hive, burrow, den, web, anthill; friend says one nice thing about it
 SAY review-outro
-  en: You know so much about animals! Put out water for the birds today.
-  te: జంతువుల గురించి నీకు ఎంత తెలుసో! ఈ రోజు పక్షులకు నీళ్ళు పెట్టు.
-  hi: तुम्हें जानवरों के बारे में कितना कुछ आता है! आज चिड़ियों के लिए पानी रखो।
+  en: Put out water for the birds today. Next time, tell me who came to drink.
+  te: ఈ రోజు పక్షులకు నీళ్ళు పెట్టు. ఇంకోసారి ఎవరు తాగడానికి వచ్చారో చెప్పు.
+  hi: आज चिड़ियों के लिए पानी रखो। अगली बार बताना कि कौन पीने आया।

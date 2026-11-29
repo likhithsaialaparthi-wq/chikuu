@@ -19,31 +19,31 @@ TEACHER NOTES:
 
 == LESSON 00: Hello ==
 SAY intro
-  en: Hello! Today we compare things, and sort them into groups!
-  te: హలో! ఈ రోజు వస్తువులను పోల్చి చూసి, గుంపులుగా వేరు చేద్దాం!
-  hi: नमस्ते! आज हम चीज़ों की तुलना करेंगे और उन्हें अलग-अलग समूह में रखेंगे!
+  en: Big and small, more and less. Today we compare things, then sort them.
+  te: పెద్ద, చిన్న, ఎక్కువ, తక్కువ. ఈ రోజు వస్తువులను పోల్చి, గుంపులుగా వేరు చేద్దాం.
+  hi: बड़ा, छोटा, ज़्यादा, कम। आज चीज़ों की तुलना करेंगे, फिर उन्हें समूहों में रखेंगे।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: You looked closely and said it clearly.
+  te: బాగా చూసి, స్పష్టంగా చెప్పావు.
+  hi: तुमने ध्यान से देखा और साफ़ बोला।
 KIND cheer2
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Surya looks at both things again. Vennela says, you are right.
+  te: సూర్య రెండు వస్తువులను మళ్ళీ చూస్తున్నాడు. నువ్వు చెప్పింది నిజమే అని వెన్నెల అంది.
+  hi: सूर्या दोनों चीज़ों को फिर देख रहा है। वेन्नेला कहती है, तुम सही हो।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost there. Look at both things, then say it with me.
+  te: దాదాపు వచ్చేసింది. రెండు వస్తువులను చూసి, నాతో చెప్పు.
+  hi: लगभग हो गया। दोनों चीज़ें देखो, फिर मेरे साथ बोलो।
 KIND retry2
-  en: That is okay! Let us try it together, slowly.
-  te: పర్వాలేదు! కలిసి మెల్లగా చేద్దాం.
-  hi: कोई बात नहीं! चलो साथ में धीरे-धीरे करते हैं।
+  en: Hmm, let us look again. Hold the two side by side in your mind.
+  te: హుమ్, మళ్ళీ చూద్దాం. రెండూ పక్కపక్కన పెట్టి చూడు.
+  hi: हम्म, फिर देखते हैं। दोनों को साथ-साथ रखकर देखो।
 
 == LESSON 01: Big and small ==
 SAY l1-intro
-  en: Some things are big. Some things are small!
-  te: కొన్ని వస్తువులు పెద్దవి. కొన్ని చిన్నవి!
-  hi: कुछ चीज़ें बड़ी होती हैं। कुछ छोटी!
+  en: Look around your room. Some things are big, some are small.
+  te: మీ గదిలో చుట్టూ చూడు. కొన్ని వస్తువులు పెద్దవి, కొన్ని చిన్నవి.
+  hi: अपने कमरे में चारों ओर देखो। कुछ चीज़ें बड़ी हैं, कुछ छोटी।
 ITEM big
   image: opposite-big
   en: Big! This watermelon is big.
@@ -97,9 +97,9 @@ ASK l1-meas2 [measure-it]
 
 == LESSON 02: More, less and same ==
 SAY l2-intro
-  en: Which has more? Which has less? Let's count and see!
-  te: ఎందులో ఎక్కువ? ఎందులో తక్కువ? లెక్కపెట్టి చూద్దాం!
-  hi: किसमें ज़्यादा है? किसमें कम? चलो गिनकर देखें!
+  en: Which has more? Which has less? Let us count and see.
+  te: ఎందులో ఎక్కువ? ఎందులో తక్కువ? లెక్కపెట్టి చూద్దాం.
+  hi: किसमें ज़्यादा है? किसमें कम? गिनकर देखते हैं।
 ITEM more
   image: compare-mangoes
   en: More! This basket has more mangoes.
@@ -148,9 +148,9 @@ ASK l2-same [more-or-less]
 
 == LESSON 03: Long and short ==
 SAY l3-intro
-  en: A train is long. A pencil is short!
-  te: రైలు పొడవుగా ఉంటుంది. పెన్సిల్ పొట్టిగా ఉంటుంది!
-  hi: रेलगाड़ी लंबी होती है। पेंसिल छोटी होती है!
+  en: Think of a train at the station. It is long. A pencil is short.
+  te: రైల్వే స్టేషన్ దగ్గర రైలు ఉంది అనుకో. అది పొడవు. పెన్సిల్ పొట్టి.
+  hi: सोचो, स्टेशन पर रेलगाड़ी खड़ी है। वह लंबी है। पेंसिल छोटी है।
 ITEM long
   image: opposite-long
   en: Long! This stick is long.
@@ -204,9 +204,9 @@ ASK l3-meas2 [measure-it]
 
 == LESSON 04: Heavy and light ==
 SAY l4-intro
-  en: Some things are heavy. Some things are light!
-  te: కొన్ని బరువుగా ఉంటాయి. కొన్ని తేలికగా ఉంటాయి!
-  hi: कुछ चीज़ें भारी होती हैं। कुछ हल्की!
+  en: A rice bag is heavy to lift. A feather is light.
+  te: బియ్యం బస్తా ఎత్తాలంటే బరువు. ఈక తేలిక.
+  hi: चावल की बोरी उठाना भारी है। पंख हल्का है।
 ITEM heavy
   image: opposite-heavy
   en: Heavy! The rice bag is heavy.
@@ -308,9 +308,9 @@ ASK l5-order3 [order-it]
 
 == LESSON 06: Sort by colour ==
 SAY l6-intro
-  en: We can put things in groups by colour. Red together, yellow together!
-  te: రంగుల ప్రకారం వస్తువులను గుంపులుగా పెట్టవచ్చు. ఎరుపు ఒకచోట, పసుపు ఒకచోట!
-  hi: रंग के हिसाब से चीज़ों के समूह बना सकते हैं। लाल एक साथ, पीला एक साथ!
+  en: Sort by colour, the way Amma sorts vegetables. Red together, yellow together.
+  te: అమ్మ కూరగాయలు వేరు చేసినట్టు రంగుల ప్రకారం వేరు చేద్దాం. ఎరుపు ఒకచోట, పసుపు ఒకచోట.
+  hi: अम्मा जैसे सब्ज़ियाँ छाँटती हैं, वैसे रंग से छाँटें। लाल एक साथ, पीला एक साथ।
 ITEM red-group
   image: colour-red
   en: Red things go together. Tomato, apple, strawberry!
@@ -337,16 +337,16 @@ ITEM green-group
   accept-hi: हरा, हरी, ग्रीन, hara, green
 ASK l6-sort [sort-it]
   image: tomato
-  en: Is a tomato red or yellow?
-  te: టమాటా ఎరుపా, పసుపా?
-  hi: टमाटर लाल है या पीला?
+  en: Amma is cutting a tomato. Is it red or yellow?
+  te: అమ్మ టమాటా కోస్తోంది. అది ఎరుపా, పసుపా?
+  hi: अम्मा टमाटर काट रही हैं। वह लाल है या पीला?
   answer: red-group
   options: red-group, yellow-group
 ASK l6-sort2 [sort-it]
   image: banana
-  en: Is a banana red or yellow?
-  te: అరటి పండు ఎరుపా, పసుపా?
-  hi: केला लाल है या पीला?
+  en: Tammudu peels a banana. Is it red or yellow?
+  te: తమ్ముడు అరటి పండు ఒలుస్తున్నాడు. అది ఎరుపా, పసుపా?
+  hi: तम्मुडु केला छील रहा है। वह लाल है या पीला?
   answer: yellow-group
   options: red-group, yellow-group
 ASK l6-sort3 [sort-it]
@@ -359,9 +359,9 @@ ASK l6-sort3 [sort-it]
 
 == LESSON 07: Sort by size ==
 SAY l7-intro
-  en: We can sort by size too. Big, medium, small!
-  te: సైజు ప్రకారం కూడా వేరు చేయవచ్చు. పెద్ద, మధ్యరకం, చిన్న!
-  hi: साइज़ के हिसाब से भी छाँट सकते हैं। बड़ा, बीच का, छोटा!
+  en: Now sort by size. Big, medium, small.
+  te: ఇప్పుడు సైజు ప్రకారం వేరు చేద్దాం. పెద్ద, మధ్యరకం, చిన్న.
+  hi: अब साइज़ से छाँटते हैं। बड़ा, बीच का, छोटा।
 ITEM sort-big
   image: opposite-big
   en: Big things go in the big group. Elephant, bus!
@@ -410,9 +410,9 @@ ASK l7-which [which-one]
 
 == LESSON 08: Sort by kind ==
 SAY l8-intro
-  en: Fruits, vegetables and animals are different kinds!
-  te: పండ్లు, కూరగాయలు, జంతువులు వేరు వేరు రకాలు!
-  hi: फल, सब्ज़ियाँ और जानवर अलग-अलग तरह के होते हैं!
+  en: Mango, carrot, cow. Fruit, vegetable, animal. Three different kinds.
+  te: మామిడి, క్యారెట్, ఆవు. పండు, కూరగాయ, జంతువు. మూడు వేరు రకాలు.
+  hi: आम, गाजर, गाय। फल, सब्ज़ी, जानवर। तीन अलग तरह की चीज़ें।
 ITEM kind-fruit
   image: fruit-basket
   en: Fruits are sweet and juicy. Mango, apple!
@@ -439,9 +439,9 @@ ITEM kind-animal
   accept-hi: जानवर, janwar, animal
 ASK l8-sort [sort-it]
   image: mango
-  en: Is a mango a fruit or a vegetable?
-  te: మామిడి పండు పండా, కూరగాయా?
-  hi: आम फल है या सब्ज़ी?
+  en: Thatha holds a mango. Is it a fruit or a vegetable?
+  te: తాతయ్య చేతిలో మామిడి పండు ఉంది. అది పండా, కూరగాయా?
+  hi: दादाजी के हाथ में आम है। वह फल है या सब्ज़ी?
   answer: kind-fruit
   options: kind-fruit, kind-vegetable
 ASK l8-sort2 [sort-it]
@@ -453,24 +453,24 @@ ASK l8-sort2 [sort-it]
   options: kind-fruit, kind-vegetable
 ASK l8-sort3 [sort-it]
   image: cow
-  en: Is a cow a fruit or an animal?
-  te: ఆవు పండా, జంతువా?
-  hi: गाय फल है या जानवर?
+  en: Tammudu asks: is a cow a fruit or an animal?
+  te: తమ్ముడు అడుగుతున్నాడు: ఆవు పండా, జంతువా?
+  hi: तम्मुडु पूछ रहा है: गाय फल है या जानवर?
   answer: kind-animal
   options: kind-fruit, kind-animal
 ASK l8-sort4 [sort-it]
   image: brinjal
-  en: Is a brinjal a vegetable or an animal?
-  te: వంకాయ కూరగాయా, జంతువా?
-  hi: बैंगन सब्ज़ी है या जानवर?
+  en: Tammudu says a brinjal is an animal. Vegetable or animal?
+  te: వంకాయ జంతువు అని తమ్ముడు అంటున్నాడు. కూరగాయా, జంతువా?
+  hi: तम्मुडु कहता है कि बैंगन जानवर है। सब्ज़ी है या जानवर?
   answer: kind-vegetable
   options: kind-vegetable, kind-animal
 
 == REVIEW: Compare and sort ==
 SAY review-intro
-  en: Let's play with comparing and sorting! Ready?
-  te: పోల్చడం, వేరు చేయడం ఆడదాం! రెడీనా?
-  hi: चलो तुलना और छाँटने का खेल खेलें! तैयार?
+  en: Last round. Compare, sort, and tell me what you notice.
+  te: ఆఖరి రౌండ్. పోల్చు, వేరు చేయి, ఏం గమనించావో చెప్పు.
+  hi: आख़िरी दौर। तुलना करो, छाँटो और बताओ कि तुमने क्या देखा।
 ASK r-more [more-or-less]
   image: compare-mangoes
   en: Five mangoes or two mangoes. Which is more?
