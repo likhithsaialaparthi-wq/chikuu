@@ -24,13 +24,17 @@ OUT = ROOT / "apps" / "phone" / "assets" / "friends3d"
 # background. The friend faces front and turns only when dragged; pinch to zoom.
 APP_CSS = """<style id="app-360">
   html, body { margin:0 !important; padding:0 !important; height:100% !important; overflow:hidden !important;
-               background:#dbdbdb !important; }
+               background:#fff8ee !important; }
   main { padding:0 !important; margin:0 !important; max-width:none !important; }
   main > h1, main > .sub, main > .controls, main > .note, #status { display:none !important; }
   #stage { position:fixed !important; inset:0 !important; width:100vw !important; height:100vh !important;
            max-height:none !important; aspect-ratio:auto !important; border:0 !important; border-radius:0 !important;
-           background:#dbdbdb !important; }
+           background:#fff8ee !important; }
 </style>"""
+
+# The app's canvas cream (C.pBg in apps/phone/lib/app/theme.dart): the stage melts into the screen,
+# so the friend stands on the app's own background with only a soft floor shadow.
+STAGE = "fff8ee"
 
 ADDONS = ["loaders/GLTFLoader.js", "controls/OrbitControls.js", "environments/RoomEnvironment.js", "utils/BufferGeometryUtils.js"]
 
@@ -39,7 +43,7 @@ ADDONS = ["loaders/GLTFLoader.js", "controls/OrbitControls.js", "environments/Ro
 GLB_MODELS = {"akka": (ROOT / "art/akka/3d/model/akka_gpu.glb", "Elder sister")}
 
 GLB_PAGE = """<title>{name} 3D</title>
-<style>html,body{{margin:0;height:100%;overflow:hidden;background:#dbdbdb}}#stage{{position:fixed;inset:0;touch-action:none}}
+<style>html,body{{margin:0;height:100%;overflow:hidden;background:#fff8ee}}#stage{{position:fixed;inset:0;touch-action:none}}
 #stage canvas{{width:100%;height:100%;display:block}}</style>
 <div id="stage" aria-label="{name}, turning in 3D"></div>
 <script type="module">
@@ -54,7 +58,7 @@ renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 stage.appendChild(renderer.domElement);
 const scene = new THREE.Scene();
-scene.background = new THREE.Color(0xdbdbdb);
+scene.background = new THREE.Color(0xfff8ee);
 const pmrem = new THREE.PMREMGenerator(renderer);
 scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
 const camera = new THREE.PerspectiveCamera(30, 1, 0.01, 100);
@@ -151,6 +155,11 @@ def build(page: pathlib.Path, out_name: str, imap: str) -> None:
     html, n = re.subn(r'<script type="importmap">.*?</script>', lambda _: imap, html, count=1, flags=re.S)
     assert n == 1, f"{page}: no import map found"
     html = re.sub(r'<link[^>]+fonts\.googleapis\.com[^>]*>\s*', "", html)
+    # studio grey -> the app's cream, in the page CSS and in the three.js scene
+    html, n = re.subn(r"scene\.background = new THREE\.Color\(0x[0-9a-fA-F]{6}\);",
+                      f"scene.background = new THREE.Color(0x{STAGE});", html, count=1)
+    assert n == 1, f"{page}: no scene background found"
+    html = re.sub(r"--stage:#[0-9a-fA-F]{6}", f"--stage:#{STAGE}", html, count=1)
     assert "cdn.jsdelivr.net" not in html, f"{page}: still loads from the CDN"
     head = ('<!doctype html><html><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">'

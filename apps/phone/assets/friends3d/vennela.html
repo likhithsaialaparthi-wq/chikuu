@@ -3,7 +3,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
 /* Layout: one stage card with the turning toy, a control strip beneath; soft moonlit lavender palette */
-:root { --bg:#f6f3fb; --card:#fdfcff; --fg:#2c2540; --muted:#6f6688; --accent:#7a5cc0; --line:#e2dbf0; --stage:#e2e2e2;
+:root { --bg:#f6f3fb; --card:#fdfcff; --fg:#2c2540; --muted:#6f6688; --accent:#7a5cc0; --line:#e2dbf0; --stage:#fff8ee;
         --display:"Baloo 2", "Trebuchet MS", system-ui, sans-serif; --body:Inter, system-ui, sans-serif; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#18151f; --card:#221e2c; --fg:#ece6f7; --muted:#a79dc0; --accent:#a48be0; --line:#342d44; color-scheme:dark } }
 :root[data-theme="dark"] { --bg:#18151f; --card:#221e2c; --fg:#ece6f7; --muted:#a79dc0; --accent:#a48be0; --line:#342d44; color-scheme:dark }
@@ -423,7 +423,7 @@ stage.appendChild(renderer.domElement);
 const scene = new THREE.Scene();
 // Soft, bright, low-contrast studio light like the Gemini art: a room environment, a white sky/grey floor
 // fill and a broad frontal key; the stage is the art's light grey
-scene.background = new THREE.Color(0xe2e2e2);
+scene.background = new THREE.Color(0xfff8ee);
 scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
 // nearly the same light from above and below, and a key from the front rather than from above: in the picture the tops
 // of her head, body and arms are hardly lighter than the sides. The room environment lights from its ceiling: at 0.72
@@ -570,12 +570,12 @@ renderer.setAnimationLoop(() => {
 
 <style id="app-360">
   html, body { margin:0 !important; padding:0 !important; height:100% !important; overflow:hidden !important;
-               background:#dbdbdb !important; }
+               background:#fff8ee !important; }
   main { padding:0 !important; margin:0 !important; max-width:none !important; }
   main > h1, main > .sub, main > .controls, main > .note, #status { display:none !important; }
   #stage { position:fixed !important; inset:0 !important; width:100vw !important; height:100vh !important;
            max-height:none !important; aspect-ratio:auto !important; border:0 !important; border-radius:0 !important;
-           background:#dbdbdb !important; }
+           background:#fff8ee !important; }
 </style>
 <script>
 // Touch play, sounds and repeat-after-me for the in-app 3D friends (added to every page by
