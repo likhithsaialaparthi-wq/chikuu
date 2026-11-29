@@ -49,7 +49,9 @@ class TabPage extends StatelessWidget {
   final VoidCallback onHome;
   final List<TileSpec> tiles;
   final Widget action;
-  const TabPage({super.key, required this.title, required this.onHome, required this.tiles, required this.action});
+  final String slot;
+  const TabPage(
+      {super.key, required this.title, required this.onHome, required this.tiles, required this.action, required this.slot});
 
   @override
   Widget build(BuildContext context) => Column(children: [
@@ -62,7 +64,7 @@ class TabPage extends StatelessWidget {
               child: Text(title, maxLines: 2, overflow: TextOverflow.ellipsis, style: headStyle(size: 22)),
             ),
             const SizedBox(width: 12),
-            const SizedBox(width: 64, height: 64, child: FriendsPicture(height: 64, radius: 18)),
+            SizedBox(width: 64, height: 64, child: FriendsPicture(height: 64, radius: 18, slot: slot)),
           ]),
         ),
         Expanded(
@@ -149,7 +151,7 @@ class ComingSoonScreen extends StatelessWidget {
         backgroundColor: C.pBg,
         appBar: AppBar(title: Text(title, style: headStyle(size: 20))),
         body: ListView(padding: const EdgeInsets.fromLTRB(20, 8, 20, 24), children: [
-          const FriendsPicture(height: 220),
+          const FriendsPicture(height: 220, slot: ParentArt.soon),
           const SizedBox(height: 20),
           const Center(child: StatusPill('Coming soon', fg: C.pAmber, bg: C.pAmberSoft)),
           const SizedBox(height: 12),

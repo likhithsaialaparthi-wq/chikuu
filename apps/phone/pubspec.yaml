@@ -72,6 +72,7 @@ flutter:
     - assets/surya.png
     - assets/splash.webp
     - assets/friends3d/
+    - assets/parent/
     - assets/content/
     - assets/library/
 

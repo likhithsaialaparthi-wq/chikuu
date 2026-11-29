@@ -80,6 +80,7 @@ class ParentShell extends StatelessWidget {
   Widget _planTab(BuildContext context, VoidCallback home) => TabPage(
         title: 'Plan',
         onHome: home,
+        slot: ParentArt.plan,
         tiles: [
           for (final a in kParentAreas)
             TileSpec(a.label, a.icon, () => _push(context, AreaPlanScreen(app: app, area: a))),
@@ -94,6 +95,7 @@ class ParentShell extends StatelessWidget {
   Widget _reportTab(BuildContext context, VoidCallback home) => TabPage(
         title: 'Performance Report',
         onHome: home,
+        slot: ParentArt.report,
         tiles: [
           for (final a in kParentAreas)
             TileSpec(a.label, a.icon, () => _push(context, AreaReportScreen(app: app, area: a))),
@@ -104,6 +106,7 @@ class ParentShell extends StatelessWidget {
   Widget _modelsTab(BuildContext context, VoidCallback home) => TabPage(
         title: 'Model Settings',
         onHome: home,
+        slot: ParentArt.models,
         tiles: [
           TileSpec('Models type', Icons.face_outlined, () => _push(context, FriendsListScreen(app: app))),
           _soon(context, 'Usage', Icons.timer_outlined, 'See how long the friends talked and played each day.'),
@@ -122,6 +125,7 @@ class ParentShell extends StatelessWidget {
   Widget _devicesTab(BuildContext context, VoidCallback home) => TabPage(
         title: 'Devices connected',
         onHome: home,
+        slot: ParentArt.devices,
         tiles: [
           TileSpec('TVs', Icons.tv, () => _push(context, TvScreen(app: app))),
           _soon(context, 'Bluetooth', Icons.bluetooth, 'Play the friends\' voices on a Bluetooth speaker or headphones.'),
@@ -140,6 +144,7 @@ class ParentShell extends StatelessWidget {
   Widget _settingsTab(BuildContext context, VoidCallback home) => TabPage(
         title: 'Settings',
         onHome: home,
+        slot: ParentArt.settings,
         tiles: [
           TileSpec('General', Icons.child_care,
               () => _push(context, HomeScreen(app: app, title: 'Child profile & language'))),
@@ -188,7 +193,7 @@ class _HomeTab extends StatelessWidget {
       const SizedBox(height: 4),
       Text('${app.leadName} and friends are ready when you are.', style: bodyStyle(size: 15, color: C.pMute)),
       const SizedBox(height: 16),
-      const AspectRatio(aspectRatio: 1, child: FriendsPicture(radius: 28)),
+      const AspectRatio(aspectRatio: 1, child: FriendsPicture(radius: 28, slot: ParentArt.home)),
       const SizedBox(height: 20),
       BigButton(
         label: 'Start TV Session',

@@ -18,21 +18,43 @@ class ParentSession {
 
 final ParentSession parentSession = ParentSession();
 
-/// The friends picture used on the parent side (cover-fit, rounded).
+/// One picture per place on the parent side: `assets/parent/<slot>.png`.
+/// Drop a new PNG with the slot's name in that folder to change a place's picture.
+/// A slot with no file shows the group picture (assets/splash.webp).
+abstract final class ParentArt {
+  static const home = 'home', plan = 'plan', report = 'report', models = 'models';
+  static const devices = 'devices', settings = 'settings', soon = 'soon';
+}
+
+/// A friends picture, rounded. With [slot] it shows that place's own picture
+/// (whole figure, on the biscuit card colour); without, the group picture.
 class FriendsPicture extends StatelessWidget {
   final double? height;
   final double radius;
-  const FriendsPicture({super.key, this.height, this.radius = 24});
+  final String? slot;
+  const FriendsPicture({super.key, this.height, this.radius = 24, this.slot});
+
+  Widget _group() => Image.asset(
+        'assets/splash.webp',
+        height: height,
+        width: double.infinity,
+        fit: BoxFit.cover,
+        errorBuilder: (_, _, _) => Container(height: height, color: C.biscuit),
+      );
+
   @override
   Widget build(BuildContext context) => ClipRRect(
         borderRadius: BorderRadius.circular(radius),
-        child: Image.asset(
-          'assets/splash.webp',
-          height: height,
-          width: double.infinity,
-          fit: BoxFit.cover,
-          errorBuilder: (_, _, _) => Container(height: height, color: C.biscuit),
-        ),
+        child: slot == null
+            ? _group()
+            : Image.asset(
+                'assets/parent/$slot.png',
+                height: height,
+                width: double.infinity,
+                fit: BoxFit.contain,
+                frameBuilder: (_, child, frame, sync) => Container(color: C.biscuit, height: height, child: child),
+                errorBuilder: (_, _, _) => _group(),
+              ),
       );
 }
 
