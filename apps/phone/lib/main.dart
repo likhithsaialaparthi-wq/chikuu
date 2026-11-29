@@ -59,7 +59,12 @@ class ChikuuPhone extends StatelessWidget {
           child: child!,
         );
       },
-      home: SessionShell(app: controller),
+      // Start animation (no button): plays once, then shows the first screen by itself.
+      home: SplashGate(
+        image: const AssetImage('assets/splash.webp'),
+        lang: controller.prefs.lang,
+        child: SessionShell(app: controller),
+      ),
     );
   }
 }

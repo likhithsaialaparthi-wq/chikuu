@@ -69,6 +69,7 @@ flutter:
   uses-material-design: true
   assets:
     - assets/surya.png
+    - assets/splash.webp
     - assets/content/
     - assets/library/
 

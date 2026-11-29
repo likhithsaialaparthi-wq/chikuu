@@ -79,6 +79,46 @@ class _TvHome extends StatefulWidget {
 class _TvHomeState extends State<_TvHome> {
   final _focus = FocusNode();
 
+  /// Bumped when a phone connects, so the start animation plays again.
+  int _splashGen = 0;
+  bool _hadPhone = false;
+
+  /// The child's language: the last caption language seen (kept across restarts).
+  String _lang = 'en';
+
+  @override
+  void initState() {
+    super.initState();
+    _hadPhone = widget.link.hasPhone;
+    _lang = widget.link.prefs.getString('child_lang') ?? 'en';
+    widget.link.addListener(_onLink);
+    widget.stage.addListener(_onStage);
+  }
+
+  @override
+  void dispose() {
+    widget.link.removeListener(_onLink);
+    widget.stage.removeListener(_onStage);
+    super.dispose();
+  }
+
+  void _onLink() {
+    final has = widget.link.hasPhone;
+    if (has && !_hadPhone) setState(() => _splashGen++);
+    _hadPhone = has;
+  }
+
+  void _onStage() {
+    final l = widget.stage.caption?.lang;
+    if (l != null && l.isNotEmpty) {
+      final short = l.split('-').first; // te-IN -> te
+      if (short != _lang) {
+        _lang = short;
+        widget.link.prefs.setString('child_lang', short);
+      }
+    }
+  }
+
   bool _onKey(KeyEvent e) {
     if (e is! KeyDownEvent) return false;
     final s = widget.stage;
@@ -124,13 +164,19 @@ class _TvHomeState extends State<_TvHome> {
         focusNode: _focus,
         autofocus: true,
         onKeyEvent: (_, e) => _onKey(e) ? KeyEventResult.handled : KeyEventResult.ignored,
-        child: ListenableBuilder(
-          listenable: Listenable.merge([widget.link, widget.stage]),
-          builder: (context, _) {
-            final showPairing = widget.stage.scene == SceneName.pairing || (widget.link.showCode && !widget.link.hasPhone);
-            if (showPairing) return PairingView(link: widget.link);
-            return Stage(model: widget.stage, friend: widget.friend, words: widget.words, onTap: widget.link.sendTap);
-          },
+        // Start animation over the app: at launch and each time a phone connects.
+        child: SplashGate(
+          key: ValueKey(_splashGen),
+          image: const AssetImage('assets/splash.webp'),
+          lang: _lang,
+          child: ListenableBuilder(
+            listenable: Listenable.merge([widget.link, widget.stage]),
+            builder: (context, _) {
+              final showPairing = widget.stage.scene == SceneName.pairing || (widget.link.showCode && !widget.link.hasPhone);
+              if (showPairing) return PairingView(link: widget.link);
+              return Stage(model: widget.stage, friend: widget.friend, words: widget.words, onTap: widget.link.sendTap);
+            },
+          ),
         ),
       ),
     );

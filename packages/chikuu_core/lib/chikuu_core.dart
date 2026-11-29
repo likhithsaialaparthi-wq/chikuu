@@ -14,3 +14,4 @@ export 'session/session_machine.dart';
 export 'session/turn_logic.dart';
 export 'speech/fake_provider.dart';
 export 'speech/speech.dart';
+export 'ui/splash.dart';
