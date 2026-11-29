@@ -50,7 +50,7 @@ KIND retry2
 SAY l1-intro
   en: Today's words: school, classroom, teacher, blackboard, bench.
   te: ఈ రోజు పదాలు: బడి, తరగతి గది, టీచర్, బ్లాక్‌బోర్డ్, బెంచీ.
-  hi: आज के शब्द: स्कూల్, क्लासरूम, टीचर, ब्लैकबोर्ड, बेंच।
+  hi: आज के शब्द: स्कूल, क्लासरूम, टीचर, ब्लैकबोर्ड, बेंच।
 ITEM school
   image: school
   en: This is a school. We go there to learn and play. Say: school!
@@ -102,7 +102,7 @@ SAY l1-fact2
 ASK l1-lr [listen-repeat]
   en: Say it slowly: school!
   te: మెల్లగా చెప్పు: బడి!
-  hi: धीरे-धीरे बोलो: स्कూల్!
+  hi: धीरे-धीरे बोलो: स्कूल!
   answer: school
   accept-en: school, the school
   accept-te: బడి, స్కూల్, badi, school

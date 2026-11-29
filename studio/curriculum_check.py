@@ -32,6 +32,7 @@ CHILD_ASKS = ["q-en", "q-te", "q-hi", "a-en", "a-te", "a-hi"]
 TE = re.compile(r"[ఀ-౿]")
 HI = re.compile(r"[ऀ-ॿ]")
 KN = re.compile(r"[ಀ-೿]")  # Kannada is optional: checked only where a kn line exists
+SCRIPTS = {"te": TE, "hi": HI, "kn": KN}
 ENTRY = re.compile(r"^(SAY|ITEM|ASK|KIND|PAGE|CHILD-ASKS)\s+(\S+)(?:\s+\[([a-z0-9-]+)\])?\s*$")
 FIELD = re.compile(r"^\s+([a-z][a-z0-9-]*):\s?(.*)$")
 
@@ -134,6 +135,8 @@ def parse_curriculum(path: Path, acts: set[str], errs: list[str]):
             for k in (lg, f"q-{lg}", f"a-{lg}"):
                 if e["f"].get(k) and not rx.search(e["f"][k]):
                     errs.append(f"{where}: {k} has no {name} letters")
+                if e["f"].get(k) and any(o.search(e["f"][k]) for olg, o in SCRIPTS.items() if olg != lg):
+                    errs.append(f"{where}: {k} mixes in letters of another Indian script")
         if e["act"] and e["act"] not in acts:
             errs.append(f"{where}: activity '{e['act']}' is not in ACTIVITIES.txt")
     return header, entries, stories
