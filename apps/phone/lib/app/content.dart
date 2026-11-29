@@ -102,8 +102,9 @@ class Content {
     }
 
     return switch (kind) {
-      LineKind.greeting => byTagLead('greeting'),
-      LineKind.goodnight => byTagLead('goodnight'),
+      // The friend's own line first (`te.greet.surya`), then any line of theirs with the tag.
+      LineKind.greeting => byId('greet.$leadId') ?? byTagLead('greeting'),
+      LineKind.goodnight => byId('night.$leadId') ?? byTagLead('goodnight'),
       LineKind.prompt => byId('rar.prompt'),
       LineKind.emptyRetry => byId('nohear'),
       LineKind.takeYourTime => byId('wait'),

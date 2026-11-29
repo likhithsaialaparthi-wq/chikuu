@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:chikuu_core/chikuu_core.dart';
@@ -75,5 +76,20 @@ void main() {
     expect(LibraryImages.packImageFallback(drawnOnly, urls), isNull);
     expect(LibraryImages.packImagePath(photoOnly, urls), 'images/real/ghat.webp');
     expect(LibraryImages.packImageFallback(photoOnly, urls), isNull);
+  });
+
+  test("greeting prefers the lead friend's own line over other lines of the same role", () async {
+    final core = (jsonDecode(FakeLibrary().coreBody) as Map)
+      ..['lines'] = {
+        'hi': {
+          'lang': 'hi',
+          'lines': [
+            {'id': 'hi.greet.tammudu', 'lang': 'hi', 'role': 'surya', 'tags': ['greeting'], 'text': 'Hello friend!'},
+            {'id': 'hi.greet.surya', 'lang': 'hi', 'role': 'surya', 'tags': ['greeting'], 'text': 'Hi! I am {surya}!'},
+          ]
+        }
+      };
+    final c = await Content.load(LibraryStore(null, () async => jsonEncode(core)));
+    expect(c.render(c.line(LineKind.greeting, 'hi').text, 'hi'), 'Hi! I am सूर्या!');
   });
 }
