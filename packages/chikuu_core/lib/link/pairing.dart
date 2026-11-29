@@ -31,6 +31,7 @@ class PairingManager {
   int _codeBornMs = 0;
   int _wrong = 0;
   int _cooldownUntilMs = 0;
+  String? _fixed;
 
   PairingManager({required this.nowMs, Random? random, List<String> tokens = const []})
       : _rng = random ?? Random.secure(),
@@ -41,8 +42,19 @@ class PairingManager {
   List<String> get tokens => List.unmodifiable(_tokens);
   bool get hasTokens => _tokens.isNotEmpty;
 
+  /// A code given from outside instead of the TV's own: on the web TV the
+  /// relay's code is both how the phone finds the TV and the pairing code.
+  /// It does not expire or change after a pairing; null = the TV's own code.
+  String? get fixedCode => _fixed;
+  set fixedCode(String? c) {
+    _fixed = c;
+    _wrong = 0;
+  }
+
   /// The code to show; renews it when it has expired or a cooldown ended.
   String get code {
+    final fixed = _fixed;
+    if (fixed != null) return fixed;
     final now = nowMs();
     if (now - _codeBornMs >= codeLifetimeMs) _newCode();
     return _code;

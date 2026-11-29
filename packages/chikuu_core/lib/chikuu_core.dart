@@ -11,6 +11,7 @@ export 'match/translit.dart';
 export 'protocol/codec.dart';
 export 'protocol/discovery.dart';
 export 'protocol/packets.dart';
+export 'protocol/relay.dart';
 export 'session/session_machine.dart';
 export 'session/turn_logic.dart';
 export 'speech/fake_provider.dart';

@@ -1,13 +1,13 @@
-// One 3D friend on the TV: the bundled three.js page in a WebView, like the
-// phone's Friend3dView, but silent: no microphone and no talk button (every
+// One 3D friend on the TV: the bundled three.js page in a WebView (Android
+// TV) or an <iframe> (web TV; friend_3d_page_web.dart), like the phone's
+// Friend3dView, but silent: no microphone and no talk button (every
 // permission the page asks for is denied). Moods and talking are played from
 // Dart through [FriendMoods]. Widget tests set [Friend3dView.debugBuilder]
 // because a WebView cannot run there.
 import 'package:chikuu_core/chikuu_core.dart';
 import 'package:flutter/material.dart';
-import 'package:webview_flutter/webview_flutter.dart';
 
-import '../ui/tv_theme.dart';
+import 'friend_3d_page_native.dart' if (dart.library.js_interop) 'friend_3d_page_web.dart';
 
 /// Friend id -> bundled 3D page.
 const Map<String, String> kFriend3dPages = {
@@ -64,8 +64,10 @@ class Friend3dView extends StatefulWidget {
 }
 
 class _Friend3dViewState extends State<Friend3dView> {
-  WebViewController? _web;
-  bool _loaded = false;
+  late final Friend3dPage _page = Friend3dPage(onLoaded: () {
+    final m = widget.moods?.last;
+    if (m != null) _mood(m); // a mood asked for while the page was loading
+  });
 
   bool get _testMode => Friend3dView.debugBuilder != null;
 
@@ -106,24 +108,10 @@ class _Friend3dViewState extends State<Friend3dView> {
   void _load() {
     final page = kFriend3dPages[widget.friendId];
     if (page == null) return;
-    _loaded = false;
-    final c = _web ??= WebViewController(onPermissionRequest: (r) => r.deny()) // no microphone, no camera
-      ..setJavaScriptMode(JavaScriptMode.unrestricted)
-      ..setBackgroundColor(C.pBg)
-      ..setOnConsoleMessage((m) => debugPrint('chikuu3d ${m.level.name}: ${m.message}'))
-      ..setNavigationDelegate(NavigationDelegate(onPageFinished: (_) {
-        _loaded = true;
-        final m = widget.moods?.last;
-        if (m != null) _mood(m); // a mood asked for while the page was loading
-      }));
-    c.loadFlutterAsset(page);
+    _page.load(page); // build() follows (initState, didUpdateWidget)
   }
 
-  void _run(String js) {
-    final web = _web;
-    if (web == null || !_loaded) return;
-    web.runJavaScript(js).catchError((Object e) => debugPrint('chikuu3d js: $e'));
-  }
+  void _run(String js) => _page.run(js);
 
   void _mood(String mood) => _run(
       "window.chikuuMood ? window.chikuuMood('$mood') : document.querySelector('[data-mood=\"$mood\"]')?.click()");
@@ -140,7 +128,6 @@ class _Friend3dViewState extends State<Friend3dView> {
   Widget build(BuildContext context) {
     final test = Friend3dView.debugBuilder;
     if (test != null) return test(context, widget.friendId);
-    final web = _web;
-    return web == null ? const SizedBox.shrink() : WebViewWidget(controller: web);
+    return _page.view ?? const SizedBox.shrink();
   }
 }

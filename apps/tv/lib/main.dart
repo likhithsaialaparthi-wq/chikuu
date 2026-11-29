@@ -1,27 +1,30 @@
-// Chikuu TV: the silent stage. Starts the link server, shows the pairing
-// view until a phone is paired, then the stage. Remote: arrows/OK in
-// two-choice (sends `tap`), Back on the pairing view -> "Reset pairing?".
+// Chikuu TV: the silent stage. Starts the link (the link server on Android
+// TV, the server relay in a TV's web browser), shows the pairing view until a
+// phone is paired, then the stage. Remote: arrows/OK in two-choice (sends
+// `tap`), Back on the pairing view -> "Reset pairing?". Arrows move focus and
+// Enter/OK presses on every platform, the web too (TV remotes send arrow keys).
 import 'dart:convert';
 
 import 'package:chikuu_core/chikuu_core.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import 'discovery_responder.dart';
-import 'link_server.dart';
+import 'link_start.dart';
 import 'pairing_view.dart';
 import 'stage/friend_3d_view.dart';
 import 'stage/friend_registry_renderer.dart';
 import 'stage/stage.dart';
 import 'stage/stage_model.dart';
 import 'stage/surya_2d.dart';
+import 'stage_link.dart';
 import 'ui/tv_theme.dart';
 import 'watchdog.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
+  if (!kIsWeb) await SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
   final prefs = await SharedPreferences.getInstance();
   final words = <String, Word>{};
   try {
@@ -46,16 +49,15 @@ Future<void> main() async {
   } catch (_) {}
   final friend = FriendRegistryRenderer(artAssets: art, builtIn: const {Surya2D.id: Surya2D()});
   final stage = StageModel(registry: registry);
-  final link = LinkServer(stage, prefs);
-  await holdMulticastLock(); // so broadcast finds from the phone get through
-  await link.start();
-  if (link.pairing.hasTokens) stage.setScene(SceneName.waiting);
+  final link = await startLink(stage, prefs);
+  // Android TV: a paired phone finds it by itself. Web: the code stays up (it is how a phone finds this TV).
+  if (link.pairing.hasTokens && !link.viaRelay) stage.setScene(SceneName.waiting);
   Watchdog(link, stage).start();
   runApp(ChikuuTv(link: link, stage: stage, words: words, friend: friend, pages3d: pages3d));
 }
 
 class ChikuuTv extends StatelessWidget {
-  final LinkServer link;
+  final StageLink link;
   final StageModel stage;
   final Map<String, Word> words;
   final FriendRenderer friend;
@@ -69,13 +71,27 @@ class ChikuuTv extends StatelessWidget {
       title: 'Chikuu TV',
       debugShowCheckedModeBanner: false,
       theme: tvTheme(),
+      shortcuts: tvShortcuts,
       home: _TvHome(link: link, stage: stage, words: words, friend: friend, pages3d: pages3d),
     );
   }
 }
 
+/// The app's shortcuts with TV-remote keys: arrows move focus and Enter/OK
+/// presses. On the web, Flutter's defaults scroll with the arrows instead.
+final Map<ShortcutActivator, Intent> tvShortcuts = {
+  ...WidgetsApp.defaultShortcuts,
+  const SingleActivator(LogicalKeyboardKey.arrowLeft): const DirectionalFocusIntent(TraversalDirection.left),
+  const SingleActivator(LogicalKeyboardKey.arrowRight): const DirectionalFocusIntent(TraversalDirection.right),
+  const SingleActivator(LogicalKeyboardKey.arrowUp): const DirectionalFocusIntent(TraversalDirection.up),
+  const SingleActivator(LogicalKeyboardKey.arrowDown): const DirectionalFocusIntent(TraversalDirection.down),
+  const SingleActivator(LogicalKeyboardKey.enter): const ActivateIntent(),
+  const SingleActivator(LogicalKeyboardKey.numpadEnter): const ActivateIntent(),
+  const SingleActivator(LogicalKeyboardKey.select): const ActivateIntent(),
+};
+
 class _TvHome extends StatefulWidget {
-  final LinkServer link;
+  final StageLink link;
   final StageModel stage;
   final Map<String, Word> words;
 
@@ -144,7 +160,10 @@ class _TvHomeState extends State<_TvHome> {
     if (s.scene == SceneName.twoChoice) {
       if (k == LogicalKeyboardKey.arrowLeft) s.moveFocus(-1);
       if (k == LogicalKeyboardKey.arrowRight) s.moveFocus(1);
-      if (k == LogicalKeyboardKey.select || k == LogicalKeyboardKey.enter || k == LogicalKeyboardKey.gameButtonA) {
+      if (k == LogicalKeyboardKey.select ||
+          k == LogicalKeyboardKey.enter ||
+          k == LogicalKeyboardKey.numpadEnter ||
+          k == LogicalKeyboardKey.gameButtonA) {
         final ch = s.choices;
         if (ch != null && ch.isNotEmpty) widget.link.sendTap(ch[s.choiceFocus]);
       }
@@ -191,7 +210,11 @@ class _TvHomeState extends State<_TvHome> {
           child: ListenableBuilder(
             listenable: Listenable.merge([widget.link, widget.stage]),
             builder: (context, _) {
-              final showPairing = widget.stage.scene == SceneName.pairing || (widget.link.showCode && !widget.link.hasPhone);
+              final l = widget.link, scene = widget.stage.scene;
+              // Web TV: with no phone, the code is shown instead of the idle scenes (a phone needs it to find the TV).
+              final idle = scene == SceneName.waiting || scene == SceneName.goodnight;
+              final showPairing =
+                  scene == SceneName.pairing || (l.showCode && !l.hasPhone) || (l.viaRelay && !l.hasPhone && idle);
               if (showPairing) return PairingView(link: widget.link);
               return Stage(
                   model: widget.stage,

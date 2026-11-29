@@ -4,11 +4,11 @@ import 'dart:async';
 
 import 'package:chikuu_core/chikuu_core.dart';
 
-import 'link_server.dart';
+import 'stage_link.dart';
 import 'stage/stage_model.dart';
 
 class Watchdog {
-  final LinkServer link;
+  final StageLink link;
   final StageModel stage;
   Timer? _timer;
   Watchdog(this.link, this.stage);
