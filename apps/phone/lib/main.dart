@@ -14,6 +14,7 @@ import 'library/library_db.dart';
 import 'library/library_image.dart';
 import 'library/library_store.dart';
 import 'library/library_sync.dart';
+import 'library/stand_ins.dart';
 import 'parent/consent_screen.dart';
 import 'parent/pairing_screen.dart';
 import 'parent/parent_entry.dart';
@@ -34,6 +35,7 @@ Future<void> main() async {
   final content = await Content.load(store);
   final sync = db == null || AppConfig.libraryUrl.isEmpty ? null : LibrarySync(db, http.Client(), AppConfig.libraryUrl);
   LibraryImages.instance = LibraryImages(db: db, baseUrl: AppConfig.libraryUrl);
+  await StandIns.load();
   final welcomeBack = prefs.openedBefore;
   prefs.openedBefore = true;
   final controller = AppController(prefs, content, sync: sync);

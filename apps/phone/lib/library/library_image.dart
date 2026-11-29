@@ -10,6 +10,7 @@ import 'package:path_provider/path_provider.dart';
 import '../app/theme.dart';
 import 'library_db.dart';
 import 'models.dart';
+import 'stand_ins.dart';
 
 class LibraryImages {
   final LibraryDb? db;
@@ -98,24 +99,65 @@ class _LibraryImageState extends State<LibraryImage> {
     if (old.path != widget.path || old.fallbackPath != widget.fallbackPath) _load();
   }
 
+  StandIn? _standIn;
+
   void _load() {
     final p = widget.path;
     final src = LibraryImages.instance;
     final fb = widget.fallbackPath;
-    _file = p == null || src == null ? null : src.file(p).then((f) => f != null || fb == null ? f : src.file(fb));
+    // Not drawn or photographed yet: the nearest stand-in (a near photo, or a letter, number, clock, colour, emoji).
+    _standIn = StandIns.instance?.forPath(p);
+    final near = _standIn?.photo == null ? null : 'images/real/${_standIn!.photo}.webp';
+    _file = p == null || src == null ? null : _firstFile(src, [p, fb, near]);
+  }
+
+  static Future<File?> _firstFile(LibraryImages src, List<String?> paths) async {
+    for (final p in paths) {
+      if (p == null) continue;
+      final f = await src.file(p);
+      if (f != null) return f;
+    }
+    return null;
+  }
+
+  Widget _missing() {
+    final s = _standIn;
+    return s == null || s.photo != null ? widget.placeholder : StandInPicture(s, size: widget.size);
+  }
+
+  Widget _photo(File file) {
+    final n = (_standIn?.photo != null && file.path.endsWith('/${_standIn!.photo}.webp') ? _standIn!.count : null) ?? 1;
+    final one = Image.file(file,
+        width: n == 1 ? widget.size : null,
+        height: n == 1 ? widget.size : null,
+        fit: BoxFit.cover,
+        errorBuilder: (_, _, _) => widget.placeholder);
+    if (n == 1) return one;
+    // a counting picture with only one photo: that photo n times
+    return LayoutBuilder(builder: (context, box) {
+      final side = widget.size ?? (box.hasBoundedWidth ? box.maxWidth : 140.0);
+      final perRow = n <= 5 ? n : 5;
+      final cell = side / perRow - 4;
+      return Wrap(spacing: 4, runSpacing: 4, alignment: WrapAlignment.center, children: [
+        for (var i = 0; i < n; i++)
+          ClipRRect(
+            borderRadius: BorderRadius.circular(8),
+            child: Image.file(file, width: cell, height: cell, fit: BoxFit.cover),
+          ),
+      ]);
+    });
   }
 
   @override
   Widget build(BuildContext context) {
     final f = _file;
-    if (f == null) return widget.placeholder;
+    if (f == null) return _missing();
     return FutureBuilder<File?>(
       future: f,
       builder: (context, snap) {
         final file = snap.data;
-        if (file == null) return widget.placeholder;
-        return Image.file(file,
-            width: widget.size, height: widget.size, fit: BoxFit.cover, errorBuilder: (_, _, _) => widget.placeholder);
+        if (file == null) return snap.connectionState == ConnectionState.done ? _missing() : widget.placeholder;
+        return _photo(file);
       },
     );
   }
