@@ -26,12 +26,12 @@ Plain text, UTF-8. Lines starting with # are comments. Indent with two spaces.
 Header (top of the file, one per line):
 
   ID: english-alphabet                    folder name, lowercase, hyphens
-  TITLE-EN: English alphabet A to Z
-  TITLE-TE: ఇంగ్లీష్ అక్షరాలు
-  TITLE-HI: अंग्रेज़ी वर्णमाला
+  TITLE-EN: English alphabet A to Z       the topic title is for parents: English only (no TITLE-TE/HI/KN)
   AGES: 4-6                               youngest-oldest
   AREA: language                          one of: language, literacy, numbers, thinking, world,
                                           feelings, body, culture, stories, festivals, music
+                                          (ids from content/areas.json, which holds each one's parent-side
+                                          English name, e.g. numbers = Numbers & Maths)
   MONTHS: jun jul aug sep                 three-letter months when it is taught (or: all)
   DAY: thu                                weekday slot from the year plan (mon..sun, or: any)
   TRADITION: all                          all | hindu | muslim | christian | sikh | buddhist | jain
@@ -40,6 +40,12 @@ Header (top of the file, one per line):
                                           who voices the whole topic, praise and retries included.
                                           Prefer the friend the lines do NOT name, so the host never
                                           says their own name.
+  LANG: te                                optional: en | te | hi | kn. A topic that belongs to one
+                                          language (its rhymes, riddles, alphabet; all stories-* are te) is written in that
+                                          language ONLY: every entry has just that field (te:, q-te:,
+                                          a-te:, accept-te:) and no other language. Topics without LANG
+                                          need en, te and hi. The app offers a LANG topic when the
+                                          parent has that language on, and plays it in that language.
   GOAL: One plain sentence: what the child can do after this curriculum.
   ACTIVITIES: listen-repeat name-it which-one first-sound      ids from ACTIVITIES.txt
   TEACHER NOTES:

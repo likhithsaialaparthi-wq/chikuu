@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-bathukamma
 TITLE-EN: Bathukamma: the flower festival
-TITLE-TE: బతుకమ్మ: పూల పండుగ
-TITLE-HI: बतुकम्मा: फूलों का त्योहार
 AGES: 3-8
 AREA: festivals
 MONTHS: sep oct

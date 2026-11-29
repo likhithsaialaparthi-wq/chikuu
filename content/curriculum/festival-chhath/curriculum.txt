@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-chhath
 TITLE-EN: Chhath Puja, thank you to the Sun
-TITLE-TE: ఛఠ్ పూజ, సూర్య భగవానుడికి కృతజ్ఞతలు
-TITLE-HI: छठ पूजा, सूरज देव को धन्यवाद
 AGES: 3-8
 AREA: festivals
 MONTHS: oct nov

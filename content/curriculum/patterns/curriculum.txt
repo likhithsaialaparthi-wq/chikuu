@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: patterns
 TITLE-EN: Patterns: what comes next?
-TITLE-TE: ప్యాటర్న్‌లు: తర్వాత ఏది?
-TITLE-HI: पैटर्न: आगे क्या आएगा?
 AGES: 4-6
 AREA: numbers
 MONTHS: all

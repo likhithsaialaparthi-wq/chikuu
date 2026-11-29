@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-lohri
 TITLE-EN: Lohri: the winter bonfire festival
-TITLE-TE: లోహ్రి: చలికాలపు మంటల పండుగ
-TITLE-HI: लोहड़ी: सर्दियों में अलाव का त्योहार
 AGES: 3-8
 AREA: festivals
 MONTHS: jan

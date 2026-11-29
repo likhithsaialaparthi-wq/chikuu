@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-ugadi
 TITLE-EN: Ugadi, the Telugu new year
-TITLE-TE: ఉగాది, తెలుగు కొత్త సంవత్సరం
-TITLE-HI: उगादि, तेलुगु नया साल
 AGES: 3-8
 AREA: festivals
 MONTHS: mar apr

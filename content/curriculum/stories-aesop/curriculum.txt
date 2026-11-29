@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: stories-aesop
 TITLE-EN: World fables in an Indian village
-TITLE-TE: ప్రపంచ నీతి కథలు
-TITLE-HI: दुनिया की नीति कथाएँ
 AGES: 4-7
 AREA: stories
 MONTHS: all
@@ -10,6 +8,7 @@ DAY: fri
 TRADITION: all
 REGION: all
 HOST: surya
+LANG: te
 GOAL: The child listens to seven well-known fables told in an Indian village setting, answers simple questions about them and talks about thinking, patience, honesty, planning and gentleness.
 ACTIVITIES: story-listen story-ask story-why story-choice story-talk
 TEACHER NOTES:
@@ -20,705 +19,396 @@ TEACHER NOTES:
 
 == LESSON 00: Story time ==
 SAY intro
-  en: Come, sit close. Vennela has a story from far away, and it feels just like our village. Listen, and think along with me.
   te: రా, దగ్గరగా కూర్చో. వెన్నెల దగ్గర ఒక దూరపు కథ ఉంది, అచ్చం మన ఊరి కథలాగే ఉంటుంది. విను, నాతో కలిసి ఆలోచించు.
-  hi: आओ, पास बैठो। वेन्नेला के पास दूर देश की एक कहानी है, बिल्कुल हमारे गाँव जैसी। सुनो, और मेरे साथ सोचो।
 KIND cheer
-  en: You kept the story in your head, and you thought about it too.
   te: కథని బాగా గుర్తుపెట్టుకున్నావు, ఆలోచించి కూడా చెప్పావు.
-  hi: तुमने कहानी याद रखी, और सोचकर भी बताया।
 KIND retry
-  en: Hmm, think about what happened first in the story. Look at the picture again.
   te: హ్మ్, కథలో ముందు ఏం జరిగిందో గుర్తు చేసుకో. బొమ్మని మళ్ళీ చూడు.
-  hi: हम्म, कहानी में पहले क्या हुआ था, याद करो। तस्वीर को फिर से देखो।
 
 == STORY: thirsty-crow ==
 TITLE-EN: The Thirsty Crow
 TITLE-TE: దాహం వేసిన కాకి
-TITLE-HI: प्यासा कौआ
 AGES: 4-7
 VALUE: think when there is a problem; patience, one small step at a time
 SOURCE: Aesop's fables (The Crow and the Pitcher), Indian school retelling
 PAGE 01
   image: thirsty-crow-p01
-  en: It was a hot summer day in a little village. The sun was blazing. A crow sat on a neem tree, very, very thirsty.
   te: ఒక చిన్న ఊరిలో వేసవి రోజు. ఎండ మండిపోతోంది. వేప చెట్టు మీద కూర్చున్న కాకికి చాలా చాలా దాహం వేసింది.
-  hi: छोटे-से गाँव में गर्मी का दिन था। धूप तेज़ जल रही थी। नीम के पेड़ पर बैठे कौए को बहुत, बहुत प्यास लगी थी।
 PAGE 02
   image: thirsty-crow-p02
-  en: The crow flew here and there, looking for water. The pond was dry. The tap was dry too. "Caw, caw! Where is the water?"
   te: కాకి నీళ్ళ కోసం అటూ ఇటూ ఎగిరింది. చెరువు ఎండిపోయింది. కుళాయిలో కూడా నీళ్ళు లేవు. "కావ్, కావ్! నీళ్ళు ఎక్కడ?"
-  hi: कौआ पानी ढूँढने इधर-उधर उड़ा। तालाब सूखा था। नल भी सूखा था। "काँव, काँव! पानी कहाँ है?"
 PAGE 03
   image: thirsty-crow-p03
-  en: Then he saw a clay matka pot near a house. There was a little water, right at the bottom. But his beak could not reach it!
   te: అప్పుడు ఒక ఇంటి దగ్గర ఒక మట్టి కుండ కనిపించింది. దాని అడుగున కొంచెం నీళ్ళు ఉన్నాయి. కానీ కాకి ముక్కు అక్కడి దాకా అందలేదు!
-  hi: तभी उसे एक घर के पास मिट्टी का मटका दिखा। उसमें सबसे नीचे थोड़ा-सा पानी था। पर कौए की चोंच वहाँ तक नहीं पहुँची!
 ASK tc-choice [story-choice]
-  en: The water is too low. What should the crow do: fly away sad, or stop and think of an idea?
   te: నీళ్ళు బాగా అడుగున ఉన్నాయి. కాకి ఏం చేయాలి? బాధగా ఎగిరిపోవాలా, లేక ఆగి ఒక ఉపాయం ఆలోచించాలా?
-  hi: पानी बहुत नीचे है। कौआ क्या करे? उदास होकर उड़ जाए, या रुककर कोई उपाय सोचे?
   options: fly-away, think
 PAGE 04
   image: thirsty-crow-p04
-  en: The crow did not give up. He sat on the edge of the pot and thought. Then he saw small pebbles on the ground.
   te: కాకి పట్టు వదల్లేదు. కుండ అంచు మీద కూర్చుని ఆలోచించింది. అప్పుడు నేల మీద చిన్న చిన్న గులకరాళ్ళు కనిపించాయి.
-  hi: कौए ने हार नहीं मानी। वह मटके के किनारे बैठकर सोचने लगा। तभी उसे ज़मीन पर छोटे-छोटे कंकड़ दिखे।
 PAGE 05
   image: thirsty-crow-p05
-  en: He picked up one pebble and dropped it in. Plop! Then another. Plop! One by one, slowly, slowly.
   te: ఒక గులకరాయి తెచ్చి కుండలో వేసింది. టప్! ఇంకోటి. టప్! ఒక్కొక్కటిగా, మెల్లగా, మెల్లగా.
-  hi: उसने एक कंकड़ उठाकर मटके में डाला। टप! फिर एक और। टप! एक-एक करके, धीरे-धीरे।
 PAGE 06
   image: thirsty-crow-p06
-  en: With every pebble, the water came up a little. Up, up, up, till it reached the top!
   te: ఒక్కో రాయి వేసినప్పుడల్లా నీళ్ళు కొంచెం కొంచెం పైకి వచ్చాయి. పైకి, పైకి, పైకి... అంచు దాకా వచ్చేశాయి!
-  hi: हर कंकड़ के साथ पानी थोड़ा-थोड़ा ऊपर आया। ऊपर, ऊपर, ऊपर... मटके के मुँह तक आ गया!
 PAGE 07
   image: thirsty-crow-p07
-  en: The crow drank the cool water happily. "Caw, caw! Thinking and patience helped me!" And he flew back to his neem tree.
   te: కాకి చల్లటి నీళ్ళు హాయిగా తాగింది. "కావ్, కావ్! ఆలోచన, ఓపిక నాకు సాయం చేశాయి!" అని తన వేప చెట్టు మీదకి ఎగిరిపోయింది.
-  hi: कौए ने मज़े से ठंडा पानी पिया। "काँव, काँव! सोचने और सब्र रखने से काम बन गया!" और वह उड़कर अपने नीम के पेड़ पर चला गया।
 ASK tc-pebbles [story-ask]
-  en: What did the crow drop into the pot?
   te: కాకి కుండలో ఏం వేసింది?
-  hi: कौए ने मटके में क्या डाला?
   answer: pebbles
-  accept-en: pebbles, pebble, stones, stone, small stones, rocks
   accept-te: గులకరాళ్ళు, గులకరాయి, రాళ్ళు, రాయి, gulakarallu, rallu
-  accept-hi: कंकड़, कंकड़ी, पत्थर, kankad, kankar, patthar
 ASK tc-pot [story-ask]
-  en: Where did the crow find the water?
   te: కాకికి నీళ్ళు ఎక్కడ దొరికాయి?
-  hi: कौए को पानी कहाँ मिला?
   answer: pot
-  accept-en: pot, matka, in the pot, in a pot, clay pot, matka pot
   accept-te: కుండ, కుండలో, మట్టి కుండ, kunda, matka
-  accept-hi: मटका, मटके में, घड़ा, घड़े में, matka, ghada
 ASK tc-why [story-why]
-  en: The crow used pebbles. What else could the crow do to get the water? Tell me a new idea!
   te: కాకి గులకరాళ్ళు వేసింది. నీళ్ళు తాగడానికి కాకి ఇంకా ఏం చేయొచ్చు? ఒక కొత్త ఉపాయం చెప్పు!
-  hi: कौए ने कंकड़ डाले। पानी पीने के लिए कौआ और क्या कर सकता था? कोई नया उपाय बताओ!
   ideas: use a straw or a hollow stick; tip the pot gently so the water comes to the side; ask the people in the house for water; call other crows to help; look for another pot or a tap; wait for the rain; any idea that shows thinking is good
 CHILD-ASKS tc-ca-up
-  q-en: Why did the water come up?
   q-te: నీళ్ళు ఎందుకు పైకి వచ్చాయి?
-  q-hi: पानी ऊपर क्यों आ गया?
-  a-en: Each pebble takes up space at the bottom of the pot, so the water has to move up. Try it at home with a glass of water and a few clean stones, with a grown-up!
   a-te: ప్రతి రాయి కుండ అడుగున కొంచెం చోటు తీసుకుంటుంది. అందుకే నీళ్ళు పైకి జరుగుతాయి. ఇంట్లో పెద్దవాళ్ళతో కలిసి ఒక గ్లాసు నీళ్ళు, కొన్ని శుభ్రమైన రాళ్ళతో చేసి చూడు!
-  a-hi: हर कंकड़ मटके में थोड़ी जगह ले लेता है, इसलिए पानी को ऊपर आना पड़ता है। घर पर किसी बड़े के साथ एक गिलास पानी और कुछ साफ़ कंकड़ लेकर करके देखो!
 CHILD-ASKS tc-ca-real
-  q-en: Are crows really that clever?
   q-te: కాకులు నిజంగా అంత తెలివైనవా?
-  q-hi: क्या कौए सच में इतने चतुर होते हैं?
-  a-en: Yes! Crows are some of the cleverest birds. Scientists have watched real crows drop stones into water to bring floating food up to their beaks.
   a-te: అవును! కాకులు చాలా తెలివైన పక్షులు. నీళ్ళ మీద తేలే తిండి అందుకోడానికి నిజమైన కాకులు రాళ్ళు వేయడం శాస్త్రవేత్తలు చూశారు.
-  a-hi: हाँ! कौए सबसे चतुर पक्षियों में से हैं। वैज्ञानिकों ने असली कौओं को पानी में पत्थर डालकर तैरता हुआ खाना अपनी चोंच तक लाते देखा है।
 CHILD-ASKS tc-ca-break
-  q-en: Why didn't the crow just break the pot?
   q-te: కాకి కుండని పగలగొట్టేయొచ్చు కదా?
-  q-hi: कौए ने मटका तोड़ क्यों नहीं दिया?
-  a-en: If the pot broke, all the water would spill on the ground, and the crow would get nothing! Also, the pot belonged to the family in the house. The pebble idea was much better.
   a-te: కుండ పగిలితే నీళ్ళన్నీ నేల మీద ఒలికిపోతాయి, కాకికి ఏమీ మిగలదు! పైగా ఆ కుండ ఆ ఇంటి వాళ్ళది. గులకరాళ్ళ ఉపాయమే చాలా మంచిది.
-  a-hi: मटका टूटता तो सारा पानी ज़मीन पर बह जाता, और कौए को कुछ नहीं मिलता! और वह मटका तो उस घर वालों का था। कंकड़ वाला उपाय कहीं अच्छा था।
 CHILD-ASKS tc-ca-birds
-  q-en: How can I help thirsty birds?
   q-te: దాహంగా ఉన్న పక్షులకి నేను ఎలా సాయం చేయాలి?
-  q-hi: प्यासे पक्षियों की मदद मैं कैसे करूँ?
-  a-en: In summer, ask a grown-up to keep a small bowl of clean water on your balcony or wall, in the shade. Birds will come and drink. Change the water every day!
   a-te: వేసవిలో పెద్దవాళ్ళని అడిగి, బాల్కనీలో గానీ గోడ మీద గానీ నీడలో ఒక చిన్న గిన్నెలో శుభ్రమైన నీళ్ళు పెట్టు. పక్షులు వచ్చి తాగుతాయి. రోజూ నీళ్ళు మార్చు!
-  a-hi: गर्मी में किसी बड़े से कहकर बालकनी या दीवार पर छाँव में एक छोटे बर्तन में साफ़ पानी रखो। पक्षी आकर पिएँगे। पानी रोज़ बदलना!
 CONTEXT: On a hot summer day a thirsty crow living on a neem tree searches the village; the pond and the tap are dry. He finds a clay matka pot with a little water at the bottom that his beak cannot reach. Instead of giving up he thinks, sees pebbles, and drops them in one by one until the water rises to the top, then drinks. Characters: the crow (thoughtful, patient). Value: when there is a problem, stop and think; patience and small steps solve big problems. Words to use: think, idea, patience, slowly, one by one, pebble, matka / కుండ / मटका. Good follow-up: ask the child for other ideas (straw, asking people, tipping the pot); praise every idea. Science link: stones take up space, so water rises (displacement); real crows do this in experiments. Avoid: saying the crow would die of thirst; breaking the pot as a solution. changed: nothing important; the setting is an Indian village with a neem tree and a matka instead of a pitcher.
 
 == STORY: lion-and-mouse ==
 TITLE-EN: The Lion and the Mouse
 TITLE-TE: సింహం, ఎలుక
-TITLE-HI: शेर और चूहा
 AGES: 4-7
 VALUE: be kind to everyone; small friends can be a big help
 SOURCE: Aesop's fables (The Lion and the Mouse), Indian school retelling
 PAGE 01
   image: lion-and-mouse-p01
-  en: In a forest near a village, a big lion was sleeping under a banyan tree. Snore... snore...
   te: ఒక ఊరి దగ్గర ఉన్న అడవిలో, ఒక మర్రి చెట్టు కింద ఒక పెద్ద సింహం నిద్రపోతోంది. గుర్... గుర్...
-  hi: एक गाँव के पास के जंगल में, बरगद के पेड़ के नीचे एक बड़ा शेर सो रहा था। खर्र... खर्र...
 PAGE 02
   image: lion-and-mouse-p02
-  en: A little mouse came running and ran right over the lion's nose! The lion woke up and caught the mouse under his big paw.
   te: ఒక చిన్న ఎలుక పరిగెత్తుకుంటూ వచ్చి, సరిగ్గా సింహం ముక్కు మీద నుంచి పరిగెత్తింది! సింహం లేచి, తన పెద్ద పంజాతో ఎలుకని పట్టుకుంది.
-  hi: एक छोटा चूहा दौड़ता हुआ आया और सीधे शेर की नाक पर से भाग गया! शेर जाग गया और उसने चूहे को अपने बड़े पंजे से पकड़ लिया।
 PAGE 03
   image: lion-and-mouse-p03
-  en: "Please let me go!" squeaked the mouse. "One day I will help you too." The lion laughed, "Tiny you, help big me?" But he kindly let the mouse go.
   te: "దయచేసి నన్ను వదిలేయ్!" అని ఎలుక కీచుమంది. "ఒక రోజు నేను కూడా నీకు సాయం చేస్తాను." సింహం నవ్వింది. "బుల్లి నువ్వు, పెద్ద నాకు సాయమా?" అయినా దయతో ఎలుకని వదిలేసింది.
-  hi: "मुझे छोड़ दो, प्लीज़!" चूहा चीं-चीं करके बोला। "एक दिन मैं भी तुम्हारी मदद करूँगा।" शेर हँसा, "नन्हे-से तुम, मुझ जैसे बड़े की मदद?" फिर भी उसने प्यार से चूहे को छोड़ दिया।
 PAGE 04
   image: lion-and-mouse-p04
-  en: A few days later, the lion walked into a big rope net that someone had left in the forest. He was stuck! The more he pulled, the tighter it got.
   te: కొన్ని రోజుల తర్వాత, అడవిలో ఎవరో వదిలేసిన ఒక పెద్ద తాళ్ళ వలలో సింహం చిక్కుకుంది. ఎంత లాగితే వల అంత బిగుసుకుంది.
-  hi: कुछ दिन बाद, शेर जंगल में किसी के छोड़े हुए रस्सी के एक बड़े जाल में फँस गया। वह जितना खींचता, जाल उतना ही कसता जाता।
 PAGE 05
   image: lion-and-mouse-p05
-  en: "Help! Help!" roared the lion. Far away, the little mouse heard him.
   te: "కాపాడండి! కాపాడండి!" అని సింహం గర్జించింది. ఎక్కడో దూరంగా ఉన్న చిన్న ఎలుకకి ఆ గర్జన వినిపించింది.
-  hi: "बचाओ! बचाओ!" शेर दहाड़ा। दूर कहीं उस नन्हे चूहे ने उसकी आवाज़ सुनी।
 ASK lm-choice [story-choice]
-  en: The big lion is stuck. What should the little mouse do: run and hide, or go and help?
   te: పెద్ద సింహం వలలో చిక్కుకుంది. చిన్న ఎలుక ఏం చేయాలి? పారిపోయి దాక్కోవాలా, లేక వెళ్ళి సాయం చేయాలా?
-  hi: बड़ा शेर जाल में फँसा है। नन्हा चूहा क्या करे? भागकर छिप जाए, या जाकर मदद करे?
   options: hide, help
 PAGE 06
   image: lion-and-mouse-p06
-  en: The mouse ran to the lion. "Don't worry, I'm here!" With his sharp little teeth, he nibbled the ropes. Nibble, nibble, snip!
   te: ఎలుక సింహం దగ్గరకు పరిగెత్తింది. "భయపడకు, నేను వచ్చేశాను!" తన చిన్న పదునైన పళ్ళతో తాళ్ళని కొరికింది. కర కర, కట్!
-  hi: चूहा दौड़कर शेर के पास आया। "घबराओ मत, मैं आ गया!" अपने छोटे, तेज़ दाँतों से उसने रस्सियाँ कुतरीं। कुतर-कुतर, कट!
 PAGE 07
   image: lion-and-mouse-p07
-  en: Soon the net fell open and the lion was free! "Thank you, little friend. You are small, but you gave me big help." From that day, they were best friends.
   te: కొద్దిసేపట్లో వల తెగిపోయింది, సింహం బయటికి వచ్చేసింది! "థాంక్యూ, చిన్ని నేస్తమా. నువ్వు చిన్నగా ఉన్నా, పెద్ద సాయం చేశావు." ఆ రోజు నుంచి అవి రెండూ ప్రాణ స్నేహితులు అయ్యాయి.
-  hi: जल्दी ही जाल खुल गया और शेर आज़ाद हो गया! "शुक्रिया, नन्हे दोस्त। तुम छोटे हो, पर तुमने बहुत बड़ी मदद की।" उस दिन से दोनों पक्के दोस्त बन गए।
 ASK lm-who [story-ask]
-  en: Who helped the lion get free?
   te: సింహాన్ని వలలోంచి ఎవరు బయటికి తెచ్చారు?
-  hi: शेर को जाल से किसने छुड़ाया?
   answer: mouse
-  accept-en: mouse, the mouse, little mouse, rat
   accept-te: ఎలుక, చిన్న ఎలుక, ఎలుకే, eluka
-  accept-hi: चूहा, चूहे ने, नन्हा चूहा, chuha, chooha
 ASK lm-how [story-ask]
-  en: What did the mouse use to cut the ropes?
   te: తాళ్ళని తెంపడానికి ఎలుక దేనిని వాడింది?
-  hi: रस्सियाँ काटने के लिए चूहे ने किससे काम लिया?
   answer: teeth
-  accept-en: teeth, his teeth, with his teeth, tooth, nibbled, bit, chewed
   accept-te: పళ్ళు, పళ్ళతో, పన్ను, కొరికింది, pallu
-  accept-hi: दाँत, दाँतों से, कुतरा, कुतरकर, काटा, daant, dant
 ASK lm-why [story-why]
-  en: The lion laughed at the tiny mouse. Was the lion right? Why?
   te: చిన్న ఎలుకని చూసి సింహం నవ్వింది. సింహం అనుకున్నది నిజమేనా? ఎందుకు?
-  hi: शेर नन्हे चूहे पर हँसा था। क्या शेर की सोच सही थी? क्यों?
   ideas: the lion was not right; small friends can help in their own way; the mouse had sharp teeth that could cut ropes; everyone is good at something; the lion was kind and the kindness came back to him; we should not laugh at someone for being small
 CHILD-ASKS lm-ca-eat
-  q-en: Was the lion going to eat the mouse?
   q-te: సింహం ఎలుకని తినేద్దామనుకుందా?
-  q-hi: क्या शेर चूहे को खाने वाला था?
-  a-en: No! The lion was only grumpy because the mouse woke him up. When the mouse said please, the lion let him go.
   a-te: లేదు! ఎలుక నిద్ర లేపిందని సింహానికి కొంచెం చిరాకు వచ్చింది, అంతే. ఎలుక "దయచేసి" అనగానే సింహం వదిలేసింది.
-  a-hi: नहीं! चूहे ने नींद से जगा दिया था, इसलिए शेर थोड़ा चिढ़ गया था, बस। चूहे ने प्यार से कहा तो शेर ने उसे छोड़ दिया।
 CHILD-ASKS lm-ca-net
-  q-en: Who put the net there?
   q-te: ఆ వల అక్కడ ఎవరు పెట్టారు?
-  q-hi: वह जाल वहाँ किसने रखा था?
-  a-en: Maybe someone forgot an old net in the forest. Nobody wanted to hurt the lion. It is a good thing the mouse came!
   a-te: ఎవరో పాత వలని అడవిలో మర్చిపోయి ఉంటారు. సింహాన్ని బాధపెట్టాలని ఎవరూ అనుకోలేదు. ఎలుక రావడం ఎంత మంచిదైందో!
-  a-hi: शायद कोई पुराना जाल जंगल में भूल गया था। कोई भी शेर को चोट नहीं पहुँचाना चाहता था। अच्छा हुआ कि चूहा आ गया!
 CHILD-ASKS lm-ca-teeth
-  q-en: Can a mouse really cut a rope?
   q-te: ఎలుక నిజంగా తాడు కొరకగలదా?
-  q-hi: क्या चूहा सच में रस्सी काट सकता है?
-  a-en: Yes! Mice have strong front teeth that keep growing all the time. They love to nibble, so they can chew through string and thin rope.
   a-te: అవును! ఎలుకలకి బలమైన ముందు పళ్ళు ఉంటాయి, అవి ఎప్పుడూ పెరుగుతూనే ఉంటాయి. అవి కొరకడం ఇష్టపడతాయి. అందుకే దారాన్ని, సన్న తాడుని కొరికేయగలవు.
-  a-hi: हाँ! चूहों के आगे के दाँत बहुत मज़बूत होते हैं और हमेशा बढ़ते रहते हैं। उन्हें कुतरना पसंद है, इसलिए वे धागा और पतली रस्सी काट देते हैं।
 CHILD-ASKS lm-ca-small
-  q-en: Can small children help big people too?
   q-te: చిన్న పిల్లలు కూడా పెద్దవాళ్ళకి సాయం చేయగలరా?
-  q-hi: क्या छोटे बच्चे भी बड़ों की मदद कर सकते हैं?
-  a-en: Of course! You can fetch things, put your toys away, water a plant, or give a big hug when someone is sad. Small hands give big help!
   a-te: అవును, చేయగలరు! వస్తువులు తెచ్చివ్వచ్చు, బొమ్మలు సర్దచ్చు, మొక్కకి నీళ్ళు పోయొచ్చు, ఎవరైనా బాధగా ఉంటే గట్టిగా హత్తుకోవచ్చు. చిన్ని చేతులు పెద్ద సాయం చేస్తాయి!
-  a-hi: बिल्कुल! चीज़ें लाकर देना, खिलौने समेटना, पौधे को पानी देना, या कोई उदास हो तो कसकर गले लगाना। छोटे हाथ भी बड़ी मदद करते हैं!
 CONTEXT: A lion sleeping under a banyan tree in a forest near a village is woken by a mouse running over his nose. He catches the mouse, who begs to be let go and promises to help him one day; the lion laughs at the idea but lets him go. Later the lion is caught in an old rope net and roars for help; the mouse hears, comes and nibbles through the ropes, and the lion is free. They become best friends. Characters: the lion (big, a bit proud, but kind), the mouse (small, brave, keeps his promise). Value: be kind to everyone; nobody is too small to help; keep your promises. Words to use: kind, promise, small but helpful, nibble, net, best friends. Avoid: hunters, traps meant to kill, the lion eating the mouse; do not call the lion mean. changed: in the usual telling the lion threatens to eat the mouse and hunters set the net to catch him; here the lion is only grumpy at being woken, and the net is an old one someone forgot in the forest.
 
 == STORY: hare-and-tortoise ==
 TITLE-EN: The Hare and the Tortoise
 TITLE-TE: కుందేలు, తాబేలు
-TITLE-HI: खरगोश और कछुआ
 AGES: 4-7
 VALUE: keep going and do not give up; do not show off
 SOURCE: Aesop's fables (The Tortoise and the Hare), Indian school retelling
 PAGE 01
   image: hare-and-tortoise-p01
-  en: Near a village pond lived a hare and a tortoise. The hare loved to show off. "I am the fastest! Nobody can beat me!"
   te: ఒక ఊరి చెరువు దగ్గర ఒక కుందేలు, ఒక తాబేలు ఉండేవి. కుందేలుకి గొప్పలు చెప్పుకోవడం చాలా ఇష్టం. "నేనే అందరికంటే వేగం! నన్ను ఎవరూ ఓడించలేరు!"
-  hi: गाँव के एक तालाब के पास एक खरगोश और एक कछुआ रहते थे। खरगोश को शेखी मारना बहुत पसंद था। "मैं सबसे तेज़ हूँ! मुझे कोई नहीं हरा सकता!"
 PAGE 02
   image: hare-and-tortoise-p02
-  en: He laughed at the tortoise. "You are so slow!" The tortoise smiled. "Shall we have a race?" All the animals came to watch.
   te: అది తాబేలుని చూసి నవ్వింది. "నువ్వు ఎంత నెమ్మది!" తాబేలు నవ్వుతూ అంది: "మనిద్దరం పరుగు పందెం వేద్దామా?" జంతువులన్నీ చూడడానికి వచ్చాయి.
-  hi: वह कछुए पर हँसा, "तुम कितने धीमे हो!" कछुआ मुस्कुराया, "चलो, दौड़ लगाएँ?" सारे जानवर देखने आ गए।
 PAGE 03
   image: hare-and-tortoise-p03
-  en: "Ready, steady, go!" The hare zoomed away. Soon he looked back. The tortoise was far, far behind.
   te: "రెడీ, స్టెడీ, గో!" కుందేలు రయ్యిమని పరిగెత్తింది. కొంచెం దూరం వెళ్ళాక వెనక్కి తిరిగి చూసింది. తాబేలు చాలా చాలా వెనకాల ఉంది.
-  hi: "रेडी, स्टेडी, गो!" खरगोश फुर्र से भागा। थोड़ी देर बाद उसने पीछे मुड़कर देखा। कछुआ बहुत, बहुत पीछे था।
 ASK ht-choice [story-choice]
-  en: The hare is far ahead. What should the hare do now: keep running, or take a nap under a tree?
   te: కుందేలు చాలా ముందు ఉంది. ఇప్పుడు కుందేలు ఏం చేయాలి? పరిగెత్తుతూనే ఉండాలా, లేక చెట్టు కింద కాసేపు పడుకోవాలా?
-  hi: खरगोश बहुत आगे है। अब खरगोश क्या करे? दौड़ता रहे, या पेड़ के नीचे झपकी ले ले?
   options: keep-running, nap
 PAGE 04
   image: hare-and-tortoise-p04
-  en: "I have lots of time," said the hare. He lay down in the cool shade of a mango tree. Soon he was fast asleep.
   te: "నాకు బోలెడంత టైం ఉంది," అనుకుంది కుందేలు. ఒక మామిడి చెట్టు చల్లటి నీడలో పడుకుంది. కాసేపట్లో గాఢంగా నిద్రపోయింది.
-  hi: "मेरे पास तो बहुत समय है," खरगोश ने सोचा। वह आम के पेड़ की ठंडी छाँव में लेट गया। जल्दी ही वह गहरी नींद में सो गया।
 PAGE 05
   image: hare-and-tortoise-p05
-  en: The tortoise did not stop. Step by step, slow and steady, he kept going. He walked right past the sleeping hare.
   te: తాబేలు మాత్రం ఆగలేదు. అడుగు తర్వాత అడుగు, నెమ్మదిగా, నిలకడగా నడుస్తూనే ఉంది. నిద్రపోతున్న కుందేలుని దాటి ముందుకు వెళ్ళింది.
-  hi: कछुआ रुका नहीं। कदम-दर-कदम, धीरे-धीरे पर लगातार, वह चलता रहा। सोते हुए खरगोश के पास से होकर वह आगे निकल गया।
 PAGE 06
   image: hare-and-tortoise-p06
-  en: The hare woke up and ran as fast as he could. But the tortoise was already at the finish line! All the animals clapped and cheered.
   te: కుందేలు లేచి, శక్తి కొద్దీ పరిగెత్తింది. కానీ అప్పటికే తాబేలు గెలుపు గీత దగ్గరకు చేరుకుంది! జంతువులన్నీ చప్పట్లు కొట్టాయి.
-  hi: खरगोश जागा और पूरी ताकत से भागा। पर कछुआ तो पहले ही आखिरी लकीर तक पहुँच चुका था! सारे जानवरों ने तालियाँ बजाईं।
 PAGE 07
   image: hare-and-tortoise-p07
-  en: The hare said, "Sorry, friend. I showed off too much." The tortoise smiled. "That's okay. Keep going and never give up, that's the secret!" They became good friends.
   te: కుందేలు అంది: "సారీ నేస్తమా, నేను చాలా గొప్పలు చెప్పుకున్నాను." తాబేలు నవ్వింది. "పర్వాలేదు. ఆగకుండా ముందుకు వెళ్ళడమే అసలు రహస్యం!" అప్పటి నుంచి అవి మంచి స్నేహితులు అయ్యాయి.
-  hi: खरगोश बोला, "माफ़ करना दोस्त, मैंने बहुत शेखी मारी।" कछुआ मुस्कुराया, "कोई बात नहीं। बिना रुके चलते रहना, यही असली राज़ है!" उसके बाद दोनों अच्छे दोस्त बन गए।
 ASK ht-winner [story-ask]
-  en: Who won the race?
   te: పందెంలో ఎవరు గెలిచారు?
-  hi: दौड़ में कौन जीता?
   answer: tortoise
-  accept-en: tortoise, the tortoise, turtle
   accept-te: తాబేలు, తాబేలే, tabelu, thabelu
-  accept-hi: कछुआ, कछुए ने, kachhua, kachua
 ASK ht-sleep [story-ask]
-  en: What did the hare do in the middle of the race?
   te: పందెం మధ్యలో కుందేలు ఏం చేసింది?
-  hi: दौड़ के बीच में खरगोश ने क्या किया?
   answer: sleep
-  accept-en: sleep, slept, nap, took a nap, sleeping, rested
   accept-te: నిద్రపోయింది, పడుకుంది, నిద్ర, పడుకుని నిద్రపోయింది, nidra
-  accept-hi: सो गया, सोया, झपकी, नींद, झपकी ली, so gaya
 ASK ht-why [story-why]
-  en: The tortoise is slow. So how did the tortoise win?
   te: తాబేలు నెమ్మదిగా నడుస్తుంది కదా. మరి తాబేలు ఎలా గెలిచింది?
-  hi: कछुआ तो धीमा चलता है। फिर कछुआ जीता कैसे?
   ideas: the tortoise never stopped; he kept going step by step; the hare stopped to sleep; the hare showed off and did not try; slow and steady wins; not giving up matters more than being fast
 CHILD-ASKS ht-ca-slow
-  q-en: Is it bad to be slow?
   q-te: నెమ్మదిగా ఉండడం బాగుండదా?
-  q-hi: क्या धीमा होना बुरी बात है?
-  a-en: Not at all! Everyone has their own speed. What matters is that you keep trying and don't give up, just like the tortoise.
   a-te: అస్సలు కాదు! ఒక్కొక్కరిది ఒక్కో వేగం. ముఖ్యమైనది ఏంటంటే, తాబేలు లాగా ప్రయత్నం ఆపకుండా ఉండడం.
-  a-hi: बिल्कुल नहीं! हर किसी की अपनी रफ़्तार होती है। ज़रूरी यह है कि कछुए की तरह कोशिश करते रहो और हार मत मानो।
 CHILD-ASKS ht-ca-shell
-  q-en: Why are tortoises so slow?
   q-te: తాబేళ్ళు ఎందుకు అంత నెమ్మదిగా నడుస్తాయి?
-  q-hi: कछुए इतने धीरे क्यों चलते हैं?
-  a-en: A tortoise carries its home on its back, a big hard shell! The shell keeps it safe, but it is heavy, so the tortoise walks slowly. Tortoises live for a very long time.
   a-te: తాబేలు తన ఇల్లుని వీపు మీదే మోస్తుంది, అదే పెద్ద గట్టి డిప్ప! ఆ డిప్ప దాన్ని కాపాడుతుంది, కానీ బరువుగా ఉంటుంది. అందుకే నెమ్మదిగా నడుస్తుంది. తాబేళ్ళు చాలా ఏళ్ళు బతుకుతాయి.
-  a-hi: कछुआ अपना घर अपनी पीठ पर लेकर चलता है, एक बड़ा, सख़्त खोल! खोल उसे बचाता है, पर भारी होता है, इसलिए कछुआ धीरे चलता है। कछुए बहुत लंबे समय तक जीते हैं।
 CHILD-ASKS ht-ca-sad
-  q-en: Was the hare sad?
   q-te: కుందేలు బాధపడిందా?
-  q-hi: क्या खरगोश उदास हो गया?
-  a-en: A little. But he learned something important and said sorry. Losing a race is okay. We learn, and try again next time.
   a-te: కొంచెం. కానీ ఒక ముఖ్యమైన విషయం నేర్చుకుని సారీ చెప్పింది. పందెంలో ఓడిపోవడం పర్వాలేదు. నేర్చుకుని, మళ్ళీ ప్రయత్నిస్తాం.
-  a-hi: थोड़ा-सा। पर उसने एक ज़रूरी बात सीखी और माफ़ी माँगी। दौड़ में हारना कोई बात नहीं। हम सीखते हैं और अगली बार फिर कोशिश करते हैं।
 CHILD-ASKS ht-ca-race
-  q-en: Is it fun to race with friends?
   q-te: స్నేహితులతో పరుగు పందెం వేస్తే సరదాగా ఉంటుందా?
-  q-hi: दोस्तों के साथ दौड़ लगाने में मज़ा आता है?
-  a-en: Yes, racing is great fun! Just remember: cheer for your friends, never laugh at anyone, and keep going till the end.
   a-te: అవును, పందెం చాలా సరదాగా ఉంటుంది! కానీ గుర్తుంచుకో: స్నేహితులని ఉత్సాహపరచు, ఎవరినీ చూసి నవ్వకు, చివరి దాకా ఆగకుండా వెళ్ళు.
-  a-hi: हाँ, दौड़ में बहुत मज़ा आता है! बस याद रखना: दोस्तों का हौसला बढ़ाओ, किसी पर हँसो मत, और आखिर तक चलते रहो।
 CONTEXT: A hare living near a village pond boasts that he is the fastest and laughs at the slow tortoise, who calmly offers a race. The hare races far ahead, decides he has plenty of time and naps under a mango tree. The tortoise keeps walking, slow and steady, passes the sleeping hare and reaches the finish line first while the animals cheer. The hare says sorry for showing off, and they become friends. Characters: the hare (fast, boastful, learns), the tortoise (slow, calm, never gives up). Value: keep going and do not give up; showing off and resting on your talent does not win; everyone has their own speed. Words to use: slow and steady, keep going, never give up, show off, sorry, finish line. Avoid: mocking the hare as lazy or "stupid"; saying slow children are less good; making winning the most important thing. changed: the usual telling ends with the hare simply losing; here the hare says sorry and they become friends.
 
 == STORY: ant-and-grasshopper ==
 TITLE-EN: The Ants and the Grasshopper
 TITLE-TE: చీమలు, మిడత
-TITLE-HI: चींटियाँ और टिड्डा
 AGES: 4-7
 VALUE: plan ahead; work first and play too; share with those in need
 SOURCE: Aesop's fables (The Ant and the Grasshopper), Indian school retelling
 PAGE 01
   image: ant-and-grasshopper-p01
-  en: Summer in the village fields. Left, right, left, little ants marched all day, carrying rice grains and seeds down to their home under the ground.
   te: ఊరి పొలాల్లో వేసవి. ఒకటి, రెండు, ఒకటి, రెండు అంటూ చిన్న చీమలు రోజంతా బియ్యం గింజలు, విత్తనాలు మోసుకుంటూ నేల లోపల ఉన్న తమ ఇంటికి వెళ్ళేవి.
-  hi: गाँव के खेतों में गर्मी थी। चींटियाँ कतार बनाकर दिन भर चलतीं, चावल के दाने और बीज उठाकर ज़मीन के नीचे अपने घर ले जातीं।
 PAGE 02
   image: ant-and-grasshopper-p02
-  en: A green grasshopper sat on a leaf, singing and jumping. "Why work so hard? Come and play with me!"
   te: ఒక పచ్చ మిడత ఆకు మీద కూర్చుని పాటలు పాడుతూ, ఎగురుతూ ఉండేది. "ఇంత కష్టపడడం ఎందుకు? రండి, నాతో ఆడుకోండి!"
-  hi: एक हरा टिड्डा पत्ते पर बैठकर गाता और उछलता। "इतनी मेहनत क्यों? आओ, मेरे साथ खेलो!"
 PAGE 03
   image: ant-and-grasshopper-p03
-  en: "Rainy days and cold days are coming," said the ants. "Then there will be no food in the fields. So we are saving food now." The grasshopper just laughed and went on singing.
   te: "వానా కాలం, చలి కాలం వస్తున్నాయి," అన్నాయి చీమలు. "అప్పుడు పొలాల్లో తిండి దొరకదు. అందుకే ఇప్పుడే దాచుకుంటున్నాం." మిడత నవ్వేసి మళ్ళీ పాట అందుకుంది.
-  hi: "बारिश और सर्दी के दिन आने वाले हैं," चींटियों ने कहा। "तब खेतों में खाना नहीं मिलेगा। इसलिए हम अभी से जमा कर रही हैं।" टिड्डा बस हँसा और गाता रहा।
 PAGE 04
   image: ant-and-grasshopper-p04
-  en: Then winter came. It was cold and wet, and the fields were empty. The grasshopper was hungry and shivering.
   te: తర్వాత చలికాలం వచ్చింది. చలిగా, తడిగా ఉంది. పొలాలన్నీ ఖాళీ. మిడతకి ఆకలేసింది, చలికి వణికిపోతోంది.
-  hi: फिर सर्दी आ गई। ठंड थी, सब गीला था, और खेत खाली थे। टिड्डे को भूख लगी थी और वह ठंड से काँप रहा था।
 PAGE 05
   image: ant-and-grasshopper-p05
-  en: He knocked on the ants' door. "Please, can you give me a little food? I have nothing to eat."
   te: అది చీమల ఇంటి తలుపు తట్టింది. "దయచేసి నాకు కొంచెం తిండి పెడతారా? నా దగ్గర తినడానికి ఏమీ లేదు."
-  hi: उसने चींटियों का दरवाज़ा खटखटाया। "थोड़ा-सा खाना दे दो ना, प्लीज़? मेरे पास खाने को कुछ नहीं है।"
 ASK ag-choice [story-choice]
-  en: The grasshopper is hungry and cold. What should the ants do: share their food, or say "Go away"?
   te: మిడతకి ఆకలిగా, చలిగా ఉంది. చీమలు ఏం చేయాలి? తమ తిండి పంచుకోవాలా, లేక "వెళ్ళిపో" అనాలా?
-  hi: टिड्डे को भूख और ठंड लग रही है। चींटियाँ क्या करें? अपना खाना बाँटें, या कहें "जाओ यहाँ से"?
   options: share, go-away
 PAGE 06
   image: ant-and-grasshopper-p06
-  en: The kind ants opened the door. "Come in and get warm. We will share our food with you." The grasshopper ate and felt happy again.
   te: మంచి చీమలు తలుపు తీశాయి. "లోపలికి రా, వెచ్చగా కూర్చో. మా తిండి నీతో పంచుకుంటాం." మిడత కడుపునిండా తిని మళ్ళీ సంతోషపడింది.
-  hi: दयालु चींटियों ने दरवाज़ा खोला। "अंदर आओ, गरम हो जाओ। हम अपना खाना तुम्हारे साथ बाँटेंगी।" टिड्डे ने पेट भर खाया और फिर से खुश हो गया।
 PAGE 07
   image: ant-and-grasshopper-p07
-  en: "Thank you!" said the grasshopper. "Next summer I will help you collect food, and I will sing while we work!" And next summer, he did.
   te: "థాంక్యూ!" అంది మిడత. "వచ్చే వేసవిలో నేను కూడా మీతో కలిసి తిండి పోగు చేస్తాను. పని చేస్తూ పాటలు పాడతాను!" వచ్చే వేసవిలో అది నిజంగా అలాగే చేసింది.
-  hi: "शुक्रिया!" टिड्डे ने कहा। "अगली गर्मी में मैं भी तुम्हारे साथ खाना जमा करूँगा, और काम करते-करते गाना भी गाऊँगा!" और अगली गर्मी में उसने सच में ऐसा ही किया।
 ASK ag-food [story-ask]
-  en: What did the ants carry to their home?
   te: చీమలు తమ ఇంటికి ఏం మోసుకెళ్ళాయి?
-  hi: चींटियाँ अपने घर क्या ले जा रही थीं?
   answer: food
-  accept-en: food, rice, grains, seeds, rice grains, grain
   accept-te: తిండి, ఆహారం, బియ్యం, గింజలు, విత్తనాలు, బియ్యం గింజలు, tindi
-  accept-hi: खाना, अनाज, चावल, दाने, बीज, चावल के दाने, khana
 ASK ag-sing [story-ask]
-  en: What did the grasshopper do all summer?
   te: వేసవి అంతా మిడత ఏం చేసింది?
-  hi: पूरी गर्मी टिड्डे ने क्या किया?
   answer: sing
-  accept-en: sing, sang, singing, play, played, playing, jumped, sang and played
   accept-te: పాటలు పాడింది, పాడింది, పాటలు, ఆడుకుంది, ఆటలు, ఎగిరింది
-  accept-hi: गाना, गाया, गाता रहा, गाना गाया, खेला, खेलता रहा, उछला
 ASK ag-why [story-why]
-  en: Why is it good to plan ahead, like the ants?
   te: చీమల లాగా ముందే ఆలోచించి సిద్ధంగా ఉండడం ఎందుకు మంచిది?
-  hi: चींटियों की तरह पहले से तैयारी करना अच्छा क्यों है?
   ideas: so there is food when it is cold or raining; so we are ready when things get hard; like packing the school bag the night before; like keeping a water bottle for a trip; when we have enough we can also share and help others, like the ants did
 CHILD-ASKS ag-ca-play
-  q-en: Is playing bad?
   q-te: ఆడుకోవడం మంచిది కాదా?
-  q-hi: क्या खेलना बुरी बात है?
-  a-en: Not at all! Playing is great fun and very good for you. The grasshopper only forgot to get ready for winter too. Play and plan, both!
   a-te: అస్సలు కాదు! ఆడుకోవడం చాలా సరదా, ఒంటికి కూడా మంచిది. మిడత చలికాలం కోసం సిద్ధం అవడం మర్చిపోయింది, అంతే. ఆట కూడా, ప్లాన్ కూడా, రెండూ!
-  a-hi: बिल्कुल नहीं! खेलना बहुत मज़ेदार है और सेहत के लिए अच्छा भी। टिड्डा बस सर्दी की तैयारी करना भूल गया था। खेलो भी, और तैयारी भी करो, दोनों!
 CHILD-ASKS ag-ca-strong
-  q-en: How do tiny ants carry big grains?
   q-te: అంత చిన్న చీమలు పెద్ద గింజలని ఎలా మోస్తాయి?
-  q-hi: इतनी छोटी चींटियाँ बड़े दाने कैसे उठा लेती हैं?
-  a-en: Ants are super strong for their size! One ant can carry something much heavier than itself. And they work as a team, so big jobs get done.
   a-te: చీమలు వాటి సైజుకి చాలా బలమైనవి! ఒక చీమ తన కంటే చాలా బరువైన దాన్ని మోయగలదు. పైగా అవి అన్నీ కలిసి పని చేస్తాయి. అందుకే పెద్ద పనులు కూడా అయిపోతాయి.
-  a-hi: चींटियाँ अपने आकार के हिसाब से बहुत ताकतवर होती हैं! एक चींटी अपने से कहीं भारी चीज़ उठा लेती है। और वे मिलकर काम करती हैं, इसलिए बड़े काम भी हो जाते हैं।
 CHILD-ASKS ag-ca-home
-  q-en: Where do ants live?
   q-te: చీమలు ఎక్కడ ఉంటాయి?
-  q-hi: चींटियाँ कहाँ रहती हैं?
-  a-en: Many ants live in tunnels under the ground, in a nest. They have little rooms there to keep their food safe and dry. Look for a tiny hole with ants going in and out!
   a-te: చాలా చీమలు నేల కింద సొరంగాల్లో, పుట్టలో ఉంటాయి. అక్కడ తిండి భద్రంగా, పొడిగా దాచుకోడానికి చిన్న చిన్న గదులు ఉంటాయి. చీమలు లోపలికీ బయటికీ వెళ్ళే చిన్న రంధ్రం కోసం వెతికి చూడు!
-  a-hi: बहुत-सी चींटियाँ ज़मीन के नीचे सुरंगों वाले घर में रहती हैं। वहाँ खाना सूखा और सुरक्षित रखने के लिए छोटे-छोटे कमरे होते हैं। कोई छोटा-सा छेद ढूँढो, जिसमें चींटियाँ अंदर-बाहर जा रही हों!
 CHILD-ASKS ag-ca-promise
-  q-en: Did the grasshopper keep his promise?
   q-te: మిడత ఇచ్చిన మాట నిలబెట్టుకుందా?
-  q-hi: क्या टिड्डे ने अपना वादा निभाया?
-  a-en: Yes! Next summer he worked with the ants and sang songs for them. With music, the work felt like fun, and everyone had food for winter.
   a-te: అవును! వచ్చే వేసవిలో చీమలతో కలిసి పని చేసింది, వాటి కోసం పాటలు పాడింది. పాటలతో పని కూడా సరదాగా అనిపించింది. చలికాలానికి అందరికీ తిండి ఉంది.
-  a-hi: हाँ! अगली गर्मी में उसने चींटियों के साथ काम किया और उनके लिए गाने गाए। गानों के साथ काम भी मज़ेदार लगा, और सर्दी के लिए सबके पास खाना था।
 CONTEXT: In summer the ants of a village field carry rice grains and seeds to their underground home, while a grasshopper sings and plays and laughs at them for working. The ants explain that rainy and cold days are coming. In winter the fields are empty and the grasshopper is cold and hungry; he knocks on the ants' door and asks for food. The kind ants share their food and let him get warm; he thanks them and promises to help gather food next summer while singing, and he keeps the promise. Characters: the ants (hard-working, wise, kind), the grasshopper (playful, learns, keeps his promise). Value: plan ahead; work and play both have their time; share with someone in need; keep promises. Words to use: plan ahead, save, ready, share, promise, team. Avoid: calling the grasshopper lazy or bad; any suggestion that play is bad; the grasshopper starving. changed: in the usual telling the ants refuse ("you sang all summer, now dance all winter") and the grasshopper is left hungry; here the ants share and the grasshopper promises to help next year, and does.
 
 == STORY: boy-who-cried-wolf ==
 TITLE-EN: The Boy Who Cried Wolf
 TITLE-TE: తోడేలు వచ్చింది!
-TITLE-HI: भेड़िया आया!
 AGES: 4-7
 VALUE: always tell the truth; never joke about danger
 SOURCE: Aesop's fables (The Boy Who Cried Wolf), Indian school retelling
 PAGE 01
   image: boy-who-cried-wolf-p01
-  en: In a village near the hills lived a boy named Gopi. Every morning, tinkle, tinkle, went the sheep bells, as he took the sheep up the hill for green grass.
   te: కొండల దగ్గర ఊరిలో గోపి అనే అబ్బాయి ఉండేవాడు. ప్రతి ఉదయం గంటలు గణగణ మోగుతుండగా, గొర్రెలని పచ్చగడ్డి కోసం కొండ మీదికి తీసుకెళ్ళేవాడు.
-  hi: पहाड़ियों के पास एक गाँव में गोपी नाम का लड़का रहता था। हर सुबह भेड़ों की घंटियाँ टन-टन बजतीं, और वह उन्हें हरी घास चराने पहाड़ी पर ले जाता।
 PAGE 02
   image: boy-who-cried-wolf-p02
-  en: One day Gopi felt bored. He thought of a joke. He shouted, "Wolf! Wolf! A wolf is coming!"
   te: ఒక రోజు గోపికి బోర్ కొట్టింది. ఒక జోక్ చేద్దామనుకున్నాడు. "తోడేలు! తోడేలు! తోడేలు వస్తోంది!" అని గట్టిగా అరిచాడు.
-  hi: एक दिन गोपी ऊब गया। उसे एक मज़ाक सूझा। वह ज़ोर से चिल्लाया, "भेड़िया! भेड़िया! भेड़िया आ रहा है!"
 PAGE 03
   image: boy-who-cried-wolf-p03
-  en: The villagers left their work and ran up the hill to help. But there was no wolf. Gopi laughed, "Ha ha! I was only joking!" The villagers were not happy.
   te: ఊరివాళ్ళు పని వదిలేసి సాయం చేయడానికి కొండ మీదికి పరిగెత్తుకొచ్చారు. కానీ అక్కడ తోడేలు లేదు. గోపి నవ్వాడు, "హహ్హా! ఊరికే జోక్ చేశా!" ఊరివాళ్ళకి అది నచ్చలేదు.
-  hi: गाँव वाले अपना काम छोड़कर मदद के लिए पहाड़ी पर दौड़े आए। पर वहाँ कोई भेड़िया नहीं था। गोपी हँसा, "हा हा! मैं तो मज़ाक कर रहा था!" गाँव वालों को यह अच्छा नहीं लगा।
 ASK bw-choice [story-choice]
-  en: A few days later, Gopi is bored again. What should Gopi do: play the wolf joke again, or tell only the truth?
   te: కొన్ని రోజుల తర్వాత గోపికి మళ్ళీ బోర్ కొట్టింది. గోపి ఏం చేయాలి? మళ్ళీ తోడేలు జోక్ చేయాలా, లేక నిజమే చెప్పాలా?
-  hi: कुछ दिन बाद गोपी फिर ऊब गया। गोपी क्या करे? फिर से भेड़िये वाला मज़ाक करे, या सिर्फ़ सच बोले?
   options: joke, truth
 PAGE 04
   image: boy-who-cried-wolf-p04
-  en: Gopi played the same joke again. Again the villagers ran up the hill, and again there was no wolf. "Please don't joke like that," they said sadly.
   te: గోపి మళ్ళీ అదే జోక్ చేశాడు. మళ్ళీ ఊరివాళ్ళు పరిగెత్తుకొచ్చారు, మళ్ళీ తోడేలు లేదు. "ఇలాంటి జోక్స్ చేయకు బాబూ," అని బాధగా అన్నారు.
-  hi: गोपी ने फिर वही मज़ाक किया। गाँव वाले फिर दौड़े आए, और फिर कोई भेड़िया नहीं था। "बेटा, ऐसा मज़ाक मत करो," उन्होंने दुखी होकर कहा।
 PAGE 05
   image: boy-who-cried-wolf-p05
-  en: Then one evening, a real wolf came out of the forest! Gopi shouted, "Wolf! Wolf! Please help!" But the villagers thought, "It's Gopi's joke again," and nobody came.
   te: ఒక సాయంత్రం నిజంగానే అడవిలోంచి ఒక తోడేలు వచ్చింది! "తోడేలు! తోడేలు! సాయం చేయండి!" అని గోపి అరిచాడు. కానీ "మళ్ళీ గోపి జోకే" అనుకుని ఎవరూ రాలేదు.
-  hi: फिर एक शाम सच में जंगल से एक भेड़िया निकल आया! गोपी चिल्लाया, "भेड़िया! भेड़िया! बचाओ!" पर गाँव वालों ने सोचा, "फिर गोपी का मज़ाक होगा," और कोई नहीं आया।
 PAGE 06
   image: boy-who-cried-wolf-p06
-  en: The sheep got scared and ran away in all directions. The wolf went back into the forest. Gopi sat down and cried. "Nobody believed me."
   te: గొర్రెలు భయపడి నాలుగు దిక్కులా పారిపోయాయి. తోడేలు తిరిగి అడవిలోకి వెళ్ళిపోయింది. గోపి కూర్చుని ఏడ్చాడు. "నన్ను ఎవరూ నమ్మలేదు."
-  hi: भेड़ें डरकर इधर-उधर भाग गईं। भेड़िया वापस जंगल में चला गया। गोपी बैठकर रोने लगा। "किसी ने मेरी बात का यकीन नहीं किया।"
 PAGE 07
   image: boy-who-cried-wolf-p07
-  en: When Gopi did not come home, the villagers came looking. Together they searched with lanterns and found every sheep, safe, by the stream.
   te: గోపి ఇంటికి రాకపోయేసరికి ఊరివాళ్ళు వెతుక్కుంటూ వచ్చారు. అందరూ కలిసి లాంతర్లతో వెతికారు. వాగు దగ్గర గొర్రెలన్నీ క్షేమంగా దొరికాయి.
-  hi: गोपी घर नहीं लौटा तो गाँव वाले उसे ढूँढने आए। सबने मिलकर लालटेन लेकर खोजा, और छोटी नदी के पास सारी भेड़ें सही-सलामत मिल गईं।
 PAGE 08
   image: boy-who-cried-wolf-p08
-  en: Gopi said, "I am sorry. I will never joke about danger again. From now on, I will always tell the truth." And he did.
   te: "నన్ను క్షమించండి. ఇంకెప్పుడూ ప్రమాదం గురించి జోక్ చేయను. ఇక నుంచి ఎప్పుడూ నిజమే చెప్తాను," అన్నాడు గోపి. అన్నట్టుగానే ఉన్నాడు.
-  hi: गोपी बोला, "मुझे माफ़ कर दीजिए। अब मैं कभी खतरे के बारे में मज़ाक नहीं करूँगा। आज से हमेशा सच बोलूँगा।" और उसने ऐसा ही किया।
 ASK bw-shout [story-ask]
-  en: What did Gopi shout as a joke?
   te: గోపి జోక్ కోసం ఏమని అరిచాడు?
-  hi: गोपी ने मज़ाक में क्या चिल्लाया?
   answer: wolf
-  accept-en: wolf, wolf wolf, a wolf is coming, wolf is coming
   accept-te: తోడేలు, తోడేలు వస్తోంది, తోడేలు తోడేలు, todelu, thodelu
-  accept-hi: भेड़िया, भेड़िया आया, भेड़िया आ रहा है, bhediya, bheriya
 ASK bw-sheep [story-ask]
-  en: Which animals did Gopi look after?
   te: గోపి ఏ జంతువులను చూసుకునేవాడు?
-  hi: गोपी किन जानवरों की देखभाल करता था?
   answer: sheep
-  accept-en: sheep, the sheep, lambs, lamb
   accept-te: గొర్రెలు, గొర్రె, gorrelu, gorre
-  accept-hi: भेड़, भेड़ें, भेड़ों की, bhed, bhedein
 ASK bw-why [story-why]
-  en: When the real wolf came, why did nobody come to help?
   te: నిజంగా తోడేలు వచ్చినప్పుడు సాయానికి ఎవరూ ఎందుకు రాలేదు?
-  hi: जब सच में भेड़िया आया, तब मदद के लिए कोई क्यों नहीं आया?
   ideas: they thought it was a joke again; Gopi had joked before, so they did not believe him; when we say untrue things, people stop trusting us; if we always tell the truth, people believe us when it really matters
 CHILD-ASKS bw-ca-hurt
-  q-en: Did the wolf hurt the sheep?
   q-te: తోడేలు గొర్రెలని ఏమైనా చేసిందా?
-  q-hi: क्या भेड़िये ने भेड़ों को चोट पहुँचाई?
-  a-en: No, not one sheep was hurt. They ran fast and hid near the stream, and everyone found them safe.
   a-te: లేదు, ఒక్క గొర్రెకి కూడా ఏమీ కాలేదు. అవి వేగంగా పరిగెత్తి వాగు దగ్గర దాక్కున్నాయి. అందరూ వెతికి వాటిని క్షేమంగా తీసుకొచ్చారు.
-  a-hi: नहीं, एक भी भेड़ को चोट नहीं लगी। वे तेज़ी से भागकर छोटी नदी के पास छिप गईं, और सबने उन्हें सही-सलामत ढूँढ लिया।
 CHILD-ASKS bw-ca-wolf
-  q-en: Is the wolf bad?
   q-te: తోడేలు చెడ్డదా?
-  q-hi: क्या भेड़िया बुरा होता है?
-  a-en: A wolf is a wild animal. It lives in the forest and looks for food, like all animals do. It is not bad, but we always keep a safe distance from wild animals.
   a-te: తోడేలు ఒక అడవి జంతువు. అన్ని జంతువుల లాగానే అడవిలో ఉంటూ తిండి వెతుక్కుంటుంది. అది చెడ్డది కాదు, కానీ అడవి జంతువులకి మనం ఎప్పుడూ దూరంగా ఉండాలి.
-  a-hi: भेड़िया एक जंगली जानवर है। वह जंगल में रहता है और सब जानवरों की तरह खाना ढूँढता है। वह बुरा नहीं है, पर जंगली जानवरों से हमें हमेशा दूर रहना चाहिए।
 CHILD-ASKS bw-ca-angry
-  q-en: Were the villagers angry with Gopi?
   q-te: ఊరివాళ్ళకి గోపి మీద కోపం వచ్చిందా?
-  q-hi: क्या गाँव वाले गोपी से नाराज़ थे?
-  a-en: They were upset, but they loved Gopi. When he said sorry and promised to tell the truth, they gave him a big hug and forgave him.
   a-te: కొంచెం బాధపడ్డారు, కానీ వాళ్ళకి గోపి అంటే ప్రేమ. గోపి సారీ చెప్పి, ఇక నిజమే చెప్తానని మాట ఇచ్చాక, వాళ్ళు అతన్ని దగ్గరకు తీసుకుని క్షమించారు.
-  a-hi: वे दुखी थे, पर गोपी से प्यार भी करते थे। जब गोपी ने माफ़ी माँगी और सच बोलने का वादा किया, तो उन्होंने उसे गले लगाया और माफ़ कर दिया।
 CHILD-ASKS bw-ca-joke
-  q-en: Are jokes bad?
   q-te: జోక్స్ చేయడం మంచిది కాదా?
-  q-hi: क्या मज़ाक करना बुरी बात है?
-  a-en: Funny jokes are lovely when everyone knows it is pretend! But we never pretend about danger or needing help, because then people may not come when it is real.
   a-te: అందరికీ తెలిసిన సరదా జోక్స్ చాలా బాగుంటాయి! కానీ ప్రమాదం గురించి, సాయం కావాలని మాత్రం ఎప్పుడూ ఉత్తుత్తిగా చెప్పకూడదు. లేకపోతే నిజంగా అవసరమైనప్పుడు ఎవరూ రారు.
-  a-hi: ऐसे मज़ाक बहुत अच्छे हैं जिनमें सबको पता हो कि यह खेल है! पर खतरे या मदद के बारे में कभी झूठ-मूठ नहीं कहते, वरना सच में ज़रूरत हो तब कोई नहीं आता।
 CONTEXT: Gopi, a shepherd boy in a village near the hills, takes the village sheep up the hill each day. Bored, he shouts "Wolf!" as a joke; the villagers run up to help and find no wolf. He does it again, and they ask him sadly to stop. One evening a real wolf comes; he shouts, but the villagers think it is another joke and nobody comes. The sheep scatter in fear and the wolf goes back into the forest. When Gopi does not come home, the villagers search with lanterns and find every sheep safe by the stream; Gopi says sorry and promises to always tell the truth. Characters: Gopi (playful, learns), the villagers (helpful, forgiving), the wolf (a wild animal, not a villain). Value: always tell the truth; people trust us when we are honest; never joke about danger or calling for help. Words to use: truth, joke, trust, believe, sorry, safe. Avoid: the wolf eating or hurting sheep; calling Gopi a liar or bad boy; frightening detail about wolves. Safety link: in real life, if you are in danger, shout for help and tell a grown-up; grown-ups will come. changed: in the usual telling the wolf eats the sheep (and in some, the boy); here the sheep run away and are found safe, nobody is hurt, and the villagers forgive Gopi.
 
 == STORY: fox-and-grapes ==
 TITLE-EN: The Fox and the Grapes
 TITLE-TE: నక్క, ద్రాక్షపళ్ళు
-TITLE-HI: लोमड़ी और अंगूर
 AGES: 4-7
 VALUE: be honest about your feelings; do not pretend you did not want something
 SOURCE: Aesop's fables (The Fox and the Grapes), Indian school retelling
 PAGE 01
   image: fox-and-grapes-p01
-  en: One hot afternoon, a hungry fox walked past a farmer's garden at the edge of the village. Her tummy was rumbling.
   te: ఒక ఎండ మధ్యాహ్నం, ఆకలిగా ఉన్న ఒక నక్క ఊరి చివర రైతు తోట పక్కనుంచి వెళ్తోంది. దాని కడుపులో గురగురలాడుతోంది.
-  hi: एक गरम दोपहर, एक भूखी लोमड़ी गाँव के किनारे किसान के बगीचे के पास से गुज़र रही थी। उसके पेट में गुड़गुड़ हो रही थी।
 PAGE 02
   image: fox-and-grapes-p02
-  en: High up on a wooden frame hung bunches of purple grapes, round and juicy. "Yum! Those look so sweet!" said the fox.
   te: పైన ఒక చెక్క పందిరి మీద ఊదా రంగు ద్రాక్ష గుత్తులు వేలాడుతున్నాయి. గుండ్రంగా, రసంగా ఉన్నాయి. "ఆహా! ఎంత తియ్యగా ఉన్నాయో!" అంది నక్క.
-  hi: ऊपर लकड़ी के ऊँचे ढाँचे पर बैंगनी अंगूरों के गुच्छे लटक रहे थे, गोल-गोल और रसीले। "वाह! कितने मीठे लग रहे हैं!" लोमड़ी बोली।
 PAGE 03
   image: fox-and-grapes-p03
-  en: The fox jumped high. She could not reach! She jumped again, higher. Still she could not reach.
   te: నక్క ఎత్తుకు ఎగిరింది. అందలేదు! మళ్ళీ ఇంకా ఎత్తుకు ఎగిరింది. అయినా అందలేదు.
-  hi: लोमड़ी ऊँचा कूदी। अंगूर तक नहीं पहुँची! फिर और ऊँचा कूदी। फिर भी नहीं पहुँची।
 ASK fg-choice [story-choice]
-  en: The grapes are too high. What could the fox do: keep jumping and jumping, or think of another way?
   te: ద్రాక్షలు చాలా ఎత్తులో ఉన్నాయి. నక్క ఏం చేయొచ్చు? అలాగే ఎగురుతూ ఉండాలా, లేక వేరే దారి ఆలోచించాలా?
-  hi: अंगूर बहुत ऊँचे हैं। लोमड़ी क्या करे? बस कूदती रहे, या कोई और तरीका सोचे?
   options: jump, think
 PAGE 04
   image: fox-and-grapes-p04
-  en: The fox jumped and jumped till she was tired. She did not think of another way. At last she sat down, huffing and puffing.
   te: నక్క అలిసిపోయేదాకా ఎగురుతూనే ఉంది. వేరే దారి ఆలోచించలేదు. చివరికి ఆయాసపడుతూ కూర్చుంది.
-  hi: लोमड़ी थकने तक कूदती रही। उसने कोई और तरीका नहीं सोचा। आखिर में वह हाँफती हुई बैठ गई।
 PAGE 05
   image: fox-and-grapes-p05
-  en: Then she put her nose in the air and walked away. "Huh! Those grapes are sour anyway. I didn't even want them!"
   te: తర్వాత ముక్కు పైకెత్తి వెళ్ళిపోతూ అంది: "హుహ్! ఆ ద్రాక్షలు ఎలాగూ పుల్లగా ఉంటాయి. నాకు అసలు అక్కర్లేదు!"
-  hi: फिर वह नाक ऊँची करके चल दी। "हुँह! वैसे भी अंगूर खट्टे हैं। मुझे चाहिए ही नहीं थे!"
 PAGE 06
   image: fox-and-grapes-p06
-  en: A little myna on the vine called out, "Are they really sour, fox? Or are you sad that you could not reach them?"
   te: తీగ మీద కూర్చున్న ఒక చిన్న గోరువంక పిలిచింది: "నిజంగా పుల్లగా ఉన్నాయా, నక్కా? లేక అందలేదని బాధగా ఉందా?"
-  hi: बेल पर बैठी एक छोटी मैना ने पुकारा, "क्या सच में खट्टे हैं, लोमड़ी? या तुम्हें इस बात का दुख है कि तुम उन तक नहीं पहुँच पाईं?"
 PAGE 07
   image: fox-and-grapes-p07
-  en: The fox stopped. "You are right," she said softly. "I really wanted them. I feel a little sad." The myna smiled. "Saying the truth makes your heart feel lighter!"
   te: నక్క ఆగింది. "నువ్వు చెప్పింది నిజమే," అని మెల్లగా అంది. "నాకు అవి నిజంగా కావాలి. కొంచెం బాధగా ఉంది." గోరువంక నవ్వింది. "నిజం చెప్తే మనసు తేలికగా ఉంటుంది!"
-  hi: लोमड़ी रुक गई। "तुम ठीक कहती हो," उसने धीरे से कहा। "मुझे सच में अंगूर चाहिए थे। मैं थोड़ी उदास हूँ।" मैना मुस्कुराई, "सच बोलने से मन हल्का हो जाता है!"
 ASK fg-fruit [story-ask]
-  en: What fruit did the fox want?
   te: నక్కకి ఏ పండ్లు కావాలి?
-  hi: लोमड़ी को कौन-से फल चाहिए थे?
   answer: grapes
-  accept-en: grapes, grape, purple grapes
   accept-te: ద్రాక్ష, ద్రాక్షలు, ద్రాక్షపళ్ళు, ద్రాక్ష పండ్లు, draksha
-  accept-hi: अंगूर, angoor, angur
 ASK fg-bird [story-ask]
-  en: Which bird talked to the fox?
   te: నక్కతో ఏ పక్షి మాట్లాడింది?
-  hi: लोमड़ी से कौन-सी चिड़िया ने बात की?
   answer: myna
-  accept-en: myna, mynah, myna bird, maina
   accept-te: గోరువంక, మైనా, goruvanka, myna
-  accept-hi: मैना, maina, myna
 ASK fg-why [story-why]
-  en: Were the grapes really sour? Why did the fox say they were sour?
   te: ద్రాక్షలు నిజంగా పుల్లగా ఉన్నాయా? నక్క ఎందుకు అవి పుల్లగా ఉన్నాయని చెప్పింది?
-  hi: क्या अंगूर सच में खट्टे थे? लोमड़ी ने उन्हें खट्टा क्यों कहा?
   ideas: they looked sweet, the fox did not even taste them; she could not reach them and felt sad or embarrassed; she pretended she did not want them so she would not feel bad; it is better to say "I wanted it and I feel sad"; next time she could ask for help or find another way
 CHILD-ASKS fg-ca-way
-  q-en: How could the fox get the grapes?
   q-te: నక్క ద్రాక్షలు ఎలా తెచ్చుకోవచ్చు?
-  q-hi: लोमड़ी अंगूर कैसे पा सकती थी?
-  a-en: Many ways! She could ask the farmer nicely, stand on a big stone, or wait for ripe grapes to fall. What idea do you have?
   a-te: చాలా దారులు ఉన్నాయి! రైతుని మర్యాదగా అడగొచ్చు, ఒక పెద్ద రాయి మీద నిలబడొచ్చు, లేదా పండిన ద్రాక్షలు కింద పడే దాకా ఆగొచ్చు. నీకు ఏం ఉపాయం తోచింది?
-  a-hi: कई तरीके थे! वह किसान से प्यार से माँग लेती, किसी बड़े पत्थर पर खड़ी हो जाती, या पके अंगूर नीचे गिरने का इंतज़ार करती। तुम्हें कौन-सा उपाय सूझा?
 CHILD-ASKS fg-ca-sour
-  q-en: Are grapes sour?
   q-te: ద్రాక్షలు పుల్లగా ఉంటాయా?
-  q-hi: क्या अंगूर खट्टे होते हैं?
-  a-en: Ripe grapes are mostly sweet. Some unripe ones can be a little sour. Which grapes do you like, green or purple?
   a-te: పండిన ద్రాక్షలు ఎక్కువగా తియ్యగా ఉంటాయి. పండని కొన్ని కొంచెం పుల్లగా ఉంటాయి. నీకు ఏ ద్రాక్షలు ఇష్టం, పచ్చవా, ఊదా రంగువా?
-  a-hi: पके अंगूर ज़्यादातर मीठे होते हैं। कुछ कच्चे अंगूर थोड़े खट्टे हो सकते हैं। तुम्हें कौन-से अंगूर पसंद हैं, हरे या बैंगनी?
 CHILD-ASKS fg-ca-sad
-  q-en: Is it okay to feel sad when I can't get something?
   q-te: ఏదైనా దొరకనప్పుడు బాధపడడం పర్వాలేదా?
-  q-hi: जब कोई चीज़ न मिले, तो उदास होना ठीक है?
-  a-en: Yes, it is okay. Everyone feels that sometimes. You can say, "I wanted it, and I feel sad." Then take a deep breath, and maybe try another way.
   a-te: అవును, పర్వాలేదు. అందరికీ అప్పుడప్పుడు అలా అనిపిస్తుంది. "నాకు అది కావాలనిపించింది, బాధగా ఉంది" అని చెప్పొచ్చు. తర్వాత గట్టిగా ఊపిరి తీసుకుని, వేరే దారి ప్రయత్నించు.
-  a-hi: हाँ, बिल्कुल ठीक है। कभी-कभी सबको ऐसा लगता है। तुम कह दो, "मुझे वह चाहिए था, और मैं दुखी हूँ।" फिर एक लंबी साँस लो, और शायद कोई और तरीका आज़माओ।
 CHILD-ASKS fg-ca-myna
-  q-en: What is a myna?
   q-te: గోరువంక అంటే ఏంటి?
-  q-hi: मैना कैसी चिड़िया होती है?
-  a-en: A myna is a brown bird with a yellow beak and yellow patches around its eyes. It lives near our homes and can copy sounds. Listen for it chattering in the morning!
   a-te: గోరువంక ఒక గోధుమ రంగు పక్షి. దానికి పసుపు రంగు ముక్కు, కళ్ళ చుట్టూ పసుపు రంగు ఉంటుంది. మన ఇళ్ళ దగ్గరే ఉంటుంది, శబ్దాలని అనుకరిస్తుంది. పొద్దున్నే దాని కిచకిచలు విని చూడు!
-  a-hi: मैना एक भूरी चिड़िया है, जिसकी चोंच पीली होती है और आँखों के आसपास भी पीला रंग होता है। वह हमारे घरों के पास रहती है और आवाज़ों की नकल कर लेती है। सुबह उसकी चहचहाहट सुनना!
 CONTEXT: A hungry fox passes a farmer's garden at the edge of a village and sees juicy purple grapes hanging high on a wooden frame (pandal). She jumps again and again but cannot reach them, and never thinks of another way. Tired, she walks off with her nose in the air, saying the grapes are sour and she never wanted them. A myna on the vine asks whether they are really sour or whether she is sad; the fox admits she wanted them and feels a little sad, and the myna says telling the truth makes the heart lighter. Characters: the fox (proud, then honest), the myna (kind, wise). Value: do not pretend you did not want something; it is okay to say you are disappointed; think of other ways instead of giving up. Words to use: pretend, the truth, disappointed, sad, sour, another way. The phrase "sour grapes" / అందని ద్రాక్ష పుల్లన / अंगूर खट्टे हैं is a well-known saying in all three languages. Avoid: calling the fox a liar or silly; shaming the child for feeling disappointed. changed: the usual fable ends when the fox walks away calling the grapes sour; we added the myna, and the fox admits her real feeling.
 
 == STORY: north-wind-and-sun ==
 TITLE-EN: The Wind and the Sun
 TITLE-TE: గాలి, సూర్యుడు
-TITLE-HI: हवा और सूरज
 AGES: 4-7
 VALUE: being gentle and kind works better than force
 SOURCE: Aesop's fables (The North Wind and the Sun), Indian school retelling
 PAGE 01
   image: north-wind-and-sun-p01
-  en: High in the sky, the Wind and the Sun were arguing. "I am the strongest!" said the Wind. "Let's see," said the Sun kindly.
   te: ఆకాశంలో గాలి, సూర్యుడు వాదించుకుంటున్నారు. "నాకే అందరికంటే ఎక్కువ బలం!" అంది గాలి. "చూద్దాం," అన్నాడు సూర్యుడు ప్రేమగా.
-  hi: आसमान में हवा और सूरज बहस कर रहे थे। "मुझमें सबसे ज़्यादा ताकत है!" हवा बोली। "चलो, देखते हैं," सूरज ने प्यार से कहा।
 PAGE 02
   image: north-wind-and-sun-p02
-  en: Down below, a farmer was walking on the village road, wrapped in a warm shawl. "Whoever makes him take off his shawl is the strongest," said the Sun.
   te: కింద ఊరి దారిలో ఒక రైతు వెచ్చటి శాలువా కప్పుకుని నడుస్తున్నాడు. "అతని శాలువా ఎవరు తీయిస్తారో, వాళ్ళకే ఎక్కువ బలం," అన్నాడు సూర్యుడు.
-  hi: नीचे गाँव की सड़क पर एक किसान गरम शॉल ओढ़कर चल रहा था। सूरज बोला, "जो इसकी शॉल उतरवा दे, वही सबसे ताकतवर।"
 ASK ns-choice [story-choice]
-  en: Who do you think will win: the strong, blowing Wind, or the warm, gentle Sun?
   te: ఎవరు గెలుస్తారని నువ్వు అనుకుంటున్నావు? హోరుమని వీచే గాలా, లేక వెచ్చటి సూర్యుడా?
-  hi: तुम्हें क्या लगता है, कौन जीतेगा: ज़ोर से चलने वाली हवा, या प्यारी गुनगुनी धूप वाला सूरज?
   options: wind, sun
 PAGE 03
   image: north-wind-and-sun-p03
-  en: The Wind went first. Whoosh! The Wind blew hard, then harder. Leaves flew and dust swirled round and round.
   te: మొదట గాలి వంతు. హుష్ష్! గాలి గట్టిగా వీచింది, ఇంకా గట్టిగా వీచింది. ఆకులు ఎగిరాయి, దుమ్ము గిరగిరా తిరిగింది.
-  hi: पहले हवा की बारी आई। सूँ-सूँ! हवा ज़ोर से चली, फिर और ज़ोर से। पत्ते उड़े, धूल गोल-गोल घूमी।
 PAGE 04
   image: north-wind-and-sun-p04
-  en: But the farmer held his shawl tighter and tighter. "Brrr, so cold!" At last the Wind was tired and stopped.
   te: కానీ రైతు శాలువాని ఇంకా ఇంకా గట్టిగా పట్టుకున్నాడు. "అబ్బా, ఎంత చలి!" చివరికి గాలి అలిసిపోయి ఆగిపోయింది.
-  hi: पर किसान ने शॉल को और कसकर पकड़ लिया। "उफ़, कितनी ठंड!" आखिर में हवा थक गई और रुक गई।
 PAGE 05
   image: north-wind-and-sun-p05
-  en: Now it was the Sun's turn. He did not push at all. He just smiled and shone, soft and warm, like morning sun on the veranda.
   te: ఇప్పుడు సూర్యుడి వంతు. సూర్యుడు అస్సలు బలవంతం చేయలేదు. వరండా మీద పడే పొద్దుటి ఎండలా, చిరునవ్వుతో వెచ్చగా, మెల్లగా ప్రకాశించాడు.
-  hi: अब सूरज की बारी थी। सूरज ने कोई ज़ोर नहीं लगाया। वह बस मुस्कुराया, और बरामदे में उतरती सुबह की धूप जैसी गुनगुनी रोशनी फैलाता रहा।
 PAGE 06
   image: north-wind-and-sun-p06
-  en: The farmer felt warm and cosy. "Ah, what a lovely day!" He took off his shawl, folded it, and sat down under a tree.
   te: రైతుకి వెచ్చగా, హాయిగా అనిపించింది. "ఆహా, ఎంత మంచి రోజు!" శాలువా తీసి, మడతపెట్టి, ఒక చెట్టు కింద కూర్చున్నాడు.
-  hi: किसान को गरमाहट और आराम महसूस हुआ। "आहा, कितना अच्छा दिन है!" उसने शॉल उतारी, तह की, और एक पेड़ के नीचे बैठ गया।
 PAGE 07
   image: north-wind-and-sun-p07
-  en: The Wind said, "You won, Sun! I pushed hard, and it did not work." The Sun smiled. "Being gentle and kind works better than pushing."
   te: గాలి అంది: "నువ్వే గెలిచావు, సూర్యా! నేను బలవంతం చేశాను, కానీ పని కాలేదు." సూర్యుడు నవ్వాడు. "బలవంతం కంటే మెత్తగా, ప్రేమగా ఉంటేనే పని బాగా అవుతుంది."
-  hi: हवा बोली, "सूरज, तुम जीत गए! मैंने ज़ोर लगाया, पर कुछ नहीं हुआ।" सूरज मुस्कुराया, "ज़ोर-ज़बरदस्ती से ज़्यादा, प्यार और नरमी से काम बनता है।"
 ASK ns-shawl [story-ask]
-  en: What was the farmer wearing to keep warm?
   te: వెచ్చగా ఉండడానికి రైతు ఏం కప్పుకున్నాడు?
-  hi: गरम रहने के लिए किसान ने क्या ओढ़ा था?
   answer: shawl
-  accept-en: shawl, a shawl, blanket, warm shawl, wrap
   accept-te: శాలువా, శాలువ, దుప్పటి, కంబళి, shaluva, shawl
-  accept-hi: शॉल, शाल, कंबल, चादर, shawl, shaal
 ASK ns-winner [story-ask]
-  en: Who made the farmer take off his shawl?
   te: రైతు చేత శాలువా ఎవరు తీయించారు?
-  hi: किसान की शॉल किसने उतरवाई?
   answer: sun
-  accept-en: sun, the sun, sunshine
   accept-te: సూర్యుడు, సూర్యుడే, ఎండ, suryudu, surya
-  accept-hi: सूरज, सूरज ने, धूप, suraj, sooraj
 ASK ns-why [story-why]
-  en: When the Wind blew hard, why did the farmer hold his shawl even tighter?
   te: గాలి గట్టిగా వీచినప్పుడు రైతు శాలువాని ఇంకా ఎందుకు గట్టిగా పట్టుకున్నాడు?
-  hi: जब हवा ज़ोर से चली, तो किसान ने शॉल और कसकर क्यों पकड़ ली?
   ideas: he felt cold; the wind was pulling at it, so he held on; when someone pushes us we hold on harder; when the sun was warm he wanted to take it off by himself; asking gently works better than forcing, like with friends and toys
 CHILD-ASKS ns-ca-talk
-  q-en: Can the wind and the sun really talk?
   q-te: గాలి, సూర్యుడు నిజంగా మాట్లాడతాయా?
-  q-hi: क्या हवा और सूरज सच में बात करते हैं?
-  a-en: Only in stories! In stories the sun, the moon and the wind can talk, so that we can learn something from them.
   a-te: కథల్లో మాత్రమే! కథల్లో సూర్యుడు, చంద్రుడు, గాలి మాట్లాడతాయి, మనం వాటి నుంచి ఏదైనా నేర్చుకోవడానికి.
-  a-hi: सिर्फ़ कहानियों में! कहानियों में सूरज, चाँद और हवा बात करते हैं, ताकि हम उनसे कुछ सीख सकें।
 CHILD-ASKS ns-ca-wind
-  q-en: Where does the wind come from?
   q-te: గాలి ఎక్కడి నుంచి వస్తుంది?
-  q-hi: हवा कहाँ से आती है?
-  a-en: When the sun warms the air, the warm air goes up and cooler air rushes in to take its place. That moving air is the wind! Go outside and feel it on your face.
   a-te: ఎండకి గాలి వేడెక్కితే, ఆ వేడి గాలి పైకి వెళ్తుంది. దాని చోటుకి చల్లటి గాలి పరుగెత్తుకుంటూ వస్తుంది. అలా కదిలే గాలే మనకి తగిలే గాలి! బయటికి వెళ్ళి ముఖం మీద తగిలేలా చూడు.
-  a-hi: जब धूप से हवा गरम होती है, तो गरम हवा ऊपर चली जाती है और उसकी जगह ठंडी हवा दौड़कर आती है। यही चलती हुई हवा है! बाहर जाकर अपने चेहरे पर महसूस करो।
 CHILD-ASKS ns-ca-hot
-  q-en: Why is the sun warm?
   q-te: సూర్యుడు ఎందుకు వేడిగా ఉంటాడు?
-  q-hi: सूरज गरम क्यों होता है?
-  a-en: The sun is a giant ball of hot, glowing light, very, very far away. Its light travels all the way to us and keeps us warm. Never look straight at the sun, it hurts the eyes.
   a-te: సూర్యుడు చాలా చాలా దూరంలో ఉన్న ఒక పెద్ద వేడి వెలుగు ముద్ద. దాని వెలుగు మన దాకా ప్రయాణించి మనల్ని వెచ్చగా ఉంచుతుంది. సూర్యుడిని ఎప్పుడూ నేరుగా చూడకు, కళ్ళు నొప్పెడతాయి.
-  a-hi: सूरज बहुत, बहुत दूर एक बहुत बड़ा, गरम, चमकता गोला है। उसकी रोशनी हम तक आती है और हमें गरम रखती है। सूरज को कभी सीधे मत देखना, आँखों को नुकसान होता है।
 CHILD-ASKS ns-ca-gentle
-  q-en: How can I be gentle like the sun?
   q-te: నేను సూర్యుడి లాగా మెత్తగా ఎలా ఉండాలి?
-  q-hi: मैं सूरज की तरह नरमी से कैसे रहूँ?
-  a-en: Ask nicely instead of grabbing, use soft words, share, and wait for your turn. People love to help someone who is gentle!
   a-te: లాక్కోకుండా మర్యాదగా అడుగు, మెత్తగా మాట్లాడు, పంచుకో, నీ వంతు వచ్చే దాకా ఆగు. మెత్తగా ఉండేవాళ్ళకి అందరూ ఇష్టంగా సాయం చేస్తారు!
-  a-hi: छीनने की जगह प्यार से माँगो, मीठे शब्द बोलो, चीज़ें बाँटो, और अपनी बारी का इंतज़ार करो। नरमी से रहने वालों की मदद सब खुशी से करते हैं!
 CONTEXT: The Wind and the Sun argue about who is stronger. They see a farmer walking on a village road wrapped in a warm shawl and agree that whoever makes him take it off is stronger. The Wind blows harder and harder, but the farmer only holds his shawl tighter, and the Wind gives up. The Sun shines warmly and gently; the farmer feels warm, takes off his shawl, folds it and sits under a tree. The Wind admits the Sun won, and the Sun says being gentle and kind works better than pushing. Characters: the Wind (proud, loud, learns), the Sun (calm, kind), the farmer. Value: gentleness and kindness work better than force; with people we ask, we do not push or grab. Words to use: gentle, kind, force, push, warm, shawl / శాలువా / शॉल. In Telugu the Sun is సూర్యుడు (masculine) and the wind గాలి; in Hindi सूरज is masculine and हवा feminine. Science links: wind is moving air; never look straight at the sun. Avoid: making the Wind a villain; dangerous storm images. changed: the usual telling has the North Wind and a traveller in a cloak; here it is the wind and a village farmer in a shawl.

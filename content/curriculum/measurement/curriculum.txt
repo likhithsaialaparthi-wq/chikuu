@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: measurement
 TITLE-EN: Measuring: long, heavy, full
-TITLE-TE: కొలతలు: పొడవు, బరువు, నిండు
-TITLE-HI: नापना: लंबा, भारी, भरा
 AGES: 5-8
 AREA: numbers
 MONTHS: all

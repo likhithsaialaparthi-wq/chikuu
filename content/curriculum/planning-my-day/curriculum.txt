@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: planning-my-day
 TITLE-EN: Planning my day
-TITLE-TE: నా రోజు ప్లాన్
-TITLE-HI: मेरे दिन का प्लान
 AGES: 4-7
 AREA: thinking
 MONTHS: all

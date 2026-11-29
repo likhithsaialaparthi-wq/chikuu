@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-easter
 TITLE-EN: Easter, the festival of new life
-TITLE-TE: ఈస్టర్, కొత్త జీవపు పండుగ
-TITLE-HI: ईस्टर, नए जीवन का त्योहार
 AGES: 3-8
 AREA: festivals
 MONTHS: mar apr

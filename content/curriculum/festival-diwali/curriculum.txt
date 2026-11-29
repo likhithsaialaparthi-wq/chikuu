@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-diwali
 TITLE-EN: Diwali, the festival of lights
-TITLE-TE: దీపావళి, దీపాల పండుగ
-TITLE-HI: दीवाली, रोशनी का त्योहार
 AGES: 3-8
 AREA: festivals
 MONTHS: oct nov

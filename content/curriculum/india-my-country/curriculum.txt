@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: india-my-country
 TITLE-EN: India, my country
-TITLE-TE: భారతదేశం, మా దేశం
-TITLE-HI: भारत, मेरा देश
 AGES: 6-8
 AREA: world
 MONTHS: jan aug

@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: movement-chikuu-says
 TITLE-EN: Chikuu says: move and play
-TITLE-TE: చిక్కు చెబుతోంది: కదులుదాం, ఆడుకుందాం
-TITLE-HI: चिक्कू कहता है: चलो हिलें-डुलें
 AGES: 3-6
 AREA: body
 MONTHS: all

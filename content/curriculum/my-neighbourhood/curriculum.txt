@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: my-neighbourhood
 TITLE-EN: My neighbourhood
-TITLE-TE: మన చుట్టుపక్కల ప్రదేశాలు
-TITLE-HI: मेरा मोहल्ला
 AGES: 4-7
 AREA: world
 MONTHS: jul

@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: stories-vikram-betal
 TITLE-EN: Vikram and Betal stories
-TITLE-TE: విక్రమార్కుడు, బేతాళుడు కథలు
-TITLE-HI: राजा विक्रम और बेताल की कहानियाँ
 AGES: 7-8
 AREA: stories
 MONTHS: oct nov dec
@@ -10,6 +8,7 @@ DAY: fri
 TRADITION: all
 REGION: all
 HOST: surya
+LANG: te
 GOAL: The child listens to five Vikram and Betal stories, answers Betal's riddle in their own words with a reason, and then compares it with King Vikram's wise answer.
 ACTIVITIES: story-listen story-ask story-why story-talk
 TEACHER NOTES:
@@ -20,506 +19,285 @@ TEACHER NOTES:
 
 == LESSON 00: Story time ==
 SAY bt-intro
-  en: Night has fallen. King Vikram walks to an old tree to carry Betal, a glowing, chatty spirit who loves riddles. Every story ends with a riddle, and Betal asks you first. Listen closely.
   te: రాత్రయింది. విక్రమార్క మహారాజు ఒక పాత చెట్టు దగ్గరికి వెళ్తున్నాడు, మెరిసే వాగుడుకాయ బేతాళుడిని మోసుకురావడానికి. బేతాళుడికి కథలు, ప్రశ్నలు అంటే ఇష్టం. ప్రతి కథ చివర ఒక ప్రశ్న ఉంటుంది, ముందు నిన్నే అడుగుతాడు. బాగా విను.
-  hi: रात हो गई है। राजा विक्रम एक पुराने पेड़ के पास जा रहे हैं, चमकते, बातूनी बेताल को लाने। बेताल को कहानियाँ और पहेलियाँ बहुत पसंद हैं। हर कहानी के अंत में पहेली होती है, और पहले वह तुमसे पूछेगा। ध्यान से सुनना।
 KIND bt-cheer
-  en: That answer came from careful thinking. Betal is nodding, and so is King Vikram.
   te: జాగ్రత్తగా ఆలోచించి చెప్పావు. బేతాళుడు తల ఊపుతున్నాడు, విక్రమార్కుడు కూడా.
-  hi: ध्यान से सोचकर बताया तुमने। बेताल सिर हिला रहा है, राजा विक्रम भी।
 KIND bt-retry
-  en: Betal whispers, "Hmm, remember the story. Who was there, and what did they do?" Look at the picture for a clue.
   te: బేతాళుడు గుసగుసగా అంటున్నాడు, "ఊఁ, కథ గుర్తు తెచ్చుకో. ఎవరున్నారు, ఏం చేశారు?" బొమ్మ చూస్తే క్లూ దొరుకుతుంది.
-  hi: बेताल फुसफुसाया, "हम्म, कहानी याद करो। कौन था, उसने क्या किया?" तस्वीर देखो, उसमें इशारा मिलेगा।
 
 == STORY: betal-three-fussy-brothers ==
 TITLE-EN: Betal and the Three Fussy Brothers
 TITLE-TE: బేతాళుడు, ముగ్గురు సున్నితమైన అన్నదమ్ములు
-TITLE-HI: बेताल और तीन नखरीले भाई
 AGES: 7-8
 VALUE: cleverness; look for proof before you decide
 SOURCE: Vetala Panchavimshati (Baital Pachisi), Sanskrit story collection; tale 8 in Somadeva's order (the three fastidious men)
 PAGE 01
   image: betal-three-fussy-brothers-p01
-  en: Long ago, brave King Vikram ruled the city of Ujjain. One dark night he walked to an old tree, where a spirit called Betal hung upside down from a branch.
   te: చాలా కాలం క్రితం ఉజ్జయిని నగరాన్ని ధైర్యవంతుడైన విక్రమార్క మహారాజు పాలించేవాడు. ఒక చీకటి రాత్రి ఆయన ఒక పాత చెట్టు దగ్గరికి వెళ్ళాడు. ఆ కొమ్మకి బేతాళుడు అనే భూతం తలకిందులుగా వేలాడుతున్నాడు.
-  hi: बहुत समय पहले उज्जैन नगर में बहादुर राजा विक्रम राज करते थे। एक अँधेरी रात वे एक पुराने पेड़ के पास गए, जहाँ बेताल नाम की एक आत्मा डाल से उल्टी लटकी थी।
 PAGE 02
   image: betal-three-fussy-brothers-p02
-  en: Betal was not scary at all. He glowed like a lamp, giggled a lot and loved to talk! Vikram had promised a wise old sage to bring Betal to him, so he lifted Betal onto his shoulder.
   te: బేతాళుడు అస్సలు భయంకరంగా లేడు. దీపంలా మెరుస్తూ, కిలకిలా నవ్వుతూ, బోలెడు మాట్లాడేవాడు! బేతాళుడిని తెస్తానని విక్రమార్కుడు ఒక ముసలి మునికి మాట ఇచ్చాడు. అందుకే బేతాళుడిని భుజం మీద ఎక్కించుకున్నాడు.
-  hi: बेताल ज़रा भी डरावना नहीं था। वह दीये जैसा चमकता, खूब खिलखिलाता और बहुत बातें करता! विक्रम ने एक बूढ़े साधु से वादा किया था कि बेताल को उनके पास लाएँगे, इसलिए उन्होंने बेताल को कंधे पर उठा लिया।
 PAGE 03
   image: betal-three-fussy-brothers-p03
-  en: "The road is long, King!" said Betal. "I'll tell you a story with a riddle at the end. If you know the answer, you must say it. And then, whoosh, I fly back to my tree!"
   te: "దారి చాలా పొడవు, రాజా!" అన్నాడు బేతాళుడు. "నీకో కథ చెప్తా, చివర ఒక ప్రశ్న అడుగుతా. జవాబు తెలిస్తే చెప్పాల్సిందే. చెప్పగానే, రివ్వున నేను మళ్ళీ చెట్టు మీదికి ఎగిరిపోతా!"
-  hi: "रास्ता लंबा है, राजा!" बेताल बोला। "मैं तुम्हें एक कहानी सुनाता हूँ, जिसके अंत में पहेली है। जवाब पता हो, तो बताना ही पड़ेगा। और फिर, फुर्र! मैं वापस अपने पेड़ पर उड़ जाऊँगा!"
 PAGE 04
   image: betal-three-fussy-brothers-p04
-  en: "Once there were three very fussy brothers. A king invited them to a feast. The first brother sniffed the rice and said, 'This rice grew next to a goat shed. I can smell it!' The cook checked. It was true!"
   te: "ఒకప్పుడు బాగా సున్నితమైన ముగ్గురు అన్నదమ్ములు ఉండేవాళ్ళు. ఒక రాజు వాళ్ళని విందుకి పిలిచాడు. మొదటి అన్న అన్నం వాసన చూసి, 'ఈ బియ్యం మేకల పాక పక్కన పండింది. నాకు వాసన తెలుస్తోంది!' అన్నాడు. వంటవాడు కనుక్కుంటే, నిజమే!"
-  hi: "एक बार तीन बहुत नखरीले भाई थे। एक राजा ने उन्हें दावत पर बुलाया। पहले भाई ने चावल सूँघकर कहा, 'यह चावल बकरियों के बाड़े के पास उगा है। मुझे गंध आ रही है!' रसोइए ने पता किया। बात सच थी!"
 PAGE 05
   image: betal-three-fussy-brothers-p05
-  en: "At night the second brother could not sleep. 'A cricket is chirping in the garden, three walls away!' The guards searched and found one tiny cricket."
   te: "రాత్రి రెండో అన్నకి నిద్ర పట్టలేదు. 'మూడు గోడల అవతల తోటలో ఒక కీచురాయి అరుస్తోంది!' అన్నాడు. కాపలావాళ్ళు వెతికితే, ఒక చిన్న కీచురాయి దొరికింది."
-  hi: "रात को दूसरे भाई को नींद नहीं आई। 'तीन दीवारों के पार बगीचे में एक झींगुर चीं-चीं कर रहा है!' पहरेदारों ने ढूँढा, तो सच में एक नन्हा झींगुर मिला।"
 PAGE 06
   image: betal-three-fussy-brothers-p06
-  en: "The third brother slept on seven soft mattresses. In the morning he rubbed his back. 'Ouch! Something poked me all night!' Under the very last mattress was one single hair, and his back had a thin red line."
   te: "మూడో తమ్ముడు ఏడు మెత్తని పరుపుల మీద పడుకున్నాడు. పొద్దున్నే వీపు రుద్దుకుంటూ, 'అబ్బా! రాత్రంతా ఏదో గుచ్చుకుంది!' అన్నాడు. అన్నిటికన్నా కింది పరుపు కింద ఒకే ఒక వెంట్రుక ఉంది. అతని వీపు మీద సన్నని ఎర్రని గీత పడింది."
-  hi: "तीसरा भाई सात मुलायम गद्दों पर सोया। सुबह वह पीठ मलते हुए बोला, 'उफ़! रात भर कुछ चुभता रहा!' सबसे नीचे वाले गद्दे के नीचे बस एक बाल था, और उसकी पीठ पर एक पतली लाल लकीर बन गई थी।"
 PAGE 07
   image: betal-three-fussy-brothers-p07
-  en: Betal swung his glowing legs and grinned. "Now tell me, King: which brother was the fussiest of all?"
   te: బేతాళుడు మెరిసే కాళ్ళు ఊపుతూ నవ్వాడు. "ఇప్పుడు చెప్పు రాజా, ముగ్గురిలో అందరికన్నా సున్నితమైనవాడు ఎవరు?"
-  hi: बेताल ने अपने चमकते पैर झुलाए और मुस्कुराया। "अब बताओ, राजा: तीनों में सबसे ज़्यादा नखरीला कौन था?"
 ASK bf-riddle [story-why]
-  en: Betal's riddle, and you go first. Rice brother, cricket brother or mattress brother: who was the fussiest? Tell me why.
   te: బేతాళుడి ప్రశ్న, ముందు నువ్వే. అన్నం అన్న, కీచురాయి అన్న, పరుపుల తమ్ముడు... అందరికన్నా సున్నితమైనవాడు ఎవరు? ఎందుకో చెప్పు.
-  hi: बेताल की पहेली, और पहले तुम्हारी बारी। चावल वाला, झींगुर वाला या गद्दों वाला भाई: सबसे ज़्यादा नखरीला कौन? वजह भी बताओ।
   ideas: the mattress brother, because he felt one hair through seven mattresses and the red line on his back proved it; the rice brother, because smelling where rice grew is amazing; the cricket brother, because hearing through three walls is amazing; any answer with a reason is good
 SAY bf-king
-  en: King Vikram thought and said, "The mattress brother! The others smelled and heard things, but he felt one hair through seven mattresses, and the red line on his back was proof." "Clever king!" giggled Betal, and whoosh, he flew back to his tree!
   te: విక్రమార్కుడు ఆలోచించి అన్నాడు, "పరుపుల తమ్ముడు! మిగతా ఇద్దరూ వాసన, శబ్దం కనిపెట్టారు. కానీ అతను ఏడు పరుపుల కింద ఉన్న ఒక్క వెంట్రుకని కూడా కనిపెట్టాడు. వీపు మీద ఎర్రని గీతే దానికి రుజువు." "తెలివైన రాజా!" అని బేతాళుడు కిలకిలా నవ్వి, రివ్వున చెట్టు మీదికి ఎగిరిపోయాడు!
-  hi: राजा विक्रम ने सोचकर कहा, "गद्दों वाला भाई! बाकी दोनों ने गंध और आवाज़ पहचानी, पर उसने सात गद्दों के नीचे एक बाल महसूस कर लिया, और पीठ की लाल लकीर इसका सबूत थी।" "वाह, चतुर राजा!" बेताल खिलखिलाया, और फुर्र से वापस पेड़ पर उड़ गया!
 ASK bf-mattress [story-ask]
-  en: How many mattresses did the third brother sleep on?
   te: మూడో తమ్ముడు ఎన్ని పరుపుల మీద పడుకున్నాడు?
-  hi: तीसरा भाई कितने गद्दों पर सोया?
   answer: seven
-  accept-en: seven, 7, seven mattresses
   accept-te: ఏడు, 7, ఏడు పరుపులు, edu, yedu
-  accept-hi: सात, 7, सात गद्दे, saat, sat
 ASK bf-cricket [story-ask]
-  en: What tiny creature did the second brother hear in the garden?
   te: రెండో అన్నకి తోటలో ఏ చిన్న పురుగు అరుపు వినిపించింది?
-  hi: दूसरे भाई को बगीचे में किस नन्हे कीड़े की आवाज़ सुनाई दी?
   answer: cricket
-  accept-en: cricket, a cricket, insect, bug
   accept-te: కీచురాయి, కీచురాళ్ళు, కీటకం, పురుగు, cricket, keechurayi
-  accept-hi: झींगुर, कीड़ा, cricket, jhingur, jheengur
 CHILD-ASKS bf-ca-ghosts
-  q-en: Are ghosts real?
   q-te: భూతాలు నిజంగా ఉంటాయా?
-  q-hi: क्या भूत सच में होते हैं?
-  a-en: Betal is a make-believe character in a very old story book, like a cartoon from long ago. He is there to tell fun stories and riddles. There is nothing to be scared of!
   a-te: బేతాళుడు చాలా పాత కథల పుస్తకంలో ఉండే ఊహా పాత్ర, పాత కాలపు కార్టూన్ లాగా. సరదా కథలు, ప్రశ్నలు చెప్పడానికే ఉన్నాడు. భయపడాల్సింది ఏమీ లేదు!
-  a-hi: बेताल एक बहुत पुरानी कहानियों की किताब का काल्पनिक किरदार है, पुराने ज़माने के कार्टून जैसा। वह तो बस मज़ेदार कहानियाँ और पहेलियाँ सुनाने के लिए है। डरने की कोई बात नहीं!
 CHILD-ASKS bf-ca-fly-back
-  q-en: Why does Betal fly back to the tree?
   q-te: బేతాళుడు మళ్ళీ చెట్టు మీదికి ఎందుకు ఎగిరిపోతాడు?
-  q-hi: बेताल वापस पेड़ पर क्यों उड़ जाता है?
-  a-en: That's Betal's game! The king had to carry him without speaking. But Betal's riddles are so interesting that Vikram always answers, and then Betal zooms back, laughing. So they get to play again and again!
   a-te: అదే బేతాళుడి ఆట! రాజు మాట్లాడకుండా అతన్ని మోసుకెళ్ళాలి. కానీ బేతాళుడి ప్రశ్నలు ఎంత ఆసక్తిగా ఉంటాయంటే, విక్రమార్కుడు జవాబు చెప్పేస్తాడు. వెంటనే బేతాళుడు నవ్వుతూ ఎగిరిపోతాడు. అలా ఆట మళ్ళీ మళ్ళీ మొదలవుతుంది!
-  a-hi: यही तो बेताल का खेल है! राजा को उसे बिना बोले ले जाना था। पर बेताल की पहेलियाँ इतनी मज़ेदार होती हैं कि विक्रम जवाब दे ही देते हैं, और बेताल हँसता हुआ वापस उड़ जाता है। इसलिए खेल बार-बार चलता है!
 CHILD-ASKS bf-ca-hair
-  q-en: Can one hair really poke through seven mattresses?
   q-te: ఒక్క వెంట్రుక నిజంగా ఏడు పరుపుల్లోంచి గుచ్చుకుంటుందా?
-  q-hi: क्या एक बाल सच में सात गद्दों के पार चुभ सकता है?
-  a-en: Not in real life! That's what makes the story funny. Storytellers make things super big or super tiny so we laugh and think. Can you feel a hair under your pillow? Try it!
   a-te: నిజ జీవితంలో అలా జరగదు! అదే ఈ కథలో సరదా. కథ చెప్పేవాళ్ళు విషయాల్ని బాగా పెద్దగానో, బాగా చిన్నగానో చెప్తారు, మనం నవ్వి ఆలోచించడానికి. నీ దిండు కింద వెంట్రుక పెట్టి చూడు, తెలుస్తుందా?
-  a-hi: असल ज़िंदगी में नहीं! यही तो कहानी का मज़ा है। कहानी सुनाने वाले बातों को बहुत बड़ा या बहुत छोटा बना देते हैं, ताकि हम हँसें और सोचें। अपने तकिये के नीचे एक बाल रखकर देखो, पता चलता है क्या?
 CHILD-ASKS bf-ca-why-carry
-  q-en: Why does King Vikram carry Betal?
   q-te: విక్రమార్కుడు బేతాళుడిని ఎందుకు మోసుకెళ్తాడు?
-  q-hi: राजा विक्रम बेताल को क्यों ले जाते हैं?
-  a-en: King Vikram gave his word to an old sage that he would bring Betal. A good king keeps his promise, even when the job is hard and the night is long. Vikram never gives up!
   a-te: బేతాళుడిని తెస్తానని విక్రమార్కుడు ఒక ముసలి మునికి మాట ఇచ్చాడు. పని కష్టమైనా, రాత్రి పొడవైనా, మంచి రాజు ఇచ్చిన మాట నిలబెట్టుకుంటాడు. విక్రమార్కుడు ఎప్పుడూ పట్టు వదలడు!
-  a-hi: राजा विक्रम ने एक बूढ़े साधु को वचन दिया था कि बेताल को लाएँगे। काम मुश्किल हो या रात लंबी, अच्छा राजा अपना वादा निभाता है। विक्रम कभी हार नहीं मानते!
 CONTEXT:
 This first story introduces the frame. King Vikram (Vikramaditya) of Ujjain promised an old sage to bring him Betal, a spirit who hangs upside down from a tree. Betal is a funny, glowing, chatty spirit: he tells a story while being carried, ends it with a riddle, and if the king answers, Betal flies back to the tree and the game starts again. Story: a king invites three very fussy (sensitive) brothers to a feast. The first smells that the rice grew next to a goat shed; the second hears a cricket three walls away; the third feels one hair under seven mattresses and wakes with a red line on his back. Riddle: who is the fussiest? Vikram: the mattress brother, because the red line was proof he really felt it. Value: cleverness; look for proof before deciding. Words: fussy, sensitive, proof, riddle, mattress. Avoid: calling Betal a ghost who hurts people; the sage being a bad sorcerer (in the original the holy man has a wicked plan; leave that out). changed: in the original the rice grew near a cremation ground and the second brother was fussy about women; here the rice grew near a goat shed and the second brother is fussy about noise (a cricket).
 
 == STORY: betal-the-sleeping-lion ==
 TITLE-EN: Betal and the Sleeping Lion
 TITLE-TE: బేతాళుడు, నిద్రపోతున్న సింహం
-TITLE-HI: बेताल और सोता हुआ शेर
 AGES: 7-8
 VALUE: cleverness needs common sense; listen to a friend's warning
 SOURCE: Vetala Panchavimshati (Baital Pachisi), Sanskrit story collection; tale 22 in Somadeva's order (the four brothers and the lion)
 PAGE 01
   image: betal-the-sleeping-lion-p01
-  en: Once again King Vikram walked back to the old tree and lifted Betal onto his shoulder. Betal yawned a glowing yawn. "Another story, King? This one has four friends and a very big cat!"
   te: విక్రమార్కుడు మళ్ళీ పాత చెట్టు దగ్గరికి వెళ్ళి బేతాళుడిని భుజం మీద ఎక్కించుకున్నాడు. బేతాళుడు మెరుస్తూ ఆవలించాడు. "ఇంకో కథా, రాజా? ఇందులో నలుగురు స్నేహితులు, ఒక పెద్ద పిల్లి ఉన్నాయి!"
-  hi: राजा विक्रम फिर से पुराने पेड़ के पास गए और बेताल को कंधे पर उठा लिया। बेताल ने एक चमकती जम्हाई ली। "एक और कहानी, राजा? इसमें चार दोस्त हैं और एक बहुत बड़ी बिल्ली!"
 PAGE 02
   image: betal-the-sleeping-lion-p02
-  en: "Four friends walked through a forest. Three of them had read many, many books. The fourth had read only a few, but he had lots of common sense."
   te: "నలుగురు స్నేహితులు అడవిలో నడుస్తున్నారు. ముగ్గురు బోలెడు పుస్తకాలు చదివారు. నాలుగో అతను కొన్నే చదివాడు, కానీ అతనికి లోకజ్ఞానం చాలా ఉంది."
-  hi: "चार दोस्त एक जंगल से गुज़र रहे थे। तीन ने बहुत सारी किताबें पढ़ी थीं। चौथे ने कम पढ़ा था, पर उसमें समझ-बूझ बहुत थी।"
 PAGE 03
   image: betal-the-sleeping-lion-p03
-  en: "Under a tree, a huge lion lay fast asleep, snoring. 'From its paw I can tell how old it is!' said the first friend. 'From its mane I can tell how strong it is!' said the second."
   te: "ఒక చెట్టు కింద పెద్ద సింహం గురక పెడుతూ గాఢంగా నిద్రపోతోంది. 'దీని పంజా చూసి వయసు చెప్పగలను!' అన్నాడు మొదటి స్నేహితుడు. 'జూలు చూసి దీని బలం చెప్పగలను!' అన్నాడు రెండోవాడు."
-  hi: "एक पेड़ के नीचे एक बड़ा शेर खर्राटे लेते हुए गहरी नींद में सो रहा था। 'इसका पंजा देखकर मैं इसकी उम्र बता सकता हूँ!' पहला दोस्त बोला। 'इसका अयाल देखकर मैं इसकी ताकत बता सकता हूँ!' दूसरा बोला।"
 PAGE 04
   image: betal-the-sleeping-lion-p04
-  en: "'And I know a special song that wakes up any animal,' said the third friend. 'Watch how clever I am!'"
   te: "'ఏ జంతువునైనా నిద్ర లేపే ప్రత్యేకమైన పాట నాకు తెలుసు,' అన్నాడు మూడో స్నేహితుడు. 'నేనెంత తెలివైనవాడినో చూడండి!'"
-  hi: "'और मुझे एक खास गाना आता है, जो किसी भी जानवर को जगा देता है,' तीसरा दोस्त बोला। 'देखो, मैं कितना होशियार हूँ!'"
 PAGE 05
   image: betal-the-sleeping-lion-p05
-  en: "'Wait!' said the fourth friend. 'A hungry lion should stay asleep. Please don't!' But the third friend did not listen. So the fourth friend quickly climbed up a tall tree."
   te: "'ఆగు!' అన్నాడు నాలుగో స్నేహితుడు. 'ఆకలితో ఉన్న సింహం నిద్రపోతూనే ఉండాలి. దయచేసి లేపకు!' కానీ మూడోవాడు వినలేదు. అందుకే నాలుగో స్నేహితుడు గబగబా ఒక పొడవైన చెట్టు ఎక్కేశాడు."
-  hi: "'रुको!' चौथा दोस्त बोला। 'भूखा शेर सोता रहे, वही अच्छा है। उसे मत जगाओ!' पर तीसरे दोस्त ने नहीं सुना। तब चौथा दोस्त झट से एक ऊँचे पेड़ पर चढ़ गया।"
 PAGE 06
   image: betal-the-sleeping-lion-p06
-  en: "The third friend sang his song. The lion opened one eye, then the other, and gave a huge ROAR! The three book-friends ran so fast that they scrambled up the very same tree."
   te: "మూడోవాడు తన పాట పాడాడు. సింహం ఒక కన్ను తెరిచింది, తర్వాత ఇంకో కన్ను. ఆ తర్వాత పెద్దగా గర్జించింది! ముగ్గురు పుస్తకాల స్నేహితులు పరుగో పరుగు, అదే చెట్టు ఎక్కేశారు."
-  hi: "तीसरे दोस्त ने अपना गाना गाया। शेर ने एक आँख खोली, फिर दूसरी, और ज़ोर से दहाड़ा! तीनों किताबी दोस्त इतनी तेज़ भागे कि उसी पेड़ पर चढ़ गए।"
 PAGE 07
   image: betal-the-sleeping-lion-p07
-  en: "The lion stretched, yawned and strolled away into the forest. Up on the branches, the third friend whispered, 'Next time, I'll listen to you.'"
   te: "సింహం ఒళ్ళు విరుచుకుని, ఆవలించి, మెల్లగా అడవిలోకి వెళ్ళిపోయింది. కొమ్మల మీద కూర్చున్న మూడోవాడు గుసగుసగా అన్నాడు, 'ఈసారి నీ మాట వింటాను.'"
-  hi: "शेर ने अँगड़ाई ली, जम्हाई ली और आराम से जंगल में चला गया। डाल पर बैठा तीसरा दोस्त धीरे से बोला, 'अगली बार मैं तुम्हारी बात सुनूँगा।'"
 PAGE 08
   image: betal-the-sleeping-lion-p08
-  en: Betal clapped his glowing hands. "So, King Vikram: of the four friends, who was the wisest?"
   te: బేతాళుడు మెరిసే చేతులతో చప్పట్లు కొట్టాడు. "ఇప్పుడు చెప్పు విక్రమార్కా: నలుగురిలో అందరికన్నా వివేకవంతుడు ఎవరు?"
-  hi: बेताल ने अपने चमकते हाथों से ताली बजाई। "तो राजा विक्रम, बताओ: चारों दोस्तों में सबसे समझदार कौन था?"
 ASK bl-riddle [story-why]
-  en: Your turn before the king's. Which of the four friends was the wisest? Give Betal a reason.
   te: రాజు కన్నా ముందు నీ వంతు. నలుగురు స్నేహితుల్లో అందరికన్నా వివేకవంతుడు ఎవరు? బేతాళుడికి కారణం చెప్పు.
-  hi: राजा से पहले तुम्हारी बारी। चारों दोस्तों में सबसे समझदार कौन था? बेताल को वजह बताओ।
   ideas: the fourth friend, because he knew waking a lion is unsafe and he warned the others; he used common sense; knowing many things is not enough, you must know when not to do something; the first or second friend because they knew a lot; any answer with a reason is good
 SAY bl-king
-  en: King Vikram smiled. "The fourth friend, who had read the fewest books. Knowing many things is good, but knowing when NOT to do something is wisdom." "Ha! Right on the nose!" laughed Betal, and whoosh, back to his tree he flew!
   te: విక్రమార్కుడు నవ్వుతూ అన్నాడు, "తక్కువ పుస్తకాలు చదివిన నాలుగో స్నేహితుడే. చాలా విషయాలు తెలియడం మంచిదే. కానీ ఏ పని చేయకూడదో తెలియడమే అసలైన వివేకం." "హహ! భలే చెప్పావు!" అని బేతాళుడు నవ్వి, రివ్వున చెట్టు మీదికి ఎగిరిపోయాడు!
-  hi: राजा विक्रम मुस्कुराए। "चौथा दोस्त, जिसने सबसे कम किताबें पढ़ी थीं। बहुत कुछ जानना अच्छा है, पर यह जानना कि क्या नहीं करना है, वही असली समझदारी है।" "हा हा! बिल्कुल सही!" बेताल हँसा, और फुर्र से वापस पेड़ पर उड़ गया!
 ASK bl-song [story-ask]
-  en: What did the third friend do to wake up the lion?
   te: సింహాన్ని నిద్ర లేపడానికి మూడో స్నేహితుడు ఏం చేశాడు?
-  hi: शेर को जगाने के लिए तीसरे दोस्त ने क्या किया?
   answer: song
-  accept-en: song, sang, sang a song, a song, singing, he sang
   accept-te: పాట, పాట పాడాడు, పాడాడు, paata, pata, paadaadu
-  accept-hi: गाना, गाना गाया, गाया, गीत, gaana, gana, gaaya
 CHILD-ASKS bl-ca-books
-  q-en: So is reading books not good?
   q-te: అంటే పుస్తకాలు చదవడం మంచిది కాదా?
-  q-hi: तो क्या किताबें पढ़ना अच्छा नहीं है?
-  a-en: Reading books is wonderful! The story just says: use what you read with common sense. The best is to read lots AND think, "Is this safe? Is this kind?"
   a-te: పుస్తకాలు చదవడం చాలా మంచిది! కథ చెప్పేది ఇంతే: చదివినదాన్ని లోకజ్ఞానంతో వాడాలి. బోలెడు చదువుతూ, "ఇది సురక్షితమా? ఇది మంచిదా?" అని ఆలోచించడమే అన్నిటికన్నా గొప్ప.
-  a-hi: किताबें पढ़ना तो बहुत अच्छा है! कहानी बस इतना कहती है कि जो पढ़ो, उसे समझ-बूझ से इस्तेमाल करो। सबसे अच्छा है खूब पढ़ना और सोचना, "क्या यह सुरक्षित है? क्या यह अच्छा है?"
 CHILD-ASKS bl-ca-common-sense
-  q-en: What is common sense?
   q-te: లోకజ్ఞానం అంటే ఏంటి?
-  q-hi: समझ-बूझ क्या होती है?
-  a-en: Common sense is simple everyday thinking. Like knowing not to touch a hot pan, or to look both ways before crossing the road. You don't need a book for it, just a careful mind!
   a-te: లోకజ్ఞానం అంటే రోజువారీ సాదాసీదా ఆలోచన. వేడి గిన్నెని ముట్టుకోకూడదని, రోడ్డు దాటే ముందు రెండు వైపులా చూడాలని తెలియడం లాంటిది. దీనికి పుస్తకం అక్కర్లేదు, జాగ్రత్తగా ఆలోచించే బుర్ర చాలు!
-  a-hi: समझ-बूझ मतलब रोज़ की सीधी-सादी सोच। जैसे यह जानना कि गरम बर्तन नहीं छूना, या सड़क पार करने से पहले दोनों तरफ़ देखना। इसके लिए किताब नहीं चाहिए, बस ध्यान से सोचने वाला दिमाग!
 CHILD-ASKS bl-ca-lions
-  q-en: Would a real lion eat people?
   q-te: నిజమైన సింహం మనుషుల్ని తింటుందా?
-  q-hi: क्या असली शेर इंसानों को खा जाता है?
-  a-en: Lions are wild animals that mostly hunt deer and zebras. They live far away in forests and grasslands. We see them safely in a zoo or on TV, always with a grown-up, and never go close.
   a-te: సింహాలు అడవి జంతువులు. ఎక్కువగా జింకల్ని, జీబ్రాల్ని వేటాడతాయి. ఇవి దూరంగా అడవుల్లో, గడ్డి మైదానాల్లో ఉంటాయి. మనం వాటిని జూలోనో టీవీలోనో, పెద్దవాళ్ళతో కలిసి, దూరం నుంచే చూస్తాం.
-  a-hi: शेर जंगली जानवर हैं, जो ज़्यादातर हिरन और ज़ेबरा का शिकार करते हैं। वे दूर जंगलों और घास के मैदानों में रहते हैं। हम उन्हें चिड़ियाघर या टीवी पर, हमेशा बड़ों के साथ और दूर से ही देखते हैं।
 CHILD-ASKS bl-ca-third-friend
-  q-en: Was the third friend a bad person?
   q-te: మూడో స్నేహితుడు చెడ్డవాడా?
-  q-hi: क्या तीसरा दोस्त बुरा था?
-  a-en: Not bad, just showing off! He wanted everyone to see how clever he was, and forgot to think. In the end he said sorry and learned to listen. We all learn like that sometimes.
   a-te: చెడ్డవాడు కాదు, గొప్పలు చూపించుకోవాలనుకున్నాడు అంతే! తన తెలివి అందరూ చూడాలనుకుని, ఆలోచించడం మర్చిపోయాడు. చివరికి తన స్నేహితుడి మాట వినడం నేర్చుకున్నాడు. మనమందరం కూడా అప్పుడప్పుడు అలాగే నేర్చుకుంటాం.
-  a-hi: बुरा नहीं, बस दिखावा कर रहा था! वह चाहता था कि सब उसकी होशियारी देखें, और सोचना भूल गया। आख़िर में उसने दोस्त की बात सुनना सीख लिया। हम सब भी कभी-कभी ऐसे ही सीखते हैं।
 CONTEXT:
 Vikram carries Betal again. Betal's story: four friends walk through a forest; three have read many books, the fourth has read few but has common sense. They find a sleeping lion. The first can tell its age from its paw, the second its strength from its mane, and the third wants to show off a special song that wakes any animal. The fourth friend warns them and climbs a tree. The lion wakes and roars; the three run up the same tree; the lion yawns and walks away; the third friend promises to listen next time. Riddle: who was the wisest? Vikram: the fourth friend, because knowing when not to do something is wisdom. Value: cleverness needs common sense; listen to a friend's warning. Words: common sense, wise, warn, show off, listen. Avoid: calling the book-friends fools or stupid; any eating or hurting; scary lion descriptions (the lion is big but sleepy and grumpy, not fierce). changed: in the original, three learned brothers bring a dead lion back to life with magic and it eats them; here the lion is only asleep, the third friend wakes it with a song, everyone escapes up a tree and nobody is hurt. The riddle (who was wisest / who was most foolish) keeps the original lesson.
 
 == STORY: betal-who-brought-the-calf-home ==
 TITLE-EN: Betal and the Lost Calf
 TITLE-TE: బేతాళుడు, ఇల్లు చేరిన దూడ
-TITLE-HI: बेताल और खोया हुआ बछड़ा
 AGES: 7-8
 VALUE: fairness; every helper matters, and the one who does the hardest part earns the prize
 SOURCE: Vetala Panchavimshati (Baital Pachisi), Sanskrit story collection; adapted from tale 5 in Somadeva's order (Somaprabha and the three suitors)
 PAGE 01
   image: betal-who-brought-the-calf-home-p01
-  en: Vikram marched back to the tree and carried Betal off again. "You never give up, King!" chuckled Betal. "Fine. Here's a story about a little lost calf."
   te: విక్రమార్కుడు మళ్ళీ చెట్టు దగ్గరికి వెళ్ళి బేతాళుడిని మోసుకుని బయలుదేరాడు. "నువ్వు అస్సలు పట్టు వదలవు రాజా!" అని బేతాళుడు ముసిముసిగా నవ్వాడు. "సరే. దారి మరిచిన ఒక చిన్న దూడ కథ విను."
-  hi: विक्रम फिर पेड़ के पास गए और बेताल को उठाकर चल पड़े। "तुम कभी हार नहीं मानते, राजा!" बेताल हँसा। "ठीक है। सुनो एक छोटे से खोए बछड़े की कहानी।"
 PAGE 02
   image: betal-who-brought-the-calf-home-p02
-  en: "In a village lived old Lakshmi Amma and her little calf, Nandu. One stormy night, the thunder went BOOM, and Nandu got scared and ran away."
   te: "ఒక ఊళ్ళో ముసలి లక్ష్మమ్మ, ఆమె చిన్న దూడ నందు ఉండేవాళ్ళు. ఒక తుఫాను రాత్రి ఉరుము ఢాం అని ఉరిమింది. నందు భయపడి పారిపోయింది."
-  hi: "एक गाँव में बूढ़ी लक्ष्मी अम्मा और उनका छोटा बछड़ा नंदू रहते थे। एक तूफ़ानी रात बादल ज़ोर से गरजे, धड़ाम! नंदू डरकर भाग गया।"
 PAGE 03
   image: betal-who-brought-the-calf-home-p03
-  en: "In the morning Lakshmi Amma called out, 'Whoever brings Nandu home gets my basket of sweet guavas!' Three young friends came running to help: Ravi, Gopal and Bhanu."
   te: "పొద్దున్నే లక్ష్మమ్మ, 'నందుని ఇంటికి తెచ్చినవాళ్ళకి నా తియ్యని జామపండ్ల బుట్ట ఇస్తా!' అని పిలిచింది. రవి, గోపాల్, భాను అనే ముగ్గురు స్నేహితులు సాయం చేయడానికి పరిగెత్తుకొచ్చారు."
-  hi: "सुबह लक्ष्मी अम्मा ने पुकारा, 'जो नंदू को घर लाएगा, उसे मेरी मीठे अमरूदों की टोकरी मिलेगी!' तीन दोस्त मदद को दौड़े आए: रवि, गोपाल और भानु।"
 PAGE 04
   image: betal-who-brought-the-calf-home-p04
-  en: "Ravi studied the muddy ground. 'These are Nandu's hoof prints. He went down to the little island in the river!' Gopal tied logs together with rope. 'Here's a raft to cross the river!'"
   te: "రవి బురద నేలని జాగ్రత్తగా చూశాడు. 'ఇవి నందు గిట్టల గుర్తులు. నది మధ్యలో ఉన్న చిన్న దీవికి వెళ్ళింది!' గోపాల్ దుంగల్ని తాడుతో కట్టాడు. 'నది దాటడానికి ఇదిగో తెప్ప!'"
-  hi: "रवि ने कीचड़ वाली ज़मीन ध्यान से देखी। 'ये नंदू के खुरों के निशान हैं। वह नदी के बीच वाले छोटे टापू पर गया है!' गोपाल ने लकड़ियाँ रस्सी से बाँधीं। 'यह लो, नदी पार करने के लिए बेड़ा!'"
 PAGE 05
   image: betal-who-brought-the-calf-home-p05
-  en: "But the river was fast and the raft wobbled. Bhanu was brave. He pushed the raft across, found Nandu shivering on the island, and carried him back in his arms."
   te: "కానీ నది వేగంగా పారుతోంది, తెప్ప ఊగుతోంది. భాను ధైర్యం చేశాడు. తెప్పని అవతలి ఒడ్డుకి నెట్టుకెళ్ళి, దీవిలో వణుకుతున్న నందుని వెతికి పట్టుకుని, చేతుల్లో ఎత్తుకుని తీసుకొచ్చాడు."
-  hi: "पर नदी तेज़ बह रही थी और बेड़ा डगमगा रहा था। भानु ने हिम्मत दिखाई। वह बेड़ा खेकर टापू तक गया, काँपते नंदू को ढूँढा, और उसे गोद में उठाकर वापस ले आया।"
 PAGE 06
   image: betal-who-brought-the-calf-home-p06
-  en: "Lakshmi Amma hugged Nandu tight. Then she looked at the three friends and her one basket of guavas. 'Who should get the prize?' she wondered."
   te: "లక్ష్మమ్మ నందుని గట్టిగా హత్తుకుంది. తర్వాత ముగ్గురు స్నేహితుల్ని, తన ఒక్క జామపండ్ల బుట్టని చూసింది. 'బహుమతి ఎవరికి ఇవ్వాలి?' అని ఆలోచించింది."
-  hi: "लक्ष्मी अम्मा ने नंदू को कसकर गले लगाया। फिर उन्होंने तीनों दोस्तों को देखा, और अपनी एक अमरूदों की टोकरी को। 'इनाम किसे मिलना चाहिए?' वे सोचने लगीं।"
 PAGE 07
   image: betal-who-brought-the-calf-home-p07
-  en: Betal wiggled with glee. "Yes, King, that's my riddle! Ravi found the way, Gopal made the raft, Bhanu brought the calf. Who should get the basket?"
   te: బేతాళుడు సంతోషంగా ఊగిపోయాడు. "అదే నా ప్రశ్న, రాజా! రవి దారి కనిపెట్టాడు, గోపాల్ తెప్ప కట్టాడు, భాను దూడని తెచ్చాడు. బుట్ట ఎవరికి దక్కాలి?"
-  hi: बेताल खुशी से हिलने लगा। "हाँ राजा, यही मेरी पहेली है! रवि ने रास्ता ढूँढा, गोपाल ने बेड़ा बनाया, भानु बछड़ा लाया। टोकरी किसे मिलनी चाहिए?"
 ASK bc-riddle [story-why]
-  en: Betal waits for your answer. Who should get the basket of guavas: Ravi, Gopal or Bhanu? What makes it fair?
   te: బేతాళుడు నీ జవాబు కోసం చూస్తున్నాడు. జామపండ్ల బుట్ట రవికా, గోపాల్‌కా, భానుకా? ఎందుకు న్యాయం?
-  hi: बेताल तुम्हारे जवाब का इंतज़ार कर रहा है। अमरूदों की टोकरी रवि को, गोपाल को या भानु को मिले? यह ठीक क्यों है?
   ideas: Bhanu, because he did the hardest and bravest part and actually brought Nandu home; share it among all three because everyone helped; Ravi, because without his tracking nobody would know where to go; Gopal, because without the raft nobody could cross; any answer with a fair reason is good
 SAY bc-king
-  en: King Vikram said, "Bhanu. Ravi's tracking and Gopal's raft were great help, like a map and a boat. But Bhanu crossed the fast river and carried Nandu home himself. And a good friend would share the guavas with the others!" "Fair and wise!" cheered Betal, and whoosh, off he flew to his tree!
   te: విక్రమార్కుడు అన్నాడు, "భానుకే. రవి కనిపెట్టిన దారి, గోపాల్ కట్టిన తెప్ప గొప్ప సాయం, మ్యాప్ లాగా, పడవ లాగా. కానీ వేగంగా పారే నదిని దాటి నందుని ఎత్తుకొచ్చింది భానునే. మంచి స్నేహితుడు ఆ జామపండ్లని మిగతావాళ్ళతో పంచుకుంటాడు కూడా!" "న్యాయంగా, తెలివిగా చెప్పావు!" అని బేతాళుడు సంబరపడి, రివ్వున చెట్టుకి ఎగిరిపోయాడు!
-  hi: राजा विक्रम बोले, "भानु को। रवि का रास्ता ढूँढना और गोपाल का बेड़ा बड़ी मदद थे, नक्शे और नाव जैसे। पर तेज़ नदी पार करके नंदू को खुद गोद में भानु ही लाया। और अच्छा दोस्त अमरूद बाकी दोस्तों के साथ बाँटेगा भी!" "न्याय भी, समझदारी भी!" बेताल खुश होकर बोला, और फुर्र से अपने पेड़ पर उड़ गया!
 ASK bc-raft [story-ask]
-  en: What did Gopal make to cross the river?
   te: నది దాటడానికి గోపాల్ ఏం కట్టాడు?
-  hi: नदी पार करने के लिए गोपाल ने क्या बनाया?
   answer: raft
-  accept-en: raft, a raft, boat, log boat, logs
   accept-te: తెప్ప, పడవ, దుంగలు, teppa, padava, boat
-  accept-hi: बेड़ा, नाव, लकड़ी की नाव, beda, bera, naav, nav, boat
 ASK bc-prize [story-ask]
-  en: What was in Lakshmi Amma's prize basket?
   te: లక్ష్మమ్మ బహుమతి బుట్టలో ఏమున్నాయి?
-  hi: लक्ष्मी अम्मा की इनाम वाली टोकरी में क्या था?
   answer: guavas
-  accept-en: guavas, guava, sweet guavas, fruit, fruits
   accept-te: జామపండ్లు, జామపండు, జామకాయలు, పండ్లు, jaama, jama pandlu, guava
-  accept-hi: अमरूद, फल, amrood, amrud, guava
 CHILD-ASKS bc-ca-raft
-  q-en: What is a raft?
   q-te: తెప్ప అంటే ఏంటి?
-  q-hi: बेड़ा क्या होता है?
-  a-en: A raft is a flat little boat made by tying logs or bamboo together. It floats on water. People push it along with a long pole. Grown-ups use rafts; children stay safe on the riverbank.
   a-te: తెప్ప అంటే దుంగల్నో వెదురు బొంగుల్నో కలిపి కట్టిన చదునైన చిన్న పడవ. అది నీళ్ళ మీద తేలుతుంది. పొడవైన కర్రతో నెట్టుకుంటూ వెళ్తారు. తెప్పలు పెద్దవాళ్ళే నడుపుతారు, పిల్లలు ఒడ్డున భద్రంగా ఉంటారు.
-  a-hi: बेड़ा लकड़ियों या बाँस को बाँधकर बनी एक चपटी, छोटी नाव होती है। यह पानी पर तैरता है, और लंबे बाँस से धकेलकर चलाया जाता है। बेड़ा बड़े चलाते हैं, बच्चे किनारे पर सुरक्षित रहते हैं।
 CHILD-ASKS bc-ca-fair
-  q-en: But Ravi and Gopal helped too! Is it fair?
   q-te: కానీ రవి, గోపాల్ కూడా సాయం చేశారు కదా! అది న్యాయమేనా?
-  q-hi: पर रवि और गोपाल ने भी तो मदद की! क्या यह ठीक है?
-  a-en: Betal wanted us to wonder about exactly that. The king gave the prize to Bhanu, but he also said a good friend shares. How could the three share one basket fairly?
   a-te: బేతాళుడు మనల్ని ఆలోచింపజేయాలనుకున్నది ఇదే. రాజు బహుమతి భానుకే ఇవ్వమన్నాడు, కానీ మంచి స్నేహితుడు పంచుకుంటాడని కూడా అన్నాడు. ఒక్క బుట్టని ముగ్గురూ న్యాయంగా ఎలా పంచుకోవచ్చు?
-  a-hi: बेताल हमसे ठीक यही सोचवाना चाहता था। राजा ने इनाम भानु को दिया, पर यह भी कहा कि अच्छा दोस्त बाँटता है। एक टोकरी तीनों में ठीक से कैसे बँटे?
 CHILD-ASKS bc-ca-scared
-  q-en: Why did Nandu run away?
   q-te: నందు ఎందుకు పారిపోయింది?
-  q-hi: नंदू भाग क्यों गया?
-  a-en: The thunder was so loud that little Nandu got a fright. Many animals, like calves, dogs and cats, get scared of loud thunder. That's why they need someone kind to find them and keep them warm.
   a-te: ఉరుము ఎంత గట్టిగా ఉరిమిందంటే చిన్న నందు భయపడిపోయింది. దూడలు, కుక్కలు, పిల్లులు లాంటి చాలా జంతువులు పెద్ద ఉరుముకి భయపడతాయి. అందుకే వాటిని వెతికి, వెచ్చగా చూసుకునే మంచివాళ్ళు కావాలి.
-  a-hi: बादल इतनी ज़ोर से गरजे कि नन्हा नंदू डर गया। बछड़े, कुत्ते, बिल्लियाँ, बहुत से जानवर तेज़ गरज से डर जाते हैं। इसीलिए उन्हें ढूँढकर प्यार से गरम रखने वाला कोई चाहिए।
 CHILD-ASKS bc-ca-hoofprints
-  q-en: How did Ravi know they were Nandu's footprints?
   q-te: అవి నందు అడుగుల గుర్తులని రవికి ఎలా తెలిసింది?
-  q-hi: रवि को कैसे पता चला कि वे नंदू के पैरों के निशान थे?
-  a-en: A calf's foot is called a hoof, and it leaves a mark like two little half-moons side by side. Ravi had learned to read hoof prints in mud. Next time it rains, look for footprints outside!
   a-te: దూడ కాలి గిట్ట బురదలో రెండు చిన్న అర్ధచంద్రాలు పక్కపక్కన ఉన్నట్టు గుర్తు వేస్తుంది. బురదలో గిట్టల గుర్తుల్ని చదవడం రవి నేర్చుకున్నాడు. ఈసారి వాన పడ్డాక బయట అడుగుల గుర్తులు వెతికి చూడు!
-  a-hi: बछड़े के पैर को खुर कहते हैं, और कीचड़ में उसका निशान दो छोटे आधे चाँद जैसा बनता है, अगल-बगल। रवि ने कीचड़ में खुरों के निशान पहचानना सीखा था। अगली बार बारिश हो, तो बाहर पैरों के निशान ढूँढकर देखो!
 CONTEXT:
 Vikram carries Betal again. Betal's story: in a village, old Lakshmi Amma's calf Nandu runs away in a thunderstorm. She promises a basket of sweet guavas to whoever brings Nandu home. Three friends help: Ravi reads the hoof prints and finds Nandu went to an island in the river, Gopal builds a raft from logs, and brave Bhanu takes the raft across the fast river and carries the shivering calf home. Riddle: who should get the prize? Vikram: Bhanu, because the others gave help like a map and a boat, but Bhanu did the hard, brave part himself; and a good friend shares. Value: fairness; every helper matters. Words: fair, share, prize, raft, hoof prints, brave. Avoid: making Ravi or Gopal feel useless; any danger of drowning (keep the river fast but Bhanu safe). Accept answers like "share it" or "give to all three" warmly as fair thinking. changed: in the original, a princess (Somaprabha) is carried away by a demon; three suitors with special skills (one knows where she is, one builds a flying chariot, one is a brave warrior who fights the demon) argue over who should marry her, and the king says the warrior. Here the princess is a lost calf, the marriage is a basket of guavas, and no one fights; the riddle and the king's reasoning are kept, with the added note about sharing.
 
 == STORY: betal-the-diwali-promise ==
 TITLE-EN: Betal and the Diwali Promise
 TITLE-TE: బేతాళుడు, దీపావళి మాట
-TITLE-HI: बेताल और दिवाली का वादा
 AGES: 7-8
 VALUE: kindness and keeping promises; kindness that nobody expects is the greatest
 SOURCE: Vetala Panchavimshati (Baital Pachisi), Sanskrit story collection; adapted from tale 10 in Somadeva's order (Madanasena's promise)
 PAGE 01
   image: betal-the-diwali-promise-p01
-  en: Once more, Vikram carried Betal along the dark path. Betal sniffed the air. "Mmm, King, do you like sweets? This story has a whole box of laddoos!"
   te: మళ్ళీ విక్రమార్కుడు చీకటి దారిలో బేతాళుడిని మోసుకెళ్తున్నాడు. బేతాళుడు గాలి వాసన చూశాడు. "మ్మ్, రాజా, నీకు స్వీట్లు ఇష్టమా? ఈ కథలో ఒక పెట్టెడు లడ్డూలు ఉన్నాయి!"
-  hi: एक बार फिर विक्रम अँधेरे रास्ते पर बेताल को ले जा रहे थे। बेताल ने हवा सूँघी। "म्म्म, राजा, तुम्हें मिठाई पसंद है? इस कहानी में पूरा डिब्बा भर लड्डू हैं!"
 PAGE 02
   image: betal-the-diwali-promise-p02
-  en: "A girl named Madana made a promise to her grandmother in the next village. 'On Diwali evening I'll bring you laddoos, and we'll light the lamps together!'"
   te: "మదన అనే అమ్మాయి పక్క ఊళ్ళో ఉన్న తన అమ్మమ్మకి మాట ఇచ్చింది. 'దీపావళి సాయంత్రం నీకు లడ్డూలు తెస్తా, ఇద్దరం కలిసి దీపాలు వెలిగిద్దాం!'"
-  hi: "मदना नाम की एक लड़की ने पास वाले गाँव में रहने वाली अपनी नानी से वादा किया। 'दिवाली की शाम मैं आपके लिए लड्डू लाऊँगी, और हम साथ में दीये जलाएँगे!'"
 PAGE 03
   image: betal-the-diwali-promise-p03
-  en: "On Diwali, dark clouds came and it was getting late. Her father was worried, but he said, 'A promise is a promise. Go with your lantern, walk carefully, and come home soon.'"
   te: "దీపావళి రోజు నల్లని మబ్బులు కమ్మాయి, చీకటి పడుతోంది. నాన్న కంగారుపడ్డాడు, కానీ అన్నాడు, 'ఇచ్చిన మాట ఇచ్చిన మాటే. లాంతరు తీసుకుని జాగ్రత్తగా వెళ్ళు, త్వరగా వచ్చేయ్.'"
-  hi: "दिवाली के दिन काले बादल छा गए और देर हो रही थी। पिताजी को चिंता हुई, पर उन्होंने कहा, 'वादा तो वादा है। लालटेन लेकर संभलकर जाओ, और जल्दी लौट आना।'"
 PAGE 04
   image: betal-the-diwali-promise-p04
-  en: "On the forest path, a robber stepped out. 'Give me that box!' Madana held it close. 'Please, these are for my grandmother. I promised her. On my way back, I'll stop here and give you what's left.'"
   te: "అడవి దారిలో ఒక దొంగ ఎదురొచ్చాడు. 'ఆ పెట్టె ఇలా ఇవ్వు!' మదన పెట్టెని దగ్గరగా పట్టుకుంది. 'దయచేసి, ఇవి మా అమ్మమ్మ కోసం. ఆమెకి మాట ఇచ్చాను. తిరిగి వచ్చేటప్పుడు ఇక్కడ ఆగి మిగిలినవి నీకు ఇస్తా.'"
-  hi: "जंगल के रास्ते में एक डाकू सामने आ गया। 'वह डिब्बा मुझे दो!' मदना ने डिब्बा कसकर पकड़ा। 'कृपया, ये मेरी नानी के लिए हैं। मैंने उनसे वादा किया है। लौटते समय मैं यहीं रुककर जो बचेगा, आपको दे दूँगी।'"
 PAGE 05
   image: betal-the-diwali-promise-p05
-  en: "The robber scratched his head. 'Nobody keeps a promise to a robber,' he thought. But something in her honest face made him say, 'Go, then.'"
   te: "దొంగ తల గోక్కున్నాడు. 'దొంగకి ఇచ్చిన మాట ఎవరూ నిలబెట్టుకోరు,' అనుకున్నాడు. కానీ ఆమె నిజాయితీ ముఖం చూసి, 'సరే, వెళ్ళు,' అన్నాడు."
-  hi: "डाकू ने सिर खुजाया। 'डाकू से किया वादा कौन निभाता है?' उसने सोचा। पर उसका सच्चा चेहरा देखकर वह बोला, 'अच्छा, जाओ।'"
 PAGE 06
   image: betal-the-diwali-promise-p06
-  en: "Madana and her grandmother lit the lamps and shared laddoos. On the way home, Madana stopped at the robber's tree. 'I kept my promise. These are for you. Happy Diwali!'"
   te: "మదన, అమ్మమ్మ కలిసి దీపాలు వెలిగించి లడ్డూలు పంచుకున్నారు. ఇంటికి వచ్చేటప్పుడు మదన దొంగ ఉన్న చెట్టు దగ్గర ఆగింది. 'నా మాట నిలబెట్టుకున్నా. ఇవి నీకోసం. దీపావళి శుభాకాంక్షలు!'"
-  hi: "मदना और नानी ने दीये जलाए और लड्डू बाँटकर खाए। घर लौटते हुए मदना डाकू वाले पेड़ के पास रुकी। 'मैंने अपना वादा निभाया। ये आपके लिए हैं। दिवाली मुबारक!'"
 PAGE 07
   image: betal-the-diwali-promise-p07
-  en: "The robber looked at the laddoos, then at Madana. He smiled for the first time in years. 'Keep them, little one, and go home safely. You taught me something today.'"
   te: "దొంగ లడ్డూల వైపు, మదన వైపు చూశాడు. ఎన్నో ఏళ్ళ తర్వాత మొదటిసారి నవ్వాడు. 'అవి నువ్వే ఉంచుకో పాపా, భద్రంగా ఇంటికి వెళ్ళు. ఈ రోజు నువ్వు నాకో పాఠం నేర్పావు.'"
-  hi: "डाकू ने लड्डुओं को देखा, फिर मदना को। बरसों बाद वह पहली बार मुस्कुराया। 'इन्हें तुम ही रखो, बिटिया, और सँभलकर घर जाओ। आज तुमने मुझे कुछ सिखा दिया।'"
 PAGE 08
   image: betal-the-diwali-promise-p08
-  en: Betal licked his glowing lips. "Now, King: the father, Madana or the robber, who was the kindest of all?"
   te: బేతాళుడు మెరిసే పెదాలు చప్పరించాడు. "ఇప్పుడు చెప్పు రాజా: నాన్న, మదన, దొంగ... వీళ్ళలో అందరికన్నా దయగలవాడు ఎవరు?"
-  hi: बेताल ने अपने चमकते होंठों पर जीभ फेरी। "अब बताओ, राजा: पिताजी, मदना या डाकू, सबसे ज़्यादा दयालु कौन था?"
 ASK bd-riddle [story-why]
-  en: A kindness riddle. Who was the kindest: the father, Madana or the robber? Say why.
   te: దయ గురించిన ప్రశ్న. నాన్న, మదన, దొంగ... అందరికన్నా దయగలవాళ్ళు ఎవరు? ఎందుకో చెప్పు.
-  hi: दया की पहेली। पिताजी, मदना या डाकू, सबसे दयालु कौन था? वजह बताओ।
   ideas: the robber, because he had no reason to be kind and still gave up the sweets; Madana, because she kept her promise even to a robber and shared her sweets; the father, because he let her keep her promise even though he was worried; any answer with a reason is good
 SAY bd-king
-  en: King Vikram said, "The robber. The father loves his daughter, so letting her go came easily. Madana was keeping her own promise. But the robber had no reason to be kind, and still he let her go and gave back the sweets." "Ha! You're too clever for me!" laughed Betal, and whoosh, he zoomed back to his tree!
   te: విక్రమార్కుడు అన్నాడు, "దొంగే. నాన్నకి కూతురంటే ప్రేమ, అందుకే పంపడం ఆయనకి సహజమే. మదన తన మాటే తను నిలబెట్టుకుంది. కానీ దొంగకి దయ చూపించాల్సిన అవసరమే లేదు. అయినా ఆమెని వెళ్ళనిచ్చాడు, లడ్డూలు కూడా తిరిగిచ్చేశాడు." "హహ! నువ్వు నాకన్నా తెలివైనవాడివి!" అని బేతాళుడు నవ్వి, రివ్వున చెట్టుకి ఎగిరిపోయాడు!
-  hi: राजा विक्रम बोले, "डाकू। पिताजी अपनी बेटी से प्यार करते हैं, इसलिए उसे जाने देना उनके लिए आसान था। मदना अपना ही वादा निभा रही थी। पर डाकू के पास दया करने की कोई वजह नहीं थी, फिर भी उसने उसे जाने दिया और लड्डू भी लौटा दिए।" "हा हा! तुम तो मुझसे भी चतुर हो!" बेताल हँसा, और फुर्र से अपने पेड़ पर उड़ गया!
 ASK bd-laddoo [story-ask]
-  en: What sweets did Madana take to her grandmother?
   te: మదన అమ్మమ్మకి ఏ స్వీట్లు తీసుకెళ్ళింది?
-  hi: मदना नानी के लिए कौन-सी मिठाई ले गई?
   answer: laddoos
-  accept-en: laddoos, laddoo, laddu, ladoo, ladoos, sweets
   accept-te: లడ్డూలు, లడ్డూ, లడ్డు, laddu, laddoo
-  accept-hi: लड्डू, लड्डु, laddu, laddoo, ladoo
 ASK bd-festival [story-ask]
-  en: On which festival did Madana light lamps with her grandmother?
   te: ఏ పండగ రోజు మదన అమ్మమ్మతో కలిసి దీపాలు వెలిగించింది?
-  hi: किस त्योहार पर मदना ने नानी के साथ दीये जलाए?
   answer: Diwali
-  accept-en: Diwali, Deepavali, Divali, festival of lights
   accept-te: దీపావళి, దివాళి, deepavali, diwali
-  accept-hi: दिवाली, दीपावली, diwali, deepawali
 CHILD-ASKS bd-ca-alone
-  q-en: Can children walk alone in the forest at night?
   q-te: పిల్లలు రాత్రిపూట ఒంటరిగా అడవిలో నడవచ్చా?
-  q-hi: क्या बच्चे रात को अकेले जंगल में जा सकते हैं?
-  a-en: In real life, no way! Children always go out with a grown-up, especially at night. And if a stranger ever asks for something, run to a grown-up you trust. Madana's walk happens only in the story.
   a-te: నిజ జీవితంలో అస్సలు కాదు! పిల్లలు ఎప్పుడూ, ముఖ్యంగా రాత్రి, పెద్దవాళ్ళతోనే బయటికి వెళ్ళాలి. తెలియనివాళ్ళు ఏదైనా అడిగితే, నమ్మకమైన పెద్దవాళ్ళ దగ్గరికి పరిగెత్తాలి. మదన ఒంటరిగా నడవడం కథలో మాత్రమే.
-  a-hi: असल ज़िंदगी में बिल्कुल नहीं! बच्चे हमेशा, खासकर रात को, किसी बड़े के साथ ही बाहर जाते हैं। कोई अनजान कुछ माँगे, तो भरोसे वाले किसी बड़े के पास भाग जाना। मदना का अकेले जाना सिर्फ़ कहानी में है।
 CHILD-ASKS bd-ca-robber
-  q-en: Why did the robber become nice?
   q-te: దొంగ ఎందుకు మంచివాడయ్యాడు?
-  q-hi: डाकू अच्छा क्यों बन गया?
-  a-en: Madana was honest and kind to him, even though he was a robber. Nobody had trusted him for a long time. Her kindness touched his heart. Kindness can change people!
   a-te: అతను దొంగ అయినా, మదన అతనితో నిజాయితీగా, దయగా ఉంది. చాలా కాలంగా అతన్ని ఎవరూ నమ్మలేదు. ఆమె దయ అతని మనసుని తాకింది. దయ మనుషుల్ని మార్చగలదు!
-  a-hi: वह डाकू था, फिर भी मदना उसके साथ सच्ची और दयालु रही। बहुत समय से किसी ने उस पर भरोसा नहीं किया था। उसकी दया ने डाकू का दिल छू लिया। दया लोगों को बदल देती है!
 CHILD-ASKS bd-ca-diwali
-  q-en: Why do people light lamps on Diwali?
   q-te: దీపావళి రోజు దీపాలు ఎందుకు వెలిగిస్తారు?
-  q-hi: दिवाली पर दीये क्यों जलाते हैं?
-  a-en: Diwali is the festival of lights. Many families light rows of little lamps to welcome good things and push away the dark. It's a happy time for sweets, lights and being together.
   a-te: దీపావళి దీపాల పండగ. మంచిని స్వాగతించడానికి, చీకటిని పారదోలడానికి చాలా కుటుంబాలు వరుసగా చిన్న దీపాలు వెలిగిస్తాయి. స్వీట్లు, వెలుగులు, అందరూ కలిసి ఉండే సంతోషకరమైన సమయం ఇది.
-  a-hi: दिवाली रोशनी का त्योहार है। बहुत से परिवार अच्छाई का स्वागत करने और अँधेरा दूर करने के लिए छोटे-छोटे दीयों की कतारें जलाते हैं। यह मिठाई, रोशनी और साथ रहने का खुशी भरा समय है।
 CHILD-ASKS bd-ca-promise-robber
-  q-en: Why did Madana keep her promise to a robber?
   q-te: దొంగకి ఇచ్చిన మాటని కూడా మదన ఎందుకు నిలబెట్టుకుంది?
-  q-hi: मदना ने डाकू से किया वादा भी क्यों निभाया?
-  a-en: Madana believed a promise is a promise, no matter who it is made to. That's why the king and Betal liked her so much. What promise have you kept lately?
   a-te: మాట ఎవరికి ఇచ్చినా మాటే అని మదన నమ్మింది. అందుకే రాజుకి, బేతాళుడికి ఆమె అంటే అంత ఇష్టం. నువ్వు ఈ మధ్య ఏ మాట నిలబెట్టుకున్నావు?
-  a-hi: मदना मानती थी कि वादा किसी से भी किया हो, वादा ही होता है। इसीलिए राजा और बेताल को वह इतनी अच्छी लगी। तुमने हाल में कौन-सा वादा निभाया? बताओ!
 CONTEXT:
 Vikram carries Betal again. Betal's story: Madana promises her grandmother in the next village to bring laddoos and light lamps together on Diwali evening. Her worried father lets her go because a promise is a promise. On the forest path a robber demands the box; Madana asks to keep her promise first and offers to give him what is left on her way back. Surprised, the robber lets her go. After lighting lamps with her grandmother she returns to the robber and offers the sweets; touched, he gives them back and lets her go home. Riddle: who was the kindest? Vikram: the robber, because he had no reason to be kind and still gave up the sweets. Value: keeping promises; unexpected kindness is the greatest. Words: promise, honest, kind, lamp, laddoo, Diwali. Avoid: any threat of hurting Madana; describing the robber as frightening (he is gruff and grumpy, then softens); praising walking alone at night (the CHILD-ASKS answer makes real-life safety clear). Diwali is presented as a festival many families celebrate; the folder is for all traditions. changed: in the original, Madanasena (a married woman) has promised to visit another man; her husband, a thief and that man all let her go, and the king says the thief was the most generous. Here she is a girl visiting her grandmother on Diwali with laddoos; the three people and the king's answer (the robber) are kept.
 
 == STORY: betal-the-three-amla-fruits ==
 TITLE-EN: Betal and the Three Amla Fruits
 TITLE-TE: బేతాళుడు, మూడు ఉసిరికాయలు
-TITLE-HI: बेताल और तीन आँवले
 AGES: 7-8
 VALUE: generosity; giving all you have, even a little, is the biggest gift
 SOURCE: Vetala Panchavimshati (Baital Pachisi), Sanskrit story collection; loosely adapted from tale 7 in Somadeva's order (the king and his loyal servant)
 PAGE 01
   image: betal-the-three-amla-fruits-p01
-  en: The moon was high when Vikram lifted Betal down once more. "King, your shoulder is my favourite seat!" Betal giggled. "Listen to a story about a king and his helper."
   te: చందమామ పైకి వచ్చేసరికి విక్రమార్కుడు మళ్ళీ బేతాళుడిని దించుకున్నాడు. "రాజా, నీ భుజమే నాకు ఇష్టమైన సీటు!" అని బేతాళుడు కిలకిలా నవ్వాడు. "ఒక రాజు, అతని సేవకుడి కథ విను."
-  hi: चाँद ऊपर आ गया था, जब विक्रम ने बेताल को फिर से उतारा। "राजा, तुम्हारा कंधा मेरी सबसे प्यारी सीट है!" बेताल खिलखिलाया। "सुनो, एक राजा और उसके सेवक की कहानी।"
 PAGE 02
   image: betal-the-three-amla-fruits-p02
-  en: "King Chandra had a helper named Satya. Satya worked hard every single day. But he was poor, and the busy king hardly ever noticed him."
   te: "చంద్ర మహారాజుకి సత్య అనే సేవకుడు ఉండేవాడు. సత్య ప్రతి రోజూ కష్టపడి పనిచేసేవాడు. కానీ అతను పేదవాడు. పనుల్లో మునిగిన రాజు అతన్ని పెద్దగా పట్టించుకోలేదు."
-  hi: "राजा चंद्र का एक सेवक था, सत्य। सत्य हर दिन खूब मेहनत करता था। पर वह गरीब था, और कामों में उलझे राजा का ध्यान उस पर कम ही जाता था।"
 PAGE 03
   image: betal-the-three-amla-fruits-p03
-  en: "One day the king rode into a hot, dry forest and lost his way. Everyone else was left far behind. Only faithful Satya kept following him."
   te: "ఒక రోజు రాజు గుర్రం మీద వేడిగా, ఎండిపోయిన అడవిలోకి వెళ్ళి దారి మరిచిపోయాడు. మిగతా వాళ్ళంతా ఎక్కడో వెనకబడిపోయారు. నమ్మకమైన సత్య ఒక్కడే వెంట వచ్చాడు."
-  hi: "एक दिन राजा घोड़े पर एक गरम, सूखे जंगल में गए और रास्ता भूल गए। बाकी सब बहुत पीछे छूट गए। सिर्फ़ वफ़ादार सत्य उनके पीछे-पीछे आता रहा।"
 PAGE 04
   image: betal-the-three-amla-fruits-p04
-  en: "The king was very hungry and thirsty. Satya opened his little cloth bundle. Inside were three amla fruits. That was all the food he had."
   te: "రాజుకి బాగా ఆకలి, దాహం వేశాయి. సత్య తన చిన్న గుడ్డ మూట విప్పాడు. అందులో మూడు ఉసిరికాయలు ఉన్నాయి. అతని దగ్గర ఉన్న తిండి అంతే."
-  hi: "राजा को बहुत भूख और प्यास लगी थी। सत्य ने अपनी छोटी-सी कपड़े की पोटली खोली। उसमें तीन आँवले थे। उसके पास खाने को बस इतना ही था।"
 PAGE 05
   image: betal-the-three-amla-fruits-p05
-  en: "Satya gave all three to the king and kept none for himself. The tangy fruits made the king feel fresh again, and together they found the way home."
   te: "సత్య మూడూ రాజుకే ఇచ్చేశాడు, తనకోసం ఒక్కటీ ఉంచుకోలేదు. పుల్లని ఉసిరికాయలు తిని రాజుకి మళ్ళీ ఓపిక వచ్చింది. ఇద్దరూ కలిసి ఇంటి దారి కనుక్కున్నారు."
-  hi: "सत्य ने तीनों आँवले राजा को दे दिए, अपने लिए एक भी नहीं रखा। खट्टे आँवले खाकर राजा में फिर से जान आ गई, और दोनों ने मिलकर घर का रास्ता ढूँढ लिया।"
 PAGE 06
   image: betal-the-three-amla-fruits-p06
-  en: "Back at the palace the king said, 'Satya, you gave me everything you had!' And he gave Satya a house, a cow and a bag of gold coins."
   te: "రాజభవనానికి తిరిగొచ్చాక రాజు అన్నాడు, 'సత్యా, నీ దగ్గర ఉన్నదంతా నాకిచ్చేశావు!' అని సత్యకి ఒక ఇల్లు, ఒక ఆవు, ఒక సంచి నిండా బంగారు నాణేలు ఇచ్చాడు."
-  hi: "महल लौटकर राजा बोले, 'सत्य, तुमने अपना सब कुछ मुझे दे दिया!' और उन्होंने सत्य को एक घर, एक गाय और सोने के सिक्कों की एक थैली दी।"
 PAGE 07
   image: betal-the-three-amla-fruits-p07
-  en: Betal tapped Vikram's crown. "Now, King: who was more generous, the king who gave a house, a cow and gold, or Satya who gave three little amla fruits?"
   te: బేతాళుడు విక్రమార్కుడి కిరీటం మీద తట్టాడు. "ఇప్పుడు చెప్పు రాజా: ఇల్లు, ఆవు, బంగారం ఇచ్చిన రాజా, మూడు చిన్న ఉసిరికాయలు ఇచ్చిన సత్యా, ఎవరు ఎక్కువ దానగుణం ఉన్నవాడు?"
-  hi: बेताल ने विक्रम के मुकुट पर थपकी दी। "अब बताओ, राजा: घर, गाय और सोना देने वाला राजा ज़्यादा उदार था, या तीन छोटे आँवले देने वाला सत्य?"
 ASK ba-riddle [story-why]
-  en: Betal is tapping his glowing foot. Who was more generous, the king or Satya? Why?
   te: బేతాళుడు మెరిసే కాలితో తాళం వేస్తున్నాడు. రాజా, సత్యా, ఎవరిది గొప్ప దానం? ఎందుకు?
-  hi: बेताल अपने चमकते पैर से ताल दे रहा है। राजा ज़्यादा उदार था या सत्य? क्यों?
   ideas: Satya, because he gave everything he had while he was hungry too; the king had plenty and gave only a little of it; a small gift from the heart can be the biggest; the king, because his gifts were bigger and changed Satya's life; both were generous in their own way; any answer with a reason is good
 SAY ba-king
-  en: King Vikram said, "Satya. The king gave a little from the lots he had. Satya gave everything he had, even though he was hungry too. That is the biggest gift." "Oho, wise as always!" sang Betal, and whoosh, he whizzed back to his tree!
   te: విక్రమార్కుడు అన్నాడు, "సత్యదే. రాజు తన దగ్గర ఉన్న బోలెడు సంపదలో కొంచెమే ఇచ్చాడు. సత్య తనకీ ఆకలిగా ఉన్నా, తన దగ్గర ఉన్నదంతా ఇచ్చేశాడు. అదే అన్నిటికన్నా గొప్ప కానుక." "ఓహో, ఎప్పటిలాగే తెలివిగా చెప్పావు!" అని బేతాళుడు పాడుతూ రివ్వున చెట్టుకి ఎగిరిపోయాడు!
-  hi: राजा विक्रम बोले, "सत्य। राजा ने अपने ढेर सारे धन में से थोड़ा-सा दिया। सत्य ने खुद भूखा होते हुए भी अपना सब कुछ दे दिया। वही सबसे बड़ा उपहार है।" "ओहो, हमेशा की तरह समझदार!" बेताल गाते हुए बोला, और फुर्र से अपने पेड़ पर उड़ गया!
 ASK ba-how-many [story-ask]
-  en: How many amla fruits did Satya give the king?
   te: సత్య రాజుకి ఎన్ని ఉసిరికాయలు ఇచ్చాడు?
-  hi: सत्य ने राजा को कितने आँवले दिए?
   answer: three
-  accept-en: three, 3, three amlas, all three
   accept-te: మూడు, 3, మూడు ఉసిరికాయలు, moodu, mudu
-  accept-hi: तीन, 3, तीन आँवले, teen, tin
 ASK ba-gifts [story-ask]
-  en: Name one thing the king gave Satya.
   te: రాజు సత్యకి ఇచ్చిన వాటిలో ఒకటి చెప్పు.
-  hi: राजा ने सत्य को जो दिया, उसमें से एक चीज़ बताओ।
   answer: house
-  accept-en: house, a house, cow, a cow, gold, gold coins, coins, money
   accept-te: ఇల్లు, ఆవు, బంగారం, బంగారు నాణేలు, నాణేలు, డబ్బు, illu, aavu, bangaram
-  accept-hi: घर, गाय, सोना, सोने के सिक्के, सिक्के, पैसे, ghar, gaay, gai, sona
 CHILD-ASKS ba-ca-amla
-  q-en: What is an amla?
   q-te: ఉసిరికాయ అంటే ఏంటి?
-  q-hi: आँवला क्या होता है?
-  a-en: Amla is a small, round, light green fruit, also called Indian gooseberry. It tastes sour and a little bitter, and after you drink water it tastes sweet. Is there amla pickle at home? Ask for a taste.
   a-te: ఉసిరికాయ చిన్నగా, గుండ్రంగా, లేత ఆకుపచ్చగా ఉండే పండు. పుల్లగా, కొంచెం వగరుగా ఉంటుంది. తిన్నాక నీళ్ళు తాగితే తియ్యగా అనిపిస్తుంది. ఇంట్లో ఉసిరి ఊరగాయ ఉందేమో అడిగి, రుచి చూడు.
-  a-hi: आँवला एक छोटा, गोल, हल्का हरा फल है। यह खट्टा और थोड़ा कसैला होता है, और खाकर पानी पियो तो मीठा लगता है। घर में आँवले का अचार है क्या? माँगकर चखो।
 CHILD-ASKS ba-ca-small-gift
-  q-en: Is a small gift not as good as a big one?
   q-te: చిన్న కానుక పెద్ద కానుకంత మంచిది కాదా?
-  q-hi: क्या छोटा तोहफ़ा बड़े तोहफ़े जितना अच्छा नहीं होता?
-  a-en: A small gift given with a big heart can be the best gift of all! A drawing, a hug or half your snack shared with a friend is a lovely gift. What small gift could you give someone today?
   a-te: పెద్ద మనసుతో ఇచ్చే చిన్న కానుకే అన్నిటికన్నా గొప్పది కావచ్చు! ఒక బొమ్మ గీసి ఇవ్వడం, ఒక హత్తుకోలు, నీ తిండిలో సగం స్నేహితుడితో పంచుకోవడం, అన్నీ అందమైన కానుకలే. ఈ రోజు నువ్వు ఎవరికి ఏ చిన్న కానుక ఇవ్వచ్చు?
-  a-hi: बड़े दिल से दिया छोटा तोहफ़ा सबसे अच्छा हो सकता है! एक ड्रॉइंग, एक झप्पी, या अपना आधा नाश्ता दोस्त के साथ बाँटना, सब प्यारे तोहफ़े हैं। आज किसे कौन-सा छोटा तोहफ़ा देने का मन है? बताओ!
 CHILD-ASKS ba-ca-notice
-  q-en: Why didn't the king notice Satya before?
   q-te: రాజు సత్యని ముందే ఎందుకు గమనించలేదు?
-  q-hi: राजा ने सत्य पर पहले ध्यान क्यों नहीं दिया?
-  a-en: The king was very busy, and Satya worked quietly without showing off. Sometimes the kindest helpers are the quiet ones. Is there a quiet helper at your home or school who deserves a thank you?
   a-te: రాజు చాలా పనుల్లో మునిగిపోయాడు. సత్య గొప్పలు చెప్పకుండా నిశ్శబ్దంగా పని చేసేవాడు. కొన్నిసార్లు నిశ్శబ్దంగా సాయం చేసేవాళ్ళే అందరికన్నా మంచివాళ్ళు. మీ ఇంట్లో, బడిలో అలా సాయం చేసే ఎవరికైనా థాంక్యూ చెప్పాలా?
-  a-hi: राजा बहुत व्यस्त थे, और सत्य बिना दिखावा किए चुपचाप काम करता था। कभी-कभी सबसे अच्छे मददगार वही होते हैं जो चुपचाप काम करते हैं। क्या तुम्हारे घर या स्कूल में कोई ऐसा मददगार है, जिसे शुक्रिया कहना चाहिए?
 CHILD-ASKS ba-ca-betal-end
-  q-en: Does Betal ever stop telling stories?
   q-te: బేతాళుడు ఎప్పటికైనా కథలు చెప్పడం ఆపేస్తాడా?
-  q-hi: क्या बेताल कभी कहानियाँ सुनाना बंद करता है?
-  a-en: In the old book, Betal tells many, many stories, about twenty-five! At the very end, Betal and King Vikram become friends, and Betal helps the king. A happy ending for a chatty spirit!
   a-te: పాత పుస్తకంలో బేతాళుడు బోలెడు కథలు చెప్తాడు, దాదాపు ఇరవై అయిదు! చివరికి బేతాళుడు, విక్రమార్కుడు స్నేహితులవుతారు, బేతాళుడు రాజుకి సాయం చేస్తాడు. వాగుడుకాయ భూతానికి సంతోషకరమైన ముగింపు!
-  a-hi: पुरानी किताब में बेताल बहुत सारी कहानियाँ सुनाता है, करीब पच्चीस! आख़िर में बेताल और राजा विक्रम दोस्त बन जाते हैं, और बेताल राजा की मदद करता है। बातूनी आत्मा की खुशी भरी कहानी का अंत!
 CONTEXT:
 Vikram carries Betal again. Betal's story: King Chandra has a hardworking, poor helper, Satya, whom the busy king hardly notices. The king gets lost in a hot, dry forest while riding; only Satya follows. When the king is hungry and thirsty, Satya gives him all three amla fruits he has and keeps none. They find their way home, and the king rewards Satya with a house, a cow and gold coins. Riddle: who was more generous? Vikram: Satya, because he gave everything he had while hungry himself, while the king gave a little from plenty. Value: generosity; a small gift from a big heart is the biggest gift; notice and thank quiet helpers. Words: generous, gift, share, helper, amla, faithful. Avoid: making the king seem cruel (he is busy, not unkind); hunting animals (the king is only riding). In the old collection the frame ends with Betal warning Vikram about the sage's trick and becoming his friend; keep the "friends" ending only. changed: the original tale (the loyal servant Sattvashila) has a sea voyage and a magical maiden and asks whether the king or the servant was greater; here the plot is simplified to the forest and the gift of amla fruits, with the riddle "who was more generous" and the answer "the servant" kept. A native reviewer should confirm the tale number and names.

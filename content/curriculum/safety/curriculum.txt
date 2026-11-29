@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: safety
 TITLE-EN: Staying safe
-TITLE-TE: జాగ్రత్తగా ఉందాం
-TITLE-HI: सुरक्षित रहें
 AGES: 4-8
 AREA: world
 MONTHS: all

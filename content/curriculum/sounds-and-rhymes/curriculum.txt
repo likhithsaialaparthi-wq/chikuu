@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: sounds-and-rhymes
 TITLE-EN: Sounds, rhymes and claps
-TITLE-TE: శబ్దాలు, ప్రాసలు, చప్పట్లు
-TITLE-HI: आवाज़ें, तुक और तालियाँ
 AGES: 4-6
 AREA: literacy
 MONTHS: all

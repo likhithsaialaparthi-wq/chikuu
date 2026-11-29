@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: time-and-calendar
 TITLE-EN: Time and the calendar
-TITLE-TE: సమయం మరియు క్యాలెండర్
-TITLE-HI: समय और कैलेंडर
 AGES: 5-8
 AREA: numbers
 MONTHS: jan jun dec

@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-baisakhi
 TITLE-EN: Baisakhi, the harvest festival
-TITLE-TE: బైసాఖీ, పంట పండుగ
-TITLE-HI: बैसाखी, फ़सल का त्योहार
 AGES: 3-8
 AREA: festivals
 MONTHS: apr

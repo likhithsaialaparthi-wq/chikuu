@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-fathers-day
 TITLE-EN: Father's Day, a thank-you day for nanna and everyone who cares for us
-TITLE-TE: నాన్నల దినోత్సవం, నాన్నకి, మనల్ని చూసుకునే అందరికీ థాంక్యూ చెప్పే రోజు
-TITLE-HI: फ़ादर्स डे / पिता का दिन, पापा और देखभाल करने वाले सबको धन्यवाद कहने का दिन
 AGES: 3-8
 AREA: festivals
 MONTHS: jun

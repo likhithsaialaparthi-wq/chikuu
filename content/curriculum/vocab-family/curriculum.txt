@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: vocab-family
 TITLE-EN: My family
-TITLE-TE: నా కుటుంబం
-TITLE-HI: मेरा परिवार
 AGES: 3-6
 AREA: language
 MONTHS: aug

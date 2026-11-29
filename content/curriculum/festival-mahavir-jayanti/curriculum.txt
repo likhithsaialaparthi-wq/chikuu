@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-mahavir-jayanti
 TITLE-EN: Mahavir Jayanti, the birthday of Bhagwan Mahavira
-TITLE-TE: మహావీర్ జయంతి, భగవాన్ మహావీరుడి పుట్టినరోజు
-TITLE-HI: महावीर जयंती, भगवान महावीर का जन्मदिन
 AGES: 3-8
 AREA: festivals
 MONTHS: mar apr

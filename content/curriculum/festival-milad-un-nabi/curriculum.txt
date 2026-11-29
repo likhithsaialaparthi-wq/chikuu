@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-milad-un-nabi
 TITLE-EN: Milad-un-Nabi, a day to remember kindness
-TITLE-TE: మిలాద్ ఉన్ నబీ పండుగ
-TITLE-HI: मिलाद-उन-नबी, नेकी को याद करने का दिन
 AGES: 3-8
 AREA: festivals
 MONTHS: aug sep oct

@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: vocab-colours
 TITLE-EN: Colours
-TITLE-TE: రంగులు
-TITLE-HI: रंग
 AGES: 3-5
 AREA: language
 MONTHS: mar

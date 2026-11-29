@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: feelings
 TITLE-EN: Feelings
-TITLE-TE: మన భావాలు
-TITLE-HI: हमारी भावनाएँ
 AGES: 3-7
 AREA: feelings
 MONTHS: all

@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: money-and-shop
 TITLE-EN: Money and the shop
-TITLE-TE: డబ్బులు మరియు కొట్టు
-TITLE-HI: पैसे और दुकान
 AGES: 5-8
 AREA: numbers
 MONTHS: may nov

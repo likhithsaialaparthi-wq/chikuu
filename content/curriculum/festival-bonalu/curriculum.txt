@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: festival-bonalu
 TITLE-EN: Bonalu: a thank-you to the mother goddess
-TITLE-TE: బోనాలు: అమ్మవారికి థ్యాంక్యూ
-TITLE-HI: बोनालु: माता को धन्यवाद
 AGES: 3-8
 AREA: festivals
 MONTHS: jul aug

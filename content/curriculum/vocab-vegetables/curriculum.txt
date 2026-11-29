@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: vocab-vegetables
 TITLE-EN: Vegetables from the market
-TITLE-TE: మార్కెట్‌లోని కూరగాయలు
-TITLE-HI: बाज़ार की सब्ज़ियाँ
 AGES: 3-6
 AREA: language
 MONTHS: feb

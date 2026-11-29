@@ -1,8 +1,6 @@
 # Chikuu curriculum. Format: ../README.txt
 ID: addition
 TITLE-EN: Adding numbers
-TITLE-TE: కూడిక: సంఖ్యలు కలపడం
-TITLE-HI: जोड़: संख्याएँ मिलाना
 AGES: 5-7
 AREA: numbers
 MONTHS: all
