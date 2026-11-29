@@ -3,7 +3,7 @@
 // side) and two clouds. Surya and Vennela hop in from the bottom corners in
 // three shrinking arcs, land side by side, wave hello, then cheer; the
 // "Chikuu" letters drop in one by one. Then a soft fade shows the app.
-// The bunnies are 3D renders of the friends3d models, bundled as frames
+// The bunnies are made from their Gemini pose pictures, bundled as frames
 // (assets/splash/<friend>_<clip>/NN.webp, 15 fps) so it works offline.
 // A tap skips to the fade. With the device's reduce-motion setting on: the
 // bunnies stand still in place and only the fades play.

@@ -1,7 +1,8 @@
-// 2D Surya: the cut-out master image with pose swaps, breathing, bob, blink,
-// a hop on cheer, a lean while listening, and a drawn mouth that opens while
-// a cue plays (LLD 4.3 timing; no viseme tracks yet, so the mouth follows a
-// syllable-like rhythm). Replaceable by a 3D renderer (see stage.dart).
+// 2D Surya: the Gemini pose pictures (one look everywhere) with pose swaps,
+// breathing, bob, blink, a hop on cheer, a lean while listening, and the mouth
+// opening while a cue plays by swapping to the open-mouth picture (LLD 4.3
+// timing; no viseme tracks yet, so the mouth follows a syllable-like rhythm).
+// Replaceable by a 3D renderer (see stage.dart).
 import 'dart:math';
 
 import 'package:chikuu_core/chikuu_core.dart';
@@ -21,10 +22,8 @@ class Surya2D extends FriendRenderer {
   Widget build(BuildContext context, StageModel model, String actor) => _SuryaView(model: model, actor: actor);
 }
 
-/// Mouth position in the cut-out image (fractions of width/height), measured
-/// on assets/surya/idle.png.
-const _mouthX = 0.344, _mouthY = 0.462, _mouthW = 0.09, _mouthH = 0.055;
-const _aspect = 441 / 640;
+/// Every pose picture is 480 x 640 with the feet in the same place, so they swap in place.
+const _aspect = 480 / 640;
 
 class _SuryaView extends StatefulWidget {
   final StageModel model;
@@ -75,13 +74,15 @@ class _SuryaViewState extends State<_SuryaView> with SingleTickerProviderStateMi
   String _pose(StageModel m) {
     final now = m.nowMs;
     final r = m.react;
-    if (m.scene == SceneName.goodnight) return 'eyesclosed';
+    if (m.scene == SceneName.goodnight) return 'sleep';
     if (r != null && now - r.atMs < 1400 && (r.kind == ReactKind.cheer || r.kind == ReactKind.giggle)) return 'cheer';
+    if (r != null && now - r.atMs < 900 && r.kind == ReactKind.gasp) return 'surprised';
     final cue = m.cue;
     if (cue != null && m.mouthTimeFor(widget.actor) != null) {
+      final open = _open > 0.45; // the mouth picture follows the syllable rhythm
       if (cue.pose == 'cheer') return 'cheer';
-      if (cue.pose == 'wave') return 'wave';
-      return 'idle';
+      if (cue.pose == 'wave') return open ? 'wavetalk' : 'wave';
+      return open ? 'talk' : 'idle';
     }
     // blink every 2-6 s for 140 ms
     if (now >= _nextBlinkMs) {
@@ -127,13 +128,11 @@ class _SuryaViewState extends State<_SuryaView> with SingleTickerProviderStateMi
                 child: Stack(children: [
                   Positioned.fill(
                     child: AnimatedSwitcher(
-                      duration: const Duration(milliseconds: 120),
+                      duration: const Duration(milliseconds: 60),
                       child: Image.asset('assets/surya/$pose.png',
                           key: ValueKey(pose), fit: BoxFit.contain, gaplessPlayback: true, filterQuality: FilterQuality.medium),
                     ),
                   ),
-                  if (pose == 'idle' && _open > 0.02)
-                    Positioned.fill(child: CustomPaint(painter: _MouthPainter(_open))),
                 ]),
               ),
             ),
@@ -142,32 +141,4 @@ class _SuryaViewState extends State<_SuryaView> with SingleTickerProviderStateMi
       );
     });
   }
-}
-
-class _MouthPainter extends CustomPainter {
-  final double open;
-  _MouthPainter(this.open);
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final cx = size.width * _mouthX, cy = size.height * _mouthY;
-    final w = size.width * _mouthW * (0.85 + 0.15 * open);
-    final h = size.height * _mouthH * open;
-    final rect = Rect.fromCenter(center: Offset(cx, cy + h * 0.25), width: w, height: max(2, h));
-    final inside = Paint()..color = const Color(0xFF5A1A14);
-    final lip = Paint()
-      ..color = const Color(0xFF7A2E1F)
-      ..style = PaintingStyle.stroke
-      ..strokeWidth = max(1.5, size.width * 0.006);
-    final rr = RRect.fromRectXY(rect, w / 2, max(1, h / 2));
-    canvas.drawRRect(rr, inside);
-    if (open > 0.4) {
-      final tongue = Rect.fromCenter(center: Offset(cx, rect.bottom - h * 0.22), width: w * 0.55, height: h * 0.35);
-      canvas.drawOval(tongue, Paint()..color = const Color(0xFFD9706A));
-    }
-    canvas.drawRRect(rr, lip);
-  }
-
-  @override
-  bool shouldRepaint(_MouthPainter old) => old.open != open;
 }
