@@ -112,27 +112,16 @@ class _TvHomeState extends State<_TvHome> {
   int _splashGen = 0;
   bool _hadPhone = false;
 
-  /// The child's language: the last caption language seen (kept across restarts).
-  String _lang = 'en';
-
-  /// The TV app was opened before (first launch says "Namaste!").
-  bool _openedBefore = false;
-
   @override
   void initState() {
     super.initState();
     _hadPhone = widget.link.hasPhone;
-    _lang = widget.link.prefs.getString('child_lang') ?? 'en';
-    _openedBefore = widget.link.prefs.getBool('opened_before') ?? false;
-    widget.link.prefs.setBool('opened_before', true);
     widget.link.addListener(_onLink);
-    widget.stage.addListener(_onStage);
   }
 
   @override
   void dispose() {
     widget.link.removeListener(_onLink);
-    widget.stage.removeListener(_onStage);
     super.dispose();
   }
 
@@ -140,17 +129,6 @@ class _TvHomeState extends State<_TvHome> {
     final has = widget.link.hasPhone;
     if (has && !_hadPhone) setState(() => _splashGen++);
     _hadPhone = has;
-  }
-
-  void _onStage() {
-    final l = widget.stage.caption?.lang;
-    if (l != null && l.isNotEmpty) {
-      final short = l.split('-').first; // te-IN -> te
-      if (short != _lang) {
-        _lang = short;
-        widget.link.prefs.setString('child_lang', short);
-      }
-    }
   }
 
   bool _onKey(KeyEvent e) {
@@ -204,9 +182,6 @@ class _TvHomeState extends State<_TvHome> {
         // Start animation over the app: at launch and each time a phone connects.
         child: SplashGate(
           key: ValueKey(_splashGen),
-          image: const AssetImage('assets/splash.webp'),
-          lang: _lang,
-          welcomeBack: _openedBefore || _splashGen > 0,
           child: ListenableBuilder(
             listenable: Listenable.merge([widget.link, widget.stage]),
             builder: (context, _) {

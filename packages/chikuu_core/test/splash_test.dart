@@ -1,84 +1,111 @@
-import 'dart:typed_data';
-
 import 'package:chikuu_core/chikuu_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-// 1x1 transparent PNG so the test needs no asset bundle.
-final _png = MemoryImage(Uint8List.fromList(const [
-  0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A, 0x00, 0x00, 0x00, 0x0D, 0x49, 0x48, 0x44, 0x52, 0x00, 0x00, 0x00, 0x01,
-  0x00, 0x00, 0x00, 0x01, 0x08, 0x06, 0x00, 0x00, 0x00, 0x1F, 0x15, 0xC4, 0x89, 0x00, 0x00, 0x00, 0x0D, 0x49, 0x44, 0x41,
-  0x54, 0x78, 0x9C, 0x63, 0x00, 0x01, 0x00, 0x00, 0x05, 0x00, 0x01, 0x0D, 0x0A, 0x2D, 0xB4, 0x00, 0x00, 0x00, 0x00, 0x49,
-  0x45, 0x4E, 0x44, 0xAE, 0x42, 0x60, 0x82,
-]));
+Widget _app(WidgetTester t, {bool calm = false, Size size = const Size(400, 800)}) {
+  t.view.physicalSize = size;
+  t.view.devicePixelRatio = 1;
+  addTearDown(t.view.reset);
+  return MaterialApp(
+    home: MediaQuery(
+      data: MediaQueryData(size: size, disableAnimations: calm),
+      child: const SplashGate(child: Scaffold(body: Text('home'))),
+    ),
+  );
+}
 
-Widget _app(String lang, {bool calm = false}) => MaterialApp(
-      home: MediaQuery(
-        data: MediaQueryData(size: const Size(400, 800), disableAnimations: calm),
-        child: SplashGate(image: _png, lang: lang, child: const Scaffold(body: Text('home'))),
-      ),
-    );
+String _shown(WidgetTester t, String friend) => (t.widget<Image>(find.byKey(Key('splash-$friend'))).image as AssetImage).assetName;
 
 void main() {
-  test('title per language, English fallback', () {
-    expect(splashTitle('te'), 'నమస్తే!');
-    expect(splashTitle('hi'), 'नमस्ते!');
-    expect(splashTitle('kn'), 'ನಮಸ್ತೆ!');
-    expect(splashTitle('en'), 'Namaste!');
-    expect(splashTitle('ta'), 'Namaste!');
-    expect(splashTitle('en', welcomeBack: true), 'Welcome back!');
-    expect(splashTitle('te', welcomeBack: true), 'మళ్ళీ స్వాగతం!');
-    expect(splashTitle('ta', welcomeBack: true), 'Welcome back!');
-  });
-
-  testWidgets('welcome back title, and the picture is fully shown from the first frame', (t) async {
-    await t.pumpWidget(MaterialApp(home: SplashGate(image: _png, lang: 'en', welcomeBack: true, child: const SizedBox())));
-    final pic = t.widget<Opacity>(find.ancestor(of: find.byType(Image), matching: find.byType(Opacity)).first);
-    expect(pic.opacity, 1.0);
-    await t.pump(const Duration(milliseconds: 1500));
-    expect(find.text('Welcome back!'), findsOneWidget);
-    await t.pump(const Duration(seconds: 3));
+  test('about 6-8 s long', () {
+    expect(kSplashDuration.inMilliseconds, inInclusiveRange(6000, 8000));
   });
 
   testWidgets('plays once with no button, then shows the app by itself', (t) async {
-    await t.pumpWidget(_app('te'));
+    await t.pumpWidget(_app(t));
     expect(find.byKey(const Key('splash')), findsOneWidget);
     expect(find.byType(ElevatedButton), findsNothing);
     expect(find.byType(TextButton), findsNothing);
-    await t.pump(const Duration(milliseconds: 1500));
-    expect(find.text('నమస్తే!'), findsOneWidget);
-    await t.pump(const Duration(milliseconds: 2000));
+    await t.pump(kSplashDuration + const Duration(milliseconds: 50));
     await t.pump();
     expect(find.byKey(const Key('splash')), findsNothing);
     expect(find.text('home'), findsOneWidget);
   });
 
+  testWidgets('both bunnies hop in from the corners, wave hello, then cheer', (t) async {
+    await t.pumpWidget(_app(t));
+    // Vennela starts later than Surya.
+    await t.pump(const Duration(milliseconds: 200));
+    expect(find.byKey(const Key('splash-surya')), findsOneWidget);
+    expect(find.byKey(const Key('splash-vennela')), findsNothing);
+    await t.pump(const Duration(milliseconds: 300));
+    expect(find.byKey(const Key('splash-vennela')), findsOneWidget);
+    // Hopping: hello frame 00.
+    expect(_shown(t, 'surya'), 'packages/chikuu_core/assets/splash/surya_hello/00.webp');
+    // Landed (by ~2.1 s): waving.
+    await t.pump(const Duration(milliseconds: 2500));
+    expect(_shown(t, 'surya'), contains('surya_hello/'));
+    expect(_shown(t, 'surya'), isNot(contains('/00.webp')));
+    // Then the cheer, holding its last frame.
+    await t.pump(const Duration(milliseconds: 3600));
+    expect(_shown(t, 'surya'), 'packages/chikuu_core/assets/splash/surya_cheer/34.webp');
+    expect(_shown(t, 'vennela'), contains('vennela_cheer/'));
+    // Surya on the left, Vennela on the right.
+    final s = t.getCenter(find.byKey(const Key('splash-surya')));
+    final v = t.getCenter(find.byKey(const Key('splash-vennela')));
+    expect(s.dx, lessThan(200));
+    expect(v.dx, greaterThan(200));
+    await t.pump(kSplashDuration);
+  });
+
+  testWidgets('the Chikuu letters drop in from 2.4 s', (t) async {
+    await t.pumpWidget(_app(t));
+    await t.pump(const Duration(seconds: 2));
+    Opacity letter(int i) => t.widget<Opacity>(find.ancestor(of: find.text('Chikuu'[i]).first, matching: find.byType(Opacity)).first);
+    expect(letter(0).opacity, 0);
+    await t.pump(const Duration(seconds: 2));
+    for (var i = 0; i < 6; i++) {
+      expect(letter(i).opacity, 1);
+    }
+    await t.pump(kSplashDuration);
+  });
+
+  testWidgets('landscape (TV): bunnies at most 0.64 x height', (t) async {
+    await t.pumpWidget(_app(t, size: const Size(1280, 720)));
+    await t.pump(const Duration(seconds: 3));
+    expect(t.getSize(find.byKey(const Key('splash-surya'))).height, lessThanOrEqualTo(720 * 0.64 + 0.01));
+    await t.pump(kSplashDuration);
+  });
+
   testWidgets('a tap skips to the end', (t) async {
-    await t.pumpWidget(_app('en'));
+    await t.pumpWidget(_app(t));
     await t.pump(const Duration(milliseconds: 300));
     await t.tap(find.byKey(const Key('splash')));
     await t.pump(const Duration(milliseconds: 100));
-    await t.pump(const Duration(milliseconds: 500)); // only the fade-out is left
+    await t.pump(const Duration(milliseconds: 550)); // only the 0.5 s fade-out is left
     await t.pump();
     expect(find.byKey(const Key('splash')), findsNothing);
   });
 
-  testWidgets('reduce motion: still plays and finishes (fade only)', (t) async {
-    await t.pumpWidget(_app('hi', calm: true));
-    await t.pump(const Duration(milliseconds: 1500));
-    expect(find.text('नमस्ते!'), findsOneWidget);
-    await t.pump(const Duration(milliseconds: 2000));
+  testWidgets('reduce motion: bunnies stand still in place, then it finishes', (t) async {
+    await t.pumpWidget(_app(t, calm: true));
+    await t.pump(const Duration(milliseconds: 100));
+    expect(_shown(t, 'surya'), contains('surya_cheer/34'));
+    final at = t.getCenter(find.byKey(const Key('splash-surya')));
+    await t.pump(const Duration(seconds: 2));
+    expect(t.getCenter(find.byKey(const Key('splash-surya'))), at);
+    await t.pump(kSplashDuration);
     await t.pump();
     expect(find.byKey(const Key('splash')), findsNothing);
   });
 
-  testWidgets('the title has a Material ancestor (no yellow debug underline)', (t) async {
-    await t.pumpWidget(MaterialApp(home: SplashGate(image: _png, lang: 'en', child: const SizedBox())));
-    await t.pump(const Duration(milliseconds: 1500));
+  testWidgets('the letters have a Material ancestor (no yellow debug underline)', (t) async {
+    await t.pumpWidget(_app(t));
+    await t.pump(const Duration(seconds: 4));
     final title = find.byKey(const Key('splash-title'));
     expect(find.ancestor(of: title, matching: find.byType(Material)), findsWidgets);
-    final style = DefaultTextStyle.of(t.element(title)).style;
+    final style = DefaultTextStyle.of(t.element(find.text('C'))).style;
     expect(style.decoration, isNot(TextDecoration.underline));
-    await t.pump(const Duration(seconds: 3));
+    await t.pump(kSplashDuration);
   });
 }

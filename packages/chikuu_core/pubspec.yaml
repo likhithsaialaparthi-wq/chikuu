@@ -16,3 +16,11 @@ dev_dependencies:
     sdk: flutter
   fake_async: any
   flutter_lints: ^6.0.0
+
+flutter:
+  # Start animation frames (Surya and Vennela, 15 fps), shared by the phone and TV apps.
+  assets:
+    - assets/splash/surya_hello/
+    - assets/splash/surya_cheer/
+    - assets/splash/vennela_hello/
+    - assets/splash/vennela_cheer/
