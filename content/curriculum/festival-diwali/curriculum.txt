@@ -23,17 +23,17 @@ TEACHER NOTES:
 
 == LESSON 00: Diwali is coming ==
 SAY intro
-  en: The festival of lights is coming! It is Diwali, when little lamps shine everywhere. Let's learn about it!
-  te: దీపాల పండుగ వస్తోంది! అదే దీపావళి, అంతటా చిన్న దీపాలు మెరిసే పండుగ. దాని గురించి తెలుసుకుందాం!
-  hi: रोशनी का त्योहार आ रहा है! यह है दीवाली, जब हर तरफ़ छोटे-छोटे दीये चमकते हैं। चलो, इसके बारे में जानें!
+  en: Look outside tonight. Soon, little lamps will shine on every doorstep. Diwali is coming.
+  te: ఈ రాత్రి బయటికి చూడు. త్వరలో ప్రతి గుమ్మం దగ్గర చిన్న దీపాలు మెరుస్తాయి. దీపావళి వస్తోంది.
+  hi: आज रात बाहर देखो। जल्दी ही हर दरवाज़े पर छोटे दीये चमकेंगे। दीवाली आ रही है।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: You remembered that well. Akka is nodding.
+  te: నీకు బాగా గుర్తుంది. అక్క తల ఊపుతోంది.
+  hi: तुम्हें अच्छे से याद है। अक्का सिर हिला रही हैं।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, let us look at the picture again. What is shining in it?
+  te: హ్మ్, బొమ్మ మళ్ళీ చూద్దాం. అందులో ఏం మెరుస్తోంది?
+  hi: हम्म, तस्वीर फिर से देखते हैं। इसमें क्या चमक रहा है?
 
 == LESSON 01: What is Diwali? ==
 SAY l1-what
@@ -78,9 +78,9 @@ ITEM diwali-lamps-home
   accept-hi: दीये, रोशनी, घर, दीयों की कतार, diye, roshni
 ITEM diwali-sweets
   image: diwali-sweets
-  en: These are Diwali sweets. Families make them at home and share them with friends and neighbours.
-  te: ఇవి దీపావళి మిఠాయిలు. ఇంట్లో చేసి, స్నేహితులకు, పక్కింటి వాళ్ళకు పంచుతారు.
-  hi: ये दीवाली की मिठाइयाँ हैं। परिवार इन्हें घर पर बनाते हैं और दोस्तों और पड़ोसियों के साथ बाँटते हैं।
+  en: These are Diwali sweets, made at home. The best part is sharing them with the neighbours.
+  te: ఇవి దీపావళి మిఠాయిలు, ఇంట్లో చేసినవి. పక్కింటి వాళ్ళకు, స్నేహితులకు పంచడమే అసలైన సరదా.
+  hi: ये दीवाली की मिठाइयाँ हैं, घर पर बनी हुई। पड़ोसियों और दोस्तों को बाँटने में सबसे ज़्यादा मज़ा आता है।
   accept-en: sweets, sweet, mithai, laddu, barfi, kaju katli, snacks
   accept-te: మిఠాయిలు, స్వీట్లు, లడ్డు, తీపి, mithai, sweets
   accept-hi: मिठाई, मिठाइयाँ, लड्डू, बर्फ़ी, mithai, laddu
@@ -102,17 +102,17 @@ ITEM diwali-oil-bath
   accept-hi: तेल स्नान, स्नान, नहाना, तेल, abhyang snan
 ITEM diwali-new-clothes
   image: diwali-new-clothes
-  en: These are new clothes for Diwali. Children wear them and visit family and friends.
-  te: ఇవి దీపావళికి కొత్త బట్టలు. పిల్లలు కొత్త బట్టలు వేసుకుని బంధువుల, స్నేహితుల ఇళ్ళకు వెళ్తారు.
-  hi: ये दीवाली के नए कपड़े हैं। बच्चे इन्हें पहनकर परिवार और दोस्तों से मिलने जाते हैं।
+  en: These are new clothes for Diwali. Children put them on and visit family and friends, feeling very smart.
+  te: ఇవి దీపావళికి కొత్త బట్టలు. పిల్లలు వేసుకుని, భలే ముస్తాబై బంధువుల, స్నేహితుల ఇళ్ళకు వెళ్తారు.
+  hi: ये दीवाली के नए कपड़े हैं। बच्चे इन्हें पहनकर, सज-धजकर परिवार और दोस्तों से मिलने जाते हैं।
   accept-en: new clothes, clothes, dress, new dress, kurta, frock, pattu
   accept-te: కొత్త బట్టలు, బట్టలు, పట్టు బట్టలు, kotha battalu
   accept-hi: नए कपड़े, कपड़े, कुर्ता, ड्रेस, naye kapde
 ASK l1-name [name-it]
   image: diya
-  en: What is this little clay lamp called?
-  te: ఈ చిన్న మట్టి దీపాన్ని ఏమంటారు?
-  hi: इस छोटे-से मिट्टी के दीपक को क्या कहते हैं?
+  en: A little clay lamp, filled with oil. What is it called?
+  te: నూనె పోసిన చిన్న మట్టి దీపం. దీన్ని ఏమంటారు?
+  hi: तेल भरा छोटा-सा मिट्टी का दीपक। इसे क्या कहते हैं?
   answer: diya
 ASK l1-which [which-one]
   en: Which one is the rangoli at the door? Show me!
@@ -121,16 +121,16 @@ ASK l1-which [which-one]
   answer: rangoli
   options: diwali-sweets, rangoli, diwali-oil-bath
 ASK l1-tos [true-or-silly]
-  en: On Diwali, we light lamps to make the dark night bright. True, or silly?
-  te: దీపావళికి చీకటి రాత్రిని వెలుగుతో నింపడానికి దీపాలు వెలిగిస్తాం. నిజమా, లేక సిల్లీనా?
-  hi: दीवाली पर अँधेरी रात को रोशन करने के लिए हम दीये जलाते हैं। सच है या सिल्ली बात?
+  en: Diwali night is dark, so we light lamps to make it bright. True, or silly?
+  te: దీపావళి రాత్రి చీకటిగా ఉంటుంది, అందుకే దీపాలు వెలిగించి వెలుగు నింపుతాం. నిజమా, లేక సిల్లీనా?
+  hi: दीवाली की रात अँधेरी होती है, इसलिए दीये जलाकर उजाला करते हैं। सच है या सिल्ली बात?
   answer: true
 
 == LESSON 02: What we do at home ==
 SAY l2-clean
-  en: Before Diwali, families clean their homes, draw rangoli and hang garlands of marigold and mango leaves on the doors.
-  te: దీపావళికి ముందు ఇల్లంతా శుభ్రం చేసి, ముగ్గులు వేసి, గుమ్మాలకు బంతిపూల, మామిడాకుల తోరణాలు కడతారు.
-  hi: दीवाली से पहले परिवार घर की सफ़ाई करते हैं, रंगोली बनाते हैं, और दरवाज़ों पर गेंदे के फूलों और आम के पत्तों के तोरण लगाते हैं।
+  en: Before Diwali, the whole house gets cleaned. Rangoli at the door, and garlands of marigold and mango leaves above.
+  te: దీపావళికి ముందు ఇల్లంతా తళతళలాడేలా శుభ్రం చేస్తారు. గుమ్మం దగ్గర ముగ్గులు, పైన బంతిపూల, మామిడాకుల తోరణాలు.
+  hi: दीवाली से पहले पूरा घर चमकाया जाता है। दरवाज़े पर रंगोली, और ऊपर गेंदे के फूलों और आम के पत्तों के तोरण।
 SAY l2-morning
   en: On Naraka Chaturdashi, many families in the South wake up before sunrise, take an oil bath, wear new clothes and eat sweets.
   te: నరక చతుర్దశి రోజు దక్షిణాదిలో చాలా కుటుంబాలు తెల్లవారకముందే లేచి, తలంటు స్నానం చేసి, కొత్త బట్టలు వేసుకుని, మిఠాయిలు తింటారు.
@@ -152,14 +152,14 @@ SAY l2-bhaidooj
   te: దీపావళి తర్వాత రెండో రోజు భాయ్ దూజ్. అక్కాచెల్లెళ్ళు, అన్నదమ్ములు ఒకరి కోసం ఒకరు ప్రార్థిస్తారు. తెలుగు ఇళ్ళలో దీన్ని భగినీ హస్త భోజనం అంటారు, అక్కాచెల్లెళ్ళు ప్రేమగా భోజనం పెడతారు.
   hi: दीवाली के दो दिन बाद आती है भाई दूज। बहनें और भाई एक-दूसरे के लिए प्रार्थना करते हैं, और बहनें अक्सर ख़ास खाना बनाती हैं।
 ASK l2-talk [talk-time]
-  en: How can we make Diwali happy for dogs, cats and birds too? Tell me!
-  te: దీపావళి కుక్కలకు, పిల్లులకు, పక్షులకు కూడా సంతోషంగా ఉండాలంటే మనం ఏం చేయాలి? చెప్పు!
-  hi: दीवाली पर कुत्तों, बिल्लियों और चिड़ियों को भी खुश कैसे रखें? बताओ!
+  en: A dog hides under the cot when crackers go bang. How can we help it?
+  te: టపాసులు ఢాం అనగానే కుక్క మంచం కింద దాక్కుంది. దానికి మనం ఎలా సాయం చేయగలం?
+  hi: पटाखे धमाका करें तो कुत्ता चारपाई के नीचे छिप जाता है। हम उसकी कैसे मदद करें?
   ideas: no loud crackers, only lamps, keep pets inside with someone calm, give water and food to street dogs, speak softly to scared animals, light crackers far from nests and animals; any kind idea is a good answer
 ASK l2-tos [true-or-silly]
-  en: Children light big crackers all alone. True, or silly?
-  te: పిల్లలు ఒంటరిగా పెద్ద టపాసులు కాలుస్తారు. నిజమా, లేక సిల్లీనా?
-  hi: बच्चे अकेले बड़े पटाखे जलाते हैं। सच है या सिल्ली बात?
+  en: Tammudu says children light big crackers all alone. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, పిల్లలు ఒంటరిగా పెద్ద టపాసులు కాలుస్తారట. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है, बच्चे अकेले बड़े पटाखे जलाते हैं। सच है या सिल्ली बात?
   answer: silly
 
 == STORY: fest-diwali-satyabhama ==
@@ -221,9 +221,9 @@ ASK ds-bird [story-ask]
   accept-te: గరుడ, గరుడుడు, గరుత్మంతుడు, గరుడ పక్షి, గద్ద, garuda
   accept-hi: गरुड़, गरुड़ पक्षी, चील, बाज़, garuda
 ASK ds-why [story-why]
-  en: When everyone came home, people lit rows of lamps. Why do you think they lit so many lamps?
-  te: అందరూ ఇంటికి తిరిగి రాగానే ప్రజలు వరుసగా దీపాలు వెలిగించారు. అన్ని దీపాలు ఎందుకు వెలిగించారని నువ్వు అనుకుంటున్నావు?
-  hi: जब सब घर लौटे, तो लोगों ने दीयों की कतारें जलाईं। तुम्हें क्या लगता है, उन्होंने इतने सारे दीये क्यों जलाए?
+  en: Everyone is home, and the streets are full of lamps. Why do you think they lit so many?
+  te: అందరూ ఇంటికి వచ్చేశారు, వీధులన్నీ దీపాలతో నిండిపోయాయి. అన్ని దీపాలు ఎందుకు వెలిగించారని నువ్వు అనుకుంటున్నావు?
+  hi: सब घर लौट आए, और गलियाँ दीयों से भर गईं। तुम्हें क्या लगता है, उन्होंने इतने सारे दीये क्यों जलाए?
   ideas: they were happy their families were home; lamps show joy; to say thank you to Satyabhama and Krishna; light chases away the dark; to celebrate together; so everyone could see the way home
 CHILD-ASKS ds-q-scary
   q-en: Was Narakasura scary?
@@ -253,14 +253,14 @@ changed: in the Bhagavata Purana Krishna, with Satyabhama beside him on Garuda, 
 == REVIEW: Diwali ==
 ASK r-name [name-it]
   image: lakshmi-puja
-  en: What is this puja done on Diwali evening?
-  te: దీపావళి సాయంత్రం చేసే ఈ పూజ పేరు ఏమిటి?
-  hi: दीवाली की शाम होने वाली इस पूजा का नाम क्या है?
+  en: It is evening. The lamps are lit and the flowers are ready. Which puja is this?
+  te: సాయంత్రం అయింది. దీపాలు వెలిగాయి, పూలు సిద్ధంగా ఉన్నాయి. ఇది ఏ పూజ?
+  hi: शाम हो गई है। दीये जल गए हैं और फूल तैयार हैं। यह कौन-सी पूजा है?
   answer: lakshmi-puja
 ASK r-which [which-one]
-  en: Which one is the early oil bath of Naraka Chaturdashi? Show me!
-  te: నరక చతుర్దశి నాటి తలంటు స్నానం ఏది? చూపించు!
-  hi: नरक चतुर्दशी का सुबह का तेल-स्नान कौन-सा है? दिखाओ!
+  en: Before sunrise, oil on the head, then a warm bath. Which one is it? Show me.
+  te: సూర్యుడు రాకముందే తలకు నూనె, తర్వాత వేడి నీళ్ళ స్నానం. ఏది ఇది? చూపించు.
+  hi: सूरज निकलने से पहले सिर पर तेल, फिर गुनगुने पानी से नहाना। कौन-सा है यह? दिखाओ।
   answer: diwali-oil-bath
   options: diya, diwali-oil-bath, diwali-new-clothes
 ASK r-tos [true-or-silly]
@@ -269,7 +269,7 @@ ASK r-tos [true-or-silly]
   hi: पटाखे जलाते समय पानी की भरी बाल्टी पास में रखते हैं। सच है या सिल्ली बात?
   answer: true
 ASK r-talk [talk-time]
-  en: What do you like most about Diwali? Tell me!
-  te: దీపావళిలో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు!
-  hi: दीवाली की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ!
+  en: Which part of Diwali is your favourite? Tell me, and tell Thatha too.
+  te: దీపావళిలో ఏ భాగం నీకు ఎక్కువ ఇష్టం? నాకు చెప్పు, తాతయ్యకు కూడా చెప్పు.
+  hi: दीवाली का कौन-सा हिस्सा तुम्हें सबसे अच्छा लगता है? मुझे बताओ, और दादाजी को भी बताना।
   ideas: the diyas, drawing rangoli, new clothes, sweets, Lakshmi puja, the early oil bath, visiting family, Bhai Dooj, the bright night; any answer is a good answer

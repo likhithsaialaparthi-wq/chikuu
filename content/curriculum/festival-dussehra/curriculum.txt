@@ -25,17 +25,17 @@ TEACHER NOTES:
 
 == LESSON 00: Dasara is coming ==
 SAY intro
-  en: Nine happy nights are coming, and then a big day! It is Navaratri and Dussehra. Let's learn about it!
-  te: తొమ్మిది సంతోషమైన రాత్రులు, తర్వాత ఒక పెద్ద పండుగ రోజు వస్తున్నాయి! అవే దసరా నవరాత్రులు. వాటి గురించి తెలుసుకుందాం!
-  hi: नौ खुशियों भरी रातें आ रही हैं, और फिर एक बड़ा दिन! यह है नवरात्रि और दशहरा। चलो, इसके बारे में जानें!
+  en: Nine nights of lamps and songs, and then a big tenth day. Navaratri and Dussehra are almost here.
+  te: తొమ్మిది రాత్రులు దీపాలు, పాటలు, తర్వాత పదో రోజు పెద్ద పండుగ. నవరాత్రి, దసరా దగ్గరపడ్డాయి.
+  hi: नौ रातें दीयों और गीतों की, फिर दसवें दिन बड़ा त्योहार। नवरात्रि और दशहरा आने वाले हैं।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: Surya's ears shot straight up. Good answer.
+  te: సూర్య చెవులు నిటారుగా లేచాయి. మంచి జవాబు.
+  hi: सूर्या के कान खड़े हो गए। बढ़िया जवाब।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, let us look again. Look at the colours first, then tell me.
+  te: హ్మ్, మళ్ళీ చూద్దాం. ముందు రంగులు చూసి, తర్వాత చెప్పు.
+  hi: हम्म, फिर से देखते हैं। पहले रंग देखो, फिर बताओ।
 
 == LESSON 01: What is Navaratri and Dussehra? ==
 SAY l1-what
@@ -64,9 +64,9 @@ ITEM durga-maa
   accept-hi: दुर्गा, दुर्गा माँ, माँ दुर्गा, देवी, माता, durga, durga maa
 ITEM garba-dandiya
   image: garba-dandiya
-  en: This is garba and dandiya. People dance in a big circle, clapping and tapping little sticks.
-  te: ఇది గర్బా, దాండియా ఆట. అందరూ పెద్ద గుండ్రంగా తిరుగుతూ, చప్పట్లు కొడుతూ, చిన్న కర్రలతో తాళం వేస్తూ ఆడతారు.
-  hi: यह गरबा और डांडिया है। लोग बड़े गोले में ताली बजाते और छोटी डंडियाँ टकराते हुए नाचते हैं।
+  en: This is garba and dandiya. A big circle, clapping hands, and little sticks going tak-tak.
+  te: ఇది గర్బా, దాండియా. పెద్ద వృత్తంలో చప్పట్లు, చిన్న కర్రలు టక్ టక్ మంటూ.
+  hi: यह गरबा और डांडिया है। बड़ा गोला, तालियाँ, और छोटी डंडियाँ टक-टक करती हुईं।
   accept-en: garba, dandiya, dance, dancing, dandiya raas, kolatam, sticks
   accept-te: గర్బా, దాండియా, కోలాటం, ఆట, డాన్స్, garba, dandiya
   accept-hi: गरबा, डांडिया, नाच, नृत्य, डांडिया रास, garba, dandiya
@@ -112,9 +112,9 @@ ITEM jammi-leaves
   accept-hi: शमी, शमी के पत्ते, पत्ते, जम्मी, सोना, shami
 ITEM palapitta
   image: palapitta
-  en: This is the Palapitta, a bird with bright blue wings. On Dasara, people are happy when they see one.
-  te: ఇది పాలపిట్ట, మెరిసే నీలం రెక్కల పక్షి. దసరా రోజు పాలపిట్టను చూస్తే శుభం అని సంతోషపడతారు.
-  hi: यह नीलकंठ पक्षी है, तेलुगु में इसे पालपिट्टा कहते हैं। इसके पंख चमकीले नीले हैं। दशहरे पर इसे देखकर लोग खुश होते हैं।
+  en: This is the Palapitta, a bird with bright blue wings. On Dasara, people look up to spot one, and smile when they do.
+  te: ఇది పాలపిట్ట, మెరిసే నీలం రెక్కల పక్షి. దసరా రోజు పైకి చూసి, కనిపిస్తే సంతోషిస్తారు.
+  hi: यह पालपिट्टा है, चमकीले नीले पंखों वाला पक्षी। दशहरे पर लोग ऊपर देखते हैं, और दिख जाए तो खुश होते हैं।
   accept-en: palapitta, bird, blue bird, indian roller, roller, neelkanth
   accept-te: పాలపిట్ట, పిట్ట, పక్షి, palapitta
   accept-hi: नीलकंठ, पक्षी, चिड़िया, नीली चिड़िया, पालपिट्टा, neelkanth
@@ -162,9 +162,9 @@ SAY l2-north
   te: ఉత్తర భారతంలో రామలీల నాటకం చూస్తారు, కాగితంతో చేసిన పెద్ద రావణుడి బొమ్మను దూరం నుండి చూస్తారు. మంచి గెలుస్తుందని అది చెబుతుంది.
   hi: उत्तर भारत में लोग रामलीला देखते हैं, और कागज़ से बना बड़ा रावण दूर से देखते हैं। यह दिखाता है कि अच्छाई जीतती है।
 ASK l2-talk [talk-time]
-  en: If you set up a Bommala Koluvu, which dolls would you put on the steps? Tell me!
-  te: నువ్వు బొమ్మల కొలువు పెడితే, మెట్ల మీద ఏ బొమ్మలు పెడతావు? చెప్పు!
-  hi: बोम्मला कोलुवु की सीढ़ियों पर तुम्हें कौन-सी गुड़ियाँ रखना अच्छा लगेगा? बताओ!
+  en: Ammamma opens the box of dolls for Bommala Koluvu. Which doll would you put on the top step?
+  te: అమ్మమ్మ బొమ్మల కొలువు కోసం బొమ్మల పెట్టె తెరిచింది. పై మెట్టు మీద ఏ బొమ్మ పెడతావు?
+  hi: नानी ने बोम्मला कोलुवु की गुड़ियों का डिब्बा खोला। तुम्हें कौन-सी गुड़िया सबसे ऊपर की सीढ़ी पर रखना अच्छा लगेगा?
   ideas: animals, a little family, a wedding set, gods, a train, a park, a village, wooden or clay toys; any doll is a good answer; ask which step it goes on and why
 ASK l2-tos [true-or-silly]
   en: On Ayudha puja, we say thank you to our books and tools. True, or silly?
@@ -215,9 +215,9 @@ PAGE 07
   te: దేవతలు, ప్రజలు దుర్గమ్మకు జేజేలు పలికి పాటలు పాడారు. అందుకే తొమ్మిది రాత్రులు దుర్గమ్మను పూజిస్తాం, పదో రోజు విజయదశమి నాడు మంచి గెలిచిన పండుగ చేసుకుంటాం.
   hi: देवताओं और लोगों ने दुर्गा माँ की जय-जयकार की और गीत गाए। इसीलिए नौ रातों तक हम दुर्गा माँ की पूजा करते हैं, और दसवें दिन, विजयादशमी पर, अच्छाई की जीत का उत्सव मनाते हैं।
 ASK dd-lion [story-ask]
-  en: Which animal did Durga Maa ride?
-  te: దుర్గమ్మ ఏ జంతువు మీద వెళ్ళింది?
-  hi: दुर्गा माँ किस जानवर पर बैठकर गईं?
+  en: Durga Maa rode a big golden animal to meet Mahishasura. Which animal was it?
+  te: దుర్గమ్మ బంగారు రంగు పెద్ద జంతువు మీద ఎక్కి మహిషాసురుడి దగ్గరికి వెళ్ళింది. ఏ జంతువు అది?
+  hi: दुर्गा माँ बड़े सुनहरे जानवर पर बैठकर महिषासुर के पास गईं। कौन-सा जानवर था?
   answer: lion
   accept-en: lion, a lion, golden lion, simham, sher
   accept-te: సింహం, సింహము, simham
@@ -263,23 +263,23 @@ changed: in the Devi Mahatmya the gods' weapons are given to Durga and she fight
 == REVIEW: Navaratri and Dussehra ==
 ASK r-name [name-it]
   image: palapitta
-  en: What is this blue bird that people love to see on Dasara?
-  te: దసరా రోజు అందరూ చూడాలనుకునే ఈ నీలం పక్షి పేరు ఏమిటి?
-  hi: दशहरे पर लोग जिसे देखकर खुश होते हैं, इस नीली चिड़िया का नाम क्या है?
+  en: On Dasara, people look up, hoping to spot a bird with bright blue wings. What is its name?
+  te: దసరా రోజు అందరూ పైకి చూస్తారు, నీలం రెక్కల పక్షి కనిపిస్తుందేమో అని. దాని పేరు ఏమిటి?
+  hi: दशहरे पर लोग ऊपर देखते हैं, कहीं चमकीले नीले पंखों वाला पक्षी दिख जाए। उसका नाम क्या है?
   answer: palapitta
 ASK r-which [which-one]
-  en: Which one is Ayudha puja, where we thank our tools and bikes? Show me!
-  te: పనిముట్లకు, బండ్లకు ధన్యవాదాలు చెప్పే ఆయుధ పూజ ఏది? చూపించు!
-  hi: जिसमें हम औज़ारों और गाड़ियों को धन्यवाद कहते हैं, वह आयुध पूजा कौन-सी है? दिखाओ!
+  en: Tools and bikes are shining, dressed in flowers. Which one is Ayudha puja? Show me!
+  te: పనిముట్లు, బండ్లు పూలతో మెరిసిపోతున్నాయి. ఆయుధ పూజ ఏది? చూపించు!
+  hi: औज़ार और गाड़ियाँ फूलों से सजी चमक रही हैं। आयुध पूजा कौन-सी है? दिखाओ!
   answer: ayudha-puja
   options: durga-maa, ayudha-puja, jammi-leaves
 ASK r-tos [true-or-silly]
-  en: Durga Maa rides a tiny mouse. True, or silly?
-  te: దుర్గమ్మ చిన్న ఎలుక మీద వెళ్తుంది. నిజమా, లేక సిల్లీనా?
-  hi: दुर्गा माँ छोटे-से चूहे की सवारी करती हैं। सच है या सिल्ली बात?
+  en: Tammudu says Durga Maa rides a tiny mouse. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, దుర్గమ్మ చిన్న ఎలుక మీద వెళ్తుందట. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है, दुर्गा माँ छोटे-से चूहे की सवारी करती हैं। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
-  en: What do you like most about Navaratri and Dasara? Tell me!
-  te: దసరా నవరాత్రుల్లో నీకు ఏది ఎక్కువ ఇష్టం? చెప్పు!
-  hi: नवरात्रि और दशहरे की कौन-सी बात तुम्हें सबसे अच्छी लगती है? बताओ!
+  en: Which part of Navaratri and Dasara do you like most? Tell Thatha about it at home.
+  te: నవరాత్రి, దసరాలో ఏది నీకు ఎక్కువ ఇష్టం? ఇంట్లో తాతయ్యకు కూడా చెప్పు.
+  hi: नवरात्रि और दशहरे में तुम्हें सबसे अच्छा क्या लगता है? घर पर दादाजी को भी बताना।
   ideas: the dolls on steps, garba and dandiya, the lamps, Durga Maa's lion, Ayudha puja, sharing jammi leaves, spotting the Palapitta, new clothes, the sweets; any answer is a good answer

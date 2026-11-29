@@ -24,17 +24,17 @@ TEACHER NOTES:
 
 == LESSON 00: Bakrid is coming ==
 SAY intro
-  en: Eid Mubarak! Today we learn about Bakrid, also called Eid al-Adha. It is a festival of prayer and sharing!
-  te: ఈద్ ముబారక్! ఈరోజు బక్రీద్ గురించి తెలుసుకుందాం. దీన్ని ఈద్ ఉల్ అదా అని కూడా అంటారు. ఇది ప్రార్థన, పంచుకోవడం పండుగ!
-  hi: ईद मुबारक! आज हम बक़रीद के बारे में जानेंगे। इसे ईद-उल-अज़हा भी कहते हैं। यह नमाज़ और बाँटने का त्योहार है!
+  en: Eid Mubarak! Bakrid, also called Eid al-Adha, is a day of prayer and sharing. Is your plate ready?
+  te: ఈద్ ముబారక్! బక్రీద్, అంటే ఈద్ ఉల్ అదా, ప్రార్థన, పంచుకోవడం పండుగ. నీ పళ్ళెం సిద్ధమేనా?
+  hi: ईद मुबारक! बक़रीद, यानी ईद-उल-अज़हा, नमाज़ और बाँटने का दिन है। तुम्हारी थाली तैयार है?
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! बहुत अच्छा बताया!
+  en: Surya wants to know how you remembered that.
+  te: అది నీకు ఎలా గుర్తుందో సూర్యకి తెలుసుకోవాలని ఉంది.
+  hi: सूर्या जानना चाहता है कि तुम्हें यह कैसे याद रहा।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, let us look again. What can you see, and where do people use it?
+  te: హ్మ్, మళ్ళీ చూద్దాం. ఏం కనిపిస్తోంది, దీన్ని ఎక్కడ వాడతారు?
+  hi: हम्म, फिर से देखते हैं। क्या दिख रहा है, और इसे कहाँ इस्तेमाल करते हैं?
 
 == LESSON 01: What is Bakrid? ==
 SAY l1-what
@@ -122,9 +122,9 @@ ASK l1-which [which-one]
   answer: three-plates
   options: mosque, three-plates, eid-new-clothes
 ASK l1-tos [true-or-silly]
-  en: On Bakrid, families share food with neighbours and people in need. True, or silly?
-  te: బక్రీద్ రోజు కుటుంబాలు పొరుగువాళ్ళతో, అవసరం ఉన్నవాళ్ళతో ఆహారం పంచుకుంటారు. నిజమా, లేక సిల్లీనా?
-  hi: बक़रीद पर परिवार पड़ोसियों और ज़रूरतमंदों के साथ खाना बाँटते हैं। सच है या सिल्ली बात?
+  en: Neighbours get a plate on Bakrid, and so do people in need. True, or silly?
+  te: బక్రీద్ రోజు పక్కింటివాళ్ళకూ, అవసరం ఉన్నవాళ్ళకూ ఒక పళ్ళెం వెళ్తుంది. నిజమా, లేక సిల్లీనా?
+  hi: बक़रीद पर पड़ोसियों और ज़रूरतमंदों के लिए भी एक थाली जाती है। सच है या सिल्ली बात?
   answer: true
 
 == LESSON 02: What we do on Bakrid ==
@@ -149,14 +149,14 @@ SAY l2-hajj
   te: దూరంగా మక్కాలో హజ్ యాత్రికులు కూడా ప్రార్థన చేస్తుంటారు. ఇంట్లో కుటుంబాలు వాళ్ళని గుర్తు చేసుకుని, క్షేమంగా రావాలని కోరుకుంటారు.
   hi: दूर मक्का में हज यात्री भी इबादत कर रहे होते हैं। घर पर परिवार उन्हें याद करते हैं और उनके सलामत सफ़र की दुआ करते हैं।
 ASK l2-talk [talk-time]
-  en: On Bakrid, food is shared with neighbours. Who would you like to take a plate of food to? Tell me!
-  te: బక్రీద్ రోజు పొరుగువాళ్ళతో ఆహారం పంచుకుంటారు. నువ్వు ఎవరికి ఒక పళ్ళెం ఆహారం ఇవ్వాలనుకుంటున్నావు? చెప్పు!
-  hi: बक़रीद पर पड़ोसियों के साथ खाना बाँटते हैं। तुम्हें किसे खाने की थाली देना अच्छा लगेगा? बताओ!
+  en: A warm plate is ready, and carrying it is your job. Whose door will you knock on? Tell me!
+  te: వేడి వేడి పళ్ళెం సిద్ధంగా ఉంది, దాన్ని తీసుకెళ్ళే పని నీది. ఎవరి తలుపు తడతావు? చెప్పు!
+  hi: गरम थाली तैयार है, उसे ले जाने का काम तुम्हारा है। किसके दरवाज़े पर दस्तक देनी है? बताओ!
   ideas: a neighbour, a friend, grandparents, the watchman, the helper at home, a new family on the street, someone who is alone; any kind answer is a good answer; ask what they would put on the plate
 ASK l2-tos [true-or-silly]
-  en: On Bakrid, we keep all the food for ourselves and share none. True, or silly?
-  te: బక్రీద్ రోజు ఆహారం అంతా మనమే ఉంచుకుని, ఎవరికీ పంచం. నిజమా, లేక సిల్లీనా?
-  hi: बक़रीद पर सारा खाना अपने पास रखते हैं, किसी को नहीं देते। सच है या सिल्ली बात?
+  en: Tammudu says that on Bakrid we keep all the food and share none. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, బక్రీద్ రోజు ఆహారం అంతా మనమే ఉంచుకుంటాం, ఎవరికీ పంచం అని. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है, बक़रीद पर सारा खाना हम अपने पास रखते हैं, किसी को नहीं देते। सच है या सिल्ली बात?
   answer: silly
 
 == STORY: fest-bakrid-plates ==
@@ -250,14 +250,14 @@ changed: none; this is an original Chikuu story built from common Eid al-Adha cu
 == REVIEW: Bakrid ==
 ASK r-name [name-it]
   image: mosque
-  en: What is this? People pray here together on Bakrid morning.
-  te: ఇది ఏమిటి? బక్రీద్ పొద్దున్న అందరూ ఇక్కడ కలిసి నమాజ్ చేస్తారు.
-  hi: यह क्या है? बक़रीद की सुबह लोग यहाँ साथ मिलकर नमाज़ पढ़ते हैं।
+  en: Round domes, tall towers, and people praying together on Bakrid morning. What is this place?
+  te: గుండ్రని గుమ్మటాలు, ఎత్తైన మీనార్లు, బక్రీద్ పొద్దున్న కలిసి నమాజ్ చేసే ప్రజలు. ఇది ఏ చోటు?
+  hi: गोल गुंबद, ऊँची मीनारें, और बक़रीद की सुबह साथ नमाज़ पढ़ते लोग। यह कौन-सी जगह है?
   answer: mosque
 ASK r-which [which-one]
-  en: Which one shows the Hajj pilgrims in white? Show me!
-  te: తెల్లటి బట్టల్లో హజ్ యాత్రికులు ఏది? చూపించు!
-  hi: सफ़ेद कपड़ों में हज यात्री कौन-सी तस्वीर में हैं? दिखाओ!
+  en: White clothes, all the same, and people from many countries together. Which one shows Hajj? Show me!
+  te: అందరివీ ఒకేలాంటి తెల్లటి బట్టలు, ఎన్నో దేశాల వాళ్ళు కలిసి. హజ్ యాత్రికులు ఏది? చూపించు!
+  hi: सबके एक जैसे सफ़ेद कपड़े, कई देशों के लोग साथ। हज यात्री कौन-सी तस्वीर में हैं? दिखाओ!
   answer: hajj-pilgrims
   options: biryani, hajj-pilgrims, prayer-mat
 ASK r-tos [true-or-silly]
@@ -266,7 +266,7 @@ ASK r-tos [true-or-silly]
   hi: बक़रीद पर खाने की एक थाली ज़रूरतमंद लोगों के पास जाती है। सच है या सिल्ली बात?
   answer: true
 ASK r-talk [talk-time]
-  en: Who would you like to say "Eid Mubarak" to on Bakrid? Tell me!
-  te: బక్రీద్ రోజు నువ్వు ఎవరికి "ఈద్ ముబారక్" చెప్పాలనుకుంటున్నావు? చెప్పు!
-  hi: बक़रीद पर तुम्हें किसे "ईद मुबारक" कहना अच्छा लगेगा? बताओ!
+  en: Who would you like to say "Eid Mubarak" to first? Tell me, and say it to them at home too.
+  te: ముందు ఎవరికి "ఈద్ ముబారక్" చెప్పాలనుకుంటున్నావు? నాకు చెప్పు, ఇంట్లో వాళ్ళకూ చెప్పు.
+  hi: सबसे पहले किसे "ईद मुबारक" कहना अच्छा लगेगा? मुझे बताओ, और घर पर भी उन्हें कहना।
   ideas: Ammi, Abbu, Amma, Nanna, Nani, Dadi, friends, neighbours, teachers, the watchman; it is lovely to wish friends of every family

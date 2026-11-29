@@ -22,17 +22,17 @@ TEACHER NOTES:
 
 == LESSON 00: Eid is coming ==
 SAY intro
-  en: Look up at the sky! When a thin new moon shines, Eid is here. Let's learn about this sweet festival!
-  te: ఆకాశం వైపు చూడు! సన్నటి కొత్త చంద్రుడు కనిపిస్తే, ఈద్ వచ్చేసినట్టే. ఈ తియ్యటి పండుగ గురించి తెలుసుకుందాం!
-  hi: आसमान की ओर देखो! जब पतला नया चाँद दिखता है, तो ईद होती है। चलो, इस मीठे त्योहार के बारे में जानें!
+  en: Up on the roof, everyone is watching the sky. When a thin new moon shines, Eid is near. Can you spot it?
+  te: అందరూ మిద్దె మీద నుంచి ఆకాశం వైపు చూస్తున్నారు. సన్నని కొత్త చంద్రుడు కనిపిస్తే ఈద్ దగ్గరలో ఉంది. నువ్వు చూడగలవా?
+  hi: सब छत पर चढ़कर आसमान देख रहे हैं। पतला नया चाँद दिखे तो ईद पास है। क्या तुम्हें दिख रहा है?
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: Tammudu is clapping loudly. He wants to hear that answer again.
+  te: తమ్ముడు గట్టిగా చప్పట్లు కొడుతున్నాడు. ఆ జవాబు మళ్ళీ వినాలని ఉంది వాడికి.
+  hi: तम्मुडु ज़ोर से ताली बजा रहा है। वह यह जवाब फिर से सुनना चाहता है।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, let us look again. Think about Eid, and what you can see in it.
+  te: హ్మ్, మళ్ళీ చూద్దాం. ఈద్ గురించి ఆలోచించి, అందులో ఏం కనిపిస్తోందో చెప్పు.
+  hi: हम्म, फिर से देखते हैं। ईद के बारे में सोचो, और बताओ इसमें क्या दिख रहा है।
 
 == LESSON 01: What is Eid? ==
 SAY l1-what
@@ -106,9 +106,9 @@ ASK l1-name [name-it]
   hi: यह क्या है? ईद की सुबह लोग यहाँ साथ मिलकर नमाज़ पढ़ते हैं।
   answer: mosque
 ASK l1-which [which-one]
-  en: Which one do people eat at sunset to open the roza? Show me!
-  te: సూర్యాస్తమయం వేళ రోజా విడవడానికి ఏది తింటారు? చూపించు!
-  hi: सूरज ढलने पर रोज़ा खोलने के लिए क्या खाते हैं? दिखाओ!
+  en: At sunset in Ramzan, a soft, sweet fruit opens the roza. Which one is it? Show me!
+  te: రంజాన్‌లో సూర్యాస్తమయం వేళ మెత్తని తీపి పండుతో రోజా విడుస్తారు. అదేది? చూపించు!
+  hi: रमज़ान में सूरज ढलते ही एक नरम मीठे फल से रोज़ा खोलते हैं। वह कौन-सा है? दिखाओ!
   answer: dates
   options: eidi, dates, mosque
 ASK l1-tos [true-or-silly]
@@ -143,9 +143,9 @@ SAY l2-visit
   te: స్నేహితులు, పొరుగువాళ్ళు ఒకరింటికి ఒకరు వెళ్తారు. షీర్ ఖుర్మా గిన్నెలు ఇంటింటికీ వెళ్తాయి. "ఈద్ ముబారక్!"
   hi: दोस्त और पड़ोसी एक-दूसरे के घर जाते हैं। शीर खुरमा के कटोरे घर-घर जाते हैं। "ईद मुबारक!"
 ASK l2-talk [talk-time]
-  en: Eid is a day for sharing. What would you like to share with a friend? Tell me!
-  te: ఈద్ పంచుకునే రోజు. నువ్వు స్నేహితుడితో ఏం పంచుకోవాలనుకుంటున్నావు? చెప్పు!
-  hi: ईद बाँटने का दिन है। तुम्हें किसी दोस्त के साथ क्या बाँटना अच्छा लगेगा? बताओ!
+  en: Eid is a day for sharing. A friend is coming over. What would you like to share with them? Tell me!
+  te: ఈద్ పంచుకునే రోజు. స్నేహితుడు ఇంటికి వస్తున్నాడు. వాళ్ళతో ఏం పంచుకోవాలనుకుంటున్నావు? చెప్పు!
+  hi: ईद बाँटने का दिन है। एक दोस्त घर आ रहा है। उसके साथ क्या बाँटना अच्छा लगेगा? बताओ!
   ideas: sweets, sheer khurma, toys, crayons, a hug, a smile, a story, a game; any kind answer is a good answer; ask who they would share with
 ASK l2-plan [plan-it]
   en: Getting ready for Eid! New clothes, looking for the new moon, sheer khurma with friends. What comes first?
@@ -257,12 +257,12 @@ ASK r-which [which-one]
   answer: sheer-khurma
   options: mosque, sheer-khurma, crescent-moon
 ASK r-tos [true-or-silly]
-  en: On Eid, we keep all the sweets and never share. True, or silly?
-  te: ఈద్ రోజు తీపి అంతా మనమే ఉంచుకుని, ఎవరికీ పంచం. నిజమా, లేక సిల్లీనా?
-  hi: ईद पर सारी मिठाई अपने पास रखते हैं, किसी को नहीं देते। सच है या सिल्ली बात?
+  en: Tammudu says that on Eid we keep all the sweets and never share. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, ఈద్ రోజు తీపి అంతా మనమే ఉంచుకుంటాం, ఎవరికీ పంచం అని. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है, ईद पर सारी मिठाई हम अपने पास रखते हैं, किसी को नहीं देते। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
-  en: Who would you like to say "Eid Mubarak" to? Tell me!
-  te: నువ్వు ఎవరికి "ఈద్ ముబారక్" చెప్పాలనుకుంటున్నావు? చెప్పు!
-  hi: तुम्हें किसे "ईद मुबारक" कहना अच्छा लगेगा? बताओ!
+  en: Who would you like to say "Eid Mubarak" to first? Tell me, and say it to them at home too.
+  te: ముందు ఎవరికి "ఈద్ ముబారక్" చెప్పాలనుకుంటున్నావు? నాకు చెప్పు, ఇంట్లో వాళ్ళకూ చెప్పు.
+  hi: सबसे पहले किसे "ईद मुबारक" कहना अच्छा लगेगा? मुझे बताओ, और घर पर भी उन्हें कहना।
   ideas: Ammi, Abbu, Amma, Nanna, Dadi, Nani, friends, neighbours, teachers, cousins; it is lovely to wish friends of every family

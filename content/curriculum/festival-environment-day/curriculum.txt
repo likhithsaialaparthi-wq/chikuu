@@ -20,17 +20,17 @@ TEACHER NOTES:
 
 == LESSON 00: Environment Day is coming ==
 SAY intro
-  en: A special green day is coming! World Environment Day is the day we care for our Earth: the trees, the water, the birds and the animals. Let's learn about it!
-  te: ఒక ప్రత్యేకమైన పచ్చని రోజు వస్తోంది! పర్యావరణ దినోత్సవం రోజు మన భూమిని, చెట్లని, నీళ్ళని, పక్షుల్ని, జంతువుల్ని జాగ్రత్తగా చూసుకుంటాం. దాని గురించి తెలుసుకుందాం!
-  hi: एक खास हरा-भरा दिन आने वाला है! पर्यावरण दिवस पर हम अपनी धरती की देखभाल करते हैं: पेड़, पानी, चिड़ियाँ और जानवर। चलो, इसके बारे में जानें!
+  en: Hot afternoon, and the cool spot is under a tree. World Environment Day is about caring for trees, water, birds and animals.
+  te: ఎండాకాలం మధ్యాహ్నం, చల్లని చోటు చెట్టు కింద. ప్రపంచ పర్యావరణ దినోత్సవం అంటే చెట్లను, నీళ్ళను, పక్షులను, జంతువులను కాపాడుకోవడం.
+  hi: दोपहर की तेज़ धूप में ठंडी जगह पेड़ के नीचे होती है। विश्व पर्यावरण दिवस पेड़ों, पानी, चिड़ियों और जानवरों का ध्यान रखने का दिन है।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: The leaves seem to be clapping. That was a thoughtful answer.
+  te: ఆకులు చప్పట్లు కొడుతున్నట్టు ఉన్నాయి. మంచి ఆలోచనతో చెప్పావు.
+  hi: पत्ते ताली बजाते लग रहे हैं। तुमने सोचकर बताया।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, let us look again. Is it about water, trees or birds?
+  te: హ్మ్, మళ్ళీ చూద్దాం. ఇది నీళ్ళ గురించా, చెట్ల గురించా, పక్షుల గురించా?
+  hi: हम्म, फिर से देखते हैं। यह पानी की बात है, पेड़ों की या चिड़ियों की?
 
 == LESSON 01: What is Environment Day? ==
 SAY l1-what
@@ -95,9 +95,9 @@ ITEM bird-water-bowl
   accept-hi: चिड़ियों का पानी, पानी का कटोरा, कटोरा, सकोरा, bowl
 ASK l1-name [name-it]
   image: cloth-bag
-  en: What is this? We take it to the shop instead of a plastic bag.
-  te: ఇది ఏమిటి? ప్లాస్టిక్ సంచికి బదులు దీన్ని అంగడికి తీసుకెళ్తాం.
-  hi: यह क्या है? प्लास्टिक की थैली की जगह इसे हम दुकान ले जाते हैं।
+  en: What is this? Thatha takes it to the market instead of a plastic bag.
+  te: ఇది ఏమిటి? తాతయ్య ప్లాస్టిక్ సంచి బదులు దీన్ని సంతకు తీసుకెళ్తాడు.
+  hi: यह क्या है? दादाजी प्लास्टिक की थैली की जगह इसे बाज़ार ले जाते हैं।
   answer: cloth-bag
 ASK l1-which [which-one]
   en: Which one shows a baby tree being planted? Show me!
@@ -120,18 +120,18 @@ SAY l2-bags
   te: ప్లాస్టిక్ సంచులకి బదులు గుడ్డ సంచులు తీసుకెళ్తాం. మన పార్కులు, వీధులు శుభ్రంగా ఉండాలని చెత్తని డస్ట్‌బిన్‌లో వేస్తాం.
   hi: हम प्लास्टिक की थैलियों की जगह कपड़े के थैले ले जाते हैं, और पार्क और गलियाँ साफ़ रखने के लिए कूड़ा कूड़ेदान में डालते हैं।
 SAY l2-birds
-  en: In the hot summer, we keep a bowl of water outside for the birds and animals.
-  te: ఎండాకాలంలో పక్షులు, జంతువుల కోసం బయట ఒక గిన్నెలో నీళ్ళు పెడతాం.
-  hi: गर्मी के मौसम में हम चिड़ियों और जानवरों के लिए बाहर एक कटोरे में पानी रखते हैं।
+  en: In the hot summer, we keep a bowl of water outside for the birds and animals. Try it at home today.
+  te: ఎండాకాలంలో పక్షుల కోసం, జంతువుల కోసం బయట నీళ్ళ గిన్నె పెడతాం. ఈ రోజే ఇంట్లో పెట్టి చూడు.
+  hi: गर्मियों में हम पक्षियों और जानवरों के लिए बाहर पानी का कटोरा रखते हैं। आज घर पर रखकर देखो।
 ASK l2-talk [talk-time]
-  en: What is one thing we can do to help our Earth? Tell me!
-  te: మన భూమికి సాయం చేయడానికి మనం చేయగలిగే ఒక పని చెప్పు!
-  hi: अपनी धरती की मदद के लिए हम कौन-सा एक काम करें? बताओ!
+  en: What is one small thing we can do tomorrow to help our Earth? Tell me!
+  te: రేపు భూమికి సాయం చేయడానికి మనం చేయగలిగే ఒక చిన్న పని ఏమిటి? చెప్పు!
+  hi: कल धरती की मदद के लिए हम कौन-सा एक छोटा काम कर सकते हैं? बताओ!
   ideas: plant a seed or a tree, water plants, turn off the tap, switch off fans and lights, carry a cloth bag, put rubbish in the dustbin, keep water for birds, be gentle with animals, walk or cycle; every answer is a good answer
 ASK l2-tos [true-or-silly]
-  en: We should leave the tap running all day. True, or silly?
-  te: రోజంతా కుళాయి తెరిచే ఉంచాలి. నిజమా, లేక సిల్లీనా?
-  hi: हमें दिन भर नल खुला छोड़ देना चाहिए। सच है या सिल्ली बात?
+  en: Tammudu says we should leave the tap running all day. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, కొళాయి రోజంతా తెరిచే ఉంచాలట. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है, नल को पूरे दिन खुला छोड़ना चाहिए। सच है या सिल्ली बात?
   answer: silly
 
 == STORY: fest-environment-thimmakka ==
@@ -220,14 +220,14 @@ changed: nothing invented; her quarry work, the exact villages (Hulikal and Kudu
 == REVIEW: Environment Day ==
 ASK r-name [name-it]
   image: tap
-  en: What is this? We turn it off tight to save water.
-  te: ఇది ఏమిటి? నీళ్ళు ఆదా చేయడానికి దీన్ని గట్టిగా కట్టేస్తాం.
-  hi: यह क्या है? पानी बचाने के लिए हम इसे कसकर बंद करते हैं।
+  en: Drip, drip, drip. We turn it off tight to save water. What is this?
+  te: టప్ టప్ టప్. నీళ్ళు ఆదా చేయడానికి దీన్ని గట్టిగా కట్టేస్తాం. ఇది ఏమిటి?
+  hi: टप, टप, टप। पानी बचाने के लिए इसे कसकर बंद करते हैं। यह क्या है?
   answer: tap
 ASK r-which [which-one]
-  en: Which one shows a bowl of water for the birds? Show me!
-  te: పక్షుల కోసం నీళ్ళ గిన్నె ఉన్న బొమ్మ ఏది? చూపించు!
-  hi: किस तस्वीर में चिड़ियों के लिए पानी का कटोरा है? दिखाओ!
+  en: Hot day, thirsty birds. Which one shows a bowl of water for them? Show me!
+  te: ఎండ రోజు, దాహంతో పక్షులు. వాటి కోసం నీళ్ళ గిన్నె ఏది? చూపించు!
+  hi: तेज़ गर्मी, प्यासी चिड़ियाँ। उनके लिए पानी का कटोरा कौन-सा है? दिखाओ!
   answer: bird-water-bowl
   options: tree, bird-water-bowl, cloth-bag
 ASK r-tos [true-or-silly]

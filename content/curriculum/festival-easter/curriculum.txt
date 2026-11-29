@@ -21,17 +21,17 @@ TEACHER NOTES:
 
 == LESSON 00: Easter is coming ==
 SAY intro
-  en: Flowers are blooming and eggs are painted bright! Easter is coming. Let's learn about it!
-  te: పూలు పూస్తున్నాయి, గుడ్లకి రంగులు వేస్తున్నారు! ఈస్టర్ వస్తోంది. దాని గురించి తెలుసుకుందాం!
-  hi: फूल खिल रहे हैं और अंडे रंग-बिरंगे हो रहे हैं! ईस्टर आ रहा है। चलो, इसके बारे में जानें!
+  en: Spring flowers are out, and the eggs are waiting for colour. Easter is almost here.
+  te: వసంతం పూలు పూసాయి, గుడ్లు రంగుల కోసం ఎదురు చూస్తున్నాయి. ఈస్టర్ దగ్గరలో ఉంది.
+  hi: वसंत के फूल खिल गए हैं, और अंडे रंगों का इंतज़ार कर रहे हैं। ईस्टर बस आने वाला है।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: Vennela is smiling. You noticed that so carefully.
+  te: వెన్నెల నవ్వుతోంది. నువ్వు చాలా జాగ్రత్తగా గమనించావు.
+  hi: वेन्नेला मुस्कुरा रही है। तुमने बहुत ध्यान से देखा।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, look closely at the picture. What is the main thing in it?
+  te: హ్మ్, బొమ్మను బాగా చూడు. అందులో ముఖ్యమైనది ఏమిటి?
+  hi: हम्म, तस्वीर को ध्यान से देखो। इसमें सबसे ख़ास चीज़ क्या है?
 
 == LESSON 01: What is Easter? ==
 SAY l1-what
@@ -100,9 +100,9 @@ ITEM easter-meal
   accept-hi: खाना, भोजन, दावत, केक, परिवार का खाना, khana, dawat, cake
 ASK l1-name [name-it]
   image: easter-egg
-  en: What is this? It is painted with bright colours for Easter.
-  te: ఇది ఏమిటి? ఈస్టర్ కోసం దీనికి రంగులు వేశారు.
-  hi: यह क्या है? ईस्टर के लिए इसे रंग-बिरंगा रंगा गया है।
+  en: It is round and smooth, and children paint it in bright colours for Easter. What is it?
+  te: ఇది గుండ్రంగా, నున్నగా ఉంటుంది. ఈస్టర్ కోసం పిల్లలు దానికి రంగులు వేస్తారు. ఏమిటిది?
+  hi: यह गोल और चिकना है, ईस्टर के लिए बच्चे इसे रंगते हैं। यह क्या है?
   answer: egg
 ASK l1-which [which-one]
   en: Which one is a church? Show me!
@@ -134,13 +134,13 @@ SAY l2-meal
   te: కుటుంబాలు అందరూ కలిసి పెద్ద విందు చేసుకుంటారు, కేకు, స్వీట్లతో. ఇరుగుపొరుగు వాళ్ళకి కూడా పంపుతారు.
   hi: परिवार साथ मिलकर बड़ी दावत करते हैं, अक्सर केक और मिठाई के साथ, और पड़ोसियों को भी भेजते हैं।
 SAY l2-kind
-  en: Easter is a time to be kind, to say sorry and forgive, and to help people who need it.
-  te: ఈస్టర్ దయగా ఉండే సమయం, క్షమించే సమయం, అవసరమైన వాళ్ళకి సాయం చేసే సమయం.
-  hi: ईस्टर दयालु बनने, माफ़ी माँगने और माफ़ करने, और ज़रूरतमंद लोगों की मदद करने का समय है।
+  en: Easter is a time to be kind: to say sorry, to forgive, and to help someone who needs it. Try one today.
+  te: ఈస్టర్ దయగా ఉండే సమయం: క్షమించమని అడగడం, క్షమించడం, సాయం కావాల్సిన వాళ్ళకు సాయం చేయడం. ఈ రోజే ఒకటి చేసి చూడు.
+  hi: ईस्टर दयालु बनने का समय है: माफ़ी माँगना, माफ़ कर देना और ज़रूरतमंद की मदद करना। आज एक करके देखो।
 ASK l2-talk [talk-time]
-  en: Let's imagine your own Easter egg. What colours and patterns will it have? Tell me!
-  te: నీ సొంత ఈస్టర్ గుడ్డును ఊహించుకుందాం. దానికి ఏ రంగులు, ఏ డిజైన్లు ఉంటాయి? చెప్పు!
-  hi: चलो, अपना ईस्टर अंडा सोचें। उस पर कौन-से रंग और कौन-सा डिज़ाइन होगा? बताओ!
+  en: You have a boiled egg and a pot of colour in your hands. What colours and patterns will it get? Tell me!
+  te: నీ చేతిలో ఉడికించిన గుడ్డు, రంగుల డబ్బా ఉన్నాయి. దానికి ఏ రంగులు, ఏ డిజైన్లు ఉంటాయి? చెప్పు!
+  hi: तुम्हारे हाथ में उबला अंडा और रंगों की डिब्बी है। उस पर कौन-से रंग और डिज़ाइन होंगे? बताओ!
   ideas: dots, stripes, stars, flowers, zigzags, a sun, a smiley face; yellow, pink, blue, green, every colour; any idea is a good answer; ask who they would give it to
 ASK l2-plan [plan-it]
   en: Easter morning! Getting dressed, going to church, the family meal. What comes first?
@@ -241,23 +241,23 @@ changed: this is an original family story written to explain Easter customs; it 
 == REVIEW: Easter ==
 ASK r-name [name-it]
   image: church
-  en: Where do families go to pray and sing on Easter morning?
-  te: ఈస్టర్ పొద్దున్న కుటుంబాలు ప్రార్థన చేయడానికి, పాటలు పాడడానికి ఎక్కడికి వెళ్తారు?
-  hi: ईस्टर की सुबह परिवार प्रार्थना करने और गीत गाने कहाँ जाते हैं?
+  en: Families wear their best clothes on Easter morning and set out together. Where do they go to pray and sing?
+  te: ఈస్టర్ పొద్దున్న కుటుంబాలు మంచి బట్టలు వేసుకుని కలిసి బయలుదేరతాయి. ప్రార్థన చేయడానికి, పాటలు పాడడానికి ఎక్కడికి వెళ్తారు?
+  hi: ईस्टर की सुबह परिवार अच्छे कपड़े पहनकर साथ निकलते हैं। प्रार्थना और गीत के लिए कहाँ जाते हैं?
   answer: church
 ASK r-which [which-one]
-  en: Which one is a seed that grows into a new plant? Show me!
-  te: కొత్త మొక్కగా పెరిగే విత్తనం ఏది? చూపించు!
-  hi: नया पौधा बनने वाला बीज कौन-सा है? दिखाओ!
+  en: A tiny thing in the soil, and soon a green sprout. Which one is the seed? Show me!
+  te: మట్టిలో చిన్న గింజ, త్వరలో పచ్చని మొలక. విత్తనం ఏది? చూపించు!
+  hi: मिट्टी में छोटा-सा बीज, और जल्दी ही हरा अंकुर। बीज कौन-सा है? दिखाओ!
   answer: seed
   options: easter-candle, easter-lily, seed
 ASK r-tos [true-or-silly]
-  en: Easter eggs grow on trees like mangoes. True, or silly?
-  te: ఈస్టర్ గుడ్లు మామిడి పండ్లలా చెట్లకి కాస్తాయి. నిజమా, లేక సిల్లీనా?
-  hi: ईस्टर के अंडे आम की तरह पेड़ पर उगते हैं। सच है या सिल्ली बात?
+  en: Tammudu says Easter eggs grow on trees like mangoes. True, or silly?
+  te: తమ్ముడు అంటున్నాడు, ఈస్టర్ గుడ్లు మామిడి పండ్లలా చెట్లకి కాస్తాయట. నిజమా, లేక సిల్లీనా?
+  hi: तम्मुडु कहता है, ईस्टर के अंडे आम की तरह पेड़ पर उगते हैं। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
-  en: Who would you like to say "Happy Easter" to? Tell me!
-  te: ఎవరికి "హ్యాపీ ఈస్టర్" చెప్పాలని నీకు అనిపిస్తుంది? చెప్పు!
-  hi: तुम्हारा मन किसे "हैप्पी ईस्टर" कहने का है? बताओ!
+  en: Pick one person for a hug and a "Happy Easter". Who is it? Tell me!
+  te: ఒకరికి హగ్ ఇచ్చి "హ్యాపీ ఈస్టర్" చెప్పాలి. ఎవరికి? చెప్పు!
+  hi: किसी एक को गले लगाकर "हैप्पी ईस्टर" कहना है। किसे? बताओ!
   ideas: Christian friends, classmates, neighbours, teachers, family, grandparents; wishing friends on their festival is a kind thing to do

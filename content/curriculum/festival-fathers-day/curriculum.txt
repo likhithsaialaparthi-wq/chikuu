@@ -20,17 +20,17 @@ TEACHER NOTES:
 
 == LESSON 00: Father's Day is coming ==
 SAY intro
-  en: A special thank-you day is coming! On Father's Day we say thank you to nanna, and to anyone who looks after you with love. Let's learn about it!
-  te: ఒక ప్రత్యేకమైన థాంక్యూ రోజు వస్తోంది! నాన్నల దినోత్సవం రోజు నాన్నకి, నిన్ను ప్రేమగా చూసుకునే ఎవరికైనా థాంక్యూ చెబుతాం. దాని గురించి తెలుసుకుందాం!
-  hi: धन्यवाद कहने का एक खास दिन आने वाला है! फ़ादर्स डे / पिता के दिन हम पापा को, और जो भी तुम्हारी प्यार से देखभाल करता है, उसे धन्यवाद कहते हैं। चलो, इसके बारे में जानें!
+  en: A thank-you day is coming. On Father's Day we say thank you to nanna, and to anyone who looks after you with love.
+  te: థాంక్యూ చెప్పే రోజు వస్తోంది. నాన్నల దినోత్సవం రోజు నాన్నకి, నిన్ను ప్రేమగా చూసుకునే ఎవరికైనా థాంక్యూ చెబుతాం.
+  hi: धन्यवाद कहने का दिन आने वाला है। फ़ादर्स डे पर हम पापा को, और जो भी तुम्हारी प्यार से देखभाल करता है, उसे धन्यवाद कहते हैं।
 KIND cheer
-  en: Wonderful! You said it so well!
-  te: అద్భుతం! చాలా బాగా చెప్పావు!
-  hi: वाह! तुमने बहुत अच्छा बताया!
+  en: Akka is smiling. You thought about that carefully.
+  te: అక్క నవ్వుతోంది. నువ్వు బాగా ఆలోచించి చెప్పావు.
+  hi: अक्का मुस्कुरा रही हैं। तुमने अच्छे से सोचकर बताया।
 KIND retry
-  en: Good try! Let's look at the picture again together.
-  te: మంచి ప్రయత్నం! కలిసి మళ్ళీ బొమ్మ చూద్దాం.
-  hi: अच्छी कोशिश! चलो, साथ में तस्वीर फिर से देखें।
+  en: Hmm, let us look again. Who is in the picture, and what are they doing?
+  te: హ్మ్, మళ్ళీ చూద్దాం. బొమ్మలో ఎవరున్నారు, ఏం చేస్తున్నారు?
+  hi: हम्म, फिर से देखते हैं। तस्वीर में कौन है, और वह क्या कर रहा है?
 
 == LESSON 01: What is Father's Day? ==
 SAY l1-what
@@ -87,9 +87,9 @@ ITEM flying-kite-together
   accept-hi: पतंग, पतंग उड़ाना, खेलना, साथ में खेलना, kite
 ASK l1-name [name-it]
   image: love-card
-  en: What is this? We make it to say thank you to someone who looks after us.
-  te: ఇది ఏమిటి? మనల్ని చూసుకునే వాళ్ళకి థాంక్యూ చెప్పడానికి దీన్ని తయారు చేస్తాం.
-  hi: यह क्या है? इसे हम देखभाल करने वाले को धन्यवाद कहने के लिए बनाते हैं।
+  en: Colourful paper, a big heart, and a few kind words. What do we make to say thank you?
+  te: రంగు కాగితం, పెద్ద గుండె, కొన్ని ప్రేమ మాటలు. థాంక్యూ చెప్పడానికి మనం ఏం తయారు చేస్తాం?
+  hi: रंगीन काग़ज़, एक बड़ा दिल, और कुछ प्यार भरे शब्द। धन्यवाद कहने के लिए हम क्या बनाते हैं?
   answer: love-card
 ASK l1-which [which-one]
   en: Which one shows playing together with a kite? Show me!
@@ -112,9 +112,9 @@ SAY l2-hug
   te: ఇంట్లో సాయం చేయడం, ఒక గట్టి కౌగిలి, ఒక మంచి మాట నాన్నకి గానీ, నిన్ను చూసుకునే ఎవరికైనా గానీ చాలా సంతోషం ఇస్తాయి.
   hi: घर में मदद, एक बड़ी झप्पी और एक प्यारी बात पापा को, या जो भी तुम्हारी देखभाल करता है, उसे बहुत खुश कर देती है।
 ASK l2-talk [talk-time]
-  en: Who looks after you like a father? What do you like to do together? Tell me!
-  te: నిన్ను నాన్నలా ఎవరు చూసుకుంటారు? మీరిద్దరూ కలిసి ఏం చేయడం నీకు ఇష్టం? చెప్పు!
-  hi: पिता की तरह तुम्हारी देखभाल कौन करता है? तुम्हें उनके साथ क्या करना अच्छा लगता है? बताओ!
+  en: Who looks after you like a father? What do you two like to do together? Tell me, and do it again this week.
+  te: నిన్ను నాన్నలా ఎవరు చూసుకుంటారు? మీరిద్దరూ కలిసి ఏం చేయడం ఇష్టం? చెప్పు, ఈ వారం మళ్ళీ చేసి చూడండి.
+  hi: पिता की तरह तुम्हारी देखभाल कौन करता है? तुम दोनों को साथ में क्या करना अच्छा लगता है? बताओ, और इस हफ़्ते फिर से करके देखना।
   ideas: nanna, tatayya, an uncle, a big brother, amma, a caregiver or a teacher; playing, walking, cooking, reading a story, riding a cycle; a card or a hug to say thank you; never press a child about who is or is not at home; every answer is a good answer
 ASK l2-tos [true-or-silly]
   en: On Father's Day, we can say thank you to anyone who looks after us with love. True, or silly?
@@ -130,9 +130,9 @@ ASK r-name [name-it]
   hi: ये कौन हैं? ये भी पिता की तरह हमारी देखभाल करते हैं।
   answer: grandfather
 ASK r-which [which-one]
-  en: Which one shows a hug? Show me!
-  te: హత్తుకుంటున్న బొమ్మ ఏది? చూపించు!
-  hi: किस तस्वीर में झप्पी है? दिखाओ!
+  en: A big warm hug, arms wrapped tight. Which one shows a hug? Show me!
+  te: పెద్ద వెచ్చని కౌగిలింత, చేతులు గట్టిగా చుట్టి. ఏది ఇది? చూపించు!
+  hi: एक बड़ी गर्म झप्पी, बाँहें कसकर लिपटी हुई। कौन-सा है यह? दिखाओ!
   answer: hug
   options: father, love-card, hug
 ASK r-tos [true-or-silly]
