@@ -121,9 +121,9 @@ ASK l1-name [name-it]
   hi: पॉप, पॉप, पॉप! यह क्या है?
   answer: popcorn
 ASK l1-which [which-one]
-  en: Tammudu wants to play the big drum. Where is the dhol? Show me!
-  te: తమ్ముడు పెద్ద డోలు వాయించాలనుకుంటున్నాడు. ఢోల్ ఏది? చూపించు!
-  hi: तम्मुडु बड़ा ढोल बजाना चाहता है। ढोल कहाँ है? दिखाओ!
+  en: Surya wants to play the big drum. Where is the dhol? Show me!
+  te: సూర్య పెద్ద డోలు వాయించాలనుకుంటున్నాడు. ఢోల్ ఏది? చూపించు!
+  hi: सूर्या बड़ा ढोल बजाना चाहता है। ढोल कहाँ है? दिखाओ!
   answer: dhol
   options: dhol, gajak, lohri-bonfire
 ASK l1-tos [true-or-silly]

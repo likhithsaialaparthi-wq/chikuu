@@ -118,9 +118,9 @@ ASK l1-which [which-one]
   answer: kite
   options: kite, laddu, paper-flag
 ASK l1-tos [true-or-silly]
-  en: Tammudu says India became free on 15 August 1947. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, 1947 ఆగస్టు 15న భారతదేశానికి స్వాతంత్ర్యం వచ్చింది. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि 15 अगस्त 1947 को भारत आज़ाद हुआ। सच है या सिल्ली बात?
+  en: Surya says India became free on 15 August 1947. True, or silly?
+  te: సూర్య అంటున్నాడు, 1947 ఆగస్టు 15న భారతదేశానికి స్వాతంత్ర్యం వచ్చింది. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि 15 अगस्त 1947 को भारत आज़ाद हुआ। सच है या सिल्ली बात?
   answer: yes
 
 == LESSON 02: What we do on Independence Day ==
@@ -149,9 +149,9 @@ SAY l2-flagcare
   te: పండుగ అయ్యాక నీ కాగితం జెండాని ఇంట్లో జాగ్రత్తగా దాచుకో. మన జెండా ఎప్పుడూ నేల మీద గానీ, చెత్తబుట్టలో గానీ పడకూడదు.
   hi: दिन पूरा होने पर अपना कागज़ का झंडा घर में संभालकर रखो। हमारा झंडा कभी ज़मीन पर या कूड़ेदान में नहीं जाता।
 ASK l2-talk [talk-time]
-  en: Akka loves watching the flag go up. What do you like best: the flag, the songs, the kites or the sweets?
-  te: అక్కకి జెండా పైకి వెళ్ళడం చూడటం చాలా ఇష్టం. నీకు ఏది బాగా నచ్చుతుంది: జెండా, పాటలు, గాలిపటాలు, లేక మిఠాయిలు?
-  hi: अक्का को झंडा ऊपर जाते देखना बहुत अच्छा लगता है। तुम्हें सबसे अच्छा क्या लगता है: झंडा, गीत, पतंगें या मिठाई?
+  en: Vennela loves watching the flag go up. What do you like best: the flag, the songs, the kites or the sweets?
+  te: వెన్నెలకి జెండా పైకి వెళ్ళడం చూడటం చాలా ఇష్టం. నీకు ఏది బాగా నచ్చుతుంది: జెండా, పాటలు, గాలిపటాలు, లేక మిఠాయిలు?
+  hi: वेन्नेला को झंडा ऊपर जाते देखना बहुत अच्छा लगता है। तुम्हें सबसे अच्छा क्या लगता है: झंडा, गीत, पतंगें या मिठाई?
   ideas: the flag going up, saluting, singing the anthem, Saare Jahan Se Achha, the Red Fort on TV, kites on the roof, laddus at school, waving a paper flag, dressing up as a freedom fighter, a holiday with family; any answer is welcome, and "I have not seen it yet" is fine too
 ASK l2-find [show-and-find]
   en: The wheel in our flag is round. Find something round at home and show me!

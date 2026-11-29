@@ -112,9 +112,9 @@ ASK l1-which [which-one]
   answer: moon
   options: temple, moon, karthika-diya-rows
 ASK l1-tos [true-or-silly]
-  en: Tammudu says that in the Karthika month, families light lamps every evening. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, కార్తీక మాసంలో కుటుంబాలు ప్రతి సాయంత్రం దీపాలు వెలిగిస్తాయి. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि कार्तिक महीने में परिवार हर शाम दीये जलाते हैं। सच है या सिल्ली बात?
+  en: Surya says that in the Karthika month, families light lamps every evening. True, or silly?
+  te: సూర్య అంటున్నాడు, కార్తీక మాసంలో కుటుంబాలు ప్రతి సాయంత్రం దీపాలు వెలిగిస్తాయి. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि कार्तिक महीने में परिवार हर शाम दीये जलाते हैं। सच है या सिल्ली बात?
   answer: true
 
 == LESSON 02: What we do at home ==
@@ -251,9 +251,9 @@ ASK r-which [which-one]
   answer: karthika-diya-rows
   options: moon, karthika-diya-rows, karthika-floating-lamp
 ASK r-tos [true-or-silly]
-  en: Tammudu says Brahma and Vishnu found the end of the pillar of light. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, బ్రహ్మ, విష్ణువు వెలుగు స్తంభం చివర కనుక్కున్నారని. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि ब्रह्मा जी और विष्णु जी को रोशनी के खंभे का अंत मिल गया। सच है या सिल्ली बात?
+  en: Surya says Brahma and Vishnu found the end of the pillar of light. True, or silly?
+  te: సూర్య అంటున్నాడు, బ్రహ్మ, విష్ణువు వెలుగు స్తంభం చివర కనుక్కున్నారని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि ब्रह्मा जी और विष्णु जी को रोशनी के खंभे का अंत मिल गया। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
   en: Tell me what you like most about Karthika Deepam. This evening, watch a diya glow from a safe place.

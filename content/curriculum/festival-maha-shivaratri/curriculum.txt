@@ -269,7 +269,7 @@ ASK r-tos [true-or-silly]
   hi: शिवरात्रि पर हम भगवान शिव को बेलपत्र चढ़ाते हैं। सच है या सिल्ली बात?
   answer: yes
 ASK r-tos2 [true-or-silly]
-  en: Tammudu says that in the story, the hunter fell fast asleep and snored all night. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, కథలో వేటగాడు రాత్రంతా గుర్రు పెట్టి నిద్రపోయాడని. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि कहानी में शिकारी पूरी रात खर्राटे लेकर सोता रहा। सच है या सिल्ली बात?
+  en: Surya says that in the story, the hunter fell fast asleep and snored all night. True, or silly?
+  te: సూర్య అంటున్నాడు, కథలో వేటగాడు రాత్రంతా గుర్రు పెట్టి నిద్రపోయాడని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि कहानी में शिकारी पूरी रात खर्राटे लेकर सोता रहा। सच है या सिल्ली बात?
   answer: silly

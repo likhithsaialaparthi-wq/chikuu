@@ -124,15 +124,15 @@ ASK l1-name [name-it]
   hi: यह क्या है? नन्हे कान्हा को यह बहुत पसंद था!
   answer: white-butter
 ASK l1-which [which-one]
-  en: Tammudu cannot find the little footprints. Show him which one!
-  te: తమ్ముడికి చిన్ని పాదాలు కనిపించట్లేదు. అవి ఏ బొమ్మలో ఉన్నాయో చూపించు!
-  hi: तम्मुडु को नन्हे पैरों के निशान नहीं मिल रहे। दिखाओ, वे कौन-सी तस्वीर में हैं!
+  en: Surya cannot find the little footprints. Show him which one!
+  te: సూర్యకి చిన్ని పాదాలు కనిపించట్లేదు. అవి ఏ బొమ్మలో ఉన్నాయో చూపించు!
+  hi: सूर्या को नन्हे पैरों के निशान नहीं मिल रहे। दिखाओ, वे कौन-सी तस्वीर में हैं!
   answer: krishna-footprints
   options: laddu, krishna-footprints, curd
 ASK l1-tos [true-or-silly]
-  en: Tammudu says Krishna was born in the middle of the night. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, కృష్ణుడు అర్ధరాత్రి పుట్టాడు. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि कान्हा का जन्म आधी रात को हुआ था। सच है या सिल्ली बात?
+  en: Surya says Krishna was born in the middle of the night. True, or silly?
+  te: సూర్య అంటున్నాడు, కృష్ణుడు అర్ధరాత్రి పుట్టాడు. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि कान्हा का जन्म आधी रात को हुआ था। सच है या सिल्ली बात?
   answer: true
 
 == LESSON 02: What we do at home ==
@@ -162,9 +162,9 @@ ASK l2-talk [talk-time]
   hi: सजने का समय है। कान्हा, राधा, गाय या मोर? तुम्हें क्या बनना अच्छा लगेगा?
   ideas: Krishna, Radha, Yashoda, a cowherd friend, a cow, a peacock; any answer is a good answer; ask what they would wear or carry
 ASK l2-tos [true-or-silly]
-  en: Tammudu says little children climb up high to break the pot. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, చిన్న పిల్లలు ఉట్టి కొట్టడానికి ఎత్తుకు ఎక్కుతారని. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि छोटे बच्चे मटकी फोड़ने के लिए ऊपर चढ़ते हैं। सच है या सिल्ली बात?
+  en: Surya says little children climb up high to break the pot. True, or silly?
+  te: సూర్య అంటున్నాడు, చిన్న పిల్లలు ఉట్టి కొట్టడానికి ఎత్తుకు ఎక్కుతారని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि छोटे बच्चे मटकी फोड़ने के लिए ऊपर चढ़ते हैं। सच है या सिल्ली बात?
   answer: silly
 
 == STORY: fest-janmashtami-birth ==

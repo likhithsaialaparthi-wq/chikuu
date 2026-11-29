@@ -253,9 +253,9 @@ ASK r-which [which-one]
   answer: mahavir-giving
   options: jain-simple-meal, mahavir-giving, jain-temple
 ASK r-tos [true-or-silly]
-  en: Tammudu says ahimsa means we step on ants for fun. True, or silly?
-  te: తమ్ముడు అంటున్నాడు, అహింస అంటే సరదాకి చీమల మీద కాలు వేయడమని. నిజమా, లేక సిల్లీనా?
-  hi: तम्मुडु कहता है कि अहिंसा का मतलब है मज़े के लिए चींटियों पर पैर रखना। सच है या सिल्ली बात?
+  en: Surya says ahimsa means we step on ants for fun. True, or silly?
+  te: సూర్య అంటున్నాడు, అహింస అంటే సరదాకి చీమల మీద కాలు వేయడమని. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है कि अहिंसा का मतलब है मज़े के लिए चींटियों पर पैर रखना। सच है या सिल्ली बात?
   answer: silly
 ASK r-talk [talk-time]
   en: Mahavira was calm when the snake was angry. When do you feel calm? Tell me. Today, be gentle with one tiny creature.
