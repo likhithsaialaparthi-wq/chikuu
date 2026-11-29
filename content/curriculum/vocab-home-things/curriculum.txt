@@ -21,29 +21,29 @@ TEACHER NOTES:
 
 == LESSON 00: Hello friends ==
 SAY intro
-  en: Today we look at things in our home! Door, bed, fan and many more!
-  te: ఈ రోజు మన ఇంట్లో వస్తువులను చూద్దాం! తలుపు, మంచం, ఫ్యాన్ ఇంకా ఎన్నో!
-  hi: आज हम अपने घर की चीज़ें देखेंगे! दरवाज़ा, पलंग, पंखा और बहुत कुछ!
+  en: Look around the room. Door, bed, fan: home is full of words.
+  te: చుట్టూ చూడు. తలుపు, మంచం, ఫ్యాన్... మన ఇల్లు పదాలతో నిండి ఉంది.
+  hi: आसपास देखो। दरवाज़ा, पलंग, पंखा... घर में कितने सारे शब्द हैं।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: You said it like an old friend at home.
+  te: ఇంట్లో పాత స్నేహితుడి పేరులా చెప్పావు.
+  hi: जैसे घर के पुराने दोस्त का नाम हो, ऐसे बोला।
 KIND cheer2
-  en: Yay! You know so many words!
-  te: హుర్రే! నీకు ఎన్ని పదాలు తెలుసో!
-  hi: वाह! तुम्हें कितने सारे शब्द आते हैं!
+  en: One more thing in your home has a name now.
+  te: మన ఇంట్లో ఇంకో వస్తువుకి పేరు దొరికింది.
+  hi: घर की एक और चीज़ को नाम मिल गया।
 KIND cheer3
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Vennela is looking around the room. Surya is pointing at the next thing.
+  te: వెన్నెల గదిలో చుట్టూ చూస్తోంది. సూర్య తర్వాతి వస్తువు వైపు చూపిస్తున్నాడు.
+  hi: वेन्नेला कमरे में चारों ओर देख रही है। सूर्या अगली चीज़ की ओर इशारा कर रहा है।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost. Look at it, then say the word slowly with me.
+  te: దాదాపు వచ్చింది. దాన్ని చూసి, నాతో మెల్లగా చెప్పు.
+  hi: बस, थोड़ा सा बाकी। इसे देखो, फिर मेरे साथ धीरे बोलो।
 KIND retry2
-  en: That is okay! Let us look at the picture together.
-  te: పర్వాలేదు! కలిసి బొమ్మ చూద్దాం.
-  hi: कोई बात नहीं! चलो साथ में तस्वीर देखते हैं।
+  en: Hmm, what do we use this for at home? Look again.
+  te: హ్మ్, ఇంట్లో దీన్ని దేనికి వాడతాం? మళ్ళీ చూడు.
+  hi: हम्म, घर में इसका क्या काम होता है? फिर से देखो।
 
 == LESSON 01: Door, window, fan, light, clock ==
 SAY l1-intro
@@ -107,9 +107,9 @@ ASK l1-lr [listen-repeat]
   accept-te: తలుపు, తలుపులు, డోర్, talupu, door
   accept-hi: दरवाज़ा, दरवाजा, दरवाज़े, डोर, darwaza, darwaja, door
 ASK l1-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: Sunlight and breeze come in through this. What is it?
+  te: దీని గుండా ఎండ, గాలి లోపలికి వస్తాయి. ఇది ఏమిటి?
+  hi: इससे धूप और हवा अंदर आती है। यह क्या है?
   answer: window
   accept-en: window, windows
   accept-te: కిటికీ, కిటికీలు, విండో, kitikee, kitiki, window
@@ -124,9 +124,9 @@ ASK l1-which [which-one]
   accept-te: ఫ్యాన్, ఫ్యాను, fan
   accept-hi: पंखा, फैन, pankha, fan
 ASK l1-tos [true-or-silly]
-  en: We switch on the light and the room gets dark! True, or silly?
-  te: లైటు వేస్తే గది చీకటిగా అయిపోతుంది! నిజమా, లేక సిల్లీనా?
-  hi: बत्ती जलाओ तो कमरा अँधेरा हो जाता है! सच है या सिल्ली बात?
+  en: Surya says we switch on the light and the room gets dark. True, or silly?
+  te: లైటు వేస్తే గది చీకటిగా అయిపోతుందని సూర్య అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है, बत्ती जलाओ तो कमरा अँधेरा हो जाता है। सच है या सिल्ली बात?
   answer: silly
 
 == LESSON 02: Bed, pillow, chair, table, cupboard ==
@@ -201,9 +201,9 @@ ASK l2-which [which-one]
   accept-hi: कुर्सी, कुर्सियाँ, चेयर, kursi, chair
 ASK l2-odd [odd-one-out]
   image: home-things-odd-2
-  en: Which one is different from the others?
-  te: ఇందులో ఏది వేరుగా ఉంది?
-  hi: इनमें कौन अलग है?
+  en: Three of these are for sleeping or sitting. Which one is not?
+  te: వీటిలో మూడు పడుకోవడానికి లేదా కూర్చోవడానికి. ఏది కాదు?
+  hi: इनमें तीन चीज़ें सोने या बैठने की हैं। कौन सी नहीं है?
   answer: apple
   options: bed, pillow, chair, apple
 ASK l2-sleep [finish-it]
@@ -266,13 +266,13 @@ SAY l3-fact1
   te: ఉదయం, రాత్రి పళ్ళు తోముకుంటాం.
   hi: हम सुबह और रात को दाँत साफ़ करते हैं।
 SAY l3-fact2
-  en: Soap washes the germs away!
-  te: సబ్బు క్రిములను కడిగేస్తుంది!
-  hi: साबुन कीटाणुओं को धो देता है!
+  en: Soap makes bubbles and washes the germs away!
+  te: సబ్బు నురుగుతో క్రిములను కడిగేస్తుంది!
+  hi: साबुन झाग से कीटाणुओं को धो देता है!
 ASK l3-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: We run this through our hair every morning. What is it?
+  te: ప్రతి ఉదయం మనం జుట్టులో దీన్ని దువ్వుకుంటాం. ఇది ఏమిటి?
+  hi: हर सुबह हम इसे बालों में फेरते हैं। यह क्या है?
   answer: comb
   accept-en: comb
   accept-te: దువ్వెన, దువ్వెనలు, కోంబ్, duvvena, comb
@@ -295,9 +295,9 @@ ASK l3-brush [finish-it]
   accept-te: టూత్ బ్రష్, బ్రష్, టూత్‌బ్రష్, toothbrush, brush
   accept-hi: टूथब्रश, ब्रश, टूथ ब्रश, toothbrush, brush
 ASK l3-find [show-and-find]
-  en: Find a comb or a towel at home and tell me which you found!
-  te: ఇంట్లో దువ్వెన లేదా తువ్వాలు వెతికి, ఏది దొరికిందో చెప్పు!
-  hi: घर में कंघी या तौलिया ढूँढो और बताओ कि कौन सा मिला!
+  en: Go and find a comb or a towel at home. Which did you find?
+  te: ఇంట్లో దువ్వెన లేదా తువ్వాలు వెతుకు. ఏది దొరికింది?
+  hi: घर में कंघी या तौलिया ढूँढो। कौन सा मिला?
   ideas: comb, towel; either one; friend says well done and says what we do with it
 
 == LESSON 04: TV, phone, broom, bucket, mat ==
@@ -380,9 +380,9 @@ ASK l4-sweep [finish-it]
   accept-te: చీపురు, చీపురుకట్ట, బ్రూమ్, cheeparu, broom
   accept-hi: झाड़ू, झाडू, ब्रूम, jhadu, broom
 ASK l4-tos [true-or-silly]
-  en: We sweep the floor with a phone! True, or silly?
-  te: మనం ఫోన్‌తో నేల ఊడుస్తాం! నిజమా, లేక సిల్లీనా?
-  hi: हम फ़ोन से फ़र्श साफ़ करते हैं! सच है या सिल्ली बात?
+  en: Amma picks up a phone to sweep the floor. True, or silly?
+  te: అమ్మ నేల ఊడ్చడానికి ఫోన్ తీసుకుంది. నిజమా, లేక సిల్లీనా?
+  hi: माँ फ़र्श झाड़ने के लिए फ़ोन उठाती है। सच है या सिल्ली बात?
   answer: silly
 
 == LESSON 05: Kitchen, bedroom, bathroom ==
@@ -437,9 +437,9 @@ ASK l5-which [which-one]
   accept-hi: बाथरूम, गुसलखाना, बाथ रूम, bathroom
 ASK l5-sort1 [sort-it]
   image: bed
-  en: Which room is the bed in? Kitchen, bedroom or bathroom?
-  te: మంచం ఏ గదిలో ఉంటుంది? వంటగదా, బెడ్రూమా, బాత్రూమా?
-  hi: पलंग किस कमरे में होता है? रसोई, बेडरूम या बाथरूम?
+  en: Bedtime. Which room is the bed in? Kitchen, bedroom or bathroom?
+  te: పడుకునే సమయం. మంచం ఏ గదిలో ఉంటుంది? వంటగదా, బెడ్రూమా, బాత్రూమా?
+  hi: सोने का समय। पलंग किस कमरे में होता है? रसोई, बेडरूम या बाथरूम?
   answer: bedroom
   options: kitchen, bedroom, bathroom
   accept-en: bedroom
@@ -457,9 +457,9 @@ ASK l5-sort2 [sort-it]
   accept-hi: रसोई, रसोईघर, किचन, rasoi, kitchen
 ASK l5-sort3 [sort-it]
   image: towel
-  en: Which room is the towel in? Kitchen, bedroom or bathroom?
-  te: తువ్వాలు ఏ గదిలో ఉంటుంది? వంటగదా, బెడ్రూమా, బాత్రూమా?
-  hi: तौलिया किस कमरे में होता है? रसोई, बेडरूम या बाथरूम?
+  en: After a bath we dry with a towel. Which room is the towel in? Kitchen, bedroom or bathroom?
+  te: స్నానం తర్వాత తువ్వాలుతో తుడుచుకుంటాం. తువ్వాలు ఏ గదిలో ఉంటుంది? వంటగదా, బెడ్రూమా, బాత్రూమా?
+  hi: नहाने के बाद तौलिए से पोंछते हैं। तौलिया किस कमरे में होता है? रसोई, बेडरूम या बाथरूम?
   answer: bathroom
   options: kitchen, bedroom, bathroom
   accept-en: bathroom
@@ -468,9 +468,9 @@ ASK l5-sort3 [sort-it]
 
 == REVIEW: Let's play with all our words ==
 SAY review-intro
-  en: Let us play with all our home words!
-  te: మనకు తెలిసిన ఇంటి వస్తువులతో ఆడుకుందాం!
-  hi: चलो अपने जाने हुए घर के शब्दों के साथ खेलते हैं!
+  en: Time for a home treasure hunt, right from where you sit.
+  te: ఇంట్లో నిధి వేట. కూర్చున్న చోటు నుంచే మొదలుపెడదాం.
+  hi: घर में खज़ाने की खोज। जहाँ बैठे हैं, वहीं से शुरू करते हैं।
 ASK r-which [which-one]
   en: Which one is the bed? Show me!
   te: మంచం ఏది? చూపించు!
@@ -481,39 +481,39 @@ ASK r-which [which-one]
   accept-te: మంచం, బెడ్, mancham, bed
   accept-hi: पलंग, बिस्तर, बेड, palang, bed
 ASK r-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: You can see your own face in this. What is it?
+  te: దీంట్లో నీ ముఖం నీకే కనిపిస్తుంది. ఇది ఏమిటి?
+  hi: इसमें अपना चेहरा दिखता है। यह क्या है?
   answer: mirror
   accept-en: mirror
   accept-te: అద్దం, మిర్రర్, addam, mirror
   accept-hi: आईना, शीशा, मिरर, aaina, aina, mirror
 ASK r-odd [odd-one-out]
   image: home-things-odd-review
-  en: Which one is different from the others?
-  te: ఇందులో ఏది వేరుగా ఉంది?
-  hi: इनमें कौन अलग है?
+  en: Three of these are for getting ready. Which one is not?
+  te: వీటిలో మూడు తయారవడానికి వాడేవి. ఏది కాదు?
+  hi: इनमें तीन तैयार होने की चीज़ें हैं। कौन सी नहीं है?
   answer: car
   options: soap, towel, comb, car
 ASK r-sort [sort-it]
   image: soap
-  en: Which room is the soap in? Kitchen, bedroom or bathroom?
-  te: సబ్బు ఏ గదిలో ఉంటుంది? వంటగదా, బెడ్రూమా, బాత్రూమా?
-  hi: साबुन किस कमरे में होता है? रसोई, बेडरूम या बाथरूम?
+  en: Bath time. Which room is the soap in? Kitchen, bedroom or bathroom?
+  te: స్నానం వేళ. సబ్బు ఏ గదిలో ఉంటుంది? వంటగదా, బెడ్రూమా, బాత్రూమా?
+  hi: नहाने का समय। साबुन किस कमरे में होता है? रसोई, बेडरूम या बाथरूम?
   answer: bathroom
   options: kitchen, bedroom, bathroom
   accept-en: bathroom
   accept-te: బాత్రూమ్, స్నానాల గది, బాత్ రూమ్, bathroom
   accept-hi: बाथरूम, गुसलखाना, बाथ रूम, bathroom
 ASK r-tos [true-or-silly]
-  en: We cook rice in the bathroom! True, or silly?
-  te: మనం బాత్రూమ్‌లో అన్నం వండుతాం! నిజమా, లేక సిల్లీనా?
-  hi: हम बाथरूम में चावल पकाते हैं! सच है या सिल्ली बात?
+  en: Surya says we cook rice in the bathroom. True, or silly?
+  te: బాత్రూమ్‌లో అన్నం వండుతామని సూర్య అంటున్నాడు. నిజమా, లేక సిల్లీనా?
+  hi: सूर्या कहता है, बाथरूम में चावल पकाते हैं। सच है या सिल्ली बात?
   answer: silly
 ASK r-cook [finish-it]
-  en: We cook food in the...?
-  te: మనం వంట ఎక్కడ చేస్తాం?
-  hi: हम खाना कहाँ बनाते हैं?
+  en: Dal is bubbling on the stove. Which room is it in?
+  te: పొయ్యి మీద పప్పు ఉడుకుతోంది. ఏ గదిలో ఉన్నాం?
+  hi: चूल्हे पर दाल उबल रही है। हम किस कमरे में हैं?
   answer: kitchen
   accept-en: kitchen
   accept-te: వంటగది, వంట గది, కిచెన్, vantagadi, kitchen
@@ -528,9 +528,9 @@ ASK r-sleep [finish-it]
   accept-te: మంచం, బెడ్, mancham, bed
   accept-hi: पलंग, बिस्तर, बेड, palang, bed
 ASK r-find [show-and-find]
-  en: Find a pillow, a chair or a mirror at home and tell me what you found!
-  te: ఇంట్లో దిండు, కుర్చీ లేదా అద్దం వెతికి, ఏమి దొరికిందో చెప్పు!
-  hi: घर में तकिया, कुर्सी या आईना ढूँढो और बताओ कि क्या मिला!
+  en: Find a pillow, a chair or a mirror at home. What did you find?
+  te: ఇంట్లో దిండు, కుర్చీ లేదా అద్దం వెతుకు. ఏమి దొరికింది?
+  hi: घर में तकिया, कुर्सी या आईना ढूँढो। क्या मिला?
   ideas: pillow, chair, mirror; any one of them or another home thing; friend says what a good find
 ASK r-talk [talk-time]
   en: What is your favourite thing at home? Tell me!
@@ -538,6 +538,6 @@ ASK r-talk [talk-time]
   hi: घर में तुम्हारी सबसे पसंदीदा चीज़ कौन सी है? बताओ!
   ideas: any home thing: bed, TV, fan, phone, a toy, anything; friend says it sounds lovely and asks what the child does with it
 SAY review-outro
-  en: You know so many things at home! Now go and say hello to them.
-  te: నీకు ఇంట్లో ఎన్ని వస్తువులు తెలుసో! ఇప్పుడు వెళ్ళి వాటికి హలో చెప్పు.
-  hi: तुम्हें घर की कितनी सारी चीज़ें आती हैं! अब जाकर उन्हें हेलो बोलो।
+  en: Before bed, point at three things in your room and say their names.
+  te: పడుకునే ముందు గదిలో మూడు వస్తువులను చూపించి, వాటి పేర్లు చెప్పు.
+  hi: सोने से पहले कमरे की तीन चीज़ों की ओर इशारा करके उनके नाम बोलो।

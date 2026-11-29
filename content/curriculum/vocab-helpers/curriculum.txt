@@ -21,29 +21,29 @@ TEACHER NOTES:
 
 == LESSON 00: Hello friends ==
 SAY intro
-  en: Today we meet people who help us! Doctor, farmer, teacher, postman and more!
-  te: ఈ రోజు మనకు సహాయం చేసేవారిని కలుద్దాం! డాక్టర్, రైతు, టీచర్, పోస్ట్‌మ్యాన్ ఇంకా ఎందరో!
-  hi: आज हम अपनी मदद करने वालों से मिलेंगे! डॉक्टर, किसान, टीचर, डाकिया और बहुत से लोग!
+  en: Who helped you this morning? Let us meet the people who help us.
+  te: ఈ ఉదయం నీకు ఎవరు సహాయం చేశారు? మనకు సహాయం చేసేవారిని కలుద్దాం.
+  hi: आज सुबह तुम्हारी मदद किसने की? चलो, मदद करने वालों से मिलते हैं।
 KIND cheer
-  en: Super! You said it so well!
-  te: సూపర్! చాలా బాగా చెప్పావు!
-  hi: शाबाश! तुमने बहुत अच्छा बताया!
+  en: You said each helper's name nice and clear.
+  te: సహాయం చేసేవారి పేరు చక్కగా, స్పష్టంగా చెప్పావు.
+  hi: मदद करने वालों का नाम तुमने साफ़-साफ़ बोला।
 KIND cheer2
-  en: Yay! You know so many words!
-  te: హుర్రే! నీకు ఎన్ని పదాలు తెలుసో!
-  hi: वाह! तुम्हें कितने सारे शब्द आते हैं!
+  en: One more helper joins your list. The list is growing.
+  te: నీ జాబితాలో ఇంకొకరు చేరారు. జాబితా పెరుగుతోంది.
+  hi: तुम्हारी सूची में एक और मददगार जुड़ गया। सूची बढ़ रही है।
 KIND cheer3
-  en: Wonderful! Surya and Vennela are clapping for you!
-  te: అద్భుతం! సూర్య, వెన్నెల నీ కోసం చప్పట్లు కొడుతున్నారు!
-  hi: वाह! सूर्या और वेन्नेला तुम्हारे लिए तालियाँ बजा रहे हैं!
+  en: Surya is clapping. Vennela says you listened carefully.
+  te: సూర్య చప్పట్లు కొడుతున్నాడు. నువ్వు జాగ్రత్తగా విన్నావని వెన్నెల అంటోంది.
+  hi: सूर्या ताली बजा रहा है। वेन्नेला कहती है, तुमने ध्यान से सुना।
 KIND retry
-  en: Nice try! Listen once more and say it with me.
-  te: మంచి ప్రయత్నం! ఇంకోసారి విను, నాతో కలిసి చెప్పు.
-  hi: अच्छी कोशिश! एक बार और सुनो, मेरे साथ बोलो।
+  en: Almost. Listen to how the word begins, then say it with me.
+  te: దాదాపు వచ్చింది. పదం ఎలా మొదలవుతుందో విను, నాతో చెప్పు.
+  hi: बस, थोड़ा सा बाकी। सुनो, शब्द कैसे शुरू होता है, फिर मेरे साथ बोलो।
 KIND retry2
-  en: That is okay! Let us look at the picture together.
-  te: పర్వాలేదు! కలిసి బొమ్మ చూద్దాం.
-  hi: कोई बात नहीं! चलो साथ में तस्वीर देखते हैं।
+  en: Hmm, look at the picture again. What is this helper doing?
+  te: హ్మ్, బొమ్మ మళ్ళీ చూడు. ఈ సహాయం చేసేవారు ఏం చేస్తున్నారు?
+  hi: हम्म, तस्वीर फिर से देखो। ये मददगार क्या कर रहे हैं?
 
 == LESSON 01: Doctor, nurse, teacher, police officer, firefighter ==
 SAY l1-intro
@@ -95,9 +95,9 @@ SAY l1-fact1
   te: డాక్టర్లు, నర్సులు ఆసుపత్రుల్లో పగలు రాత్రి పని చేస్తారు.
   hi: डॉक्टर और नर्स अस्पताल में दिन-रात काम करते हैं।
 SAY l1-fact2
-  en: We say thank you to people who help us.
-  te: మనకు సహాయం చేసేవారికి థాంక్యూ చెప్తాం.
-  hi: जो हमारी मदद करते हैं, हम उन्हें धन्यवाद कहते हैं।
+  en: Next time a helper helps you, say a big thank you.
+  te: ఇంకోసారి ఎవరైనా సహాయం చేస్తే, పెద్దగా థాంక్యూ చెప్పు.
+  hi: अगली बार कोई मदद करे तो बड़े प्यार से धन्यवाद कहना।
 ASK l1-lr [listen-repeat]
   en: Say it slowly: doctor!
   te: మెల్లగా చెప్పు: డాక్టర్!
@@ -107,9 +107,9 @@ ASK l1-lr [listen-repeat]
   accept-te: డాక్టర్, డాక్టరు, doctor
   accept-hi: डॉक्टर, डाक्टर, doctor
 ASK l1-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: Who is this helper? Look at the picture.
+  te: ఈ సహాయం చేసేవారు ఎవరు? బొమ్మ చూడు.
+  hi: ये मददगार कौन हैं? तस्वीर देखो।
   answer: nurse
   accept-en: nurse
   accept-te: నర్సు, నర్స్, nurse
@@ -194,9 +194,9 @@ ASK l2-lr [listen-repeat]
   accept-hi: किसान, farmer
 ASK l2-odd [odd-one-out]
   image: helpers-odd-2
-  en: Which one is different from the others?
-  te: ఇందులో ఏది వేరుగా ఉంది?
-  hi: इनमें कौन अलग है?
+  en: Three of these help us. One does not. Which one?
+  te: వీటిలో ముగ్గురు మనకు సహాయం చేస్తారు. ఒకటి కాదు. ఏది?
+  hi: इनमें तीन मदद करते हैं। एक नहीं करता। कौन सा?
   answer: car
   options: farmer, cook, milkman, car
 ASK l2-grow [which-one]
@@ -270,9 +270,9 @@ SAY l3-fact2
   te: ఎలక్ట్రీషియన్ లైట్లు, ఫ్యాన్లు, స్విచ్‌లను జాగ్రత్తగా బాగు చేస్తారు.
   hi: इलेक्ट्रीशियन बत्तियाँ, पंखे और स्विच सावधानी से ठीक करते हैं।
 ASK l3-which [which-one]
-  en: Where is the cobbler? Show me!
-  te: చెప్పులు కుట్టేవారు ఏది? చూపించు!
-  hi: चप्पल सिलने वाले कहाँ है? दिखाओ!
+  en: Surya cannot find the cobbler. Show him where.
+  te: చెప్పులు కుట్టేవారు ఎక్కడ ఉన్నారో సూర్యకి కనిపించట్లేదు. చూపించు.
+  hi: सूर्या को चप्पल सिलने वाले नहीं दिख रहे। तुम दिखाओ।
   answer: cobbler
   options: cobbler, tailor, electrician
   accept-en: cobbler, shoe repairer
@@ -295,9 +295,9 @@ ASK l3-sew [match-it]
   answer: sewing-machine
   options: sewing-machine, plough, stethoscope
 ASK l3-tos [true-or-silly]
-  en: A carpenter makes a wooden table! True, or silly?
-  te: వడ్రంగి కర్రతో బల్ల చేస్తారు! నిజమా, లేక సిల్లీనా?
-  hi: बढ़ई लकड़ी की मेज़ बनाते हैं! सच है या सिल्ली बात?
+  en: Vennela says a carpenter makes a wooden table. True, or silly?
+  te: వడ్రంగి కర్రతో బల్ల చేస్తారని వెన్నెల అంటోంది. నిజమా, లేక సిల్లీనా?
+  hi: वेन्नेला कहती है, बढ़ई लकड़ी की मेज़ बनाते हैं। सच है या सिल्ली बात?
   answer: true
 
 == LESSON 04: Postman, driver, pilot, soldier, sweeper ==
@@ -378,9 +378,9 @@ ASK l4-mail [match-it]
   answer: post-letters
   options: post-letters, sewing-machine, plough
 ASK l4-thanks [manners-say]
-  en: A helper helped you. What do you say?
-  te: ఒకరు నీకు సహాయం చేశారు. నువ్వు ఏమంటావు?
-  hi: किसी ने तुम्हारी मदद की। तुम क्या कहते हो?
+  en: The postman has put a letter in your hand. What do you say?
+  te: పోస్ట్‌మ్యాన్ నీ చేతికి ఉత్తరం ఇచ్చారు. నువ్వు ఏమంటావు?
+  hi: डाकिया ने तुम्हें चिट्ठी दी। बताओ, क्या कहना चाहिए?
   answer: thank you
   accept-en: thank you, thanks
   accept-te: థాంక్యూ, ధన్యవాదాలు, థాంక్స్, thank you
@@ -388,9 +388,9 @@ ASK l4-thanks [manners-say]
 
 == REVIEW: Let's play with all our words ==
 SAY review-intro
-  en: Let us play with all our helpers!
-  te: మనకు తెలిసిన సహాయం చేసేవారితో ఆడుకుందాం!
-  hi: चलो अपने जाने हुए मददगारों के साथ खेलते हैं!
+  en: Helpers everywhere today. Can you spot them all?
+  te: ఈ రోజు అంతా సహాయం చేసేవారే. అందరినీ గుర్తుపట్టగలవా?
+  hi: आज हर तरफ़ मददगार हैं। सबको पहचानना है।
 ASK r-which [which-one]
   en: Where is the farmer? Show me!
   te: రైతు ఏది? చూపించు!
@@ -401,24 +401,24 @@ ASK r-which [which-one]
   accept-te: రైతు, రైతులు, farmer
   accept-hi: किसान, farmer
 ASK r-name [name-it]
-  en: What is this?
-  te: ఇది ఏమిటి?
-  hi: यह क्या है?
+  en: Who is this helper? Look closely.
+  te: ఈ సహాయం చేసేవారు ఎవరు? బాగా చూడు.
+  hi: ये मददगार कौन हैं? ध्यान से देखो।
   answer: pilot
   accept-en: pilot
   accept-te: పైలట్, pilot
   accept-hi: पायलट, pilot
 ASK r-odd [odd-one-out]
   image: helpers-odd-review
-  en: Which one is different from the others?
-  te: ఇందులో ఏది వేరుగా ఉంది?
-  hi: इनमें कौन अलग है?
+  en: One of these is not a helper. Which one?
+  te: వీటిలో ఒకటి సహాయం చేసేవారు కాదు. ఏది?
+  hi: इनमें एक मददगार नहीं है। कौन सा?
   answer: apple
   options: doctor, teacher, farmer, apple
 ASK r-sick [which-one]
-  en: Who helps when we are sick?
-  te: మనకు జబ్బు చేస్తే ఎవరు సహాయం చేస్తారు?
-  hi: बीमार होने पर कौन मदद करते हैं?
+  en: Your tummy hurts. Who can help?
+  te: కడుపు నొప్పిగా ఉంది. ఎవరు సహాయం చేస్తారు?
+  hi: पेट में दर्द है। कौन मदद करेंगे?
   answer: doctor
   options: doctor, tailor, pilot
   accept-en: doctor
@@ -426,9 +426,9 @@ ASK r-sick [which-one]
   accept-hi: डॉक्टर, डाक्टर, doctor
 ASK r-fly [finish-it]
   image: pilot
-  en: Who flies the aeroplane?
-  te: విమానాన్ని ఎవరు నడుపుతారు?
-  hi: हवाई जहाज़ कौन उड़ाते हैं?
+  en: Up above the clouds, who steers the aeroplane?
+  te: మేఘాల పైన విమానాన్ని ఎవరు నడుపుతారు?
+  hi: बादलों के ऊपर हवाई जहाज़ कौन उड़ाते हैं?
   answer: pilot
   accept-en: pilot
   accept-te: పైలట్, pilot
@@ -445,9 +445,9 @@ ASK r-tos [true-or-silly]
   hi: किसान खाना उगाकर हमारी मदद करते हैं! सच है या सिल्ली बात?
   answer: true
 ASK r-thanks [manners-say]
-  en: A helper helped you. What do you say?
-  te: ఒకరు నీకు సహాయం చేశారు. నువ్వు ఏమంటావు?
-  hi: किसी ने तुम्हारी मदद की। तुम क्या कहते हो?
+  en: The sweeper has cleaned your street. What do you say to them?
+  te: చెత్త ఊడ్చేవారు మీ వీధి శుభ్రం చేశారు. వాళ్ళకి నువ్వు ఏమంటావు?
+  hi: सफ़ाई कर्मचारी ने गली साफ़ की। उन्हें क्या कहना चाहिए?
   answer: thank you
   accept-en: thank you, thanks
   accept-te: థాంక్యూ, ధన్యవాదాలు, థాంక్స్, thank you
@@ -463,6 +463,6 @@ ASK r-talk [talk-time]
   hi: तुम्हारे पसंदीदा मददगार कौन हैं? क्यों, बताओ!
   ideas: any helper: doctor, teacher, farmer, pilot, cook; friend says that is a great helper and asks what the helper does for us
 SAY review-outro
-  en: You know so many helpers! Next time you meet one, say thank you!
-  te: నీకు ఎందరు సహాయం చేసేవారు తెలుసో! ఈసారి ఎవరైనా కలిస్తే థాంక్యూ చెప్పు!
-  hi: तुम्हें कितने सारे मददगार आते हैं! अगली बार कोई मिले तो धन्यवाद कहना!
+  en: Tomorrow, say thank you to one helper. Then tell me who it was.
+  te: రేపు ఒక సహాయం చేసేవారికి థాంక్యూ చెప్పు. తర్వాత ఎవరో నాకు చెప్పు.
+  hi: कल किसी एक मददगार को धन्यवाद कहना। फिर मुझे बताना, कौन थे।
