@@ -442,16 +442,16 @@ CHILD-ASKS lh-ca-echo
   q-en: Why did the well roar back?
   q-te: బావి తిరిగి ఎందుకు గర్జించింది?
   q-hi: कुएँ से दहाड़ वापस क्यों आई?
-  a-en: That is called an echo! A deep well sends your voice back to you. Say "hello" in a big empty room or near a well, and listen: hello, hello!
-  a-te: దాన్ని ప్రతిధ్వని అంటారు! లోతైన బావి మన గొంతుని మళ్ళీ మనకే వినిపిస్తుంది. ఖాళీ గదిలో "హలో" అని చూడు: హలో, హలో!
-  a-hi: इसे गूँज कहते हैं! गहरा कुआँ हमारी आवाज़ हमें वापस सुना देता है। किसी बड़े खाली कमरे में "हैलो" बोलकर सुनो: हैलो, हैलो!
+  a-en: That is an echo. A deep well sends your voice back to you. Say "hello" in a big empty room or near a well, and listen: hello, hello!
+  a-te: దాన్ని ప్రతిధ్వని అంటారు. లోతైన బావి మన గొంతుని మళ్ళీ మనకే వినిపిస్తుంది. ఖాళీ గదిలో "హలో" అని పిలిచి విను: హలో, హలో!
+  a-hi: इसे गूँज कहते हैं। गहरा कुआँ हमारी आवाज़ हमें वापस सुना देता है। किसी बड़े खाली कमरे में "हैलो" बोलकर सुनो: हैलो, हैलो!
 CHILD-ASKS lh-ca-scared
   q-en: Was the hare scared?
   q-te: కుందేలుకి భయం వేసిందా?
   q-hi: क्या खरगोश डरा हुआ था?
-  a-en: Maybe a little! Even brave ones feel a little scared. But the hare took a deep breath and kept thinking. That is what made him strong.
-  a-te: కొంచెం వేసి ఉండొచ్చు! ధైర్యం ఉన్నవాళ్ళకి కూడా కొంచెం భయం వేస్తుంది. కానీ కుందేలు గట్టిగా ఊపిరి పీల్చుకుని ఆలోచిస్తూనే ఉంది. అదే దాని బలం.
-  a-hi: शायद थोड़ा-सा! हिम्मत वालों को भी थोड़ा डर लगता है। पर खरगोश ने गहरी साँस ली और सोचता रहा। यही उसकी ताक़त थी।
+  a-en: Maybe a little. Even brave ones feel scared sometimes. But the hare took a slow, deep breath and kept thinking. That was his strength.
+  a-te: కొంచెం వేసి ఉండొచ్చు. ధైర్యం ఉన్నవాళ్ళకి కూడా అప్పుడప్పుడు భయం వేస్తుంది. కానీ కుందేలు నెమ్మదిగా గట్టిగా ఊపిరి పీల్చుకుని ఆలోచిస్తూనే ఉంది. అదే దాని బలం.
+  a-hi: शायद थोड़ा-सा। हिम्मत वालों को भी कभी-कभी डर लगता है। पर खरगोश ने धीरे से गहरी साँस ली और सोचता रहा। यही उसकी ताक़त थी।
 CHILD-ASKS lh-ca-trick
   q-en: Is it okay to trick someone?
   q-te: ఎవరినైనా మోసం చేయడం మంచిదేనా?
@@ -470,14 +470,14 @@ VALUE: when a problem is too big for you, ask a wise friend and find a clever wa
 SOURCE: Panchatantra, Book 1 (Mitrabheda)
 PAGE 01
   image: crows-and-snake-p01
-  en: A crow and his wife lived in a nest high up in a big banyan tree. In their nest were little eggs.
-  te: ఒక పెద్ద మర్రి చెట్టు పైన గూటిలో ఒక కాకి, దాని భార్య ఉండేవి. గూటిలో చిన్న చిన్న గుడ్లు ఉండేవి.
-  hi: एक बड़े बरगद के पेड़ पर ऊपर घोंसले में एक कौआ और उसकी पत्नी रहते थे। घोंसले में छोटे-छोटे अंडे थे।
+  en: High up in a big banyan tree, a crow and his wife had a nest. Inside lay little eggs, snug and warm.
+  te: ఒక పెద్ద మర్రి చెట్టు పైన గూటిలో ఒక కాకి, దాని భార్య ఉండేవి. గూటిలో చిన్న చిన్న గుడ్లు వెచ్చగా పడుకుని ఉండేవి.
+  hi: एक बड़े बरगद के पेड़ पर ऊपर घोंसले में एक कौआ और उसकी पत्नी रहते थे। घोंसले में छोटे-छोटे अंडे गरम-गरम रखे थे।
 PAGE 02
   image: crows-and-snake-p02
-  en: But a big black snake lived in a hole at the bottom of the tree. He kept sliding up to the nest, hissing, trying to grab the eggs. The crows were very worried.
-  te: కానీ ఆ చెట్టు కింద కలుగులో ఒక పెద్ద నల్ల పాము ఉండేది. అది మాటిమాటికీ గూటి దాకా పాకి వచ్చి, బుస కొడుతూ గుడ్లని పట్టుకుపోవాలని చూసేది. కాకులకి చాలా దిగులుగా ఉండేది.
-  hi: पर पेड़ के नीचे एक बिल में एक बड़ा काला साँप रहता था। वह बार-बार रेंगकर घोंसले तक आता, फुफकारता और अंडे ले जाने की कोशिश करता। कौए बहुत परेशान थे।
+  en: But a big black snake lived in a hole at the bottom of the tree. Sss, sss, he kept sliding up to the nest, trying to grab the eggs. The crows were very worried.
+  te: కానీ ఆ చెట్టు కింద కలుగులో ఒక పెద్ద నల్ల పాము ఉండేది. అది మాటిమాటికీ బుస్ బుస్ అంటూ గూటి దాకా పాకి వచ్చి, గుడ్లని పట్టుకుపోవాలని చూసేది. కాకులకి చాలా దిగులుగా ఉండేది.
+  hi: पर पेड़ के नीचे एक बिल में एक बड़ा काला साँप रहता था। वह बार-बार सर्र-सर्र रेंगकर घोंसले तक आता और अंडे ले जाने की कोशिश करता। कौए बहुत परेशान थे।
 PAGE 03
   image: crows-and-snake-p03
   en: The crows went to their wise friend, the jackal. "The snake is much bigger than us. What can we do?"
@@ -510,14 +510,14 @@ PAGE 07
   hi: कौए ने हार सीधा साँप के बिल में गिरा दिया। सिपाही हार वापस लेने के लिए लंबे-लंबे डंडे लेकर दौड़े आए।
 PAGE 08
   image: crows-and-snake-p08
-  en: Out came the hissing snake! The guards waved their sticks and shouted. The snake got such a fright that it slid far away into the forest and never came back.
-  te: బుస కొడుతూ పాము బయటికి వచ్చింది! కాపలావాళ్ళు కర్రలు ఊపుతూ గట్టిగా అరిచారు. పాము హడలిపోయి అడవిలోకి చాలా దూరం పాకి వెళ్ళిపోయింది. మళ్ళీ ఎప్పుడూ రాలేదు.
-  hi: फुफकारता हुआ साँप बाहर निकला! सिपाहियों ने डंडे घुमाए और ज़ोर से चिल्लाए। साँप इतना घबराया कि दूर जंगल में रेंग गया, और फिर कभी नहीं लौटा।
+  en: The snake popped out, hissing. The guards shouted and waved their sticks. The snake was so surprised that it slid far away into the forest and never came back.
+  te: పాము బుస కొడుతూ బయటికి వచ్చింది. కాపలావాళ్ళు కర్రలు ఊపుతూ గట్టిగా అరిచారు. పాము ఉలిక్కిపడి అడవిలోకి చాలా దూరం పాకి వెళ్ళిపోయింది. మళ్ళీ ఎప్పుడూ రాలేదు.
+  hi: साँप फुफकारता हुआ बाहर निकला। सिपाहियों ने डंडे घुमाए और ज़ोर से आवाज़ लगाई। साँप चौंक गया और दूर जंगल में रेंग गया, फिर कभी नहीं लौटा।
 PAGE 09
   image: crows-and-snake-p09
-  en: The guards took the necklace back to the queen. And the crows lived happily, with their little eggs safe in the nest.
-  te: కాపలావాళ్ళు హారాన్ని రాణి గారికి తిరిగి ఇచ్చేశారు. కాకులు తమ చిన్ని గుడ్లతో గూటిలో హాయిగా, భద్రంగా ఉన్నాయి.
-  hi: सिपाहियों ने हार रानी को लौटा दिया। और कौए अपने घोंसले में अपने छोटे-छोटे अंडों के साथ खुशी से रहने लगे।
+  en: The guards carried the necklace back to the queen, and it sparkled on her again. The crows were happy: their little eggs were safe in the nest.
+  te: కాపలావాళ్ళు హారాన్ని రాణి గారికి తిరిగి ఇచ్చేశారు. అది మళ్ళీ ఆవిడ మెడలో మెరిసింది. కాకులు గూటిలో హాయిగా ఉన్నాయి, చిన్ని గుడ్లు భద్రంగా ఉన్నాయి.
+  hi: सिपाहियों ने हार रानी को लौटा दिया, और वह फिर उनके गले में चमकने लगा। कौए खुश थे, उनके छोटे अंडे घोंसले में सुरक्षित थे।
 ASK cs-shiny [story-ask]
   en: What shiny thing did the crow pick up?
   te: కాకి ఏ మెరిసే వస్తువుని పట్టుకుంది?
@@ -557,9 +557,9 @@ CHILD-ASKS cs-ca-eggs
   q-en: Did the eggs hatch?
   q-te: గుడ్లలో నుంచి పిల్లలు వచ్చాయా?
   q-hi: क्या अंडों से बच्चे निकले?
-  a-en: Yes! Crack, crack, out came little baby crows. "Caw, caw!" Their mother and father were so happy.
-  a-te: వచ్చాయి! టక్, టక్ అంటూ గుడ్లు పగిలి చిన్ని కాకి పిల్లలు బయటికి వచ్చాయి. "కావ్, కావ్!" అమ్మా నాన్న కాకులు ఎంతో సంతోషపడ్డాయి.
-  a-hi: हाँ! चट, चट, और अंडों से नन्हे-नन्हे कौए निकल आए। "काँव, काँव!" उनके मम्मी-पापा बहुत खुश हुए।
+  a-en: Yes, they did. Crack, crack, out came tiny baby crows. "Caw, caw!" Mother and Father Crow were so happy.
+  a-te: వచ్చాయి. టక్, టక్ అంటూ గుడ్లు పగిలి చిన్ని కాకి పిల్లలు బయటికి వచ్చాయి. "కావ్, కావ్!" అమ్మా నాన్న కాకులు ఎంతో సంతోషపడ్డాయి.
+  a-hi: हाँ, निकले। चट, चट, और अंडों से नन्हे-नन्हे कौए निकल आए। "काँव, काँव!" उनके मम्मी-पापा बहुत खुश हुए।
 CHILD-ASKS cs-ca-slow
   q-en: Why did the crow fly slowly?
   q-te: కాకి మెల్లగా ఎందుకు ఎగిరింది?
@@ -578,9 +578,9 @@ VALUE: small friends can help big friends; be kind to everyone, big or small
 SOURCE: Panchatantra, Book 2 (Mitrasamprapti)
 PAGE 01
   image: mice-and-elephants-p01
-  en: Near an old village lived hundreds of little mice. They had cosy homes under the ground.
-  te: ఒక పాత ఊరి దగ్గర వందల కొద్దీ చిన్న ఎలుకలు ఉండేవి. నేల కింద వాటికి వెచ్చని ఇళ్ళు ఉండేవి.
-  hi: एक पुराने गाँव के पास सैकड़ों छोटे-छोटे चूहे रहते थे। ज़मीन के नीचे उनके आरामदेह घर थे।
+  en: Near an old village lived hundreds of little mice in cosy homes under the ground. All day it went squeak, squeak, squeak.
+  te: ఒక పాత ఊరి దగ్గర వందల కొద్దీ చిన్న ఎలుకలు నేల కింద వెచ్చని ఇళ్ళలో ఉండేవి. రోజంతా కీచ్ కీచ్ మని సందడిగా ఉండేది.
+  hi: एक पुराने गाँव के पास सैकड़ों छोटे-छोटे चूहे ज़मीन के नीचे आरामदेह घरों में रहते थे। दिनभर चीं-चीं की आवाज़ आती रहती थी।
 PAGE 02
   image: mice-and-elephants-p02
   en: One day a herd of elephants walked past on their way to the lake. Thump, thump! Their big feet broke the mice's homes. The mice ran to hide.
@@ -646,9 +646,9 @@ CHILD-ASKS me-ca-how
   q-en: How can a tiny mouse help a huge elephant?
   q-te: చిన్ని ఎలుక అంత పెద్ద ఏనుగుకి ఎలా సాయం చేస్తుంది?
   q-hi: नन्हा-सा चूहा इतने बड़े हाथी की मदद कैसे कर सकता है?
-  a-en: Everyone is good at something! Elephants are strong, but ropes are hard for them. Mice have tiny sharp teeth that can nibble through ropes. Together, they are a great team.
-  a-te: ప్రతి ఒక్కరికీ ఏదో ఒక గొప్పతనం ఉంటుంది! ఏనుగులు బలమైనవి, కానీ తాళ్ళని తెంపలేవు. ఎలుకల చిన్ని పదునైన పళ్ళు తాళ్ళని కొరికేస్తాయి. కలిసి ఉంటే అవి సూపర్ టీమ్!
-  a-hi: हर कोई किसी न किसी चीज़ में अच्छा होता है! हाथी ताक़तवर हैं, पर रस्सियाँ उनके लिए मुश्किल हैं। चूहों के नन्हे तेज़ दाँत रस्सियाँ कुतर देते हैं। साथ मिलकर वे बढ़िया टीम हैं।
+  a-en: Everyone is good at something! Elephants are strong, but ropes are hard for them. Mice have tiny sharp teeth that nibble through ropes. Together, they got the whole herd free.
+  a-te: ప్రతి ఒక్కరికీ ఏదో ఒక గొప్పతనం ఉంటుంది! ఏనుగులు బలమైనవి, కానీ తాళ్ళని తెంపలేవు. ఎలుకల చిన్ని పదునైన పళ్ళు తాళ్ళని కొరికేస్తాయి. రెండూ కలిసి ఏనుగుల గుంపుని విడిపించాయి.
+  a-hi: हर कोई किसी न किसी चीज़ में अच्छा होता है! हाथी ताक़तवर हैं, पर रस्सियाँ उनके लिए मुश्किल हैं। चूहों के नन्हे तेज़ दाँत रस्सियाँ कुतर देते हैं। दोनों ने मिलकर पूरे झुंड को छुड़ा लिया।
 CHILD-ASKS me-ca-hunters
   q-en: Why did the hunters want the elephants?
   q-te: వేటగాళ్ళకి ఏనుగులు ఎందుకు కావాలి?
@@ -660,16 +660,16 @@ CHILD-ASKS me-ca-homes
   q-en: Did the mice get their homes back?
   q-te: ఎలుకలకి మళ్ళీ ఇళ్ళు వచ్చాయా?
   q-hi: क्या चूहों के घर फिर से बन गए?
-  a-en: Yes! The mice dug new cosy homes, and the elephants never walked there again. The mice and the elephants stayed friends for a long, long time.
-  a-te: వచ్చాయి! ఎలుకలు కొత్త వెచ్చని ఇళ్ళు తవ్వుకున్నాయి. ఏనుగులు మళ్ళీ ఎప్పుడూ అటు నడవలేదు. ఎలుకలు, ఏనుగులు చాలా కాలం స్నేహితులుగా ఉన్నాయి.
-  a-hi: हाँ! चूहों ने नए आरामदेह घर खोद लिए, और हाथी फिर कभी वहाँ से नहीं गुज़रे। चूहे और हाथी बहुत, बहुत समय तक दोस्त रहे।
+  a-en: Yes. The mice dug new cosy homes, deeper and snugger. The elephants never walked there again. Mice and elephants stayed friends for a long, long time.
+  a-te: వచ్చాయి. ఎలుకలు ఈసారి ఇంకా లోతుగా, ఇంకా వెచ్చగా కొత్త ఇళ్ళు తవ్వుకున్నాయి. ఏనుగులు మళ్ళీ ఎప్పుడూ అటు నడవలేదు. ఎలుకలు, ఏనుగులు చాలా కాలం స్నేహితులుగా ఉన్నాయి.
+  a-hi: हाँ। चूहों ने इस बार और गहरे, और आरामदेह नए घर खोदे, और हाथी फिर कभी वहाँ से नहीं गुज़रे। चूहे और हाथी बहुत, बहुत समय तक दोस्त रहे।
 CHILD-ASKS me-ca-me
   q-en: Can I help someone bigger than me?
   q-te: నేను నాకంటే పెద్దవాళ్ళకి సాయం చేయగలనా?
   q-hi: क्या छोटे बच्चे भी बड़ों की मदद कर सकते हैं?
-  a-en: Of course! You can help Amma find her keys, help Nanna carry a small bag, or water the plants with Ammamma. Small helpers do big things!
-  a-te: ఖచ్చితంగా! అమ్మకి తాళాలు వెతికి పెట్టొచ్చు, నాన్నకి చిన్న సంచి మోసి పెట్టొచ్చు, అమ్మమ్మతో కలిసి మొక్కలకి నీళ్ళు పోయొచ్చు. చిన్న సాయం చేసేవాళ్ళు పెద్ద పనులు చేస్తారు!
-  a-hi: बिल्कुल! मम्मी की चाबियाँ ढूँढने में मदद करो, पापा का छोटा थैला उठाओ, या दादी के साथ पौधों में पानी डालो। छोटे मददगार बड़े काम करते हैं!
+  a-en: Of course. You can help Amma find her keys, help Nanna carry a small bag, or water the plants with Ammamma. Small helpers do big things!
+  a-te: ఖచ్చితంగా. అమ్మకి తాళాలు వెతికి పెట్టొచ్చు, నాన్నకి చిన్న సంచి మోసి పెట్టొచ్చు, అమ్మమ్మతో కలిసి మొక్కలకి నీళ్ళు పోయొచ్చు. చిన్న సాయం చేసేవాళ్ళు పెద్ద పనులు చేస్తారు!
+  a-hi: बिल्कुल। मम्मी की चाबियाँ ढूँढने में मदद करो, पापा का छोटा थैला उठाओ, या नानी के साथ पौधों में पानी डालो। छोटे मददगार बड़े काम करते हैं!
 CONTEXT: A large colony of mice lives in the ruins of an old village; a herd of elephants passing to a lake crushes their homes. The mouse king politely asks the elephant king to use another path and promises help in return; the elephant king agrees, a little amused. Later, hunters (the king's men catching wild elephants) trap the herd in strong rope nets. A free elephant fetches the mice, who gnaw through every rope and free the herd. Value: small friends can help big friends; be kind to everyone, because everyone can help in some way. Words to use: small, big, help, promise, kind, team. Avoid: mice being crushed or hurt (only their homes are broken and they run to hide); hunting details. changed: traditionally many mice are crushed under the elephants' feet; here only their homes are broken.
 
 == STORY: doves-and-hunter-net ==
@@ -681,14 +681,14 @@ VALUE: working together makes us strong; a good leader takes care of others firs
 SOURCE: Panchatantra, Book 2 (Mitrasamprapti), frame story
 PAGE 01
   image: doves-and-hunter-net-p01
-  en: A flock of doves flew over the forest with their king, Chitragriva. He was wise and kind.
-  te: అడవి మీదుగా పావురాల గుంపు ఎగురుతోంది. వాటి రాజు పేరు చిత్రగ్రీవుడు. అతను తెలివైనవాడు, మంచివాడు.
-  hi: जंगल के ऊपर कबूतरों का झुंड उड़ रहा था। उनका राजा था चित्रग्रीव। वह समझदार भी था और दयालु भी।
+  en: A flock of doves flew over the forest, wings going flap, flap. Their king, Chitragriva, was wise and kind.
+  te: అడవి మీదుగా పావురాల గుంపు రెక్కలు టప టప కొట్టుకుంటూ ఎగురుతోంది. వాటి రాజు చిత్రగ్రీవుడు తెలివైనవాడు, మంచివాడు.
+  hi: जंगल के ऊपर कबूतरों का झुंड फड़-फड़ करता उड़ रहा था। उनका राजा चित्रग्रीव समझदार भी था और दयालु भी।
 PAGE 02
   image: doves-and-hunter-net-p02
-  en: Below, they saw rice grains on the ground. "Yummy! Let's eat!" said the young doves. The king said, "Wait. Why is there rice in the middle of a forest?"
-  te: కింద నేల మీద బియ్యం గింజలు కనిపించాయి. "ఆహా! తిందాం రండి!" అన్నాయి చిన్న పావురాలు. రాజు అన్నాడు, "ఆగండి. అడవి మధ్యలో బియ్యం ఎక్కడి నుంచి వచ్చాయి?"
-  hi: नीचे ज़मीन पर चावल के दाने दिखे। छोटे कबूतर बोले, "वाह! चलो खाते हैं!" राजा ने कहा, "रुको। जंगल के बीच में चावल कहाँ से आए?"
+  en: Below, they saw rice grains on the ground. "Yummy, let's eat!" said the young doves. The king said, "Wait. Why is there rice in the middle of a forest?"
+  te: కింద నేల మీద బియ్యం గింజలు కనిపించాయి. "ఆహా, తిందాం రండి!" అన్నాయి చిన్న పావురాలు. రాజు అన్నాడు, "ఆగండి. అడవి మధ్యలో బియ్యం ఎక్కడి నుంచి వచ్చాయి?"
+  hi: नीचे ज़मीन पर चावल के दाने दिखे। छोटे कबूतर बोले, "वाह, चलो खाते हैं!" राजा ने कहा, "रुको। जंगल के बीच में चावल कहाँ से आए?"
 PAGE 03
   image: doves-and-hunter-net-p03
   en: But the doves were too hungry to listen. Down they flew, and swish! A hunter's net fell on them all.
@@ -696,9 +696,9 @@ PAGE 03
   hi: पर भूख के मारे कबूतरों ने बात नहीं सुनी। वे नीचे उतरे, और सर्र! शिकारी का जाल सब पर आ गिरा।
 PAGE 04
   image: doves-and-hunter-net-p04
-  en: The hunter came running. The doves flapped and cried. The king said, "Don't be scared! Listen to me."
-  te: వేటగాడు పరిగెత్తుకొస్తున్నాడు. పావురాలు రెక్కలు కొట్టుకుంటూ ఏడ్చాయి. రాజు అన్నాడు, "భయపడకండి! నా మాట వినండి."
-  hi: शिकारी दौड़ता हुआ आ रहा था। कबूतर पंख फड़फड़ाकर रोने लगे। राजा बोला, "डरो मत! मेरी बात सुनो।"
+  en: The hunter was coming. The doves fluttered their wings, worried. The king said calmly, "Do not be scared. Listen to me."
+  te: వేటగాడు వస్తున్నాడు. పావురాలు కంగారుగా రెక్కలు కొట్టుకున్నాయి. రాజు ప్రశాంతంగా అన్నాడు, "భయపడకండి. నా మాట వినండి."
+  hi: शिकारी आ रहा था। कबूतर घबराकर पंख फड़फड़ाने लगे। राजा ने शांति से कहा, "डरो मत। मेरी बात सुनो।"
 ASK dn-choice [story-choice]
   en: The doves are stuck in the net. What should they do: each dove pull a different way, or all fly up together?
   te: పావురాలు వలలో చిక్కుకున్నాయి. అవి ఏం చేయాలి? ఒక్కొక్కటి ఒక్కో వైపు లాగాలా, లేక అన్నీ కలిసి ఒకేసారి పైకి ఎగరాలా?
@@ -775,9 +775,9 @@ CHILD-ASKS dn-ca-together
   q-en: Can I lift something heavy with my friends?
   q-te: నేను నా స్నేహితులతో కలిసి బరువైనది ఎత్తగలనా?
   q-hi: क्या दोस्त मिलकर कोई भारी चीज़ उठा सकते हैं?
-  a-en: Yes! A big mat, a box of toys, a bag of rice: when everyone lifts together on "one, two, three", it feels light. Try it with your family!
-  a-te: ఎత్తగలవు! పెద్ద చాప, బొమ్మల డబ్బా, బియ్యం సంచి: అందరూ "ఒకటి, రెండు, మూడు" అని ఒకేసారి ఎత్తితే తేలికగా అనిపిస్తుంది. ఇంట్లో వాళ్ళతో కలిసి ప్రయత్నించి చూడు!
-  a-hi: हाँ! बड़ी चटाई, खिलौनों का डिब्बा, चावल का थैला: जब सब "एक, दो, तीन" पर साथ उठाते हैं, तो हल्का लगता है। घरवालों के साथ आज़माकर देखो!
+  a-en: Yes. A big mat, a box of toys, a bag of rice: when everyone lifts together on "one, two, three", it feels light. Try it with your family!
+  a-te: ఎత్తగలవు. పెద్ద చాప, బొమ్మల డబ్బా, బియ్యం సంచి: అందరూ "ఒకటి, రెండు, మూడు" అని ఒకేసారి ఎత్తితే తేలికగా అనిపిస్తుంది. ఇంట్లో వాళ్ళతో కలిసి ప్రయత్నించి చూడు!
+  a-hi: हाँ। बड़ी चटाई, खिलौनों का डिब्बा, चावल का थैला: जब सब "एक, दो, तीन" पर साथ उठाते हैं, तो हल्का लगता है। घरवालों के साथ आज़माकर देखो!
 CONTEXT: Chitragriva, king of a flock of doves (pigeons), sees rice scattered in a forest; he is suspicious, but the hungry flock lands and is caught in a fowler's net. Chitragriva tells them to rise together; they fly off with the net while the hunter chases below and gives up. They go to his friend Hiranyaka the mouse, who starts gnawing the king's bonds first; the king insists his followers be freed first. All are freed. (A crow, Laghupatanaka, watches and later befriends the mouse; that part belongs to the rest of Book 2 and is not told here.) Value: working together makes us strong; listen to wise advice; a good leader cares for others first. Words to use: together, teamwork, one-two-three, leader, friend. Avoid: what the hunter would do with the doves; calling the young doves greedy. changed: nothing important; the hunter's purpose is left vague ("take them away").
 
 == STORY: brahmin-and-three-cheats ==
@@ -789,9 +789,9 @@ VALUE: do not believe something just because many people say it; check with your
 SOURCE: Panchatantra, Book 3 (Kakolukiyam)
 PAGE 01
   image: brahmin-and-three-cheats-p01
-  en: A good man named Mitra Sharma was given a little goat as a gift. He put the goat on his shoulders and walked home happily.
-  te: మిత్రశర్మ అనే ఒక మంచి బ్రాహ్మణుడికి బహుమతిగా ఒక మేకపిల్ల వచ్చింది. మేకని భుజాల మీద ఎత్తుకుని సంతోషంగా ఇంటికి నడుస్తున్నాడు.
-  hi: मित्र शर्मा नाम के एक भले ब्राह्मण को तोहफ़े में एक छोटी बकरी मिली। वह बकरी को कंधों पर उठाकर खुशी-खुशी घर चल पड़ा।
+  en: A good man named Mitra Sharma was given a little goat as a gift. He put the goat on his shoulders and walked home, humming.
+  te: మిత్రశర్మ అనే ఒక మంచి బ్రాహ్మణుడికి బహుమతిగా ఒక మేకపిల్ల వచ్చింది. మేకని భుజాల మీద ఎత్తుకుని, పాట గుణగుణలాడుతూ ఇంటికి నడుస్తున్నాడు.
+  hi: मित्र शर्मा नाम के एक भले ब्राह्मण को तोहफ़े में एक छोटी बकरी मिली। वह बकरी को कंधों पर उठाकर गुनगुनाते हुए घर चल पड़ा।
 PAGE 02
   image: brahmin-and-three-cheats-p02
   en: Three cheats saw him. They whispered, "Let's trick him and take that goat!"
@@ -799,19 +799,19 @@ PAGE 02
   hi: तीन ठगों ने उसे देखा। वे फुसफुसाए, "चलो, इसे चकमा देकर बकरी ले लेते हैं!"
 PAGE 03
   image: brahmin-and-three-cheats-p03
-  en: The first cheat met him on the road. "Sir! Why are you carrying a dog on your shoulders?" Mitra Sharma laughed. "This is a goat!"
-  te: మొదటి మోసగాడు దారిలో ఎదురై అన్నాడు: "అయ్యా! భుజాల మీద కుక్కని ఎందుకు మోస్తున్నారు?" మిత్రశర్మ నవ్వాడు. "ఇది మేక!"
-  hi: पहला ठग रास्ते में मिला। "पंडित जी! कंधे पर कुत्ता क्यों उठाए हो?" मित्र शर्मा हँसा। "यह तो बकरी है!"
+  en: The first cheat met him on the road. "Sir, why are you carrying a dog on your shoulders?" Mitra Sharma laughed. "This is a goat!"
+  te: మొదటి మోసగాడు దారిలో ఎదురై అన్నాడు: "అయ్యా, భుజాల మీద కుక్కని ఎందుకు మోస్తున్నారు?" మిత్రశర్మ నవ్వాడు. "ఇది మేక!"
+  hi: पहला ठग रास्ते में मिला। "पंडित जी, कंधे पर कुत्ता क्यों उठाए हो?" मित्र शर्मा हँसा। "यह तो बकरी है!"
 PAGE 04
   image: brahmin-and-three-cheats-p04
-  en: A little later, the second cheat came. "Sir! Why are you carrying a calf?" Mitra Sharma looked at the goat. "Hmm... a calf?"
-  te: కొంచెం దూరం వెళ్ళాక రెండో మోసగాడు ఎదురయ్యాడు. "అయ్యా! దూడని ఎందుకు మోస్తున్నారు?" మిత్రశర్మ మేక వైపు చూశాడు. "హ్మ్... దూడా?"
-  hi: थोड़ी दूर पर दूसरा ठग मिला। "पंडित जी! बछड़ा क्यों उठाए हो?" मित्र शर्मा ने बकरी को देखा। "हम्म... बछड़ा?"
+  en: A little later, the second cheat came. "Sir, why are you carrying a calf?" Mitra Sharma looked at the goat. "Hmm... a calf?"
+  te: కొంచెం దూరం వెళ్ళాక రెండో మోసగాడు ఎదురయ్యాడు. "అయ్యా, దూడని ఎందుకు మోస్తున్నారు?" మిత్రశర్మ మేక వైపు చూశాడు. "హ్మ్... దూడా?"
+  hi: थोड़ी दूर पर दूसरा ठग मिला। "पंडित जी, बछड़ा क्यों उठाए हो?" मित्र शर्मा ने बकरी को देखा। "हम्म... बछड़ा?"
 PAGE 05
   image: brahmin-and-three-cheats-p05
-  en: Then the third cheat came. "Sir! Why are you carrying a donkey?" Now Mitra Sharma got worried. "Three people are saying it... Is this a magic animal?"
-  te: అప్పుడు మూడో మోసగాడు వచ్చాడు. "అయ్యా! గాడిదని ఎందుకు మోస్తున్నారు?" ఇప్పుడు మిత్రశర్మకి కంగారు పట్టుకుంది. "ముగ్గురు మనుషులు చెప్తున్నారు... ఇది ఏదైనా మాయ జంతువా?"
-  hi: फिर तीसरा ठग मिला। "पंडित जी! गधा क्यों उठाए हो?" अब मित्र शर्मा घबरा गया। "तीन-तीन लोग कह रहे हैं... कहीं यह कोई जादुई जानवर तो नहीं?"
+  en: Then the third cheat came. "Sir, why are you carrying a donkey?" Now Mitra Sharma got worried. "Three people are saying it... Is this a magic animal?"
+  te: అప్పుడు మూడో మోసగాడు వచ్చాడు. "అయ్యా, గాడిదని ఎందుకు మోస్తున్నారు?" ఇప్పుడు మిత్రశర్మకి కంగారు పట్టుకుంది. "ముగ్గురు మనుషులు చెప్తున్నారు... ఇది ఏదైనా మాయ జంతువా?"
+  hi: फिर तीसरा ठग मिला। "पंडित जी, गधा क्यों उठाए हो?" अब मित्र शर्मा घबरा गया। "तीन-तीन लोग कह रहे हैं... कहीं यह कोई जादुई जानवर तो नहीं?"
 ASK bc-choice [story-choice]
   en: Three men said three different things. What should Mitra Sharma do: believe the three men, or look carefully at the animal himself?
   te: ముగ్గురు మనుషులు మూడు రకాలుగా చెప్పారు. మిత్రశర్మ ఏం చేయాలి? ఆ ముగ్గురి మాట నమ్మాలా, లేక తనే ఆ జంతువుని జాగ్రత్తగా చూడాలా?
@@ -819,9 +819,9 @@ ASK bc-choice [story-choice]
   options: believe, look
 PAGE 06
   image: brahmin-and-three-cheats-p06
-  en: But Mitra Sharma did not look again. He got scared, put the goat down and hurried home. The three cheats laughed and led the goat away.
-  te: కానీ మిత్రశర్మ మళ్ళీ చూడలేదు. భయపడి మేకని కింద దించి గబగబా ఇంటికి వెళ్ళిపోయాడు. ముగ్గురు మోసగాళ్ళు నవ్వుకుంటూ మేకని తీసుకుపోయారు.
-  hi: पर मित्र शर्मा ने दोबारा नहीं देखा। वह डर गया, बकरी को नीचे रखा और जल्दी-जल्दी घर चला गया। तीनों ठग हँसते हुए बकरी को ले गए।
+  en: But Mitra Sharma did not look again. He felt so confused that he put the goat down and hurried home. The three cheats laughed and led the goat away.
+  te: కానీ మిత్రశర్మ మళ్ళీ చూడలేదు. అయోమయంలో మేకని కింద దించి గబగబా ఇంటికి వెళ్ళిపోయాడు. ముగ్గురు మోసగాళ్ళు నవ్వుకుంటూ మేకని తీసుకుపోయారు.
+  hi: पर मित्र शर्मा ने दोबारा नहीं देखा। वह उलझन में पड़ गया, बकरी को नीचे रखा और जल्दी-जल्दी घर चला गया। तीनों ठग हँसते हुए बकरी को ले गए।
 PAGE 07
   image: brahmin-and-three-cheats-p07
   en: But the clever goat did not like the cheats. That night it slipped away and trotted all the way back to Mitra Sharma's house. "Meh-eh-eh!"
