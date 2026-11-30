@@ -79,6 +79,9 @@ export async function startFakeSarvam() {
 export async function startApp({ fake, anthropic = null, overrides = {} }) {
   const config = {
     ...loadConfig({}),
+    // Tests listen on 127.0.0.1 and use the dev routes unless a test turns them off.
+    host: '127.0.0.1',
+    devRoutes: true,
     devToken: TOKEN,
     sarvamKey: 'test-key',
     sarvamBase: `http://127.0.0.1:${fake?.port ?? 1}`,

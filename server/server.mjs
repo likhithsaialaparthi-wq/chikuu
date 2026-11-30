@@ -9,6 +9,9 @@ import { makeAnthropic } from './src/plan.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url));
 loadDotEnv(path.join(here, '.env'));
 const config = loadConfig();
+if (config.devRoutesRefused) {
+  console.warn(`CHIKUU_DEV_ROUTES=1 ignored: dev routes run only when HOST is 127.0.0.1 (HOST is ${config.host}).`);
+}
 
 if (!config.devToken) {
   console.error('CHIKUU_DEV_TOKEN is missing. Run setup.cmd first (it creates .env with a token).');

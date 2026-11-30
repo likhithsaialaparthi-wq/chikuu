@@ -1,0 +1,31 @@
+{
+ "status": "DRAFT: every line needs a native-speaker review (Telugu, Kannada, Hindi) and the owner's approval before children hear it.",
+ "note": "Approved fixed lines for live talk (server/src/talk_safety.mjs). The server answers with one of these instead of Claude when the child's words hit the distress or topics list, when Claude flags the turn, fails or is slow, or when Claude's reply is too long or hits the lists. Lines are worded so the speaker's gender does not change the verb (te/hi/kn). default is used for every friend; friends.<friendId>.<lineId>.<lang> overrides one friend.",
+ "default": {
+  "tell_grownup": {
+   "en": "Thank you for telling me. Let's tell Amma or Appa right now, okay?",
+   "te": "నాకు చెప్పినందుకు థాంక్యూ. ఇప్పుడే అమ్మకి లేదా నాన్నకి చెబుదాం, సరేనా?",
+   "kn": "ನನಗೆ ಹೇಳಿದ್ದಕ್ಕೆ ಥ್ಯಾಂಕ್ಯೂ. ಈಗಲೇ ಅಮ್ಮ ಅಥವಾ ಅಪ್ಪನಿಗೆ ಹೇಳೋಣ, ಸರೀನಾ?",
+   "hi": "मुझे बताने के लिए थैंक यू। चलो, अभी मम्मी या पापा को बताते हैं, ठीक है?"
+  },
+  "redirect_play": {
+   "en": "That is one to ask Amma or Appa. Shall we play a game now?",
+   "te": "అది అమ్మని లేదా నాన్నని అడుగుదాం. ఇప్పుడు ఒక ఆట ఆడుకుందామా?",
+   "kn": "ಅದನ್ನು ಅಮ್ಮ ಅಥವಾ ಅಪ್ಪನನ್ನು ಕೇಳೋಣ. ಈಗ ಒಂದು ಆಟ ಆಡೋಣವಾ?",
+   "hi": "ये बात मम्मी या पापा से पूछेंगे। अभी एक खेल खेलें?"
+  },
+  "lets_play": {
+   "en": "That's fun! What shall we play next?",
+   "te": "భలే! ఇప్పుడు ఏం ఆడుకుందాం?",
+   "kn": "ಸೂಪರ್! ಈಗ ಏನು ಆಟ ಆಡೋಣ?",
+   "hi": "वाह! अब क्या खेलें?"
+  },
+  "say_again": {
+   "en": "Oho! Can you say that again?",
+   "te": "ఓహో! ఇంకోసారి చెప్పు?",
+   "kn": "ಓಹೋ! ಇನ್ನೊಂದು ಸಲ ಹೇಳು?",
+   "hi": "ओहो! एक बार फिर से बोलो?"
+  }
+ },
+ "friends": {}
+}
