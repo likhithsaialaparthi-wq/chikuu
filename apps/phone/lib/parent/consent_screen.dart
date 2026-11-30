@@ -88,10 +88,14 @@ class _ConsentScreenState extends State<ConsentScreen> {
               const SizedBox(height: 12),
               _section(Icons.phone_android, C.green, C.greenSoft, 'Stored on this phone',
                   'Your child\'s nickname, age band, word results and timings.'),
-              _section(Icons.cloud_off_outlined, C.orange, C.pAmberSoft, 'Never stored',
-                  'Audio, recordings or photos. No camera is used.'),
+              _section(Icons.cloud_off_outlined, C.orange, C.pAmberSoft, "We don't store your child's voice.",
+                  'No recordings or photos are kept. No camera is used.'),
               _section(Icons.record_voice_over_outlined, C.pAmber, C.biscuit, 'Who hears speech while playing',
                   'Sarvam, Wispr and Google (the phone\'s recogniser) turn speech into text. The app keeps none of it.'),
+              _section(Icons.forum_outlined, C.pAmber, C.biscuit, 'Live talk (only if a parent turns it on)',
+                  'If a parent turns on Live talk, what your child says goes as text to our server and to an AI model '
+                  '(Claude by Anthropic) and to Sarvam for speech; replies are written by AI and checked by a filter, '
+                  'not a person.'),
               _section(Icons.delete_outline, C.pAmber, C.biscuit, 'Delete everything',
                   'Available at any time from the menu on the home screen.'),
             ]),

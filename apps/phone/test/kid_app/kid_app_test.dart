@@ -103,7 +103,7 @@ late String _core;
 late Map<String, Object?> _chhath;
 final List<String> _friendsAsked = [];
 
-/// What the kid screens asked the voice to do, in order: 'stop' or 'say:<text>'.
+/// What the kid screens asked the voice to do, in order: 'stop' or `say:TEXT`.
 final List<String> _voice = [];
 
 class _FakeSpeaker implements KidSpeaker {
