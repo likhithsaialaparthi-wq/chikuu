@@ -8,6 +8,7 @@ import 'package:chikuu_phone/app/theme.dart';
 import 'package:chikuu_phone/kid/activity_screens.dart';
 import 'package:chikuu_phone/kid/friend_3d_view.dart';
 import 'package:chikuu_phone/kid/kid_home.dart';
+import 'package:chikuu_phone/kid/kid_voice.dart';
 import 'package:chikuu_phone/library/library_store.dart';
 import 'package:chikuu_phone/library/models.dart';
 import 'package:chikuu_phone/parent/friends_3d_screen.dart';
@@ -102,6 +103,18 @@ late String _core;
 late Map<String, Object?> _chhath;
 final List<String> _friendsAsked = [];
 
+/// What the kid screens asked the voice to do, in order: 'stop' or `say:TEXT`.
+final List<String> _voice = [];
+
+class _FakeSpeaker implements KidSpeaker {
+  @override
+  Future<void> say(String text, {required String actor}) async => _voice.add('say:$text');
+  @override
+  Future<void> stop() async => _voice.add('stop');
+}
+
+List<String> _said() => [for (final v in _voice) if (v.startsWith('say:')) v.substring(4)];
+
 Future<AppController> _pump(WidgetTester t, {String nickname = 'Asha', bool realFestival = false}) async {
   t.view.physicalSize = const Size(1080, 2400);
   t.view.devicePixelRatio = 2.0;
@@ -162,12 +175,75 @@ void main() {
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
         .setMockMethodCallHandler(const MethodChannel('flutter_tts'), (_) async => 1);
     _friendsAsked.clear();
+    _voice.clear();
+    KidSpeaker.debugOverride = (_) => _FakeSpeaker();
     Friend3dView.debugBuilder = (_, id) {
       _friendsAsked.add(id);
       return Center(child: Text('3D $id'));
     };
   });
-  tearDown(() => Friend3dView.debugBuilder = null);
+  tearDown(() {
+    Friend3dView.debugBuilder = null;
+    KidSpeaker.debugOverride = null;
+  });
+
+  testWidgets('read aloud: a prompt is said once when it shows, replay says it again, never overlapping', (t) async {
+    await _pump(t);
+    await _openActivity(t, KidActivity.maths);
+    expect(_said(), ['Two and two make?']);
+    // rebuilds do not say it again
+    await t.pump(const Duration(seconds: 1));
+    await t.pumpAndSettle();
+    expect(_said(), ['Two and two make?']);
+
+    await _tap(t, find.byKey(const Key('kid-replay')));
+    expect(_said(), ['Two and two make?', 'Two and two make?']);
+
+    // praise is said too; every line stops the one before it first
+    await _tap(t, find.byKey(const Key('quiz-option-n3')));
+    expect(_said().last, startsWith('Try again!'));
+    await _tap(t, find.byKey(const Key('quiz-option-n4')));
+    expect(_said().last, startsWith('Well done!'));
+    for (var i = 0; i < _voice.length; i++) {
+      if (_voice[i].startsWith('say:')) expect(_voice[i - 1], 'stop', reason: 'line $i starts after a stop');
+    }
+
+    // holding an answer says it
+    await t.longPress(find.byKey(const Key('quiz-option-n5')));
+    await t.pumpAndSettle();
+    expect(_said().last, '5');
+
+    // the next question is said once
+    await _tap(t, find.byKey(const Key('kid-next')));
+    expect(_said().last, 'Two and three make?');
+    expect(_said().where((s) => s == 'Two and three make?'), hasLength(1));
+  });
+
+  testWidgets('Word Training: after the last word the friend cheers and says All done (no wrap)', (t) async {
+    await _pump(t);
+    await _openActivity(t, KidActivity.wordTraining);
+    await _tap(t, find.byKey(const Key('kid-next'))); // banana, the last word
+    expect(find.text('banana'), findsOneWidget);
+    await _tap(t, find.byKey(const Key('kid-next')));
+    expect(find.byKey(const Key('items-done')), findsOneWidget);
+    expect(find.text('mango'), findsNothing);
+    expect(_mood(t), 'cheer');
+    expect(_said().last, 'All done! Well done!');
+    await _tap(t, find.byKey(const Key('kid-again')));
+    expect(find.text('mango'), findsOneWidget);
+  });
+
+  testWidgets('Stories: on the last page Next is The End and the friend cheers', (t) async {
+    await _pump(t);
+    await _openActivity(t, KidActivity.stories);
+    expect(_said(), ['A crow was very thirsty.']);
+    await _tap(t, find.byKey(const Key('kid-next')));
+    await _tap(t, find.byKey(const Key('kid-next')));
+    expect(find.text('The End'), findsOneWidget);
+    await _tap(t, find.byKey(const Key('kid-next')));
+    expect(_mood(t), 'cheer');
+    expect(_said().last, 'The End!');
+  });
 
   testWidgets('Kid -> greeting with the child name and the lead friend -> Start -> six activities', (t) async {
     final app = await _pump(t);

@@ -1,6 +1,7 @@
 // The six kid activities. Questions (Daily Questions, Maths), story pages,
 // picture words (Word Training, Language) and a finger drawing pad (Creativity).
-// Content comes from the library through KidLibrary; text and taps only.
+// Content comes from the library through KidLibrary. Every prompt is read aloud
+// (kid_voice.dart) and can be replayed with the speaker button.
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -11,6 +12,7 @@ import '../library/library_image.dart';
 import 'friend_3d_view.dart';
 import 'kid_home.dart';
 import 'kid_library.dart';
+import 'kid_voice.dart';
 
 Widget activityScreen(AppController app, KidActivity a) => switch (a) {
   KidActivity.dailyQuestions => QuizScreen(app: app, activity: a, areas: kDailyQuestionAreas),
@@ -97,9 +99,11 @@ class _QuizScreenState extends State<QuizScreen> {
     if (o.id == q.answer) {
       _moods.play('cheer');
       setState(() => _right = true);
+      _speak('Well done! ${_line(q.cheers) ?? ''}');
     } else {
       _moods.play('surprised');
       setState(() => _wrong.add(o.id));
+      _speak('Try again! ${_line(q.retries) ?? ''}');
     }
     _showNote();
   }
@@ -112,6 +116,8 @@ class _QuizScreenState extends State<QuizScreen> {
     });
     if (_scroll.hasClients) _scroll.jumpTo(0);
   }
+
+  void _speak(String text) => kidSay(widget.app, text, actor: kActivityFriend[widget.activity]!, moods: _moods);
 
   String? _line(List<String> lines) => lines.isEmpty ? null : lines[(_i + _tries) % lines.length];
 
@@ -126,8 +132,9 @@ class _QuizScreenState extends State<QuizScreen> {
         activity: widget.activity,
         moods: _moods,
         // the friend asks the question in the speech bubble
-        say: asking?.text,
+        say: asking?.text ?? (all.isNotEmpty ? 'All done!' : null),
         sayKey: const Key('quiz-question'),
+        promptId: 'q$_i',
         child: Builder(
           builder: (context) {
             if (all.isEmpty) return _loading(snap);
@@ -182,6 +189,7 @@ class _QuizScreenState extends State<QuizScreen> {
                                           ? ChoiceState.wrong
                                           : ChoiceState.open,
                                       onTap: _right ? null : () => _tap(q, q.options[c]),
+                                      onLongPress: () => _speak(q.options[c].label),
                                     )
                                   : const SizedBox.shrink(),
                             ),
@@ -212,7 +220,10 @@ class KidChoiceButton extends StatelessWidget {
   final KidOption option;
   final ChoiceState state;
   final VoidCallback? onTap;
-  const KidChoiceButton({super.key, required this.option, required this.state, required this.onTap});
+
+  /// Holding an answer says it aloud (for children who cannot read it yet).
+  final VoidCallback? onLongPress;
+  const KidChoiceButton({super.key, required this.option, required this.state, required this.onTap, this.onLongPress});
 
   bool get enabled => state == ChoiceState.open && onTap != null;
 
@@ -229,8 +240,10 @@ class KidChoiceButton extends StatelessWidget {
       child: InkWell(
         borderRadius: BorderRadius.circular(22),
         onTap: enabled ? onTap : null,
+        onLongPress: onLongPress,
         child: Container(
-          constraints: const BoxConstraints(minHeight: 72),
+          // no picture: a bigger button and bigger word
+          constraints: BoxConstraints(minHeight: p == null ? 104 : 72),
           padding: const EdgeInsets.all(10),
           decoration: BoxDecoration(
             color: bg,
@@ -252,7 +265,7 @@ class KidChoiceButton extends StatelessWidget {
                 option.label,
                 textAlign: TextAlign.center,
                 maxLines: 2,
-                style: headStyle(size: 20, color: ink),
+                style: headStyle(size: p == null ? 28 : 20, color: ink),
               ),
             ],
           ),
@@ -289,6 +302,7 @@ class _StoryScreenState extends State<StoryScreen> {
         // the friend tells the page in the speech bubble
         say: reading?.text,
         sayKey: const Key('story-text'),
+        promptId: 's$_story-$_page',
         child: Builder(
           builder: (context) {
             if (all.isEmpty) return _loading(snap);
@@ -308,8 +322,22 @@ class _StoryScreenState extends State<StoryScreen> {
                 const SizedBox(height: 12),
                 const SizedBox(height: 2),
                 _navRow(
-                  onBack: _page == 0 ? null : () => setState(() => _page--),
-                  onNext: last ? null : () => setState(() => _page++),
+                  onBack: _page == 0
+                      ? null
+                      : () {
+                          _moods.play('calm'); // keeps the friend awake
+                          setState(() => _page--);
+                        },
+                  onNext: last
+                      ? () {
+                          _moods.play('cheer');
+                          kidSay(widget.app, 'The End!', actor: kActivityFriend[KidActivity.stories]!, moods: _moods);
+                        }
+                      : () {
+                          _moods.play('calm');
+                          setState(() => _page++);
+                        },
+                  nextLabel: last ? 'The End' : 'Next',
                 ),
                 if (last || all.length > 1)
                   TextButton.icon(
@@ -361,17 +389,39 @@ class _ItemsScreenState extends State<ItemsScreen> {
     future: _items,
     builder: (context, snap) {
       final all = snap.data ?? const [];
-      final showing = all.isEmpty ? null : all[_i % all.length];
+      final done = all.isNotEmpty && _i >= all.length;
+      final showing = all.isEmpty || done ? null : all[_i];
       return KidActivityFrame(
         app: widget.app,
         activity: widget.activity,
         moods: _moods,
         // the friend says the sentence ("Papa is eating. Say it with me!"), else the word
-        say: showing == null ? null : (showing.text.isNotEmpty ? showing.text : showing.word),
+        say: done ? 'All done! Well done!' : (showing == null ? null : (showing.text.isNotEmpty ? showing.text : showing.word)),
+        promptId: 'i$_i',
         child: Builder(
           builder: (context) {
             if (all.isEmpty) return _loading(snap);
-            final it = all[_i % all.length];
+            if (done) {
+              return Center(
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text('All done!', key: const Key('items-done'), style: headStyle(size: 34)),
+                    const SizedBox(height: 16),
+                    BigButton(
+                      key: const Key('kid-again'),
+                      label: 'Again',
+                      icon: Icons.replay,
+                      onPressed: () {
+                        _moods.play('hello');
+                        setState(() => _i = 0);
+                      },
+                    ),
+                  ],
+                ),
+              );
+            }
+            final it = all[_i];
             return ListView(
               padding: const EdgeInsets.fromLTRB(16, 4, 16, 16),
               children: [
@@ -392,9 +442,15 @@ class _ItemsScreenState extends State<ItemsScreen> {
                   Text(it.word, key: const Key('item-word'), textAlign: TextAlign.center, style: headStyle(size: 40)),
                 const SizedBox(height: 14),
                 _navRow(
-                  onBack: _i == 0 ? null : () => setState(() => _i--),
+                  onBack: _i == 0
+                      ? null
+                      : () {
+                          _moods.play('calm'); // keeps the friend awake
+                          setState(() => _i--);
+                        },
                   onNext: () {
-                    _moods.play('hello');
+                    // after the last word: the friend cheers instead of starting over
+                    _moods.play(_i == all.length - 1 ? 'cheer' : 'hello');
                     setState(() => _i++);
                   },
                 ),
@@ -474,6 +530,7 @@ class _DrawScreenState extends State<DrawScreen> {
   bool _eraser = false;
 
   void _start(Offset p) => setState(() {
+    _moods.play('calm'); // drawing keeps the friend awake
     _strokes.add(Stroke(_eraser ? C.pCard : _color, _eraser ? 28 : 9, [p]));
     _version++;
   });
@@ -523,6 +580,7 @@ class _DrawScreenState extends State<DrawScreen> {
         // the friend asks for the drawing in the speech bubble
         say: drawing == null ? null : 'Draw the ${drawing.word}!',
         sayKey: const Key('draw-prompt'),
+        promptId: 'd$_i',
         child: Padding(
           padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
           child: Column(
