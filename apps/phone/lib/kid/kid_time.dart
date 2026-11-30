@@ -6,9 +6,14 @@ import 'dart:convert';
 import 'package:flutter/widgets.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// Minutes of kid mode allowed per day.
-// TODO: make this a parent setting on the "Usage" placeholder (parent_shell.dart).
+/// Default minutes of kid mode allowed per day (the parent can change it on the Usage screen).
 const int kDailyLimitMinutes = 30;
+
+/// SharedPreferences key of the parent's daily limit, in minutes.
+const String kKidLimitKey = 'kid_daily_limit_min';
+
+/// The limits a parent can pick, in minutes.
+const List<int> kDailyLimitChoices = [15, 30, 45, 60, 90];
 
 /// How many visits `kid_log` keeps.
 const int kKidLogMax = 200;
@@ -30,8 +35,21 @@ Future<double> kidUsedMinutes(DateTime t) async {
   return v is num ? v.toDouble() : 0;
 }
 
+/// The daily limit in minutes: the parent's choice, or [kDailyLimitMinutes].
+Future<int> kidDailyLimit([SharedPreferences? prefs]) async {
+  final p = prefs ?? await SharedPreferences.getInstance();
+  final v = p.get(kKidLimitKey);
+  return v is int && v > 0 ? v : kDailyLimitMinutes;
+}
+
+/// Saves the parent's daily limit.
+Future<void> kidSetDailyLimit(int minutes) async {
+  final p = await SharedPreferences.getInstance();
+  await p.setInt(kKidLimitKey, minutes);
+}
+
 /// Whether today's limit is already used up.
-Future<bool> kidLimitReached() async => await kidUsedMinutes(KidClock.now()) >= kDailyLimitMinutes;
+Future<bool> kidLimitReached() async => await kidUsedMinutes(KidClock.now()) >= await kidDailyLimit();
 
 /// Appends one visit {id, start, end} (ISO strings) to `kid_log`, keeping the last [kKidLogMax].
 Future<void> kidLogVisit(String id, DateTime start, DateTime end) async {
@@ -85,7 +103,7 @@ class KidTimer {
     final key = kidUsedKey(now);
     final used = (p.get(key) is num ? (p.get(key) as num).toDouble() : 0) + now.difference(from).inMilliseconds / 60000;
     await p.setDouble(key, used);
-    if (!_fired && used >= kDailyLimitMinutes) {
+    if (!_fired && used >= await kidDailyLimit(p)) {
       _fired = true;
       onLimit();
     }

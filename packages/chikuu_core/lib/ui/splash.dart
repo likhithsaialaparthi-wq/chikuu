@@ -239,7 +239,7 @@ class _Bunny {
     final W = size.width, H = size.height;
     final portrait = H > W;
     // About 20% bigger than the first version (user asked for bigger friends).
-    final h = portrait ? math.min(H * 0.6, W * 0.92) : math.min(H * 0.74, W * 0.44);
+    final h = portrait ? math.min(H * 0.6, W * 0.84) : math.min(H * 0.74, W * 0.44);
     final ground = H - (portrait ? H * 0.11 : H * 0.03);
     final fx = W / 2 + side * h * (portrait ? 0.3 : 0.4);
     final sx0 = side < 0 ? -h * 0.5 : W + h * 0.5;

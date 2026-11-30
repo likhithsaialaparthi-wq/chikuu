@@ -233,9 +233,9 @@ void main() {
   });
 
   const comingSoon = {
-    'tab-models': ['Usage', 'Help'],
+    'tab-models': ['Help'],
     'tab-devices': ['Bluetooth', 'Camera', 'Help'],
-    'tab-settings': ['Billing', 'Usage', 'Community', 'Report Bug', 'Request New features'],
+    'tab-settings': ['Billing', 'Community', 'Report Bug', 'Request New features'],
   };
 
   testWidgets('tiles without a feature open an honest Coming soon page', (t) async {
