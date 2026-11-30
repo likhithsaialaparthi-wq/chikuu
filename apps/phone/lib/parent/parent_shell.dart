@@ -128,8 +128,10 @@ class ParentShell extends StatelessWidget {
             key: const Key('switch-live-talk'),
             label: 'Live talk (test)',
             note: liveTalkAvailable
-                ? 'The friend on screen answers the child. Test only: the words go to our server.'
-                : 'Unavailable in this build: it needs the test server address and key.',
+                ? 'Live talk sends what your child says (as text) to our server and to an AI model '
+                    "(Claude by Anthropic) to write the friend's reply, and to Sarvam for speech. "
+                    'Replies are checked by a safety filter but not by a person. Stay nearby.'
+                : 'Unavailable in this build: it needs the server address and app key.',
             enabled: liveTalkAvailable,
             read: () => app.prefs.liveTalkOn,
             write: (v) => app.prefs.liveTalkOn = v,
