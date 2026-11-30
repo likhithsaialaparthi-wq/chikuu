@@ -11,4 +11,6 @@ services:
       CHIKUU_DEV_TOKEN: ${CHIKUU_DEV_TOKEN:-}
       SARVAM_API_KEY: ${SARVAM_API_KEY:-}
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      CHIKUU_APP_KEY: ${CHIKUU_APP_KEY:-}
+      CHIKUU_TALK_SECRET: ${CHIKUU_TALK_SECRET:-}
     restart: unless-stopped
