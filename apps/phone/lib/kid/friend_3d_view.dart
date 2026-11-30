@@ -5,6 +5,7 @@
 import 'package:flutter/material.dart';
 import 'package:record/record.dart';
 import 'package:webview_flutter/webview_flutter.dart';
+import 'package:webview_flutter_android/webview_flutter_android.dart';
 
 import '../app/controller.dart';
 import '../app/theme.dart';
@@ -32,16 +33,66 @@ String friendDisplayName(AppController app, String id, String lang) =>
     app.content.registry.byId(id)?.name(lang) ?? kPrototype3dNames[id] ?? '';
 
 /// Plays a mood on the friend shown by a [Friend3dView]: hello, surprised, cheer, sleepy, neutral.
+/// Calls made before the page has loaded are kept and replayed once it has: the last mood, a
+/// talk that is still running, and a voice line not yet said.
 class FriendMoods {
-  void Function(String mood)? _send;
+  void Function(String js)? _run;
+  bool _sayWaiting = false;
+  DateTime? _talkUntil;
 
   /// The last mood asked for (read by tests).
   String? last;
 
+  /// How many times the friend was asked to say their voice line (read by tests).
+  int says = 0;
+
   void play(String mood) {
     last = mood;
-    _send?.call(mood);
+    _run?.call(_moodJs(mood));
   }
+
+  /// Moves the friend's mouth for [seconds].
+  void talk(double seconds) {
+    _talkUntil = DateTime.now().add(Duration(milliseconds: (seconds * 1000).round()));
+    _run?.call(_talkJs(seconds));
+  }
+
+  /// The friend says their own recorded voice line (mouth moving).
+  void say() {
+    says++;
+    final run = _run;
+    if (run == null) {
+      _sayWaiting = true;
+    } else {
+      run(_sayJs);
+    }
+  }
+
+  /// The page has loaded and runs [run]: replay what was asked before.
+  @visibleForTesting
+  void pageLoaded(void Function(String js) run) {
+    _run = run;
+    final mood = last;
+    if (mood != null) run(_moodJs(mood));
+    final until = _talkUntil;
+    if (until != null) {
+      final left = until.difference(DateTime.now());
+      if (left > Duration.zero) run(_talkJs(left.inMilliseconds / 1000));
+    }
+    if (_sayWaiting) {
+      _sayWaiting = false;
+      run(_sayJs);
+    }
+  }
+
+  /// The page is gone or loading again: keep calls until [pageLoaded].
+  @visibleForTesting
+  void pageGone() => _run = null;
+
+  static String _moodJs(String mood) =>
+      "window.chikuuMood ? window.chikuuMood('$mood') : document.querySelector('[data-mood=\"$mood\"]')?.click()";
+  static String _talkJs(double seconds) => 'window.chikuuTalk && window.chikuuTalk($seconds)';
+  static const _sayJs = 'window.chikuuSay && window.chikuuSay()';
 }
 
 class Friend3dView extends StatefulWidget {
@@ -67,16 +118,20 @@ class Friend3dView extends StatefulWidget {
 class _Friend3dViewState extends State<Friend3dView> {
   WebViewController? _web;
   bool _micOk = false;
+  bool _loaded = false;
+
+  /// One recorder for permission checks, made on first use and disposed with the view.
+  AudioRecorder? _recorder;
+  AudioRecorder get _mic => _recorder ??= AudioRecorder();
 
   bool get _testMode => Friend3dView.debugBuilder != null;
 
   @override
   void initState() {
     super.initState();
-    widget.moods?._send = _mood;
     if (_testMode) return;
     if (widget.allowMic) {
-      AudioRecorder().hasPermission().then((ok) => _micOk = ok).catchError((_) => false);
+      _mic.hasPermission().then((ok) => _micOk = ok).catchError((_) => false);
     }
     _load();
   }
@@ -85,48 +140,61 @@ class _Friend3dViewState extends State<Friend3dView> {
   void didUpdateWidget(Friend3dView old) {
     super.didUpdateWidget(old);
     if (old.moods != widget.moods) {
-      old.moods?._send = null;
-      widget.moods?._send = _mood;
+      if (old.moods?._run == _run) old.moods?.pageGone();
+      if (_loaded) widget.moods?.pageLoaded(_run);
     }
     if (old.friendId != widget.friendId && !_testMode) _load();
   }
 
   @override
   void dispose() {
-    if (widget.moods?._send == _mood) widget.moods?._send = null;
+    if (widget.moods?._run == _run) widget.moods?.pageGone();
+    _recorder?.dispose().catchError((_) {});
     super.dispose();
   }
 
   void _load() {
     final page = kFriend3dPages[widget.friendId];
     if (page == null) return;
-    final c = _web ??= WebViewController(
-      // The page may only use the microphone, and only when allowed here and by Android.
-      onPermissionRequest: (r) {
-        final onlyMic = r.types.every((t) => t == WebViewPermissionResourceType.microphone);
-        if (onlyMic && widget.allowMic && _micOk) {
-          r.grant();
-        } else if (onlyMic && widget.talk) {
-          // first hold of the talk button: Android asks once, then the page may listen
-          AudioRecorder().hasPermission().then((ok) => ok ? r.grant() : r.deny()).catchError((_) => r.deny());
-        } else {
-          r.deny();
-        }
-      },
-    )
-      ..setJavaScriptMode(JavaScriptMode.unrestricted)
-      ..setBackgroundColor(C.pBg)
-      // the page's console lines go to the log (debugging talk and touch play)
-      ..setOnConsoleMessage((m) => debugPrint('chikuu3d ${m.level.name}: ${m.message}'))
-      ..setNavigationDelegate(NavigationDelegate(onPageFinished: (_) {
-        if (widget.talk) _web?.runJavaScript('window.chikuuShowTalk && window.chikuuShowTalk()');
-      }));
+    _loaded = false;
+    if (widget.moods?._run == _run) widget.moods?.pageGone();
+    var c = _web;
+    if (c == null) {
+      c = _web = WebViewController(
+        // The page may only use the microphone, and only when allowed here and by Android.
+        onPermissionRequest: (r) {
+          final onlyMic = r.types.every((t) => t == WebViewPermissionResourceType.microphone);
+          if (onlyMic && widget.allowMic && _micOk) {
+            r.grant();
+          } else if (onlyMic && widget.talk) {
+            // first hold of the talk button: Android asks once, then the page may listen
+            _mic.hasPermission().then((ok) => ok ? r.grant() : r.deny()).catchError((_) => r.deny());
+          } else {
+            r.deny();
+          }
+        },
+      )
+        ..setJavaScriptMode(JavaScriptMode.unrestricted)
+        ..setBackgroundColor(C.pBg)
+        // the page's console lines go to the log (debugging talk and touch play)
+        ..setOnConsoleMessage((m) => debugPrint('chikuu3d ${m.level.name}: ${m.message}'))
+        ..setNavigationDelegate(NavigationDelegate(onPageFinished: (_) {
+          if (!mounted) return;
+          _loaded = true;
+          if (widget.talk) _run('window.chikuuShowTalk && window.chikuuShowTalk()');
+          widget.moods?.pageLoaded(_run);
+        }));
+      // the friend may greet the child in their own voice without a tap first
+      final android = c.platform;
+      if (android is AndroidWebViewController) {
+        android.setMediaPlaybackRequiresUserGesture(false).catchError((_) {});
+      }
+    }
     c.loadFlutterAsset(page);
   }
 
-  void _mood(String mood) {
-    _web?.runJavaScript(
-        "window.chikuuMood ? window.chikuuMood('$mood') : document.querySelector('[data-mood=\"$mood\"]')?.click()");
+  void _run(String js) {
+    _web?.runJavaScript(js).catchError((Object e) => debugPrint('chikuu3d js failed: $e'));
   }
 
   @override

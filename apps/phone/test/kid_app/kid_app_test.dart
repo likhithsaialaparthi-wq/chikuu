@@ -195,6 +195,32 @@ void main() {
     expect(find.byKey(const Key('login-kid')), findsOneWidget);
   });
 
+  testWidgets('the greeting friend says hello once, and only one friend WebView is alive at a time', (t) async {
+    await _pump(t);
+    await _tap(t, find.byKey(const Key('login-kid')));
+    final greeting = t.widget<Friend3dView>(find.byType(Friend3dView)).moods!;
+    expect(greeting.last, 'hello');
+    expect(greeting.says, 1);
+
+    // an activity covers the greeting: the greeting drops its friend
+    await _tap(t, find.byKey(const Key('kid-start')));
+    await _tap(t, find.byKey(Key('kid-activity-${KidActivity.maths.name}')));
+    await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
+    await t.pumpAndSettle();
+    expect(find.byType(Friend3dView, skipOffstage: false), findsOneWidget);
+    expect(t.widget<Friend3dView>(find.byType(Friend3dView, skipOffstage: false)).friendId,
+        kActivityFriend[KidActivity.maths]);
+
+    // back on the greeting, its friend returns without saying hello again
+    for (var i = 0; i < 2; i++) {
+      await t.state<NavigatorState>(find.byType(Navigator)).maybePop();
+      await t.pumpAndSettle();
+    }
+    expect(find.byKey(const Key('kid-hello')), findsOneWidget);
+    expect(find.byType(Friend3dView, skipOffstage: false), findsOneWidget);
+    expect(greeting.says, 1);
+  });
+
   testWidgets('no child name: the greeting just says hello', (t) async {
     await _pump(t, nickname: '');
     await _tap(t, find.byKey(const Key('login-kid')));
