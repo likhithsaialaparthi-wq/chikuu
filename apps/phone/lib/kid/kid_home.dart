@@ -4,6 +4,8 @@
 // The child can hold the friend's talk button and hear it said back in a funny
 // voice, on the phone only; with the parent's "Live talk (test)" switch on, the
 // friend answers instead (lib/talk). No way from here to the parent screens.
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 import '../app/controller.dart';
@@ -13,6 +15,7 @@ import '../talk/live_talk.dart';
 import 'activity_screens.dart';
 import 'friend_3d_view.dart';
 import 'kid_library.dart';
+import 'kid_voice.dart';
 
 enum KidActivity {
   dailyQuestions('Daily Questions', Icons.lightbulb_outline, C.sun),
@@ -188,7 +191,9 @@ class _WaveClipper extends CustomClipper<Path> {
 }
 
 /// The layout every activity shares: wavy title band, [child], the activity's friend.
-class KidActivityFrame extends StatelessWidget {
+/// The friend reads [say] aloud once when it appears (a new [promptId] is a new prompt),
+/// and the big speaker button beside the bubble says it again.
+class KidActivityFrame extends StatefulWidget {
   final AppController app;
   final KidActivity activity;
   final FriendMoods moods;
@@ -200,6 +205,9 @@ class KidActivityFrame extends StatelessWidget {
   /// What the friend says, in a speech bubble beside them (the question, the story page, ...).
   final String? say;
   final Key? sayKey;
+
+  /// Which prompt [say] is (the question or page index); defaults to the text itself.
+  final Object? promptId;
   const KidActivityFrame({
     super.key,
     required this.app,
@@ -209,11 +217,55 @@ class KidActivityFrame extends StatelessWidget {
     this.friendShare = 0.36,
     this.say,
     this.sayKey,
+    this.promptId,
   });
 
   @override
+  State<KidActivityFrame> createState() => _KidActivityFrameState();
+}
+
+class _KidActivityFrameState extends State<KidActivityFrame> {
+  Object? _spoken;
+
+  String get _friend => kActivityFriend[widget.activity]!;
+
+  @override
+  void initState() {
+    super.initState();
+    _autoSay();
+  }
+
+  @override
+  void didUpdateWidget(KidActivityFrame old) {
+    super.didUpdateWidget(old);
+    _autoSay();
+  }
+
+  @override
+  void dispose() {
+    unawaited(KidSpeaker.of(widget.app).stop());
+    super.dispose();
+  }
+
+  /// A prompt is read aloud once, when it first shows.
+  void _autoSay() {
+    final text = widget.say?.trim() ?? '';
+    if (text.isEmpty) return;
+    final id = widget.promptId ?? text;
+    if (id == _spoken) return;
+    _spoken = id;
+    _replay();
+  }
+
+  void _replay() {
+    final text = widget.say;
+    if (text != null) kidSay(widget.app, text, actor: _friend, moods: widget.moods);
+  }
+
+  @override
   Widget build(BuildContext context) {
-    final friend = kActivityFriend[activity]!;
+    final app = widget.app, activity = widget.activity, say = widget.say;
+    final friend = _friend;
     final name = friendDisplayName(app, friend, app.prefs.lang);
     return Scaffold(
       backgroundColor: C.pBg,
@@ -240,10 +292,10 @@ class KidActivityFrame extends StatelessWidget {
           ),
           // the friend on top, big; the question or activity below it
           SizedBox(
-            height: MediaQuery.sizeOf(context).height * friendShare,
+            height: MediaQuery.sizeOf(context).height * widget.friendShare,
             child: LayoutBuilder(
               builder: (context, box) {
-                final talking = say != null && say!.trim().isNotEmpty;
+                final talking = say != null && say.trim().isNotEmpty;
                 // talking: the friend steps left and the bubble takes the right side
                 final friendW = talking ? box.maxWidth * 0.46 : box.maxWidth;
                 return Stack(
@@ -253,7 +305,7 @@ class KidActivityFrame extends StatelessWidget {
                       top: 0,
                       bottom: 0,
                       width: friendW,
-                      child: Friend3dView(friendId: friend, moods: moods, talk: true, liveTalk: liveTalkFor(app)),
+                      child: Friend3dView(friendId: friend, moods: widget.moods, talk: true, liveTalk: liveTalkFor(app)),
                     ),
                     if (talking)
                       Positioned(
@@ -261,9 +313,12 @@ class KidActivityFrame extends StatelessWidget {
                         right: 10,
                         top: 10,
                         bottom: 10,
-                        child: Align(
-                          alignment: Alignment.centerLeft,
-                          child: SpeechBubble(say!, key: sayKey),
+                        child: Row(
+                          children: [
+                            Expanded(child: SpeechBubble(say, key: widget.sayKey)),
+                            const SizedBox(width: 6),
+                            KidSpeakerButton(onPressed: _replay),
+                          ],
                         ),
                       ),
                     if (name.isNotEmpty)
@@ -278,7 +333,7 @@ class KidActivityFrame extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 12),
-          Expanded(child: child),
+          Expanded(child: widget.child),
         ],
       ),
     );
@@ -381,5 +436,21 @@ class KidNote extends StatelessWidget {
         if (text != null && text!.isNotEmpty) Text(text!, textAlign: TextAlign.center, style: bodyStyle(size: 16)),
       ],
     ),
+  );
+}
+
+/// The big round "say it again" button.
+class KidSpeakerButton extends StatelessWidget {
+  final VoidCallback onPressed;
+  const KidSpeakerButton({super.key = const Key('kid-replay'), required this.onPressed});
+
+  @override
+  Widget build(BuildContext context) => IconButton.filled(
+    tooltip: 'Say it again',
+    iconSize: 34,
+    padding: const EdgeInsets.all(12),
+    style: IconButton.styleFrom(backgroundColor: C.orange, foregroundColor: Colors.white),
+    onPressed: onPressed,
+    icon: const Icon(Icons.volume_up_rounded),
   );
 }
