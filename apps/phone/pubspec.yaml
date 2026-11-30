@@ -73,6 +73,9 @@ flutter:
     - assets/surya.png
     - assets/splash.webp
     - assets/friends3d/
+    - assets/friends3d/surya/
+    - assets/friends3d/vennela/
+    - assets/friends3d/akka/
     - assets/parent/
     - assets/content/
     - assets/library/
