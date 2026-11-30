@@ -10,7 +10,7 @@ stage, and a small **server** holds the keys and the content library.
 You need Docker (Docker Desktop on Windows or Mac). No keys and no `.env` file are needed.
 
 ```sh
-git clone <this repository>
+git clone https://github.com/likhithsaialaparthi-wq/chikuu.git
 cd chikuu
 docker compose up --build
 ```
