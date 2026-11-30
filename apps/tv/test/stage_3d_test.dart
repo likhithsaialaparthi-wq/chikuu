@@ -171,6 +171,75 @@ void main() {
     expect(inits, {'surya': 1, 'vennela': 1});
   });
 
+  testWidgets('a third speaker replaces the older kept friend without rebuilding the newer one', (t) async {
+    final m = await pumpStage(t, guests: {'akka'});
+    say(m, 'surya', 'Hi!', id: 'a');
+    await t.pump(const Duration(milliseconds: 100));
+    say(m, 'vennela', 'Hello!', id: 'b');
+    await t.pump(const Duration(milliseconds: 100));
+    say(m, 'akka', 'Hey!', id: 'c');
+    await t.pump(const Duration(milliseconds: 100));
+    expect(find.text('3d:akka'), findsOneWidget);
+    expect(find.text('3d:surya', skipOffstage: false), findsNothing, reason: 'two friends are kept at most');
+    expect(inits, {'surya': 1, 'vennela': 1, 'akka': 1}, reason: 'vennela keeps her page');
+
+    say(m, 'vennela', 'Me again!', id: 'd');
+    await t.pump(const Duration(milliseconds: 100));
+    expect(find.text('3d:vennela'), findsOneWidget);
+    expect(inits, {'surya': 1, 'vennela': 1, 'akka': 1});
+  });
+
+  testWidgets('a kept friend is paused offstage and resumed when shown', (t) async {
+    final m = await pumpStage(t);
+    say(m, 'surya', 'Hi!', id: 'a');
+    await t.pump(const Duration(milliseconds: 100));
+    List<String> pauses(String id) => [for (final js in runsOf(id)) if (js.contains('chikuuPause')) js];
+    expect(pauses('surya'), isEmpty);
+
+    say(m, 'vennela', 'Hello!', id: 'b');
+    await t.pump(const Duration(milliseconds: 100));
+    expect(pauses('surya'), hasLength(1));
+    expect(pauses('surya').last, contains("typeof window.chikuuPause === 'function'"));
+    expect(pauses('surya').last, endsWith('chikuuPause(true)'));
+    expect(pauses('vennela'), isEmpty, reason: 'the shown friend is not paused');
+
+    say(m, 'surya', 'Me again!', id: 'c');
+    await t.pump(const Duration(milliseconds: 100));
+    expect(pauses('surya').last, endsWith('chikuuPause(false)'));
+    expect(pauses('vennela').last, endsWith('chikuuPause(true)'));
+  });
+
+  testWidgets('a dead renderer makes every kept page again, twice a minute, then the friend is drawn in 2D',
+      (t) async {
+    final m = await pumpStage(t);
+    say(m, 'surya', 'Hi!', id: 'a');
+    await t.pump(const Duration(milliseconds: 100));
+    say(m, 'vennela', 'Hello!', id: 'b');
+    await t.pump(const Duration(milliseconds: 100));
+    void Function() gone(String id) =>
+        t.widget<Friend3dView>(find.byKey(friend3dKey(id), skipOffstage: false)).onRendererGone!;
+
+    final staleSurya = gone('surya');
+    gone('vennela')();
+    await t.pump();
+    expect(inits, {'surya': 2, 'vennela': 2}, reason: 'the pages share one renderer: both are made again');
+    expect(find.text('3d:vennela'), findsOneWidget);
+
+    staleSurya(); // the other old page reports the same death
+    await t.pump();
+    expect(inits, {'surya': 2, 'vennela': 2});
+
+    gone('surya')();
+    await t.pump();
+    expect(inits, {'surya': 3, 'vennela': 3});
+
+    gone('vennela')();
+    await t.pump();
+    expect(find.byType(Friend3dView, skipOffstage: false), findsNothing, reason: 'a third death in a minute');
+    expect(inits, {'surya': 3, 'vennela': 3});
+    expect(m.speaker, 'vennela');
+  });
+
   testWidgets('a talk asked for while the page loads is played when it has loaded', (t) async {
     final m = await pumpStage(t);
     expect(runsOf('vennela'), isEmpty, reason: 'no page yet');

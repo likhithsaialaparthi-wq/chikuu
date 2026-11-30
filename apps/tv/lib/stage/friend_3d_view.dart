@@ -3,7 +3,8 @@
 // Friend3dView, but with no microphone and no talk button (every permission
 // the page asks for is denied). Moods, talking, the friend's voice line,
 // turning and zoom are played from Dart through [FriendMoods]; what was asked
-// for while the page loaded is played when it has loaded. Widget tests set
+// for while the page loaded is played when it has loaded. A [paused] page
+// stops animating (window.chikuuPause). Widget tests set
 // [Friend3dView.debugBuilder] because a WebView cannot run there.
 import 'package:chikuu_core/chikuu_core.dart';
 import 'package:flutter/material.dart';
@@ -89,7 +90,13 @@ class FriendMoods {
 class Friend3dView extends StatefulWidget {
   final String friendId;
   final FriendMoods? moods;
-  const Friend3dView({super.key, required this.friendId, this.moods});
+
+  /// Kept but not shown: the page stops animating and frees its decoded frames.
+  final bool paused;
+
+  /// The page's WebView renderer died (Android); the view must be made again to show the friend.
+  final void Function()? onRendererGone;
+  const Friend3dView({super.key, required this.friendId, this.moods, this.paused = false, this.onRendererGone});
 
   /// Test seam: when set, built instead of the WebView. The page then counts
   /// as loaded as soon as the view is created.
@@ -103,7 +110,7 @@ class Friend3dView extends StatefulWidget {
 }
 
 class _Friend3dViewState extends State<Friend3dView> {
-  late final Friend3dPage _page = Friend3dPage(onLoaded: _onLoaded);
+  late final Friend3dPage _page = Friend3dPage(onLoaded: _onLoaded, onGone: () => widget.onRendererGone?.call());
 
   bool get _testMode => Friend3dView.debugBuilder != null;
 
@@ -123,10 +130,12 @@ class _Friend3dViewState extends State<Friend3dView> {
       _attach(widget.moods);
     }
     if (old.friendId != widget.friendId && !_testMode) _load();
+    if (old.paused != widget.paused) _pause(widget.paused);
   }
 
   @override
   void dispose() {
+    _page.dispose();
     _detach(widget.moods);
     super.dispose();
   }
@@ -151,6 +160,7 @@ class _Friend3dViewState extends State<Friend3dView> {
 
   /// Calls made while the page was loading were dropped: plays them now.
   void _onLoaded() {
+    if (widget.paused) _pause(true);
     final m = widget.moods;
     if (m == null) return;
     final mood = m.last;
@@ -166,6 +176,8 @@ class _Friend3dViewState extends State<Friend3dView> {
       }
     }
   }
+
+  void _pause(bool pause) => _callPage('chikuuPause', '$pause');
 
   void _run(String js) {
     if (_testMode) return Friend3dView.debugRun?.call(widget.friendId, js);
