@@ -485,7 +485,20 @@ void main() {
     expect(painter().strokes.single.points.length, greaterThan(1));
 
     await _tap(t, find.byKey(const Key('draw-clear')));
+    expect(painter().strokes, hasLength(1)); // only the confirm is up
+    await _tap(t, find.byKey(const Key('draw-clear-yes')));
     expect(painter().strokes, isEmpty);
+  });
+
+  testWidgets('Creativity: Clear then Keep keeps the strokes', (t) async {
+    await _pump(t);
+    await _openActivity(t, KidActivity.creativity);
+    DrawPainter painter() => t.widget<CustomPaint>(find.byKey(const Key('draw-pad'))).painter! as DrawPainter;
+    await t.drag(find.byKey(const Key('draw-pad')), const Offset(120, 40), kind: PointerDeviceKind.touch);
+    await t.pumpAndSettle();
+    await _tap(t, find.byKey(const Key('draw-clear')));
+    await _tap(t, find.byKey(const Key('draw-clear-keep')));
+    expect(painter().strokes, hasLength(1));
   });
 
   testWidgets('the parent 3D friends screen still switches friends through Friend3dView', (t) async {

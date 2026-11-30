@@ -505,7 +505,7 @@ class DrawPainter extends CustomPainter {
 }
 
 /// Crayon colours from the theme palette.
-const List<Color> kCrayons = [C.orange, C.leaf, C.sky, C.grape, C.pink];
+const List<Color> kCrayons = [C.orange, C.leaf, C.sky, C.grape, C.pink, Color(0xFF000000), Color(0xFF795548)];
 
 class DrawScreen extends StatefulWidget {
   final AppController app;
@@ -546,6 +546,38 @@ class _DrawScreenState extends State<DrawScreen> {
     _version++;
   });
 
+  Future<void> _confirmClear() async {
+    kidSay(widget.app, 'Clear your drawing?', actor: kActivityFriend[KidActivity.creativity]!, moods: _moods);
+    final yes = await showDialog<bool>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: Text('Clear your drawing?', style: headStyle(size: 24)),
+        actionsAlignment: MainAxisAlignment.spaceEvenly,
+        actions: [
+          SizedBox(
+            width: 120,
+            height: 64,
+            child: FilledButton(
+              key: const Key('draw-clear-yes'),
+              onPressed: () => Navigator.pop(ctx, true),
+              child: const Text('Clear', style: TextStyle(fontSize: 22)),
+            ),
+          ),
+          SizedBox(
+            width: 120,
+            height: 64,
+            child: OutlinedButton(
+              key: const Key('draw-clear-keep'),
+              onPressed: () => Navigator.pop(ctx, false),
+              child: const Text('Keep', style: TextStyle(fontSize: 22)),
+            ),
+          ),
+        ],
+      ),
+    );
+    if (yes == true && mounted) _clear();
+  }
+
   Widget _crayon(Color c, int n) {
     final on = !_eraser && _color == c;
     return GestureDetector(
@@ -555,8 +587,8 @@ class _DrawScreenState extends State<DrawScreen> {
         _eraser = false;
       }),
       child: Container(
-        width: 40,
-        height: 40,
+        width: 56,
+        height: 56,
         decoration: BoxDecoration(
           color: c,
           shape: BoxShape.circle,
@@ -641,7 +673,7 @@ class _DrawScreenState extends State<DrawScreen> {
                   ),
                   TextButton.icon(
                     key: const Key('draw-clear'),
-                    onPressed: _clear,
+                    onPressed: _confirmClear,
                     icon: const Icon(Icons.delete_outline),
                     label: const Text('Clear'),
                   ),
