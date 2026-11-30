@@ -1,6 +1,9 @@
 // The landscape stage with 3D friends: the speaking friend on the left with
 // what it says in a speech bubble, the cards on the right, moods from reacts,
-// and two friends kept alive so switching speakers does not reload a page.
+// and two friends kept alive so switching speakers does not reload a page;
+// a talk asked for while a page loads is played when it has loaded, the
+// friend greets once, the mood is re-sent so pages stay awake, and a friend
+// outside the registry is shown when it speaks.
 import 'dart:convert';
 import 'dart:io';
 
@@ -40,10 +43,14 @@ FriendRegistry bundled() =>
 
 final taps = <String>[];
 
-Future<StageModel> pumpStage(WidgetTester t, {Size size = const Size(1920, 1080)}) async {
+/// JavaScript each friend's page was asked to run (Friend3dView.debugRun).
+final runs = <String, List<String>>{};
+List<String> runsOf(String id) => runs[id] ?? const [];
+
+Future<StageModel> pumpStage(WidgetTester t, {Size size = const Size(1920, 1080), Set<String> guests = const {}}) async {
   await t.binding.setSurfaceSize(size);
   addTearDown(() => t.binding.setSurfaceSize(null));
-  final model = StageModel(registry: bundled())..apply(const Scene(SceneName.card));
+  final model = StageModel(registry: bundled(), guests: guests)..apply(const Scene(SceneName.card));
   await t.pumpWidget(MaterialApp(
     home: Stage(
       model: model,
@@ -67,9 +74,14 @@ void main() {
   setUp(() {
     inits.clear();
     taps.clear();
+    runs.clear();
     Friend3dView.debugBuilder = (_, id) => _Probe(id);
+    Friend3dView.debugRun = (id, js) => runs.putIfAbsent(id, () => []).add(js);
   });
-  tearDown(() => Friend3dView.debugBuilder = null);
+  tearDown(() {
+    Friend3dView.debugBuilder = null;
+    Friend3dView.debugRun = null;
+  });
 
   testWidgets('card scene: the speaking friend in 3D on the left, its caption in the bubble, the card on the right',
       (t) async {
@@ -157,6 +169,44 @@ void main() {
     m.apply(const Card(mode: 'two', choices: ['mango', 'banana']));
     await t.pump(const Duration(milliseconds: 600));
     expect(inits, {'surya': 1, 'vennela': 1});
+  });
+
+  testWidgets('a talk asked for while the page loads is played when it has loaded', (t) async {
+    final m = await pumpStage(t);
+    expect(runsOf('vennela'), isEmpty, reason: 'no page yet');
+    // vennela's page is created (and loads) only after the cue asked her to talk
+    say(m, 'vennela', 'Hello!', durMs: 4000);
+    await t.pump();
+    final talks = [for (final js in runsOf('vennela')) if (js.contains('chikuuTalk')) js];
+    expect(talks, hasLength(1), reason: 'the talk is replayed once the page has loaded');
+    expect(RegExp(r'\((\d+\.\d)\)$').firstMatch(talks.single)?.group(1), anyOf('4.0', '3.9'));
+    expect(runsOf('vennela').where((js) => js.contains('chikuuSay')), isEmpty, reason: 'no greeting over a talk');
+  });
+
+  testWidgets('a friend greets once with its own voice when its page first loads', (t) async {
+    await pumpStage(t);
+    final js = runsOf('surya');
+    expect(js.where((j) => j.contains("chikuuMood('hello')")), hasLength(1));
+    expect(js.where((j) => j.contains('chikuuSay')), hasLength(1));
+  });
+
+  testWidgets('the base mood is sent again every 15 s so the page stays awake', (t) async {
+    await pumpStage(t);
+    int neutral() => runsOf('surya').where((j) => j.contains("chikuuMood('neutral')")).length;
+    final before = neutral();
+    await t.pump(kKeepAwake);
+    expect(neutral(), before + 1);
+    await t.pump(kKeepAwake);
+    expect(neutral(), before + 2);
+  });
+
+  testWidgets('a 3D friend outside the registry is shown with its name when it speaks', (t) async {
+    final m = await pumpStage(t, guests: kFriend3dPages.keys.toSet());
+    say(m, 'akka', 'Hi!');
+    await t.pump(const Duration(milliseconds: 100));
+    expect(m.speaker, 'akka');
+    expect(find.text('3d:akka'), findsOneWidget);
+    expect(find.text('Elder sister'), findsOneWidget);
   });
 
   for (final size in const [Size(1280, 720), Size(1920, 1080)]) {

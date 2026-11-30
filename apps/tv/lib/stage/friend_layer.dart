@@ -2,7 +2,9 @@
 // actor, else the lead) stands big in a WebView with a name tag; at most two
 // friends' WebViews stay alive (the other one Offstage) so switching speakers
 // does not reload a page. Stage reacts, pauses and goodnight set the friend's
-// mood, and a spoken cue makes the friend talk for its length. Without 3D
+// mood, and a spoken cue makes the friend talk for its length. The base mood
+// is sent again every [kKeepAwake] so a page does not fall asleep on the TV.
+// The remote turns, zooms and greets the friend ([FriendRemote]). Without 3D
 // pages (or for a friend with no page) the 2D renderer draws as before.
 import 'dart:async';
 
@@ -19,6 +21,38 @@ import 'stage_model.dart';
 /// Key of the 3D view for friend [id] (used by tests).
 ValueKey<String> friend3dKey(String id) => ValueKey('friend3d-$id');
 
+/// How often the base mood is sent again (a page sleeps when no mood comes).
+const kKeepAwake = Duration(seconds: 15);
+
+/// Remote keys for the friend shown in 3D (main.dart). Each call returns
+/// false when no 3D friend is shown (the key is then left to the app).
+class FriendRemote {
+  _FriendLayerState? _layer;
+
+  FriendMoods? get _shown {
+    final l = _layer;
+    final id = l?._shown;
+    return l == null || id == null ? null : l._moodsFor(id);
+  }
+
+  /// Turns the friend a step (+1 / -1).
+  bool turnBy(int steps) {
+    final f = _shown;
+    f?.turnBy(steps);
+    return f != null;
+  }
+
+  /// Zooms the friend in (> 1) or out (< 1).
+  bool zoom(double factor) {
+    final f = _shown;
+    f?.zoom(factor);
+    return f != null;
+  }
+
+  /// The friend waves hello and says its voice line.
+  bool hello() => _layer?._hello() ?? false;
+}
+
 class FriendLayer extends StatefulWidget {
   final StageModel model;
   final FriendRenderer friend;
@@ -26,7 +60,11 @@ class FriendLayer extends StatefulWidget {
   /// Friend ids that have a bundled 3D page; empty = 2D stage.
   final Set<String> pages3d;
   final StageLayout layout;
-  const FriendLayer({super.key, required this.model, required this.friend, required this.pages3d, required this.layout});
+
+  /// Remote keys for the shown friend (optional).
+  final FriendRemote? remote;
+  const FriendLayer(
+      {super.key, required this.model, required this.friend, required this.pages3d, required this.layout, this.remote});
 
   @override
   State<FriendLayer> createState() => _FriendLayerState();
@@ -43,6 +81,7 @@ class _FriendLayerState extends State<FriendLayer> {
   Timer? _calm;
   Timer? _talkTimer;
   String? _talkKey;
+  Timer? _awake;
 
   StageModel get _m => widget.model;
 
@@ -53,6 +92,8 @@ class _FriendLayerState extends State<FriendLayer> {
     _base = _baseMood();
     _m.addListener(_onModel);
     _scheduleTalk();
+    _awake = Timer.periodic(kKeepAwake, (_) => _keepAwake());
+    widget.remote?._layer = this;
   }
 
   @override
@@ -62,6 +103,10 @@ class _FriendLayerState extends State<FriendLayer> {
       old.model.removeListener(_onModel);
       widget.model.addListener(_onModel);
     }
+    if (old.remote != widget.remote) {
+      if (old.remote?._layer == this) old.remote?._layer = null;
+      widget.remote?._layer = this;
+    }
   }
 
   @override
@@ -69,6 +114,8 @@ class _FriendLayerState extends State<FriendLayer> {
     _m.removeListener(_onModel);
     _calm?.cancel();
     _talkTimer?.cancel();
+    _awake?.cancel();
+    if (widget.remote?._layer == this) widget.remote?._layer = null;
     super.dispose();
   }
 
@@ -104,6 +151,26 @@ class _FriendLayerState extends State<FriendLayer> {
       }
     }
     _scheduleTalk();
+  }
+
+  /// Sends the base mood again (not while a react or hello plays; the page
+  /// ignores it mid-gesture).
+  void _keepAwake() {
+    if (widget.pages3d.isEmpty || (_calm?.isActive ?? false)) return;
+    for (final id in _kept) {
+      _moodsFor(id).play(_base);
+    }
+  }
+
+  /// Remote OK: the shown friend waves hello and says its voice line, then calms down.
+  bool _hello() {
+    final who = _shown;
+    if (who == null) return false;
+    final f = _moodsFor(who)..play('hello');
+    f.say();
+    _calm?.cancel();
+    _calm = Timer(const Duration(milliseconds: 2400), () => f.play(_base));
+    return true;
   }
 
   /// Talks once per cue (again when cue.started moves its start), for the cue's length.

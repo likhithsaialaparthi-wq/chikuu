@@ -1,6 +1,11 @@
 // Android TV: a friend's bundled 3D page in a WebView (see friend_3d_view.dart).
+// The page may play its own voice line without a tap (the TV has no touch).
+// If Android kills the WebView's renderer the app closes: webview_flutter_android
+// 4.14.1 (the newest) does not report onRenderProcessGone, so the page cannot be
+// reloaded from here.
 import 'package:flutter/material.dart';
 import 'package:webview_flutter/webview_flutter.dart';
+import 'package:webview_flutter_android/webview_flutter_android.dart';
 
 import '../ui/tv_theme.dart';
 
@@ -23,6 +28,8 @@ class Friend3dPage {
         _loaded = true;
         onLoaded();
       }));
+    final android = c.platform;
+    if (android is AndroidWebViewController) android.setMediaPlaybackRequiresUserGesture(false);
     c.loadFlutterAsset(asset);
   }
 

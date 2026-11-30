@@ -5,11 +5,12 @@
 // "Chikuu" letters drop in one by one. Then a soft fade shows the app.
 // The bunnies are made from their Gemini pose pictures, bundled as frames
 // (assets/splash/<friend>_<clip>/NN.webp, 15 fps) so it works offline.
-// A tap skips to the fade. With the device's reduce-motion setting on: the
+// A tap or a remote's OK (Select/Enter) skips to the fade. With the device's reduce-motion setting on: the
 // bunnies stand still in place and only the fades play.
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 const kSplashCream = Color(0xFFFFF4E0);
 
@@ -91,6 +92,20 @@ class _SplashState extends State<Splash> with SingleTickerProviderStateMixin {
   void initState() {
     super.initState();
     _c; // starts the clock now, not on first layout
+    HardwareKeyboard.instance.addHandler(_onKey);
+  }
+
+  /// A remote's OK skips (the key still goes on to the app, as before).
+  bool _onKey(KeyEvent e) {
+    final k = e.logicalKey;
+    if (e is KeyDownEvent &&
+        (k == LogicalKeyboardKey.select ||
+            k == LogicalKeyboardKey.enter ||
+            k == LogicalKeyboardKey.numpadEnter ||
+            k == LogicalKeyboardKey.gameButtonA)) {
+      _skip();
+    }
+    return false;
   }
 
   void _skip() {
@@ -114,6 +129,7 @@ class _SplashState extends State<Splash> with SingleTickerProviderStateMixin {
 
   @override
   void dispose() {
+    HardwareKeyboard.instance.removeHandler(_onKey);
     _c.dispose();
     // Free the decoded frames: they are only shown once.
     for (final f in _warm) {

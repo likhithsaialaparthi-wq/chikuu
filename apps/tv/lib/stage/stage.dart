@@ -25,8 +25,17 @@ class Stage extends StatelessWidget {
 
   /// Friend ids with a bundled 3D page (see friend_3d_view.dart). Empty: every friend in 2D.
   final Set<String> pages3d;
+
+  /// Remote keys for the 3D friend (see friend_layer.dart).
+  final FriendRemote? remote;
   const Stage(
-      {super.key, required this.model, required this.friend, required this.words, required this.onTap, this.pages3d = const {}});
+      {super.key,
+      required this.model,
+      required this.friend,
+      required this.words,
+      required this.onTap,
+      this.pages3d = const {},
+      this.remote});
 
   @override
   Widget build(BuildContext context) {
@@ -50,7 +59,7 @@ class Stage extends StatelessWidget {
             rect: layout.friend,
             duration: const Duration(milliseconds: 400),
             curve: Curves.easeInOut,
-            child: FriendLayer(model: model, friend: friend, pages3d: pages3d, layout: layout),
+            child: FriendLayer(model: model, friend: friend, pages3d: pages3d, layout: layout, remote: remote),
           ),
         ]);
       }),
