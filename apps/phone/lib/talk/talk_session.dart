@@ -1,21 +1,25 @@
-// Live talk (test only): one hold-to-talk turn with the friend on screen.
-// Hold -> speech-to-text (final text) -> /dev/chat -> /dev/tts in the
+// Live talk: one hold-to-talk turn with the friend on screen.
+// Hold -> speech-to-text (final text) -> /talk/reply -> /talk/tts in the
 // friend's voice -> play with the mouth moving (and a cue to the TV).
 //
 // Rules: the mic is closed while any line plays and for 500 ms after; a press
 // counts only if it started after the mic opened; presses under 300 ms are
 // ignored; a press ends by itself after 8 s. Only the transcript goes to the
-// chat route, with the child's nickname replaced by {child}. History is kept
-// in memory (last 10 messages) and dropped by [end]. Logs carry timings only.
-// Any timeout or error: the friend says a fixed "say that again" line.
+// reply route, with the child's nickname replaced by {child} (and its
+// spellings listed in `scrub` for the server). The nickname is put back only
+// in the caption, never in the text sent to speech. History is kept in memory
+// (last 10 messages, friend turns with the server's sig) and dropped by [end].
+// Logs carry timings only. Any timeout or error: the friend says a fixed
+// "say that again" line. A flagged reply is still spoken (it is the server's
+// approved line); a distress flag leaves a note for the parent only.
 import 'dart:async';
 
 import 'package:chikuu_core/chikuu_core.dart';
 import 'package:flutter/foundation.dart';
 
-import 'chat_client.dart';
+import 'talk_api.dart';
 import 'talk_player.dart';
-import 'tts_client.dart';
+import 'tts_client.dart' show wavDurationMs;
 
 /// Where the friend's reply is shown and heard.
 abstract interface class TalkOutput {
@@ -27,20 +31,25 @@ abstract interface class TalkOutput {
 
   /// The fixed "say that again" line in the phone's own voice.
   Future<void> fallback();
+
+  /// The friend looks like it is thinking (waiting for the reply and voice).
+  void thinking();
+
+  /// The safety filter flagged possible distress: a calm note for the parent,
+  /// never shown to the child. Carries no words.
+  void distress();
 }
 
 enum TalkPhase { idle, listening, thinking, speaking }
 
 class TalkSession extends ChangeNotifier {
   final SpeechProvider stt;
-  final ChatClient chat;
-  final TtsClient tts;
+  final TalkBackend backend;
   final TalkPlayer player;
   final TalkOutput out;
 
-  /// Language tag for speech and chat (te-IN, hi-IN, kn-IN, en-IN).
+  /// Language tag for speech and the reply (te-IN, hi-IN, kn-IN, en-IN).
   final String lang;
-  final FriendVoice voice;
   final String nickname;
   final int? age;
   final DateTime Function() _now;
@@ -48,30 +57,28 @@ class TalkSession extends ChangeNotifier {
   static const micGap = Duration(milliseconds: 500);
   static const minPress = Duration(milliseconds: 300);
   static const maxHistory = 10;
-  final Duration maxPress, sttTimeout, chatTimeout, ttsTimeout;
+  final Duration maxPress, sttTimeout, replyTimeout, ttsTimeout;
 
   TalkSession({
     required this.stt,
-    required this.chat,
-    required this.tts,
+    required this.backend,
     required this.player,
     required this.out,
     required this.lang,
-    required this.voice,
     this.nickname = '',
     this.age,
     DateTime Function()? now,
     this.maxPress = const Duration(seconds: 8),
     this.sttTimeout = const Duration(seconds: 8),
-    this.chatTimeout = const Duration(seconds: 8),
-    this.ttsTimeout = const Duration(seconds: 10),
+    this.replyTimeout = const Duration(seconds: 6),
+    this.ttsTimeout = const Duration(seconds: 6),
   }) : _now = now ?? DateTime.now;
 
   TalkPhase _phase = TalkPhase.idle;
   TalkPhase get phase => _phase;
   DateTime _micOpenAt = DateTime.fromMillisecondsSinceEpoch(0);
-  final List<ChatMessage> _history = [];
-  List<ChatMessage> get history => List.unmodifiable(_history);
+  final List<TalkTurn> _history = [];
+  List<TalkTurn> get history => List.unmodifiable(_history);
 
   bool _ended = false;
   int _turnSeq = 0;
@@ -119,6 +126,7 @@ class TalkSession extends ChangeNotifier {
       return;
     }
     _set(TalkPhase.thinking);
+    out.thinking();
     final seq = _turnSeq;
     final sw = Stopwatch()..start();
     await stt.finish();
@@ -137,39 +145,42 @@ class TalkSession extends ChangeNotifier {
     final seq = _turnSeq;
     final sent = redactNickname(heard, nickname);
     final sw = Stopwatch()..start();
-    String reply;
+    FriendReply reply;
     try {
-      reply = await chat.reply(text: sent, lang: lang, history: history, age: age).timeout(chatTimeout);
+      reply = await backend
+          .reply(text: sent, lang: lang, history: history, scrub: nicknameSpellings(nickname), age: age)
+          .timeout(replyTimeout);
     } catch (e) {
-      _log('stt $sttMs ms, chat failed after ${sw.elapsedMilliseconds} ms (${e is ChatException ? e.kind : 'timeout'})');
+      _log('stt $sttMs ms, reply failed after ${sw.elapsedMilliseconds} ms (${e is TalkException ? e.kind : 'timeout'})');
       if (_ended || seq != _turnSeq) return;
       return _fallback();
     }
-    final chatMs = sw.elapsedMilliseconds;
+    if (reply.distress) out.distress(); // even if the session ended meanwhile
+    final replyMs = sw.elapsedMilliseconds;
     if (_ended || seq != _turnSeq) return;
-    final spoken = reply.replaceAll('{child}', nickname.trim());
+    final caption = reply.text.replaceAll('{child}', nickname.trim());
     sw.reset();
     Uint8List wav;
     int? durMs;
     try {
-      wav = await tts.synth(text: spoken, lang: lang, voice: voice).timeout(ttsTimeout);
+      wav = await backend.speak(reply).timeout(ttsTimeout);
       durMs = wavDurationMs(wav);
-      if (durMs == null) throw const TtsException('bad_audio');
+      if (durMs == null) throw const TalkException('bad_audio');
     } catch (e) {
-      _log('stt $sttMs ms, chat $chatMs ms, tts failed after ${sw.elapsedMilliseconds} ms');
+      _log('stt $sttMs ms, reply $replyMs ms, tts failed after ${sw.elapsedMilliseconds} ms');
       if (_ended || seq != _turnSeq) return;
       return _fallback();
     }
     if (_ended || seq != _turnSeq) return;
     final dur = durMs;
-    _log('stt $sttMs ms, chat $chatMs ms, tts ${sw.elapsedMilliseconds} ms, line $dur ms');
+    _log('stt $sttMs ms, reply $replyMs ms${reply.flagged ? ' (flagged)' : ''}, tts ${sw.elapsedMilliseconds} ms, line $dur ms');
     _history
-      ..add(ChatMessage('user', sent))
-      ..add(ChatMessage('assistant', reply));
+      ..add(TalkTurn.user(sent))
+      ..add(TalkTurn.friend(reply.text, sig: reply.sig));
     if (_history.length > maxHistory) _history.removeRange(0, _history.length - maxHistory);
     await _speak(() async {
       out.mouth(dur / 1000);
-      await out.line(spoken, dur, () => player.play(wav)).timeout(Duration(milliseconds: dur + 3000));
+      await out.line(caption, dur, () => player.play(wav)).timeout(Duration(milliseconds: dur + 3000));
     });
   }
 
@@ -202,13 +213,12 @@ class TalkSession extends ChangeNotifier {
     await player.stop();
   }
 
-  /// The session owns [chat], [tts] and [player]: they are closed here, so
-  /// pass only objects nothing else needs afterwards.
+  /// The session owns [backend] and [player]: they are closed here, so pass
+  /// only objects nothing else needs afterwards.
   @override
   void dispose() {
     unawaited(player.dispose().catchError((_) {}));
-    chat.close();
-    tts.close();
+    backend.close();
     super.dispose();
   }
 
@@ -220,4 +230,15 @@ String redactNickname(String text, String nickname) {
   final n = nickname.trim();
   if (n.isEmpty) return text;
   return text.replaceAll(RegExp('(?<![\\p{L}\\p{M}])${RegExp.escape(n)}(?![\\p{L}\\p{M}])', caseSensitive: false, unicode: true), '{child}');
+}
+
+/// The nickname's spellings for the server to scrub: as typed and, for a
+/// Telugu or Devanagari nickname, in Latin letters too. (A Latin nickname
+/// has no native-script form on the phone yet.)
+List<String> nicknameSpellings(String nickname) {
+  final n = nickname.trim();
+  if (n.isEmpty) return const [];
+  final native = n.runes.any((c) => isTelugu(c) || isDevanagari(c));
+  final latin = native ? displayRoman(translit(n)).trim() : '';
+  return [n, if (latin.isNotEmpty && latin.toLowerCase() != n.toLowerCase()) latin];
 }

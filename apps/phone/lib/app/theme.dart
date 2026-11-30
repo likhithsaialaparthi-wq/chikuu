@@ -42,13 +42,21 @@ const ambientShadow = [
 
 const _indicFallback = ['Noto Sans Telugu', 'Noto Sans Kannada', 'Noto Sans Devanagari'];
 
-TextStyle _quick(double size, FontWeight w, {Color color = C.pInk, double? height}) =>
-    GoogleFonts.quicksand(fontSize: size, fontWeight: w, color: color, height: height)
-        .copyWith(fontFamilyFallback: _indicFallback);
+/// Quicksand and Nunito Sans are bundled in assets/fonts (OFL, the weights
+/// the app uses): never fetched from the internet at run time.
+void _bundledFontsOnly() => GoogleFonts.config.allowRuntimeFetching = false;
 
-TextStyle _nunito(double size, FontWeight w, {Color color = C.pInk, double? height}) =>
-    GoogleFonts.nunitoSans(fontSize: size, fontWeight: w, color: color, height: height)
-        .copyWith(fontFamilyFallback: _indicFallback);
+TextStyle _quick(double size, FontWeight w, {Color color = C.pInk, double? height}) {
+  _bundledFontsOnly();
+  return GoogleFonts.quicksand(fontSize: size, fontWeight: w, color: color, height: height)
+      .copyWith(fontFamilyFallback: _indicFallback);
+}
+
+TextStyle _nunito(double size, FontWeight w, {Color color = C.pInk, double? height}) {
+  _bundledFontsOnly();
+  return GoogleFonts.nunitoSans(fontSize: size, fontWeight: w, color: color, height: height)
+      .copyWith(fontFamilyFallback: _indicFallback);
+}
 
 /// Heading text (Quicksand).
 TextStyle headStyle({double size = 24, FontWeight weight = FontWeight.w700, Color color = C.pInk}) =>
@@ -120,6 +128,7 @@ class BigButton extends StatelessWidget {
 }
 
 ThemeData parentTheme() {
+  _bundledFontsOnly();
   final scheme = ColorScheme.fromSeed(
     seedColor: C.orange,
     brightness: Brightness.light,

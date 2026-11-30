@@ -1,4 +1,4 @@
-// Live talk (test only): the friend's reply spoken by Sarvam through the
+// Debug only (dev_talk_backend.dart): the friend's reply spoken by Sarvam through the
 // backend's dev-only `POST /dev/tts` (WAV back), in the on-screen friend's voice.
 import 'dart:async';
 import 'dart:convert';

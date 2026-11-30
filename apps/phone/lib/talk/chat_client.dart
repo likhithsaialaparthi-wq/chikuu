@@ -1,4 +1,4 @@
-// Live talk (test only): the friend's answer comes from the backend's
+// Debug only (dev_talk_backend.dart): the friend's answer comes from the backend's
 // dev-only `POST /dev/chat` (server/src/chat.mjs). Only the child's
 // transcript text is sent, never audio. The server answers as Surya's
 // persona for every friend until it has a per-friend route.

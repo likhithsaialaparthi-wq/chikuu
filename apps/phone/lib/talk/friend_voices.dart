@@ -1,4 +1,6 @@
-// The Sarvam voice of the friend on screen for live talk.
+// The Sarvam voice of the friend on screen for live talk over the debug-only
+// /dev/tts route (dev_talk_backend.dart). The safe /talk/tts route picks the
+// voice on the server.
 import 'package:chikuu_core/chikuu_core.dart';
 
 /// Voices for the four siblings, UNTIL content/characters.json has them (it
