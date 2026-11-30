@@ -1,13 +1,35 @@
 // Consent in plain words (LLD 19). No child screen without it.
+import 'dart:async';
+
 import 'package:flutter/material.dart';
+import 'package:record/record.dart';
 
 import '../app/controller.dart';
 import '../app/theme.dart';
-import '../speech/sarvam.dart';
 
 class ConsentScreen extends StatefulWidget {
   final AppController app;
-  const ConsentScreen({super.key, required this.app});
+
+  /// Kid entry: called once consent is saved. Without it, Agree moves the TV session on.
+  final VoidCallback? onAccepted;
+  const ConsentScreen({super.key, required this.app, this.onAccepted});
+
+  /// Asks the phone for the microphone (now, not mid-game). Replaceable in
+  /// widget tests, where creating the recorder fails.
+  @visibleForTesting
+  static Future<bool> Function() askMic = _askMic;
+
+  static Future<bool> _askMic() async {
+    final rec = AudioRecorder();
+    try {
+      return await rec.hasPermission();
+    } catch (_) {
+      return false;
+    } finally {
+      unawaited(rec.dispose());
+    }
+  }
+
   @override
   State<ConsentScreen> createState() => _ConsentScreenState();
 }
@@ -128,17 +150,15 @@ class _ConsentScreenState extends State<ConsentScreen> {
               ]),
             ),
           ),
-          const SizedBox(height: 20),
+          const SizedBox(height: 14),
+          Text('Next, the phone asks to use the microphone, so your child can talk with the friends.',
+              key: const Key('consent-mic-note'), textAlign: TextAlign.center, style: bodyStyle(size: 14, color: C.pMute)),
+          const SizedBox(height: 14),
           BigButton(
+            key: const Key('consent-agree'),
             label: 'Agree & Continue',
             icon: Icons.arrow_forward,
-            onPressed: _ok
-                ? () async {
-                    final s = widget.app.childSpeech;
-                    if (s is SarvamProvider) await s.ensurePermission(); // mic permission now, not mid-game
-                    widget.app.machine.consentAccepted();
-                  }
-                : null,
+            onPressed: _ok ? _agree : null,
           ),
           const SizedBox(height: 12),
           Text('You can delete everything any time from the home screen menu.',
@@ -146,6 +166,18 @@ class _ConsentScreenState extends State<ConsentScreen> {
         ],
       ),
     );
+  }
+
+  Future<void> _agree() async {
+    await ConsentScreen.askMic();
+    final done = widget.onAccepted;
+    if (done == null) {
+      widget.app.machine.consentAccepted();
+      return;
+    }
+    await widget.app.saveConsent();
+    widget.app.machine.hasConsent = true;
+    done();
   }
 
   Widget _section(IconData icon, Color fg, Color bg, String title, String body) => Container(

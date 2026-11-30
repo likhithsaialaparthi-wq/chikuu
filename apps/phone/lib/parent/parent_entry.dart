@@ -1,5 +1,7 @@
 // First screen when no session runs: Login (Parent / Kid), the parent PIN
 // (create, enter, forgot) and then the parent space (parent_shell.dart).
+// Kid needs consent once, then a grown-up hand-over every time: the parent
+// PIN, or (no parent yet) a button held for two seconds.
 // The PIN is a local lock on this phone only; profiles live in Prefs.
 import 'dart:math';
 
@@ -7,7 +9,9 @@ import 'package:flutter/material.dart';
 
 import '../app/controller.dart';
 import '../app/theme.dart';
+import '../kid/kid_gate.dart';
 import '../kid/kid_home.dart';
+import 'consent_screen.dart';
 import 'parent_shell.dart';
 
 /// Which parent is unlocked in this app run. Kept outside the widget so a
@@ -58,7 +62,7 @@ class FriendsPicture extends StatelessWidget {
       );
 }
 
-enum _Stage { login, create, setPin, pin, forgot, home }
+enum _Stage { login, create, setPin, pin, forgot, home, kidPin, kidHold }
 
 class ParentEntry extends StatefulWidget {
   final AppController app;
@@ -131,6 +135,30 @@ class _ParentEntryState extends State<ParentEntry> with SingleTickerProviderStat
     }
   }
 
+  /// Kid: consent once (saved on this phone), then the grown-up hand-over.
+  Future<void> _kidTapped() async {
+    final app = widget.app;
+    if (!app.prefs.hasConsent) {
+      final ok = await Navigator.push<bool>(
+        context,
+        MaterialPageRoute(builder: (c) => ConsentScreen(app: app, onAccepted: () => Navigator.pop(c, true))),
+      );
+      if (ok != true || !mounted) return;
+    }
+    final profiles = app.prefs.parentProfiles;
+    if (profiles.isEmpty) {
+      _go(_Stage.kidHold);
+    } else {
+      if (!profiles.any((p) => p.name == _name)) _name = profiles.last.name;
+      _go(_Stage.kidPin);
+    }
+  }
+
+  void _openKid() {
+    _go(_Stage.login); // back from Kid mode lands on Login
+    Navigator.push(context, MaterialPageRoute(builder: (_) => KidGreetingScreen(app: widget.app)));
+  }
+
   void _addParent() {
     _nameField.clear();
     _go(_Stage.create);
@@ -168,9 +196,13 @@ class _ParentEntryState extends State<ParentEntry> with SingleTickerProviderStat
 
   Future<void> _pinDone(String pin) async {
     final prefs = widget.app.prefs;
-    if (_stage == _Stage.pin) {
+    if (_stage == _Stage.pin || _stage == _Stage.kidPin) {
       if (_name != null && prefs.checkPin(_name!, pin)) {
-        _unlock(_name!);
+        if (_stage == _Stage.kidPin) {
+          _openKid();
+        } else {
+          _unlock(_name!);
+        }
       } else {
         _shake.forward(from: 0);
         setState(() {
@@ -207,7 +239,9 @@ class _ParentEntryState extends State<ParentEntry> with SingleTickerProviderStat
       _Stage.setPin => _pinPage(
           title: _firstPin == null ? 'Choose a 4-digit PIN' : 'Enter the PIN again',
           sub: 'The PIN keeps the parent space for grown-ups. It stays on this phone.'),
-      _Stage.pin => _pinPage(title: 'Welcome', chooser: true),
+      _Stage.pin => _pinPage(title: 'Welcome', chooser: true, forgot: true),
+      _Stage.kidPin => _pinPage(title: 'Grown-up: hand over the phone', sub: 'Enter your PIN to start Kid mode.', chooser: true),
+      _Stage.kidHold => _kidHold(),
       _Stage.forgot => _forgot(),
       _Stage.home => ParentShell(
           app: widget.app,
@@ -254,10 +288,19 @@ class _ParentEntryState extends State<ParentEntry> with SingleTickerProviderStat
         key: const Key('login-kid'),
         label: 'Kid',
         icon: Icons.child_care,
-        onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => KidGreetingScreen(app: widget.app))),
+        onPressed: _kidTapped,
       ),
     ]);
   }
+
+  Widget _kidHold() => _frame(children: [
+        const SizedBox(height: 12),
+        Text('Grown-up: hold this button for 2 seconds', textAlign: TextAlign.center, style: headStyle(size: 26)),
+        const SizedBox(height: 6),
+        Text('Then hand the phone to your child.', textAlign: TextAlign.center, style: bodyStyle(size: 15, color: C.pMute)),
+        const SizedBox(height: 32),
+        GrownUpHoldButton(key: const Key('kid-hold'), onDone: _openKid),
+      ]);
 
   Widget _create() => _frame(children: [
         Text('Set up the parent space', style: headStyle(size: 26)),
@@ -287,7 +330,7 @@ class _ParentEntryState extends State<ParentEntry> with SingleTickerProviderStat
         ),
       ]);
 
-  Widget _pinPage({required String title, String? sub, bool chooser = false}) {
+  Widget _pinPage({required String title, String? sub, bool chooser = false, bool forgot = false}) {
     final profiles = widget.app.prefs.parentProfiles;
     return _frame(children: [
       Text(title, textAlign: TextAlign.center, style: headStyle(size: 26)),
@@ -348,7 +391,7 @@ class _ParentEntryState extends State<ParentEntry> with SingleTickerProviderStat
       ),
       const SizedBox(height: 10),
       _PinPad(onDigit: _digit, onDelete: _delete),
-      if (chooser) ...[
+      if (forgot) ...[
         const SizedBox(height: 12),
         TextButton(
           onPressed: () {

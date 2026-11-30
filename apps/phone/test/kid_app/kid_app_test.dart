@@ -11,6 +11,7 @@ import 'package:chikuu_phone/kid/kid_home.dart';
 import 'package:chikuu_phone/kid/kid_voice.dart';
 import 'package:chikuu_phone/library/library_store.dart';
 import 'package:chikuu_phone/library/models.dart';
+import 'package:chikuu_phone/parent/consent_screen.dart';
 import 'package:chikuu_phone/parent/friends_3d_screen.dart';
 import 'package:chikuu_phone/parent/parent_entry.dart';
 import 'package:chikuu_phone/store/prefs.dart';
@@ -113,9 +114,12 @@ class _FakeSpeaker implements KidSpeaker {
   Future<void> stop() async => _voice.add('stop');
 }
 
+int _micAsked = 0;
+
 List<String> _said() => [for (final v in _voice) if (v.startsWith('say:')) v.substring(4)];
 
-Future<AppController> _pump(WidgetTester t, {String nickname = 'Asha', bool realFestival = false}) async {
+Future<AppController> _pump(WidgetTester t,
+    {String nickname = 'Asha', bool realFestival = false, Map<String, Object> more = const {}}) async {
   t.view.physicalSize = const Size(1080, 2400);
   t.view.devicePixelRatio = 2.0;
   addTearDown(t.view.reset);
@@ -125,6 +129,7 @@ Future<AppController> _pump(WidgetTester t, {String nickname = 'Asha', bool real
       'lang': 'en',
       // the parent chose the Chhath topic's tradition and region
       if (realFestival) 'library_filter': '{"traditions":["hindu"],"regions":["north"]}',
+      ...more,
     });
     final prefs = await Prefs.open();
     final packs = {
@@ -144,8 +149,34 @@ Future<void> _tap(WidgetTester t, Finder f) async {
   await t.pumpAndSettle();
 }
 
-Future<void> _openMenu(WidgetTester t) async {
+/// Holds the grown-up hand-over button for [hold].
+Future<void> _hold(WidgetTester t, Duration hold) async {
+  final g = await t.startGesture(t.getCenter(find.byKey(const Key('kid-hold'))));
+  await t.pump(); // the hold animation starts on this frame
+  await t.pump(hold);
+  await g.up();
+  await t.pumpAndSettle();
+}
+
+/// Consent (the first time), the parent's tick and Agree.
+Future<void> _consent(WidgetTester t) async {
+  expect(find.byType(ConsentScreen), findsOneWidget);
+  final list = find.descendant(of: find.byType(ConsentScreen), matching: find.byType(Scrollable)).first;
+  await t.scrollUntilVisible(find.byKey(const Key('consent-agree')), 300, scrollable: list);
+  expect(find.byKey(const Key('consent-mic-note')), findsOneWidget); // the one-line reason for the mic ask
+  await _tap(t, find.text('Parental Confirmation'));
+  await _tap(t, find.byKey(const Key('consent-agree')));
+}
+
+/// Kid on Login, then consent when not given yet and the grown-up hand-over (no parent PIN set).
+Future<void> _enterKid(WidgetTester t) async {
   await _tap(t, find.byKey(const Key('login-kid')));
+  if (find.byType(ConsentScreen).evaluate().isNotEmpty) await _consent(t);
+  await _hold(t, const Duration(milliseconds: 2100));
+}
+
+Future<void> _openMenu(WidgetTester t) async {
+  await _enterKid(t);
   await _tap(t, find.byKey(const Key('kid-start')));
 }
 
@@ -165,6 +196,7 @@ String? _mood(WidgetTester t) => t.widget<Friend3dView>(find.byType(Friend3dView
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
+  final realAskMic = ConsentScreen.askMic;
   setUpAll(() {
     final lib = FakeLibrary();
     _core = lib.coreBody;
@@ -177,6 +209,11 @@ void main() {
     _friendsAsked.clear();
     _voice.clear();
     KidSpeaker.debugOverride = (_) => _FakeSpeaker();
+    ConsentScreen.askMic = () async {
+      _micAsked++;
+      return true;
+    };
+    _micAsked = 0;
     Friend3dView.debugBuilder = (_, id) {
       _friendsAsked.add(id);
       return Center(child: Text('3D $id'));
@@ -185,6 +222,61 @@ void main() {
   tearDown(() {
     Friend3dView.debugBuilder = null;
     KidSpeaker.debugOverride = null;
+    ConsentScreen.askMic = realAskMic;
+  });
+
+  testWidgets('Kid entry: blocked without consent and a grown-up hand-over', (t) async {
+    final app = await _pump(t);
+    expect(app.prefs.hasConsent, isFalse);
+    // no consent: Kid opens the consent screen, not Kid mode; Back returns to Login
+    await _tap(t, find.byKey(const Key('login-kid')));
+    expect(find.byType(ConsentScreen), findsOneWidget);
+    expect(find.byKey(const Key('kid-hello')), findsNothing);
+    await _tap(t, find.byTooltip('Back'));
+    expect(find.byKey(const Key('login-kid')), findsOneWidget);
+    expect(app.prefs.hasConsent, isFalse);
+    expect(_micAsked, 0);
+
+    // consent: saved once, the mic asked inside it; still no Kid mode before the hand-over
+    await _tap(t, find.byKey(const Key('login-kid')));
+    await _consent(t);
+    expect(app.prefs.hasConsent, isTrue);
+    expect(app.machine.hasConsent, isTrue);
+    expect(_micAsked, 1);
+    expect(find.byKey(const Key('kid-hold')), findsOneWidget);
+    expect(find.byKey(const Key('kid-hello')), findsNothing);
+
+    // a short press is not enough
+    await _hold(t, const Duration(milliseconds: 1200));
+    expect(find.byKey(const Key('kid-hello')), findsNothing);
+    // back to Login: Kid asks for the hand-over again, not consent
+    await _tap(t, find.byTooltip('Back'));
+    await _tap(t, find.byKey(const Key('login-kid')));
+    expect(find.byType(ConsentScreen), findsNothing);
+    await _hold(t, const Duration(milliseconds: 2100));
+    expect(find.byKey(const Key('kid-hello')), findsOneWidget);
+  });
+
+  testWidgets('Kid entry: with a parent PIN set, the PIN is the hand-over', (t) async {
+    final app = await _pump(t);
+    await t.runAsync(() => app.prefs.saveParentProfile('Amma', '1234'));
+    await _tap(t, find.byKey(const Key('login-kid')));
+    await _consent(t);
+    expect(find.byKey(const Key('kid-hold')), findsNothing);
+    expect(find.text('Forgot pin?'), findsNothing);
+    for (final d in '9999'.split('')) {
+      await _tap(t, find.byKey(Key('pin-key-$d')));
+    }
+    expect(find.text('Try again'), findsOneWidget);
+    expect(find.byKey(const Key('kid-hello')), findsNothing);
+    for (final d in '1234'.split('')) {
+      await _tap(t, find.byKey(Key('pin-key-$d')));
+    }
+    expect(find.byKey(const Key('kid-hello')), findsOneWidget);
+    // the parent space stays locked
+    await t.state<NavigatorState>(find.byType(Navigator)).maybePop();
+    await t.pumpAndSettle();
+    expect(find.byKey(const Key('login-kid')), findsOneWidget);
   });
 
   testWidgets('read aloud: a prompt is said once when it shows, replay says it again, never overlapping', (t) async {
@@ -247,7 +339,7 @@ void main() {
 
   testWidgets('Kid -> greeting with the child name and the lead friend -> Start -> six activities', (t) async {
     final app = await _pump(t);
-    await _tap(t, find.byKey(const Key('login-kid')));
+    await _enterKid(t);
     expect(find.text('Hello, Asha!'), findsOneWidget);
     expect(_friendsAsked.last, app.content.registry.lead!.id);
     expect(find.byKey(const Key('login-parent')), findsNothing);
@@ -273,7 +365,7 @@ void main() {
 
   testWidgets('the greeting friend says hello once, and only one friend WebView is alive at a time', (t) async {
     await _pump(t);
-    await _tap(t, find.byKey(const Key('login-kid')));
+    await _enterKid(t);
     final greeting = t.widget<Friend3dView>(find.byType(Friend3dView)).moods!;
     expect(greeting.last, 'hello');
     expect(greeting.says, 1);
@@ -300,7 +392,7 @@ void main() {
 
   testWidgets('no child name: the greeting just says hello', (t) async {
     await _pump(t, nickname: '');
-    await _tap(t, find.byKey(const Key('login-kid')));
+    await _enterKid(t);
     expect(find.text('Hello!'), findsOneWidget);
   });
 
@@ -410,7 +502,7 @@ void main() {
 
   testWidgets('kid friends carry the hold-to-talk button (greeting and every activity)', (t) async {
     await _pump(t);
-    await _tap(t, find.byKey(const Key('login-kid')));
+    await _enterKid(t);
     expect(t.widget<Friend3dView>(find.byType(Friend3dView)).talk, isTrue);
     // every activity uses the same frame; one is enough
     await _tap(t, find.byKey(const Key('kid-start')));
