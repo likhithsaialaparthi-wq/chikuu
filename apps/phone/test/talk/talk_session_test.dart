@@ -487,7 +487,7 @@ void main() {
       expect(replies.first.headers['Authorization'], 'Bearer tok1');
       expect(server.body(replies.first), {
         'friendId': 'akka',
-        'lang': 'te-IN',
+        'lang': 'te',
         'age': 4,
         'text': 'I am {child}',
         'history': [],
@@ -501,7 +501,7 @@ void main() {
       final tts = server.to('/talk/tts');
       expect(server.body(tts.first), {
         'friendId': 'akka',
-        'lang': 'te-IN',
+        'lang': 'te',
         'text': 'Hello {child}!',
         'sig': 'sig-I am {child}',
         'exp': 1764500000,
@@ -554,12 +554,27 @@ void main() {
       await turn(s, 'nobody likes me');
       expect(server.body(server.to('/talk/tts').single), {
         'friendId': 'akka',
-        'lang': 'te-IN',
+        'lang': 'te',
         'text': 'I am here with you.',
         'sig': 'S',
         'exp': 9,
       });
       expect(out.lines.single.text, 'I am here with you.');
+      expect(out.distresses, 1);
+    });
+
+    test("the server's own model_flag (tell_grownup) counts as distress", () async {
+      server.onReply = (b) => {
+        'reply': 'Let us tell a grown-up.',
+        'lang': 'te',
+        'flagged': true,
+        'reason': 'model_flag',
+        'lineId': 'tell_grownup',
+        'sig': 'M',
+        'exp': 9,
+      };
+      final s = session(use: safe(auth()));
+      await turn(s, 'something scary');
       expect(out.distresses, 1);
     });
 

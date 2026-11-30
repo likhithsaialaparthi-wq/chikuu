@@ -44,6 +44,8 @@ class _PhoneSpeaker implements KidSpeaker {
   Future<void> stop() => app.voice.stop();
 }
 
+int _kidSayCount = 0;
+
 /// Says [text] as the friend [actor] and moves [moods]' mouth for about as long.
 void kidSay(AppController app, String text, {required String actor, FriendMoods? moods}) {
   final t = text.trim();
@@ -52,5 +54,9 @@ void kidSay(AppController app, String text, {required String actor, FriendMoods?
   moods?.talk((500 + t.runes.length * 70).clamp(600, 9000) / 1000);
   // never two lines at once: the line before stops first
   final s = KidSpeaker.of(app);
-  unawaited(s.stop().then((_) => s.say(t, actor: actor)));
+  final mine = ++_kidSayCount;
+  unawaited(s.stop().then((_) {
+    // a newer line came while stopping: this one is stale
+    if (mine == _kidSayCount) return s.say(t, actor: actor);
+  }));
 }

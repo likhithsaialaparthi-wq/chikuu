@@ -245,3 +245,21 @@ test('dev routes are off by default and refused unless the server listens on loo
     await prod.close();
   }
 });
+
+test('reply: {child} echoed by Claude becomes a neutral word, not a stock line', async () => {
+  nextReply = claudeJson({ reply: 'బాగుంది {child} ! మళ్ళీ ఆడదామా?', flagged: false });
+  const j = await (await post('/talk/reply', turn(), bearer())).json();
+  assert.equal(j.lineId, undefined);
+  assert.equal(j.reason, undefined);
+  assert.equal(j.reply, 'బాగుంది నేస్తం! మళ్ళీ ఆడదామా?');
+  nextReply = claudeJson({ reply: 'Hello {child}!', flagged: false });
+  const e = await (await post('/talk/reply', turn({ lang: 'en', text: 'hi' }), bearer())).json();
+  assert.equal(e.reply, 'Hello friend!');
+});
+
+test('register: the limit is per client IP from x-forwarded-for, not per proxy socket', async () => {
+  const reg = (ip, n) => post('/talk/register', { installId: `fwd-install-${ip.replace(/\./g, '')}-${n}` }, { 'x-app-key': APP_KEY, 'x-forwarded-for': `${ip}, 10.0.0.1` });
+  for (let n = 0; n < 10; n++) assert.equal((await reg('203.0.113.1', n)).status, 200);
+  assert.equal((await reg('203.0.113.1', 10)).status, 429);
+  assert.equal((await reg('203.0.113.2', 0)).status, 200, 'another client behind the same proxy has its own bucket');
+});

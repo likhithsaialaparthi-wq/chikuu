@@ -58,7 +58,7 @@ class FriendReply {
   const FriendReply(this.text, {required this.lang, this.flagged = false, this.reason, this.lineId, this.sig, this.exp});
 
   /// The safety filter thinks the child may be upset: the parent gets a note.
-  bool get distress => flagged && reason == 'distress';
+  bool get distress => flagged && (reason == 'distress' || lineId == 'tell_grownup');
 }
 
 /// A route failed: [kind] is `timeout`, `network`, `empty`, `bad_audio`,
@@ -270,6 +270,9 @@ class SafeTalkBackend implements TalkBackend {
   })  : _base = _checkedBase(baseUrl, release),
         _http = client ?? http.Client();
 
+  /// The server takes `te`, not `te-IN` (speech-to-text keeps the -IN form).
+  static String _serverLang(String lang) => lang.split('-').first;
+
   @override
   void close() => _http.close();
 
@@ -282,7 +285,7 @@ class SafeTalkBackend implements TalkBackend {
       int? age}) async {
     final r = await _post('/talk/reply', {
       'friendId': friendId,
-      'lang': lang,
+      'lang': _serverLang(lang),
       'age': ?age,
       'text': text,
       'history': [for (final t in history) t.toJson()],
@@ -312,7 +315,7 @@ class SafeTalkBackend implements TalkBackend {
   Future<Uint8List> speak(FriendReply reply) async {
     final r = await _post('/talk/tts', {
       'friendId': friendId,
-      'lang': reply.lang,
+      'lang': _serverLang(reply.lang),
       'text': reply.text,
       'sig': reply.sig,
       'exp': reply.exp,
