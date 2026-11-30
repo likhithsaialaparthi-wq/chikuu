@@ -279,7 +279,8 @@ class LibraryBuild(unittest.TestCase):
         moon = {"en": "The moon gives light at night.", "te": "చందమామ! రాత్రి వెన్నెల ఇస్తాడు."}
         self.assertEqual(f.lang_map(dict(moon)), moon)  # English twin has no friend: untouched
         self.assertEqual(f.en("He did Surya Namaskar with Surya."), "He did Surya Namaskar with {surya}.")
-        self.assertEqual(f.render("{surya}కి", "te"), "సూర్యకి")
+        self.assertEqual(f.render("{surya}కి", "te"), "చికుకి")  # shown name since the rename
+        self.assertEqual(f.render("{surya}కి", "te", source=True), "సూర్యకి")  # the curriculum's wording
 
     def test_sun_god_is_not_the_friend(self):
         f = lb.load_friends()
@@ -313,7 +314,7 @@ class LibraryBuild(unittest.TestCase):
                 for key in ("text", "q", "a"):
                     for lg, txt in e.get(key, {}).items():
                         field = lg if key == "text" else f"{key}-{lg}"
-                        self.assertEqual(f.render(txt, lg), src["f"][field], f"{t['id']} {e['id']} {field}")
+                        self.assertEqual(f.render(txt, lg, source=True), src["f"][field], f"{t['id']} {e['id']} {field}")
         core = self.pack(self.manifest["core"])
         self.assertEqual([x["id"] for x in core["characters"]["friends"]], ["surya", "vennela"])
 
