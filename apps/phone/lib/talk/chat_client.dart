@@ -34,6 +34,9 @@ abstract interface class ChatClient {
   /// The friend's reply to [text] in [lang] (te-IN, hi-IN, kn-IN, en-IN).
   /// Throws [ChatException] on any failure.
   Future<String> reply({required String text, required String lang, List<ChatMessage> history, int? age});
+
+  /// Frees the connection; the client is not used afterwards.
+  void close();
 }
 
 /// `POST {base}/dev/chat` with `reply: "native"` (the reply is in the child's language).
@@ -45,6 +48,9 @@ class DevChatClient implements ChatClient {
 
   DevChatClient({required this.baseUrl, required this.token, http.Client? client, this.timeout = const Duration(seconds: 8)})
       : _http = client ?? http.Client();
+
+  @override
+  void close() => _http.close();
 
   @override
   Future<String> reply({required String text, required String lang, List<ChatMessage> history = const [], int? age}) async {

@@ -40,6 +40,9 @@ Uint8List wavOf(int ms) {
 class FakeChat implements ChatClient {
   final calls = <({String text, String lang, List<ChatMessage> history, int? age})>[];
   Future<String> Function(String text) answer = (t) async => 'reply to $t';
+  int closes = 0;
+  @override
+  void close() => closes++;
   @override
   Future<String> reply({required String text, required String lang, List<ChatMessage> history = const [], int? age}) {
     calls.add((text: text, lang: lang, history: history, age: age));
@@ -50,6 +53,9 @@ class FakeChat implements ChatClient {
 class FakeTts implements TtsClient {
   final calls = <({String text, String lang, FriendVoice voice})>[];
   int ms = 1200;
+  int closes = 0;
+  @override
+  void close() => closes++;
   @override
   Future<Uint8List> synth({required String text, required String lang, required FriendVoice voice}) async {
     calls.add((text: text, lang: lang, voice: voice));
@@ -61,6 +67,7 @@ class FakePlayer implements TalkPlayer {
   final plays = <Uint8List>[];
   Completer<void>? hold; // set: play() waits for it
   int stops = 0;
+  int disposes = 0;
   @override
   Future<void> play(Uint8List wav) async {
     plays.add(wav);
@@ -70,7 +77,7 @@ class FakePlayer implements TalkPlayer {
   @override
   Future<void> stop() async => stops++;
   @override
-  Future<void> dispose() async {}
+  Future<void> dispose() async => disposes++;
 }
 
 class FakeOut implements TalkOutput {
@@ -87,6 +94,13 @@ class FakeOut implements TalkOutput {
 
   @override
   Future<void> fallback() async => fallbacks++;
+}
+
+class _SlowTts extends FakeTts {
+  final Future<Uint8List> gate;
+  _SlowTts(this.gate);
+  @override
+  Future<Uint8List> synth({required String text, required String lang, required FriendVoice voice}) => gate;
 }
 
 void main() {
@@ -204,6 +218,48 @@ void main() {
     await turn(s, '   ');
     expect(out.fallbacks, 2);
     expect(chat.calls, hasLength(1));
+  });
+
+  test('a chat failure after end() speaks no fallback', () async {
+    final s = session();
+    final gate = Completer<String>();
+    chat.answer = (_) => gate.future;
+    stt.nextUtterance = 'hello';
+    await s.pressDown();
+    wait(800);
+    final up = s.pressUp();
+    await pumpEventQueue();
+    expect(chat.calls, hasLength(1));
+    await s.end();
+    gate.completeError(const ChatException('network'));
+    await up;
+    expect(out.fallbacks, 0);
+    expect(out.lines, isEmpty);
+  });
+
+  test('a TTS failure after end() speaks no fallback', () async {
+    final gate = Completer<Uint8List>();
+    final s = TalkSession(
+        stt: stt, chat: chat, tts: _SlowTts(gate.future), player: player, out: out, lang: 'te-IN', voice: voice, now: () => clock);
+    stt.nextUtterance = 'again';
+    await s.pressDown();
+    wait(800);
+    final up = s.pressUp();
+    await pumpEventQueue();
+    await s.end();
+    gate.completeError(const TtsException('bad_audio'));
+    await up;
+    expect(out.fallbacks, 0);
+  });
+
+  test('dispose closes the player and both clients', () async {
+    final s = session();
+    await s.end();
+    s.dispose();
+    await pumpEventQueue();
+    expect(player.disposes, 1);
+    expect(chat.closes, 1);
+    expect(tts.closes, 1);
   });
 
   test('history keeps the last 10 messages and is dropped when the session ends', () async {

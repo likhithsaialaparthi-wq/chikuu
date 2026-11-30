@@ -142,6 +142,7 @@ class TalkSession extends ChangeNotifier {
       reply = await chat.reply(text: sent, lang: lang, history: history, age: age).timeout(chatTimeout);
     } catch (e) {
       _log('stt $sttMs ms, chat failed after ${sw.elapsedMilliseconds} ms (${e is ChatException ? e.kind : 'timeout'})');
+      if (_ended || seq != _turnSeq) return;
       return _fallback();
     }
     final chatMs = sw.elapsedMilliseconds;
@@ -156,6 +157,7 @@ class TalkSession extends ChangeNotifier {
       if (durMs == null) throw const TtsException('bad_audio');
     } catch (e) {
       _log('stt $sttMs ms, chat $chatMs ms, tts failed after ${sw.elapsedMilliseconds} ms');
+      if (_ended || seq != _turnSeq) return;
       return _fallback();
     }
     if (_ended || seq != _turnSeq) return;
@@ -198,6 +200,16 @@ class TalkSession extends ChangeNotifier {
     }
     await _sub?.cancel();
     await player.stop();
+  }
+
+  /// The session owns [chat], [tts] and [player]: they are closed here, so
+  /// pass only objects nothing else needs afterwards.
+  @override
+  void dispose() {
+    unawaited(player.dispose().catchError((_) {}));
+    chat.close();
+    tts.close();
+    super.dispose();
   }
 
   static void _log(String timings) => debugPrint('live talk: $timings');
