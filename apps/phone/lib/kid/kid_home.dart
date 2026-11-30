@@ -40,14 +40,28 @@ const Map<KidActivity, String> kActivityFriend = {
 /// Library areas behind the question activities.
 const Set<String> kDailyQuestionAreas = {'world', 'festivals', 'thinking', 'feelings', 'body'};
 
-class KidGreetingScreen extends StatelessWidget {
+class KidGreetingScreen extends StatefulWidget {
   final AppController app;
   const KidGreetingScreen({super.key, required this.app});
+
+  @override
+  State<KidGreetingScreen> createState() => _KidGreetingScreenState();
+}
+
+class _KidGreetingScreenState extends State<KidGreetingScreen> {
+  // The lead friend waves and says their own hello once (played when the page has loaded).
+  final _moods = FriendMoods()
+    ..play('hello')
+    ..say();
+
+  AppController get app => widget.app;
 
   @override
   Widget build(BuildContext context) {
     final name = app.prefs.nickname.trim();
     final lead = app.content.registry.lead?.id;
+    // Only one friend WebView at a time: the greeting drops its own while another screen covers it.
+    final covered = !(ModalRoute.isCurrentOf(context) ?? true);
     return Scaffold(
       backgroundColor: C.pBg,
       body: SafeArea(
@@ -71,7 +85,11 @@ class KidGreetingScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 12),
-            Expanded(child: lead == null ? const SizedBox.shrink() : Friend3dView(friendId: lead, talk: true)),
+            Expanded(
+              child: lead == null || covered
+                  ? const SizedBox.shrink()
+                  : Friend3dView(friendId: lead, moods: _moods, talk: true),
+            ),
             Padding(
               padding: const EdgeInsets.fromLTRB(24, 12, 24, 24),
               child: BigButton(
