@@ -76,7 +76,9 @@ html, body { margin:0; height:100%; background:#fff8ee; overflow:hidden; }
   window.chikuuMood = (m) => {
     m = m || 'neutral';
     if (m !== 'sleepy' && window.chikuuPoke) window.chikuuPoke();          // the app playing with the friend keeps it awake
-    if ((m === 'neutral' || m === 'calm') && oneShot()) { mood = m; return; }   // let the wave or jump finish
+    // a calm/neutral nudge (the TV sends one every few seconds to keep the friend awake) never interrupts: a wave
+    // or jump finishes, and a friend the child turned round stays turned
+    if ((m === 'neutral' || m === 'calm') && (oneShot() || held !== null || turnTo !== null)) { mood = m; return; }
     act(() => {
       mood = m;
       if (m === 'hello') start('wave', false, idle);

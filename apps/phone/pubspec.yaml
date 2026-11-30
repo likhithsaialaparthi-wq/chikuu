@@ -77,6 +77,9 @@ flutter:
     - assets/friends3d/surya/
     - assets/friends3d/vennela/
     - assets/friends3d/akka/
+    - assets/friends3d/elder_brother/
+    - assets/friends3d/younger_brother/
+    - assets/friends3d/younger_sister/
     - assets/parent/
     - assets/content/
     - assets/library/
