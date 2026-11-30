@@ -2,12 +2,14 @@
 import 'dart:convert';
 import 'dart:ui' show PointerDeviceKind;
 
+import 'package:chikuu_core/chikuu_core.dart' show LineKind;
 import 'package:chikuu_phone/app/content.dart';
 import 'package:chikuu_phone/app/controller.dart';
 import 'package:chikuu_phone/app/theme.dart';
 import 'package:chikuu_phone/kid/activity_screens.dart';
 import 'package:chikuu_phone/kid/friend_3d_view.dart';
 import 'package:chikuu_phone/kid/kid_home.dart';
+import 'package:chikuu_phone/kid/kid_time.dart';
 import 'package:chikuu_phone/kid/kid_voice.dart';
 import 'package:chikuu_phone/library/library_store.dart';
 import 'package:chikuu_phone/library/models.dart';
@@ -222,6 +224,7 @@ void main() {
   tearDown(() {
     Friend3dView.debugBuilder = null;
     KidSpeaker.debugOverride = null;
+    KidClock.now = DateTime.now;
     ConsentScreen.askMic = realAskMic;
   });
 
@@ -511,6 +514,62 @@ void main() {
     expect(find.byKey(const Key('kid-activity-maths')), findsOneWidget); // still on the menu
     await _tap(t, find.byKey(const Key('kid-activity-maths')));
     expect(find.byKey(const Key('kid-activity-maths')), findsNothing);
+  });
+
+  testWidgets('Time limit: reaching it returns to the greeting, sleeps, says goodnight, then Login', (t) async {
+    var offset = Duration.zero;
+    final base = DateTime(2026, 11, 30, 10);
+    KidClock.now = () => base.add(offset);
+    final app = await _pump(t);
+    await _openActivity(t, KidActivity.maths);
+    expect(find.byKey(const Key('quiz-question')), findsOneWidget);
+    _voice.clear();
+    offset = const Duration(minutes: kDailyLimitMinutes + 1);
+    // the next timer tick (every 10 s) lands within this step, then the page transition
+    for (var i = 0; i < 11; i++) {
+      await t.pump(const Duration(seconds: 1));
+      if (_said().isNotEmpty) break;
+    }
+    await t.pump(const Duration(milliseconds: 500));
+    // back on the greeting, the friend asleep, the goodnight line spoken
+    expect(find.byKey(const Key('quiz-question')), findsNothing);
+    expect(find.byKey(const Key('kid-hello')), findsOneWidget);
+    expect(_mood(t), 'sleepy');
+    expect(_said(), [app.content.render(app.content.line(LineKind.goodnight, 'en').text, 'en')]);
+    await t.pump(const Duration(seconds: 12)); // after the line
+    await t.pumpAndSettle();
+    expect(find.byKey(const Key('login-kid')), findsOneWidget);
+  });
+
+  testWidgets('Time limit: re-entering the same day shows the sleeping friend, then Login, no activities', (t) async {
+    final base = DateTime(2026, 11, 30, 10);
+    KidClock.now = () => base;
+    final app = await _pump(t, more: {'kid_used_2026-11-30': kDailyLimitMinutes.toDouble()});
+    await _enterKid(t);
+    expect(find.byKey(const Key('kid-hello')), findsOneWidget);
+    expect(_mood(t), 'sleepy');
+    expect(find.byKey(const Key('kid-start')), findsOneWidget);
+    expect(t.widget<BigButton>(find.byKey(const Key('kid-start'))).onPressed, isNull);
+    expect(_said(), [app.content.render(app.content.line(LineKind.goodnight, 'en').text, 'en')]);
+    await t.pump(const Duration(seconds: 12));
+    await t.pumpAndSettle();
+    expect(find.byKey(const Key('login-kid')), findsOneWidget);
+    expect(find.byKey(const Key('kid-activity-maths')), findsNothing);
+  });
+
+  testWidgets('Kid log: one visit to an activity writes one {id, start, end} entry', (t) async {
+    final base = DateTime(2026, 11, 30, 10);
+    var offset = Duration.zero;
+    KidClock.now = () => base.add(offset);
+    await _pump(t);
+    await _openActivity(t, KidActivity.maths);
+    offset = const Duration(minutes: 3);
+    await _tap(t, find.byTooltip('Back'));
+    await t.pumpAndSettle();
+    final p = await t.runAsync(SharedPreferences.getInstance);
+    final log = jsonDecode(p!.getString('kid_log')!) as List;
+    expect(log, hasLength(1));
+    expect(log.single, {'id': 'maths', 'start': base.toIso8601String(), 'end': base.add(offset).toIso8601String()});
   });
 
   testWidgets('the parent 3D friends screen still switches friends through Friend3dView', (t) async {
