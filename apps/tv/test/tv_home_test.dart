@@ -114,6 +114,18 @@ void main() {
     expect(find.byKey(const Key('splash')), findsNothing);
   });
 
+  testWidgets('OK that skips the start animation does not also make the friend say hello', (t) async {
+    await pumpTv(t);
+    await t.pump(const Duration(milliseconds: 300));
+    runs.clear();
+    await t.sendKeyEvent(LogicalKeyboardKey.select);
+    await t.pump();
+    await t.pump(const Duration(milliseconds: 600)); // the fade
+    await t.pump();
+    expect(find.byKey(const Key('splash')), findsNothing);
+    expect(runs.where((r) => r.contains('chikuuMood') || r.contains('chikuuSay')), isEmpty);
+  });
+
   testWidgets('on the stage the arrows turn and zoom the friend, OK says hello', (t) async {
     await pumpTv(t);
     await pastSplash(t);

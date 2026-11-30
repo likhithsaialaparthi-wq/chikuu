@@ -140,6 +140,14 @@ class _TvHomeState extends State<_TvHome> {
     if (e is! KeyDownEvent) return false;
     final s = widget.stage;
     final k = e.logicalKey;
+    // The OK that skips the start animation is not also a tap or a hello on the stage.
+    if (Splash.showing &&
+        (k == LogicalKeyboardKey.select ||
+            k == LogicalKeyboardKey.enter ||
+            k == LogicalKeyboardKey.numpadEnter ||
+            k == LogicalKeyboardKey.gameButtonA)) {
+      return true;
+    }
     if (s.scene == SceneName.twoChoice) {
       if (k == LogicalKeyboardKey.arrowLeft) s.moveFocus(-1);
       if (k == LogicalKeyboardKey.arrowRight) s.moveFocus(1);

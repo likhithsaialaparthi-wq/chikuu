@@ -54,6 +54,7 @@ class _KidGreetingScreenState extends State<KidGreetingScreen> {
   final _moods = FriendMoods()
     ..play('hello')
     ..say();
+  bool _shown = false;
 
   AppController get app => widget.app;
 
@@ -63,6 +64,9 @@ class _KidGreetingScreenState extends State<KidGreetingScreen> {
     final lead = app.content.registry.lead?.id;
     // Only one friend WebView at a time: the greeting drops its own while another screen covers it.
     final covered = !(ModalRoute.isCurrentOf(context) ?? true);
+    if (!covered && lead != null) _shown = true;
+    // Once greeted, a friend rebuilt on return replays a calm mood, not the stored hello (no second wave).
+    if (covered && _shown && _moods.last == 'hello') _moods.last = 'neutral';
     return Scaffold(
       backgroundColor: C.pBg,
       body: SafeArea(
