@@ -15,14 +15,14 @@ void main() {
   });
 
   test('render fills names per language with en fallback', () {
-    expect(reg.render('{surya} and {vennela} play.', 'en'), 'Surya and Vennela play.');
-    expect(reg.render('{surya}కి', 'te'), 'సూర్యకి');
+    expect(reg.render('{surya} and {vennela} play.', 'en'), 'Chiku and Vennela play.');
+    expect(reg.render('{surya}కి', 'te'), 'చికుకి');
     expect(reg.render('{vennela}', 'hi'), 'वेन्नेला');
     expect(reg.render('{vennela}', 'ta'), 'Vennela');
   });
 
   test('render leaves reserved and unknown tokens alone', () {
-    expect(reg.render('{w} {word} {learned} {practice} {x} {surya}', 'en'), '{w} {word} {learned} {practice} {x} Surya');
+    expect(reg.render('{w} {word} {learned} {practice} {x} {surya}', 'en'), '{w} {word} {learned} {practice} {x} Chiku');
   });
 
   test('a renamed friend needs no code change', () {

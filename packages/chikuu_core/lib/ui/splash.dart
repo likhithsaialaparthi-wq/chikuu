@@ -49,14 +49,17 @@ const kSplashDuration = Duration(milliseconds: ((_playEnd + _hold + _fade) * 100
 /// Shows [child] with the splash on top until it has played once.
 class SplashGate extends StatefulWidget {
   final Widget child;
-  const SplashGate({super.key, required this.child});
+
+  /// false: show [child] straight away (the TV web page shows its pairing code first).
+  final bool play;
+  const SplashGate({super.key, required this.child, this.play = true});
 
   @override
   State<SplashGate> createState() => _SplashGateState();
 }
 
 class _SplashGateState extends State<SplashGate> {
-  bool _done = false;
+  late bool _done = !widget.play;
 
   @override
   Widget build(BuildContext context) {
@@ -235,9 +238,10 @@ class _Bunny {
   static _Bunny? at(double t, String friend, int side, double delay, Size size) {
     final W = size.width, H = size.height;
     final portrait = H > W;
-    final h = portrait ? math.min(H * 0.5, W * 0.62) : math.min(H * 0.64, W * 0.36);
-    final ground = H - (portrait ? H * 0.12 : H * 0.07);
-    final fx = W / 2 + side * h * (portrait ? 0.36 : 0.4);
+    // About 20% bigger than the first version (user asked for bigger friends).
+    final h = portrait ? math.min(H * 0.6, W * 0.84) : math.min(H * 0.74, W * 0.44);
+    final ground = H - (portrait ? H * 0.11 : H * 0.03);
+    final fx = W / 2 + side * h * (portrait ? 0.3 : 0.4);
     final sx0 = side < 0 ? -h * 0.5 : W + h * 0.5;
     final hops = [
       Offset(sx0, ground + h * 0.55),

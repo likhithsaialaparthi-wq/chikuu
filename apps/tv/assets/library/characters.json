@@ -1,13 +1,15 @@
 {
  "format": 1,
- "note": "The friends. Pack text says {surya} / {vennela}; the app shows names[lang]. Renaming or redrawing a friend = edit this file (+ art files) and rebuild the library; no curriculum edits. A new friend in a slot must keep that slot's gender, or the te/hi text needs a native review (verb and adjective agreement). Rules: content/LIBRARY-API.md section 6. not_friend_phrases and deity_adjacent keep a god or sun use of a name as plain text; a new friend adds its own.",
+ "note": "The friends. Pack text says {surya} / {vennela}; the app shows names[lang]. Renaming or redrawing a friend = edit this file (+ art files) and rebuild the library; no curriculum edits. source_names (optional) = the name the curriculum text uses, when it differs from the shown name (surya is shown as Chiku since 30 Nov 2026; the curriculum still says Surya). A new friend in a slot must keep that slot's gender, or the te/hi text needs a native review (verb and adjective agreement). Rules: content/LIBRARY-API.md section 6. not_friend_phrases and deity_adjacent keep a god, sun or moonlight use of a name as plain text; a new friend adds its own. In a LANG topic (no English line) the topic's own language decides, so a word use there (sun, moonlight) needs a phrase here. voice = the friend's Sarvam speaker per language plus pitch (-0.5..0.5), pace (0.5..2.0), loudness (0.1..2.5); studio/tts_build.py renders a line with the voice of the friend who speaks it (role, or the topic HOST). Known: surya is gender m but his three voices are female; his te/hi verb forms follow m (native-speaker review).",
  "friends": [
   {
    "id": "surya",
    "gender": "m",
-   "names": {"en": "Surya", "te": "సూర్య", "hi": "सूर्या", "kn": "ಸೂರ್ಯ"},
+   "names": {"en": "Chiku", "te": "చికు", "hi": "चीकू", "kn": "ಚಿಕು"},
+   "source_names": {"en": "Surya", "te": "సూర్య", "hi": "सूर्या", "kn": "ಸೂರ್ಯ"},
    "personality": "curious, playful, jokes and laughs, asks lots of questions",
    "role": "the playful friend who tries things first and sometimes gets them funny",
+   "voice": {"speakers": {"te": "kavitha_te_conversation", "kn": "chaitra_kn_conversation", "hi": "simran_hi_assistant"}, "pitch": 0, "pace": 1.0, "loudness": 1.0},
    "art": {
     "neutral": "friend-surya-neutral",
     "happy": "friend-surya-happy",
@@ -24,6 +26,7 @@
    "names": {"en": "Vennela", "te": "వెన్నెల", "hi": "वेन्नेला", "kn": "ವೆನ್ನೆಲ"},
    "personality": "calm, warm, patient, explains gently",
    "role": "the calm friend who explains and encourages",
+   "voice": {"speakers": {"te": "aarti_hi_customer", "kn": "aarti_hi_customer", "hi": "aarti_hi_customer"}, "pitch": 0.2, "pace": 0.85, "loudness": 1.1},
    "art": {
     "neutral": "friend-vennela-neutral",
     "happy": "friend-vennela-happy",
@@ -35,6 +38,9 @@
    }
   }
  ],
+ "voice_model": "bulbul:v4-flash",
+ "voice_sample_rate": 24000,
+ "voice_after": {"lesson_stretch": 1.15, "slow_word_stretch": 1.4, "note": "Lesson clips only, after Sarvam: lesson_stretch = play 15% slower (1.15x longer, same pitch); a word said slowly after a hint is made at normal speed, then slow_word_stretch (1.4x longer, same pitch). Make the .vis lip-sync track AFTER the stretch."},
  "suffixes": {
   "te": ["కి", "కు", "ని", "తో", "తోనే", "కే", "దే", "ది", "లా", "నే", "లో", "గారు"],
   "hi": [],
@@ -43,8 +49,9 @@
  },
  "not_friend_phrases": {
   "en": ["Surya Namaskar", "Surya Dev", "Surya Devta", "Surya Bhagwan", "Sun God, Surya", "Sun God Surya", "Lord Surya"],
-  "te": ["సూర్య భగవాన", "సూర్య దేవ", "సూర్య నమస్కార"],
-  "hi": ["सूर्य देव", "सूर्य भगवान", "सूर्य नमस्कार"]
+  "te": ["సూర్య భగవాన", "సూర్య దేవ", "సూర్య నమస్కార", "రాత్రి వెన్నెల"],
+  "hi": ["सूर्य देव", "सूर्य भगवान", "सूर्य नमस्कार"],
+  "kn": ["ಸೂ - ರ್ಯ. ಸೂರ್ಯ", "ಸೂರ್ಯ, ಸೂರ್ಯ"]
  },
  "deity_adjacent": {
   "en": {"before": ["Sun God", "Lord"], "after": ["God", "Dev", "Devta", "Bhagwan", "Namaskar"]},

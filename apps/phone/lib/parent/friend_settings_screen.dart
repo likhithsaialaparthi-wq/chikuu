@@ -109,7 +109,14 @@ class _FriendEditScreenState extends State<FriendEditScreen> {
   /// The name the friend has in [lang] with what is typed now.
   String _nameIn(String lang) {
     final t = _names[lang]?.text.trim() ?? '';
-    return t.isNotEmpty ? t : (_english.isNotEmpty ? _english : _library.name(lang));
+    return t.isNotEmpty ? t : _shown(lang);
+  }
+
+  /// What an empty [lang] field means (the merge rule in friend_settings.dart): the new
+  /// English name after a rename, else the library's own name in that language.
+  String _shown(String lang) {
+    final renamed = _english.isNotEmpty && _english != _library.name('en');
+    return renamed ? _english : _library.name(lang);
   }
 
   FriendVoice get _voice => FriendVoice(speakers: _speakers, pitch: _pitch, pace: _pace, loudness: _loudness);
@@ -167,7 +174,7 @@ class _FriendEditScreenState extends State<FriendEditScreen> {
               onChanged: (_) => setState(() {}),
               decoration: InputDecoration(
                 labelText: lang == 'en' ? 'Name in English' : 'Name in ${_langLabel[lang] ?? lang} (optional)',
-                hintText: lang == 'en' ? null : 'Empty: says $_english',
+                hintText: lang == 'en' ? null : 'Empty: says ${_shown(lang)}',
                 errorText: _problem(lang),
                 filled: true,
                 fillColor: C.pCard,

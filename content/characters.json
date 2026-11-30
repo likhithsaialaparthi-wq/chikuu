@@ -1,11 +1,12 @@
 {
  "format": 1,
- "note": "The friends. Pack text says {surya} / {vennela}; the app shows names[lang]. Renaming or redrawing a friend = edit this file (+ art files) and rebuild the library; no curriculum edits. A new friend in a slot must keep that slot's gender, or the te/hi text needs a native review (verb and adjective agreement). Rules: content/LIBRARY-API.md section 6. not_friend_phrases and deity_adjacent keep a god, sun or moonlight use of a name as plain text; a new friend adds its own. In a LANG topic (no English line) the topic's own language decides, so a word use there (sun, moonlight) needs a phrase here. voice = the friend's Sarvam speaker per language plus pitch (-0.5..0.5), pace (0.5..2.0), loudness (0.1..2.5); studio/tts_build.py renders a line with the voice of the friend who speaks it (role, or the topic HOST). Known: surya is gender m but his three voices are female; his te/hi verb forms follow m (native-speaker review).",
+ "note": "The friends. Pack text says {surya} / {vennela}; the app shows names[lang]. Renaming or redrawing a friend = edit this file (+ art files) and rebuild the library; no curriculum edits. source_names (optional) = the name the curriculum text uses, when it differs from the shown name (surya is shown as Chiku since 30 Nov 2026; the curriculum still says Surya). A new friend in a slot must keep that slot's gender, or the te/hi text needs a native review (verb and adjective agreement). Rules: content/LIBRARY-API.md section 6. not_friend_phrases and deity_adjacent keep a god, sun or moonlight use of a name as plain text; a new friend adds its own. In a LANG topic (no English line) the topic's own language decides, so a word use there (sun, moonlight) needs a phrase here. voice = the friend's Sarvam speaker per language plus pitch (-0.5..0.5), pace (0.5..2.0), loudness (0.1..2.5); studio/tts_build.py renders a line with the voice of the friend who speaks it (role, or the topic HOST). Known: surya is gender m but his three voices are female; his te/hi verb forms follow m (native-speaker review).",
  "friends": [
   {
    "id": "surya",
    "gender": "m",
-   "names": {"en": "Surya", "te": "సూర్య", "hi": "सूर्या", "kn": "ಸೂರ್ಯ"},
+   "names": {"en": "Chiku", "te": "చికు", "hi": "चीकू", "kn": "ಚಿಕು"},
+   "source_names": {"en": "Surya", "te": "సూర్య", "hi": "सूर्या", "kn": "ಸೂರ್ಯ"},
    "personality": "curious, playful, jokes and laughs, asks lots of questions",
    "role": "the playful friend who tries things first and sometimes gets them funny",
    "voice": {"speakers": {"te": "kavitha_te_conversation", "kn": "chaitra_kn_conversation", "hi": "simran_hi_assistant"}, "pitch": 0, "pace": 1.0, "loudness": 1.0},

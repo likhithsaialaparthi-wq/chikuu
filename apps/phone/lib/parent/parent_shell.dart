@@ -15,6 +15,7 @@ import 'parent_entry.dart';
 import 'parent_pages.dart';
 import '../talk/live_talk.dart';
 import 'progress_screen.dart';
+import 'usage_screen.dart';
 
 /// "Good morning" / "Good afternoon" / "Good evening" for [now].
 String timeGreeting(DateTime now) => now.hour < 12
@@ -111,7 +112,7 @@ class ParentShell extends StatelessWidget {
         slot: ParentArt.models,
         tiles: [
           TileSpec('Models type', Icons.face_outlined, () => _push(context, FriendsListScreen(app: app))),
-          _soon(context, 'Usage', Icons.timer_outlined, 'See how long the friends talked and played each day.'),
+          TileSpec('Usage', Icons.timer_outlined, () => _push(context, const UsageScreen())),
           TileSpec('Friends', Icons.record_voice_over_outlined, () => _push(context, FriendSettingsListScreen(app: app))),
           _soon(context, 'Help', Icons.help_outline, 'Answers to common questions about the friends.'),
         ],
@@ -167,7 +168,7 @@ class ParentShell extends StatelessWidget {
               () => _push(context, HomeScreen(app: app, title: 'Child profile & language'))),
           TileSpec('Data', Icons.storage_outlined, () => _push(context, DataScreen(app: app, onDeleted: onLock))),
           _soon(context, 'Billing', Icons.receipt_long_outlined, 'Your plan and payments.'),
-          _soon(context, 'Usage', Icons.timer_outlined, 'Time spent in Chikuu each day, with daily limits.'),
+          TileSpec('Usage', Icons.timer_outlined, () => _push(context, const UsageScreen())),
           _soon(context, 'Community', Icons.groups_outlined, 'Tips and stories from other parents.'),
           _soon(context, 'Report Bug', Icons.bug_report_outlined, 'Tell us when something goes wrong, from inside the app.'),
           TileSpec('Child controls', Icons.shield_outlined, () => _push(context, LibraryFilterScreen(app: app))),

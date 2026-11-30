@@ -204,7 +204,8 @@ class Friends:
                 self.after[lg] = re.compile(rf"^[\s,]*(?:{alt(adj['after'])}){bound_r}")
         suffixes = registry.get("suffixes", {})
         for f in registry["friends"]:
-            for lg, name in f["names"].items():
+            # The curriculum text names a friend by source_names (its old name after a rename), else by names.
+            for lg, name in (f.get("source_names") or f["names"]).items():
                 letters = LETTERS[lg]
                 suf = "|".join(re.escape(x) for x in sorted(suffixes.get(lg, []), key=len, reverse=True))
                 self.rx[(f["id"], lg)] = re.compile(
@@ -253,10 +254,11 @@ class Friends:
             line = {**line, "text": self.sub(line["text"], lg, self.ids)}
         return line
 
-    def render(self, text: str, lg: str) -> str:
-        """What the app does: {id} -> names[lg]."""
+    def render(self, text: str, lg: str, source: bool = False) -> str:
+        """What the app does: {id} -> names[lg]. source=True gives back the curriculum's own wording (source_names)."""
         for f in self.registry["friends"]:
-            text = text.replace("{" + f["id"] + "}", f["names"].get(lg) or f["names"]["en"])
+            names = (f.get("source_names") or f["names"]) if source else f["names"]
+            text = text.replace("{" + f["id"] + "}", names.get(lg) or names["en"])
         return text
 
 

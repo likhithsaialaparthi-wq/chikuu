@@ -43,7 +43,7 @@ class _PairingViewState extends State<PairingView> {
           child: Padding(
             padding: EdgeInsets.only(right: 48 * k),
             child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text('నమస్తే! నేను సూర్య.', style: headStyle(size: 52, scale: k)),
+              Text('నమస్తే! నేను ${l.stage.registry.lead?.name('te') ?? 'Chikuu'}.', style: headStyle(size: 52, scale: k)),
               SizedBox(height: 12 * k),
               SizedBox(height: 8 * k),
               Text(l.tvName,
