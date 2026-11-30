@@ -36,6 +36,7 @@ class Friend3dPage {
       ..backgroundColor = 'transparent'
       ..pointerEvents = 'none'; // the TV has no pointer; keys stay with the app
     f.setAttribute('allowtransparency', 'true');
+    f.setAttribute('allow', 'autoplay'); // the friend's voice line, without a tap
     f.tabIndex = -1;
     f.onload = ((web.Event _) {
       _loaded = true;
