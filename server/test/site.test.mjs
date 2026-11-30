@@ -76,7 +76,21 @@ test('the real page, its script and the 3D friends are in the repo', async () =>
   const page = await (await fetch(`${real.base}/`)).text();
   assert.match(page, /\/site\/app\.js/);
   for (const p of ['/site/app.js', '/site/style.css', '/site/img/surya.webp', '/site/img/vennela.webp',
-    '/friends/surya.html', '/friends/vennela.html']) {
+    '/friends/surya.html', '/friends/vennela.html', '/friends/surya/000.webp', '/friends/vennela/000.webp']) {
     assert.equal((await fetch(`${real.base}${p}`, { method: 'HEAD' })).status, 200, p);
+  }
+});
+
+test('/friends/<name>/<nnn>.webp: a friend page loads its picture frames, and nothing else in that folder', async () => {
+  mkdirSync(path.join(friends, 'surya'), { recursive: true });
+  writeFileSync(path.join(friends, 'surya', '007.webp'), Buffer.from('RIFF'));
+  writeFileSync(path.join(friends, 'surya', 'notes.txt'), SECRET);
+  const r = await fetch(`${app.base}/friends/surya/007.webp`);
+  assert.equal(r.status, 200);
+  assert.equal(r.headers.get('content-type'), 'image/webp');
+  for (const p of ['/friends/surya/notes.txt', '/friends/surya/7.webp', '/friends/secret/000.webp', '/friends/surya/../secret.html']) {
+    const x = await rawGet(app.port, p);
+    assert.equal(x.status, 404, p);
+    assert.ok(!x.body.includes(SECRET), p);
   }
 });

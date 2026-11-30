@@ -6,7 +6,8 @@ import { HttpError } from './http.mjs';
 import { CONTENT_TYPES, safeJoin } from './static.mjs';
 
 const TYPES = { ...CONTENT_TYPES, '.svg': 'image/svg+xml', '.ico': 'image/x-icon' };
-const FRIEND = /^\/friends\/(surya|vennela|akka)\.html$/;
+// A friend page plays picture frames from its own folder (e.g. /friends/surya/000.webp).
+const FRIEND = /^\/friends\/(surya|vennela|akka)(\.html|\/\d{3}\.webp)$/;
 
 export const isSitePath = (pathname) => pathname === '/' || pathname.startsWith('/site/') || FRIEND.test(pathname);
 
@@ -15,7 +16,7 @@ function locate(pathname, { siteDir, friendsDir }) {
   if (pathname === '/') return { dir: siteDir, rel: 'index.html' };
   if (pathname.startsWith('/site/')) return { dir: siteDir, rel: pathname.slice('/site/'.length) };
   const m = FRIEND.exec(pathname);
-  return m ? { dir: friendsDir, rel: `${m[1]}.html` } : null;
+  return m ? { dir: friendsDir, rel: m[1] + m[2] } : null;
 }
 
 export async function serveSite(req, res, url, dirs) {
