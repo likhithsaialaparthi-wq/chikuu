@@ -70,10 +70,10 @@ void main() {
     await t.pump(kSplashDuration);
   });
 
-  testWidgets('landscape (TV): bunnies at most 0.64 x height', (t) async {
+  testWidgets('landscape (TV): bunnies at most 0.74 x height', (t) async {
     await t.pumpWidget(_app(t, size: const Size(1280, 720)));
     await t.pump(const Duration(seconds: 3));
-    expect(t.getSize(find.byKey(const Key('splash-surya'))).height, lessThanOrEqualTo(720 * 0.64 + 0.01));
+    expect(t.getSize(find.byKey(const Key('splash-surya'))).height, lessThanOrEqualTo(720 * 0.74 + 0.01));
     await t.pump(kSplashDuration);
   });
 
