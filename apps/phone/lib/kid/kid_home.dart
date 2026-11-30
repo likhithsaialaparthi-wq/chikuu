@@ -6,6 +6,7 @@
 // friend answers instead (lib/talk). No way from here to the parent screens.
 import 'dart:async';
 
+import 'package:chikuu_core/chikuu_core.dart' show LineKind;
 import 'package:flutter/material.dart';
 
 import '../app/controller.dart';
@@ -15,6 +16,7 @@ import '../talk/live_talk.dart';
 import 'activity_screens.dart';
 import 'friend_3d_view.dart';
 import 'kid_library.dart';
+import 'kid_time.dart';
 import 'kid_voice.dart';
 
 enum KidActivity {
@@ -54,12 +56,67 @@ class KidGreetingScreen extends StatefulWidget {
 
 class _KidGreetingScreenState extends State<KidGreetingScreen> {
   // The lead friend waves and says their own hello once (played when the page has loaded).
-  final _moods = FriendMoods()
-    ..play('hello')
-    ..say();
-  bool _shown = false;
+  // When today's time is already used up, the friend sleeps instead.
+  final _moods = FriendMoods();
+  bool _shown = false, _asleep = false;
+  KidTimer? _timer;
+  Timer? _goodnight;
+  ModalRoute<dynamic>? _route;
 
   AppController get app => widget.app;
+
+  @override
+  void initState() {
+    super.initState();
+    unawaited(_begin());
+  }
+
+  Future<void> _begin() async {
+    if (await kidLimitReached()) {
+      if (mounted) _sleep(leave: true);
+      return;
+    }
+    if (!mounted) return;
+    _moods
+      ..play('hello')
+      ..say();
+    _timer = KidTimer(onLimit: () {
+      if (mounted) _sleep(leave: false);
+    })..start();
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _route = ModalRoute.of(context);
+  }
+
+  /// The time is up: back to the greeting, the friend falls asleep and says goodnight, then on to Login.
+  void _sleep({required bool leave}) {
+    if (_asleep) return;
+    _timer?.dispose();
+    _timer = null;
+    final route = _route;
+    if (route != null && !leave) Navigator.of(context).popUntil((r) => r == route);
+    final line = app.content.line(LineKind.goodnight, app.prefs.lang);
+    final text = app.content.render(line.text, app.prefs.lang);
+    final actor = line.actor ?? app.content.registry.lead?.id ?? '';
+    setState(() => _asleep = true);
+    _moods.play('sleepy');
+    kidSay(app, text, actor: actor);
+    // after the line (the same estimate kidSay uses for the mouth), back to Login
+    final ms = (500 + text.trim().runes.length * 70).clamp(600, 9000) + 800;
+    _goodnight = Timer(Duration(milliseconds: ms), () {
+      if (mounted) Navigator.of(context).maybePop();
+    });
+  }
+
+  @override
+  void dispose() {
+    _timer?.dispose();
+    _goodnight?.cancel();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -104,7 +161,9 @@ class _KidGreetingScreenState extends State<KidGreetingScreen> {
                 key: const Key('kid-start'),
                 label: 'Start',
                 icon: Icons.play_arrow_rounded,
-                onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => KidMenuScreen(app: app))),
+                onPressed: _asleep
+                    ? null
+                    : () => Navigator.push(context, MaterialPageRoute(builder: (_) => KidMenuScreen(app: app))),
               ),
             ),
           ],
@@ -124,6 +183,8 @@ class KidMenuScreen extends StatelessWidget {
       key: Key('kid-activity-${a.name}'),
       borderRadius: BorderRadius.circular(26),
       onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => activityScreen(app, a))),
+      // press and hold reads the title aloud
+      onLongPress: () => kidSay(app, a.title, actor: kActivityFriend[a]!),
       child: Container(
         // No fixed height: a two-line label makes the tile taller instead of clipping.
         padding: const EdgeInsets.fromLTRB(10, 18, 10, 16),
@@ -226,6 +287,7 @@ class KidActivityFrame extends StatefulWidget {
 
 class _KidActivityFrameState extends State<KidActivityFrame> {
   Object? _spoken;
+  final DateTime _visitStart = KidClock.now();
 
   String get _friend => kActivityFriend[widget.activity]!;
 
@@ -243,6 +305,7 @@ class _KidActivityFrameState extends State<KidActivityFrame> {
 
   @override
   void dispose() {
+    unawaited(kidLogVisit(widget.activity.name, _visitStart, KidClock.now()));
     unawaited(KidSpeaker.of(widget.app).stop());
     super.dispose();
   }
