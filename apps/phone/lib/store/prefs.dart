@@ -127,6 +127,9 @@ class Prefs {
   // parent switches (stored only; nothing calls a live voice service)
   bool get aiVoiceOn => _p.getBool('ai_voice_on') ?? false;
   set aiVoiceOn(bool v) => _p.setBool('ai_voice_on', v);
+  // live talk with the friend (test only; needs BACKEND_URL and BACKEND_TOKEN)
+  bool get liveTalkOn => _p.getBool('live_talk_on') ?? false;
+  set liveTalkOn(bool v) => _p.setBool('live_talk_on', v);
   bool get useTv => _p.getBool('use_tv') ?? true;
   set useTv(bool v) => _p.setBool('use_tv', v);
 

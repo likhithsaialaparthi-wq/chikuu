@@ -1,14 +1,15 @@
 // The kid side: greeting ("Hello, <child>!", the lead friend, Start), the menu
 // of six activities, and the frame every activity screen shares (wavy title
 // band, the activity's 3D friend on top with a speech bubble, then the content).
-// No AI and no speech recognition: the child can hold the friend's talk button
-// and hear it said back in a funny voice, on the phone only. No way from here
-// to the parent screens.
+// The child can hold the friend's talk button and hear it said back in a funny
+// voice, on the phone only; with the parent's "Live talk (test)" switch on, the
+// friend answers instead (lib/talk). No way from here to the parent screens.
 import 'package:flutter/material.dart';
 
 import '../app/controller.dart';
 import '../app/theme.dart';
 import '../library/library_image.dart';
+import '../talk/live_talk.dart';
 import 'activity_screens.dart';
 import 'friend_3d_view.dart';
 import 'kid_library.dart';
@@ -88,7 +89,7 @@ class _KidGreetingScreenState extends State<KidGreetingScreen> {
             Expanded(
               child: lead == null || covered
                   ? const SizedBox.shrink()
-                  : Friend3dView(friendId: lead, moods: _moods, talk: true),
+                  : Friend3dView(friendId: lead, moods: _moods, talk: true, liveTalk: liveTalkFor(app)),
             ),
             Padding(
               padding: const EdgeInsets.fromLTRB(24, 12, 24, 24),
@@ -248,7 +249,7 @@ class KidActivityFrame extends StatelessWidget {
                       top: 0,
                       bottom: 0,
                       width: friendW,
-                      child: Friend3dView(friendId: friend, moods: moods, talk: true),
+                      child: Friend3dView(friendId: friend, moods: moods, talk: true, liveTalk: liveTalkFor(app)),
                     ),
                     if (talking)
                       Positioned(

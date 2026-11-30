@@ -282,10 +282,18 @@ void main() {
     final app = await _pump(t, profiles: {'Asha': '1234'}, unlocked: 'Asha');
     await t.tap(find.byKey(const Key('tab-models')));
     await t.pumpAndSettle();
-    await t.tap(find.byType(Switch));
+    await t.tap(find.descendant(of: find.byKey(const Key('switch-ai-voice')), matching: find.byType(Switch)));
     await t.pumpAndSettle();
     expect(app.prefs.aiVoiceOn, isTrue);
     expect(find.text('AI friend voice: on'), findsOneWidget);
+    // live talk needs BACKEND_URL and BACKEND_TOKEN: without them it shows it is unavailable and stays off
+    final live = find.descendant(of: find.byKey(const Key('switch-live-talk')), matching: find.byType(Switch));
+    expect(t.widget<Switch>(live).onChanged, isNull);
+    expect(find.text('Live talk (test): off'), findsOneWidget);
+    expect(find.textContaining('Unavailable in this build'), findsOneWidget);
+    await t.tap(live);
+    await t.pumpAndSettle();
+    expect(app.prefs.liveTalkOn, isFalse);
     await _tapText(t, 'Models type');
     expect(app.content.registry.friends, isNotEmpty);
     for (final f in app.content.registry.friends) {

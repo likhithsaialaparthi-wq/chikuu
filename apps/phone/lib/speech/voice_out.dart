@@ -96,6 +96,25 @@ class VoiceOut {
     if (!done.isCompleted) done.complete();
   }
 
+  /// A line whose audio is played elsewhere (live talk's Sarvam WAV): the
+  /// same cue (with the real [durMs]) and line.done the TV gets for [play].
+  Future<void> playOwn(String text, {required String actor, required int durMs, required Future<void> Function() play}) async {
+    final cueId = 'c${++_cueSeq}';
+    sendTv(Cue(
+      cueId: cueId,
+      actor: actor,
+      lineId: 'talk.$cueId',
+      at: tvNowMs() + 150,
+      durMs: durMs,
+      caption: Caption(text, _lang),
+    ));
+    try {
+      await play();
+    } finally {
+      sendTv(LineDone(cueId));
+    }
+  }
+
   Future<void> _useVoice(FriendVoice v) async {
     final p = PhoneVoice.of(v);
     await _tts.setPitch(p.pitch);
