@@ -1,7 +1,8 @@
 // One 3D friend in a WebView (the bundled three.js page), used by the kid
 // screens and the parent "3D friends" review screen. Moods are played from
-// Dart through [FriendMoods]. Widget tests set [Friend3dView.debugBuilder]
-// because a WebView cannot run there.
+// Dart through [FriendMoods]. The page is paused while the app is in the
+// background, and made again if its renderer dies (webview_guard.dart).
+// Widget tests set [Friend3dView.debugBuilder] because a WebView cannot run there.
 import 'package:flutter/material.dart';
 import 'package:record/record.dart';
 import 'package:webview_flutter/webview_flutter.dart';
@@ -10,6 +11,7 @@ import 'package:webview_flutter_android/webview_flutter_android.dart';
 import '../app/controller.dart';
 import '../app/theme.dart';
 import '../talk/talk_session.dart';
+import 'webview_guard.dart';
 
 /// Friend id -> bundled 3D page.
 const Map<String, String> kFriend3dPages = {
@@ -120,6 +122,13 @@ class Friend3dView extends StatefulWidget {
   /// Test seam: when set, built instead of the WebView.
   static Widget Function(BuildContext context, String friendId)? debugBuilder;
 
+  /// Test seam (with [debugBuilder]): gets the JavaScript the view would run in its page.
+  static void Function(String friendId, String js)? debugRun;
+
+  /// Test seam (with [debugBuilder]): gets the call that tells the view its page's renderer died,
+  /// each time a page is made (as the WebView is guarded on Android).
+  static void Function(String friendId, void Function(bool didCrash) gone)? debugGuard;
+
   @override
   State<Friend3dView> createState() => _Friend3dViewState();
 }
@@ -130,6 +139,17 @@ class _Friend3dViewState extends State<Friend3dView> {
   bool _loaded = false;
   TalkSession? _talk;
 
+  /// The guarded WebView's id, the page's generation (a new WebView after its renderer died), and
+  /// whether it was given up (renderer died too often: nothing is shown).
+  int? _guardId;
+  int _gen = 0;
+  bool _gaveUp = false;
+  final ReloadBudget _reloads = ReloadBudget();
+
+  /// The app is in the background: the page is paused.
+  bool _hidden = false;
+  late final AppLifecycleListener _life;
+
   /// One recorder for permission checks, made on first use and disposed with the view.
   AudioRecorder? _recorder;
   AudioRecorder get _mic => _recorder ??= AudioRecorder();
@@ -139,8 +159,9 @@ class _Friend3dViewState extends State<Friend3dView> {
   @override
   void initState() {
     super.initState();
+    _life = AppLifecycleListener(onHide: () => _setHidden(true), onShow: () => _setHidden(false));
     _startTalk();
-    if (_testMode) return;
+    if (_testMode) return Friend3dView.debugGuard?.call(widget.friendId, _rendererGone);
     if (widget.allowMic) {
       _mic.hasPermission().then((ok) => _micOk = ok).catchError((_) => false);
     }
@@ -158,7 +179,7 @@ class _Friend3dViewState extends State<Friend3dView> {
       _endTalk();
       _startTalk();
     }
-    if (old.friendId != widget.friendId && !_testMode) _load();
+    if (old.friendId != widget.friendId && !_testMode && !_gaveUp) _load();
   }
 
   void _startTalk() {
@@ -175,6 +196,9 @@ class _Friend3dViewState extends State<Friend3dView> {
 
   @override
   void dispose() {
+    _life.dispose();
+    final id = _guardId;
+    if (id != null) WebViewGuard.forget(id);
     _endTalk();
     if (widget.moods?._run == _run) widget.moods?.pageGone();
     _recorder?.dispose().catchError((_) {});
@@ -210,12 +234,13 @@ class _Friend3dViewState extends State<Friend3dView> {
         // the page's console lines go to the log (debugging talk and touch play)
         ..setOnConsoleMessage((m) => debugPrint('chikuu3d ${m.level.name}: ${m.message}'))
         ..setNavigationDelegate(NavigationDelegate(onPageFinished: (_) {
-          if (!mounted) return;
+          if (!mounted || _web != c) return;
           _loaded = true;
+          if (_hidden) _run(_pauseJs(true));
           // live talk uses its own button: the page's echo button stays hidden
           if (widget.talk && _talk == null) _run('window.chikuuShowTalk && window.chikuuShowTalk()');
           widget.moods?.pageLoaded(_run);
-        }));
+        })).then((_) => _guard(c!));
       // the friend may greet the child in their own voice without a tap first
       final android = c.platform;
       if (android is AndroidWebViewController) {
@@ -225,7 +250,47 @@ class _Friend3dViewState extends State<Friend3dView> {
     c.loadFlutterAsset(page);
   }
 
+  /// Android: a dead renderer destroys this WebView instead of closing the app ([_rendererGone]).
+  void _guard(WebViewController c) {
+    final android = c.platform;
+    if (!mounted || _web != c || android is! AndroidWebViewController) return;
+    final id = _guardId = android.webViewIdentifier;
+    WebViewGuard.guard(id, (didCrash) {
+      if (_web == c) _rendererGone(didCrash);
+    });
+  }
+
+  /// The page's renderer died and its WebView was destroyed: a new WebView loads the page again,
+  /// at most [ReloadBudget.perMinute] times a minute; after that nothing is shown.
+  void _rendererGone(bool didCrash) {
+    if (!mounted) return;
+    _guardId = null;
+    _loaded = false;
+    if (widget.moods?._run == _run) widget.moods?.pageGone();
+    final reload = _reloads.take();
+    setState(() {
+      _web = null;
+      if (reload) {
+        _gen++;
+      } else {
+        _gaveUp = true;
+      }
+    });
+    if (!reload) return;
+    if (_testMode) return Friend3dView.debugGuard?.call(widget.friendId, _rendererGone);
+    _load();
+  }
+
+  /// In the background the page stops animating and frees its decoded frames.
+  void _setHidden(bool hidden) {
+    _hidden = hidden;
+    if (_loaded || _testMode) _run(_pauseJs(hidden));
+  }
+
+  static String _pauseJs(bool pause) => "if (typeof window.chikuuPause === 'function') window.chikuuPause($pause)";
+
   void _run(String js) {
+    if (_testMode) return Friend3dView.debugRun?.call(widget.friendId, js);
     _web?.runJavaScript(js).catchError((Object e) => debugPrint('chikuu3d js failed: $e'));
   }
 
@@ -233,11 +298,13 @@ class _Friend3dViewState extends State<Friend3dView> {
   Widget build(BuildContext context) {
     final test = Friend3dView.debugBuilder;
     final web = _web;
-    final Widget friend = test != null
-        ? test(context, widget.friendId)
-        : web == null || !kFriend3dPages.containsKey(widget.friendId)
-            ? const SizedBox.shrink()
-            : WebViewWidget(controller: web);
+    final Widget friend = _gaveUp
+        ? const SizedBox.shrink()
+        : test != null
+            ? KeyedSubtree(key: ValueKey(_gen), child: test(context, widget.friendId))
+            : web == null || !kFriend3dPages.containsKey(widget.friendId)
+                ? const SizedBox.shrink()
+                : WebViewWidget(key: ValueKey(_gen), controller: web);
     final talk = _talk;
     if (talk == null) return friend;
     return Stack(children: [
