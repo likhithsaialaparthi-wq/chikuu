@@ -72,18 +72,23 @@ export function verifyReply(secret, { lang, text, sig, exp }, { graceSec = 0, no
   return sameMac(mac(secret, `${lang}|${text}|${sigExp}`), m[2]);
 }
 
-/** Revoked install ids: the env list plus the revocation file (re-read when its mtime changes). */
+const REVOCATION_RECHECK_MS = 30_000;
+
+/** Revoked install ids: the env list plus the revocation file (its mtime is checked at most every 30 s; re-read when it changes). */
 export class Revocations {
   constructor(config) {
     this.fixed = new Set(config.talkRevoked || []);
     this.file = config.talkRevokedFile || '';
     this.mtime = -1;
+    this.checkedAt = -Infinity;
     this.fromFile = new Set();
   }
 
-  has(iid) {
+  has(iid, now = Date.now()) {
     if (this.fixed.has(iid)) return true;
     if (!this.file) return false;
+    if (now - this.checkedAt < REVOCATION_RECHECK_MS) return this.fromFile.has(iid);
+    this.checkedAt = now;
     try {
       const m = statSync(this.file).mtimeMs;
       if (m !== this.mtime) {
@@ -100,21 +105,32 @@ export class Revocations {
 
 /** Fixed-window counter: at most `limit` hits per key per window. Best effort, in memory. */
 export class WindowLimiter {
-  constructor(limit, windowMs) {
+  constructor(limit, windowMs, maxKeys = 10_000) {
     this.limit = limit;
     this.windowMs = windowMs;
+    this.maxKeys = maxKeys;
     this.windows = new Map();
   }
 
   hit(key, now = Date.now()) {
     const w = this.windows.get(key);
     if (!w || now - w.start >= this.windowMs) {
-      if (this.windows.size > 10_000) this.windows.clear();
+      this.windows.delete(key);   // re-inserted last, so Map order is oldest-started first
+      if (this.windows.size >= this.maxKeys) this.evict(now);
       this.windows.set(key, { start: now, count: 1 });
       return true;
     }
     w.count += 1;
     return w.count <= this.limit;
+  }
+
+  /** Makes room: drops expired windows, then the oldest ones if still full. */
+  evict(now) {
+    for (const [k, w] of this.windows) if (now - w.start >= this.windowMs) this.windows.delete(k);
+    for (const k of this.windows.keys()) {
+      if (this.windows.size < this.maxKeys) break;
+      this.windows.delete(k);
+    }
   }
 }
 
@@ -126,10 +142,15 @@ export class DailyMeter {
   constructor(minutes) {
     this.capBytes = Math.max(0, minutes) * 60 * PCM_BYTES_PER_SEC;
     this.days = new Map();
+    this.today = '';
   }
 
   entry(caller, now) {
     const day = new Date(now + IST_MS).toISOString().slice(0, 10);
+    if (day !== this.today) {   // a new day: yesterday's counts are no longer needed
+      this.today = day;
+      for (const [k, v] of this.days) if (v.day !== day) this.days.delete(k);
+    }
     let e = this.days.get(caller);
     if (!e || e.day !== day) {
       e = { day, bytes: 0 };

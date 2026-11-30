@@ -74,6 +74,19 @@ async function speak(config, { text, lang, voice }) {
   return Buffer.from(j.audios.join(''), 'base64');
 }
 
+// The phone swaps the nickname for {child}; if Claude echoes it back, use a neutral word instead.
+const NEUTRAL_NAME = { en: 'friend', te: 'నేస్తం', kn: 'ಗೆಳೆಯ', hi: 'दोस्त' };
+function withoutChildToken(text, lang) {
+  return text.replace(/\{child\}/gi, NEUTRAL_NAME[lang] ?? 'friend').replace(/ {2,}/g, ' ').replace(/ +([,.!?;:])/g, '$1').trim();
+}
+
+/** First x-forwarded-for hop (set by the reverse proxy), else the socket address (same rule as relay.mjs). */
+function clientIp(req) {
+  const fwd = req.headers['x-forwarded-for'];
+  const first = typeof fwd === 'string' ? fwd.split(',')[0].trim() : '';
+  return first || req.socket?.remoteAddress || '';
+}
+
 export function createTalk({ config, anthropic }) {
   const revocations = new Revocations(config);
   const perIp = new WindowLimiter(REGISTER_PER_IP_HOUR, 3600_000);
@@ -88,7 +101,7 @@ export function createTalk({ config, anthropic }) {
   }
 
   async function register(req, res) {
-    const ip = req.socket?.remoteAddress || 'unknown';
+    const ip = clientIp(req) || 'unknown';
     if (!perIp.hit(ip)) throw new HttpError(429, 'rate_limit', 'Too many sign-ups from this network; try later');
     if (!config.appKey) throw new HttpError(501, 'not_configured', 'CHIKUU_APP_KEY is not set');
     const secret = requireSecret(config);
@@ -175,7 +188,7 @@ export function createTalk({ config, anthropic }) {
       return line('say_again', 'unparseable');
     }
     if (parsed?.flagged === true) return line('tell_grownup', 'model_flag', true);
-    const said = typeof parsed?.reply === 'string' ? parsed.reply.normalize('NFC').trim() : '';
+    const said = typeof parsed?.reply === 'string' ? withoutChildToken(parsed.reply.normalize('NFC'), lang) : '';
     const problem = replyProblem(said);
     if (problem) return line(problem === 'empty' ? 'say_again' : 'lets_play', problem);
     return answer({ reply: said, flagged: false });
