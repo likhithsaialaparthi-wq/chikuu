@@ -192,7 +192,10 @@ class _Friend3dViewState extends State<Friend3dView> {
         // The page may only use the microphone, and only when allowed here and by Android.
         onPermissionRequest: (r) {
           final onlyMic = r.types.every((t) => t == WebViewPermissionResourceType.microphone);
-          if (onlyMic && widget.allowMic && _micOk) {
+          if (onlyMic && _talk != null) {
+            // live talk has its own mic: the page must not open a second capture
+            r.deny();
+          } else if (onlyMic && widget.allowMic && _micOk) {
             r.grant();
           } else if (onlyMic && widget.talk) {
             // first hold of the talk button: Android asks once, then the page may listen

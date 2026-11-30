@@ -130,6 +130,7 @@ class SarvamProvider implements SpeechProvider {
 
   Future<void> _sendStart() async {
     _ws?.add(jsonEncode({'type': 'start'}));
+    final turn = _turn;
     try {
       final stream = await _rec.startStream(const RecordConfig(
         encoder: AudioEncoder.pcm16bits,
@@ -137,6 +138,13 @@ class SarvamProvider implements SpeechProvider {
         numChannels: 1,
         noiseSuppress: true,
       ));
+      if (_ended || turn != _turn) {
+        // finish()/cancel() ran while the mic was opening: close it again
+        try {
+          await _rec.stop();
+        } catch (_) {}
+        return;
+      }
       _mic = stream.listen(_onPcm);
     } catch (e) {
       _end(SpeechError(_turn, SpeechErrorKind.server, 'mic: $e'));

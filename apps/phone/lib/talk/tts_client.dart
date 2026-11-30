@@ -17,6 +17,9 @@ class TtsException implements Exception {
 abstract interface class TtsClient {
   /// WAV bytes of [text] in [lang] (te-IN ...) with [voice]. Throws [TtsException].
   Future<Uint8List> synth({required String text, required String lang, required FriendVoice voice});
+
+  /// Frees the connection; the client is not used afterwards.
+  void close();
 }
 
 /// `POST {base}/dev/tts`: speaker for the language, pitch, pace, loudness; 24 kHz WAV.
@@ -31,6 +34,9 @@ class DevTtsClient implements TtsClient {
 
   DevTtsClient({required this.baseUrl, required this.token, http.Client? client, this.timeout = const Duration(seconds: 10)})
       : _http = client ?? http.Client();
+
+  @override
+  void close() => _http.close();
 
   @override
   Future<Uint8List> synth({required String text, required String lang, required FriendVoice voice}) async {
