@@ -24,21 +24,24 @@ html, body { margin:0; height:100%; background:#fff8ee; overflow:hidden; }
   const NT = SEG.turn.length;
 
   // ---- frames: decoded at screen size, at most CAP kept (cheap phones have little memory) ----
-  const CAP = 48, bmp = new Map();
+  const LOWMEM = (navigator.deviceMemory || 4) <= 2;
+  const CAP = LOWMEM ? 20 : 40, bmp = new Map();
   let drawH = 1, dpr = 1;
+  const shut = (b) => { if (b && b !== lastGood && b.close) b.close(); };       // the picture on screen is never closed
   function want(i) {
     if (bmp.has(i)) { const v = bmp.get(i); bmp.delete(i); bmp.set(i, v); return v; }
     const rec = { ready: null };
     bmp.set(i, rec);
     const img = new Image(); img.src = F[i];
-    const h = Math.min(FH, Math.round(drawH * dpr));
-    img.decode().then(() => (window.createImageBitmap
-        ? createImageBitmap(img, { resizeHeight: h, resizeWidth: Math.round(h * FW / FH), resizeQuality: 'high' }).catch(() => img)
-        : img)).then((b) => { rec.ready = b; dirty = true; }).catch(() => {});
-    while (bmp.size > CAP) { const [k, v] = bmp.entries().next().value; bmp.delete(k); if (v.ready && v.ready.close) v.ready.close(); }
+    const h = Math.min(FH, Math.round(drawH * Math.min(dpr, LOWMEM ? 1 : 1.5)));
+    img.decode().then(() => (window.createImageBitmap && h < FH
+        ? createImageBitmap(img, { resizeHeight: h, resizeWidth: Math.round(h * FW / FH), resizeQuality: 'medium' }).catch(() => img)
+        : (window.createImageBitmap ? createImageBitmap(img).catch(() => img) : img)))
+      .then((b) => { if (bmp.get(i) === rec) { rec.ready = b; dirty = true; } else shut(b); }).catch(() => {});
+    while (bmp.size > CAP) { const [k, v] = bmp.entries().next().value; bmp.delete(k); shut(v.ready); }
     return rec;
   }
-  function warm(list) { for (const i of list) want(i); }
+  function warm(list) { for (const i of list.slice(0, Math.floor(CAP / 2))) want(i); }   // the rest decode as they come
   let lastGood = null, dirty = true;
 
   // ---- layout: as big as fits (arms out must stay on screen), feet near the bottom ----
@@ -174,7 +177,10 @@ html, body { margin:0; height:100%; background:#fff8ee; overflow:hidden; }
     drag = null; turnIdx = null;
   };
   st.addEventListener('pointerup', up); st.addEventListener('pointercancel', up);
-  st.addEventListener('click', () => { if (!window.chikuuGesture) window.chikuuSay(); });   // runs after touch-play's tap
+  st.addEventListener('click', (e) => {               // runs after touch-play's tap; the voice line is for head taps
+    const r = st.getBoundingClientRect();
+    if (!window.chikuuGesture && (e.clientY - r.top) / r.height < 0.45) window.chikuuSay();
+  });
 
   // ---- draw ----
   let shown = -1, lastZoom = 1;
@@ -203,14 +209,17 @@ html, body { margin:0; height:100%; background:#fff8ee; overflow:hidden; }
     }
     return play.seg[Math.min(i, play.seg.length - 1)];
   }
+  let raf = 0, appPaused = false, lastSleepDraw = 0;
   function frame() {
+    raf = requestAnimationFrame(frame);              // first, so one bad draw can never stop the friend
     const now = performance.now();
     const f = current(now);
     const rec = want(f);
     if (play && play.seg) { const nx = play.seg[Math.min(play.seg.length - 1, play.seg.indexOf(f) + 2)]; if (nx !== undefined) want(nx); }
     const b = rec.ready || lastGood;                 // not decoded yet: keep the last picture rather than flash
-    if (b && (b !== lastGood || f !== shown || zoom !== lastZoom || dirty || mood === 'sleepy')) {
-      lastGood = b; shown = f; lastZoom = zoom; dirty = false;
+    const sleepTick = mood === 'sleepy' && now - lastSleepDraw > 100;     // the sleepy breathing needs ~10 redraws a second
+    if (b && (b !== lastGood || f !== shown || zoom !== lastZoom || dirty || sleepTick)) {
+      lastGood = b; shown = f; lastZoom = zoom; dirty = false; if (sleepTick) lastSleepDraw = now;
       const W = cv.width, H = cv.height, h = drawH * dpr, w = h * FW / FH;
       let sc = 1; if (mood === 'sleepy' && play && play.name === 'sleepy') sc = 1 + 0.012 * Math.sin(now / 1000 * 2 * Math.PI * 0.2);
       cx.setTransform(1, 0, 0, 1, 0, 0); cx.clearRect(0, 0, W, H);
@@ -219,7 +228,7 @@ html, body { margin:0; height:100%; background:#fff8ee; overflow:hidden; }
       const bx = (W - w) / 2, by = H * 0.96 - h;
       cx.translate(W / 2, H * 0.96); cx.scale(1, sc); cx.translate(-W / 2, -H * 0.96);
       cx.imageSmoothingQuality = 'high';
-      cx.drawImage(b, bx, by, w, h);
+      try { cx.drawImage(b, bx, by, w, h); } catch (_) { lastGood = null; dirty = true; }   // a freed picture: redraw next frame
     }
     zs.forEach((z, k) => {
       if (mood !== 'sleepy') { z.style.opacity = 0; return; }
@@ -227,12 +236,22 @@ html, body { margin:0; height:100%; background:#fff8ee; overflow:hidden; }
       z.style.left = `calc(50% + ${8 + 10 * u}vh)`; z.style.top = `${30 - 22 * u}%`; z.style.opacity = Math.sin(u * Math.PI);
       z.style.fontSize = `${3 + 3 * u}vh`;
     });
-    requestAnimationFrame(frame);
   }
+  // a page the child can't see (app in the background, TV friend offstage) stops drawing and frees its frames
+  function setRunning() {
+    const run = !appPaused && !document.hidden;
+    if (!run && raf) {
+      cancelAnimationFrame(raf); raf = 0;
+      for (const v of bmp.values()) if (v.ready && v.ready !== lastGood && v.ready.close) v.ready.close();
+      bmp.clear();
+    } else if (run && !raf) { dirty = true; raf = requestAnimationFrame(frame); }
+  }
+  window.chikuuPause = (p) => { appPaused = !!p; setRunning(); };
+  document.addEventListener('visibilitychange', setRunning);
   window.chikuuState = () => ({ held, turnTo, play: play && play.name, shown, mood, zoom, cached: bmp.size });   // for checks
-  warm(SEG.idle); warm(SEG.blink); warm(SEG.wave);
-  idle(); requestAnimationFrame(frame);
-  setTimeout(() => warm(SEG.turn.filter((_, k) => k % 3 === 0)), 1500);   // a few turn views ready for the first drag
+  warm(SEG.idle); warm(SEG.blink);
+  idle(); raf = requestAnimationFrame(frame);
+  setTimeout(() => warm(SEG.turn.filter((_, k) => k % 4 === 0)), 1500);   // a few turn views ready for the first drag
   try { st.focus({ preventScroll: true }); } catch (_) {}
 })();
 </script>
@@ -377,8 +396,7 @@ html, body { margin:0; height:100%; background:#fff8ee; overflow:hidden; }
   // ---- gestures ----
   let down = null, path = [];
   stage.addEventListener('pointerdown', (e) => {
-    audio();
-    startMic();
+    audio();   // the microphone starts only from the talk button, never from touching the friend
     down = { x: e.clientX, y: e.clientY, t: performance.now() };
     path = [{ x: e.clientX, t: down.t }];
   }, { passive: true });
@@ -429,7 +447,7 @@ html, body { margin:0; height:100%; background:#fff8ee; overflow:hidden; }
       let chunks = [], loud = 0, quietSince = 0, startAt = 0;
       const ON = 0.035, OFF = 0.018, MAX_S = 6;
       proc.onaudioprocess = (ev) => {
-        if (pushMode) { if (holding) held.push(new Float32Array(ev.inputBuffer.getChannelData(0))); return; }
+        if (pushMode) { if (holding && held.length * 2048 < ctx.sampleRate * MAX_S) held.push(new Float32Array(ev.inputBuffer.getChannelData(0))); return; }   // at most MAX_S seconds
         const now = ctx.currentTime;
         if (playing || now < quietUntil) { if (!listening) loud = 0; return; } // not our own sounds
         const x = ev.inputBuffer.getChannelData(0);
@@ -490,12 +508,13 @@ html, body { margin:0; height:100%; background:#fff8ee; overflow:hidden; }
       const n = held.reduce((a, c) => a + c.length, 0);
       console.log('chikuu: talk up, ' + held.length + ' chunks, ' + n + ' samples');
       if (ctx && n > ctx.sampleRate * 0.3) sayBack(held); // said something: say it back
+      else mood('hello');                                 // a quick tap: the friend waves back
       held = [];
     };
     talkBtn.addEventListener('pointerdown', press);
     talkBtn.addEventListener('pointerup', release);
     talkBtn.addEventListener('pointercancel', release);
-    talkBtn.addEventListener('pointerleave', release);
+    window.addEventListener('pointerup', (e) => { if (holding) release(e); });   // lifting anywhere ends the hold
   };
   function sayBack(chunks) {
     const n = chunks.reduce((a, c) => a + c.length, 0);
@@ -505,8 +524,8 @@ html, body { margin:0; height:100%; background:#fff8ee; overflow:hidden; }
     const src = ctx.createBufferSource();
     src.buffer = buf;
     src.playbackRate.value = 1.45; // higher and faster: the friend's funny voice
-    const gain = ctx.createGain(); gain.gain.value = 1.6;
-    src.connect(gain); gain.connect(ctx.destination);
+    const gain = ctx.createGain(); gain.gain.value = 1.0;
+    src.connect(gain); gain.connect(master);   // no louder than the other sounds
     playing = true;
     talkFor(buf.duration / 1.45 + 0.2);
     src.onended = () => { setTimeout(() => { playing = false; }, 300); };
