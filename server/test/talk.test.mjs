@@ -83,7 +83,7 @@ test('reply: happy path calls Claude with the friend persona and a JSON schema, 
   assert.equal(calls.length, 1);
   const p = calls[0].params;
   assert.equal(p.model, 'claude-haiku-5-5');
-  assert.match(p.system, /You are Surya/);
+  assert.match(p.system, /You are Chiku/); // the name comes from content/characters.json
   assert.match(p.system, /Never ask personal questions/);
   assert.match(p.system, /Telugu/);
   assert.deepEqual(p.output_config.format.schema.required, ['reply', 'flagged']);
