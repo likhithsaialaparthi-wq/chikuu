@@ -9,6 +9,7 @@ import 'package:webview_flutter_android/webview_flutter_android.dart';
 
 import '../app/controller.dart';
 import '../app/theme.dart';
+import '../talk/talk_session.dart';
 
 /// Friend id -> bundled 3D page.
 const Map<String, String> kFriend3dPages = {
@@ -95,6 +96,9 @@ class FriendMoods {
   static const _sayJs = 'window.chikuuSay && window.chikuuSay()';
 }
 
+/// Makes the live-talk session for the friend [friendId] whose mouth is [moods].
+typedef LiveTalkFactory = TalkSession Function(String friendId, FriendMoods moods);
+
 class Friend3dView extends StatefulWidget {
   final String friendId;
   final FriendMoods? moods;
@@ -106,7 +110,12 @@ class Friend3dView extends StatefulWidget {
   /// and the friend says it back in a funny voice. All on the phone: nothing recorded is kept or sent.
   final bool talk;
 
-  const Friend3dView({super.key, required this.friendId, this.moods, this.allowMic = false, this.talk = false});
+  /// Live talk (test only): with [talk] and [moods], a Flutter hold-to-talk button replaces the
+  /// page's echo button and the friend answers through a [TalkSession] made by this.
+  final LiveTalkFactory? liveTalk;
+
+  const Friend3dView(
+      {super.key, required this.friendId, this.moods, this.allowMic = false, this.talk = false, this.liveTalk});
 
   /// Test seam: when set, built instead of the WebView.
   static Widget Function(BuildContext context, String friendId)? debugBuilder;
@@ -119,6 +128,7 @@ class _Friend3dViewState extends State<Friend3dView> {
   WebViewController? _web;
   bool _micOk = false;
   bool _loaded = false;
+  TalkSession? _talk;
 
   /// One recorder for permission checks, made on first use and disposed with the view.
   AudioRecorder? _recorder;
@@ -129,6 +139,7 @@ class _Friend3dViewState extends State<Friend3dView> {
   @override
   void initState() {
     super.initState();
+    _startTalk();
     if (_testMode) return;
     if (widget.allowMic) {
       _mic.hasPermission().then((ok) => _micOk = ok).catchError((_) => false);
@@ -143,11 +154,28 @@ class _Friend3dViewState extends State<Friend3dView> {
       if (old.moods?._run == _run) old.moods?.pageGone();
       if (_loaded) widget.moods?.pageLoaded(_run);
     }
+    if (old.friendId != widget.friendId || old.moods != widget.moods || (old.liveTalk == null) != (widget.liveTalk == null)) {
+      _endTalk();
+      _startTalk();
+    }
     if (old.friendId != widget.friendId && !_testMode) _load();
+  }
+
+  void _startTalk() {
+    final make = widget.liveTalk, moods = widget.moods;
+    if (widget.talk && make != null && moods != null) _talk = make(widget.friendId, moods);
+  }
+
+  /// The session ends with the screen (or friend): its history is dropped.
+  void _endTalk() {
+    final t = _talk;
+    _talk = null;
+    if (t != null) t.end().whenComplete(t.dispose);
   }
 
   @override
   void dispose() {
+    _endTalk();
     if (widget.moods?._run == _run) widget.moods?.pageGone();
     _recorder?.dispose().catchError((_) {});
     super.dispose();
@@ -181,7 +209,8 @@ class _Friend3dViewState extends State<Friend3dView> {
         ..setNavigationDelegate(NavigationDelegate(onPageFinished: (_) {
           if (!mounted) return;
           _loaded = true;
-          if (widget.talk) _run('window.chikuuShowTalk && window.chikuuShowTalk()');
+          // live talk uses its own button: the page's echo button stays hidden
+          if (widget.talk && _talk == null) _run('window.chikuuShowTalk && window.chikuuShowTalk()');
           widget.moods?.pageLoaded(_run);
         }));
       // the friend may greet the child in their own voice without a tap first
@@ -200,10 +229,57 @@ class _Friend3dViewState extends State<Friend3dView> {
   @override
   Widget build(BuildContext context) {
     final test = Friend3dView.debugBuilder;
-    if (test != null) return test(context, widget.friendId);
     final web = _web;
-    return web == null || !kFriend3dPages.containsKey(widget.friendId)
-        ? const SizedBox.shrink()
-        : WebViewWidget(controller: web);
+    final Widget friend = test != null
+        ? test(context, widget.friendId)
+        : web == null || !kFriend3dPages.containsKey(widget.friendId)
+            ? const SizedBox.shrink()
+            : WebViewWidget(controller: web);
+    final talk = _talk;
+    if (talk == null) return friend;
+    return Stack(children: [
+      Positioned.fill(child: friend),
+      Positioned(right: 14, bottom: 14, child: LiveTalkButton(session: talk)),
+    ]);
   }
+}
+
+/// Hold to talk with the friend (live talk). Grey while the friend is busy.
+class LiveTalkButton extends StatelessWidget {
+  final TalkSession session;
+  const LiveTalkButton({super.key, required this.session});
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+        listenable: session,
+        builder: (context, _) {
+          final phase = session.phase;
+          final on = phase == TalkPhase.listening;
+          final busy = phase == TalkPhase.thinking || phase == TalkPhase.speaking;
+          return Listener(
+            key: const Key('live-talk-button'),
+            onPointerDown: (_) => session.pressDown(),
+            onPointerUp: (_) => session.pressUp(),
+            onPointerCancel: (_) => session.pressUp(),
+            child: Semantics(
+              button: true,
+              label: 'Hold to talk',
+              child: AnimatedScale(
+                scale: on ? 1.12 : 1,
+                duration: const Duration(milliseconds: 120),
+                child: Container(
+                  width: 68,
+                  height: 68,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: busy ? const Color(0xFFC9BFB2) : const Color(0xFFE8892B),
+                    boxShadow: on ? const [BoxShadow(color: Color(0x47E8892B), spreadRadius: 10)] : null,
+                  ),
+                  child: Icon(phase == TalkPhase.thinking ? Icons.more_horiz : Icons.mic_none, color: Colors.white, size: 34),
+                ),
+              ),
+            ),
+          );
+        },
+      );
 }

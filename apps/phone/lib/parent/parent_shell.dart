@@ -13,6 +13,7 @@ import 'library_screen.dart';
 import 'parent_areas.dart';
 import 'parent_entry.dart';
 import 'parent_pages.dart';
+import '../talk/live_talk.dart';
 import 'progress_screen.dart';
 
 /// "Good morning" / "Good afternoon" / "Good evening" for [now].
@@ -114,13 +115,26 @@ class ParentShell extends StatelessWidget {
           TileSpec('Friends', Icons.record_voice_over_outlined, () => _push(context, FriendSettingsListScreen(app: app))),
           _soon(context, 'Help', Icons.help_outline, 'Answers to common questions about the friends.'),
         ],
-        action: PrefSwitch(
-          key: const Key('switch-ai-voice'),
-          label: 'AI friend voice',
-          note: 'Paused for now: the friends use built-in lines.',
-          read: () => app.prefs.aiVoiceOn,
-          write: (v) => app.prefs.aiVoiceOn = v,
-        ),
+        action: Column(mainAxisSize: MainAxisSize.min, children: [
+          PrefSwitch(
+            key: const Key('switch-ai-voice'),
+            label: 'AI friend voice',
+            note: 'Paused for now: the friends use built-in lines.',
+            read: () => app.prefs.aiVoiceOn,
+            write: (v) => app.prefs.aiVoiceOn = v,
+          ),
+          const SizedBox(height: 10),
+          PrefSwitch(
+            key: const Key('switch-live-talk'),
+            label: 'Live talk (test)',
+            note: liveTalkAvailable
+                ? 'The friend on screen answers the child. Test only: the words go to our server.'
+                : 'Unavailable in this build: it needs the test server address and key.',
+            enabled: liveTalkAvailable,
+            read: () => app.prefs.liveTalkOn,
+            write: (v) => app.prefs.liveTalkOn = v,
+          ),
+        ]),
       );
 
   Widget _devicesTab(BuildContext context, VoidCallback home) => TabPage(
