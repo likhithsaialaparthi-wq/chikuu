@@ -8,7 +8,7 @@ Scope: text, pictures and screen data. **Audio / voice / talk is a separate inte
 
 ```
 library/manifest.json                 the one start file
-library/packs/core-<h>.json           words, categories, friend lines, friend registry
+library/packs/core-<h>.json           words, categories, friend lines, friend registry, voice list
 library/packs/<topic-id>-<h>.json     one curriculum topic
 library/images/graphic/<id>.webp      drawn pictures   (not built here; art pipeline)
 library/images/real/<id>.webp         real photos
@@ -55,7 +55,7 @@ Topic pack: `format`, the same tags as the manifest topic (`id title ages area m
 
 Core pack: `format`, `words` (the words.json list), `categories` (the categories.json object, `{"categories":[..]}`),
 `lines {lang: {lang, lines:[{id, lang, role, tags, text}]}}` (friend lines; `role` is a friend id or a character role), and `characters`
-(the friend registry, section 9). The builder strips every `audio` field from words.json and lines.json, so the core pack has no audio ids.
+(the friend registry, section 9), and `voices` (content/voices.json: the Sarvam voices a parent can pick, section 11). The builder strips every `audio` field from words.json and lines.json, so the core pack has no audio ids.
 
 ## 4. Image urls: one rule
 
@@ -109,6 +109,18 @@ Text that names a friend holds `{id}` instead of the name: `{surya} laughs.`, `{
 (`id`, `gender`, `names`, `personality`, `role`, `art`). Renaming or replacing a friend = edit that file and rebuild. No curriculum edits.
 Today: Surya (male) and Vennela (female).
 
+Each friend also has a `voice` (in the core pack's `characters`, like the rest of the friend):
+
+| field | meaning |
+|---|---|
+| `voice.speakers` | `{lang: Sarvam speaker id}`, e.g. `{"te": "kavitha_te_conversation"}`. A language not listed uses the backend default. |
+| `voice.pitch` | -0.5 to 0.5 (Sarvam's limit) |
+| `voice.pace` | 0.5 to 2.0 |
+| `voice.loudness` | 0.1 to 2.5 |
+
+`characters.voice_model` (`bulbul:v4-flash`) and `characters.voice_sample_rate` (24000) apply to every friend. `characters.voice_after` is for the audio build, not the app: lesson clips are played 15% slower (`lesson_stretch` 1.15, same pitch); a word said slowly after a hint is made at normal speed and then stretched by `slow_word_stretch` (1.4); the `.vis` lip-sync track is made after the stretch. A line is voiced by the friend who speaks it (its role), and a topic by its `host`. The build checks the ranges.
+Known: Surya is gender `m`, but his three voices are female; his te/hi verb forms follow `m` (left for the native-speaker review).
+
 - Reserved ids, never friend ids: `word`, `w`, `learned`, `practice` (placeholders the app already fills).
 - Slot gender: a new friend must keep the slot's gender (m/f), or the te/hi/kn text needs a native review (verbs and adjectives agree).
 - Case suffixes: a listed suffix right after the name stays outside the token (`సూర్యకి` becomes `{surya}కి`); `suffixes` per language in characters.json.
@@ -119,4 +131,33 @@ Today: Surya (male) and Vennela (female).
 
 ## 10. Audio
 
-Audio / voice / talk is a separate interface owned elsewhere. This library carries none of it.
+Audio / voice / talk is a separate interface owned elsewhere. This library carries no audio files; it carries only each
+friend's `voice` settings (section 9) and the voice list `voices` in the core pack (section 11).
+
+## 11. Parent's friend settings (rename and voice, on the phone only)
+
+The parent can rename each friend and pick its voice. This is stored on the phone (like the filters in section 6),
+never sent to a server, and changes nothing in the library.
+
+Stored as `friendOverrides`:
+
+```json
+{"surya": {"names": {"en": "Chintu", "te": "చింటూ"},
+           "voice": {"speakers": {"te": "pooja_te_conversation"}, "pitch": 0.1, "pace": 0.9, "loudness": 1.0}}}
+```
+
+- Every field is optional. Merge it over the core pack friend: `names[lang]` from the override, else the library name;
+  each `voice` field from the override, else the library value. A friend id not in the core pack is ignored.
+- Use the merged friend everywhere the name or voice is used: `Registry.render` (every `{id}` in topic and core text),
+  captions, parent screens, and the `friends` packet sent to the TV, so the TV shows the new name too.
+  A change applies at once (re-render the open screen); no rebuild, no sync.
+- Names: the parent types the English name (required, 1-20 letters). A te/hi/kn name is optional; when it is empty
+  the app shows the English name in that language too. Do not guess a script spelling.
+- The new name keeps the friend's slot gender (`gender`): Telugu and Hindi verbs in the text follow it. Say so on the screen
+  ("{old} is a boy in the stories; the new name will be talked about as a boy").
+- Voice picker: `voices.speakers[lang]` from the core pack (`content/voices.json`). Show `suggested` ones first, the rest
+  under "more voices", and `label`. Sliders: pitch -0.5..0.5, pace 0.5..2.0, loudness 0.1..2.5 (clamp).
+  "Reset" removes the override. Sarvam does not say a voice's gender: the parent listens.
+- Sample: `voices.sample[lang]` with `{name}` replaced by the friend's name. Until Sarvam audio is on the phone, speak it
+  (and every line) with the phone's own voice, using the friend's pitch and pace (mapped onto the phone voice).
+  The Sarvam speaker choice is kept and used once lines are spoken by Sarvam.

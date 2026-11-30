@@ -1,8 +1,12 @@
 // The friend on the stage. With 3D pages: the speaking friend (the cue's
 // actor, else the lead) stands big in a WebView with a name tag; at most two
-// friends' WebViews stay alive (the other one Offstage) so switching speakers
-// does not reload a page. Stage reacts, pauses and goodnight set the friend's
-// mood, and a spoken cue makes the friend talk for its length. Without 3D
+// friends' WebViews stay alive (the other one Offstage and paused) so switching
+// speakers does not reload a page. If the WebViews' renderer dies (Android) every
+// kept page is made again, at most twice a minute; after that the friend is drawn
+// in 2D. Stage reacts, pauses and goodnight set the friend's
+// mood, and a spoken cue makes the friend talk for its length. The base mood
+// is sent again every [kKeepAwake] so a page does not fall asleep on the TV.
+// The remote turns, zooms and greets the friend ([FriendRemote]). Without 3D
 // pages (or for a friend with no page) the 2D renderer draws as before.
 import 'dart:async';
 
@@ -15,9 +19,46 @@ import 'scenes.dart';
 import 'stage.dart';
 import 'stage_layout.dart';
 import 'stage_model.dart';
+import 'webview_guard.dart';
 
 /// Key of the 3D view for friend [id] (used by tests).
 ValueKey<String> friend3dKey(String id) => ValueKey('friend3d-$id');
+
+/// Key of the slot holding friend [id]'s kept view, so a kept view keeps its page while others
+/// come and go. [generation] counts the times the pages were made again after their renderer died.
+ValueKey<String> friend3dSlotKey(String id, int generation) => ValueKey('slot-$id@$generation');
+
+/// How often the base mood is sent again (a page sleeps when no mood comes).
+const kKeepAwake = Duration(seconds: 15);
+
+/// Remote keys for the friend shown in 3D (main.dart). Each call returns
+/// false when no 3D friend is shown (the key is then left to the app).
+class FriendRemote {
+  _FriendLayerState? _layer;
+
+  FriendMoods? get _shown {
+    final l = _layer;
+    final id = l?._shown;
+    return l == null || id == null ? null : l._moodsFor(id);
+  }
+
+  /// Turns the friend a step (+1 / -1).
+  bool turnBy(int steps) {
+    final f = _shown;
+    f?.turnBy(steps);
+    return f != null;
+  }
+
+  /// Zooms the friend in (> 1) or out (< 1).
+  bool zoom(double factor) {
+    final f = _shown;
+    f?.zoom(factor);
+    return f != null;
+  }
+
+  /// The friend waves hello and says its voice line.
+  bool hello() => _layer?._hello() ?? false;
+}
 
 class FriendLayer extends StatefulWidget {
   final StageModel model;
@@ -26,7 +67,11 @@ class FriendLayer extends StatefulWidget {
   /// Friend ids that have a bundled 3D page; empty = 2D stage.
   final Set<String> pages3d;
   final StageLayout layout;
-  const FriendLayer({super.key, required this.model, required this.friend, required this.pages3d, required this.layout});
+
+  /// Remote keys for the shown friend (optional).
+  final FriendRemote? remote;
+  const FriendLayer(
+      {super.key, required this.model, required this.friend, required this.pages3d, required this.layout, this.remote});
 
   @override
   State<FriendLayer> createState() => _FriendLayerState();
@@ -38,11 +83,17 @@ class _FriendLayerState extends State<FriendLayer> {
   String? _lastShown;
   final Map<String, FriendMoods> _moods = {};
 
+  /// Pages made again after their (shared) renderer died, and whether 3D was given up (drawn in 2D).
+  int _generation = 0;
+  bool _no3d = false;
+  final ReloadBudget _reloads = ReloadBudget();
+
   ReactEvent? _seenReact;
   String _base = 'neutral';
   Timer? _calm;
   Timer? _talkTimer;
   String? _talkKey;
+  Timer? _awake;
 
   StageModel get _m => widget.model;
 
@@ -53,6 +104,8 @@ class _FriendLayerState extends State<FriendLayer> {
     _base = _baseMood();
     _m.addListener(_onModel);
     _scheduleTalk();
+    _awake = Timer.periodic(kKeepAwake, (_) => _keepAwake());
+    widget.remote?._layer = this;
   }
 
   @override
@@ -62,6 +115,10 @@ class _FriendLayerState extends State<FriendLayer> {
       old.model.removeListener(_onModel);
       widget.model.addListener(_onModel);
     }
+    if (old.remote != widget.remote) {
+      if (old.remote?._layer == this) old.remote?._layer = null;
+      widget.remote?._layer = this;
+    }
   }
 
   @override
@@ -69,13 +126,29 @@ class _FriendLayerState extends State<FriendLayer> {
     _m.removeListener(_onModel);
     _calm?.cancel();
     _talkTimer?.cancel();
+    _awake?.cancel();
+    if (widget.remote?._layer == this) widget.remote?._layer = null;
     super.dispose();
   }
 
   /// The friend drawn in 3D now, or null.
   String? get _shown {
     final s = _m.speaker;
-    return s != null && widget.pages3d.contains(s) ? s : null;
+    return s != null && !_no3d && widget.pages3d.contains(s) ? s : null;
+  }
+
+  /// All kept WebViews share one renderer: when one made in [generation] reports it died, every
+  /// kept page is made again (or, after [ReloadBudget.perMinute] in a minute, drawn in 2D).
+  void _rendererGone(int generation) {
+    if (!mounted || generation != _generation || _no3d) return;
+    setState(() {
+      if (_reloads.take()) {
+        _generation++;
+      } else {
+        _no3d = true;
+        _kept.clear();
+      }
+    });
   }
 
   FriendMoods _moodsFor(String id) => _moods.putIfAbsent(id, () => FriendMoods()..last = _base);
@@ -104,6 +177,26 @@ class _FriendLayerState extends State<FriendLayer> {
       }
     }
     _scheduleTalk();
+  }
+
+  /// Sends the base mood again (not while a react or hello plays; the page
+  /// ignores it mid-gesture).
+  void _keepAwake() {
+    if (widget.pages3d.isEmpty || (_calm?.isActive ?? false)) return;
+    for (final id in _kept) {
+      _moodsFor(id).play(_base);
+    }
+  }
+
+  /// Remote OK: the shown friend waves hello and says its voice line, then calms down.
+  bool _hello() {
+    final who = _shown;
+    if (who == null) return false;
+    final f = _moodsFor(who)..play('hello');
+    f.say();
+    _calm?.cancel();
+    _calm = Timer(const Duration(milliseconds: 2400), () => f.play(_base));
+    return true;
   }
 
   /// Talks once per cue (again when cue.started moves its start), for the cue's length.
@@ -151,11 +244,19 @@ class _FriendLayerState extends State<FriendLayer> {
       if (shown != null) _lastShown = shown;
       final speaker = _m.speaker;
       final name = shown == null ? '' : _name(shown);
+      final generation = _generation;
       child = Stack(fit: StackFit.expand, children: [
         for (final id in _kept)
           Offstage(
+            key: friend3dSlotKey(id, generation),
             offstage: id != shown,
-            child: Friend3dView(key: friend3dKey(id), friendId: id, moods: _moodsFor(id)),
+            child: Friend3dView(
+              key: friend3dKey(id),
+              friendId: id,
+              moods: _moodsFor(id),
+              paused: id != shown,
+              onRendererGone: () => _rendererGone(generation),
+            ),
           ),
         if (shown == null && speaker != null) widget.friend.build(context, _m, speaker),
         if (name.isNotEmpty && l.scene != SceneName.goodnight)

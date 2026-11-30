@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 
 import '../app/controller.dart';
 import '../app/theme.dart';
+import 'friend_settings_screen.dart';
 import 'friends_3d_screen.dart';
 import 'home_screen.dart';
 import 'library_filter_screen.dart';
@@ -12,6 +13,7 @@ import 'library_screen.dart';
 import 'parent_areas.dart';
 import 'parent_entry.dart';
 import 'parent_pages.dart';
+import '../talk/live_talk.dart';
 import 'progress_screen.dart';
 
 /// "Good morning" / "Good afternoon" / "Good evening" for [now].
@@ -110,16 +112,31 @@ class ParentShell extends StatelessWidget {
         tiles: [
           TileSpec('Models type', Icons.face_outlined, () => _push(context, FriendsListScreen(app: app))),
           _soon(context, 'Usage', Icons.timer_outlined, 'See how long the friends talked and played each day.'),
-          _soon(context, 'Customize Voice', Icons.graphic_eq, 'Choose how the friends sound: speed and pitch.'),
+          TileSpec('Friends', Icons.record_voice_over_outlined, () => _push(context, FriendSettingsListScreen(app: app))),
           _soon(context, 'Help', Icons.help_outline, 'Answers to common questions about the friends.'),
         ],
-        action: PrefSwitch(
-          key: const Key('switch-ai-voice'),
-          label: 'AI friend voice',
-          note: 'Paused for now: the friends use built-in lines.',
-          read: () => app.prefs.aiVoiceOn,
-          write: (v) => app.prefs.aiVoiceOn = v,
-        ),
+        action: Column(mainAxisSize: MainAxisSize.min, children: [
+          PrefSwitch(
+            key: const Key('switch-ai-voice'),
+            label: 'AI friend voice',
+            note: 'Paused for now: the friends use built-in lines.',
+            read: () => app.prefs.aiVoiceOn,
+            write: (v) => app.prefs.aiVoiceOn = v,
+          ),
+          const SizedBox(height: 10),
+          PrefSwitch(
+            key: const Key('switch-live-talk'),
+            label: 'Live talk (test)',
+            note: liveTalkAvailable
+                ? 'Live talk sends what your child says (as text) to our server and to an AI model '
+                    "(Claude by Anthropic) to write the friend's reply, and to Sarvam for speech. "
+                    'Replies are checked by a safety filter but not by a person. Stay nearby.'
+                : 'Unavailable in this build: it needs the server address and app key.',
+            enabled: liveTalkAvailable,
+            read: () => app.prefs.liveTalkOn,
+            write: (v) => app.prefs.liveTalkOn = v,
+          ),
+        ]),
       );
 
   Widget _devicesTab(BuildContext context, VoidCallback home) => TabPage(

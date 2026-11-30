@@ -1,13 +1,35 @@
 // Consent in plain words (LLD 19). No child screen without it.
+import 'dart:async';
+
 import 'package:flutter/material.dart';
+import 'package:record/record.dart';
 
 import '../app/controller.dart';
 import '../app/theme.dart';
-import '../speech/sarvam.dart';
 
 class ConsentScreen extends StatefulWidget {
   final AppController app;
-  const ConsentScreen({super.key, required this.app});
+
+  /// Kid entry: called once consent is saved. Without it, Agree moves the TV session on.
+  final VoidCallback? onAccepted;
+  const ConsentScreen({super.key, required this.app, this.onAccepted});
+
+  /// Asks the phone for the microphone (now, not mid-game). Replaceable in
+  /// widget tests, where creating the recorder fails.
+  @visibleForTesting
+  static Future<bool> Function() askMic = _askMic;
+
+  static Future<bool> _askMic() async {
+    final rec = AudioRecorder();
+    try {
+      return await rec.hasPermission();
+    } catch (_) {
+      return false;
+    } finally {
+      unawaited(rec.dispose());
+    }
+  }
+
   @override
   State<ConsentScreen> createState() => _ConsentScreenState();
 }
@@ -88,10 +110,14 @@ class _ConsentScreenState extends State<ConsentScreen> {
               const SizedBox(height: 12),
               _section(Icons.phone_android, C.green, C.greenSoft, 'Stored on this phone',
                   'Your child\'s nickname, age band, word results and timings.'),
-              _section(Icons.cloud_off_outlined, C.orange, C.pAmberSoft, 'Never stored',
-                  'Audio, recordings or photos. No camera is used.'),
+              _section(Icons.cloud_off_outlined, C.orange, C.pAmberSoft, "We don't store your child's voice.",
+                  'No recordings or photos are kept. No camera is used.'),
               _section(Icons.record_voice_over_outlined, C.pAmber, C.biscuit, 'Who hears speech while playing',
                   'Sarvam, Wispr and Google (the phone\'s recogniser) turn speech into text. The app keeps none of it.'),
+              _section(Icons.forum_outlined, C.pAmber, C.biscuit, 'Live talk (only if a parent turns it on)',
+                  'If a parent turns on Live talk, what your child says goes as text to our server and to an AI model '
+                  '(Claude by Anthropic) and to Sarvam for speech; replies are written by AI and checked by a filter, '
+                  'not a person.'),
               _section(Icons.delete_outline, C.pAmber, C.biscuit, 'Delete everything',
                   'Available at any time from the menu on the home screen.'),
             ]),
@@ -124,17 +150,15 @@ class _ConsentScreenState extends State<ConsentScreen> {
               ]),
             ),
           ),
-          const SizedBox(height: 20),
+          const SizedBox(height: 14),
+          Text('Next, the phone asks to use the microphone, so your child can talk with the friends.',
+              key: const Key('consent-mic-note'), textAlign: TextAlign.center, style: bodyStyle(size: 14, color: C.pMute)),
+          const SizedBox(height: 14),
           BigButton(
+            key: const Key('consent-agree'),
             label: 'Agree & Continue',
             icon: Icons.arrow_forward,
-            onPressed: _ok
-                ? () async {
-                    final s = widget.app.childSpeech;
-                    if (s is SarvamProvider) await s.ensurePermission(); // mic permission now, not mid-game
-                    widget.app.machine.consentAccepted();
-                  }
-                : null,
+            onPressed: _ok ? _agree : null,
           ),
           const SizedBox(height: 12),
           Text('You can delete everything any time from the home screen menu.',
@@ -142,6 +166,18 @@ class _ConsentScreenState extends State<ConsentScreen> {
         ],
       ),
     );
+  }
+
+  Future<void> _agree() async {
+    await ConsentScreen.askMic();
+    final done = widget.onAccepted;
+    if (done == null) {
+      widget.app.machine.consentAccepted();
+      return;
+    }
+    await widget.app.saveConsent();
+    widget.app.machine.hasConsent = true;
+    done();
   }
 
   Widget _section(IconData icon, Color fg, Color bg, String title, String body) => Container(

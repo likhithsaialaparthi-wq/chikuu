@@ -267,7 +267,45 @@ def load_friends() -> Friends:
             raise BuildError(f"characters.json: friend id '{f['id']}' must be lowercase letters and not {RESERVED_TOKENS}")
         if f.get("gender") not in ("m", "f") or not all(f["names"].get(lg) for lg in ("en", "te", "hi")):
             raise BuildError(f"characters.json: friend '{f['id']}' needs gender m/f and names en, te, hi")
+        check_voice(f)
+    known = {s["id"] for lst in load_voice_catalog()["speakers"].values() for s in lst}
+    for f in reg["friends"]:
+        for lg, spk in f["voice"]["speakers"].items():
+            if spk not in known:
+                raise BuildError(f"characters.json: friend '{f['id']}' voice speakers.{lg} '{spk}' is not in content/voices.json")
     return Friends(reg)
+
+
+def load_voice_catalog() -> dict:
+    """content/voices.json: the Sarvam speakers a parent can pick for a friend (LIBRARY-API.md section 10)."""
+    cat = json.loads((CONTENT / "voices.json").read_text(encoding="utf-8"))
+    for lg, lst in cat["speakers"].items():
+        if lg not in LANGS or not lst:
+            raise BuildError(f"voices.json: speakers.{lg}: unknown language or empty list")
+        for s in lst:
+            if not re.fullmatch(r"[a-z0-9_]+", s.get("id", "")) or not s.get("label") or not isinstance(s.get("suggested"), bool):
+                raise BuildError(f"voices.json: speakers.{lg}: bad entry {s!r} (needs id, label, suggested)")
+    if set(cat.get("sample", {})) < set(cat["speakers"]) or any("{name}" not in x for x in cat["sample"].values()):
+        raise BuildError("voices.json: sample needs a sentence with {name} for every language")
+    return cat
+
+
+# Sarvam bulbul limits (docs.sarvam.ai, checked 29 Nov) for the voice settings in characters.json (LIBRARY-API.md section 9).
+VOICE_RANGES = {"pitch": (-0.5, 0.5), "pace": (0.5, 2.0), "loudness": (0.1, 2.5)}
+
+
+def check_voice(f: dict) -> None:
+    v = f.get("voice")
+    where = f"characters.json: friend '{f['id']}' voice"
+    if not isinstance(v, dict) or not isinstance(v.get("speakers"), dict) or not v["speakers"]:
+        raise BuildError(f"{where}: needs speakers {{lang: Sarvam speaker id}}, pitch, pace, loudness")
+    for lg, spk in v["speakers"].items():
+        if lg not in LANGS or not isinstance(spk, str) or not re.fullmatch(r"[a-z0-9_]+", spk):
+            raise BuildError(f"{where}: speakers.{lg} must be a language in {LANGS} with a speaker id like kavitha_te_conversation")
+    for k, (lo, hi) in VOICE_RANGES.items():
+        x = v.get(k)
+        if isinstance(x, bool) or not isinstance(x, (int, float)) or not lo <= x <= hi:
+            raise BuildError(f"{where}: {k} must be a number from {lo} to {hi} (Sarvam's limit), got {x!r}")
 
 
 RESERVED_TOKENS = {"word", "w", "learned", "practice"}  # placeholders the app already fills
@@ -344,6 +382,7 @@ def core_pack(friends: Friends) -> dict:
         "categories": json.loads((CONTENT / "categories.json").read_text(encoding="utf-8")),
         "lines": lines,
         "characters": friends.registry,
+        "voices": load_voice_catalog(),
     }
 
 

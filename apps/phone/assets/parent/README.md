@@ -6,12 +6,12 @@ Best: square, the whole character on a transparent background (it sits on the cr
 
 | File | Where it shows | Now |
 |---|---|---|
-| home.png | Big picture on the parent Home | Surya waving |
+| home.png | Big picture on the parent Home | Surya waving (from his motion clip) |
 | plan.png | Top right of the Plan tab | Surya standing |
 | report.png | Top right of the Report tab | Surya cheering |
-| models.png | Top right of the Model Settings tab | group picture (missing) |
-| devices.png | Top right of the Devices tab | group picture (missing) |
-| settings.png | Top right of the Settings tab | group picture (missing) |
-| soon.png | "Coming soon" pages | group picture (missing) |
+| models.png | Top right of the Model Settings tab | Vennela standing |
+| devices.png | Top right of the Devices tab | Akka waving |
+| settings.png | Top right of the Settings tab | Vennela waving |
+| soon.png | "Coming soon" pages | Akka cheering |
 
 The Login screen keeps the group picture on purpose.

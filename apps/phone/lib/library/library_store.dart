@@ -32,7 +32,8 @@ class LibraryStore {
     usingBundledCore = pack == null;
     pack ??= CorePack.fromJson((jsonDecode(await bundledCore()) as Map).cast());
     if (pack.characters.isEmpty && bundledCharacters != null) {
-      pack = CorePack(pack.words, pack.categories, pack.lines, FriendRegistry.fromJson(jsonDecode(await bundledCharacters!())));
+      pack = CorePack(pack.words, pack.categories, pack.lines, FriendRegistry.fromJson(jsonDecode(await bundledCharacters!())),
+          voices: pack.voices);
     }
     return pack;
   }

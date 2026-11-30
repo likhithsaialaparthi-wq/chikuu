@@ -26,7 +26,11 @@ class StageModel extends ChangeNotifier {
   final Stopwatch clock = Stopwatch()..start();
   int get nowMs => clock.elapsedMilliseconds;
 
-  StageModel({this.registry = const FriendRegistry([])});
+  StageModel({this.registry = const FriendRegistry([]), this.guests = const {}});
+
+  /// Friends outside the registry that are still shown when they speak (the
+  /// 3D friends with a bundled page, see main.dart).
+  final Set<String> guests;
 
   /// The friends (names, art). Starts as the bundled `characters.json`; the
   /// phone replaces it with a `friends` packet after pairing ([setRegistry]).
@@ -136,12 +140,12 @@ class StageModel extends ChangeNotifier {
     return [for (final f in registry.friends) f.id];
   }
 
-  /// Who is talking (drawn in front): the cue's actor when it is on stage,
-  /// else the registry lead.
+  /// Who is talking (drawn in front): the cue's actor when it is on stage or
+  /// a [guests] friend, else the registry lead.
   String? get speaker {
     final a = actors;
     final c = cue?.actor;
-    if (c != null && a.contains(c)) return c;
+    if (c != null && (a.contains(c) || guests.contains(c))) return c;
     final lead = registry.lead?.id;
     if (lead != null && a.contains(lead)) return lead;
     return a.isEmpty ? null : a.first;

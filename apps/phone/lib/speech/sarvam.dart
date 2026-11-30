@@ -3,6 +3,8 @@
 // begin() -> {"type":"start"} and PCM16 16 kHz mono frames of 100 ms;
 // finish() -> {"type":"finish"}; cancel() -> {"type":"cancel"}.
 // No audio is kept: frames go straight to the socket.
+// The proxy takes BACKEND_TOKEN, or (live talk on) the phone's install token
+// from [SarvamProvider.auth]. Release builds open only wss:// sockets.
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
@@ -10,12 +12,21 @@ import 'dart:math';
 import 'dart:typed_data';
 
 import 'package:chikuu_core/chikuu_core.dart';
+import 'package:flutter/foundation.dart' show kReleaseMode;
 import 'package:record/record.dart';
 
 class SarvamProvider implements SpeechProvider {
   final String wsBase; // ws://host:8787
   final String token;
-  SarvamProvider({required this.wsBase, required this.token});
+  /// Release build: only wss:// sockets are opened.
+  final bool release;
+  SarvamProvider({required this.wsBase, required this.token, this.release = kReleaseMode});
+
+  /// Live talk on: the install token for the proxy, used instead of [token].
+  Future<String> Function()? auth;
+
+  /// Live talk on: the proxy refused [auth]'s token (401/403).
+  void Function(String refused)? onAuthRefused;
 
   @override
   String get id => 'sarvam';
@@ -61,8 +72,15 @@ class SarvamProvider implements SpeechProvider {
     };
     final uri = Uri.parse('$wsBase/stt-proxy').replace(queryParameters: q);
     final turn = r.turnId;
+    if (release && uri.scheme != 'wss') {
+      _end(SpeechError(turn, SpeechErrorKind.server, 'insecure backend'));
+      return;
+    }
+    final auth = this.auth;
+    var bearer = token;
     try {
-      final ws = await WebSocket.connect(uri.toString(), headers: {'Authorization': 'Bearer $token'})
+      if (auth != null) bearer = await auth().timeout(const Duration(seconds: 6));
+      final ws = await WebSocket.connect(uri.toString(), headers: {'Authorization': 'Bearer $bearer'})
           .timeout(const Duration(seconds: 4));
       if (turn != _turn || _ended) {
         ws.close();
@@ -79,7 +97,9 @@ class SarvamProvider implements SpeechProvider {
         _sendStart();
       }
     } on WebSocketException catch (e) {
-      if (turn == _turn) _end(SpeechError(turn, _kindFromHandshake(e.message), e.message));
+      final kind = _kindFromHandshake(e.message);
+      if (kind == SpeechErrorKind.auth && auth != null) onAuthRefused?.call(bearer); // the next turn registers again
+      if (turn == _turn) _end(SpeechError(turn, kind, e.message));
     } catch (e) {
       if (turn == _turn) _end(SpeechError(turn, SpeechErrorKind.noNetwork, '$e'));
     }
@@ -130,6 +150,7 @@ class SarvamProvider implements SpeechProvider {
 
   Future<void> _sendStart() async {
     _ws?.add(jsonEncode({'type': 'start'}));
+    final turn = _turn;
     try {
       final stream = await _rec.startStream(const RecordConfig(
         encoder: AudioEncoder.pcm16bits,
@@ -137,6 +158,13 @@ class SarvamProvider implements SpeechProvider {
         numChannels: 1,
         noiseSuppress: true,
       ));
+      if (_ended || turn != _turn) {
+        // finish()/cancel() ran while the mic was opening: close it again
+        try {
+          await _rec.stop();
+        } catch (_) {}
+        return;
+      }
       _mic = stream.listen(_onPcm);
     } catch (e) {
       _end(SpeechError(_turn, SpeechErrorKind.server, 'mic: $e'));

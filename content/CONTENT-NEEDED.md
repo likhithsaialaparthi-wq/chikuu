@@ -130,7 +130,7 @@ Bathukamma, Gandhi Jayanti, Navaratri/Dussehra, Diwali, Children's Day, Guru Nan
 | Friend art: Akka, Tammudu, Surya, Vennela (mouth shapes, poses) | **YOU** (Gemini) + art session | `art/` folder, other session owns it |
 | Festival outfits for friends (optional) | **YOU** | e.g. kurta for Diwali, sweater for December |
 | Home screen backgrounds per month | **YOU** | 12 pictures, 1920×1080 |
-| Voice per friend | **YOU choose** | pick 4 Sarvam speakers (2 for te, 2 for hi) by listening; put ids in `voices.json` |
+| Voice per friend | done (29 Nov) | `voice` block per friend in `content/characters.json` (speaker per language, pitch, pace, loudness) |
 | Family voice stories | parents | recorded in the parent app later |
 
 ## 7. For Claude (DRAFT, you approve once)

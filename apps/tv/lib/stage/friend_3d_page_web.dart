@@ -11,7 +11,10 @@ import 'package:web/web.dart' as web;
 class Friend3dPage {
   /// Called each time a page has finished loading.
   final void Function() onLoaded;
-  Friend3dPage({required this.onLoaded});
+
+  /// Not called on the web (an iframe's crash does not close the app).
+  final void Function() onGone;
+  Friend3dPage({required this.onLoaded, required this.onGone});
 
   web.HTMLIFrameElement? _frame;
   String? _src;
@@ -36,6 +39,7 @@ class Friend3dPage {
       ..backgroundColor = 'transparent'
       ..pointerEvents = 'none'; // the TV has no pointer; keys stay with the app
     f.setAttribute('allowtransparency', 'true');
+    f.setAttribute('allow', 'autoplay'); // the friend's voice line, without a tap
     f.tabIndex = -1;
     f.onload = ((web.Event _) {
       _loaded = true;
@@ -44,6 +48,9 @@ class Friend3dPage {
     final src = _src;
     if (src != null) f.src = src;
   }
+
+  /// The page is no longer shown.
+  void dispose() {}
 
   /// Runs [js] in the loaded page (dropped while it loads).
   void run(String js) {

@@ -10,11 +10,29 @@
 // LIBRARY_URL (optional) points at the content library; default BACKEND_URL/library/.
 // RELAY_URL (optional) is the server relay for TVs shown by code (web TV on
 // Samsung/LG); default: the library's host at /relay, else chikuu.nohumans.in.
+//
+// Live talk needs BACKEND_URL and APP_KEY (the app's key for the server's
+// /talk/register; passed at build time from an environment variable, see
+// tool/build_release.cmd). Release builds talk only to https/wss backends.
+// Debug builds only: TALK_DEV=true uses the old /dev/chat and /dev/tts routes
+// with BACKEND_TOKEN instead, for local testing.
 import 'package:chikuu_core/chikuu_core.dart' show defaultRelayUrl;
+import 'package:flutter/foundation.dart' show kReleaseMode;
 
 abstract final class AppConfig {
   static const backendUrl = String.fromEnvironment('BACKEND_URL');
   static const backendToken = String.fromEnvironment('BACKEND_TOKEN');
+  static const appKey = String.fromEnvironment('APP_KEY');
+
+  /// Debug builds only: live talk over the test routes /dev/* (BACKEND_TOKEN).
+  static const talkDev = !kReleaseMode && bool.fromEnvironment('TALK_DEV') && backendToken != '';
+
+  /// [url] may carry the child's words: https always; http only outside
+  /// [release] builds (a phone on the home network talking to a dev server).
+  static bool backendAllowed(String url, {bool release = kReleaseMode}) {
+    final scheme = Uri.tryParse(url)?.scheme;
+    return scheme == 'https' || (scheme == 'http' && !release);
+  }
   static const defaultTvPort = 47800;
 
   /// Content library root (LIBRARY-API.md). Same value later for S3/CDN.

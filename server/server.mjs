@@ -10,6 +10,9 @@ import { makeAnthropic } from './src/plan.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url));
 loadDotEnv(path.join(here, '.env'));
 const config = loadConfig();
+if (config.devRoutesRefused) {
+  console.warn(`CHIKUU_DEV_ROUTES=1 ignored: dev routes run only when HOST is 127.0.0.1 (HOST is ${config.host}).`);
+}
 
 if (!config.devToken) {
   // No .env (for example a fresh `docker compose up`): the public pages still work. The phone-only routes get a

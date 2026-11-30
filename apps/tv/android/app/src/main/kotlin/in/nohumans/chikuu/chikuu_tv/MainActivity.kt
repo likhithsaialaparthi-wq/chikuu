@@ -21,6 +21,8 @@ class MainActivity : FlutterActivity() {
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
+        // a friend page's crashed renderer must not close the app
+        flutterEngine.plugins.add(WebViewGuardPlugin())
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "chikuu/wifi").setMethodCallHandler { call, result ->
             when (call.method) {
                 "acquireMulticastLock" -> result.success(acquireMulticastLock())

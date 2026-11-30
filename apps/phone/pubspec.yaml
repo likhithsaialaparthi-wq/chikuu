@@ -46,6 +46,8 @@ dependencies:
   path_provider: ^2.1.6
   crypto: ^3.0.8
   webview_flutter: ^4.14.1
+  webview_flutter_android: ^4.14.1
+  audioplayers: ^6.8.1
 
 dev_dependencies:
   flutter_test:
@@ -72,9 +74,16 @@ flutter:
     - assets/surya.png
     - assets/splash.webp
     - assets/friends3d/
+    - assets/friends3d/surya/
+    - assets/friends3d/vennela/
+    - assets/friends3d/akka/
+    - assets/friends3d/elder_brother/
+    - assets/friends3d/younger_brother/
+    - assets/friends3d/younger_sister/
     - assets/parent/
     - assets/content/
     - assets/library/
+    - assets/fonts/
 
   # To add assets to your application, add an assets section, like this:
   # assets:

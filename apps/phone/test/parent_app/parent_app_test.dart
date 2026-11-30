@@ -207,7 +207,7 @@ void main() {
       'Performance Report',
       ['Thinking', 'Language', 'Stories', 'Maths', 'Games', 'Creativity', 'Culture', 'Habits', 'Overall Report']
     ),
-    'tab-models': ('Model Settings', ['Models type', 'Usage', 'Customize Voice', 'Help', 'AI friend voice: off']),
+    'tab-models': ('Model Settings', ['Models type', 'Usage', 'Friends', 'Help', 'AI friend voice: off']),
     'tab-devices': ('Devices connected', ['TVs', 'Bluetooth', 'Camera', 'Help', 'Use the TV: on']),
     'tab-settings': (
       'Settings',
@@ -233,7 +233,7 @@ void main() {
   });
 
   const comingSoon = {
-    'tab-models': ['Usage', 'Customize Voice', 'Help'],
+    'tab-models': ['Usage', 'Help'],
     'tab-devices': ['Bluetooth', 'Camera', 'Help'],
     'tab-settings': ['Billing', 'Usage', 'Community', 'Report Bug', 'Request New features'],
   };
@@ -282,10 +282,18 @@ void main() {
     final app = await _pump(t, profiles: {'Asha': '1234'}, unlocked: 'Asha');
     await t.tap(find.byKey(const Key('tab-models')));
     await t.pumpAndSettle();
-    await t.tap(find.byType(Switch));
+    await t.tap(find.descendant(of: find.byKey(const Key('switch-ai-voice')), matching: find.byType(Switch)));
     await t.pumpAndSettle();
     expect(app.prefs.aiVoiceOn, isTrue);
     expect(find.text('AI friend voice: on'), findsOneWidget);
+    // live talk needs BACKEND_URL and BACKEND_TOKEN: without them it shows it is unavailable and stays off
+    final live = find.descendant(of: find.byKey(const Key('switch-live-talk')), matching: find.byType(Switch));
+    expect(t.widget<Switch>(live).onChanged, isNull);
+    expect(find.text('Live talk (test): off'), findsOneWidget);
+    expect(find.textContaining('Unavailable in this build'), findsOneWidget);
+    await t.tap(live);
+    await t.pumpAndSettle();
+    expect(app.prefs.liveTalkOn, isFalse);
     await _tapText(t, 'Models type');
     expect(app.content.registry.friends, isNotEmpty);
     for (final f in app.content.registry.friends) {
@@ -308,7 +316,7 @@ void main() {
   });
 
   test('new parent files never hardcode a friend name', () {
-    for (final f in ['parent_entry.dart', 'parent_shell.dart', 'parent_pages.dart', 'parent_areas.dart']) {
+    for (final f in ['parent_entry.dart', 'parent_shell.dart', 'parent_pages.dart', 'parent_areas.dart', 'friend_settings_screen.dart']) {
       final src = File('lib/parent/$f').readAsStringSync().toLowerCase();
       for (final name in ['surya', 'vennela', 'akka']) {
         expect(src.contains(name), isFalse, reason: '$name in $f');

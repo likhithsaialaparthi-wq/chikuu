@@ -1,0 +1,538 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Chelli</title>
+<!-- Chelli, played from the friend's own motion clip (real waving, jumping, turning). Built by make_friend_page.py. -->
+<style>
+html, body { margin:0; height:100%; background:#fff8ee; overflow:hidden; }
+#stage { position:fixed; inset:0; touch-action:none; -webkit-user-select:none; user-select:none; outline:none; }
+#fig { position:absolute; inset:0; width:100%; height:100%; display:block; pointer-events:none; }
+#shadow { position:absolute; left:50%; bottom:calc(4% - 1.2vh); width:min(30vh, 50vw); height:3.4vh; border-radius:50%;
+          background:radial-gradient(closest-side, rgba(90,70,40,.26), rgba(90,70,40,0)); transform:translateX(-50%); pointer-events:none; }
+.z { position:absolute; font:700 5vh "Trebuchet MS", sans-serif; color:#8a7bd0; opacity:0; pointer-events:none; }
+</style></head><body>
+<main><div id="stage" tabindex="0" aria-label="Chelli"><div id="shadow"></div><canvas id="fig"></canvas><span class="z">z</span><span class="z">z</span><span class="z">Z</span></div></main>
+<script>
+(function () {
+  'use strict';
+  const F = ["younger_sister/000.webp", "younger_sister/001.webp", "younger_sister/002.webp", "younger_sister/003.webp", "younger_sister/004.webp", "younger_sister/005.webp", "younger_sister/006.webp", "younger_sister/007.webp", "younger_sister/008.webp", "younger_sister/009.webp", "younger_sister/010.webp", "younger_sister/011.webp", "younger_sister/012.webp", "younger_sister/013.webp", "younger_sister/014.webp", "younger_sister/015.webp", "younger_sister/016.webp", "younger_sister/017.webp", "younger_sister/018.webp", "younger_sister/019.webp", "younger_sister/020.webp", "younger_sister/021.webp", "younger_sister/022.webp", "younger_sister/023.webp", "younger_sister/024.webp", "younger_sister/025.webp", "younger_sister/026.webp", "younger_sister/027.webp", "younger_sister/028.webp", "younger_sister/029.webp", "younger_sister/030.webp", "younger_sister/031.webp", "younger_sister/032.webp", "younger_sister/033.webp", "younger_sister/034.webp", "younger_sister/035.webp", "younger_sister/036.webp", "younger_sister/037.webp", "younger_sister/038.webp", "younger_sister/039.webp", "younger_sister/040.webp", "younger_sister/041.webp", "younger_sister/042.webp", "younger_sister/043.webp", "younger_sister/044.webp", "younger_sister/045.webp", "younger_sister/046.webp", "younger_sister/047.webp", "younger_sister/048.webp", "younger_sister/049.webp", "younger_sister/050.webp", "younger_sister/051.webp", "younger_sister/052.webp", "younger_sister/053.webp", "younger_sister/054.webp", "younger_sister/055.webp", "younger_sister/056.webp", "younger_sister/057.webp", "younger_sister/058.webp", "younger_sister/059.webp", "younger_sister/060.webp", "younger_sister/061.webp", "younger_sister/062.webp", "younger_sister/063.webp", "younger_sister/064.webp", "younger_sister/065.webp", "younger_sister/066.webp", "younger_sister/067.webp", "younger_sister/068.webp", "younger_sister/069.webp", "younger_sister/070.webp", "younger_sister/071.webp", "younger_sister/072.webp", "younger_sister/073.webp", "younger_sister/074.webp", "younger_sister/075.webp", "younger_sister/076.webp", "younger_sister/077.webp", "younger_sister/078.webp", "younger_sister/079.webp", "younger_sister/080.webp", "younger_sister/081.webp", "younger_sister/082.webp", "younger_sister/083.webp", "younger_sister/084.webp", "younger_sister/085.webp", "younger_sister/086.webp", "younger_sister/087.webp", "younger_sister/088.webp", "younger_sister/089.webp", "younger_sister/090.webp", "younger_sister/091.webp", "younger_sister/092.webp", "younger_sister/093.webp", "younger_sister/094.webp", "younger_sister/095.webp", "younger_sister/096.webp", "younger_sister/097.webp", "younger_sister/098.webp", "younger_sister/099.webp", "younger_sister/100.webp", "younger_sister/101.webp", "younger_sister/102.webp", "younger_sister/103.webp", "younger_sister/104.webp", "younger_sister/105.webp", "younger_sister/106.webp", "younger_sister/107.webp", "younger_sister/108.webp", "younger_sister/109.webp", "younger_sister/110.webp", "younger_sister/111.webp", "younger_sister/112.webp", "younger_sister/113.webp", "younger_sister/114.webp", "younger_sister/115.webp", "younger_sister/116.webp", "younger_sister/117.webp", "younger_sister/118.webp", "younger_sister/119.webp", "younger_sister/120.webp", "younger_sister/121.webp", "younger_sister/122.webp", "younger_sister/123.webp", "younger_sister/124.webp"], S = {"idle": [0, 1, 2, 3, 4], "blink": [5, 6, 7, 8, 9, 10, 11, 12], "wave": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35], "talk": [18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], "cheer": [35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71], "turn": [72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124]}, V = ["younger_sister/voice_0.mp3"], FW = 585, FH = 900;
+  const GFPS = 12, TFPS = 24;
+  const st = document.getElementById('stage'), cv = document.getElementById('fig'), cx = cv.getContext('2d');
+  const zs = [...document.querySelectorAll('.z')];
+  const pick = (...n) => n.map((k) => S[k]).find((s) => s && s.length) || S.idle;
+  const SEG = { idle: S.idle, blink: pick('blink', 'idle'), wave: pick('wave'), talk: pick('talk', 'wave'), cheer: pick('cheer'),
+                surprised: pick('surprised', 'cheer'), dance: pick('dance', 'cheer'), turn: S.turn };
+  const SLEEP = SEG.blink[Math.floor(SEG.blink.length / 2)];          // eyes shut
+  const NT = SEG.turn.length;
+
+  // ---- frames: decoded at screen size, at most CAP kept (cheap phones have little memory) ----
+  const LOWMEM = (navigator.deviceMemory || 4) <= 2;
+  const CAP = LOWMEM ? 20 : 40, bmp = new Map();
+  let drawH = 1, dpr = 1;
+  const shut = (b) => { if (b && b !== lastGood && b.close) b.close(); };       // the picture on screen is never closed
+  function want(i) {
+    if (bmp.has(i)) { const v = bmp.get(i); bmp.delete(i); bmp.set(i, v); return v; }
+    const rec = { ready: null };
+    bmp.set(i, rec);
+    const img = new Image(); img.src = F[i];
+    const h = Math.min(FH, Math.round(drawH * Math.min(dpr, LOWMEM ? 1 : 1.5)));
+    img.decode().then(() => (window.createImageBitmap && h < FH
+        ? createImageBitmap(img, { resizeHeight: h, resizeWidth: Math.round(h * FW / FH), resizeQuality: 'medium' }).catch(() => img)
+        : (window.createImageBitmap ? createImageBitmap(img).catch(() => img) : img)))
+      .then((b) => { if (bmp.get(i) === rec) { rec.ready = b; dirty = true; } else shut(b); }).catch(() => {});
+    while (bmp.size > CAP) { const [k, v] = bmp.entries().next().value; bmp.delete(k); shut(v.ready); }
+    return rec;
+  }
+  function warm(list) { for (const i of list.slice(0, Math.floor(CAP / 2))) want(i); }   // the rest decode as they come
+  let lastGood = null, dirty = true;
+
+  // ---- layout: as big as fits (arms out must stay on screen), feet near the bottom ----
+  function layout() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    cv.width = Math.round(innerWidth * dpr); cv.height = Math.round(innerHeight * dpr);
+    const nh = Math.min(innerHeight * 0.9, innerWidth * 0.96 * FH / FW);
+    if (Math.abs(nh - drawH) > 40) { for (const v of bmp.values()) if (v.ready && v.ready.close) v.ready.close(); bmp.clear(); lastGood = null; }
+    drawH = nh; dirty = true;
+  }
+  addEventListener('resize', layout); layout();
+
+  // ---- what plays ----
+  let play = null;                    // { seg, name, t0, loop, fps, then }
+  let mood = 'neutral', talkUntil = 0, held = null, nextBlink = performance.now() + 2500;
+  const oneShot = () => play && !play.loop;
+  function start(seg, loop, then, list) {
+    play = { seg: list || SEG[seg], name: seg, t0: performance.now(), loop: !!loop, fps: seg === 'turn' ? TFPS : GFPS, then: then || null };
+    warm(play.seg);
+  }
+  function idle() {
+    if (held !== null) { play = null; return; }
+    if (performance.now() < talkUntil) start('talk', true);
+    else if (mood === 'sleepy') play = { seg: [SLEEP], name: 'sleepy', t0: performance.now(), loop: true, fps: 1 };
+    else start('idle', true);
+  }
+  // a gesture while turned away: turn back to face the child the short way first, then do it
+  function act(fn) {
+    turnTo = null;                                   // a new move wins over a remote turn still on its way
+    if (held === null) return fn();
+    const h = held; held = null;
+    const back = h < NT / 2 ? SEG.turn.slice(0, h + 1).reverse() : SEG.turn.slice(h);
+    start('turn', false, fn, back);
+  }
+  window.chikuuMood = (m) => {
+    m = m || 'neutral';
+    if (m !== 'sleepy' && window.chikuuPoke) window.chikuuPoke();          // the app playing with the friend keeps it awake
+    // a calm/neutral nudge (the TV sends one every few seconds to keep the friend awake) never interrupts: a wave
+    // or jump finishes, and a friend the child turned round stays turned
+    if ((m === 'neutral' || m === 'calm') && (oneShot() || held !== null || turnTo !== null)) { mood = m; return; }
+    act(() => {
+      mood = m;
+      if (m === 'hello') start('wave', false, idle);
+      else if (m === 'cheer' || m === 'dance') start(m === 'dance' ? 'dance' : 'cheer', false, idle);
+      else if (m === 'surprised') start('surprised', false, idle);
+      else idle();
+    });
+  };
+  window.chikuuTalk = (s) => {
+    const sec = s == null ? 2.4 : Number(s);
+    if (sec > 0 && window.chikuuPoke && mood !== 'sleepy') window.chikuuPoke();
+    talkUntil = performance.now() + 1000 * sec;
+    if (sec > 0 && held === null && (!play || play.loop)) start('talk', true);
+  };
+  window.chikuuSpin = () => act(() => start('turn', false, idle));
+  let voiceAt = -1e9;
+  window.chikuuSay = () => {
+    if (!V.length || performance.now() - voiceAt < 1500) return;
+    voiceAt = performance.now();
+    const a = new Audio(V[Math.floor(Math.random() * V.length)]);
+    a.onloadedmetadata = () => window.chikuuTalk(a.duration || 2);
+    a.onended = () => { talkUntil = 0; if (play && play.name === 'talk') idle(); };
+    a.play().catch(() => {});
+  };
+
+  // ---- turning and zoom: touch, mouse, and the TV remote ----
+  let zoom = 1, zx = 0.5, zy = 0.45;                 // zoom centre as a share of the screen
+  const clampZ = (z) => Math.min(3, Math.max(1, z));
+  function zoomAt(z, x, y) { if (zoom === 1 && x != null) { zx = x / innerWidth; zy = y / innerHeight; } zoom = clampZ(z); dirty = true; }
+  window.chikuuZoom = (f) => zoomAt(zoom * (f || 1.25), innerWidth / 2, innerHeight * 0.4);
+  let turnTo = null;                                 // TV: animate toward a turn position
+  window.chikuuTurnBy = (steps) => {
+    const n = NT, step = Math.max(1, Math.round(n / 12));
+    const base = turnTo !== null ? turnTo : (held === null ? 0 : held);
+    if (oneShot() && play.name !== 'turn') play = null;
+    turnTo = (((base + Math.round(steps || 1) * step) % n) + n) % n;
+    if (held === null) held = 0;
+  };
+  addEventListener('keydown', (e) => {
+    const k = e.key;
+    if (k === 'ArrowLeft') window.chikuuTurnBy(-1);
+    else if (k === 'ArrowRight') window.chikuuTurnBy(1);
+    else if (k === 'ArrowUp') window.chikuuZoom(1.25);
+    else if (k === 'ArrowDown') window.chikuuZoom(0.8);
+    else if (k === 'Enter' || k === ' ' || k === 'Select') { window.chikuuMood('hello'); window.chikuuSay(); }
+    else return;
+    e.preventDefault();
+  });
+
+  const pts = new Map();
+  let drag = null, pinch = null, turnIdx = null;
+  st.addEventListener('wheel', (e) => { e.preventDefault(); zoomAt(zoom * Math.exp(-e.deltaY * 0.0015), e.clientX, e.clientY); }, { passive: false });
+  st.addEventListener('pointerdown', (e) => {
+    if (pts.size === 0 || e.isPrimary) { pts.clear(); pinch = null; window.chikuuGesture = null; }
+    pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    try { st.setPointerCapture(e.pointerId); } catch (_) {}
+    if (pts.size === 2) {                            // second finger: pinch, not turn
+      const [a, b] = [...pts.values()];
+      pinch = { d: Math.hypot(a.x - b.x, a.y - b.y) || 1, z: zoom, mx: (a.x + b.x) / 2, my: (a.y + b.y) / 2 };
+      if (drag && drag.moved) held = drag.base;      // a pinch is not a turn: put the friend back where it was
+      drag = null; turnIdx = null; window.chikuuGesture = 'pinch';
+      return;
+    }
+    if (pts.size === 1) drag = { x: e.clientX, t: performance.now(), moved: false, base: held === null ? 0 : held, flips: 0, dir: 0, lx: e.clientX };
+  });
+  st.addEventListener('pointermove', (e) => {
+    if (pts.has(e.pointerId)) pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (pinch && pts.size >= 2) {
+      const [a, b] = [...pts.values()];
+      zoomAt(pinch.z * Math.hypot(a.x - b.x, a.y - b.y) / pinch.d, pinch.mx, pinch.my); return;
+    }
+    if (!drag) return;
+    const d = Math.sign(e.clientX - drag.lx); if (d && drag.dir && d !== drag.dir) drag.flips++; if (d) drag.dir = d; drag.lx = e.clientX;
+    const dx = e.clientX - drag.x;
+    if (Math.abs(dx) > 12) drag.moved = true;
+    if (drag.moved) { turnTo = null; turnIdx = (((drag.base + Math.round(-dx / Math.max(5, innerWidth / (NT * 1.1)))) % NT) + NT) % NT; dirty = true; }
+  });
+  const up = (e) => {
+    pts.delete(e.pointerId);
+    if (pinch) { window.chikuuGesture = 'pinch'; if (pts.size === 0) pinch = null; return; }
+    if (drag && drag.moved) {
+      const dt = performance.now() - drag.t, dist = Math.abs(e.clientX - drag.x);
+      const rub = drag.flips >= 3, swipe = dt < 350 && dist > st.clientWidth * 0.35;
+      if (rub || swipe) {                           // the touch-play script plays these (giggle / spin)
+        held = drag.base === 0 ? null : drag.base;
+      } else {                                      // a turn: the friend stays where the child left it
+        held = turnIdx === 0 ? null : turnIdx;
+        if (oneShot() && play.name !== 'turn') play = null;
+        if (held === null) idle(); else play = null;
+        window.chikuuGesture = 'turn';
+      }
+    }
+    drag = null; turnIdx = null;
+  };
+  st.addEventListener('pointerup', up); st.addEventListener('pointercancel', up);
+  st.addEventListener('click', (e) => {               // runs after touch-play's tap; the voice line is for head taps
+    const r = st.getBoundingClientRect();
+    if (!window.chikuuGesture && (e.clientY - r.top) / r.height < 0.45) window.chikuuSay();
+  });
+
+  // ---- draw ----
+  let shown = -1, lastZoom = 1;
+  function current(now) {
+    if (drag && drag.moved && turnIdx !== null) return SEG.turn[turnIdx];
+    if (turnTo !== null) {                           // TV: step toward the target at turn speed
+      const n = NT, fwd = ((turnTo - held) % n + n) % n, dir = fwd <= n / 2 ? 1 : -1;
+      if (!current.t || now - current.t > 1000 / TFPS) { current.t = now; if (held !== turnTo) held = ((held + dir) % n + n) % n; }
+      if (held === turnTo) { turnTo = null; if (held === 0) { held = null; idle(); } }
+      return SEG.turn[held === null ? 0 : held];
+    }
+    if (play && play.name === 'talk' && now > talkUntil) idle();
+    if (held !== null && (!play || play.loop)) return SEG.turn[held];
+    if (!play) idle();
+    if (!play) return SEG.turn[held || 0];
+    let i = Math.floor((now - play.t0) / 1000 * play.fps);
+    if (play.loop) {
+      const n = play.seg.length; const k = i % (2 * n - 2 || 1); i = k < n ? k : 2 * n - 2 - k;     // ping-pong never jumps
+      if (play.name === 'idle' && now > nextBlink) {                                                 // blink now and then
+        nextBlink = now + 3000 + Math.random() * 3000; start('blink', false, idle); return play.seg[0];
+      }
+    } else if (i >= play.seg.length) {
+      const t = play.then, last = play.seg[play.seg.length - 1]; play = null; if (t) t();
+      if (!play) return last;
+      return play.seg[0];
+    }
+    return play.seg[Math.min(i, play.seg.length - 1)];
+  }
+  let raf = 0, appPaused = false, lastSleepDraw = 0;
+  function frame() {
+    raf = requestAnimationFrame(frame);              // first, so one bad draw can never stop the friend
+    const now = performance.now();
+    const f = current(now);
+    const rec = want(f);
+    if (play && play.seg) { const nx = play.seg[Math.min(play.seg.length - 1, play.seg.indexOf(f) + 2)]; if (nx !== undefined) want(nx); }
+    const b = rec.ready || lastGood;                 // not decoded yet: keep the last picture rather than flash
+    const sleepTick = mood === 'sleepy' && now - lastSleepDraw > 100;     // the sleepy breathing needs ~10 redraws a second
+    if (b && (b !== lastGood || f !== shown || zoom !== lastZoom || dirty || sleepTick)) {
+      lastGood = b; shown = f; lastZoom = zoom; dirty = false; if (sleepTick) lastSleepDraw = now;
+      const W = cv.width, H = cv.height, h = drawH * dpr, w = h * FW / FH;
+      let sc = 1; if (mood === 'sleepy' && play && play.name === 'sleepy') sc = 1 + 0.012 * Math.sin(now / 1000 * 2 * Math.PI * 0.2);
+      cx.setTransform(1, 0, 0, 1, 0, 0); cx.clearRect(0, 0, W, H);
+      const ox = zx * W, oy = zy * H;
+      cx.translate(ox, oy); cx.scale(zoom, zoom); cx.translate(-ox, -oy);
+      const bx = (W - w) / 2, by = H * 0.96 - h;
+      cx.translate(W / 2, H * 0.96); cx.scale(1, sc); cx.translate(-W / 2, -H * 0.96);
+      cx.imageSmoothingQuality = 'high';
+      try { cx.drawImage(b, bx, by, w, h); } catch (_) { lastGood = null; dirty = true; }   // a freed picture: redraw next frame
+    }
+    zs.forEach((z, k) => {
+      if (mood !== 'sleepy') { z.style.opacity = 0; return; }
+      const u = ((now / 1000 * 0.35 + k / 3) % 1);
+      z.style.left = `calc(50% + ${8 + 10 * u}vh)`; z.style.top = `${30 - 22 * u}%`; z.style.opacity = Math.sin(u * Math.PI);
+      z.style.fontSize = `${3 + 3 * u}vh`;
+    });
+  }
+  // a page the child can't see (app in the background, TV friend offstage) stops drawing and frees its frames
+  function setRunning() {
+    const run = !appPaused && !document.hidden;
+    if (!run && raf) {
+      cancelAnimationFrame(raf); raf = 0;
+      for (const v of bmp.values()) if (v.ready && v.ready !== lastGood && v.ready.close) v.ready.close();
+      bmp.clear();
+    } else if (run && !raf) { dirty = true; raf = requestAnimationFrame(frame); }
+  }
+  window.chikuuPause = (p) => { appPaused = !!p; setRunning(); };
+  document.addEventListener('visibilitychange', setRunning);
+  window.chikuuState = () => ({ held, turnTo, play: play && play.name, shown, mood, zoom, cached: bmp.size });   // for checks
+  warm(SEG.idle); warm(SEG.blink);
+  idle(); raf = requestAnimationFrame(frame);
+  setTimeout(() => warm(SEG.turn.filter((_, k) => k % 4 === 0)), 1500);   // a few turn views ready for the first drag
+  try { st.focus({ preventScroll: true }); } catch (_) {}
+})();
+</script>
+<style id="app-360">
+  html, body { margin:0 !important; padding:0 !important; height:100% !important; overflow:hidden !important;
+               background:#fff8ee !important; }
+  main { padding:0 !important; margin:0 !important; max-width:none !important; }
+  main > h1, main > .sub, main > .controls, main > .note, #status { display:none !important; }
+  #stage { position:fixed !important; inset:0 !important; width:100vw !important; height:100vh !important;
+           max-height:none !important; aspect-ratio:auto !important; border:0 !important; border-radius:0 !important;
+           background:#fff8ee !important; }
+</style>
+<script>
+// Touch play, sounds and repeat-after-me for the in-app friends (added to every page by
+// tools3d/make_app_3d.py). Our own design in the style of virtual-pet apps.
+//
+//  tap high (head)       -> hello (a happy wave)            + a bright "pop-ding"
+//  tap low (tummy)       -> surprised (a little jump)       + a springy "boing"
+//  rub back and forth    -> cheer (giggles)                 + a giggle
+//  fast swipe            -> a full spin                     + a "whoosh"
+//  nobody touches 25 s   -> sleepy                          + soft snores; a touch wakes them with a yawn
+//  the child speaks      -> the friend listens, then says it back in a higher, faster voice
+//  talk button (kid app) -> hold the round mic button, speak, let go: the friend says it back
+//
+// Every sound is made here with Web Audio (no sound files). Voice stays on the phone: no network,
+// no AI, nothing saved. Audio starts after the first touch (browsers need a gesture for sound).
+(function () {
+  'use strict';
+  const stage = document.getElementById('stage') || document.body;
+
+  // ---- moods: the page's own buttons (Surya, Vennela) or window.chikuuMood (simple models) ----
+  function mood(name) {
+    if (typeof window.chikuuMood === 'function') return window.chikuuMood(name);
+    const b = document.querySelector('[data-mood="' + name + '"]');
+    if (b) b.click();
+  }
+  function talkFor(seconds) {
+    if (typeof window.chikuuTalk === 'function') return window.chikuuTalk(seconds);
+    const b = document.getElementById('b-talk');
+    if (!b) return;
+    const end = performance.now() + seconds * 1000;
+    (function again() { if (performance.now() < end) { b.click(); setTimeout(again, 2000); } })();
+  }
+  function spin() {
+    if (typeof window.chikuuSpin === 'function') return window.chikuuSpin();
+    mood('cheer');
+  }
+  let calmTimer = 0;
+  function moodThenCalm(name, ms) {
+    mood(name);
+    clearTimeout(calmTimer);
+    calmTimer = setTimeout(() => mood(window.chikuuMood ? 'calm' : 'neutral'), ms || 2500);
+  }
+
+  // ---- face front; turn only when the child drags (pages with a "Turning" button start turning) ----
+  (function faceFront(tries) {
+    const turn = document.getElementById('b-turn'), front = document.querySelector('[data-view="0"]');
+    // the page's own script wires its buttons later (module scripts run after this one)
+    if (!turn || !front || !turn.onclick || !front.onclick) { if (tries < 80) setTimeout(() => faceFront(tries + 1), 250); return; }
+    if (turn.classList.contains('on')) turn.click();
+    front.click();
+  })(0);
+
+  // ---- audio: one context, made on the first touch ----
+  let ctx = null, master = null;
+  let quietUntil = 0; // the microphone ignores our own sounds until this time
+  function audio() {
+    if (!ctx) {
+      try {
+        ctx = new (window.AudioContext || window.webkitAudioContext)();
+        master = ctx.createGain(); master.gain.value = 0.7; master.connect(ctx.destination);
+      } catch (e) { ctx = null; }
+    }
+    if (ctx && ctx.state === 'suspended') ctx.resume();
+    return ctx;
+  }
+  function tone(type, f0, f1, t, dur, vol) {
+    const o = ctx.createOscillator(), g = ctx.createGain();
+    o.type = type;
+    o.frequency.setValueAtTime(f0, t);
+    o.frequency.exponentialRampToValueAtTime(Math.max(20, f1), t + dur);
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(vol, t + 0.01);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    o.connect(g); g.connect(master); o.start(t); o.stop(t + dur + 0.02);
+  }
+  function noise(t, dur, f0, f1, q, vol) {
+    const n = Math.ceil(ctx.sampleRate * dur), buf = ctx.createBuffer(1, n, ctx.sampleRate), d = buf.getChannelData(0);
+    for (let i = 0; i < n; i++) d[i] = Math.random() * 2 - 1;
+    const src = ctx.createBufferSource(), bp = ctx.createBiquadFilter(), g = ctx.createGain();
+    src.buffer = buf; bp.type = 'bandpass'; bp.Q.value = q;
+    bp.frequency.setValueAtTime(f0, t); bp.frequency.exponentialRampToValueAtTime(f1, t + dur);
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + dur * 0.3); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    src.connect(bp); bp.connect(g); g.connect(master); src.start(t); src.stop(t + dur + 0.02);
+  }
+  function sfx(name) {
+    if (!audio()) return;
+    const t = ctx.currentTime + 0.01;
+    let len = 0.5;
+    if (name === 'pop') {            // tap on the head: a pop, then a little two-note ding
+      tone('sine', 900, 300, t, 0.08, 0.5);
+      tone('triangle', 1320, 1320, t + 0.07, 0.18, 0.25); tone('triangle', 1760, 1760, t + 0.16, 0.25, 0.22);
+      len = 0.5;
+    } else if (name === 'boing') {   // tummy poke: a springy wobble
+      const o = ctx.createOscillator(), g = ctx.createGain(), lfo = ctx.createOscillator(), lg = ctx.createGain();
+      o.type = 'sine'; o.frequency.setValueAtTime(180, t); o.frequency.exponentialRampToValueAtTime(420, t + 0.12); o.frequency.exponentialRampToValueAtTime(260, t + 0.5);
+      lfo.frequency.value = 14; lg.gain.value = 40; lfo.connect(lg); lg.connect(o.frequency);
+      g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.5, t + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.55);
+      o.connect(g); g.connect(master); o.start(t); lfo.start(t); o.stop(t + 0.6); lfo.stop(t + 0.6);
+      len = 0.6;
+    } else if (name === 'giggle') {  // tickle: quick bouncing "hee-hee-hee"
+      for (let i = 0; i < 7; i++) {
+        const s = t + i * 0.11, f = 700 + 120 * Math.sin(i * 1.7) + (i % 2 ? 90 : 0);
+        tone('triangle', f * 1.15, f * 0.85, s, 0.09, 0.28);
+      }
+      len = 0.85;
+    } else if (name === 'whoosh') {  // spin
+      noise(t, 0.55, 300, 3000, 1.2, 0.5);
+      len = 0.6;
+    } else if (name === 'snore') {   // asleep: a soft, low breath
+      noise(t, 1.1, 180, 120, 3, 0.25); tone('sine', 90, 70, t, 1.1, 0.08);
+      len = 1.2;
+    } else if (name === 'yawn') {    // waking up
+      tone('sine', 300, 520, t, 0.45, 0.18); tone('sine', 520, 260, t + 0.45, 0.6, 0.15);
+      len = 1.1;
+    }
+    quietUntil = Math.max(quietUntil, ctx.currentTime + len + 0.25);
+  }
+
+  // ---- sleep when left alone (soft snores while asleep) ----
+  let asleep = false, idleTimer = 0, snoreTimer = 0;
+  function snoreLoop() { if (!asleep) return; sfx('snore'); snoreTimer = setTimeout(snoreLoop, 2600); }
+  function poked() {
+    clearTimeout(idleTimer);
+    idleTimer = setTimeout(() => { asleep = true; mood('sleepy'); if (ctx) snoreLoop(); }, 25000);
+    if (asleep) { asleep = false; clearTimeout(snoreTimer); sfx('yawn'); moodThenCalm('hello', 2500); return true; }
+    return false;
+  }
+  poked();
+  window.chikuuPoke = poked;
+
+  // ---- gestures ----
+  let down = null, path = [];
+  stage.addEventListener('pointerdown', (e) => {
+    audio();   // the microphone starts only from the talk button, never from touching the friend
+    down = { x: e.clientX, y: e.clientY, t: performance.now() };
+    path = [{ x: e.clientX, t: down.t }];
+  }, { passive: true });
+  stage.addEventListener('pointermove', (e) => {
+    if (down) path.push({ x: e.clientX, t: performance.now() });
+  }, { passive: true });
+  stage.addEventListener('pointerup', (e) => {
+    if (!down) return;
+    if (window.chikuuGesture) { window.chikuuGesture = null; down = null; poked(); return; }
+    const woke = poked();
+    const dt = performance.now() - down.t;
+    const dx = e.clientX - down.x, dy = e.clientY - down.y, dist = Math.hypot(dx, dy);
+    // direction changes along x = rubbing
+    let turns = 0, last = 0;
+    for (let i = 1; i < path.length; i++) {
+      const d = Math.sign(path[i].x - path[i - 1].x);
+      if (d && last && d !== last) turns++;
+      if (d) last = d;
+    }
+    down = null;
+    if (woke) return;
+    if (turns >= 3) { sfx('giggle'); moodThenCalm('cheer', 3000); return; }
+    if (dist > stage.clientWidth * 0.35 && dt < 350) { sfx('whoosh'); spin(); return; }
+    if (dist < 12 && dt < 400) {
+      const r = stage.getBoundingClientRect();
+      const high = (e.clientY - r.top) / r.height < 0.45;
+      sfx(high ? 'pop' : 'boing');
+      moodThenCalm(high ? 'hello' : 'surprised', 2200);
+    }
+  }, { passive: true });
+
+  // ---- repeat after me ----
+  // Two ways: the friend listens by itself after the first touch (review screen), or, once the app
+  // shows the talk button (window.chikuuShowTalk), only while the child holds that button.
+  let micStarted = false, listening = false, playing = false;
+  let pushMode = false, holding = false, held = [];
+  async function startMic() {
+    if (micStarted || !audio()) return;
+    micStarted = true;
+    try {
+      console.log('chikuu: mic asking');
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+      console.log('chikuu: mic on, audio ' + ctx.state + ' ' + ctx.sampleRate);
+      const src = ctx.createMediaStreamSource(stream);
+      const proc = ctx.createScriptProcessor(2048, 1, 1);
+      src.connect(proc);
+      const sink = ctx.createGain(); sink.gain.value = 0; proc.connect(sink); sink.connect(ctx.destination);
+      let chunks = [], loud = 0, quietSince = 0, startAt = 0;
+      const ON = 0.035, OFF = 0.018, MAX_S = 6;
+      proc.onaudioprocess = (ev) => {
+        if (pushMode) { if (holding && held.length * 2048 < ctx.sampleRate * MAX_S) held.push(new Float32Array(ev.inputBuffer.getChannelData(0))); return; }   // at most MAX_S seconds
+        const now = ctx.currentTime;
+        if (playing || now < quietUntil) { if (!listening) loud = 0; return; } // not our own sounds
+        const x = ev.inputBuffer.getChannelData(0);
+        let s = 0; for (let i = 0; i < x.length; i++) s += x[i] * x[i];
+        const rms = Math.sqrt(s / x.length);
+        if (!listening) {
+          if (rms > ON) { loud++; if (loud >= 2) { listening = true; chunks = []; startAt = now; quietSince = 0; poked(); mood('neutral'); } }
+          else loud = 0;
+          return;
+        }
+        chunks.push(new Float32Array(x));
+        if (rms < OFF) { if (!quietSince) quietSince = now; } else quietSince = 0;
+        if ((quietSince && now - quietSince > 0.8) || now - startAt > MAX_S) {
+          listening = false; loud = 0;
+          if (now - startAt > 0.5) sayBack(chunks);
+        }
+      };
+    } catch (err) {
+      console.log('chikuu: mic error ' + err);
+      micStarted = false; // no microphone (or not allowed): touch play and sounds still work
+      if (talkBtn) talkBtn.classList.add('off');
+    }
+  }
+
+  // ---- the talk button: hold, speak, let go ----
+  let talkBtn = null;
+  window.chikuuShowTalk = function () {
+    if (talkBtn) return;
+    pushMode = true;
+    const css = document.createElement('style');
+    css.textContent = '#chikuu-talk{position:fixed;right:14px;bottom:14px;width:68px;height:68px;border-radius:50%;' +
+      'border:0;background:#e8892b;box-shadow:0 4px 0 #c96e1a;display:flex;align-items:center;justify-content:center;' +
+      'touch-action:none;z-index:9;-webkit-tap-highlight-color:transparent}' +
+      '#chikuu-talk svg{width:34px;height:34px}' +
+      '#chikuu-talk.on{transform:scale(1.12);box-shadow:0 0 0 10px rgba(232,137,43,.28)}' +
+      '#chikuu-talk.off{background:#c9bfb2;box-shadow:none}';
+    document.head.appendChild(css);
+    talkBtn = document.createElement('button');
+    talkBtn.id = 'chikuu-talk';
+    talkBtn.setAttribute('aria-label', 'Hold to talk');
+    talkBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">' +
+      '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
+    document.body.appendChild(talkBtn);
+    const press = (e) => {
+      e.preventDefault(); e.stopPropagation();
+      if (playing) return;
+      audio(); startMic(); poked();
+      holding = true; held = [];
+      console.log('chikuu: talk down, audio ' + (ctx && ctx.state));
+      talkBtn.classList.add('on');
+      mood(window.chikuuMood ? 'calm' : 'neutral');
+    };
+    const release = (e) => {
+      e.preventDefault(); e.stopPropagation();
+      if (!holding) return;
+      holding = false;
+      talkBtn.classList.remove('on');
+      const n = held.reduce((a, c) => a + c.length, 0);
+      console.log('chikuu: talk up, ' + held.length + ' chunks, ' + n + ' samples');
+      if (ctx && n > ctx.sampleRate * 0.3) sayBack(held); // said something: say it back
+      else mood('hello');                                 // a quick tap: the friend waves back
+      held = [];
+    };
+    talkBtn.addEventListener('pointerdown', press);
+    talkBtn.addEventListener('pointerup', release);
+    talkBtn.addEventListener('pointercancel', release);
+    window.addEventListener('pointerup', (e) => { if (holding) release(e); });   // lifting anywhere ends the hold
+  };
+  function sayBack(chunks) {
+    const n = chunks.reduce((a, c) => a + c.length, 0);
+    const buf = ctx.createBuffer(1, n, ctx.sampleRate);
+    const data = buf.getChannelData(0);
+    let o = 0; for (const c of chunks) { data.set(c, o); o += c.length; }
+    const src = ctx.createBufferSource();
+    src.buffer = buf;
+    src.playbackRate.value = 1.45; // higher and faster: the friend's funny voice
+    const gain = ctx.createGain(); gain.gain.value = 1.0;
+    src.connect(gain); gain.connect(master);   // no louder than the other sounds
+    playing = true;
+    talkFor(buf.duration / 1.45 + 0.2);
+    src.onended = () => { setTimeout(() => { playing = false; }, 300); };
+    quietUntil = Math.max(quietUntil, ctx.currentTime + buf.duration / 1.45 + 0.5);
+    src.start();
+  }
+})();
+
+</script>
+</body></html>

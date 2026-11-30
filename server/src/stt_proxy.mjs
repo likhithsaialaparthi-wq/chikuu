@@ -65,7 +65,8 @@ function rejectUpgrade(socket, err) {
   socket.destroy();
 }
 
-export function attachSttProxy(server, { config, limiter }) {
+// authorize: returns the caller id (default: the dev token); meter: daily talking minutes per install (talk.mjs).
+export function attachSttProxy(server, { config, limiter, authorize = (req) => checkWsAuth(req, config), meter = null }) {
   const wss = new WebSocketServer({
     noServer: true,
     maxPayload: 64 * 1024,
@@ -79,21 +80,23 @@ export function attachSttProxy(server, { config, limiter }) {
       return;
     }
     let params;
+    let caller;
     try {
-      const caller = checkWsAuth(req, config);
+      caller = authorize(req);
       limiter.hit(caller);
+      meter?.check(caller);
       params = parseProxyParams(url);
       if (!config.sarvamKey) throw new HttpError(501, 'not_configured', 'SARVAM_API_KEY is not set in .env');
     } catch (e) {
       rejectUpgrade(socket, e);
       return;
     }
-    wss.handleUpgrade(req, socket, head, (ws) => runTurn(ws, params, config));
+    wss.handleUpgrade(req, socket, head, (ws) => runTurn(ws, params, config, meter ? { meter, caller } : null));
   });
   return wss;
 }
 
-function runTurn(client, p, config) {
+function runTurn(client, p, config, quota = null) {
   const id = randomUUID().slice(0, 8);
   const t0 = Date.now();
   const stats = { audioBytes: 0, partials: 0, finals: 0, firstPartialMs: null, finalLatencyMs: null };
@@ -230,6 +233,11 @@ function runTurn(client, p, config) {
       const buf = Buffer.isBuffer(data) ? data : Buffer.from(data);
       if (buf.length === 0 || buf.length % 2 !== 0) return; // PCM16 frames are always an even number of bytes
       stats.audioBytes += buf.length;
+      if (quota && !quota.meter.add(quota.caller, buf.length)) {
+        sendDown({ type: 'error', kind: 'quota', fatal: true, message: 'Talking time for today is used up' });
+        shutdown(1000, 'daily_cap');
+        return;
+      }
       startSpeech();
       sendUp({ event: 'audio_input', audio: buf.toString('base64') });
       return;

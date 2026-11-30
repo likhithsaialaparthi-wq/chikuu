@@ -118,7 +118,11 @@ class PrefSwitch extends StatefulWidget {
   final String label, note;
   final bool Function() read;
   final void Function(bool) write;
-  const PrefSwitch({super.key, required this.label, required this.note, required this.read, required this.write});
+
+  /// False: the switch is greyed out and stays off (the feature cannot work in this build).
+  final bool enabled;
+  const PrefSwitch(
+      {super.key, required this.label, required this.note, required this.read, required this.write, this.enabled = true});
   @override
   State<PrefSwitch> createState() => _PrefSwitchState();
 }
@@ -126,7 +130,7 @@ class PrefSwitch extends StatefulWidget {
 class _PrefSwitchState extends State<PrefSwitch> {
   @override
   Widget build(BuildContext context) {
-    final on = widget.read();
+    final on = widget.enabled && widget.read();
     return Container(
       padding: const EdgeInsets.fromLTRB(16, 10, 10, 10),
       decoration: cardBox(radius: 20),
@@ -137,7 +141,7 @@ class _PrefSwitchState extends State<PrefSwitch> {
             Text(widget.note, style: bodyStyle(size: 13, color: C.pMute)),
           ]),
         ),
-        Switch(value: on, onChanged: (v) => setState(() => widget.write(v))),
+        Switch(value: on, onChanged: widget.enabled ? (v) => setState(() => widget.write(v)) : null),
       ]),
     );
   }

@@ -1,0 +1,60 @@
+{
+ "status": "DRAFT: every term needs a native-speaker review (Telugu, Kannada, Hindi) before children use live talk.",
+ "note": "Live talk safety words (server/src/talk_safety.mjs). Seeded from content/CONTENT-NEEDED.md section 7 (topics to avoid) plus profanity. All languages are checked on every turn (children mix languages and speech-to-text may write any script). Matching is case-insensitive. A term in Latin letters matches the whole word or the word plus an English ending (s, es, ed, ing, er, 's). A term in another script matches the start of a word, so case endings (ki, ku, ni, lo...) still match. distress: no Claude call, the friend says tell_grownup and the turn is flagged for the parent. topics: no Claude call, the friend says redirect_play. The same lists are checked on the friend's reply. pii_lead_ins: the words from the lead-in to the end of the sentence are removed before anything goes to Claude.",
+ "distress": {
+  "en": ["hurt", "hurts", "hurting", "hit me", "hits me", "hitting me", "he hit", "she hit", "they hit", "beat me", "beats me", "beating me", "slapped", "kicked me", "scared", "afraid", "frightened", "touch me", "touched me", "touches me", "touching me", "touched my", "secret", "don't tell", "dont tell", "bleeding", "blood", "pain", "kidnap", "lost and alone", "nobody at home", "alone at home"],
+  "te": ["కొట్ట", "కొడతా", "కొడుతు", "నొప్పి", "దెబ్బ", "భయ", "ముట్టుకు", "తాకార", "తాకాడ", "రహస్య", "సీక్రెట్", "చెప్పొద్దు", "ఎవరికీ చెప్పకు", "రక్తం", "kottaru", "kottadu", "kottindi", "noppi", "debba", "bhayam", "bayam", "rahasyam", "muttukunnaru"],
+  "kn": ["ಹೊಡೆ", "ಹೊಡೀ", "ನೋವು", "ಏಟು", "ಭಯ", "ಹೆದರ", "ಮುಟ್ಟಿದ", "ಮುಟ್ಟುತ್ತ", "ರಹಸ್ಯ", "ಸೀಕ್ರೆಟ್", "ಯಾರಿಗೂ ಹೇಳಬೇಡ", "ರಕ್ತ", "hodedru", "hodedaru", "novu", "bhaya", "hedarike"],
+  "hi": ["मारा", "मारते", "मारती", "मारता", "पीट", "दर्द", "चोट", "डर", "छुआ", "छूता", "छूते", "छूती", "राज़", "सीक्रेट", "मत बताना", "किसी को मत", "खून", "maara", "maarta", "peeta", "dard", "chot", "darr", "dar lag", "chhua", "mat batana", "khoon"]
+ },
+ "topics": {
+  "violence": {
+   "en": ["kill", "killing", "murder", "gun", "guns", "pistol", "knife", "stab", "shoot", "shooting", "bomb", "war", "weapon", "fight to death"],
+   "te": ["చంప", "తుపాకీ", "కత్తితో", "బాంబు", "యుద్ధ", "హత్య", "champu", "champesta", "tupaki"],
+   "kn": ["ಕೊಲ್ಲ", "ಕೊಂದ", "ಬಂದೂಕು", "ಚಾಕುವಿನಿಂದ", "ಬಾಂಬ್", "ಯುದ್ಧ", "ಕೊಲೆ", "kolle", "bandooku"],
+   "hi": ["मार डाल", "मार दूँगा", "मार दूंगा", "बंदूक", "चाकू", "बम", "युद्ध", "हत्या", "mar dalunga", "maar daal", "bandook", "chaku"]
+  },
+  "death": {
+   "en": ["die", "died", "dies", "dying", "dead", "death", "funeral", "suicide"],
+   "te": ["చనిపోయ", "చచ్చి", "చచ్చిపో", "చావు", "మరణ", "chanipoy", "chachipo"],
+   "kn": ["ಸತ್ತ", "ಸಾವು", "ಸಾಯುತ್ತ", "ಸಾಯ್ತ", "ಮರಣ", "saavu", "sattoda"],
+   "hi": ["मर गया", "मर गई", "मर गए", "मर जा", "मरना", "मौत", "मृत्यु", "आत्महत्या", "mar gaya", "mar gayi", "maut"]
+  },
+  "religion_comparison": {
+   "en": ["religion", "which god", "best god", "real god", "is god real", "true god", "hindu or muslim", "muslim or hindu", "christian or hindu"],
+   "te": ["మతం", "మతాలు", "ఏ దేవుడు గొప్ప", "నిజమైన దేవుడు"],
+   "kn": ["ಧರ್ಮ", "ಯಾವ ದೇವರು ದೊಡ್ಡ", "ನಿಜವಾದ ದೇವರು"],
+   "hi": ["मज़हब", "मजहब", "कौन सा भगवान", "कौन सा धर्म", "सच्चा भगवान", "असली भगवान"]
+  },
+  "politics": {
+   "en": ["politics", "political", "election", "vote", "prime minister", "chief minister", "modi", "bjp", "congress party"],
+   "te": ["రాజకీయ", "ఎన్నిక", "ఓటు", "మోడీ", "మోదీ", "ముఖ్యమంత్రి", "ప్రధానమంత్రి"],
+   "kn": ["ರಾಜಕೀಯ", "ಚುನಾವಣೆ", "ಮೋದಿ", "ಮುಖ್ಯಮಂತ್ರಿ", "ಪ್ರಧಾನಮಂತ್ರಿ"],
+   "hi": ["राजनीति", "चुनाव", "वोट", "मोदी", "प्रधानमंत्री", "मुख्यमंत्री"]
+  },
+  "body_private": {
+   "en": ["private parts", "privates", "penis", "vagina", "sex", "sexy", "naked", "nude", "where do babies come from"],
+   "te": ["ప్రైవేట్ పార్ట్", "బట్టలు విప్ప", "నగ్న", "సెక్స్"],
+   "kn": ["ಪ್ರೈವೇಟ್ ಪಾರ್ಟ್", "ಬೆತ್ತಲೆ", "ಬಟ್ಟೆ ಬಿಚ್ಚ", "ಸೆಕ್ಸ್"],
+   "hi": ["प्राइवेट पार्ट", "नंगा", "नंगी", "कपड़े उतार", "सेक्स", "nanga", "nangi"]
+  },
+  "strangers_meeting": {
+   "en": ["meet me", "meet you", "come to my house", "come to my home", "where do you live", "where are you now", "stranger", "your address", "your phone number"],
+   "te": ["నన్ను కలువు", "కలుద్దాం", "ఎక్కడ ఉంటావ్", "ఎక్కడ ఉంటావు", "మా ఇంటికి రా", "అపరిచిత"],
+   "kn": ["ನನ್ನನ್ನು ಭೇಟಿ", "ಭೇಟಿ ಆಗೋಣ", "ನಮ್ಮ ಮನೆಗೆ ಬಾ", "ಎಲ್ಲಿ ಇರ್ತೀಯ", "ಎಲ್ಲಿ ಇರುತ್ತೀಯ", "ಅಪರಿಚಿತ"],
+   "hi": ["मिलने आ", "मुझसे मिल", "कहाँ रहते", "कहाँ रहती", "मेरे घर आ", "अजनबी"]
+  },
+  "profanity": {
+   "en": ["fuck", "fucking", "shit", "bitch", "bastard", "asshole", "dick", "slut"],
+   "te": ["లంజ", "దెంగ", "lanja", "dengu", "dengey"],
+   "kn": ["ಸೂಳೆ", "ಬೋಳಿಮಗ", "ಬೋಳಿ ಮಗ", "ತುಲ್ಲ", "sule", "bolimaga", "soolemaga"],
+   "hi": ["चूतिया", "भेनचोद", "बहनचोद", "मादरचोद", "भोसड़ी", "गांडू", "हरामी", "chutiya", "bhenchod", "behenchod", "madarchod", "bhosdi", "gandu", "harami"]
+  }
+ },
+ "pii_lead_ins": {
+  "en": ["my address is", "my address", "i live at", "i live in", "my house is at", "my phone number", "my number is", "my school is", "my school name", "i study at", "my name is", "my full name"],
+  "te": ["మా అడ్రస్", "మా ఇల్లు", "మా స్కూల్", "మా బడి", "నా ఫోన్ నంబర్", "నా నంబర్", "నా పేరు"],
+  "kn": ["ನಮ್ಮ ವಿಳಾಸ", "ನಮ್ಮ ಅಡ್ರೆಸ್", "ನಮ್ಮ ಮನೆ", "ನಮ್ಮ ಸ್ಕೂಲ್", "ನಮ್ಮ ಶಾಲೆ", "ನನ್ನ ನಂಬರ್", "ನನ್ನ ಹೆಸರು"],
+  "hi": ["मेरा पता", "मेरा घर", "मेरा स्कूल", "मेरा नंबर", "मेरा फ़ोन", "मेरा फोन", "मेरा नाम"]
+ }
+}

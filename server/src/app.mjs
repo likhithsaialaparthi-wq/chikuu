@@ -9,6 +9,8 @@ import { handlePlan } from './plan.mjs';
 import { devStt, devTranslate, devTranslit, devTts } from './dev_routes.mjs';
 import { devChat } from './chat.mjs';
 import { attachSttProxy } from './stt_proxy.mjs';
+import { createTalk } from './talk.mjs';
+import { isLoopbackBind } from './config.mjs';
 import { isStaticPath, serveStatic, staticRoots } from './static.mjs';
 import { serveLibrary } from './library.mjs';
 import { createRelay } from './relay.mjs';
@@ -22,6 +24,9 @@ const SERVER_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '.
 export function createApp({ config, anthropic = null }) {
   const limiter = new RateLimiter(config.rateLimitPerMin);
   const ctx = { config, anthropic };
+  const talk = createTalk({ config, anthropic });
+  // Dev routes only while listening on this laptop alone (config.mjs refuses CHIKUU_DEV_ROUTES=1 otherwise, too).
+  const devRoutes = config.devRoutes && isLoopbackBind(config.host);
 
   const routes = new Map([
     ['GET /health', async (_req, res) => sendJson(res, 200, {
@@ -30,15 +35,20 @@ export function createApp({ config, anthropic = null }) {
       version: VERSION,
       sarvam: Boolean(config.sarvamKey),
       claude: Boolean(anthropic),
-      devRoutes: config.devRoutes,
+      devRoutes,
+      talk: Boolean(config.appKey && config.talkSecret),
     })],
     ['POST /plan', (req, res) => handlePlan(req, res, ctx)],
     // Wispr Flow (LLD §12): added once Wispr access is approved and the token API is confirmed.
     ['POST /voice-token', async () => {
       throw new HttpError(501, 'not_configured', 'Wispr Flow access is not set up yet; the parent plan uses Sarvam for now');
     }],
+    // Live talk (talk.mjs): their own auth (app key / install token), not the dev token.
+    ['POST /talk/register', (req, res) => talk.register(req, res)],
+    ['POST /talk/reply', (req, res) => talk.reply(req, res)],
+    ['POST /talk/tts', (req, res) => talk.tts(req, res)],
   ]);
-  if (config.devRoutes) {
+  if (devRoutes) {
     routes.set('POST /dev/tts', (req, res) => devTts(req, res, ctx));
     routes.set('POST /dev/stt', (req, res, url) => devStt(req, res, ctx, url));
     routes.set('POST /dev/translit', (req, res) => devTranslit(req, res, ctx));
@@ -46,6 +56,7 @@ export function createApp({ config, anthropic = null }) {
     routes.set('POST /dev/chat', (req, res) => devChat(req, res, ctx));
   }
   const PUBLIC = new Set(['GET /health']);
+  const OWN_AUTH = new Set(['POST /talk/register', 'POST /talk/reply', 'POST /talk/tts']);
   const roots = staticRoots(SERVER_DIR);
 
   const server = http.createServer(async (req, res) => {
@@ -70,13 +81,13 @@ export function createApp({ config, anthropic = null }) {
         return;
       }
       // Chikuu Lab (dev only): static files for loopback clients, no token (see static.mjs).
-      if (config.devRoutes && req.method === 'GET' && isStaticPath(url.pathname)) {
+      if (devRoutes && req.method === 'GET' && isStaticPath(url.pathname)) {
         await serveStatic(req, res, url, { config, roots });
         return;
       }
       const handler = routes.get(key);
       if (!handler) throw new HttpError(404, 'not_found', `No route for ${key}`);
-      if (!PUBLIC.has(key)) limiter.hit(checkAuth(req, config));
+      if (!PUBLIC.has(key) && !OWN_AUTH.has(key)) limiter.hit(checkAuth(req, config));
       await handler(req, res, url);
     } catch (e) {
       status = e instanceof HttpError ? e.status : 500;
@@ -90,7 +101,7 @@ export function createApp({ config, anthropic = null }) {
   // (which answers 404 for paths it does not know).
   const relay = createRelay();
   const sttUpgrades = new EventEmitter();
-  attachSttProxy(sttUpgrades, { config, limiter });
+  attachSttProxy(sttUpgrades, { config, limiter, authorize: talk.wsAuthorize, meter: talk.meter });
   server.on('upgrade', (req, socket, head) => {
     if (new URL(req.url, 'http://local').pathname === '/relay') relay.handleUpgrade(req, socket, head);
     else sttUpgrades.emit('upgrade', req, socket, head);
