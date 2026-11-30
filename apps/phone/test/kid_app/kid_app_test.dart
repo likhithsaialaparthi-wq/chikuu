@@ -501,6 +501,18 @@ void main() {
     expect(painter().strokes, hasLength(1));
   });
 
+  testWidgets('Kid menu: long-press a tile reads its title aloud, tap still opens', (t) async {
+    await _pump(t);
+    await _openMenu(t);
+    _voice.clear();
+    await t.longPress(find.byKey(const Key('kid-activity-maths')));
+    await t.pumpAndSettle();
+    expect(_said(), ['Maths']);
+    expect(find.byKey(const Key('kid-activity-maths')), findsOneWidget); // still on the menu
+    await _tap(t, find.byKey(const Key('kid-activity-maths')));
+    expect(find.byKey(const Key('kid-activity-maths')), findsNothing);
+  });
+
   testWidgets('the parent 3D friends screen still switches friends through Friend3dView', (t) async {
     final app = await _pump(t);
     await t.pumpWidget(MaterialApp(theme: parentTheme(), home: Friends3dScreen(app: app)));

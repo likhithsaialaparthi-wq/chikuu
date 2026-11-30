@@ -124,6 +124,8 @@ class KidMenuScreen extends StatelessWidget {
       key: Key('kid-activity-${a.name}'),
       borderRadius: BorderRadius.circular(26),
       onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => activityScreen(app, a))),
+      // press and hold reads the title aloud
+      onLongPress: () => kidSay(app, a.title, actor: kActivityFriend[a]!),
       child: Container(
         // No fixed height: a two-line label makes the tile taller instead of clipping.
         padding: const EdgeInsets.fromLTRB(10, 18, 10, 16),
