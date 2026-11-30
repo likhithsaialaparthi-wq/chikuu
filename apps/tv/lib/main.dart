@@ -227,7 +227,8 @@ class _TvHomeState extends State<_TvHome> {
           // Start animation over the app: at launch and each time a phone
           // connects. Only the animation is keyed: the stage (and its friends'
           // pages) is not rebuilt.
-          SplashGate(key: ValueKey(_splashGen), child: const SizedBox.shrink()),
+          // Web TV: the pairing code first (a TV browser is slow to load the animation); it plays when a phone connects.
+          SplashGate(key: ValueKey(_splashGen), play: !kIsWeb || _splashGen > 0, child: const SizedBox.shrink()),
         ]),
       ),
     );

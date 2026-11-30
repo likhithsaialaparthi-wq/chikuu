@@ -108,4 +108,10 @@ void main() {
     expect(style.decoration, isNot(TextDecoration.underline));
     await t.pump(kSplashDuration);
   });
+
+  testWidgets('play: false shows the app straight away, with no splash frames loaded', (t) async {
+    await t.pumpWidget(const MaterialApp(home: SplashGate(play: false, child: Scaffold(body: Text('home')))));
+    expect(find.byKey(const Key('splash')), findsNothing);
+    expect(find.text('home'), findsOneWidget);
+  });
 }

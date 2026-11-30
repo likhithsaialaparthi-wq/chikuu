@@ -49,14 +49,17 @@ const kSplashDuration = Duration(milliseconds: ((_playEnd + _hold + _fade) * 100
 /// Shows [child] with the splash on top until it has played once.
 class SplashGate extends StatefulWidget {
   final Widget child;
-  const SplashGate({super.key, required this.child});
+
+  /// false: show [child] straight away (the TV web page shows its pairing code first).
+  final bool play;
+  const SplashGate({super.key, required this.child, this.play = true});
 
   @override
   State<SplashGate> createState() => _SplashGateState();
 }
 
 class _SplashGateState extends State<SplashGate> {
-  bool _done = false;
+  late bool _done = !widget.play;
 
   @override
   Widget build(BuildContext context) {
