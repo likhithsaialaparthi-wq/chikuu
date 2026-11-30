@@ -1,7 +1,7 @@
 # Chikuu
 
 A voice-first friend for children aged 3 to 8, in **Telugu, Hindi and Kannada** (parent screens in English).
-Two soft friends, **Surya** (a cream bunny with a red scarf) and **Vennela** (a lavender moon rabbit with a mint
+Two soft friends, **Chiku** (a golden bunny with a red scarf) and **Vennela** (a lavender moon rabbit with a mint
 bow), talk with the child, ask questions, tell stories and play. The **phone** is the brain, the **TV** is the
 stage, and a small **server** holds the keys and the content library.
 
@@ -19,7 +19,7 @@ Then open **http://localhost:3000**. The first build takes a few minutes.
 
 What you see on port 3000:
 
-- **The web demo page**: meet Surya and Vennela in 3D, and browse all 111 topics of the content library
+- **The web demo page**: meet Chiku and Vennela in 3D, and browse all 111 topics of the content library
   (lessons, questions, stories, real photos) in Telugu, Hindi, Kannada or English.
 - **Server status**: without keys it says "key not set" for voice (Sarvam) and AI (Claude). Everything else works.
 - `http://localhost:3000/library/manifest.json`: the content library the phone app downloads.

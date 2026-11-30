@@ -6,17 +6,17 @@ const $ = (id) => document.getElementById(id);
 const LANG_KEY = 'chikuu.lang';
 const SPEECH = { te: 'te-IN', hi: 'hi-IN', kn: 'kn-IN', en: 'en-IN' };
 const NAMES = {
-  surya: { en: 'Surya', te: 'సూర్య', hi: 'सूर्या', kn: 'ಸೂರ್ಯ' },
+  surya: { en: 'Chiku', te: 'చికు', hi: 'चीकू', kn: 'ಚಿಕು' },
   vennela: { en: 'Vennela', te: 'వెన్నెల', hi: 'वेन्नेला', kn: 'ವೆನ್ನೆಲ' },
 };
 const HELLO = {
-  te: 'నమస్తే! నేను సూర్య. ఆడుకుందామా?',
-  hi: 'नमस्ते! मैं सूर्या हूँ। खेलें?',
-  kn: 'ನಮಸ್ಕಾರ! ನಾನು ಸೂರ್ಯ. ಆಟ ಆಡೋಣವಾ?',
-  en: 'Hello! I am Surya. Shall we play?',
+  te: 'నమస్తే! నేను చికు. ఆడుకుందామా?',
+  hi: 'नमस्ते! मैं चीकू हूँ। खेलें?',
+  kn: 'ನಮಸ್ಕಾರ! ನಾನು ಚಿಕು. ಆಟ ಆಡೋಣವಾ?',
+  en: 'Hello! I am Chiku. Shall we play?',
 };
 const FRIEND_NOTES = {
-  surya: 'Surya is a cream bunny with a red scarf. He loves numbers and silly questions.',
+  surya: 'Chiku is a golden bunny with a red scarf. He loves numbers and silly questions.',
   vennela: 'Vennela is a lavender moon rabbit with a mint bow. She loves stories, songs and the night sky.',
 };
 const KIND_LABEL = { SAY: 'Friend says', ITEM: 'Word', ASK: 'Friend asks', PAGE: 'Story page', KIND: 'Kind words',
