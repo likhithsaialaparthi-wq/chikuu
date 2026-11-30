@@ -38,7 +38,8 @@ function rawGet(port, pathname, headers = {}) {
 
 /** Calls the app's request handler with a fake request from another machine (remote address not loopback). */
 async function remoteGet(pathname, { overrides = {} } = {}) {
-  const config = { ...loadConfig({}), devToken: TOKEN, ...overrides };
+  // Dev routes on (they are off by default), as for a lab served from this laptop.
+  const config = { ...loadConfig({}), host: '127.0.0.1', devRoutes: true, devToken: TOKEN, ...overrides };
   const server = createApp({ config });
   const handler = server.listeners('request')[0];
   const res = {
