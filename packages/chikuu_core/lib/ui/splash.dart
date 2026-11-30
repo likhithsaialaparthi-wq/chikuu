@@ -71,6 +71,10 @@ class Splash extends StatefulWidget {
   final VoidCallback onDone;
   const Splash({super.key, required this.onDone});
 
+  /// True while a splash is on screen (the remote's OK then only skips it).
+  static bool get showing => _showing > 0;
+  static int _showing = 0;
+
   @override
   State<Splash> createState() => _SplashState();
 }
@@ -92,10 +96,11 @@ class _SplashState extends State<Splash> with SingleTickerProviderStateMixin {
   void initState() {
     super.initState();
     _c; // starts the clock now, not on first layout
+    Splash._showing++;
     HardwareKeyboard.instance.addHandler(_onKey);
   }
 
-  /// A remote's OK skips (the key still goes on to the app, as before).
+  /// A remote's OK skips (the app ignores OK while [Splash.showing], so it does not also act on the stage).
   bool _onKey(KeyEvent e) {
     final k = e.logicalKey;
     if (e is KeyDownEvent &&
@@ -130,6 +135,7 @@ class _SplashState extends State<Splash> with SingleTickerProviderStateMixin {
   @override
   void dispose() {
     HardwareKeyboard.instance.removeHandler(_onKey);
+    Splash._showing--;
     _c.dispose();
     // Free the decoded frames: they are only shown once.
     for (final f in _warm) {

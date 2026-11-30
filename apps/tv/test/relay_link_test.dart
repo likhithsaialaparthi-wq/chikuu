@@ -113,7 +113,7 @@ void main() {
     // lesson packets drive the stage
     s.fromPhone(const Scene(SceneName.tvRoom));
     s.fromPhone(const Card(show: 'elephant'));
-    await t.pump(const Duration(seconds: 4)); // start animation again (a phone connected)
+    await t.pump(kSplashDuration + const Duration(milliseconds: 100)); // start animation again (a phone connected); OK is ignored until it has played
     expect(stage.scene, SceneName.tvRoom);
     expect(stage.cardShow, 'elephant');
 

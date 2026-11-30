@@ -219,6 +219,7 @@ void main() {
     expect(find.byKey(const Key('kid-hello')), findsOneWidget);
     expect(find.byType(Friend3dView, skipOffstage: false), findsOneWidget);
     expect(greeting.says, 1);
+    expect(greeting.last, 'neutral', reason: 'the returning friend is replayed calm, so it does not wave again');
   });
 
   testWidgets('no child name: the greeting just says hello', (t) async {
